@@ -1139,104 +1139,528 @@ Explanation: One mark for the t and s values in the trace, one for the output 15
 
 Explanation: Four marks: the full sequence 6, 3, 10, 5, 16, 8, 4, 2, 1, correct use of the odd rule, steps = 8, and m = 16. Counting the starting value of 6 as a step gives 9, which is the usual slip.
 
+#### Graph theory
+
+**A201.** B. 8
+<!-- id: vce-spec12-gt-1 -->
+
+Explanation: The handshaking lemma says the degree sum is twice the number of edges: 2 + 3 + 3 + 4 + 4 = 16, so there are 8 edges. 16 is the degree sum itself.
+
+**A202.** C. 21
+<!-- id: vce-spec12-gt-2 -->
+
+Explanation: Each pair of the 7 vertices is joined once, so there are 7 × 6/2 = 21 edges. 42 counts every edge twice.
+
+**A203.** D. 12
+<!-- id: vce-spec12-gt-3 -->
+
+Explanation: Each of the 3 vertices in one part joins all 4 in the other, giving 3 × 4 = 12 edges. 21 is the number of edges of K₇, which also joins vertices within a part.
+
+**A204.** A. 3, 3, 3, 2, 2, 2, 2, 2, 2
+<!-- id: vce-spec12-gt-4 -->
+
+Explanation: The first list has three odd degrees, so its sum (21) is odd, which contradicts the handshaking lemma. The other lists have even sums and can each be drawn.
+
+**A205.** B. 6
+<!-- id: vce-spec12-gt-5 -->
+
+Explanation: Euler's formula v − e + f = 2 gives 8 − 12 + f = 2, so f = 6. 4 comes from computing e − v and leaving out the 2.
+
+**A206.** C. 7
+<!-- id: vce-spec12-gt-6 -->
+
+Explanation: v − 15 + 10 = 2 gives v = 7. 27 comes from adding all the numbers together.
+
+**A207.** C. 24
+<!-- id: vce-spec12-gt-7 -->
+
+Explanation: A tree on n vertices has n − 1 edges, so 24. Adding one more edge would create a cycle.
+
+**A208.** C. every vertex has even degree
+<!-- id: vce-spec12-gt-8 -->
+
+Explanation: A circuit using every edge once enters and leaves each vertex in pairs, so all degrees are even. Exactly two odd vertices gives an Eulerian trail that is not a circuit.
+
+**A209.** A. It has an Eulerian trail but no Eulerian circuit
+<!-- id: vce-spec12-gt-9 -->
+
+Explanation: Exactly two vertices (degrees 1 and 3) are odd, so there is a trail from one to the other that uses every edge, but no circuit.
+
+**A210.** D. visits every vertex exactly once and returns to the start
+<!-- id: vce-spec12-gt-10 -->
+
+Explanation: Hamiltonian is about vertices and Eulerian is about edges. Using every edge exactly once describes an Eulerian circuit.
+
+**A211.** B. 10
+<!-- id: vce-spec12-gt-11 -->
+
+Explanation: n(n − 1)/2 = 45 gives n² − n − 90 = 0, so (n − 10)(n + 9) = 0 and n = 10.
+
+**A212.** A. 4
+<!-- id: vce-spec12-gt-12 -->
+
+Explanation: With no loops or multiple edges, a vertex can be joined to each of the other 4 vertices once. 10 is the largest number of edges, not the largest degree.
+
+**A213.** C. the degree of that vertex
+<!-- id: vce-spec12-gt-13 -->
+
+Explanation: Each 1 in the row marks one edge from that vertex, so the row sum is its degree. The sum of all the entries is twice the number of edges.
+
+**A214.** D. 4
+<!-- id: vce-spec12-gt-14 -->
+
+Explanation: The entries add to 2 + 3 + 2 + 1 = 8, and each edge appears twice, so there are 4 edges.
+
+**A215.** D. the number of walks of length 2 from i to j
+<!-- id: vce-spec12-gt-15 -->
+
+Explanation: Entry (i, j) of A² adds, over every vertex k, the number of edges i to k times the number from k to j, which counts the walks of length 2.
+
+**A216.** B. K₃,₃
+<!-- id: vce-spec12-gt-16 -->
+
+Explanation: K₃,₃ has 6 vertices, 9 edges and no triangles; a planar graph with no triangles has at most 2v − 4 = 8 edges. K₄ and K₂,₃ can be drawn without crossings.
+
+**A217.** D. 12
+<!-- id: vce-spec12-gt-17 -->
+
+Explanation: For a simple planar graph with v ≥ 3, e ≤ 3v − 6 = 12. 15 is the number of edges of K₆, which is not planar.
+
+**A218.** B. no cycle with an odd number of edges
+<!-- id: vce-spec12-gt-18 -->
+
+Explanation: Vertices of a bipartite graph alternate between the two sets along any walk, so returning to the start takes an even number of steps. A graph with no cycles is bipartite, but so is a 4-cycle.
+
+**A219.** A. The cycle C₈
+<!-- id: vce-spec12-gt-19 -->
+
+Explanation: An even cycle can be two-coloured alternately. C₅ is an odd cycle, and K₄ and the wheel both contain triangles.
+
+**A220.** A. 9
+<!-- id: vce-spec12-gt-20 -->
+
+Explanation: The degree sum is 6 × 3 = 18, so there are 18/2 = 9 edges.
+
+**A221.** A. 26
+<!-- id: vce-spec12-gt-21 -->
+
+Explanation: Each tree has one fewer edge than vertices, so the forest has 30 − 4 = 26 edges. 29 is the count for a single tree.
+
+**A222.** B. 6
+<!-- id: vce-spec12-gt-22 -->
+
+Explanation: A spanning tree of 9 vertices has 8 edges, so 14 − 8 = 6 edges are removed. 8 is the number that remain.
+
+**A223.** C. The positions of the vertices in the drawing
+<!-- id: vce-spec12-gt-23 -->
+
+Explanation: Isomorphic graphs have the same structure under a relabelling, so edge count, degrees and cycle lengths all agree. Only the way they are drawn can differ.
+
+**A224.** D. 11
+<!-- id: vce-spec12-gt-24 -->
+
+Explanation: K₆ has 15 edges, and the complement has exactly those missing from the graph: 15 − 4 = 11.
+
+**A225.** B. n odd and at least 3
+<!-- id: vce-spec12-gt-25 -->
+
+Explanation: Every vertex of Kₙ has degree n − 1, which is even exactly when n is odd. Kₙ is connected, so that is enough.
+
+**A226.** C. 12
+<!-- id: vce-spec12-gt-26 -->
+
+Explanation: Adding the boundary lengths counts every edge twice: 2e = 6 × 4, so e = 12. This is the graph of a cube.
+
+**A227.** A. 7
+<!-- id: vce-spec12-gt-27 -->
+
+Explanation: Each arc leaves exactly one vertex, so the out-degrees add to the number of arcs. The in-degrees also add to 7.
+
+**A228.** D. removing it leaves the graph disconnected
+<!-- id: vce-spec12-gt-28 -->
+
+Explanation: A bridge is the only link between two parts of the graph, so it lies on no cycle. An edge from a vertex to itself is a loop.
+
+**A229.** C. 15
+<!-- id: vce-spec12-gt-29 -->
+
+Explanation: Model people as vertices and handshakes as edges: the degree sum is 30, so there are 15 handshakes. 30 counts each handshake twice.
+
+**A230.** A. K₂,₄
+<!-- id: vce-spec12-gt-30 -->
+
+Explanation: In Kₘ,ₙ the degrees are n and m, so both must be even. Only K₂,₄ satisfies this.
+
+**A231.** The sum of the vertex degrees equals twice the number of edges. [1] 5 + 4 + 3 + 2 + 2 = 16, so there are 8 edges. [1]
+<!-- id: vce-spec12-gt-31 -->
+
+Explanation: One mark for the statement, one for 8 edges. Giving the degree sum, 16, as the number of edges loses the second mark.
+
+**A232.** The degree sum is 2e, which is even. [1] The even degrees add to an even number, so the odd degrees must also add to an even number. [1] A sum of odd numbers is even only if there is an even number of them. [1]
+<!-- id: vce-spec12-gt-32 -->
+
+Explanation: One mark each for the degree sum being even, separating odd from even degrees, and the parity conclusion. Checking a single example is not a proof.
+
+**A233.** e = 12 × 3/2 = 18. [1] f = 2 − v + e = 2 − 12 + 18 = 8. [1]
+<!-- id: vce-spec12-gt-33 -->
+
+Explanation: One mark for e = 18, one for 8 faces. Using 36 as the number of edges is the usual error.
+
+**A234.** K₈ has 8 × 7/2 = 28 edges. [1] A tree on 8 vertices has 7 edges, so 21 edges are removed. [1]
+<!-- id: vce-spec12-gt-34 -->
+
+Explanation: One mark for 28, one for 21. Stopping at 7, the edges that remain, does not answer the question.
+
+**A235.** K₅ has v = 5 and e = 10. [1] A simple planar graph has e ≤ 3v − 6 = 9, and 10 > 9, so K₅ is not planar. [1]
+<!-- id: vce-spec12-gt-35 -->
+
+Explanation: One mark for v and e, one for the comparison and conclusion. Saying a particular drawing has crossings is not enough, since another drawing might not.
+
+**A236.** A simple planar graph with v ≥ 3 has e ≤ 3v − 6 = 15. [1] Since 16 > 15, the graph is not planar. [1]
+<!-- id: vce-spec12-gt-36 -->
+
+Explanation: One mark for the bound of 15, one for the conclusion. The bound only rules graphs out; meeting it does not show a graph is planar.
+
+**A237.** The degrees are A 3, B 2, C 3, D 2, so exactly two vertices are odd and a trail exists. [1] For example A–B–C–D–A–C. [1]
+<!-- id: vce-spec12-gt-37 -->
+
+Explanation: One mark for the degree argument, one for a trail from A to C (either direction) using all five edges once. A trail that starts at B or D cannot work.
+
+**A238.** A–C–B–D–A. [1]
+<!-- id: vce-spec12-gt-38 -->
+
+Explanation: One mark for a cycle that alternates between the parts and visits all four vertices once. A to B is not an edge.
+
+**A239.** A cycle in a bipartite graph alternates between the two parts. [1] It therefore visits equal numbers from each part, but the parts have 2 and 3 vertices. [1]
+<!-- id: vce-spec12-gt-39 -->
+
+Explanation: One mark for alternation, one for the unequal part sizes. Saying only that no cycle could be found does not prove there is none.
+
+**A240.** Fix a starting vertex: the other 4 can be ordered in 4! = 24 ways. [1] Each cycle is counted twice, once in each direction, giving 12. [1]
+<!-- id: vce-spec12-gt-40 -->
+
+Explanation: One mark for 4! = 24, one for halving to 12. Answering 120 counts every starting point and direction separately.
+
+**A241.** Let there be k leaves, so v = 4 + k and e = 3 + k. [1] Degree sum: 12 + k = 2(3 + k). [1] So k = 6. [1]
+<!-- id: vce-spec12-gt-41 -->
+
+Explanation: One mark each for e = v − 1, the handshaking equation and k = 6. Forgetting that a tree has v − 1 edges leaves one equation with two unknowns.
+
+**A242.** Rows: (0, 1, 1), (1, 0, 0), (1, 0, 1). [1]
+<!-- id: vce-spec12-gt-42 -->
+
+Explanation: One mark for all nine entries. The matrix must be symmetric, so an entry placed on only one side of the diagonal is wrong.
+
+**A243.** C to C: one walk out and back along each of its 3 edges, so 3. [1] A to B: only A–C–B, so 1. [1]
+<!-- id: vce-spec12-gt-43 -->
+
+Explanation: One mark for each count. These are the (C, C) and (A, B) entries of A², and the first is just the degree of C.
+
+**A244.** The degree sum would be 9k, a product of two odd numbers, which is odd. [1] The degree sum must equal 2e, which is even, so no such graph exists. [1]
+<!-- id: vce-spec12-gt-44 -->
+
+Explanation: One mark for 9k being odd, one for the contradiction with 2e. Testing only k = 3 does not cover all odd k.
+
+**A245.** Each face has 3 edges and each edge borders 2 faces, so 3f = 2e. [1] Euler: v − e + 2e/3 = 2. [1] So v − e/3 = 2 and e = 3v − 6. [1]
+<!-- id: vce-spec12-gt-45 -->
+
+Explanation: One mark each for 3f = 2e, substituting into Euler's formula and rearranging. Assuming e = 3v − 6 and working backwards does not earn the marks.
+
+**A246.** For c components, v − e + f = 1 + c. [1] 9 − 10 + f = 3, so f = 4. [1]
+<!-- id: vce-spec12-gt-46 -->
+
+Explanation: One mark for allowing for the two components, one for f = 4. Using v − e + f = 2 gives 3, which is wrong for a disconnected graph.
+
+**A247.** The most edges a disconnected graph can have is K₉ plus an isolated vertex: 36 edges. [1] So 37 edges guarantee it is connected. [1]
+<!-- id: vce-spec12-gt-47 -->
+
+Explanation: One mark for the extreme disconnected case of 36 edges, one for 37. Answering 9 gives the fewest edges a connected graph can have, which guarantees nothing.
+
+**A248.** With n vertices the possible degrees are 0 to n − 1. [1] Degrees 0 and n − 1 cannot both occur, since one vertex joins nothing and another joins everything. [1] So at most n − 1 different degrees are shared by n vertices, and by the pigeonhole principle two are equal. [1]
+<!-- id: vce-spec12-gt-48 -->
+
+Explanation: One mark each for the range, excluding 0 with n − 1, and the pigeonhole step. Missing the middle step leaves n values for n vertices, which proves nothing.
+
+**A249.** The complement has 21 − 12 = 9 edges. [1] It is K₃ and K₄ as two separate components. [1]
+<!-- id: vce-spec12-gt-49 -->
+
+Explanation: One mark for 9 edges, one for the two complete graphs. Edges between the parts are exactly the ones removed.
+
+**A250.** The graph and its complement share the 10 edges of K₅ equally, so it has 5 edges. [1] The cycle C₅ is an example. [1]
+<!-- id: vce-spec12-gt-50 -->
+
+Explanation: One mark for 5 edges, one for a valid example. The complement of C₅ is the other five chords, which form another 5-cycle.
+
+**A251.** Each added edge can fix two odd vertices, so 3 edges. [1]
+<!-- id: vce-spec12-gt-51 -->
+
+Explanation: One mark for 3, allowing repeated edges. Adding one edge per odd vertex gives 6, which is not the fewest.
+
+**A252.** Teams are vertices and matches are edges of K₉. [1] There are 9 × 8/2 = 36 matches. [1]
+<!-- id: vce-spec12-gt-52 -->
+
+Explanation: One mark for identifying K₉, one for 36. 72 counts each match once for each team.
+
+**A253.** Every face has at least 4 edges, so 2e ≥ 4f, giving f ≤ e/2. [1] Euler: 2 = v − e + f ≤ v − e/2. [1] So e ≤ 2v − 4. [1]
+<!-- id: vce-spec12-gt-53 -->
+
+Explanation: One mark each for the face inequality, substituting into Euler's formula and rearranging. Using 3 edges per face gives the weaker bound 3v − 6.
+
+**A254.** e = v + f − 2 = 10. [1] A simple planar graph on 5 vertices has at most 3 × 5 − 6 = 9 edges, so it must have a loop or a multiple edge. [1]
+<!-- id: vce-spec12-gt-54 -->
+
+Explanation: One mark for e = 10, one for comparing with 9 and concluding. Euler's formula itself still holds for graphs with loops and multiple edges.
+
+**A255.** A walking tour of five sites
+<!-- id: vce-spec12-gt-m1 -->
+*Multi-part question · 5 marks*
+
+**a.** \(A\): 2, \(B\): 3, \(C\): 4, \(D\): 3, \(E\): 2 *(1 mark)*
+
+1. Count the paths at each site: \(A\) 2, \(B\) 3, \(C\) 4, \(D\) 3, \(E\) 2 (sum \(14 = 2 \times 7\)). *(1 mark)*
+
+Common mistake: Missing one of the four paths at \(C\).
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**b.** Exactly two vertices, \(B\) and \(D\), have odd degree. *(2 marks)*
+
+1. Exactly two vertices have odd degree, so an Eulerian trail exists. *(1 mark)*
+2. A circuit needs every degree even, and \(B\) and \(D\) are odd. *(1 mark)*
+
+Common mistake: Saying a circuit is impossible because the number of edges is odd.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**c.** For example \(B\,A\,C\,B\,D\,C\,E\,D\) *(1 mark)*
+
+1. Start at an odd vertex: \(B, A, C, B, D, C, E, D\) uses all seven paths once. *(1 mark)*
+
+Common mistake: Starting at \(A\), which has even degree.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**d.** For example \(A\,B\,D\,E\,C\,A\) *(1 mark)*
+
+1. \(A, B, D, E, C, A\) visits each site once and returns, using only listed paths. *(1 mark)*
+
+Common mistake: Repeating a site in the middle of the cycle.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**A256.** Faces of a planar graph
+<!-- id: vce-spec12-gt-m2 -->
+*Multi-part question · 5 marks*
+
+**a.** 17 *(1 mark)*
+
+1. Degree sum \(= 4 \times 4 + 6 \times 3 = 34\), so \(e = 17\). *(1 mark)*
+
+Common mistake: Giving the degree sum, 34.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**b.** 9 *(2 marks)*
+
+1. Use \(v - e + f = 2\). *(1 mark)*
+2. \(10 - 17 + f = 2\), so \(f = 9\). *(1 mark)*
+
+Common mistake: Leaving out the outer face, giving 8.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**c.** 8 *(1 mark)*
+
+1. A spanning tree has \(10 - 1 = 9\) edges, so \(17 - 9 = 8\) are removed. *(1 mark)*
+
+Common mistake: Giving 9, the number of edges kept.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**d.** It is one less than the number of faces. *(1 mark)*
+
+1. Each removed edge merges two faces, and a tree has only one face, so \(9 - 1 = 8\) edges are removed. *(1 mark)*
+
+Common mistake: Calling it a coincidence, when it holds for every connected planar graph.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**A257.** Counting walks with an adjacency matrix
+<!-- id: vce-spec12-gt-m3 -->
+*Multi-part question · 5 marks*
+
+**a.** Rows \((0,1,1,0)\), \((1,0,1,0)\), \((1,1,0,1)\), \((0,0,1,0)\) *(1 mark)*
+
+1. Enter 1 for each edge, symmetrically: rows \((0,1,1,0)\), \((1,0,1,0)\), \((1,1,0,1)\), \((0,0,1,0)\). *(1 mark)*
+
+Common mistake: Recording each edge on one side of the diagonal only.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**b.** \((2, 1, 1, 1)\) *(2 marks)*
+
+1. Multiply row 1 of \(M\) by each column of \(M\): this adds rows 2 and 3 of \(M\). *(1 mark)*
+2. \((1,0,1,0) + (1,1,0,1) = (2,1,1,1)\). *(1 mark)*
+
+Common mistake: Squaring the entries of row 1.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**c.** 2 *(2 marks)*
+
+1. Multiply row 1 of \(M^2\) by column 1 of \(M\): \(2(0) + 1(1) + 1(1) + 1(0)\). *(1 mark)*
+2. The total is 2, the triangle \(1231\) in each direction. *(1 mark)*
+
+Common mistake: Counting the triangle once and forgetting its reverse.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**A258.** Designing a computer network
+<!-- id: vce-spec12-gt-m4 -->
+*Multi-part question · 6 marks*
+
+**a.** 5 cables, forming a tree *(2 marks)*
+
+1. A connected graph on 6 vertices needs at least 5 edges. *(1 mark)*
+2. A connected graph with 5 edges on 6 vertices is a tree. *(1 mark)*
+
+Common mistake: Using 6 cables in a ring, which has one more than necessary.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**b.** Every edge of a tree is a bridge. *(1 mark)*
+
+1. A tree has no cycles, so there is only one route between two computers and removing any edge disconnects it. *(1 mark)*
+
+Common mistake: Saying only some cables matter.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**c.** 6 *(2 marks)*
+
+1. Every vertex needs degree at least 2, so there are at least \(6 \times 2 / 2 = 6\) cables. *(1 mark)*
+2. The cycle \(C_6\) achieves this: removing one edge leaves a path. *(1 mark)*
+
+Common mistake: Giving the bound without showing that 6 cables are enough.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**d.** 15 *(1 mark)*
+
+1. \(K_6\) has \(6 \times 5 / 2 = 15\) edges. *(1 mark)*
+
+Common mistake: Giving 30 by counting each cable from both ends.
+
+Topic: Graph theory (vce-spec12-graph-theory)
+
+**A259.** n = 1: one vertex and 0 edges, so true. [1] Assume every tree with k vertices has k − 1 edges. [1] Take a tree with k + 1 vertices and remove a degree-1 vertex and its edge; what remains is connected with no cycles, so it is a tree on k vertices with k − 1 edges. [1] Restoring the leaf gives k edges, which is (k + 1) − 1, so the result holds for all n. [1]
+<!-- id: vce-spec12-gt-c1 -->
+
+Explanation: One mark each for the base case, the hypothesis, removing a leaf while justifying that a tree remains, and the conclusion. Building a larger tree by adding a leaf does not show every tree arises that way.
+
+**A260.** Colour each edge of K₆ red (friends) or blue (strangers). [1] A vertex A has 5 edges, so at least 3 share a colour, say red, going to B, C and D. [1] If any edge among B, C, D is red, it forms a red triangle with A. [1] Otherwise BCD is a blue triangle, so a one-coloured triangle always exists. [1]
+<!-- id: vce-spec12-gt-c2 -->
+
+Explanation: One mark each for the model, the pigeonhole step, the red case and the blue case. Checking one particular friendship pattern does not prove the result.
+
 #### Sequences, series and recurrence relations
 
-**A201.** C. 77
+**A261.** C. 77
 <!-- id: vce-spec12-ss-1 -->
 
 Explanation: 4d = 33 − 17 = 16 so d = 4 and u₁ = 17 − 16 = 1. Then u₂₀ = 1 + 19 × 4 = 77. 81 uses 20d instead of 19d.
 
-**A202.** A. 765
+**A262.** A. 765
 <!-- id: vce-spec12-ss-2 -->
 
 Explanation: S₈ = 3(2⁸ − 1)/(2 − 1) = 3 × 255 = 765. 768 is just u₉/2, i.e. 3 × 2⁸ without subtracting.
 
-**A203.** D. 18
+**A263.** D. 18
 <!-- id: vce-spec12-ss-3 -->
 
 Explanation: r = 1/3, so S∞ = 12/(1 − 1/3) = 12 × 3/2 = 18. 16 is just 12 + 4.
 
-**A204.** B. −1/2 < x < 1/2
+**A264.** B. −1/2 < x < 1/2
 <!-- id: vce-spec12-ss-4 -->
 
 Explanation: The common ratio is 2x, and convergence needs |2x| < 1, i.e. −1/2 < x < 1/2. The condition is on both sides, so x < 1/2 alone is not enough.
 
-**A205.** B. 51
+**A265.** B. 51
 <!-- id: vce-spec12-ss-5 -->
 
 Explanation: Σ3k = 3 × 21 = 63 and Σ2 = 12, giving 51. 63 forgets to subtract 12.
 
-**A206.** D. 11
+**A266.** D. 11
 <!-- id: vce-spec12-ss-6 -->
 
 Explanation: u₂ = 2(4) − 3 = 5, u₃ = 2(5) − 3 = 7, u₄ = 2(7) − 3 = 11. The option 7 is u₃, one term too early.
 
-**A207.** A. 21
+**A267.** A. 21
 <!-- id: vce-spec12-ss-7 -->
 
 Explanation: The terms are 2, 3, 5, 8, 13, 21, so u₆ = 21. 13 is u₅.
 
-**A208.** C. $570
+**A268.** C. $570
 <!-- id: vce-spec12-ss-8 -->
 
 Explanation: S₁₂ = (12/2)(2 × 20 + 11 × 5) = 6 × 95 = 570. 1140 forgets the factor 1/2.
 
-**A209.** C. 40 m
+**A269.** C. 40 m
 <!-- id: vce-spec12-ss-9 -->
 
 Explanation: Rebound heights 6, 3.6, … sum to 6/0.4 = 15 m, each travelled up and down: 30 m, plus the initial 10 m drop gives 40 m. 30 m forgets the first fall.
 
-**A210.** A. 2
+**A270.** A. 2
 <!-- id: vce-spec12-ss-10 -->
 
 Explanation: r³ = 486/18 = 27 so r = 3, and u₁ = 18/r² = 2. 6 is u₂.
 
-**A211.** D. 24
+**A271.** D. 24
 <!-- id: vce-spec12-ss-11 -->
 
 Explanation: 99 = 7 + (n − 1) × 4 gives n − 1 = 23, so n = 24. Dividing 92 by 4 gives 23 intervals, not terms.
 
-**A212.** B. 12
+**A272.** B. 12
 <!-- id: vce-spec12-ss-12 -->
 
 Explanation: In the long run uₙ₊₁ = uₙ = L, so L = 0.5L + 6, giving L = 12. 6 is the constant term only.
 
-**A213.** u₁ = S₁ = 1 × 4/2 = 2 [1]. S₄ = 4 × 13/2 = 26 and S₅ = 5 × 16/2 = 40 [1]. u₅ = S₅ − S₄ = 14 [1].
+**A273.** u₁ = S₁ = 1 × 4/2 = 2 [1]. S₄ = 4 × 13/2 = 26 and S₅ = 5 × 16/2 = 40 [1]. u₅ = S₅ − S₄ = 14 [1].
 <!-- id: vce-spec12-ss-13 -->
 
 Explanation: One mark for u₁ = S₁ = 2, one for S₄ = 26 and S₅ = 40, and one for u₅ = S₅ − S₄ = 14. Substituting n = 5 into Sₙ and calling that u₅ confuses a sum with a term.
 
-**A214.** ar = 6 and a/(1 − r) = 27, so a = 27(1 − r) [1]. Then 27r(1 − r) = 6, so 9r² − 9r + 2 = 0 [1]. (3r − 1)(3r − 2) = 0, so r = 1/3 or 2/3 [1]. Both satisfy |r| < 1, giving a = 18 (r = 1/3) or a = 9 (r = 2/3) [1].
+**A274.** ar = 6 and a/(1 − r) = 27, so a = 27(1 − r) [1]. Then 27r(1 − r) = 6, so 9r² − 9r + 2 = 0 [1]. (3r − 1)(3r − 2) = 0, so r = 1/3 or 2/3 [1]. Both satisfy |r| < 1, giving a = 18 (r = 1/3) or a = 9 (r = 2/3) [1].
 <!-- id: vce-spec12-ss-14 -->
 
 Explanation: One mark for both equations, one for reducing to 9r² − 9r + 2 = 0, one for r = 1/3 or 2/3, and one for the matching first terms 18 and 9 with |r| < 1 checked. Giving only one solution loses the last mark.
 
-**A215.** uₙ₊₁ = 1.01uₙ − 300 [1]. u₁ = 1.01 × 10 000 − 300 = 9800 [1]. u₂ = 1.01 × 9800 − 300 = 9598, so the balance is $9598 [1].
+**A275.** uₙ₊₁ = 1.01uₙ − 300 [1]. u₁ = 1.01 × 10 000 − 300 = 9800 [1]. u₂ = 1.01 × 9800 − 300 = 9598, so the balance is $9598 [1].
 <!-- id: vce-spec12-ss-15 -->
 
 Explanation: One mark for uₙ₊₁ = 1.01uₙ − 300, then one each for u₁ = 9800 and u₂ = 9598. Subtracting the repayment before adding interest changes the recurrence and the values.
 
-**A216.** tₙ₊₁ − tₙ = (5 − 3(n + 1)) − (5 − 3n) = −3, a constant, so it is arithmetic [1]. t₁ = 2 and d = −3 [1]. S₂₀ = (20/2)(2 × 2 + 19 × (−3)) = 10 × (−53) = −530 [1].
+**A276.** tₙ₊₁ − tₙ = (5 − 3(n + 1)) − (5 − 3n) = −3, a constant, so it is arithmetic [1]. t₁ = 2 and d = −3 [1]. S₂₀ = (20/2)(2 × 2 + 19 × (−3)) = 10 × (−53) = −530 [1].
 <!-- id: vce-spec12-ss-16 -->
 
 Explanation: One mark for showing tₙ₊₁ − tₙ = −3 is constant, one for t₁ = 2 and d = −3, and one for S₂₀ = −530. Using t₀ = 5 as the first term is the common slip.
 
-**A217.** The first term is 3 × 2/5 = 6/5 and the common ratio is 2/5 [1]. Since |r| < 1, S∞ = (6/5)/(1 − 2/5) = (6/5)/(3/5) = 2 [1].
+**A277.** The first term is 3 × 2/5 = 6/5 and the common ratio is 2/5 [1]. Since |r| < 1, S∞ = (6/5)/(1 − 2/5) = (6/5)/(3/5) = 2 [1].
 <!-- id: vce-spec12-ss-17 -->
 
 Explanation: First mark: first term 6/5 and ratio 2/5. Second mark: S∞ = 2, with |r| < 1 noted. Using 3 as the first term forgets that the sum starts at k = 1.
 
-**A218.** (x + 1)² = (x − 2)(3x + 3) [1]. This gives 2x² − 5x − 7 = 0, so (2x − 7)(x + 1) = 0 [1]. x = −1 gives terms −3, 0, 0, which is not geometric, so x = 7/2 (terms 3/2, 9/2, 27/2, r = 3) [1].
+**A278.** (x + 1)² = (x − 2)(3x + 3) [1]. This gives 2x² − 5x − 7 = 0, so (2x − 7)(x + 1) = 0 [1]. x = −1 gives terms −3, 0, 0, which is not geometric, so x = 7/2 (terms 3/2, 9/2, 27/2, r = 3) [1].
 <!-- id: vce-spec12-ss-18 -->
 
 Explanation: One mark for (x + 1)² = (x − 2)(3x + 3), one for solving to x = 7/2 or −1, and one for rejecting −1 because it gives zero terms. Keeping both solutions loses the final mark.
 
-**A219.** This is geometric with a = 200 and r = 1.5 [1]. S₄ = 200(1.5⁴ − 1)/0.5 = 400 × 4.0625 = $1625 [1].
+**A279.** This is geometric with a = 200 and r = 1.5 [1]. S₄ = 200(1.5⁴ − 1)/0.5 = 400 × 4.0625 = $1625 [1].
 <!-- id: vce-spec12-ss-19 -->
 
 Explanation: First mark: recognise a geometric series with a = 200 and r = 1.5. Second mark: S₄ = 200(1.5⁴ − 1)/0.5 = 1625. Treating it as arithmetic (adding a fixed 100 each month) gives the wrong total.
 
-**A220.** vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ [1]. v₁ = 5 − 2 = 3 [1]. So vₙ is geometric with a = 3, r = 3: vₙ = 3ⁿ, hence uₙ = 3ⁿ + 2 [1]. u₆ = 729 + 2 = 731 [1].
+**A280.** vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ [1]. v₁ = 5 − 2 = 3 [1]. So vₙ is geometric with a = 3, r = 3: vₙ = 3ⁿ, hence uₙ = 3ⁿ + 2 [1]. u₆ = 729 + 2 = 731 [1].
 <!-- id: vce-spec12-ss-c1 -->
 
 Explanation: One mark each: show vₙ₊₁ = 3vₙ, find v₁ = 3, deduce uₙ = 3ⁿ + 2, and compute u₆ = 731. Writing vₙ = 3 × 3ⁿ is an off-by-one error in the power.
@@ -1245,306 +1669,306 @@ Explanation: One mark each: show vₙ₊₁ = 3vₙ, find v₁ = 3, deduce uₙ 
 
 #### Counting principles and permutations
 
-**A221.** A. 60
+**A281.** A. 60
 <!-- id: vce-spec12-cp-1 -->
 
 Explanation: By the multiplication principle, 3 × 5 × 4 = 60. Adding (3 + 5 + 4 = 12) is only right when choosing one item from the whole list.
 
-**A222.** C. n(n + 1)
+**A282.** C. n(n + 1)
 <!-- id: vce-spec12-cp-2 -->
 
 Explanation: (n + 1)! = (n + 1)(n)(n − 1)!, so the ratio is (n + 1)n. n² − 1 would come from cancelling incorrectly as (n + 1)(n − 1).
 
-**A223.** D. 336
+**A283.** D. 336
 <!-- id: vce-spec12-cp-3 -->
 
 Explanation: ⁸P₃ = 8 × 7 × 6 = 336. 56 is ⁸C₃, which ignores order.
 
-**A224.** B. 50 400
+**A284.** B. 50 400
 <!-- id: vce-spec12-cp-4 -->
 
 Explanation: There are 10 letters with S × 3, T × 3 and I × 2, so 10!/(3! × 3! × 2!) = 50 400. 100 800 forgets to divide by 2! for the repeated I.
 
-**A225.** B. 48
+**A285.** B. 48
 <!-- id: vce-spec12-cp-5 -->
 
 Explanation: Treat A and B as one block: 4! = 24 arrangements, times 2 for the order inside the block, giving 48. 24 forgets the internal order.
 
-**A226.** D. 120
+**A286.** D. 120
 <!-- id: vce-spec12-cp-6 -->
 
 Explanation: Fix one person; the other 5 can be arranged in 5! = 120 ways. 720 treats the seats as distinguishable.
 
-**A227.** A. 5040
+**A287.** A. 5040
 <!-- id: vce-spec12-cp-7 -->
 
 Explanation: 10 × 9 × 8 × 7 = 5040. 10 000 allows repeats.
 
-**A228.** C. 26³ × 10 × 9 × 8
+**A288.** C. 26³ × 10 × 9 × 8
 <!-- id: vce-spec12-cp-8 -->
 
 Explanation: Letters: 26 × 26 × 26. Digits with no repeats: 10 × 9 × 8. The other options apply the repeat rule to the wrong part.
 
-**A229.** D. 60
+**A289.** D. 60
 <!-- id: vce-spec12-cp-9 -->
 
 Explanation: The last digit can be 2, 4 or 6 (3 ways), then 5 and 4 choices for the others: 3 × 5 × 4 = 60. 120 counts all 3-digit numbers, not just the even ones.
 
-**A230.** B. 480
+**A290.** B. 480
 <!-- id: vce-spec12-cp-10 -->
 
 Explanation: Total 6! = 720 minus those with A, B together, 2 × 5! = 240, giving 480. 240 is the number of arrangements with A and B together.
 
-**A231.** A. 8
+**A291.** A. 8
 <!-- id: vce-spec12-cp-11 -->
 
 Explanation: ⁿP₂ = n(n − 1) = 56, so n = 8 (n = −7 is rejected). 28 is ⁸C₂ rather than n.
 
-**A232.** C. 10
+**A292.** C. 10
 <!-- id: vce-spec12-cp-12 -->
 
 Explanation: Fix B first; the remaining letters A, N, A, N, A can be arranged in 5!/(3! × 2!) = 10 ways. 60 is the total for all six letters.
 
-**A233.** (n + 2)!/n! = (n + 2)(n + 1) [1] and n!/(n − 1)! = n. The difference is n² + 3n + 2 − n = n² + 2n + 2 [1].
+**A293.** (n + 2)!/n! = (n + 2)(n + 1) [1] and n!/(n − 1)! = n. The difference is n² + 3n + 2 − n = n² + 2n + 2 [1].
 <!-- id: vce-spec12-cp-13 -->
 
 Explanation: First mark: simplify each factorial ratio to (n + 2)(n + 1) and n. Second mark: n² + 2n + 2. Cancelling factorials as if they were ordinary fractions, (n + 2)/n, is the classic error.
 
-**A234.** (a) Treat the maths books as a block: 5! arrangements of 5 items [1], times 3! inside the block, 120 × 6 = 720 [1]. (b) Two blocks in 2! orders, 3! and 4! inside: 2 × 6 × 24 = 288 [1].
+**A294.** (a) Treat the maths books as a block: 5! arrangements of 5 items [1], times 3! inside the block, 120 × 6 = 720 [1]. (b) Two blocks in 2! orders, 3! and 4! inside: 2 × 6 × 24 = 288 [1].
 <!-- id: vce-spec12-cp-14 -->
 
 Explanation: Two marks for part (a): 5! × 3! = 720. One mark for part (b): 2! × 3! × 4! = 288. Forgetting the internal arrangements of each block is the usual slip.
 
-**A235.** The first digit must be 5, 6, 7, 8 or 9, so 5 choices [1]. The remaining three places have 8, 7 and 6 choices: 5 × 8 × 7 × 6 = 1680 [1].
+**A295.** The first digit must be 5, 6, 7, 8 or 9, so 5 choices [1]. The remaining three places have 8, 7 and 6 choices: 5 × 8 × 7 × 6 = 1680 [1].
 <!-- id: vce-spec12-cp-15 -->
 
 Explanation: First mark: 5 choices for the leading digit. Second mark: 5 × 8 × 7 × 6 = 1680. Including 0 as a digit, or allowing 5000 itself, misreads the conditions.
 
-**A236.** Treat A and B as one block, giving 7 units in a circle: (7 − 1)! = 720 arrangements [1]. A and B can swap inside the block, so 720 × 2 = 1440 [1].
+**A296.** Treat A and B as one block, giving 7 units in a circle: (7 − 1)! = 720 arrangements [1]. A and B can swap inside the block, so 720 × 2 = 1440 [1].
 <!-- id: vce-spec12-cp-16 -->
 
 Explanation: First mark: treat A and B as one unit and use (7 − 1)! = 720 for a circle. Second mark: multiply by 2 for the swap. Using 7! instead of 6! ignores rotational symmetry.
 
-**A237.** (a) 8 letters with A × 2 and L × 3: 8!/(2! × 3!) = 3360 [1] [1]. (b) Treat AA as one block: 7 units with L × 3, giving 7!/3! = 840 [1] [1].
+**A297.** (a) 8 letters with A × 2 and L × 3: 8!/(2! × 3!) = 3360 [1] [1]. (b) Treat AA as one block: 7 units with L × 3, giving 7!/3! = 840 [1] [1].
 <!-- id: vce-spec12-cp-17 -->
 
 Explanation: Two marks for part (a): 8!/(2! × 3!) = 3360. Two for part (b): with AA as a block, 7!/3! = 840. Dividing by 2! again in part (b) double-counts the repeated A.
 
-**A238.** (a) 26 × 26 × 10 × 9 × 8 = 676 × 720 [1] = 486 720 [1]. (b) 26 × 25 × 720 = 468 000 [1].
+**A298.** (a) 26 × 26 × 10 × 9 × 8 = 676 × 720 [1] = 486 720 [1]. (b) 26 × 25 × 720 = 468 000 [1].
 <!-- id: vce-spec12-cp-18 -->
 
 Explanation: Two marks for part (a): 26² × 10 × 9 × 8 = 486 720. One for part (b): 26 × 25 × 720 = 468 000. Using 10³ for the digits ignores the 'all different' condition.
 
-**A239.** The line starts with a boy or a girl, 2 ways [1]. The boys can be placed in 3! ways and the girls in 3! ways, so 2 × 6 × 6 = 72 [1].
+**A299.** The line starts with a boy or a girl, 2 ways [1]. The boys can be placed in 3! ways and the girls in 3! ways, so 2 × 6 × 6 = 72 [1].
 <!-- id: vce-spec12-cp-19 -->
 
 Explanation: First mark: two possible patterns (boy first or girl first). Second mark: 2 × 3! × 3! = 72. Leaving out the factor of 2 gives 36.
 
-**A240.** ARRANGE has 7 letters with A × 2 and R × 2, so the total is 7!/(2! × 2!) = 1260 [1]. With the Rs together (block RR) there are 6 units with A × 2: 6!/2! = 360 [1]. Subtract: 1260 − 360 [1] = 900 [1].
+**A300.** ARRANGE has 7 letters with A × 2 and R × 2, so the total is 7!/(2! × 2!) = 1260 [1]. With the Rs together (block RR) there are 6 units with A × 2: 6!/2! = 360 [1]. Subtract: 1260 − 360 [1] = 900 [1].
 <!-- id: vce-spec12-cp-c1 -->
 
 Explanation: One mark for the total 1260, one for the RR-together count 360, and two for subtracting to 900. Forgetting to divide by 2! for the repeated A in either count is the common error.
 
 #### Combinations and the binomial theorem
 
-**A241.** D. 35
+**A301.** D. 35
 <!-- id: vce-spec12-cb-1 -->
 
 Explanation: ⁷C₃ = 7 × 6 × 5/(3 × 2 × 1) = 35. 210 is ⁷P₃, which counts order.
 
-**A242.** B. 66
+**A302.** B. 66
 <!-- id: vce-spec12-cb-2 -->
 
 Explanation: ¹²C₁₀ = ¹²C₂ = 12 × 11/2 = 66. 132 is ¹²P₂, which does not divide by 2!.
 
-**A243.** A. 126
+**A303.** A. 126
 <!-- id: vce-spec12-cb-3 -->
 
 Explanation: ⁹C₄ = 9 × 8 × 7 × 6/24 = 126. 3024 is ⁹P₄, where order matters.
 
-**A244.** C. 74
+**A304.** C. 74
 <!-- id: vce-spec12-cb-4 -->
 
 Explanation: Total ⁹C₃ = 84, minus the all-male groups ⁵C₃ = 10, gives 74. 84 includes the all-male groups.
 
-**A245.** C. 252
+**A305.** C. 252
 <!-- id: vce-spec12-cb-5 -->
 
 Explanation: By Pascal's identity, ¹⁰C₅ = ⁹C₄ + ⁹C₅ = 252. 126 would be only one of the two terms.
 
-**A246.** A. 10
+**A306.** A. 10
 <!-- id: vce-spec12-cb-6 -->
 
 Explanation: The row sum is 2ⁿ, and 2¹⁰ = 1024, so n = 10. 2⁹ = 512 and 2¹¹ = 2048.
 
-**A247.** D. 80
+**A307.** D. 80
 <!-- id: vce-spec12-cb-7 -->
 
 Explanation: The term is ⁵C₃(2x)³ = 10 × 8x³ = 80x³. 10 forgets the factor 2³.
 
-**A248.** B. 60x⁴
+**A308.** B. 60x⁴
 <!-- id: vce-spec12-cb-8 -->
 
 Explanation: The term is ⁶C₂ x⁴ 2² = 15 × 4 x⁴ = 60x⁴. 15x⁴ omits 2², and 120x⁴ uses 2³.
 
-**A249.** B. 10
+**A309.** B. 10
 <!-- id: vce-spec12-cb-9 -->
 
 Explanation: n(n − 1)/2 = 45 gives n(n − 1) = 90, so n = 10. 45 is the value, not n.
 
-**A250.** D. 120
+**A310.** D. 120
 <!-- id: vce-spec12-cb-10 -->
 
 Explanation: ⁴C₂ × ⁶C₃ = 6 × 20 = 120. The two choices are independent, so multiply them; 210 is ¹⁰C₄, which ignores the condition on girls.
 
-**A251.** C. 1
+**A311.** C. 1
 <!-- id: vce-spec12-cb-11 -->
 
 Explanation: Substitute x = 1: (2 − 1)⁶ = 1. 64 comes from using 2⁶ as if the row sum applied.
 
-**A252.** A. 54
+**A312.** A. 54
 <!-- id: vce-spec12-cb-12 -->
 
 Explanation: The term is ⁴C₂ x² (−3)² = 6 × 9 x² = 54x². The sign is positive because (−3)² = 9.
 
-**A253.** The binomial coefficients are 1, 4, 6, 4, 1 [1]. The terms are (2x)⁴, 4(2x)³(−1), 6(2x)²(−1)², 4(2x)(−1)³, (−1)⁴ [1]. So (2x − 1)⁴ = 16x⁴ − 32x³ + 24x² − 8x + 1 [1].
+**A313.** The binomial coefficients are 1, 4, 6, 4, 1 [1]. The terms are (2x)⁴, 4(2x)³(−1), 6(2x)²(−1)², 4(2x)(−1)³, (−1)⁴ [1]. So (2x − 1)⁴ = 16x⁴ − 32x³ + 24x² − 8x + 1 [1].
 <!-- id: vce-spec12-cb-13 -->
 
 Explanation: One mark for coefficients 1, 4, 6, 4, 1, one for the terms with alternating signs, and one for the simplified expansion. Forgetting to raise the 2 to each power (writing 2x⁴ instead of 16x⁴) is the usual error.
 
-**A254.** The general term is ⁹Cᵣ (x²)⁹⁻ʳ (1/x)ʳ = ⁹Cᵣ x¹⁸⁻³ʳ [1]. Independent of x means 18 − 3r = 0, so r = 6 [1]. The term is ⁹C₆ = 84 [1].
+**A314.** The general term is ⁹Cᵣ (x²)⁹⁻ʳ (1/x)ʳ = ⁹Cᵣ x¹⁸⁻³ʳ [1]. Independent of x means 18 − 3r = 0, so r = 6 [1]. The term is ⁹C₆ = 84 [1].
 <!-- id: vce-spec12-cb-14 -->
 
 Explanation: One mark for the general term with power 18 − 3r, one for r = 6, and one for ⁹C₆ = 84. Writing the power as 18 − r forgets that 1/x contributes −r.
 
-**A255.** ⁿCᵣ + ⁿCᵣ₊₁ = n!/(r!(n − r)!) + n!/((r + 1)!(n − r − 1)!). Use the common denominator (r + 1)!(n − r)! [1]: = n![(r + 1) + (n − r)]/((r + 1)!(n − r)!) [1] = n!(n + 1)/((r + 1)!(n − r)!) = (n + 1)!/((r + 1)!(n − r)!) = ⁿ⁺¹Cᵣ₊₁ [1].
+**A315.** ⁿCᵣ + ⁿCᵣ₊₁ = n!/(r!(n − r)!) + n!/((r + 1)!(n − r − 1)!). Use the common denominator (r + 1)!(n − r)! [1]: = n![(r + 1) + (n − r)]/((r + 1)!(n − r)!) [1] = n!(n + 1)/((r + 1)!(n − r)!) = (n + 1)!/((r + 1)!(n − r)!) = ⁿ⁺¹Cᵣ₊₁ [1].
 <!-- id: vce-spec12-cb-15 -->
 
 Explanation: One mark for the common denominator, one for combining numerators to n!(n + 1), and one for recognising (n + 1)! and the result. Verifying with numbers isn't a proof.
 
-**A256.** Total teams: ⁷C₄ = 35 [1]. Teams with fewer than 2 girls: 1 girl and 3 boys, ⁴C₁ × ³C₃ = 4 (0 girls is impossible) [1]. So 35 − 4 = 31 [1].
+**A316.** Total teams: ⁷C₄ = 35 [1]. Teams with fewer than 2 girls: 1 girl and 3 boys, ⁴C₁ × ³C₃ = 4 (0 girls is impossible) [1]. So 35 − 4 = 31 [1].
 <!-- id: vce-spec12-cb-16 -->
 
 Explanation: One mark for the total ⁷C₄ = 35, one for the 4 teams with only one girl, and one for 31. Adding the cases with 2, 3 and 4 girls directly is also valid if all three are counted.
 
-**A257.** The general term is ⁸Cᵣ x⁸⁻ʳ (2/x)ʳ = ⁸Cᵣ 2ʳ x⁸⁻²ʳ [1]. 8 − 2r = 6 gives r = 1, and the coefficient is 8 × 2 = 16 [1].
+**A317.** The general term is ⁸Cᵣ x⁸⁻ʳ (2/x)ʳ = ⁸Cᵣ 2ʳ x⁸⁻²ʳ [1]. 8 − 2r = 6 gives r = 1, and the coefficient is 8 × 2 = 16 [1].
 <!-- id: vce-spec12-cb-17 -->
 
 Explanation: First mark: the general term with power 8 − 2r. Second mark: r = 1, giving a coefficient of 16. Forgetting the factor 2ʳ gives 8.
 
-**A258.** Any two of the 10 vertices form a line segment: ¹⁰C₂ = 45 [1]. Subtract the 10 sides: 45 − 10 = 35 diagonals [1].
+**A318.** Any two of the 10 vertices form a line segment: ¹⁰C₂ = 45 [1]. Subtract the 10 sides: 45 − 10 = 35 diagonals [1].
 <!-- id: vce-spec12-cb-18 -->
 
 Explanation: First mark: ¹⁰C₂ = 45 segments. Second mark: subtract the 10 sides to get 35. Forgetting to subtract the sides is the most common error.
 
-**A259.** 1.02⁴ = (1 + 0.02)⁴ = 1 + 4(0.02) + 6(0.02)² + 4(0.02)³ + (0.02)⁴ [1]. = 1 + 0.08 + 0.0024 + 0.000032 + 0.00000016 [1]. = 1.08243216 ≈ 1.0824 [1].
+**A319.** 1.02⁴ = (1 + 0.02)⁴ = 1 + 4(0.02) + 6(0.02)² + 4(0.02)³ + (0.02)⁴ [1]. = 1 + 0.08 + 0.0024 + 0.000032 + 0.00000016 [1]. = 1.08243216 ≈ 1.0824 [1].
 <!-- id: vce-spec12-cb-19 -->
 
 Explanation: One mark for the expansion with powers of 0.02, one for each term's value, and one for 1.0824. Stopping after two terms gives 1.08, which isn't accurate to four places.
 
-**A260.** The coefficients are 4·ⁿC₂ (for x²) and 8·ⁿC₃ (for x³) [1]. So 8·ⁿC₃ = 4 × 4·ⁿC₂, i.e. ⁿC₃ = 2·ⁿC₂ [1]. Then n(n − 1)(n − 2)/6 = n(n − 1), so (n − 2)/3 = 2 (n(n − 1) ≠ 0) and n = 8 [1]. The coefficient of x² is 4 × ⁸C₂ = 4 × 28 = 112 [1].
+**A320.** The coefficients are 4·ⁿC₂ (for x²) and 8·ⁿC₃ (for x³) [1]. So 8·ⁿC₃ = 4 × 4·ⁿC₂, i.e. ⁿC₃ = 2·ⁿC₂ [1]. Then n(n − 1)(n − 2)/6 = n(n − 1), so (n − 2)/3 = 2 (n(n − 1) ≠ 0) and n = 8 [1]. The coefficient of x² is 4 × ⁸C₂ = 4 × 28 = 112 [1].
 <!-- id: vce-spec12-cb-c1 -->
 
 Explanation: One mark for the coefficients 4·ⁿC₂ and 8·ⁿC₃, one for the equation ⁿC₃ = 2·ⁿC₂, one for n = 8, and one for 112. Leaving out the powers of 2 in the coefficients leads to the wrong n.
 
 #### Pigeonhole principle and inclusion–exclusion
 
-**A261.** B. 13
+**A321.** B. 13
 <!-- id: vce-spec12-pi-1 -->
 
 Explanation: There are 12 months (pigeonholes), so 12 people could all differ; 13 people force a repeat.
 
-**A262.** D. 8
+**A322.** D. 8
 <!-- id: vce-spec12-pi-2 -->
 
 Explanation: By the generalised pigeonhole principle, at least ⌈50/7⌉ = 8 share a day. 7 is only the integer part of 50/7.
 
-**A263.** A. 4
+**A323.** A. 4
 <!-- id: vce-spec12-pi-3 -->
 
 Explanation: With 3 colours, 3 socks could all differ; the 4th must match one of them.
 
-**A264.** C. 9
+**A324.** C. 9
 <!-- id: vce-spec12-pi-4 -->
 
 Explanation: Worst case, 2 of each colour (8 socks) with no triple, so the 9th sock guarantees three of one colour. 8 is the worst case itself.
 
-**A265.** C. Two of the points are within √2 cm of each other
+**A325.** C. Two of the points are within √2 cm of each other
 <!-- id: vce-spec12-pi-5 -->
 
 Explanation: Split the square into four 1 cm by 1 cm squares; two points lie in the same small square, and the longest distance there is the diagonal √2. Nothing forces them to be within 1 cm.
 
-**A266.** A. 29
+**A326.** A. 29
 <!-- id: vce-spec12-pi-6 -->
 
 Explanation: |A ∪ B| = 20 + 15 − 6 = 29. 35 forgets to subtract the overlap.
 
-**A267.** D. 33
+**A327.** D. 33
 <!-- id: vce-spec12-pi-7 -->
 
 Explanation: ⌊100/4⌋ = 25, ⌊100/6⌋ = 16 and both means divisible by 12: ⌊100/12⌋ = 8. So 25 + 16 − 8 = 33. 41 forgets the overlap.
 
-**A268.** B. 16
+**A328.** B. 16
 <!-- id: vce-spec12-pi-8 -->
 
 Explanation: Divisible by at least one: 30 + 20 + 12 − 10 − 6 − 4 + 2 = 44, so 60 − 44 = 16 are divisible by none. 44 is the count that are divisible by at least one.
 
-**A269.** D. 5
+**A329.** D. 5
 <!-- id: vce-spec12-pi-9 -->
 
 Explanation: French or Spanish: 25 + 18 − 8 = 35, so 40 − 35 = 5 study neither.
 
-**A270.** B. 22
+**A330.** B. 22
 <!-- id: vce-spec12-pi-10 -->
 
 Explanation: 10 + 12 + 8 − 4 − 3 − 2 + 1 = 22. 21 forgets to add back the triple intersection.
 
-**A271.** A. 8
+**A331.** A. 8
 <!-- id: vce-spec12-pi-11 -->
 
 Explanation: There are 7 possible remainders mod 7, so 8 integers force two with the same remainder, and their difference is divisible by 7. 7 integers could have all different remainders.
 
-**A272.** C. 6
+**A332.** C. 6
 <!-- id: vce-spec12-pi-12 -->
 
 Explanation: The pairs (1, 10), (2, 9), (3, 8), (4, 7), (5, 6) are 5 pigeonholes; 6 numbers force two from the same pair. Choosing 5 (one from each pair) avoids a sum of 11.
 
-**A273.** ⌊200/3⌋ = 66 and ⌊200/7⌋ = 28 [1]. Divisible by both means by 21: ⌊200/21⌋ = 9 [1]. So 66 + 28 − 9 = 85 [1].
+**A333.** ⌊200/3⌋ = 66 and ⌊200/7⌋ = 28 [1]. Divisible by both means by 21: ⌊200/21⌋ = 9 [1]. So 66 + 28 − 9 = 85 [1].
 <!-- id: vce-spec12-pi-13 -->
 
 Explanation: One mark for 66 and 28, one for subtracting the 9 multiples of 21, and one for 85. Adding 66 and 28 without subtracting double-counts the multiples of 21.
 
-**A274.** Singles: ⌊1000/6⌋ = 166, ⌊1000/10⌋ = 100, ⌊1000/15⌋ = 66 [1]. Each pair has lowest common multiple 30, so each pairwise count is ⌊1000/30⌋ = 33 [1]. All three also have lowest common multiple 30, giving 33 [1]. Total: 166 + 100 + 66 − 3 × 33 + 33 = 266 [1].
+**A334.** Singles: ⌊1000/6⌋ = 166, ⌊1000/10⌋ = 100, ⌊1000/15⌋ = 66 [1]. Each pair has lowest common multiple 30, so each pairwise count is ⌊1000/30⌋ = 33 [1]. All three also have lowest common multiple 30, giving 33 [1]. Total: 166 + 100 + 66 − 3 × 33 + 33 = 266 [1].
 <!-- id: vce-spec12-pi-14 -->
 
 Explanation: One mark for the single counts, one for each pair having LCM 30 (33 each), one for the triple count of 33, and one for 266. Using products (60, 90, 150) instead of LCMs is the common error.
 
-**A275.** There are only four possible remainders on division by 4 (0, 1, 2, 3) [1]. Five integers must include two with the same remainder (pigeonhole), and their difference is then a multiple of 4 [1].
+**A335.** There are only four possible remainders on division by 4 (0, 1, 2, 3) [1]. Five integers must include two with the same remainder (pigeonhole), and their difference is then a multiple of 4 [1].
 <!-- id: vce-spec12-pi-15 -->
 
 Explanation: First mark: four possible remainders mod 4 act as pigeonholes. Second mark: two of the five share a remainder, so their difference is divisible by 4. Checking examples isn't a proof.
 
-**A276.** There are 12 months, and ⌈30/12⌉ = 3 [1]. If at most 2 people had a birthday in each month, there would be at most 24 people, contradicting 30 [1].
+**A336.** There are 12 months, and ⌈30/12⌉ = 3 [1]. If at most 2 people had a birthday in each month, there would be at most 24 people, contradicting 30 [1].
 <!-- id: vce-spec12-pi-16 -->
 
 Explanation: First mark: 12 months as pigeonholes, with ⌈30/12⌉ = 3. Second mark: at most 2 per month allows only 24 people. Saying 30/12 = 2.5 without rounding up misses the logic.
 
-**A277.** |T ∪ C ∪ J| = 35 + 28 + 20 − 12 − 9 − 7 + 3 [1]. = 58 [1]. So 60 − 58 = 2 people like none [1].
+**A337.** |T ∪ C ∪ J| = 35 + 28 + 20 − 12 − 9 − 7 + 3 [1]. = 58 [1]. So 60 − 58 = 2 people like none [1].
 <!-- id: vce-spec12-pi-17 -->
 
 Explanation: One mark for the inclusion–exclusion expression, one for 58, and one for 2 liking none. Forgetting to add back the 3 who like all three gives 55 and 5.
 
-**A278.** Join the midpoints of the sides to split the triangle into four equilateral triangles of side 1 cm [1]. With 5 points and 4 small triangles, two points lie in the same small triangle (pigeonhole) [1]. The greatest distance between two points in a triangle of side 1 cm is 1 cm [1].
+**A338.** Join the midpoints of the sides to split the triangle into four equilateral triangles of side 1 cm [1]. With 5 points and 4 small triangles, two points lie in the same small triangle (pigeonhole) [1]. The greatest distance between two points in a triangle of side 1 cm is 1 cm [1].
 <!-- id: vce-spec12-pi-18 -->
 
 Explanation: One mark for dividing into four triangles of side 1 cm, one for applying pigeonhole, and one for the maximum distance within a small triangle being 1 cm. Dividing into regions with larger diameters breaks the argument.
 
-**A279.** (a) Three colours, so 4 socks guarantee a pair [1]. (b) The worst case is taking all 6 white and 4 grey first, 10 socks, so 12 socks are needed to guarantee two black [1].
+**A339.** (a) Three colours, so 4 socks guarantee a pair [1]. (b) The worst case is taking all 6 white and 4 grey first, 10 socks, so 12 socks are needed to guarantee two black [1].
 <!-- id: vce-spec12-pi-19 -->
 
 Explanation: One mark per part: 4 socks for a pair, and 12 for two black. Answering 3 for part (a) ignores that three socks could all be different colours.
 
-**A280.** Write each chosen number as 2ᵏ × m with m odd [1]. The odd numbers from 1 to 19 are 1, 3, …, 19, so there are only 10 possible values of m [1]. With 11 numbers, two have the same m (pigeonhole), say 2ᵃm and 2ᵇm [1]. If a < b, then 2ᵃm divides 2ᵇm, otherwise the reverse, so one divides the other [1].
+**A340.** Write each chosen number as 2ᵏ × m with m odd [1]. The odd numbers from 1 to 19 are 1, 3, …, 19, so there are only 10 possible values of m [1]. With 11 numbers, two have the same m (pigeonhole), say 2ᵃm and 2ᵇm [1]. If a < b, then 2ᵃm divides 2ᵇm, otherwise the reverse, so one divides the other [1].
 <!-- id: vce-spec12-pi-c1 -->
 
 Explanation: One mark for writing each number as 2ᵏm with m odd, one for the 10 possible odd parts, one for applying pigeonhole, and one for concluding one divides the other. Pairing numbers arbitrarily without the odd-part idea won't work.
@@ -1553,204 +1977,204 @@ Explanation: One mark for writing each number as 2ᵏm with m odd, one for the 1
 
 #### Matrix arithmetic and inverses
 
-**A281.** A. 2×2
+**A341.** A. 2×2
 <!-- id: vce-spec12-ma-1 -->
 
 Explanation: AB takes its rows from A and its columns from B, so it is 2×2. BA would be 3×3, which is the tempting wrong choice.
 
-**A282.** B. [4 −1; −1 14]
+**A342.** B. [4 −1; −1 14]
 <!-- id: vce-spec12-ma-2 -->
 
 Explanation: 2B = [2 0; −4 10], so A + 2B = [4 −1; −1 14]. The first option is A + B, forgetting to double B.
 
-**A283.** C. [17; 39]
+**A343.** C. [17; 39]
 <!-- id: vce-spec12-ma-3 -->
 
 Explanation: Row 1: 1×5 + 2×6 = 17; row 2: 3×5 + 4×6 = 39. [23; 34] comes from multiplying by the transpose of the matrix.
 
-**A284.** D. [2 −1; −5/2 3/2]
+**A344.** D. [2 −1; −5/2 3/2]
 <!-- id: vce-spec12-ma-4 -->
 
 Explanation: det A = 12 − 10 = 2, and A⁻¹ = (1/2)[4 −2; −5 3] = [2 −1; −5/2 3/2]. The third option forgets to divide by the determinant.
 
-**A285.** A. 4
+**A345.** A. 4
 <!-- id: vce-spec12-ma-5 -->
 
 Explanation: A matrix is singular when its determinant is 0: 3k − 12 = 0, so k = 4. The value 12 is the product 6 × 2, not the solution of 3k − 12 = 0.
 
-**A286.** B. AB
+**A346.** B. AB
 <!-- id: vce-spec12-ma-6 -->
 
 Explanation: A product is defined only when the columns of the left matrix equal the rows of the right matrix. A has 3 columns and B has 3 rows, so AB (2×1) is defined; the others all have mismatched inner dimensions.
 
-**A287.** C. (2, 1)
+**A347.** C. (2, 1)
 <!-- id: vce-spec12-ma-7 -->
 
 Explanation: det = 9 − 8 = 1, so the inverse is [3 −2; −4 3]. Then x = 24 − 22 = 2 and y = −32 + 33 = 1.
 
-**A288.** D. [7 2; 3 1]
+**A348.** D. [7 2; 3 1]
 <!-- id: vce-spec12-ma-8 -->
 
 Explanation: Row 1 of A times the columns of B gives 1 + 6 = 7 and 2; row 2 gives 3 and 1. The first option is BA, which shows AB ≠ BA.
 
-**A289.** A. BA⁻¹
+**A349.** A. BA⁻¹
 <!-- id: vce-spec12-ma-9 -->
 
 Explanation: Multiply both sides on the right by A⁻¹: X = BA⁻¹. Multiplying on the left would give A⁻¹B, which is wrong because matrix multiplication is not commutative.
 
-**A290.** B. [2 0; 0 2]
+**A350.** B. [2 0; 0 2]
 <!-- id: vce-spec12-ma-10 -->
 
 Explanation: A² = [7 10; 15 22] and 5A = [5 10; 15 20], so A² − 5A = [2 0; 0 2]. Option 3 only subtracts entries on the leading diagonal incorrectly.
 
-**A291.** C. 36
+**A351.** C. 36
 <!-- id: vce-spec12-ma-11 -->
 
 Explanation: Multiplying a 2×2 matrix by 3 multiplies every entry by 3, so the determinant is multiplied by 3² = 9: 9 × 4 = 36. The value 12 wrongly multiplies by 3 only.
 
-**A292.** D. [4 9; −1 0]
+**A352.** D. [4 9; −1 0]
 <!-- id: vce-spec12-ma-12 -->
 
 Explanation: Row 1: 1×2 + 0 + 2×1 = 4 and 1×1 + 0 + 2×4 = 9. Row 2: −2 + 0 + 1 = −1 and −1 − 3 + 4 = 0. The second option is the transpose.
 
-**A293.** det A = 4 × 1 − 3 × 1 = 1 [1]. A⁻¹ = (1/1)[1 −3; −1 4] = [1 −3; −1 4] [1].
+**A353.** det A = 4 × 1 − 3 × 1 = 1 [1]. A⁻¹ = (1/1)[1 −3; −1 4] = [1 −3; −1 4] [1].
 <!-- id: vce-spec12-ma-13 -->
 
 Explanation: First mark: det A = 1. Second mark: swap the diagonal and negate the off-diagonal. Negating the diagonal entries instead is the classic error.
 
-**A294.** Write [5 2; 3 1][x; y] = [1; 0] [1]. det = 5 − 6 = −1, so the inverse is −1[1 −2; −3 5] = [−1 2; 3 −5] [1]. Then [x; y] = [−1 2; 3 −5][1; 0] = [−1; 3], so x = −1 and y = 3 [1].
+**A354.** Write [5 2; 3 1][x; y] = [1; 0] [1]. det = 5 − 6 = −1, so the inverse is −1[1 −2; −3 5] = [−1 2; 3 −5] [1]. Then [x; y] = [−1 2; 3 −5][1; 0] = [−1; 3], so x = −1 and y = 3 [1].
 <!-- id: vce-spec12-ma-14 -->
 
 Explanation: One mark for the matrix equation, one for the inverse with det = −1, and one for x = −1, y = 3. Forgetting the negative determinant flips both signs.
 
-**A295.** The matrix has no inverse when its determinant is zero: k² − 16 = 0 [1]. So k = 4 or k = −4 [1].
+**A355.** The matrix has no inverse when its determinant is zero: k² − 16 = 0 [1]. So k = 4 or k = −4 [1].
 <!-- id: vce-spec12-ma-15 -->
 
 Explanation: First mark: set the determinant k² − 16 to zero. Second mark: k = ±4. Giving only k = 4 loses the second mark.
 
-**A296.** AB = [2×1 + 1×2, 2×(−1) + 0; 0 + 3×2, 0] = [4 −2; 6 0] [1]. BA = [1×2 + 0, 1×1 − 1×3; 2×2, 2×1] = [2 −2; 4 2] [1]. The matrices differ (for example the (1, 1) entries are 4 and 2), so AB ≠ BA [1].
+**A356.** AB = [2×1 + 1×2, 2×(−1) + 0; 0 + 3×2, 0] = [4 −2; 6 0] [1]. BA = [1×2 + 0, 1×1 − 1×3; 2×2, 2×1] = [2 −2; 4 2] [1]. The matrices differ (for example the (1, 1) entries are 4 and 2), so AB ≠ BA [1].
 <!-- id: vce-spec12-ma-16 -->
 
 Explanation: One mark for AB, one for BA, and one for pointing to a differing entry. Computing BA as the transpose of AB is a common shortcut error.
 
-**A297.** X = BA⁻¹, since X multiplies A on the left of A, so we multiply on the right by A⁻¹ [1]. det A = 3 − 2 = 1, so A⁻¹ = [3 −2; −1 1] [1]. X = [3 4][3 −2; −1 1] = [9 − 4, −6 + 4] = [5 −2] [1].
+**A357.** X = BA⁻¹, since X multiplies A on the left of A, so we multiply on the right by A⁻¹ [1]. det A = 3 − 2 = 1, so A⁻¹ = [3 −2; −1 1] [1]. X = [3 4][3 −2; −1 1] = [9 − 4, −6 + 4] = [5 −2] [1].
 <!-- id: vce-spec12-ma-17 -->
 
 Explanation: One mark for recognising X = BA⁻¹ (right multiplication), one for A⁻¹, and one for X = [5 −2]. Writing X = A⁻¹B fails because the dimensions don't match.
 
-**A298.** There is no unique solution when det [2 k; 1 3] = 0: 6 − k = 0 [1], so k = 6 [1]. Then the equations are 2x + 6y = 5 and x + 3y = 4 [1]. Doubling the second gives 2x + 6y = 8, which contradicts 2x + 6y = 5, so there are no solutions [1].
+**A358.** There is no unique solution when det [2 k; 1 3] = 0: 6 − k = 0 [1], so k = 6 [1]. Then the equations are 2x + 6y = 5 and x + 3y = 4 [1]. Doubling the second gives 2x + 6y = 8, which contradicts 2x + 6y = 5, so there are no solutions [1].
 <!-- id: vce-spec12-ma-18 -->
 
 Explanation: Two marks for det = 6 − k = 0, giving k = 6. Two for showing the equations become inconsistent, so there are no solutions. Saying 'infinitely many' without checking the constants is the usual error.
 
-**A299.** [2 1; 1 3][c; m] = [9.5; 11.5] [1]. det = 6 − 1 = 5, so the inverse is (1/5)[3 −1; −1 2] [1]. c = (28.5 − 11.5)/5 = 3.40 and m = (−9.5 + 23)/5 = 2.70, so a coffee costs $3.40 and a muffin costs $2.70 [1].
+**A359.** [2 1; 1 3][c; m] = [9.5; 11.5] [1]. det = 6 − 1 = 5, so the inverse is (1/5)[3 −1; −1 2] [1]. c = (28.5 − 11.5)/5 = 3.40 and m = (−9.5 + 23)/5 = 2.70, so a coffee costs $3.40 and a muffin costs $2.70 [1].
 <!-- id: vce-spec12-ma-19 -->
 
 Explanation: One mark for the matrix equation, one for the inverse with det = 5, and one for the prices 3.40 and 2.70 in the original units. Mixing up which unknown is in which row swaps the prices.
 
-**A300.** A² = [4 − 3, −2 + 1; 6 − 3, −3 + 1] = [1 −1; 3 −2], and A − I = [1 −1; 3 −2], so A² = A − I [1]. Then A³ = A·A² = A(A − I) = A² − A = (A − I) − A = −I [1]. So A × (−A²) = −A³ = I, giving A⁻¹ = −A² = I − A [1]. Hence A⁻¹ = [−1 1; −3 2] [1].
+**A360.** A² = [4 − 3, −2 + 1; 6 − 3, −3 + 1] = [1 −1; 3 −2], and A − I = [1 −1; 3 −2], so A² = A − I [1]. Then A³ = A·A² = A(A − I) = A² − A = (A − I) − A = −I [1]. So A × (−A²) = −A³ = I, giving A⁻¹ = −A² = I − A [1]. Hence A⁻¹ = [−1 1; −3 2] [1].
 <!-- id: vce-spec12-ma-c1 -->
 
 Explanation: One mark each: compute A² and compare with A − I, derive A³ = −I, find A⁻¹ = −A² = I − A, and give [−1 1; −3 2]. Computing A⁻¹ by the 2×2 formula alone ignores the 'hence' and may lose marks.
 
 #### Linear transformations of the plane
 
-**A301.** A. [1 0; 0 3]
+**A361.** A. [1 0; 0 3]
 <!-- id: vce-spec12-lt-1 -->
 
 Explanation: A dilation from the x-axis keeps x unchanged and multiplies y by 3: (x, y) → (x, 3y), matrix [1 0; 0 3]. The second option is the dilation from the y-axis.
 
-**A302.** B. (−5, 2)
+**A362.** B. (−5, 2)
 <!-- id: vce-spec12-lt-2 -->
 
 Explanation: Reflection in y = x swaps the coordinates: (x, y) → (y, x), giving (−5, 2). The option (−2, 5) is a rotation by 180° composed with a swap error.
 
-**A303.** C. (−1, 3)
+**A363.** C. (−1, 3)
 <!-- id: vce-spec12-lt-3 -->
 
 Explanation: The matrix [0 −1; 1 0] maps (x, y) to (−y, x), so (3, 1) → (−1, 3). The option (1, −3) is the clockwise rotation.
 
-**A304.** D. [0 −1; −1 0]
+**A364.** D. [0 −1; −1 0]
 <!-- id: vce-spec12-lt-4 -->
 
 Explanation: The second transformation is written on the left: FR = [1 0; 0 −1][0 −1; 1 0] = [0 −1; −1 0]. The first option is RF, the wrong order.
 
-**A305.** A. 50
+**A365.** A. 50
 <!-- id: vce-spec12-lt-5 -->
 
 Explanation: det = 12 − 2 = 10, so the area is multiplied by 10: 5 × 10 = 50. The value 10 is the determinant, not the new area.
 
-**A306.** B. y = 2x²
+**A366.** B. y = 2x²
 <!-- id: vce-spec12-lt-6 -->
 
 Explanation: (x, y) → (x, 2y), so x′ = x and y′ = 2y. Then y′/2 = x′², i.e. y = 2x². The option y = x²/4 would come from a dilation from the y-axis.
 
-**A307.** C. (4, −2)
+**A367.** C. (4, −2)
 <!-- id: vce-spec12-lt-7 -->
 
 Explanation: Translation gives (4, 2); reflection in the x-axis then gives (4, −2). The option (4, −6) reflects first, which is the wrong order.
 
-**A308.** D. [1/4 0; 0 1]
+**A368.** D. [1/4 0; 0 1]
 <!-- id: vce-spec12-lt-8 -->
 
 Explanation: T has matrix [4 0; 0 1], so its inverse is [1/4 0; 0 1]. The second option shrinks y rather than x.
 
-**A309.** A. [1/2 −√3/2; √3/2 1/2]
+**A369.** A. [1/2 −√3/2; √3/2 1/2]
 <!-- id: vce-spec12-lt-9 -->
 
 Explanation: The rotation matrix is [cos θ −sin θ; sin θ cos θ] with θ = 60°. The second option is the clockwise rotation; the third is the 30° rotation.
 
-**A310.** B. y = −3x − 2
+**A370.** B. y = −3x − 2
 <!-- id: vce-spec12-lt-10 -->
 
 Explanation: (x, y) → (−x, y), so y′ = 3(−x′) − 2 = −3x′ − 2. The first option is the reflection in the x-axis.
 
-**A311.** C. [2 −1; 3 4]
+**A371.** C. [2 −1; 3 4]
 <!-- id: vce-spec12-lt-11 -->
 
 Explanation: The columns of the matrix are the images of (1, 0) and (0, 1), giving [2 −1; 3 4]. The first option has these images written as rows.
 
-**A312.** D. y = ½x
+**A372.** D. y = ½x
 <!-- id: vce-spec12-lt-12 -->
 
 Explanation: (x, y) → (2x + 4y, x + 2y), and the second coordinate is always half the first, so the image lies on y = ½x. The option y = 2x reverses the ratio.
 
-**A313.** Dilation D = [2 0; 0 1] and rotation R = [0 −1; 1 0] [1]. The combined matrix is RD = [0 −1; 1 0][2 0; 0 1] = [0 −1; 2 0] [1].
+**A373.** Dilation D = [2 0; 0 1] and rotation R = [0 −1; 1 0] [1]. The combined matrix is RD = [0 −1; 1 0][2 0; 0 1] = [0 −1; 2 0] [1].
 <!-- id: vce-spec12-lt-13 -->
 
 Explanation: First mark: correct D and R. Second mark: the product RD (rotation applied second goes on the left). Multiplying DR applies the transformations in the wrong order.
 
-**A314.** The transformation is (x, y) → (2x, 3y), so x′ = 2x and y′ = 3y [1]. Hence x = x′/2 and y = y′/3 [1]. Substituting gives x′²/4 + y′²/9 = 1, an ellipse [1].
+**A374.** The transformation is (x, y) → (2x, 3y), so x′ = 2x and y′ = 3y [1]. Hence x = x′/2 and y = y′/3 [1]. Substituting gives x′²/4 + y′²/9 = 1, an ellipse [1].
 <!-- id: vce-spec12-lt-14 -->
 
 Explanation: One mark for the mapping x′ = 2x, y′ = 3y, one for making x and y the subject, and one for x²/4 + y²/9 = 1. Substituting x′ = 2x directly gives x²·4, the inverse of the right result.
 
-**A315.** Images: (0, 0) → (0, 0), (1, 0) → (2, −1), (0, 2) → (2, 6) [1]. det M = 6 + 1 = 7 [1]. The original area is 1, so the image area is 7 × 1 = 7 square units [1].
+**A375.** Images: (0, 0) → (0, 0), (1, 0) → (2, −1), (0, 2) → (2, 6) [1]. det M = 6 + 1 = 7 [1]. The original area is 1, so the image area is 7 × 1 = 7 square units [1].
 <!-- id: vce-spec12-lt-15 -->
 
 Explanation: One mark for the three images, one for det M = 7, and one for the image area 7. Using the determinant without the absolute value is fine here, but forgetting to multiply by the original area of 1 is not.
 
-**A316.** det M = 6 − 5 = 1, so M⁻¹ = [2 −1; −5 3] [1]. The required point is M⁻¹[4; 7] [1] = [8 − 7; −20 + 21] = [1; 1], so the point is (1, 1) [1].
+**A376.** det M = 6 − 5 = 1, so M⁻¹ = [2 −1; −5 3] [1]. The required point is M⁻¹[4; 7] [1] = [8 − 7; −20 + 21] = [1; 1], so the point is (1, 1) [1].
 <!-- id: vce-spec12-lt-16 -->
 
 Explanation: One mark for M⁻¹, one for applying it to (4, 7), and one for (1, 1). Applying M instead of M⁻¹ finds the image of (4, 7), not its pre-image.
 
-**A317.** Translation gives (4 − 1, −3 + 5) = (3, 2) [1]. Reflection in y = x swaps coordinates, giving (2, 3) [1].
+**A377.** Translation gives (4 − 1, −3 + 5) = (3, 2) [1]. Reflection in y = x swaps coordinates, giving (2, 3) [1].
 <!-- id: vce-spec12-lt-17 -->
 
 Explanation: First mark: translating to (3, 2). Second mark: reflecting in y = x to (2, 3). Reflecting first, then translating, gives a different point.
 
-**A318.** The rotation sends (x, y) to (−y, x) and the dilation then gives (x′, y′) = (−y, 3x) [1]. So x = y′/3 and y = −x′ [1]. Substitute into y = x²: −x′ = (y′/3)² [1]. The image is x = −y²/9 [1].
+**A378.** The rotation sends (x, y) to (−y, x) and the dilation then gives (x′, y′) = (−y, 3x) [1]. So x = y′/3 and y = −x′ [1]. Substitute into y = x²: −x′ = (y′/3)² [1]. The image is x = −y²/9 [1].
 <!-- id: vce-spec12-lt-18 -->
 
 Explanation: One mark for the combined mapping (x′, y′) = (−y, 3x), one for expressing x and y in terms of x′ and y′, one for substituting, and one for x = −y²/9. Rotating clockwise instead gives the wrong sign.
 
-**A319.** det = k² − 2 [1]. The area scales by |det|, so |k² − 2| = 5 [1]. k² − 2 = −5 has no real solution, so k² = 7 and k = √7 [1].
+**A379.** det = k² − 2 [1]. The area scales by |det|, so |k² − 2| = 5 [1]. k² − 2 = −5 has no real solution, so k² = 7 and k = √7 [1].
 <!-- id: vce-spec12-lt-19 -->
 
 Explanation: One mark for det = k² − 2, one for |det| = 5 from the area ratio, and one for rejecting the negative case to get k = √7. Setting det = 20 ignores the original area of 4.
 
-**A320.** R(φ)R(θ) = [cos φ −sin φ; sin φ cos φ][cos θ −sin θ; sin θ cos θ] [1]. The top row is [cos φ cos θ − sin φ sin θ, −cos φ sin θ − sin φ cos θ] = [cos(θ + φ), −sin(θ + φ)] [1]. The bottom row is [sin φ cos θ + cos φ sin θ, −sin φ sin θ + cos φ cos θ] = [sin(θ + φ), cos(θ + φ)] [1]. So R(φ)R(θ) = R(θ + φ): a rotation by θ followed by a rotation by φ is a single rotation by θ + φ [1].
+**A380.** R(φ)R(θ) = [cos φ −sin φ; sin φ cos φ][cos θ −sin θ; sin θ cos θ] [1]. The top row is [cos φ cos θ − sin φ sin θ, −cos φ sin θ − sin φ cos θ] = [cos(θ + φ), −sin(θ + φ)] [1]. The bottom row is [sin φ cos θ + cos φ sin θ, −sin φ sin θ + cos φ cos θ] = [sin(θ + φ), cos(θ + φ)] [1]. So R(φ)R(θ) = R(θ + φ): a rotation by θ followed by a rotation by φ is a single rotation by θ + φ [1].
 <!-- id: vce-spec12-lt-c1 -->
 
 Explanation: One mark for setting up the product, one for each row simplified with compound angle formulas, and one for the geometric meaning. Multiplying in the wrong order still works here, but the working must show the identities used.
@@ -1759,481 +2183,481 @@ Explanation: One mark for setting up the product, one for each row simplified wi
 
 #### Sine and cosine rules
 
-**A321.** A. 7√2
+**A381.** A. 7√2
 <!-- id: vce-spec12-sc-1 -->
 
 Explanation: By the sine rule, b = 7 sin 45° / sin 30° = 7(√2/2)/(1/2) = 7√2. The option 7√2/2 omits the division by sin 30°.
 
-**A322.** B. 7
+**A382.** B. 7
 <!-- id: vce-spec12-sc-2 -->
 
 Explanation: BC² = 25 + 64 − 2(5)(8)cos 60° = 89 − 40 = 49, so BC = 7. The option √89 forgets the cosine term and √129 has the sign wrong.
 
-**A323.** C. 120°
+**A383.** C. 120°
 <!-- id: vce-spec12-sc-3 -->
 
 Explanation: cos A = (25 + 9 − 49)/(2 × 5 × 3) = −15/30 = −1/2, so A = 120°. The option 60° ignores the negative sign.
 
-**A324.** D. 10 cm²
+**A384.** D. 10 cm²
 <!-- id: vce-spec12-sc-4 -->
 
 Explanation: Area = ½ × 8 × 5 × sin 30° = 20 × ½ = 10 cm². The option 20 cm² forgets the factor ½ in the sine of the angle.
 
-**A325.** A. No triangle
+**A385.** A. No triangle
 <!-- id: vce-spec12-sc-5 -->
 
 Explanation: sin B = 10 sin 30° / 4 = 5/4 > 1, which is impossible, so no triangle exists. The side a is shorter than the height b sin A = 5.
 
-**A326.** B. 250°
+**A386.** B. 250°
 <!-- id: vce-spec12-sc-6 -->
 
 Explanation: The back bearing differs by 180°: 070° + 180° = 250°. The option 110° wrongly uses 180° − 70°.
 
-**A327.** C. 2
+**A387.** C. 2
 <!-- id: vce-spec12-sc-7 -->
 
 Explanation: b sin A = 9 sin 40° ≈ 5.8, and 5.8 < 7 < 9, so angle B can be acute or obtuse and both triangles exist. One triangle only would require a ≥ b.
 
-**A328.** D. √3
+**A388.** D. √3
 <!-- id: vce-spec12-sc-8 -->
 
 Explanation: b = √2 sin 60° / sin 45° = √2 (√3/2)/(√2/2) = √3. The option √6 forgets to divide by sin 45°.
 
-**A329.** A. 30°
+**A389.** A. 30°
 <!-- id: vce-spec12-sc-9 -->
 
 Explanation: sin B = 4√2 sin 45° / 8 = 4/8 = 1/2. Since b < a, angle B must be smaller than A, so B = 30° and the 150° option is impossible.
 
-**A330.** B. −1/5
+**A390.** B. −1/5
 <!-- id: vce-spec12-sc-10 -->
 
 Explanation: The largest angle is opposite 7: cos = (16 + 25 − 49)/(2 × 4 × 5) = −8/40 = −1/5. The option 1/5 has the wrong sign and −2/5 forgets the factor 2 in the denominator.
 
-**A331.** C. 12 sin 40° / sin 75°
+**A391.** C. 12 sin 40° / sin 75°
 <!-- id: vce-spec12-sc-11 -->
 
 Explanation: Angle C = 75°, and BC is opposite A while AB is opposite C, so BC = 12 sin 40° / sin 75°. The option with sin 65° pairs AB with the wrong angle.
 
-**A332.** D. 60° or 120°
+**A392.** D. 60° or 120°
 <!-- id: vce-spec12-sc-12 -->
 
 Explanation: ½ × 6 × 8 × sin C = 12√3 gives sin C = √3/2, so C = 60° or 120°. Both angles have the same sine, so both are possible.
 
-**A333.** BC² = 9² + 6² − 2(9)(6)cos 120° = 117 − 108(−½) [1] = 171, so BC = √171 = 3√19 cm [1].
+**A393.** BC² = 9² + 6² − 2(9)(6)cos 120° = 117 − 108(−½) [1] = 171, so BC = √171 = 3√19 cm [1].
 <!-- id: vce-spec12-sc-13 -->
 
 Explanation: First mark: cosine rule with cos 120° = −½, giving 171. Second mark: BC = 3√19 cm. Using cos 120° = +½ gives 63 and is the usual error.
 
-**A334.** sin B = 5√3 sin 30° / 5 = √3/2 [1]. So B = 60° or B = 120° [1]. If B = 60° then C = 90° and c = 5 sin 90° / sin 30° = 10 [1]. If B = 120° then C = 30° and c = 5 sin 30° / sin 30° = 5 [1].
+**A394.** sin B = 5√3 sin 30° / 5 = √3/2 [1]. So B = 60° or B = 120° [1]. If B = 60° then C = 90° and c = 5 sin 90° / sin 30° = 10 [1]. If B = 120° then C = 30° and c = 5 sin 30° / sin 30° = 5 [1].
 <!-- id: vce-spec12-sc-14 -->
 
 Explanation: One mark for sin B = √3/2, one for both B = 60° and B = 120°, and one each for c = 10 and c = 5. Giving only the acute case misses the ambiguous case.
 
-**A335.** The bearing of P from Q is 210°, so angle PQR = 210° − 150° = 60° [1]. PR² = 15² + 8² − 2(15)(8)cos 60° = 225 + 64 − 120 [1] = 169, so PR = 13 km [1].
+**A395.** The bearing of P from Q is 210°, so angle PQR = 210° − 150° = 60° [1]. PR² = 15² + 8² − 2(15)(8)cos 60° = 225 + 64 − 120 [1] = 169, so PR = 13 km [1].
 <!-- id: vce-spec12-sc-15 -->
 
 Explanation: One mark for finding angle PQR = 60° from the bearings, one for the cosine rule substitution, and one for PR = 13 km. Using 120° for the angle gives PR = √409.
 
-**A336.** Let the height be h. The horizontal distance from A is h/tan 30° = h√3, and from B it is h/tan 45° = h [1]. Then h√3 − h = 20 [1]. h = 20/(√3 − 1) = 10(√3 + 1) m (≈ 27.3 m) [1].
+**A396.** Let the height be h. The horizontal distance from A is h/tan 30° = h√3, and from B it is h/tan 45° = h [1]. Then h√3 − h = 20 [1]. h = 20/(√3 − 1) = 10(√3 + 1) m (≈ 27.3 m) [1].
 <!-- id: vce-spec12-sc-16 -->
 
 Explanation: One mark for expressing both horizontal distances in terms of h, one for h√3 − h = 20, and one for h = 10(√3 + 1) m. Giving only the decimal loses the 'exact' requirement.
 
-**A337.** ½ × 10 × 14 × sin θ = 35, so 70 sin θ = 35 [1]. sin θ = ½, and since θ is acute, θ = 30° [1].
+**A397.** ½ × 10 × 14 × sin θ = 35, so 70 sin θ = 35 [1]. sin θ = ½, and since θ is acute, θ = 30° [1].
 <!-- id: vce-spec12-sc-17 -->
 
 Explanation: First mark: set ½ × 10 × 14 × sin θ = 35. Second mark: θ = 30° as the acute solution. Giving 150° ignores the condition that the angle is acute.
 
-**A338.** The largest angle C is opposite 15: cos C = (13² + 14² − 15²)/(2 × 13 × 14) = 140/364 [1] = 5/13 [1]. Then sin C = √(1 − 25/169) = 12/13 [1]. Area = ½ × 13 × 14 × 12/13 = 84 cm² [1].
+**A398.** The largest angle C is opposite 15: cos C = (13² + 14² − 15²)/(2 × 13 × 14) = 140/364 [1] = 5/13 [1]. Then sin C = √(1 − 25/169) = 12/13 [1]. Area = ½ × 13 × 14 × 12/13 = 84 cm² [1].
 <!-- id: vce-spec12-sc-18 -->
 
 Explanation: One mark for the cosine rule set-up, one for cos C = 5/13, one for sin C = 12/13, and one for area 84 cm². Using Heron's formula alone ignores the method the question specifies.
 
-**A339.** Angle at A: 090° − 050° = 40°. Angle at B: bearing of A from B is 270°, so 320° − 270° = 50° [1]. So angle C = 180° − 40° − 50° = 90° [1]. AC = 6 sin 50° ≈ 4.6 km [1].
+**A399.** Angle at A: 090° − 050° = 40°. Angle at B: bearing of A from B is 270°, so 320° − 270° = 50° [1]. So angle C = 180° − 40° − 50° = 90° [1]. AC = 6 sin 50° ≈ 4.6 km [1].
 <!-- id: vce-spec12-sc-19 -->
 
 Explanation: One mark for the angles at A (40°) and B (50°) from the bearings, one for angle C = 90°, and one for AC = 6 sin 50° ≈ 4.6 km. Using cos 50° instead gives BC, not AC.
 
-**A340.** By the sine rule, sin B = 10 sin 30° / a = 5/a [1]. A real triangle needs sin B ≤ 1 and a two-triangle case needs sin B < 1, so a > 5 [1]. The two possible angles are B and 180° − B with B acute; the second triangle needs 30° + (180° − B) < 180°, i.e. B > 30° [1]. So sin B > ½, giving 5/a > ½ and a < 10. Hence 5 < a < 10 [1].
+**A400.** By the sine rule, sin B = 10 sin 30° / a = 5/a [1]. A real triangle needs sin B ≤ 1 and a two-triangle case needs sin B < 1, so a > 5 [1]. The two possible angles are B and 180° − B with B acute; the second triangle needs 30° + (180° − B) < 180°, i.e. B > 30° [1]. So sin B > ½, giving 5/a > ½ and a < 10. Hence 5 < a < 10 [1].
 <!-- id: vce-spec12-sc-c1 -->
 
 Explanation: One mark for sin B = 5/a, one for a > 5 so that sin B < 1, one for needing B > 30° so the obtuse case fits, and one for 5 < a < 10. Including a = 10 is wrong, because then B = 30° and the obtuse option would make the angles sum to 180°.
 
 #### Circular functions and identities
 
-**A341.** A. 11π/6
+**A401.** A. 11π/6
 <!-- id: vce-spec12-ci-1 -->
 
 Explanation: 330 × π/180 = 11π/6. The option 5π/3 is 300°.
 
-**A342.** B. 4π cm
+**A402.** B. 4π cm
 <!-- id: vce-spec12-ci-2 -->
 
 Explanation: Arc length = rθ = 6 × 2π/3 = 4π cm. The value 12π is the sector area ½r²θ.
 
-**A343.** C. 2π cm²
+**A403.** C. 2π cm²
 <!-- id: vce-spec12-ci-3 -->
 
 Explanation: Area = ½r²θ = ½ × 16 × π/4 = 2π cm². The option 4π cm² forgets the factor ½.
 
-**A344.** D. −1/2
+**A404.** D. −1/2
 <!-- id: vce-spec12-ci-4 -->
 
 Explanation: 7π/6 is in the third quadrant, where sine is negative, and its reference angle is π/6, so sin(7π/6) = −1/2.
 
-**A345.** A. 13/12
+**A405.** A. 13/12
 <!-- id: vce-spec12-ci-5 -->
 
 Explanation: cosec²θ = 1 + cot²θ = 169/144, so cosec θ = 13/12 (positive for acute θ). The option 12/13 is sin θ, the reciprocal.
 
-**A346.** B. 1
+**A406.** B. 1
 <!-- id: vce-spec12-ci-6 -->
 
 Explanation: 1 + cot²θ = cosec²θ, and cosec²θ × sin²θ = 1. The option cos²θ comes from mistakenly using 1 + cot²θ = cot²θ.
 
-**A347.** C. (√6 + √2)/4
+**A407.** C. (√6 + √2)/4
 <!-- id: vce-spec12-ci-7 -->
 
 Explanation: cos 15° = cos(45° − 30°) = cos 45° cos 30° + sin 45° sin 30° = (√6 + √2)/4. The value (√6 − √2)/4 is sin 15°.
 
-**A348.** D. 240/289
+**A408.** D. 240/289
 <!-- id: vce-spec12-ci-8 -->
 
 Explanation: cos θ = 15/17 (8, 15, 17 triangle), so sin 2θ = 2 × (8/17) × (15/17) = 240/289. The option 16/17 just doubles sin θ.
 
-**A349.** A. −7/9
+**A409.** A. −7/9
 <!-- id: vce-spec12-ci-9 -->
 
 Explanation: cos 2θ = 2cos²θ − 1 = 2/9 − 1 = −7/9. The option 2/9 forgets to subtract 1.
 
-**A350.** B. x = π/2, 3π/2
+**A410.** B. x = π/2, 3π/2
 <!-- id: vce-spec12-ci-10 -->
 
 Explanation: sec x = 1/cos x is undefined where cos x = 0, that is x = π/2 and 3π/2. The first option lists the asymptotes of cosec x.
 
-**A351.** C. 1
+**A411.** C. 1
 <!-- id: vce-spec12-ci-11 -->
 
 Explanation: tan(A − B) = (tan A − tan B)/(1 + tan A tan B) = (5/3)/(5/3) = 1. Using 1 − tan A tan B in the denominator gives 5.
 
-**A352.** D. √2/2
+**A412.** D. √2/2
 <!-- id: vce-spec12-ci-12 -->
 
 Explanation: cos²x − sin²x = cos 2x, so the value is cos(π/4) = √2/2. The option √3/2 would be cos(π/6).
 
-**A353.** 72° = 72π/180 = 2π/5 radians [1]. Arc length = 10 × 2π/5 = 4π cm [1].
+**A413.** 72° = 72π/180 = 2π/5 radians [1]. Arc length = 10 × 2π/5 = 4π cm [1].
 <!-- id: vce-spec12-ci-13 -->
 
 Explanation: First mark: convert 72° to 2π/5 radians. Second mark: arc length 4π cm. Using degrees directly in s = rθ gives 720 cm, which is wrong.
 
-**A354.** LHS = [sin²θ + (1 + cos θ)²] / [sin θ(1 + cos θ)] [1]. The numerator is sin²θ + 1 + 2cos θ + cos²θ = 2 + 2cos θ = 2(1 + cos θ) [1]. Cancelling (1 + cos θ) gives 2/sin θ = 2 cosec θ = RHS [1].
+**A414.** LHS = [sin²θ + (1 + cos θ)²] / [sin θ(1 + cos θ)] [1]. The numerator is sin²θ + 1 + 2cos θ + cos²θ = 2 + 2cos θ = 2(1 + cos θ) [1]. Cancelling (1 + cos θ) gives 2/sin θ = 2 cosec θ = RHS [1].
 <!-- id: vce-spec12-ci-14 -->
 
 Explanation: One mark for a common denominator, one for simplifying the numerator to 2(1 + cos θ) with sin² + cos² = 1, and one for cancelling to 2 cosec θ. Working on both sides at once isn't a valid proof style.
 
-**A355.** tan 15° = (tan 45° − tan 30°)/(1 + tan 45° tan 30°) = (1 − 1/√3)/(1 + 1/√3) [1] = (√3 − 1)/(√3 + 1) [1]. Rationalise: (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3 [1].
+**A415.** tan 15° = (tan 45° − tan 30°)/(1 + tan 45° tan 30°) = (1 − 1/√3)/(1 + 1/√3) [1] = (√3 − 1)/(√3 + 1) [1]. Rationalise: (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3 [1].
 <!-- id: vce-spec12-ci-15 -->
 
 Explanation: One mark for the compound angle substitution, one for simplifying to (√3 − 1)/(√3 + 1), and one for rationalising to 2 − √3. Using the formula for tan(A + B) gives the wrong sign in the denominator.
 
-**A356.** Use cos 2x = 2cos²x − 1: 2cos²x − cos x − 1 = 0 [1]. Factorise: (2cos x + 1)(cos x − 1) = 0 [1]. cos x = 1 gives x = 0 or 2π [1]. cos x = −½ gives x = 2π/3 or 4π/3 [1].
+**A416.** Use cos 2x = 2cos²x − 1: 2cos²x − cos x − 1 = 0 [1]. Factorise: (2cos x + 1)(cos x − 1) = 0 [1]. cos x = 1 gives x = 0 or 2π [1]. cos x = −½ gives x = 2π/3 or 4π/3 [1].
 <!-- id: vce-spec12-ci-16 -->
 
 Explanation: One mark for the double angle substitution, one for factorising, then one each for the solutions from cos x = 1 (0 and 2π) and cos x = −½ (2π/3 and 4π/3). Dividing by cos x loses solutions.
 
-**A357.** The hypotenuse is 13, and in the second quadrant sin θ = 5/13 and cos θ = −12/13 [1]. sin 2θ = 2 sin θ cos θ [1] = 2 × 5/13 × (−12/13) = −120/169 [1].
+**A417.** The hypotenuse is 13, and in the second quadrant sin θ = 5/13 and cos θ = −12/13 [1]. sin 2θ = 2 sin θ cos θ [1] = 2 × 5/13 × (−12/13) = −120/169 [1].
 <!-- id: vce-spec12-ci-17 -->
 
 Explanation: One mark for sin θ = 5/13 and cos θ = −12/13 with correct signs for the second quadrant, one for the double angle formula, and one for −120/169. Taking both values positive gives the wrong sign.
 
-**A358.** Period = 2π/3 [1]. Range: y ≤ −2 or y ≥ 2 [1]. Asymptotes occur where sin 3x = 0, i.e. x = kπ/3, so in the interval the asymptote is x = π/3 [1].
+**A418.** Period = 2π/3 [1]. Range: y ≤ −2 or y ≥ 2 [1]. Asymptotes occur where sin 3x = 0, i.e. x = kπ/3, so in the interval the asymptote is x = π/3 [1].
 <!-- id: vce-spec12-ci-18 -->
 
 Explanation: One mark each for the period 2π/3, the range y ≤ −2 or y ≥ 2, and the asymptote x = π/3. Giving the range as −2 ≤ y ≤ 2 describes the sine function, not cosec.
 
-**A359.** Perimeter: 2r + rθ = 20, so rθ = 20 − 2r. Area: ½r(rθ) = 16 gives r(20 − 2r)/2 = 16 [1], so r² − 10r + 16 = 0 [1]. r = 2 or r = 8 [1]. If r = 2 then θ = 16/2 = 8 > 2π, which is impossible, so r = 8 cm and θ = 4/8 = 0.5 rad [1].
+**A419.** Perimeter: 2r + rθ = 20, so rθ = 20 − 2r. Area: ½r(rθ) = 16 gives r(20 − 2r)/2 = 16 [1], so r² − 10r + 16 = 0 [1]. r = 2 or r = 8 [1]. If r = 2 then θ = 16/2 = 8 > 2π, which is impossible, so r = 8 cm and θ = 4/8 = 0.5 rad [1].
 <!-- id: vce-spec12-ci-19 -->
 
 Explanation: One mark for the area equation in r, one for r² − 10r + 16 = 0, one for r = 2 or 8, and one for rejecting r = 2 because θ would exceed 2π. Keeping both solutions loses the final mark.
 
-**A360.** cos 3θ = cos(2θ + θ) = cos 2θ cos θ − sin 2θ sin θ [1]. Substitute cos 2θ = 2cos²θ − 1 and sin 2θ = 2 sin θ cos θ: = (2cos²θ − 1)cos θ − 2 sin²θ cos θ [1]. Replace sin²θ with 1 − cos²θ: = 2cos³θ − cos θ − 2cos θ(1 − cos²θ) [1] = 2cos³θ − cos θ − 2cos θ + 2cos³θ = 4cos³θ − 3cos θ [1].
+**A420.** cos 3θ = cos(2θ + θ) = cos 2θ cos θ − sin 2θ sin θ [1]. Substitute cos 2θ = 2cos²θ − 1 and sin 2θ = 2 sin θ cos θ: = (2cos²θ − 1)cos θ − 2 sin²θ cos θ [1]. Replace sin²θ with 1 − cos²θ: = 2cos³θ − cos θ − 2cos θ(1 − cos²θ) [1] = 2cos³θ − cos θ − 2cos θ + 2cos³θ = 4cos³θ − 3cos θ [1].
 <!-- id: vce-spec12-ci-c1 -->
 
 Explanation: One mark each: expand cos(2θ + θ), substitute the double angle formulas, replace sin²θ, and simplify to 4cos³θ − 3cos θ. Using cos 2θ = 1 − 2sin²θ is valid but makes the last step longer.
 
 #### Trigonometric equations and general solutions
 
-**A361.** A. π/6 and 5π/6
+**A421.** A. π/6 and 5π/6
 <!-- id: vce-spec12-te-1 -->
 
 Explanation: sin x > 0 in quadrants 1 and 2, so x = π/6 or π − π/6 = 5π/6. Option B uses quadrant 3, where sine is negative; option C uses the angle for cos x = 1/2.
 
-**A362.** C. 4
+**A422.** C. 4
 <!-- id: vce-spec12-te-2 -->
 
 Explanation: cos x = −0.4 has two solutions in each period of 2π (one in quadrant 2, one in quadrant 3), and [0, 4π] covers two periods, so there are 4. Counting one period only gives 2.
 
-**A363.** B. x = π/3 + nπ, n ∈ Z
+**A423.** B. x = π/3 + nπ, n ∈ Z
 <!-- id: vce-spec12-te-3 -->
 
 Explanation: tan has period π, so every solution is π/3 plus a multiple of π. Using 2nπ (option A) misses x = 4π/3; the ± form belongs to cosine.
 
-**A364.** C. x = ±π/4 + 2nπ, n ∈ Z
+**A424.** C. x = ±π/4 + 2nπ, n ∈ Z
 <!-- id: vce-spec12-te-4 -->
 
 Explanation: cos x = cos(π/4) gives x = ±π/4 + 2nπ, since cosine is even with period 2π. Using nπ (options A and B) wrongly includes x = 3π/4, where cos x = −1/√2.
 
-**A365.** B. x = −π/3 + 2nπ or x = −2π/3 + 2nπ, n ∈ Z
+**A425.** B. x = −π/3 + 2nπ or x = −2π/3 + 2nπ, n ∈ Z
 <!-- id: vce-spec12-te-5 -->
 
 Explanation: The basic angle is π/3 and sine is negative in quadrants 3 and 4, giving −π/3 and −2π/3 (that is, 5π/3 and 4π/3) plus multiples of 2π. Option A gives the solutions of sin x = +√3/2.
 
-**A366.** C. π/4 and 5π/4
+**A426.** C. π/4 and 5π/4
 <!-- id: vce-spec12-te-6 -->
 
 Explanation: With 0 ≤ 2x ≤ 4π, 2x = π/2 or 5π/2, so x = π/4 or 5π/4. Stopping at 2x = π/2 (option A) forgets that the interval for 2x is two periods long; option B forgets to halve.
 
-**A367.** A. 6
+**A427.** A. 6
 <!-- id: vce-spec12-te-7 -->
 
 Explanation: For 0 ≤ x ≤ 2π, 3x runs over [0, 6π], three periods, each with two solutions of sin = 0.5, giving 6. Answering 2 solves sin x = 0.5 instead.
 
-**A368.** D. 3π/4 and 7π/4
+**A428.** D. 3π/4 and 7π/4
 <!-- id: vce-spec12-te-8 -->
 
 Explanation: tan x < 0 in quadrants 2 and 4, so x = π − π/4 = 3π/4 or 2π − π/4 = 7π/4. Option B gives tan x = +1.
 
-**A369.** B. 3
+**A429.** B. 3
 <!-- id: vce-spec12-te-9 -->
 
 Explanation: (2cos x + 1)(cos x − 1) = 0, so cos x = 1 (x = 0) or cos x = −1/2 (x = 2π/3, 4π/3): 3 solutions. A common slip is to count cos x = 1 as giving two solutions in [0, 2π), but 2π is excluded.
 
-**A370.** A. 2 sin(x + π/6)
+**A430.** A. 2 sin(x + π/6)
 <!-- id: vce-spec12-te-10 -->
 
 Explanation: R sin(x + α) = R cos α sin x + R sin α cos x, so R cos α = √3 and R sin α = 1. Then R = √(3 + 1) = 2 and tan α = 1/√3, α = π/6. Option B swaps the roles of the coefficients; option C forgets the square root.
 
-**A371.** D. 5
+**A431.** D. 5
 <!-- id: vce-spec12-te-11 -->
 
 Explanation: 3 sin x − 4 cos x = R sin(x − α) with R = √(9 + 16) = 5, so the maximum is 5. Adding the coefficients (option B) assumes both terms peak at the same x, which never happens.
 
-**A372.** C. π/4 and 5π/4
+**A432.** C. π/4 and 5π/4
 <!-- id: vce-spec12-te-12 -->
 
 Explanation: cos x ≠ 0 at any solution, so divide to get tan x = 1, giving x = π/4 or 5π/4. Option D pairs π/4 with the quadrant-4 angle, where tan x is negative.
 
-**A373.** B. x = π/8 + nπ/2, n ∈ Z
+**A433.** B. x = π/8 + nπ/2, n ∈ Z
 <!-- id: vce-spec12-te-13 -->
 
 Explanation: 2x = π/4 + nπ, so x = π/8 + nπ/2. Halving only the first term (option A) misses solutions such as x = 5π/8.
 
-**A374.** A. π/3 and 5π/3
+**A434.** A. π/3 and 5π/3
 <!-- id: vce-spec12-te-14 -->
 
 Explanation: sec x = 2 means cos x = 1/2, which is positive in quadrants 1 and 4: x = π/3 or 5π/3. Option B uses sin x = 1/2's basic angle; option C uses the wrong quadrants.
 
-**A375.** B. 2π/3 and 5π/3
+**A435.** B. 2π/3 and 5π/3
 <!-- id: vce-spec12-te-15 -->
 
 Explanation: x − π/6 lies in [−π/6, 11π/6], where cosine is zero at π/2 and 3π/2, so x = 2π/3 or 5π/3. Option A subtracts π/6 instead of adding it.
 
-**A376.** B. 4
+**A436.** B. 4
 <!-- id: vce-spec12-te-16 -->
 
 Explanation: sin x = 1/2 or sin x = −1/2, each with two solutions: π/6, 5π/6, 7π/6, 11π/6. Taking only the positive square root gives 2.
 
-**A377.** D. 2π
+**A437.** D. 2π
 <!-- id: vce-spec12-te-17 -->
 
 Explanation: If x = α is one solution, the other is 2π − α by the symmetry of cosine, so the sum is 2π. The value 0.3 never enters the sum; π would be the sum for sine.
 
-**A378.** A. 0.36 and 2.78
+**A438.** A. 0.36 and 2.78
 <!-- id: vce-spec12-te-18 -->
 
 Explanation: CAS gives sin⁻¹(0.35) ≈ 0.3576, and the second solution is π − 0.3576 ≈ 2.7840. Option B adds π instead of subtracting from π; option C uses 2π − 0.3576, which solves sin x = −0.35.
 
-**A379.** C. 3
+**A439.** C. 3
 <!-- id: vce-spec12-te-19 -->
 
 Explanation: Solutions need |x/4| ≤ 1, so −4 ≤ x ≤ 4. Graphing both sides with CAS shows crossings at x ≈ −3.60, −2.13 and 1.25. Counting only the positive solution misses the two crossings left of the axis.
 
-**A380.** B. the solutions x = 0 and x = π
+**A440.** B. the solutions x = 0 and x = π
 <!-- id: vce-spec12-te-20 -->
 
 Explanation: sin 2x − sin x = sin x(2cos x − 1) = 0. Dividing by sin x leaves only cos x = 1/2 (x = π/3) and loses sin x = 0, that is, x = 0 and x = π.
 
-**A381.** C. x = nπ/2, n ∈ Z
+**A441.** C. x = nπ/2, n ∈ Z
 <!-- id: vce-spec12-te-21 -->
 
 Explanation: 2x = nπ, so x = nπ/2. Writing x = nπ (option A) forgets to divide by 2 and loses x = π/2.
 
-**A382.** A. −π/6 and −5π/6
+**A442.** A. −π/6 and −5π/6
 <!-- id: vce-spec12-te-22 -->
 
 Explanation: sin x = −1/2 with basic angle π/6; in [−π, π] the negative-sine angles are −π/6 and −(π − π/6) = −5π/6. 7π/6 is a solution, but outside the interval.
 
-**A383.** B. π/3 and 2π/3
+**A443.** B. π/3 and 2π/3
 <!-- id: vce-spec12-te-23 -->
 
 Explanation: tan x = √3 gives π/3 and tan x = −√3 gives 2π/3 in [0, π]. Forgetting the negative root gives option A; 4π/3 is outside the interval.
 
-**A384.** D. k = ±1
+**A444.** D. k = ±1
 <!-- id: vce-spec12-te-24 -->
 
 Explanation: At k = 1 the only solution is π/2, and at k = −1 it is 3π/2. For k = 0 there are two (0 and π), and for other −1 < k < 1 there are two.
 
-**A385.** B. 3
+**A445.** B. 3
 <!-- id: vce-spec12-te-25 -->
 
 Explanation: cos x + √3 sin x = 2cos(x − π/3), so cos(x − π/3) = 1/2 and x − π/3 = ±π/3 + 2nπ. In [0, 2π] this gives x = 0, 2π/3 and 2π. Forgetting that both endpoints 0 and 2π are included gives 2.
 
-**A386.** C. 7π/6 and 11π/6
+**A446.** C. 7π/6 and 11π/6
 <!-- id: vce-spec12-te-26 -->
 
 Explanation: cosec x = −2 means sin x = −1/2, negative in quadrants 3 and 4: x = 7π/6 or 11π/6. Option B uses the basic angle π/3, which belongs to sin x = −√3/2.
 
-**A387.** C. 3 sin x + 4 cos x = 6
+**A447.** C. 3 sin x + 4 cos x = 6
 <!-- id: vce-spec12-te-27 -->
 
 Explanation: 3 sin x + 4 cos x = 5 sin(x + α) has range [−5, 5], so it can never equal 6. It can equal 5 (option A), and sin x + cos x = √2 sin(x + π/4) can equal 1.
 
-**A388.** A. 1.30 and 5.91
+**A448.** A. 1.30 and 5.91
 <!-- id: vce-spec12-te-28 -->
 
 Explanation: CAS solve on [0, 2π] gives x ≈ 1.2991 and x ≈ 5.9114. Checking: sin(1.30) + 2cos(1.30) ≈ 0.964 + 0.535 ≈ 1.50. Leaving the calculator in degrees gives values that do not satisfy the equation.
 
-**A389.** C. x = ±π/6 + nπ, n ∈ Z
+**A449.** C. x = ±π/6 + nπ, n ∈ Z
 <!-- id: vce-spec12-te-29 -->
 
 Explanation: 2x = ±π/3 + 2nπ, so x = ±π/6 + nπ. Halving the angle but not the period (option A) loses half the solutions; option B forgets to halve the angle.
 
-**A390.** A. π/2 only
+**A450.** A. π/2 only
 <!-- id: vce-spec12-te-30 -->
 
 Explanation: x/2 lies in [0, π], where tan = 1 only at π/4, so x = π/2. 5π/2 is outside the interval, and π/8 comes from dividing by 2 instead of multiplying.
 
-**A391.** cos x = −√3/2, basic angle π/6, cosine negative in quadrants 2 and 3. [1] x = 5π/6 or x = 7π/6. [1]
+**A451.** cos x = −√3/2, basic angle π/6, cosine negative in quadrants 2 and 3. [1] x = 5π/6 or x = 7π/6. [1]
 <!-- id: vce-spec12-te-31 -->
 
 Explanation: Common mistake: using the quadrant 1 and 4 angles π/6 and 11π/6, where cos x is positive.
 
-**A392.** sin x = 1/√2, basic angle π/4, sine positive in quadrants 1 and 2. [1] x = π/4 + 2nπ or x = 3π/4 + 2nπ, n ∈ Z. [1]
+**A452.** sin x = 1/√2, basic angle π/4, sine positive in quadrants 1 and 2. [1] x = π/4 + 2nπ or x = 3π/4 + 2nπ, n ∈ Z. [1]
 <!-- id: vce-spec12-te-32 -->
 
 Explanation: Common mistake: writing x = ±π/4 + 2nπ, which is the cosine form and includes −π/4, where sin x is negative.
 
-**A393.** For 0 ≤ x ≤ π, 2x − π/3 lies in [−π/3, 5π/3]. [1] In that interval sin θ = √3/2 at θ = π/3 and 2π/3. [1] 2x = 2π/3 or π, so x = π/3 or x = π/2. [1]
+**A453.** For 0 ≤ x ≤ π, 2x − π/3 lies in [−π/3, 5π/3]. [1] In that interval sin θ = √3/2 at θ = π/3 and 2π/3. [1] 2x = 2π/3 or π, so x = π/3 or x = π/2. [1]
 <!-- id: vce-spec12-te-33 -->
 
 Explanation: Common mistake: solving for x without first changing the interval to the one for 2x − π/3, which can add or lose solutions.
 
-**A394.** (2 sin x + 1)(sin x − 1) = 0. [1] sin x = 1 gives x = π/2. [1] sin x = −1/2 gives x = 7π/6 or 11π/6. [1]
+**A454.** (2 sin x + 1)(sin x − 1) = 0. [1] sin x = 1 gives x = π/2. [1] sin x = −1/2 gives x = 7π/6 or 11π/6. [1]
 <!-- id: vce-spec12-te-34 -->
 
 Explanation: Common mistake: factorising as (2 sin x − 1)(sin x + 1), which expands to 2sin²x + sin x − 1.
 
-**A395.** Use cos²x = 1 − sin²x: 2 − 2sin²x + 3 sin x − 3 = 0, so 2sin²x − 3 sin x + 1 = 0. [1] (2 sin x − 1)(sin x − 1) = 0, so sin x = 1/2 or sin x = 1. [1] x = π/6, π/2 or 5π/6. [1]
+**A455.** Use cos²x = 1 − sin²x: 2 − 2sin²x + 3 sin x − 3 = 0, so 2sin²x − 3 sin x + 1 = 0. [1] (2 sin x − 1)(sin x − 1) = 0, so sin x = 1/2 or sin x = 1. [1] x = π/6, π/2 or 5π/6. [1]
 <!-- id: vce-spec12-te-35 -->
 
 Explanation: Common mistake: replacing cos²x by 1 + sin²x, a sign error in the Pythagorean identity.
 
-**A396.** sin x/cos x − 2 sin x = 0, so sin x(1 − 2cos x) = 0 (cos x ≠ 0). [1] sin x = 0 gives x = 0, π or 2π. [1] cos x = 1/2 gives x = π/3 or 5π/3. [1]
+**A456.** sin x/cos x − 2 sin x = 0, so sin x(1 − 2cos x) = 0 (cos x ≠ 0). [1] sin x = 0 gives x = 0, π or 2π. [1] cos x = 1/2 gives x = π/3 or 5π/3. [1]
 <!-- id: vce-spec12-te-36 -->
 
 Explanation: Common mistake: dividing both sides by sin x, which loses the solutions 0, π and 2π.
 
-**A397.** R cos α = 1 and R sin α = 1, so R = √2 and α = π/4: sin x − cos x = √2 sin(x − π/4). [2] sin(x − π/4) = 1/√2, with x − π/4 in [−π/4, 7π/4], so x − π/4 = π/4 or 3π/4. [1] x = π/2 or x = π. [1]
+**A457.** R cos α = 1 and R sin α = 1, so R = √2 and α = π/4: sin x − cos x = √2 sin(x − π/4). [2] sin(x − π/4) = 1/√2, with x − π/4 in [−π/4, 7π/4], so x − π/4 = π/4 or 3π/4. [1] x = π/2 or x = π. [1]
 <!-- id: vce-spec12-te-37 -->
 
 Explanation: Common mistake: writing sin x − cos x = √2 sin(x + π/4), which gives the wrong sign on the cos x term.
 
-**A398.** 3x = ±2π/3 + 2nπ, n ∈ Z. [1] x = ±2π/9 + 2nπ/3, n ∈ Z. [1]
+**A458.** 3x = ±2π/3 + 2nπ, n ∈ Z. [1] x = ±2π/9 + 2nπ/3, n ∈ Z. [1]
 <!-- id: vce-spec12-te-38 -->
 
 Explanation: Common mistake: dividing 2π/3 by 3 but not the 2nπ, giving x = ±2π/9 + 2nπ, which misses most solutions.
 
-**A399.** cos²x = 1/4, so cos x = 1/2 or cos x = −1/2. [1] x = π/3, 2π/3, 4π/3 or 5π/3. [1]
+**A459.** cos²x = 1/4, so cos x = 1/2 or cos x = −1/2. [1] x = π/3, 2π/3, 4π/3 or 5π/3. [1]
 <!-- id: vce-spec12-te-39 -->
 
 Explanation: Common mistake: taking only cos x = 1/2 and so finding only π/3 and 5π/3.
 
-**A400.** One solution is π/5, and by symmetry another is π − π/5 = 4π/5. [1] x = π/5 + 2nπ or x = 4π/5 + 2nπ, n ∈ Z. [1]
+**A460.** One solution is π/5, and by symmetry another is π − π/5 = 4π/5. [1] x = π/5 + 2nπ or x = 4π/5 + 2nπ, n ∈ Z. [1]
 <!-- id: vce-spec12-te-40 -->
 
 Explanation: Common mistake: giving only x = π/5 + 2nπ and missing the second solution in each period.
 
-**A401.** tan x = ±1/√3, basic angle π/6. [1] x = −5π/6, −π/6, π/6 or 5π/6. [1]
+**A461.** tan x = ±1/√3, basic angle π/6. [1] x = −5π/6, −π/6, π/6 or 5π/6. [1]
 <!-- id: vce-spec12-te-41 -->
 
 Explanation: Common mistake: keeping only tan x = 1/√3, which loses −π/6 and 5π/6.
 
-**A402.** sin(x + π/4) = −1/√2, and for 0 ≤ x ≤ 2π, x + π/4 lies in [π/4, 9π/4]. [1] In that interval sine equals −1/√2 at 5π/4 and 7π/4. [1] x = π or x = 3π/2. [1]
+**A462.** sin(x + π/4) = −1/√2, and for 0 ≤ x ≤ 2π, x + π/4 lies in [π/4, 9π/4]. [1] In that interval sine equals −1/√2 at 5π/4 and 7π/4. [1] x = π or x = 3π/2. [1]
 <!-- id: vce-spec12-te-42 -->
 
 Explanation: Common mistake: solving sin θ = −1/√2 on [0, 2π] and subtracting π/4 without checking the shifted interval, which risks keeping values of x outside 0 ≤ x ≤ 2π or missing ones near the ends.
 
-**A403.** 5 sin x + 12 cos x = 13 sin(x + α), where R = √(25 + 144) = 13. [1] Maximum 13 + 2 = 15 and minimum −13 + 2 = −11. [1]
+**A463.** 5 sin x + 12 cos x = 13 sin(x + α), where R = √(25 + 144) = 13. [1] Maximum 13 + 2 = 15 and minimum −13 + 2 = −11. [1]
 <!-- id: vce-spec12-te-43 -->
 
 Explanation: Common mistake: adding the coefficients to get a maximum of 5 + 12 + 2 = 19.
 
-**A404.** tan 2x = 1/√3 with 0 ≤ 2x ≤ 2π, so 2x = π/6 or 7π/6. [1] x = π/12 or x = 7π/12. [1]
+**A464.** tan 2x = 1/√3 with 0 ≤ 2x ≤ 2π, so 2x = π/6 or 7π/6. [1] x = π/12 or x = 7π/12. [1]
 <!-- id: vce-spec12-te-44 -->
 
 Explanation: Common mistake: not doubling the interval, which loses 2x = 7π/6.
 
-**A405.** x/2 lies in [0, 2π], where cos θ = 1/2 at θ = π/3 and 5π/3. [1] x = 2π/3 or x = 10π/3. [1]
+**A465.** x/2 lies in [0, 2π], where cos θ = 1/2 at θ = π/3 and 5π/3. [1] x = 2π/3 or x = 10π/3. [1]
 <!-- id: vce-spec12-te-45 -->
 
 Explanation: Common mistake: halving π/3 instead of doubling it, giving x = π/6.
 
-**A406.** sin 2x = 2/3 with 0 ≤ 2x ≤ 2π, so 2x ≈ 0.7297 or 2x ≈ π − 0.7297 ≈ 2.4119. [1] x ≈ 0.36 or x ≈ 1.21. [1]
+**A466.** sin 2x = 2/3 with 0 ≤ 2x ≤ 2π, so 2x ≈ 0.7297 or 2x ≈ π − 0.7297 ≈ 2.4119. [1] x ≈ 0.36 or x ≈ 1.21. [1]
 <!-- id: vce-spec12-te-46 -->
 
 Explanation: Common mistake: finding x = sin⁻¹(2/3) ≈ 0.73 and forgetting to halve.
 
-**A407.** x = 0 and x = 2π satisfy the equation, since 2(0) + 1 = 1. [1] CAS solve on [0, 2π] also gives x ≈ 2.2143 (exactly 2 tan⁻¹ 2). [1] x = 0, x ≈ 2.21 or x = 2π. [1]
+**A467.** x = 0 and x = 2π satisfy the equation, since 2(0) + 1 = 1. [1] CAS solve on [0, 2π] also gives x ≈ 2.2143 (exactly 2 tan⁻¹ 2). [1] x = 0, x ≈ 2.21 or x = 2π. [1]
 <!-- id: vce-spec12-te-47 -->
 
 Explanation: Common mistake: missing the endpoint solutions x = 0 and x = 2π because CAS was given an open interval.
 
-**A408.** sin(πt/6) = 0.75, so πt/6 ≈ 0.8481 or π − 0.8481 ≈ 2.2935. [1] t ≈ 1.62 or t ≈ 4.38 hours after midnight. [1]
+**A468.** sin(πt/6) = 0.75, so πt/6 ≈ 0.8481 or π − 0.8481 ≈ 2.2935. [1] t ≈ 1.62 or t ≈ 4.38 hours after midnight. [1]
 <!-- id: vce-spec12-te-48 -->
 
 Explanation: Common mistake: solving with the calculator in degree mode.
 
-**A409.** sin⁴x − cos⁴x = (sin²x − cos²x)(sin²x + cos²x) = sin²x − cos²x. [1] = −(cos²x − sin²x) = −cos 2x. [1] So cos 2x = −1/2 with 0 ≤ 2x ≤ 2π, giving 2x = 2π/3 or 4π/3. [1] x = π/3 or x = 2π/3. [1]
+**A469.** sin⁴x − cos⁴x = (sin²x − cos²x)(sin²x + cos²x) = sin²x − cos²x. [1] = −(cos²x − sin²x) = −cos 2x. [1] So cos 2x = −1/2 with 0 ≤ 2x ≤ 2π, giving 2x = 2π/3 or 4π/3. [1] x = π/3 or x = 2π/3. [1]
 <!-- id: vce-spec12-te-49 -->
 
 Explanation: Common mistake: writing sin²x − cos²x = cos 2x, which has the wrong sign.
 
-**A410.** 4 sin x cos x = 2 sin 2x, so sin 2x = √3/2 with 0 ≤ 2x ≤ 2π: 2x = π/3 or 2π/3. [1] x = π/6 or x = π/3. [1]
+**A470.** 4 sin x cos x = 2 sin 2x, so sin 2x = √3/2 with 0 ≤ 2x ≤ 2π: 2x = π/3 or 2π/3. [1] x = π/6 or x = π/3. [1]
 <!-- id: vce-spec12-te-50 -->
 
 Explanation: Common mistake: writing 4 sin x cos x = 4 sin 2x instead of 2 sin 2x.
 
-**A411.** 3x = −π/4 + nπ; the smallest positive value is 3x = 3π/4, so x = π/4. [1]
+**A471.** 3x = −π/4 + nπ; the smallest positive value is 3x = 3π/4, so x = π/4. [1]
 <!-- id: vce-spec12-te-51 -->
 
 Explanation: Common mistake: giving the negative solution x = −π/12.
 
-**A412.** If α = sin⁻¹(1/3), the solutions are α, π − α, 2π + α and 3π − α. [1] Their sum is 6π. [1]
+**A472.** If α = sin⁻¹(1/3), the solutions are α, π − α, 2π + α and 3π − α. [1] Their sum is 6π. [1]
 <!-- id: vce-spec12-te-52 -->
 
 Explanation: Common mistake: using only one period, which gives π.
 
-**A413.** cos x = k/2, which has two solutions in [0, 2π) when −1 < k/2 < 1. [1] So −2 < k < 2. [1]
+**A473.** cos x = k/2, which has two solutions in [0, 2π) when −1 < k/2 < 1. [1] So −2 < k < 2. [1]
 <!-- id: vce-spec12-te-53 -->
 
 Explanation: Common mistake: including k = ±2, where there is only one solution (x = 0 or x = π).
 
-**A414.** cos x ≠ 0 at a solution (otherwise sin x = ±1 ≠ 0), so divide: tan x = −1. [1] x = −π/4 + nπ, n ∈ Z. [1]
+**A474.** cos x ≠ 0 at a solution (otherwise sin x = ±1 ≠ 0), so divide: tan x = −1. [1] x = −π/4 + nπ, n ∈ Z. [1]
 <!-- id: vce-spec12-te-54 -->
 
 Explanation: Common mistake: using 2nπ as the period, which misses x = 3π/4.
 
-**A415.** Writing a sin x + b cos x as a single sine
+**A475.** Writing a sin x + b cos x as a single sine
 <!-- id: vce-spec12-te-m1 -->
 *Multi-part question · 6 marks*
 
@@ -2264,7 +2688,7 @@ Common mistake: Using \(x + \dfrac{\pi}{3} = \dfrac{\pi}{6}\), which is outside 
 
 Topic: Trigonometric equations and general solutions (vce-spec12-trigonometric-equations)
 
-**A416.** A quadratic equation in tan x
+**A476.** A quadratic equation in tan x
 <!-- id: vce-spec12-te-m2 -->
 *Multi-part question · 4 marks*
 
@@ -2293,7 +2717,7 @@ Common mistake: Stopping at \(n = 0\) and listing only two solutions.
 
 Topic: Trigonometric equations and general solutions (vce-spec12-trigonometric-equations)
 
-**A417.** Height on a Ferris wheel
+**A477.** Height on a Ferris wheel
 <!-- id: vce-spec12-te-m3 -->
 *Multi-part question · 5 marks*
 
@@ -2330,7 +2754,7 @@ Common mistake: Giving the later solution \(t = 25\).
 
 Topic: Trigonometric equations and general solutions (vce-spec12-trigonometric-equations)
 
-**A418.** A double angle equation
+**A478.** A double angle equation
 <!-- id: vce-spec12-te-m4 -->
 *Multi-part question · 5 marks*
 
@@ -2367,12 +2791,12 @@ Common mistake: Writing \(x = \dfrac{\pi}{6} + n\pi\), which includes \(\dfrac{7
 
 Topic: Trigonometric equations and general solutions (vce-spec12-trigonometric-equations)
 
-**A419.** cos x + 4cos³x − 3cos x = 4cos³x − 2cos x = 0. [1] 2cos x(2cos²x − 1) = 0, so cos x = 0 or cos x = ±1/√2. [1] cos x = 0 gives x = π/2. [1] cos x = ±1/√2 gives x = π/4 or 3π/4. [1]
+**A479.** cos x + 4cos³x − 3cos x = 4cos³x − 2cos x = 0. [1] 2cos x(2cos²x − 1) = 0, so cos x = 0 or cos x = ±1/√2. [1] cos x = 0 gives x = π/2. [1] cos x = ±1/√2 gives x = π/4 or 3π/4. [1]
 <!-- id: vce-spec12-te-c1 -->
 
 Explanation: Common mistake: dividing by cos x, which loses x = π/2.
 
-**A420.** Let s = sin x, so s² + s = k with −1 ≤ s ≤ 1. [1] f(s) = s² + s = (s + 1/2)² − 1/4 has its minimum −1/4 at s = −1/2, inside [−1, 1]. [1] Its maximum on [−1, 1] is at s = 1: f(1) = 2 (f(−1) = 0). [1] So −1/4 ≤ k ≤ 2. [1]
+**A480.** Let s = sin x, so s² + s = k with −1 ≤ s ≤ 1. [1] f(s) = s² + s = (s + 1/2)² − 1/4 has its minimum −1/4 at s = −1/2, inside [−1, 1]. [1] Its maximum on [−1, 1] is at s = 1: f(1) = 2 (f(−1) = 0). [1] So −1/4 ≤ k ≤ 2. [1]
 <!-- id: vce-spec12-te-c2 -->
 
 Explanation: Common mistake: using only the endpoints s = ±1, giving 0 ≤ k ≤ 2 and missing the minimum at s = −1/2.
@@ -2381,306 +2805,306 @@ Explanation: Common mistake: using only the endpoints s = ±1, giving 0 ≤ k �
 
 #### Vector operations
 
-**A421.** A. 5
+**A481.** A. 5
 <!-- id: vce-spec12-vo-1 -->
 
 Explanation: |a| = √(3² + (−4)²) = √25 = 5. The value 7 adds the components, and 25 forgets the square root.
 
-**A422.** B. (3/5)i − (4/5)j
+**A482.** B. (3/5)i − (4/5)j
 <!-- id: vce-spec12-vo-2 -->
 
 Explanation: |6i − 8j| = 10, so divide by 10: (3/5)i − (4/5)j. The option with sevenths divides by 6 + 8 = 14 instead of the magnitude.
 
-**A423.** C. 5i − j
+**A483.** C. 5i − j
 <!-- id: vce-spec12-vo-3 -->
 
 Explanation: 2a = 4i + 2j, so 2a − b = (4 + 1)i + (2 − 3)j = 5i − j. The option 5i + 5j has a sign error on the j-component.
 
-**A424.** D. −3
+**A484.** D. −3
 <!-- id: vce-spec12-vo-4 -->
 
 Explanation: Parallel vectors have proportional components: 2/6 = k/(−9), so k = −3. The option 3 ignores the sign.
 
-**A425.** A. 3i + 4j
+**A485.** A. 3i + 4j
 <!-- id: vce-spec12-vo-5 -->
 
 Explanation: AB = b − a = (4 − 1)i + (2 − (−2))j = 3i + 4j. The option −3i − 4j is BA.
 
-**A426.** B. 150°
+**A486.** B. 150°
 <!-- id: vce-spec12-vo-6 -->
 
 Explanation: The vector is in the second quadrant with reference angle 30° since tan = 1/√3, so the angle is 180° − 30° = 150°. The option 30° ignores the quadrant.
 
-**A427.** C. 5√3 N
+**A487.** C. 5√3 N
 <!-- id: vce-spec12-vo-7 -->
 
 Explanation: The horizontal component is 10 cos 30° = 5√3 N. The option 5 N uses sin 30°, which is the vertical component.
 
-**A428.** D. c − a
+**A488.** D. c − a
 <!-- id: vce-spec12-vo-8 -->
 
 Explanation: AC = AO + OC = −a + c = c − a. The option a − c is the vector CA.
 
-**A429.** A. 4i + 2j
+**A489.** A. 4i + 2j
 <!-- id: vce-spec12-vo-9 -->
 
 Explanation: Midpoint = ½(a + b) = ½(8i + 4j) = 4i + 2j. The option 2i + 3j is half of AB, not the midpoint.
 
-**A430.** B. Displacement
+**A490.** B. Displacement
 <!-- id: vce-spec12-vo-10 -->
 
 Explanation: Displacement has both magnitude and direction. Speed, distance and mass have magnitude only.
 
-**A431.** C. 2√13
+**A491.** C. 2√13
 <!-- id: vce-spec12-vo-11 -->
 
 Explanation: |ka| = k√13 = 26, so k = 26/√13 = 2√13. The value 2 results from taking |a| = 13 instead of √13.
 
-**A432.** D. √29 m/s
+**A492.** D. √29 m/s
 <!-- id: vce-spec12-vo-12 -->
 
 Explanation: The velocity is 5i + 2j, so its speed is √(25 + 4) = √29 m/s. The option 7 simply adds the speeds.
 
-**A433.** 3a = 6i − 15j and 2b = −6i + 2j [1]. 3a + 2b = (6 − 6)i + (−15 + 2)j = −13j [1].
+**A493.** 3a = 6i − 15j and 2b = −6i + 2j [1]. 3a + 2b = (6 − 6)i + (−15 + 2)j = −13j [1].
 <!-- id: vce-spec12-vo-13 -->
 
 Explanation: First mark: correct 3a and 2b. Second mark: −13j, with the i components cancelling. Writing 0i − 13j is fine, but leaving out the j coefficient's sign is not.
 
-**A434.** |p| = √(25 + 144) = 13 [1]. The unit vector is (−5i + 12j)/13 [1]. Multiplying by 26 gives −10i + 24j [1].
+**A494.** |p| = √(25 + 144) = 13 [1]. The unit vector is (−5i + 12j)/13 [1]. Multiplying by 26 gives −10i + 24j [1].
 <!-- id: vce-spec12-vo-14 -->
 
 Explanation: One mark for |p| = 13, one for the unit vector, and one for −10i + 24j. Multiplying p by 26 without dividing by its magnitude first gives a vector 13 times too long.
 
-**A435.** AB = (3 − (−1))i + (5 − 2)j = 4i + 3j [1]. BC = (7 − 3)i + (8 − 5)j = 4i + 3j [1]. AB = BC, so the segments are parallel and share the point B; hence A, B and C lie on one line [1].
+**A495.** AB = (3 − (−1))i + (5 − 2)j = 4i + 3j [1]. BC = (7 − 3)i + (8 − 5)j = 4i + 3j [1]. AB = BC, so the segments are parallel and share the point B; hence A, B and C lie on one line [1].
 <!-- id: vce-spec12-vo-15 -->
 
 Explanation: One mark each for AB and BC (or AC), and one for concluding they're parallel with a common point. Showing parallel vectors without noting the shared point doesn't prove collinearity.
 
-**A436.** |v| = √(4 + 12) = 4 [1]. The reference angle satisfies tan α = 2√3/2 = √3, so α = 60° [1]. The vector is in the second quadrant, so the angle is 180° − 60° = 120° [1].
+**A496.** |v| = √(4 + 12) = 4 [1]. The reference angle satisfies tan α = 2√3/2 = √3, so α = 60° [1]. The vector is in the second quadrant, so the angle is 180° − 60° = 120° [1].
 <!-- id: vce-spec12-vo-16 -->
 
 Explanation: One mark for |v| = 4, one for the reference angle 60°, and one for 120° in the second quadrant. Taking tan⁻¹(−√3) directly gives −60°, the wrong quadrant.
 
-**A437.** The first force is 50 cos 40° i + 50 sin 40° j ≈ 38.3i + 32.1j [1]. The resultant is ≈ 58.3i + 32.1j N [1]. Its magnitude is √(58.3² + 32.1²) ≈ 66.6 N [1].
+**A497.** The first force is 50 cos 40° i + 50 sin 40° j ≈ 38.3i + 32.1j [1]. The resultant is ≈ 58.3i + 32.1j N [1]. Its magnitude is √(58.3² + 32.1²) ≈ 66.6 N [1].
 <!-- id: vce-spec12-vo-17 -->
 
 Explanation: One mark for resolving the 50 N force, one for the resultant 58.3i + 32.1j, and one for 66.6 N. Adding magnitudes (70 N) ignores direction.
 
-**A438.** a + λb = (2 + λ)i + (3 − 2λ)j [1]. Parallel to 3i + j means (2 + λ)/3 = (3 − 2λ)/1 [1]. Then 2 + λ = 9 − 6λ, so 7λ = 7 and λ = 1 [1].
+**A498.** a + λb = (2 + λ)i + (3 − 2λ)j [1]. Parallel to 3i + j means (2 + λ)/3 = (3 − 2λ)/1 [1]. Then 2 + λ = 9 − 6λ, so 7λ = 7 and λ = 1 [1].
 <!-- id: vce-spec12-vo-18 -->
 
 Explanation: One mark for a + λb, one for the parallel condition as equal ratios, and one for λ = 1. Setting the vectors equal rather than proportional is the common error.
 
-**A439.** Taking i as east and j as north, the velocity is 2.5i + 6j [1]. Speed = √(6.25 + 36) = √42.25 = 6.5 m/s [1]. The angle east of north satisfies tan θ = 2.5/6 = 5/12, so θ ≈ 22.6° [1]. The bearing is about 023° [1].
+**A499.** Taking i as east and j as north, the velocity is 2.5i + 6j [1]. Speed = √(6.25 + 36) = √42.25 = 6.5 m/s [1]. The angle east of north satisfies tan θ = 2.5/6 = 5/12, so θ ≈ 22.6° [1]. The bearing is about 023° [1].
 <!-- id: vce-spec12-vo-19 -->
 
 Explanation: One mark for the velocity vector, one for speed 6.5 m/s, one for the angle of about 22.6°, and one for the bearing 023°. Giving the angle from east (67°) as the bearing is the usual mistake.
 
-**A440.** The position vector of B is a + c [1]. M is the midpoint of AB, so OM = a + ½c [1]. N is the midpoint of BC, so ON = OB − ½a = ½a + c, since BC = −a [1]. Then MN = ON − OM = (½a + c) − (a + ½c) = ½(c − a) = ½AC, so MN is parallel to AC and half its length [1].
+**A500.** The position vector of B is a + c [1]. M is the midpoint of AB, so OM = a + ½c [1]. N is the midpoint of BC, so ON = OB − ½a = ½a + c, since BC = −a [1]. Then MN = ON − OM = (½a + c) − (a + ½c) = ½(c − a) = ½AC, so MN is parallel to AC and half its length [1].
 <!-- id: vce-spec12-vo-c1 -->
 
 Explanation: One mark each for OB = a + c, OM, ON, and showing MN = ½(c − a) = ½AC. Getting ON wrong usually comes from adding instead of subtracting half of a.
 
 #### Scalar product and projections
 
-**A441.** A. 5
+**A501.** A. 5
 <!-- id: vce-spec12-sp-1 -->
 
 Explanation: a · b = 2×4 + 3×(−1) = 8 − 3 = 5. The value 11 comes from dropping the negative sign on the j-component.
 
-**A442.** B. 6
+**A502.** B. 6
 <!-- id: vce-spec12-sp-2 -->
 
 Explanation: a · b = |a||b|cos 60° = 3 × 4 × 1/2 = 6. Using 12 forgets the cosine factor.
 
-**A443.** C. 2
+**A503.** C. 2
 <!-- id: vce-spec12-sp-3 -->
 
 Explanation: a · b = 12 − 6k = 0, so k = 2. The value −2 comes from a sign error when solving 12 − 6k = 0.
 
-**A444.** D. 15
+**A504.** D. 15
 <!-- id: vce-spec12-sp-4 -->
 
 Explanation: Parallel means b = λa, so λ = 6/2 = 3 and m = 3 × 5 = 15. The value −12/5 is the answer for perpendicular vectors.
 
-**A445.** B. 45°
+**A505.** B. 45°
 <!-- id: vce-spec12-sp-5 -->
 
 Explanation: a · b = 5, |a| = √10, |b| = √5, so cos θ = 5/√50 = 1/√2 and θ = 45°. 135° would need a negative dot product.
 
-**A446.** C. 29
+**A506.** C. 29
 <!-- id: vce-spec12-sp-6 -->
 
 Explanation: a · a = |a|² = 2² + (−5)² = 29. The value √29 is |a|, not |a|², and −21 comes from subtracting the squares.
 
-**A447.** D. 23/5
+**A507.** D. 23/5
 <!-- id: vce-spec12-sp-7 -->
 
 Explanation: a · b = 15 + 8 = 23 and |b| = 5, so the scalar resolute is a · b/|b| = 23/5. Dividing by |b|² = 25 gives the coefficient of the vector resolute, not the scalar resolute.
 
-**A448.** A. 3i + 3j
+**A508.** A. 3i + 3j
 <!-- id: vce-spec12-sp-8 -->
 
 Explanation: a · b = 6 and b · b = 2, so the vector resolute is (6/2)b = 3i + 3j. The value 3√2 is the scalar resolute, which should multiply a unit vector, not b.
 
-**A449.** C. −i + 2j
+**A509.** C. −i + 2j
 <!-- id: vce-spec12-sp-9 -->
 
 Explanation: a · b = 10 and b · b = 5, so the vector resolute is 2b = 4i + 2j. The perpendicular component is a − 2b = −i + 2j, not the resolute itself.
 
-**A450.** D. 2i + 3j and 3i − 2j
+**A510.** D. 2i + 3j and 3i − 2j
 <!-- id: vce-spec12-sp-10 -->
 
 Explanation: Only (2i + 3j) · (3i − 2j) = 6 − 6 = 0. The other pairs give 12, 12 and −5.
 
-**A451.** A. 5
+**A511.** A. 5
 <!-- id: vce-spec12-sp-11 -->
 
 Explanation: |a + b|² = |a|² + 2a · b + |b|² = 9 + 0 + 16 = 25, so |a + b| = 5. Adding the magnitudes (7) ignores the right angle.
 
-**A452.** B. 33/65
+**A512.** B. 33/65
 <!-- id: vce-spec12-sp-12 -->
 
 Explanation: a · b = 48 − 15 = 33, |a| = 5, |b| = 13, so cos θ = 33/65. Forgetting to divide by |a| gives 33/13.
 
-**A453.** a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
+**A513.** a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
 <!-- id: vce-spec12-sp-13 -->
 
 Explanation: The mark needs the scalar product 15 − 8 = 7, found by multiplying matching i parts and matching j parts, then adding. Multiplying the i and j parts crosswise is the usual slip.
 
-**A454.** a · b = 6 − 4 = 2, |a| = √10, |b| = √20, so cos θ = 2/√200 = √2/10 [1]. θ ≈ 81.9° [1]
+**A514.** a · b = 6 − 4 = 2, |a| = √10, |b| = √20, so cos θ = 2/√200 = √2/10 [1]. θ ≈ 81.9° [1]
 <!-- id: vce-spec12-sp-14 -->
 
 Explanation: First mark: a · b = 2 and the magnitudes, giving cos θ = √2/10. Second mark: θ ≈ 81.9°. Rounding cos θ too early can shift the answer by a tenth of a degree.
 
-**A455.** a · b = 4(k + 1) − 3k = 0 [1]. So k + 4 = 0 and k = −4 [1]
+**A515.** a · b = 4(k + 1) − 3k = 0 [1]. So k + 4 = 0 and k = −4 [1]
 <!-- id: vce-spec12-sp-15 -->
 
 Explanation: First mark: set a · b = 4(k + 1) − 3k = 0. Second mark: k = −4. Forgetting to distribute the 4 over (k + 1) is the common error.
 
-**A456.** a · b = 21 + 4 = 25 and |b| = 5, so the scalar resolute is 25/5 = 5 [1]. Vector resolute = 5 × (3i + 4j)/5 = 3i + 4j [1]. Perpendicular component = a − (3i + 4j) = 4i − 3j [1]
+**A516.** a · b = 21 + 4 = 25 and |b| = 5, so the scalar resolute is 25/5 = 5 [1]. Vector resolute = 5 × (3i + 4j)/5 = 3i + 4j [1]. Perpendicular component = a − (3i + 4j) = 4i − 3j [1]
 <!-- id: vce-spec12-sp-16 -->
 
 Explanation: One mark each for the scalar resolute 5, the vector resolute 3i + 4j, and the perpendicular component 4i − 3j. Dividing by |a| instead of |b| gives the wrong resolute.
 
-**A457.** BA = (−3, −4) and BC = (4, −3) [1]. BA · BC = −12 + 12 [1] = 0, so BA ⊥ BC and angle ABC = 90° [1]
+**A517.** BA = (−3, −4) and BC = (4, −3) [1]. BA · BC = −12 + 12 [1] = 0, so BA ⊥ BC and angle ABC = 90° [1]
 <!-- id: vce-spec12-sp-17 -->
 
 Explanation: One mark for BA and BC, one for the dot product, and one for concluding the angle is 90°. Using AB and BC (not both from B) gives the exterior angle, though the dot product is still zero here.
 
-**A458.** a + λb = (2 + λ)i + (1 + 3λ)j [1]. (a + λb) · b = (2 + λ) + 3(1 + 3λ) = 5 + 10λ = 0 [1]. λ = −1/2 [1]
+**A518.** a + λb = (2 + λ)i + (1 + 3λ)j [1]. (a + λb) · b = (2 + λ) + 3(1 + 3λ) = 5 + 10λ = 0 [1]. λ = −1/2 [1]
 <!-- id: vce-spec12-sp-18 -->
 
 Explanation: One mark for a + λb, one for setting its dot product with b to zero, and one for λ = −1/2. Dotting with a instead of b answers a different question.
 
-**A459.** |a + b|² = (a + b) · (a + b) [1] = |a|² + 2a · b + |b|² [1]. a · b = 2×3×cos 60° = 3 [1]. |a + b|² = 4 + 6 + 9 = 19, so |a + b| = √19 [1]
+**A519.** |a + b|² = (a + b) · (a + b) [1] = |a|² + 2a · b + |b|² [1]. a · b = 2×3×cos 60° = 3 [1]. |a + b|² = 4 + 6 + 9 = 19, so |a + b| = √19 [1]
 <!-- id: vce-spec12-sp-19 -->
 
 Explanation: One mark each: write |a + b|² as a dot product, expand to |a|² + 2a · b + |b|², find a · b = 3, and get √19. Writing |a + b| = |a| + |b| = 5 ignores the angle.
 
-**A460.** B. 18/√17
+**A520.** B. 18/√17
 <!-- id: vce-spec12-sp-c1 -->
 
 Explanation: OB · OA = 13 and |OA|² = 17, so the resolute is (13/17)(4, 1). The perpendicular component is (−18/17, 72/17), with magnitude (18/17)√17 = 18/√17. The value 13/√17 is the scalar resolute, not the perpendicular distance.
 
 #### Vector geometry and proof
 
-**A461.** B. (4, 1)
+**A521.** B. (4, 1)
 <!-- id: vce-spec12-vg-1 -->
 
 Explanation: Midpoint = ((2 + 6)/2, (−3 + 5)/2) = (4, 1). The point (8, 2) is the sum of the position vectors, not half of it.
 
-**A462.** D. (3a + 2b)/5
+**A522.** D. (3a + 2b)/5
 <!-- id: vce-spec12-vg-2 -->
 
 Explanation: P = a + (2/5)(b − a) = (3a + 2b)/5. The option (2a + 3b)/5 has the weights the wrong way round.
 
-**A463.** A. 14
+**A523.** A. 14
 <!-- id: vce-spec12-vg-3 -->
 
 Explanation: AB = (2, 6) and AC = (4, k − 2). Collinear needs AC = 2AB, so k − 2 = 12 and k = 14.
 
-**A464.** C. (5, 4)
+**A524.** C. (5, 4)
 <!-- id: vce-spec12-vg-4 -->
 
 Explanation: AB = DC, so C = D + AB = (1 + 4, 3 + 1) = (5, 4). Equivalently, with A at the origin, c = b + d. The option (3, 2) reverses the subtraction in one coordinate.
 
-**A465.** A. AB = DC as vectors
+**A525.** A. AB = DC as vectors
 <!-- id: vce-spec12-vg-5 -->
 
 Explanation: A parallelogram has one pair of opposite sides equal and parallel, so AB = DC as vectors. Equal lengths alone do not give parallel sides, and AB · BC = 0 only gives a right angle.
 
-**A466.** B. (p + q) · (p − q) = 0
+**A526.** B. (p + q) · (p − q) = 0
 <!-- id: vce-spec12-vg-6 -->
 
 Explanation: The diagonals are p + q and p − q, and (p + q) · (p − q) = |p|² − |q|² = 0 exactly when |p| = |q|. The condition p · q = 0 gives a rectangle instead.
 
-**A467.** C. (0, 2)
+**A527.** C. (0, 2)
 <!-- id: vce-spec12-vg-7 -->
 
 Explanation: AB = (9, −6), so P = A + (1/3)AB = (−3 + 3, 4 − 2) = (0, 2). The point (3, 0) corresponds to the ratio 2 : 1.
 
-**A468.** D. A, B, C are collinear with AB : BC = 1 : 2
+**A528.** D. A, B, C are collinear with AB : BC = 1 : 2
 <!-- id: vce-spec12-vg-8 -->
 
 Explanation: AB = (3, 1) and BC = (6, 2) = 2AB, so the points are collinear and AB : BC = 1 : 2. B is not the midpoint because BC is twice AB.
 
-**A469.** B. (b − a)/2
+**A529.** B. (b − a)/2
 <!-- id: vce-spec12-vg-9 -->
 
 Explanation: MN = ON − OM = b/2 − a/2 = (b − a)/2, which is half of AB. Reversing the order gives (a − b)/2, which is NM.
 
-**A470.** A. a rhombus that is not a rectangle
+**A530.** A. a rhombus that is not a rectangle
 <!-- id: vce-spec12-vg-10 -->
 
 Explanation: AB = (4, 1) = DC, so it is a parallelogram. |AB| = |BC| = √17 with BC = (1, 4), so it is a rhombus, and AB · BC = 8 ≠ 0, so the angles are not right angles.
 
-**A471.** D. 10 km
+**A531.** D. 10 km
 <!-- id: vce-spec12-vg-11 -->
 
 Explanation: PQ = (9 − 3)i + (−4 − 4)j = 6i − 8j, so |PQ| = √(36 + 64) = 10 km. Adding the components (14) is not the distance.
 
-**A472.** C. (3, 3)
+**A532.** C. (3, 3)
 <!-- id: vce-spec12-vg-12 -->
 
 Explanation: M = (4, 3.5), so AM = (3, 1.5) and G = A + (2/3)AM = (3, 3), which is the centroid (a + b + c)/3. The point (4, 3.5) is M itself.
 
-**A473.** Midpoint = ((−2 + 8)/2, (7 + (−1))/2) = (3, 3) [1]
+**A533.** Midpoint = ((−2 + 8)/2, (7 + (−1))/2) = (3, 3) [1]
 <!-- id: vce-spec12-vg-13 -->
 
 Explanation: The mark needs the midpoint (3, 3), found by adding matching coordinates and halving each sum. Subtracting coordinates instead of averaging them is the common slip and gives the wrong point.
 
-**A474.** AB = (−10, −5), and AP = (3/5)AB = (−6, −3) [1]. P = (2 − 6, 5 − 3) = (−4, 2) [1]
+**A534.** AB = (−10, −5), and AP = (3/5)AB = (−6, −3) [1]. P = (2 − 6, 5 − 3) = (−4, 2) [1]
 <!-- id: vce-spec12-vg-14 -->
 
 Explanation: First mark: AP = (3/5)AB. Second mark: P = (−4, 2). Using 3/2 of AB treats the ratio as a fraction of AP over PB rather than of the whole.
 
-**A475.** AB = (3, 1) and AC = (9, 3) [1]. AC = 3AB, and the vectors share the point A, so A, B, C are collinear [1]
+**A535.** AB = (3, 1) and AC = (9, 3) [1]. AC = 3AB, and the vectors share the point A, so A, B, C are collinear [1]
 <!-- id: vce-spec12-vg-15 -->
 
 Explanation: First mark: AB and AC. Second mark: AC = 3AB with the shared point A, so collinear. Showing only that the vectors are parallel without the common point is incomplete.
 
-**A476.** PQ = (4, 1) and SR = (4, 1) [1]. PQ = SR, so PQRS is a parallelogram [1]. QR = (3, 4) and PQ · QR = 12 + 4 = 16 ≠ 0, so the angle at Q is not 90° and it is not a rectangle [1]
+**A536.** PQ = (4, 1) and SR = (4, 1) [1]. PQ = SR, so PQRS is a parallelogram [1]. QR = (3, 4) and PQ · QR = 12 + 4 = 16 ≠ 0, so the angle at Q is not 90° and it is not a rectangle [1]
 <!-- id: vce-spec12-vg-16 -->
 
 Explanation: One mark for PQ = SR, one for concluding a parallelogram, and one for a non-zero dot product at a vertex showing it isn't a rectangle. Comparing side lengths alone doesn't rule out a rectangle.
 
-**A477.** Let AB = b and AC = c, so AM = b/2 and AN = c/2 [1]. MN = AN − AM = (c − b)/2 [1]. BC = c − b, so MN = (1/2)BC, hence MN ∥ BC and MN = (1/2)BC [1]
+**A537.** Let AB = b and AC = c, so AM = b/2 and AN = c/2 [1]. MN = AN − AM = (c − b)/2 [1]. BC = c − b, so MN = (1/2)BC, hence MN ∥ BC and MN = (1/2)BC [1]
 <!-- id: vce-spec12-vg-17 -->
 
 Explanation: One mark for setting up AB and AC vectors, one for MN = (c − b)/2, and one for comparing with BC. A diagram with measurements isn't a vector proof.
 
-**A478.** Let OABC be a parallelogram with OA = a and OC = c, so OB = a + c [1]. The midpoint of OB has position (a + c)/2 [1]. The midpoint of AC has position (a + c)/2, the same point, so the diagonals bisect each other [1]
+**A538.** Let OABC be a parallelogram with OA = a and OC = c, so OB = a + c [1]. The midpoint of OB has position (a + c)/2 [1]. The midpoint of AC has position (a + c)/2, the same point, so the diagonals bisect each other [1]
 <!-- id: vce-spec12-vg-18 -->
 
 Explanation: One mark for setting up the parallelogram with OB = a + c, one for the midpoint of OB, and one for showing the midpoint of AC is the same. Assuming the diagonals meet at their midpoints assumes the result.
 
-**A479.** Let O be the centre, AB a diameter and P on the circle. Take OA = a, OB = −a and OP = p, with |p| = |a| [1]. AP = p − a and BP = p + a [1]. AP · BP = (p − a) · (p + a) = |p|² − |a|² [1] = 0, so AP ⊥ BP and angle APB = 90° [1]
+**A539.** Let O be the centre, AB a diameter and P on the circle. Take OA = a, OB = −a and OP = p, with |p| = |a| [1]. AP = p − a and BP = p + a [1]. AP · BP = (p − a) · (p + a) = |p|² − |a|² [1] = 0, so AP ⊥ BP and angle APB = 90° [1]
 <!-- id: vce-spec12-vg-19 -->
 
 Explanation: One mark each: set up vectors with |p| = |a|, find AP and BP, expand the dot product to |p|² − |a|², and conclude it equals 0. Forgetting that OB = −a breaks the expansion.
 
-**A480.** OM = (a + b)/2, so OG = (a + b)/3 [1]. AG = OG − OA = (b − 2a)/3 [1]. ON = b/2, so AN = b/2 − a [1]. AG = (2/3)AN, so AG is parallel to AN and shares A, hence A, G, N are collinear [1]
+**A540.** OM = (a + b)/2, so OG = (a + b)/3 [1]. AG = OG − OA = (b − 2a)/3 [1]. ON = b/2, so AN = b/2 − a [1]. AG = (2/3)AN, so AG is parallel to AN and shares A, hence A, G, N are collinear [1]
 <!-- id: vce-spec12-vg-c1 -->
 
 Explanation: One mark each for OG, AG, AN, and showing AG = (2/3)AN with the common point A. Getting OM wrong (as a + b instead of half of it) carries through every step.
@@ -2689,306 +3113,306 @@ Explanation: One mark each for OG, AG, AN, and showing AG = (2/3)AN with the com
 
 #### Complex arithmetic
 
-**A481.** C. −i
+**A541.** C. −i
 <!-- id: vce-spec12-ca-1 -->
 
 Explanation: i⁴ = 1, so i²³ = (i⁴)⁵ × i³ = i³ = −i. The value i would come from i²³ ≡ i¹ by miscounting the remainder.
 
-**A482.** A. 11 + 10i
+**A542.** A. 11 + 10i
 <!-- id: vce-spec12-ca-2 -->
 
 Explanation: 3 + 12i − 2i − 8i² = 3 + 10i + 8 = 11 + 10i. The value −5 comes from treating i² as +1.
 
-**A483.** D. (−8 + 9i)/5
+**A543.** D. (−8 + 9i)/5
 <!-- id: vce-spec12-ca-3 -->
 
 Explanation: Multiply by (1 + 2i)/(1 + 2i): (2 + 4i + 5i + 10i²)/5 = (−8 + 9i)/5. The 12 comes from using i² = +1.
 
-**A484.** B. 25
+**A544.** B. 25
 <!-- id: vce-spec12-ca-4 -->
 
 Explanation: z · z̄ = |z|² = 4² + 3² = 25. The value 5 is |z|, not |z|².
 
-**A485.** D. 4
+**A545.** D. 4
 <!-- id: vce-spec12-ca-5 -->
 
 Explanation: (2 + i)² = 4 + 4i + i² = 3 + 4i, so Im(z) = 4. The value 3 is the real part.
 
-**A486.** A. x = 3, y = 6
+**A546.** A. x = 3, y = 6
 <!-- id: vce-spec12-ca-6 -->
 
 Explanation: The left side is 3x − yi. Equating real and imaginary parts gives 3x = 9 and −y = −6, so x = 3 and y = 6.
 
-**A487.** B. 3√2 i
+**A547.** B. 3√2 i
 <!-- id: vce-spec12-ca-7 -->
 
 Explanation: √(−18) = √18 × i = 3√2 i. The value −3√2 is real, but a square root of a negative number must be imaginary.
 
-**A488.** C. −4
+**A548.** C. −4
 <!-- id: vce-spec12-ca-8 -->
 
 Explanation: (1 + i)² = 2i, so (1 + i)⁴ = (2i)² = 4i² = −4. The value 4 forgets that i² = −1.
 
-**A489.** A. 4 − 7i
+**A549.** A. 4 − 7i
 <!-- id: vce-spec12-ca-9 -->
 
 Explanation: 3z̄ = 6 − 9i and 2w = 2 − 2i, so 3z̄ − 2w = 4 − 7i. The value 4 − 11i comes from mishandling the sign of −2w.
 
-**A490.** D. 3 − i
+**A550.** D. 3 − i
 <!-- id: vce-spec12-ca-10 -->
 
 Explanation: (3 − i)² = 9 − 6i + i² = 8 − 6i. The number 3 + i squares to 8 + 6i, the conjugate.
 
-**A491.** C. x = 2, y = 1
+**A551.** C. x = 2, y = 1
 <!-- id: vce-spec12-ca-11 -->
 
 Explanation: x + yi = 5i/(1 + 2i) = 5i(1 − 2i)/5 = i + 2 = 2 + i. Check: (2 + i)(1 + 2i) = 2 + 4i + i − 2 = 5i.
 
-**A492.** B. 1 + 4i
+**A552.** B. 1 + 4i
 <!-- id: vce-spec12-ca-12 -->
 
 Explanation: With z = x + yi, z + 2z̄ = 3x − yi = 3 − 4i, so x = 1 and y = 4. The option 1 − 4i forgets that the conjugate flips the sign of y.
 
-**A493.** i⁴⁵ = i and i⁴⁶ = i² = −1, so the sum is −1 + i [1]
+**A553.** i⁴⁵ = i and i⁴⁶ = i² = −1, so the sum is −1 + i [1]
 <!-- id: vce-spec12-ca-13 -->
 
 Explanation: The mark needs −1 + i, using powers of i in cycles of four. Calculating i⁴⁶ as 1 or −i is the usual slip.
 
-**A494.** (4 + 3i)(2 + i)/((2 − i)(2 + i)) = (8 + 4i + 6i + 3i²)/5 [1] = (5 + 10i)/5 = 1 + 2i [1]
+**A554.** (4 + 3i)(2 + i)/((2 − i)(2 + i)) = (8 + 4i + 6i + 3i²)/5 [1] = (5 + 10i)/5 = 1 + 2i [1]
 <!-- id: vce-spec12-ca-14 -->
 
 Explanation: First mark: multiply by the conjugate 2 + i. Second mark: 1 + 2i. Forgetting that i² = −1 in the numerator leaves the wrong real part.
 
-**A495.** The left side is (3x + y) + (x + 3y)i, so 3x + y = 7 and x + 3y = 5 [1]. Solving gives x = 2 and y = 1 [1]
+**A555.** The left side is (3x + y) + (x + 3y)i, so 3x + y = 7 and x + 3y = 5 [1]. Solving gives x = 2 and y = 1 [1]
 <!-- id: vce-spec12-ca-15 -->
 
 Explanation: First mark: equate real and imaginary parts to get two equations. Second mark: x = 2, y = 1. Expanding i(x − yi) as xi − y (forgetting −i² = +1) gives the wrong equations.
 
-**A496.** Let (a + bi)² = 5 + 12i, so a² − b² = 5 and 2ab = 12 [1]. Then ab = 6, and a = 3, b = 2 satisfies both [1]. The square roots are ±(3 + 2i) [1]
+**A556.** Let (a + bi)² = 5 + 12i, so a² − b² = 5 and 2ab = 12 [1]. Then ab = 6, and a = 3, b = 2 satisfies both [1]. The square roots are ±(3 + 2i) [1]
 <!-- id: vce-spec12-ca-16 -->
 
 Explanation: One mark for the two equations from equating parts, one for a = 3, b = 2, and one for both roots ±(3 + 2i). Giving only one root loses the last mark.
 
-**A497.** z² = 4 + 4i + i² = 3 + 4i [1]. z³ = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i² [1] = 2 + 11i [1]
+**A557.** z² = 4 + 4i + i² = 3 + 4i [1]. z³ = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i² [1] = 2 + 11i [1]
 <!-- id: vce-spec12-ca-17 -->
 
 Explanation: One mark for z² = 3 + 4i, one for expanding z³, and one for 2 + 11i. Treating i² as +1 in either step changes the real part.
 
-**A498.** z · z̄ = (x + yi)(x − yi) = x² − y²i² [1] = x² + y² [1]. So 1/(3 − 4i) = (3 + 4i)/((3 − 4i)(3 + 4i)) = (3 + 4i)/25 [1]
+**A558.** z · z̄ = (x + yi)(x − yi) = x² − y²i² [1] = x² + y² [1]. So 1/(3 − 4i) = (3 + 4i)/((3 − 4i)(3 + 4i)) = (3 + 4i)/25 [1]
 <!-- id: vce-spec12-ca-18 -->
 
 Explanation: One mark each for expanding z · z̄, simplifying to x² + y², and using it to write 1/(3 − 4i) = (3 + 4i)/25. Leaving the answer as (3 + 4i)/25 is fine; splitting it as 3/25 + (4/25)i is also accepted.
 
-**A499.** w̄ = 3 + i, so z + w̄ = 4 + 3i [1]. zw = (1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i [1]. Multiply by the conjugate: (4 + 3i)(5 − 5i)/50 [1] = (35 − 5i)/50 = (7 − i)/10 [1]
+**A559.** w̄ = 3 + i, so z + w̄ = 4 + 3i [1]. zw = (1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i [1]. Multiply by the conjugate: (4 + 3i)(5 − 5i)/50 [1] = (35 − 5i)/50 = (7 − i)/10 [1]
 <!-- id: vce-spec12-ca-19 -->
 
 Explanation: One mark each for z + w̄ = 4 + 3i, zw = 5 + 5i, multiplying by the conjugate, and the final (7 − i)/10. Using w instead of w̄ in the numerator is the common slip.
 
-**A500.** Let z = x + yi. Then x² − y² + 2xyi = x − yi, so x² − y² = x and 2xy = −y [1]. Hence y(2x + 1) = 0 [1]. If y = 0, then x² = x, so z = 0 or z = 1 [1]. If x = −1/2, then 1/4 − y² = −1/2, so y = ±√3/2 and z = −1/2 ± (√3/2)i [1]
+**A560.** Let z = x + yi. Then x² − y² + 2xyi = x − yi, so x² − y² = x and 2xy = −y [1]. Hence y(2x + 1) = 0 [1]. If y = 0, then x² = x, so z = 0 or z = 1 [1]. If x = −1/2, then 1/4 − y² = −1/2, so y = ±√3/2 and z = −1/2 ± (√3/2)i [1]
 <!-- id: vce-spec12-ca-c1 -->
 
 Explanation: One mark for equating parts, one for y(2x + 1) = 0, one for the real solutions 0 and 1, and one for the pair −½ ± (√3/2)i. Missing the y = 0 case loses a mark.
 
 #### Argand diagram and polar form
 
-**A501.** D. 3π/4
+**A561.** D. 3π/4
 <!-- id: vce-spec12-pf-1 -->
 
 Explanation: The point (−1, 1) is in the second quadrant with reference angle π/4, so Arg = π − π/4 = 3π/4. The value π/4 ignores the quadrant.
 
-**A502.** B. −5π/6
+**A562.** B. −5π/6
 <!-- id: vce-spec12-pf-2 -->
 
 Explanation: The point is in the third quadrant with reference angle π/6, so Arg = −(π − π/6) = −5π/6. The value 5π/6 describes a second-quadrant point.
 
-**A503.** A. 1 + √3 i
+**A563.** A. 1 + √3 i
 <!-- id: vce-spec12-pf-3 -->
 
 Explanation: 2(cos π/3 + i sin π/3) = 2(1/2 + (√3/2)i) = 1 + √3 i. Swapping sine and cosine gives √3 + i.
 
-**A504.** C. 12 cis(π/2)
+**A564.** C. 12 cis(π/2)
 <!-- id: vce-spec12-pf-4 -->
 
 Explanation: Moduli multiply and arguments add: 4 × 3 = 12 and π/6 + π/3 = π/2. Adding the moduli (7) is the common slip.
 
-**A505.** B. 4 cis(π/6)
+**A565.** B. 4 cis(π/6)
 <!-- id: vce-spec12-pf-5 -->
 
 Explanation: Divide the moduli and subtract the arguments: 8/2 = 4 and 2π/3 − π/2 = π/6. Adding the arguments gives 7π/6.
 
-**A506.** D. 16
+**A566.** D. 16
 <!-- id: vce-spec12-pf-6 -->
 
 Explanation: 1 + i = √2 cis(π/4), so (1 + i)⁸ = (√2)⁸ cis(2π) = 16. The value 8 multiplies the power by the modulus instead of raising it: (√2)⁸ = 2⁴, not 8.
 
-**A507.** A. −2 + 3i
+**A567.** A. −2 + 3i
 <!-- id: vce-spec12-pf-7 -->
 
 Explanation: i(3 + 2i) = 3i + 2i² = −2 + 3i, a rotation of z by π/2 anticlockwise. The value 2 − 3i is −iz, a rotation clockwise.
 
-**A508.** C. −2π/3
+**A568.** C. −2π/3
 <!-- id: vce-spec12-pf-8 -->
 
 Explanation: The conjugate reflects z in the real axis, so Arg(z̄) = −2π/3. The value 4π/3 is equivalent but is not in (−π, π].
 
-**A509.** D. a circle with centre (1, −2) and radius 3
+**A569.** D. a circle with centre (1, −2) and radius 3
 <!-- id: vce-spec12-pf-9 -->
 
 Explanation: |z − z₀| = r is a circle with centre z₀ = 1 − 2i, i.e. (1, −2), and radius 3. The centre is not (−1, 2) because the sign is already in the subtraction.
 
-**A510.** B. 4 cis(2π/3)
+**A570.** B. 4 cis(2π/3)
 <!-- id: vce-spec12-pf-10 -->
 
 Explanation: |z| = √(4 + 12) = 4 and the point is in the second quadrant with reference angle π/3, so Arg = 2π/3. The value π/3 ignores the quadrant.
 
-**A511.** C. 3√3 − 3i
+**A571.** C. 3√3 − 3i
 <!-- id: vce-spec12-pf-11 -->
 
 Explanation: 6 cos(−π/6) = 3√3 and 6 sin(−π/6) = −3, so z = 3√3 − 3i. Swapping sine and cosine gives 3 − 3√3 i.
 
-**A512.** A. −64
+**A572.** A. −64
 <!-- id: vce-spec12-pf-12 -->
 
 Explanation: √3 − i = 2 cis(−π/6), so the sixth power is 64 cis(−π) = −64. The value 64 treats cis(−π) as 1.
 
-**A513.** |z| = √(25 + 144) = 13 [1]
+**A573.** |z| = √(25 + 144) = 13 [1]
 <!-- id: vce-spec12-pf-13 -->
 
 Explanation: The mark needs √(25 + 144) = 13. Forgetting to square the negative real part doesn't change the answer, but adding the parts directly does.
 
-**A514.** r = √(9 + 9) = 3√2 [1]. The point is in the second quadrant, so θ = 3π/4, giving 3√2 cis(3π/4) [1]
+**A574.** r = √(9 + 9) = 3√2 [1]. The point is in the second quadrant, so θ = 3π/4, giving 3√2 cis(3π/4) [1]
 <!-- id: vce-spec12-pf-14 -->
 
 Explanation: First mark: r = 3√2. Second mark: θ = 3π/4 for the second quadrant. Giving −π/4 from tan⁻¹ alone puts the point in the wrong quadrant.
 
-**A515.** 2√3(cos(−π/3) + i sin(−π/3)) = 2√3(1/2 − (√3/2)i) [1] = √3 − 3i [1]
+**A575.** 2√3(cos(−π/3) + i sin(−π/3)) = 2√3(1/2 − (√3/2)i) [1] = √3 − 3i [1]
 <!-- id: vce-spec12-pf-15 -->
 
 Explanation: First mark: evaluate cos(−π/3) and sin(−π/3). Second mark: √3 − 3i. A sign error in the sine term is the usual slip.
 
-**A516.** zw = 2√2 cis(π/4 − π/2) = 2√2 cis(−π/4) [1]. z/w = (2/√2) cis(π/4 + π/2) = √2 cis(3π/4) [1]. zw = 2√2(√2/2 − (√2/2)i) = 2 − 2i [1]
+**A576.** zw = 2√2 cis(π/4 − π/2) = 2√2 cis(−π/4) [1]. z/w = (2/√2) cis(π/4 + π/2) = √2 cis(3π/4) [1]. zw = 2√2(√2/2 − (√2/2)i) = 2 − 2i [1]
 <!-- id: vce-spec12-pf-16 -->
 
 Explanation: One mark each for zw = 2√2 cis(−π/4), z/w = √2 cis(3π/4), and zw = 2 − 2i. Multiplying arguments instead of adding them is the classic error.
 
-**A517.** 1 − √3 i = 2 cis(−π/3) [1]. (1 − √3 i)⁴ = 16 cis(−4π/3) = 16 cis(2π/3) [1] = −8 + 8√3 i [1]
+**A577.** 1 − √3 i = 2 cis(−π/3) [1]. (1 − √3 i)⁴ = 16 cis(−4π/3) = 16 cis(2π/3) [1] = −8 + 8√3 i [1]
 <!-- id: vce-spec12-pf-17 -->
 
 Explanation: One mark for polar form 2 cis(−π/3), one for raising to the fourth power with a principal argument, and one for −8 + 8√3 i. Leaving the argument as −4π/3 isn't wrong but must be simplified correctly.
 
-**A518.** iz = 4i + 2i² = −2 + 4i [1]. z̄ = 4 − 2i [1]. Multiplying by i rotates z by π/2 anticlockwise about the origin, and the conjugate reflects z in the real axis [1]
+**A578.** iz = 4i + 2i² = −2 + 4i [1]. z̄ = 4 − 2i [1]. Multiplying by i rotates z by π/2 anticlockwise about the origin, and the conjugate reflects z in the real axis [1]
 <!-- id: vce-spec12-pf-18 -->
 
 Explanation: One mark each for iz = −2 + 4i, z̄ = 4 − 2i, and naming both transformations. Calling the conjugate a rotation is the usual mistake.
 
-**A519.** (a) |z| = 2 and Arg(z) = 2π/3, so z = 2 cis(2π/3) [1][1]. (b) z³ = 8 cis(2π) = 8 [1]. (c) z⁹⁹ = (z³)³³ = 8³³ = 2⁹⁹ [1]
+**A579.** (a) |z| = 2 and Arg(z) = 2π/3, so z = 2 cis(2π/3) [1][1]. (b) z³ = 8 cis(2π) = 8 [1]. (c) z⁹⁹ = (z³)³³ = 8³³ = 2⁹⁹ [1]
 <!-- id: vce-spec12-pf-19 -->
 
 Explanation: Two marks for z = 2 cis(2π/3). One for z³ = 8. One for z⁹⁹ = 8³³ = 2⁹⁹. Expanding (−1 + √3 i)³ by brute force is valid but slow and error-prone.
 
-**A520.** 1 + cos θ = 2cos²(θ/2) [1] and sin θ = 2 sin(θ/2)cos(θ/2) [1]. So z = 2cos(θ/2)(cos(θ/2) + i sin(θ/2)) = 2cos(θ/2) cis(θ/2) [1]. Since −π/2 < θ/2 < π/2, cos(θ/2) > 0, so |z| = 2cos(θ/2) and Arg(z) = θ/2 [1]
+**A580.** 1 + cos θ = 2cos²(θ/2) [1] and sin θ = 2 sin(θ/2)cos(θ/2) [1]. So z = 2cos(θ/2)(cos(θ/2) + i sin(θ/2)) = 2cos(θ/2) cis(θ/2) [1]. Since −π/2 < θ/2 < π/2, cos(θ/2) > 0, so |z| = 2cos(θ/2) and Arg(z) = θ/2 [1]
 <!-- id: vce-spec12-pf-c1 -->
 
 Explanation: One mark each for the two half-angle identities, one for factoring to 2cos(θ/2) cis(θ/2), and one for noting cos(θ/2) > 0 so the modulus and argument follow. Omitting the sign check leaves the modulus unjustified.
 
 #### Solving equations over C
 
-**A521.** B. 3 ± 5i
+**A581.** B. 3 ± 5i
 <!-- id: vce-spec12-sq-1 -->
 
 Explanation: Δ = 36 − 136 = −100, so z = (6 ± 10i)/2 = 3 ± 5i. The option −3 ± 5i has the wrong sign for −b/(2a).
 
-**A522.** C. (z − 5i)(z + 5i)
+**A582.** C. (z − 5i)(z + 5i)
 <!-- id: vce-spec12-sq-2 -->
 
 Explanation: (z − 5i)(z + 5i) = z² − 25i² = z² + 25. The factorisation (z − 5)(z + 5) gives z² − 25.
 
-**A523.** A. z² − 6z + 13 = 0
+**A583.** A. z² − 6z + 13 = 0
 <!-- id: vce-spec12-sq-3 -->
 
 Explanation: The other root is 3 + 2i, with sum 6 and product 9 + 4 = 13, so z² − 6z + 13 = 0. Using 9 − 4 = 5 for the product is the common slip.
 
-**A524.** D. 1
+**A584.** D. 1
 <!-- id: vce-spec12-sq-4 -->
 
 Explanation: The roots are 2 + 3i, 2 − 3i and r, and the sum of roots is 5, so 4 + r = 5 and r = 1. The product of the roots is 13r = 13, which also gives r = 1; 13 is the product, not the root.
 
-**A525.** A. a = 2, b = 5
+**A585.** A. a = 2, b = 5
 <!-- id: vce-spec12-sq-5 -->
 
 Explanation: The roots are −1 ± 2i with sum −2 = −a and product 1 + 4 = 5. So a = 2 and b = 5; the value a = −2 forgets that the sum equals −a.
 
-**A526.** C. (−1 ± 3i)/2
+**A586.** C. (−1 ± 3i)/2
 <!-- id: vce-spec12-sq-6 -->
 
 Explanation: z = (−2 ± √(4 − 40))/4 = (−2 ± 6i)/4 = (−1 ± 3i)/2. Dividing by 2 instead of 2a = 4 gives −1 ± 3i.
 
-**A527.** D. 9
+**A587.** D. 9
 <!-- id: vce-spec12-sq-7 -->
 
 Explanation: P(3i) = (3i)² + k = −9 + k = 0, so k = 9. The value −9 forgets that i² = −1 already supplies the negative.
 
-**A528.** B. 1, ±2i
+**A588.** B. 1, ±2i
 <!-- id: vce-spec12-sq-8 -->
 
 Explanation: Factorise by grouping: z²(z − 1) + 4(z − 1) = (z − 1)(z² + 4), so z = 1 or z = ±2i. The real values ±2 would solve z² − 4 = 0.
 
-**A529.** A. 2 ± i√3
+**A589.** A. 2 ± i√3
 <!-- id: vce-spec12-sq-9 -->
 
 Explanation: z = (4 ± √(16 − 28))/2 = (4 ± 2√3 i)/2 = 2 ± i√3. Forgetting to halve the √12 term gives 2 ± 2i√3.
 
-**A530.** C. (2z − 7i)(2z + 7i)
+**A590.** C. (2z − 7i)(2z + 7i)
 <!-- id: vce-spec12-sq-10 -->
 
 Explanation: (2z − 7i)(2z + 7i) = 4z² − 49i² = 4z² + 49. The other options do not expand to 4z² + 49.
 
-**A531.** B. 4
+**A591.** B. 4
 <!-- id: vce-spec12-sq-11 -->
 
 Explanation: The conjugates −2i and 3 + i must also be roots, giving four roots in all, so the degree is at least 4.
 
-**A532.** D. a = −2, b = 4
+**A592.** D. a = −2, b = 4
 <!-- id: vce-spec12-sq-12 -->
 
 Explanation: (1 + i)³ = −2 + 2i, so (−2 + a + b) + (2 + a)i = 0, giving a = −2 and b = 4. Check: z³ − 2z + 4 at 1 + i gives (−2 + 2i) − 2 − 2i + 4 = 0.
 
-**A533.** z² = −49, so z = ±7i [1]
+**A593.** z² = −49, so z = ±7i [1]
 <!-- id: vce-spec12-sq-13 -->
 
 Explanation: The mark needs both roots, ±7i, since −49 = 49i² and every nonzero number has two square roots over the complex numbers. Giving only 7i loses the mark.
 
-**A534.** Discriminant = 4 − 40 = −36 [1]. z = (2 ± 6i)/2 = 1 ± 3i [1]
+**A594.** Discriminant = 4 − 40 = −36 [1]. z = (2 ± 6i)/2 = 1 ± 3i [1]
 <!-- id: vce-spec12-sq-14 -->
 
 Explanation: First mark: discriminant −36. Second mark: z = 1 ± 3i. Writing √(−36) = −6 instead of 6i is the usual slip.
 
-**A535.** The other root is 1 − 4i, so the sum is 2 and the product is 1 + 16 = 17 [1]. The equation is z² − 2z + 17 = 0 [1]
+**A595.** The other root is 1 − 4i, so the sum is 2 and the product is 1 + 16 = 17 [1]. The equation is z² − 2z + 17 = 0 [1]
 <!-- id: vce-spec12-sq-15 -->
 
 Explanation: First mark: the conjugate root 1 − 4i, with sum 2 and product 17. Second mark: z² − 2z + 17 = 0. Using product 1 − 16 = −15 forgets that i² = −1.
 
-**A536.** (2i)³ − 3(2i)² + 4(2i) − 12 = −8i + 12 + 8i − 12 = 0 [1]. By the conjugate root theorem −2i is also a root, so z² + 4 is a factor and the cubic is (z² + 4)(z − 3) [1]. The roots are 2i, −2i and 3 [1]
+**A596.** (2i)³ − 3(2i)² + 4(2i) − 12 = −8i + 12 + 8i − 12 = 0 [1]. By the conjugate root theorem −2i is also a root, so z² + 4 is a factor and the cubic is (z² + 4)(z − 3) [1]. The roots are 2i, −2i and 3 [1]
 <!-- id: vce-spec12-sq-16 -->
 
 Explanation: One mark for substituting 2i to show it's a root, one for the factor z² + 4 from the conjugate pair, and one for the third root 3. Skipping the verification loses the first mark.
 
-**A537.** Since (z − 2) is a factor, P(z) = (z − 2)(z² − 2z + 2) [1]. Solve z² − 2z + 2 = 0: z = (2 ± √(−4))/2 [1]. The roots are 2, 1 + i and 1 − i [1]
+**A597.** Since (z − 2) is a factor, P(z) = (z − 2)(z² − 2z + 2) [1]. Solve z² − 2z + 2 = 0: z = (2 ± √(−4))/2 [1]. The roots are 2, 1 + i and 1 − i [1]
 <!-- id: vce-spec12-sq-17 -->
 
 Explanation: One mark for factorising as (z − 2)(z² − 2z + 2), one for the quadratic formula, and one for all three roots. Stopping at 2 ignores the complex roots.
 
-**A538.** 1 − 2i is also a root, so the quadratic factor is z² − 2z + 5 [1]. The sum of the roots is 3, so the third root is 3 − 2 = 1 [1]. P(z) = (z² − 2z + 5)(z − 1) = z³ − 3z² + 7z − 5, so a = 7 and b = −5 [1]
+**A598.** 1 − 2i is also a root, so the quadratic factor is z² − 2z + 5 [1]. The sum of the roots is 3, so the third root is 3 − 2 = 1 [1]. P(z) = (z² − 2z + 5)(z − 1) = z³ − 3z² + 7z − 5, so a = 7 and b = −5 [1]
 <!-- id: vce-spec12-sq-18 -->
 
 Explanation: One mark for the quadratic factor z² − 2z + 5, one for the third root 1 from the sum of roots, and one for a = 7, b = −5. Forgetting the conjugate root gives too few roots.
 
-**A539.** z⁴ − 16 = (z² − 4)(z² + 4) [1]. z² − 4 = (z − 2)(z + 2) [1]. z² + 4 = (z − 2i)(z + 2i) [1]. So the solutions are z = 2, −2, 2i, −2i [1]
+**A599.** z⁴ − 16 = (z² − 4)(z² + 4) [1]. z² − 4 = (z − 2)(z + 2) [1]. z² + 4 = (z − 2i)(z + 2i) [1]. So the solutions are z = 2, −2, 2i, −2i [1]
 <!-- id: vce-spec12-sq-19 -->
 
 Explanation: One mark each: difference of squares to (z² − 4)(z² + 4), factorising z² − 4, factorising z² + 4 over C, and listing all four roots. Stopping at the real roots ±2 ignores the complex pair.
 
-**A540.** 1 − 2i is also a root, so z² − 2z + 5 is a factor [1]. Dividing, P(z) = (z² − 2z + 5)(z² − 4z + 5) [1]. Solve z² − 4z + 5 = 0: z = (4 ± √(−4))/2 [1]. The roots are 1 ± 2i and 2 ± i [1]
+**A600.** 1 − 2i is also a root, so z² − 2z + 5 is a factor [1]. Dividing, P(z) = (z² − 2z + 5)(z² − 4z + 5) [1]. Solve z² − 4z + 5 = 0: z = (4 ± √(−4))/2 [1]. The roots are 1 ± 2i and 2 ± i [1]
 <!-- id: vce-spec12-sq-c1 -->
 
 Explanation: One mark for the quadratic factor from the conjugate pair, one for the division giving z² − 4z + 5, one for solving it, and one for all four roots. A slip in the long division usually shows up as a non-zero remainder, so check it.
@@ -2997,277 +3421,277 @@ Explanation: One mark for the quadratic factor from the conjugate pair, one for 
 
 #### Polynomials and partial fractions
 
-**A541.** B. 4
+**A601.** B. 4
 <!-- id: vce-spec12-pp-1 -->
 
 Explanation: By the remainder theorem the remainder is P(3) = 27 − 36 + 6 + 7 = 4. A common mistake is substituting x = −3, which gives −62, the remainder for division by x + 3.
 
-**A542.** C. 2
+**A602.** C. 2
 <!-- id: vce-spec12-pp-2 -->
 
 Explanation: By the factor theorem P(−2) = 0: −8 + 4k + 2 − 2 = 4k − 8 = 0, so k = 2. Using P(2) = 0 instead gives 4k + 4 = 0 and the wrong value k = −1.
 
-**A543.** A. 19/4
+**A603.** A. 19/4
 <!-- id: vce-spec12-pp-3 -->
 
 Explanation: 2x − 1 = 0 when x = 1/2, so the remainder is P(1/2) = 2(1/8) − 1/2 + 5 = 1/4 − 1/2 + 5 = 19/4. Substituting x = 1 (giving 6) or x = 2 (giving 19) uses the wrong zero of the divisor.
 
-**A544.** B. x² − x − 6
+**A604.** B. x² − x − 6
 <!-- id: vce-spec12-pp-4 -->
 
 Explanation: Synthetic division by 1 on the coefficients 1, −2, −5, 6 gives 1, −1, −6 with remainder 0, so the quotient is x² − x − 6. Option A comes from subtracting instead of adding at each step, as if dividing by x + 1.
 
-**A545.** A. 2
+**A605.** A. 2
 <!-- id: vce-spec12-pp-5 -->
 
 Explanation: x = 2 (repeated) and x = −1 are the only real solutions; x² + 4 = 0 has no real solutions. Counting the repeated root twice or treating x² + 4 as giving ±2 leads to the larger answers.
 
-**A546.** C. 12
+**A606.** C. 12
 <!-- id: vce-spec12-pp-6 -->
 
 Explanation: The cubic is 2(x + 1)(x − 2)(x − 3), and its constant term is 2 × 1 × (−2) × (−3) = 12. Forgetting the leading coefficient gives 6; a sign slip on one factor gives −12.
 
-**A547.** B. 5/2
+**A607.** B. 5/2
 <!-- id: vce-spec12-pp-7 -->
 
 Explanation: For ax³ + bx² + cx + d = 0 the sum of the roots is −b/a = −(−5)/2 = 5/2. Taking b/a without the minus sign gives −5/2; 7/2 is −d/a, the product of the roots.
 
-**A548.** B. −6
+**A608.** B. −6
 <!-- id: vce-spec12-pp-8 -->
 
 Explanation: For a cubic ax³ + bx² + cx + d = 0 the product of the roots is −d/a = −12/2 = −6. Using d/a gives 6; −4 is c/a, the sum of the products of pairs of roots.
 
-**A549.** D. A/(x − 1) + B/(x + 2) + C/(x + 2)²
+**A609.** D. A/(x − 1) + B/(x + 2) + C/(x + 2)²
 <!-- id: vce-spec12-pp-9 -->
 
 Explanation: A repeated linear factor (x + 2)² needs a term for each power: B/(x + 2) and C/(x + 2)². Leaving out B/(x + 2), as in option B, is the most common error and makes the constants impossible to find.
 
-**A550.** B. A/(x − 3) + (Bx + C)/(x² + 1)
+**A610.** B. A/(x − 3) + (Bx + C)/(x² + 1)
 <!-- id: vce-spec12-pp-10 -->
 
 Explanation: x² + 1 cannot be factorised over R, so its numerator must be a general linear term Bx + C. Option C wrongly factorises x² + 1 as (x + 1)(x − 1), which is x² − 1.
 
-**A551.** C. 1
+**A611.** C. 1
 <!-- id: vce-spec12-pp-11 -->
 
 Explanation: Multiply through: 5 = A(x + 4) + B(x − 1). Put x = 1: 5 = 5A, so A = 1. Forgetting to divide by x + 4 = 5 at x = 1 gives A = 5.
 
-**A552.** A. −1
+**A612.** A. −1
 <!-- id: vce-spec12-pp-12 -->
 
 Explanation: Multiply through: x + 7 = 2(x + 3) + B(x − 1). Put x = −3: 4 = −4B, so B = −1. Dropping the sign of x − 1 = −4 gives B = 1.
 
-**A553.** B. 2
+**A613.** B. 2
 <!-- id: vce-spec12-pp-13 -->
 
 Explanation: The numerator and denominator both have degree 2, so divide first: (2x² + 3) ÷ (x² − x − 2) has quotient 2 and remainder 2x + 7. The quotient is a constant, not 2x, because the degrees are equal.
 
-**A554.** D. x − 2
+**A614.** D. x − 2
 <!-- id: vce-spec12-pp-14 -->
 
 Explanation: P(2) = 8 − 14 + 6 = 0, so x − 2 is a factor. P(−1) = P(3) = P(−2) = 12, so none of the other options are factors. Confusing the sign (testing x = −2 for x − 2) is the usual slip.
 
-**A555.** C. 2/3
+**A615.** C. 2/3
 <!-- id: vce-spec12-pp-15 -->
 
 Explanation: A rational root p/q in lowest terms must have p dividing the constant term 3 and q dividing the leading coefficient 2, so the candidates are ±1, ±3, ±1/2, ±3/2. 2/3 has the roles of 2 and 3 reversed.
 
-**A556.** A. 5
+**A616.** A. 5
 <!-- id: vce-spec12-pp-16 -->
 
 Explanation: P(x) = (x² − 4)Q(x) + 3x − 1, and x² − 4 = 0 at x = 2, so P(2) = 3(2) − 1 = 5. Substituting x = −2 gives −7, the remainder for division by x + 2.
 
-**A557.** B. b = −3, c = 4
+**A617.** B. b = −3, c = 4
 <!-- id: vce-spec12-pp-17 -->
 
 Explanation: Expanding gives x³ + (b − 1)x² + (c − b)x − c. Equating coefficients: b − 1 = −4 so b = −3, and −c = −4 so c = 4 (check: c − b = 7). Equating b itself to −4 or −5 skips the −1 from the expansion.
 
-**A558.** C. has a stationary point of inflection on the x-axis
+**A618.** C. has a stationary point of inflection on the x-axis
 <!-- id: vce-spec12-pp-18 -->
 
 Explanation: x + 2 is a factor of odd multiplicity 3, so the graph crosses the axis there, flattening out to a stationary point of inflection. A factor of multiplicity 2, like (x − 1)², is the one that touches and turns.
 
-**A559.** A. 3 and at most 1
+**A619.** A. 3 and at most 1
 <!-- id: vce-spec12-pp-19 -->
 
 Explanation: The quotient has degree 5 − 2 = 3, and the remainder must have degree less than the divisor's degree 2, so at most 1. Adding the degrees (to get 7) confuses division with multiplication.
 
-**A560.** B. 99/100
+**A620.** B. 99/100
 <!-- id: vce-spec12-pp-20 -->
 
 Explanation: The sum telescopes: (1 − 1/2) + (1/2 − 1/3) + … + (1/99 − 1/100) = 1 − 1/100 = 99/100. Writing the last term as 1/101 (option C) uses one term too many.
 
-**A561.** D. 2/(x − 2) + 1/(x + 1)
+**A621.** D. 2/(x − 2) + 1/(x + 1)
 <!-- id: vce-spec12-pp-21 -->
 
 Explanation: 3x = A(x + 1) + B(x − 2). x = 2: 6 = 3A, so A = 2. x = −1: −3 = −3B, so B = 1. Swapping which factor each constant belongs to gives option A.
 
-**A562.** B. 3
+**A622.** B. 3
 <!-- id: vce-spec12-pp-22 -->
 
 Explanation: x + 5 = A(x + 2) + B. Equating x coefficients gives A = 1; putting x = −2 gives B = 3. Taking B as the constant term 5 ignores the 2A from A(x + 2).
 
-**A563.** C. 2/(x + 1) + 1/(x² + 1)
+**A623.** C. 2/(x + 1) + 1/(x² + 1)
 <!-- id: vce-spec12-pp-23 -->
 
 Explanation: At x = −1: A = (2 − 1 + 3)/2 = 2. Then 2x² + x + 3 − 2(x² + 1) = x + 1 = (Bx + C)(x + 1), so B = 0 and C = 1. A common mistake is assuming B must be non-zero and forcing an x term into the numerator.
 
-**A564.** D. x³ + x² + x + 1
+**A624.** D. x³ + x² + x + 1
 <!-- id: vce-spec12-pp-24 -->
 
 Explanation: Synthetic division by 1 on the coefficients 1, 0, 0, 0, −1 gives 1, 1, 1, 1 with remainder 0. Leaving out the zero coefficients of x³, x² and x is what produces answers like x³ + 1.
 
-**A565.** C. 4
+**A625.** C. 4
 <!-- id: vce-spec12-pp-25 -->
 
 Explanation: The remainder is P(−1) = (−1)⁵⁰ + 3 = 1 + 3 = 4, since an even power of −1 is 1. Treating (−1)⁵⁰ as −1 gives 2.
 
-**A566.** D. a = 1, b = −5
+**A626.** D. a = 1, b = −5
 <!-- id: vce-spec12-pp-26 -->
 
 Explanation: Expand: x² + (4 + a)x + (4 + 2a + b). Equating coefficients: 4 + a = 5 so a = 1, and 4 + 2 + b = 1 so b = −5. Forgetting the 2a term gives b = −3, and sign slips give option A.
 
-**A567.** D. 1
+**A627.** D. 1
 <!-- id: vce-spec12-pp-27 -->
 
 Explanation: α + β + γ = 3 and αβ + βγ + γα = 4, so α² + β² + γ² = (α + β + γ)² − 2(αβ + βγ + γα) = 9 − 8 = 1. Adding 2 × 4 instead of subtracting gives 17.
 
-**A568.** B. 2.095
+**A628.** B. 2.095
 <!-- id: vce-spec12-pp-28 -->
 
 Explanation: CAS solve gives x = 2.09455…, which rounds to 2.095. The other two solutions are non-real. Truncating instead of rounding gives 2.094.
 
-**A569.** B. 3
+**A629.** B. 3
 <!-- id: vce-spec12-pp-29 -->
 
 Explanation: Graphing or solving with CAS gives real solutions x ≈ −1.570, −0.833 and 1.657; the other two are non-real. A quintic has five complex roots counted with multiplicity, but not all need be real.
 
-**A570.** A. x + 1/(2(x − 1)) + 1/(2(x + 1))
+**A630.** A. x + 1/(2(x − 1)) + 1/(2(x + 1))
 <!-- id: vce-spec12-pp-30 -->
 
 Explanation: Divide first: x³ = x(x² − 1) + x, so x³/(x² − 1) = x + x/(x² − 1). Then x = A(x + 1) + B(x − 1) gives A = B = 1/2. Option C forgets the quotient x from the division.
 
-**A571.** Synthetic division by −2 on 2, 3, −4, 5 gives 2, −1, −2 with remainder 9. [1] Quotient 2x² − x − 2, remainder 9 (check: P(−2) = −16 + 12 + 8 + 5 = 9). [1]
+**A631.** Synthetic division by −2 on 2, 3, −4, 5 gives 2, −1, −2 with remainder 9. [1] Quotient 2x² − x − 2, remainder 9 (check: P(−2) = −16 + 12 + 8 + 5 = 9). [1]
 <!-- id: vce-spec12-pp-31 -->
 
 Explanation: Common mistake: dividing by +2 instead of −2 in synthetic division, since x + 2 = 0 when x = −2.
 
-**A572.** Remainder = P(2) = 16 − 24 + 4 − 1 = −5 [1]
+**A632.** Remainder = P(2) = 16 − 24 + 4 − 1 = −5 [1]
 <!-- id: vce-spec12-pp-32 -->
 
 Explanation: Common mistake: substituting x = −2, which gives the remainder for division by x + 2.
 
-**A573.** P(−1) = −1 + 2 + 5 − 6 = 0, so x + 1 is a factor. [1] Dividing gives x³ + 2x² − 5x − 6 = (x + 1)(x² + x − 6). [1] = (x + 1)(x − 2)(x + 3). [1]
+**A633.** P(−1) = −1 + 2 + 5 − 6 = 0, so x + 1 is a factor. [1] Dividing gives x³ + 2x² − 5x − 6 = (x + 1)(x² + x − 6). [1] = (x + 1)(x − 2)(x + 3). [1]
 <!-- id: vce-spec12-pp-33 -->
 
 Explanation: Common mistake: stopping at (x + 1)(x² + x − 6) without factorising the quadratic.
 
-**A574.** P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5. P(−2) = 0: −8 + 4a − 2b − 6 = 0, so 2a − b = 7. [1] Adding: 3a = 12, so a = 4 and b = 1. [1] The constant term −6 = (−1)(2)(c) gives c = 3, so the third factor is x + 3. [1]
+**A634.** P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5. P(−2) = 0: −8 + 4a − 2b − 6 = 0, so 2a − b = 7. [1] Adding: 3a = 12, so a = 4 and b = 1. [1] The constant term −6 = (−1)(2)(c) gives c = 3, so the third factor is x + 3. [1]
 <!-- id: vce-spec12-pp-34 -->
 
 Explanation: Common mistake: using P(2) = 0 for the factor x + 2.
 
-**A575.** P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
+**A635.** P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
 <!-- id: vce-spec12-pp-35 -->
 
 Explanation: Common mistake: setting P(2) = 0, which is the condition for a factor, not for a remainder of 5.
 
-**A576.** P(3) = 54 − 27 − 33 + 6 = 0, so x − 3 is a factor. [1] 2x³ − 3x² − 11x + 6 = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2). [1] x = 3, x = 1/2 or x = −2. [1]
+**A636.** P(3) = 54 − 27 − 33 + 6 = 0, so x − 3 is a factor. [1] 2x³ − 3x² − 11x + 6 = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2). [1] x = 3, x = 1/2 or x = −2. [1]
 <!-- id: vce-spec12-pp-36 -->
 
 Explanation: Common mistake: only testing integer candidates and missing that the quadratic factor gives the fractional root x = 1/2.
 
-**A577.** 4x + 5 = A(x − 1) + B(x + 2). x = −2: −3 = −3A, so A = 1; x = 1: 9 = 3B, so B = 3. [1] (4x + 5)/((x + 2)(x − 1)) = 1/(x + 2) + 3/(x − 1). [1]
+**A637.** 4x + 5 = A(x − 1) + B(x + 2). x = −2: −3 = −3A, so A = 1; x = 1: 9 = 3B, so B = 3. [1] (4x + 5)/((x + 2)(x − 1)) = 1/(x + 2) + 3/(x − 1). [1]
 <!-- id: vce-spec12-pp-37 -->
 
 Explanation: Common mistake: pairing each constant with the wrong denominator after using the cover-up rule.
 
-**A578.** Form: A/x + B/(x − 1) + C/(x − 1)², so x² + 1 = A(x − 1)² + Bx(x − 1) + Cx. [1] x = 0: A = 1. x = 1: C = 2. Coefficient of x²: A + B = 1, so B = 0. [1] (x² + 1)/(x(x − 1)²) = 1/x + 2/(x − 1)². [1]
+**A638.** Form: A/x + B/(x − 1) + C/(x − 1)², so x² + 1 = A(x − 1)² + Bx(x − 1) + Cx. [1] x = 0: A = 1. x = 1: C = 2. Coefficient of x²: A + B = 1, so B = 0. [1] (x² + 1)/(x(x − 1)²) = 1/x + 2/(x − 1)². [1]
 <!-- id: vce-spec12-pp-38 -->
 
 Explanation: Common mistake: leaving out the B/(x − 1) term from the form. Here B happens to be 0, but it must be included before solving.
 
-**A579.** Form: A/(x − 1) + (Bx + C)/(x² + 1). x = 1: 4 = 2A, so A = 2. [1] 3x² − x + 2 − 2(x² + 1) = x² − x = x(x − 1), so Bx + C = x: B = 1, C = 0. [1] (3x² − x + 2)/((x − 1)(x² + 1)) = 2/(x − 1) + x/(x² + 1). [1]
+**A639.** Form: A/(x − 1) + (Bx + C)/(x² + 1). x = 1: 4 = 2A, so A = 2. [1] 3x² − x + 2 − 2(x² + 1) = x² − x = x(x − 1), so Bx + C = x: B = 1, C = 0. [1] (3x² − x + 2)/((x − 1)(x² + 1)) = 2/(x − 1) + x/(x² + 1). [1]
 <!-- id: vce-spec12-pp-39 -->
 
 Explanation: Common mistake: using B/(x² + 1) with a constant numerator, which cannot produce the required x term.
 
-**A580.** Degrees are equal, so divide: 2x² − x + 3 = 2(x² − 1) + (5 − x), giving 2 + (5 − x)/(x² − 1). [1] 5 − x = A(x + 1) + B(x − 1): x = 1 gives A = 2, x = −1 gives B = −3. [1] (2x² − x + 3)/(x² − 1) = 2 + 2/(x − 1) − 3/(x + 1). [1]
+**A640.** Degrees are equal, so divide: 2x² − x + 3 = 2(x² − 1) + (5 − x), giving 2 + (5 − x)/(x² − 1). [1] 5 − x = A(x + 1) + B(x − 1): x = 1 gives A = 2, x = −1 gives B = −3. [1] (2x² − x + 3)/(x² − 1) = 2 + 2/(x − 1) − 3/(x + 1). [1]
 <!-- id: vce-spec12-pp-40 -->
 
 Explanation: Common mistake: decomposing straight away without dividing first, which leaves no way to match the x² terms.
 
-**A581.** 1/α + 1/β + 1/γ = (αβ + βγ + γα)/(αβγ) = 1/(−6) = −1/6 [2]
+**A641.** 1/α + 1/β + 1/γ = (αβ + βγ + γα)/(αβγ) = 1/(−6) = −1/6 [2]
 <!-- id: vce-spec12-pp-41 -->
 
 Explanation: Common mistake: taking the product of the roots as d/a = 6 instead of −d/a = −6.
 
-**A582.** P(x) = 2(x − 1/2)(x + 1)(x − 3) = (2x − 1)(x² − 2x − 3). [1] = 2x³ − 5x² − 4x + 3. [1]
+**A642.** P(x) = 2(x − 1/2)(x + 1)(x − 3) = (2x − 1)(x² − 2x − 3). [1] = 2x³ − 5x² − 4x + 3. [1]
 <!-- id: vce-spec12-pp-42 -->
 
 Explanation: Common mistake: writing the factor for the root 1/2 as (2x + 1), which has root −1/2.
 
-**A583.** The divisor has degree 2, so P(x) = (x − 1)(x + 3)Q(x) + ax + b. [1] P(1) = a + b = 4 and P(−3) = −3a + b = −8. [1] So a = 3, b = 1 and the remainder is 3x + 1. [1]
+**A643.** The divisor has degree 2, so P(x) = (x − 1)(x + 3)Q(x) + ax + b. [1] P(1) = a + b = 4 and P(−3) = −3a + b = −8. [1] So a = 3, b = 1 and the remainder is 3x + 1. [1]
 <!-- id: vce-spec12-pp-43 -->
 
 Explanation: Common mistake: assuming the remainder is a constant; a degree 2 divisor leaves a remainder of degree at most 1.
 
-**A584.** Let P(x) = xⁿ − aⁿ. Then P(a) = aⁿ − aⁿ = 0. [1] By the factor theorem, x − a is a factor of P(x) for every positive integer n. [1]
+**A644.** Let P(x) = xⁿ − aⁿ. Then P(a) = aⁿ − aⁿ = 0. [1] By the factor theorem, x − a is a factor of P(x) for every positive integer n. [1]
 <!-- id: vce-spec12-pp-44 -->
 
 Explanation: Common mistake: checking a few values of n instead of using the factor theorem for general n.
 
-**A585.** x² + x − 2 = (x − 1)(x + 2), so P(1) = 0 and P(−2) = 0. [1] P(1) = a + b − 2 = 0 and P(−2) = 16 − 8a + 4b + 10 + 2 = 0, so −2a + b = −7. [1] a = 3, b = −1 (check: (x² + x − 2)(x² + 2x − 1) = x⁴ + 3x³ − x² − 5x + 2). [1]
+**A645.** x² + x − 2 = (x − 1)(x + 2), so P(1) = 0 and P(−2) = 0. [1] P(1) = a + b − 2 = 0 and P(−2) = 16 − 8a + 4b + 10 + 2 = 0, so −2a + b = −7. [1] a = 3, b = −1 (check: (x² + x − 2)(x² + 2x − 1) = x⁴ + 3x³ − x² − 5x + 2). [1]
 <!-- id: vce-spec12-pp-45 -->
 
 Explanation: Common mistake: using P(−1) = 0 and P(2) = 0 from the factors' constant terms, which have the wrong signs.
 
-**A586.** Write the dividend as x⁴ + 0x³ + 2x² − 3x + 1. First term x²: subtracting x²(x² + x − 1) leaves −x³ + 3x² − 3x + 1. [1] Next term −x: subtracting −x(x² + x − 1) leaves 4x² − 4x + 1. Next term 4: subtracting 4(x² + x − 1) leaves −8x + 5. [1] Quotient x² − x + 4, remainder 5 − 8x. [1]
+**A646.** Write the dividend as x⁴ + 0x³ + 2x² − 3x + 1. First term x²: subtracting x²(x² + x − 1) leaves −x³ + 3x² − 3x + 1. [1] Next term −x: subtracting −x(x² + x − 1) leaves 4x² − 4x + 1. Next term 4: subtracting 4(x² + x − 1) leaves −8x + 5. [1] Quotient x² − x + 4, remainder 5 − 8x. [1]
 <!-- id: vce-spec12-pp-46 -->
 
 Explanation: Common mistake: leaving out the 0x³ place holder in the dividend, which misaligns the columns of the long division.
 
-**A587.** x² + 2x + 3 = A(x − 1)(x + 1) + Bx(x + 1) + Cx(x − 1). [1] x = 0: 3 = −A, so A = −3. x = 1: 6 = 2B, so B = 3. x = −1: 2 = 2C, so C = 1. [1] (x² + 2x + 3)/(x(x − 1)(x + 1)) = −3/x + 3/(x − 1) + 1/(x + 1). [1]
+**A647.** x² + 2x + 3 = A(x − 1)(x + 1) + Bx(x + 1) + Cx(x − 1). [1] x = 0: 3 = −A, so A = −3. x = 1: 6 = 2B, so B = 3. x = −1: 2 = 2C, so C = 1. [1] (x² + 2x + 3)/(x(x − 1)(x + 1)) = −3/x + 3/(x − 1) + 1/(x + 1). [1]
 <!-- id: vce-spec12-pp-47 -->
 
 Explanation: Common mistake: losing the sign of (x − 1)(x + 1) = −1 at x = 0, giving A = 3. Checking A + B + C = 1 (the x² coefficient) catches this.
 
-**A588.** 1/k − 1/(k + 2) = (k + 2 − k)/(k(k + 2)) = 2/(k(k + 2)). [1] Summing, the terms telescope: (1 − 1/3) + (1/2 − 1/4) + (1/3 − 1/5) + … + (1/n − 1/(n + 2)). [1] Only 1 + 1/2 and −1/(n + 1) − 1/(n + 2) survive, so the sum is 3/2 − 1/(n + 1) − 1/(n + 2). [1] As n → ∞ the sum tends to 3/2. [1]
+**A648.** 1/k − 1/(k + 2) = (k + 2 − k)/(k(k + 2)) = 2/(k(k + 2)). [1] Summing, the terms telescope: (1 − 1/3) + (1/2 − 1/4) + (1/3 − 1/5) + … + (1/n − 1/(n + 2)). [1] Only 1 + 1/2 and −1/(n + 1) − 1/(n + 2) survive, so the sum is 3/2 − 1/(n + 1) − 1/(n + 2). [1] As n → ∞ the sum tends to 3/2. [1]
 <!-- id: vce-spec12-pp-48 -->
 
 Explanation: Common mistake: assuming only the first and last terms survive, as for 1/(k(k + 1)); with a gap of 2, two terms survive at each end.
 
-**A589.** CAS solve gives three real solutions. [1] x ≈ −1.35, x ≈ 1.28 or x ≈ 4.07. [1]
+**A649.** CAS solve gives three real solutions. [1] x ≈ −1.35, x ≈ 1.28 or x ≈ 4.07. [1]
 <!-- id: vce-spec12-pp-49 -->
 
 Explanation: Common mistake: assuming the cubic factorises over the rationals; none of ±1, ±7 is a root, so a numerical method is needed.
 
-**A590.** P(x) = (x − 1)(x − 2)(x + 3)(x − d) and its constant term is (−1)(−2)(3)(−d) = −6d = 12, so d = −2 and the fourth factor is x + 2. [1] CAS expand: (x² − 3x + 2)(x² + 5x + 6) = x⁴ + 2x³ − 7x² − 8x + 12. [1] a = 2, b = −7, c = −8. [1]
+**A650.** P(x) = (x − 1)(x − 2)(x + 3)(x − d) and its constant term is (−1)(−2)(3)(−d) = −6d = 12, so d = −2 and the fourth factor is x + 2. [1] CAS expand: (x² − 3x + 2)(x² + 5x + 6) = x⁴ + 2x³ − 7x² − 8x + 12. [1] a = 2, b = −7, c = −8. [1]
 <!-- id: vce-spec12-pp-50 -->
 
 Explanation: Common mistake: forgetting the sign of the constant term when matching (−1)(−2)(3)(−d) to 12, giving the factor x − 2 twice.
 
-**A591.** Remainder = P(2) = (4 − 3)⁵ + 2 = 1 + 2 = 3 [2]
+**A651.** Remainder = P(2) = (4 − 3)⁵ + 2 = 1 + 2 = 3 [2]
 <!-- id: vce-spec12-pp-51 -->
 
 Explanation: Common mistake: trying to expand (2x − 3)⁵ before dividing; the remainder theorem only needs P(2).
 
-**A592.** Candidates p/q have p dividing 4 and q dividing 3: ±1, ±2, ±4, ±1/3, ±2/3, ±4/3. [1] P(2) = 24 − 4 − 24 + 4 = 0, and 3x³ − x² − 12x + 4 = (x − 2)(3x² + 5x − 2) = (x − 2)(3x − 1)(x + 2). [1] The rational roots are x = 2, x = −2 and x = 1/3. [1]
+**A652.** Candidates p/q have p dividing 4 and q dividing 3: ±1, ±2, ±4, ±1/3, ±2/3, ±4/3. [1] P(2) = 24 − 4 − 24 + 4 = 0, and 3x³ − x² − 12x + 4 = (x − 2)(3x² + 5x − 2) = (x − 2)(3x − 1)(x + 2). [1] The rational roots are x = 2, x = −2 and x = 1/3. [1]
 <!-- id: vce-spec12-pp-52 -->
 
 Explanation: Common mistake: listing only the integer divisors of 4 as candidates and so missing the root 1/3.
 
-**A593.** P(1) = 1 + a + b + 3 = 5, so a + b = 1. [1] P(−2) = −8 + 4a − 2b + 3 = −13, so 2a − b = −4. [1] Adding: 3a = −3, so a = −1 and b = 2. [1]
+**A653.** P(1) = 1 + a + b + 3 = 5, so a + b = 1. [1] P(−2) = −8 + 4a − 2b + 3 = −13, so 2a − b = −4. [1] Adding: 3a = −3, so a = −1 and b = 2. [1]
 <!-- id: vce-spec12-pp-53 -->
 
 Explanation: Common mistake: setting P(1) and P(−2) equal to 0, which treats the divisors as factors.
 
-**A594.** Form: A/(x + 1) + B/(x + 1)² + C/(x − 2), so 2x² − 3x + 7 = A(x + 1)(x − 2) + B(x − 2) + C(x + 1)². [1] x = 2: 9 = 9C, so C = 1. x = −1: 12 = −3B, so B = −4. [1] Coefficient of x²: A + C = 2, so A = 1. [1] (2x² − 3x + 7)/((x + 1)²(x − 2)) = 1/(x + 1) − 4/(x + 1)² + 1/(x − 2). [1]
+**A654.** Form: A/(x + 1) + B/(x + 1)² + C/(x − 2), so 2x² − 3x + 7 = A(x + 1)(x − 2) + B(x − 2) + C(x + 1)². [1] x = 2: 9 = 9C, so C = 1. x = −1: 12 = −3B, so B = −4. [1] Coefficient of x²: A + C = 2, so A = 1. [1] (2x² − 3x + 7)/((x + 1)²(x − 2)) = 1/(x + 1) − 4/(x + 1)² + 1/(x − 2). [1]
 <!-- id: vce-spec12-pp-54 -->
 
 Explanation: Common mistake: writing the repeated-factor term as (Bx + C)/(x + 1)², or leaving out A/(x + 1).
 
-**A595.** Factorising a cubic with the factor theorem
+**A655.** Factorising a cubic with the factor theorem
 <!-- id: vce-spec12-pp-m1 -->
 *Multi-part question · 5 marks*
 
@@ -3304,7 +3728,7 @@ Common mistake: Evaluating \(P(1)\) instead of \(P(-1)\).
 
 Topic: Polynomials and partial fractions (vce-spec12-polynomials-and-partial-fractions)
 
-**A596.** Partial fractions with an irreducible quadratic
+**A656.** Partial fractions with an irreducible quadratic
 <!-- id: vce-spec12-pp-m2 -->
 *Multi-part question · 4 marks*
 
@@ -3333,7 +3757,7 @@ Common mistake: Equating only the \(x^2\) coefficients, which gives \(B\) but no
 
 Topic: Polynomials and partial fractions (vce-spec12-polynomials-and-partial-fractions)
 
-**A597.** A box modelled by a cubic
+**A657.** A box modelled by a cubic
 <!-- id: vce-spec12-pp-m3 -->
 *Multi-part question · 5 marks*
 
@@ -3370,7 +3794,7 @@ Common mistake: Using the other stationary point, \(x \approx 8.24\), which is o
 
 Topic: Polynomials and partial fractions (vce-spec12-polynomials-and-partial-fractions)
 
-**A598.** Remainders, factors and partial fractions
+**A658.** Remainders, factors and partial fractions
 <!-- id: vce-spec12-pp-m4 -->
 *Multi-part question · 8 marks*
 
@@ -3403,289 +3827,289 @@ Common mistake: Writing the factor \(2x - 3\) as \(x - \dfrac{3}{2}\) and forget
 
 Topic: Polynomials and partial fractions (vce-spec12-polynomials-and-partial-fractions)
 
-**A599.** The remainder has degree at most 2: P(x) = (x − 1)(x − 2)(x − 3)Q(x) + ax² + bx + c. [1] So a + b + c = 2, 4a + 2b + c = 3 and 9a + 3b + c = 6. [1] Subtracting: 3a + b = 1 and 5a + b = 3, so a = 1, b = −2, c = 3. [1] The remainder is x² − 2x + 3. [1]
+**A659.** The remainder has degree at most 2: P(x) = (x − 1)(x − 2)(x − 3)Q(x) + ax² + bx + c. [1] So a + b + c = 2, 4a + 2b + c = 3 and 9a + 3b + c = 6. [1] Subtracting: 3a + b = 1 and 5a + b = 3, so a = 1, b = −2, c = 3. [1] The remainder is x² − 2x + 3. [1]
 <!-- id: vce-spec12-pp-c1 -->
 
 Explanation: Common mistake: taking the remainder as a constant or linear expression, which cannot match three conditions in general.
 
-**A600.** Let the roots be 3 − d, 3 and 3 + d, since their sum is 9 and so the middle root is 3. [1] Product: 3(9 − d²) = 15, so d² = 4 and d = ±2. [1] The roots are 1, 3 and 5. [1] b = 1 × 3 + 3 × 5 + 1 × 5 = 23. [1]
+**A660.** Let the roots be 3 − d, 3 and 3 + d, since their sum is 9 and so the middle root is 3. [1] Product: 3(9 − d²) = 15, so d² = 4 and d = ±2. [1] The roots are 1, 3 and 5. [1] b = 1 × 3 + 3 × 5 + 1 × 5 = 23. [1]
 <!-- id: vce-spec12-pp-c2 -->
 
 Explanation: Common mistake: writing the roots as a, a + d, a + 2d, which gives two unknowns in every equation instead of using the symmetric form 3 − d, 3, 3 + d.
 
 #### Inequalities and absolute value
 
-**A601.** B. x < −2
+**A661.** B. x < −2
 <!-- id: vce-spec12-ia-1 -->
 
 Explanation: −3x > 6, and dividing by −3 reverses the inequality: x < −2. Forgetting to reverse the sign gives x > −2.
 
-**A602.** A. 2 < x < 3
+**A662.** A. 2 < x < 3
 <!-- id: vce-spec12-ia-2 -->
 
 Explanation: (x − 2)(x − 3) < 0, and an upright parabola is below the axis between its roots, so 2 < x < 3. Option B is where the quadratic is positive.
 
-**A603.** C. x ≤ −3 or x ≥ 3
+**A663.** C. x ≤ −3 or x ≥ 3
 <!-- id: vce-spec12-ia-3 -->
 
 Explanation: x² − 9 = (x − 3)(x + 3) ≥ 0 outside the roots: x ≤ −3 or x ≥ 3. Taking the square root of both sides gives only x ≥ 3 and loses the negative values.
 
-**A604.** B. 1 < x < 7
+**A664.** B. 1 < x < 7
 <!-- id: vce-spec12-ia-4 -->
 
 Explanation: |x − 4| < 3 means x is within 3 of 4: −3 < x − 4 < 3, so 1 < x < 7. Option D is the solution of |x − 4| > 3.
 
-**A605.** D. x ≤ −3 or x ≥ 2
+**A665.** D. x ≤ −3 or x ≥ 2
 <!-- id: vce-spec12-ia-5 -->
 
 Explanation: 2x + 1 ≥ 5 gives x ≥ 2, and 2x + 1 ≤ −5 gives x ≤ −3. Option A is the solution of |2x + 1| ≤ 5; option B drops the negative case.
 
-**A606.** A. x = −2 or x = 8
+**A666.** A. x = −2 or x = 8
 <!-- id: vce-spec12-ia-6 -->
 
 Explanation: 3 − x = 5 gives x = −2, and 3 − x = −5 gives x = 8. Each case of an absolute value equation can give a solution, so check both.
 
-**A607.** C. −1 < x < 2 or x > 4
+**A667.** C. −1 < x < 2 or x > 4
 <!-- id: vce-spec12-ia-7 -->
 
 Explanation: A positive cubic is positive to the right of its largest root and changes sign at each single root: positive for x > 4, negative on (2, 4), positive on (−1, 2), negative for x < −1. Option B is where the cubic is negative.
 
-**A608.** B. x ≤ −1 or x = 3
+**A668.** B. x ≤ −1 or x = 3
 <!-- id: vce-spec12-ia-8 -->
 
 Explanation: (x − 3)² ≥ 0, so the product is ≤ 0 when x + 1 ≤ 0, or when (x − 3)² = 0. The repeated root x = 3 is an isolated solution that is easy to miss.
 
-**A609.** A. x < −2 or x > 1
+**A669.** A. x < −2 or x > 1
 <!-- id: vce-spec12-ia-9 -->
 
 Explanation: The quotient is positive when numerator and denominator have the same sign: both positive (x > 1) or both negative (x < −2). Multiplying through by x + 2 without considering its sign gives only x > 1.
 
-**A610.** C. x < 0 or x > 1/2
+**A670.** C. x < 0 or x > 1/2
 <!-- id: vce-spec12-ia-10 -->
 
 Explanation: 1/x − 2 = (1 − 2x)/x < 0, which holds for x < 0 or x > 1/2. Multiplying both sides by x assumes x > 0 and loses every negative x.
 
-**A611.** B. (−2, 5]
+**A671.** B. (−2, 5]
 <!-- id: vce-spec12-ia-11 -->
 
 Explanation: A round bracket excludes an endpoint and a square bracket includes it, so −2 < x ≤ 5 is (−2, 5]. Option A has the brackets swapped.
 
-**A612.** C. [−3, 1]
+**A672.** C. [−3, 1]
 <!-- id: vce-spec12-ia-12 -->
 
 Explanation: −2 ≤ x + 1 ≤ 2 gives −3 ≤ x ≤ 1, with both endpoints included: [−3, 1]. Option A shifts the wrong way, as if solving |x − 1| ≤ 2.
 
-**A613.** A. x ≥ 2
+**A673.** A. x ≥ 2
 <!-- id: vce-spec12-ia-13 -->
 
 Explanation: |a| = a exactly when a ≥ 0, so x − 2 ≥ 0, that is, x ≥ 2. For x < 2, |x − 2| = 2 − x instead.
 
-**A614.** B. (0, 4)
+**A674.** B. (0, 4)
 <!-- id: vce-spec12-ia-14 -->
 
 Explanation: The part of y = x² − 4 between x = −2 and x = 2 is reflected above the axis, so its minimum (0, −4) becomes a local maximum (0, 4). The points (±2, 0) are sharp minimum points, not maxima.
 
-**A615.** C. 4
+**A675.** C. 4
 <!-- id: vce-spec12-ia-15 -->
 
 Explanation: x² − 4 = 3 gives x = ±√7, and x² − 4 = −3 gives x = ±1: four solutions. Ignoring the negative case gives only 2.
 
-**A616.** B. 3
+**A676.** B. 3
 <!-- id: vce-spec12-ia-16 -->
 
 Explanation: x² − 4 = 4 gives x = ±2√2, and x² − 4 = −4 gives x = 0 only. The line y = 4 touches the local maximum (0, 4), so there are 3 solutions, not 4.
 
-**A617.** C. all real x
+**A677.** C. all real x
 <!-- id: vce-spec12-ia-17 -->
 
 Explanation: x² + 2x + 5 = (x + 1)² + 4 ≥ 4 > 0; equivalently the discriminant 4 − 20 is negative and the leading coefficient is positive. Option B confuses the axis of symmetry with a boundary.
 
-**A618.** B. −6 < k < 6
+**A678.** B. −6 < k < 6
 <!-- id: vce-spec12-ia-18 -->
 
 Explanation: An upright parabola is always positive when it has no real roots: k² − 36 < 0, so −6 < k < 6. Option C is the condition for two real roots.
 
-**A619.** D. 4
+**A679.** D. 4
 <!-- id: vce-spec12-ia-19 -->
 
 Explanation: |x − 1| + |x + 3| is the sum of the distances from x to 1 and to −3, which is smallest (equal to 4) for any x between −3 and 1. It cannot be 0, since x cannot be at both points.
 
-**A620.** A. x = 1
+**A680.** A. x = 1
 <!-- id: vce-spec12-ia-20 -->
 
 Explanation: x is equidistant from −1 and 3, so x is the midpoint 1. Algebraically, squaring gives 2x + 1 = −6x + 9, so x = 1. Option B lists the points themselves.
 
-**A621.** C. −5 < x ≤ −2 or 2 ≤ x < 5
+**A681.** C. −5 < x ≤ −2 or 2 ≤ x < 5
 <!-- id: vce-spec12-ia-21 -->
 
 Explanation: |x| < 5 gives −5 < x < 5 and |x| ≥ 2 gives x ≤ −2 or x ≥ 2. The overlap has two pieces. Option A keeps only the positive piece.
 
-**A622.** A. a² > b²
+**A682.** A. a² > b²
 <!-- id: vce-spec12-ia-22 -->
 
 Explanation: For negative numbers, the one further from 0 has the larger square: for example a = −3, b = −2 gives 9 > 4. Multiplying a < b by −1 reverses it to −a > −b, and 1/a > 1/b, so C and D are false.
 
-**A623.** B. (3, 0)
+**A683.** B. (3, 0)
 <!-- id: vce-spec12-ia-23 -->
 
 Explanation: The vertex is where 2x − 6 = 0, so x = 3 and the point is (3, 0). (0, 6) is the y-intercept, not the vertex.
 
-**A624.** B. 4
+**A684.** B. 4
 <!-- id: vce-spec12-ia-24 -->
 
 Explanation: x² = |x|², so |x|² − 4|x| + 3 = (|x| − 1)(|x| − 3) = 0 gives |x| = 1 or 3, that is, x = ±1, ±3: four intercepts. The graph is the right half of y = x² − 4x + 3 reflected in the y-axis.
 
-**A625.** D. x < 1 or x ≥ 5
+**A685.** D. x < 1 or x ≥ 5
 <!-- id: vce-spec12-ia-25 -->
 
 Explanation: (x + 3)/(x − 1) − 2 = (5 − x)/(x − 1) ≤ 0, which holds for x < 1 or x ≥ 5. x = 1 is excluded because the expression is undefined there (option C includes it).
 
-**A626.** A. |a + b| ≤ |a| + |b|
+**A686.** A. |a + b| ≤ |a| + |b|
 <!-- id: vce-spec12-ia-26 -->
 
 Explanation: This is the triangle inequality, with equality exactly when a and b have the same sign (or one is 0). a = 1, b = −1 is a counterexample to options B and C.
 
-**A627.** B. −2 < x < 0 or x > 2
+**A687.** B. −2 < x < 0 or x > 2
 <!-- id: vce-spec12-ia-27 -->
 
 Explanation: x³ − 4x = x(x − 2)(x + 2) > 0 for −2 < x < 0 or x > 2. Dividing both sides by x (option A or D) assumes x > 0 and loses the interval (−2, 0).
 
-**A628.** B. −1.53 < x < −0.35 or x > 1.88
+**A688.** B. −1.53 < x < −0.35 or x > 1.88
 <!-- id: vce-spec12-ia-28 -->
 
 Explanation: CAS gives the roots x ≈ −1.532, −0.347 and 1.879. A positive cubic is positive on (−1.53, −0.35) and for x > 1.88. Option C is where the cubic is negative.
 
-**A629.** C. 0 < x < 1 or x > 4.26
+**A689.** C. 0 < x < 1 or x > 4.26
 <!-- id: vce-spec12-ia-29 -->
 
 Explanation: CAS shows the graphs meet at x = 0, x = 1 and x ≈ 4.257. 2ˣ is above x² + 1 between 0 and 1 (for example 2^0.5 ≈ 1.41 > 1.25) and again after 4.26. Option A misses the small interval (0, 1).
 
-**A630.** D. 0 < x < 1
+**A690.** D. 0 < x < 1
 <!-- id: vce-spec12-ia-30 -->
 
 Explanation: x² − x = x(x − 1) < 0 for 0 < x < 1. Dividing by x to get x < 1 assumes x > 0 and wrongly includes negative x, where x² > x.
 
-**A631.** −15 ≤ 5x, so x ≥ −3. [1]
+**A691.** −15 ≤ 5x, so x ≥ −3. [1]
 <!-- id: vce-spec12-ia-31 -->
 
 Explanation: Common mistake: moving terms so that a negative coefficient of x is divided through without reversing the inequality, giving x ≤ −3.
 
-**A632.** (2x − 3)(x + 2) ≥ 0, with roots x = 3/2 and x = −2. [1] The parabola is upright, so x ≤ −2 or x ≥ 3/2. [1]
+**A692.** (2x − 3)(x + 2) ≥ 0, with roots x = 3/2 and x = −2. [1] The parabola is upright, so x ≤ −2 or x ≥ 3/2. [1]
 <!-- id: vce-spec12-ia-32 -->
 
 Explanation: Common mistake: giving the interval between the roots, which is where the quadratic is negative.
 
-**A633.** −7 ≤ 3x − 2 ≤ 7, so −5 ≤ 3x ≤ 9. [1] −5/3 ≤ x ≤ 3. [1]
+**A693.** −7 ≤ 3x − 2 ≤ 7, so −5 ≤ 3x ≤ 9. [1] −5/3 ≤ x ≤ 3. [1]
 <!-- id: vce-spec12-ia-33 -->
 
 Explanation: Common mistake: solving only 3x − 2 ≤ 7 and giving x ≤ 3.
 
-**A634.** If x ≥ −2: x + 2 = 2x − 1, so x = 3, which satisfies x ≥ −2. [1] If x < −2: −x − 2 = 2x − 1, so x = −1/3, which does not satisfy x < −2 and is rejected. [1] x = 3 (check: |5| = 5). [1]
+**A694.** If x ≥ −2: x + 2 = 2x − 1, so x = 3, which satisfies x ≥ −2. [1] If x < −2: −x − 2 = 2x − 1, so x = −1/3, which does not satisfy x < −2 and is rejected. [1] x = 3 (check: |5| = 5). [1]
 <!-- id: vce-spec12-ia-34 -->
 
 Explanation: Common mistake: keeping x = −1/3 without checking it; at x = −1/3 the right side 2x − 1 is negative, so it cannot equal an absolute value.
 
-**A635.** 3/(x − 1) − 1 = (4 − x)/(x − 1) ≥ 0. [1] The critical values are x = 4 (numerator zero) and x = 1 (excluded). [1] A sign diagram gives 1 < x ≤ 4. [1]
+**A695.** 3/(x − 1) − 1 = (4 − x)/(x − 1) ≥ 0. [1] The critical values are x = 4 (numerator zero) and x = 1 (excluded). [1] A sign diagram gives 1 < x ≤ 4. [1]
 <!-- id: vce-spec12-ia-35 -->
 
 Explanation: Common mistake: multiplying both sides by x − 1, which reverses the inequality when x < 1.
 
-**A636.** P(1) = 0, and x³ + x² − 10x + 8 = (x − 1)(x² + 2x − 8) = (x − 1)(x − 2)(x + 4). [1] Roots −4, 1, 2; a positive cubic is negative to the left of the smallest root and between the middle and largest roots. [1] x < −4 or 1 < x < 2. [1]
+**A696.** P(1) = 0, and x³ + x² − 10x + 8 = (x − 1)(x² + 2x − 8) = (x − 1)(x − 2)(x + 4). [1] Roots −4, 1, 2; a positive cubic is negative to the left of the smallest root and between the middle and largest roots. [1] x < −4 or 1 < x < 2. [1]
 <!-- id: vce-spec12-ia-36 -->
 
 Explanation: Common mistake: giving −4 < x < 1, the interval where the cubic is positive.
 
-**A637.** 2x − 1 = x + 4 gives x = 5. [1] 2x − 1 = −(x + 4) gives x = −1. [1]
+**A697.** 2x − 1 = x + 4 gives x = 5. [1] 2x − 1 = −(x + 4) gives x = −1. [1]
 <!-- id: vce-spec12-ia-37 -->
 
 Explanation: Common mistake: solving only 2x − 1 = x + 4 and missing x = −1.
 
-**A638.** Both sides are non-negative, so square: x² − 6x + 9 > x² + 2x + 1. [1] −8x > −8, so x < 1. [1]
+**A698.** Both sides are non-negative, so square: x² − 6x + 9 > x² + 2x + 1. [1] −8x > −8, so x < 1. [1]
 <!-- id: vce-spec12-ia-38 -->
 
 Explanation: Common mistake: forgetting to reverse the inequality when dividing by −8, giving x > 1.
 
-**A639.** The parabola must be upright, so k > 0. [1] It must have no real roots: 16 − 4k² < 0, so k² > 4. [1] With k > 0, k > 2. [1]
+**A699.** The parabola must be upright, so k > 0. [1] It must have no real roots: 16 − 4k² < 0, so k² > 4. [1] With k > 0, k > 2. [1]
 <!-- id: vce-spec12-ia-39 -->
 
 Explanation: Common mistake: giving k < −2 or k > 2; for k < −2 the parabola is inverted and negative for all x.
 
-**A640.** x² − 2x − 3 = (x − 3)(x + 1), so the x-intercepts are (−1, 0) and (3, 0). [1] The y-intercept is |−3| = 3, so (0, 3). [1] The vertex (1, −4) of the parabola is reflected to the local maximum (1, 4). [1]
+**A700.** x² − 2x − 3 = (x − 3)(x + 1), so the x-intercepts are (−1, 0) and (3, 0). [1] The y-intercept is |−3| = 3, so (0, 3). [1] The vertex (1, −4) of the parabola is reflected to the local maximum (1, 4). [1]
 <!-- id: vce-spec12-ia-40 -->
 
 Explanation: Common mistake: giving the y-intercept as (0, −3) without applying the absolute value.
 
-**A641.** x² − 5 = 4 gives x² = 9, so x = ±3. [1] x² − 5 = −4 gives x² = 1, so x = ±1. [1]
+**A701.** x² − 5 = 4 gives x² = 9, so x = ±3. [1] x² − 5 = −4 gives x² = 1, so x = ±1. [1]
 <!-- id: vce-spec12-ia-41 -->
 
 Explanation: Common mistake: keeping only the positive root in each case.
 
-**A642.** x² = |x|², so (|x| − 5)(|x| + 1) = 0. [1] |x| = −1 is impossible, so |x| = 5 and x = ±5. [1]
+**A702.** x² = |x|², so (|x| − 5)(|x| + 1) = 0. [1] |x| = −1 is impossible, so |x| = 5 and x = ±5. [1]
 <!-- id: vce-spec12-ia-42 -->
 
 Explanation: Common mistake: solving x² − 4x − 5 = 0 instead, which gives the wrong solution x = −1.
 
-**A643.** x/(x − 2) − x = (x − x(x − 2))/(x − 2) = x(3 − x)/(x − 2) > 0. [1] Critical values 0, 2 (excluded) and 3. [1] A sign diagram gives x < 0 or 2 < x < 3. [1]
+**A703.** x/(x − 2) − x = (x − x(x − 2))/(x − 2) = x(3 − x)/(x − 2) > 0. [1] Critical values 0, 2 (excluded) and 3. [1] A sign diagram gives x < 0 or 2 < x < 3. [1]
 <!-- id: vce-spec12-ia-43 -->
 
 Explanation: Common mistake: cancelling x from both sides, which loses the sign information and the solutions x < 0.
 
-**A644.** a = (a − b) + b, so by the triangle inequality |a| ≤ |a − b| + |b|. [1] Subtracting |b| gives |a − b| ≥ |a| − |b|. [1]
+**A704.** a = (a − b) + b, so by the triangle inequality |a| ≤ |a − b| + |b|. [1] Subtracting |b| gives |a − b| ≥ |a| − |b|. [1]
 <!-- id: vce-spec12-ia-44 -->
 
 Explanation: Common mistake: assuming |a − b| = |a| − |b|, which is false, for example, when a = 1 and b = −1.
 
-**A645.** x² − 6x + 10 = (x − 3)² + 1. [1] (x − 3)² ≥ 0, so x² − 6x + 10 ≥ 1 > 0 for all real x. [1]
+**A705.** x² − 6x + 10 = (x − 3)² + 1. [1] (x − 3)² ≥ 0, so x² − 6x + 10 ≥ 1 > 0 for all real x. [1]
 <!-- id: vce-spec12-ia-45 -->
 
 Explanation: Common mistake: checking a few values of x, which does not prove the statement for all x.
 
-**A646.** CAS gives the roots x ≈ −2.38, −0.29, 0.75 and 1.92. [1] The quartic is positive outside the outer roots and between the middle two: x ≤ −2.38, −0.29 ≤ x ≤ 0.75 or x ≥ 1.92. [1]
+**A706.** CAS gives the roots x ≈ −2.38, −0.29, 0.75 and 1.92. [1] The quartic is positive outside the outer roots and between the middle two: x ≤ −2.38, −0.29 ≤ x ≤ 0.75 or x ≥ 1.92. [1]
 <!-- id: vce-spec12-ia-46 -->
 
 Explanation: Common mistake: using strict inequalities, which leaves out the roots themselves where the expression equals 0.
 
-**A647.** CAS gives the roots x ≈ −0.93, 3.35 and 9.59. [1] P(x) > 0 for 3.35 < x < 9.59 (the root −0.93 is outside x ≥ 0). [1]
+**A707.** CAS gives the roots x ≈ −0.93, 3.35 and 9.59. [1] P(x) > 0 for 3.35 < x < 9.59 (the root −0.93 is outside x ≥ 0). [1]
 <!-- id: vce-spec12-ia-47 -->
 
 Explanation: Common mistake: including x < −0.93, where P(x) is also positive but sales cannot be negative.
 
-**A648.** −0.1 < x − 5 < 0.1, so x ∈ (4.9, 5.1). [1]
+**A708.** −0.1 < x − 5 < 0.1, so x ∈ (4.9, 5.1). [1]
 <!-- id: vce-spec12-ia-48 -->
 
 Explanation: Common mistake: using square brackets, which would include the endpoints.
 
-**A649.** |x + 2| ≤ 3, since |x − (−2)| is the distance from x to −2. [1] −3 ≤ x + 2 ≤ 3, so −5 ≤ x ≤ 1. [1]
+**A709.** |x + 2| ≤ 3, since |x − (−2)| is the distance from x to −2. [1] −3 ≤ x + 2 ≤ 3, so −5 ≤ x ≤ 1. [1]
 <!-- id: vce-spec12-ia-49 -->
 
 Explanation: Common mistake: writing |x − 2| ≤ 3, which is the distance from x to +2.
 
-**A650.** 1/(x + 1) − 1/(x − 1) = ((x − 1) − (x + 1))/((x + 1)(x − 1)) = −2/((x + 1)(x − 1)). [1] This is negative when (x + 1)(x − 1) > 0. [1] x < −1 or x > 1. [1]
+**A710.** 1/(x + 1) − 1/(x − 1) = ((x − 1) − (x + 1))/((x + 1)(x − 1)) = −2/((x + 1)(x − 1)). [1] This is negative when (x + 1)(x − 1) > 0. [1] x < −1 or x > 1. [1]
 <!-- id: vce-spec12-ia-50 -->
 
 Explanation: Common mistake: cross-multiplying to get x − 1 < x + 1, which is true for every x and ignores the signs of the denominators.
 
-**A651.** x² + 3x − 10 ≤ 0, so (x + 5)(x − 2) ≤ 0. [1] −5 ≤ x ≤ 2. [1]
+**A711.** x² + 3x − 10 ≤ 0, so (x + 5)(x − 2) ≤ 0. [1] −5 ≤ x ≤ 2. [1]
 <!-- id: vce-spec12-ia-51 -->
 
 Explanation: Common mistake: solving x ≤ 10 and x + 3 ≤ 10 separately, which is not valid for a product.
 
-**A652.** x² + 3 = mx − 1 gives x² − mx + 4 = 0, which must have no real solutions. [1] m² − 16 < 0, so −4 < m < 4. [1]
+**A712.** x² + 3 = mx − 1 gives x² − mx + 4 = 0, which must have no real solutions. [1] m² − 16 < 0, so −4 < m < 4. [1]
 <!-- id: vce-spec12-ia-52 -->
 
 Explanation: Common mistake: using m² − 16 ≤ 0, which includes m = ±4, where the line is a tangent and meets the parabola once.
 
-**A653.** For x ≥ 5: 2x − 6 = 6, so x = 6. [1] For 1 ≤ x ≤ 5: the sum is 4, never 6. [1] For x ≤ 1: 6 − 2x = 6, so x = 0. Solutions: x = 0 or x = 6. [1]
+**A713.** For x ≥ 5: 2x − 6 = 6, so x = 6. [1] For 1 ≤ x ≤ 5: the sum is 4, never 6. [1] For x ≤ 1: 6 − 2x = 6, so x = 0. Solutions: x = 0 or x = 6. [1]
 <!-- id: vce-spec12-ia-53 -->
 
 Explanation: Common mistake: removing both absolute values with the same sign everywhere, which misses one solution.
 
-**A654.** For x ≥ 0, |x| = x, so the inequality fails; for x < 0, |x| = −x > 0 > x. So x < 0. [1]
+**A714.** For x ≥ 0, |x| = x, so the inequality fails; for x < 0, |x| = −x > 0 > x. So x < 0. [1]
 <!-- id: vce-spec12-ia-54 -->
 
 Explanation: Common mistake: including x = 0, where |x| = x.
 
-**A655.** A cubic inequality with a sign diagram
+**A715.** A cubic inequality with a sign diagram
 <!-- id: vce-spec12-ia-m1 -->
 *Multi-part question · 6 marks*
 
@@ -3716,7 +4140,7 @@ Common mistake: Cancelling \(x - 1\) and forgetting to exclude \(x = 1\).
 
 Topic: Inequalities and absolute value (vce-spec12-inequalities-and-absolute-value)
 
-**A656.** An absolute value graph
+**A716.** An absolute value graph
 <!-- id: vce-spec12-ia-m2 -->
 *Multi-part question · 5 marks*
 
@@ -3746,7 +4170,7 @@ Common mistake: Not checking each solution against the condition on its case.
 
 Topic: Inequalities and absolute value (vce-spec12-inequalities-and-absolute-value)
 
-**A657.** Fencing a pen
+**A717.** Fencing a pen
 <!-- id: vce-spec12-ia-m3 -->
 *Multi-part question · 5 marks*
 
@@ -3776,7 +4200,7 @@ Common mistake: Giving the value \(x = 10\) instead of the area.
 
 Topic: Inequalities and absolute value (vce-spec12-inequalities-and-absolute-value)
 
-**A658.** A rational inequality, then with |x|
+**A718.** A rational inequality, then with |x|
 <!-- id: vce-spec12-ia-m4 -->
 *Multi-part question · 6 marks*
 
@@ -3814,420 +4238,420 @@ Common mistake: Giving only the positive interval \(1 < x \le 4\).
 
 Topic: Inequalities and absolute value (vce-spec12-inequalities-and-absolute-value)
 
-**A659.** For x ≥ 1: 2x + 1 ≤ 5, so 1 ≤ x ≤ 2. [1] For −2 ≤ x ≤ 1: (1 − x) + (x + 2) = 3 ≤ 5, true for all such x. [1] For x ≤ −2: −2x − 1 ≤ 5, so −3 ≤ x ≤ −2. [1] Combining: −3 ≤ x ≤ 2. [1]
+**A719.** For x ≥ 1: 2x + 1 ≤ 5, so 1 ≤ x ≤ 2. [1] For −2 ≤ x ≤ 1: (1 − x) + (x + 2) = 3 ≤ 5, true for all such x. [1] For x ≤ −2: −2x − 1 ≤ 5, so −3 ≤ x ≤ −2. [1] Combining: −3 ≤ x ≤ 2. [1]
 <!-- id: vce-spec12-ia-c1 -->
 
 Explanation: Common mistake: forgetting the middle interval, where the expression is the constant 3 and every x is a solution.
 
-**A660.** An absolute value is non-negative, so x > 0 is needed, and the inequality is −x < x² − 2x < x. [1] x² − 2x > −x gives x(x − 1) > 0, so x < 0 or x > 1. [1] x² − 2x < x gives x(x − 3) < 0, so 0 < x < 3. [1] Both hold for 1 < x < 3. [1]
+**A720.** An absolute value is non-negative, so x > 0 is needed, and the inequality is −x < x² − 2x < x. [1] x² − 2x > −x gives x(x − 1) > 0, so x < 0 or x > 1. [1] x² − 2x < x gives x(x − 3) < 0, so 0 < x < 3. [1] Both hold for 1 < x < 3. [1]
 <!-- id: vce-spec12-ia-c2 -->
 
 Explanation: Common mistake: solving only x² − 2x < x and giving 0 < x < 3; at x = 1/2, |x² − 2x| = 3/4 > 1/2.
 
 #### Reciprocal and rational functions
 
-**A661.** B. It has a vertical asymptote at x = 3
+**A721.** B. It has a vertical asymptote at x = 3
 <!-- id: vce-spec12-rf-1 -->
 
 Explanation: Where f(x) = 0, 1/f(x) is undefined and grows without bound, so x = 3 becomes a vertical asymptote. It is not a hole because the values blow up rather than approach a finite limit.
 
-**A662.** C. local minimum at (2, 1/5)
+**A722.** C. local minimum at (2, 1/5)
 <!-- id: vce-spec12-rf-2 -->
 
 Explanation: Taking the reciprocal reverses the order of positive values, so a maximum becomes a minimum and the y-value becomes 1/5. Keeping the maximum label (A) forgets the reversal.
 
-**A663.** D. x = 2
+**A723.** D. x = 2
 <!-- id: vce-spec12-rf-3 -->
 
 Explanation: The denominator is zero when 3x − 6 = 0, so x = 2. Option A is the x-intercept (numerator zero) and y = 2/3 is the horizontal asymptote.
 
-**A664.** A. y = 2
+**A724.** A. y = 2
 <!-- id: vce-spec12-rf-4 -->
 
 Explanation: As x → ±∞ the constants are negligible, so y → 4x/2x = 2. The value −5/2 is the vertical asymptote x = −5/2, not a horizontal one.
 
-**A665.** B. y ≠ 2
+**A725.** B. y ≠ 2
 <!-- id: vce-spec12-rf-5 -->
 
 Explanation: The horizontal asymptote is y = 2 and the graph never reaches it, so the range is all reals except 2. The excluded value 1 belongs to the domain, not the range.
 
-**A666.** C. −1/4
+**A726.** C. −1/4
 <!-- id: vce-spec12-rf-6 -->
 
 Explanation: When x = 0, y = 1/(0 − 4) = −1/4. Dropping the sign (A) forgets that x² − 4 is negative at x = 0.
 
-**A667.** D. (3, 1)
+**A727.** D. (3, 1)
 <!-- id: vce-spec12-rf-7 -->
 
 Explanation: Points where f(x) = ±1 are shared. At x = 3, f = 1 and 1/f = 1, so (3, 1) is on both. At x = 1, f = −1 so the point is (1, −1), not (1, 1).
 
-**A668.** A. 12
+**A728.** A. 12
 <!-- id: vce-spec12-rf-8 -->
 
 Explanation: By AM–GM, 4x + 9/x ≥ 2√(4x · 9/x) = 2√36 = 12, with equality when 4x = 9/x, that is x = 3/2. The value 13 is y at x = 1, which is not the minimum.
 
-**A669.** C. x = 0 and y = x
+**A729.** C. x = 0 and y = x
 <!-- id: vce-spec12-rf-9 -->
 
 Explanation: The term 1/x is undefined at x = 0 (vertical asymptote), and for large |x| the 1/x term vanishes so the graph approaches the oblique line y = x. There is no horizontal asymptote.
 
-**A670.** D. y > −1
+**A730.** D. y > −1
 <!-- id: vce-spec12-rf-10 -->
 
 Explanation: Since 2/(x + 3)² > 0 for all x ≠ −3, y > −1. Option A would apply to a hyperbola with a sign change, not to a squared denominator.
 
-**A671.** A. (−2, 0)
+**A731.** A. (−2, 0)
 <!-- id: vce-spec12-rf-11 -->
 
 Explanation: Set the numerator to zero: x + 2 = 0 gives x = −2. The point (0, −2) is the y-intercept, since y = 2/(−1) = −2 at x = 0.
 
-**A672.** B. 0 < y ≤ 1
+**A732.** B. 0 < y ≤ 1
 <!-- id: vce-spec12-rf-12 -->
 
 Explanation: The minimum of f becomes the maximum of 1/f, so the maximum is 1 at x = 0. As |x| grows y approaches 0 but never reaches it, giving 0 < y ≤ 1.
 
-**A673.** Vertical asymptote: x + 2 = 0, so x = −2. [1] Horizontal asymptote: as x → ±∞, y → 3x/x, so y = 3. [1]
+**A733.** Vertical asymptote: x + 2 = 0, so x = −2. [1] Horizontal asymptote: as x → ±∞, y → 3x/x, so y = 3. [1]
 <!-- id: vce-spec12-rf-13 -->
 
 Explanation: One mark for x = −2 from the zero of the denominator, one for y = 3 from the ratio of leading coefficients. Writing y = −1/2 uses the constant terms instead.
 
-**A674.** x-intercept: 2x + 3 = 0, so (−3/2, 0). [1] y-intercept: y = 3/(−1) = −3, so (0, −3). [1] Asymptotes: x = 1 and y = 2. [1]
+**A734.** x-intercept: 2x + 3 = 0, so (−3/2, 0). [1] y-intercept: y = 3/(−1) = −3, so (0, −3). [1] Asymptotes: x = 1 and y = 2. [1]
 <!-- id: vce-spec12-rf-14 -->
 
 Explanation: One mark for each intercept and one for both asymptotes. Getting the y-intercept as 3 forgets to divide by the −1 in the denominator.
 
-**A675.** f(x) = 0 at x = ±3, so vertical asymptotes x = 3 and x = −3. [1] f has a minimum of −9 at x = 0, so 1/f has a local maximum at (0, −1/9). [1]
+**A735.** f(x) = 0 at x = ±3, so vertical asymptotes x = 3 and x = −3. [1] f has a minimum of −9 at x = 0, so 1/f has a local maximum at (0, −1/9). [1]
 <!-- id: vce-spec12-rf-15 -->
 
 Explanation: First mark: asymptotes at x = ±3 where f(x) = 0. Second mark: the local maximum at (0, −1/9) from f's minimum. Calling it a minimum misses that the reciprocal reverses the nature.
 
-**A676.** Asymptotes: x = 1 and y = 3. [1] Since 2/(x − 1)² > 0, the range is y > 3. [1] When x = 0, y = 2/1 + 3 = 5, so the y-intercept is (0, 5). [1]
+**A736.** Asymptotes: x = 1 and y = 3. [1] Since 2/(x − 1)² > 0, the range is y > 3. [1] When x = 0, y = 2/1 + 3 = 5, so the y-intercept is (0, 5). [1]
 <!-- id: vce-spec12-rf-16 -->
 
 Explanation: One mark for asymptotes x = 1 and y = 3, one for range y > 3, and one for the y-intercept (0, 5). Writing y ≥ 3 includes a value the graph never reaches.
 
-**A677.** (√x − 1/√x)² = x − 2 + 1/x. [1] Since a square is non-negative, x − 2 + 1/x ≥ 0, so x + 1/x ≥ 2. [1] Equality when √x = 1/√x, that is x = 1. [1]
+**A737.** (√x − 1/√x)² = x − 2 + 1/x. [1] Since a square is non-negative, x − 2 + 1/x ≥ 0, so x + 1/x ≥ 2. [1] Equality when √x = 1/√x, that is x = 1. [1]
 <!-- id: vce-spec12-rf-17 -->
 
 Explanation: One mark for expanding the square, one for using non-negativity of squares to reach the inequality, and one for equality at x = 1. Testing a few values isn't a proof.
 
-**A678.** Vertical asymptote x = 2 gives c = −2. [1] Horizontal asymptote y = a gives a = 3. [1] y-intercept b/c = 1 gives b = −2, so y = (3x − 2)/(x − 2). [1] x-intercept: 3x − 2 = 0, so (2/3, 0). [1]
+**A738.** Vertical asymptote x = 2 gives c = −2. [1] Horizontal asymptote y = a gives a = 3. [1] y-intercept b/c = 1 gives b = −2, so y = (3x − 2)/(x − 2). [1] x-intercept: 3x − 2 = 0, so (2/3, 0). [1]
 <!-- id: vce-spec12-rf-18 -->
 
 Explanation: One mark each for c = −2, a = 3, b = −2, and the x-intercept (2/3, 0). Taking c = 2 is the sign error that comes from reading x + c = 0 too quickly.
 
-**A679.** Domain: 2x + 1 ≠ 0, so x ≠ −1/2. [1] Horizontal asymptote y = 1/2 is never reached, so range is y ≠ 1/2. [1]
+**A739.** Domain: 2x + 1 ≠ 0, so x ≠ −1/2. [1] Horizontal asymptote y = 1/2 is never reached, so range is y ≠ 1/2. [1]
 <!-- id: vce-spec12-rf-19 -->
 
 Explanation: One mark for the domain x ≠ −1/2, one for the range y ≠ 1/2. Giving the range as all real numbers ignores the horizontal asymptote.
 
-**A680.** x + 4/x = k with x ≠ 0 gives x² − kx + 4 = 0. [1] Discriminant: k² − 16. [1] Two solutions need k² − 16 > 0. [1] So k < −4 or k > 4 (and x = 0 is never a root since the constant term is 4). [1]
+**A740.** x + 4/x = k with x ≠ 0 gives x² − kx + 4 = 0. [1] Discriminant: k² − 16. [1] Two solutions need k² − 16 > 0. [1] So k < −4 or k > 4 (and x = 0 is never a root since the constant term is 4). [1]
 <!-- id: vce-spec12-rf-c1 -->
 
 Explanation: One mark for the quadratic x² − kx + 4 = 0, one for its discriminant, one for requiring it to be positive, and one for k < −4 or k > 4 with x = 0 ruled out. Using ≥ includes the tangent cases with only one intersection.
 
 #### Circles, ellipses and hyperbolas
 
-**A681.** C. centre (3, −2), radius 4
+**A741.** C. centre (3, −2), radius 4
 <!-- id: vce-spec12-cn-1 -->
 
 Explanation: Complete the square: (x − 3)² + (y + 2)² = 3 + 9 + 4 = 16, so radius 4. Option B gives the radius squared.
 
-**A682.** A. −4 ≤ y ≤ 0
+**A742.** A. −4 ≤ y ≤ 0
 <!-- id: vce-spec12-cn-2 -->
 
 Explanation: The centre has y = −2 and the semi-axis in the y direction is √4 = 2, so −4 ≤ y ≤ 0. Option B wrongly uses 3, the x semi-axis.
 
-**A683.** D. y = ±(3/4)x
+**A743.** D. y = ±(3/4)x
 <!-- id: vce-spec12-cn-3 -->
 
 Explanation: Here a = 4 and b = 3, and the asymptotes are y = ±(b/a)x = ±(3/4)x. Option A inverts the gradient.
 
-**A684.** B. 4x² + 9y² = 36
+**A744.** B. 4x² + 9y² = 36
 <!-- id: vce-spec12-cn-4 -->
 
 Explanation: 4x² + 9y² = 36 gives x²/9 + y²/4 = 1, an ellipse. Option C is a circle (equal coefficients), A has a minus sign so is a hyperbola.
 
-**A685.** C. (−3, 3) and (−3, −1)
+**A745.** C. (−3, 3) and (−3, −1)
 <!-- id: vce-spec12-cn-5 -->
 
 Explanation: The y-term is positive, so the hyperbola opens up and down from centre (−3, 1) with a = 2, giving (−3, 3) and (−3, −1). Option B uses the x direction with b = 5.
 
-**A686.** D. (3, 3) and (−3, −3)
+**A746.** D. (3, 3) and (−3, −3)
 <!-- id: vce-spec12-cn-6 -->
 
 Explanation: Substituting gives 2x² = 18, so x = ±3 and y = x. Option B ignores that y = x.
 
-**A687.** A. (x − 3)² + (y + 1)² = 13
+**A747.** A. (x − 3)² + (y + 1)² = 13
 <!-- id: vce-spec12-cn-7 -->
 
 Explanation: The centre is the midpoint (3, −1) and r² = (distance/2)² = 52/4 = 13. Option B uses the diameter squared.
 
-**A688.** B. 8
+**A748.** B. 8
 <!-- id: vce-spec12-cn-8 -->
 
 Explanation: Dividing by 16 gives x²/4 + y²/16 = 1, so the larger semi-axis is 4 (along y) and the major axis has length 8. Option C is a² rather than 2a.
 
-**A689.** C. (1, −2)
+**A749.** C. (1, −2)
 <!-- id: vce-spec12-cn-9 -->
 
 Explanation: Completing the square gives (x − 1)² + 4(y + 2)² = 4, so the centre is (1, −2). Sign errors give options A and B.
 
-**A690.** D. 0
+**A750.** D. 0
 <!-- id: vce-spec12-cn-10 -->
 
 Explanation: Substituting gives x² + 6x + 10 = 0 with discriminant 36 − 40 < 0, so no intersection. The distance from the origin to the line is 6/√2 ≈ 4.24 > 4.
 
-**A691.** A. y = ±(3/2)x
+**A751.** A. y = ±(3/2)x
 <!-- id: vce-spec12-cn-11 -->
 
 Explanation: For this vertically opening hyperbola, a = 3 (y) and b = 2 (x), and the asymptotes are y = ±(a/b)x = ±(3/2)x. Option B is the gradient for the x-version.
 
-**A692.** B. x ≤ −3 or x ≥ 3
+**A752.** B. x ≤ −3 or x ≥ 3
 <!-- id: vce-spec12-cn-12 -->
 
 Explanation: x²/9 = 1 + y²/16 ≥ 1, so x² ≥ 9, giving x ≤ −3 or x ≥ 3. Option A would be the domain of an ellipse.
 
-**A693.** (x + 4)² + (y − 1)² = 16 + 1 − 8 = 9. [1] Centre (−4, 1), radius 3. [1]
+**A753.** (x + 4)² + (y − 1)² = 16 + 1 − 8 = 9. [1] Centre (−4, 1), radius 3. [1]
 <!-- id: vce-spec12-cn-13 -->
 
 Explanation: First mark: complete the square on both variables. Second mark: centre (−4, 1), radius 3. Forgetting to move the constant 8 gives radius √17.
 
-**A694.** r² = (5 − 2)² + (1 + 3)² = 9 + 16 = 25. [1] Equation: (x − 2)² + (y + 3)² = 25. [1]
+**A754.** r² = (5 − 2)² + (1 + 3)² = 9 + 16 = 25. [1] Equation: (x − 2)² + (y + 3)² = 25. [1]
 <!-- id: vce-spec12-cn-14 -->
 
 Explanation: First mark: r² = 25 from the distance formula. Second mark: the equation. Writing (x + 2)² flips the centre's sign.
 
-**A695.** Substitute: x² + (x + 1)² = 5, so 2x² + 2x − 4 = 0. [1] x² + x − 2 = 0, so x = 1 or x = −2. [1] Points (1, 2) and (−2, −1). [1]
+**A755.** Substitute: x² + (x + 1)² = 5, so 2x² + 2x − 4 = 0. [1] x² + x − 2 = 0, so x = 1 or x = −2. [1] Points (1, 2) and (−2, −1). [1]
 <!-- id: vce-spec12-cn-15 -->
 
 Explanation: One mark for substituting to get the quadratic, one for x = 1 or −2, and one for both points. Giving only x-values without the y-coordinates loses the last mark.
 
-**A696.** Dividing by 36: x²/4 + y²/9 = 1. [1] Intercepts: (±2, 0) and (0, ±3). [1] Domain −2 ≤ x ≤ 2 and range −3 ≤ y ≤ 3. [1]
+**A756.** Dividing by 36: x²/4 + y²/9 = 1. [1] Intercepts: (±2, 0) and (0, ±3). [1] Domain −2 ≤ x ≤ 2 and range −3 ≤ y ≤ 3. [1]
 <!-- id: vce-spec12-cn-16 -->
 
 Explanation: One mark for the standard form, one for all four intercepts, and one for the domain and range. Swapping a and b gives intercepts at (±3, 0) and (0, ±2).
 
-**A697.** Centre (2, −1). [1] a = 3, so vertices (5, −1) and (−1, −1). [1] Asymptotes y + 1 = ±(4/3)(x − 2). [1]
+**A757.** Centre (2, −1). [1] a = 3, so vertices (5, −1) and (−1, −1). [1] Asymptotes y + 1 = ±(4/3)(x − 2). [1]
 <!-- id: vce-spec12-cn-17 -->
 
 Explanation: One mark each for the centre, the two vertices, and both asymptotes. Using 4/3 as the horizontal shift instead of the slope is a common mix-up.
 
-**A698.** 4(x + 1)² − 4 − [(y − 2)² − 4] − 4 = 0, so 4(x + 1)² − (y − 2)² = 4. [1] (x + 1)² − (y − 2)²/4 = 1, a hyperbola. [1] Centre (−1, 2), a = 1, b = 2, asymptotes y − 2 = ±2(x + 1). [1]
+**A758.** 4(x + 1)² − 4 − [(y − 2)² − 4] − 4 = 0, so 4(x + 1)² − (y − 2)² = 4. [1] (x + 1)² − (y − 2)²/4 = 1, a hyperbola. [1] Centre (−1, 2), a = 1, b = 2, asymptotes y − 2 = ±2(x + 1). [1]
 <!-- id: vce-spec12-cn-18 -->
 
 Explanation: One mark for completing the square, one for standard form showing a hyperbola, and one for the centre and asymptotes. Sign errors when factoring −1 out of the y terms are the usual problem.
 
-**A699.** Substitute: x² + (x + k)² = 25, so 2x² + 2kx + k² − 25 = 0. [1] Discriminant: 4k² − 8(k² − 25) = 200 − 4k². [1] Tangent when discriminant = 0: k² = 50. [1] k = ±5√2. [1]
+**A759.** Substitute: x² + (x + k)² = 25, so 2x² + 2kx + k² − 25 = 0. [1] Discriminant: 4k² − 8(k² − 25) = 200 − 4k². [1] Tangent when discriminant = 0: k² = 50. [1] k = ±5√2. [1]
 <!-- id: vce-spec12-cn-19 -->
 
 Explanation: One mark for the substituted quadratic, one for the discriminant 200 − 4k², one for setting it to zero, and one for k = ±5√2. Giving only the positive value loses the last mark.
 
-**A700.** The vertex is 4 units from the centre horizontally, so a = 4. [1] Asymptote gradient b/a = 3/4, so b = 3. [1] Equation: (x − 1)²/16 − (y − 2)²/9 = 1. [1] At x = 9: 64/16 = 4, so (y − 2)²/9 = 3, (y − 2)² = 27, y = 2 ± 3√3. [1]
+**A760.** The vertex is 4 units from the centre horizontally, so a = 4. [1] Asymptote gradient b/a = 3/4, so b = 3. [1] Equation: (x − 1)²/16 − (y − 2)²/9 = 1. [1] At x = 9: 64/16 = 4, so (y − 2)²/9 = 3, (y − 2)² = 27, y = 2 ± 3√3. [1]
 <!-- id: vce-spec12-cn-c1 -->
 
 Explanation: One mark each for a = 4, b = 3, the equation, and y = 2 ± 3√3 at x = 9. Taking b/a = 3/4 as a/b reverses the roles and changes the equation.
 
 #### Parametric equations
 
-**A701.** A. y = (x − 7)/2
+**A761.** A. y = (x − 7)/2
 <!-- id: vce-spec12-pe-1 -->
 
 Explanation: From y = t − 3, t = y + 3, so x = 2y + 7 and y = (x − 7)/2. Option B treats t as x.
 
-**A702.** C. y² = 4x
+**A762.** C. y² = 4x
 <!-- id: vce-spec12-pe-2 -->
 
 Explanation: Since t = y/2, x = y²/4, so y² = 4x. Option A forgets to square the 2.
 
-**A703.** B. x² + y² = 9
+**A763.** B. x² + y² = 9
 <!-- id: vce-spec12-pe-3 -->
 
 Explanation: cos²t + sin²t = 1 gives (x/3)² + (y/3)² = 1, so x² + y² = 9. Option A uses the radius squared incorrectly.
 
-**A704.** D. x²/4 + y²/25 = 1
+**A764.** D. x²/4 + y²/25 = 1
 <!-- id: vce-spec12-pe-4 -->
 
 Explanation: (x/2)² + (y/5)² = cos²t + sin²t = 1. Option A swaps the denominators.
 
-**A705.** A. −1 ≤ y ≤ 3
+**A765.** A. −1 ≤ y ≤ 3
 <!-- id: vce-spec12-pe-5 -->
 
 Explanation: y = (t − 1)² − 1 has minimum −1 at t = 1 and at the endpoints y = 0 (t = 0) and y = 3 (t = 3), so −1 ≤ y ≤ 3. Option B ignores the minimum inside the interval.
 
-**A706.** C. a quarter circle of radius 2 in the first quadrant
+**A766.** C. a quarter circle of radius 2 in the first quadrant
 <!-- id: vce-spec12-pe-6 -->
 
 Explanation: For 0 ≤ t ≤ π/2 both x and y are non-negative, so only the first-quadrant quarter of the circle x² + y² = 4 is traced.
 
-**A707.** D. clockwise starting at (3, 0)
+**A767.** D. clockwise starting at (3, 0)
 <!-- id: vce-spec12-pe-7 -->
 
 Explanation: At t = 0 the particle is at (3, 0), and at t = π/2 it is at (0, −3), so it moves clockwise. The negative sign on y reverses the usual direction.
 
-**A708.** B. 3
+**A768.** B. 3
 <!-- id: vce-spec12-pe-8 -->
 
 Explanation: x = 7 gives t = 3, and y = 9 − 4 = 5 checks. Option C satisfies y = 5 but gives x = 1.
 
-**A709.** C. x = t + 1, y = 3t + 1
+**A769.** C. x = t + 1, y = 3t + 1
 <!-- id: vce-spec12-pe-9 -->
 
 Explanation: With x = t + 1, y = 3t + 1 = 3(x − 1) + 1 = 3x − 2. The others give y = x/3 − 2, y = 3x − 4 and y = 3x + 2.
 
-**A710.** D. centre (1, −3), radius 2
+**A770.** D. centre (1, −3), radius 2
 <!-- id: vce-spec12-pe-10 -->
 
 Explanation: (x − 1)² + (y + 3)² = 4(cos²t + sin²t) = 4, so centre (1, −3) and radius 2. Option B uses r² as the radius.
 
-**A711.** A. t = 1
+**A771.** A. t = 1
 <!-- id: vce-spec12-pe-11 -->
 
 Explanation: 3t = 4 − t² gives t² + 3t − 4 = 0, so (t + 4)(t − 1) = 0. Since t ≥ 0, t = 1 (t = −4 is rejected).
 
-**A712.** B. y = 1/x²
+**A772.** B. y = 1/x²
 <!-- id: vce-spec12-pe-12 -->
 
 Explanation: t = 1/x, so y = 1/x² with x ≠ 0. Option A substitutes t = x instead of t = 1/x.
 
-**A713.** From x = 4 − t, t = 4 − x. [1] y = (4 − x)² + 1. [1]
+**A773.** From x = 4 − t, t = 4 − x. [1] y = (4 − x)² + 1. [1]
 <!-- id: vce-spec12-pe-13 -->
 
 Explanation: First mark: t = 4 − x. Second mark: y = (4 − x)² + 1. Expanding is optional, but sign errors in t = x − 4 are not.
 
-**A714.** cos t = x/3 and sin t = (y − 1)/2, so x²/9 + (y − 1)²/4 = 1. [1] For 0 ≤ t ≤ π, sin t ranges over 0 to 1, so y ranges from 1 to 3. [1] So 1 ≤ y ≤ 3, and the curve is the upper half of the ellipse. [1]
+**A774.** cos t = x/3 and sin t = (y − 1)/2, so x²/9 + (y − 1)²/4 = 1. [1] For 0 ≤ t ≤ π, sin t ranges over 0 to 1, so y ranges from 1 to 3. [1] So 1 ≤ y ≤ 3, and the curve is the upper half of the ellipse. [1]
 <!-- id: vce-spec12-pe-14 -->
 
 Explanation: One mark for the ellipse equation, one for y ranging from 1 to 3 because sin t is non-negative on [0, π], and one for identifying the upper half. Giving the full ellipse ignores the restricted t.
 
-**A715.** x = 2 + 5 cos t, y = −1 + 5 sin t. [1] 0 ≤ t ≤ 2π. [1]
+**A775.** x = 2 + 5 cos t, y = −1 + 5 sin t. [1] 0 ≤ t ≤ 2π. [1]
 <!-- id: vce-spec12-pe-15 -->
 
 Explanation: First mark: x = 2 + 5 cos t, y = −1 + 5 sin t. Second mark: 0 ≤ t ≤ 2π. Swapping sin and cos would start the curve at the wrong point.
 
-**A716.** t = x/2, so y = 4x − x²/4. [1] y = t(8 − t) = 0 gives t = 8 (t = 0 is the start). [1] Position x = 16, so the ball lands at (16, 0). [1]
+**A776.** t = x/2, so y = 4x − x²/4. [1] y = t(8 − t) = 0 gives t = 8 (t = 0 is the start). [1] Position x = 16, so the ball lands at (16, 0). [1]
 <!-- id: vce-spec12-pe-16 -->
 
 Explanation: One mark for y = 4x − x²/4, one for t = 8, and one for landing at (16, 0). Using t = 0 as the landing time misses the second root.
 
-**A717.** x² = t² + 2 + 1/t². [1] y² = t² − 2 + 1/t². [1] Subtracting gives x² − y² = 4, which is a hyperbola (x²/4 − y²/4 = 1). [1]
+**A777.** x² = t² + 2 + 1/t². [1] y² = t² − 2 + 1/t². [1] Subtracting gives x² − y² = 4, which is a hyperbola (x²/4 − y²/4 = 1). [1]
 <!-- id: vce-spec12-pe-17 -->
 
 Explanation: One mark for x², one for y², and one for subtracting to 4 and naming a hyperbola. Calling it an ellipse is the common error when the minus sign is overlooked.
 
-**A718.** t = 0 gives (1, 3) and t = 3 gives (7, 0). [1] t = (x − 1)/2, so y = 3 − (x − 1)/2 = (7 − x)/2. [1] Domain 1 ≤ x ≤ 7. [1]
+**A778.** t = 0 gives (1, 3) and t = 3 gives (7, 0). [1] t = (x − 1)/2, so y = 3 − (x − 1)/2 = (7 − x)/2. [1] Domain 1 ≤ x ≤ 7. [1]
 <!-- id: vce-spec12-pe-18 -->
 
 Explanation: One mark for both endpoints, one for the Cartesian equation, and one for the domain 1 ≤ x ≤ 7. Leaving out the domain describes an infinite line, not a segment.
 
-**A719.** t = x/2, so A's path is y = x²/4. [1] Equal x-coordinates: 2t = 8 − 2t gives t = 2. [1] At t = 2, A has y = 4 and B has y = 4, so they collide. [1] Position (4, 4). [1]
+**A779.** t = x/2, so A's path is y = x²/4. [1] Equal x-coordinates: 2t = 8 − 2t gives t = 2. [1] At t = 2, A has y = 4 and B has y = 4, so they collide. [1] Position (4, 4). [1]
 <!-- id: vce-spec12-pe-19 -->
 
 Explanation: One mark for A's path, one for t = 2 from equal x-coordinates, one for checking the y-coordinates also match, and one for (4, 4). Showing the paths cross without matching times doesn't prove a collision.
 
-**A720.** cos 2t = 1 − 2 sin²t. [1] So y = 1 − 2x². [1] Since −1 ≤ sin t ≤ 1, the domain is −1 ≤ x ≤ 1. [1] At x = 0, y = 1 and at x = ±1, y = −1, so the range is −1 ≤ y ≤ 1. [1]
+**A780.** cos 2t = 1 − 2 sin²t. [1] So y = 1 − 2x². [1] Since −1 ≤ sin t ≤ 1, the domain is −1 ≤ x ≤ 1. [1] At x = 0, y = 1 and at x = ±1, y = −1, so the range is −1 ≤ y ≤ 1. [1]
 <!-- id: vce-spec12-pe-c1 -->
 
 Explanation: One mark for the double angle identity, one for y = 1 − 2x², one for the domain from sin t, and one for the range. Giving the domain as all real x forgets that x = sin t is bounded.
 
 #### Polar coordinates and curves
 
-**A721.** B. (2, 2√3)
+**A781.** B. (2, 2√3)
 <!-- id: vce-spec12-po-1 -->
 
 Explanation: x = 4 cos(π/3) = 2 and y = 4 sin(π/3) = 2√3. Option A swaps cosine and sine.
 
-**A722.** D. (√2, 3π/4)
+**A782.** D. (√2, 3π/4)
 <!-- id: vce-spec12-po-2 -->
 
 Explanation: r = √2 and the point is in the second quadrant, so θ = 3π/4. Option A is the angle for (1, 1).
 
-**A723.** A. (−3, 7π/6)
+**A783.** A. (−3, 7π/6)
 <!-- id: vce-spec12-po-3 -->
 
 Explanation: A negative r reverses direction, which is the same as adding π to the angle: (−3, π/6 + π) = (−3, 7π/6).
 
-**A724.** C. x² + y² = 16
+**A784.** C. x² + y² = 16
 <!-- id: vce-spec12-po-4 -->
 
 Explanation: r² = x² + y², so r = 4 gives x² + y² = 16, a circle of radius 4 centred at the origin.
 
-**A725.** B. y = −√3 x
+**A785.** B. y = −√3 x
 <!-- id: vce-spec12-po-5 -->
 
 Explanation: The gradient is tan(2π/3) = −√3. Option A uses tan(π/3).
 
-**A726.** D. (x − 3)² + y² = 9
+**A786.** D. (x − 3)² + y² = 9
 <!-- id: vce-spec12-po-6 -->
 
 Explanation: Multiply by r: x² + y² = 6x, so (x − 3)² + y² = 9. Option B forgets to halve the diameter.
 
-**A727.** A. centre (0, 2) and radius 2
+**A787.** A. centre (0, 2) and radius 2
 <!-- id: vce-spec12-po-7 -->
 
 Explanation: r² = 4r sin θ gives x² + y² = 4y, so x² + (y − 2)² = 4. The sine form gives a centre on the y-axis.
 
-**A728.** C. 6
+**A788.** C. 6
 <!-- id: vce-spec12-po-8 -->
 
 Explanation: cos θ has maximum 1 at θ = 0, so r = 3(2) = 6.
 
-**A729.** D. π
+**A789.** D. π
 <!-- id: vce-spec12-po-9 -->
 
 Explanation: 1 + cos θ = 0 gives cos θ = −1, so θ = π. At θ = 0, r takes its maximum value 4.
 
-**A730.** B. (−2π, 0)
+**A790.** B. (−2π, 0)
 <!-- id: vce-spec12-po-10 -->
 
 Explanation: r = 2π, x = 2π cos π = −2π, y = 2π sin π = 0. Option D confuses r with the value 2.
 
-**A731.** A. r = 2 sin θ
+**A791.** A. r = 2 sin θ
 <!-- id: vce-spec12-po-11 -->
 
 Explanation: r² = 2r sin θ, so r = 2 sin θ. Option B swaps y and x.
 
-**A732.** C. r = 3/sin θ
+**A792.** C. r = 3/sin θ
 <!-- id: vce-spec12-po-12 -->
 
 Explanation: y = r sin θ = 3 gives r = 3/sin θ. Option D would be the line x = 3.
 
-**A733.** r = √(12 + 4) = 4. [1] The point is in the second quadrant with tan θ = −1/√3, so θ = 5π/6. [1]
+**A793.** r = √(12 + 4) = 4. [1] The point is in the second quadrant with tan θ = −1/√3, so θ = 5π/6. [1]
 <!-- id: vce-spec12-po-13 -->
 
 Explanation: First mark: r = 4. Second mark: θ = 5π/6 in the second quadrant. Giving −π/6 from tan⁻¹ alone puts the point in the wrong quadrant.
 
-**A734.** x = 6 cos(2π/3) = −3. [1] y = 6 sin(2π/3) = 3√3. So (−3, 3√3). [1]
+**A794.** x = 6 cos(2π/3) = −3. [1] y = 6 sin(2π/3) = 3√3. So (−3, 3√3). [1]
 <!-- id: vce-spec12-po-14 -->
 
 Explanation: First mark: x = r cos θ = −3. Second mark: y = r sin θ = 3√3, so the point sits in the second quadrant. Using cos(2π/3) = +½ gives the wrong quadrant and loses the first mark.
 
-**A735.** Multiply by r: r² = −4r cos θ. [1] x² + y² = −4x, so (x + 2)² + y² = 4. [1] Centre (−2, 0), radius 2. [1]
+**A795.** Multiply by r: r² = −4r cos θ. [1] x² + y² = −4x, so (x + 2)² + y² = 4. [1] Centre (−2, 0), radius 2. [1]
 <!-- id: vce-spec12-po-15 -->
 
 Explanation: One mark for multiplying by r, one for converting to x² + y² = −4x and completing the square, and one for centre (−2, 0), radius 2. Getting a centre of (2, 0) is the sign slip.
 
-**A736.** Expanding: x² + y² + 6y = 0. [1] r² + 6r sin θ = 0, so r = −6 sin θ. [1] For r ≥ 0 the maximum is 6, at θ = 3π/2. [1]
+**A796.** Expanding: x² + y² + 6y = 0. [1] r² + 6r sin θ = 0, so r = −6 sin θ. [1] For r ≥ 0 the maximum is 6, at θ = 3π/2. [1]
 <!-- id: vce-spec12-po-16 -->
 
 Explanation: One mark for expanding, one for r = −6 sin θ, and one for the maximum of 6 at θ = 3π/2. Writing r = 6 sin θ gives the circle above the x-axis instead.
 
-**A737.** (a) Maximum r = 6 at θ = 0. [1] (b) 1 + cos θ = 0 gives θ = π. [1] (c) At θ = π/2, r = 3, so the point is (3 cos(π/2), 3 sin(π/2)) = (0, 3). [1]
+**A797.** (a) Maximum r = 6 at θ = 0. [1] (b) 1 + cos θ = 0 gives θ = π. [1] (c) At θ = π/2, r = 3, so the point is (3 cos(π/2), 3 sin(π/2)) = (0, 3). [1]
 <!-- id: vce-spec12-po-17 -->
 
 Explanation: One mark per part: r = 6 at θ = 0, r = 0 at θ = π, and (0, 3) at θ = π/2. Using degrees in the conversion causes errors in part (c).
 
-**A738.** 6 = a(3π), so a = 2/π. [1] When θ = π, r = (2/π)π = 2. [1] Cartesian: (2 cos π, 2 sin π) = (−2, 0). [1]
+**A798.** 6 = a(3π), so a = 2/π. [1] When θ = π, r = (2/π)π = 2. [1] Cartesian: (2 cos π, 2 sin π) = (−2, 0). [1]
 <!-- id: vce-spec12-po-18 -->
 
 Explanation: One mark each for a = 2/π, r = 2 at θ = π, and Cartesian (−2, 0). Taking a = 2π inverts the relationship.
 
-**A739.** Equate: 4 cos θ = 2. [1] cos θ = 1/2. [1] θ = ±π/3, giving polar points (2, π/3) and (2, −π/3). [1] Cartesian: (1, √3) and (1, −√3). [1]
+**A799.** Equate: 4 cos θ = 2. [1] cos θ = 1/2. [1] θ = ±π/3, giving polar points (2, π/3) and (2, −π/3). [1] Cartesian: (1, √3) and (1, −√3). [1]
 <!-- id: vce-spec12-po-19 -->
 
 Explanation: One mark for equating, one for cos θ = ½, one for both polar points, and one for both Cartesian points. Giving only θ = π/3 misses the second intersection.
 
-**A740.** Multiply by r: r² = 6r cos θ + 8r sin θ. [1] x² + y² = 6x + 8y. [1] x² − 6x + y² − 8y = 0, so (x − 3)² + (y − 4)² = 25. [1] Centre (3, 4), radius 5. [1]
+**A800.** Multiply by r: r² = 6r cos θ + 8r sin θ. [1] x² + y² = 6x + 8y. [1] x² − 6x + y² − 8y = 0, so (x − 3)² + (y − 4)² = 25. [1] Centre (3, 4), radius 5. [1]
 <!-- id: vce-spec12-po-c1 -->
 
 Explanation: One mark each for multiplying by r, converting to Cartesian, completing the square, and stating centre (3, 4) and radius 5. Dividing by r instead of multiplying gives the wrong equation.
@@ -4236,204 +4660,204 @@ Explanation: One mark each for multiplying by r, converting to Cartesian, comple
 
 #### Simulation and random sampling
 
-**A741.** C. sample statistic
+**A801.** C. sample statistic
 <!-- id: vce-spec12-sr-1 -->
 
 Explanation: A value calculated from a sample is a statistic. The matching parameter would be the mean sleep time of all 1200 students.
 
-**A742.** A. systematic sampling
+**A802.** A. systematic sampling
 <!-- id: vce-spec12-sr-2 -->
 
 Explanation: Selecting at a fixed interval from a random start is systematic sampling. In a simple random sample every subset is equally likely, which is not true here.
 
-**A743.** D. 30
+**A803.** D. 30
 <!-- id: vce-spec12-sr-3 -->
 
 Explanation: Year 12 is 600/1000 of the school, and 0.6 × 50 = 30. Option B takes equal numbers from each year.
 
-**A744.** B. gym users exercise more than typical residents, so the sample is unrepresentative
+**A804.** B. gym users exercise more than typical residents, so the sample is unrepresentative
 <!-- id: vce-spec12-sr-4 -->
 
 Explanation: The selection of gym-goers excludes people who do not exercise, so results overestimate. Nothing in the description concerns sample size, non-response or wording.
 
-**A745.** C. 1, 2 = event occurs
+**A805.** C. 1, 2 = event occurs
 <!-- id: vce-spec12-sr-5 -->
 
 Explanation: Two of the six equally likely faces give 2/6 = 1/3. Option B gives probability 1/2.
 
-**A746.** D. 3 to 9 = scores
+**A806.** D. 3 to 9 = scores
 <!-- id: vce-spec12-sr-6 -->
 
 Explanation: Seven of the ten digits are needed: 3, 4, 5, 6, 7, 8, 9 is seven digits. Option A uses eight digits (80%), and option B uses six (60%).
 
-**A747.** A. gets closer to the true probability
+**A807.** A. gets closer to the true probability
 <!-- id: vce-spec12-sr-7 -->
 
 Explanation: More trials reduce random variation, so the estimate tends to lie closer to the true probability, though it need not equal it exactly.
 
-**A748.** B. 0.27
+**A808.** B. 0.27
 <!-- id: vce-spec12-sr-8 -->
 
 Explanation: Relative frequency = 54/200 = 0.27. Option A divides by 100 instead of 200.
 
-**A749.** C. The mean height of all 600 students
+**A809.** C. The mean height of all 600 students
 <!-- id: vce-spec12-sr-9 -->
 
 Explanation: A parameter describes the whole population (all 600 students). The other options are calculated from samples, so they are statistics.
 
-**A750.** D. 0.35
+**A810.** D. 0.35
 <!-- id: vce-spec12-sr-10 -->
 
 Explanation: Total successes = 35 out of 100 trials, so 0.35. Option A is the mean number of successes per run, not a probability.
 
-**A751.** A. Number the students 1 to 80 and use a random number generator to select 5 different numbers
+**A811.** A. Number the students 1 to 80 and use a random number generator to select 5 different numbers
 <!-- id: vce-spec12-sr-11 -->
 
 Explanation: In a simple random sample every subset of 5 is equally likely, as with random number selection. Every 16th name is systematic, and the other two are not random.
 
-**A752.** B. 0.508, because it is based on many more trials
+**A812.** B. 0.508, because it is based on many more trials
 <!-- id: vce-spec12-sr-12 -->
 
 Explanation: More trials give a more reliable relative frequency. Averaging the proportions equally (C) ignores that the second sample is 100 times bigger.
 
-**A753.** The mean of all 8000 residents (unknown) is the parameter, and 34 minutes is the statistic. [1] The statistic is calculated from the sample and is used to estimate the parameter. [1]
+**A813.** The mean of all 8000 residents (unknown) is the parameter, and 34 minutes is the statistic. [1] The statistic is calculated from the sample and is used to estimate the parameter. [1]
 <!-- id: vce-spec12-sr-13 -->
 
 Explanation: First mark: correctly label the population mean as the parameter and 34 minutes as the statistic. Second mark: the statistic estimates the parameter. Swapping the two terms loses both marks.
 
-**A754.** The sampling fraction is 60/600 = 1/10. [1] Year 10: 24, Year 11: 18, Year 12: 18. [1]
+**A814.** The sampling fraction is 60/600 = 1/10. [1] Year 10: 24, Year 11: 18, Year 12: 18. [1]
 <!-- id: vce-spec12-sr-14 -->
 
 Explanation: First mark: the sampling fraction 1/10. Second mark: 24, 18 and 18. Splitting the 60 equally (20 each) ignores the different year sizes.
 
-**A755.** Let digits 0 to 7 represent germination and 8, 9 represent failure. [1] Generate 5 digits per trial, count trials with exactly 4 germinating, and divide by the total number of trials. [1]
+**A815.** Let digits 0 to 7 represent germination and 8, 9 represent failure. [1] Generate 5 digits per trial, count trials with exactly 4 germinating, and divide by the total number of trials. [1]
 <!-- id: vce-spec12-sr-15 -->
 
 Explanation: First mark: assign 8 of the 10 digits to germination. Second mark: describe a trial of 5 digits, counting and dividing by the number of trials. Assigning 0–8 gives a probability of 0.9.
 
-**A756.** Sum = 30. [1] Mean = 30/10 = 3 boxes. [1] Runs with 2 or fewer boxes: 2, 1, 1, 2, 1, which is 5 of 10, so 0.5. [1]
+**A816.** Sum = 30. [1] Mean = 30/10 = 3 boxes. [1] Runs with 2 or fewer boxes: 2, 1, 1, 2, 1, which is 5 of 10, so 0.5. [1]
 <!-- id: vce-spec12-sr-16 -->
 
 Explanation: One mark for the sum 30, one for the mean of 3, and one for 5 of 10 runs giving 0.5. Counting only runs equal to 2 misses the runs of 1.
 
-**A757.** Selection bias (a self-selected, voluntary response sample). [1] Callers are those with strong opinions or who listen to the station, so they do not represent all residents. [1] Use a simple random sample of residents from the electoral roll (or a stratified sample). [1]
+**A817.** Selection bias (a self-selected, voluntary response sample). [1] Callers are those with strong opinions or who listen to the station, so they do not represent all residents. [1] Use a simple random sample of residents from the electoral roll (or a stratified sample). [1]
 <!-- id: vce-spec12-sr-17 -->
 
 Explanation: One mark for naming selection or self-selection bias, one for explaining why callers aren't representative, and one for a random sampling method. Suggesting more callers doesn't remove the bias.
 
-**A758.** The 2000-trial simulation is closer: |0.317 − 0.333| ≈ 0.016 compared with |0.36 − 0.333| ≈ 0.027. [1] More trials reduce random variation, so the estimate tends to be closer to the true probability. [1] This is a tendency only; a small simulation can happen to be close and a large one can still deviate. [1]
+**A818.** The 2000-trial simulation is closer: |0.317 − 0.333| ≈ 0.016 compared with |0.36 − 0.333| ≈ 0.027. [1] More trials reduce random variation, so the estimate tends to be closer to the true probability. [1] This is a tendency only; a small simulation can happen to be close and a large one can still deviate. [1]
 <!-- id: vce-spec12-sr-18 -->
 
 Explanation: One mark for showing the larger simulation is closer, one for more trials reducing variation, and one for noting this is a tendency, not a guarantee. Saying the 2000-trial result is exact overstates it.
 
-**A759.** Let digit 1 represent a correct guess and 2, 3, 4 incorrect. [1] Generate 5 digits per trial and count the 1s. [1] Trials with at least 2 correct: 2, 3, 2, which is 3 trials. [1] Estimate 3/10 = 0.3. [1]
+**A819.** Let digit 1 represent a correct guess and 2, 3, 4 incorrect. [1] Generate 5 digits per trial and count the 1s. [1] Trials with at least 2 correct: 2, 3, 2, which is 3 trials. [1] Estimate 3/10 = 0.3. [1]
 <!-- id: vce-spec12-sr-19 -->
 
 Explanation: One mark each for the digit assignment, the trial design, counting 3 trials with at least 2 correct, and 0.3. Counting trials with exactly 2 correct misses the trial with 3.
 
-**A760.** Sum = 36. [1] Mean = 36/8 = 4.5 boxes. [1] More than 4 boxes in the runs 5, 7, 6, which is 3 of 8, so 0.375. [1] Run many more trials, since 8 is small and the estimates vary a lot. [1]
+**A820.** Sum = 36. [1] Mean = 36/8 = 4.5 boxes. [1] More than 4 boxes in the runs 5, 7, 6, which is 3 of 8, so 0.375. [1] Run many more trials, since 8 is small and the estimates vary a lot. [1]
 <!-- id: vce-spec12-sr-c1 -->
 
 Explanation: One mark each for the sum 36, the mean 4.5, the probability 0.375, and suggesting more trials. Counting runs of 4 or more instead of more than 4 gives the wrong probability.
 
 #### Distribution of sample means
 
-**A761.** A. 2
+**A821.** A. 2
 <!-- id: vce-spec12-sm-1 -->
 
 Explanation: sd(x̄) = σ/√n = 12/√36 = 12/6 = 2. The value 6 is √n, not the standard deviation, and 12 ignores the sample size.
 
-**A762.** B. 80
+**A822.** B. 80
 <!-- id: vce-spec12-sm-2 -->
 
 Explanation: E(x̄) = μ = 80, regardless of the sample size. Option C is the standard deviation 15/5.
 
-**A763.** C. is halved
+**A823.** C. is halved
 <!-- id: vce-spec12-sm-3 -->
 
 Explanation: sd(x̄) = σ/√n, so multiplying n by 4 divides sd by √4 = 2. Option A forgets the square root.
 
-**A764.** D. 1.5
+**A824.** D. 1.5
 <!-- id: vce-spec12-sm-4 -->
 
 Explanation: n has been multiplied by 4, so sd is halved: 1.5. Option A divides by 4 instead of 2.
 
-**A765.** B. 0.95
+**A825.** B. 0.95
 <!-- id: vce-spec12-sm-5 -->
 
 Explanation: sd(x̄) = 20/10 = 2, and 96 and 104 are 2 standard deviations either side of 100, so about 0.95.
 
-**A766.** C. 0.025
+**A826.** C. 0.025
 <!-- id: vce-spec12-sm-6 -->
 
 Explanation: sd(x̄) = 2 and 54 is 2 sd above the mean. Using the 95% rule, the upper tail is 0.025. Option A forgets the symmetric split of the two tails.
 
-**A767.** D. normal with mean μ and standard deviation σ/√n
+**A827.** D. normal with mean μ and standard deviation σ/√n
 <!-- id: vce-spec12-sm-7 -->
 
 Explanation: By the central limit theorem, for large n the sample mean is approximately normal with mean μ and sd σ/√n, whatever the population shape.
 
-**A768.** A. mean 60 and standard deviation 2
+**A828.** A. mean 60 and standard deviation 2
 <!-- id: vce-spec12-sm-8 -->
 
 Explanation: The mean is μ = 60 and sd = 6/√9 = 2. Option B ignores the sample size.
 
-**A769.** C. 0.84
+**A829.** C. 0.84
 <!-- id: vce-spec12-sm-9 -->
 
 Explanation: sd(x̄) = 3, so 117 is 1 sd below the mean and P = 0.5 + 0.34 = 0.84. Option A forgets the half above the mean.
 
-**A770.** D. 0.79
+**A830.** D. 0.79
 <!-- id: vce-spec12-sm-10 -->
 
 Explanation: σ/√n = 5/√40 ≈ 0.79. Option A is the population sd, and option B divides by n instead of √n.
 
-**A771.** A. 144
+**A831.** A. 144
 <!-- id: vce-spec12-sm-11 -->
 
 Explanation: sd(x̄) = 24/√n = 2 gives √n = 12, so n = 144. The option 12 is √n, not n.
 
-**A772.** B. 0.16
+**A832.** B. 0.16
 <!-- id: vce-spec12-sm-12 -->
 
 Explanation: sd(x̄) = 4, so 496 is 1 sd below the mean, and P = (1 − 0.68)/2 = 0.16. Option A is both tails.
 
-**A773.** E(x̄) = μ = 45. [1] sd(x̄) = 16/√64 = 2. [1]
+**A833.** E(x̄) = μ = 45. [1] sd(x̄) = 16/√64 = 2. [1]
 <!-- id: vce-spec12-sm-13 -->
 
 Explanation: First mark: E(x̄) = 45. Second mark: sd(x̄) = 16/√64 = 2. Dividing by 64 instead of √64 gives 0.25.
 
-**A774.** n = 16: 30/4 = 7.5; n = 64: 30/8 = 3.75. [1] The standard deviation of the sample mean is halved. [1]
+**A834.** n = 16: 30/4 = 7.5; n = 64: 30/8 = 3.75. [1] The standard deviation of the sample mean is halved. [1]
 <!-- id: vce-spec12-sm-14 -->
 
 Explanation: First mark: both standard deviations, 7.5 and 3.75. Second mark: quadrupling n halves sd(x̄). Saying it quarters the spread forgets the square root.
 
-**A775.** sd(x̄) = 12/6 = 2. [1] 71 and 79 are 2 standard deviations either side of 75. [1] Probability ≈ 0.95. [1]
+**A835.** sd(x̄) = 12/6 = 2. [1] 71 and 79 are 2 standard deviations either side of 75. [1] Probability ≈ 0.95. [1]
 <!-- id: vce-spec12-sm-15 -->
 
 Explanation: One mark for sd(x̄) = 2, one for recognising ±2 standard deviations, and one for about 0.95. Using the population sd of 12 instead gives about 0.26.
 
-**A776.** x̄ is normal with mean 30. [1] sd(x̄) = 6/3 = 2. [1] 34 is 2 sd above the mean, so P ≈ 0.025. [1]
+**A836.** x̄ is normal with mean 30. [1] sd(x̄) = 6/3 = 2. [1] 34 is 2 sd above the mean, so P ≈ 0.025. [1]
 <!-- id: vce-spec12-sm-16 -->
 
 Explanation: One mark for x̄ being normal with mean 30, one for sd(x̄) = 2, and one for P ≈ 0.025. Giving 0.05 uses both tails instead of one.
 
-**A777.** sd(x̄) = 1.5/10 = 0.15. [1] 3.5 = 3.2 + 2(0.15), so P ≈ 0.025. [1] The sample size is large, so x̄ is approximately normal even though the population is skewed. [1]
+**A837.** sd(x̄) = 1.5/10 = 0.15. [1] 3.5 = 3.2 + 2(0.15), so P ≈ 0.025. [1] The sample size is large, so x̄ is approximately normal even though the population is skewed. [1]
 <!-- id: vce-spec12-sm-17 -->
 
 Explanation: One mark for sd(x̄) = 0.15, one for P ≈ 0.025, and one for the large sample justifying normality despite skew. Saying the population is normal misreads the question.
 
-**A778.** σ/√n = 20/5 = 4, consistent. [1] For n = 100: 20/10 = 2. [1] Both distributions of sample means are centred at the population mean μ. [1]
+**A838.** σ/√n = 20/5 = 4, consistent. [1] For n = 100: 20/10 = 2. [1] Both distributions of sample means are centred at the population mean μ. [1]
 <!-- id: vce-spec12-sm-18 -->
 
 Explanation: One mark for showing 20/5 = 4 matches, one for predicting 2 for n = 100, and one for both being centred at μ. Predicting 1 (dividing by 100 instead of √100) is the usual error.
 
-**A779.** About 95% lies within 2 standard deviations of the mean. [1] So 2 sd(x̄) = 1, giving sd(x̄) = 0.5. [1] 10/√n = 0.5, so √n = 20. [1] n = 400. [1]
+**A839.** About 95% lies within 2 standard deviations of the mean. [1] So 2 sd(x̄) = 1, giving sd(x̄) = 0.5. [1] 10/√n = 0.5, so √n = 20. [1] n = 400. [1]
 <!-- id: vce-spec12-sm-19 -->
 
 Explanation: One mark each: about 95% within 2 sd, 2 sd(x̄) = 1, 10/√n = 0.5, and n = 400. Setting sd(x̄) = 1 instead gives n = 100.
 
-**A780.** sd(x̄) = 6/6 = 1. [1] 9 is 1 sd below the mean and 13 is 3 sd above, so z-values −1 and 3. [1] P(−1 < z < 0) = 0.34 and P(0 < z < 3) = 0.997/2 = 0.4985. [1] Total ≈ 0.8385, about 0.84. [1]
+**A840.** sd(x̄) = 6/6 = 1. [1] 9 is 1 sd below the mean and 13 is 3 sd above, so z-values −1 and 3. [1] P(−1 < z < 0) = 0.34 and P(0 < z < 3) = 0.997/2 = 0.4985. [1] Total ≈ 0.8385, about 0.84. [1]
 <!-- id: vce-spec12-sm-c1 -->
 
 Explanation: One mark each for sd(x̄) = 1, the z-values −1 and 3, the two half-probabilities 0.34 and 0.4985, and the total of about 0.84. Treating the interval as symmetric is the common error.
@@ -4442,59 +4866,59 @@ Explanation: One mark each for sd(x̄) = 1, the z-values −1 and 3, the two hal
 
 #### Challenge set
 
-**A781.** B. p ∧ ¬q
+**A841.** B. p ∧ ¬q
 <!-- id: vce-spec12-challenge-1 -->
 
 Explanation: p ⇒ q is equivalent to ¬p ∨ q, so by De Morgan its negation is p ∧ ¬q. The tempting ¬p ∨ q is the implication itself, not its negation.
 
-**A782.** D. If x and y are both rational, then x + y is rational.
+**A842.** D. If x and y are both rational, then x + y is rational.
 <!-- id: vce-spec12-challenge-2 -->
 
 Explanation: The contrapositive of P ⇒ Q is ¬Q ⇒ ¬P. Here ¬Q is "x and y are both rational" and ¬P is "x + y is rational", and this is easy to prove because rationals are closed under addition. The first option is not even true (√2 + (−√2) = 0).
 
-**A783.** The terms are 6, 6 + 2d and 6 + 6d, so (6 + 2d)² = 6(6 + 6d). [1] Expanding: 36 + 24d + 4d² = 36 + 36d, so 4d² − 12d = 0 and 4d(d − 3) = 0. [1] Since d ≠ 0, d = 3, giving terms 6, 12, 24 and common ratio 2. [1]
+**A843.** The terms are 6, 6 + 2d and 6 + 6d, so (6 + 2d)² = 6(6 + 6d). [1] Expanding: 36 + 24d + 4d² = 36 + 36d, so 4d² − 12d = 0 and 4d(d − 3) = 0. [1] Since d ≠ 0, d = 3, giving terms 6, 12, 24 and common ratio 2. [1]
 <!-- id: vce-spec12-challenge-3 -->
 
 Explanation: One mark for the geometric condition (6 + 2d)² = 6(6 + 6d), one for reducing to 4d(d − 3) = 0, and one for d = 3 with ratio 2. Keeping d = 0 ignores the 'non-zero' condition.
 
-**A784.** A. −5376
+**A844.** A. −5376
 <!-- id: vce-spec12-challenge-4 -->
 
 Explanation: The general term is C(9, k)(2x)⁹⁻ᵏ(−1/x)ᵏ, which has power x⁹⁻²ᵏ. For x³, k = 3, giving C(9, 3) × 2⁶ × (−1)³ = 84 × 64 × (−1) = −5376. Forgetting the (−1)³ gives the tempting 5376.
 
-**A785.** A has no inverse when det A = k(k + 1) − 6 = 0. [1] Then k² + k − 6 = (k + 3)(k − 2) = 0, so k = 2 or k = −3. [1] When k = 1, A = [1 2; 3 2] and det A = 2 − 6 = −4, so A⁻¹ = (1/−4)[2 −2; −3 1] = [−1/2 1/2; 3/4 −1/4]. [1]
+**A845.** A has no inverse when det A = k(k + 1) − 6 = 0. [1] Then k² + k − 6 = (k + 3)(k − 2) = 0, so k = 2 or k = −3. [1] When k = 1, A = [1 2; 3 2] and det A = 2 − 6 = −4, so A⁻¹ = (1/−4)[2 −2; −3 1] = [−1/2 1/2; 3/4 −1/4]. [1]
 <!-- id: vce-spec12-challenge-5 -->
 
 Explanation: One mark for setting det A = 0, one for k = 2 or −3, and one for A⁻¹ at k = 1. Forgetting to divide by the negative determinant gives every entry the wrong sign.
 
-**A786.** C. −24/25
+**A846.** C. −24/25
 <!-- id: vce-spec12-challenge-6 -->
 
 Explanation: θ is in the second quadrant, so cos θ = −4/5. Then sin 2θ = 2 sin θ cos θ = 2 × (3/5) × (−4/5) = −24/25. Taking cos θ = +4/5 gives the tempting 24/25.
 
-**A787.** B. −½i + ½j
+**A847.** B. −½i + ½j
 <!-- id: vce-spec12-challenge-7 -->
 
 Explanation: a · b = 6 − 8 = −2 and |b|² = 8, so the resolute is (−2/8)(2i − 2j) = −¼(2i − 2j) = −½i + ½j. The first option has the wrong sign: a · b is negative.
 
-**A788.** D. 16 + 16√3 i
+**A848.** D. 16 + 16√3 i
 <!-- id: vce-spec12-challenge-8 -->
 
 Explanation: z = 2 cis(−π/3), so z⁵ = 32 cis(−5π/3) = 32 cis(π/3) = 32(1/2 + (√3/2)i) = 16 + 16√3 i. Using Arg z = +π/3 gives the conjugate, 16 − 16√3 i.
 
-**A789.** C. (−1, 1) and (5, 1)
+**A849.** C. (−1, 1) and (5, 1)
 <!-- id: vce-spec12-challenge-9 -->
 
 Explanation: Completing the square: 4(x − 2)² − 9(y − 1)² = 36, so (x − 2)²/9 − (y − 1)²/4 = 1. The centre is (2, 1) and a = 3 along the x direction, so the vertices are (2 ± 3, 1) = (−1, 1) and (5, 1). The first option uses b = 2 in the vertical direction.
 
-**A790.** A. 64
+**A850.** A. 64
 <!-- id: vce-spec12-challenge-10 -->
 
 Explanation: The standard deviation of the sample mean is 12/√n ≤ 1.5, so √n ≥ 8 and n ≥ 64. Answering 8 forgets that it is √n that must be at least 8.
 
 ### Exam-style questions (mixed topics)
 
-**A791.** Complex numbers: arithmetic, polar form and a cubic
+**A851.** Complex numbers: arithmetic, polar form and a cubic
 <!-- id: vce-spec12-x1 -->
 *Multi-part question · 10 marks*
 
@@ -4543,7 +4967,7 @@ Common mistake: Giving only the two non-real roots. A cubic has three roots, and
 
 Topic: Solving equations over C (vce-spec12-solving-equations-over-c)
 
-**A792.** A rhombus and its diagonals
+**A852.** A rhombus and its diagonals
 <!-- id: vce-spec12-x2 -->
 *Multi-part question · 10 marks*
 
@@ -4592,7 +5016,7 @@ Common mistake: Leaving out the factor \(\dfrac{1}{2}\) when using the diagonals
 
 Topic: Vector geometry and proof (vce-spec12-vector-geometry-and-proof)
 
-**A793.** Logic, contrapositive and induction
+**A853.** Logic, contrapositive and induction
 <!-- id: vce-spec12-x3 -->
 *Multi-part question · 10 marks*
 
@@ -4641,7 +5065,7 @@ Common mistake: Adding \(k(k+1)\) instead of the \((k+1)\)th term \((k+1)(k+2)\)
 
 Topic: Mathematical induction (vce-spec12-mathematical-induction)
 
-**A794.** A fish farm, a committee and divisibility
+**A854.** A fish farm, a committee and divisibility
 <!-- id: vce-spec12-x4 -->
 *Multi-part question · 10 marks*
 
@@ -4690,7 +5114,7 @@ Common mistake: Using \(4 \times 6 = 24\) for the pair instead of the lowest com
 
 Topic: Pigeonhole principle and inclusion–exclusion (vce-spec12-pigeonhole-and-inclusion-exclusion)
 
-**A795.** Challenge: a composite transformation and an ellipse
+**A855.** Challenge: a composite transformation and an ellipse
 <!-- id: vce-spec12-cx1 -->
 *Multi-part question · 11 marks*
 
@@ -4740,7 +5164,7 @@ Common mistake: Saying orientation is preserved because the area scale factor is
 
 Topic: Linear transformations of the plane (vce-spec12-linear-transformations-of-the-plane)
 
-**A796.** Challenge: a ship's voyage, bearings and a radar circle
+**A856.** Challenge: a ship's voyage, bearings and a radar circle
 <!-- id: vce-spec12-cx2 -->
 *Multi-part question · 10 marks*
 
@@ -4795,528 +5219,528 @@ Topic: Polar coordinates and curves (vce-spec12-polar-coordinates-and-curves)
 
 #### Statements, quantifiers and counterexamples
 
-**A797.** A. If n² is even, then n is even.
+**A857.** A. If n² is even, then n is even.
 <!-- id: specialist-1-1-1 -->
 
 Explanation: The converse of P ⇒ Q is Q ⇒ P, so the hypothesis and conclusion swap places.
 
-**A798.** B. If x² ≤ 4, then x ≤ 2.
+**A858.** B. If x² ≤ 4, then x ≤ 2.
 <!-- id: specialist-1-1-2 -->
 
 Explanation: The contrapositive of P ⇒ Q is ¬Q ⇒ ¬P; the negation of x² > 4 is x² ≤ 4 and the negation of x > 2 is x ≤ 2.
 
-**A799.** C. It rains and the match is not cancelled.
+**A859.** C. It rains and the match is not cancelled.
 <!-- id: specialist-1-1-3 -->
 
 Explanation: ¬(P ⇒ Q) is equivalent to P ∧ ¬Q: the implication fails only when the hypothesis holds and the conclusion does not.
 
-**A800.** Converse: 'If a triangle is isosceles, then it is equilateral', which is false (e.g. sides 5, 5, 8). Contrapositive: 'If a triangle is not isosceles, then it is not equilateral', which is true.
+**A860.** Converse: 'If a triangle is isosceles, then it is equilateral', which is false (e.g. sides 5, 5, 8). Contrapositive: 'If a triangle is not isosceles, then it is not equilateral', which is true.
 <!-- id: specialist-1-1-4 -->
 
 Explanation: The contrapositive always has the same truth value as the original statement, which is true. The converse needs its own check.
 
-**A801.** D. ∃x ∈ R such that x² < 0
+**A861.** D. ∃x ∈ R such that x² < 0
 <!-- id: specialist-1-1-5 -->
 
 Explanation: Negating swaps ∀ for ∃ and negates the predicate; the negation of x² ≥ 0 is x² < 0.
 
-**A802.** A. ∀n ∈ N, n² ≠ 2n
+**A862.** A. ∀n ∈ N, n² ≠ 2n
 <!-- id: specialist-1-1-6 -->
 
 Explanation: The negation of 'there exists n with property P' is 'for every n, P fails'.
 
-**A803.** B. p = 2
+**A863.** B. p = 2
 <!-- id: specialist-1-1-7 -->
 
 Explanation: 2 is prime and even. 9 and 1 are not prime, and 3 is an odd prime, so it agrees with the claim.
 
-**A804.** Take a = 3, b = 4: √(9 + 16) = 5, but a + b = 7, and 5 ≠ 7.
+**A864.** Take a = 3, b = 4: √(9 + 16) = 5, but a + b = 7, and 5 ≠ 7.
 <!-- id: specialist-1-1-8 -->
 
 Explanation: Any pair with a and b both non-zero works. Show both sides with numbers to earn the mark.
 
-**A805.** C. n = 40
+**A865.** C. n = 40
 <!-- id: specialist-1-1-9 -->
 
 Explanation: At n = 40 the expression is 1600 + 40 + 41 = 1681 = 41², which is composite. n = 1, 10 and 20 give the primes 43, 151 and 461.
 
-**A806.** D. ∀x ∈ R ∃y ∈ R such that y > x
+**A866.** D. ∀x ∈ R ∃y ∈ R such that y > x
 <!-- id: specialist-1-1-10 -->
 
 Explanation: For any x, choose y = x + 1. The second option would need a largest real number, x = 0.5 gives 0.25 < 0.5, and no real number squares to −1.
 
-**A807.** A. True
+**A867.** A. True
 <!-- id: specialist-1-1-11 -->
 
 Explanation: An implication is false only when P is true and Q is false. In every other case, including a false hypothesis, it is true.
 
-**A808.** Take n = 3: 2³ = 8 and 3² = 9, and 8 < 9, so the statement is false. (n = 2 or n = 4 also work, since equality holds there.)
+**A868.** Take n = 3: 2³ = 8 and 3² = 9, and 8 < 9, so the statement is false. (n = 2 or n = 4 also work, since equality holds there.)
 <!-- id: specialist-1-1-12 -->
 
 Explanation: One explicit counterexample with both sides evaluated is enough to disprove a universal statement.
 
-**A809.** B. P ⇒ Q and ¬Q ⇒ ¬P
+**A869.** B. P ⇒ Q and ¬Q ⇒ ¬P
 <!-- id: specialist-1-1-13 -->
 
 Explanation: A statement and its contrapositive always have the same truth value. The converse and the inverse are not equivalent to it, and P ∧ ¬Q is its negation.
 
-**A810.** C. It is false; x = −3 is a counterexample.
+**A870.** C. It is false; x = −3 is a counterexample.
 <!-- id: specialist-1-1-14 -->
 
 Explanation: A counterexample must make the hypothesis true and the conclusion false. x = −3 gives x² = 9 but x ≠ 3, while x = 0 and x = 9 do not satisfy x² = 9.
 
-**A811.** D. The statement and its contrapositive are true; the converse is false.
+**A871.** D. The statement and its contrapositive are true; the converse is false.
 <!-- id: specialist-1-1-15 -->
 
 Explanation: Every square is a rectangle, so the statement and its contrapositive hold. A 2 × 5 rectangle is not a square, so the converse fails.
 
-**A812.** Negation: '∀x ∈ R, x² + 1 ≠ 0'. The negation is true, because x² ≥ 0 gives x² + 1 ≥ 1 > 0 for every real x.
+**A872.** Negation: '∀x ∈ R, x² + 1 ≠ 0'. The negation is true, because x² ≥ 0 gives x² + 1 ≥ 1 > 0 for every real x.
 <!-- id: specialist-1-1-16 -->
 
 Explanation: Swap ∃ for ∀ and negate the equation. Justify why no real solution exists.
 
-**A813.** A. If n is divisible by 6, then n is even.
+**A873.** A. If n is divisible by 6, then n is even.
 <!-- id: specialist-1-1-17 -->
 
 Explanation: 'Q is necessary for P' means P ⇒ Q: whenever n is divisible by 6, n must be even.
 
-**A814.** B. n is odd ⇔ n² is odd
+**A874.** B. n is odd ⇔ n² is odd
 <!-- id: specialist-1-1-18 -->
 
 Explanation: An odd n gives an odd n², and an even n gives an even n². The others fail at n = −3, n = 2 and n = 2 respectively.
 
-**A815.** C. At least one student in the class did not pass the SAC.
+**A875.** C. At least one student in the class did not pass the SAC.
 <!-- id: specialist-1-1-19 -->
 
 Explanation: The negation of 'for all, P' is 'there exists one for which P fails', which is at least one student not passing.
 
-**A816.** False. Counterexample: a = −3, b = 1. Here a < b, but a² = 9 > 1 = b².
+**A876.** False. Counterexample: a = −3, b = 1. Here a < b, but a² = 9 > 1 = b².
 <!-- id: specialist-1-1-20 -->
 
 Explanation: The claim holds only for non-negative a and b. A negative a with a large magnitude breaks it.
 
-**A817.** D. ∃x ∈ Z such that ∀y ∈ Z, x + y ≠ 0
+**A877.** D. ∃x ∈ Z such that ∀y ∈ Z, x + y ≠ 0
 <!-- id: specialist-1-1-21 -->
 
 Explanation: Each quantifier flips (∀ becomes ∃ and ∃ becomes ∀) while the order stays the same, and the predicate is negated.
 
-**A818.** A. x = 0.5
+**A878.** A. x = 0.5
 <!-- id: specialist-1-1-22 -->
 
 Explanation: x = 0.5 > 0 but x³ = 0.125 < 0.5. x = −0.5 does not satisfy the hypothesis, and x = 2 and x = 3 satisfy the claim.
 
-**A819.** B. If n is not a multiple of 4, then n is not a multiple of 2.
+**A879.** B. If n is not a multiple of 4, then n is not a multiple of 2.
 <!-- id: specialist-1-1-23 -->
 
 Explanation: The inverse fails for n = 2, which is not a multiple of 4 but is a multiple of 2. The other three statements are always true.
 
-**A820.** The first is true: for any x, take y = x + 1. The second is false: it says some y is greater than every real number, but taking x = y gives x < y false.
+**A880.** The first is true: for any x, take y = x + 1. The second is false: it says some y is greater than every real number, but taking x = y gives x < y false.
 <!-- id: specialist-1-1-24 -->
 
 Explanation: The order of quantifiers matters. In the first, y may depend on x; in the second, one y must work for all x.
 
-**A821.** √2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational.
+**A881.** √2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational.
 <!-- id: specialist-1-1-25 -->
 
 Explanation: A single counterexample disproves the claim. Other valid pairs include (1 + √2) and (1 − √2), which sum to 2.
 
-**A822.** D. There exists an integer n such that, for every integer m, m ≤ n
+**A882.** D. There exists an integer n such that, for every integer m, m ≤ n
 <!-- id: specialist-1-1-c1 -->
 
 Explanation: Negating swaps the quantifiers (\(\forall \leftrightarrow \exists\)) and negates the statement inside: \(\neg(m > n)\) is \(m \le n\).
 
 #### Direct proof and divisibility
 
-**A823.** B. n² = 2(2k² + 2k) + 1
+**A883.** B. n² = 2(2k² + 2k) + 1
 <!-- id: specialist-1-2-1 -->
 
 Explanation: (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, which has the form 2m + 1 with m an integer.
 
-**A824.** C. 2
+**A884.** C. 2
 <!-- id: specialist-1-2-2 -->
 
 Explanation: One of two consecutive integers is even, so the product is even. n = 1 gives 2, which is not divisible by 3, 4 or 5.
 
-**A825.** D. 6
+**A885.** D. 6
 <!-- id: specialist-1-2-3 -->
 
 Explanation: Three consecutive integers include a multiple of 2 and a multiple of 3, so 6 divides the product. n = 1 gives 6, which rules out 4, 9 and 12.
 
-**A826.** Let the integers be 2a and 2b, where a, b ∈ Z. Then 2a + 2b = 2(a + b), and a + b is an integer, so the sum is even.
+**A886.** Let the integers be 2a and 2b, where a, b ∈ Z. Then 2a + 2b = 2(a + b), and a + b is an integer, so the sum is even.
 <!-- id: specialist-1-2-4 -->
 
 Explanation: Define the even integers with separate variables, and finish by writing the sum as 2 × (an integer).
 
-**A827.** A. a | c
+**A887.** A. a | c
 <!-- id: specialist-1-2-5 -->
 
 Explanation: If b = am and c = bn, then c = a(mn), so a divides c. Divisibility is transitive.
 
-**A828.** B. 3
+**A888.** B. 3
 <!-- id: specialist-1-2-6 -->
 
 Explanation: (n − 1) + n + (n + 1) = 3n. 1 + 2 + 3 = 6 is not divisible by 9, and 2 + 3 + 4 = 9 is not divisible by 2 or 6.
 
-**A829.** C. 2(m + n + 1)
+**A889.** C. 2(m + n + 1)
 <!-- id: specialist-1-2-7 -->
 
 Explanation: (2m + 1) + (2n + 1) = 2m + 2n + 2 = 2(m + n + 1), which is 2 times an integer.
 
-**A830.** n² + n = n(n + 1). Of the consecutive integers n and n + 1, one is even, so the product is even. (Or by cases: if n = 2k then n² + n = 2(2k² + k); if n = 2k + 1 then n² + n = 2(2k² + 3k + 1).)
+**A890.** n² + n = n(n + 1). Of the consecutive integers n and n + 1, one is even, so the product is even. (Or by cases: if n = 2k then n² + n = 2(2k² + k); if n = 2k + 1 then n² + n = 2(2k² + 3k + 1).)
 <!-- id: specialist-1-2-8 -->
 
 Explanation: Either the consecutive-integer argument or a full case analysis earns the marks. Both cases must be shown.
 
-**A831.** D. (n − 1)n(n + 1)
+**A891.** D. (n − 1)n(n + 1)
 <!-- id: specialist-1-2-9 -->
 
 Explanation: n³ − n = n(n² − 1) = (n − 1)n(n + 1), which is a product of three consecutive integers and so is divisible by 6.
 
-**A832.** A. n² − n is even.
+**A892.** A. n² − n is even.
 <!-- id: specialist-1-2-10 -->
 
 Explanation: n² − n = n(n − 1) is a product of consecutive integers, so it is even. The others fail at n = 1, n = 2 and n = 2 respectively.
 
-**A833.** B. 1
+**A893.** B. 1
 <!-- id: specialist-1-2-11 -->
 
 Explanation: n² = 9k² + 12k + 4 = 3(3k² + 4k + 1) + 1, so the remainder is 1 for every k.
 
-**A834.** Since a | b and a | c, b = ak and c = am for some integers k, m. Then b + c = a(k + m), and k + m is an integer, so a | (b + c).
+**A894.** Since a | b and a | c, b = ak and c = am for some integers k, m. Then b + c = a(k + m), and k + m is an integer, so a | (b + c).
 <!-- id: specialist-1-2-12 -->
 
 Explanation: Use the definition of divisibility and different letters for the two multipliers.
 
-**A835.** C. 0 or 1 only
+**A895.** C. 0 or 1 only
 <!-- id: specialist-1-2-13 -->
 
 Explanation: (2k)² = 4k² leaves remainder 0, and (2k + 1)² = 4(k² + k) + 1 leaves remainder 1.
 
-**A836.** D. 4
+**A896.** D. 4
 <!-- id: specialist-1-2-14 -->
 
 Explanation: 5 ≡ 1 (mod 4), so 5ⁿ ≡ 1 and 5ⁿ − 1 ≡ 0 (mod 4). n = 1 gives 4, which is not divisible by 3, 6 or 8.
 
-**A837.** A. 8
+**A897.** A. 8
 <!-- id: specialist-1-2-15 -->
 
 Explanation: 2k(2k + 2) = 4k(k + 1), and k(k + 1) is even, so the product is a multiple of 8. 2 × 4 = 8 rules out 16, 6 and 12.
 
-**A838.** Let n = 2k + 1. Then n² − 1 = 4k² + 4k = 4k(k + 1). k(k + 1) is a product of consecutive integers, so it is even: k(k + 1) = 2m. Hence n² − 1 = 8m.
+**A898.** Let n = 2k + 1. Then n² − 1 = 4k² + 4k = 4k(k + 1). k(k + 1) is a product of consecutive integers, so it is even: k(k + 1) = 2m. Hence n² − 1 = 8m.
 <!-- id: specialist-1-2-16 -->
 
 Explanation: The key step is that k(k + 1) is even, which supplies the extra factor of 2.
 
-**A839.** B. 2a − 5b
+**A899.** B. 2a − 5b
 <!-- id: specialist-1-2-17 -->
 
 Explanation: With a = 3m and b = 3n, 2a − 5b = 3(2m − 5n). With a = b = 0, the other options give 1, 2 and 1, which are not multiples of 3.
 
-**A840.** C. b ≠ 0 and d ≠ 0, so that bd ≠ 0
+**A900.** C. b ≠ 0 and d ≠ 0, so that bd ≠ 0
 <!-- id: specialist-1-2-18 -->
 
 Explanation: xy = ac/(bd), which is a ratio of integers. It is a valid rational number only if the denominator bd is non-zero.
 
-**A841.** D. 10ᵏ − 1 is divisible by 9 for every integer k ≥ 0
+**A901.** D. 10ᵏ − 1 is divisible by 9 for every integer k ≥ 0
 <!-- id: specialist-1-2-19 -->
 
 Explanation: Each digit dₖ contributes dₖ·10ᵏ = dₖ(10ᵏ − 1) + dₖ, so the number equals a multiple of 9 plus the digit sum.
 
-**A842.** Let the integers be 2a + 1 and 2b + 1. Their product is 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, which has the form 2m + 1 with m an integer, so it is odd.
+**A902.** Let the integers be 2a + 1 and 2b + 1. Their product is 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, which has the form 2m + 1 with m an integer, so it is odd.
 <!-- id: specialist-1-2-20 -->
 
 Explanation: Expand fully and write the result in the form 2m + 1.
 
-**A843.** A. Let n = 4k for some integer k.
+**A903.** A. Let n = 4k for some integer k.
 <!-- id: specialist-1-2-21 -->
 
 Explanation: A direct proof starts from the hypothesis. Then n² = 16k², a multiple of 16.
 
-**A844.** B. (√a − √b)² ≥ 0
+**A904.** B. (√a − √b)² ≥ 0
 <!-- id: specialist-1-2-22 -->
 
 Explanation: (√a − √b)² = a − 2√(ab) + b ≥ 0 rearranges to a + b ≥ 2√(ab).
 
-**A845.** C. odd
+**A905.** C. odd
 <!-- id: specialist-1-2-23 -->
 
 Explanation: n² + n = n(n + 1) is even, so adding 1 gives an odd number. n = 4 gives 21, which is not prime, and n = 2 gives 7, which is not divisible by 3.
 
-**A846.** Complete the square: x² − 6x + 10 = (x − 3)² + 1. Since (x − 3)² ≥ 0, the expression is at least 1, so it is greater than 0 for all real x.
+**A906.** Complete the square: x² − 6x + 10 = (x − 3)² + 1. Since (x − 3)² ≥ 0, the expression is at least 1, so it is greater than 0 for all real x.
 <!-- id: specialist-1-2-24 -->
 
 Explanation: Completing the square is the cleanest direct proof. A discriminant argument (Δ = 36 − 40 < 0 with a positive leading coefficient) is also accepted.
 
-**A847.** n³ − n = (n − 1)n(n + 1), a product of three consecutive integers. One of them is a multiple of 2 and one is a multiple of 3. Since 2 and 3 are coprime, 6 divides the product.
+**A907.** n³ − n = (n − 1)n(n + 1), a product of three consecutive integers. One of them is a multiple of 2 and one is a multiple of 3. Since 2 and 3 are coprime, 6 divides the product.
 <!-- id: specialist-1-2-25 -->
 
 Explanation: State clearly why both 2 and 3 divide the product and why that gives divisibility by 6.
 
-**A848.** \(n^3 - n = (n - 1)n(n + 1)\), a product of three consecutive integers, so it contains a multiple of 2 and a multiple of 3, and is therefore divisible by 6.
+**A908.** \(n^3 - n = (n - 1)n(n + 1)\), a product of three consecutive integers, so it contains a multiple of 2 and a multiple of 3, and is therefore divisible by 6.
 <!-- id: specialist-1-2-c1 -->
 
 Explanation: Factorise first. Among any three consecutive integers at least one is even and exactly one is a multiple of 3; since 2 and 3 are coprime, the product is divisible by 6.
 
 #### Contradiction and contrapositive proofs
 
-**A849.** C. √2 = p/q, where p and q are integers with q ≠ 0 and no common factors
+**A909.** C. √2 = p/q, where p and q are integers with q ≠ 0 and no common factors
 <!-- id: specialist-1-3-1 -->
 
 Explanation: A proof by contradiction assumes the negation of the claim, that √2 is rational, written in lowest terms.
 
-**A850.** D. p² is even, so p is even.
+**A910.** D. p² is even, so p is even.
 <!-- id: specialist-1-3-2 -->
 
 Explanation: p² = 2q² is a multiple of 2, and an odd number has an odd square, so p must be even. That q is even only follows after substituting p = 2k.
 
-**A851.** A. Both p and q turn out to be even, which contradicts p/q being in lowest terms.
+**A911.** A. Both p and q turn out to be even, which contradicts p/q being in lowest terms.
 <!-- id: specialist-1-3-3 -->
 
 Explanation: After showing p = 2k, we get q² = 2k², so q is also even. Then 2 is a common factor, which contradicts the assumption.
 
-**A852.** Assume √3 = p/q with p, q integers, q ≠ 0, in lowest terms. Then p² = 3q², so 3 | p² and, since 3 is prime, 3 | p. Write p = 3k: 9k² = 3q² gives q² = 3k², so 3 | q. Then 3 divides both p and q, which contradicts lowest terms. Hence √3 is irrational.
+**A912.** Assume √3 = p/q with p, q integers, q ≠ 0, in lowest terms. Then p² = 3q², so 3 | p² and, since 3 is prime, 3 | p. Write p = 3k: 9k² = 3q² gives q² = 3k², so 3 | q. Then 3 divides both p and q, which contradicts lowest terms. Hence √3 is irrational.
 <!-- id: specialist-1-3-4 -->
 
 Explanation: Marks for the lowest-terms assumption, the deduction that 3 | p, the deduction that 3 | q, and a clearly stated contradiction.
 
-**A853.** B. If n is odd, then n² is odd.
+**A913.** B. If n is odd, then n² is odd.
 <!-- id: specialist-1-3-5 -->
 
 Explanation: The contrapositive of P ⇒ Q is ¬Q ⇒ ¬P. Here ¬Q is 'n is odd' and ¬P is 'n² is odd'.
 
-**A854.** C. N = p₁p₂…pₖ + 1
+**A914.** C. N = p₁p₂…pₖ + 1
 <!-- id: specialist-1-3-6 -->
 
 Explanation: N leaves remainder 1 when divided by each pᵢ, so no listed prime divides it.
 
-**A855.** D. None of p₁, …, pₖ divides N, so N has a prime factor not in the list.
+**A915.** D. None of p₁, …, pₖ divides N, so N has a prime factor not in the list.
 <!-- id: specialist-1-3-7 -->
 
 Explanation: N > 1 has some prime factor, and that factor cannot be one of the pᵢ. N itself need not be prime.
 
-**A856.** Contrapositive: if n is even, then n² is even. Let n = 2k. Then n² = 4k² = 2(2k²), which is even. Since the contrapositive is true, the original statement is true.
+**A916.** Contrapositive: if n is even, then n² is even. Let n = 2k. Then n² = 4k² = 2(2k²), which is even. Since the contrapositive is true, the original statement is true.
 <!-- id: specialist-1-3-8 -->
 
 Explanation: State the contrapositive explicitly before proving it.
 
-**A857.** A. 2 × 3 × 5 × 7 × 11 × 13 + 1
+**A917.** A. 2 × 3 × 5 × 7 × 11 × 13 + 1
 <!-- id: specialist-1-3-9 -->
 
 Explanation: 2 × 3 × 5 × 7 × 11 × 13 + 1 = 30031 = 59 × 509, which is composite. The others give the primes 7, 31 and 211.
 
-**A858.** B. If n is even, then 3n + 2 is even.
+**A918.** B. If n is even, then 3n + 2 is even.
 <!-- id: specialist-1-3-10 -->
 
 Explanation: Negate and swap: ¬(n odd) ⇒ ¬(3n + 2 odd). With n = 2k, 3n + 2 = 2(3k + 1), which is even.
 
-**A859.** C. 2ᵖ is even but 3^q is odd.
+**A919.** C. 2ᵖ is even but 3^q is odd.
 <!-- id: specialist-1-3-11 -->
 
 Explanation: For p ≥ 1, 2ᵖ is even, while every power of 3 is odd, so the two cannot be equal.
 
-**A860.** Assume r is the smallest positive rational. Then r/2 is rational (a ratio of integers), positive, and r/2 < r. This contradicts r being the smallest, so no smallest positive rational exists.
+**A920.** Assume r is the smallest positive rational. Then r/2 is rational (a ratio of integers), positive, and r/2 < r. This contradicts r being the smallest, so no smallest positive rational exists.
 <!-- id: specialist-1-3-12 -->
 
 Explanation: Show that r/2 is rational, positive and smaller than r.
 
-**A861.** D. N + 2 is even and greater than N, a contradiction.
+**A921.** D. N + 2 is even and greater than N, a contradiction.
 <!-- id: specialist-1-3-13 -->
 
 Explanation: N + 2 = 2(k + 1) is even and larger than N, which contradicts N being the largest.
 
-**A862.** A. If x and y are both rational, then xy is rational.
+**A922.** A. If x and y are both rational, then xy is rational.
 <!-- id: specialist-1-3-14 -->
 
 Explanation: This is the contrapositive. The negation of 'x or y irrational' is 'x and y both rational', and that case is easy to prove directly.
 
-**A863.** B. n = 3k + 1 and n = 3k + 2
+**A923.** B. n = 3k + 1 and n = 3k + 2
 <!-- id: specialist-1-3-15 -->
 
 Explanation: The contrapositive assumes n is not divisible by 3, which leaves remainders 1 and 2. Both cases give n² ≡ 1 (mod 3).
 
-**A864.** Suppose 1/x is rational: 1/x = p/q with p, q integers and q ≠ 0. Since 1/x ≠ 0, p ≠ 0. Then x = q/p is rational, which contradicts x being irrational. So 1/x is irrational.
+**A924.** Suppose 1/x is rational: 1/x = p/q with p, q integers and q ≠ 0. Since 1/x ≠ 0, p ≠ 0. Then x = q/p is rational, which contradicts x being irrational. So 1/x is irrational.
 <!-- id: specialist-1-3-16 -->
 
 Explanation: Note that p ≠ 0, so that dividing by p is valid.
 
-**A865.** C. The left side equals 2(2a + 3b), which is even, but 1 is odd.
+**A925.** C. The left side equals 2(2a + 3b), which is even, but 1 is odd.
 <!-- id: specialist-1-3-17 -->
 
 Explanation: Assuming integer solutions exist leads to even = odd, which is impossible.
 
-**A866.** D. 3 is prime and 3 | p², so 3 | p.
+**A926.** D. 3 is prime and 3 | p², so 3 | p.
 <!-- id: specialist-1-3-18 -->
 
 Explanation: If a prime divides a product (here p × p), it divides one of the factors. That q is divisible by 3 is only shown afterwards.
 
-**A867.** A. a + b ≥ 20, a < 10 and b < 10
+**A927.** A. a + b ≥ 20, a < 10 and b < 10
 <!-- id: specialist-1-3-19 -->
 
 Explanation: Assume the hypothesis holds and the conclusion fails. The negation of 'a ≥ 10 or b ≥ 10' is 'a < 10 and b < 10'. This then gives a + b < 20, a contradiction.
 
-**A868.** Since log₂(5) > 0, assume log₂(5) = p/q with p, q positive integers. Then 2^(p/q) = 5, so 2ᵖ = 5^q. The left side is even (p ≥ 1) and the right side is odd, a contradiction. Hence log₂(5) is irrational.
+**A928.** Since log₂(5) > 0, assume log₂(5) = p/q with p, q positive integers. Then 2^(p/q) = 5, so 2ᵖ = 5^q. The left side is even (p ≥ 1) and the right side is odd, a contradiction. Hence log₂(5) is irrational.
 <!-- id: specialist-1-3-20 -->
 
 Explanation: Justify that p and q can be taken as positive, and state the parity contradiction.
 
-**A869.** B. √3 = r − 2 would be rational, which contradicts that √3 is irrational (rationals are closed under subtraction).
+**A929.** B. √3 = r − 2 would be rational, which contradicts that √3 is irrational (rationals are closed under subtraction).
 <!-- id: specialist-1-3-21 -->
 
 Explanation: Rearranging gives √3 = r − 2. A difference of rationals is rational, so this contradicts the known irrationality of √3.
 
-**A870.** C. Prove Q ⇒ P.
+**A930.** C. Prove Q ⇒ P.
 <!-- id: specialist-1-3-22 -->
 
 Explanation: Q ⇒ P is the converse, which is not logically equivalent to P ⇒ Q. The other three are direct proof, contrapositive and contradiction.
 
-**A871.** D. Assume no two share a birth month; then there are at most 12 students, a contradiction.
+**A931.** D. Assume no two share a birth month; then there are at most 12 students, a contradiction.
 <!-- id: specialist-1-3-23 -->
 
 Explanation: With 12 months and distinct months for everyone, there can be at most 12 students. This is the pigeonhole principle.
 
-**A872.** Contrapositive: if a and b are both odd, then ab is odd. Let a = 2m + 1 and b = 2n + 1. Then ab = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1, which is odd. Hence the original statement holds.
+**A932.** Contrapositive: if a and b are both odd, then ab is odd. Let a = 2m + 1 and b = 2n + 1. Then ab = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1, which is odd. Hence the original statement holds.
 <!-- id: specialist-1-3-24 -->
 
 Explanation: The negation of 'a even or b even' is 'a odd and b odd'. Check that this negation is correct.
 
-**A873.** Assume such x and y exist. Then (x − y)(x + y) = 1. Since x + y ≥ 2 is a positive integer, the product of the integers x − y and x + y cannot be 1 (it would need x + y = 1). This is a contradiction.
+**A933.** Assume such x and y exist. Then (x − y)(x + y) = 1. Since x + y ≥ 2 is a positive integer, the product of the integers x − y and x + y cannot be 1 (it would need x + y = 1). This is a contradiction.
 <!-- id: specialist-1-3-25 -->
 
 Explanation: Alternatively, both factors must equal 1, which gives y = 0, not positive. Either line of reasoning is accepted.
 
-**A874.** Suppose \(\log_2 3 = \frac{p}{q}\) with \(p, q\) positive integers. Then \(2^{p/q} = 3\), so \(2^p = 3^q\). The left side is even and the right side is odd, a contradiction, so \(\log_2 3\) is irrational.
+**A934.** Suppose \(\log_2 3 = \frac{p}{q}\) with \(p, q\) positive integers. Then \(2^{p/q} = 3\), so \(2^p = 3^q\). The left side is even and the right side is odd, a contradiction, so \(\log_2 3\) is irrational.
 <!-- id: specialist-1-3-c1 -->
 
 Explanation: State the assumption clearly, derive an impossibility (an even number equal to an odd number), and conclude. \(p, q > 0\) because \(\log_2 3 > 0\).
 
 #### Mathematical induction
 
-**A875.** D. Check n = 1: 2¹ = 2 and 1 + 1 = 2, so 2 ≥ 2 holds.
+**A935.** D. Check n = 1: 2¹ = 2 and 1 + 1 = 2, so 2 ≥ 2 holds.
 <!-- id: specialist-1-4-1 -->
 
 Explanation: The base case is the smallest value in the domain, n = 1, and the inequality holds there with equality.
 
-**A876.** A. P(k) ⇒ P(k + 1) for every k in the domain
+**A936.** A. P(k) ⇒ P(k + 1) for every k in the domain
 <!-- id: specialist-1-4-2 -->
 
 Explanation: Assuming the statement for n = k (the inductive hypothesis), we must deduce it for n = k + 1.
 
-**A877.** B. k(k + 1)(2k + 1)/6 + (k + 1)²
+**A937.** B. k(k + 1)(2k + 1)/6 + (k + 1)²
 <!-- id: specialist-1-4-3 -->
 
 Explanation: The sum to k + 1 equals the sum to k plus the next term (k + 1)². Factoring out (k + 1)/6 leaves 2k² + 7k + 6 = (k + 2)(2k + 3).
 
-**A878.** Base: n = 1, LHS = 1 = 1(2)/2. Assume 1 + … + k = k(k + 1)/2. Then 1 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, which is the formula for n = k + 1. By induction, the result holds for all n ∈ N.
+**A938.** Base: n = 1, LHS = 1 = 1(2)/2. Assume 1 + … + k = k(k + 1)/2. Then 1 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, which is the formula for n = k + 1. By induction, the result holds for all n ∈ N.
 <!-- id: specialist-1-4-4 -->
 
 Explanation: Marks for the base case, a clearly stated inductive hypothesis, the algebra to reach the n = k + 1 form, and a conclusion.
 
-**A879.** C. 2k + 1
+**A939.** C. 2k + 1
 <!-- id: specialist-1-4-5 -->
 
 Explanation: The (k + 1)th odd number is 2(k + 1) − 1 = 2k + 1, and k² + 2k + 1 = (k + 1)².
 
-**A880.** D. 3(3ᵏ − 1) + 2
+**A940.** D. 3(3ᵏ − 1) + 2
 <!-- id: specialist-1-4-6 -->
 
 Explanation: 3(3ᵏ − 1) + 2 = 3^(k+1) − 1. Both terms are even when 3ᵏ − 1 is even.
 
-**A881.** A. 6(7m + 1)
+**A941.** A. 6(7m + 1)
 <!-- id: specialist-1-4-7 -->
 
 Explanation: 7^(k+1) − 1 = 7·7ᵏ − 1 = 7(6m + 1) − 1 = 42m + 6 = 6(7m + 1).
 
-**A882.** Base: 5¹ − 1 = 4. Assume 5ᵏ − 1 = 4m. Then 5^(k+1) − 1 = 5·5ᵏ − 1 = 5(4m + 1) − 1 = 20m + 4 = 4(5m + 1), which is divisible by 4. Hence true for all n ∈ N.
+**A942.** Base: 5¹ − 1 = 4. Assume 5ᵏ − 1 = 4m. Then 5^(k+1) − 1 = 5·5ᵏ − 1 = 5(4m + 1) − 1 = 20m + 4 = 4(5m + 1), which is divisible by 4. Hence true for all n ∈ N.
 <!-- id: specialist-1-4-8 -->
 
 Explanation: Substitute 5ᵏ = 4m + 1 from the hypothesis and finish with 4 × (an integer).
 
-**A883.** B. 5
+**A943.** B. 5
 <!-- id: specialist-1-4-9 -->
 
 Explanation: 2⁴ = 16 = 4², so n = 4 fails the strict inequality, while 2⁵ = 32 > 25 and the inequality holds from then on. n = 1 works, but n = 2, 3 and 4 fail.
 
-**A884.** C. 4
+**A944.** C. 4
 <!-- id: specialist-1-4-10 -->
 
 Explanation: 3! = 6 < 8, but 4! = 24 > 16. The inequality then holds for all n ≥ 4 by induction.
 
-**A885.** D. 17
+**A945.** D. 17
 <!-- id: specialist-1-4-11 -->
 
 Explanation: a₂ = 3, a₃ = 5, a₄ = 9, a₅ = 17, which matches 2⁴ + 1 = 17.
 
-**A886.** Base: n = 1 gives 1 = 1. Assume the sum to k is k²(k + 1)²/4. Then adding (k + 1)³ gives (k + 1)²[k² + 4(k + 1)]/4 = (k + 1)²(k + 2)²/4 = ((k + 1)(k + 2)/2)². Hence true for all n.
+**A946.** Base: n = 1 gives 1 = 1. Assume the sum to k is k²(k + 1)²/4. Then adding (k + 1)³ gives (k + 1)²[k² + 4(k + 1)]/4 = (k + 1)²(k + 2)²/4 = ((k + 1)(k + 2)/2)². Hence true for all n.
 <!-- id: specialist-1-4-12 -->
 
 Explanation: Factor out (k + 1)²/4 early, and recognise k² + 4k + 4 = (k + 2)².
 
-**A887.** A. n(n + 1)(n + 2)/3
+**A947.** A. n(n + 1)(n + 2)/3
 <!-- id: specialist-1-4-13 -->
 
 Explanation: n = 1 gives 2 and n = 2 gives 8, which match. The other formulas fail at n = 1 or n = 2 (e.g. 2·3·5/3 = 10 ≠ 8).
 
-**A888.** B. n/(n + 1)
+**A948.** B. n/(n + 1)
 <!-- id: specialist-1-4-14 -->
 
 Explanation: n = 1 gives 1/2, and k/(k + 1) + 1/((k + 1)(k + 2)) = (k² + 2k + 1)/((k + 1)(k + 2)) = (k + 1)/(k + 2).
 
-**A889.** C. Going from n = 1 to n = 2, because the two overlapping groups of k horses have no horse in common
+**A949.** C. Going from n = 1 to n = 2, because the two overlapping groups of k horses have no horse in common
 <!-- id: specialist-1-4-15 -->
 
 Explanation: The argument relies on overlapping groups sharing a horse. When k = 1, the groups {h₁} and {h₂} do not overlap, so P(1) ⇒ P(2) fails.
 
-**A890.** Base: n = 2 gives 9 > 5. Assume 3ᵏ > 2k + 1 for some k ≥ 2. Then 3^(k+1) = 3·3ᵏ > 3(2k + 1) = 6k + 3 = (2k + 3) + 4k > 2k + 3 = 2(k + 1) + 1, since 4k > 0. Hence true for all n ≥ 2.
+**A950.** Base: n = 2 gives 9 > 5. Assume 3ᵏ > 2k + 1 for some k ≥ 2. Then 3^(k+1) = 3·3ᵏ > 3(2k + 1) = 6k + 3 = (2k + 3) + 4k > 2k + 3 = 2(k + 1) + 1, since 4k > 0. Hence true for all n ≥ 2.
 <!-- id: specialist-1-4-16 -->
 
 Explanation: The step must reach 2(k + 1) + 1 and justify the final inequality (4k > 0).
 
-**A891.** D. All integers n ≥ 3
+**A951.** D. All integers n ≥ 3
 <!-- id: specialist-1-4-17 -->
 
 Explanation: The induction starts at the base case n = 3 and moves upward. Nothing is established for n = 1 or n = 2.
 
-**A892.** A. 4(4ᵏ + 5) − 15
+**A952.** A. 4(4ᵏ + 5) − 15
 <!-- id: specialist-1-4-18 -->
 
 Explanation: 4(4ᵏ + 5) − 15 = 4^(k+1) + 20 − 15 = 4^(k+1) + 5. Both terms are divisible by 3.
 
-**A893.** B. 1023
+**A953.** B. 1023
 <!-- id: specialist-1-4-19 -->
 
 Explanation: The sum 1 + 2 + … + 2⁹ has 10 terms, so n = 10 and the total is 2¹⁰ − 1 = 1023.
 
-**A894.** Base: 6 + 4 = 10 = 5 × 2. Assume 6ᵏ + 4 = 5m. Then 6^(k+1) + 4 = 6(6ᵏ + 4) − 20 = 30m − 20 = 5(6m − 4), which is divisible by 5. Hence true for all n ∈ N.
+**A954.** Base: 6 + 4 = 10 = 5 × 2. Assume 6ᵏ + 4 = 5m. Then 6^(k+1) + 4 = 6(6ᵏ + 4) − 20 = 30m − 20 = 5(6m − 4), which is divisible by 5. Hence true for all n ∈ N.
 <!-- id: specialist-1-4-20 -->
 
 Explanation: Writing 6^(k+1) + 4 in terms of 6ᵏ + 4 shows the inductive hypothesis being used.
 
-**A895.** C. 5
+**A955.** C. 5
 <!-- id: specialist-1-4-21 -->
 
 Explanation: 11 ≡ 1 (mod 5), so 11ⁿ − 6 ≡ 1 − 6 = −5 ≡ 0 (mod 5). n = 1 gives 5, which rules out 3, 7 and 10.
 
-**A896.** D. cos A cos B − sin A sin B = cos(A + B) and sin A cos B + cos A sin B = sin(A + B)
+**A956.** D. cos A cos B − sin A sin B = cos(A + B) and sin A cos B + cos A sin B = sin(A + B)
 <!-- id: specialist-1-4-22 -->
 
 Explanation: Multiplying cos(kθ) + i sin(kθ) by cos θ + i sin θ gives real and imaginary parts that are the compound-angle expansions for (k + 1)θ.
 
-**A897.** A. 1 + x > 0
+**A957.** A. 1 + x > 0
 <!-- id: specialist-1-4-23 -->
 
 Explanation: Multiplying an inequality by a positive quantity keeps its direction, so x > −1 is needed. Then (1 + kx)(1 + x) = 1 + (k + 1)x + kx² ≥ 1 + (k + 1)x.
 
-**A898.** Base: 2·3⁰ − 1 = 1 = a₁. Assume a_{k} = 2·3^(k−1) − 1. Then a_{k+1} = 3(2·3^(k−1) − 1) + 2 = 2·3ᵏ − 3 + 2 = 2·3ᵏ − 1, which is the formula for n = k + 1. Hence true for all n ∈ N.
+**A958.** Base: 2·3⁰ − 1 = 1 = a₁. Assume a_{k} = 2·3^(k−1) − 1. Then a_{k+1} = 3(2·3^(k−1) − 1) + 2 = 2·3ᵏ − 3 + 2 = 2·3ᵏ − 1, which is the formula for n = k + 1. Hence true for all n ∈ N.
 <!-- id: specialist-1-4-24 -->
 
 Explanation: Substitute the hypothesis into the recurrence and simplify to the target form.
 
-**A899.** Base: 1 + 2 = 3. Assume k³ + 2k = 3m. Then (k + 1)³ + 2(k + 1) = k³ + 3k² + 3k + 1 + 2k + 2 = (k³ + 2k) + 3(k² + k + 1) = 3(m + k² + k + 1), which is divisible by 3. Hence true for all n ∈ N.
+**A959.** Base: 1 + 2 = 3. Assume k³ + 2k = 3m. Then (k + 1)³ + 2(k + 1) = k³ + 3k² + 3k + 1 + 2k + 2 = (k³ + 2k) + 3(k² + k + 1) = 3(m + k² + k + 1), which is divisible by 3. Hence true for all n ∈ N.
 <!-- id: specialist-1-4-25 -->
 
 Explanation: Group the expansion into (k³ + 2k) plus a multiple of 3.
 
-**A900.** Base: \(5^1 - 1 = 4\). Step: if \(5^k - 1 = 4m\), then \(5^{k+1} - 1 = 5 \cdot 5^k - 1 = 5(4m + 1) - 1 = 20m + 4 = 4(5m + 1)\). So the statement holds for all \(n \in \mathbb{N}\).
+**A960.** Base: \(5^1 - 1 = 4\). Step: if \(5^k - 1 = 4m\), then \(5^{k+1} - 1 = 5 \cdot 5^k - 1 = 5(4m + 1) - 1 = 20m + 4 = 4(5m + 1)\). So the statement holds for all \(n \in \mathbb{N}\).
 <!-- id: specialist-1-4-c1 -->
 
 Explanation: Rewrite \(5^{k+1}\) using the assumption, then factor out 4. Finish with a conclusion sentence.
@@ -5325,528 +5749,528 @@ Explanation: Rewrite \(5^{k+1}\) using the assumption, then factor out 4. Finish
 
 #### Cartesian and polar forms
 
-**A901.** A. 5
+**A961.** A. 5
 <!-- id: specialist-2-1-1 -->
 
 Explanation: |z| = √(3² + (−4)²) = √25 = 5.
 
-**A902.** B. 3π/4
+**A962.** B. 3π/4
 <!-- id: specialist-2-1-2 -->
 
 Explanation: The point (−1, 1) lies in the second quadrant at angle π − π/4 = 3π/4 from the positive real axis.
 
-**A903.** C. −5π/6
+**A963.** C. −5π/6
 <!-- id: specialist-2-1-3 -->
 
 Explanation: The point (−√3, −1) is in the third quadrant; the principal argument is −(π − π/6) = −5π/6.
 
-**A904.** z = 3√2 cis(3π/4)
+**A964.** z = 3√2 cis(3π/4)
 <!-- id: specialist-2-1-4 -->
 
 Explanation: |z| = √(9 + 9) = 3√2; the point (−3, 3) is in the second quadrant so Arg(z) = 3π/4.
 
-**A905.** D. 1 + √3 i
+**A965.** D. 1 + √3 i
 <!-- id: specialist-2-1-5 -->
 
 Explanation: 2cis(π/3) = 2cos(π/3) + 2i sin(π/3) = 1 + √3 i.
 
-**A906.** A. 5 + i
+**A966.** A. 5 + i
 <!-- id: specialist-2-1-6 -->
 
 Explanation: Expanding: 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i.
 
-**A907.** B. 2 − i
+**A967.** B. 2 − i
 <!-- id: specialist-2-1-7 -->
 
 Explanation: Multiply by the conjugate: (3 + i)(1 − i)/2 = (4 − 2i)/2 = 2 − i.
 
-**A908.** a = 1, b = 3
+**A968.** a = 1, b = 3
 <!-- id: specialist-2-1-8 -->
 
 Explanation: a + bi = (5 + 5i)/(2 − i) = (5 + 5i)(2 + i)/5 = (5 + 15i)/5 = 1 + 3i. Check: (1 + 3i)(2 − i) = 5 + 5i.
 
-**A909.** C. 4cis(π/5)
+**A969.** C. 4cis(π/5)
 <!-- id: specialist-2-1-9 -->
 
 Explanation: Conjugation keeps the modulus and negates the argument.
 
-**A910.** D. 6cis(5π/12)
+**A970.** D. 6cis(5π/12)
 <!-- id: specialist-2-1-10 -->
 
 Explanation: Multiply moduli (2 × 3 = 6) and add arguments (π/4 + π/6 = 5π/12).
 
-**A911.** A. 3cis(−5π/6)
+**A971.** A. 3cis(−5π/6)
 <!-- id: specialist-2-1-11 -->
 
 Explanation: Divide moduli to get 3; subtract arguments: 2π/3 + π/2 = 7π/6, which is −5π/6 as a principal argument.
 
-**A912.** z/z̄ = −3/5 + (4/5)i
+**A972.** z/z̄ = −3/5 + (4/5)i
 <!-- id: specialist-2-1-12 -->
 
 Explanation: (1 + 2i)/(1 − 2i) = (1 + 2i)²/5 = (−3 + 4i)/5. Note |z/z̄| = 1 as expected.
 
-**A913.** B. (1/2)cis(−π/3)
+**A973.** B. (1/2)cis(−π/3)
 <!-- id: specialist-2-1-13 -->
 
 Explanation: 1/z has modulus 1/|z| and argument −Arg(z).
 
-**A914.** C. −i
+**A974.** C. −i
 <!-- id: specialist-2-1-14 -->
 
 Explanation: 2027 = 4 × 506 + 3, so i²⁰²⁷ = i³ = −i.
 
-**A915.** D. a² + b²
+**A975.** D. a² + b²
 <!-- id: specialist-2-1-15 -->
 
 Explanation: (a + bi)(a − bi) = a² − b²i² = a² + b² = |z|².
 
-**A916.** ±(3 − 2i)
+**A976.** ±(3 − 2i)
 <!-- id: specialist-2-1-16 -->
 
 Explanation: Let (a + bi)² = 5 − 12i, so a² − b² = 5 and 2ab = −12; a = 3, b = −2 works (and its negative).
 
-**A917.** A. 2Re(z)
+**A977.** A. 2Re(z)
 <!-- id: specialist-2-1-17 -->
 
 Explanation: The imaginary parts cancel: (x + yi) + (x − yi) = 2x.
 
-**A918.** B. 2 + i
+**A978.** B. 2 + i
 <!-- id: specialist-2-1-18 -->
 
 Explanation: With z = x + yi: 3x − yi = 6 − i, so x = 2 and y = 1.
 
-**A919.** C. 2cis(−π/2)
+**A979.** C. 2cis(−π/2)
 <!-- id: specialist-2-1-19 -->
 
 Explanation: −2i lies on the negative imaginary axis, 2 units from the origin, so the principal argument is −π/2.
 
-**A920.** −2√3 − 2i
+**A980.** −2√3 − 2i
 <!-- id: specialist-2-1-20 -->
 
 Explanation: 4cos(−5π/6) = −2√3 and 4sin(−5π/6) = −2.
 
-**A921.** D. 1/2
+**A981.** D. 1/2
 <!-- id: specialist-2-1-21 -->
 
 Explanation: 1/(1 + i) = (1 − i)/2, so the real part is 1/2.
 
-**A922.** A. −2π/3
+**A982.** A. −2π/3
 <!-- id: specialist-2-1-22 -->
 
 Explanation: −z is a rotation of z by π; π/3 + π = 4π/3, which as a principal argument is −2π/3.
 
-**A923.** B. 2√2
+**A983.** B. 2√2
 <!-- id: specialist-2-1-23 -->
 
 Explanation: |z₁z₂| = |z₁||z₂| = √2 × 2 = 2√2.
 
-**A924.** z²w = 4cis(7π/12)
+**A984.** z²w = 4cis(7π/12)
 <!-- id: specialist-2-1-24 -->
 
 Explanation: z² = 4cis(π/3); multiplying by w adds π/4 to the argument: π/3 + π/4 = 7π/12.
 
-**A925.** z = −2i
+**A985.** z = −2i
 <!-- id: specialist-2-1-25 -->
 
 Explanation: (1 + i)⁴ = (2i)² = −4 and (1 − i)² = −2i, so z = −4/(−2i) = 2/i = −2i.
 
-**A926.** A. \(-\dfrac{5\pi}{12}\)
+**A986.** A. \(-\dfrac{5\pi}{12}\)
 <!-- id: specialist-2-1-c1 -->
 
 Explanation: \(\text{Arg}(1 - i) - \text{Arg}(\sqrt{3} + i) = -\frac{\pi}{4} - \frac{\pi}{6} = -\frac{5\pi}{12}\), which lies in \((-\pi, \pi]\).
 
 #### De Moivre's theorem and roots
 
-**A927.** C. 16
+**A987.** C. 16
 <!-- id: specialist-2-2-1 -->
 
 Explanation: 1 + i = √2 cis(π/4), so (1 + i)⁸ = (√2)⁸ cis(2π) = 16.
 
-**A928.** D. −64
+**A988.** D. −64
 <!-- id: specialist-2-2-2 -->
 
 Explanation: √3 + i = 2cis(π/6), so the power is 2⁶ cis(π) = −64.
 
-**A929.** A. 1/2 + (√3/2)i
+**A989.** A. 1/2 + (√3/2)i
 <!-- id: specialist-2-2-3 -->
 
 Explanation: (cis(π/12))⁴ = cis(π/3) = 1/2 + (√3/2)i.
 
-**A930.** z = −2, 1 + √3 i, 1 − √3 i
+**A990.** z = −2, 1 + √3 i, 1 − √3 i
 <!-- id: specialist-2-2-4 -->
 
 Explanation: −8 = 8cis(π), so z = 2cis(π/3 + 2kπ/3): 2cis(π/3), 2cis(π), 2cis(−π/3).
 
-**A931.** B. 4
+**A991.** B. 4
 <!-- id: specialist-2-2-5 -->
 
 Explanation: Arg((1 + i)ⁿ) = nπ/4, which must be a multiple of π, so the smallest n is 4.
 
-**A932.** C. 3
+**A992.** C. 3
 <!-- id: specialist-2-2-6 -->
 
 Explanation: Arg = nπ/6 must equal π/2 + kπ; n = 3 gives π/2.
 
-**A933.** D. 5
+**A993.** D. 5
 <!-- id: specialist-2-2-7 -->
 
 Explanation: A non-zero complex number has exactly n distinct nth roots.
 
-**A934.** z = √3 − i, 1 + √3 i, −√3 + i, −1 − √3 i
+**A994.** z = √3 − i, 1 + √3 i, −√3 + i, −1 − √3 i
 <!-- id: specialist-2-2-8 -->
 
 Explanation: −8 − 8√3 i = 16cis(−2π/3), so z = 2cis(−π/6 + kπ/2) for k = 0, 1, 2, 3.
 
-**A935.** A. −2i
+**A995.** A. −2i
 <!-- id: specialist-2-2-9 -->
 
 Explanation: (−2i)³ = −8i³ = 8i. The cube roots are 2cis(π/6), 2cis(5π/6) and 2cis(−π/2) = −2i.
 
-**A936.** B. 0
+**A996.** B. 0
 <!-- id: specialist-2-2-10 -->
 
 Explanation: The roots are the solutions of zⁿ − 1 = 0, whose zⁿ⁻¹ coefficient is 0, so their sum is 0 (they are symmetric about the origin).
 
-**A937.** C. π/4
+**A997.** C. π/4
 <!-- id: specialist-2-2-11 -->
 
 Explanation: The 8 roots are equally spaced around a circle, so they are 2π/8 = π/4 apart.
 
-**A938.** −512 + 512√3 i
+**A998.** −512 + 512√3 i
 <!-- id: specialist-2-2-12 -->
 
 Explanation: 1 − √3 i = 2cis(−π/3), so the power is 1024cis(−10π/3) = 1024cis(2π/3) = 1024(−1/2 + (√3/2)i).
 
-**A939.** D. √2 + √2 i
+**A999.** D. √2 + √2 i
 <!-- id: specialist-2-2-13 -->
 
 Explanation: √2 + √2 i = 2cis(π/4) and (2cis(π/4))⁴ = 16cis(π) = −16.
 
-**A940.** A. 2cos(nθ)
+**A1000.** A. 2cos(nθ)
 <!-- id: specialist-2-2-14 -->
 
 Explanation: zⁿ = cis(nθ) and z⁻ⁿ = cis(−nθ); the sine terms cancel, leaving 2cos(nθ).
 
-**A941.** B. 4cos³θ − 3cos θ
+**A1001.** B. 4cos³θ − 3cos θ
 <!-- id: specialist-2-2-15 -->
 
 Explanation: The real part of (cos θ + i sin θ)³ is cos³θ − 3cos θ sin²θ = 4cos³θ − 3cos θ.
 
-**A942.** cos(4θ) = 8cos⁴θ − 8cos²θ + 1
+**A1002.** cos(4θ) = 8cos⁴θ − 8cos²θ + 1
 <!-- id: specialist-2-2-16 -->
 
 Explanation: Re(cos θ + i sin θ)⁴ = cos⁴θ − 6cos²θ sin²θ + sin⁴θ; substitute sin²θ = 1 − cos²θ and simplify.
 
-**A943.** C. 16i
+**A1003.** C. 16i
 <!-- id: specialist-2-2-17 -->
 
 Explanation: (2cis(π/8))⁴ = 16cis(π/2) = 16i.
 
-**A944.** D. −1/4
+**A1004.** D. −1/4
 <!-- id: specialist-2-2-18 -->
 
 Explanation: (1 − i)² = −2i, so (1 − i)⁴ = −4 and z⁻⁴ = −1/4.
 
-**A945.** A. 8
+**A1005.** A. 8
 <!-- id: specialist-2-2-19 -->
 
 Explanation: −1 + √3 i = 2cis(2π/3), so the cube is 8cis(2π) = 8.
 
-**A946.** z = 1 + √3 i or z = −1 − √3 i
+**A1006.** z = 1 + √3 i or z = −1 − √3 i
 <!-- id: specialist-2-2-20 -->
 
 Explanation: −2 + 2√3 i = 4cis(2π/3), so z = 2cis(π/3) or 2cis(−2π/3).
 
-**A947.** B. 3 + 3i
+**A1007.** B. 3 + 3i
 <!-- id: specialist-2-2-21 -->
 
 Explanation: The solutions are ±3 and ±3i; |3 + 3i| = 3√2 ≠ 3, so it cannot be a root.
 
-**A948.** C. 0
+**A1008.** C. 0
 <!-- id: specialist-2-2-22 -->
 
 Explanation: ω³ − 1 = (ω − 1)(ω² + ω + 1) = 0 and ω ≠ 1, so ω² + ω + 1 = 0.
 
-**A949.** D. −π/10
+**A1009.** D. −π/10
 <!-- id: specialist-2-2-23 -->
 
 Explanation: The arguments are (π/2 + 2kπ)/5: π/10, π/2, 9π/10, −7π/10, −3π/10. Five times −π/10 gives −π/2, not π/2.
 
-**A950.** −2
+**A1010.** −2
 <!-- id: specialist-2-2-24 -->
 
 Explanation: z⁵ + z⁻⁵ = 2cos(5 × π/5) = 2cos π = −2.
 
-**A951.** n = 8, giving (1 − i)⁸ = 16
+**A1011.** n = 8, giving (1 − i)⁸ = 16
 <!-- id: specialist-2-2-25 -->
 
 Explanation: 1 − i = √2 cis(−π/4); −nπ/4 must be a multiple of 2π, so n = 8 and (√2)⁸ = 16.
 
-**A952.** \(z = \pm\sqrt{2} \pm \sqrt{2}\,i\) (all four sign combinations)
+**A1012.** \(z = \pm\sqrt{2} \pm \sqrt{2}\,i\) (all four sign combinations)
 <!-- id: specialist-2-2-c1 -->
 
 Explanation: \(-16 = 16\,\text{cis}(\pi)\), so \(z = 2\,\text{cis}\left(\frac{\pi}{4} + \frac{k\pi}{2}\right)\), \(k = 0, 1, 2, 3\): \(\sqrt{2} + \sqrt{2}i\), \(-\sqrt{2} + \sqrt{2}i\), \(-\sqrt{2} - \sqrt{2}i\), \(\sqrt{2} - \sqrt{2}i\).
 
 #### Complex polynomials and factorisation
 
-**A953.** A. 3 − 2i
+**A1013.** A. 3 − 2i
 <!-- id: specialist-2-3-1 -->
 
 Explanation: By the conjugate root theorem, non-real roots of real polynomials occur in conjugate pairs.
 
-**A954.** B. z² − 2z + 5
+**A1014.** B. z² − 2z + 5
 <!-- id: specialist-2-3-2 -->
 
 Explanation: Sum of roots is 2 and product is 1 + 4 = 5, giving z² − 2z + 5.
 
-**A955.** C. −2 ± 3i
+**A1015.** C. −2 ± 3i
 <!-- id: specialist-2-3-3 -->
 
 Explanation: z = (−4 ± √(16 − 52))/2 = (−4 ± 6i)/2 = −2 ± 3i.
 
-**A956.** z = −1 ± 2i
+**A1016.** z = −1 ± 2i
 <!-- id: specialist-2-3-4 -->
 
 Explanation: z = (−2 ± √(4 − 20))/2 = (−2 ± 4i)/2. Alternatively, completing the square gives (z + 1)² = −4.
 
-**A957.** D. (z + 3i)(z − 3i)
+**A1017.** D. (z + 3i)(z − 3i)
 <!-- id: specialist-2-3-5 -->
 
 Explanation: z² + 9 = z² − (3i)², a difference of two squares.
 
-**A958.** A. −1 − 2i
+**A1018.** A. −1 − 2i
 <!-- id: specialist-2-3-6 -->
 
 Explanation: By the remainder theorem, P(i) = −i − 2 − i + 1 = −1 − 2i.
 
-**A959.** B. at least one real root
+**A1019.** B. at least one real root
 <!-- id: specialist-2-3-7 -->
 
 Explanation: Non-real roots come in conjugate pairs, so an odd-degree real polynomial always has at least one real root.
 
-**A960.** z = 1 + 2i and z = −1
+**A1020.** z = 1 + 2i and z = −1
 <!-- id: specialist-2-3-8 -->
 
 Explanation: The conjugate 1 + 2i is a root, giving the factor z² − 2z + 5; dividing gives (z² − 2z + 5)(z + 1).
 
-**A961.** C. 1, 2i, −2i
+**A1021.** C. 1, 2i, −2i
 <!-- id: specialist-2-3-9 -->
 
 Explanation: Grouping: z²(z − 1) + 4(z − 1) = (z − 1)(z² + 4).
 
-**A962.** D. 2
+**A1022.** D. 2
 <!-- id: specialist-2-3-10 -->
 
 Explanation: Substituting z = 2i: −8i − 4a + 8i + 8 = 0, so a = 2.
 
-**A963.** A. 2 ± i
+**A1023.** A. 2 ± i
 <!-- id: specialist-2-3-11 -->
 
 Explanation: Dividing gives (z − 1)(z² − 4z + 5), and z² − 4z + 5 = 0 gives z = 2 ± i.
 
-**A964.** z = 1 + 2i or z = −1 + 2i
+**A1024.** z = 1 + 2i or z = −1 + 2i
 <!-- id: specialist-2-3-12 -->
 
 Explanation: Discriminant = (−4i)² + 20 = 4, so z = (4i ± 2)/2 = 2i ± 1.
 
-**A965.** B. z = i only (repeated root)
+**A1025.** B. z = i only (repeated root)
 <!-- id: specialist-2-3-13 -->
 
 Explanation: z² − 2iz − 1 = (z − i)², since (z − i)² = z² − 2iz + i² = z² − 2iz − 1.
 
-**A966.** C. (−2, 2)
+**A1026.** C. (−2, 2)
 <!-- id: specialist-2-3-14 -->
 
 Explanation: The roots are 1 ± i, with sum 2 and product 2, so z² − 2z + 2 gives b = −2, c = 2.
 
-**A967.** D. exactly 4 roots, counted with multiplicity
+**A1027.** D. exactly 4 roots, counted with multiplicity
 <!-- id: specialist-2-3-15 -->
 
 Explanation: By the fundamental theorem of algebra, a degree-n polynomial has exactly n roots over C, counting multiplicity.
 
-**A968.** (z − 2)(z + 2)(z − 2i)(z + 2i)
+**A1028.** (z − 2)(z + 2)(z − 2i)(z + 2i)
 <!-- id: specialist-2-3-16 -->
 
 Explanation: z⁴ − 16 = (z² − 4)(z² + 4), then factorise each quadratic over C.
 
-**A969.** A. ±4i
+**A1029.** A. ±4i
 <!-- id: specialist-2-3-17 -->
 
 Explanation: (4i)² = (−4i)² = −16.
 
-**A970.** B. 1 and 2 + i
+**A1030.** B. 1 and 2 + i
 <!-- id: specialist-2-3-18 -->
 
 Explanation: Sum 1 + (2 + i) = 3 + i and product 1 × (2 + i) = 2 + i match the coefficients.
 
-**A971.** C. (z + 2)(z² − 2z + 4)
+**A1031.** C. (z + 2)(z² − 2z + 4)
 <!-- id: specialist-2-3-19 -->
 
 Explanation: Sum of cubes: a³ + b³ = (a + b)(a² − ab + b²) with a = z, b = 2.
 
-**A972.** a = 0, b = 1, third root z = −2
+**A1032.** a = 0, b = 1, third root z = −2
 <!-- id: specialist-2-3-20 -->
 
 Explanation: The factor z² − 2z + 5 times (z + c) has constant term 5c = 10, so c = 2: (z² − 2z + 5)(z + 2) = z³ + z + 10.
 
-**A973.** D. z² − 2z + 2
+**A1033.** D. z² − 2z + 2
 <!-- id: specialist-2-3-21 -->
 
 Explanation: 1 + i must also be a root, and (z − (1 − i))(z − (1 + i)) = (z − 1)² + 1 = z² − 2z + 2.
 
-**A974.** A. z⁴ − 2z³ + 3z² − 2z + 2
+**A1034.** A. z⁴ − 2z³ + 3z² − 2z + 2
 <!-- id: specialist-2-3-22 -->
 
 Explanation: The conjugates −i and 1 − i are also roots, so P(z) = (z² + 1)(z² − 2z + 2) = z⁴ − 2z³ + 3z² − 2z + 2.
 
-**A975.** B. 1
+**A1035.** B. 1
 <!-- id: specialist-2-3-23 -->
 
 Explanation: Conjugates −2i and 3 + i are also roots, accounting for 4 roots; the fifth must be real.
 
-**A976.** z = i or z = −3i
+**A1036.** z = i or z = −3i
 <!-- id: specialist-2-3-24 -->
 
 Explanation: Discriminant = (2i)² − 12 = −16, whose square roots are ±4i, so z = (−2i ± 4i)/2.
 
-**A977.** z = 2, 3i, −3i
+**A1037.** z = 2, 3i, −3i
 <!-- id: specialist-2-3-25 -->
 
 Explanation: P(2) = 8 − 8 + 18 − 18 = 0. Grouping gives z²(z − 2) + 9(z − 2) = (z − 2)(z² + 9).
 
-**A978.** \(a = -2\), \(b = 4\); the other roots are \(1 - i\) and \(-2\)
+**A1038.** \(a = -2\), \(b = 4\); the other roots are \(1 - i\) and \(-2\)
 <!-- id: specialist-2-3-c1 -->
 
 Explanation: Real coefficients mean \(1 - i\) is also a root. The \(z^2\) coefficient is 0, so the roots sum to 0: the third root is \(-2\). Then \(z^3 + az + b = (z^2 - 2z + 2)(z + 2) = z^3 - 2z + 4\).
 
 #### Regions and loci in the complex plane
 
-**A979.** C. 2 − i
+**A1039.** C. 2 − i
 <!-- id: specialist-2-4-1 -->
 
 Explanation: |z − (2 − i)| = 3 describes points 3 units from 2 − i.
 
-**A980.** D. y = −x
+**A1040.** D. y = −x
 <!-- id: specialist-2-4-2 -->
 
 Explanation: This is the perpendicular bisector of 1 and −i. Squaring gives (x − 1)² + y² = x² + (y + 1)², so −2x = 2y.
 
-**A981.** A. the ray y = x, x > 0
+**A1041.** A. the ray y = x, x > 0
 <!-- id: specialist-2-4-3 -->
 
 Explanation: Arg(0) is undefined, so the origin is excluded; points with argument π/4 lie in the first quadrant on y = x.
 
-**A982.** y = −x
+**A1042.** y = −x
 <!-- id: specialist-2-4-4 -->
 
 Explanation: This is the perpendicular bisector of 1 + i and −1 − i. Squaring: (x − 1)² + (y − 1)² = (x + 1)² + (y + 1)² gives −4x − 4y = 0.
 
-**A983.** B. the pair of lines y = x and y = −x
+**A1043.** B. the pair of lines y = x and y = −x
 <!-- id: specialist-2-4-5 -->
 
 Explanation: Re(z²) = x² − y² = 0 gives y = ±x.
 
-**A984.** C. 2π
+**A1044.** C. 2π
 <!-- id: specialist-2-4-6 -->
 
 Explanation: This is half of a disc of radius 2, so its area is (1/2)π(2)² = 2π.
 
-**A985.** D. centre −1 and radius 2
+**A1045.** D. centre −1 and radius 2
 <!-- id: specialist-2-4-7 -->
 
 Explanation: (x − 3)² + y² = 4(x² + y²) simplifies to x² + y² + 2x − 3 = 0, that is, (x + 1)² + y² = 4.
 
-**A986.** (x + 2)² + y² = 4: a circle with centre −2 and radius 2
+**A1046.** (x + 2)² + y² = 4: a circle with centre −2 and radius 2
 <!-- id: specialist-2-4-8 -->
 
 Explanation: (x − 2)² + y² = 4[(x + 1)² + y²] simplifies to 3x² + 12x + 3y² = 0, that is, x² + 4x + y² = 0.
 
-**A987.** A. the open half-plane above the line y = 2
+**A1047.** A. the open half-plane above the line y = 2
 <!-- id: specialist-2-4-9 -->
 
 Explanation: Im(z) = y, and the strict inequality excludes the boundary line.
 
-**A988.** B. 0.5i
+**A1048.** B. 0.5i
 <!-- id: specialist-2-4-10 -->
 
 Explanation: |0.5i − i| = 0.5 < 1. The points 1 + i and 2i are exactly 1 unit from i, so they are not inside the open disc.
 
-**A989.** C. the vertical ray x = 1, y > 0
+**A1049.** C. the vertical ray x = 1, y > 0
 <!-- id: specialist-2-4-11 -->
 
 Explanation: Points z with z − 1 pointing straight up from 1 form a vertical ray starting at (1, 0), excluding that point.
 
-**A990.** A closed annulus centred at the origin with inner radius 1 and outer radius 3; area = 8π.
+**A1050.** A closed annulus centred at the origin with inner radius 1 and outer radius 3; area = 8π.
 <!-- id: specialist-2-4-12 -->
 
 Explanation: Area = π(3²) − π(1²) = 8π. Both boundary circles are included.
 
-**A991.** D. Re(z) = 1
+**A1051.** D. Re(z) = 1
 <!-- id: specialist-2-4-13 -->
 
 Explanation: This is the perpendicular bisector of −2 and 4, which is the vertical line through their midpoint, x = 1.
 
-**A992.** A. 7
+**A1052.** A. 7
 <!-- id: specialist-2-4-14 -->
 
 Explanation: The centre 3 + 4i is 5 from the origin; the farthest point on the circle is 5 + 2 = 7 away.
 
-**A993.** B. a circle centred at the origin with radius 3
+**A1053.** B. a circle centred at the origin with radius 3
 <!-- id: specialist-2-4-15 -->
 
 Explanation: z z̄ = |z|², so |z|² = 9 gives |z| = 3.
 
-**A994.** z = −1 + √3 i
+**A1054.** z = −1 + √3 i
 <!-- id: specialist-2-4-16 -->
 
 Explanation: The point is 2cis(2π/3) = 2(−1/2) + 2(√3/2)i.
 
-**A995.** C. y = 1
+**A1055.** C. y = 1
 <!-- id: specialist-2-4-17 -->
 
 Explanation: This is the perpendicular bisector of 0 and 2i, the horizontal line through i.
 
-**A996.** D. 3 + i
+**A1056.** D. 3 + i
 <!-- id: specialist-2-4-18 -->
 
 Explanation: Arg(3 + i) = tan⁻¹(1/3) ≈ 0.32, which is within (−π/4, π/4). The arguments of 1 ± 2i have magnitude about 1.11 > π/4.
 
-**A997.** A. (x + 1)² + (y − 2)² = 5
+**A1057.** A. (x + 1)² + (y − 2)² = 5
 <!-- id: specialist-2-4-19 -->
 
 Explanation: |z − (−1 + 2i)| = √5 is a circle with centre (−1, 2) and radius √5.
 
-**A998.** 6
+**A1058.** 6
 <!-- id: specialist-2-4-20 -->
 
 Explanation: The centre 6 + 8i is |6 + 8i| = 10 from the origin; the closest point on the circle is 10 − 4 = 6 away.
 
-**A999.** B. 1
+**A1059.** B. 1
 <!-- id: specialist-2-4-21 -->
 
 Explanation: A ray from the origin meets a circle centred at the origin exactly once, at z = 2cis(π/3).
 
-**A1000.** C. the ray y = −x − 1, x > 0
+**A1060.** C. the ray y = −x − 1, x > 0
 <!-- id: specialist-2-4-22 -->
 
 Explanation: This ray starts at −i (excluded) and heads down to the right at angle −π/4, so y + 1 = −x with x > 0.
 
-**A1001.** D. 3 ± 4i
+**A1061.** D. 3 ± 4i
 <!-- id: specialist-2-4-23 -->
 
 Explanation: With x = 3, x² + y² = 25 gives y = ±4.
 
-**A1002.** xy = 4 (a rectangular hyperbola)
+**A1062.** xy = 4 (a rectangular hyperbola)
 <!-- id: specialist-2-4-24 -->
 
 Explanation: z² = x² − y² + 2xyi, so Im(z²) = 2xy = 8.
 
-**A1003.** z = 0 and z = 2 + 2i
+**A1063.** z = 0 and z = 2 + 2i
 <!-- id: specialist-2-4-25 -->
 
 Explanation: Substituting y = x: (x − 2)² + x² = 4 gives 2x² − 4x = 0, so x = 0 or x = 2.
 
-**A1004.** A. \(y = -x\)
+**A1064.** A. \(y = -x\)
 <!-- id: specialist-2-4-c1 -->
 
 Explanation: It is the perpendicular bisector of the points \(2\) and \(-2i\): \((x - 2)^2 + y^2 = x^2 + (y + 2)^2\) simplifies to \(y = -x\).
@@ -5855,528 +6279,528 @@ Explanation: It is the perpendicular bisector of the points \(2\) and \(-2i\): \
 
 #### Rational functions and asymptotes
 
-**A1005.** A. x = 3
+**A1065.** A. x = 3
 <!-- id: specialist-3-1-1 -->
 
 Explanation: The denominator is zero at x = 3 while the numerator is non-zero (7), so x = 3 is a vertical asymptote.
 
-**A1006.** x² − 4x + 7 = (x − 2)² + 3, so y = x − 2 + 3/(x − 2). Vertical asymptote x = 2; oblique asymptote y = x − 2.
+**A1066.** x² − 4x + 7 = (x − 2)² + 3, so y = x − 2 + 3/(x − 2). Vertical asymptote x = 2; oblique asymptote y = x − 2.
 <!-- id: specialist-3-1-2 -->
 
 Explanation: Polynomial division gives the oblique asymptote; the remainder term 3/(x − 2) → 0 as x → ±∞.
 
-**A1007.** B. y = 2
+**A1067.** B. y = 2
 <!-- id: specialist-3-1-3 -->
 
 Explanation: y = 2 + 7/(x − 3), so as x → ±∞, y → 2.
 
-**A1008.** dy/dx = (1 − x²)/(x² + 1)² = 0 at x = ±1. Local maximum (1, 1/2) and local minimum (−1, −1/2).
+**A1068.** dy/dx = (1 − x²)/(x² + 1)² = 0 at x = ±1. Local maximum (1, 1/2) and local minimum (−1, −1/2).
 <!-- id: specialist-3-1-4 -->
 
 Explanation: Use the quotient rule; the sign of 1 − x² changes from + to − at x = 1 and from − to + at x = −1.
 
-**A1009.** C. y = x + 2
+**A1069.** C. y = x + 2
 <!-- id: specialist-3-1-5 -->
 
 Explanation: x² + 3x + 5 = (x + 1)(x + 2) + 3, so y = x + 2 + 3/(x + 1), and the fraction → 0 as x → ±∞.
 
-**A1010.** D. (2, 4) and (−2, −4)
+**A1070.** D. (2, 4) and (−2, −4)
 <!-- id: specialist-3-1-6 -->
 
 Explanation: dy/dx = 1 − 4/x² = 0 gives x = ±2, and y(2) = 4, y(−2) = −4.
 
-**A1011.** A. x = 2 and x = −2
+**A1071.** A. x = 2 and x = −2
 <!-- id: specialist-3-1-7 -->
 
 Explanation: x² − 4 = (x − 2)(x + 2) = 0 when x = ±2.
 
-**A1012.** y = 3 + 2/(x + 1). Asymptotes: x = −1 and y = 3.
+**A1072.** y = 3 + 2/(x + 1). Asymptotes: x = −1 and y = 3.
 <!-- id: specialist-3-1-8 -->
 
 Explanation: 3x + 5 = 3(x + 1) + 2.
 
-**A1013.** B. (0, 1]
+**A1073.** B. (0, 1]
 <!-- id: specialist-3-1-9 -->
 
 Explanation: x² + 1 ≥ 1, so 0 < 1/(x² + 1) ≤ 1, with the maximum 1 attained at x = 0 and y → 0 never reached.
 
-**A1014.** C. The line y = x + 1 with a hole at (1, 2)
+**A1074.** C. The line y = x + 1 with a hole at (1, 2)
 <!-- id: specialist-3-1-10 -->
 
 Explanation: (x² − 1)/(x − 1) = x + 1 for x ≠ 1, so the graph is the line with the point (1, 2) removed.
 
-**A1015.** D. 1/∛2
+**A1075.** D. 1/∛2
 <!-- id: specialist-3-1-11 -->
 
 Explanation: dy/dx = 2x − 1/x² = 0 gives x³ = 1/2, so x = 1/∛2 ≈ 0.794.
 
-**A1016.** k = 3
+**A1076.** k = 3
 <!-- id: specialist-3-1-12 -->
 
 Explanation: dy/dx = (x² − 2x − k)/(x − 1)²; setting the numerator to 0 at x = 3 gives 9 − 6 − k = 0, so k = 3.
 
-**A1017.** A. x = −1
+**A1077.** A. x = −1
 <!-- id: specialist-3-1-13 -->
 
 Explanation: x² + 1/x = 0 gives x³ + 1 = 0, so x = −1.
 
-**A1018.** B. x = 3 only
+**A1078.** B. x = 3 only
 <!-- id: specialist-3-1-14 -->
 
 Explanation: x² − x − 6 = (x − 3)(x + 2); the factor (x + 2) cancels, leaving a hole at x = −2 and an asymptote only at x = 3.
 
-**A1019.** C. R \ {3}
+**A1079.** C. R \ {3}
 <!-- id: specialist-3-1-15 -->
 
 Explanation: 2/(x + 1) takes every real value except 0, so y takes every value except 3.
 
-**A1020.** x = 2 or x = 1/2
+**A1080.** x = 2 or x = 1/2
 <!-- id: specialist-3-1-16 -->
 
 Explanation: x + 1/x = 5/2 gives 2x² − 5x + 2 = 0, i.e. (2x − 1)(x − 2) = 0.
 
-**A1021.** D. y = x²
+**A1081.** D. y = x²
 <!-- id: specialist-3-1-17 -->
 
 Explanation: (x³ + 1)/x = x² + 1/x, and 1/x → 0, so the graph approaches the parabola y = x².
 
-**A1022.** A. y = 1/(x + 2) + 1
+**A1082.** A. y = 1/(x + 2) + 1
 <!-- id: specialist-3-1-18 -->
 
 Explanation: y = 1/(x − h) + k has asymptotes x = h and y = k; here h = −2, k = 1.
 
-**A1023.** B. 0
+**A1083.** B. 0
 <!-- id: specialist-3-1-19 -->
 
 Explanation: x + 9/x = 0 gives x² = −9, which has no real solutions.
 
-**A1024.** y = 1 + 2/(x² − 1). Vertical asymptotes x = 1 and x = −1; horizontal asymptote y = 1; y-intercept (0, −1).
+**A1084.** y = 1 + 2/(x² − 1). Vertical asymptotes x = 1 and x = −1; horizontal asymptote y = 1; y-intercept (0, −1).
 <!-- id: specialist-3-1-20 -->
 
 Explanation: Write the function as 1 + 2/(x² − 1); the denominator is zero at x = ±1.
 
-**A1025.** C. y = 2x
+**A1085.** C. y = 2x
 <!-- id: specialist-3-1-21 -->
 
 Explanation: (2x² + 3)/x = 2x + 3/x and 3/x → 0 as x → ±∞.
 
-**A1026.** D. −1/2
+**A1086.** D. −1/2
 <!-- id: specialist-3-1-22 -->
 
 Explanation: At x = 0, y = (0 − 1)/(0 + 2) = −1/2.
 
-**A1027.** A. 2
+**A1087.** A. 2
 <!-- id: specialist-3-1-23 -->
 
 Explanation: dy/dx = 1 − 1/x² = 0 at x = 1, giving y = 2; this is a local minimum since d²y/dx² = 2/x³ > 0.
 
-**A1028.** Stationary point: 2x + 8/x² = 0 gives x³ = −4, so x = −∛4 and y = 3∛16 (≈ (−1.59, 7.56)). x-intercept: x³ = 8, so (2, 0).
+**A1088.** Stationary point: 2x + 8/x² = 0 gives x³ = −4, so x = −∛4 and y = 3∛16 (≈ (−1.59, 7.56)). x-intercept: x³ = 8, so (2, 0).
 <!-- id: specialist-3-1-24 -->
 
 Explanation: y = 4^(2/3) + 8/4^(1/3) = 4^(2/3) + 2·4^(2/3) = 3·4^(2/3) = 3∛16.
 
-**A1029.** B. (2, ∞)
+**A1089.** B. (2, ∞)
 <!-- id: specialist-3-1-25 -->
 
 Explanation: 1/(x − 1)² takes all positive values but never 0, so y > 2.
 
-**A1030.** D. \(x = -1\) and \(y = 2x + 1\)
+**A1090.** D. \(x = -1\) and \(y = 2x + 1\)
 <!-- id: specialist-3-1-c1 -->
 
 Explanation: Division gives \(2x + 1 - \frac{1}{x + 1}\): a vertical asymptote at \(x = -1\) and an oblique asymptote \(y = 2x + 1\).
 
 #### Reciprocal circular functions
 
-**A1031.** A. 2
+**A1091.** A. 2
 <!-- id: specialist-3-2-1 -->
 
 Explanation: cos(π/3) = 1/2, so sec(π/3) = 1/(1/2) = 2.
 
-**A1032.** LHS = 1/cos²x + 1/sin²x = (sin²x + cos²x)/(sin²x cos²x) = 1/(sin²x cos²x) = sec²x cosec²x = RHS.
+**A1092.** LHS = 1/cos²x + 1/sin²x = (sin²x + cos²x)/(sin²x cos²x) = 1/(sin²x cos²x) = sec²x cosec²x = RHS.
 <!-- id: specialist-3-2-2 -->
 
 Explanation: Combine over a common denominator and use sin²x + cos²x = 1.
 
-**A1033.** B. √2
+**A1093.** B. √2
 <!-- id: specialist-3-2-3 -->
 
 Explanation: sin(π/4) = 1/√2, so cosec(π/4) = √2.
 
-**A1034.** x = 7π/6 or x = 11π/6
+**A1094.** x = 7π/6 or x = 11π/6
 <!-- id: specialist-3-2-4 -->
 
 Explanation: cosec x = −2 means sin x = −1/2, which occurs in quadrants 3 and 4 with reference angle π/6.
 
-**A1035.** C. √3
+**A1095.** C. √3
 <!-- id: specialist-3-2-5 -->
 
 Explanation: tan(π/6) = 1/√3, so cot(π/6) = √3.
 
-**A1036.** D. R \ {(2k + 1)π/2, k ∈ Z}
+**A1096.** D. R \ {(2k + 1)π/2, k ∈ Z}
 <!-- id: specialist-3-2-6 -->
 
 Explanation: sec x = 1/cos x is undefined where cos x = 0, i.e. at odd multiples of π/2.
 
-**A1037.** A. (−∞, −1] ∪ [1, ∞)
+**A1097.** A. (−∞, −1] ∪ [1, ∞)
 <!-- id: specialist-3-2-7 -->
 
 Explanation: Since 0 < |sin x| ≤ 1, |cosec x| ≥ 1, with ±1 attained at x = π/2 and 3π/2.
 
-**A1038.** sec x = −√5/2 and cosec x = √5.
+**A1098.** sec x = −√5/2 and cosec x = √5.
 <!-- id: specialist-3-2-8 -->
 
 Explanation: sec²x = 1 + tan²x = 1 + 1/4 = 5/4 and cos x < 0 in quadrant 2; cosec²x = 1 + cot²x = 5 and sin x > 0.
 
-**A1039.** B. x = kπ, k ∈ Z
+**A1099.** B. x = kπ, k ∈ Z
 <!-- id: specialist-3-2-9 -->
 
 Explanation: cot x = cos x/sin x is undefined where sin x = 0, i.e. at integer multiples of π.
 
-**A1040.** C. π
+**A1100.** C. π
 <!-- id: specialist-3-2-10 -->
 
 Explanation: sec has period 2π, so sec(2x) has period 2π/2 = π.
 
-**A1041.** D. sec²θ
+**A1101.** D. sec²θ
 <!-- id: specialist-3-2-11 -->
 
 Explanation: Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ.
 
-**A1042.** x = 0, π/3, 5π/3, 2π
+**A1102.** x = 0, π/3, 5π/3, 2π
 <!-- id: specialist-3-2-12 -->
 
 Explanation: Replace tan²x with sec²x − 1: sec²x − 3 sec x + 2 = 0, so sec x = 1 or 2, i.e. cos x = 1 or 1/2.
 
-**A1043.** A. −5/4
+**A1103.** A. −5/4
 <!-- id: specialist-3-2-13 -->
 
 Explanation: sec²x = 1 + 9/16 = 25/16, and cos x < 0 in the third quadrant, so sec x = −5/4.
 
-**A1044.** B. −12/5
+**A1104.** B. −12/5
 <!-- id: specialist-3-2-14 -->
 
 Explanation: cos x = 12/13 in the fourth quadrant, so cot x = (12/13)/(−5/13) = −12/5.
 
-**A1045.** C. 1
+**A1105.** C. 1
 <!-- id: specialist-3-2-15 -->
 
 Explanation: From 1 + cot²x = cosec²x, the difference is 1.
 
-**A1046.** Local minimum (0, 1), local maximum (π, −1); asymptote x = π/2.
+**A1106.** Local minimum (0, 1), local maximum (π, −1); asymptote x = π/2.
 <!-- id: specialist-3-2-16 -->
 
 Explanation: sec x has turning points where cos x = ±1 and asymptotes where cos x = 0.
 
-**A1047.** D. 4π
+**A1107.** D. 4π
 <!-- id: specialist-3-2-17 -->
 
 Explanation: Period = 2π ÷ (1/2) = 4π; the coefficient 3 is a dilation from the x-axis and does not affect period.
 
-**A1048.** A. x = π/3, 5π/3
+**A1108.** A. x = π/3, 5π/3
 <!-- id: specialist-3-2-18 -->
 
 Explanation: sec x = 2 means cos x = 1/2, which occurs in quadrants 1 and 4.
 
-**A1049.** B. (−∞, −1] ∪ [3, ∞)
+**A1109.** B. (−∞, −1] ∪ [3, ∞)
 <!-- id: specialist-3-2-19 -->
 
 Explanation: 2 sec x ∈ (−∞, −2] ∪ [2, ∞); adding 1 gives (−∞, −1] ∪ [3, ∞).
 
-**A1050.** tan x
+**A1110.** tan x
 <!-- id: specialist-3-2-20 -->
 
 Explanation: (1/cos x − cos x)/sin x = (1 − cos²x)/(cos x sin x) = sin²x/(sin x cos x) = tan x.
 
-**A1051.** C. −1
+**A1111.** C. −1
 <!-- id: specialist-3-2-21 -->
 
 Explanation: tan(3π/4) = −1, so cot(3π/4) = −1.
 
-**A1052.** D. −2/√3
+**A1112.** D. −2/√3
 <!-- id: specialist-3-2-22 -->
 
 Explanation: cos(7π/6) = −√3/2, so sec(7π/6) = −2/√3.
 
-**A1053.** A. tan x
+**A1113.** A. tan x
 <!-- id: specialist-3-2-23 -->
 
 Explanation: sin x × 1/cos x = sin x/cos x = tan x.
 
-**A1054.** a = 3, b = 2
+**A1114.** a = 3, b = 2
 <!-- id: specialist-3-2-24 -->
 
 Explanation: Period 2π/b = π gives b = 2; at x = 0, sec 0 = 1 so y = a = 3.
 
-**A1055.** B. 2
+**A1115.** B. 2
 <!-- id: specialist-3-2-25 -->
 
 Explanation: cot x = 1 means tan x = 1, giving x = π/4 and 5π/4.
 
-**A1056.** \(x = 0\) or \(x = \frac{\pi}{4}\)
+**A1116.** \(x = 0\) or \(x = \frac{\pi}{4}\)
 <!-- id: specialist-3-2-c1 -->
 
 Explanation: Use \(\sec^2 x = 1 + \tan^2 x\): \(\tan^2 x - \tan x = 0\), so \(\tan x(\tan x - 1) = 0\), giving \(\tan x = 0\) or \(1\).
 
 #### Inverse circular functions
 
-**A1057.** A. π/6
+**A1117.** A. π/6
 <!-- id: specialist-3-3-1 -->
 
 Explanation: sin⁻¹ has range [−π/2, π/2], and sin(π/6) = 1/2.
 
-**A1058.** 7/9
+**A1118.** 7/9
 <!-- id: specialist-3-3-2 -->
 
 Explanation: Let θ = sin⁻¹(1/3); cos 2θ = 1 − 2 sin²θ = 1 − 2/9 = 7/9.
 
-**A1059.** B. 2π/3
+**A1119.** B. 2π/3
 <!-- id: specialist-3-3-3 -->
 
 Explanation: cos⁻¹ has range [0, π]; cos(2π/3) = −1/2.
 
-**A1060.** Domain [0, 2]; range [0, 2π].
+**A1120.** Domain [0, 2]; range [0, 2π].
 <!-- id: specialist-3-3-4 -->
 
 Explanation: Require −1 ≤ 1 − x ≤ 1, giving 0 ≤ x ≤ 2; cos⁻¹ has range [0, π], doubled to [0, 2π].
 
-**A1061.** C. −π/4
+**A1121.** C. −π/4
 <!-- id: specialist-3-3-5 -->
 
 Explanation: tan⁻¹ has range (−π/2, π/2); tan(−π/4) = −1.
 
-**A1062.** D. [0, π]
+**A1122.** D. [0, π]
 <!-- id: specialist-3-3-6 -->
 
 Explanation: cos is restricted to [0, π] to define its inverse, so this is the range of cos⁻¹.
 
-**A1063.** A. [0, 1]
+**A1123.** A. [0, 1]
 <!-- id: specialist-3-3-7 -->
 
 Explanation: Require −1 ≤ 2x − 1 ≤ 1, so 0 ≤ x ≤ 1.
 
-**A1064.** x = √3/6 (= 1/(2√3))
+**A1124.** x = √3/6 (= 1/(2√3))
 <!-- id: specialist-3-3-8 -->
 
 Explanation: 2x = tan(π/6) = 1/√3, so x = 1/(2√3) = √3/6.
 
-**A1065.** B. (−π, 2π)
+**A1125.** B. (−π, 2π)
 <!-- id: specialist-3-3-9 -->
 
 Explanation: tan⁻¹ x ∈ (−π/2, π/2); multiplying by 3 gives (−3π/2, 3π/2), then adding π/2 gives (−π, 2π).
 
-**A1066.** C. 4/5
+**A1126.** C. 4/5
 <!-- id: specialist-3-3-10 -->
 
 Explanation: sin⁻¹(3/5) is in [−π/2, π/2] where cos ≥ 0, so cos = √(1 − 9/25) = 4/5.
 
-**A1067.** D. 12/13
+**A1127.** D. 12/13
 <!-- id: specialist-3-3-11 -->
 
 Explanation: cos⁻¹(−5/13) lies in (π/2, π) where sin > 0, so sin = √(1 − 25/169) = 12/13.
 
-**A1068.** Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²). Then sin θ = tan θ cos θ = x/√(1 + x²).
+**A1128.** Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²). Then sin θ = tan θ cos θ = x/√(1 + x²).
 <!-- id: specialist-3-3-12 -->
 
 Explanation: Marking tip: must justify the positive square root using the range of tan⁻¹.
 
-**A1069.** A. π/6
+**A1129.** A. π/6
 <!-- id: specialist-3-3-13 -->
 
 Explanation: sin(5π/6) = 1/2, and the angle in [−π/2, π/2] with sine 1/2 is π/6.
 
-**A1070.** B. π/3
+**A1130.** B. π/3
 <!-- id: specialist-3-3-14 -->
 
 Explanation: cos(−π/3) = 1/2, and the angle in [0, π] with cosine 1/2 is π/3.
 
-**A1071.** C. √(1 − x²)/x
+**A1131.** C. √(1 − x²)/x
 <!-- id: specialist-3-3-15 -->
 
 Explanation: If θ = cos⁻¹x then cos θ = x and sin θ = √(1 − x²) (θ ∈ [0, π/2)), so tan θ = √(1 − x²)/x.
 
-**A1072.** tan(sum) = (2 + 3)/(1 − 2×3) = −1. Both angles lie in (π/4, π/2), so the sum lies in (π/2, π); hence tan⁻¹2 + tan⁻¹3 = 3π/4.
+**A1132.** tan(sum) = (2 + 3)/(1 − 2×3) = −1. Both angles lie in (π/4, π/2), so the sum lies in (π/2, π); hence tan⁻¹2 + tan⁻¹3 = 3π/4.
 <!-- id: specialist-3-3-16 -->
 
 Explanation: Use the compound angle formula for tan, then choose the angle in the correct interval.
 
-**A1073.** D. [−3, 3]
+**A1133.** D. [−3, 3]
 <!-- id: specialist-3-3-17 -->
 
 Explanation: Require −1 ≤ x/3 ≤ 1, so −3 ≤ x ≤ 3.
 
-**A1074.** A. [−π, π]
+**A1134.** A. [−π, π]
 <!-- id: specialist-3-3-18 -->
 
 Explanation: sin⁻¹ x ∈ [−π/2, π/2], so 2 sin⁻¹ x ∈ [−π, π].
 
-**A1075.** B. π/12
+**A1135.** B. π/12
 <!-- id: specialist-3-3-19 -->
 
 Explanation: tan⁻¹(√3) = π/3 and tan⁻¹(1) = π/4; π/3 − π/4 = π/12.
 
-**A1076.** π/3. sin(2π/3) = √3/2, and sin⁻¹ returns a value in [−π/2, π/2]; 2π/3 is outside this range.
+**A1136.** π/3. sin(2π/3) = √3/2, and sin⁻¹ returns a value in [−π/2, π/2]; 2π/3 is outside this range.
 <!-- id: specialist-3-3-20 -->
 
 Explanation: sin⁻¹(sin x) = x only for x ∈ [−π/2, π/2].
 
-**A1077.** C. π/2
+**A1137.** C. π/2
 <!-- id: specialist-3-3-21 -->
 
 Explanation: If sin⁻¹x = θ then cos(π/2 − θ) = x with π/2 − θ ∈ [0, π], so cos⁻¹x = π/2 − θ.
 
-**A1078.** D. √5
+**A1138.** D. √5
 <!-- id: specialist-3-3-22 -->
 
 Explanation: With tan θ = 2 and θ ∈ (−π/2, π/2), sec²θ = 1 + 4 = 5 and sec θ > 0, so sec θ = √5.
 
-**A1079.** A. √3/2
+**A1139.** A. √3/2
 <!-- id: specialist-3-3-23 -->
 
 Explanation: x = sin(π/3) = √3/2.
 
-**A1080.** Domain [−√2, √2]; range [−π/2, π/2].
+**A1140.** Domain [−√2, √2]; range [−π/2, π/2].
 <!-- id: specialist-3-3-24 -->
 
 Explanation: Require −1 ≤ x² − 1 ≤ 1, i.e. 0 ≤ x² ≤ 2; x² − 1 takes all values in [−1, 1], so the full range of sin⁻¹ is achieved.
 
-**A1081.** B. y = π/2 and y = −π/2
+**A1141.** B. y = π/2 and y = −π/2
 <!-- id: specialist-3-3-25 -->
 
 Explanation: As x → ∞, tan⁻¹ x → π/2, and as x → −∞, tan⁻¹ x → −π/2.
 
-**A1082.** C. \([0, 1]\)
+**A1142.** C. \([0, 1]\)
 <!-- id: specialist-3-3-c1 -->
 
 Explanation: Need \(-1 \le 2x - 1 \le 1\), so \(0 \le x \le 1\).
 
 #### Compound and double angle identities
 
-**A1083.** A. (√6 + √2)/4
+**A1143.** A. (√6 + √2)/4
 <!-- id: specialist-3-4-1 -->
 
 Explanation: sin(45° + 30°) = sin45 cos30 + cos45 sin30 = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4.
 
-**A1084.** LHS = (sin A cos B + cos A sin B) + (sin A cos B − cos A sin B) = 2 sin A cos B = RHS.
+**A1144.** LHS = (sin A cos B + cos A sin B) + (sin A cos B − cos A sin B) = 2 sin A cos B = RHS.
 <!-- id: specialist-3-4-2 -->
 
 Explanation: Expand both compound angle formulas; the cos A sin B terms cancel.
 
-**A1085.** B. (√2 − √6)/4
+**A1145.** B. (√2 − √6)/4
 <!-- id: specialist-3-4-3 -->
 
 Explanation: cos(60° + 45°) = cos60 cos45 − sin60 sin45 = √2/4 − √6/4.
 
-**A1086.** x = 0, 2π/3, 4π/3, 2π
+**A1146.** x = 0, 2π/3, 4π/3, 2π
 <!-- id: specialist-3-4-4 -->
 
 Explanation: 2cos²x − cos x − 1 = 0 gives (2cos x + 1)(cos x − 1) = 0, so cos x = 1 or cos x = −1/2.
 
-**A1087.** C. 2 − √3
+**A1147.** C. 2 − √3
 <!-- id: specialist-3-4-5 -->
 
 Explanation: tan(π/4 − π/6) = (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1) = 2 − √3.
 
-**A1088.** D. 2 sin x cos x
+**A1148.** D. 2 sin x cos x
 <!-- id: specialist-3-4-6 -->
 
 Explanation: This is the double angle formula from sin(x + x) = sin x cos x + cos x sin x.
 
-**A1089.** A. 1 − 2cos²x
+**A1149.** A. 1 − 2cos²x
 <!-- id: specialist-3-4-7 -->
 
 Explanation: cos 2x = 2cos²x − 1, so 1 − 2cos²x = −cos 2x.
 
-**A1090.** x = 0, π/3, π, 5π/3, 2π
+**A1150.** x = 0, π/3, π, 5π/3, 2π
 <!-- id: specialist-3-4-8 -->
 
 Explanation: 2 sin x cos x − sin x = 0 gives sin x(2cos x − 1) = 0, so sin x = 0 or cos x = 1/2. Do not divide by sin x.
 
-**A1091.** B. −24/25
+**A1151.** B. −24/25
 <!-- id: specialist-3-4-9 -->
 
 Explanation: cos x = −4/5 in quadrant 2, so sin 2x = 2(3/5)(−4/5) = −24/25.
 
-**A1092.** C. 7/25
+**A1152.** C. 7/25
 <!-- id: specialist-3-4-10 -->
 
 Explanation: cos 2x = 1 − 2 sin²x = 1 − 18/25 = 7/25 (independent of the quadrant).
 
-**A1093.** D. −4/3
+**A1153.** D. −4/3
 <!-- id: specialist-3-4-11 -->
 
 Explanation: tan 2x = 2 tan x/(1 − tan²x) = 4/(1 − 4) = −4/3.
 
-**A1094.** cos(π/8) = √(2 + √2)/2
+**A1154.** cos(π/8) = √(2 + √2)/2
 <!-- id: specialist-3-4-12 -->
 
 Explanation: cos²(π/8) = (1 + cos(π/4))/2 = (2 + √2)/4; take the positive root since π/8 is in quadrant 1.
 
-**A1095.** A. cos(6x)
+**A1155.** A. cos(6x)
 <!-- id: specialist-3-4-13 -->
 
 Explanation: cos²A − sin²A = cos 2A with A = 3x.
 
-**A1096.** B. cos x
+**A1156.** B. cos x
 <!-- id: specialist-3-4-14 -->
 
 Explanation: sin x cos(π/2) + cos x sin(π/2) = cos x.
 
-**A1097.** C. cos x cos y + sin x sin y
+**A1157.** C. cos x cos y + sin x sin y
 <!-- id: specialist-3-4-15 -->
 
 Explanation: This is the compound angle formula for the cosine of a difference.
 
-**A1098.** 56/65
+**A1158.** 56/65
 <!-- id: specialist-3-4-16 -->
 
 Explanation: cos A = 3/5 and sin B = 12/13; sin(A + B) = (4/5)(5/13) + (3/5)(12/13) = 20/65 + 36/65 = 56/65.
 
-**A1099.** D. 1/√2
+**A1159.** D. 1/√2
 <!-- id: specialist-3-4-17 -->
 
 Explanation: 2 sin A cos A = sin 2A = sin(π/4) = 1/√2.
 
-**A1100.** A. 1/2
+**A1160.** A. 1/2
 <!-- id: specialist-3-4-18 -->
 
 Explanation: sin x cos x = (1/2) sin 2x, whose maximum is 1/2.
 
-**A1101.** B. √2 sin(x + π/4)
+**A1161.** B. √2 sin(x + π/4)
 <!-- id: specialist-3-4-19 -->
 
 Explanation: √2 sin(x + π/4) = √2(sin x · 1/√2 + cos x · 1/√2) = sin x + cos x.
 
-**A1102.** LHS = 2 sin x cos x/(1 + 2cos²x − 1) = 2 sin x cos x/(2cos²x) = sin x/cos x = tan x = RHS.
+**A1162.** LHS = 2 sin x cos x/(1 + 2cos²x − 1) = 2 sin x cos x/(2cos²x) = sin x/cos x = tan x = RHS.
 <!-- id: specialist-3-4-20 -->
 
 Explanation: Choose the form cos 2x = 2cos²x − 1 so the 1s cancel.
 
-**A1103.** C. tan²x
+**A1163.** C. tan²x
 <!-- id: specialist-3-4-21 -->
 
 Explanation: 1 − cos 2x = 2 sin²x and 1 + cos 2x = 2 cos²x, so the ratio is tan²x.
 
-**A1104.** D. 2/3
+**A1164.** D. 2/3
 <!-- id: specialist-3-4-22 -->
 
 Explanation: cos 2x = 2cos²x − 1, so cos²x = (1 + 1/3)/2 = 2/3.
 
-**A1105.** A. 1
+**A1165.** A. 1
 <!-- id: specialist-3-4-23 -->
 
 Explanation: tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1.
 
-**A1106.** cos(2x + x) = cos 2x cos x − sin 2x sin x = (2cos²x − 1)cos x − 2 sin²x cos x = 2cos³x − cos x − 2(1 − cos²x)cos x = 4cos³x − 3cos x.
+**A1166.** cos(2x + x) = cos 2x cos x − sin 2x sin x = (2cos²x − 1)cos x − 2 sin²x cos x = 2cos³x − cos x − 2(1 − cos²x)cos x = 4cos³x − 3cos x.
 <!-- id: specialist-3-4-24 -->
 
 Explanation: Use the compound angle formula then replace sin²x with 1 − cos²x.
 
-**A1107.** B. 3 sin x − 4 sin³x
+**A1167.** B. 3 sin x − 4 sin³x
 <!-- id: specialist-3-4-25 -->
 
 Explanation: sin(2x + x) = sin 2x cos x + cos 2x sin x = 2 sin x(1 − sin²x) + (1 − 2sin²x) sin x = 3 sin x − 4 sin³x.
 
-**A1108.** B. \(\dfrac{\sqrt{6} + \sqrt{2}}{4}\)
+**A1168.** B. \(\dfrac{\sqrt{6} + \sqrt{2}}{4}\)
 <!-- id: specialist-3-4-c1 -->
 
 Explanation: \(\cos\left(\frac{\pi}{3} - \frac{\pi}{4}\right) = \cos\frac{\pi}{3}\cos\frac{\pi}{4} + \sin\frac{\pi}{3}\sin\frac{\pi}{4} = \frac{\sqrt{2}}{4} + \frac{\sqrt{6}}{4}\).
@@ -6385,528 +6809,528 @@ Explanation: \(\cos\left(\frac{\pi}{3} - \frac{\pi}{4}\right) = \cos\frac{\pi}{3
 
 #### Integration by substitution
 
-**A1109.** A. (x² + 1)⁵/5 + c
+**A1169.** A. (x² + 1)⁵/5 + c
 <!-- id: specialist-4-1-1 -->
 
 Explanation: Let u = x² + 1, du = 2x dx, so the integral is ∫u⁴ du = u⁵/5 + c.
 
-**A1110.** B. ½e^(x²) + c
+**A1170.** B. ½e^(x²) + c
 <!-- id: specialist-4-1-2 -->
 
 Explanation: With u = x², du = 2x dx, so ∫x e^(x²) dx = ½∫e^u du = ½e^(x²) + c.
 
-**A1111.** C. ¼sin⁴(x) + c
+**A1171.** C. ¼sin⁴(x) + c
 <!-- id: specialist-4-1-3 -->
 
 Explanation: Let u = sin(x), du = cos(x) dx, giving ∫u³ du = u⁴/4 + c.
 
-**A1112.** (2/9)(x³ − 1)^(3/2) + c
+**A1172.** (2/9)(x³ − 1)^(3/2) + c
 <!-- id: specialist-4-1-4 -->
 
 Explanation: With u = x³ − 1, du = 3x² dx: ⅓∫u^(1/2) du = ⅓ × ⅔u^(3/2) = (2/9)u^(3/2). Award a mark for the correct substitution and one for the coefficient.
 
-**A1113.** D. −log_{e}|cos(x)| + c
+**A1173.** D. −log_{e}|cos(x)| + c
 <!-- id: specialist-4-1-5 -->
 
 Explanation: tan(x) = sin(x)/cos(x); with u = cos(x), du = −sin(x) dx, so the integral is −∫du/u = −log_{e}|cos(x)| + c.
 
-**A1114.** A. 1/8
+**A1174.** A. 1/8
 <!-- id: specialist-4-1-6 -->
 
 Explanation: Let u = 1 − x², du = −2x dx; terminals 1 → 0, so the integral is ½∫₀¹ u³ du = ½ × ¼ = 1/8.
 
-**A1115.** B. ¼∫(u^(3/2) − u^(1/2)) du
+**A1175.** B. ¼∫(u^(3/2) − u^(1/2)) du
 <!-- id: specialist-4-1-7 -->
 
 Explanation: x = (u − 1)/2 and dx = du/2, so the integrand becomes ((u − 1)/2)√u × ½ = ¼(u^(3/2) − u^(1/2)).
 
-**A1116.** ½log_{e}(2)
+**A1176.** ½log_{e}(2)
 <!-- id: specialist-4-1-8 -->
 
 Explanation: With u = x² + 1 (terminals 1 to 2), the integral is ½∫₁² du/u = ½log_{e}(2).
 
-**A1117.** C. 1/3
+**A1177.** C. 1/3
 <!-- id: specialist-4-1-9 -->
 
 Explanation: Let u = cos(x), du = −sin(x) dx; terminals 1 → 0, giving ∫₀¹ u² du = 1/3.
 
-**A1118.** D. ½(log_{e}(x))² + c
+**A1178.** D. ½(log_{e}(x))² + c
 <!-- id: specialist-4-1-10 -->
 
 Explanation: Let u = log_{e}(x), du = dx/x, so the integral is ∫u du = u²/2 + c.
 
-**A1119.** A. log_{e}|x³ + 4| + c
+**A1179.** A. log_{e}|x³ + 4| + c
 <!-- id: specialist-4-1-11 -->
 
 Explanation: The numerator is exactly the derivative of the denominator, so the integral is log_{e}|x³ + 4| + c.
 
-**A1120.** (2/5)(x + 1)^(5/2) − (2/3)(x + 1)^(3/2) + c
+**A1180.** (2/5)(x + 1)^(5/2) − (2/3)(x + 1)^(3/2) + c
 <!-- id: specialist-4-1-12 -->
 
 Explanation: x = u − 1, so the integral is ∫(u^(3/2) − u^(1/2)) du = (2/5)u^(5/2) − (2/3)u^(3/2) + c; remember to substitute back in terms of x.
 
-**A1121.** B. ½∫₁⁵ u⁻² du
+**A1181.** B. ½∫₁⁵ u⁻² du
 <!-- id: specialist-4-1-13 -->
 
 Explanation: x dx = ½du and the terminals change from x = 0, 2 to u = 1, 5.
 
-**A1122.** C. ½tan²(x)
+**A1182.** C. ½tan²(x)
 <!-- id: specialist-4-1-14 -->
 
 Explanation: Let u = tan(x), du = sec²(x) dx, so ∫u du = u²/2.
 
-**A1123.** D. log_{e}(1 + eˣ) + c
+**A1183.** D. log_{e}(1 + eˣ) + c
 <!-- id: specialist-4-1-15 -->
 
 Explanation: Let u = 1 + eˣ, du = eˣ dx, so ∫du/u = log_{e}(1 + eˣ) + c (1 + eˣ > 0). The tan⁻¹ form applies to eˣ/(1 + e^(2x)).
 
-**A1124.** e − 1
+**A1184.** e − 1
 <!-- id: specialist-4-1-16 -->
 
 Explanation: Let u = sin(x): terminals 0 to 1, so ∫₀¹ eᵘ du = e − 1.
 
-**A1125.** A. 1/3
+**A1185.** A. 1/3
 <!-- id: specialist-4-1-17 -->
 
 Explanation: With u = log_{e}(x), terminals 0 → 1, the integral is ∫₀¹ u² du = 1/3.
 
-**A1126.** B. 1/(2cos²(x)) + c
+**A1186.** B. 1/(2cos²(x)) + c
 <!-- id: specialist-4-1-18 -->
 
 Explanation: Let u = cos(x), du = −sin(x) dx: −∫u⁻³ du = u⁻²/2 + c = 1/(2cos²(x)) + c.
 
-**A1127.** C. u = x³ − 1
+**A1187.** C. u = x³ − 1
 <!-- id: specialist-4-1-19 -->
 
 Explanation: du/dx = 3x², which matches the x² factor outside the root, leaving ⅓∫√u du.
 
-**A1128.** −cos(x) + ⅓cos³(x) + c
+**A1188.** −cos(x) + ⅓cos³(x) + c
 <!-- id: specialist-4-1-20 -->
 
 Explanation: With u = cos(x), du = −sin(x) dx: −∫(1 − u²) du = −u + u³/3 + c.
 
-**A1129.** D. 1
+**A1189.** D. 1
 <!-- id: specialist-4-1-21 -->
 
 Explanation: The integrand is sec(x)tan(x), whose antiderivative is sec(x): sec(π/3) − sec(0) = 2 − 1 = 1.
 
-**A1130.** A. u = 0 and u = 8
+**A1190.** A. u = 0 and u = 8
 <!-- id: specialist-4-1-22 -->
 
 Explanation: When x = 1, u = 0; when x = 3, u = 9 − 1 = 8.
 
-**A1131.** B. −1/(1 + sin(x)) + c
+**A1191.** B. −1/(1 + sin(x)) + c
 <!-- id: specialist-4-1-23 -->
 
 Explanation: Let u = 1 + sin(x), du = cos(x) dx, so ∫u⁻² du = −u⁻¹ + c.
 
-**A1132.** x/2 + ¼sin(2x) + c
+**A1192.** x/2 + ¼sin(2x) + c
 <!-- id: specialist-4-1-24 -->
 
 Explanation: Use cos²(x) = ½(1 + cos(2x)), then integrate term by term: ½x + ¼sin(2x) + c.
 
-**A1133.** 2log_{e}(3/2)
+**A1193.** 2log_{e}(3/2)
 <!-- id: specialist-4-1-25 -->
 
 Explanation: du = dx/(2√x), so dx/√x = 2du; terminals become 2 and 3, giving 2∫₂³ du/u = 2log_{e}(3/2) = log_{e}(9/4).
 
-**A1134.** \(\dfrac{2}{5}(x - 1)^{5/2} + \dfrac{2}{3}(x - 1)^{3/2} + c\)
+**A1194.** \(\dfrac{2}{5}(x - 1)^{5/2} + \dfrac{2}{3}(x - 1)^{3/2} + c\)
 <!-- id: specialist-4-1-c1 -->
 
 Explanation: \(x = u + 1\) and \(dx = du\): \(\int (u + 1)u^{1/2}\,du = \int (u^{3/2} + u^{1/2})\,du = \frac{2}{5}u^{5/2} + \frac{2}{3}u^{3/2} + c\). Replace \(x\) as well as \(dx\).
 
 #### Partial fractions integration
 
-**A1135.** A. 1/3
+**A1195.** A. 1/3
 <!-- id: specialist-4-2-1 -->
 
 Explanation: 1 = A(x + 2) + B(x − 1); substituting x = 1 gives 1 = 3A, so A = 1/3.
 
-**A1136.** B. ½log_{e}|(x − 1)/(x + 1)| + c
+**A1196.** B. ½log_{e}|(x − 1)/(x + 1)| + c
 <!-- id: specialist-4-2-2 -->
 
 Explanation: 1/(x² − 1) = ½(1/(x − 1) − 1/(x + 1)), which integrates to ½(log_{e}|x − 1| − log_{e}|x + 1|) + c.
 
-**A1137.** C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
+**A1197.** C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
 <!-- id: specialist-4-2-3 -->
 
 Explanation: A repeated linear factor (x − 1)² requires terms over both (x − 1) and (x − 1)².
 
-**A1138.** 4/(5(x + 1)) + (9 − 4x)/(5(x² + 4))
+**A1198.** 4/(5(x + 1)) + (9 − 4x)/(5(x² + 4))
 <!-- id: specialist-4-2-4 -->
 
 Explanation: From x + 5 = A(x² + 4) + (Bx + C)(x + 1): x = −1 gives A = 4/5; x² coefficients give B = −4/5; constants give 5 = 4A + C, so C = 9/5.
 
-**A1139.** D. A/(x + 1) + (Bx + C)/(x² + 4)
+**A1199.** D. A/(x + 1) + (Bx + C)/(x² + 4)
 <!-- id: specialist-4-2-5 -->
 
 Explanation: An irreducible quadratic factor needs a linear numerator Bx + C; x² + 4 cannot be factorised over R.
 
-**A1140.** A. log_{e}(4/3)
+**A1200.** A. log_{e}(4/3)
 <!-- id: specialist-4-2-6 -->
 
 Explanation: 1/(x(x − 1)) = 1/(x − 1) − 1/x, so the value is [log_{e}|x − 1| − log_{e}|x|]₂³ = (log_{e}2 − log_{e}3) + log_{e}2 = log_{e}(4/3).
 
-**A1141.** B. 1/(x + 1) + 2/(x − 1)
+**A1201.** B. 1/(x + 1) + 2/(x − 1)
 <!-- id: specialist-4-2-7 -->
 
 Explanation: 3x + 1 = A(x − 1) + B(x + 1): x = 1 gives B = 2, x = −1 gives A = 1.
 
-**A1142.** (4/5)log_{e}|x + 1| − (2/5)log_{e}(x² + 4) + (9/10)tan⁻¹(x/2) + c
+**A1202.** (4/5)log_{e}|x + 1| − (2/5)log_{e}(x² + 4) + (9/10)tan⁻¹(x/2) + c
 <!-- id: specialist-4-2-8 -->
 
 Explanation: Split (9 − 4x)/(5(x² + 4)) into −(4/5)·x/(x² + 4), giving a log term, and (9/5)·1/(x² + 4), giving (9/5)(1/2)tan⁻¹(x/2).
 
-**A1143.** C. x²/2 + x + 2log_{e}|x − 1| + c
+**A1203.** C. x²/2 + x + 2log_{e}|x − 1| + c
 <!-- id: specialist-4-2-9 -->
 
 Explanation: Division gives (x² + 1)/(x − 1) = x + 1 + 2/(x − 1), which then integrates term by term.
 
-**A1144.** D. log_{e}|(x − 3)/(x + 2)| + c
+**A1204.** D. log_{e}|(x − 3)/(x + 2)| + c
 <!-- id: specialist-4-2-10 -->
 
 Explanation: 5/((x + 2)(x − 3)) = 1/(x − 3) − 1/(x + 2).
 
-**A1145.** A. A = 1, B = −1, C = −1
+**A1205.** A. A = 1, B = −1, C = −1
 <!-- id: specialist-4-2-11 -->
 
 Explanation: 1 = A(x + 1)² + Bx(x + 1) + Cx: x = 0 gives A = 1, x = −1 gives C = −1, and the x² coefficient gives A + B = 0, so B = −1.
 
-**A1146.** log_{e}(9/2)
+**A1206.** log_{e}(9/2)
 <!-- id: specialist-4-2-12 -->
 
 Explanation: (x + 1)/(x(x − 1)) = −1/x + 2/(x − 1); [2log_{e}|x − 1| − log_{e}|x|]₂⁴ = (2log_{e3} − log_{e}4) − (0 − log_{e}2) = log_{e}(9/2).
 
-**A1147.** B. log_{e}|x| − log_{e}|x + 1| + 1/(x + 1) + c
+**A1207.** B. log_{e}|x| − log_{e}|x + 1| + 1/(x + 1) + c
 <!-- id: specialist-4-2-13 -->
 
 Explanation: Using 1/x − 1/(x + 1) − 1/(x + 1)², the last term integrates to +1/(x + 1).
 
-**A1148.** C. 2log_{e}(4/3)
+**A1208.** C. 2log_{e}(4/3)
 <!-- id: specialist-4-2-14 -->
 
 Explanation: 2/((x + 1)(x + 2)) = 2/(x + 1) − 2/(x + 2); evaluating gives 2log_{e2} − 2log_{e3} + 2log_{e2} = 2log_{e}(4/3).
 
-**A1149.** D. divide, since the numerator's degree is not less than the denominator's
+**A1209.** D. divide, since the numerator's degree is not less than the denominator's
 <!-- id: specialist-4-2-15 -->
 
 Explanation: Partial fractions apply directly only to proper rational functions; division gives x + 4x/(x² − 4).
 
-**A1150.** x + ½log_{e}|(x − 1)/(x + 1)| + c
+**A1210.** x + ½log_{e}|(x − 1)/(x + 1)| + c
 <!-- id: specialist-4-2-16 -->
 
 Explanation: Divide first: x²/(x² − 1) = 1 + 1/(x² − 1) = 1 + ½(1/(x − 1) − 1/(x + 1)).
 
-**A1151.** A. log_{e}(x² + 3x + 5) + c
+**A1211.** A. log_{e}(x² + 3x + 5) + c
 <!-- id: specialist-4-2-17 -->
 
 Explanation: The numerator is the derivative of the denominator, and x² + 3x + 5 > 0 for all x, so no modulus is needed.
 
-**A1152.** B. −1/(x + 1) + 2/(x + 2)
+**A1212.** B. −1/(x + 1) + 2/(x + 2)
 <!-- id: specialist-4-2-18 -->
 
 Explanation: x = A(x + 2) + B(x + 1): x = −1 gives A = −1; x = −2 gives B = 2.
 
-**A1153.** C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
+**A1213.** C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
 <!-- id: specialist-4-2-19 -->
 
 Explanation: Using −1/(x + 1) + 2/(x + 2), integrate each term to a logarithm.
 
-**A1154.** 2log_{e}(3/2) (equivalently log_{e}(9/4))
+**A1214.** 2log_{e}(3/2) (equivalently log_{e}(9/4))
 <!-- id: specialist-4-2-20 -->
 
 Explanation: 4/((x + 1)(x + 3)) = 2/(x + 1) − 2/(x + 3); evaluating gives (2log_{e2} − 2log_{e4}) − (0 − 2log_{e3}) = 2log_{e}(3/2).
 
-**A1155.** D. 4/5
+**A1215.** D. 4/5
 <!-- id: specialist-4-2-21 -->
 
 Explanation: Substituting x = −1 into x + 5 = A(x² + 4) + (Bx + C)(x + 1) gives 4 = 5A.
 
-**A1156.** A. ¼log_{e}(5/3)
+**A1216.** A. ¼log_{e}(5/3)
 <!-- id: specialist-4-2-22 -->
 
 Explanation: 1/(x² − 4) = ¼(1/(x − 2) − 1/(x + 2)), so the value is ¼[log_{e}|(x − 2)/(x + 2)|]₃⁴ = ¼(log_{e}(1/3) − log_{e}(1/5)) = ¼log_{e}(5/3).
 
-**A1157.** B. (1/100)log_{e}(P/(100 − P)) + c
+**A1217.** B. (1/100)log_{e}(P/(100 − P)) + c
 <!-- id: specialist-4-2-23 -->
 
 Explanation: 1/(P(100 − P)) = (1/100)(1/P + 1/(100 − P)), and ∫1/(100 − P) dP = −log_{e}(100 − P).
 
-**A1158.** 3log_{e}|x − 1| − 2/(x − 1) + c
+**A1218.** 3log_{e}|x − 1| − 2/(x − 1) + c
 <!-- id: specialist-4-2-24 -->
 
 Explanation: (3x − 1)/(x − 1)² = 3/(x − 1) + 2/(x − 1)², since 3(x − 1) + 2 = 3x − 1; the second term integrates to −2/(x − 1).
 
-**A1159.** log_{e}(N/(1 − N)) + c
+**A1219.** log_{e}(N/(1 − N)) + c
 <!-- id: specialist-4-2-25 -->
 
 Explanation: Combining gives ((1 − N) + N)/(N(1 − N)) = 1/(N(1 − N)). Integrating: log_{e} N − log_{e}(1 − N) + c. Watch the sign from the chain rule on 1 − N.
 
-**A1160.** C. \(\frac{1}{2}\log_e\left|\dfrac{x - 1}{x + 1}\right| + c\)
+**A1220.** C. \(\frac{1}{2}\log_e\left|\dfrac{x - 1}{x + 1}\right| + c\)
 <!-- id: specialist-4-2-c1 -->
 
 Explanation: \(\frac{1}{x^2 - 1} = \frac{1}{2}\left(\frac{1}{x - 1} - \frac{1}{x + 1}\right)\), which integrates to \(\frac{1}{2}\log_e\left|\frac{x - 1}{x + 1}\right| + c\).
 
 #### Inverse circular function integrals
 
-**A1161.** A. sin⁻¹(x/2) + c
+**A1221.** A. sin⁻¹(x/2) + c
 <!-- id: specialist-4-3-1 -->
 
 Explanation: Standard form ∫1/√(a² − x²) dx = sin⁻¹(x/a) + c with a = 2; there is no 1/a factor for the sin⁻¹ form.
 
-**A1162.** B. ⅓tan⁻¹(x/3) + c
+**A1222.** B. ⅓tan⁻¹(x/3) + c
 <!-- id: specialist-4-3-2 -->
 
 Explanation: Standard form ∫a/(a² + x²) dx = tan⁻¹(x/a), so ∫1/(9 + x²) dx = (1/3)tan⁻¹(x/3) + c.
 
-**A1163.** C. π/4
+**A1223.** C. π/4
 <!-- id: specialist-4-3-3 -->
 
 Explanation: [tan⁻¹(x)]₀¹ = tan⁻¹(1) − 0 = π/4.
 
-**A1164.** π/(4√3) = √3π/12
+**A1224.** π/(4√3) = √3π/12
 <!-- id: specialist-4-3-4 -->
 
 Explanation: (1/√3)[tan⁻¹(x/√3)]₀^(√3) = (1/√3)tan⁻¹(1) = π/(4√3).
 
-**A1165.** D. π/6
+**A1225.** D. π/6
 <!-- id: specialist-4-3-5 -->
 
 Explanation: [sin⁻¹(x/3)]₀^(3/2) = sin⁻¹(1/2) = π/6.
 
-**A1166.** A. cos⁻¹(x) + c
+**A1226.** A. cos⁻¹(x) + c
 <!-- id: specialist-4-3-6 -->
 
 Explanation: d/dx cos⁻¹(x) = −1/√(1 − x²).
 
-**A1167.** B. ⅓sin⁻¹(3x) + c
+**A1227.** B. ⅓sin⁻¹(3x) + c
 <!-- id: specialist-4-3-7 -->
 
 Explanation: d/dx sin⁻¹(3x) = 3/√(1 − 9x²), so a factor of 1/3 is needed.
 
-**A1168.** log_{e}(x² + 1) + 3tan⁻¹(x) + c
+**A1228.** log_{e}(x² + 1) + 3tan⁻¹(x) + c
 <!-- id: specialist-4-3-8 -->
 
 Explanation: Split into 2x/(x² + 1), which gives log_{e}(x² + 1), and 3/(x² + 1), which gives 3tan⁻¹(x).
 
-**A1169.** C. ½tan⁻¹((x + 1)/2) + c
+**A1229.** C. ½tan⁻¹((x + 1)/2) + c
 <!-- id: specialist-4-3-9 -->
 
 Explanation: Completing the square gives (x + 1)² + 4, so a = 2 and the integral is (1/2)tan⁻¹((x + 1)/2) + c.
 
-**A1170.** D. π/2
+**A1230.** D. π/2
 <!-- id: specialist-4-3-10 -->
 
 Explanation: 4 × ½[tan⁻¹(x/2)]₀² = 2tan⁻¹(1) = π/2.
 
-**A1171.** A. sin⁻¹((x + 2)/3) + c
+**A1231.** A. sin⁻¹((x + 2)/3) + c
 <!-- id: specialist-4-3-11 -->
 
 Explanation: 5 − 4x − x² = 9 − (x + 2)², so it is the sin⁻¹ form with a = 3 and x replaced by x + 2.
 
-**A1172.** ½tan⁻¹((x − 3)/2) + c
+**A1232.** ½tan⁻¹((x − 3)/2) + c
 <!-- id: specialist-4-3-12 -->
 
 Explanation: Complete the square: x² − 6x + 13 = (x − 3)² + 4, then use the tan⁻¹ form with a = 2.
 
-**A1173.** B. ½tan⁻¹(2x) + c
+**A1233.** B. ½tan⁻¹(2x) + c
 <!-- id: specialist-4-3-13 -->
 
 Explanation: d/dx tan⁻¹(2x) = 2/(1 + 4x²), so divide by 2.
 
-**A1174.** C. x/(1 + x²)
+**A1234.** C. x/(1 + x²)
 <!-- id: specialist-4-3-14 -->
 
 Explanation: d/dx ½log_{e}(1 + x²) = ½ × 2x/(1 + x²) = x/(1 + x²); 1/(1 + x²) instead gives tan⁻¹(x).
 
-**A1175.** D. ½log_{e}(x² + 1) + tan⁻¹(x) + c
+**A1235.** D. ½log_{e}(x² + 1) + tan⁻¹(x) + c
 <!-- id: specialist-4-3-15 -->
 
 Explanation: Split into x/(x² + 1) + 1/(x² + 1): a log term and an inverse tangent term.
 
-**A1176.** π/4
+**A1236.** π/4
 <!-- id: specialist-4-3-16 -->
 
 Explanation: [sin⁻¹(x/√2)]₀¹ = sin⁻¹(1/√2) = π/4.
 
-**A1177.** A. 2π/3
+**A1237.** A. 2π/3
 <!-- id: specialist-4-3-17 -->
 
 Explanation: 6 × ⅓[tan⁻¹(x/3)]₀^(3√3) = 2tan⁻¹(√3) = 2π/3.
 
-**A1178.** B. (−5, 5)
+**A1238.** B. (−5, 5)
 <!-- id: specialist-4-3-18 -->
 
 Explanation: We need 25 − x² > 0 (strictly, since it is in the denominator), so −5 < x < 5.
 
-**A1179.** C. 3tan⁻¹(x − 2) + c
+**A1239.** C. 3tan⁻¹(x − 2) + c
 <!-- id: specialist-4-3-19 -->
 
 Explanation: This is 3 × the standard 1/(1 + u²) form with u = x − 2, du = dx.
 
-**A1180.** −√(1 − x²) + 2sin⁻¹(x) + c
+**A1240.** −√(1 − x²) + 2sin⁻¹(x) + c
 <!-- id: specialist-4-3-20 -->
 
 Explanation: Split: ∫x/√(1 − x²) dx = −√(1 − x²) (using u = 1 − x²) and ∫2/√(1 − x²) dx = 2sin⁻¹(x).
 
-**A1181.** D. π/3
+**A1241.** D. π/3
 <!-- id: specialist-4-3-21 -->
 
 Explanation: [sin⁻¹(x/2)]₋₁¹ = π/6 − (−π/6) = π/3.
 
-**A1182.** A. ¼tan⁻¹(x/2) + c
+**A1242.** A. ¼tan⁻¹(x/2) + c
 <!-- id: specialist-4-3-22 -->
 
 Explanation: 1/(2x² + 8) = ½ × 1/(x² + 4), and ∫1/(x² + 4) dx = ½tan⁻¹(x/2), giving ¼tan⁻¹(x/2) + c.
 
-**A1183.** B. ½sin⁻¹(2x/3) + c
+**A1243.** B. ½sin⁻¹(2x/3) + c
 <!-- id: specialist-4-3-23 -->
 
 Explanation: √(9 − 4x²) = 2√(9/4 − x²), so the integral is ½sin⁻¹(x/(3/2)) = ½sin⁻¹(2x/3) + c.
 
-**A1184.** π/2 − 1
+**A1244.** π/2 − 1
 <!-- id: specialist-4-3-24 -->
 
 Explanation: The derivative is sin⁻¹(x) + x/√(1 − x²) − x/√(1 − x²) = sin⁻¹(x). Evaluating: (π/2 + 0) − (0 + 1) = π/2 − 1.
 
-**A1185.** π/8
+**A1245.** π/8
 <!-- id: specialist-4-3-25 -->
 
 Explanation: du = 2x dx, terminals 0 to 1: ½∫₀¹ 1/(1 + u²) du = ½ × π/4 = π/8.
 
-**A1186.** D. \(\frac{\pi}{8}\)
+**A1246.** D. \(\frac{\pi}{8}\)
 <!-- id: specialist-4-3-c1 -->
 
 Explanation: \(\int \frac{1}{4 + x^2}\,dx = \frac{1}{2}\tan^{-1}\left(\frac{x}{2}\right)\), so the value is \(\frac{1}{2} \times \frac{\pi}{4} = \frac{\pi}{8}\).
 
 #### Volumes, arc length and surface area
 
-**A1187.** A. 8π
+**A1247.** A. 8π
 <!-- id: specialist-4-4-1 -->
 
 Explanation: V = π∫₀⁴ (√x)² dx = π∫₀⁴ x dx = π × 8 = 8π.
 
-**A1188.** B. π/5
+**A1248.** B. π/5
 <!-- id: specialist-4-4-2 -->
 
 Explanation: V = π∫₀¹ x⁴ dx = π/5. A common error is to integrate x² instead of y² = x⁴.
 
-**A1189.** C. π∫₀⁴ y dy
+**A1249.** C. π∫₀⁴ y dy
 <!-- id: specialist-4-4-3 -->
 
 Explanation: Rotating about the y-axis uses V = π∫x² dy, and x² = y, with y from 0 to 4.
 
-**A1190.** π²/2
+**A1250.** π²/2
 <!-- id: specialist-4-4-4 -->
 
 Explanation: V = π∫₀^π sin²(x) dx = (π/2)∫₀^π (1 − cos(2x)) dx = (π/2)(π) = π²/2.
 
-**A1191.** D. π∫₋ᵣʳ (r² − x²) dx
+**A1251.** D. π∫₋ᵣʳ (r² − x²) dx
 <!-- id: specialist-4-4-5 -->
 
 Explanation: V = π∫y² dx = π∫₋ᵣʳ (r² − x²) dx = 4πr³/3; integrating only from 0 to r gives a hemisphere.
 
-**A1192.** A. (8/27)(10√10 − 1)
+**A1252.** A. (8/27)(10√10 − 1)
 <!-- id: specialist-4-4-6 -->
 
 Explanation: dy/dx = (3/2)√x, so L = ∫₀⁴ √(1 + 9x/4) dx = (8/27)[(1 + 9x/4)^(3/2)]₀⁴ = (8/27)(10√10 − 1) ≈ 9.07.
 
-**A1193.** B. 2π∫ₐᵇ y√(1 + (dy/dx)²) dx
+**A1253.** B. 2π∫ₐᵇ y√(1 + (dy/dx)²) dx
 <!-- id: specialist-4-4-7 -->
 
 Explanation: Each element of arc length ds sweeps out a band of circumference 2πy, so S = 2π∫y ds.
 
-**A1194.** 14/3
+**A1254.** 14/3
 <!-- id: specialist-4-4-8 -->
 
 Explanation: dy/dx = √x, so L = ∫₀³ √(1 + x) dx = (2/3)[(1 + x)^(3/2)]₀³ = (2/3)(8 − 1) = 14/3.
 
-**A1195.** C. 36π
+**A1255.** C. 36π
 <!-- id: specialist-4-4-9 -->
 
 Explanation: V = π∫₀³ 4x² dx = 4π × 9 = 36π, matching ⅓πr²h with r = 6, h = 3.
 
-**A1196.** D. 2√5
+**A1256.** D. 2√5
 <!-- id: specialist-4-4-10 -->
 
 Explanation: L = ∫₀² √(1 + 2²) dx = 2√5, consistent with the distance between (0, 1) and (2, 5).
 
-**A1197.** A. 2π/15
+**A1257.** A. 2π/15
 <!-- id: specialist-4-4-11 -->
 
 Explanation: V = π∫₀¹ (x² − x⁴) dx = π(1/3 − 1/5) = 2π/15. Squaring the difference (x − x²)² instead gives the incorrect π/30.
 
-**A1198.** 13π/3
+**A1258.** 13π/3
 <!-- id: specialist-4-4-12 -->
 
 Explanation: y√(1 + 1/(4x)) = √(x + 1/4), so S = 2π∫₀² √(x + 1/4) dx = (4π/3)[(9/4)^(3/2) − (1/4)^(3/2)] = (4π/3)(26/8) = 13π/3.
 
-**A1199.** B. 36π
+**A1259.** B. 36π
 <!-- id: specialist-4-4-13 -->
 
 Explanation: y√(1 + (y')²) simplifies to 3, so S = 2π∫₋₃³ 3 dx = 36π = 4π(3)².
 
-**A1200.** C. π(e² − 1)/2
+**A1260.** C. π(e² − 1)/2
 <!-- id: specialist-4-4-14 -->
 
 Explanation: V = π∫₀¹ e^(2x) dx = (π/2)(e² − 1).
 
-**A1201.** D. π
+**A1261.** D. π
 <!-- id: specialist-4-4-15 -->
 
 Explanation: V = π∫₀^(π/4) sec²(x) dx = π[tan(x)]₀^(π/4) = π.
 
-**A1202.** 64π/15
+**A1262.** 64π/15
 <!-- id: specialist-4-4-16 -->
 
 Explanation: The curves meet at x = 0 and x = 2. V = π∫₀² ((2x)² − (x²)²) dx = π(32/3 − 32/5) = 64π/15.
 
-**A1203.** A. π(e⁴ − 1)/2
+**A1263.** A. π(e⁴ − 1)/2
 <!-- id: specialist-4-4-17 -->
 
 Explanation: x = eʸ, so V = π∫₀² e^(2y) dy = (π/2)(e⁴ − 1).
 
-**A1204.** B. 4/3
+**A1264.** B. 4/3
 <!-- id: specialist-4-4-18 -->
 
 Explanation: dy/dx = x√(x² + 2), so 1 + (dy/dx)² = x⁴ + 2x² + 1 = (x² + 1)², giving L = ∫₀¹ (x² + 1) dx = 4/3.
 
-**A1205.** C. 2√5π
+**A1265.** C. 2√5π
 <!-- id: specialist-4-4-19 -->
 
 Explanation: S = 2π∫₀¹ 2x√5 dx = 2√5π, which matches πrl with r = 2 and l = √5.
 
-**A1206.** 162π cm³ ≈ 508.9 cm³
+**A1266.** 162π cm³ ≈ 508.9 cm³
 <!-- id: specialist-4-4-20 -->
 
 Explanation: x² = 4y, so V = π∫₀⁹ 4y dy = 2π × 81 = 162π ≈ 508.9 cm³.
 
-**A1207.** D. 2π/3
+**A1267.** D. 2π/3
 <!-- id: specialist-4-4-21 -->
 
 Explanation: V = π∫₁³ x⁻² dx = π[−1/x]₁³ = π(1 − 1/3) = 2π/3. Forgetting to square y gives πlog_{e}(3).
 
-**A1208.** A. ∫₀^π √(1 + cos²(x)) dx
+**A1268.** A. ∫₀^π √(1 + cos²(x)) dx
 <!-- id: specialist-4-4-22 -->
 
 Explanation: L = ∫√(1 + (dy/dx)²) dx with dy/dx = cos(x).
 
-**A1209.** B. 15π/2 m³
+**A1269.** B. 15π/2 m³
 <!-- id: specialist-4-4-23 -->
 
 Explanation: x² = 4 − y, so V = π∫₀³ (4 − y) dy = π(12 − 9/2) = 15π/2 m³.
 
-**A1210.** log_{e}(√2 + 1)
+**A1270.** log_{e}(√2 + 1)
 <!-- id: specialist-4-4-24 -->
 
 Explanation: dy/dx = −tan(x), so √(1 + tan²(x)) = sec(x) and L = [log_{e}|sec(x) + tan(x)|]₀^(π/4) = log_{e}(√2 + 1) ≈ 0.881.
 
-**A1211.** (π/27)(10√10 − 1)
+**A1271.** (π/27)(10√10 − 1)
 <!-- id: specialist-4-4-25 -->
 
 Explanation: S = 2π∫₀¹ x³√(1 + 9x⁴) dx; with u = 1 + 9x⁴, du = 36x³ dx: (2π/36)(2/3)[u^(3/2)]₁¹⁰ = (π/27)(10√10 − 1) ≈ 3.56.
 
-**A1212.** \(\frac{14}{3}\)
+**A1272.** \(\frac{14}{3}\)
 <!-- id: specialist-4-4-c1 -->
 
 Explanation: \(\frac{dy}{dx} = x^{1/2}\), so \(L = \int_0^3 \sqrt{1 + x}\,dx = \left[\frac{2}{3}(1 + x)^{3/2}\right]_0^3 = \frac{2}{3}(8 - 1) = \frac{14}{3}\).
@@ -6915,528 +7339,528 @@ Explanation: \(\frac{dy}{dx} = x^{1/2}\), so \(L = \int_0^3 \sqrt{1 + x}\,dx = \
 
 #### Separable first-order differential equations
 
-**A1213.** A. y = Ae^(x³)
+**A1273.** A. y = Ae^(x³)
 <!-- id: specialist-5-1-1 -->
 
 Explanation: Separate: ∫(1/y) dy = ∫3x² dx gives log_{e}|y| = x³ + c, so y = Ae^(x³).
 
-**A1214.** B. 6
+**A1274.** B. 6
 <!-- id: specialist-5-1-2 -->
 
 Explanation: log_{e}|y| = log_{e}|x| + c gives y = Ax; y(1) = 3 gives A = 3, so y(2) = 6.
 
-**A1215.** C. y = log_{e}(x + 1)
+**A1275.** C. y = log_{e}(x + 1)
 <!-- id: specialist-5-1-3 -->
 
 Explanation: e^y dy = dx gives e^y = x + c; y(0) = 0 gives c = 1, so y = log_{e}(x + 1).
 
-**A1216.** D. dy/dx = xy + x
+**A1276.** D. dy/dx = xy + x
 <!-- id: specialist-5-1-4 -->
 
 Explanation: xy + x factorises as x(y + 1), a product of a function of x and a function of y.
 
-**A1217.** A. 45
+**A1277.** A. 45
 <!-- id: specialist-5-1-5 -->
 
 Explanation: y = 5e^(2x), so y(log_{e} 3) = 5e^(2 log_{e} 3) = 5 × 9 = 45.
 
-**A1218.** B. y = tan(x)
+**A1278.** B. y = tan(x)
 <!-- id: specialist-5-1-6 -->
 
 Explanation: ∫ 1/(1 + y²) dy = ∫ dx gives tan⁻¹(y) = x + c with c = 0, so y = tan(x).
 
-**A1219.** C. 3
+**A1279.** C. 3
 <!-- id: specialist-5-1-7 -->
 
 Explanation: y dy = x dx gives y² = x² + 4, so y = √(5 + 4) = 3.
 
-**A1220.** D. y = e^(−x²)
+**A1280.** D. y = e^(−x²)
 <!-- id: specialist-5-1-8 -->
 
 Explanation: d/dx e^(−x²) = −2x e^(−x²) = −2xy.
 
-**A1221.** A. log_{e}(2)/5
+**A1281.** A. log_{e}(2)/5
 <!-- id: specialist-5-1-9 -->
 
 Explanation: P = P₀e^(kt) with e^(5k) = 2 gives k = log_{e}(2)/5.
 
-**A1222.** B. 1/8
+**A1282.** B. 1/8
 <!-- id: specialist-5-1-10 -->
 
 Explanation: 90 years is three half-lives, so the fraction remaining is (1/2)³ = 1/8.
 
-**A1223.** C. y = −log_{e}(1 − x²/2)
+**A1283.** C. y = −log_{e}(1 − x²/2)
 <!-- id: specialist-5-1-11 -->
 
 Explanation: e^(−y) dy = x dx gives −e^(−y) = x²/2 + c; c = −1, so e^(−y) = 1 − x²/2 and y = −log_{e}(1 − x²/2).
 
-**A1224.** D. y = 1/(1 − x)
+**A1284.** D. y = 1/(1 − x)
 <!-- id: specialist-5-1-12 -->
 
 Explanation: ∫ y^(−2) dy = ∫ dx gives −1/y = x + c; c = −1, so y = 1/(1 − x).
 
-**A1225.** A. x < 1
+**A1285.** A. x < 1
 <!-- id: specialist-5-1-13 -->
 
 Explanation: The solution has a vertical asymptote at x = 1, and the interval must contain the initial point x = 0, so it is x < 1.
 
-**A1226.** B. 2e
+**A1286.** B. 2e
 <!-- id: specialist-5-1-14 -->
 
 Explanation: log_{e}|y| = sin(x) + c gives y = 2e^(sin x), so y(π/2) = 2e¹ = 2e.
 
-**A1227.** C. 7
+**A1287.** C. 7
 <!-- id: specialist-5-1-15 -->
 
 Explanation: y − 3 = Ae^x with A = 2, so y = 3 + 2e^x and y(log_{e} 2) = 3 + 4 = 7.
 
-**A1228.** D. x² + y² = 9
+**A1288.** D. x² + y² = 9
 <!-- id: specialist-5-1-16 -->
 
 Explanation: y dy = −x dx gives y²/2 = −x²/2 + c, so x² + y² = 9, a circle of radius 3.
 
-**A1229.** A. 10
+**A1289.** A. 10
 <!-- id: specialist-5-1-17 -->
 
 Explanation: ∫ V^(−1/2) dV = ∫ −2 dt gives 2√V = −2t + 20, so √V = 10 − t, which is 0 at t = 10.
 
-**A1230.** B. y = x
+**A1290.** B. y = x
 <!-- id: specialist-5-1-18 -->
 
 Explanation: e^y dy = e^x dx gives e^y = e^x + c; y(0) = 0 gives c = 0, so y = x.
 
-**A1231.** ∫ y^(−2) dy = ∫ x dx gives −1/y = x²/2 + c. y(0) = 1 gives c = −1, so y = 2/(2 − x²), valid for −√2 < x < √2.
+**A1291.** ∫ y^(−2) dy = ∫ x dx gives −1/y = x²/2 + c. y(0) = 1 gives c = −1, so y = 2/(2 − x²), valid for −√2 < x < √2.
 <!-- id: specialist-5-1-19 -->
 
 Explanation: Check: the constant must be found before rearranging; award marks for separation, integration, constant and final form.
 
-**A1232.** dy/dx = 6e^(2x). Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x). Since both sides are equal, y = 3e^(2x) − 1 is a solution.
+**A1292.** dy/dx = 6e^(2x). Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x). Since both sides are equal, y = 3e^(2x) − 1 is a solution.
 <!-- id: specialist-5-1-20 -->
 
 Explanation: Verification requires substituting into both sides and showing they are identical.
 
-**A1233.** ∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.
+**A1293.** ∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.
 <!-- id: specialist-5-1-21 -->
 
 Explanation: Check by substitution: dy/dx = 2 and (1 + 2x − 1)/x = 2.
 
-**A1234.** N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2). For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours.
+**A1294.** N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2). For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours.
 <!-- id: specialist-5-1-22 -->
 
 Explanation: Exact value of k should be kept until the final calculation to avoid rounding error.
 
-**A1235.** ∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c. y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)².
+**A1295.** ∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c. y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)².
 <!-- id: specialist-5-1-23 -->
 
 Explanation: Check: dy/dx = 4x(x² + 1) = 4x√y.
 
-**A1236.** ∫ 1/(y − 1) dy = ∫ 2x dx gives log_{e}|y − 1| = x² + c, so y − 1 = Ae^(x²). y(0) = 4 gives A = 3, so y = 1 + 3e^(x²).
+**A1296.** ∫ 1/(y − 1) dy = ∫ 2x dx gives log_{e}|y − 1| = x² + c, so y − 1 = Ae^(x²). y(0) = 4 gives A = 3, so y = 1 + 3e^(x²).
 <!-- id: specialist-5-1-24 -->
 
 Explanation: Check: dy/dx = 6x e^(x²) = 2x(3e^(x²)) = 2x(y − 1).
 
-**A1237.** e^y dy = x dx gives e^y = x²/2 + c. y(0) = 0 gives c = 1, so y = log_{e}(x²/2 + 1).
+**A1297.** e^y dy = x dx gives e^y = x²/2 + c. y(0) = 0 gives c = 1, so y = log_{e}(x²/2 + 1).
 <!-- id: specialist-5-1-25 -->
 
 Explanation: Valid for all real x since x²/2 + 1 > 0.
 
-**A1238.** \(y = 2e^{x^2/2}\)
+**A1298.** \(y = 2e^{x^2/2}\)
 <!-- id: specialist-5-1-c1 -->
 
 Explanation: Separate: \(\int \frac{dy}{y} = \int x\,dx\), so \(\log_e|y| = \frac{x^2}{2} + c\). With \(y(0) = 2\): \(y = 2e^{x^2/2}\).
 
 #### Logistic growth models
 
-**A1239.** B. 2000
+**A1299.** B. 2000
 <!-- id: specialist-5-2-1 -->
 
 Explanation: In dP/dt = rP(1 − P/K) the carrying capacity is K = 2000.
 
-**A1240.** C. 1000
+**A1300.** C. 1000
 <!-- id: specialist-5-2-2 -->
 
 Explanation: The rate rP − rP²/K is maximised at P = K/2 = 1000.
 
-**A1241.** D. 200 per unit time
+**A1301.** D. 200 per unit time
 <!-- id: specialist-5-2-3 -->
 
 Explanation: At P = K/2, dP/dt = rK/4 = 0.4 × 2000/4 = 200.
 
-**A1242.** A. P = 2000/(1 + 9e^(−0.4t))
+**A1302.** A. P = 2000/(1 + 9e^(−0.4t))
 <!-- id: specialist-5-2-4 -->
 
 Explanation: P = K/(1 + Ae^(−rt)) with A = (K − P₀)/P₀ = 1800/200 = 9.
 
-**A1243.** B. 2.5 log_{e}(9)
+**A1303.** B. 2.5 log_{e}(9)
 <!-- id: specialist-5-2-5 -->
 
 Explanation: 1 + 9e^(−0.4t) = 2 gives e^(0.4t) = 9, so t = log_{e}(9)/0.4 = 2.5 log_{e}(9) ≈ 5.49.
 
-**A1244.** C. 500
+**A1304.** C. 500
 <!-- id: specialist-5-2-6 -->
 
 Explanation: dN/dt = 0 for N = 500 (non-zero), and dN/dt < 0 for N > 500, so K = 500.
 
-**A1245.** D. 10
+**A1305.** D. 10
 <!-- id: specialist-5-2-7 -->
 
 Explanation: 0.02N(500 − N) = 0.02 × 500 × N(1 − N/500) = 10N(1 − N/500).
 
-**A1246.** A. decreases and approaches K
+**A1306.** A. decreases and approaches K
 <!-- id: specialist-5-2-8 -->
 
 Explanation: For P > K, dP/dt < 0, and P = K is a stable equilibrium, so P decreases towards K.
 
-**A1247.** B. P = 0 and P = 600
+**A1307.** B. P = 0 and P = 600
 <!-- id: specialist-5-2-9 -->
 
 Explanation: Setting dP/dt = 0 gives P = 0 or 1 − P/600 = 0, i.e. P = 600.
 
-**A1248.** C. 800
+**A1308.** C. 800
 <!-- id: specialist-5-2-10 -->
 
 Explanation: As t → ∞, e^(−0.5t) → 0, so P → 800.
 
-**A1249.** D. 300
+**A1309.** D. 300
 <!-- id: specialist-5-2-11 -->
 
 Explanation: P(0) = 1200/(1 + 3) = 300.
 
-**A1250.** A. dP/dt = 0.5P(1 − P/1000)
+**A1310.** A. dP/dt = 0.5P(1 − P/1000)
 <!-- id: specialist-5-2-12 -->
 
 Explanation: The solution K/(1 + Ae^(−rt)) corresponds to r = 0.5 and K = 1000.
 
-**A1251.** B. dN/dt = kN(1200 − N)
+**A1311.** B. dN/dt = kN(1200 − N)
 <!-- id: specialist-5-2-13 -->
 
 Explanation: A rate jointly proportional to N and 1200 − N is the product kN(1200 − N), a logistic model.
 
-**A1252.** C. (1/K)(1/P + 1/(K − P))
+**A1312.** C. (1/K)(1/P + 1/(K − P))
 <!-- id: specialist-5-2-14 -->
 
 Explanation: (1/K)((K − P) + P)/(P(K − P)) = (1/K) × K/(P(K − P)) = 1/(P(K − P)).
 
-**A1253.** D. 3453
+**A1313.** D. 3453
 <!-- id: specialist-5-2-15 -->
 
 Explanation: P = 5000/(1 + 9e^(−0.6t)), so P(5) = 5000/(1 + 9e^(−3)) ≈ 5000/1.448 ≈ 3453.
 
-**A1254.** A. dP/dt = rP (exponential growth)
+**A1314.** A. dP/dt = rP (exponential growth)
 <!-- id: specialist-5-2-16 -->
 
 Explanation: If P/K ≈ 0 then 1 − P/K ≈ 1, giving dP/dt ≈ rP.
 
-**A1255.** B. (1/2)log_{e}(7/3)
+**A1315.** B. (1/2)log_{e}(7/3)
 <!-- id: specialist-5-2-17 -->
 
 Explanation: A = 350/50 = 7; 100 = 400/(1 + 7e^(−2r)) gives e^(−2r) = 3/7, so r = (1/2)log_{e}(7/3) ≈ 0.424.
 
-**A1256.** C. 150
+**A1316.** C. 150
 <!-- id: specialist-5-2-18 -->
 
 Explanation: 0.4 × 1500 × (1 − 0.75) = 600 × 0.25 = 150.
 
-**A1257.** Using partial fractions, (1/P + 1/(1000 − P)) dP = 0.5 dt, so log_{e}(P/(1000 − P)) = 0.5t + c. With P(0) = 100, P/(1000 − P) = (1/9)e^(0.5t), giving P = 1000/(1 + 9e^(−0.5t)).
+**A1317.** Using partial fractions, (1/P + 1/(1000 − P)) dP = 0.5 dt, so log_{e}(P/(1000 − P)) = 0.5t + c. With P(0) = 100, P/(1000 − P) = (1/9)e^(0.5t), giving P = 1000/(1 + 9e^(−0.5t)).
 <!-- id: specialist-5-2-19 -->
 
 Explanation: Check: P(0) = 1000/10 = 100 and P → 1000 as t → ∞.
 
-**A1258.** 1 + 9e^(−0.5t) = 10/9, so 9e^(−0.5t) = 1/9 and e^(−0.5t) = 1/81. Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79.
+**A1318.** 1 + 9e^(−0.5t) = 10/9, so 9e^(−0.5t) = 1/9 and e^(−0.5t) = 1/81. Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79.
 <!-- id: specialist-5-2-20 -->
 
 Explanation: Exact form required; 2 log_{e}(81) is equally acceptable.
 
-**A1259.** Let f(P) = rP − rP²/K. f′(P) = r − 2rP/K = 0 gives P = K/2. f″(P) = −2r/K < 0, so this is a maximum, with maximum rate rK/4.
+**A1319.** Let f(P) = rP − rP²/K. f′(P) = r − 2rP/K = 0 gives P = K/2. f″(P) = −2r/K < 0, so this is a maximum, with maximum rate rK/4.
 <!-- id: specialist-5-2-21 -->
 
 Explanation: This corresponds to the point of inflection on the P–t logistic curve.
 
-**A1260.** r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t)). N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days.
+**A1320.** r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t)). N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days.
 <!-- id: specialist-5-2-22 -->
 
 Explanation: Students should identify r and K before applying the standard solution.
 
-**A1261.** 2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200. A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t)).
+**A1321.** 2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200. A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t)).
 <!-- id: specialist-5-2-23 -->
 
 Explanation: Factorising to logistic form is the key step.
 
-**A1262.** r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited. K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance.
+**A1322.** r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited. K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance.
 <!-- id: specialist-5-2-24 -->
 
 Explanation: Both parameters must be interpreted in context for full marks.
 
-**A1263.** A = 800/200 = 4. 400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327.
+**A1323.** A = 800/200 = 4. 400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327.
 <!-- id: specialist-5-2-25 -->
 
 Explanation: Check: 1000/(1 + 4 × 0.375) = 1000/2.5 = 400.
 
-**A1264.** D. 250
+**A1324.** D. 250
 <!-- id: specialist-5-2-c1 -->
 
 Explanation: \(\frac{dP}{dt}\) is a quadratic in \(P\) with roots 0 and 500, so it is greatest at \(P = 250\), half the carrying capacity.
 
 #### Euler's method and slope fields
 
-**A1265.** C. 1.1
+**A1325.** C. 1.1
 <!-- id: specialist-5-3-1 -->
 
 Explanation: y₁ = y₀ + h f(x₀, y₀) = 1 + 0.1(0 + 1) = 1.1.
 
-**A1266.** D. 1.22
+**A1326.** D. 1.22
 <!-- id: specialist-5-3-2 -->
 
 Explanation: y₁ = 1.1; y₂ = 1.1 + 0.1(0.1 + 1.1) = 1.22.
 
-**A1267.** A. 5.5
+**A1327.** A. 5.5
 <!-- id: specialist-5-3-3 -->
 
 Explanation: y₁ = 3 + 0.5(2) = 4; y₂ = 4 + 0.5(3) = 5.5 (the exact value is 6).
 
-**A1268.** B. concave up
+**A1328.** B. concave up
 <!-- id: specialist-5-3-4 -->
 
 Explanation: Tangent lines lie below a concave-up curve, so each Euler step falls below the true solution.
 
-**A1269.** C. decreases, approximately halving
+**A1329.** C. decreases, approximately halving
 <!-- id: specialist-5-3-5 -->
 
 Explanation: Euler's method is first-order: the global error is approximately proportional to h.
 
-**A1270.** D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
+**A1330.** D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
 <!-- id: specialist-5-3-6 -->
 
 Explanation: Each step moves along the tangent: change in y = gradient × step size.
 
-**A1271.** A. 2.25
+**A1331.** A. 2.25
 <!-- id: specialist-5-3-7 -->
 
 Explanation: Each step multiplies by 1.5: 1 → 1.5 → 2.25.
 
-**A1272.** B. 5/6
+**A1332.** B. 5/6
 <!-- id: specialist-5-3-8 -->
 
 Explanation: y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.5) = 0.5 + 1/3 = 5/6.
 
-**A1273.** C. 2.4
+**A1333.** C. 2.4
 <!-- id: specialist-5-3-9 -->
 
 Explanation: y₁ = 2 + 0.2(1 × 2) = 2.4.
 
-**A1274.** D. dy/dx = x² − 1
+**A1334.** D. dy/dx = x² − 1
 <!-- id: specialist-5-3-10 -->
 
 Explanation: If dy/dx depends only on x, the slope is constant along each vertical line.
 
-**A1275.** A. dy/dx = y(2 − y)
+**A1335.** A. dy/dx = y(2 − y)
 <!-- id: specialist-5-3-11 -->
 
 Explanation: If dy/dx depends only on y, the slope is constant along each horizontal line.
 
-**A1276.** B. 7
+**A1336.** B. 7
 <!-- id: specialist-5-3-12 -->
 
 Explanation: 4 − 3(−1) = 4 + 3 = 7.
 
-**A1277.** C. y = x/2
+**A1337.** C. y = x/2
 <!-- id: specialist-5-3-13 -->
 
 Explanation: Horizontal segments require dy/dx = 0, i.e. x − 2y = 0, so y = x/2.
 
-**A1278.** D. is an equilibrium solution with horizontal segments
+**A1338.** D. is an equilibrium solution with horizontal segments
 <!-- id: specialist-5-3-14 -->
 
 Explanation: dy/dx = 0 when y = 1, so y = 1 is a constant (equilibrium) solution.
 
-**A1279.** A. circles centred at the origin
+**A1339.** A. circles centred at the origin
 <!-- id: specialist-5-3-15 -->
 
 Explanation: Separating gives x² + y² = c, a family of circles centred at the origin.
 
-**A1280.** B. increases and approaches 4
+**A1340.** B. increases and approaches 4
 <!-- id: specialist-5-3-16 -->
 
 Explanation: For 0 < y < 4, dy/dx > 0, and y = 4 is a stable equilibrium.
 
-**A1281.** C. 1
+**A1341.** C. 1
 <!-- id: specialist-5-3-17 -->
 
 Explanation: On y = x + 1, y − x = 1, so every segment there has gradient 1.
 
-**A1282.** D. 17.2
+**A1342.** D. 17.2
 <!-- id: specialist-5-3-18 -->
 
 Explanation: y₁ = 10 + 0.2(20) = 14; y₂ = 14 + 0.2(16) = 17.2.
 
-**A1283.** y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.
+**A1343.** y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.
 <!-- id: specialist-5-3-19 -->
 
 Explanation: Set out each step clearly with xₙ and yₙ; rounding too early loses accuracy.
 
-**A1284.** Underestimate. The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up and the tangent-line steps lie below the curve.
+**A1344.** Underestimate. The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up and the tangent-line steps lie below the curve.
 <!-- id: specialist-5-3-20 -->
 
 Explanation: Must link concavity to the position of tangent lines.
 
-**A1285.** Segments are horizontal along y = 0 and y = 3 (equilibrium solutions). Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0. Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable.
+**A1345.** Segments are horizontal along y = 0 and y = 3 (equilibrium solutions). Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0. Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable.
 <!-- id: specialist-5-3-21 -->
 
 Explanation: Mention equilibria, sign of the gradient in each region and independence from x.
 
-**A1286.** y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.25) = 0.9. Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115.
+**A1346.** y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.25) = 0.9. Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115.
 <!-- id: specialist-5-3-22 -->
 
 Explanation: The overestimate occurs because the solution is concave down for x > 0.
 
-**A1287.** At (3, 2): 3/2 = 1.5. At (−3, 2): −3/2 = −1.5. Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis.
+**A1347.** At (3, 2): 3/2 = 1.5. At (−3, 2): −3/2 = −1.5. Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis.
 <!-- id: specialist-5-3-23 -->
 
 Explanation: Also undefined (vertical segments) along y = 0.
 
-**A1288.** Each step multiplies by 1 + 0.25 × 2 = 1.5, so y(1) ≈ 1.5⁴ = 5.0625. Exact value e² ≈ 7.389, so the error ≈ 2.33, about 31.5% of the exact value.
+**A1348.** Each step multiplies by 1 + 0.25 × 2 = 1.5, so y(1) ≈ 1.5⁴ = 5.0625. Exact value e² ≈ 7.389, so the error ≈ 2.33, about 31.5% of the exact value.
 <!-- id: specialist-5-3-24 -->
 
 Explanation: Percentage error = |exact − approx|/exact × 100%.
 
-**A1289.** y₁ = 2 + 0.5 log_{e}(1) = 2; y₂ = 2 + 0.5 log_{e}(1.5) ≈ 2 + 0.2027 = 2.20.
+**A1349.** y₁ = 2 + 0.5 log_{e}(1) = 2; y₂ = 2 + 0.5 log_{e}(1.5) ≈ 2 + 0.2027 = 2.20.
 <!-- id: specialist-5-3-25 -->
 
 Explanation: Note the first step adds nothing because log_{e}(1) = 0.
 
-**A1290.** \(y(0.2) \approx 1.22\)
+**A1350.** \(y(0.2) \approx 1.22\)
 <!-- id: specialist-5-3-c1 -->
 
 Explanation: \(y_1 = 1 + 0.1(0 + 1) = 1.1\); \(y_2 = 1.1 + 0.1(0.1 + 1.1) = 1.22\). Use the updated \(x\) and \(y\) values in the second step.
 
 #### Mixing problems and rate models
 
-**A1291.** D. dQ/dt = 2 − Q/25
+**A1351.** D. dQ/dt = 2 − Q/25
 <!-- id: specialist-5-4-1 -->
 
 Explanation: Rate in = 0.5 × 4 = 2 kg/min; rate out = (Q/100) × 4 = Q/25 kg/min.
 
-**A1292.** A. 50 kg
+**A1352.** A. 50 kg
 <!-- id: specialist-5-4-2 -->
 
 Explanation: Setting dQ/dt = 0 gives Q = 50; this equals 0.5 kg/L × 100 L.
 
-**A1293.** B. Q = 50(1 − e^(−t/25))
+**A1353.** B. Q = 50(1 − e^(−t/25))
 <!-- id: specialist-5-4-3 -->
 
 Explanation: ∫ 1/(50 − Q) dQ = ∫ (1/25) dt gives 50 − Q = 50e^(−t/25).
 
-**A1294.** C. V = 200 + 2t
+**A1354.** C. V = 200 + 2t
 <!-- id: specialist-5-4-4 -->
 
 Explanation: Net flow is 5 − 3 = 2 L/min, so V = 200 + 2t.
 
-**A1295.** D. dQ/dt = 1 − 3Q/(200 + 2t)
+**A1355.** D. dQ/dt = 1 − 3Q/(200 + 2t)
 <!-- id: specialist-5-4-5 -->
 
 Explanation: Rate in = 0.2 × 5 = 1 kg/min; concentration = Q/(200 + 2t), so rate out = 3Q/(200 + 2t).
 
-**A1296.** A. Q = 50e^(−t/25)
+**A1356.** A. Q = 50e^(−t/25)
 <!-- id: specialist-5-4-6 -->
 
 Explanation: dQ/dt = −20Q/500 = −Q/25, so Q = 50e^(−t/25).
 
-**A1297.** B. 17.3 minutes
+**A1357.** B. 17.3 minutes
 <!-- id: specialist-5-4-7 -->
 
 Explanation: e^(−t/25) = 1/2 gives t = 25 log_{e}(2) ≈ 17.3 minutes.
 
-**A1298.** C. 0.5 kg/L
+**A1358.** C. 0.5 kg/L
 <!-- id: specialist-5-4-8 -->
 
 Explanation: Q → 50 kg in 100 L, giving 0.5 kg/L, the concentration of the inflow.
 
-**A1299.** D. the rate at which salt leaves the tank, in g/min
+**A1359.** D. the rate at which salt leaves the tank, in g/min
 <!-- id: specialist-5-4-9 -->
 
 Explanation: Rate out = concentration × outflow rate, measured in g/min.
 
-**A1300.** A. 50 minutes
+**A1360.** A. 50 minutes
 <!-- id: specialist-5-4-10 -->
 
 Explanation: V = 100 − 2t = 0 when t = 50.
 
-**A1301.** B. 25°C
+**A1361.** B. 25°C
 <!-- id: specialist-5-4-11 -->
 
 Explanation: T = 25 + Ae^(−0.1t) → 25 as t → ∞, the ambient temperature.
 
-**A1302.** C. 25 mg
+**A1362.** C. 25 mg
 <!-- id: specialist-5-4-12 -->
 
 Explanation: dA/dt = 5 − 0.2A = 0 gives A = 25.
 
-**A1303.** D. 5 log_{e}(5) hours
+**A1363.** D. 5 log_{e}(5) hours
 <!-- id: specialist-5-4-13 -->
 
 Explanation: A = 25(1 − e^(−0.2t)); 20 = 25(1 − e^(−0.2t)) gives e^(−0.2t) = 0.2, so t = 5 log_{e}(5) ≈ 8.05 h.
 
-**A1304.** A. 16 minutes
+**A1364.** A. 16 minutes
 <!-- id: specialist-5-4-14 -->
 
 Explanation: 2√h = −0.5t + 8, so √h = 4 − t/4, which is zero at t = 16.
 
-**A1305.** B. 31.6 kg
+**A1365.** B. 31.6 kg
 <!-- id: specialist-5-4-15 -->
 
 Explanation: Q(25) = 50(1 − e^(−1)) ≈ 50 × 0.632 = 31.6 kg.
 
-**A1306.** C. 40 minutes
+**A1366.** C. 40 minutes
 <!-- id: specialist-5-4-16 -->
 
 Explanation: V = 60 + t reaches 100 when t = 40.
 
-**A1307.** D. Q = 100 − 80e^(−t/100)
+**A1367.** D. Q = 100 − 80e^(−t/100)
 <!-- id: specialist-5-4-17 -->
 
 Explanation: dQ/dt = 1 − Q/100 gives Q = 100 + Ae^(−t/100); Q(0) = 20 gives A = −80.
 
-**A1308.** A. the solution is perfectly mixed at all times
+**A1368.** A. the solution is perfectly mixed at all times
 <!-- id: specialist-5-4-18 -->
 
 Explanation: Q/V is the uniform concentration, which requires instantaneous perfect mixing.
 
-**A1309.** dQ/dt = 2 − 8Q/400 = 2 − Q/50. Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg.
+**A1369.** dQ/dt = 2 − 8Q/400 = 2 − Q/50. Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg.
 <!-- id: specialist-5-4-19 -->
 
 Explanation: Marks for the DE, the separation/solution, and the evaluation.
 
-**A1310.** V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t). Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2).
+**A1370.** V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t). Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2).
 <!-- id: specialist-5-4-20 -->
 
 Explanation: Check: d/dt log_{e} Q = (5/2)(−2)/(100 − 2t) = −5/(100 − 2t).
 
-**A1311.** 1 − e^(−t/50) = 0.75 gives e^(−t/50) = 0.25, so t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes.
+**A1371.** 1 − e^(−t/50) = 0.75 gives e^(−t/50) = 0.25, so t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes.
 <!-- id: specialist-5-4-21 -->
 
 Explanation: Exact answer 50 log_{e}(4) or 100 log_{e}(2).
 
-**A1312.** dA/dt = 10 − 0.25A. Solving gives A = 40(1 − e^(−0.25t)). As t → ∞, A → 40 mg.
+**A1372.** dA/dt = 10 − 0.25A. Solving gives A = 40(1 − e^(−0.25t)). As t → ∞, A → 40 mg.
 <!-- id: specialist-5-4-22 -->
 
 Explanation: Steady state can be found directly by setting dA/dt = 0.
 
-**A1313.** The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V. The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank.
+**A1373.** The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V. The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank.
 <!-- id: specialist-5-4-23 -->
 
 Explanation: Any two valid assumptions earn full marks.
 
-**A1314.** T = 20 + 160e^(−kt). 80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693. For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes.
+**A1374.** T = 20 + 160e^(−kt). 80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693. For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes.
 <!-- id: specialist-5-4-24 -->
 
 Explanation: The temperature difference halves every 10 minutes; 160 → 10 is four halvings.
 
-**A1315.** Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t). A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years.
+**A1375.** Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t). A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years.
 <!-- id: specialist-5-4-25 -->
 
 Explanation: Because A(0) is below equilibrium, the balance decreases and eventually reaches zero.
 
-**A1316.** \(Q = 20 - 10e^{-t/20}\)
+**A1376.** \(Q = 20 - 10e^{-t/20}\)
 <!-- id: specialist-5-4-c1 -->
 
 Explanation: \(\frac{dQ}{dt} = 0.2 \times 5 - \frac{Q}{100} \times 5 = 1 - \frac{Q}{20}\). Solving with \(Q(0) = 10\) gives \(Q = 20 - 10e^{-t/20}\). The volume stays 100 L because inflow equals outflow.
@@ -7445,528 +7869,528 @@ Explanation: \(\frac{dQ}{dt} = 0.2 \times 5 - \frac{Q}{100} \times 5 = 1 - \frac
 
 #### Variable acceleration and v dv/dx
 
-**A1317.** A. 6 m/s²
+**A1377.** A. 6 m/s²
 <!-- id: specialist-6-1-1 -->
 
 Explanation: a = v dv/dx = (2x + 1)(2); at x = 1 this is 3 × 2 = 6 m/s².
 
-**A1318.** B. dv/dx
+**A1378.** B. dv/dx
 <!-- id: specialist-6-1-2 -->
 
 Explanation: Acceleration equals dv/dt = d²x/dt² = v dv/dx = d/dx(½v²); dv/dx alone is missing the factor v.
 
-**A1319.** C. 6 m/s
+**A1379.** C. 6 m/s
 <!-- id: specialist-6-1-3 -->
 
 Explanation: v = 3t² − 4t + 2, so v(2) = 12 − 8 + 2 = 6 m/s.
 
-**A1320.** D. 6 m/s
+**A1380.** D. 6 m/s
 <!-- id: specialist-6-1-4 -->
 
 Explanation: ½v² = −2x² + c with v = 0 at x = 3 gives c = 18, so v² = 36 − 4x² and v² = 36 at x = 0, speed 6 m/s.
 
-**A1321.** A. v = e^(2t)
+**A1381.** A. v = e^(2t)
 <!-- id: specialist-6-1-5 -->
 
 Explanation: dv/dt = 2v gives ∫dv/v = ∫2 dt, so log_{e}(v) = 2t (using v(0) = 1) and v = e^(2t).
 
-**A1322.** B. v = 4e^(−x)
+**A1382.** B. v = 4e^(−x)
 <!-- id: specialist-6-1-6 -->
 
 Explanation: v dv/dx = −v² gives dv/dx = −v, so v = 4e^(−x). The expression 4/(1 + 4x) is the form of v in terms of t, with x in place of t.
 
-**A1323.** C. a = −x
+**A1383.** C. a = −x
 <!-- id: specialist-6-1-7 -->
 
 Explanation: a = d/dx(½v²) = d/dx((9 − x²)/2) = −x.
 
-**A1324.** D. 39 m
+**A1384.** D. 39 m
 <!-- id: specialist-6-1-8 -->
 
 Explanation: x = t³ − 6t². It turns around at t = 4 where x = −32, then reaches x(5) = −25, so the distance is 32 + 7 = 39 m.
 
-**A1325.** A. 16 m/s²
+**A1385.** A. 16 m/s²
 <!-- id: specialist-6-1-9 -->
 
 Explanation: a = d²x/dt² = −16 sin(2t), so its maximum magnitude is 16 m/s².
 
-**A1326.** B. 40 m
+**A1386.** B. 40 m
 <!-- id: specialist-6-1-10 -->
 
 Explanation: 72 km/h = 20 m/s and v² = u² + 2as gives 0 = 400 − 10s, so s = 40 m. Not converting units gives 518.4.
 
-**A1327.** C. 11.025 m
+**A1387.** C. 11.025 m
 <!-- id: specialist-6-1-11 -->
 
 Explanation: At the top v = 0: 0 = 14.7² − 2(9.8)s gives s = 216.09/19.6 = 11.025 m.
 
-**A1328.** D. 2√2 m/s
+**A1388.** D. 2√2 m/s
 <!-- id: specialist-6-1-12 -->
 
 Explanation: ½v² = x²/2 + x, so v² = x² + 2x = 8 at x = 2, giving v = 2√2 m/s.
 
-**A1329.** A. 6 s
+**A1389.** A. 6 s
 <!-- id: specialist-6-1-13 -->
 
 Explanation: dt/dx = x + 2, so t = x²/2 + 2x. At x = 2, t = 2 + 4 = 6 s.
 
-**A1330.** B. 10 log_{e}(2) ≈ 6.93 s
+**A1390.** B. 10 log_{e}(2) ≈ 6.93 s
 <!-- id: specialist-6-1-14 -->
 
 Explanation: dv/dt = −0.1v gives v = 20e^(−0.1t). Setting v = 10 gives t = 10 log_{e}(2) ≈ 6.93 s.
 
-**A1331.** C. 100 m
+**A1391.** C. 100 m
 <!-- id: specialist-6-1-15 -->
 
 Explanation: v dv/dx = −0.1v gives dv/dx = −0.1, so v = 20 − 0.1x. Setting v = 10 gives x = 100 m.
 
-**A1332.** D. 2 m/s
+**A1392.** D. 2 m/s
 <!-- id: specialist-6-1-16 -->
 
 Explanation: It moves from x = 0 to x = −4 at t = 2 and back to x = 0 at t = 4, a distance of 8 m in 4 s, so the average speed is 2 m/s. (The average velocity is 0.)
 
-**A1333.** A. 60 m
+**A1393.** A. 60 m
 <!-- id: specialist-6-1-17 -->
 
 Explanation: The peak speed is 12 m/s. The distance is the area of the velocity–time triangle, ½ × 10 × 12 = 60 m.
 
-**A1334.** B. 2 m
+**A1394.** B. 2 m
 <!-- id: specialist-6-1-18 -->
 
 Explanation: v = sin(t) and x = 1 − cos(t), so x(π) = 1 − (−1) = 2 m.
 
-**A1335.** a = v dv/dx = e^(−x) × (−e^(−x)) = −e^(−2x) m/s².
+**A1395.** a = v dv/dx = e^(−x) × (−e^(−x)) = −e^(−2x) m/s².
 <!-- id: specialist-6-1-19 -->
 
 Explanation: Use a = v dv/dx whenever v is given as a function of x.
 
-**A1336.** ½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4. At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s.
+**A1396.** ½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4. At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s.
 <!-- id: specialist-6-1-20 -->
 
 Explanation: Integrate v dv/dx = 3x² with respect to x. Take the positive root because the particle moves in the positive direction.
 
-**A1337.** 44.1 = ½(9.8)t² gives t² = 9, so t = 3 s. Then v = 9.8 × 3 = 29.4 m/s.
+**A1397.** 44.1 = ½(9.8)t² gives t² = 9, so t = 3 s. Then v = 9.8 × 3 = 29.4 m/s.
 <!-- id: specialist-6-1-21 -->
 
 Explanation: Use the constant acceleration formulas s = ut + ½at² and v = u + at with u = 0.
 
-**A1338.** v = 6e^(−2t), so x = ∫v dt = 3(1 − e^(−2t)). As t → ∞, x → 3 m.
+**A1398.** v = 6e^(−2t), so x = ∫v dt = 3(1 − e^(−2t)). As t → ∞, x → 3 m.
 <!-- id: specialist-6-1-22 -->
 
 Explanation: Solve dv/dt = −2v first, then integrate with x(0) = 0.
 
-**A1339.** x = 4t − t³/3. It changes direction at t = 2, where x = 16/3. Then x(3) = 3. Distance = 16/3 + (16/3 − 3) = 23/3 ≈ 7.67 m.
+**A1399.** x = 4t − t³/3. It changes direction at t = 2, where x = 16/3. Then x(3) = 3. Distance = 16/3 + (16/3 − 3) = 23/3 ≈ 7.67 m.
 <!-- id: specialist-6-1-23 -->
 
 Explanation: Check for a change of direction (v = 0) before computing distance. Integrating v from 0 to 3 gives only the displacement, 3 m.
 
-**A1340.** v² = u² + 2as: 900 = 100 + 800a, so a = 1 m/s². t = (30 − 10)/1 = 20 s.
+**A1400.** v² = u² + 2as: 900 = 100 + 800a, so a = 1 m/s². t = (30 − 10)/1 = 20 s.
 <!-- id: specialist-6-1-24 -->
 
 Explanation: Choose the constant acceleration formula that does not involve the unknown you are not given.
 
-**A1341.** v = 3t² − 6t and a = 6t − 6. a = 0 at t = 1 s, where v = 3 − 6 = −3 m/s (speed 3 m/s in the negative direction).
+**A1401.** v = 3t² − 6t and a = 6t − 6. a = 0 at t = 1 s, where v = 3 − 6 = −3 m/s (speed 3 m/s in the negative direction).
 <!-- id: specialist-6-1-25 -->
 
 Explanation: Differentiate twice to get a, then substitute the time back into v.
 
-**A1342.** \(v^2 = 36 - 4x^2\); greatest distance 3 m
+**A1402.** \(v^2 = 36 - 4x^2\); greatest distance 3 m
 <!-- id: specialist-6-1-c1 -->
 
 Explanation: \(v\frac{dv}{dx} = -4x\) gives \(\frac{v^2}{2} = -2x^2 + c\), and \(v = 6\) at \(x = 0\) gives \(v^2 = 36 - 4x^2\). The particle stops when \(v = 0\): \(x = \pm 3\).
 
 #### Newton's laws and connected particles
 
-**A1343.** A. 3000 N
+**A1403.** A. 3000 N
 <!-- id: specialist-6-2-1 -->
 
 Explanation: F = ma = 1200 × 2.5 = 3000 N.
 
-**A1344.** B. 770 N
+**A1404.** B. 770 N
 <!-- id: specialist-6-2-2 -->
 
 Explanation: R − 70g = 70(1.2), so R = 70(9.8 + 1.2) = 770 N.
 
-**A1345.** C. 468 N
+**A1405.** C. 468 N
 <!-- id: specialist-6-2-3 -->
 
 Explanation: 60g − R = 60(2), so R = 60(9.8 − 2) = 468 N.
 
-**A1346.** D. The gravitational force of the book on the Earth
+**A1406.** D. The gravitational force of the book on the Earth
 <!-- id: specialist-6-2-4 -->
 
 Explanation: The weight is the Earth's gravitational pull on the book. Its third-law pair is the book's gravitational pull on the Earth. The normal force is a different type of force.
 
-**A1347.** A. 2.45 m/s²
+**A1407.** A. 2.45 m/s²
 <!-- id: specialist-6-2-5 -->
 
 Explanation: a = (5 − 3)g/(5 + 3) = 2(9.8)/8 = 2.45 m/s².
 
-**A1348.** B. 36.75 N
+**A1408.** B. 36.75 N
 <!-- id: specialist-6-2-6 -->
 
 Explanation: For the 3 kg mass, T − 3g = 3(2.45), so T = 3(12.25) = 36.75 N. This lies between the two weights, as expected.
 
-**A1349.** C. 1.96 m/s²
+**A1409.** C. 1.96 m/s²
 <!-- id: specialist-6-2-7 -->
 
 Explanation: Only the hanging weight drives the system: a = 1g/(4 + 1) = 9.8/5 = 1.96 m/s².
 
-**A1350.** D. 7.84 N
+**A1410.** D. 7.84 N
 <!-- id: specialist-6-2-8 -->
 
 Explanation: For the block, T = 4a = 4 × 1.96 = 7.84 N. This is less than the hanging weight of 9.8 N because the hanging mass accelerates downward.
 
-**A1351.** A. 1000 N
+**A1411.** A. 1000 N
 <!-- id: specialist-6-2-9 -->
 
 Explanation: a = 5000/2500 = 2 m/s². The tow bar accelerates the trailer, so T = 500 × 2 = 1000 N.
 
-**A1352.** B. 5 m/s²
+**A1412.** B. 5 m/s²
 <!-- id: specialist-6-2-10 -->
 
 Explanation: |F| = √(36 + 64) = 10 N, so a = 10/2 = 5 m/s².
 
-**A1353.** C. 12 m/s
+**A1413.** C. 12 m/s
 <!-- id: specialist-6-2-11 -->
 
 Explanation: a = F/m = 6t, so v = 3t² and v(2) = 12 m/s.
 
-**A1354.** D. 9375 N
+**A1414.** D. 9375 N
 <!-- id: specialist-6-2-12 -->
 
 Explanation: a = v²/(2s) = 625/100 = 6.25 m/s², so F = 1500 × 6.25 = 9375 N.
 
-**A1355.** A. A body remains at rest or moves with constant velocity unless acted on by a non-zero resultant force
+**A1415.** A. A body remains at rest or moves with constant velocity unless acted on by a non-zero resultant force
 <!-- id: specialist-6-2-13 -->
 
 Explanation: The first law (inertia) says the velocity changes only when the net force is non-zero. Third-law pairs act on different bodies.
 
-**A1356.** B. 49 m/s
+**A1416.** B. 49 m/s
 <!-- id: specialist-6-2-14 -->
 
 Explanation: Terminal velocity occurs when 0.4v = 2g = 19.6, so v = 49 m/s.
 
-**A1357.** C. 6.26 m/s
+**A1417.** C. 6.26 m/s
 <!-- id: specialist-6-2-15 -->
 
 Explanation: 0.5v² = 19.6 gives v² = 39.2, so v ≈ 6.26 m/s.
 
-**A1358.** D. dv/dt = 9.8 − 0.2v
+**A1418.** D. dv/dt = 9.8 − 0.2v
 <!-- id: specialist-6-2-16 -->
 
 Explanation: 2 dv/dt = 2g − 0.4v. Dividing by the mass gives dv/dt = 9.8 − 0.2v. The resistance opposes the downward motion.
 
-**A1359.** A. 16 N
+**A1419.** A. 16 N
 <!-- id: specialist-6-2-17 -->
 
 Explanation: W = mg = 10 × 1.6 = 16 N. The mass is still 10 kg, but the weight depends on the local g.
 
-**A1360.** B. 6 N
+**A1420.** B. 6 N
 <!-- id: specialist-6-2-18 -->
 
 Explanation: a = 15/5 = 3 m/s². The contact force alone accelerates the 2 kg block, so it is 2 × 3 = 6 N.
 
-**A1361.** Terminal velocity: 40v = 800, so v = 20 m/s. At v = 10: a = (800 − 400)/400 = 1 m/s².
+**A1421.** Terminal velocity: 40v = 800, so v = 20 m/s. At v = 10: a = (800 − 400)/400 = 1 m/s².
 <!-- id: specialist-6-2-19 -->
 
 Explanation: Resultant force = thrust − resistance, and acceleration = resultant/mass.
 
-**A1362.** a = (6 − 2)g/8 = 4.9 m/s², so v = 4.9 × 1.5 = 7.35 m/s.
+**A1422.** a = (6 − 2)g/8 = 4.9 m/s², so v = 4.9 × 1.5 = 7.35 m/s.
 <!-- id: specialist-6-2-20 -->
 
 Explanation: Find the acceleration of the connected system, then use v = u + at.
 
-**A1363.** 9000 − 800(9.8) = 800a gives 1160 = 800a, so a = 1.45 m/s² upward.
+**A1423.** 9000 − 800(9.8) = 800a gives 1160 = 800a, so a = 1.45 m/s² upward.
 <!-- id: specialist-6-2-21 -->
 
 Explanation: Draw a force diagram with T up and mg down, and take up as positive.
 
-**A1364.** 2 dv/dt = 4 − 2v, so dv/dt = 2 − v. Solving gives v = 2(1 − e^(−t)), and v → 2 m/s.
+**A1424.** 2 dv/dt = 4 − 2v, so dv/dt = 2 − v. Solving gives v = 2(1 − e^(−t)), and v → 2 m/s.
 <!-- id: specialist-6-2-22 -->
 
 Explanation: Separate variables: ∫dv/(2 − v) = ∫dt, then use v(0) = 0.
 
-**A1365.** R = 2i + 6j N, so a = i + 3j m/s². |a| = √10 ≈ 3.16 m/s².
+**A1425.** R = 2i + 6j N, so a = i + 3j m/s². |a| = √10 ≈ 3.16 m/s².
 <!-- id: specialist-6-2-23 -->
 
 Explanation: Add the forces as vectors first, then divide by the mass.
 
-**A1366.** a = 27/9 = 3 m/s². D − 600 = 1200 × 3, so D = 4200 N.
+**A1426.** a = 27/9 = 3 m/s². D − 600 = 1200 × 3, so D = 4200 N.
 <!-- id: specialist-6-2-24 -->
 
 Explanation: The resultant force (driving − resistance) equals ma.
 
-**A1367.** For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0. With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged.
+**A1427.** For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0. With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged.
 <!-- id: specialist-6-2-25 -->
 
 Explanation: The key point: apparent weight is the normal reaction R, which becomes zero.
 
-**A1368.** \(a = 1.96\) m/s²; \(T = 23.52\) N
+**A1428.** \(a = 1.96\) m/s²; \(T = 23.52\) N
 <!-- id: specialist-6-2-c1 -->
 
 Explanation: For the system, \((3 - 2)g = (3 + 2)a\), so \(a = \frac{g}{5} = 1.96\). For the 2 kg mass, \(T - 2g = 2a\), so \(T = 2(9.8 + 1.96) = 23.52\) N.
 
 #### Friction, inclined planes and equilibrium
 
-**A1369.** A. 4.9 m/s²
+**A1429.** A. 4.9 m/s²
 <!-- id: specialist-6-3-1 -->
 
 Explanation: Along the plane a = g sin 30° = 9.8 × 0.5 = 4.9 m/s². This does not depend on the mass.
 
-**A1370.** B. 42.44 N
+**A1430.** B. 42.44 N
 <!-- id: specialist-6-3-2 -->
 
 Explanation: R = mg cos 30° = 49 × (√3/2) ≈ 42.44 N.
 
-**A1371.** C. tan θ
+**A1431.** C. tan θ
 <!-- id: specialist-6-3-3 -->
 
 Explanation: Limiting equilibrium gives mg sin θ = μ mg cos θ, so μ = tan θ.
 
-**A1372.** D. 2.06 m/s²
+**A1432.** D. 2.06 m/s²
 <!-- id: specialist-6-3-4 -->
 
 Explanation: Maximum friction = 0.3 × 98 = 29.4 N < 50 N, so the box moves with a = (50 − 29.4)/10 = 2.06 m/s².
 
-**A1373.** A. 20 N
+**A1433.** A. 20 N
 <!-- id: specialist-6-3-5 -->
 
 Explanation: The maximum friction is 29.4 N, which exceeds 20 N. The box stays at rest and friction exactly balances the applied force: 20 N.
 
-**A1374.** B. 3.20 m/s²
+**A1434.** B. 3.20 m/s²
 <!-- id: specialist-6-3-6 -->
 
 Explanation: a = g(sin 30° − 0.2 cos 30°) = 9.8(0.5 − 0.1732) ≈ 3.20 m/s². Friction acts up the plane, against the motion.
 
-**A1375.** C. 58.8 N
+**A1435.** C. 58.8 N
 <!-- id: specialist-6-3-7 -->
 
 Explanation: Vertically, 2T sin 30° = 6g = 58.8, so T = 58.8 N.
 
-**A1376.** D. 13 N
+**A1436.** D. 13 N
 <!-- id: specialist-6-3-8 -->
 
 Explanation: The third force must balance the resultant of the other two: √(5² + 12²) = 13 N.
 
-**A1377.** A. (3i + 2j) N
+**A1437.** A. (3i + 2j) N
 <!-- id: specialist-6-3-9 -->
 
 Explanation: F₁ + F₂ = −3i − 2j, so F₃ = −(F₁ + F₂) = 3i + 2j.
 
-**A1378.** B. 26.81 N
+**A1438.** B. 26.81 N
 <!-- id: specialist-6-3-10 -->
 
 Explanation: At constant velocity the net force is zero, so F = mg sin 20° = 78.4 × 0.3420 ≈ 26.81 N.
 
-**A1379.** C. 24.67 N
+**A1439.** C. 24.67 N
 <!-- id: specialist-6-3-11 -->
 
 Explanation: Resolving along the plane: P cos 40° = mg sin 40°, so P = mg tan 40° = 29.4 × 0.8391 ≈ 24.67 N.
 
-**A1380.** D. 0.408
+**A1440.** D. 0.408
 <!-- id: specialist-6-3-12 -->
 
 Explanation: a = 36/(2 × 4.5) = 4 m/s². Friction gives μg = 4, so μ = 4/9.8 ≈ 0.408.
 
-**A1381.** A. It acts to oppose the tendency of motion and has magnitude up to μR
+**A1441.** A. It acts to oppose the tendency of motion and has magnitude up to μR
 <!-- id: specialist-6-3-13 -->
 
 Explanation: Static friction adjusts to whatever is needed, up to the limiting value μR, and acts against the direction the block would otherwise move.
 
-**A1382.** B. 1.41 m/s²
+**A1442.** B. 1.41 m/s²
 <!-- id: specialist-6-3-14 -->
 
 Explanation: R = 196 − 100 sin 30° = 146 N, so friction = 58.4 N. a = (100 cos 30° − 58.4)/20 = (86.60 − 58.4)/20 ≈ 1.41 m/s².
 
-**A1383.** C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
+**A1443.** C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
 <!-- id: specialist-6-3-15 -->
 
 Explanation: Sliding needs mg sin θ > μ mg cos θ, that is tan θ > μ. Here tan 35° ≈ 0.700 < 0.8, so friction can hold it.
 
-**A1384.** D. 16.76 N
+**A1444.** D. 16.76 N
 <!-- id: specialist-6-3-16 -->
 
 Explanation: The block is not on the point of slipping (tan 20° ≈ 0.364 < 0.5), so friction balances the component along the plane: F = 49 sin 20° ≈ 16.76 N.
 
-**A1385.** A. it is at rest but on the point of moving, with friction equal to μR
+**A1445.** A. it is at rest but on the point of moving, with friction equal to μR
 <!-- id: specialist-6-3-17 -->
 
 Explanation: In limiting equilibrium the body is still at rest, but friction has reached its maximum value μR.
 
-**A1386.** B. 84.87 N
+**A1446.** B. 84.87 N
 <!-- id: specialist-6-3-18 -->
 
 Explanation: Horizontally, T₁ cos 30° = T₂ cos 60°, so T₂ = √3 T₁. Vertically, T₁ sin 30° + T₂ sin 60° = 2T₁ = 98, so T₁ = 49 and T₂ = 49√3 ≈ 84.87 N.
 
-**A1387.** Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s². s = 64/(2 × 7.022) ≈ 4.56 m.
+**A1447.** Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s². s = 64/(2 × 7.022) ≈ 4.56 m.
 <!-- id: specialist-6-3-19 -->
 
 Explanation: On the way up, friction and the weight component both act down the plane.
 
-**A1388.** With friction acting up the plane at its limit: P = 98(sin 30° − 0.3 cos 30°) = 98(0.5 − 0.2598) ≈ 23.54 N.
+**A1448.** With friction acting up the plane at its limit: P = 98(sin 30° − 0.3 cos 30°) = 98(0.5 − 0.2598) ≈ 23.54 N.
 <!-- id: specialist-6-3-20 -->
 
 Explanation: At the minimum force the block is about to slide down, so friction is limiting and acts up the plane.
 
-**A1389.** Perpendicular to the plane, R = mg cos θ. Along the plane at the limit, mg sin θ = μR = μ mg cos θ. Dividing by mg cos θ gives tan θ = μ.
+**A1449.** Perpendicular to the plane, R = mg cos θ. Along the plane at the limit, mg sin θ = μR = μ mg cos θ. Dividing by mg cos θ gives tan θ = μ.
 <!-- id: specialist-6-3-21 -->
 
 Explanation: You need both resolutions and the limiting condition F = μR.
 
-**A1390.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.
+**A1450.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.
 <!-- id: specialist-6-3-22 -->
 
 Explanation: By symmetry the tensions are equal. Resolve vertically, measuring the angles from the vertical.
 
-**A1391.** At constant speed the push equals friction: 0.12 × 15 × 9.8 = 17.64 N.
+**A1451.** At constant speed the push equals friction: 0.12 × 15 × 9.8 = 17.64 N.
 <!-- id: specialist-6-3-23 -->
 
 Explanation: Constant velocity means a resultant force of zero.
 
-**A1392.** a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s². T = 3(9.8 − 4.9) = 14.7 N.
+**A1452.** a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s². T = 3(9.8 − 4.9) = 14.7 N.
 <!-- id: specialist-6-3-24 -->
 
 Explanation: Write an equation for each body, or treat the system as one body for the acceleration.
 
-**A1393.** The resultant of the first two is 10 N on a bearing of about 036.9°T. The third force is 10 N in the opposite direction, on a bearing of about 216.9°T (south-west).
+**A1453.** The resultant of the first two is 10 N on a bearing of about 036.9°T. The third force is 10 N in the opposite direction, on a bearing of about 216.9°T (south-west).
 <!-- id: specialist-6-3-25 -->
 
 Explanation: The equilibrant is equal in size and opposite in direction to the resultant. tan⁻¹(6/8) ≈ 36.87°.
 
-**A1394.** D. \(\frac{1}{\sqrt{3}}\)
+**A1454.** D. \(\frac{1}{\sqrt{3}}\)
 <!-- id: specialist-6-3-c1 -->
 
 Explanation: At limiting equilibrium \(mg\sin 30^\circ = \mu mg\cos 30^\circ\), so \(\mu = \tan 30^\circ = \frac{1}{\sqrt{3}}\).
 
 #### Momentum and impulse
 
-**A1395.** A. 5.6 kg m/s
+**A1455.** A. 5.6 kg m/s
 <!-- id: specialist-6-4-1 -->
 
 Explanation: p = mv = 0.16 × 35 = 5.6 kg m/s.
 
-**A1396.** B. 6.4 N s
+**A1456.** B. 6.4 N s
 <!-- id: specialist-6-4-2 -->
 
 Explanation: Taking the rebound direction as positive, Δp = 0.4(6 − (−10)) = 6.4 N s. Subtracting the speeds instead gives 1.6.
 
-**A1397.** C. 3 m/s
+**A1457.** C. 3 m/s
 <!-- id: specialist-6-4-3 -->
 
 Explanation: Impulse = 20 × 0.3 = 6 N s = mv, so v = 6/2 = 3 m/s.
 
-**A1398.** D. 2 m/s
+**A1458.** D. 2 m/s
 <!-- id: specialist-6-4-4 -->
 
 Explanation: Momentum is conserved: 2 × 3 = 3v, so v = 2 m/s.
 
-**A1399.** A. 6 m/s
+**A1459.** A. 6 m/s
 <!-- id: specialist-6-4-5 -->
 
 Explanation: The total momentum stays zero: 1 × 12 = 2v, so v = 6 m/s in the opposite direction.
 
-**A1400.** B. 1 m/s
+**A1460.** B. 1 m/s
 <!-- id: specialist-6-4-6 -->
 
 Explanation: 0 = 0.01 × 400 − 4V, so V = 4/4 = 1 m/s.
 
-**A1401.** C. 16 N s
+**A1461.** C. 16 N s
 <!-- id: specialist-6-4-7 -->
 
 Explanation: I = ∫₀² 6t² dt = [2t³]₀² = 16 N s.
 
-**A1402.** D. N s
+**A1462.** D. N s
 <!-- id: specialist-6-4-8 -->
 
 Explanation: 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹. Impulse and momentum share this unit.
 
-**A1403.** A. 10 kg m/s
+**A1463.** A. 10 kg m/s
 <!-- id: specialist-6-4-9 -->
 
 Explanation: p = 6i − 8j, so |p| = √(36 + 64) = 10 kg m/s.
 
-**A1404.** B. 0.8 m/s in the original direction of the 4 kg body
+**A1464.** B. 0.8 m/s in the original direction of the 4 kg body
 <!-- id: specialist-6-4-10 -->
 
 Explanation: 4(5) + 6(−2) = 10v, so v = 8/10 = 0.8 m/s. It is positive, so the bodies move in the 4 kg body's original direction.
 
-**A1405.** C. 840 N
+**A1465.** C. 840 N
 <!-- id: specialist-6-4-11 -->
 
 Explanation: Δp = 60 × 7 = 420 N s, so F = 420/0.5 = 840 N.
 
-**A1406.** D. increase the stopping time, reducing the average force for the same change in momentum
+**A1466.** D. increase the stopping time, reducing the average force for the same change in momentum
 <!-- id: specialist-6-4-12 -->
 
 Explanation: The impulse FΔt = Δp is fixed by the speed. A larger Δt means a smaller average force F.
 
-**A1407.** A. 3.92 kg m/s
+**A1467.** A. 3.92 kg m/s
 <!-- id: specialist-6-4-13 -->
 
 Explanation: v = 9.8 × 2 = 19.6 m/s, so p = 0.2 × 19.6 = 3.92 kg m/s.
 
-**A1408.** B. the resultant external force on the system is zero
+**A1468.** B. the resultant external force on the system is zero
 <!-- id: specialist-6-4-14 -->
 
 Explanation: Internal forces cancel in pairs by Newton's third law, so only a non-zero net external force can change the total momentum.
 
-**A1409.** C. 5 m/s
+**A1469.** C. 5 m/s
 <!-- id: specialist-6-4-15 -->
 
 Explanation: The new momentum is 8i + 6j, so v = 4i + 3j and the speed is √(16 + 9) = 5 m/s.
 
-**A1410.** D. 1 m/s west
+**A1470.** D. 1 m/s west
 <!-- id: specialist-6-4-16 -->
 
 Explanation: Taking east as positive: 10 − 15 = −5 kg m/s, so v = −1 m/s, which is 1 m/s west.
 
-**A1411.** A. 5 kg m/s
+**A1471.** A. 5 kg m/s
 <!-- id: specialist-6-4-17 -->
 
 Explanation: v = 3t² − 2 = 10 m/s at t = 2, so p = 0.5 × 10 = 5 kg m/s.
 
-**A1412.** B. 2 m/s in the original direction of the 1 kg particle
+**A1472.** B. 2 m/s in the original direction of the 1 kg particle
 <!-- id: specialist-6-4-18 -->
 
 Explanation: 1(3) = 1(−1) + 2v gives 2v = 4, so v = 2 m/s forward.
 
-**A1413.** 1500 × 20 = 2500v, so v = 12 m/s.
+**A1473.** 1500 × 20 = 2500v, so v = 12 m/s.
 <!-- id: specialist-6-4-19 -->
 
 Explanation: Conservation of momentum, with the combined mass after the collision.
 
-**A1414.** Δp = 0.058(40 − (−30)) = 4.06 N s. F = 4.06/0.005 = 812 N.
+**A1474.** Δp = 0.058(40 − (−30)) = 4.06 N s. F = 4.06/0.005 = 812 N.
 <!-- id: specialist-6-4-20 -->
 
 Explanation: Take care with the signs: the change in velocity is 70 m/s, not 10 m/s.
 
-**A1415.** I = ∫₀³(4 + 2t) dt = 12 + 9 = 21 N s, so v = 21/2 = 10.5 m/s.
+**A1475.** I = ∫₀³(4 + 2t) dt = 12 + 9 = 21 N s, so v = 21/2 = 10.5 m/s.
 <!-- id: specialist-6-4-21 -->
 
 Explanation: For a variable force, impulse is the integral of force with respect to time.
 
-**A1416.** 0 = 2 × 5 − 80V, so V = 10/80 = 0.125 m/s in the opposite direction.
+**A1476.** 0 = 2 × 5 − 80V, so V = 10/80 = 0.125 m/s in the opposite direction.
 <!-- id: specialist-6-4-22 -->
 
 Explanation: The initial momentum is zero, so the final momenta are equal and opposite.
 
-**A1417.** I = 3[(5i − 3j) − (2i + j)] = 3(3i − 4j) = (9i − 12j) N s, with magnitude 15 N s.
+**A1477.** I = 3[(5i − 3j) − (2i + j)] = 3(3i − 4j) = (9i − 12j) N s, with magnitude 15 N s.
 <!-- id: specialist-6-4-23 -->
 
 Explanation: Impulse is a vector: I = m(v − u).
 
-**A1418.** Impact speed = √(2 × 9.8 × 5) ≈ 9.899 m/s. Rebound speed = √(2 × 9.8 × 1.8) ≈ 5.940 m/s. I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward.
+**A1478.** Impact speed = √(2 × 9.8 × 5) ≈ 9.899 m/s. Rebound speed = √(2 × 9.8 × 1.8) ≈ 5.940 m/s. I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward.
 <!-- id: specialist-6-4-24 -->
 
 Explanation: Use v² = u² + 2as for each stage. The velocities have opposite directions, so the speeds add.
 
-**A1419.** Impulse is the integral of force with respect to time, I = ∫F dt (Ft for a constant force). It equals the change in momentum: I = Δp = mv − mu.
+**A1479.** Impulse is the integral of force with respect to time, I = ∫F dt (Ft for a constant force). It equals the change in momentum: I = Δp = mv − mu.
 <!-- id: specialist-6-4-25 -->
 
 Explanation: Mention both the definition and the impulse–momentum theorem. The unit is N s.
 
-**A1420.** A. 7 N s
+**A1480.** A. 7 N s
 <!-- id: specialist-6-4-c1 -->
 
 Explanation: Taking the rebound direction as positive, the change in momentum is \(0.5(6 - (-8)) = 7\) N s. The direction reverses, so the speeds add.
@@ -7975,528 +8399,528 @@ Explanation: Taking the rebound direction as positive, the change in momentum is
 
 #### Vector algebra and scalar product
 
-**A1421.** A. 7
+**A1481.** A. 7
 <!-- id: specialist-7-1-1 -->
 
 Explanation: |a| = √(2² + (−3)² + 6²) = √49 = 7.
 
-**A1422.** B. (1/5)(3i + 4k)
+**A1482.** B. (1/5)(3i + 4k)
 <!-- id: specialist-7-1-2 -->
 
 Explanation: |3i + 4k| = √(9 + 16) = 5, so the unit vector is (1/5)(3i + 4k).
 
-**A1423.** C. −1
+**A1483.** C. −1
 <!-- id: specialist-7-1-3 -->
 
 Explanation: a·b = (1)(3) + (2)(−1) + (−1)(2) = 3 − 2 − 2 = −1.
 
-**A1424.** D. π/3
+**A1484.** D. π/3
 <!-- id: specialist-7-1-4 -->
 
 Explanation: cos θ = (i + j)·(j + k)/(√2 × √2) = 1/2, so θ = π/3.
 
-**A1425.** A. 4/5
+**A1485.** A. 4/5
 <!-- id: specialist-7-1-5 -->
 
 Explanation: Perpendicular means the dot product is zero: 2m + 3m − 4 = 0, so m = 4/5.
 
-**A1426.** B. −2/5
+**A1486.** B. −2/5
 <!-- id: specialist-7-1-6 -->
 
 Explanation: a·b̂ = (6 + 0 − 8)/5 = −2/5.
 
-**A1427.** C. 3i + 3j
+**A1487.** C. 3i + 3j
 <!-- id: specialist-7-1-7 -->
 
 Explanation: (a·b/|b|²)b = (6/2)(i + j) = 3i + 3j.
 
-**A1428.** D. i − j
+**A1488.** D. i − j
 <!-- id: specialist-7-1-8 -->
 
 Explanation: a minus the parallel resolute: (4i + 2j) − (3i + 3j) = i − j, which has zero dot product with b.
 
-**A1429.** A. 5
+**A1489.** A. 5
 <!-- id: specialist-7-1-9 -->
 
 Explanation: 2(i + j + k) + (2i − j + 3k) = 4i + j + 5k, so p = 5 makes the third vector a linear combination of the first two.
 
-**A1430.** B. 2/3
+**A1490.** B. 2/3
 <!-- id: specialist-7-1-10 -->
 
 Explanation: |a| = 3, so the direction cosine with the x-axis is 2/3.
 
-**A1431.** C. 6
+**A1491.** C. 6
 <!-- id: specialist-7-1-11 -->
 
 Explanation: AB = 2i + 3j + k and AC = 6i + 9j + (p − 3)k must be parallel, so AC = 3AB and p − 3 = 3, giving p = 6.
 
-**A1432.** D. (a + 2b)/3
+**A1492.** D. (a + 2b)/3
 <!-- id: specialist-7-1-12 -->
 
 Explanation: OP = a + (2/3)(b − a) = (a + 2b)/3.
 
-**A1433.** A. α = −2, β = −4/3
+**A1493.** A. α = −2, β = −4/3
 <!-- id: specialist-7-1-13 -->
 
 Explanation: The j-components give a scale factor of 4/(−6) = −2/3, so α = 3 × (−2/3) = −2 and β = 2 × (−2/3) = −4/3.
 
-**A1434.** B. √37
+**A1494.** B. √37
 <!-- id: specialist-7-1-14 -->
 
 Explanation: |a + b|² = |a|² + 2a·b + |b|² = 9 + 12 + 16 = 37, so |a + b| = √37.
 
-**A1435.** C. perpendicular
+**A1495.** C. perpendicular
 <!-- id: specialist-7-1-15 -->
 
 Explanation: (a + b)·(a − b) = |a|² − |b|² = 0, so the vectors are perpendicular.
 
-**A1436.** D. 54.7°
+**A1496.** D. 54.7°
 <!-- id: specialist-7-1-16 -->
 
 Explanation: cos θ = 1/√3, so θ = cos⁻¹(1/√3) ≈ 54.7°.
 
-**A1437.** A. 5
+**A1497.** A. 5
 <!-- id: specialist-7-1-17 -->
 
 Explanation: AB = OB − OA = 3i + 4j, so |AB| = √(9 + 16) = 5.
 
-**A1438.** B. cos⁻¹(4/9)
+**A1498.** B. cos⁻¹(4/9)
 <!-- id: specialist-7-1-18 -->
 
 Explanation: a·b = 2 − 2 + 4 = 4 and |a||b| = 3 × 3 = 9, so cos θ = 4/9.
 
-**A1439.** BA = i + j and BC = i − j + 2k. BA·BC = 1 − 1 + 0 = 0, so BA ⊥ BC and the angle at B is 90°.
+**A1499.** BA = i + j and BC = i − j + 2k. BA·BC = 1 − 1 + 0 = 0, so BA ⊥ BC and the angle at B is 90°.
 <!-- id: specialist-7-1-19 -->
 
 Explanation: Find the two vectors from B, then show their dot product is zero.
 
-**A1440.** a·b = 3 − 2 + 4 = 5 and |b|² = 9, so the vector resolute is (5/9)(i + 2j + 2k).
+**A1500.** a·b = 3 − 2 + 4 = 5 and |b|² = 9, so the vector resolute is (5/9)(i + 2j + 2k).
 <!-- id: specialist-7-1-20 -->
 
 Explanation: Use (a·b/|b|²)b; a common error is dividing by |b| instead of |b|².
 
-**A1441.** m² + 4 + 4 = 18, so m² = 10 and m = ±√10.
+**A1501.** m² + 4 + 4 = 18, so m² = 10 and m = ±√10.
 <!-- id: specialist-7-1-21 -->
 
 Explanation: Square both sides; remember both signs.
 
-**A1442.** a·b = 2 − 1 + 2 = 3, |a| = |b| = √6, so cos θ = 3/6 = 1/2 and θ = 60° (π/3).
+**A1502.** a·b = 2 − 1 + 2 = 3, |a| = |b| = √6, so cos θ = 3/6 = 1/2 and θ = 60° (π/3).
 <!-- id: specialist-7-1-22 -->
 
 Explanation: Award marks for the dot product, the magnitudes and the final angle.
 
-**A1443.** Let two adjacent sides be a and b with |a| = |b|. The diagonals are a + b and b − a. (a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular.
+**A1503.** Let two adjacent sides be a and b with |a| = |b|. The diagonals are a + b and b − a. (a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular.
 <!-- id: specialist-7-1-23 -->
 
 Explanation: The key step is using |a| = |b| so that the dot product is zero.
 
-**A1444.** Try c = xa + yb. The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2. Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent.
+**A1504.** Try c = xa + yb. The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2. Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent.
 <!-- id: specialist-7-1-24 -->
 
 Explanation: Solve using two components, then check that the third one also works.
 
-**A1445.** OP = (2a + 3b)/5 = (2 + 18, −4 + 9, 8 − 3)/5 = (4, 1, 1).
+**A1505.** OP = (2a + 3b)/5 = (2 + 18, −4 + 9, 8 − 3)/5 = (4, 1, 1).
 <!-- id: specialist-7-1-25 -->
 
 Explanation: Check: AP = 3i + 3j − 3k and PB = 2i + 2j − 2k, which are in the ratio 3 : 2.
 
-**A1446.** A. \(-\frac{2}{3}\)
+**A1506.** A. \(-\frac{2}{3}\)
 <!-- id: specialist-7-1-c1 -->
 
 Explanation: Dot product \(= 2 - 3m - 4 = 0\), so \(m = -\frac{2}{3}\).
 
 #### Cross product and applications
 
-**A1447.** C. k
+**A1507.** C. k
 <!-- id: specialist-7-2-1 -->
 
 Explanation: Using the right-hand rule for the standard unit vectors, i × j = k.
 
-**A1448.** D. −7k
+**A1508.** D. −7k
 <!-- id: specialist-7-2-2 -->
 
 Explanation: The k-component is (1)(−1) − (2)(3) = −7 and the other components are zero.
 
-**A1449.** A. −i + 5j + 3k
+**A1509.** A. −i + 5j + 3k
 <!-- id: specialist-7-2-3 -->
 
 Explanation: a × b = ((−1)(−1) − (2)(1))i − ((1)(−1) − (2)(2))j + ((1)(1) − (−1)(2))k = −i + 5j + 3k.
 
-**A1450.** B. √35
+**A1510.** B. √35
 <!-- id: specialist-7-2-4 -->
 
 Explanation: Area = |a × b| = |−i + 5j + 3k| = √(1 + 25 + 9) = √35.
 
-**A1451.** C. √26/2
+**A1511.** C. √26/2
 <!-- id: specialist-7-2-5 -->
 
 Explanation: AB × AC = (i + j − k) × (−i + 2j + 2k) = 4i − j + 3k, with magnitude √26, so the area is √26/2.
 
-**A1452.** D. a × b = −(b × a)
+**A1512.** D. a × b = −(b × a)
 <!-- id: specialist-7-2-6 -->
 
 Explanation: The cross product is anticommutative. It is not associative, and its magnitude involves sin θ, not cos θ.
 
-**A1453.** A. 10
+**A1513.** A. 10
 <!-- id: specialist-7-2-7 -->
 
 Explanation: |a × b| = |a||b|sin θ = 4 × 5 × 1/2 = 10.
 
-**A1454.** B. a is parallel to b
+**A1514.** B. a is parallel to b
 <!-- id: specialist-7-2-8 -->
 
 Explanation: |a × b| = |a||b|sin θ = 0 means sin θ = 0, so θ = 0 or π and the vectors are parallel.
 
-**A1455.** C. 0
+**A1515.** C. 0
 <!-- id: specialist-7-2-9 -->
 
 Explanation: a × b is perpendicular to a, so their dot product is zero.
 
-**A1456.** D. (1/√3)(i − j + k)
+**A1516.** D. (1/√3)(i − j + k)
 <!-- id: specialist-7-2-10 -->
 
 Explanation: (i + j) × (j + k) = i − j + k, which has magnitude √3. Dividing by √3 gives a unit vector.
 
-**A1457.** A. 6i + 3j + 2k
+**A1517.** A. 6i + 3j + 2k
 <!-- id: specialist-7-2-11 -->
 
 Explanation: AB × AC = (−i + 2j) × (−i + 3k) = 6i + 3j + 2k, which is perpendicular to both AB and AC.
 
-**A1458.** B. −i
+**A1518.** B. −i
 <!-- id: specialist-7-2-12 -->
 
 Explanation: j × k = i, so k × j = −i by anticommutativity.
 
-**A1459.** C. the zero vector
+**A1519.** C. the zero vector
 <!-- id: specialist-7-2-13 -->
 
 Explanation: Parallel vectors have a cross product of 0, since sin 0 = 0.
 
-**A1460.** D. −3i + j + 6k
+**A1520.** D. −3i + j + 6k
 <!-- id: specialist-7-2-14 -->
 
 Explanation: a × b = (0·0 − 1·3)i − (2·0 − 1·1)j + (2·3 − 0·1)k = −3i + j + 6k.
 
-**A1461.** A. π/4
+**A1521.** A. π/4
 <!-- id: specialist-7-2-15 -->
 
 Explanation: |a||b|sin θ = |a||b|cos θ gives tan θ = 1, so θ = π/4.
 
-**A1462.** B. −2(a × b)
+**A1522.** B. −2(a × b)
 <!-- id: specialist-7-2-16 -->
 
 Explanation: Expanding gives a × a − a × b + b × a − b × b = −a × b − a × b = −2(a × b).
 
-**A1463.** C. 3
+**A1523.** C. 3
 <!-- id: specialist-7-2-17 -->
 
 Explanation: AB × AC = 2i × 3j = 6k, so the area is (1/2)(6) = 3.
 
-**A1464.** D. 3√3
+**A1524.** D. 3√3
 <!-- id: specialist-7-2-18 -->
 
 Explanation: |a × b|² + (a·b)² = |a|²|b|², so |a × b|² = 36 − 9 = 27 and |a × b| = 3√3.
 
-**A1465.** (3i − j + 2k) × (i + 2j − k) = (1 − 4)i − (−3 − 2)j + (6 + 1)k = −3i + 5j + 7k. Check: dot product with the first vector is −9 − 5 + 14 = 0, and with the second it is −3 + 10 − 7 = 0.
+**A1525.** (3i − j + 2k) × (i + 2j − k) = (1 − 4)i − (−3 − 2)j + (6 + 1)k = −3i + 5j + 7k. Check: dot product with the first vector is −9 − 5 + 14 = 0, and with the second it is −3 + 10 − 7 = 0.
 <!-- id: specialist-7-2-19 -->
 
 Explanation: Expand the determinant carefully; the j-component takes a negative sign.
 
-**A1466.** PQ = i + 2j + 2k and PR = −2i + 2j + k. PQ × PR = −2i − 5j + 6k, with magnitude √65. Area = √65/2 square units.
+**A1526.** PQ = i + 2j + 2k and PR = −2i + 2j + k. PQ × PR = −2i − 5j + 6k, with magnitude √65. Area = √65/2 square units.
 <!-- id: specialist-7-2-20 -->
 
 Explanation: Area of a triangle = (1/2)|PQ × PR|.
 
-**A1467.** a × b = −6i + 6j − 3k, with magnitude 9. The unit vectors are ±(1/3)(−2i + 2j − k).
+**A1527.** a × b = −6i + 6j − 3k, with magnitude 9. The unit vectors are ±(1/3)(−2i + 2j − k).
 <!-- id: specialist-7-2-21 -->
 
 Explanation: Both directions are valid, so include ±.
 
-**A1468.** a × b is perpendicular to a, so a·(a × b) = 2 − 5 + 3c = 0, giving c = 1.
+**A1528.** a × b is perpendicular to a, so a·(a × b) = 2 − 5 + 3c = 0, giving c = 1.
 <!-- id: specialist-7-2-22 -->
 
 Explanation: Use the fact that a cross product is perpendicular to each of its factors.
 
-**A1469.** a × b = i − j − k, so |a × b| = √3 and |a||b| = 2. sin θ = √3/2. Since a·b = 1 > 0, θ is acute, so θ = 60°.
+**A1529.** a × b = i − j − k, so |a × b| = √3 and |a||b| = 2. sin θ = √3/2. Since a·b = 1 > 0, θ is acute, so θ = 60°.
 <!-- id: specialist-7-2-23 -->
 
 Explanation: sin θ alone allows 60° or 120°; the sign of a·b settles which one.
 
-**A1470.** AB × AD = (2i + j) × (i + 3k) = 3i − 6j − k, with magnitude √(9 + 36 + 1) = √46. Area = √46 square units.
+**A1530.** AB × AD = (2i + j) × (i + 3k) = 3i − 6j − k, with magnitude √(9 + 36 + 1) = √46. Area = √46 square units.
 <!-- id: specialist-7-2-24 -->
 
 Explanation: The area of a parallelogram is |AB × AD|; do not halve it.
 
-**A1471.** a × b = a × c gives a × (b − c) = 0, so b − c only has to be parallel to a (or zero). For example, i × j = k and i × (i + j) = k, but j ≠ i + j.
+**A1531.** a × b = a × c gives a × (b − c) = 0, so b − c only has to be parallel to a (or zero). For example, i × j = k and i × (i + j) = k, but j ≠ i + j.
 <!-- id: specialist-7-2-25 -->
 
 Explanation: Any counterexample where b − c is a multiple of a is acceptable.
 
-**A1472.** 3.5 square units
+**A1532.** 3.5 square units
 <!-- id: specialist-7-2-c1 -->
 
 Explanation: \(\overrightarrow{AB} = (-1, 2, 0)\), \(\overrightarrow{AC} = (-1, 0, 3)\), and \(\overrightarrow{AB} \times \overrightarrow{AC} = (6, 3, 2)\), with magnitude 7. Area \(= \frac{1}{2} \times 7 = 3.5\).
 
 #### Vector equations of lines and planes
 
-**A1473.** A. r = i − 2j + 3k + t(2i + j − k), t ∈ R
+**A1533.** A. r = i − 2j + 3k + t(2i + j − k), t ∈ R
 <!-- id: specialist-7-3-1 -->
 
 Explanation: The form is r = (position vector of a point) + t(direction vector).
 
-**A1474.** B. x = 2 + 2t, y = 3t, z = 1 − 2t
+**A1534.** B. x = 2 + 2t, y = 3t, z = 1 − 2t
 <!-- id: specialist-7-3-2 -->
 
 Explanation: The direction is AB = 2i + 3j − 2k, starting from A(2, 0, 1).
 
-**A1475.** C. (5, 1, 0)
+**A1535.** C. (5, 1, 0)
 <!-- id: specialist-7-3-3 -->
 
 Explanation: t = 2 gives (1 + 4, −1 + 2, 2 − 2) = (5, 1, 0).
 
-**A1476.** D. 2x − y + 4z = 12
+**A1536.** D. 2x − y + 4z = 12
 <!-- id: specialist-7-3-4 -->
 
 Explanation: 2x − y + 4z = 2(1) − 2 + 4(3) = 12.
 
-**A1477.** A. 3i − 2j + k
+**A1537.** A. 3i − 2j + k
 <!-- id: specialist-7-3-5 -->
 
 Explanation: The coefficients of x, y and z give a normal vector: 3i − 2j + k.
 
-**A1478.** B. (4, 3, −1)
+**A1538.** B. (4, 3, −1)
 <!-- id: specialist-7-3-6 -->
 
 Explanation: Substituting gives (1 + t) + 2t + (2 − t) = 9, so 2t = 6 and t = 3, which gives (4, 3, −1).
 
-**A1479.** C. 2x + y − 2z = 0
+**A1539.** C. 2x + y − 2z = 0
 <!-- id: specialist-7-3-7 -->
 
 Explanation: Parallel planes share a normal vector. Passing through the origin makes the constant 0.
 
-**A1480.** D. r = 3j + s(−i + 2j − 3k)
+**A1540.** D. r = 3j + s(−i + 2j − 3k)
 <!-- id: specialist-7-3-8 -->
 
 Explanation: −i + 2j − 3k = −(1/2)(2i − 4j + 6k), so the directions are parallel.
 
-**A1481.** A. −1/2
+**A1541.** A. −1/2
 <!-- id: specialist-7-3-9 -->
 
 Explanation: (1)(3) + (2)(−1) + (p)(2) = 1 + 2p = 0, so p = −1/2.
 
-**A1482.** B. 6x + 3y + 2z = 6
+**A1542.** B. 6x + 3y + 2z = 6
 <!-- id: specialist-7-3-10 -->
 
 Explanation: The normal is AB × AC = 6i + 3j + 2k, and substituting A gives 6.
 
-**A1483.** C. 3
+**A1543.** C. 3
 <!-- id: specialist-7-3-11 -->
 
 Explanation: Distance = |9|/|2i − j + 2k| = 9/3 = 3.
 
-**A1484.** D. 2i − j + 4k
+**A1544.** D. 2i − j + 4k
 <!-- id: specialist-7-3-12 -->
 
 Explanation: The direction vector is given by the coefficients of t.
 
-**A1485.** A. (x − 2)/1 = (y + 1)/4 = (z − 3)/(−2)
+**A1545.** A. (x − 2)/1 = (y + 1)/4 = (z − 3)/(−2)
 <!-- id: specialist-7-3-13 -->
 
 Explanation: Each coordinate minus its point value, divided by the matching direction component, equals t.
 
-**A1486.** B. The line is parallel to the plane and does not meet it
+**A1546.** B. The line is parallel to the plane and does not meet it
 <!-- id: specialist-7-3-14 -->
 
 Explanation: (i + 2j − k)·(3i − j + k) = 3 − 2 − 1 = 0, so the line is parallel to the plane. The point (0, 0, 5) gives 5 ≠ 1, so the line is not in the plane.
 
-**A1487.** C. (2, 1, 2)
+**A1547.** C. (2, 1, 2)
 <!-- id: specialist-7-3-15 -->
 
 Explanation: Solving 1 + s = t and 2 − s = −1 + t gives s = 1 and t = 2. The z-components check: 2 = 4 − 2. So the point is (2, 1, 2).
 
-**A1488.** D. are neither parallel nor intersecting
+**A1548.** D. are neither parallel nor intersecting
 <!-- id: specialist-7-3-16 -->
 
 Explanation: Skew lines are not parallel and never meet, so they cannot lie in a common plane.
 
-**A1489.** A. 2
+**A1549.** A. 2
 <!-- id: specialist-7-3-17 -->
 
 Explanation: d = (2i + j − k)·(i + j + k) = 2 + 1 − 1 = 2.
 
-**A1490.** B. 3
+**A1550.** B. 3
 <!-- id: specialist-7-3-18 -->
 
 Explanation: 3k − 2 + 4 = 11, so 3k = 9 and k = 3.
 
-**A1491.** AB = −2i + 5j − 2k, so r = 3i − j + 2k + t(−2i + 5j − 2k), t ∈ R.
+**A1551.** AB = −2i + 5j − 2k, so r = 3i − j + 2k + t(−2i + 5j − 2k), t ∈ R.
 <!-- id: specialist-7-3-19 -->
 
 Explanation: Any point on the line and any non-zero multiple of AB are acceptable.
 
-**A1492.** PQ = i − j + 2k and PR = −i + j + k. PQ × PR = −3i − 3j, so (1, 1, 0) is a normal. Substituting P gives x + y = 2.
+**A1552.** PQ = i − j + 2k and PR = −i + j + k. PQ × PR = −3i − 3j, so (1, 1, 0) is a normal. Substituting P gives x + y = 2.
 <!-- id: specialist-7-3-20 -->
 
 Explanation: Check: Q gives 2 + 0 = 2 and R gives 0 + 2 = 2.
 
-**A1493.** 2(2 + t) + (−1 + 2t) + (3 − t) = 6 + 3t = 12, so t = 2 and the point is (4, 3, 1).
+**A1553.** 2(2 + t) + (−1 + 2t) + (3 − t) = 6 + 3t = 12, so t = 2 and the point is (4, 3, 1).
 <!-- id: specialist-7-3-21 -->
 
 Explanation: Check: 8 + 3 + 1 = 12.
 
-**A1494.** The directions i + j and i + k are not parallel. Equating components: 1 + s = t, s = 1 and 0 = 2 + t. This gives s = 1 and t = −2, but then 1 + 1 = 2 ≠ −2, so the system is inconsistent. The lines do not meet and are not parallel, so they are skew.
+**A1554.** The directions i + j and i + k are not parallel. Equating components: 1 + s = t, s = 1 and 0 = 2 + t. This gives s = 1 and t = −2, but then 1 + 1 = 2 ≠ −2, so the system is inconsistent. The lines do not meet and are not parallel, so they are skew.
 <!-- id: specialist-7-3-22 -->
 
 Explanation: You must show both 'not parallel' and 'do not intersect'.
 
-**A1495.** cos θ = (2 − 2 + 4)/(3 × 3) = 4/9, so θ ≈ 63.6°.
+**A1555.** cos θ = (2 − 2 + 4)/(3 × 3) = 4/9, so θ ≈ 63.6°.
 <!-- id: specialist-7-3-23 -->
 
 Explanation: If the dot product were negative, take its absolute value to get the acute angle.
 
-**A1496.** Distance = |3 + 2 − 4 − 5|/√(1 + 4 + 4) = 4/3 units.
+**A1556.** Distance = |3 + 2 − 4 − 5|/√(1 + 4 + 4) = 4/3 units.
 <!-- id: specialist-7-3-24 -->
 
 Explanation: This is the scalar resolute of a vector from a point in the plane to P, in the direction of the normal.
 
-**A1497.** The normals must be perpendicular: (a, 2, −1)·(1, −1, 3) = a − 2 − 3 = 0, so a = 5.
+**A1557.** The normals must be perpendicular: (a, 2, −1)·(1, −1, 3) = a − 2 − 3 = 0, so a = 5.
 <!-- id: specialist-7-3-25 -->
 
 Explanation: Perpendicular planes have perpendicular normal vectors.
 
-**A1498.** \(2x - y + z = 3\); distance \(\frac{\sqrt{6}}{2}\)
+**A1558.** \(2x - y + z = 3\); distance \(\frac{\sqrt{6}}{2}\)
 <!-- id: specialist-7-3-c1 -->
 
 Explanation: \(2(x - 1) - (y - 2) + (z - 3) = 0\) gives \(2x - y + z = 3\). Distance from the origin \(= \frac{|3|}{\sqrt{4 + 1 + 1}} = \frac{3}{\sqrt{6}} = \frac{\sqrt{6}}{2}\).
 
 #### Vector calculus and particle motion
 
-**A1499.** C. 4i + 3j
+**A1559.** C. 4i + 3j
 <!-- id: specialist-7-4-1 -->
 
 Explanation: ṙ(t) = 2t i + 3j, so ṙ(2) = 4i + 3j.
 
-**A1500.** D. 5
+**A1560.** D. 5
 <!-- id: specialist-7-4-2 -->
 
 Explanation: |4i + 3j| = √(16 + 9) = 5.
 
-**A1501.** A. −12 sin(2t) i − 12 cos(2t) j
+**A1561.** A. −12 sin(2t) i − 12 cos(2t) j
 <!-- id: specialist-7-4-3 -->
 
 Explanation: Each differentiation multiplies by 2 and swaps sin and cos, so r̈ = −4r = −12 sin(2t) i − 12 cos(2t) j.
 
-**A1502.** B. x²/4 + y²/9 = 1
+**A1562.** B. x²/4 + y²/9 = 1
 <!-- id: specialist-7-4-4 -->
 
 Explanation: cos t = x/2 and sin t = y/3, and cos²t + sin²t = 1.
 
-**A1503.** C. y = (x + 1)²
+**A1563.** C. y = (x + 1)²
 <!-- id: specialist-7-4-5 -->
 
 Explanation: t = x + 1, so y = (x + 1)².
 
-**A1504.** D. r(t) = (2t + 1) i + (3t² − 1) j
+**A1564.** D. r(t) = (2t + 1) i + (3t² − 1) j
 <!-- id: specialist-7-4-6 -->
 
 Explanation: Integrating gives 2t i + 3t² j + c, and r(0) = i − j gives c = i − j.
 
-**A1505.** A. 1.5 s
+**A1565.** A. 1.5 s
 <!-- id: specialist-7-4-7 -->
 
 Explanation: v(t) = 20i + (15 − 10t)j. The vertical component is zero when t = 1.5.
 
-**A1506.** B. 60 m
+**A1566.** B. 60 m
 <!-- id: specialist-7-4-8 -->
 
 Explanation: y = 15t − 5t² = 0 gives t = 3 s, so x = 20 × 3 = 60 m.
 
-**A1507.** C. 1
+**A1567.** C. 1
 <!-- id: specialist-7-4-9 -->
 
 Explanation: v = (3t² − 3) i + (2t − 2) j. Both components are zero only at t = 1.
 
-**A1508.** D. 10
+**A1568.** D. 10
 <!-- id: specialist-7-4-10 -->
 
 Explanation: ṙ = −10 sin(2t) i + 10 cos(2t) j, which has magnitude 10.
 
-**A1509.** A. 0
+**A1569.** A. 0
 <!-- id: specialist-7-4-11 -->
 
 Explanation: r·ṙ = −16 cos t sin t + 16 sin t cos t = 0, because velocity is perpendicular to the radius in circular motion.
 
-**A1510.** B. √17
+**A1570.** B. √17
 <!-- id: specialist-7-4-12 -->
 
 Explanation: r(1) = 2i + 3j − 2k, so the distance is √(4 + 9 + 4) = √17.
 
-**A1511.** C. They collide at t = 2 at 5i + 5j
+**A1571.** C. They collide at t = 2 at 5i + 5j
 <!-- id: specialist-7-4-13 -->
 
 Explanation: 2t + 1 = t + 3 gives t = 2, and t + 3 = 3t − 1 also gives t = 2. Both particles are then at 5i + 5j.
 
-**A1512.** D. 2e^(2t) i + (1/t) j
+**A1572.** D. 2e^(2t) i + (1/t) j
 <!-- id: specialist-7-4-14 -->
 
 Explanation: Differentiate each component: d/dt e^(2t) = 2e^(2t) and d/dt log_{e}(t) = 1/t.
 
-**A1513.** A. 12i + 4j
+**A1573.** A. 12i + 4j
 <!-- id: specialist-7-4-15 -->
 
 Explanation: v(t) = 3t² i + 2t j (because v(0) = 0), so v(2) = 12i + 4j.
 
-**A1514.** B. 60°
+**A1574.** B. 60°
 <!-- id: specialist-7-4-16 -->
 
 Explanation: v(1) = 2i + 2√3 j, so tan θ = √3 and θ = 60°.
 
-**A1515.** C. 10
+**A1575.** C. 10
 <!-- id: specialist-7-4-17 -->
 
 Explanation: The speed is constant at |3i + 4j| = 5, so the distance is 5 × 2 = 10.
 
-**A1516.** D. x² − y² = 1
+**A1576.** D. x² − y² = 1
 <!-- id: specialist-7-4-18 -->
 
 Explanation: sec²t − tan²t = 1, so x² − y² = 1 (the right-hand branch).
 
-**A1517.** v(t) = 2i + 2t j, so v(3) = 2i + 6j and the speed is √(4 + 36) = 2√10.
+**A1577.** v(t) = 2i + 2t j, so v(3) = 2i + 6j and the speed is √(4 + 36) = 2√10.
 <!-- id: specialist-7-4-19 -->
 
 Explanation: Speed is the magnitude of the velocity.
 
-**A1518.** ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant. Distance = 5 × 2π = 10π units.
+**A1578.** ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant. Distance = 5 × 2π = 10π units.
 <!-- id: specialist-7-4-20 -->
 
 Explanation: When the speed is constant, distance = speed × time.
 
-**A1519.** v_{y} = 19.6 − 9.8t = 0 at t = 2 s. y = 19.6t − 4.9t², so y(2) = 39.2 − 19.6 = 19.6 m.
+**A1579.** v_{y} = 19.6 − 9.8t = 0 at t = 2 s. y = 19.6t − 4.9t², so y(2) = 39.2 − 19.6 = 19.6 m.
 <!-- id: specialist-7-4-21 -->
 
 Explanation: First find when the vertical velocity is zero, then substitute into y(t).
 
-**A1520.** v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0). r(t) = cos(2t) i + sin(2t) j (the constant is 0). The path is the unit circle x² + y² = 1.
+**A1580.** v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0). r(t) = cos(2t) i + sin(2t) j (the constant is 0). The path is the unit circle x² + y² = 1.
 <!-- id: specialist-7-4-22 -->
 
 Explanation: Apply each initial condition after each integration.
 
-**A1521.** t = x + 2, so y = (x + 2)² − 4(x + 2) = x² − 4, for x ≥ −2.
+**A1581.** t = x + 2, so y = (x + 2)² − 4(x + 2) = x² − 4, for x ≥ −2.
 <!-- id: specialist-7-4-23 -->
 
 Explanation: The domain comes from t ≥ 0, which gives x ≥ −2.
 
-**A1522.** v = (2t − 6) i + 4j and a = 2i. v·a = 4t − 12 = 0, so t = 3.
+**A1582.** v = (2t − 6) i + 4j and a = 2i. v·a = 4t − 12 = 0, so t = 3.
 <!-- id: specialist-7-4-24 -->
 
 Explanation: At t = 3 the speed is at its minimum.
 
-**A1523.** The i-components are equal when t = 3, but the j-components are equal when t = 1. There is no common time, so the ships do not collide. At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km.
+**A1583.** The i-components are equal when t = 3, but the j-components are equal when t = 1. There is no common time, so the ships do not collide. At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km.
 <!-- id: specialist-7-4-25 -->
 
 Explanation: Paths crossing is not a collision: both components must be equal at the same time.
 
-**A1524.** B. 4
+**A1584.** B. 4
 <!-- id: specialist-7-4-c1 -->
 
 Explanation: \(\ddot{\mathbf{r}} = -4\cos(2t)\,\mathbf{i} - 4\sin(2t)\,\mathbf{j} = -4\mathbf{r}\), with magnitude 4. (Its speed is 2.)
@@ -8505,528 +8929,528 @@ Explanation: \(\ddot{\mathbf{r}} = -4\cos(2t)\,\mathbf{i} - 4\sin(2t)\,\mathbf{j
 
 #### Linear combinations of random variables
 
-**A1525.** A. 13
+**A1585.** A. 13
 <!-- id: specialist-8-1-1 -->
 
 Explanation: E(aX + b) = aE(X) + b = 3(5) − 2 = 13.
 
-**A1526.** B. 36
+**A1586.** B. 36
 <!-- id: specialist-8-1-2 -->
 
 Explanation: Var(aX + b) = a²Var(X) = 9 × 4 = 36; adding a constant does not change the variance.
 
-**A1527.** C. 6
+**A1587.** C. 6
 <!-- id: specialist-8-1-3 -->
 
 Explanation: sd(aX + b) = |a| × sd(X) = 2 × 3 = 6. Standard deviation can never be negative.
 
-**A1528.** D. 5
+**A1588.** D. 5
 <!-- id: specialist-8-1-4 -->
 
 Explanation: Var(X − Y) = Var(X) + Var(Y) = 25 for independent variables, so sd = 5.
 
-**A1529.** A. 8
+**A1589.** A. 8
 <!-- id: specialist-8-1-5 -->
 
 Explanation: E(2X − 3Y) = 2E(X) − 3E(Y) = 20 − 12 = 8. Linearity of expectation holds whether or not X and Y are independent.
 
-**A1530.** B. 37
+**A1590.** B. 37
 <!-- id: specialist-8-1-6 -->
 
 Explanation: Var(4X − Y) = 16Var(X) + Var(Y) = 32 + 5 = 37.
 
-**A1531.** C. 2√5
+**A1591.** C. 2√5
 <!-- id: specialist-8-1-7 -->
 
 Explanation: Variances add: Var(sum) = 5 × 4 = 20, so sd = √20 = 2√5 ≈ 4.47.
 
-**A1532.** D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
+**A1592.** D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
 <!-- id: specialist-8-1-8 -->
 
 Explanation: Adding two independent copies adds variances (2σ²), whereas scaling one variable by 2 multiplies the variance by 2² = 4.
 
-**A1533.** A. 10√6 g (≈ 24.5 g)
+**A1593.** A. 10√6 g (≈ 24.5 g)
 <!-- id: specialist-8-1-9 -->
 
 Explanation: Var(total) = 6 × 10² = 600, so sd = √600 = 10√6 ≈ 24.5 g. The 60 g option wrongly treats the total as 6X.
 
-**A1534.** B. N(700, 5²)
+**A1594.** B. N(700, 5²)
 <!-- id: specialist-8-1-10 -->
 
 Explanation: Means add (700) and variances add (16 + 9 = 25), so the sd is 5. A sum of independent normals is normal.
 
-**A1535.** C. 0.8413
+**A1595.** C. 0.8413
 <!-- id: specialist-8-1-11 -->
 
 Explanation: X − Y ~ N(5, 25), so Pr(X − Y > 0) = Pr(Z > −1) = 0.8413.
 
-**A1536.** D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
+**A1596.** D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
 <!-- id: specialist-8-1-12 -->
 
 Explanation: A linear combination of independent normal variables is normal; the coefficients are squared in the variance and the variances always add.
 
-**A1537.** A. −3
+**A1597.** A. −3
 <!-- id: specialist-8-1-13 -->
 
 Explanation: a² × 5 = 45 gives a² = 9, and since a < 0, a = −3.
 
-**A1538.** B. 1265 kg
+**A1598.** B. 1265 kg
 <!-- id: specialist-8-1-14 -->
 
 Explanation: Var(total) = 40 × 200², so sd = 200√40 ≈ 1264.9 kg. 8000 kg would come from wrongly using 40 × 200.
 
-**A1539.** C. 35/6
+**A1599.** C. 35/6
 <!-- id: specialist-8-1-15 -->
 
 Explanation: Var(X₁ + X₂) = 35/12 + 35/12 = 35/6. The value 35/3 is Var(2X), which is not the same thing.
 
-**A1540.** D. 0.1587
+**A1600.** D. 0.1587
 <!-- id: specialist-8-1-16 -->
 
 Explanation: B + W ~ N(35, 5²), so Pr(T > 40) = Pr(Z > 1) ≈ 0.1587.
 
-**A1541.** A. 0.9772
+**A1601.** A. 0.9772
 <!-- id: specialist-8-1-17 -->
 
 Explanation: L − J ~ N(0.1, 0.05²) since 0.03² + 0.04² = 0.05². Pr(L − J > 0) = Pr(Z > −2) = 0.9772.
 
-**A1542.** B. Var(X + Y) = Var(X) + Var(Y)
+**A1602.** B. Var(X + Y) = Var(X) + Var(Y)
 <!-- id: specialist-8-1-18 -->
 
 Explanation: Linearity of expectation always holds, but variances add only when X and Y are independent (or uncorrelated).
 
-**A1543.** E(Y) = 5 − 2(12) = −19 and sd(Y) = |−2| × 3 = 6.
+**A1603.** E(Y) = 5 − 2(12) = −19 and sd(Y) = |−2| × 3 = 6.
 <!-- id: specialist-8-1-19 -->
 
 Explanation: Watch the sign: the mean picks up the negative coefficient, but the standard deviation uses its absolute value.
 
-**A1544.** X + Y ~ N(70, 25), so Pr(X + Y < 75) = Pr(Z < 1) ≈ 0.8413.
+**A1604.** X + Y ~ N(70, 25), so Pr(X + Y < 75) = Pr(Z < 1) ≈ 0.8413.
 <!-- id: specialist-8-1-20 -->
 
 Explanation: Add the means and add the variances (9 + 16 = 25), so the standard deviation is 5.
 
-**A1545.** Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y). Subtracting a random quantity still adds its variability, so the spread increases.
+**A1605.** Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y). Subtracting a random quantity still adds its variability, so the spread increases.
 <!-- id: specialist-8-1-21 -->
 
 Explanation: A good answer mentions that the coefficient is squared and that variance can never be reduced by combining independent random quantities.
 
-**A1546.** Mean = 8 × 45 + 30 = 390 g. Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g.
+**A1606.** Mean = 8 × 45 + 30 = 390 g. Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g.
 <!-- id: specialist-8-1-22 -->
 
 Explanation: Treat the 8 bars as 8 independent variables (8σ², not 8²σ²).
 
-**A1547.** Let D = A − 2B. E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²). Pr(D > 0) = Pr(Z > −1) ≈ 0.8413.
+**A1607.** Let D = A − 2B. E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²). Pr(D > 0) = Pr(Z > −1) ≈ 0.8413.
 <!-- id: specialist-8-1-23 -->
 
 Explanation: Here 2B is a multiple of one variable, so its variance is 4Var(B), not 2Var(B).
 
-**A1548.** Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
+**A1608.** Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
 <!-- id: specialist-8-1-24 -->
 
 Explanation: Find Var(X) first, then use Var(aX + b) = a²Var(X).
 
-**A1549.** Total T ~ N(240, 4 × 1.5²) = N(240, 3²). Pr(T < 237) = Pr(Z < −1) ≈ 0.1587.
+**A1609.** Total T ~ N(240, 4 × 1.5²) = N(240, 3²). Pr(T < 237) = Pr(Z < −1) ≈ 0.1587.
 <!-- id: specialist-8-1-25 -->
 
 Explanation: Variance of the total is 4 × 2.25 = 9, so the sd is 3 s.
 
-**A1550.** \(0.1151\)
+**A1610.** \(0.1151\)
 <!-- id: specialist-8-1-c1 -->
 
 Explanation: \(\text{E}(2X - Y) = 20 - 6 = 14\) and \(\text{Var}(2X - Y) = 4 \times 4 + 9 = 25\) (variances add, even for a difference). \(\Pr(Z > \frac{6}{5}) \approx 0.1151\).
 
 #### Sample means and the CLT
 
-**A1551.** A. 2
+**A1611.** A. 2
 <!-- id: specialist-8-2-1 -->
 
 Explanation: sd(X̄) = σ/√n = 12/√36 = 2.
 
-**A1552.** B. 50
+**A1612.** B. 50
 <!-- id: specialist-8-2-2 -->
 
 Explanation: The sample mean is an unbiased estimator: E(X̄) = μ for any sample size.
 
-**A1553.** C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
+**A1613.** C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
 <!-- id: specialist-8-2-3 -->
 
 Explanation: The CLT is about the sampling distribution of X̄, not the population; the approximation improves as n grows.
 
-**A1554.** D. 4
+**A1614.** D. 4
 <!-- id: specialist-8-2-4 -->
 
 Explanation: sd(X̄) = σ/√n; to halve it, √n must double, so n must be multiplied by 4.
 
-**A1555.** A. X̄ is exactly normally distributed
+**A1615.** A. X̄ is exactly normally distributed
 <!-- id: specialist-8-2-5 -->
 
 Explanation: If the population is normal, X̄ is exactly normal for any sample size; the CLT is only needed for non-normal populations.
 
-**A1556.** B. 0.1587
+**A1616.** B. 0.1587
 <!-- id: specialist-8-2-6 -->
 
 Explanation: sd(X̄) = 4/8 = 0.5, so z = (20.5 − 20)/0.5 = 1 and Pr(Z > 1) ≈ 0.1587. The value 0.4503 wrongly uses σ = 4.
 
-**A1557.** C. 0.0228
+**A1617.** C. 0.0228
 <!-- id: specialist-8-2-7 -->
 
 Explanation: z = (19 − 20)/0.5 = −2, and Pr(Z < −2) ≈ 0.0228.
 
-**A1558.** D. 144
+**A1618.** D. 144
 <!-- id: specialist-8-2-8 -->
 
 Explanation: 6/√n ≤ 0.5 gives √n ≥ 12, so n ≥ 144.
 
-**A1559.** A. The mean height μ of all Year 12 students in Victoria
+**A1619.** A. The mean height μ of all Year 12 students in Victoria
 <!-- id: specialist-8-2-9 -->
 
 Explanation: A parameter describes the whole population and is usually unknown; statistics are calculated from samples and vary between samples.
 
-**A1560.** B. σ²/n
+**A1620.** B. σ²/n
 <!-- id: specialist-8-2-10 -->
 
 Explanation: Var(X̄) = Var(ΣXᵢ)/n² = nσ²/n² = σ²/n.
 
-**A1561.** C. N(170, 2²)
+**A1621.** C. N(170, 2²)
 <!-- id: specialist-8-2-11 -->
 
 Explanation: X̄ ~ N(μ, (σ/√n)²) = N(170, (8/4)²) = N(170, 2²).
 
-**A1562.** D. 0.0668
+**A1622.** D. 0.0668
 <!-- id: specialist-8-2-12 -->
 
 Explanation: sd(X̄) = 2, z = 3/2 = 1.5, and Pr(Z > 1.5) ≈ 0.0668. The 0.3538 option wrongly uses σ = 8.
 
-**A1563.** A. n = 100
+**A1623.** A. n = 100
 <!-- id: specialist-8-2-13 -->
 
 Explanation: For a strongly skewed population, the CLT approximation needs a large sample; a common rule of thumb is n ≥ 30.
 
-**A1564.** B. Its mean stays at μ and its standard deviation decreases
+**A1624.** B. Its mean stays at μ and its standard deviation decreases
 <!-- id: specialist-8-2-14 -->
 
 Explanation: E(X̄) = μ regardless of n, while sd(X̄) = σ/√n shrinks as n grows.
 
-**A1565.** C. Approximately normal, mean 400, standard deviation ≈ 14.1
+**A1625.** C. Approximately normal, mean 400, standard deviation ≈ 14.1
 <!-- id: specialist-8-2-15 -->
 
 Explanation: The sum has mean nμ = 400 and sd σ√n = 2√50 ≈ 14.1, and is approximately normal by the CLT.
 
-**A1566.** D. 0.0228
+**A1626.** D. 0.0228
 <!-- id: specialist-8-2-16 -->
 
 Explanation: By the CLT, X̄ ≈ N(5, 0.5²), so z = 1/0.5 = 2 and Pr(Z > 2) ≈ 0.0228.
 
-**A1567.** A. 1/6
+**A1627.** A. 1/6
 <!-- id: specialist-8-2-17 -->
 
 Explanation: Var(X̄) = (35/12)/105 = 1/36, so sd(X̄) = 1/6.
 
-**A1568.** B. (94.12, 105.88)
+**A1628.** B. (94.12, 105.88)
 <!-- id: specialist-8-2-18 -->
 
 Explanation: sd(X̄) = 15/5 = 3, and 100 ± 1.96 × 3 = 100 ± 5.88.
 
-**A1569.** It is the distribution of the values of X̄ obtained from all possible random samples of the same size n taken from the population.
+**A1629.** It is the distribution of the values of X̄ obtained from all possible random samples of the same size n taken from the population.
 <!-- id: specialist-8-2-19 -->
 
 Explanation: Key idea: X̄ is a random variable that varies from sample to sample.
 
-**A1570.** sd(X̄) = 9/9 = 1. Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186.
+**A1630.** sd(X̄) = 9/9 = 1. Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186.
 <!-- id: specialist-8-2-20 -->
 
 Explanation: Standardise both endpoints using σ/√n, not σ.
 
-**A1571.** The CLT says that for a sufficiently large sample size, the distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape.
+**A1631.** The CLT says that for a sufficiently large sample size, the distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape.
 <!-- id: specialist-8-2-21 -->
 
 Explanation: Mention 'large n' and that the result is about X̄, not individual observations.
 
-**A1572.** 1.8/√n < 0.2 gives √n > 9, so n > 81. The smallest sample size is n = 82.
+**A1632.** 1.8/√n < 0.2 gives √n > 9, so n > 81. The smallest sample size is n = 82.
 <!-- id: specialist-8-2-22 -->
 
 Explanation: Because the inequality is strict, n = 81 gives exactly 0.2, which is not less than 0.2.
 
-**A1573.** sd(X̄) = 6/6 = 1, so Pr(X̄ < 174) = Pr(Z < −1) ≈ 0.1587.
+**A1633.** sd(X̄) = 6/6 = 1, so Pr(X̄ < 174) = Pr(Z < −1) ≈ 0.1587.
 <!-- id: specialist-8-2-23 -->
 
 Explanation: By the CLT (n = 36), X̄ is approximately N(175, 1²).
 
-**A1574.** σ is the population standard deviation; σ/√n is the standard deviation of the sample mean X̄; s is the standard deviation calculated from one sample, used to estimate σ.
+**A1634.** σ is the population standard deviation; σ/√n is the standard deviation of the sample mean X̄; s is the standard deviation calculated from one sample, used to estimate σ.
 <!-- id: specialist-8-2-24 -->
 
 Explanation: A complete answer identifies which describe the population, the sampling distribution and the sample.
 
-**A1575.** σ/√25 = 3, so σ = 3 × 5 = 15.
+**A1635.** σ/√25 = 3, so σ = 3 × 5 = 15.
 <!-- id: specialist-8-2-25 -->
 
 Explanation: Rearrange sd(X̄) = σ/√n.
 
-**A1576.** C. 0.0668
+**A1636.** C. 0.0668
 <!-- id: specialist-8-2-c1 -->
 
 Explanation: \(\text{sd}(\bar{X}) = \frac{10}{\sqrt{25}} = 2\), so \(\Pr(Z > 1.5) \approx 0.0668\).
 
 #### Confidence intervals for the mean
 
-**A1577.** A. (50.04, 53.96)
+**A1637.** A. (50.04, 53.96)
 <!-- id: specialist-8-3-1 -->
 
 Explanation: 52 ± 1.96 × 10/√100 = 52 ± 1.96. The other options use σ instead of σ/√n, or 90% and 99% critical values.
 
-**A1578.** B. 2.576
+**A1638.** B. 2.576
 <!-- id: specialist-8-3-2 -->
 
 Explanation: For 99% confidence, 0.5% is in each tail, so Pr(−2.576 < Z < 2.576) ≈ 0.99.
 
-**A1579.** C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
+**A1639.** C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
 <!-- id: specialist-8-3-3 -->
 
 Explanation: μ is fixed; the confidence level describes the long-run success rate of the method, not one particular interval.
 
-**A1580.** D. halved
+**A1640.** D. halved
 <!-- id: specialist-8-3-4 -->
 
 Explanation: Width is proportional to 1/√n; multiplying n by 4 divides the width by 2.
 
-**A1581.** A. wider
+**A1641.** A. wider
 <!-- id: specialist-8-3-5 -->
 
 Explanation: A higher confidence level uses a larger z-value (2.576 rather than 1.96), so the margin of error grows.
 
-**A1582.** B. 26 minutes
+**A1642.** B. 26 minutes
 <!-- id: specialist-8-3-6 -->
 
 Explanation: The interval is centred at x̄: (24.2 + 27.8)/2 = 26.
 
-**A1583.** C. 5.51
+**A1643.** C. 5.51
 <!-- id: specialist-8-3-7 -->
 
 Explanation: Margin of error 1.8 = 1.96σ/6, so σ = 10.8/1.96 ≈ 5.51.
 
-**A1584.** D. 139
+**A1644.** D. 139
 <!-- id: specialist-8-3-8 -->
 
 Explanation: n ≥ (1.96 × 12/2)² = 11.76² ≈ 138.3, so round up to 139.
 
-**A1585.** A. There is evidence, at the 5% level, that μ ≠ 50
+**A1645.** A. There is evidence, at the 5% level, that μ ≠ 50
 <!-- id: specialist-8-3-9 -->
 
 Explanation: 50 lies outside the 95% interval, so it is not a plausible value; this matches rejecting H₀: μ = 50 in a two-tailed test at the 5% level. It is not certain.
 
-**A1586.** B. 1.645
+**A1646.** B. 1.645
 <!-- id: specialist-8-3-10 -->
 
 Explanation: For 90% confidence, 5% is in each tail, and Pr(Z < 1.645) ≈ 0.95.
 
-**A1587.** C. (8.204, 8.596)
+**A1647.** C. (8.204, 8.596)
 <!-- id: specialist-8-3-11 -->
 
 Explanation: Standard error = 1.5/15 = 0.1, so 8.4 ± 1.96 × 0.1 = 8.4 ± 0.196. (8.142, 8.658) is the 99% interval.
 
-**A1588.** D. Increasing the sample size
+**A1648.** D. Increasing the sample size
 <!-- id: specialist-8-3-12 -->
 
 Explanation: Margin of error = zσ/√n, so it shrinks as n increases.
 
-**A1589.** A. 19
+**A1649.** A. 19
 <!-- id: specialist-8-3-13 -->
 
 Explanation: Expected number = 20 × 0.95 = 19.
 
-**A1590.** B. 3.92
+**A1650.** B. 3.92
 <!-- id: specialist-8-3-14 -->
 
 Explanation: Width = 2 × 1.96 × 8/8 = 3.92. The value 1.96 is the margin of error, which is half the width.
 
-**A1591.** C. x̄ ± 1.96 s/√n
+**A1651.** C. x̄ ± 1.96 s/√n
 <!-- id: specialist-8-3-15 -->
 
 Explanation: For large samples, s is a good estimate of σ, so it replaces σ in the formula x̄ ± zσ/√n.
 
-**A1592.** D. (39.48, 44.52)
+**A1652.** D. (39.48, 44.52)
 <!-- id: specialist-8-3-16 -->
 
 Explanation: σ/√n = 1.92/1.96 ≈ 0.980, so 99% margin ≈ 2.576 × 0.980 ≈ 2.52 and the interval is 42 ± 2.52.
 
-**A1593.** A. 0.7 minutes
+**A1653.** A. 0.7 minutes
 <!-- id: specialist-8-3-17 -->
 
 Explanation: Margin of error is half the width: (4.5 − 3.1)/2 = 0.7.
 
-**A1594.** B. centred at the same value and narrower
+**A1654.** B. centred at the same value and narrower
 <!-- id: specialist-8-3-18 -->
 
 Explanation: Both are centred at x̄; a lower confidence level uses a smaller z-value, so the interval is narrower.
 
-**A1595.** Standard error = 1.1/√50 ≈ 0.1556. Margin = 1.96 × 0.1556 ≈ 0.305. Interval ≈ (6.90, 7.50) hours.
+**A1655.** Standard error = 1.1/√50 ≈ 0.1556. Margin = 1.96 × 0.1556 ≈ 0.305. Interval ≈ (6.90, 7.50) hours.
 <!-- id: specialist-8-3-19 -->
 
 Explanation: With a large sample, s is used in place of σ.
 
-**A1596.** If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean. (12.4, 15.6) is one such interval, giving a plausible range for μ.
+**A1656.** If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean. (12.4, 15.6) is one such interval, giving a plausible range for μ.
 <!-- id: specialist-8-3-20 -->
 
 Explanation: Avoid saying there is a 95% chance that μ lies in this particular interval.
 
-**A1597.** n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7, so n = 425.
+**A1657.** n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7, so n = 425.
 <!-- id: specialist-8-3-21 -->
 
 Explanation: Always round sample sizes up.
 
-**A1598.** μ is a fixed (unknown) constant and the interval is now fixed, so μ either is or is not in it. The 95% describes the proportion of intervals that would capture μ in repeated sampling.
+**A1658.** μ is a fixed (unknown) constant and the interval is now fixed, so μ either is or is not in it. The 95% describes the proportion of intervals that would capture μ in repeated sampling.
 <!-- id: specialist-8-3-22 -->
 
 Explanation: The randomness is in the interval-making process, not in μ.
 
-**A1599.** x̄ = (12.4 + 15.6)/2 = 14. Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16.
+**A1659.** x̄ = (12.4 + 15.6)/2 = 14. Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16.
 <!-- id: specialist-8-3-23 -->
 
 Explanation: The margin of error is half the width of the interval.
 
-**A1600.** 500 g is outside the interval, so it is not a plausible value for μ at the 99% level. There is evidence (at the 1% level of significance) that the mean mass is less than 500 g.
+**A1660.** 500 g is outside the interval, so it is not a plausible value for μ at the 99% level. There is evidence (at the 1% level of significance) that the mean mass is less than 500 g.
 <!-- id: specialist-8-3-24 -->
 
 Explanation: Link the confidence interval to the hypothesis test: a value outside a 99% interval would be rejected in a two-tailed test at α = 0.01.
 
-**A1601.** Width depends on the confidence level (z-value), the population standard deviation σ and the sample size n. Increasing n from 100 to 400 multiplies √n by 2, so the width halves.
+**A1661.** Width depends on the confidence level (z-value), the population standard deviation σ and the sample size n. Increasing n from 100 to 400 multiplies √n by 2, so the width halves.
 <!-- id: specialist-8-3-25 -->
 
 Explanation: Width = 2zσ/√n.
 
-**A1602.** 139
+**A1662.** 139
 <!-- id: specialist-8-3-c1 -->
 
 Explanation: \(1.96 \times \frac{12}{\sqrt{n}} \le 2\) gives \(n \ge \left(\frac{1.96 \times 12}{2}\right)^2 \approx 138.3\), so \(n = 139\). Always round up.
 
 #### Hypothesis testing, p-values and errors
 
-**A1603.** A. H₀: μ = 250, H₁: μ < 250
+**A1663.** A. H₀: μ = 250, H₁: μ < 250
 <!-- id: specialist-8-4-1 -->
 
 Explanation: Hypotheses are about the population parameter μ; H₀ is the claim, and H₁ reflects the direction of the suspicion.
 
-**A1604.** B. H₀ is rejected when H₀ is true
+**A1664.** B. H₀ is rejected when H₀ is true
 <!-- id: specialist-8-4-2 -->
 
 Explanation: A Type I error is a 'false alarm': concluding there is an effect when there is none.
 
-**A1605.** C. H₀ is not rejected when H₀ is false
+**A1665.** C. H₀ is not rejected when H₀ is false
 <!-- id: specialist-8-4-3 -->
 
 Explanation: A Type II error is a 'missed detection': failing to find an effect that is actually present.
 
-**A1606.** D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
+**A1666.** D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
 <!-- id: specialist-8-4-4 -->
 
 Explanation: The p-value is calculated under the assumption that H₀ is true; it is not the probability of either hypothesis being true.
 
-**A1607.** A. Reject H₀ in favour of H₁
+**A1667.** A. Reject H₀ in favour of H₁
 <!-- id: specialist-8-4-5 -->
 
 Explanation: Since 0.03 < 0.05, there is sufficient evidence to reject H₀; however, this is evidence, not proof.
 
-**A1608.** B. α = 0.05
+**A1668.** B. α = 0.05
 <!-- id: specialist-8-4-6 -->
 
 Explanation: H₀ is rejected when p < α; only 0.05 exceeds 0.03 among the options.
 
-**A1609.** C. 1.5
+**A1669.** C. 1.5
 <!-- id: specialist-8-4-7 -->
 
 Explanation: z = (83 − 80)/(12/√36) = 3/2 = 1.5. The value 0.25 wrongly uses σ instead of σ/√n.
 
-**A1610.** D. 0.0668
+**A1670.** D. 0.0668
 <!-- id: specialist-8-4-8 -->
 
 Explanation: p = Pr(Z ≥ 1.5) ≈ 0.0668. 0.1336 would be the two-tailed p-value.
 
-**A1611.** A. 0.0455
+**A1671.** A. 0.0455
 <!-- id: specialist-8-4-9 -->
 
 Explanation: p = 2 × Pr(Z ≤ −2) = 2 × 0.0228 ≈ 0.0455.
 
-**A1612.** B. 0.05
+**A1672.** B. 0.05
 <!-- id: specialist-8-4-10 -->
 
 Explanation: The significance level α is the probability of rejecting H₀ when it is true.
 
-**A1613.** C. Pr(Type I error) decreases and Pr(Type II error) increases
+**A1673.** C. Pr(Type I error) decreases and Pr(Type II error) increases
 <!-- id: specialist-8-4-11 -->
 
 Explanation: Making rejection harder reduces false alarms but makes it more likely a real effect is missed.
 
-**A1614.** D. 1.645
+**A1674.** D. 1.645
 <!-- id: specialist-8-4-12 -->
 
 Explanation: Pr(Z > 1.645) ≈ 0.05, so all 5% is in the upper tail. 1.96 is the two-tailed critical value.
 
-**A1615.** A. 41.645
+**A1675.** A. 41.645
 <!-- id: specialist-8-4-13 -->
 
 Explanation: Critical value = 40 + 1.645 × 6/6 = 41.645.
 
-**A1616.** B. H₁: μ ≠ 0.25
+**A1676.** B. H₁: μ ≠ 0.25
 <!-- id: specialist-8-4-14 -->
 
 Explanation: 'Differs from' has no direction, so a two-tailed test is needed, and hypotheses refer to μ.
 
-**A1617.** C. There is insufficient evidence to support H₁
+**A1677.** C. There is insufficient evidence to support H₁
 <!-- id: specialist-8-4-15 -->
 
 Explanation: Failing to reject H₀ means the data are consistent with H₀; it does not prove H₀ true.
 
-**A1618.** D. concluding the mean is 250 mL when bottles are actually underfilled
+**A1678.** D. concluding the mean is 250 mL when bottles are actually underfilled
 <!-- id: specialist-8-4-16 -->
 
 Explanation: A Type II error is failing to reject a false H₀, so the underfilling goes undetected.
 
-**A1619.** A. 0.0228
+**A1679.** A. 0.0228
 <!-- id: specialist-8-4-17 -->
 
 Explanation: z = (496 − 500)/2 = −2, and p = Pr(Z ≤ −2) ≈ 0.0228. 0.3446 wrongly uses σ = 10 as the standard error.
 
-**A1620.** B. Pr(Type II error) decreases
+**A1680.** B. Pr(Type II error) decreases
 <!-- id: specialist-8-4-18 -->
 
 Explanation: A larger n reduces σ/√n, making a true difference easier to detect, while α is held fixed.
 
-**A1621.** H₀: μ = 65, H₁: μ < 65. z = (64 − 65)/(3/6) = −2, p = Pr(Z ≤ −2) ≈ 0.0228. Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C.
+**A1681.** H₀: μ = 65, H₁: μ < 65. z = (64 − 65)/(3/6) = −2, p = Pr(Z ≤ −2) ≈ 0.0228. Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C.
 <!-- id: specialist-8-4-19 -->
 
 Explanation: Marks for: hypotheses, the p-value, comparison with α, and a conclusion in context.
 
-**A1622.** z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455. Reject H₀ at the 5% level (0.0455 < 0.05) but not at the 1% level (0.0455 > 0.01).
+**A1682.** z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455. Reject H₀ at the 5% level (0.0455 < 0.05) but not at the 1% level (0.0455 > 0.01).
 <!-- id: specialist-8-4-20 -->
 
 Explanation: Remember to double the tail probability for a two-tailed test.
 
-**A1623.** The p-value is the probability of obtaining a sample statistic at least as extreme as the one observed, assuming the null hypothesis is true.
+**A1683.** The p-value is the probability of obtaining a sample statistic at least as extreme as the one observed, assuming the null hypothesis is true.
 <!-- id: specialist-8-4-21 -->
 
 Explanation: 'Assuming H₀ is true' is essential to the definition.
 
-**A1624.** Type I: concluding the mean life is less than 30 hours when it actually is 30 hours. Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours.
+**A1684.** Type I: concluding the mean life is less than 30 hours when it actually is 30 hours. Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours.
 <!-- id: specialist-8-4-22 -->
 
 Explanation: Answers must refer to the context (battery life), not just restate the general definitions.
 
-**A1625.** Standard error = 8/8 = 1. Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36).
+**A1685.** Standard error = 8/8 = 1. Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36).
 <!-- id: specialist-8-4-23 -->
 
 Explanation: For a lower-tailed 5% test, the critical z-value is −1.645.
 
-**A1626.** H₀: μ = μ₀ is rejected in a two-tailed test at the 5% level exactly when μ₀ lies outside the 95% confidence interval (using the same σ and sample).
+**A1686.** H₀: μ = μ₀ is rejected in a two-tailed test at the 5% level exactly when μ₀ lies outside the 95% confidence interval (using the same σ and sample).
 <!-- id: specialist-8-4-24 -->
 
 Explanation: Values inside the interval are plausible values of μ that would not be rejected.
 
-**A1627.** Critical value: x̄ > 50 + 1.645 × 2 = 53.29. Pr(Type II) = Pr(X̄ < 53.29 | μ = 55) = Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20.
+**A1687.** Critical value: x̄ > 50 + 1.645 × 2 = 53.29. Pr(Type II) = Pr(X̄ < 53.29 | μ = 55) = Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20.
 <!-- id: specialist-8-4-25 -->
 
 Explanation: Find the rejection region under H₀, then calculate the probability of missing it under the true mean.
 
-**A1628.** C. the null hypothesis is not rejected even though it is false
+**A1688.** C. the null hypothesis is not rejected even though it is false
 <!-- id: specialist-8-4-c1 -->
 
 Explanation: Type I: rejecting a true \(H_0\). Type II: failing to reject a false \(H_0\).
@@ -9035,59 +9459,59 @@ Explanation: Type I: rejecting a true \(H_0\). Type II: failing to reject a fals
 
 #### Challenge set
 
-**A1629.** \(z = 0\), \(z = 1\), \(z = -\frac{1}{2} \pm \frac{\sqrt{3}}{2}i\)
+**A1689.** \(z = 0\), \(z = 1\), \(z = -\frac{1}{2} \pm \frac{\sqrt{3}}{2}i\)
 <!-- id: specialist-challenge-1 -->
 
 Explanation: With \(z = x + iy\): \(x = x^2 - y^2\) and \(-y = 2xy\). Either \(y = 0\) (then \(x = 0\) or 1) or \(x = -\frac{1}{2}\) (then \(y^2 = \frac{3}{4}\)).
 
-**A1630.** C. \(\frac{2}{3}\)
+**A1690.** C. \(\frac{2}{3}\)
 <!-- id: specialist-challenge-2 -->
 
 Explanation: Write \(\sin^3 x = \sin x(1 - \cos^2 x)\) and substitute \(u = \cos x\): \(\int_0^1 (1 - u^2)\,du = \frac{2}{3}\).
 
-**A1631.** A. 8 m
+**A1691.** A. 8 m
 <!-- id: specialist-challenge-3 -->
 
 Explanation: \(v = 3(t - 1)(t - 3)\) changes sign at \(t = 1\). With \(x = t^3 - 6t^2 + 9t\): \(x(0) = 0\), \(x(1) = 4\), \(x(3) = 0\), so the distance is \(4 + 4 = 8\) m even though the displacement is 0.
 
-**A1632.** Skew
+**A1692.** Skew
 <!-- id: specialist-challenge-4 -->
 
 Explanation: The directions are not parallel. Equating \(x\) and \(y\) gives \(s = 1\), \(t = 0\), but then \(z\) gives \(5 \ne 0\). They do not meet and are not parallel, so they are skew.
 
-**A1633.** D. 1
+**A1693.** D. 1
 <!-- id: specialist-challenge-5 -->
 
 Explanation: The roots are \(\text{cis}\left(\frac{k\pi}{3}\right)\); only \(\frac{\pi}{3}\) lies strictly between 0 and \(\frac{\pi}{2}\) (\(z = 1\) lies on the real axis).
 
-**A1634.** \(y = \dfrac{1}{1 - x}\), defined for \(x < 1\)
+**A1694.** \(y = \dfrac{1}{1 - x}\), defined for \(x < 1\)
 <!-- id: specialist-challenge-6 -->
 
 Explanation: \(\int y^{-2}\,dy = \int dx\) gives \(-\frac{1}{y} = x + c\), and \(c = -1\). The solution blows up at \(x = 1\), so the interval is \((-\infty, 1)\).
 
-**A1635.** D. 0.072
+**A1695.** D. 0.072
 <!-- id: specialist-challenge-7 -->
 
 Explanation: Two-tailed: \(2\Pr(Z > 1.8) \approx 2 \times 0.0359 = 0.072\). A one-tailed test would give 0.036.
 
-**A1636.** D. \(1 - \frac{\pi}{4}\)
+**A1696.** D. \(1 - \frac{\pi}{4}\)
 <!-- id: specialist-challenge-8 -->
 
 Explanation: \(\tan^2 x = \sec^2 x - 1\), so the integral is \([\tan x - x]_0^{\pi/4} = 1 - \frac{\pi}{4}\).
 
-**A1637.** Contrapositive: if \(n\) is even, \(n = 2k\), then \(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\), which is even. So if \(n^2 + 2n\) is odd, \(n\) must be odd.
+**A1697.** Contrapositive: if \(n\) is even, \(n = 2k\), then \(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\), which is even. So if \(n^2 + 2n\) is odd, \(n\) must be odd.
 <!-- id: specialist-challenge-9 -->
 
 Explanation: Proving the contrapositive (even \(n\) gives even \(n^2 + 2n\)) is logically equivalent and much easier than a direct proof.
 
-**A1638.** B. \(\text{Var}(X_1 + X_2) = 8\) but \(\text{Var}(2X_1) = 16\)
+**A1698.** B. \(\text{Var}(X_1 + X_2) = 8\) but \(\text{Var}(2X_1) = 16\)
 <!-- id: specialist-challenge-10 -->
 
 Explanation: For independent variables variances add: \(4 + 4 = 8\). Scaling one variable by 2 multiplies its variance by \(2^2 = 4\): 16.
 
 ### Exam-style questions (mixed topics)
 
-**A1639.** A rational function, an integral and a solid
+**A1699.** A rational function, an integral and a solid
 <!-- id: specialist-x1 -->
 *Multi-part question · 11 marks*
 
@@ -9137,7 +9561,7 @@ Common mistake: Checking a few values of \(x\). Examples cannot show that a stat
 
 Topic: Direct proof and divisibility (specialist-1-2)
 
-**A1640.** A parcel dropped from a drone
+**A1700.** A parcel dropped from a drone
 <!-- id: specialist-x2 -->
 *Multi-part question · 13 marks*
 
@@ -9203,7 +9627,7 @@ Common mistake: Using the standard deviation 4 instead of the standard error \(\
 
 Topic: Hypothesis testing, p-values and errors (specialist-8-4)
 
-**A1641.** Complex numbers, induction and vectors
+**A1701.** Complex numbers, induction and vectors
 <!-- id: specialist-x3 -->
 *Multi-part question · 10 marks*
 
@@ -9252,7 +9676,7 @@ Common mistake: Forgetting to divide by the magnitudes, which gives 4 (not a val
 
 Topic: Vector algebra and scalar product (specialist-7-1)
 
-**A1642.** A crate, a particle and a sample of crates
+**A1702.** A crate, a particle and a sample of crates
 <!-- id: specialist-x4 -->
 *Multi-part question · 10 marks*
 
@@ -9308,7 +9732,7 @@ Common mistake: Saying the claim is proven false. A confidence interval gives ev
 
 Topic: Confidence intervals for the mean (specialist-8-3)
 
-**A1643.** Challenge: a ball kicked across a field
+**A1703.** Challenge: a ball kicked across a field
 <!-- id: specialist-cx1 -->
 *Multi-part question · 9 marks*
 
@@ -9356,7 +9780,7 @@ Common mistake: Using the position vector instead of the velocity vector.
 
 Topic: Vector algebra and scalar product (specialist-7-1)
 
-**A1644.** Challenge: a cooling drink and a hypothesis test
+**A1704.** Challenge: a cooling drink and a hypothesis test
 <!-- id: specialist-cx2 -->
 *Multi-part question · 10 marks*
 

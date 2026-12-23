@@ -3,7 +3,7 @@
 ## Counts
 - `content/hints/methods.json`: 58 hints, 10 multi-part questions (all parts covered).
 - `content/hints/chem.json`: 39 hints, 6 multi-part questions (all parts covered).
-- `content/hints/vce-spec12.json`: 71 hints, 18 multi-part questions (every part except the circle geometry ones). Checks are in `content/notes/vce-spec12.check.md`.
+- `content/hints/vce-spec12.json`: 100 hints, 26 multi-part questions (every part). Checks are in `content/notes/vce-spec12.check.md`.
 - `content/glossary/chem.json`: 109 terms.
 - `content/glossary/vce-psych34.json`: 102 terms.
 

@@ -553,5 +553,39 @@
    "answer": "\\(k = 2\\) or \\(k = -2\\)"
   },
   "watch": "Stopping one step short in a 'hence' chain. A challenge part usually needs a result from an earlier part, so reuse it rather than starting again."
+ },
+ "vce-spec12-circle-geometry-and-proof": {
+  "points": [
+   "The angle at the centre is twice the angle at the circumference on the same arc. So angles in the same segment are equal, and the angle in a semicircle is \\(90^\\circ\\).",
+   "Opposite angles of a cyclic quadrilateral add to \\(180^\\circ\\).",
+   "A tangent is perpendicular to the radius, two tangents from one point are equal, and the angle between a tangent and a chord equals the angle in the alternate segment.",
+   "For chords meeting at \\(P\\), \\(PA \\times PB = PC \\times PD\\). For a tangent \\(PT\\) and a secant, \\(PT^2 = PA \\times PB\\)."
+  ],
+  "example": {
+   "question": "Chords \\(AB\\) and \\(CD\\) meet at \\(P\\) inside a circle, with \\(AP = 3\\), \\(PB = 8\\) and \\(CP = 4\\). Find \\(PD\\).",
+   "steps": [
+    "Use \\(AP \\times PB = CP \\times PD\\).",
+    "\\(3 \\times 8 = 4 \\times PD\\)."
+   ],
+   "answer": "\\(PD = 6\\)"
+  },
+  "watch": "In a proof, name the theorem behind each step, and don't assume the result you are proving."
+ },
+ "vce-spec12-graph-theory": {
+  "points": [
+   "The degrees add to twice the number of edges, so there is always an even number of odd vertices.",
+   "A connected graph has an Eulerian circuit when every degree is even, and a trail but no circuit when exactly two are odd. A Hamiltonian cycle visits every vertex once.",
+   "A tree is connected with no cycles and has \\(n - 1\\) edges. \\(K_n\\) has \\(\\frac{n(n-1)}{2}\\) edges and \\(K_{m,n}\\) has \\(mn\\).",
+   "For a connected planar graph, \\(v - e + f = 2\\), counting the outer face. If it is simple with \\(v \\ge 3\\), then \\(e \\le 3v - 6\\)."
+  ],
+  "example": {
+   "question": "A connected planar graph has 7 vertices, each of degree 4. How many faces does it have?",
+   "steps": [
+    "\\(e = \\frac{7 \\times 4}{2} = 14\\).",
+    "\\(f = 2 - v + e = 2 - 7 + 14\\)."
+   ],
+   "answer": "9 faces"
+  },
+  "watch": "Eulerian is about using every edge; Hamiltonian is about visiting every vertex."
  }
 }

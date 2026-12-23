@@ -1,4 +1,4 @@
-# answers.json review sample (40 of 324)
+# answers.json review sample (40 of 330)
 
 ## vce-methods12-x3#1
 - Question: Find the height of the seat after 5 minutes.
@@ -155,10 +155,10 @@
 - Model answer: \(0.7251\)
 - Extracted: `{"v": 0.7251, "tol": 5e-05}`
 
-## vce-spec12-x4#4
-- Question: How many of these integers are divisible by 4, 6 or 10 (at least one of them)?
-- Model answer: \(74\)
-- Extracted: `{"v": 74.0, "tol": 0.0}`
+## vce-spec12-pp-m1#3
+- Question: Find the remainder when \(P(x)\) is divided by \(x + 1\).
+- Model answer: \(10\)
+- Extracted: `{"v": 10.0, "tol": 0.5}`
 
 ## methods-x3#5
 - Question: Find \(\Pr\left(X < \frac{\pi}{6} \mid X < \frac{\pi}{4}\right)\).
