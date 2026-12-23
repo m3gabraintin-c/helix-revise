@@ -1,0 +1,398 @@
+{
+ "id": "general",
+ "name": "General Mathematics",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "general",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "proof"
+  ],
+  "pack": "general",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Univariate data",
+   "subtopics": [
+    {
+     "slug": "general-1-1",
+     "name": "Types of data and displays",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K1",
+      "U34A1-K2",
+      "U34A1-K3",
+      "U34A1-K4"
+     ]
+    },
+    {
+     "slug": "general-1-2",
+     "name": "Five-number summary and boxplots",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K5"
+     ]
+    },
+    {
+     "slug": "general-1-3",
+     "name": "Mean and standard deviation",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K6"
+     ]
+    },
+    {
+     "slug": "general-1-4",
+     "name": "Normal distribution and z-scores",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bivariate data & regression",
+   "subtopics": [
+    {
+     "slug": "general-2-1",
+     "name": "Scatterplots, association and correlation",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K8",
+      "U34A1-K11",
+      "U34A1-K13",
+      "U34A1-K14"
+     ]
+    },
+    {
+     "slug": "general-2-2",
+     "name": "Least squares regression line",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K15",
+      "U34A1-K16"
+     ]
+    },
+    {
+     "slug": "general-2-3",
+     "name": "Residuals and coefficient of determination",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K17",
+      "U34A1-K18"
+     ]
+    },
+    {
+     "slug": "general-2-4",
+     "name": "Data transformations for linearity",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K19",
+      "U34A1-K20"
+     ]
+    },
+    {
+     "slug": "general-2-5",
+     "name": "Two-way tables and segmented bar charts",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K2",
+      "U34A1-K9",
+      "U34A1-K12"
+     ]
+    },
+    {
+     "slug": "general-2-6",
+     "name": "Comparing groups: stem plots and boxplots",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K10",
+      "U34A1-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Time series",
+   "subtopics": [
+    {
+     "slug": "general-3-1",
+     "name": "Time series features and plots",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K21"
+     ]
+    },
+    {
+     "slug": "general-3-2",
+     "name": "Moving mean and median smoothing",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K22",
+      "U34A1-K23"
+     ]
+    },
+    {
+     "slug": "general-3-3",
+     "name": "Seasonal indices and deseasonalising",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K24"
+     ]
+    },
+    {
+     "slug": "general-3-4",
+     "name": "Forecasting with trend lines",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Recursion & depreciation",
+   "subtopics": [
+    {
+     "slug": "general-4-1",
+     "name": "First-order linear recurrence relations",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K1"
+     ]
+    },
+    {
+     "slug": "general-4-2",
+     "name": "Simple and compound interest",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K4",
+      "U34A2-K5",
+      "U34A2-K6"
+     ]
+    },
+    {
+     "slug": "general-4-3",
+     "name": "Flat-rate and unit-cost depreciation",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K2",
+      "U34A2-K3"
+     ]
+    },
+    {
+     "slug": "general-4-4",
+     "name": "Reducing-balance depreciation",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K2",
+      "U34A2-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Financial modelling",
+   "subtopics": [
+    {
+     "slug": "general-5-1",
+     "name": "Compound interest and effective rates",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K6",
+      "U34A2-K7"
+     ]
+    },
+    {
+     "slug": "general-5-2",
+     "name": "Reducible loans and amortisation",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K8",
+      "U34A2-K10"
+     ]
+    },
+    {
+     "slug": "general-5-3",
+     "name": "Annuities and perpetuities",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K11",
+      "U34A2-K13",
+      "U34A2-K14"
+     ]
+    },
+    {
+     "slug": "general-5-4",
+     "name": "Investments with regular additions",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K15",
+      "U34A2-K17"
+     ]
+    },
+    {
+     "slug": "general-5-5",
+     "name": "Amortisation tables",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K9",
+      "U34A2-K12",
+      "U34A2-K16"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Matrices",
+   "subtopics": [
+    {
+     "slug": "general-6-1",
+     "name": "Matrix arithmetic and order",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K18",
+      "U34A2-K20"
+     ]
+    },
+    {
+     "slug": "general-6-2",
+     "name": "Determinants and inverse matrices",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K19"
+     ]
+    },
+    {
+     "slug": "general-6-3",
+     "name": "Simultaneous equations using matrices",
+     "weight": 2,
+     "dot_points": []
+    },
+    {
+     "slug": "general-6-4",
+     "name": "Binary, permutation, communication, dominance matrices",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K21",
+      "U34A2-K22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Transition matrices",
+   "subtopics": [
+    {
+     "slug": "general-7-1",
+     "name": "Transition matrices and state matrices",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K23"
+     ]
+    },
+    {
+     "slug": "general-7-2",
+     "name": "Steady state and long-term behaviour",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K24"
+     ]
+    },
+    {
+     "slug": "general-7-3",
+     "name": "Leslie matrix population models",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K23"
+     ]
+    },
+    {
+     "slug": "general-7-4",
+     "name": "Recurrence relations S(n+1)=TS(n)+B",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K26"
+     ]
+    },
+    {
+     "slug": "general-7-5",
+     "name": "Transition diagrams",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K25"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Networks & decision mathematics",
+   "subtopics": [
+    {
+     "slug": "general-8-1",
+     "name": "Graphs, Euler and Hamiltonian routes",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K27",
+      "U34A2-K28",
+      "U34A2-K29",
+      "U34A2-K30",
+      "U34A2-K31"
+     ]
+    },
+    {
+     "slug": "general-8-2",
+     "name": "Trees, spanning trees and shortest paths",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K32",
+      "U34A2-K34",
+      "U34A2-K37"
+     ]
+    },
+    {
+     "slug": "general-8-3",
+     "name": "Flow networks and allocation problems",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K35",
+      "U34A2-K36",
+      "U34A2-K39",
+      "U34A2-K40"
+     ]
+    },
+    {
+     "slug": "general-8-4",
+     "name": "Critical path analysis",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K41",
+      "U34A2-K42",
+      "U34A2-K43",
+      "U34A2-K44"
+     ]
+    },
+    {
+     "slug": "general-8-5",
+     "name": "Prim's and Dijkstra's algorithms",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K33",
+      "U34A2-K38"
+     ]
+    }
+   ]
+  }
+ ]
+}
