@@ -24,6 +24,10 @@ jobs:
         run: |
           python3 scripts/validate_data.py --selftest
           python3 scripts/validate_data.py
+      - name: New-subject script
+        run: python3 scripts/new_subject.py --selftest
+      - name: Study designs and coverage report
+        run: python3 scripts/study_designs.py check
       - name: Data files round-trip through scripts/helix_data.py
         run: python3 scripts/helix_data.py
       - name: Database round trip (JSON -> db -> JSON, data.sql -> db -> data.sql)

@@ -27,6 +27,7 @@ def fresh_db(path, sql=None):
 def write_to(folder, data, diff):
     """helix_data.write_data into another folder (it writes to its module-level DIR and CATALOGUE)."""
     os.makedirs(folder, exist_ok=True)
+    data = {"F": helix_data.read_settings(), **data}  # the per-subject settings aren't in the database, so carry them over
     saved = helix_data.DIR, helix_data.CATALOGUE
     helix_data.DIR, helix_data.CATALOGUE = folder, os.path.join(folder, "index.json")
     try: helix_data.write_data(data, diff)

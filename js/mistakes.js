@@ -1,5 +1,5 @@
 // Mistake records (per-browser): storage and edits. The page that shows them is mistakes-page.js.
-import { sidOfId, subBySlug, examSid } from "./data.js";
+import { subjects, sidOfId, subBySlug, examSid } from "./data.js";
 import { restoring, progress, elog } from "./progress.js";
 import { nowS, act } from "./activity.js";
 
@@ -29,7 +29,7 @@ const MCATS = [["concept", "Conceptual misunderstanding", "I misunderstood the i
   ["time", "Time management", "I rushed, ran out of time or guessed"],
   ["incomplete", "Incomplete answer", "I left out a step, a detail or part of the answer"]];
 const MCAT = Object.fromEntries(MCATS.map(c => [c[0], c]));
-const NO_CALC = new Set(["vce-english34", "vce-english12", "vce-chinese-sl34"]); // no calculations in these subjects
+const NO_CALC = new Set(subjects.filter(sj => !sj.calc).map(sj => sj.id)); // no calculations in these subjects (DATA.F[id].calc)
 // The error log's earlier single reasons, carried over as categories when existing entries are imported.
 const OLD_REASON = { concept: "concept", method: "apply", calc: "calc", misread: "interp", working: "incomplete", time: "time" };
 const MKEY = "helix-mistakes-v1", M_MAX = 3000, M_DRAFTS = 300, TXT_MAX = 500, DRAFT_MAX = 1500;

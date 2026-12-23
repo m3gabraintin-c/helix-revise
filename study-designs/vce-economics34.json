@@ -1,0 +1,337 @@
+{
+ "subject": "vce-economics34",
+ "name": "Economics",
+ "title": "VCE Economics Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023EconomicsSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Australia's living standards",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "An introduction to microeconomics: the market system, resource allocation and government intervention",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "relative scarcity, opportunity cost, the PPF and the three economic questions"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "allocative, productive, dynamic and intertemporal efficiency and the PPF"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "conditions for a free and perfectly competitive market"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "the law of demand, income effect and substitution effect"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "the demand curve: movements along and shifts"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "non-price factors affecting demand"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "the law of supply and the profit motive"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "the supply curve: movements along and shifts"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "non-price factors affecting supply"
+      },
+      {
+       "id": "U3A1-K10",
+       "text": "effects of supply and demand changes on equilibrium price and quantity"
+      },
+      {
+       "id": "U3A1-K11",
+       "text": "meaning and significance of price elasticity of demand and supply"
+      },
+      {
+       "id": "U3A1-K12",
+       "text": "factors affecting price elasticity of demand"
+      },
+      {
+       "id": "U3A1-K13",
+       "text": "factors affecting price elasticity of supply"
+      },
+      {
+       "id": "U3A1-K14",
+       "text": "relative prices and resource allocation"
+      },
+      {
+       "id": "U3A1-K15",
+       "text": "free and competitive markets, efficient allocation and living standards"
+      },
+      {
+       "id": "U3A1-K16",
+       "text": "market failure: public goods, externalities, asymmetric information, common access resources"
+      },
+      {
+       "id": "U3A1-K17",
+       "text": "government intervention: indirect taxes, subsidies, regulation, advertising, direct provision"
+      },
+      {
+       "id": "U3A1-K18",
+       "text": "one government intervention that unintentionally reduces efficiency"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Domestic macroeconomic goals",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "material and non-material living standards and factors affecting them"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "the five-sector circular flow of income"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "the business cycle and its causes"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "aggregate demand and the factors affecting it"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "aggregate supply and the factors affecting it"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "the goal of strong and sustainable economic growth"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "measuring growth with real GDP"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "consequences of growth that is too high or too low"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "the goal of full employment and the NAIRU"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "labour force classifications"
+      },
+      {
+       "id": "U3A2-K11",
+       "text": "participation rate, unemployment rate and under-utilisation rate"
+      },
+      {
+       "id": "U3A2-K12",
+       "text": "cyclical and structural unemployment"
+      },
+      {
+       "id": "U3A2-K13",
+       "text": "consequences of not achieving full employment"
+      },
+      {
+       "id": "U3A2-K14",
+       "text": "the goal of low and stable inflation"
+      },
+      {
+       "id": "U3A2-K15",
+       "text": "inflation, disinflation and deflation"
+      },
+      {
+       "id": "U3A2-K16",
+       "text": "measuring inflation with the CPI: headline and underlying"
+      },
+      {
+       "id": "U3A2-K17",
+       "text": "demand inflation and cost inflation"
+      },
+      {
+       "id": "U3A2-K18",
+       "text": "consequences of not achieving low and stable inflation"
+      },
+      {
+       "id": "U3A2-K19",
+       "text": "AD and AS factors behind recent achievement of the goals"
+      }
+     ]
+    },
+    {
+     "code": "U3A3",
+     "title": "Australia and the international economy",
+     "points": [
+      {
+       "id": "U3A3-K1",
+       "text": "gains from international trade"
+      },
+      {
+       "id": "U3A3-K2",
+       "text": "the balance of payments and its components"
+      },
+      {
+       "id": "U3A3-K3",
+       "text": "cyclical and structural influences on the current account"
+      },
+      {
+       "id": "U3A3-K4",
+       "text": "net foreign debt and net foreign equity"
+      },
+      {
+       "id": "U3A3-K5",
+       "text": "the exchange rate: measurement and influences"
+      },
+      {
+       "id": "U3A3-K6",
+       "text": "the terms of trade: measurement and influences"
+      },
+      {
+       "id": "U3A3-K7",
+       "text": "international competitiveness and its influences"
+      },
+      {
+       "id": "U3A3-K8",
+       "text": "effects of the terms of trade, exchange rate and competitiveness on the goals and living standards"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Managing the economy",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Aggregate demand policies and domestic economic stability",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "why aggregate demand policies are used to stabilise the business cycle"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "the RBA's charter and role in monetary policy"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "the cash rate target and interest rates"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "one recent unconventional monetary policy tool"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "the monetary policy transmission mechanism and its four channels"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "stance of monetary policy"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "recent monetary policy stance and its likely effects"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "strengths and weaknesses of monetary policy"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "government revenue: direct and indirect, progressive, regressive and proportional taxes, other revenue"
+      },
+      {
+       "id": "U4A1-K10",
+       "text": "government expenses: current and capital spending, transfer payments"
+      },
+      {
+       "id": "U4A1-K11",
+       "text": "budget outcome: balanced, deficit, surplus"
+      },
+      {
+       "id": "U4A1-K12",
+       "text": "the underlying cash balance, including as a share of GDP"
+      },
+      {
+       "id": "U4A1-K13",
+       "text": "financing a deficit or using a surplus"
+      },
+      {
+       "id": "U4A1-K14",
+       "text": "budget outcome and government debt"
+      },
+      {
+       "id": "U4A1-K15",
+       "text": "automatic stabilisers"
+      },
+      {
+       "id": "U4A1-K16",
+       "text": "discretionary stabilisers"
+      },
+      {
+       "id": "U4A1-K17",
+       "text": "effects of automatic and discretionary changes on the budget outcome and debt"
+      },
+      {
+       "id": "U4A1-K18",
+       "text": "stance of budgetary policy"
+      },
+      {
+       "id": "U4A1-K19",
+       "text": "recent budgetary policy stance and its likely effects"
+      },
+      {
+       "id": "U4A1-K20",
+       "text": "strengths and weaknesses of budgetary policy"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Aggregate supply policies",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "aggregate supply policies complementing aggregate demand policies"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "how aggregate supply policies work through factors of production, costs and productivity"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "one budgetary AS policy: training and education, R&D, subsidies, infrastructure or tax reform"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "skilled immigration policy and its effects"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "trade liberalisation and its short- and long-term effects"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "one market-based environmental policy and its effects"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "vce-hhd34",
+ "name": "Health and Human Development",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Health and Physical Education",
+  "discipline": "hhd",
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "data",
+   "eval"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam has no multiple choice)",
+  "short": "Short answer, as in the exam",
+  "multi": "Extended response, as in the exam"
+ },
+ "topics": [
+  {
+   "name": "Understanding health and wellbeing",
+   "subtopics": [
+    {
+     "name": "Concepts of health and wellbeing",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1",
+      "U3A1-K2"
+     ]
+    },
+    {
+     "name": "Measuring health status",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "name": "Factors in health variations",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5"
+     ]
+    },
+    {
+     "name": "Smoking, vaping and alcohol",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K6",
+      "U3A1-K7"
+     ]
+    },
+    {
+     "name": "Overweight, obesity and nutrition",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K8",
+      "U3A1-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Promoting health in Australia",
+   "subtopics": [
+    {
+     "name": "Improvements since 1900",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "name": "The social model and the Ottawa Charter",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K4"
+     ]
+    },
+    {
+     "name": "Aboriginal and Torres Strait Islander health programs",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K5"
+     ]
+    },
+    {
+     "name": "Healthy eating initiatives and challenges",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K6",
+      "U3A2-K7"
+     ]
+    },
+    {
+     "name": "Australia's health system",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Global health and human development",
+   "subtopics": [
+    {
+     "name": "Human development and the HDI",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K2"
+     ]
+    },
+    {
+     "name": "Differences between countries",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K3",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "name": "Sustainability",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K6"
+     ]
+    },
+    {
+     "name": "Global trends",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K7",
+      "U4A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The SDGs and aid",
+   "subtopics": [
+    {
+     "name": "The SDGs and SDG 3",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "name": "The WHO",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K4"
+     ]
+    },
+    {
+     "name": "Aid and Australia's aid program",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K5",
+      "U4A2-K6",
+      "U4A2-K7"
+     ]
+    },
+    {
+     "name": "Individual and social action",
+     "weight": 1,
+     "dot_points": [
+      "U4A2-K8"
+     ]
+    }
+   ]
+  }
+ ]
+}
