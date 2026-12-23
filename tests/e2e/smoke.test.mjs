@@ -147,6 +147,21 @@ test("content outside the current course is labelled, and other content isn't", 
   await close();
 });
 
+test("exam readiness leaves out content outside the current course", async () => {
+  // Twelve right answers in a labelled subtopic rate it, but add nothing to readiness; the same in a normal one do.
+  for (const [slug, counts] of [["specialist-6-2", false], ["specialist-6-1", true]]) {
+    const { page, close } = await open();
+    await page.evaluate(sl => { const t = Math.floor(Date.now() / 1000);
+      localStorage.setItem("helix-activity-v1", JSON.stringify({ since: t, legacy: false, trimmed: false, s: [], a: Array.from({ length: 12 }, (_, k) => [t - 60 * k, `${sl}-${k + 1}`, -1, sl, 1, 1, 30, 0]) })); }, slug);
+    await page.reload();
+    await page.waitForSelector("#app h1");
+    const r = await page.evaluate(async sl => { const m = (await import("/js/mastery.js")).masteryNow(); return { rated: m.subs[sl]?.sufficient, covered: m.readiness("specialist").coveredWeight }; }, slug);
+    assert.equal(r.rated, true, `${slug} should have a mastery rating`);
+    assert.equal(r.covered > 0, counts, `${slug} in exam readiness`);
+    await close();
+  }
+});
+
 test("a subtopic sprint draws only from that subtopic and raises its progress", async () => {
   const slug = "methods-1-1";
   const { page, errors, close } = await open("#" + slug);

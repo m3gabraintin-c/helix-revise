@@ -51,7 +51,7 @@ Scores are counted in marks: multiple-choice and written questions are worth 1 m
 - **Prerequisites**: earlier subtopics, linked, sometimes from the Units 1 & 2 subject, plus any outside knowledge needed.
 - **Question type**: one or more of recall, conceptual, calculation, application, data analysis, evaluation, proof, investigation design, text analysis, extended writing, reading comprehension, language use and speaking.
 
-**Not in the current course**: four maths subtopics cover content the current study design leaves out (Newton's laws, friction and momentum in Specialist Mathematics; simultaneous equations using matrices in General Mathematics). They're listed in `OFF_COURSE` in `js/data.js`. The label shows on the subject page, on the subtopic's quiz page, and in place of exam relevance under each question. Their questions still count towards progress, mastery and exam readiness.
+**Not in the current course**: four maths subtopics cover content the current study design leaves out (Newton's laws, friction and momentum in Specialist Mathematics; simultaneous equations using matrices in General Mathematics). They're listed in `OFF_COURSE` in `js/data.js`. The label shows on the subject page, on the subtopic's quiz page, and in place of exam relevance under each question. Their questions still count towards progress and mastery, but not exam readiness.
 
 Marks, times and relevance are estimates, not predictions. Question types were tagged by rules and checked by sampling, so a few may be debatable; corrections are welcome.
 
@@ -170,7 +170,7 @@ M = 0.45 P + 0.25 R + 0.15 D + 0.15 K        (each 0-100)
   - moderate: from 6 questions and 1 delayed attempt;
   - good: from 12 questions, 3 delayed attempts and 3 practice days.
 
-**Exam readiness** is separate from mastery. It covers every examinable subtopic in the course, weighted by its exam relevance (`DATA.M`). A subtopic without a rating counts as 0. The result is scaled from 85% to 100% by the share of answers within 1.5 times their estimated time. Units 1 & 2 have no external exam, so they show mastery only.
+**Exam readiness** is separate from mastery. It covers every examinable subtopic in the course (not those labelled "Not in the current course"), weighted by its exam relevance (`DATA.M`). A subtopic without a rating counts as 0. The result is scaled from 85% to 100% by the share of answers within 1.5 times their estimated time. Units 1 & 2 have no external exam, so they show mastery only.
 
 The engine also tracks:
 - recent (21-day) and all-time accuracy;
