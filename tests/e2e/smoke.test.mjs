@@ -130,6 +130,23 @@ test("a shared quiz marks multiple choice against the data and saves the history
   await close();
 });
 
+test("content outside the current course is labelled, and other content isn't", async () => {
+  const label = /Not in the current course/i, { page, errors, close } = await open("#specialist-6-2");
+  await page.waitForSelector(".qcard");
+  assert.match(await page.locator("#app h1 + p").innerText(), label, "quiz page header");
+  assert.match(await page.locator(".qchips").innerText(), label, "question chips should show the label");
+  assert.doesNotMatch(await page.locator(".qchips").innerText(), /relevance/i, "the label replaces exam relevance");
+  await go(page, "s-specialist");
+  await page.click("#toggleAll");
+  const labelled = await page.locator(".subs li", { hasText: label }).locator("a").evaluateAll(l => l.map(a => a.getAttribute("href")));
+  assert.deepEqual(labelled, ["#specialist-6-2", "#specialist-6-3", "#specialist-6-4"]);
+  await go(page, "specialist-6-1");
+  await page.waitForSelector(".qchips");
+  assert.doesNotMatch(await page.locator("#app").innerText(), label);
+  assert.deepEqual(errors, []);
+  await close();
+});
+
 test("a subtopic sprint draws only from that subtopic and raises its progress", async () => {
   const slug = "methods-1-1";
   const { page, errors, close } = await open("#" + slug);
