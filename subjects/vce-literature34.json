@@ -1,0 +1,146 @@
+{
+ "id": "vce-literature34",
+ "name": "Literature",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "English",
+  "discipline": "literature",
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "text",
+   "write",
+   "eval"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam has no multiple choice)",
+  "short": "Short answer on a passage",
+  "multi": "Analytical essay, as in the exam"
+ },
+ "topics": [
+  {
+   "name": "Adaptations and transformations",
+   "subtopics": [
+    {
+     "name": "Form, features and language",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "name": "Context and viewpoint",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3"
+     ]
+    },
+    {
+     "name": "Meaning across adaptations",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Developing interpretations",
+   "subtopics": [
+    {
+     "name": "Context and ideas",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "name": "Views, values and assumptions",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3"
+     ]
+    },
+    {
+     "name": "Building and testing interpretations",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K4",
+      "U3A2-K5",
+      "U3A2-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Creative responses",
+   "subtopics": [
+    {
+     "name": "Reading the original text",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "name": "Techniques of adaptation",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Close analysis",
+   "subtopics": [
+    {
+     "name": "Language and key passages",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2"
+     ]
+    },
+    {
+     "name": "Views and values in close analysis",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Writing about literature",
+   "subtopics": [
+    {
+     "name": "Analytical writing conventions",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5",
+      "U3A1-K6",
+      "U3A2-K7",
+      "U3A2-K8",
+      "U4A1-K2",
+      "U4A2-K4",
+      "U4A2-K5"
+     ]
+    }
+   ]
+  }
+ ]
+}

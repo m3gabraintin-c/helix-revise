@@ -1,0 +1,141 @@
+{
+ "subject": "vce-foundation34",
+ "name": "Foundation Mathematics",
+ "title": "VCE Mathematics Study Design (Foundation Mathematics)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber. Areas of study span Units 3 and 4 together. Key knowledge merges each area's content list with Outcome 1 key knowledge.",
+ "units": [
+  {
+   "unit": 34,
+   "title": "Units 3 and 4: Foundation Mathematics",
+   "areas": [
+    {
+     "code": "U34A1",
+     "title": "Algebra, number and structure",
+     "points": [
+      {
+       "id": "U34A1-K1",
+       "text": "mathematical conventions and notation for numbers and operations"
+      },
+      {
+       "id": "U34A1-K2",
+       "text": "rational and measurement-related irrational numbers in practical contexts"
+      },
+      {
+       "id": "U34A1-K3",
+       "text": "ratios, proportions, percentages, direct and indirect variation"
+      },
+      {
+       "id": "U34A1-K4",
+       "text": "symbolic expressions, equations and formulas; transposition"
+      },
+      {
+       "id": "U34A1-K5",
+       "text": "simultaneous equations and break-even points"
+      },
+      {
+       "id": "U34A1-K6",
+       "text": "estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error"
+      },
+      {
+       "id": "U34A1-K7",
+       "text": "interpreting numerical results in context"
+      }
+     ]
+    },
+    {
+     "code": "U34A2",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U34A2-K1",
+       "text": "categorical and numerical data"
+      },
+      {
+       "id": "U34A2-K2",
+       "text": "data collection: purpose, audience, surveys, errors and misrepresentation"
+      },
+      {
+       "id": "U34A2-K3",
+       "text": "tables, spreadsheets and graphs, including contemporary chart types"
+      },
+      {
+       "id": "U34A2-K4",
+       "text": "measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency"
+      },
+      {
+       "id": "U34A2-K5",
+       "text": "long-term data and relative frequencies: epidemics, climate, environment"
+      },
+      {
+       "id": "U34A2-K6",
+       "text": "interpolation, extrapolation, inferences and limitations"
+      }
+     ]
+    },
+    {
+     "code": "U34A3",
+     "title": "Financial and consumer mathematics",
+     "points": [
+      {
+       "id": "U34A3-K1",
+       "text": "money management: investments, loans, credit, mortgages versus renting, debt consolidation"
+      },
+      {
+       "id": "U34A3-K2",
+       "text": "taxation and superannuation: local rates, state and national"
+      },
+      {
+       "id": "U34A3-K3",
+       "text": "business transactions: GST, invoicing, BAS, superannuation, leave entitlements"
+      },
+      {
+       "id": "U34A3-K4",
+       "text": "comparing financial products and services such as insurance and phone plans"
+      },
+      {
+       "id": "U34A3-K5",
+       "text": "financial risk and returns at personal, community and national levels"
+      },
+      {
+       "id": "U34A3-K6",
+       "text": "interpreting financial and economic indicators and trends"
+      }
+     ]
+    },
+    {
+     "code": "U34A4",
+     "title": "Space and measurement",
+     "points": [
+      {
+       "id": "U34A4-K1",
+       "text": "properties of shapes and objects"
+      },
+      {
+       "id": "U34A4-K2",
+       "text": "transformations, symmetry, similarity, angle properties and projections"
+      },
+      {
+       "id": "U34A4-K3",
+       "text": "scaling for 2D and 3D plans, diagrams and models"
+      },
+      {
+       "id": "U34A4-K4",
+       "text": "metric and non-metric measures and unit conversion"
+      },
+      {
+       "id": "U34A4-K5",
+       "text": "perimeter, area, surface area, volume, capacity and density of compound shapes"
+      },
+      {
+       "id": "U34A4-K6",
+       "text": "measurement error, tolerance, accuracy and precision"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -15,7 +15,8 @@ const hiddenSlug = slug => HIDDEN_PREFIXES.some(p => slug.startsWith(p));
 const subjects = DATA.S.map(([id, name, label, group, T]) => { let k = 0; const all = T.map(([number, tname, subs]) => {
   const hidden = subs.every(([slug]) => hiddenSlug(slug)), n = hidden ? 100 + number : ++k;
   return { number: n, name: tname, hidden, subtopics: subs.map(([slug, sname]) => ({ slug, name: sname, topic: n, subject: id })) }; });
-  return { id, name, label, group, allTopics: all, topics: all.filter(t => !t.hidden) }; });
+  const f = (DATA.F || {})[id] || {}; // per-subject settings; see README, "Adding a subject"
+  return { id, name, label, group, area: f.area || "Other", exam: f.exam ?? /Units 3/.test(label), calc: f.calc !== false, allTopics: all, topics: all.filter(t => !t.hidden) }; });
 const subjById = {}; subjects.forEach(s => { subjById[s.id] = s; });
 // "My subjects": the ids the student chose (helix-subjects-v1). None chosen, or only unknown ids, means every subject.
 let mineIds = []; try { const a = JSON.parse(localStorage.getItem("helix-subjects-v1")); if (Array.isArray(a)) mineIds = a; } catch {}

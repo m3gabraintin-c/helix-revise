@@ -12,11 +12,18 @@ import { examSection } from "./exams.js";
 import { elFilter } from "./error-log.js";
 import { masteryNow, masteryLevel, solidPlus, levelPill } from "./mastery.js";
 
+// Long lists of subjects are split by learning area (DATA.F[id].area), in the order the areas first appear.
+const AREA_SPLIT = 8;
+const byArea = list => { const m = new Map(); list.forEach(s => { if (!m.has(s.area)) m.set(s.area, []); m.get(s.area).push(s); }); return [...m]; };
+const areaSplit = list => list.length > AREA_SPLIT && byArea(list).length > 1;
 function subjGrid(group, list = subjects) {
-  return `<div class="subj-grid">${list.filter(s => !group || s.group === group).map(sj => {
+  const card = sj => {
     const n = subjQs(sj), m = subjMarks(sj), done = subjSlugs(sj).reduce((a, s) => a + ratio(s) * slugMarks(s), 0);
     return `<a class="card subj" href="#s-${sj.id}"><span class="call">${esc(sj.label)}</span><b>${esc(sj.name)}</b><span class="xs muted">${sj.topics.length} topics · ${n} questions${done ? ` · best scores ${Math.round(done / m * 100)}%` : ""}</span></a>`;
-  }).join("")}</div>`;
+  };
+  const these = list.filter(s => !group || s.group === group);
+  if (!areaSplit(these)) return `<div class="subj-grid">${these.map(card).join("")}</div>`;
+  return byArea(these).map(([a, ss]) => `<div class="stack" style="gap:4px"><h3 class="area-h">${esc(a)}</h3><div class="subj-grid">${ss.map(card).join("")}</div></div>`).join("");
 }
 const groups = (list = subjects) => [...new Set(list.map(s => s.group))];
 const groupedGrids = (list, h = "h2") => groups(list).map(g => `<section class="stack" style="gap:12px"><${h} class="section-h">${esc(g)}</${h}>${subjGrid(g, list)}</section>`).join("");
@@ -99,4 +106,4 @@ function quizView(slug) {
     quiz.insertAdjacentHTML("beforebegin", `<details class="note"><summary>60-second refresher</summary><div>${noteBody(n, slug)}</div></details>`); typeset(quiz.previousElementSibling); });
 }
 
-export { groups, groupedGrids, subjectsView, openTopics, subjectView, quizView };
+export { groups, byArea, areaSplit, groupedGrids, subjectsView, openTopics, subjectView, quizView };

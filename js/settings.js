@@ -5,7 +5,7 @@ import { esc, app } from "./helpers.js";
 import { setRestoring, today } from "./progress.js";
 import { flushAct } from "./activity.js";
 import { GOAL_KEY, getGoal } from "./home.js";
-import { groups } from "./subjects.js";
+import { groups, byArea, areaSplit } from "./subjects.js";
 import { subjShort } from "./format.js";
 import { hasExam, saveSnapshot } from "./mastery.js";
 import { DATE_RE, examDates, saveExam, examDayTxt, daysTo } from "./plan.js";
@@ -20,7 +20,8 @@ function settingsView() {
       <section class="stack" aria-labelledby="s-reading"><h2 id="s-reading" class="h2s">Reading</h2>
       ${reading.map(([k, t, opts]) => `<fieldset class="pick" data-rd="${k}"><legend class="small" style="font-weight:500">${t}</legend><div style="display:flex;flex-wrap:wrap;gap:12px 24px">${opts.map(([v, n]) => `<label><input type="radio" name="rd-${k}" value="${v}" ${(rd[k] || "") === v ? "checked" : ""}>${n}</label>`).join("")}</div></fieldset>`).join("")}</section>
       <section class="stack" style="gap:12px" aria-labelledby="my-h"><h2 class="h2s" id="my-h">My subjects</h2><p class="small muted">Tick the subjects you study and the site shows only those on the home page, subjects list, search, dashboard and quiz builder. Tick none to see every subject. Changes save straight away.</p>
-        <div class="stack" id="mysubj" style="gap:12px">${groups().map(g => `<fieldset class="pick"><legend class="small" style="font-weight:500">${esc(g)}</legend><div class="grid">${subjects.filter(s => s.group === g).map(s => `<label><input type="checkbox" value="${s.id}" ${mineIds.includes(s.id) ? "checked" : ""}>${esc(s.name)}</label>`).join("")}</div></fieldset>`).join("")}</div>
+        <div class="stack" id="mysubj" style="gap:12px">${groups().map(g => `<fieldset class="pick"><legend class="small" style="font-weight:500">${esc(g)}</legend>${(gs => { const box = s => `<label><input type="checkbox" value="${s.id}" ${mineIds.includes(s.id) ? "checked" : ""}>${esc(s.name)}</label>`;
+          return areaSplit(gs) ? byArea(gs).map(([a, ss]) => `<p class="xs muted area-l">${esc(a)}</p><div class="grid" style="margin-top:4px">${ss.map(box).join("")}</div>`).join("") : `<div class="grid">${gs.map(box).join("")}</div>`; })(subjects.filter(s => s.group === g))}</fieldset>`).join("")}</div>
         <p class="small muted" id="mymsg" role="status"></p></section>
       <section class="stack" style="gap:12px" aria-labelledby="ex-h"><h2 class="h2s" id="ex-h">Exam dates</h2><p class="small muted">Add the date of each exam and the dashboard shows a countdown and a weekly plan. Dates are saved on this device only.</p>
         <div class="stack" id="exams" style="gap:12px">${mySubjects().filter(hasExam).map(sj => { const v = examDates()[sj.id] || "", old = DATE_RE.test(v) && daysTo(v) < 0;

@@ -16,7 +16,7 @@ import { DAY, dayStart, isSyllabus } from "./format.js";
 const MASTERY_CONFIG = {};
 const MCFG = MasteryEngine.config(MASTERY_CONFIG);
 const typeOf = id => { const t = QT[id]; return t ? [].concat(t[0])[0] || "" : ""; };
-const hasExam = sj => /Units 3/.test(sj.label);
+const hasExam = sj => sj.exam; // has an external exam (DATA.F[id].exam)
 // Every attempt in the history, normalised for the engine and grouped by the subtopic it tested.
 function masteryInputs() {
   const by = {};
