@@ -1,0 +1,266 @@
+{
+ "vce-psych34-divisions-of-the-nervous-system": {
+  "points": [
+   "Central nervous system: brain and spinal cord. Peripheral: everything else.",
+   "Somatic: voluntary control of skeletal muscles and sensory input.",
+   "Autonomic: sympathetic (arousal), parasympathetic (calming), enteric (gut)."
+  ],
+  "watch": "A spinal reflex uses somatic neurons even though it is unconscious."
+ },
+ "vce-psych34-conscious-and-unconscious-responses": {
+  "points": [
+   "Conscious responses involve awareness and the brain deciding; they are slower.",
+   "Unconscious responses happen without awareness, e.g. spinal reflexes and autonomic changes.",
+   "In a spinal reflex, an interneuron in the spinal cord links sensory and motor neurons before the brain knows."
+  ],
+  "watch": "You feel the pain after the reflex has already moved your hand."
+ },
+ "vce-psych34-neurotransmitters-and-neuromodulators": {
+  "points": [
+   "Glutamate is the main excitatory neurotransmitter; GABA is the main inhibitory one.",
+   "Neuromodulators (dopamine, serotonin) act on many neurons at once and alter how they respond.",
+   "Neurotransmission: action potential, vesicle release, diffusion across the gap, binding to receptors."
+  ],
+  "watch": "A neurotransmitter acts at one synapse; a neuromodulator changes activity across a wider area."
+ },
+ "vce-psych34-synaptic-plasticity-and-long-term-potentiation": {
+  "points": [
+   "Synaptic plasticity is the brain's ability to change synaptic connections with experience.",
+   "LTP: repeated stimulation strengthens a synapse. LTD: low activity weakens it.",
+   "Sprouting, rerouting and pruning reshape neural pathways."
+  ],
+  "watch": "Learning needs LTD as well as LTP, to weaken unused or wrong connections."
+ },
+ "vce-psych34-stress-responses-and-the-gas": {
+  "points": [
+   "Fight-flight-freeze: sympathetic arousal and adrenaline act within seconds.",
+   "Cortisol from the adrenal cortex keeps energy available but suppresses immunity over time.",
+   "GAS stages: alarm (shock then countershock), resistance, exhaustion."
+  ],
+  "watch": "Frequent illness during long stress points to high cortisol suppressing the immune system."
+ },
+ "vce-psych34-transactional-model-of-stress-and-coping": {
+  "points": [
+   "Primary appraisal: is this irrelevant, benign-positive or stressful (harm/loss, threat, challenge)?",
+   "Secondary appraisal: do I have the resources to cope?",
+   "Stress results from the person–environment interaction, so it differs between people."
+  ],
+  "watch": "Secondary appraisal only follows if primary appraisal judges the event stressful."
+ },
+ "vce-psych34-gut-brain-axis": {
+  "points": [
+   "The gut and brain communicate both ways through the vagus nerve, hormones and immune signals.",
+   "Gut microbiota influence neurotransmitter production, including serotonin.",
+   "Stress can upset digestion; an unhealthy microbiome can affect mood."
+  ],
+  "watch": "Most evidence is correlational or from animals; be careful about cause and effect."
+ },
+ "vce-psych34-coping-strategies-and-flexibility": {
+  "points": [
+   "Approach strategies face the stressor; avoidance strategies move away from it.",
+   "Coping flexibility is recognising when a strategy isn't working and switching.",
+   "Exercise reduces stress hormones and uses up the energy of the stress response."
+  ],
+  "watch": "Avoidance can help short-term but usually doesn't solve the problem."
+ },
+ "vce-psych34-classical-conditioning": {
+  "points": [
+   "Before: UCS → UCR. During: NS paired with UCS. After: CS → CR.",
+   "Extinction: the CR fades when the CS is presented without the UCS.",
+   "Spontaneous recovery: an extinguished CR returns after a rest, so extinction isn't erasure."
+  ],
+  "watch": "The learner is passive in classical conditioning; the response is involuntary."
+ },
+ "vce-psych34-operant-conditioning": {
+  "points": [
+   "Three-phase model: antecedent, behaviour, consequence.",
+   "Reinforcement (positive adds, negative removes) increases a behaviour.",
+   "Punishment (positive adds, negative removes) decreases a behaviour."
+  ],
+  "watch": "Negative reinforcement is not punishment: it increases behaviour by removing something unpleasant."
+ },
+ "vce-psych34-observational-learning": {
+  "points": [
+   "Stages: attention, retention, reproduction, motivation, reinforcement.",
+   "Vicarious reinforcement: seeing a model rewarded increases motivation.",
+   "Reproduction needs the physical and mental ability to copy the behaviour."
+  ],
+  "watch": "Remembering the steps is retention; being able to perform them is reproduction."
+ },
+ "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning": {
+  "points": [
+   "Learning is often holistic, connected to Country, and passed on through story, song, art and dance.",
+   "Kinship sets out relationships and responsibilities, including who teaches what.",
+   "Elders and community hold knowledge; learning is often place-based and shared."
+  ],
+  "watch": "Approaches differ between communities; avoid treating them as one culture."
+ },
+ "vce-psych34-atkinson-shiffrin-multi-store-model": {
+  "points": [
+   "Sensory memory: huge capacity, under a few seconds. Short-term: about 7 ± 2 items, 18–30 seconds.",
+   "Attention moves information into STM; rehearsal and encoding move it to LTM.",
+   "Serial position effect: primacy from LTM, recency from STM."
+  ],
+  "watch": "Information that isn't attended to is lost from sensory memory."
+ },
+ "vce-psych34-explicit-and-implicit-memory": {
+  "points": [
+   "Explicit (declarative): episodic (events) and semantic (facts), consciously recalled.",
+   "Implicit: procedural skills and classically conditioned responses, without conscious recall.",
+   "They depend on different brain regions, so one can survive damage to the other."
+  ],
+  "watch": "Patients who can't form new explicit memories can often still learn new skills."
+ },
+ "vce-psych34-brain-regions-in-memory": {
+  "points": [
+   "Hippocampus: encodes and consolidates new explicit memories.",
+   "Amygdala: emotional (especially fear) memories, and strengthens consolidation of emotional events.",
+   "Cerebellum: procedural skills. Basal ganglia: habits. Neocortex: long-term storage of explicit memories."
+  ],
+  "watch": "Old memories stored in the neocortex can survive hippocampal damage."
+ },
+ "vce-psych34-autobiographical-memory-and-aphantasia": {
+  "points": [
+   "Autobiographical memory combines episodic and semantic memories of your own life.",
+   "Imagery makes recall vivid and helps imagine future events.",
+   "Aphantasia is the inability to form voluntary mental images; facts can still be recalled."
+  ],
+  "watch": "People with aphantasia recall fewer sensory details, not necessarily fewer facts."
+ },
+ "vce-psych34-alzheimers-disease": {
+  "points": [
+   "Amyloid plaques form outside neurons; tau tangles form inside them.",
+   "Neuron loss starts in the hippocampus, so new explicit memories go first.",
+   "Procedural and older memories often last longer."
+  ],
+  "watch": "Diagnosis is confirmed only after death, though scans support it."
+ },
+ "vce-psych34-mnemonics": {
+  "points": [
+   "Acronyms and acrostics organise information with first letters.",
+   "Method of loci places vivid images along a familiar route.",
+   "Songlines and oral traditions link knowledge to places, story and rhythm."
+  ],
+  "watch": "Mnemonics help encoding and retrieval by adding structure and cues."
+ },
+ "vce-psych34-consciousness-and-measuring-sleep": {
+  "points": [
+   "Normal waking consciousness versus altered states (sleep, meditation, drugs).",
+   "EEG records brain waves, EOG eye movements, EMG muscle tone.",
+   "Sleep diaries and video monitoring add self-reported and behavioural data."
+  ],
+  "watch": "REM looks like waking on the EEG but shows near-absent muscle tone on the EMG."
+ },
+ "vce-psych34-nrem-and-rem-sleep": {
+  "points": [
+   "NREM 1: light, theta. NREM 2: sleep spindles and K-complexes. NREM 3: slow, high-amplitude delta waves.",
+   "REM: fast, low-amplitude waves, rapid eye movements, muscle paralysis, vivid dreams.",
+   "Cycles last about 90 minutes; NREM 3 dominates early, REM gets longer towards morning."
+  ],
+  "watch": "It's hardest to wake someone from NREM 3."
+ },
+ "vce-psych34-circadian-and-ultradian-rhythms": {
+  "points": [
+   "Circadian rhythms repeat about every 24 hours (sleep-wake cycle).",
+   "Ultradian rhythms repeat more than once a day (sleep cycles).",
+   "Light → retina → SCN → pineal gland → melatonin rises in the evening."
+  ],
+  "watch": "The SCN is the master clock; melatonin is its signal, not the clock itself."
+ },
+ "vce-psych34-sleep-across-the-lifespan": {
+  "points": [
+   "Total sleep and REM proportion fall from infancy to adulthood.",
+   "Adolescents have delayed melatonin release, so they fall asleep and want to wake later.",
+   "Older adults get less NREM 3 and wake more often."
+  ],
+  "watch": "Later school start times are a response to the adolescent circadian shift."
+ },
+ "vce-psych34-sleep-deprivation": {
+  "points": [
+   "Affective: irritability, poor emotional regulation.",
+   "Behavioural: slower reaction times, microsleeps. Cognitive: poor attention and judgement.",
+   "17–19 hours awake ≈ 0.05 BAC; 24 hours ≈ 0.10 BAC."
+  ],
+  "watch": "Partial deprivation over many nights adds up to a sleep debt."
+ },
+ "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments": {
+  "points": [
+   "Delayed sleep phase disorder: sleep onset and waking are consistently later than wanted.",
+   "Advanced sleep phase disorder: both are earlier.",
+   "Bright light therapy in the morning and melatonin in the evening shift the clock earlier for DSPD."
+  ],
+  "watch": "Shift work disorder comes from working against the body clock."
+ },
+ "vce-psych34-sleep-hygiene-and-zeitgebers": {
+  "points": [
+   "Zeitgebers are external cues (mainly light) that reset the body clock.",
+   "Sleep hygiene: regular sleep times, no screens or caffeine before bed, dark cool bedroom.",
+   "Irregular weekend sleep acts like jet lag on Monday."
+  ],
+  "watch": "Blue light from screens suppresses melatonin."
+ },
+ "vce-psych34-mental-wellbeing-and-the-mental-health-continuum": {
+  "points": [
+   "Mental wellbeing includes functioning well, resilience and coping with stress.",
+   "Continuum: mentally healthy, mental health problem, mental disorder.",
+   "Disorders are more severe, last longer and meet diagnostic criteria."
+  ],
+  "watch": "A person can move along the continuum in either direction over time."
+ },
+ "vce-psych34-social-and-emotional-wellbeing": {
+  "points": [
+   "SEWB is a holistic Aboriginal and Torres Strait Islander view of health.",
+   "Seven domains: body, mind and emotions, family and kinship, community, culture, Country, spirituality.",
+   "Wellbeing is affected by social, historical and political factors."
+  ],
+  "watch": "Connection to Country and culture are central to identity, not optional extras."
+ },
+ "vce-psych34-specific-phobia-contributing-factors": {
+  "points": [
+   "Biological: GABA dysfunction, stress response, LTP strengthening fear pathways.",
+   "Psychological: classical conditioning, operant (avoidance negatively reinforced), catastrophic thinking.",
+   "Social: specific environmental triggers, stigma around seeking help."
+  ],
+  "watch": "Avoidance relieves anxiety, which reinforces avoidance and keeps the phobia going."
+ },
+ "vce-psych34-specific-phobia-evidence-based-interventions": {
+  "points": [
+   "Biological: benzodiazepines (GABA agonists) and breathing retraining for short-term relief.",
+   "Psychological: CBT and systematic desensitisation (gradual exposure with relaxation).",
+   "Social: psychoeducation for families and challenging unrealistic thoughts."
+  ],
+  "watch": "Drugs reduce symptoms but don't unlearn the fear."
+ },
+ "vce-psych34-protective-factors-for-mental-wellbeing": {
+  "points": [
+   "Biological: adequate diet and sleep.",
+   "Psychological: cognitive behavioural strategies, mindfulness.",
+   "Social: support from family, friends and community."
+  ],
+  "watch": "Use factors from more than one domain when explaining resilience."
+ },
+ "vce-psych34-experimental-design-and-variables": {
+  "points": [
+   "IV: what the researcher changes. DV: what is measured.",
+   "Controlled variables are kept the same; extraneous and confounding variables threaten validity.",
+   "Designs: between subjects, within subjects, mixed."
+  ],
+  "watch": "Write the IV with its levels and the DV with how it is measured."
+ },
+ "vce-psych34-data-statistics-and-conclusions": {
+  "points": [
+   "Mean, median and mode summarise data; standard deviation shows spread.",
+   "p < 0.05 means results are unlikely to be due to chance, so the null hypothesis is rejected.",
+   "Statistical significance doesn't tell you the effect is large or important."
+  ],
+  "watch": "Generalise only to the population the sample represents."
+ },
+ "vce-psych34-ethics-and-validity": {
+  "points": [
+   "Ethical concepts: beneficence, integrity, justice, non-maleficence, respect.",
+   "Deception needs justification, minimal risk, ethics approval and a full debrief.",
+   "Reliability is consistency; validity is measuring what you claim to. Precise isn't the same as accurate."
+  ],
+  "watch": "Measurements can be precise (close together) but not accurate (far from the true value)."
+ }
+}

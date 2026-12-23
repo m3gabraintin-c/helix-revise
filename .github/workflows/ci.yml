@@ -30,6 +30,8 @@ jobs:
         run: python3 scripts/study_designs.py check
       - name: Data files round-trip through scripts/helix_data.py
         run: python3 scripts/helix_data.py
+      - name: Database round trip (JSON -> db -> JSON, data.sql -> db -> data.sql)
+        run: python3 scripts/roundtrip_check.py --selftest
       - name: Install KaTeX for the LaTeX test
         run: npm ci
       - name: Unit tests (including every question's LaTeX through KaTeX)
@@ -58,7 +60,7 @@ jobs:
           node-version: 24
       - name: Install Playwright and Chromium
         run: |
-          npm install --no-save playwright@1.63.0
+          npm install --no-save playwright@1.63.0 axe-core@4.14.1
           npx playwright install --with-deps chromium
       - name: Browser smoke tests
         run: node --test tests/e2e/*.test.mjs

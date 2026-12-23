@@ -82,6 +82,23 @@ def marks(q):
     return sum(p["marks"] for p in parts(q)) if isinstance(q, dict) else 1
 
 
+
+def strings(o, path=""):
+    """Every string inside a question, with a readable path such as .pieces[0].text."""
+    if isinstance(o, str):
+        yield path, o
+    elif isinstance(o, list):
+        for k, v in enumerate(o):
+            yield from strings(v, f"{path}[{k}]")
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            yield from strings(v, f"{path}.{k}")
+
+
+IMG_MARKUP = re.compile(r"<\s*(svg|img|image|picture|object|embed|canvas|iframe)\b|!\[[^\]]*\]\([^)]+\)", re.I)
+GENERIC_ALT = re.compile(r"^(an? |the )?(image|picture|diagram|graph|figure|chart|photo|drawing|sketch|plot)( of .{0,20})?\.?$", re.I)
+ALT_MIN_WORDS = 5
+
 def main(base=ROOT):
     global BASE
     BASE, DATA, ANSWERS = base, os.path.join(base, "data"), os.path.join(base, "content", "answers.json")
@@ -253,6 +270,25 @@ def main(base=ROOT):
             elif q[1] != 1:
                 err(f"content/answers.json[{key!r}]: {i} is multiple choice, not a written question")
 
+    # ---- 8. images and diagrams have useful alt text ----
+    # The only way to show a picture is an info piece's diagram: {svg, alt}. js/multi-part.js draws it as role="img" with the alt as
+    # its accessible name, so the SVG itself must be aria-hidden, and the alt must say what a student needs from the picture.
+    for i, (sid, _, q) in qs.items():
+        for path, text in strings(q):
+            if IMG_MARKUP.search(text) and not path.endswith(".diagram.svg"):
+                err(f"data/{sid}.json {i}{path}: image markup in question text; use an info piece's diagram with alt text instead")
+        for k, p in enumerate(q.get("pieces", []) if isinstance(q, dict) else []):
+            dg = p.get("diagram")
+            if not dg:
+                continue
+            where, alt = f"data/{sid}.json {i} pieces[{k}].diagram", dg.get("alt", "")
+            if not re.search(r'<svg\b[^>]*\baria-hidden="true"', dg.get("svg", "")):
+                err(f'{where}: the <svg> needs aria-hidden="true" (its alt is read from the wrapper, so screen readers would read it twice)')
+            if len(alt.split()) < ALT_MIN_WORDS or GENERIC_ALT.match(alt.strip()):
+                err(f"{where}: alt text {alt!r} is too short to describe it; say what the student needs from the picture (at least {ALT_MIN_WORDS} words)")
+            elif alt.strip().lower() == str(q.get("title", "")).strip().lower():
+                err(f"{where}: alt text only repeats the question title; describe the picture")
+
 
 def selftest():
     """Break a copy of the data in known ways and check each break is reported."""
@@ -275,6 +311,11 @@ def selftest():
         ("empty subtopic", lambda c, f, a: f["chem"]["Q"].__setitem__("chem-1-1", []), "have no questions: chem-1-1"),
         ("stale catalogue count", lambda c, f, a: c["N"].__setitem__("chem-1-1", [0, 0]), "N[chem-1-1]"),
         ("T for missing question", lambda c, f, a: f["chem"]["T"].__setitem__("nope-1", ["recall", 1, 1.0]), "T: unknown question nope-1"),
+        ("diagram without alt", lambda c, f, a: f["methods"]["X"][0]["pieces"][0]["diagram"].pop("alt"), "methods.json['X'][0]['pieces'][0]"),
+        ("one-word alt", lambda c, f, a: f["methods"]["X"][0]["pieces"][0]["diagram"].__setitem__("alt", "Graph."), "too short to describe it"),
+        ("svg read twice", lambda c, f, a: f["methods"]["X"][0]["pieces"][0]["diagram"].__setitem__("svg", f["methods"]["X"][0]["pieces"][0]["diagram"]["svg"].replace(' aria-hidden="true"', "")), "needs aria-hidden"),
+        ("svg in an MCQ prompt", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].__setitem__(2, f["chem"]["Q"]["chem-1-1"][0][2] + ' <svg viewBox="0 0 1 1"></svg>'), "image markup in question text"),
+        ("markdown image in an answer", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].__setitem__(5, "See ![graph](g.png)."), "image markup in question text"),
     ]
     failed = 0
     for name, mutate, expect in cases:

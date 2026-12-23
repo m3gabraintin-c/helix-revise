@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
+Helix Revise is a free VCE revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
 
 `README.md` is the full reference for how every feature behaves. Read the section for the feature you're changing before you change it, and update that section in the same PR when behaviour changes.
 
@@ -8,7 +8,8 @@ Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `i
 
 | Path | What it is |
 |---|---|
-| `index.html` | The whole app: HTML, CSS and one inline script (~300 KB). |
+| `index.html` | The page shell and all the CSS. |
+| `js/` | The app, as plain ES modules loaded directly by the browser. `main.js` starts it. See "Code layout" in `README.md`. |
 | `data/index.json` | Catalogue fetched at startup: `S` subjects/topics/subtopics, `E`, `C` challenge ids, `M` subtopic weights and prerequisites, and the derived `N`, `X`, `P`, `D`. |
 | `data/<subjectId>.json` | One subject's `Q` (questions by subtopic slug), `X` (exam-style), `T` (type, marks, minutes), `DIFF` (difficulty). Fetched on demand. |
 | `content/` | Optional AI-written refreshers (`notes/`), hints (`hints/`), glossary, and `answers.json` (auto-marked numeric answers). |
@@ -36,19 +37,19 @@ python3 scripts/verify.py                  # questions/ matches data/; multi-par
 python3 scripts/build_questions.py && git status --porcelain -- questions/   # must print nothing
 
 # Browser smoke tests (CI job "smoke"); needs Playwright + Chromium
-npm install --no-save playwright@1.63.0 && npx playwright install chromium
+npm install --no-save playwright@1.63.0 axe-core@4.14.1 && npx playwright install chromium
 node --test tests/e2e/*.test.mjs
 ```
 
-In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall.
+In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall them. axe-core isn't preinstalled: `npm i axe-core@4.14.1` into a scratch folder and add its `node_modules` to `NODE_PATH`.
 
-To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
+To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses modules and `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
 
 The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). CI runs both.
 
 ## How the tests work, and what a failure means
 
-The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine> */ … /* </mastery-engine> */`. Each unit test slices its block out of `index.html` and evaluates it alone with `new Function`, so a block must stay self-contained: no DOM, no `localStorage`, no references to variables outside it. Keep the markers when you edit a block. If a test says "markers not found", a marker was renamed or deleted.
+The pure logic in `js/` sits in marked blocks such as `/* <mastery-engine> */ … /* </mastery-engine> */`. Each unit test slices its block out of the module it lives in and evaluates it alone with `new Function`, so a block must stay self-contained: no DOM, no `localStorage`, no references to variables outside it. Keep the markers when you edit a block. If a test says "markers not found", a marker was renamed or deleted.
 
 | Block | Test |
 |---|---|
@@ -62,7 +63,7 @@ The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine
 | `share-codec` | `share.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
 
-`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `index.html` loads: when you upgrade KaTeX, bump `package.json` too.
+`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `modules.test.mjs` checks that every import in `js/` matches an export and that `index.html` and `sw.js` list every module. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `js/maths.js` loads: when you upgrade KaTeX, bump `package.json` too.
 
 New pure logic should go in a new marked block with its own test file. Logic tangled with the DOM or storage is covered by `tests/e2e/smoke.test.mjs`, which serves the repo, loads the real page in Chromium with all other hosts blocked and `Math.random` seeded, and checks:
 
@@ -70,6 +71,10 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 2. A shared quiz of four multiple-choice questions marks each answer against `data/` (prints the question id, the option chosen and the answer index when it doesn't), and writes the activity history, error log and mistake records. The dashboard, error log, mistakes and mastery pages then render.
 3. A 5-question sprint on `methods-1-1` only draws from that subtopic, scores 5/5, and raises `helix-progress-v2` to 5 of the subtopic's marks.
 4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
+
+`tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses.
+
+`tests/e2e/a11y.test.mjs` runs axe-core on the home, subject, practice, answered-question, results, exam-style test, record and settings pages in light and dark mode, and on the admin page (it starts `admin/server.py` on a free port). Any serious or critical violation fails it; moderate and minor ones are printed only.
 
 A smoke failure with "uncaught errors" usually means a view threw while rendering. Open that route locally and check the console.
 
@@ -82,7 +87,7 @@ A smoke failure with "uncaught errors" usually means a view threw while renderin
 
 Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
 
-- MCQ is `[id, 0, prompt, options, answerIndex, explanation, higherOnly]`; written is `[id, 1, prompt, answer, explanation, higherOnly]`; multi-part is an object (format in README, "Contributing").
+- MCQ is `[id, 0, prompt, options, answerIndex, explanation]`; written is `[id, 1, prompt, answer, explanation]`; multi-part is an object (format in README, "Contributing").
 - Every new question needs a `T` entry in its subject file; every new subtopic needs an `M` entry in the catalogue. `N`, `X`, `P` and `D` are derived by `helix_data.write_data`; don't hand-edit them.
 - A part's step marks add up to its `marks`. Challenge question ids go in `C`. New questions go before a subtopic's `-cN` challenge item.
 - LaTeX goes in `\( \)` or `\[ \]`, with every backslash doubled in JSON. `$` is money, never a maths delimiter.
@@ -98,8 +103,9 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 
 - Keep it one dependency-free page (`package.json` is dev-only, for tests). KaTeX 0.19.1 from jsDelivr is the only third-party script; upgrading it means changing the version and all three `integrity` hashes together.
 - `localStorage` keys are `helix-<name>-v<n>`. Bump the version when the stored shape changes incompatibly, and add an import from the old key. Writes merge with what is stored so two open tabs never undo each other; keep that when touching the activity, mistakes or error-log code.
-- Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page and data updates don't need a bump.
-- Per-subject settings live in `data/index.json` under `F` (see README, "Adding a subject"). `HIDDEN_PREFIXES` in `index.html` is still hard-coded.
+- Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page, module and data updates don't need a bump.
+- In `js/`, imports are read-only: change another module's value through a function it exports. Avoid reading an import while a module is loading unless the import comes from a module that can't import yours back.
+- Per-subject settings live in `data/index.json` under `F` (see README, "Adding a subject"). `HIDDEN_PREFIXES` in `js/data.js` is still hard-coded.
 - Accessibility target is WCAG 2.1 AA: labelled controls, visible focus, text as well as colour for right and wrong, focus moved to the new `h1` on each page change, no motion under `prefers-reduced-motion`.
 - UI text and docs use Australian English (practise as a verb, colour) and plain, short sentences.
 - Python scripts use the standard library (plus `jsonschema` for validation) and run from any directory.
@@ -107,5 +113,5 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 ## Workflow
 
 - Work on a branch and open a PR against `main`. CI must be green; once it is, the PR is merged without further review, so CI is the gate. Don't weaken or skip a check to get green.
-- Many PRs are often open at once and most touch `index.html` or `data/`. Keep diffs tight, and avoid reformatting or reordering code you aren't changing.
+- Many PRs are often open at once and most touch `js/` or `data/`. Keep diffs tight, and avoid reformatting or reordering code you aren't changing.
 - If `orchestrator/` exists, tasks are queued through it: read `orchestrator/README.md` first.

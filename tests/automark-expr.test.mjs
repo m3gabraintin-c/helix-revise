@@ -1,12 +1,12 @@
 // Unit tests for marking algebraic answers (content/answers.json entries with "expr"). Run: node --test tests/*.test.mjs
-// The functions live in index.html between /* <automark> */ and /* </automark> */.
+// The functions live in js/marking.js between /* <automark> */ and /* </automark> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <automark> */"), end = html.indexOf("/* </automark> */");
-const { parseExpr, checkAnswer } = new Function(html.slice(start, end) + "\nreturn { parseExpr, checkAnswer };")();
+const source = readFileSync(new URL("../js/marking.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <automark> */"), end = source.indexOf("/* </automark> */");
+const { parseExpr, checkAnswer } = new Function(source.slice(start, end) + "\nreturn { parseExpr, checkAnswer };")();
 const mark = (typed, expr, more = {}) => checkAnswer(typed, { expr, ...more });
 
 // [typed, model answer]: each pair must be marked correct.

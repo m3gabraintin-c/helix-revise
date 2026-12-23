@@ -1,21 +1,32 @@
 /* Helix Revise service worker. Plain script, no build step; every path is relative to this file so it works at /helix-revise/.
    Update behaviour: skipWaiting() + clients.claim() mean a new worker takes over open tabs as soon as it activates. Pages
-   already open keep running the old index.html in memory until they reload, but their later data/ and content/ requests go to the new worker.
-   Navigations are network-first, so an online reload always gets the newest page. When the shell assets change, bump CACHE
+   already open keep running the old code in memory until they reload, but their later data/ and content/ requests go to the new worker.
+   Navigations are network-first, so an online reload always gets the newest page, and so are its js/ modules. When the shell assets change, bump CACHE
    (old caches are deleted on activate). data/ and content/ refresh themselves in the background without a bump (stale-while-revalidate). */
 const CACHE = "helix-v2";
 const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/";
-const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
+// Every file in js/ (tests/modules.test.mjs checks this list): the page needs all of them.
+const MODULES = [
+  "js/main.js", "js/offline.js", "js/catalogue.js", "js/data.js", "js/mistakes.js", "js/content.js", "js/helpers.js",
+  "js/question-info.js", "js/maths.js", "js/print.js", "js/search.js", "js/progress.js", "js/activity.js",
+  "js/mastery-engine.js", "js/attempts.js", "js/home.js", "js/subjects.js", "js/marking.js", "js/multi-part.js", "js/quiz.js",
+  "js/exams.js", "js/error-log.js", "js/format.js", "js/mastery.js", "js/plan.js", "js/dashboard.js", "js/stats.js",
+  "js/mistakes-page.js", "js/mastery-page.js", "js/share.js", "js/custom.js", "js/about.js", "js/settings.js", "js/router.js",
+  "js/header-search.js", "js/shortcuts.js", "js/launch.js", "js/app.js",
+];
+const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", ...MODULES];
 const PRECACHE_CORS = [KATEX + "katex.min.css", KATEX + "katex.min.js", KATEX + "contrib/auto-render.min.js"];
 
 /* <sw-routing> */
-// Which strategy a request gets: "network-first" (the page), "swr" (stale-while-revalidate: own data/ and content/),
+// Which strategy a request gets: "network-first" (the page), "module" (js/: network-first too, but each file is kept under its
+// own address and always checked with the server, so the page never mixes modules from two versions), "swr" (stale-while-revalidate: own data/ and content/),
 // "cache-first" (icons, manifest, fonts, KaTeX files) or null (leave to the network, never cached).
 function strategyFor(url, method, mode, origin) {
   const u = new URL(url);
   if (method !== "GET") return null;
   if (u.origin === origin) {
     if (mode === "navigate" || /(^|\/)index\.html$/.test(u.pathname)) return "network-first";
+    if (/\/js\/[\w-]+\.js$/.test(u.pathname)) return "module";
     if (/\/(data|content)\/[^?#]+\.json$/.test(u.pathname)) return "swr";
     if (/\/(icons\/[^/]+\.png|manifest\.webmanifest)$/.test(u.pathname)) return "cache-first";
     return null;
@@ -28,7 +39,9 @@ function strategyFor(url, method, mode, origin) {
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all([
     c.addAll(PRECACHE),
-    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" }))),
+    // KaTeX is best-effort: if the CDN is down or blocked the worker still installs, so the page and data work offline
+    // (maths then shows as plain LaTeX until the files are fetched and cached on a later online visit).
+    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" })).catch(() => {})),
   ])).then(() => self.skipWaiting()));
 });
 
@@ -48,6 +61,8 @@ self.addEventListener("fetch", e => {
     // Key every navigation to the one cached page, whatever the hash or query.
     const key = new Request("index.html");
     e.respondWith(fetch(req).then(r => (r.ok && caches.open(CACHE).then(c => c.put(key, r.clone())), r)).catch(() => caches.match(key).then(r => r || caches.match("./"))));
+  } else if (s === "module") {
+    e.respondWith(fetch(req, { cache: "no-cache" }).then(r => put(req, r)).catch(() => caches.match(req).then(r => r || Response.error())));
   } else if (s === "swr") {
     e.respondWith(caches.match(req).then(hit => {
       const net = fetch(req).then(r => put(req, r));

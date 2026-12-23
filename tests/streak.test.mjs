@@ -1,13 +1,13 @@
 // Unit tests for the daily-goal streak. Run: node --test tests/*.test.mjs
-// The function lives in index.html between /* <streak> */ and /* </streak> */; these tests load that block on its own.
+// The function lives in js/home.js between /* <streak> */ and /* </streak> */; these tests load that block on its own.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <streak> */"), end = html.indexOf("/* </streak> */");
-assert.ok(start > 0 && end > start, "streak markers not found in index.html");
-const streakOf = new Function(html.slice(start, end) + "\nreturn streakOf;")();
+const source = readFileSync(new URL("../js/home.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <streak> */"), end = source.indexOf("/* </streak> */");
+assert.ok(start > 0 && end > start, "streak markers not found in js/home.js");
+const streakOf = new Function(source.slice(start, end) + "\nreturn streakOf;")();
 
 const T = 100; // "today" as a day number; counts are { day: questions answered }
 const days = (list, n = 10) => Object.fromEntries(list.map(d => [d, n]));
