@@ -51,6 +51,8 @@ Scores are counted in marks: multiple-choice and written questions are worth 1 m
 - **Prerequisites**: earlier subtopics, linked, sometimes from the Units 1 & 2 subject, plus any outside knowledge needed.
 - **Question type**: one or more of recall, conceptual, calculation, application, data analysis, evaluation, proof, investigation design, text analysis, extended writing, reading comprehension, language use and speaking.
 
+**Not in the current course**: four maths subtopics cover content the current study design leaves out (Newton's laws, friction and momentum in Specialist Mathematics; simultaneous equations using matrices in General Mathematics). They're listed in `OFF_COURSE` in `js/data.js`. The label shows on the subject page, on the subtopic's quiz page, and in place of exam relevance under each question. Their questions still count towards progress, mastery and exam readiness.
+
 Marks, times and relevance are estimates, not predictions. Question types were tagged by rules and checked by sampling, so a few may be debatable; corrections are welcome.
 
 **Error log** (`#errors`): every question, or part of a multi-part question, where you lose marks is saved automatically (this can be switched off). For each entry you can pick what went wrong and write a note to yourself, practise the open entries again as a quiz, and tick them off as resolved. Questions you got right can be added by hand. The log lives in `localStorage` under `helix-errors-v1`.

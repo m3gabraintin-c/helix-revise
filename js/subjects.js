@@ -1,7 +1,7 @@
 // Subjects list, subject pages and the subtopic quiz page.
 import {
   subjects, subjById, hasMine, mySubjects, myIds, bank, subBySlug, examStubs, count, slugMarks, subjSlugs, subjBankQs, subjQs,
-  subjMarks
+  subjMarks, OFF_COURSE, OFF_LABEL
 } from "./data.js";
 import { noteBody, getNote } from "./content.js";
 import { esc, app, ratio, bar } from "./helpers.js";
@@ -60,7 +60,7 @@ function subjectView(id) {
       const n = count(s.slug); const sc = progress[s.slug];
       const pct = sc && sc.total ? Math.round(sc.best / sc.total * 100) : null;
       const badge = pct === null ? `<span class="score s-none">—</span>` : `<span class="score ${pct >= 80 ? "s-good" : pct >= 50 ? "s-mid" : "s-bad"}">${pct}%</span>`;
-      const label = `<span class="name">${esc(s.name)}${n ? levelPill(mm.subs[s.slug]) : ""}</span>`;
+      const label = `<span class="name">${esc(s.name)}${OFF_COURSE.has(s.slug) ? `<span class="xs muted" style="display:block">${OFF_LABEL}</span>` : ""}${n ? levelPill(mm.subs[s.slug]) : ""}</span>`;
       return n ? `<li><a href="#${s.slug}">${label}<span class="xs muted">${n} Qs</span>${badge}</a></li>` : `<li><a class="muted" aria-disabled="true">${label}<span class="xs">Coming soon</span></a></li>`;
     }).join("")}</ul>` : "";
     return `<div class="card topic ${isOpen ? "open" : ""}"><button class="topic-head" data-topic="${t.number}" aria-expanded="${isOpen}">
@@ -100,7 +100,7 @@ function subjectView(id) {
 
 function quizView(slug) {
   const s = subBySlug[slug], sj = subjById[s.subject], back = `#s-${sj.id}`;
-  app.innerHTML = `<div class="wrap w2 view stack-lg" style="gap:24px"><div class="stack" style="gap:4px"><a class="link" href="${back}">← ${esc(sj.name)}: ${esc(s.topicName)}</a><span class="call" style="margin-top:8px">${esc(sj.name)} · Topic ${s.topic}</span><h1 class="page-h1">${esc(s.name)}</h1></div><div id="quiz"></div></div>`;
+  app.innerHTML = `<div class="wrap w2 view stack-lg" style="gap:24px"><div class="stack" style="gap:4px"><a class="link" href="${back}">← ${esc(sj.name)}: ${esc(s.topicName)}</a><span class="call" style="margin-top:8px">${esc(sj.name)} · Topic ${s.topic}</span><h1 class="page-h1">${esc(s.name)}</h1>${OFF_COURSE.has(slug) ? `<p class="muted"><b>${OFF_LABEL}.</b> The VCAA study design for ${esc(sj.name)} doesn't include this content.</p>` : ""}</div><div id="quiz"></div></div>`;
   runQuiz(app.querySelector("#quiz"), bank[slug], { slug, backHref: back, backLabel: `Back to ${sj.name}`, kind: "sub", ref: slug, sprint: true });
   getNote(slug).then(n => { const quiz = app.querySelector("#quiz"); if (!n || !quiz || !quiz.isConnected || app.querySelector("details.note")) return;
     quiz.insertAdjacentHTML("beforebegin", `<details class="note"><summary>60-second refresher</summary><div>${noteBody(n, slug)}</div></details>`); typeset(quiz.previousElementSibling); });

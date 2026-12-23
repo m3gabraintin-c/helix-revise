@@ -1,6 +1,6 @@
 // The question info panel: topic, marks, time, exam relevance, prerequisites and type.
 import { DATA } from "./catalogue.js";
-import { subjById, slugOfQ, QT, challenge, subBySlug } from "./data.js";
+import { subjById, slugOfQ, QT, challenge, subBySlug, OFF_COURSE, OFF_LABEL } from "./data.js";
 import { esc, txt, app, marksTxt } from "./helpers.js";
 
 // ---- question info: topic, marks, time, exam relevance, prerequisites and type ----
@@ -31,7 +31,7 @@ function qinfo(q) {
   } else { // an exam-style question: the marks-weighted mean of the subtopics its parts test
     sid = q.subject; own = [...new Set(q.parts.map(p => p.topic))]; metas = own.map(sl => QMETA[sl]).filter(Boolean);
     w = Math.floor(q.parts.reduce((a, p) => a + (QMETA[p.topic] ? QMETA[p.topic][0] : 2) * p.marks, 0) / q.marks + 0.5);
-    topic = own.map(link).join(", ");
+    topic = own.map(sl => link(sl) + (OFF_COURSE.has(sl) ? ` <span class="muted">(${lowFirst(OFF_LABEL)})</span>` : "")).join(", ");
   }
   const e = QREL[sid] || { w: ["", "", ""] }, kind = q.type === "multi" ? "multi" : q.type;
   const fmt = note || (kind === "multi" && q.tech === "free" && e.free ? e.free : e[kind] || "");
@@ -39,15 +39,16 @@ function qinfo(q) {
     const other = subBySlug[sl].subject !== sid && subjById[subBySlug[sl].subject];
     return link(sl) + (other ? ` <span class="muted">(${esc(other.name)}, ${esc(other.label.split(" · ").slice(1).join(" · "))})</span>` : "");
   });
+  const off = own.length > 0 && own.every(sl => OFF_COURSE.has(sl)); // no exam relevance to show
   const prior = [...new Set(metas.map(m => m[2]).filter(Boolean))];
   const marksShort = kind === "short" ? (t[1] ? `about ${marksTxt(t[1])}` : "marked as a whole") : marksTxt(t[1]);
   return {
     topic,
-    chips: [marksShort, `about ${t[2]} min`, `${REL[w - 1]} relevance`, types.length ? QTYPES[types[0]][0] : ""].filter(Boolean),
+    chips: [marksShort, `about ${t[2]} min`, off ? OFF_LABEL : `${REL[w - 1]} relevance`, types.length ? QTYPES[types[0]][0] : ""].filter(Boolean),
     marks: kind === "short" ? (t[1] ? `About ${marksTxt(t[1])} in an exam. Here you mark it as 1 mark: got it or missed it.` : "Marked as part of the whole conversation, not question by question.")
       : kind === "mcq" ? "1 mark" : marksTxt(t[1]),
     time: `About ${t[2]} minute${t[2] === 1 ? "" : "s"}`,
-    rel: `<b>${REL[w - 1]}</b>: ${esc(lowFirst(e.w[w - 1]))}.${fmt ? ` ${esc(fmt)}.` : ""}${challenge.has(q.id) ? " Harder than most exam questions." : ""}`,
+    rel: off ? `<b>${OFF_LABEL}</b>: the VCAA study design doesn't include this content.` : `<b>${REL[w - 1]}</b>: ${esc(lowFirst(e.w[w - 1]))}.${fmt ? ` ${esc(fmt)}.` : ""}${challenge.has(q.id) ? " Harder than most exam questions." : ""}`,
     pre: pre.length || prior.length ? `${pre.join(", ")}${prior.length ? `<span class="qt${pre.length ? " muted" : ""}">${pre.length ? "Also: " : ""}${txt(prior.join("; "))}</span>` : ""}` : "None: you can start here.",
     type: types.map(x => `<span class="qt"><b>${QTYPES[x][0]}</b>: ${QTYPES[x][1]}</span>`).join(""),
   };
