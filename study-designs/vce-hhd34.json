@@ -1,0 +1,179 @@
+{
+ "subject": "vce-hhd34",
+ "name": "Health and Human Development",
+ "title": "VCE Health and Human Development Study Design",
+ "accredited_from": 2025,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2025HealthHumanDevelopmentSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Australia's health in a globalised world",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "Understanding health and wellbeing",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "concepts of health, wellbeing and illness; dynamic and subjective nature"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "benefits of optimal health and wellbeing as a resource"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "health status indicators: incidence, prevalence, morbidity, burden of disease, DALY, YLL, YLD"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "health status indicators: life expectancy, HALE, mortality rates, self-assessed health"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "biological, sociocultural and environmental factors in health variations between groups"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "contribution of smoking and vaping to Australia's health status"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "contribution of alcohol to Australia's health status"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "contribution of overweight and obesity to Australia's health status"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "contribution of nutritional imbalance to Australia's health status"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Promoting health in Australia",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "improvements in health since 1900: old public health"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "improvements in health since 1900: the biomedical approach and medical technology"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "the social model of health and the Ottawa Charter"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "the role of health promotion"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "programs improving Aboriginal and Torres Strait Islander health and social justice"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "healthy eating initiatives: Dietary Guidelines and Guides to Healthy Eating"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "challenges to nutritional change: sociocultural, environmental, commercial"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "Australia's health system: Medicare, private insurance, PBS, NDIS; funding, sustainability, access, equity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Health and human development in a global context",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Global health and human development",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "the concept of human development"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "advantages and limitations of the Human Development Index"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "characteristics of low-, middle- and high-income countries"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "health and human development differences between countries"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "factors in health differences: safe water, sanitation, poverty, discrimination"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "sustainability and its dimensions in promoting health and human development"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "global trends: climate change, conflict, mass migration"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "global trends: world trade, tourism, digital technologies"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Health and the Sustainable Development Goals",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "importance of the SDGs for health and human development"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "key features of SDG 3"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "relationships between SDG 3 and SDGs 1, 2, 4, 5, 6 and 12"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "goal and objectives of the WHO"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "types of aid: bilateral, multilateral, NGO"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "Australia's aid program and the SDGs"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "features of effective aid programs"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "individual and social action that promotes health and human development"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "id": "vce-economics34",
+ "name": "Economics",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Business and Economics",
+  "discipline": "economics",
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam has no multiple choice)",
+  "short": "Short answer, as in Section A",
+  "multi": "Extended response, as in Section B"
+ },
+ "topics": [
+  {
+   "name": "Scarcity and efficiency",
+   "subtopics": [
+    {
+     "name": "Scarcity, opportunity cost and the PPF",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "name": "Types of efficiency",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The market system",
+   "subtopics": [
+    {
+     "name": "Demand",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U3A1-K6"
+     ]
+    },
+    {
+     "name": "Supply",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K7",
+      "U3A1-K8",
+      "U3A1-K9"
+     ]
+    },
+    {
+     "name": "Equilibrium and relative prices",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K10",
+      "U3A1-K14",
+      "U3A1-K15"
+     ]
+    },
+    {
+     "name": "Price elasticity",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K11",
+      "U3A1-K12",
+      "U3A1-K13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Market failure and intervention",
+   "subtopics": [
+    {
+     "name": "Types of market failure",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K16"
+     ]
+    },
+    {
+     "name": "Government intervention in markets",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K17",
+      "U3A1-K18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Living standards and the business cycle",
+   "subtopics": [
+    {
+     "name": "Living standards and the circular flow",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "name": "The business cycle, AD and AS",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K4",
+      "U3A2-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Domestic macroeconomic goals",
+   "subtopics": [
+    {
+     "name": "Strong and sustainable economic growth",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K6",
+      "U3A2-K7",
+      "U3A2-K8"
+     ]
+    },
+    {
+     "name": "Full employment",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K9",
+      "U3A2-K10",
+      "U3A2-K11",
+      "U3A2-K12",
+      "U3A2-K13"
+     ]
+    },
+    {
+     "name": "Low and stable inflation",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K14",
+      "U3A2-K15",
+      "U3A2-K16",
+      "U3A2-K17",
+      "U3A2-K18"
+     ]
+    },
+    {
+     "name": "Recent performance against the goals",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K19"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The international economy",
+   "subtopics": [
+    {
+     "name": "Trade and the balance of payments",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K1",
+      "U3A3-K2",
+      "U3A3-K3",
+      "U3A3-K4"
+     ]
+    },
+    {
+     "name": "Exchange rate and terms of trade",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K5",
+      "U3A3-K6"
+     ]
+    },
+    {
+     "name": "International competitiveness",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K7",
+      "U3A3-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monetary policy",
+   "subtopics": [
+    {
+     "name": "Aggregate demand policies and the RBA",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K3",
+      "U4A1-K4"
+     ]
+    },
+    {
+     "name": "Transmission and stance of monetary policy",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K5",
+      "U4A1-K6",
+      "U4A1-K7",
+      "U4A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Budgetary policy",
+   "subtopics": [
+    {
+     "name": "Revenue, expenses and the budget outcome",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K9",
+      "U4A1-K10",
+      "U4A1-K11",
+      "U4A1-K12",
+      "U4A1-K13",
+      "U4A1-K14"
+     ]
+    },
+    {
+     "name": "Automatic and discretionary stabilisers",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K15",
+      "U4A1-K16",
+      "U4A1-K17",
+      "U4A1-K18",
+      "U4A1-K19",
+      "U4A1-K20"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aggregate supply policies",
+   "subtopics": [
+    {
+     "name": "How aggregate supply policies work",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "name": "Immigration and trade liberalisation",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K4",
+      "U4A2-K5"
+     ]
+    },
+    {
+     "name": "Market-based environmental policy",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K6"
+     ]
+    }
+   ]
+  }
+ ]
+}

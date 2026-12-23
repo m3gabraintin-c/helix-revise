@@ -93,7 +93,7 @@ Rules for the data, enforced by `verify.py` and `validate_data.py` where they ca
 - LaTeX goes in `\( \)` or `\[ \]`, with every backslash doubled in JSON. `$` is money, never a maths delimiter.
 - Vary the correct option's position and keep distractors about as long as the answer.
 - Write original questions. A source label must never claim a question is a VCAA question.
-- Tag every new question with the study-design dot point it tests (study designs as dot points live in `study-designs/` once PR 26 merges).
+- Tag every new question with the study-design dot point it tests (study designs as dot points are in `study-designs/`).
 - Literature uses public-domain passages only. English quotations must be exact; in-copyright texts get short, few quotes or none.
 - Questions that come in as drafts go to `pending/` until reviewed.
 
@@ -105,7 +105,7 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 - `localStorage` keys are `helix-<name>-v<n>`. Bump the version when the stored shape changes incompatibly, and add an import from the old key. Writes merge with what is stored so two open tabs never undo each other; keep that when touching the activity, mistakes or error-log code.
 - Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page, module and data updates don't need a bump.
 - In `js/`, imports are read-only: change another module's value through a function it exports. Avoid reading an import while a module is loading unless the import comes from a module that can't import yours back.
-- Hard-coded per-subject lists exist (for example `NO_CALC` in `js/mistakes.js`, `HIDDEN_PREFIXES` in `js/data.js`). Check them when adding a subject.
+- Per-subject settings live in `data/index.json` under `F` (see README, "Adding a subject"). `HIDDEN_PREFIXES` in `js/data.js` is still hard-coded.
 - Accessibility target is WCAG 2.1 AA: labelled controls, visible focus, text as well as colour for right and wrong, focus moved to the new `h1` on each page change, no motion under `prefers-reduced-motion`.
 - UI text and docs use Australian English (practise as a verb, colour) and plain, short sentences.
 - Python scripts use the standard library (plus `jsonschema` for validation) and run from any directory.

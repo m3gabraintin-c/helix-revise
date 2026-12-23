@@ -1,0 +1,217 @@
+{
+ "id": "vce-business34",
+ "name": "Business Management",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Business and Economics",
+  "discipline": "business",
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "data",
+   "eval"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam has no multiple choice)",
+  "short": "Short answer, as in Section A",
+  "multi": "Case study, as in Section B"
+ },
+ "topics": [
+  {
+   "name": "Business foundations",
+   "subtopics": [
+    {
+     "name": "Types of businesses and objectives",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1",
+      "U3A1-K2"
+     ]
+    },
+    {
+     "name": "Stakeholders",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "name": "Management styles and skills",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5",
+      "U3A1-K6",
+      "U3A1-K7",
+      "U3A1-K8"
+     ]
+    },
+    {
+     "name": "Corporate culture",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Human resource management",
+   "subtopics": [
+    {
+     "name": "Motivation theories",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "name": "Motivation strategies",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K4"
+     ]
+    },
+    {
+     "name": "Training and performance management",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K5",
+      "U3A2-K6"
+     ]
+    },
+    {
+     "name": "Termination and workplace relations",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K7",
+      "U3A2-K8",
+      "U3A2-K9",
+      "U3A2-K10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Operations management",
+   "subtopics": [
+    {
+     "name": "Operations systems",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K1",
+      "U3A3-K2",
+      "U3A3-K3"
+     ]
+    },
+    {
+     "name": "Technology, materials and quality strategies",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K4",
+      "U3A3-K5",
+      "U3A3-K6"
+     ]
+    },
+    {
+     "name": "Waste minimisation and lean management",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K7",
+      "U3A3-K8"
+     ]
+    },
+    {
+     "name": "CSR and global operations",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K9",
+      "U3A3-K10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reviewing performance",
+   "subtopics": [
+    {
+     "name": "Business change and KPIs",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "name": "Driving and restraining forces",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K4",
+      "U4A1-K5",
+      "U4A1-K6"
+     ]
+    },
+    {
+     "name": "Porter's Generic Strategies",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Implementing change",
+   "subtopics": [
+    {
+     "name": "Leadership and management strategies for change",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2"
+     ]
+    },
+    {
+     "name": "Culture and the Learning Organisation",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K3",
+      "U4A2-K4"
+     ]
+    },
+    {
+     "name": "Overcoming resistance and Lewin's model",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K5",
+      "U4A2-K6",
+      "U4A2-K7"
+     ]
+    },
+    {
+     "name": "Effects of change and evaluating it",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K8",
+      "U4A2-K9",
+      "U4A2-K10"
+     ]
+    }
+   ]
+  }
+ ]
+}

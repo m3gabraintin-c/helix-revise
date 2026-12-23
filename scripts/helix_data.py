@@ -1,5 +1,5 @@
 # Shared reader/writer for the site's question data, which lives in data/ (not in index.html):
-#   data/index.json      catalogue loaded at startup: S (subjects/topics/subtopics), E, C, M, plus N (per-subtopic
+#   data/index.json      catalogue loaded at startup: S (subjects/topics/subtopics), E, F (per-subject settings), C, M, plus N (per-subtopic
 #                        [question count, marks]), X (exam-style stubs [id, title, tech, marks, parts, topic slugs] per subject), P (id stem -> subject index), D (rated count)
 #   data/<subjectId>.json   that subject's Q {slug: [question]}, X [exam-style questions], T {id: meta}, DIFF {id: [..]}
 # read_data() / read_diff() rebuild exactly the DATA and DIFF objects that used to be inlined in index.html.
@@ -41,6 +41,11 @@ def read_catalogue():
     return _load(CATALOGUE)
 
 
+def read_settings():
+    """F: {subjectId: {area, discipline, exam, calc, types, pack, cap}}. See README, "Adding a subject"."""
+    return read_catalogue()["F"]
+
+
 def read_data():
     cat = read_catalogue()
     d = {"S": cat["S"], "Q": {}, "X": {}, "C": cat["C"], "M": cat["M"], "T": {}, "E": cat["E"]}
@@ -80,7 +85,9 @@ def write_data(d, diff=None):
     X = {sid: [[q["id"], q.get("title") or "Multi-part question", q.get("tech") or "", _marks(q), sum(1 for p in q["pieces"] if p.get("kind") == "part"), list(dict.fromkeys(p["topic"] for p in q["pieces"] if p.get("kind") == "part"))] for q in lst]
          for sid, lst in d.get("X", {}).items() if lst}
     diff = {i: v for i, v in diff.items() if i in owner}
-    cat = {"S": S, "E": d["E"], "C": d["C"], "M": d["M"], "N": N, "X": X, "P": {k: sidx[v] for k, v in sorted(stems.items())}, "D": len(diff)}
+    F = d["F"] if "F" in d else read_settings()  # read_data() leaves F out, so the database round trip never sees it
+    assert set(F) == set(sidx), "data/index.json F must have one entry per subject"
+    cat = {"S": S, "E": d["E"], "F": F, "C": d["C"], "M": d["M"], "N": N, "X": X, "P": {k: sidx[v] for k, v in sorted(stems.items())}, "D": len(diff)}
     _dump(CATALOGUE, cat)
     for s in S:
         sid = s[0]
