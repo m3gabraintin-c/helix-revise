@@ -222,13 +222,64 @@ Read the article, then answer the questions in English.
 
 **e.** 如果你是大卫，你会给杰克什么建议？为什么？ *(2 marks)*
 
+#### Comparing and using several texts
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Reading: answer in Chinese*
+
+**Q9.** City or country? Three texts to compare
+<!-- id: vce-chinese-sl34-using-several-texts-1 -->
+*Info: Reading comprehension, Extended writing · 18 marks · about 50 min · Exam relevance: Medium (comes up regularly in exams); written response to several texts, as in school-assessed coursework*
+*Multi-part question · 18 marks · Original texts, for practice in comparing several texts and writing in Chinese (Units 3 and 4, Area of Study 2)*
+
+阅读下面三篇短文，然后用中文回答问题。
+
+短文一（博客）：我在上海住了十年。这里工作机会多，地铁很方便，晚上十点还能买到热饭。可是房子太贵了，我每天上班要坐一个小时的地铁，周末只想睡觉。
+
+短文二（采访）：陈先生去年从城市搬回了农村。他说：“我在网上卖家里种的苹果，收入比以前少一点儿，但是空气好，也能天天陪父母吃饭。唯一的问题是医院比较远。”
+
+短文三（报道）：最近的一项调查说，三百个年轻人里，有一百八十人想在大城市工作，但是其中一半的人说，他们希望老了以后住在小城市或者农村。
+
+**a.** 根据短文一和短文二，城市生活和农村生活各有什么好处？请各写两点。 *(4 marks)*
+
+**b.** 短文二中陈先生的情况，能不能说明短文三的调查结果？为什么？ *(2 marks)*
+
+**c.** 请用三篇短文的内容，给一个正在找工作的中国朋友写一封电子邮件（大约250个字），比较城市和农村的生活，并给他建议。 *(12 marks)*
+
+**Q10.** Paying by phone: three texts to compare
+<!-- id: vce-chinese-sl34-using-several-texts-2 -->
+*Info: Reading comprehension, Extended writing · 18 marks · about 50 min · Exam relevance: Medium (comes up regularly in exams); written response to several texts, as in school-assessed coursework*
+*Multi-part question · 18 marks · Original texts, for practice in comparing several texts and writing in Chinese (Units 3 and 4, Area of Study 2)*
+
+阅读下面三篇短文，然后用中文回答问题。
+
+短文一（广告）：出门不用带钱包！用“快快付”，买菜、坐车、看电影，一秒钟就能付钱。新用户还可以少付十元！
+
+短文二（日记）：四月三日 星期二 雨。今天跟奶奶去市场买菜，卖菜的人说只收手机付款。奶奶不会用，站在那里很不好意思。最后我帮她付了，可是回家的路上她一直不说话。
+
+短文三（读者来信）：我开了一家小饭馆。以前每天晚上要花半个小时数钱，现在用手机付款，又快又清楚。不过上个月有一天停电没有网络，一个上午都没办法做生意。所以我现在也收现金。
+
+**a.** 短文一和短文三都提到了手机付款的什么好处？ *(1 mark)*
+
+**b.** 短文二里的奶奶为什么“一直不说话”？请用短文里的内容说明。 *(2 marks)*
+
+**c.** 三篇短文的作者对手机付款的看法有什么不同？ *(3 marks)*
+
+**d.** 请用三篇短文的内容，为学校的中文杂志写一篇文章（大约250个字），题目是《商店应该不应该只收手机付款？》 *(12 marks)*
+
+**Q11.** A blog post says that studying abroad is lonely, a news report gives the number of students who go overseas, and a friend’s letter says that studying abroad was the best year of their life. Explain in English how you would combine the three in one article in Chinese, and give two connectives that would help.
+<!-- id: vce-chinese-sl34-using-several-texts-c1 -->
+*Challenge question*
+*Info: Evaluation · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); written response to several texts, as in school-assessed coursework; harder than most exam questions*
+
+*Written answer*
+
 ### Writing in Chinese
 
 #### Personal and imaginative writing
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Writing in characters; text types such as journals and stories*
 
-**Q9.** Journal: my first day on exchange in China
+**Q12.** Journal: my first day on exchange in China
 <!-- id: vce-chinese-sl34-w1 -->
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam*
 *Multi-part question · 10 marks · Original task in the style of the VCE Chinese Second Language exam, Section 3 (writing in Chinese)*
@@ -237,7 +288,7 @@ Read the article, then answer the questions in English.
 
 **a.** Write the journal entry. *(10 marks)*
 
-**Q10.** Story: the day I got lost
+**Q13.** Story: the day I got lost
 <!-- id: vce-chinese-sl34-w2 -->
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam*
 *Multi-part question · 10 marks · Original task in the style of the VCE Chinese Second Language exam, Section 3 (writing in Chinese)*
@@ -246,7 +297,7 @@ Read the article, then answer the questions in English.
 
 **a.** Write the story. *(10 marks)*
 
-**Q11.** Challenge: a letter hidden in an old book (imaginative)
+**Q14.** Challenge: a letter hidden in an old book (imaginative)
 <!-- id: vce-chinese-sl34-wa-c1 -->
 *Challenge question*
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions*
@@ -260,7 +311,7 @@ Read the article, then answer the questions in English.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Personal and imaginative writing; Text types such as letters and articles*
 
-**Q12.** Persuasive letter: keep Chinese at our school
+**Q15.** Persuasive letter: keep Chinese at our school
 <!-- id: vce-chinese-sl34-w3 -->
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam*
 *Multi-part question · 10 marks · Original task in the style of the VCE Chinese Second Language exam, Section 3 (writing in Chinese)*
@@ -269,7 +320,7 @@ Read the article, then answer the questions in English.
 
 **a.** Write the letter. *(10 marks)*
 
-**Q13.** Informative article: a club at our school
+**Q16.** Informative article: a club at our school
 <!-- id: vce-chinese-sl34-w4 -->
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam*
 *Multi-part question · 10 marks · Original task in the style of the VCE Chinese Second Language exam, Section 3 (writing in Chinese)*
@@ -278,7 +329,7 @@ Read the article, then answer the questions in English.
 
 **a.** Write the article. *(10 marks)*
 
-**Q14.** Challenge: phones at school (persuasive article)
+**Q17.** Challenge: phones at school (persuasive article)
 <!-- id: vce-chinese-sl34-wb-c1 -->
 *Challenge question*
 *Info: Extended writing · 10 marks · about 35 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions*
@@ -288,73 +339,177 @@ Read the article, then answer the questions in English.
 
 **a.** Write the article. *(10 marks)*
 
+#### Register, reported speech and evaluating
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
+
+**Q18.** Which opening best suits a formal letter to a school principal?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-1 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. 王校长，最近怎么样？
+- B. 亲爱的老王：你好吗？
+- C. 嗨，校长！好久不见！
+- D. 尊敬的王校长：您好！
+
+**Q19.** Which ending best suits an email to a close friend?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-2 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. 祝你天天开心！你的朋友，小安
+- B. 期待您的回复。安娜 谨上
+- C. 特此通知。学生会
+- D. 此致 敬礼！学生 安娜 敬上
+
+**Q20.** Which punctuation mark is used between items in a list, as in 我喜欢音乐___电影和篮球？
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-3 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. 。
+- B. 、
+- C. ，
+- D. ；
+
+**Q21.** How should a book or film title be written in Chinese?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-4 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. （西游记）
+- B. “西游记”
+- C. 西游记、
+- D. 《西游记》
+
+**Q22.** Which is the correct way to write direct speech?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-5 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. “老师说明天不上课。”
+- B. 老师说：“明天不上课。”
+- C. 老师说《明天不上课》。
+- D. 老师说，明天不上课：“”
+
+**Q23.** Which first line is best for a journal entry?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-6 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. 亲爱的读者：
+- B. 各位老师、各位同学：
+- C. 八月十日 星期六 晴
+- D. 本报记者 李明
+
+**Q24.** Which sentence is best in the conclusion of an evaluative article that compares two views?
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-7 -->
+*Info: Extended writing · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. 首先，我要介绍一下这个问题是从什么时候开始的。
+- B. 你们都错了，只有我的看法是对的，大家应该听我的。
+- C. 总的来说，两种看法都有道理，但是我认为第一种更符合实际情况。
+- D. 我昨天跟朋友去看电影，回家以后就写了这篇文章。
+
+**Q25.** Change into reported speech: 妈妈说：“我明天带你去看医生。” (The speaker is telling someone what their own mother said.)
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-8 -->
+*Info: Extended writing · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short practice task*
+
+*Written answer*
+
+**Q26.** Change into direct speech: 小丽问我周末有没有时间。
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-9 -->
+*Info: Extended writing · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short practice task*
+
+*Written answer*
+
+**Q27.** Rewrite this sentence so that it suits a formal article: 我觉得老用手机特别不好。
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-10 -->
+*Info: Extended writing · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short practice task*
+
+*Written answer*
+
+**Q28.** Write one sentence that describes a hypothetical outcome, to persuade readers to use less plastic.
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-11 -->
+*Info: Extended writing · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short practice task*
+
+*Written answer*
+
+**Q29.** Write a short paragraph (about 60 characters) that compares studying in a library with studying at home and gives your judgement.
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-12 -->
+*Info: Extended writing · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task*
+
+*Written answer*
+
+**Q30.** Your school may stop teaching Chinese. Write the first two or three sentences of a formal speech to the school council that acknowledges their concern and states your position.
+<!-- id: vce-chinese-sl34-writing-register-and-reporting-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task; harder than most exam questions*
+
+*Written answer*
+
 ### Oral exam: conversation (GC)
 
 #### Conversation: family, friends and interests
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Talking about yourself in full sentences*
 
-**Q15.** 请你介绍一下你的家庭。 (Please tell us about your family.)
+**Q31.** 请你介绍一下你的家庭。 (Please tell us about your family.)
 <!-- id: vce-chinese-sl34-gc1 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q16.** 你跟家人的关系怎么样？ (How do you get along with your family?)
+**Q32.** 你跟家人的关系怎么样？ (How do you get along with your family?)
 <!-- id: vce-chinese-sl34-gc2 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q17.** 你最好的朋友是谁？他/她是个什么样的人？ (Who is your best friend, and what are they like?)
+**Q33.** 你最好的朋友是谁？他/她是个什么样的人？ (Who is your best friend, and what are they like?)
 <!-- id: vce-chinese-sl34-gc3 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q18.** 你平时有什么爱好？ (What are your hobbies?)
+**Q34.** 你平时有什么爱好？ (What are your hobbies?)
 <!-- id: vce-chinese-sl34-gc4 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q19.** 周末你一般做什么？ (What do you usually do on weekends?)
+**Q35.** 周末你一般做什么？ (What do you usually do on weekends?)
 <!-- id: vce-chinese-sl34-gc5 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q20.** 你喜欢运动吗？你喜欢什么运动？ (Do you like sport? Which sports do you like?)
+**Q36.** 你喜欢运动吗？你喜欢什么运动？ (Do you like sport? Which sports do you like?)
 <!-- id: vce-chinese-sl34-gc6 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q21.** 你最喜欢的节日是什么？你们怎么庆祝？ (What is your favourite festival, and how do you celebrate it?)
+**Q37.** 你最喜欢的节日是什么？你们怎么庆祝？ (What is your favourite festival, and how do you celebrate it?)
 <!-- id: vce-chinese-sl34-gc7 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q22.** 你去过中国或者别的国家吗？说说你的旅行经历。 (Have you been to China or another country? Tell us about it.)
+**Q38.** 你去过中国或者别的国家吗？说说你的旅行经历。 (Have you been to China or another country? Tell us about it.)
 <!-- id: vce-chinese-sl34-gc8 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q23.** 你每天花多少时间上网？上网有什么好处和坏处？ (How much time do you spend online, and what are the pros and cons?)
+**Q39.** 你每天花多少时间上网？上网有什么好处和坏处？ (How much time do you spend online, and what are the pros and cons?)
 <!-- id: vce-chinese-sl34-gc9 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q24.** 你打过工吗？你从打工中学到了什么？ (Have you had a part-time job? What did you learn from it?)
+**Q40.** 你打过工吗？你从打工中学到了什么？ (Have you had a part-time job? What did you learn from it?)
 <!-- id: vce-chinese-sl34-gc10 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q25.** 你觉得网络让家人的关系更近了还是更远了？为什么？ (Do you think the internet has brought families closer or pushed them apart? Why?)
+**Q41.** 你觉得网络让家人的关系更近了还是更远了？为什么？ (Do you think the internet has brought families closer or pushed them apart? Why?)
 <!-- id: vce-chinese-sl34-gc-c1 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions*
@@ -365,70 +520,490 @@ Read the article, then answer the questions in English.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Conversation: family, friends and interests*
 
-**Q26.** 你今年学哪些科目？你最喜欢哪一门？为什么？ (Which subjects are you taking, and which is your favourite?)
+**Q42.** 你今年学哪些科目？你最喜欢哪一门？为什么？ (Which subjects are you taking, and which is your favourite?)
 <!-- id: vce-chinese-sl34-gc11 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q27.** 你为什么学中文？ (Why do you study Chinese?)
+**Q43.** 你为什么学中文？ (Why do you study Chinese?)
 <!-- id: vce-chinese-sl34-gc12 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q28.** 学中文的时候，你觉得什么最难？你怎么解决这个问题？ (What is hardest about learning Chinese, and how do you deal with it?)
+**Q44.** 学中文的时候，你觉得什么最难？你怎么解决这个问题？ (What is hardest about learning Chinese, and how do you deal with it?)
 <!-- id: vce-chinese-sl34-gc13 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q29.** 请你介绍一下你的学校。 (Please tell us about your school.)
+**Q45.** 请你介绍一下你的学校。 (Please tell us about your school.)
 <!-- id: vce-chinese-sl34-gc14 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q30.** 十二年级的学习压力大吗？你怎么减轻压力？ (Is Year 12 stressful? How do you manage stress?)
+**Q46.** 十二年级的学习压力大吗？你怎么减轻压力？ (Is Year 12 stressful? How do you manage stress?)
 <!-- id: vce-chinese-sl34-gc15 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q31.** 你参加了哪些课外活动？ (What extracurricular activities do you do?)
+**Q47.** 你参加了哪些课外活动？ (What extracurricular activities do you do?)
 <!-- id: vce-chinese-sl34-gc16 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q32.** 你毕业以后打算做什么？ (What do you plan to do after you finish school?)
+**Q48.** 你毕业以后打算做什么？ (What do you plan to do after you finish school?)
 <!-- id: vce-chinese-sl34-gc17 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q33.** 你将来想做什么工作？为什么？ (What job would you like in the future, and why?)
+**Q49.** 你将来想做什么工作？为什么？ (What job would you like in the future, and why?)
 <!-- id: vce-chinese-sl34-gc18 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q34.** 你觉得学中文对你的将来有什么帮助？ (How will learning Chinese help you in the future?)
+**Q50.** 你觉得学中文对你的将来有什么帮助？ (How will learning Chinese help you in the future?)
 <!-- id: vce-chinese-sl34-gc19 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q35.** 如果有机会去中国，你最想做什么？ (If you had the chance to go to China, what would you most like to do?)
+**Q51.** 如果有机会去中国，你最想做什么？ (If you had the chance to go to China, what would you most like to do?)
 <!-- id: vce-chinese-sl34-gc20 -->
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam*
 
 *Written answer*
 
-**Q36.** 如果你可以改变学校的一件事，你会改变什么？为什么？ (If you could change one thing about your school, what would it be and why?)
+**Q52.** 如果你可以改变学校的一件事，你会改变什么？为什么？ (If you could change one thing about your school, what would it be and why?)
 <!-- id: vce-chinese-sl34-gc-c2 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions*
+
+*Written answer*
+
+### Speaking tasks (Units 3 & 4 coursework)
+
+#### Role-play: solving a problem
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Conversation: family, friends and interests*
+
+**Q53.** You disagree with a friend’s plan. Which reply is the most polite and persuasive?
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-1 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 我不想听你的办法，你听我的就行了。
+- B. 你说得不对，我的办法比你的好多了。
+- C. 你说得有道理，不过我觉得还有一个更好的办法。
+- D. 随便吧，你想怎么做就怎么做。
+
+**Q54.** Which sentence suggests a compromise?
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-2 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 要不我们各让一步，这个周末去你家，下个周末来我家？
+- B. 我已经告诉你了，这个周末你一定要来我家。
+- C. 要是你不来我家，我以后就再也不去你家了。
+- D. 你为什么每个周末都不愿意来我家呢？
+
+**Q55.** You have almost finished talking, but haven’t agreed on who will pay. Which sentence brings the issue back politely?
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-3 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 钱的事情不重要，我们不用再说了。
+- B. 对了，刚才我们还没说好谁付钱，你看怎么办？
+- C. 好，那我们下次见，再见！
+- D. 你怎么一直不说钱的事？快点儿付钱吧！
+
+**Q56.** Which sentence is best for confirming an agreement at the end of a conversation?
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-4 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 那我们就说定了，星期六早上十点在火车站见。
+- B. 那我再想想吧，星期六可能有时间，也可能没有。
+- C. 那你先说吧，你觉得星期六什么时候比较好？
+- D. 那我不知道了，你去问问别的同学吧。
+
+**Q57.** You are speaking to your Chinese friend’s mother. Which request is the most suitable?
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-5 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 您好，我命令您帮我一下。
+- B. 阿姨，你快来帮我一下！
+- C. 喂，你帮我一下，好不好？
+- D. 阿姨，不好意思，能不能麻烦您帮我一下？
+
+**Q58.** 你的父母觉得你打工太多，影响学习。请说服他们让你继续打工。 (Your parents think that you work too much and that it affects your study. Persuade them to let you keep your job.)
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-6 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q59.** 你住在寄宿家庭，他们要求你晚上八点以前回家，可是星期五你有球队训练。请跟他们商量。 (Your host family wants you home by 8 pm, but you have training on Fridays. Talk it through with them.)
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-7 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q60.** 你跟同学一起做小组作业，可是他一直没做他的部分。请跟他谈一谈，解决这个问题。 (A classmate hasn’t done their part of a group assignment. Talk to them and solve the problem.)
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-8 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q61.** 你上个星期买了一件衣服，回家以后发现有一个小洞。请跟售货员商量怎么解决。 (You bought some clothing last week and found a small hole in it. Work out a solution with the shop assistant.)
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-9 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q62.** 你想跟中国同学去旅行，可是你想去西安看历史古迹，他想去海边休息。请你说服他，或者找到你们都同意的办法。 (You want to visit historic Xi’an, but your friend wants to relax by the sea. Persuade them or find a plan you both accept.)
+<!-- id: vce-chinese-sl34-role-play-solving-a-problem-c1 -->
+*Challenge question*
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework; harder than most exam questions*
+
+*Written answer*
+
+#### Interview: a cultural product or practice
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Conversation: family, friends and interests*
+
+**Q63.** Which festival is linked with full moons, mooncakes and family reunions?
+<!-- id: vce-chinese-sl34-interview-culture-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 元宵节
+- B. 端午节
+- C. 清明节
+- D. 中秋节
+
+**Q64.** Why do some Chinese speakers avoid the number 四 when choosing a phone number?
+<!-- id: vce-chinese-sl34-interview-culture-2 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 它的发音跟“发”差不多。
+- B. 它在中文里表示“很多”。
+- C. 它的发音跟“死”差不多。
+- D. 它的写法比别的数字难。
+
+**Q65.** In an interview, which phrase shows that you are giving your own opinion and not a fact?
+<!-- id: vce-chinese-sl34-interview-culture-3 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 从一九四九年开始，
+- B. 调查结果显示，
+- C. 在我看来，
+- D. 根据这篇报道，
+
+**Q66.** The interviewer asks a question that you don’t understand. What is the best reply?
+<!-- id: vce-chinese-sl34-interview-culture-4 -->
+*Info: Speaking · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+- A. 这个问题没有意思。
+- B. 我们说别的吧，好吗？
+- C. 对不起，您能再说一遍吗？
+- D. 我听懂了，谢谢您。
+
+**Q67.** 你选了什么文化产品或者习俗？为什么选它？ (Which cultural product or practice did you choose, and why?)
+<!-- id: vce-chinese-sl34-interview-culture-5 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q68.** 现在的人过春节跟以前有什么不同？ (How is Spring Festival celebrated differently now from in the past?)
+<!-- id: vce-chinese-sl34-interview-culture-6 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q69.** 墨尔本的华人过春节跟中国的人有什么相同和不同？ (How is Spring Festival in Melbourne’s Chinese community similar to and different from that in China?)
+<!-- id: vce-chinese-sl34-interview-culture-7 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q70.** “孝顺”是什么意思？请用中文解释，并举一个例子。 (Explain in Chinese what 孝顺 means, with an example.)
+<!-- id: vce-chinese-sl34-interview-culture-8 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q71.** 你觉得年轻人应该学习传统艺术吗，比如京剧或者书法？ (Should young people learn traditional arts such as Peking opera or calligraphy?)
+<!-- id: vce-chinese-sl34-interview-culture-9 -->
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework*
+
+*Written answer*
+
+**Q72.** 有人说，手机和网络会让传统文化慢慢消失。根据你的研究，你同意吗？ (Some people say that phones and the internet will slowly make traditional culture disappear. Based on your research, do you agree?)
+<!-- id: vce-chinese-sl34-interview-culture-c1 -->
+*Challenge question*
+*Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); speaking task, as in school-assessed coursework; harder than most exam questions*
+
+*Written answer*
+
+### Grammar
+
+#### Verbs, aspect and complements
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: none*
+
+**Q73.** Choose the best word: 门开___呢，你进来吧。 (The door is open; come in.)
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-1 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 在
+- B. 过
+- C. 得
+- D. 着
+
+**Q74.** Choose the best word: 我从来没吃___北京烤鸭。 (I have never eaten Peking duck.)
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-2 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 在
+- B. 着
+- C. 过
+- D. 了
+
+**Q75.** Choose the best words: 黑板上的字太小了，我看不___。 (The writing on the board is too small; I can’t see it clearly.)
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-3 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 清楚
+- B. 上去
+- C. 起来
+- D. 进来
+
+**Q76.** You are inside, and your friend is standing outside in the rain. What do you say?
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-4 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 快出去！
+- B. 快出来！
+- C. 快进去！
+- D. 快进来！
+
+**Q77.** Which sentence means “There’s too much homework; I can’t finish it today”?
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-5 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 作业太多了，我今天不做完。
+- B. 作业太多了，我今天做完不。
+- C. 作业太多了，我今天没做得完。
+- D. 作业太多了，我今天做不完。
+
+**Q78.** Which sentence correctly says “I studied Chinese for three years”?
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-6 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 我三年中文学了。
+- B. 我学中文了三年。
+- C. 我学了三年中文。
+- D. 我三年学了中文。
+
+**Q79.** Which sentence correctly says “He writes characters beautifully”?
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-7 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 他写得汉字很漂亮。
+- B. 他写汉字写很漂亮得。
+- C. 他写汉字得很漂亮。
+- D. 他写汉字写得很漂亮。
+
+**Q80.** Choose the best word: 她高兴___对我说：“我考上大学了！”
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-8 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 的
+- B. 得
+- C. 着
+- D. 地
+
+**Q81.** Choose the best word: 你是什么时候来澳大利亚___？ (When did you come to Australia?)
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-9 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 了
+- B. 的
+- C. 呢
+- D. 过
+
+**Q82.** Choose the best word: 我___游泳，是小时候爸爸教我的。 (I can swim; Dad taught me when I was little.)
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-10 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 会
+- B. 应该
+- C. 要
+- D. 得
+
+**Q83.** Translate into Chinese: ‘I have been to Shanghai twice.’
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-11 -->
+*Info: Language use · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q84.** Find and correct the error: 我昨天没有去了学校。
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-12 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q85.** Explain the difference in meaning between 他在做作业 and 他做完作业了.
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-13 -->
+*Info: Language use · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q86.** Put these words in order to make a sentence: 跟朋友 / 我 / 在图书馆 / 昨天 / 学习
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-14 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q87.** Translate into Chinese, using 得: ‘The film moved me so much that I couldn’t stop crying.’
+<!-- id: vce-chinese-sl34-grammar-verbs-and-complements-c1 -->
+*Challenge question*
+*Info: Language use · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short practice task; harder than most exam questions*
+
+*Written answer*
+
+#### Sentence patterns and connectives
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Verbs, aspect and complements*
+
+**Q88.** Which sentence correctly says “Today is a little colder than yesterday”?
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-1 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 今天比昨天很冷。
+- B. 今天比昨天一点儿冷。
+- C. 今天比昨天冷一点儿。
+- D. 今天冷比昨天。
+
+**Q89.** Choose the best word: 火车___飞机快。 (Trains aren’t as fast as planes.)
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-2 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 跟
+- B. 比
+- C. 不
+- D. 没有
+
+**Q90.** Choose the best word: 我的自行车___人偷走了。 (My bicycle was stolen.)
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-3 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 从
+- B. 对
+- C. 被
+- D. 把
+
+**Q91.** Choose the best word: 天冷了，请把窗户___。
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-4 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 关过
+- B. 关上
+- C. 在关
+- D. 关
+
+**Q92.** Choose the best pair: ___下雨，我们___去跑步。 (Even if it rains, we will still go running.)
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-5 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 因为…所以
+- B. 只有…才
+- C. 即使…也
+- D. 不但…而且
+
+**Q93.** Choose the best pair: 这个字很难，___老师___不认识。 (This character is so hard that even the teacher doesn’t know it.)
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-6 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 又…又
+- B. 先…再
+- C. 连…都
+- D. 从…到
+
+**Q94.** What does 除了小王以外，我们都去过中国 mean?
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-7 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Only Xiao Wang has been to China.
+- B. None of us except Xiao Wang has been to China.
+- C. All of us except Xiao Wang have been to China.
+- D. Xiao Wang and all of us have been to China.
+
+**Q95.** What does the speaker mean by 你不是说过今天要来吗？
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-8 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. You said that you wouldn’t come today.
+- B. You should say whether you will come today.
+- C. You never said that you would come today.
+- D. You did say that you would come today.
+
+**Q96.** Which measure word is used for an umbrella (雨伞)?
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-9 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 把
+- B. 件
+- C. 本
+- D. 张
+
+**Q97.** A report says that 学校三分之二的学生坐火车上学. How many students take the train?
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-10 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. three-halves
+- B. two or three
+- C. two-thirds
+- D. one-third
+
+**Q98.** What number is 二十五万?
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-11 -->
+*Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. 25 000
+- B. 2 500 000
+- C. 2500
+- D. 250 000
+
+**Q99.** Translate into Chinese: ‘My Chinese is getting better and better.’
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-12 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q100.** Rewrite with 把: 他喝完了牛奶。
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-13 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q101.** Rewrite with 被: 弟弟打破了杯子。
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-14 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q102.** Translate into Chinese, using 一…就…: ‘I go home as soon as class finishes.’
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-15 -->
+*Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); short practice task*
+
+*Written answer*
+
+**Q103.** This sentence has two errors. Rewrite it correctly: 虽然他比我很小，他的中文说得比我好。
+<!-- id: vce-chinese-sl34-grammar-sentence-patterns-c1 -->
+*Challenge question*
+*Info: Language use · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short practice task; harder than most exam questions*
 
 *Written answer*
 
@@ -436,35 +1011,35 @@ Read the article, then answer the questions in English.
 
 #### Challenge set
 
-**Q37.** 你认为学习中文对你将来有什么帮助？请举例说明。 (How will learning Chinese help you in the future? Give examples.)
+**Q104.** 你认为学习中文对你将来有什么帮助？请举例说明。 (How will learning Chinese help you in the future? Give examples.)
 <!-- id: vce-chinese-sl34-challenge-1 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions · Topic: Conversation: school, learning Chinese and the future*
 
 *Written answer*
 
-**Q38.** 你觉得澳大利亚的学生和中国的学生在学习方面有什么不同？ (How do you think students in Australia and in China differ in their studies?)
+**Q105.** 你觉得澳大利亚的学生和中国的学生在学习方面有什么不同？ (How do you think students in Australia and in China differ in their studies?)
 <!-- id: vce-chinese-sl34-challenge-2 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1.5 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions · Topic: Conversation: school, learning Chinese and the future*
 
 *Written answer*
 
-**Q39.** 有人说“读万卷书，不如行万里路”。你同意吗？为什么？ (Some say 'travelling ten thousand miles is better than reading ten thousand books'. Do you agree?)
+**Q106.** 有人说“读万卷书，不如行万里路”。你同意吗？为什么？ (Some say 'travelling ten thousand miles is better than reading ten thousand books'. Do you agree?)
 <!-- id: vce-chinese-sl34-challenge-3 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions · Topic: Conversation: school, learning Chinese and the future*
 
 *Written answer*
 
-**Q40.** 你最难忘的一次经历是什么？这次经历对你有什么影响？ (What is your most memorable experience, and how did it affect you?)
+**Q107.** 你最难忘的一次经历是什么？这次经历对你有什么影响？ (What is your most memorable experience, and how did it affect you?)
 <!-- id: vce-chinese-sl34-challenge-4 -->
 *Challenge question*
 *Info: Speaking · marked as part of the conversation · about 1 min · Exam relevance: High (comes up in most exams); conversation question, as in the oral exam; harder than most exam questions · Topic: Conversation: family, friends and interests*
 
 *Written answer*
 
-**Q41.** Choose the best word: 这个问题太难了，我想了半天也没想___。
+**Q108.** Choose the best word: 这个问题太难了，我想了半天也没想___。
 <!-- id: vce-chinese-sl34-challenge-5 -->
 *Challenge question*
 *Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Personal and imaginative writing*
@@ -474,7 +1049,7 @@ Read the article, then answer the questions in English.
 - C. 下去
 - D. 过来
 
-**Q42.** Which sentence uses 把 correctly?
+**Q109.** Which sentence uses 把 correctly?
 <!-- id: vce-chinese-sl34-challenge-6 -->
 *Challenge question*
 *Info: Language use · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Personal and imaginative writing*
@@ -484,7 +1059,7 @@ Read the article, then answer the questions in English.
 - C. 请你交把作业给老师。
 - D. 请你把作业老师交给。
 
-**Q43.** Choose the best word: 你去___中国吗？——去过，我小时候去过一次。
+**Q110.** Choose the best word: 你去___中国吗？——去过，我小时候去过一次。
 <!-- id: vce-chinese-sl34-challenge-7 -->
 *Challenge question*
 *Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Personal and imaginative writing*
@@ -494,7 +1069,7 @@ Read the article, then answer the questions in English.
 - C. 在
 - D. 过
 
-**Q44.** Choose the correct measure word: 我昨天买了一___新电脑。
+**Q111.** Choose the correct measure word: 我昨天买了一___新电脑。
 <!-- id: vce-chinese-sl34-challenge-8 -->
 *Challenge question*
 *Info: Language use · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Personal and imaginative writing*
@@ -504,14 +1079,14 @@ Read the article, then answer the questions in English.
 - C. 台
 - D. 条
 
-**Q45.** Translate into Chinese: ‘Learning Chinese is not only useful but also very interesting.’
+**Q112.** Translate into Chinese: ‘Learning Chinese is not only useful but also very interesting.’
 <!-- id: vce-chinese-sl34-challenge-9 -->
 *Challenge question*
 *Info: Language use · about 1 mark · about 2 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Personal and imaginative writing*
 
 *Written answer*
 
-**Q46.** Rewrite this opening so it suits a formal letter to a principal: 你好，我想跟你说一件事。
+**Q113.** Rewrite this opening so it suits a formal letter to a principal: 你好，我想跟你说一件事。
 <!-- id: vce-chinese-sl34-challenge-10 -->
 *Challenge question*
 *Info: Extended writing · about 1 mark · about 2.5 min · Exam relevance: High (comes up in most exams); writing task, as in the written exam; harder than most exam questions · Topic: Persuasive and informative writing*
