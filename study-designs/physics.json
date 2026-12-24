@@ -1,0 +1,285 @@
+{
+ "subject": "physics",
+ "name": "Physics",
+ "title": "VCE Physics Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023PhysicsSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "How do fields explain motion and electricity?",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "How do physicists explain motion in two dimensions?",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "Newton’s three laws in one and two dimensions"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "uniform circular motion in a horizontal plane, including banked tracks"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "satellite motion as uniform circular motion"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "circular motion in a vertical plane at the highest and lowest points"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "projectile motion, including the effects of air resistance"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "conservation of energy and momentum in one dimension"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "impulse in collisions"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "work done, including the area under a force–distance graph"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "kinetic, elastic and gravitational potential energy; elastic and inelastic collisions"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "How do things move without contact?",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "gravitational, electric and magnetic fields compared; monopoles and dipoles"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "fields around a point mass or charge: direction, shape and the inverse square law"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "potential energy changes for a mass or charge moving in a field"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "magnetic fields of magnets, wires, loops and solenoids"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "static and changing fields; uniform and non-uniform fields"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "electric fields that accelerate a charge"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "magnetic fields that change the path of a charged particle"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "gravitational fields and changes in gravitational potential energy, including from graphs"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "satellites in circular orbits"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "interaction of fields: attraction and repulsion"
+      },
+      {
+       "id": "U3A2-K11",
+       "text": "force on a current-carrying conductor"
+      },
+      {
+       "id": "U3A2-K12",
+       "text": "simple DC motors, the split ring commutator and torque"
+      },
+      {
+       "id": "U3A2-K13",
+       "text": "particle accelerators, including synchrotrons"
+      }
+     ]
+    },
+    {
+     "code": "U3A3",
+     "title": "How are fields used in electricity generation?",
+     "points": [
+      {
+       "id": "U3A3-K1",
+       "text": "magnetic flux"
+      },
+      {
+       "id": "U3A3-K2",
+       "text": "induced emf: rate of change of flux, number of loops, and direction"
+      },
+      {
+       "id": "U3A3-K3",
+       "text": "DC generators and alternators: split ring commutators and slip rings"
+      },
+      {
+       "id": "U3A3-K4",
+       "text": "photovoltaic cells and the need for an inverter"
+      },
+      {
+       "id": "U3A3-K5",
+       "text": "sinusoidal AC: frequency, period, amplitude, peak-to-peak values"
+      },
+      {
+       "id": "U3A3-K6",
+       "text": "RMS voltage compared with constant DC"
+      },
+      {
+       "id": "U3A3-K7",
+       "text": "ideal transformers"
+      },
+      {
+       "id": "U3A3-K8",
+       "text": "power loss in transmission lines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "How have creative ideas and investigation revolutionised thinking in physics?",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "How has understanding about the physical world changed?",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "light as a transverse electromagnetic wave produced by accelerating charges; speed c in a vacuum"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "standing waves from superposition, with nodes at both ends"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "diffraction, the ratio of wavelength to gap width, and limits of imaging"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "Young’s double slit experiment"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "photon energy and the photoelectric effect"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "limits of the wave model of light"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "electron diffraction and the de Broglie wavelength"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "quantisation in light and atoms"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "momentum of photons and matter of the same wavelength"
+      },
+      {
+       "id": "U4A1-K10",
+       "text": "absorption and emission spectra, including vapour lamps, and electron energy levels"
+      },
+      {
+       "id": "U4A1-K11",
+       "text": "single photon and electron double slit experiments: the dual nature of light and matter"
+      },
+      {
+       "id": "U4A1-K12",
+       "text": "limits of classical mechanics near the speed of light"
+      },
+      {
+       "id": "U4A1-K13",
+       "text": "Einstein’s two postulates and the Michelson-Morley experiment"
+      },
+      {
+       "id": "U4A1-K14",
+       "text": "proper time and proper length"
+      },
+      {
+       "id": "U4A1-K15",
+       "text": "time dilation and length contraction"
+      },
+      {
+       "id": "U4A1-K16",
+       "text": "evidence and uses of relativity: muons, particle accelerators and GPS"
+      },
+      {
+       "id": "U4A1-K17",
+       "text": "mass–energy: total, rest and kinetic energy"
+      },
+      {
+       "id": "U4A1-K18",
+       "text": "mass conversion in the Sun, annihilation and particle accelerators"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "How is scientific inquiry used to investigate fields, motion or light?",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "physics concepts and key terms of the chosen investigation"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "scientific methodology, data generation and variables"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "accuracy, precision, repeatability, reproducibility, resolution and validity; error and uncertainty"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "evidence that supports or refutes a hypothesis, model or theory"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "organising and analysing data: gradients of linearised data, uncertainty bars, assumptions and limitations"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "conventions of science communication, including significant figures and units"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "the scientific poster and acknowledgement of references"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

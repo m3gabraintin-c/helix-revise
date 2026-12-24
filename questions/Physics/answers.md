@@ -6252,403 +6252,428 @@ Explanation: The distance cancels because both forces are inverse square.
 
 Explanation: Students often subtract the fields; here they add because both point towards −3.0 nC.
 
-**A1172.** B. 0.30 m from the +2 µC charge, on the side away from the −8 µC charge
+**A1172.** C. It decreases, as the proton moves away and gains kinetic energy
+<!-- id: physics-2-1-26 -->
+
+Explanation: Like charges repel, so the field does work on the proton. Potential energy is transformed into kinetic energy.
+
+**A1173.** The mass is attracted, so work must be done on it to move it away, and the gravitational potential energy increases; the electrons repel, so the field does work as they separate, and the electric potential energy decreases.
+<!-- id: physics-2-1-27 -->
+
+Explanation: Gravity only attracts, but electric forces can do either.
+
+**A1174.** B. 0.30 m from the +2 µC charge, on the side away from the −8 µC charge
 <!-- id: physics-2-1-c1 -->
 
 Explanation: Between opposite charges the fields point the same way, so the zero point is outside, nearer the smaller charge: 2/x² = 8/(x + 0.30)² gives x + 0.30 = 2x, so x = 0.30 m.
 
 #### Magnetic fields of wires and solenoids
 
-**A1173.** C. East
+**A1175.** C. East
 <!-- id: physics-2-2-1 -->
 
 Explanation: Using the right-hand grip rule with the thumb pointing north, the fingers curl so that the field above the wire points east (and below it points west).
 
-**A1174.** D. Concentric circles centred on the wire, in planes perpendicular to it
+**A1176.** D. Concentric circles centred on the wire, in planes perpendicular to it
 <!-- id: physics-2-2-2 -->
 
 Explanation: The field of a straight wire forms closed circular loops around it, perpendicular to the current, with direction given by the right-hand grip rule.
 
-**A1175.** A. halves
+**A1177.** A. halves
 <!-- id: physics-2-2-3 -->
 
 Explanation: The magnetic field of a long straight wire is proportional to I/r, so doubling the distance halves the field.
 
-**A1176.** B. It is approximately uniform and parallel to the solenoid's axis.
+**A1178.** B. It is approximately uniform and parallel to the solenoid's axis.
 <!-- id: physics-2-2-4 -->
 
 Explanation: Contributions from all the loops add along the axis, giving a strong, nearly uniform field parallel to the axis inside a long solenoid.
 
-**A1177.** C. a north pole
+**A1179.** C. a north pole
 <!-- id: physics-2-2-5 -->
 
 Explanation: Curl the fingers of your right hand anticlockwise in the direction of current; your thumb points towards you, so field lines emerge from that end, making it a north pole.
 
-**A1178.** D. Stretching it to twice its length while keeping the same number of turns and current
+**A1180.** D. Stretching it to twice its length while keeping the same number of turns and current
 <!-- id: physics-2-2-6 -->
 
 Explanation: The field depends on turns per unit length and current; stretching the coil reduces turns per metre and so weakens the field.
 
-**A1179.** A. from the south pole to the north pole
+**A1181.** A. from the south pole to the north pole
 <!-- id: physics-2-2-7 -->
 
 Explanation: Magnetic field lines are closed loops: outside the magnet they run N to S, so inside they return from S to N.
 
-**A1180.** B. Magnetic field lines always form closed loops, whereas electric field lines from static charges begin and end on charges.
+**A1182.** B. Magnetic field lines always form closed loops, whereas electric field lines from static charges begin and end on charges.
 <!-- id: physics-2-2-8 -->
 
 Explanation: No magnetic monopoles have been found, so magnetic field lines have no start or end point and form closed loops.
 
-**A1181.** C. attract each other
+**A1183.** C. attract each other
 <!-- id: physics-2-2-9 -->
 
 Explanation: Each wire sits in the magnetic field of the other; applying the right-hand rules shows the forces point towards each other when currents are in the same direction.
 
-**A1182.** D. zero
+**A1184.** D. zero
 <!-- id: physics-2-2-10 -->
 
 Explanation: At the midpoint the two fields are equal in size but, by the right-hand grip rule, opposite in direction, so they cancel.
 
-**A1183.** A. N A⁻¹ m⁻¹
+**A1185.** A. N A⁻¹ m⁻¹
 <!-- id: physics-2-2-11 -->
 
 Explanation: From F = IlB, B = F/(Il), so 1 T = 1 N A⁻¹ m⁻¹.
 
-**A1184.** B. a magnetic south pole
+**A1186.** B. a magnetic south pole
 <!-- id: physics-2-2-12 -->
 
 Explanation: Opposite poles attract, so the north pole of a compass is attracted to a magnetic south pole, located near the geographic North Pole.
 
-**A1185.** C. field lines drawn closer together
+**A1187.** C. field lines drawn closer together
 <!-- id: physics-2-2-13 -->
 
 Explanation: The density of field lines represents field strength; lines never cross and magnetic lines never end.
 
-**A1186.** D. is unchanged
+**A1188.** D. is unchanged
 <!-- id: physics-2-2-14 -->
 
 Explanation: The field inside a long solenoid is proportional to nI (turns per metre × current); doubling I and halving n leaves nI unchanged.
 
-**A1187.** A. anticlockwise
+**A1189.** A. anticlockwise
 <!-- id: physics-2-2-15 -->
 
 Explanation: With the right thumb pointing up (towards a viewer looking down), the fingers curl anticlockwise.
 
-**A1188.** B. North
+**A1190.** B. North
 <!-- id: physics-2-2-16 -->
 
 Explanation: Viewed from above the field circulates anticlockwise; on the east side of the wire, anticlockwise circulation points north.
 
-**A1189.** C. Moving electric charges
+**A1191.** C. Moving electric charges
 <!-- id: physics-2-2-17 -->
 
 Explanation: Magnetic fields are produced by moving charges, such as currents in wires and the motion and spin of electrons in magnetic materials.
 
-**A1190.** D. a bar magnet, with poles at each end
+**A1192.** D. a bar magnet, with poles at each end
 <!-- id: physics-2-2-18 -->
 
 Explanation: A solenoid's external field is like that of a bar magnet, emerging from the north end and re-entering at the south end.
 
-**A1191.** The field forms concentric circles around the wire in planes perpendicular to the current, getting weaker with distance from the wire. Its direction is found with the right-hand grip rule: point the right thumb in the direction of conventional current and the fingers curl in the direction of the field.
+**A1193.** The field forms concentric circles around the wire in planes perpendicular to the current, getting weaker with distance from the wire. Its direction is found with the right-hand grip rule: point the right thumb in the direction of conventional current and the fingers curl in the direction of the field.
 <!-- id: physics-2-2-19 -->
 
 Explanation: Marks for circular shape, perpendicular planes, and correct use of the right-hand grip rule.
 
-**A1192.** Inside, the fields from every loop point in the same direction along the axis and add together, giving a strong, nearly uniform field. Outside, the field lines spread out over a much larger region (and contributions from opposite sides of loops partly cancel), so the field is much weaker.
+**A1194.** Inside, the fields from every loop point in the same direction along the axis and add together, giving a strong, nearly uniform field. Outside, the field lines spread out over a much larger region (and contributions from opposite sides of loops partly cancel), so the field is much weaker.
 <!-- id: physics-2-2-20 -->
 
 Explanation: Key idea: superposition of fields from each turn.
 
-**A1193.** 1. Magnetic field lines form closed loops, while electric field lines start on positive charges and end on negative charges. 2. The magnetic force on a moving charge is perpendicular to the field lines, whereas the electric force on a charge is along the field lines. (Also: magnetic fields exert no force on stationary charges.)
+**A1195.** 1. Magnetic field lines form closed loops, while electric field lines start on positive charges and end on negative charges. 2. The magnetic force on a moving charge is perpendicular to the field lines, whereas the electric force on a charge is along the field lines. (Also: magnetic fields exert no force on stationary charges.)
 <!-- id: physics-2-2-21 -->
 
 Explanation: Any two valid differences.
 
-**A1194.** The field forms circles around the wire that run clockwise as seen by the viewer. With the right thumb pointing into the page, the fingers curl clockwise.
+**A1196.** The field forms circles around the wire that run clockwise as seen by the viewer. With the right thumb pointing into the page, the fingers curl clockwise.
 <!-- id: physics-2-2-22 -->
 
 Explanation: Into the page → clockwise; out of the page → anticlockwise.
 
-**A1195.** The field from each wire at the midpoint has the same magnitude, and because the currents are opposite, the right-hand grip rule shows both fields point in the same direction. They add, so the field is twice that of one wire, directed perpendicular to the plane containing the wires.
+**A1197.** The field from each wire at the midpoint has the same magnitude, and because the currents are opposite, the right-hand grip rule shows both fields point in the same direction. They add, so the field is twice that of one wire, directed perpendicular to the plane containing the wires.
 <!-- id: physics-2-2-23 -->
 
 Explanation: Contrast with same-direction currents, where the midpoint field is zero.
 
-**A1196.** B ∝ I, so B = 4.0 × (5.0/2.0) = 10 mT (1.0 × 10⁻² T).
+**A1198.** B ∝ I, so B = 4.0 × (5.0/2.0) = 10 mT (1.0 × 10⁻² T).
 <!-- id: physics-2-2-24 -->
 
 Explanation: Direct proportion between solenoid field and current.
 
-**A1197.** Reversing the direction of the current reverses the field, swapping the north and south poles. A soft iron core is easily magnetised, which greatly strengthens and concentrates the field, and it loses its magnetism quickly when the current is switched off.
+**A1199.** Reversing the direction of the current reverses the field, swapping the north and south poles. A soft iron core is easily magnetised, which greatly strengthens and concentrates the field, and it loses its magnetism quickly when the current is switched off.
 <!-- id: physics-2-2-25 -->
 
 Explanation: Two parts: reverse current; soft iron strengthens field and demagnetises easily.
 
-**A1198.** A. Zero, and the wires attract each other
+**A1200.** D. Electric monopoles exist, but magnetic poles are only found in pairs
+<!-- id: physics-2-2-26 -->
+
+Explanation: A single charge is an electric monopole. Cutting a bar magnet in half gives two smaller dipoles, not a separate north and south pole.
+
+**A1201.** A. gravitational
+<!-- id: physics-2-2-27 -->
+
+Explanation: Mass has only one type, and masses always attract. Charges and magnetic poles come in two types, so they can attract or repel.
+
+**A1202.** (a) Non-uniform, as the field lines spread out, and static, as it doesn’t change with time; (b) uniform in space at any instant, as the field lines are parallel and evenly spaced, but changing, as the current varies with time.
+<!-- id: physics-2-2-28 -->
+
+Explanation: Uniform is about position. Static is about time.
+
+**A1203.** A. Zero, and the wires attract each other
 <!-- id: physics-2-2-c1 -->
 
 Explanation: By the right-hand grip rule the two fields point in opposite directions midway, so they cancel. Parallel currents attract.
 
 #### Forces on moving charges and currents
 
-**A1199.** A. 0.30 N
+**A1204.** A. 0.30 N
 <!-- id: physics-2-3-1 -->
 
 Explanation: F = IlB = 3.0 × 0.50 × 0.20 = 0.30 N.
 
-**A1200.** B. zero
+**A1205.** B. zero
 <!-- id: physics-2-3-2 -->
 
 Explanation: The force on a current depends on the component of the field perpendicular to the current; when parallel, F = 0.
 
-**A1201.** C. 4.0 N
+**A1206.** C. 4.0 N
 <!-- id: physics-2-3-3 -->
 
 Explanation: F = nIlB = 50 × 2.0 × 0.10 × 0.40 = 4.0 N. 0.080 N is the force for a single turn.
 
-**A1202.** D. North
+**A1207.** D. North
 <!-- id: physics-2-3-4 -->
 
 Explanation: Using the right-hand slap rule (fingers along B down, thumb along current east), the palm faces north; equivalently F ∝ I × B gives north.
 
-**A1203.** A. West
+**A1208.** A. West
 <!-- id: physics-2-3-5 -->
 
 Explanation: For a positive charge the force (v × B) would be east; the electron is negative, so the force is west.
 
-**A1204.** B. 1.6 × 10⁻¹³ N
+**A1209.** B. 1.6 × 10⁻¹³ N
 <!-- id: physics-2-3-6 -->
 
 Explanation: F = qvB = 1.6 × 10⁻¹⁹ × 2.0 × 10⁶ × 0.50 = 1.6 × 10⁻¹³ N.
 
-**A1205.** C. 8.5 mm
+**A1210.** C. 8.5 mm
 <!-- id: physics-2-3-7 -->
 
 Explanation: r = mv/(qB) = (9.1 × 10⁻³¹ × 3.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 2.0 × 10⁻³) ≈ 8.5 × 10⁻³ m.
 
-**A1206.** D. Zero, because the force is always perpendicular to the velocity
+**A1211.** D. Zero, because the force is always perpendicular to the velocity
 <!-- id: physics-2-3-8 -->
 
 Explanation: Work requires a force component along the displacement; the magnetic force is always perpendicular to the motion, so it does no work and the speed stays constant.
 
-**A1207.** A. doubles
+**A1212.** A. doubles
 <!-- id: physics-2-3-9 -->
 
 Explanation: r = mv/(qB), so r is directly proportional to v.
 
-**A1208.** B. The proton's path has a much larger radius and curves in the opposite sense to the electron's.
+**A1213.** B. The proton's path has a much larger radius and curves in the opposite sense to the electron's.
 <!-- id: physics-2-3-10 -->
 
 Explanation: They have equal and opposite charges, so they curve in opposite senses; r = mv/(qB) and the proton is about 1840 times more massive, so its radius is far larger.
 
-**A1209.** C. 2.0 × 10⁵ m s⁻¹
+**A1214.** C. 2.0 × 10⁵ m s⁻¹
 <!-- id: physics-2-3-11 -->
 
 Explanation: Undeflected means qE = qvB, so v = E/B = 2.0 × 10⁴/0.10 = 2.0 × 10⁵ m s⁻¹.
 
-**A1210.** D. a straight line at constant speed
+**A1215.** D. a straight line at constant speed
 <!-- id: physics-2-3-12 -->
 
 Explanation: When v is parallel to B, F = qvB sinθ = 0, so the particle continues with constant velocity.
 
-**A1211.** A. To reverse the current in the coil every half turn so the torque keeps acting in the same direction
+**A1216.** A. To reverse the current in the coil every half turn so the torque keeps acting in the same direction
 <!-- id: physics-2-3-13 -->
 
 Explanation: Without the commutator the torque would reverse each half turn and the coil would just oscillate; the commutator reverses the coil current at the right moment.
 
-**A1212.** B. zero
+**A1217.** B. zero
 <!-- id: physics-2-3-14 -->
 
 Explanation: A current parallel to the field experiences no magnetic force (F = IlB sinθ with θ = 0).
 
-**A1213.** C. 2
+**A1218.** C. 2
 <!-- id: physics-2-3-15 -->
 
 Explanation: r = mv/(qB): the alpha has 4 times the mass and 2 times the charge, so its radius is 4/2 = 2 times larger.
 
-**A1214.** D. stays in the same direction with the same magnitude
+**A1219.** D. stays in the same direction with the same magnitude
 <!-- id: physics-2-3-16 -->
 
 Explanation: Reversing one of I or B reverses the force; reversing both reverses it twice, leaving the force unchanged.
 
-**A1215.** A. The radius increases but the period stays the same.
+**A1220.** A. The radius increases but the period stays the same.
 <!-- id: physics-2-3-17 -->
 
 Explanation: r = mv/(qB) increases with v, while T = 2πr/v = 2πm/(qB) does not depend on speed.
 
-**A1216.** B. 8.0 × 10⁻²⁶ kg
+**A1221.** B. 8.0 × 10⁻²⁶ kg
 <!-- id: physics-2-3-18 -->
 
 Explanation: m = qBr/v = (1.6 × 10⁻¹⁹ × 0.50 × 0.10)/1.0 × 10⁵ = 8.0 × 10⁻²⁶ kg.
 
-**A1217.** The magnetic force qvB is always perpendicular to the velocity, so it provides the centripetal force: qvB = mv²/r. Rearranging gives r = mv/(qB).
+**A1222.** The magnetic force qvB is always perpendicular to the velocity, so it provides the centripetal force: qvB = mv²/r. Rearranging gives r = mv/(qB).
 <!-- id: physics-2-3-19 -->
 
 Explanation: Must identify the magnetic force as the centripetal force.
 
-**A1218.** B = mv/(qr) = (9.1 × 10⁻³¹ × 4.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.050) ≈ 4.6 × 10⁻⁴ T.
+**A1223.** B = mv/(qr) = (9.1 × 10⁻³¹ × 4.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.050) ≈ 4.6 × 10⁻⁴ T.
 <!-- id: physics-2-3-20 -->
 
 Explanation: Rearrange r = mv/(qB) for B.
 
-**A1219.** The magnetic force is always perpendicular to the particle's velocity, so it has no component along the direction of motion and does no work. With no work done the kinetic energy, and therefore the speed, is constant; only the direction changes.
+**A1224.** The magnetic force is always perpendicular to the particle's velocity, so it has no component along the direction of motion and does no work. With no work done the kinetic energy, and therefore the speed, is constant; only the direction changes.
 <!-- id: physics-2-3-21 -->
 
 Explanation: Key words: perpendicular, no work, kinetic energy constant.
 
-**A1220.** F = nIlB = 20 × 1.5 × 0.050 × 0.30 = 0.45 N.
+**A1225.** F = nIlB = 20 × 1.5 × 0.050 × 0.30 = 0.45 N.
 <!-- id: physics-2-3-22 -->
 
 Explanation: Remember to multiply by the number of turns and convert cm to m.
 
-**A1221.** The brushes make a sliding electrical contact between the external DC supply and the rotating coil. The split-ring commutator reverses the direction of current in the coil every half rotation (when the coil plane is perpendicular to the field), so the forces on each side always produce torque in the same rotational direction and the motor keeps turning.
+**A1226.** The brushes make a sliding electrical contact between the external DC supply and the rotating coil. The split-ring commutator reverses the direction of current in the coil every half rotation (when the coil plane is perpendicular to the field), so the forces on each side always produce torque in the same rotational direction and the motor keeps turning.
 <!-- id: physics-2-3-23 -->
 
 Explanation: Mention reversing current each half turn and torque in a constant direction.
 
-**A1222.** IlB = mg, so I = mg/(lB) = (6.0 × 10⁻³ × 9.8)/(0.20 × 0.50) ≈ 0.59 A.
+**A1227.** IlB = mg, so I = mg/(lB) = (6.0 × 10⁻³ × 9.8)/(0.20 × 0.50) ≈ 0.59 A.
 <!-- id: physics-2-3-24 -->
 
 Explanation: Convert 6.0 g to 6.0 × 10⁻³ kg; the current direction must give an upward force.
 
-**A1223.** South. Using F = qv × B (or the right-hand slap rule) with velocity east and field up, the force on a positive charge points south.
+**A1228.** South. Using F = qv × B (or the right-hand slap rule) with velocity east and field up, the force on a positive charge points south.
 <!-- id: physics-2-3-25 -->
 
 Explanation: For a negative particle the deflection would be north.
 
-**A1224.** 2.3 × 10⁻³ m (2.3 mm)
+**A1229.** 2.3 × 10⁻³ m (2.3 mm)
 <!-- id: physics-2-3-c1 -->
 
 Explanation: qvB = mv²/r, so r = mv/(qB) = 9.11 × 10⁻³¹ × 2.0 × 10⁶ ÷ (1.6 × 10⁻¹⁹ × 5.0 × 10⁻³) ≈ 2.3 × 10⁻³ m.
 
 #### Particle accelerators and the synchrotron
 
-**A1225.** C. Clayton, Victoria
+**A1230.** C. Clayton, Victoria
 <!-- id: physics-2-4-1 -->
 
 Explanation: The Australian Synchrotron is in the Melbourne suburb of Clayton, next to Monash University; Lucas Heights hosts the OPAL research reactor.
 
-**A1226.** D. To change the direction of the electrons so they follow a closed path
+**A1231.** D. To change the direction of the electrons so they follow a closed path
 <!-- id: physics-2-4-2 -->
 
 Explanation: Magnetic forces are perpendicular to velocity, so they steer the beam around the ring without changing its speed.
 
-**A1227.** A. To replace the energy the electrons lose as synchrotron radiation
+**A1232.** A. To replace the energy the electrons lose as synchrotron radiation
 <!-- id: physics-2-4-3 -->
 
 Explanation: RF cavities provide oscillating electric fields that give the electrons back the energy they radiate, keeping their energy constant.
 
-**A1228.** B. electrons are accelerated by changing direction in a magnetic field
+**A1233.** B. electrons are accelerated by changing direction in a magnetic field
 <!-- id: physics-2-4-4 -->
 
 Explanation: Accelerating charges radiate electromagnetic energy; in a bending magnet the electrons are accelerated centripetally and emit intense light tangent to their path.
 
-**A1229.** C. the electric field between the cathode and the anode
+**A1234.** C. the electric field between the cathode and the anode
 <!-- id: physics-2-4-5 -->
 
 Explanation: The potential difference between cathode and anode creates an electric field that does work qV on each electron.
 
-**A1230.** D. 2.4 × 10⁻¹⁵ J
+**A1235.** D. 2.4 × 10⁻¹⁵ J
 <!-- id: physics-2-4-6 -->
 
 Explanation: Eₖ = qV = 1.6 × 10⁻¹⁹ × 1.5 × 10⁴ = 2.4 × 10⁻¹⁵ J (15 keV).
 
-**A1231.** A. The magnetic force is perpendicular to the velocity, so it does no work on the particles.
+**A1236.** A. The magnetic force is perpendicular to the velocity, so it does no work on the particles.
 <!-- id: physics-2-4-7 -->
 
 Explanation: A force perpendicular to motion changes direction only; to change kinetic energy, a force component along the motion is needed.
 
-**A1232.** B. The electric force acts along the field, so it can do work on the particles and increase their kinetic energy.
+**A1237.** B. The electric force acts along the field, so it can do work on the particles and increase their kinetic energy.
 <!-- id: physics-2-4-8 -->
 
 Explanation: A charge in an electric field experiences F = qE in the field direction; aligning the field with the motion transfers energy W = qV.
 
-**A1233.** C. It must increase.
+**A1238.** C. It must increase.
 <!-- id: physics-2-4-9 -->
 
 Explanation: The radius r = mv/(qB) increases with speed, so B must increase in step with the electrons' momentum to keep r constant.
 
-**A1234.** D. To accelerate electrons from the electron gun to very high speed in a straight line using electric fields
+**A1239.** D. To accelerate electrons from the electron gun to very high speed in a straight line using electric fields
 <!-- id: physics-2-4-10 -->
 
 Explanation: The linac uses a series of electric fields to boost electrons to nearly the speed of light before injection into the booster ring.
 
-**A1235.** A. 3.4 cm
+**A1240.** A. 3.4 cm
 <!-- id: physics-2-4-11 -->
 
 Explanation: v = √(2qV/m) ≈ 5.9 × 10⁶ m s⁻¹, then r = mv/(qB) = (9.1 × 10⁻³¹ × 5.9 × 10⁶)/(1.6 × 10⁻¹⁹ × 1.0 × 10⁻³) ≈ 3.4 × 10⁻² m.
 
-**A1236.** B. follow a path of larger radius
+**A1241.** B. follow a path of larger radius
 <!-- id: physics-2-4-12 -->
 
 Explanation: r = mv/(qB), so for equal q, v and B, radius is directly proportional to mass.
 
-**A1237.** C. Determining the structure of proteins using X-ray diffraction
+**A1242.** C. Determining the structure of proteins using X-ray diffraction
 <!-- id: physics-2-4-13 -->
 
 Explanation: The intense, highly collimated X-rays allow detailed diffraction studies of crystals, including proteins used in drug design.
 
-**A1238.** D. doubles
+**A1243.** D. doubles
 <!-- id: physics-2-4-14 -->
 
 Explanation: qV = ½mv², so v ∝ √V; four times the voltage gives √4 = 2 times the speed.
 
-**A1239.** A. 0.72 μs
+**A1244.** A. 0.72 μs
 <!-- id: physics-2-4-15 -->
 
 Explanation: t = distance/speed = 216/3.0 × 10⁸ ≈ 7.2 × 10⁻⁷ s = 0.72 μs.
 
-**A1240.** B. 1.6 × 10⁻¹⁴ J
+**A1245.** B. 1.6 × 10⁻¹⁴ J
 <!-- id: physics-2-4-16 -->
 
 Explanation: W = qV = 2 × 1.6 × 10⁻¹⁹ × 5.0 × 10⁴ = 1.6 × 10⁻¹⁴ J (100 keV). 8.0 × 10⁻¹⁵ J results from using charge e instead of 2e.
 
-**A1241.** C. stays constant
+**A1246.** C. stays constant
 <!-- id: physics-2-4-17 -->
 
 Explanation: The uniform electric field acts only perpendicular to the plates, so there is no force, and no acceleration, parallel to them.
 
-**A1242.** D. clockwise
+**A1247.** D. clockwise
 <!-- id: physics-2-4-18 -->
 
 Explanation: For an electron moving to the right with B into the page, the force qv × B (with negative q) points down the page, towards the centre below it, so the motion is clockwise.
 
-**A1243.** Electron gun: produces electrons by thermionic emission and accelerates them with an electric field. Linac: uses electric fields to accelerate the electrons to near light speed in a straight line. Booster ring: further increases their energy as bending magnets' field increases to keep them on the circular path. Storage ring: bending magnets keep the electrons circulating for hours, producing synchrotron light, while RF cavities replace lost energy. Beamlines: channel the synchrotron light to experimental stations.
+**A1248.** Electron gun: produces electrons by thermionic emission and accelerates them with an electric field. Linac: uses electric fields to accelerate the electrons to near light speed in a straight line. Booster ring: further increases their energy as bending magnets' field increases to keep them on the circular path. Storage ring: bending magnets keep the electrons circulating for hours, producing synchrotron light, while RF cavities replace lost energy. Beamlines: channel the synchrotron light to experimental stations.
 <!-- id: physics-2-4-19 -->
 
 Explanation: One correct role per part.
 
-**A1244.** In the bending magnets the electrons change direction, so they are accelerating; accelerating charges emit electromagnetic radiation. This radiation carries energy away, so RF cavities must keep supplying energy, otherwise the electrons would lose energy and their orbit would not be maintained.
+**A1249.** In the bending magnets the electrons change direction, so they are accelerating; accelerating charges emit electromagnetic radiation. This radiation carries energy away, so RF cavities must keep supplying energy, otherwise the electrons would lose energy and their orbit would not be maintained.
 <!-- id: physics-2-4-20 -->
 
 Explanation: Link acceleration (change in direction) to radiation, and radiation to energy loss.
 
-**A1245.** ½mv² = qV, so v = √(2qV/m) = √(2 × 1.6 × 10⁻¹⁹ × 3.0 × 10³/9.1 × 10⁻³¹) ≈ 3.2 × 10⁷ m s⁻¹.
+**A1250.** ½mv² = qV, so v = √(2qV/m) = √(2 × 1.6 × 10⁻¹⁹ × 3.0 × 10³/9.1 × 10⁻³¹) ≈ 3.2 × 10⁷ m s⁻¹.
 <!-- id: physics-2-4-21 -->
 
 Explanation: Non-relativistic treatment is acceptable at this speed (about 0.1c).
 
-**A1246.** r = mv/(qB) = (9.1 × 10⁻³¹ × 3.2 × 10⁷)/(1.6 × 10⁻¹⁹ × 5.0 × 10⁻³) ≈ 3.6 × 10⁻² m (about 3.6 cm).
+**A1251.** r = mv/(qB) = (9.1 × 10⁻³¹ × 3.2 × 10⁷)/(1.6 × 10⁻¹⁹ × 5.0 × 10⁻³) ≈ 3.6 × 10⁻² m (about 3.6 cm).
 <!-- id: physics-2-4-22 -->
 
 Explanation: Accept 3.6–3.7 cm depending on rounding of v.
 
-**A1247.** r = mv/(qB) with q, v and B equal, so r ∝ m. Ratio = 14/12 ≈ 1.17.
+**A1252.** r = mv/(qB) with q, v and B equal, so r ∝ m. Ratio = 14/12 ≈ 1.17.
 <!-- id: physics-2-4-23 -->
 
 Explanation: The heavier isotope follows the wider arc.
 
-**A1248.** Any gas molecules in the tube would collide with the electrons, scattering them out of the beam and causing them to lose energy. A high vacuum lets the beam travel long distances (for hours in a storage ring) without these collisions.
+**A1253.** Any gas molecules in the tube would collide with the electrons, scattering them out of the beam and causing them to lose energy. A high vacuum lets the beam travel long distances (for hours in a storage ring) without these collisions.
 <!-- id: physics-2-4-24 -->
 
 Explanation: Key idea: collisions with air molecules scatter and slow the beam.
 
-**A1249.** E = V/d = 200/0.040 = 5.0 × 10³ V m⁻¹; F = qE = 8.0 × 10⁻¹⁶ N; a = F/m = 8.0 × 10⁻¹⁶/9.1 × 10⁻³¹ ≈ 8.8 × 10¹⁴ m s⁻², towards the positive plate.
+**A1254.** E = V/d = 200/0.040 = 5.0 × 10³ V m⁻¹; F = qE = 8.0 × 10⁻¹⁶ N; a = F/m = 8.0 × 10⁻¹⁶/9.1 × 10⁻³¹ ≈ 8.8 × 10¹⁴ m s⁻², towards the positive plate.
 <!-- id: physics-2-4-25 -->
 
 Explanation: Show E, then F, then a.
 
-**A1250.** 8.0 × 10⁻¹⁶ J; 4.2 × 10⁷ m/s
+**A1255.** 8.0 × 10⁻¹⁶ J; 4.2 × 10⁷ m/s
 <!-- id: physics-2-4-c1 -->
 
 Explanation: KE = qV = 1.6 × 10⁻¹⁹ × 5000 = 8.0 × 10⁻¹⁶ J. v = √(2KE/m) = √(2 × 8.0 × 10⁻¹⁶ ÷ 9.11 × 10⁻³¹) ≈ 4.2 × 10⁷ m/s (about 0.14c, so the classical result is close enough).
@@ -6657,528 +6682,538 @@ Explanation: KE = qV = 1.6 × 10⁻¹⁹ × 5000 = 8.0 × 10⁻¹⁶ J. v = √(
 
 #### Newton's laws and forces
 
-**A1251.** A. 3000 N
+**A1256.** A. 3000 N
 <!-- id: physics-3-1-1 -->
 
 Explanation: a = Δv/t = 20/8.0 = 2.5 m/s², so F = ma = 1200 × 2.5 = 3000 N.
 
-**A1252.** B. the gravitational force exerted by the book on Earth
+**A1257.** B. the gravitational force exerted by the book on Earth
 <!-- id: physics-3-1-2 -->
 
 Explanation: Weight is Earth pulling the book by gravity, so its third-law partner is the book pulling Earth by gravity. The normal force is a different interaction.
 
-**A1253.** C. 791 N
+**A1258.** C. 791 N
 <!-- id: physics-3-1-3 -->
 
 Explanation: N − mg = ma, so N = m(g + a) = 70 × (9.8 + 1.5) = 791 N.
 
-**A1254.** D. 490 N
+**A1259.** D. 490 N
 <!-- id: physics-3-1-4 -->
 
 Explanation: At constant velocity the acceleration is zero, so N = mg = 50 × 9.8 = 490 N.
 
-**A1255.** A. 4.9 m/s²
+**A1260.** A. 4.9 m/s²
 <!-- id: physics-3-1-5 -->
 
 Explanation: The component of gravity along the slope gives a = g sin θ = 9.8 × sin 30° = 4.9 m/s².
 
-**A1256.** B. 8.0 N
+**A1261.** B. 8.0 N
 <!-- id: physics-3-1-6 -->
 
 Explanation: The system accelerates at 20/5.0 = 4.0 m/s². The only horizontal force on the 2.0 kg block is the contact force, F = 2.0 × 4.0 = 8.0 N.
 
-**A1257.** C. 1.96 m/s²
+**A1262.** C. 1.96 m/s²
 <!-- id: physics-3-1-7 -->
 
 Explanation: The net force is the hanging weight, 0.50 × 9.8 = 4.9 N, acting on the total mass of 2.5 kg: a = 4.9/2.5 = 1.96 m/s².
 
-**A1258.** D. 3.9 N
+**A1263.** D. 3.9 N
 <!-- id: physics-3-1-8 -->
 
 Explanation: The tension is the only horizontal force on the trolley: T = 2.0 × 1.96 ≈ 3.9 N. It is less than the hanging weight (4.9 N) because the hanging mass accelerates downwards.
 
-**A1259.** A. the passenger tends to keep moving at the original velocity while the tram slows down
+**A1264.** A. the passenger tends to keep moving at the original velocity while the tram slows down
 <!-- id: physics-3-1-9 -->
 
 Explanation: By Newton's first law (inertia), the passenger keeps moving forward until a force (e.g. from the seat or a handrail) acts on them to slow them.
 
-**A1260.** B. They are equal in magnitude and opposite in direction
+**A1265.** B. They are equal in magnitude and opposite in direction
 <!-- id: physics-3-1-10 -->
 
 Explanation: These are a Newton's third law pair and are always equal and opposite. The system accelerates because of the forward friction from the road on the ute's drive wheels.
 
-**A1261.** C. 44 N
+**A1266.** C. 44 N
 <!-- id: physics-3-1-11 -->
 
 Explanation: Perpendicular to the slope the forces balance: N = mg cos θ = 5.0 × 9.8 × cos 25° ≈ 44 N.
 
-**A1262.** D. 34 N
+**A1267.** D. 34 N
 <!-- id: physics-3-1-12 -->
 
 Explanation: Constant velocity means zero net force along the slope, so friction = mg sin θ = 98 × sin 20° ≈ 34 N.
 
-**A1263.** A. The air resistance equals the skydiver's weight and the net force is zero
+**A1268.** A. The air resistance equals the skydiver's weight and the net force is zero
 <!-- id: physics-3-1-13 -->
 
 Explanation: At terminal velocity the velocity is constant, so by Newton's first law the forces are balanced: drag equals weight.
 
-**A1264.** B. 78 m
+**A1269.** B. 78 m
 <!-- id: physics-3-1-14 -->
 
 Explanation: a = 6000/1500 = 4.0 m/s². Using v² = u² + 2as: 0 = 625 − 8.0s, so s ≈ 78 m.
 
-**A1265.** C. 3.2 m/s²
+**A1270.** C. 3.2 m/s²
 <!-- id: physics-3-1-15 -->
 
 Explanation: Only the horizontal component causes horizontal acceleration: a = 150 cos 30°/40 = 129.9/40 ≈ 3.2 m/s².
 
-**A1266.** D. 20 000 N
+**A1271.** D. 20 000 N
 <!-- id: physics-3-1-16 -->
 
 Explanation: The coupling behind the first carriage accelerates the last two carriages: T = (2 × 20 000) × 0.50 = 20 000 N.
 
-**A1267.** A. Mass 80 kg, weight 128 N
+**A1272.** A. Mass 80 kg, weight 128 N
 <!-- id: physics-3-1-17 -->
 
 Explanation: Mass is unchanged by location. Weight = mg = 80 × 1.6 = 128 N.
 
-**A1268.** B. moving upwards and slowing down
+**A1273.** B. moving upwards and slowing down
 <!-- id: physics-3-1-18 -->
 
 Explanation: A reading below the true weight means a downward acceleration. Moving up while slowing down is a downward acceleration; the other options involve zero or upward acceleration.
 
-**A1269.** N = mg − T sin 30° = 392 − 75 = 317 N (about 3.2 × 10² N).
+**A1274.** N = mg − T sin 30° = 392 − 75 = 317 N (about 3.2 × 10² N).
 <!-- id: physics-3-1-19 -->
 
 Explanation: The upward component of the tension partly supports the toboggan, so the normal force is less than its weight. Deduct a mark for using 392 N.
 
-**A1270.** The third-law pair forces act on different objects, so they do not cancel. The cart accelerates because the horse's forward pull on it is larger than the friction on the cart. The horse accelerates because the ground's forward friction on its hooves is larger than the cart's backward pull.
+**A1275.** The third-law pair forces act on different objects, so they do not cancel. The cart accelerates because the horse's forward pull on it is larger than the friction on the cart. The horse accelerates because the ground's forward friction on its hooves is larger than the cart's backward pull.
 <!-- id: physics-3-1-20 -->
 
 Explanation: Key point: only forces acting on the same object can be added to find that object's net force.
 
-**A1271.** Slowing while moving down means the acceleration is upwards: N = m(g + a) = 65 × (9.8 + 1.2) = 715 N.
+**A1276.** Slowing while moving down means the acceleration is upwards: N = m(g + a) = 65 × (9.8 + 1.2) = 715 N.
 <!-- id: physics-3-1-21 -->
 
 Explanation: Students often wrongly subtract because the lift is moving down. What matters is the direction of the acceleration, not the direction of motion.
 
-**A1272.** Down-slope weight component = 4.0 × 9.8 × sin 35° ≈ 22.5 N. Net force = 22.5 − 10 = 12.5 N, so a = 12.5/4.0 ≈ 3.1 m/s² down the slope.
+**A1277.** Down-slope weight component = 4.0 × 9.8 × sin 35° ≈ 22.5 N. Net force = 22.5 − 10 = 12.5 N, so a = 12.5/4.0 ≈ 3.1 m/s² down the slope.
 <!-- id: physics-3-1-22 -->
 
 Explanation: Resolve the weight along the slope first, then subtract friction, which opposes the motion.
 
-**A1273.** a = (5.0 − 3.0) × 9.8 / 8.0 = 2.45 m/s². T = 3.0 × (9.8 + 2.45) ≈ 36.8 N.
+**A1278.** a = (5.0 − 3.0) × 9.8 / 8.0 = 2.45 m/s². T = 3.0 × (9.8 + 2.45) ≈ 36.8 N.
 <!-- id: physics-3-1-23 -->
 
 Explanation: Check with the 5.0 kg mass: 5.0 × (9.8 − 2.45) = 36.75 N, which agrees.
 
-**A1274.** The claim is wrong. After release, the only force on the ball is gravity, acting downwards. The ball keeps rising because of its inertia (its initial upward velocity), and the downward net force slows it at 9.8 m/s².
+**A1279.** The claim is wrong. After release, the only force on the ball is gravity, acting downwards. The ball keeps rising because of its inertia (its initial upward velocity), and the downward net force slows it at 9.8 m/s².
 <!-- id: physics-3-1-24 -->
 
 Explanation: This is a common misconception: motion does not need a force in the direction of motion (Newton's first law).
 
-**A1275.** Net force = 1500 − 300 = 1200 N, so a = 1200/500 = 2.4 m/s².
+**A1280.** Net force = 1500 − 300 = 1200 N, so a = 1200/500 = 2.4 m/s².
 <!-- id: physics-3-1-25 -->
 
 Explanation: Apply Newton's second law to the trailer alone, using only the forces acting on it.
 
-**A1276.** C. 8.0 N
+**A1281.** C. 8.0 N
 <!-- id: physics-3-1-c1 -->
 
 Explanation: a = 20 ÷ 5.0 = 4.0 m/s². The front block needs F = 2.0 × 4.0 = 8.0 N.
 
 #### Projectile motion
 
-**A1277.** C. 3.0 m
+**A1282.** C. 3.0 m
 <!-- id: physics-3-2-1 -->
 
 Explanation: The fall time is t = √(2h/g) = √(9.8/9.8) = 1.0 s, so the horizontal distance = 3.0 × 1.0 = 3.0 m.
 
-**A1278.** D. 2.0 s
+**A1283.** D. 2.0 s
 <!-- id: physics-3-2-2 -->
 
 Explanation: The vertical motion starts from rest: t = √(2h/g) = √(40/9.8) ≈ 2.0 s. The horizontal speed does not affect this.
 
-**A1279.** A. its velocity is horizontal and its acceleration is 9.8 m/s² downwards
+**A1284.** A. its velocity is horizontal and its acceleration is 9.8 m/s² downwards
 <!-- id: physics-3-2-3 -->
 
 Explanation: At the top only the vertical velocity is zero; the horizontal component remains. Gravity still acts, so the acceleration is g downwards throughout.
 
-**A1280.** B. 5.1 m
+**A1285.** B. 5.1 m
 <!-- id: physics-3-2-4 -->
 
 Explanation: The vertical component is 20 sin 30° = 10 m/s, so h = u²/(2g) = 100/19.6 ≈ 5.1 m.
 
-**A1281.** C. 2.0 s
+**A1286.** C. 2.0 s
 <!-- id: physics-3-2-5 -->
 
 Explanation: t = 2u sin θ/g = 2 × 10/9.8 ≈ 2.0 s (twice the time taken to reach maximum height).
 
-**A1282.** D. 35 m
+**A1287.** D. 35 m
 <!-- id: physics-3-2-6 -->
 
 Explanation: Range = horizontal speed × time = 20 cos 30° × 2.04 ≈ 17.3 × 2.04 ≈ 35 m.
 
-**A1283.** A. 45°
+**A1288.** A. 45°
 <!-- id: physics-3-2-7 -->
 
 Explanation: Range = v² sin 2θ/g, which is greatest when sin 2θ = 1, i.e. θ = 45°.
 
-**A1284.** B. 25° and 65°
+**A1289.** B. 25° and 65°
 <!-- id: physics-3-2-8 -->
 
 Explanation: Complementary angles (adding to 90°) give the same sin 2θ, and so the same range.
 
-**A1285.** C. It remains constant
+**A1290.** C. It remains constant
 <!-- id: physics-3-2-9 -->
 
 Explanation: No horizontal force acts on the projectile, so by Newton's first law its horizontal velocity is constant.
 
-**A1286.** D. Both land at the same time
+**A1291.** D. Both land at the same time
 <!-- id: physics-3-2-10 -->
 
 Explanation: Both start with zero vertical velocity and have the same vertical acceleration, so their fall times are equal.
 
-**A1287.** A. 1.5 s
+**A1292.** A. 1.5 s
 <!-- id: physics-3-2-11 -->
 
 Explanation: At the top v = 0, so t = u/g = 14.7/9.8 = 1.5 s. (3.0 s is the total time to return to the hand.)
 
-**A1288.** B. 9.9 m/s
+**A1293.** B. 9.9 m/s
 <!-- id: physics-3-2-12 -->
 
 Explanation: The vertical velocity is 9.8 × 0.60 = 5.88 m/s. Speed = √(8.0² + 5.88²) ≈ 9.9 m/s. Velocity components add as vectors, not by simple addition.
 
-**A1289.** C. 1.2 m
+**A1294.** C. 1.2 m
 <!-- id: physics-3-2-13 -->
 
 Explanation: t = 25/50 = 0.50 s, and the drop = ½gt² = 4.9 × 0.25 ≈ 1.2 m.
 
-**A1290.** D. multiplied by 4
+**A1295.** D. multiplied by 4
 <!-- id: physics-3-2-14 -->
 
 Explanation: Range = v² sin 2θ/g, so the range is proportional to v²; doubling v gives four times the range.
 
-**A1291.** A. 7.5 m/s
+**A1296.** A. 7.5 m/s
 <!-- id: physics-3-2-15 -->
 
 Explanation: vx = 15 cos 60° = 7.5 m/s. (13 m/s is the vertical component, 15 sin 60°.)
 
-**A1292.** B. 18 m/s
+**A1297.** B. 18 m/s
 <!-- id: physics-3-2-16 -->
 
 Explanation: After 1.0 s, vy = 20 − 9.8 = 10.2 m/s and vx = 15 m/s, so speed = √(15² + 10.2²) ≈ 18 m/s.
 
-**A1293.** C. a lower maximum height, a shorter range and a steeper descent than ascent
+**A1298.** C. a lower maximum height, a shorter range and a steeper descent than ascent
 <!-- id: physics-3-2-17 -->
 
 Explanation: Drag removes energy and reduces both velocity components. This lowers the peak and shortens the range, and the horizontal speed is lower on the way down, so the descent is steeper.
 
-**A1294.** D. 2.0 m/s
+**A1299.** D. 2.0 m/s
 <!-- id: physics-3-2-18 -->
 
 Explanation: t = √(2 × 1.8/9.8) ≈ 0.606 s, so v = 1.2/0.606 ≈ 2.0 m/s.
 
-**A1295.** Range = v² sin 2θ/g = 900 × sin 80°/9.8 ≈ 90 m. (Equivalently: t = 2 × 19.3/9.8 ≈ 3.94 s, and 23.0 × 3.94 ≈ 90 m.)
+**A1300.** Range = v² sin 2θ/g = 900 × sin 80°/9.8 ≈ 90 m. (Equivalently: t = 2 × 19.3/9.8 ≈ 3.94 s, and 23.0 × 3.94 ≈ 90 m.)
 <!-- id: physics-3-2-19 -->
 
 Explanation: Either the range formula or the component method earns full marks if the working is shown.
 
-**A1296.** uy = 30 sin 40° ≈ 19.3 m/s; h = uy²/(2g) = 19.3²/19.6 ≈ 19 m.
+**A1301.** uy = 30 sin 40° ≈ 19.3 m/s; h = uy²/(2g) = 19.3²/19.6 ≈ 19 m.
 <!-- id: physics-3-2-20 -->
 
 Explanation: Only the vertical component matters for the maximum height.
 
-**A1297.** t = √(2 × 45/9.8) ≈ 3.0 s; horizontal distance = 12 × 3.03 ≈ 36 m.
+**A1302.** t = √(2 × 45/9.8) ≈ 3.0 s; horizontal distance = 12 × 3.03 ≈ 36 m.
 <!-- id: physics-3-2-21 -->
 
 Explanation: The vertical motion (from rest) sets the time; the horizontal motion is at constant velocity.
 
-**A1298.** Ignoring air resistance, the only force is gravity, which acts vertically. So there is no horizontal acceleration (constant horizontal velocity), while the vertical motion has constant acceleration g. Perpendicular vectors do not affect each other, and the two components are linked only by time.
+**A1303.** Ignoring air resistance, the only force is gravity, which acts vertically. So there is no horizontal acceleration (constant horizontal velocity), while the vertical motion has constant acceleration g. Perpendicular vectors do not affect each other, and the two components are linked only by time.
 <!-- id: physics-3-2-22 -->
 
 Explanation: Mention that gravity is vertical and that time is the common variable.
 
-**A1299.** vx = 18 cos 35° ≈ 14.7 m/s, so t = 20/14.7 ≈ 1.36 s. y = (18 sin 35°)(1.36) − 4.9(1.36)² ≈ 14.0 − 9.0 ≈ 5.0 m. Since 5.0 m > 2.4 m, it passes over the crossbar.
+**A1304.** vx = 18 cos 35° ≈ 14.7 m/s, so t = 20/14.7 ≈ 1.36 s. y = (18 sin 35°)(1.36) − 4.9(1.36)² ≈ 14.0 − 9.0 ≈ 5.0 m. Since 5.0 m > 2.4 m, it passes over the crossbar.
 <!-- id: physics-3-2-23 -->
 
 Explanation: Find the time to reach the posts from the horizontal motion first, then substitute it into the vertical equation.
 
-**A1300.** vy² = 2gh = 2 × 9.8 × 45 = 882, so vy ≈ 29.7 m/s. v = √(12² + 882) = √1026 ≈ 32 m/s.
+**A1305.** vy² = 2gh = 2 × 9.8 × 45 = 882, so vy ≈ 29.7 m/s. v = √(12² + 882) = √1026 ≈ 32 m/s.
 <!-- id: physics-3-2-24 -->
 
 Explanation: Conservation of energy gives the same result: v² = u² + 2gh.
 
-**A1301.** t = √(2 × 500/9.8) ≈ 10.1 s, so the horizontal distance = 60 × 10.1 ≈ 606 m (about 610 m). The plane is directly above the package when it lands, because both have the same horizontal velocity.
+**A1306.** t = √(2 × 500/9.8) ≈ 10.1 s, so the horizontal distance = 60 × 10.1 ≈ 606 m (about 610 m). The plane is directly above the package when it lands, because both have the same horizontal velocity.
 <!-- id: physics-3-2-25 -->
 
 Explanation: The package keeps the plane's horizontal velocity, so it stays directly beneath the plane throughout its fall.
 
-**A1302.** 2.0 s; 30 m
+**A1307.** 2.0 s; 30 m
 <!-- id: physics-3-2-c1 -->
 
 Explanation: Vertical: 20 = ½ × 9.8 × t², so t = 2.02 s. Horizontal: x = 15 × 2.02 ≈ 30 m. The horizontal velocity is constant.
 
 #### Circular motion and banked tracks
 
-**A1303.** A. 4500 N
+**A1308.** A. 4500 N
 <!-- id: physics-3-3-1 -->
 
 Explanation: F = mv²/r = 1000 × 15²/50 = 4500 N, supplied by sideways friction on the tyres.
 
-**A1304.** B. towards the centre of the circle
+**A1309.** B. towards the centre of the circle
 <!-- id: physics-3-3-2 -->
 
 Explanation: The velocity's direction changes continually towards the centre, so the acceleration, and therefore the net force, points towards the centre.
 
-**A1305.** C. 10 m/s
+**A1310.** C. 10 m/s
 <!-- id: physics-3-3-3 -->
 
 Explanation: v = 2πrf = 2π × 0.80 × 2.0 ≈ 10 m/s.
 
-**A1306.** D. 27°
+**A1311.** D. 27°
 <!-- id: physics-3-3-4 -->
 
 Explanation: tan θ = v²/(rg) = 400/(80 × 9.8) ≈ 0.510, so θ ≈ 27°.
 
-**A1307.** A. Only gravity and the normal force act, and their resultant is horizontal towards the centre
+**A1312.** A. Only gravity and the normal force act, and their resultant is horizontal towards the centre
 <!-- id: physics-3-3-5 -->
 
 Explanation: Centripetal force is not an extra force; it is the horizontal resultant of the weight and the normal force, which points towards the centre of the circle.
 
-**A1308.** B. is multiplied by 4
+**A1313.** B. is multiplied by 4
 <!-- id: physics-3-3-6 -->
 
 Explanation: F = mv²/r is proportional to v², so doubling v quadruples F.
 
-**A1309.** C. 9.9 m/s
+**A1314.** C. 9.9 m/s
 <!-- id: physics-3-3-7 -->
 
 Explanation: At minimum speed the normal force is zero and gravity alone provides the centripetal force: mg = mv²/r, so v = √(gr) = √98 ≈ 9.9 m/s.
 
-**A1310.** D. 22.9 N
+**A1315.** D. 22.9 N
 <!-- id: physics-3-3-8 -->
 
 Explanation: At the bottom T − mg = mv²/r, so T = 4.9 + 0.50 × 36/1.0 = 4.9 + 18 = 22.9 N.
 
-**A1311.** A. 7440 N
+**A1316.** A. 7440 N
 <!-- id: physics-3-3-9 -->
 
 Explanation: At the top mg − N = mv²/r, so N = 1200 × (9.8 − 144/40) = 1200 × 6.2 = 7440 N.
 
-**A1312.** B. 15.7 m/s
+**A1317.** B. 15.7 m/s
 <!-- id: physics-3-3-10 -->
 
 Explanation: Contact is lost when N = 0, which happens when mg = mv²/r. So v = √(gr) = √245 ≈ 15.7 m/s.
 
-**A1313.** C. down the slope of the bank
+**A1318.** C. down the slope of the bank
 <!-- id: physics-3-3-11 -->
 
 Explanation: Above the design speed more centripetal force is needed, and the car tends to slide up the bank. Friction opposes this by acting down the slope, adding an inward component.
 
-**A1314.** D. Friction between the tyres and the road
+**A1319.** D. Friction between the tyres and the road
 <!-- id: physics-3-3-12 -->
 
 Explanation: On a flat road the normal force and weight are vertical, so only sideways friction can provide the horizontal inward force.
 
-**A1315.** A. Its speed is constant but its velocity is changing
+**A1320.** A. Its speed is constant but its velocity is changing
 <!-- id: physics-3-3-13 -->
 
 Explanation: The magnitude (speed) is constant, but the direction keeps changing, so the velocity changes and there is a centripetal acceleration.
 
-**A1316.** B. 17.8 m/s
+**A1321.** B. 17.8 m/s
 <!-- id: physics-3-3-14 -->
 
 Explanation: v = √(rg tan θ) = √(120 × 9.8 × tan 15°) = √315 ≈ 17.8 m/s.
 
-**A1317.** C. 4.9 m/s²
+**A1322.** C. 4.9 m/s²
 <!-- id: physics-3-3-15 -->
 
 Explanation: v = 2πr/T = π ≈ 3.14 m/s, and a = v²/r = 9.87/2.0 ≈ 4.9 m/s².
 
-**A1318.** D. greater than the weight
+**A1323.** D. greater than the weight
 <!-- id: physics-3-3-16 -->
 
 Explanation: The vertical component N cos θ must balance mg, so N = mg/cos θ, which is greater than mg.
 
-**A1319.** A. along the tangent to the circle at the point of release
+**A1324.** A. along the tangent to the circle at the point of release
 <!-- id: physics-3-3-17 -->
 
 Explanation: Once the inward tension is removed there is no centripetal force, so the hammer continues in the direction of its instantaneous velocity, which is tangential.
 
-**A1320.** B. 15.8 N
+**A1325.** B. 15.8 N
 <!-- id: physics-3-3-18 -->
 
 Explanation: v = 2πr/T ≈ 6.28 m/s, so T = mv²/r = 0.20 × 39.5/0.50 ≈ 15.8 N.
 
-**A1321.** Vertically: N cos θ = mg. Horizontally (towards the centre): N sin θ = mv²/r. Dividing the second equation by the first gives tan θ = v²/(rg).
+**A1326.** Vertically: N cos θ = mg. Horizontally (towards the centre): N sin θ = mv²/r. Dividing the second equation by the first gives tan θ = v²/(rg).
 <!-- id: physics-3-3-19 -->
 
 Explanation: Award marks for resolving N into vertical and horizontal components correctly, then eliminating N.
 
-**A1322.** 108 km/h = 30 m/s. tan θ = 30²/(200 × 9.8) = 900/1960 ≈ 0.459, so θ ≈ 25°.
+**A1327.** 108 km/h = 30 m/s. tan θ = 30²/(200 × 9.8) = 900/1960 ≈ 0.459, so θ ≈ 25°.
 <!-- id: physics-3-3-20 -->
 
 Explanation: A common error is forgetting to convert km/h to m/s (divide by 3.6).
 
-**A1323.** v = √(gr) = √(9.8 × 0.90) ≈ 3.0 m/s. At this speed gravity alone provides exactly the centripetal force needed, so the water needs no push from the bucket base; any slower and gravity would pull it out of the circular path.
+**A1328.** v = √(gr) = √(9.8 × 0.90) ≈ 3.0 m/s. At this speed gravity alone provides exactly the centripetal force needed, so the water needs no push from the bucket base; any slower and gravity would pull it out of the circular path.
 <!-- id: physics-3-3-21 -->
 
 Explanation: The key idea is that the normal force from the bucket becomes zero at the minimum speed.
 
-**A1324.** N − mg = mv²/r, so N = 60 × (9.8 + 400/12) = 60 × 43.1 ≈ 2.6 × 10³ N (about 4.4 times their weight).
+**A1329.** N − mg = mv²/r, so N = 60 × (9.8 + 400/12) = 60 × 43.1 ≈ 2.6 × 10³ N (about 4.4 times their weight).
 <!-- id: physics-3-3-22 -->
 
 Explanation: At the bottom the normal force must both support the weight and provide the centripetal force.
 
-**A1325.** mv²/r = F, so v = √(Fr/m) = √(7000 × 40/1400) = √200 ≈ 14 m/s (about 51 km/h).
+**A1330.** mv²/r = F, so v = √(Fr/m) = √(7000 × 40/1400) = √200 ≈ 14 m/s (about 51 km/h).
 <!-- id: physics-3-3-23 -->
 
 Explanation: Friction is the sole centripetal force on a flat curve.
 
-**A1326.** The passengers' inertia tends to keep them moving in a straight line (Newton's first law). The car turns inwards beneath them until the door or seat pushes them inwards, providing the centripetal force. No outward force acts; the sensation comes from the inward push of the car.
+**A1331.** The passengers' inertia tends to keep them moving in a straight line (Newton's first law). The car turns inwards beneath them until the door or seat pushes them inwards, providing the centripetal force. No outward force acts; the sensation comes from the inward push of the car.
 <!-- id: physics-3-3-24 -->
 
 Explanation: 'Centrifugal force' is not a real force in an inertial frame; credit references to inertia and to an inward net force.
 
-**A1327.** F = mv²/r = 1500 × 625/100 = 9375 N (about 9.4 × 10³ N), directed horizontally towards the centre of the curve.
+**A1332.** F = mv²/r = 1500 × 625/100 = 9375 N (about 9.4 × 10³ N), directed horizontally towards the centre of the curve.
 <!-- id: physics-3-3-25 -->
 
 Explanation: The net force is horizontal, not parallel to the banked surface.
 
-**A1328.** About 39°
+**A1333.** About 39°
 <!-- id: physics-3-3-c1 -->
 
 Explanation: The horizontal component of the normal force provides the centripetal force: tan θ = v²/(rg) = 400 ÷ (50 × 9.8) = 0.816, so θ ≈ 39°.
 
 #### Momentum, impulse, work and energy
 
-**A1329.** C. 11.2 N s
+**A1334.** C. 11.2 N s
 <!-- id: physics-3-4-1 -->
 
 Explanation: Taking the return direction as positive, Δp = 0.16 × (40 − (−30)) = 0.16 × 70 = 11.2 N s. The reversal of direction must be included.
 
-**A1330.** D. 580 N
+**A1335.** D. 580 N
 <!-- id: physics-3-4-2 -->
 
 Explanation: Δp = 0.058 × (30 + 20) = 2.9 N s, so F = Δp/Δt = 2.9/0.0050 = 580 N.
 
-**A1331.** A. 9.0 m/s
+**A1336.** A. 9.0 m/s
 <!-- id: physics-3-4-3 -->
 
 Explanation: Momentum is conserved: 1200 × 15 = 2000v, so v = 18 000/2000 = 9.0 m/s.
 
-**A1332.** B. 54 000 J
+**A1337.** B. 54 000 J
 <!-- id: physics-3-4-4 -->
 
 Explanation: Initial KE = ½ × 1200 × 15² = 135 000 J; final KE = ½ × 2000 × 9.0² = 81 000 J. The loss is 54 000 J, mostly to heat, sound and deformation.
 
-**A1333.** C. Both momentum and total kinetic energy are conserved
+**A1338.** C. Both momentum and total kinetic energy are conserved
 <!-- id: physics-3-4-5 -->
 
 Explanation: Momentum is conserved in all collisions of an isolated system; a collision is elastic only if total kinetic energy is also conserved.
 
-**A1334.** D. increase the time over which the occupant's momentum changes, reducing the average force
+**A1339.** D. increase the time over which the occupant's momentum changes, reducing the average force
 <!-- id: physics-3-4-6 -->
 
 Explanation: The change in momentum is fixed by the crash; spreading it over a longer time gives a smaller average force, since F = Δp/Δt.
 
-**A1335.** A. 1.1 kJ
+**A1340.** A. 1.1 kJ
 <!-- id: physics-3-4-7 -->
 
 Explanation: W = Fs cos θ = 80 × 15 × cos 20° ≈ 1128 J ≈ 1.1 kJ. Only the component of the force in the direction of motion does work.
 
-**A1336.** B. 2.25 J
+**A1341.** B. 2.25 J
 <!-- id: physics-3-4-8 -->
 
 Explanation: Es = ½kx² = 0.5 × 200 × 0.15² = 2.25 J.
 
-**A1337.** C. 9.9 m/s
+**A1342.** C. 9.9 m/s
 <!-- id: physics-3-4-9 -->
 
 Explanation: mgh = ½mv², so v = √(2gh) = √98 ≈ 9.9 m/s.
 
-**A1338.** D. 1.0 m/s
+**A1343.** D. 1.0 m/s
 <!-- id: physics-3-4-10 -->
 
 Explanation: The total momentum is zero before and after: 0.010 × 400 = 4.0 × v, so v = 1.0 m/s.
 
-**A1339.** A. its change in momentum
+**A1344.** A. its change in momentum
 <!-- id: physics-3-4-11 -->
 
 Explanation: Impulse = FΔt = Δp (the impulse-momentum theorem).
 
-**A1340.** B. 9.8 kW
+**A1345.** B. 9.8 kW
 <!-- id: physics-3-4-12 -->
 
 Explanation: Work = mgh = 800 × 9.8 × 20 = 156 800 J, so P = W/t = 156 800/16 = 9800 W = 9.8 kW.
 
-**A1341.** C. 100 N/m
+**A1346.** C. 100 N/m
 <!-- id: physics-3-4-13 -->
 
 Explanation: At equilibrium kx = mg, so k = (0.50 × 9.8)/0.049 = 4.9/0.049 = 100 N/m.
 
-**A1342.** D. 0.46 m
+**A1347.** D. 0.46 m
 <!-- id: physics-3-4-14 -->
 
 Explanation: ½mv² = mgh, so h = v²/(2g) = 9.0/19.6 ≈ 0.46 m. The mass cancels.
 
-**A1343.** A. 2.0 m/s
+**A1348.** A. 2.0 m/s
 <!-- id: physics-3-4-15 -->
 
 Explanation: The total momentum stays zero: 60v = 40 × 3.0, so v = 2.0 m/s in the opposite direction.
 
-**A1344.** B. the net external force on the system is zero
+**A1349.** B. the net external force on the system is zero
 <!-- id: physics-3-4-16 -->
 
 Explanation: Momentum is conserved for any isolated system, whatever the type of collision, provided no net external force acts.
 
-**A1345.** C. is multiplied by 4
+**A1350.** C. is multiplied by 4
 <!-- id: physics-3-4-17 -->
 
 Explanation: Work done by brakes = Fd = ½mv², so d is proportional to v²; doubling v gives four times the distance.
 
-**A1346.** D. 24 J
+**A1351.** D. 24 J
 <!-- id: physics-3-4-18 -->
 
 Explanation: v = 12/3.0 = 4.0 m/s, so KE = ½ × 3.0 × 4.0² = 24 J (equivalently p²/2m = 144/6).
 
-**A1347.** 30 000 = 3000v + 1000 × 12, so v = 6.0 m/s forward. KE before = ½ × 3000 × 10² = 150 000 J; KE after = ½ × 3000 × 6² + ½ × 1000 × 12² = 54 000 + 72 000 = 126 000 J. KE is not conserved, so the collision is inelastic.
+**A1352.** 30 000 = 3000v + 1000 × 12, so v = 6.0 m/s forward. KE before = ½ × 3000 × 10² = 150 000 J; KE after = ½ × 3000 × 6² + ½ × 1000 × 12² = 54 000 + 72 000 = 126 000 J. KE is not conserved, so the collision is inelastic.
 <!-- id: physics-3-4-19 -->
 
 Explanation: Both a momentum calculation and a kinetic energy comparison are needed for full marks.
 
-**A1348.** Crumple zones deform progressively, increasing the time over which the car (and its occupants) come to rest. The change in momentum is the same, so by F = Δp/Δt a longer stopping time means a smaller average force. They also absorb kinetic energy through deformation.
+**A1353.** Crumple zones deform progressively, increasing the time over which the car (and its occupants) come to rest. The change in momentum is the same, so by F = Δp/Δt a longer stopping time means a smaller average force. They also absorb kinetic energy through deformation.
 <!-- id: physics-3-4-20 -->
 
 Explanation: Reference to the same Δp with a longer Δt is essential.
 
-**A1349.** Es = ½ × 400 × 0.10² = 2.0 J. ½ × 0.050 × v² = 2.0, so v = √80 ≈ 8.9 m/s.
+**A1354.** Es = ½ × 400 × 0.10² = 2.0 J. ½ × 0.050 × v² = 2.0, so v = √80 ≈ 8.9 m/s.
 <!-- id: physics-3-4-21 -->
 
 Explanation: Remember to convert grams to kilograms.
 
-**A1350.** KE = ½ × 1500 × 20² = 300 000 J. The work done by the brakes, F × 40, equals this KE, so F = 300 000/40 = 7500 N.
+**A1355.** KE = ½ × 1500 × 20² = 300 000 J. The work done by the brakes, F × 40, equals this KE, so F = 300 000/40 = 7500 N.
 <!-- id: physics-3-4-22 -->
 
 Explanation: The work-energy theorem gives the answer without first finding the acceleration.
 
-**A1351.** Impulse = Δp = 0.45 × 25 = 11.25 ≈ 11 N s. Average force = 11.25/0.010 ≈ 1.1 × 10³ N.
+**A1356.** Impulse = Δp = 0.45 × 25 = 11.25 ≈ 11 N s. Average force = 11.25/0.010 ≈ 1.1 × 10³ N.
 <!-- id: physics-3-4-23 -->
 
 Explanation: Impulse units can be written as N s or kg m/s.
 
-**A1352.** Impact speed = √(2 × 9.8 × 1.25) ≈ 4.95 m/s downwards; rebound speed = √(2 × 9.8 × 0.80) ≈ 3.96 m/s upwards. Impulse = 2.0 × (3.96 + 4.95) ≈ 17.8 N s upwards.
+**A1357.** Impact speed = √(2 × 9.8 × 1.25) ≈ 4.95 m/s downwards; rebound speed = √(2 × 9.8 × 0.80) ≈ 3.96 m/s upwards. Impulse = 2.0 × (3.96 + 4.95) ≈ 17.8 N s upwards.
 <!-- id: physics-3-4-24 -->
 
 Explanation: The velocities are in opposite directions, so their magnitudes add.
 
-**A1353.** Drop in height = 18 m. ½v² = gΔh, so v = √(2 × 9.8 × 18) = √352.8 ≈ 18.8 m/s.
+**A1358.** Drop in height = 18 m. ½v² = gΔh, so v = √(2 × 9.8 × 18) = √352.8 ≈ 18.8 m/s.
 <!-- id: physics-3-4-25 -->
 
 Explanation: The mass cancels; use the change in height, not the final height.
 
-**A1354.** D. 12 J
+**A1359.** D. Inelastic, as 6.0 J of kinetic energy is transformed
+<!-- id: physics-3-4-26 -->
+
+Explanation: Momentum is conserved: 8.0 = 2.0 + 6.0. Kinetic energy falls from 16 J to 1.0 + 9.0 = 10 J, so the collision is inelastic.
+
+**A1360.** Work = area of triangle = ½ × 150 × 0.60 = 45 J; ½mv² = 45; v = √(2 × 45/0.20) = √450 = 21 m/s.
+<!-- id: physics-3-4-27 -->
+
+Explanation: The force isn’t constant, so W = Fs with 150 N would give double the right answer.
+
+**A1361.** D. 12 J
 <!-- id: physics-3-4-c1 -->
 
 Explanation: Momentum: 2.0 × 6.0 = 3.0v, so v = 4.0 m/s. KE before 36 J, after ½ × 3.0 × 4.0² = 24 J; 12 J is lost. Sticking means it is inelastic.
@@ -7187,528 +7222,543 @@ Explanation: Momentum: 2.0 × 6.0 = 3.0v, so v = 4.0 m/s. KE before 36 J, after 
 
 #### Einstein's postulates and frames
 
-**A1355.** A. The laws of physics are the same in all inertial frames of reference.
+**A1362.** A. The laws of physics are the same in all inertial frames of reference.
 <!-- id: physics-4-1-1 -->
 
 Explanation: The first postulate (principle of relativity) says no inertial frame is special: all physical laws take the same form in every one.
 
-**A1356.** B. The speed of light in a vacuum is the same for all observers, regardless of the motion of the source or observer.
+**A1363.** B. The speed of light in a vacuum is the same for all observers, regardless of the motion of the source or observer.
 <!-- id: physics-4-1-2 -->
 
 Explanation: The second postulate states that c is invariant: every inertial observer measures light in a vacuum travelling at 3.0 × 10⁸ m/s.
 
-**A1357.** C. not accelerating, so it is at rest or moving at constant velocity
+**A1364.** C. not accelerating, so it is at rest or moving at constant velocity
 <!-- id: physics-4-1-3 -->
 
 Explanation: Newton's first law holds in an inertial frame, which requires zero acceleration (constant velocity, including at rest).
 
-**A1358.** D. A car travelling around a roundabout at a constant 40 km/h
+**A1365.** D. A car travelling around a roundabout at a constant 40 km/h
 <!-- id: physics-4-1-4 -->
 
 Explanation: Moving in a circle involves centripetal acceleration even at constant speed, so the car's frame is non-inertial.
 
-**A1359.** A. c
+**A1366.** A. c
 <!-- id: physics-4-1-5 -->
 
 Explanation: By the second postulate, all inertial observers measure light in a vacuum at c regardless of the source's motion.
 
-**A1360.** B. c
+**A1367.** B. c
 <!-- id: physics-4-1-6 -->
 
 Explanation: The speed of light is invariant: the astronaut measures c, not c minus the spacecraft's speed.
 
-**A1361.** C. No significant change in the interference pattern was detected, giving no evidence for the aether.
+**A1368.** C. No significant change in the interference pattern was detected, giving no evidence for the aether.
 <!-- id: physics-4-1-7 -->
 
 Explanation: The null result showed no detectable aether wind, consistent with light having the same speed in all directions and frames.
 
-**A1362.** D. The laws of physics are the same in all inertial frames.
+**A1369.** D. The laws of physics are the same in all inertial frames.
 <!-- id: physics-4-1-8 -->
 
 Explanation: Because physical laws are identical in every inertial frame, no experiment done inside the carriage can reveal its uniform motion.
 
-**A1363.** A. for whom the two events occur at the same location
+**A1370.** A. for whom the two events occur at the same location
 <!-- id: physics-4-1-9 -->
 
 Explanation: Proper time Δt₀ is measured in the frame where both events happen at the same place; it is the shortest measured interval.
 
-**A1364.** B. at rest relative to the object
+**A1371.** B. at rest relative to the object
 <!-- id: physics-4-1-10 -->
 
 Explanation: Proper length L₀ is measured in the object's rest frame and is the longest length any observer measures.
 
-**A1365.** C. generally do not occur at the same time
+**A1372.** C. generally do not occur at the same time
 <!-- id: physics-4-1-11 -->
 
 Explanation: Simultaneity is relative: spatially separated events that are simultaneous in one frame are generally not simultaneous in a frame moving relative to it.
 
-**A1366.** D. Maxwell's electromagnetism, which predicts a fixed speed of light, and Galilean (classical) velocity addition
+**A1373.** D. Maxwell's electromagnetism, which predicts a fixed speed of light, and Galilean (classical) velocity addition
 <!-- id: physics-4-1-12 -->
 
 Explanation: Maxwell's equations give c = 1/√(μ₀ε₀) with no reference frame, contradicting the classical idea that the speed of light should change with the observer's motion.
 
-**A1367.** A. The speed of light in a vacuum
+**A1374.** A. The speed of light in a vacuum
 <!-- id: physics-4-1-13 -->
 
 Explanation: Only c is invariant in this list; time intervals, lengths and kinetic energies depend on the observer's frame.
 
-**A1368.** B. c + v
+**A1375.** B. c + v
 <!-- id: physics-4-1-14 -->
 
 Explanation: Galilean addition simply adds velocities, predicting c + v; experiments show the actual measured value is c, as special relativity requires.
 
-**A1369.** C. It applies to observers in inertial (non-accelerating) frames of reference.
+**A1376.** C. It applies to observers in inertial (non-accelerating) frames of reference.
 <!-- id: physics-4-1-15 -->
 
 Explanation: Special relativity deals with inertial frames; accelerated frames and gravity are treated by general relativity.
 
-**A1370.** D. As v approaches c, the Lorentz factor approaches infinity, so infinite energy would be needed.
+**A1377.** D. As v approaches c, the Lorentz factor approaches infinity, so infinite energy would be needed.
 <!-- id: physics-4-1-16 -->
 
 Explanation: Kinetic energy is (γ − 1)mc², and γ → ∞ as v → c, so the energy required becomes unbounded.
 
-**A1371.** A. The strike at the front of the train
+**A1378.** A. The strike at the front of the train
 <!-- id: physics-4-1-17 -->
 
 Explanation: The passenger moves towards the light from the front, so it reaches her first; since light travels at c in her frame from equal distances, she concludes the front strike occurred first.
 
-**A1372.** B. Both are correct, because each is in an inertial frame and the situation is symmetric.
+**A1379.** B. Both are correct, because each is in an inertial frame and the situation is symmetric.
 <!-- id: physics-4-1-18 -->
 
 Explanation: By the first postulate neither inertial frame is preferred, so each observer correctly measures the other's clock as running slow.
 
-**A1373.** 1. The laws of physics are the same in all inertial frames of reference. 2. The speed of light in a vacuum is the same (c) for all observers, regardless of the motion of the source or observer.
+**A1380.** 1. The laws of physics are the same in all inertial frames of reference. 2. The speed of light in a vacuum is the same (c) for all observers, regardless of the motion of the source or observer.
 <!-- id: physics-4-1-19 -->
 
 Explanation: Both postulates need to be stated; the words 'inertial frames' and 'in a vacuum' are key marking points.
 
-**A1374.** The ship moving at constant velocity is an inertial frame. Since the laws of physics are the same in all inertial frames, any experiment below deck gives exactly the same result as on land, so there is no way to detect the ship's uniform motion.
+**A1381.** The ship moving at constant velocity is an inertial frame. Since the laws of physics are the same in all inertial frames, any experiment below deck gives exactly the same result as on land, so there is no way to detect the ship's uniform motion.
 <!-- id: physics-4-1-20 -->
 
 Explanation: Link 'constant velocity' to 'inertial frame' and state that experiments give identical results.
 
-**A1375.** The experiment detected no change in the speed of light with Earth's motion, so there was no evidence for an aether. This supported the idea that light travels at the same speed c in all directions and for all observers, which became Einstein's second postulate.
+**A1382.** The experiment detected no change in the speed of light with Earth's motion, so there was no evidence for an aether. This supported the idea that light travels at the same speed c in all directions and for all observers, which became Einstein's second postulate.
 <!-- id: physics-4-1-21 -->
 
 Explanation: Mention both the absence of an aether and the constancy of the speed of light.
 
-**A1376.** Light from each event travels at c in every frame. An observer moving towards one event meets its light sooner, and because they must also measure both light signals at speed c over equal distances in their own frame, they conclude that the events occurred at different times. So simultaneity depends on the frame.
+**A1383.** Light from each event travels at c in every frame. An observer moving towards one event meets its light sooner, and because they must also measure both light signals at speed c over equal distances in their own frame, they conclude that the events occurred at different times. So simultaneity depends on the frame.
 <!-- id: physics-4-1-22 -->
 
 Explanation: Credit the key idea that c is fixed in every frame, so a moving observer cannot attribute the different arrival times to different light speeds.
 
-**A1377.** An inertial frame is not accelerating (at rest or moving at constant velocity), e.g. a tram travelling at constant speed along a straight track. A non-inertial frame is accelerating, e.g. a car braking or a car turning a corner.
+**A1384.** An inertial frame is not accelerating (at rest or moving at constant velocity), e.g. a tram travelling at constant speed along a straight track. A non-inertial frame is accelerating, e.g. a car braking or a car turning a corner.
 <!-- id: physics-4-1-23 -->
 
 Explanation: Any valid examples are acceptable; turning at constant speed counts as accelerating.
 
-**A1378.** c (3.0 × 10⁸ m/s). By Einstein's second postulate, the speed of light in a vacuum is the same for all observers, regardless of the motion of the source.
+**A1385.** c (3.0 × 10⁸ m/s). By Einstein's second postulate, the speed of light in a vacuum is the same for all observers, regardless of the motion of the source.
 <!-- id: physics-4-1-24 -->
 
 Explanation: A common error is 0.10c (c − 0.90c), which uses classical velocity addition.
 
-**A1379.** Time intervals are not absolute in special relativity; they depend on the observer's frame of reference. Each observer's measurement is correct in their own inertial frame, and no frame is preferred, so both measurements are valid.
+**A1386.** Time intervals are not absolute in special relativity; they depend on the observer's frame of reference. Each observer's measurement is correct in their own inertial frame, and no frame is preferred, so both measurements are valid.
 <!-- id: physics-4-1-25 -->
 
 Explanation: Key point: measurements of time are frame-dependent and both are valid; only c is the same for all.
 
-**A1380.** D. c
+**A1387.** Classical physics predicts that velocities simply add, or that a constant force can accelerate an object past c; experiments show that no object with mass reaches c, as its speed gets closer to c while its energy keeps increasing (or that light has the same speed for all observers).
+<!-- id: physics-4-1-26 -->
+
+Explanation: Classical mechanics is still very accurate at everyday speeds.
+
+**A1388.** D. c
 <!-- id: physics-4-1-c1 -->
 
 Explanation: Einstein's second postulate: the speed of light in a vacuum is the same for all observers in inertial frames.
 
 #### Time dilation and Lorentz factor
 
-**A1381.** A. 1.25
+**A1389.** A. 1.25
 <!-- id: physics-4-2-1 -->
 
 Explanation: γ = 1/√(1 − 0.60²) = 1/√0.64 = 1/0.80 = 1.25.
 
-**A1382.** B. 1.67
+**A1390.** B. 1.67
 <!-- id: physics-4-2-2 -->
 
 Explanation: γ = 1/√(1 − 0.64) = 1/√0.36 = 1/0.60 = 1.67; 2.78 comes from forgetting the square root.
 
-**A1383.** C. 7.09
+**A1391.** C. 7.09
 <!-- id: physics-4-2-3 -->
 
 Explanation: γ = 1/√(1 − 0.9801) = 1/√0.0199 = 1/0.141 = 7.09; 50.3 results from omitting the square root.
 
-**A1384.** D. 0.866c
+**A1392.** D. 0.866c
 <!-- id: physics-4-2-4 -->
 
 Explanation: 1/√(1 − v²/c²) = 2 gives 1 − v²/c² = 0.25, so v/c = √0.75 = 0.866.
 
-**A1385.** A. Δt = γΔt₀
+**A1393.** A. Δt = γΔt₀
 <!-- id: physics-4-2-5 -->
 
 Explanation: The moving clock's proper interval is stretched by γ when measured by an observer in relative motion, so Δt = γΔt₀.
 
-**A1386.** B. 1.25 s
+**A1394.** B. 1.25 s
 <!-- id: physics-4-2-6 -->
 
 Explanation: The astronaut measures proper time, so Δt = γΔt₀ = 1.25 × 1.00 = 1.25 s.
 
-**A1387.** C. 10 years
+**A1395.** C. 10 years
 <!-- id: physics-4-2-7 -->
 
 Explanation: Ship clocks record proper time, so Δt = γΔt₀ = (5/3) × 6.0 = 10 years.
 
-**A1388.** D. 12 years
+**A1396.** D. 12 years
 <!-- id: physics-4-2-8 -->
 
 Explanation: The astronaut's proper time is Δt₀ = Δt/γ = 20/1.67 = 12 years.
 
-**A1389.** A. Very slightly greater than 1, about 1 + 5 × 10⁻¹³
+**A1397.** A. Very slightly greater than 1, about 1 + 5 × 10⁻¹³
 <!-- id: physics-4-2-9 -->
 
 Explanation: v²/c² = (300/3.0 × 10⁸)² = 1 × 10⁻¹², so γ ≈ 1 + ½(v²/c²) = 1 + 5 × 10⁻¹³: always above 1 but negligible at everyday speeds.
 
-**A1390.** B. An astronaut travelling with the clock on the spacecraft
+**A1398.** B. An astronaut travelling with the clock on the spacecraft
 <!-- id: physics-4-2-10 -->
 
 Explanation: Both ticks happen at the same place for the astronaut moving with the clock, so that observer measures proper time.
 
-**A1391.** C. γ ≥ 1
+**A1399.** C. γ ≥ 1
 <!-- id: physics-4-2-11 -->
 
 Explanation: Since 0 ≤ v²/c² < 1, the denominator √(1 − v²/c²) is at most 1, so γ is at least 1 (equal to 1 only at rest).
 
-**A1392.** D. 1.15
+**A1400.** D. 1.15
 <!-- id: physics-4-2-12 -->
 
 Explanation: γ = 1/√(1 − 0.25) = 1/√0.75 = 1/0.866 = 1.15; 1.33 comes from forgetting the square root.
 
-**A1393.** A. 0.980c
+**A1401.** A. 0.980c
 <!-- id: physics-4-2-13 -->
 
 Explanation: 1 − v²/c² = 1/25 = 0.04, so v/c = √0.96 = 0.980; 0.960c forgets to take the square root.
 
-**A1394.** B. 83 ns
+**A1402.** B. 83 ns
 <!-- id: physics-4-2-14 -->
 
 Explanation: γ = 1/√(1 − 0.9025) = 1/√0.0975 = 3.20, so Δt = 3.20 × 26 ns = 83 ns.
 
-**A1395.** C. They run slow, as seen from the ground.
+**A1403.** C. They run slow, as seen from the ground.
 <!-- id: physics-4-2-15 -->
 
 Explanation: Moving clocks are measured to run slow (time dilation); this small effect must be corrected for GPS to stay accurate.
 
-**A1396.** D. It increases from about 1.09 to about 1.67.
+**A1404.** D. It increases from about 1.09 to about 1.67.
 <!-- id: physics-4-2-16 -->
 
 Explanation: γ(0.40c) = 1/√0.84 = 1.09 and γ(0.80c) = 1/√0.36 = 1.67; γ is not proportional to speed.
 
-**A1397.** A. 40 minutes
+**A1405.** A. 40 minutes
 <!-- id: physics-4-2-17 -->
 
 Explanation: The ship clock measures proper time, so Earth observers find Δt₀ = Δt/γ = 50/1.25 = 40 minutes.
 
-**A1398.** B. She changes inertial frames (accelerates) to turn around, so the situation is not symmetric.
+**A1406.** B. She changes inertial frames (accelerates) to turn around, so the situation is not symmetric.
 <!-- id: physics-4-2-18 -->
 
 Explanation: Only the stay-at-home twin remains in a single inertial frame; the travelling twin's turnaround breaks the symmetry, so she ages less.
 
-**A1399.** γ = 1/√(1 − 0.90²) = 1/√0.19 = 1/0.436 = 2.29
+**A1407.** γ = 1/√(1 − 0.90²) = 1/√0.19 = 1/0.436 = 2.29
 <!-- id: physics-4-2-19 -->
 
 Explanation: Common error: 1/0.19 = 5.26 (forgetting the square root).
 
-**A1400.** γ = 1/√(1 − 0.49) = 1/√0.51 = 1.40. Δt₀ = Δt/γ = 20.0/1.40 = 14.3 years.
+**A1408.** γ = 1/√(1 − 0.49) = 1/√0.51 = 1.40. Δt₀ = Δt/γ = 20.0/1.40 = 14.3 years.
 <!-- id: physics-4-2-20 -->
 
 Explanation: The astronaut experiences proper time, which is shorter than the Earth-measured time.
 
-**A1401.** γ = 9.0/1.8 = 5.0. 1 − v²/c² = 1/25 = 0.04, so v = √0.96 c = 0.98c (about 2.94 × 10⁸ m/s).
+**A1409.** γ = 9.0/1.8 = 5.0. 1 − v²/c² = 1/25 = 0.04, so v = √0.96 c = 0.98c (about 2.94 × 10⁸ m/s).
 <!-- id: physics-4-2-21 -->
 
 Explanation: Award marks separately for γ and for the speed; 0.96c is a common error.
 
-**A1402.** To an outside observer the light in the moving clock follows a longer, diagonal path between the mirrors. Because the speed of light is the same (c) for all observers, the longer path takes more time, so each tick of the moving clock takes longer: it runs slow.
+**A1410.** To an outside observer the light in the moving clock follows a longer, diagonal path between the mirrors. Because the speed of light is the same (c) for all observers, the longer path takes more time, so each tick of the moving clock takes longer: it runs slow.
 <!-- id: physics-4-2-22 -->
 
 Explanation: Key points: longer diagonal path, constant c, therefore longer time per tick.
 
-**A1403.** γ = 2, so 1 − v²/c² = 0.25 and v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s.
+**A1411.** γ = 2, so 1 − v²/c² = 0.25 and v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s.
 <!-- id: physics-4-2-23 -->
 
 Explanation: Running at half rate means each tick takes twice as long, so γ = 2.
 
-**A1404.** For v = 30 m/s, v/c = 1 × 10⁻⁷, so v²/c² = 1 × 10⁻¹⁴ and γ ≈ 1 + 5 × 10⁻¹⁵. The difference from 1 is far too small to notice; time dilation only becomes significant at speeds close to c.
+**A1412.** For v = 30 m/s, v/c = 1 × 10⁻⁷, so v²/c² = 1 × 10⁻¹⁴ and γ ≈ 1 + 5 × 10⁻¹⁵. The difference from 1 is far too small to notice; time dilation only becomes significant at speeds close to c.
 <!-- id: physics-4-2-24 -->
 
 Explanation: Students should show that γ is extremely close to 1 at everyday speeds.
 
-**A1405.** γ = 1.67, so Δt = γΔt₀ = 1.67 × 30 = 50 minutes.
+**A1413.** γ = 1.67, so Δt = γΔt₀ = 1.67 × 30 = 50 minutes.
 <!-- id: physics-4-2-25 -->
 
 Explanation: The astronaut's measurement is proper time because the meal takes place at one location in her frame.
 
-**A1406.** B. 10 years
+**A1414.** The satellite moves at high speed relative to the ground, so its clock is observed to run slow (time dilation); position is found from the travel time of radio signals at speed c; error = cΔt = 3.0 × 10⁸ × 7 × 10⁻⁶ = 2.1 × 10³ m, about 2 km.
+<!-- id: physics-4-2-26 -->
+
+Explanation: General relativity has a separate, larger effect in the opposite direction, which isn’t part of this course.
+
+**A1415.** B. 10 years
 <!-- id: physics-4-2-c1 -->
 
 Explanation: γ = 1 ÷ √(1 − 0.64) = 1.67. The ship's clocks measure proper time, so Earth time = 1.67 × 6.0 = 10 years.
 
 #### Length contraction and muon evidence
 
-**A1407.** A. L = L₀/γ
+**A1416.** A. L = L₀/γ
 <!-- id: physics-4-3-1 -->
 
 Explanation: Moving objects are contracted along their direction of motion, so L = L₀/γ is shorter than L₀.
 
-**A1408.** B. only in the direction of motion
+**A1417.** B. only in the direction of motion
 <!-- id: physics-4-3-2 -->
 
 Explanation: Only the dimension parallel to the relative velocity is contracted; perpendicular dimensions are unchanged.
 
-**A1409.** C. 80 m
+**A1418.** C. 80 m
 <!-- id: physics-4-3-3 -->
 
 Explanation: L = L₀/γ = 100/1.25 = 80 m.
 
-**A1410.** D. 1.2 m
+**A1419.** D. 1.2 m
 <!-- id: physics-4-3-4 -->
 
 Explanation: L = L₀/γ = 2.0 × 0.60 = 1.2 m.
 
-**A1411.** A. 10 m
+**A1420.** A. 10 m
 <!-- id: physics-4-3-5 -->
 
 Explanation: The width is perpendicular to the motion, so it is not contracted.
 
-**A1412.** B. 3.2 light-years
+**A1421.** B. 3.2 light-years
 <!-- id: physics-4-3-6 -->
 
 Explanation: In the astronaut's frame the Earth–star distance is moving and contracted: L = 4.0/1.25 = 3.2 light-years.
 
-**A1413.** C. 5.3 years
+**A1422.** C. 5.3 years
 <!-- id: physics-4-3-7 -->
 
 Explanation: In the astronaut's frame the distance is 3.2 ly, so t = 3.2/0.60 = 5.3 years (Earth time is 6.7 years, and 6.7/1.25 = 5.3).
 
-**A1414.** D. An observer at rest relative to the spacecraft
+**A1423.** D. An observer at rest relative to the spacecraft
 <!-- id: physics-4-3-8 -->
 
 Explanation: Proper length is measured in the object's own rest frame.
 
-**A1415.** A. High in the atmosphere, when cosmic rays collide with nuclei of atmospheric gases
+**A1424.** A. High in the atmosphere, when cosmic rays collide with nuclei of atmospheric gases
 <!-- id: physics-4-3-9 -->
 
 Explanation: Cosmic-ray protons strike atmospheric nuclei about 10–15 km up, producing pions that decay into muons.
 
-**A1416.** B. 650 m
+**A1425.** B. 650 m
 <!-- id: physics-4-3-10 -->
 
 Explanation: d = vt = 0.99 × 3.0 × 10⁸ × 2.2 × 10⁻⁶ = 653 m, far less than the height of the atmosphere.
 
-**A1417.** C. 4.6 km
+**A1426.** C. 4.6 km
 <!-- id: physics-4-3-11 -->
 
 Explanation: Dilated lifetime = 7.09 × 2.2 μs = 15.6 μs; d = 2.97 × 10⁸ × 15.6 × 10⁻⁶ ≈ 4.6 km.
 
-**A1418.** D. The atmosphere is moving relative to the muon, so its thickness is length contracted.
+**A1427.** D. The atmosphere is moving relative to the muon, so its thickness is length contracted.
 <!-- id: physics-4-3-12 -->
 
 Explanation: In the muon's frame its lifetime is the proper time; instead the distance to the ground is contracted by γ.
 
-**A1419.** A. 1.0 km
+**A1428.** A. 1.0 km
 <!-- id: physics-4-3-13 -->
 
 Explanation: L = L₀/γ = 10 km/10.0 = 1.0 km.
 
-**A1420.** B. Far more muons reach sea level than classical physics predicts from their short lifetime.
+**A1429.** B. Far more muons reach sea level than classical physics predicts from their short lifetime.
 <!-- id: physics-4-3-14 -->
 
 Explanation: Classically almost all muons should decay within about 650 m; their high detection rate at sea level matches time dilation and length contraction.
 
-**A1421.** C. The speed of the muon relative to Earth
+**A1430.** C. The speed of the muon relative to Earth
 <!-- id: physics-4-3-15 -->
 
 Explanation: Both measure the same relative speed; they disagree on lifetime (time dilation) and atmosphere thickness (length contraction).
 
-**A1422.** D. 0.80c
+**A1431.** D. 0.80c
 <!-- id: physics-4-3-16 -->
 
 Explanation: L/L₀ = 0.60 = 1/γ, so 1 − v²/c² = 0.36 and v/c = √0.64 = 0.80.
 
-**A1423.** A. 160 m, the same as the tunnel's length
+**A1432.** A. 160 m, the same as the tunnel's length
 <!-- id: physics-4-3-17 -->
 
 Explanation: L = 200/1.25 = 160 m, so in the tunnel's frame the train just fits.
 
-**A1424.** B. 128 m
+**A1433.** B. 128 m
 <!-- id: physics-4-3-18 -->
 
 Explanation: In the train's frame the tunnel moves and is contracted: L = 160/1.25 = 128 m, so the train does not fit.
 
-**A1425.** γ = 1/√0.19 = 2.29. L = L₀/γ = 120/2.29 = 52 m.
+**A1434.** γ = 1/√0.19 = 2.29. L = L₀/γ = 120/2.29 = 52 m.
 <!-- id: physics-4-3-19 -->
 
 Explanation: Check that the contracted length is shorter than the proper length.
 
-**A1426.** No. She is at rest relative to her spacecraft, so she measures its proper length. Length contraction is only observed for objects moving relative to the observer.
+**A1435.** No. She is at rest relative to her spacecraft, so she measures its proper length. Length contraction is only observed for objects moving relative to the observer.
 <!-- id: physics-4-3-20 -->
 
 Explanation: Key point: in her own frame the ship is at rest.
 
-**A1427.** γ = 1/√(1 − 0.9604) = 1/√0.0396 = 5.03. Dilated lifetime = 5.03 × 2.2 μs = 11.1 μs. d = 0.98 × 3.0 × 10⁸ × 11.1 × 10⁻⁶ = 3.3 × 10³ m (3.3 km).
+**A1436.** γ = 1/√(1 − 0.9604) = 1/√0.0396 = 5.03. Dilated lifetime = 5.03 × 2.2 μs = 11.1 μs. d = 0.98 × 3.0 × 10⁸ × 11.1 × 10⁻⁶ = 3.3 × 10³ m (3.3 km).
 <!-- id: physics-4-3-21 -->
 
 Explanation: Students must apply time dilation in Earth's frame; without it the distance is only 650 m.
 
-**A1428.** L = L₀/γ = 12/5.03 = 2.4 km.
+**A1437.** L = L₀/γ = 12/5.03 = 2.4 km.
 <!-- id: physics-4-3-22 -->
 
 Explanation: The 12 km is the proper length because it is measured in Earth's frame, where the atmosphere is at rest.
 
-**A1429.** In Earth's frame, the muons' lifetimes are time dilated, so they live long enough to travel through the atmosphere. In the muons' frame, their lifetime is normal but the atmosphere is length contracted, so the distance is short enough to cover. Both frames predict the same observed result: many muons reach the ground.
+**A1438.** In Earth's frame, the muons' lifetimes are time dilated, so they live long enough to travel through the atmosphere. In the muons' frame, their lifetime is normal but the atmosphere is length contracted, so the distance is short enough to cover. Both frames predict the same observed result: many muons reach the ground.
 <!-- id: physics-4-3-23 -->
 
 Explanation: Both frames must be described, and the agreement on the outcome noted.
 
-**A1430.** L/L₀ = 4.8/8.0 = 0.60 = 1/γ, so 1 − v²/c² = 0.36 and v = 0.80c (2.4 × 10⁸ m/s).
+**A1439.** L/L₀ = 4.8/8.0 = 0.60 = 1/γ, so 1 − v²/c² = 0.36 and v = 0.80c (2.4 × 10⁸ m/s).
 <!-- id: physics-4-3-24 -->
 
 Explanation: The Earth-frame distance is the proper length.
 
-**A1431.** The astronaut on the spacecraft measures the spacecraft's proper length, because the spacecraft is at rest in her frame. An observer on Earth measures the proper Earth–Moon distance, because Earth and the Moon are (approximately) at rest in that frame.
+**A1440.** The astronaut on the spacecraft measures the spacecraft's proper length, because the spacecraft is at rest in her frame. An observer on Earth measures the proper Earth–Moon distance, because Earth and the Moon are (approximately) at rest in that frame.
 <!-- id: physics-4-3-25 -->
 
 Explanation: Proper length is always measured in the rest frame of the object or distance.
 
-**A1432.** About 6.6 km
+**A1441.** D. 3.0 m
+<!-- id: physics-4-3-26 -->
+
+Explanation: L = L₀/γ = 3000/1000 = 3.0 m. The proper length is 3.0 km, as the tube is at rest in the laboratory.
+
+**A1442.** About 6.6 km
 <!-- id: physics-4-3-c1 -->
 
 Explanation: γ = 1 ÷ √(1 − 0.995²) ≈ 10.0. Earth-frame time = 10.0 × 2.2 µs = 22 µs. Distance = 0.995 × 3.0 × 10⁸ × 22 × 10⁻⁶ ≈ 6.6 km (without relativity only about 660 m).
 
 #### Mass–energy equivalence
 
-**A1433.** A. a body at rest has energy in proportion to its mass
+**A1443.** A. a body at rest has energy in proportion to its mass
 <!-- id: physics-4-4-1 -->
 
 Explanation: E = mc² gives the rest energy: mass is a form of energy, with c² as the conversion factor.
 
-**A1434.** B. 8.2 × 10⁻¹⁴ J
+**A1444.** B. 8.2 × 10⁻¹⁴ J
 <!-- id: physics-4-4-2 -->
 
 Explanation: E₀ = mc² = 9.1 × 10⁻³¹ × (3.0 × 10⁸)² = 8.19 × 10⁻¹⁴ J.
 
-**A1435.** C. 2.0 × 10⁻¹⁴ J
+**A1445.** C. 2.0 × 10⁻¹⁴ J
 <!-- id: physics-4-4-3 -->
 
 Explanation: Ek = (γ − 1)mc² = 0.25 × 8.19 × 10⁻¹⁴ = 2.0 × 10⁻¹⁴ J; 1.5 × 10⁻¹⁴ J is the classical ½mv² value and 1.0 × 10⁻¹³ J is the total energy.
 
-**A1436.** D. γmc²
+**A1446.** D. γmc²
 <!-- id: physics-4-4-4 -->
 
 Explanation: Total energy is γmc², the sum of rest energy mc² and kinetic energy (γ − 1)mc².
 
-**A1437.** A. (γ − 1)mc²
+**A1447.** A. (γ − 1)mc²
 <!-- id: physics-4-4-5 -->
 
 Explanation: Kinetic energy is total energy minus rest energy: γmc² − mc² = (γ − 1)mc².
 
-**A1438.** B. 4.2 × 10⁹ kg/s
+**A1448.** B. 4.2 × 10⁹ kg/s
 <!-- id: physics-4-4-6 -->
 
 Explanation: Δm/Δt = P/c² = 3.8 × 10²⁶/9.0 × 10¹⁶ = 4.2 × 10⁹ kg each second.
 
-**A1439.** C. smaller, with the mass difference released as energy
+**A1449.** C. smaller, with the mass difference released as energy
 <!-- id: physics-4-4-7 -->
 
 Explanation: The mass defect Δm is released as energy according to E = Δmc².
 
-**A1440.** D. 1.0 × 10⁻¹⁰ J
+**A1450.** D. 1.0 × 10⁻¹⁰ J
 <!-- id: physics-4-4-8 -->
 
 Explanation: mc² = 1.50 × 10⁻¹⁰ J and γ = 5/3, so Ek = (2/3) × 1.50 × 10⁻¹⁰ = 1.0 × 10⁻¹⁰ J; 4.8 × 10⁻¹¹ J is the classical value.
 
-**A1441.** A. It underestimates the energy, because the true energy required approaches infinity as v approaches c.
+**A1451.** A. It underestimates the energy, because the true energy required approaches infinity as v approaches c.
 <!-- id: physics-4-4-9 -->
 
 Explanation: Relativistic Ek = (γ − 1)mc² grows without limit as v → c, whereas ½mv² stays finite, so the classical formula is far too small.
 
-**A1442.** B. 1.17 GeV
+**A1452.** B. 1.17 GeV
 <!-- id: physics-4-4-10 -->
 
 Explanation: E = γmc² = 1.25 × 938 MeV = 1173 MeV ≈ 1.17 GeV; 235 MeV is the kinetic energy only.
 
-**A1443.** C. 1.6 × 10⁻¹³ J
+**A1453.** C. 1.6 × 10⁻¹³ J
 <!-- id: physics-4-4-11 -->
 
 Explanation: Total mass 1.82 × 10⁻³⁰ kg is converted: E = 1.82 × 10⁻³⁰ × 9.0 × 10¹⁶ = 1.6 × 10⁻¹³ J.
 
-**A1444.** D. Its mass decreases very slightly, by an amount too small to measure.
+**A1454.** D. Its mass decreases very slightly, by an amount too small to measure.
 <!-- id: physics-4-4-12 -->
 
 Explanation: Any loss of energy ΔE reduces mass by ΔE/c²; for thermal energy this is around 10⁻¹² kg or less, which is undetectable.
 
-**A1445.** A. 6.3 × 10¹⁴ J
+**A1455.** A. 6.3 × 10¹⁴ J
 <!-- id: physics-4-4-13 -->
 
 Explanation: Δm = 0.007 kg, so E = 0.007 × 9.0 × 10¹⁶ = 6.3 × 10¹⁴ J.
 
-**A1446.** B. 2
+**A1456.** B. 2
 <!-- id: physics-4-4-14 -->
 
 Explanation: Ek = (γ − 1)mc² = mc² gives γ − 1 = 1, so γ = 2.
 
-**A1447.** C. 1.02 MeV
+**A1457.** C. 1.02 MeV
 <!-- id: physics-4-4-15 -->
 
 Explanation: Ek = (γ − 1)mc² = 2.0 × 0.511 = 1.02 MeV; 1.53 MeV is the total energy.
 
-**A1448.** D. 9.0 × 10¹³ J
+**A1458.** D. 9.0 × 10¹³ J
 <!-- id: physics-4-4-16 -->
 
 Explanation: E = mc² = 1.0 × 10⁻³ kg × 9.0 × 10¹⁶ = 9.0 × 10¹³ J; remember to convert grams to kilograms.
 
-**A1449.** A. Their total energy increases greatly while their speed increases only slightly.
+**A1459.** A. Their total energy increases greatly while their speed increases only slightly.
 <!-- id: physics-4-4-17 -->
 
 Explanation: Near c, γ rises steeply with tiny increases in speed, so the added energy appears as large increases in γmc² while v approaches but never reaches c.
 
-**A1450.** B. 3.6 × 10⁻²⁸ kg
+**A1460.** B. 3.6 × 10⁻²⁸ kg
 <!-- id: physics-4-4-18 -->
 
 Explanation: Δm = E/c² = 3.2 × 10⁻¹¹/9.0 × 10¹⁶ = 3.6 × 10⁻²⁸ kg.
 
-**A1451.** E = Pt = 2.2 × 10⁹ × 86 400 = 1.9 × 10¹⁴ J. m = E/c² = 1.9 × 10¹⁴/9.0 × 10¹⁶ = 2.1 × 10⁻³ kg (about 2.1 g).
+**A1461.** E = Pt = 2.2 × 10⁹ × 86 400 = 1.9 × 10¹⁴ J. m = E/c² = 1.9 × 10¹⁴/9.0 × 10¹⁶ = 2.1 × 10⁻³ kg (about 2.1 g).
 <!-- id: physics-4-4-19 -->
 
 Explanation: Check the conversion of one day to 86 400 s.
 
-**A1452.** mc² = 8.19 × 10⁻¹⁴ J and γ = 1.67. Total energy E = γmc² = 1.67 × 8.19 × 10⁻¹⁴ = 1.37 × 10⁻¹³ J. Ek = E − mc² = 5.5 × 10⁻¹⁴ J.
+**A1462.** mc² = 8.19 × 10⁻¹⁴ J and γ = 1.67. Total energy E = γmc² = 1.67 × 8.19 × 10⁻¹⁴ = 1.37 × 10⁻¹³ J. Ek = E − mc² = 5.5 × 10⁻¹⁴ J.
 <!-- id: physics-4-4-20 -->
 
 Explanation: Ek is (γ − 1)mc², not γmc².
 
-**A1453.** Ek = (γ − 1)mc², and γ = 1/√(1 − v²/c²) approaches infinity as v approaches c. So an infinite amount of energy would be needed to reach c, which is impossible.
+**A1463.** Ek = (γ − 1)mc², and γ = 1/√(1 − v²/c²) approaches infinity as v approaches c. So an infinite amount of energy would be needed to reach c, which is impossible.
 <!-- id: physics-4-4-21 -->
 
 Explanation: Key link: γ → ∞ as v → c, so Ek → ∞.
 
-**A1454.** When v is much less than c, γ ≈ 1 + ½v²/c². Then (γ − 1)mc² ≈ ½(v²/c²)mc² = ½mv². So the two formulas agree at low speeds, and differ only near c.
+**A1464.** When v is much less than c, γ ≈ 1 + ½v²/c². Then (γ − 1)mc² ≈ ½(v²/c²)mc² = ½mv². So the two formulas agree at low speeds, and differ only near c.
 <!-- id: physics-4-4-22 -->
 
 Explanation: Full credit for showing γ − 1 ≈ ½v²/c², or for a numerical example showing the two agree.
 
-**A1455.** Ek = (γ − 1)mc² = mc², so γ = 2. 1 − v²/c² = 0.25, so v = √0.75 c = 0.866c (2.6 × 10⁸ m/s).
+**A1465.** Ek = (γ − 1)mc² = mc², so γ = 2. 1 − v²/c² = 0.25, so v = √0.75 c = 0.866c (2.6 × 10⁸ m/s).
 <!-- id: physics-4-4-23 -->
 
 Explanation: Total energy is then 1876 MeV, twice the rest energy.
 
-**A1456.** The total mass of the helium nucleus (and other products) is less than the total mass of the hydrogen nuclei that fused. This mass difference Δm is converted into energy according to E = Δmc², released mainly as kinetic energy of particles and as radiation.
+**A1466.** The total mass of the helium nucleus (and other products) is less than the total mass of the hydrogen nuclei that fused. This mass difference Δm is converted into energy according to E = Δmc², released mainly as kinetic energy of particles and as radiation.
 <!-- id: physics-4-4-24 -->
 
 Explanation: Key point: the products have less mass than the reactants.
 
-**A1457.** γ = 3, so 1 − v²/c² = 1/9 and v = √(8/9) c = 0.943c = 2.83 × 10⁸ m/s.
+**A1467.** γ = 3, so 1 − v²/c² = 1/9 and v = √(8/9) c = 0.943c = 2.83 × 10⁸ m/s.
 <!-- id: physics-4-4-25 -->
 
 Explanation: Note that it is the total energy, γmc², that equals 3mc².
 
-**A1458.** A. About 4.2 × 10⁹ kg
+**A1468.** A. About 4.2 × 10⁹ kg
 <!-- id: physics-4-4-c1 -->
 
 Explanation: Δm = E/c² = 3.8 × 10²⁶ ÷ (3.0 × 10⁸)² ≈ 4.2 × 10⁹ kg. Dividing by c instead of c² gives the 10¹⁸ answer.
@@ -7717,1588 +7767,1747 @@ Explanation: Δm = E/c² = 3.8 × 10²⁶ ÷ (3.0 × 10⁸)² ≈ 4.2 × 10⁹ k
 
 #### Magnetic flux and Faraday's law
 
-**A1459.** A. weber (Wb)
+**A1469.** A. weber (Wb)
 <!-- id: physics-5-1-1 -->
 
 Explanation: Magnetic flux Φ = B⊥A has units T m², which is defined as the weber.
 
-**A1460.** C. 0.010 Wb
+**A1470.** C. 0.010 Wb
 <!-- id: physics-5-1-2 -->
 
 Explanation: Φ = BA = 0.50 × 0.020 = 0.010 Wb.
 
-**A1461.** C. zero
+**A1471.** C. zero
 <!-- id: physics-5-1-3 -->
 
 Explanation: With the plane parallel to the field, no field lines pass through the loop, so the perpendicular component of B through the area is zero.
 
-**A1462.** Magnetic flux is a measure of the total magnetic field passing through an area. Φ = B⊥A, where B⊥ is the component of the magnetic field perpendicular to the area A; it is measured in webers (Wb).
+**A1472.** Magnetic flux is a measure of the total magnetic field passing through an area. Φ = B⊥A, where B⊥ is the component of the magnetic field perpendicular to the area A; it is measured in webers (Wb).
 <!-- id: physics-5-1-4 -->
 
 Explanation: Award marks for the idea of field 'through' an area and for using only the perpendicular component.
 
-**A1463.** B. 4.0 × 10⁻³ Wb
+**A1473.** B. 4.0 × 10⁻³ Wb
 <!-- id: physics-5-1-5 -->
 
 Explanation: A = (0.10 m)² = 0.010 m², so Φ = 0.40 × 0.010 = 4.0 × 10⁻³ Wb.
 
-**A1464.** A. 12 V
+**A1474.** A. 12 V
 <!-- id: physics-5-1-6 -->
 
 Explanation: ε = NΔΦ/Δt = 200 × 3.0 × 10⁻³ / 0.050 = 12 V.
 
-**A1465.** B. 2.0 V
+**A1475.** B. 2.0 V
 <!-- id: physics-5-1-7 -->
 
 Explanation: ΔΦ = 0.80 × 0.010 = 8.0 × 10⁻³ Wb per turn, so ε = 50 × 8.0 × 10⁻³ / 0.20 = 2.0 V.
 
-**A1466.** A = π(0.050)² = 7.85 × 10⁻³ m², so Φ = 0.60 × 7.85 × 10⁻³ ≈ 4.7 × 10⁻³ Wb.
+**A1476.** A = π(0.050)² = 7.85 × 10⁻³ m², so Φ = 0.60 × 7.85 × 10⁻³ ≈ 4.7 × 10⁻³ Wb.
 <!-- id: physics-5-1-8 -->
 
 Explanation: Common error: using the radius in cm or using the diameter instead of the radius.
 
-**A1467.** B. Moving the coil at constant velocity entirely within a region of uniform, constant magnetic field
+**A1477.** B. Moving the coil at constant velocity entirely within a region of uniform, constant magnetic field
 <!-- id: physics-5-1-9 -->
 
 Explanation: An emf requires a change in flux; translating the coil within a uniform field leaves the flux through it unchanged.
 
-**A1468.** A. the rate of change of magnetic flux through the coil
+**A1478.** A. the rate of change of magnetic flux through the coil
 <!-- id: physics-5-1-10 -->
 
 Explanation: ε = −NΔΦ/Δt, so it depends on how quickly the flux changes, not on the flux itself.
 
-**A1469.** A. four times as large
+**A1479.** A. four times as large
 <!-- id: physics-5-1-11 -->
 
 Explanation: ε = NΔΦ/Δt; doubling N doubles ε and halving Δt doubles it again, giving a factor of 4.
 
-**A1470.** ΔΦ = 0.50 × 4.0 × 10⁻³ = 2.0 × 10⁻³ Wb per turn; ε = NΔΦ/Δt = 150 × 2.0 × 10⁻³ / 0.080 ≈ 3.8 V (3.75 V).
+**A1480.** ΔΦ = 0.50 × 4.0 × 10⁻³ = 2.0 × 10⁻³ Wb per turn; ε = NΔΦ/Δt = 150 × 2.0 × 10⁻³ / 0.080 ≈ 3.8 V (3.75 V).
 <!-- id: physics-5-1-12 -->
 
 Explanation: Check that the number of turns is included and that the final flux is zero.
 
-**A1471.** A. 10 V
+**A1481.** A. 10 V
 <!-- id: physics-5-1-13 -->
 
 Explanation: ΔΦ = BA − 0 = 0.20 × 0.050 = 0.010 Wb per turn, so ε = 100 × 0.010 / 0.10 = 10 V.
 
-**A1472.** A. 1.0 V
+**A1482.** A. 1.0 V
 <!-- id: physics-5-1-14 -->
 
 Explanation: The flux reverses from +BA to −BA, so ΔΦ = 2BA = 2 × 0.25 × 0.040 = 0.020 Wb and ε = 0.020 / 0.020 = 1.0 V.
 
-**A1473.** B. 0.030 Wb
+**A1483.** B. 0.030 Wb
 <!-- id: physics-5-1-15 -->
 
 Explanation: Only the component of B along the normal counts: Φ = BA cos 60° = 0.20 × 0.30 × 0.5 = 0.030 Wb.
 
-**A1474.** The flux through the loop is BA and both B and A stay constant while the loop is fully inside the field, so the flux does not change. With ΔΦ/Δt = 0, Faraday's law gives zero emf and therefore no current.
+**A1484.** The flux through the loop is BA and both B and A stay constant while the loop is fully inside the field, so the flux does not change. With ΔΦ/Δt = 0, Faraday's law gives zero emf and therefore no current.
 <!-- id: physics-5-1-16 -->
 
 Explanation: The key idea is that emf depends on a change in flux, not on motion itself.
 
-**A1475.** D. a larger emf, but the same total change in flux
+**A1485.** D. a larger emf, but the same total change in flux
 <!-- id: physics-5-1-17 -->
 
 Explanation: The flux change depends only on start and end positions, but the emf depends on the rate of change, which is greater for the quick push.
 
-**A1476.** D. 2.5 V
+**A1486.** D. 2.5 V
 <!-- id: physics-5-1-18 -->
 
 Explanation: ΔΦ = 4.0 mWb, so ε = 25 × 4.0 × 10⁻³ / 0.040 = 2.5 V.
 
-**A1477.** D. zero
+**A1487.** D. zero
 <!-- id: physics-5-1-19 -->
 
 Explanation: An emf is only induced when the flux changes; constant flux means ΔΦ/Δt = 0.
 
-**A1478.** Any three of: move the magnet faster (increase the rate of change of flux); use a stronger magnet; increase the number of turns on the coil; increase the cross-sectional area of the coil (or use an iron core to increase the flux).
+**A1488.** Any three of: move the magnet faster (increase the rate of change of flux); use a stronger magnet; increase the number of turns on the coil; increase the cross-sectional area of the coil (or use an iron core to increase the flux).
 <!-- id: physics-5-1-20 -->
 
 Explanation: Each method must link to increasing N or the rate of change of flux.
 
-**A1479.** B. Wb s⁻¹
+**A1489.** B. Wb s⁻¹
 <!-- id: physics-5-1-21 -->
 
 Explanation: From ε = NΔΦ/Δt, an emf has units of webers per second.
 
-**A1480.** D. 4.5 × 10⁻³ Wb
+**A1490.** D. 4.5 × 10⁻³ Wb
 <!-- id: physics-5-1-22 -->
 
 Explanation: ΔΦ = εΔt/N = 6.0 × 0.30 / 400 = 4.5 × 10⁻³ Wb.
 
-**A1481.** A. Doubling the field strength while rotating the coil from 60° to 0° between its normal and the field
+**A1491.** A. Doubling the field strength while rotating the coil from 60° to 0° between its normal and the field
 <!-- id: physics-5-1-23 -->
 
 Explanation: Φ = BA cos θ; doubling B and increasing cos θ from 0.5 to 1 multiplies the flux by 4, more than any other option.
 
-**A1482.** ΔΦ = (0.50 − 0.10) × 0.025 = 0.010 Wb per turn; ε = 80 × 0.010 / 0.20 = 4.0 V; I = ε/R = 4.0 / 4.0 = 1.0 A.
+**A1492.** ΔΦ = (0.50 − 0.10) × 0.025 = 0.010 Wb per turn; ε = 80 × 0.010 / 0.20 = 4.0 V; I = ε/R = 4.0 / 4.0 = 1.0 A.
 <!-- id: physics-5-1-24 -->
 
 Explanation: Use the change in field (0.40 T), not the final field.
 
-**A1483.** Magnetic flux density B is the strength of the magnetic field at a point, measured in tesla. Magnetic flux Φ is the amount of field passing through a given area, Φ = B⊥A, measured in webers.
+**A1493.** Magnetic flux density B is the strength of the magnetic field at a point, measured in tesla. Magnetic flux Φ is the amount of field passing through a given area, Φ = B⊥A, measured in webers.
 <!-- id: physics-5-1-25 -->
 
 Explanation: Students should give both the meaning and the units of each quantity.
 
-**A1484.** 5.0 V
+**A1494.** 5.0 V
 <!-- id: physics-5-1-c1 -->
 
 Explanation: ΔΦ = BA = 0.50 × 0.010 = 5.0 × 10⁻³ Wb. emf = NΔΦ/Δt = 200 × 5.0 × 10⁻³ ÷ 0.20 = 5.0 V.
 
 #### Lenz's law and induced currents
 
-**A1485.** C. energy
+**A1495.** C. energy
 <!-- id: physics-5-2-1 -->
 
 Explanation: If the induced current aided the change, energy would be created from nothing; opposing the change means work must be done to produce electrical energy.
 
-**A1486.** A. a north pole, repelling the magnet
+**A1496.** A. a north pole, repelling the magnet
 <!-- id: physics-5-2-2 -->
 
 Explanation: The induced current opposes the approach of the magnet, so the near end becomes a north pole that repels the incoming north pole.
 
-**A1487.** C. a south pole, attracting the magnet
+**A1497.** C. a south pole, attracting the magnet
 <!-- id: physics-5-2-3 -->
 
 Explanation: The induced current opposes the magnet moving away, so the near end becomes a south pole which attracts the retreating north pole.
 
-**A1488.** The direction of an induced current (or emf) is such that the magnetic field it produces opposes the change in magnetic flux that caused it.
+**A1498.** The direction of an induced current (or emf) is such that the magnetic field it produces opposes the change in magnetic flux that caused it.
 <!-- id: physics-5-2-4 -->
 
 Explanation: The word 'change' is essential: the induced field opposes the change in flux, not the field itself.
 
-**A1489.** D. eddy currents induced in the pipe produce magnetic fields that oppose the magnet's motion
+**A1499.** D. eddy currents induced in the pipe produce magnetic fields that oppose the magnet's motion
 <!-- id: physics-5-2-5 -->
 
 Explanation: The moving magnet changes the flux through rings of the pipe, inducing currents whose fields oppose the relative motion (Lenz's law). Copper is not ferromagnetic.
 
-**A1490.** D. anticlockwise
+**A1500.** D. anticlockwise
 <!-- id: physics-5-2-6 -->
 
 Explanation: The induced current must produce a field out of the page to oppose the increasing inward flux, which requires an anticlockwise current.
 
-**A1491.** D. clockwise
+**A1501.** D. clockwise
 <!-- id: physics-5-2-7 -->
 
 Explanation: The induced current tries to maintain the inward flux, so it produces a field into the page, which requires a clockwise current.
 
-**A1492.** If the induced current attracted the magnet, the magnet would speed up and more current would be produced with no work input, creating energy from nothing. Because the induced current opposes the motion, work must be done to push the magnet in, and this work is converted into electrical energy.
+**A1502.** If the induced current attracted the magnet, the magnet would speed up and more current would be produced with no work input, creating energy from nothing. Because the induced current opposes the motion, work must be done to push the magnet in, and this work is converted into electrical energy.
 <!-- id: physics-5-2-8 -->
 
 Explanation: Look for the link between opposing force, work done and electrical energy produced.
 
-**A1493.** B. clockwise
+**A1503.** B. clockwise
 <!-- id: physics-5-2-9 -->
 
 Explanation: To oppose increasing outward flux the induced field must point into the page, which a clockwise current produces.
 
-**A1494.** B. clockwise
+**A1504.** B. clockwise
 <!-- id: physics-5-2-10 -->
 
 Explanation: The inward flux through the loop is decreasing, so the induced current produces an inward field to oppose the decrease, which is clockwise.
 
-**A1495.** B. greater, because the induced current produces a field that opposes the magnet's motion
+**A1505.** B. greater, because the induced current produces a field that opposes the magnet's motion
 <!-- id: physics-5-2-11 -->
 
 Explanation: A current flows only in the closed circuit, and its field opposes the motion, so extra work must be done, which becomes electrical energy.
 
-**A1496.** As the magnet falls, the changing flux induces eddy currents in the pipe whose fields oppose its motion (Lenz's law), producing an upward force. This force increases with speed, so the magnet speeds up until the upward magnetic force equals its weight; the net force is then zero and it falls at constant (terminal) velocity.
+**A1506.** As the magnet falls, the changing flux induces eddy currents in the pipe whose fields oppose its motion (Lenz's law), producing an upward force. This force increases with speed, so the magnet speeds up until the upward magnetic force equals its weight; the net force is then zero and it falls at constant (terminal) velocity.
 <!-- id: physics-5-2-12 -->
 
 Explanation: Must mention the force growing with speed until it balances the weight.
 
-**A1497.** B. the increasing flux induces a current in the ring whose field repels the solenoid's field
+**A1507.** B. the increasing flux induces a current in the ring whose field repels the solenoid's field
 <!-- id: physics-5-2-13 -->
 
 Explanation: The sudden rise in flux induces a current in the ring that opposes the increase, making the ring and solenoid repel.
 
-**A1498.** D. has an emf induced but no current, so it does not jump
+**A1508.** D. has an emf induced but no current, so it does not jump
 <!-- id: physics-5-2-14 -->
 
 Explanation: The changing flux still induces an emf, but without a complete circuit no current flows, so there is no opposing magnetic force.
 
-**A1499.** D. kinetic energy to thermal energy in the rails
+**A1509.** D. kinetic energy to thermal energy in the rails
 <!-- id: physics-5-2-15 -->
 
 Explanation: The eddy currents dissipate energy as heat in the rail's resistance, and that energy comes from the train's kinetic energy.
 
-**A1500.** Anticlockwise viewed from above. The upward flux decreases, so the induced current produces an upward field inside the loop to oppose the decrease; by the right-hand grip rule this needs an anticlockwise current viewed from above.
+**A1510.** Anticlockwise viewed from above. The upward flux decreases, so the induced current produces an upward field inside the loop to oppose the decrease; by the right-hand grip rule this needs an anticlockwise current viewed from above.
 <!-- id: physics-5-2-16 -->
 
 Explanation: Students should state the direction of the induced field before deducing the current direction.
 
-**A1501.** C. the induced emf opposes the change in flux that produces it
+**A1511.** C. the induced emf opposes the change in flux that produces it
 <!-- id: physics-5-2-17 -->
 
 Explanation: The negative sign represents Lenz's law: the direction of the induced emf is such that it opposes the change in flux.
 
-**A1502.** B. Pulling the south pole of the magnet out of the same end of the coil
+**A1512.** B. Pulling the south pole of the magnet out of the same end of the coil
 <!-- id: physics-5-2-18 -->
 
 Explanation: Removing a south pole reduces flux pointing towards the magnet, which is the same change in flux as adding flux pointing away from the magnet, as happens when a north pole is inserted.
 
-**A1503.** B. accelerates at g, because no current flows to produce an opposing force
+**A1513.** B. accelerates at g, because no current flows to produce an opposing force
 <!-- id: physics-5-2-19 -->
 
 Explanation: An emf is induced, but with an open circuit there is no current, so there is no magnetic force opposing the fall.
 
-**A1504.** When the switch is closed the current, and therefore the flux through the ring, increases rapidly, inducing a current in the ring whose field opposes the solenoid's field, so the ring is repelled. Once the current is steady the flux is constant, so no emf or current is induced and there is no repulsion.
+**A1514.** When the switch is closed the current, and therefore the flux through the ring, increases rapidly, inducing a current in the ring whose field opposes the solenoid's field, so the ring is repelled. Once the current is steady the flux is constant, so no emf or current is induced and there is no repulsion.
 <!-- id: physics-5-2-20 -->
 
 Explanation: Key idea: only a changing flux induces a current.
 
-**A1505.** B. clockwise
+**A1515.** B. clockwise
 <!-- id: physics-5-2-21 -->
 
 Explanation: To the right of the wire the field points into the page and gets weaker with distance, so the inward flux decreases; the induced current produces an inward field, which is clockwise.
 
-**A1506.** B. the slots reduce the size of eddy currents, so there is less magnetic braking
+**A1516.** B. the slots reduce the size of eddy currents, so there is less magnetic braking
 <!-- id: physics-5-2-22 -->
 
 Explanation: Slots break up the closed current paths, reducing the eddy currents and therefore the opposing magnetic force.
 
-**A1507.** C. No current is induced because the flux through the loop is not changing
+**A1517.** C. No current is induced because the flux through the loop is not changing
 <!-- id: physics-5-2-23 -->
 
 Explanation: Induction requires a changing flux; a constant flux through a stationary loop produces no emf.
 
-**A1508.** When braking, the wheels turn the motor's coil in its magnetic field, inducing a current that charges the battery. By Lenz's law, the induced current produces a force (torque) that opposes the rotation, slowing the car while converting kinetic energy into electrical energy.
+**A1518.** When braking, the wheels turn the motor's coil in its magnetic field, inducing a current that charges the battery. By Lenz's law, the induced current produces a force (torque) that opposes the rotation, slowing the car while converting kinetic energy into electrical energy.
 <!-- id: physics-5-2-24 -->
 
 Explanation: Award marks for identifying the opposing torque and the energy transformation.
 
-**A1509.** Anticlockwise as viewed from the magnet. The near end of the coil must become a north pole to oppose the approaching north pole, and a current that appears anticlockwise when viewed from an end makes that end a north pole.
+**A1519.** Anticlockwise as viewed from the magnet. The near end of the coil must become a north pole to oppose the approaching north pole, and a current that appears anticlockwise when viewed from an end makes that end a north pole.
 <!-- id: physics-5-2-25 -->
 
 Explanation: Use the right-hand grip rule: fingers curl with the current, thumb points to the north pole.
 
-**A1510.** B. A north pole, so it repels the approaching magnet
+**A1520.** B. A north pole, so it repels the approaching magnet
 <!-- id: physics-5-2-c1 -->
 
 Explanation: Lenz's law: the induced current opposes the change in flux. If it attracted the magnet, energy would be created from nothing.
 
 #### Generators, alternators and AC/RMS
 
-**A1511.** D. slip rings
+**A1521.** D. slip rings
 <!-- id: physics-5-3-1 -->
 
 Explanation: Slip rings keep each end of the coil connected to the same external terminal, so the output alternates.
 
-**A1512.** C. reverse the coil's connection to the external circuit every half turn, so the output has one polarity
+**A1522.** C. reverse the coil's connection to the external circuit every half turn, so the output has one polarity
 <!-- id: physics-5-3-2 -->
 
 Explanation: By swapping the connections each half rotation, the commutator ensures the current in the external circuit always flows in the same direction.
 
-**A1513.** B. the plane of the coil is parallel to the field
+**A1523.** B. the plane of the coil is parallel to the field
 <!-- id: physics-5-3-3 -->
 
 Explanation: When the plane is parallel to the field the flux is zero but changing most rapidly, giving maximum emf.
 
-**A1514.** The emf depends on the rate of change of flux, not the flux itself. When the plane is parallel to the field, the flux is passing through zero and changing at its fastest rate (the steepest part of the flux–time graph), so the emf is maximum.
+**A1524.** The emf depends on the rate of change of flux, not the flux itself. When the plane is parallel to the field, the flux is passing through zero and changing at its fastest rate (the steepest part of the flux–time graph), so the emf is maximum.
 <!-- id: physics-5-3-4 -->
 
 Explanation: Common error: thinking maximum flux gives maximum emf.
 
-**A1515.** A. zero
+**A1525.** A. zero
 <!-- id: physics-5-3-5 -->
 
 Explanation: At maximum flux the flux is momentarily not changing (the turning point of the flux–time graph), so the emf is zero.
 
-**A1516.** A. Both double
+**A1526.** A. Both double
 <!-- id: physics-5-3-6 -->
 
 Explanation: Rotating faster halves the time for each flux change, doubling the emf, and also doubles the number of cycles per second.
 
-**A1517.** B. 325 V
+**A1527.** B. 325 V
 <!-- id: physics-5-3-7 -->
 
 Explanation: V_{peak} = √2 × V_{RMS} = 1.414 × 230 ≈ 325 V.
 
-**A1518.** V_{peak} = √2 × 230 ≈ 325 V. Period T = 1/f = 1/50 = 0.020 s (20 ms).
+**A1528.** V_{peak} = √2 × 230 ≈ 325 V. Period T = 1/f = 1/50 = 0.020 s (20 ms).
 <!-- id: physics-5-3-8 -->
 
 Explanation: Both values are needed for full marks.
 
-**A1519.** C. 20 ms
+**A1529.** C. 20 ms
 <!-- id: physics-5-3-9 -->
 
 Explanation: T = 1/f = 1/50 = 0.020 s = 20 ms.
 
-**A1520.** C. 650 V
+**A1530.** C. 650 V
 <!-- id: physics-5-3-10 -->
 
 Explanation: V_{peak} = 230√2 ≈ 325 V, and peak-to-peak is twice the peak, about 650 V.
 
-**A1521.** A. 6.1 A
+**A1531.** A. 6.1 A
 <!-- id: physics-5-3-11 -->
 
 Explanation: I_{RMS} = P/V_{RMS} = 1000/230 = 4.35 A, so I_{peak} = √2 × 4.35 ≈ 6.1 A.
 
-**A1522.** Both are halved. The flux changes half as quickly, so the peak emf halves, and the coil completes half as many rotations per second, so the frequency halves.
+**A1532.** Both are halved. The flux changes half as quickly, so the peak emf halves, and the coil completes half as many rotations per second, so the frequency halves.
 <!-- id: physics-5-3-12 -->
 
 Explanation: Students often forget that the peak emf, not just the frequency, changes.
 
-**A1523.** D. the steady DC voltage that would deliver the same average power to a resistor
+**A1533.** D. the steady DC voltage that would deliver the same average power to a resistor
 <!-- id: physics-5-3-13 -->
 
 Explanation: RMS is defined by equivalent heating effect: it gives the same average power in a resistor as a DC voltage of that value.
 
-**A1524.** C. 20 W
+**A1534.** C. 20 W
 <!-- id: physics-5-3-14 -->
 
 Explanation: V_{RMS} = 20/√2 = 14.1 V, so P = V_{RMS}²/R = 200/10 = 20 W. Using the peak voltage gives the wrong answer of 40 W.
 
-**A1525.** A. 100 V
+**A1535.** A. 100 V
 <!-- id: physics-5-3-15 -->
 
 Explanation: ΔΦ = BA = 0.010 Wb per turn and a quarter turn takes 1/(4 × 25) = 0.010 s, so ε = 100 × 0.010 / 0.010 = 100 V.
 
-**A1526.** I_{RMS} = P/V_{RMS} = 2400/230 ≈ 10.4 A. R = V_{RMS}²/P = 230²/2400 ≈ 22.0 Ω.
+**A1536.** I_{RMS} = P/V_{RMS} = 2400/230 ≈ 10.4 A. R = V_{RMS}²/P = 230²/2400 ≈ 22.0 Ω.
 <!-- id: physics-5-3-16 -->
 
 Explanation: Use RMS values for power calculations with AC.
 
-**A1527.** A. zero
+**A1537.** A. zero
 <!-- id: physics-5-3-17 -->
 
 Explanation: After a full revolution the flux returns to its starting value, so ΔΦ = 0 and the average emf over the revolution is zero.
 
-**A1528.** D. provide a sliding electrical contact between the rotating coil and the external circuit
+**A1538.** D. provide a sliding electrical contact between the rotating coil and the external circuit
 <!-- id: physics-5-3-18 -->
 
 Explanation: Brushes (usually carbon) press against the slip rings or commutator to connect the rotating coil to the stationary circuit.
 
-**A1529.** B. a series of half-sine pulses, all of the same polarity
+**A1539.** B. a series of half-sine pulses, all of the same polarity
 <!-- id: physics-5-3-19 -->
 
 Explanation: The commutator flips the negative half-cycles, so the output varies in size but never changes polarity.
 
-**A1530.** Slip rings keep each end of the coil connected to the same external terminal, so the output current reverses every half turn (AC). A split-ring commutator swaps the connections every half turn, so the output always has the same polarity (varying DC).
+**A1540.** Slip rings keep each end of the coil connected to the same external terminal, so the output current reverses every half turn (AC). A split-ring commutator swaps the connections every half turn, so the output always has the same polarity (varying DC).
 <!-- id: physics-5-3-20 -->
 
 Explanation: Award marks for linking each device to its output type.
 
-**A1531.** A. the current in the coil experiences a magnetic force that opposes its rotation
+**A1541.** A. the current in the coil experiences a magnetic force that opposes its rotation
 <!-- id: physics-5-3-21 -->
 
 Explanation: With a closed circuit, current flows in the coil and, by Lenz's law, the resulting force opposes the motion, so more mechanical work is needed.
 
-**A1532.** C. the large output current does not need to pass through sliding contacts
+**A1542.** C. the large output current does not need to pass through sliding contacts
 <!-- id: physics-5-3-22 -->
 
 Explanation: With stationary output coils, the high output current is taken directly from fixed terminals; only the small field current passes through slip rings.
 
-**A1533.** A. 240 V
+**A1543.** A. 240 V
 <!-- id: physics-5-3-23 -->
 
 Explanation: V_{RMS} = V_{peak}/√2 = 340/1.414 ≈ 240 V.
 
-**A1534.** After half a turn the flux reverses, so ΔΦ = 2BA = 2 × 0.20 × 0.030 = 0.012 Wb per turn. ε = NΔΦ/Δt = 50 × 0.012 / 0.010 = 60 V.
+**A1544.** After half a turn the flux reverses, so ΔΦ = 2BA = 2 × 0.20 × 0.030 = 0.012 Wb per turn. ε = NΔΦ/Δt = 50 × 0.012 / 0.010 = 60 V.
 <!-- id: physics-5-3-24 -->
 
 Explanation: Common error: using ΔΦ = BA and getting 30 V.
 
-**A1535.** The RMS value gives the equivalent DC value that delivers the same average power to a resistor, so power can be calculated directly with P = V_{RMS} I_{RMS}. Peak values would overstate the average power, since the voltage is only at its peak for an instant.
+**A1545.** The RMS value gives the equivalent DC value that delivers the same average power to a resistor, so power can be calculated directly with P = V_{RMS} I_{RMS}. Peak values would overstate the average power, since the voltage is only at its peak for an instant.
 <!-- id: physics-5-3-25 -->
 
 Explanation: Key idea: RMS links AC to the same heating effect as DC.
 
-**A1536.** C. The peak voltage becomes 680 V and the frequency doubles
+**A1546.** C. The peak voltage becomes 680 V and the frequency doubles
 <!-- id: physics-5-3-c1 -->
 
 Explanation: Faster rotation changes the flux faster, doubling the emf (RMS goes from 240 V to 480 V), and doubles the number of cycles per second.
 
 #### Transformers and transmission losses
 
-**A1537.** A. 12 V
+**A1547.** A. 12 V
 <!-- id: physics-5-4-1 -->
 
 Explanation: V_{s} = V_{p} × N_{s}/N_{p} = 230 × 60/1150 = 12 V.
 
-**A1538.** A. a steady current produces a constant flux, so no emf is induced in the secondary
+**A1548.** A. a steady current produces a constant flux, so no emf is induced in the secondary
 <!-- id: physics-5-4-2 -->
 
 Explanation: Transformers rely on a changing flux in the core; once a DC current is steady, the flux is constant and no emf is induced.
 
-**A1539.** C. 2.5 A
+**A1549.** C. 2.5 A
 <!-- id: physics-5-4-3 -->
 
 Explanation: For an ideal transformer, I_{s} = I_{p} × N_{p}/N_{s} = 50 × 1/20 = 2.5 A, so power in equals power out.
 
-**A1540.** An alternating current in the primary coil produces a changing magnetic flux in the iron core. The core carries this changing flux through the secondary coil, and by Faraday's law the changing flux induces an alternating emf in the secondary.
+**A1550.** An alternating current in the primary coil produces a changing magnetic flux in the iron core. The core carries this changing flux through the secondary coil, and by Faraday's law the changing flux induces an alternating emf in the secondary.
 <!-- id: physics-5-4-4 -->
 
 Explanation: Must include changing flux and Faraday's law.
 
-**A1541.** C. reduce energy losses due to eddy currents
+**A1551.** C. reduce energy losses due to eddy currents
 <!-- id: physics-5-4-5 -->
 
 Explanation: Insulated laminations break up current paths in the core, reducing eddy currents and the heat they produce.
 
-**A1542.** C. I²R
+**A1552.** C. I²R
 <!-- id: physics-5-4-6 -->
 
 Explanation: The heat loss in the line depends on the current through it and its resistance, P_{loss} = I²R.
 
-**A1543.** D. reduced to 1/100 of its original value
+**A1553.** D. reduced to 1/100 of its original value
 <!-- id: physics-5-4-7 -->
 
 Explanation: I = P/V falls by a factor of 10, and P_{loss} = I²R falls by a factor of 10² = 100.
 
-**A1544.** N_{s} = N_{p} × V_{s}/V_{p} = 1800 × 11/66 = 300 turns.
+**A1554.** N_{s} = N_{p} × V_{s}/V_{p} = 1800 × 11/66 = 300 turns.
 <!-- id: physics-5-4-8 -->
 
 Explanation: Check that the ratio is inverted correctly for a step-down transformer.
 
-**A1545.** D. 10 kW
+**A1555.** D. 10 kW
 <!-- id: physics-5-4-9 -->
 
 Explanation: I = P/V = 500 000/10 000 = 50 A, so P_{loss} = I²R = 50² × 4.0 = 10 000 W = 10 kW.
 
-**A1546.** C. 9.8 kV
+**A1556.** C. 9.8 kV
 <!-- id: physics-5-4-10 -->
 
 Explanation: I = 50 A, so the voltage drop is IR = 50 × 4.0 = 200 V, leaving 10 000 − 200 = 9800 V at the load.
 
-**A1547.** C. the 10 kV is not the voltage across the line resistance; only the much smaller voltage drop across the lines should be used
+**A1557.** C. the 10 kV is not the voltage across the line resistance; only the much smaller voltage drop across the lines should be used
 <!-- id: physics-5-4-11 -->
 
 Explanation: P = V²/R requires the voltage across the resistance itself, which is the voltage drop along the lines, not the supply voltage.
 
-**A1548.** For a given power, P = VI, so a higher voltage means a smaller current. The power lost as heat in the lines is P_{loss} = I²R, so reducing the current greatly reduces losses (halving the current reduces losses by a factor of 4).
+**A1558.** For a given power, P = VI, so a higher voltage means a smaller current. The power lost as heat in the lines is P_{loss} = I²R, so reducing the current greatly reduces losses (halving the current reduces losses by a factor of 4).
 <!-- id: physics-5-4-12 -->
 
 Explanation: Must link high voltage to low current and to I²R.
 
-**A1549.** B. 240
+**A1559.** B. 240
 <!-- id: physics-5-4-13 -->
 
 Explanation: N_{s} = N_{p} × V_{s}/V_{p} = 4800 × 12/240 = 240 turns.
 
-**A1550.** D. 0.25 A
+**A1560.** D. 0.25 A
 <!-- id: physics-5-4-14 -->
 
 Explanation: Power in equals power out, so I_{p} = P/V_{p} = 60/240 = 0.25 A.
 
-**A1551.** A. is easily magnetised and concentrates the changing flux so it links both coils
+**A1561.** A. is easily magnetised and concentrates the changing flux so it links both coils
 <!-- id: physics-5-4-15 -->
 
 Explanation: The core channels the changing flux produced by the primary through the secondary, improving flux linkage.
 
-**A1552.** (a) I = 100 000/415 ≈ 241 A, P_{loss} = 241² × 0.50 ≈ 2.9 × 10⁴ W (29 kW). (b) I = 100 000/11 000 ≈ 9.09 A, P_{loss} = 9.09² × 0.50 ≈ 41 W.
+**A1562.** (a) I = 100 000/415 ≈ 241 A, P_{loss} = 241² × 0.50 ≈ 2.9 × 10⁴ W (29 kW). (b) I = 100 000/11 000 ≈ 9.09 A, P_{loss} = 9.09² × 0.50 ≈ 41 W.
 <!-- id: physics-5-4-16 -->
 
 Explanation: The comparison shows how much higher voltage reduces losses.
 
-**A1553.** D. The secondary has fewer turns and carries a larger current than the primary
+**A1563.** D. The secondary has fewer turns and carries a larger current than the primary
 <!-- id: physics-5-4-17 -->
 
 Explanation: Fewer secondary turns lowers voltage; since power is conserved, the secondary current must be larger.
 
-**A1554.** C. 50 Hz
+**A1564.** C. 50 Hz
 <!-- id: physics-5-4-18 -->
 
 Explanation: The secondary emf is induced by the same changing flux, so it has the same frequency as the primary.
 
-**A1555.** C. one quarter of its original value
+**A1565.** C. one quarter of its original value
 <!-- id: physics-5-4-19 -->
 
 Explanation: Doubling V halves I, and P_{loss} = I²R becomes (1/2)² = 1/4 of the original.
 
-**A1556.** The changing flux induces eddy currents in the iron core, which waste energy as heat. Laminations (thin sheets insulated from each other) break up the paths for these currents, reducing eddy currents and so reducing energy loss.
+**A1566.** The changing flux induces eddy currents in the iron core, which waste energy as heat. Laminations (thin sheets insulated from each other) break up the paths for these currents, reducing eddy currents and so reducing energy loss.
 <!-- id: physics-5-4-20 -->
 
 Explanation: Key idea: insulation between layers increases the resistance of eddy current paths.
 
-**A1557.** D. 0.63%
+**A1567.** D. 0.63%
 <!-- id: physics-5-4-21 -->
 
 Explanation: I = 2.0 × 10⁶/40 000 = 50 A, P_{loss} = 50² × 5.0 = 12.5 kW, which is 12.5/2000 × 100 ≈ 0.63%.
 
-**A1558.** B. AC voltages can be easily stepped up and down using transformers
+**A1568.** B. AC voltages can be easily stepped up and down using transformers
 <!-- id: physics-5-4-22 -->
 
 Explanation: Transformers require a changing current, so AC allows efficient high-voltage transmission and safe low-voltage use.
 
-**A1559.** D. 53 : 1
+**A1569.** D. 53 : 1
 <!-- id: physics-5-4-23 -->
 
 Explanation: N_{p}/N_{s} = V_{p}/V_{s} = 22 000/415 ≈ 53, so the ratio is about 53 : 1.
 
-**A1560.** Power = 24 × 4.0 = 96 W, so I_{p} = 96/240 = 0.40 A. The turns ratio N_{p} : N_{s} = 240 : 24 = 10 : 1.
+**A1570.** Power = 24 × 4.0 = 96 W, so I_{p} = 96/240 = 0.40 A. The turns ratio N_{p} : N_{s} = 240 : 24 = 10 : 1.
 <!-- id: physics-5-4-24 -->
 
 Explanation: Power in equals power out for an ideal transformer.
 
-**A1561.** I = 20 000/240 ≈ 83.3 A. Voltage drop = IR = 83.3 × 0.20 ≈ 16.7 V. Power loss = I²R = 83.3² × 0.20 ≈ 1.4 × 10³ W (1.4 kW).
+**A1571.** I = 20 000/240 ≈ 83.3 A. Voltage drop = IR = 83.3 × 0.20 ≈ 16.7 V. Power loss = I²R = 83.3² × 0.20 ≈ 1.4 × 10³ W (1.4 kW).
 <!-- id: physics-5-4-25 -->
 
 Explanation: Students should see that low-voltage supply over a line causes significant loss.
 
-**A1562.** About 1.0 MW at 22 kV and 10 kW at 220 kV: 100 times less
+**A1572.** About 1.0 MW at 22 kV and 10 kW at 220 kV: 100 times less
 <!-- id: physics-5-4-c1 -->
 
 Explanation: I = P/V: 455 A or 45.5 A. P(loss) = I²R: 1.03 × 10⁶ W or 1.03 × 10⁴ W. Ten times the voltage gives one-tenth the current and one-hundredth the loss.
+
+#### Solar electricity and inverters
+
+**A1573.** D. Light energy to electrical energy
+<!-- id: physics-5-5-1 -->
+
+Explanation: Photovoltaic cells convert light directly into electricity. No heating, steam or turbine is involved.
+
+**A1574.** B. The panels produce DC, but household appliances and the grid use AC
+<!-- id: physics-5-5-2 -->
+
+Explanation: An inverter converts DC to AC, matching the 50 Hz, 230 V RMS supply.
+
+**A1575.** D. It needs no moving parts or changing magnetic flux to produce a voltage
+<!-- id: physics-5-5-3 -->
+
+Explanation: A generator relies on electromagnetic induction. A photovoltaic cell produces its voltage directly from light.
+
+**A1576.** D. 22%
+<!-- id: physics-5-5-4 -->
+
+Explanation: Power in = 1000 × 1.7 = 1700 W. Efficiency = 374 ÷ 1700 × 100 = 22%.
+
+**A1577.** A. 16.0 A
+<!-- id: physics-5-5-5 -->
+
+Explanation: I_{RMS} = P/V_{RMS} = 3680/230 = 16.0 A. The peak current would be √2 × 16.0 = 22.6 A.
+
+**A1578.** P_{AC} = 0.960 × 4.00 = 3.84 kW; E = Pt = 3.84 × 5.0; E = 19.2 kWh.
+<!-- id: physics-5-5-6 -->
+
+Explanation: The missing 0.16 kW is transformed into heat in the inverter.
+
+**A1579.** The panel’s output is a horizontal line, as it is a constant DC voltage of one polarity; the inverter’s output is a sine wave that is alternately positive and negative (with a frequency of 50 Hz for use in Australia).
+<!-- id: physics-5-5-7 -->
+
+Explanation: Mention both shape and direction.
+
+**A1580.** The panels produce DC, and a transformer works only with a changing magnetic flux, so the DC must first be converted to AC by an inverter; the step-up transformer then raises the voltage; for the same power, a higher voltage means a smaller current in the lines (I = P/V); so the power loss, I²R, is much smaller.
+<!-- id: physics-5-5-8 -->
+
+Explanation: The order matters. A transformer connected to steady DC would have no output.
+
+**A1581.** A. 0 V
+<!-- id: physics-5-5-c1 -->
+
+Explanation: A steady current gives a constant flux, so no emf is induced in the secondary coil. An inverter is needed before the transformer.
 
 ### Light as a wave
 
 #### Wave properties and electromagnetic waves
 
-**A1563.** A. 5.0 × 10^14 Hz
+**A1582.** A. 5.0 × 10^14 Hz
 <!-- id: physics-6-1-1 -->
 
 Explanation: f = c/λ = (3.0 × 10^8)/(600 × 10^-9) = 5.0 × 10^14 Hz.
 
-**A1564.** B. Frequency
+**A1583.** B. Frequency
 <!-- id: physics-6-1-2 -->
 
 Explanation: Frequency is set by the source and does not change at a boundary; speed and wavelength both decrease in glass.
 
-**A1565.** C. accelerating (e.g. oscillating) electric charges
+**A1584.** C. accelerating (e.g. oscillating) electric charges
 <!-- id: physics-6-1-3 -->
 
 Explanation: Only accelerating charges produce changing electric and magnetic fields that propagate as an electromagnetic wave.
 
-**A1566.** D. perpendicular to each other and to the direction of travel
+**A1585.** D. perpendicular to each other and to the direction of travel
 <!-- id: physics-6-1-4 -->
 
 Explanation: EM waves are transverse: E and B oscillate at right angles to each other and to the propagation direction.
 
-**A1567.** A. 3.0 m
+**A1586.** A. 3.0 m
 <!-- id: physics-6-1-5 -->
 
 Explanation: λ = c/f = (3.0 × 10^8)/(1.0 × 10^8) = 3.0 m.
 
-**A1568.** B. James Clerk Maxwell
+**A1587.** B. James Clerk Maxwell
 <!-- id: physics-6-1-6 -->
 
 Explanation: Maxwell's equations predict a wave speed of 1/√(μ₀ε₀) ≈ 3.0 × 10^8 m s⁻¹, matching the measured speed of light.
 
-**A1569.** C. Violet
+**A1588.** C. Violet
 <!-- id: physics-6-1-7 -->
 
 Explanation: Violet has the shortest visible wavelength, so by f = c/λ it has the highest frequency.
 
-**A1570.** D. 2.0 × 10^-15 s
+**A1589.** D. 2.0 × 10^-15 s
 <!-- id: physics-6-1-8 -->
 
 Explanation: T = 1/f = 1/(5.0 × 10^14) = 2.0 × 10^-15 s.
 
-**A1571.** A. 5.64 × 10^14 Hz
+**A1590.** A. 5.64 × 10^14 Hz
 <!-- id: physics-6-1-9 -->
 
 Explanation: f = c/λ = (3.0 × 10^8)/(532 × 10^-9) ≈ 5.64 × 10^14 Hz; 1.77 × 10^-15 is the period, not the frequency.
 
-**A1572.** B. 400 nm
+**A1591.** B. 400 nm
 <!-- id: physics-6-1-10 -->
 
 Explanation: λ = v/f = (2.0 × 10^8)/(5.0 × 10^14) = 4.0 × 10^-7 m = 400 nm; 600 nm is the vacuum wavelength.
 
-**A1573.** C. Light can travel through a vacuum, but sound requires a medium.
+**A1592.** C. Light can travel through a vacuum, but sound requires a medium.
 <!-- id: physics-6-1-11 -->
 
 Explanation: Light is a self-propagating electromagnetic wave needing no medium; sound is a mechanical longitudinal wave.
 
-**A1574.** D. intensity (brightness)
+**A1593.** D. intensity (brightness)
 <!-- id: physics-6-1-12 -->
 
 Explanation: Wave intensity is proportional to the square of amplitude; frequency, speed and wavelength are unaffected.
 
-**A1575.** A. Huygens' wave model of light
+**A1594.** A. Huygens' wave model of light
 <!-- id: physics-6-1-13 -->
 
 Explanation: The wave model predicts light slows in a denser medium when refracting towards the normal, whereas Newton's model predicted it speeds up.
 
-**A1576.** B. The photoelectric effect
+**A1595.** B. The photoelectric effect
 <!-- id: physics-6-1-14 -->
 
 Explanation: The photoelectric effect requires light to be treated as photons; the other three are explained well by waves.
 
-**A1577.** C. X-rays
+**A1596.** C. X-rays
 <!-- id: physics-6-1-15 -->
 
 Explanation: Wavelengths around 10^-10 m (0.1 nm) lie in the X-ray region; UV is roughly 10–400 nm.
 
-**A1578.** D. exactly out of phase (half a cycle apart)
+**A1597.** D. exactly out of phase (half a cycle apart)
 <!-- id: physics-6-1-16 -->
 
 Explanation: 900 nm = 1.5λ, so the points are separated by one and a half wavelengths, which is half a cycle out of phase.
 
-**A1579.** A. a surface joining points of the wave that are in the same phase
+**A1598.** A. a surface joining points of the wave that are in the same phase
 <!-- id: physics-6-1-17 -->
 
 Explanation: Wavefronts join points in phase; rays are drawn perpendicular to them to show the direction of travel.
 
-**A1580.** B. They all travel at the same speed but have different frequencies.
+**A1599.** B. They all travel at the same speed but have different frequencies.
 <!-- id: physics-6-1-18 -->
 
 Explanation: All EM waves travel at c in a vacuum; they differ in frequency and wavelength.
 
-**A1581.** An EM wave consists of oscillating electric and magnetic fields. A changing electric field produces a changing magnetic field, and a changing magnetic field produces a changing electric field, so the wave regenerates itself and propagates through empty space without any particles needing to vibrate.
+**A1600.** An EM wave consists of oscillating electric and magnetic fields. A changing electric field produces a changing magnetic field, and a changing magnetic field produces a changing electric field, so the wave regenerates itself and propagates through empty space without any particles needing to vibrate.
 <!-- id: physics-6-1-19 -->
 
 Explanation: Award marks for: oscillating E and B fields; each change induces the other (Maxwell/Faraday); no material medium required.
 
-**A1582.** λ = v/f = (2.25 × 10^8)/(4.6 × 10^14) ≈ 4.9 × 10^-7 m (about 490 nm).
+**A1601.** λ = v/f = (2.25 × 10^8)/(4.6 × 10^14) ≈ 4.9 × 10^-7 m (about 490 nm).
 <!-- id: physics-6-1-20 -->
 
 Explanation: Use the speed in the medium, not c. The frequency is unchanged, so the wavelength in water is shorter than in air.
 
-**A1583.** λ = c/f = (3.0 × 10^8)/(2.6 × 10^9) ≈ 0.12 m (11.5 cm).
+**A1602.** λ = c/f = (3.0 × 10^8)/(2.6 × 10^9) ≈ 0.12 m (11.5 cm).
 <!-- id: physics-6-1-21 -->
 
 Explanation: Remember 1 GHz = 10^9 Hz.
 
-**A1584.** In a transverse wave the oscillation is perpendicular to the direction of energy transfer (e.g. light or any EM wave, waves on a string). In a longitudinal wave the oscillation is parallel to the direction of energy transfer (e.g. sound in air).
+**A1603.** In a transverse wave the oscillation is perpendicular to the direction of energy transfer (e.g. light or any EM wave, waves on a string). In a longitudinal wave the oscillation is parallel to the direction of energy transfer (e.g. sound in air).
 <!-- id: physics-6-1-22 -->
 
 Explanation: Both the definition and a correct example are needed for each type.
 
-**A1585.** Maxwell unified electricity and magnetism in a set of equations that predicted self-sustaining electromagnetic waves. The predicted speed, 1/√(μ₀ε₀) ≈ 3.0 × 10^8 m s⁻¹, matched the measured speed of light, so he concluded that light is an electromagnetic wave.
+**A1604.** Maxwell unified electricity and magnetism in a set of equations that predicted self-sustaining electromagnetic waves. The predicted speed, 1/√(μ₀ε₀) ≈ 3.0 × 10^8 m s⁻¹, matched the measured speed of light, so he concluded that light is an electromagnetic wave.
 <!-- id: physics-6-1-23 -->
 
 Explanation: Key points: unification of E and M, prediction of EM waves, calculated speed equals c.
 
-**A1586.** The speed decreases, the frequency stays the same, and the wavelength decreases (since λ = v/f).
+**A1605.** The speed decreases, the frequency stays the same, and the wavelength decreases (since λ = v/f).
 <!-- id: physics-6-1-24 -->
 
 Explanation: Common error: saying frequency changes. Frequency is fixed by the source.
 
-**A1587.** Number = (1.0 × 10^-3)/(500 × 10^-9) = 2.0 × 10^3, i.e. 2000 wavelengths.
+**A1606.** Number = (1.0 × 10^-3)/(500 × 10^-9) = 2.0 × 10^3, i.e. 2000 wavelengths.
 <!-- id: physics-6-1-25 -->
 
 Explanation: Convert both quantities to metres before dividing.
 
-**A1588.** C. 5.0 × 10¹⁴ Hz; the frequency is unchanged
+**A1607.** C. 5.0 × 10¹⁴ Hz; the frequency is unchanged
 <!-- id: physics-6-1-c1 -->
 
 Explanation: f = c/λ = 3.0 × 10⁸ ÷ 600 × 10⁻⁹ = 5.0 × 10¹⁴ Hz. Frequency is set by the source; the wavelength shortens instead.
 
 #### Interference and Young's double slit
 
-**A1589.** C. a whole number of wavelengths, nλ
+**A1608.** C. a whole number of wavelengths, nλ
 <!-- id: physics-6-2-1 -->
 
 Explanation: Waves arriving with path difference nλ are in phase and interfere constructively.
 
-**A1590.** D. (n − ½)λ, where n = 1, 2, 3, …
+**A1609.** D. (n − ½)λ, where n = 1, 2, 3, …
 <!-- id: physics-6-2-2 -->
 
 Explanation: A path difference of an odd number of half wavelengths means the waves arrive half a cycle out of phase, producing destructive interference.
 
-**A1591.** A. 4.0 mm
+**A1610.** A. 4.0 mm
 <!-- id: physics-6-2-3 -->
 
 Explanation: Δx = λL/d = (600 × 10^-9 × 2.0)/(0.30 × 10^-3) = 4.0 × 10^-3 m = 4.0 mm.
 
-**A1592.** B. decrease
+**A1611.** B. decrease
 <!-- id: physics-6-2-4 -->
 
 Explanation: Δx = λL/d, so a larger d gives a smaller fringe spacing.
 
-**A1593.** C. closer together
+**A1612.** C. closer together
 <!-- id: physics-6-2-5 -->
 
 Explanation: Blue light has a shorter wavelength, and Δx is proportional to λ.
 
-**A1594.** D. increase
+**A1613.** D. increase
 <!-- id: physics-6-2-6 -->
 
 Explanation: Δx = λL/d, so fringe spacing is proportional to the slit-to-screen distance L.
 
-**A1595.** A. 1.5 µm
+**A1614.** A. 1.5 µm
 <!-- id: physics-6-2-7 -->
 
 Explanation: For bright fringes, path difference = nλ with the central fringe n = 0, so the third is 3 × 500 nm = 1500 nm = 1.5 µm.
 
-**A1596.** B. 900 nm
+**A1615.** B. 900 nm
 <!-- id: physics-6-2-8 -->
 
 Explanation: Dark fringes occur at (n − ½)λ; for n = 2, path difference = 1.5 × 600 nm = 900 nm.
 
-**A1597.** C. A dark fringe (the third dark fringe from the centre)
+**A1616.** C. A dark fringe (the third dark fringe from the centre)
 <!-- id: physics-6-2-9 -->
 
 Explanation: 1.25 µm / 500 nm = 2.5, an odd number of half wavelengths (0.5, 1.5, 2.5), so P is the third dark fringe.
 
-**A1598.** D. coherent sources with a constant phase relationship
+**A1617.** D. coherent sources with a constant phase relationship
 <!-- id: physics-6-2-10 -->
 
 Explanation: Interference fringes are only stable if the two sources are coherent: same frequency and a constant phase difference.
 
-**A1599.** A. not coherent
+**A1618.** A. not coherent
 <!-- id: physics-6-2-11 -->
 
 Explanation: Independent sources emit with randomly changing phases, so any fringe pattern shifts too rapidly to be seen.
 
-**A1600.** B. 600 nm
+**A1619.** B. 600 nm
 <!-- id: physics-6-2-12 -->
 
 Explanation: λ = Δx d / L = (2.4 × 10^-3 × 0.50 × 10^-3)/2.0 = 6.0 × 10^-7 m = 600 nm.
 
-**A1601.** C. behaves as a wave
+**A1620.** C. behaves as a wave
 <!-- id: physics-6-2-13 -->
 
 Explanation: Interference (alternating bright and dark fringes) is a wave property that a simple particle model could not explain.
 
-**A1602.** D. decrease
+**A1621.** D. decrease
 <!-- id: physics-6-2-14 -->
 
 Explanation: The frequency is unchanged but the speed falls, so λ decreases in water and Δx = λL/d decreases.
 
-**A1603.** A. 5.0 mm
+**A1622.** A. 5.0 mm
 <!-- id: physics-6-2-15 -->
 
 Explanation: The third dark fringe has path difference 2.5λ, so it lies 2.5Δx = 2.5 × 2.0 mm = 5.0 mm from the centre.
 
-**A1604.** B. half a cycle out of phase
+**A1623.** B. half a cycle out of phase
 <!-- id: physics-6-2-16 -->
 
 Explanation: Crests meet troughs, so the displacements cancel.
 
-**A1605.** C. It is redistributed to the bright fringes.
+**A1624.** C. It is redistributed to the bright fringes.
 <!-- id: physics-6-2-17 -->
 
 Explanation: Energy is conserved: interference redistributes energy, so bright fringes are brighter than they would be without interference.
 
-**A1606.** D. 15.6 mm
+**A1625.** D. 15.6 mm
 <!-- id: physics-6-2-18 -->
 
 Explanation: Δx = (650 × 10^-9 × 1.5)/(0.25 × 10^-3) = 3.9 mm, so the fourth bright fringe is at 4 × 3.9 = 15.6 mm.
 
-**A1607.** Light from the two coherent slits travels different distances to each point on the screen. Where the path difference is a whole number of wavelengths (nλ) the waves arrive in phase and interfere constructively, giving a bright fringe. Where the path difference is (n − ½)λ the waves arrive half a cycle out of phase and interfere destructively, giving a dark fringe.
+**A1626.** Light from the two coherent slits travels different distances to each point on the screen. Where the path difference is a whole number of wavelengths (nλ) the waves arrive in phase and interfere constructively, giving a bright fringe. Where the path difference is (n − ½)λ the waves arrive half a cycle out of phase and interfere destructively, giving a dark fringe.
 <!-- id: physics-6-2-19 -->
 
 Explanation: Marks for: coherent sources, path difference, nλ → constructive/bright, (n − ½)λ → destructive/dark.
 
-**A1608.** d = λL/Δx = (532 × 10^-9 × 3.0)/(4.0 × 10^-3) ≈ 4.0 × 10^-4 m = 0.40 mm.
+**A1627.** d = λL/Δx = (532 × 10^-9 × 3.0)/(4.0 × 10^-3) ≈ 4.0 × 10^-4 m = 0.40 mm.
 <!-- id: physics-6-2-20 -->
 
 Explanation: Rearrange Δx = λL/d and keep all values in metres.
 
-**A1609.** Path difference = ½λ = 320 nm (3.2 × 10^-7 m).
+**A1628.** Path difference = ½λ = 320 nm (3.2 × 10^-7 m).
 <!-- id: physics-6-2-21 -->
 
 Explanation: The first dark fringe is where the waves are half a wavelength out of step: (n − ½)λ with n = 1.
 
-**A1610.** The two-source interference fringes disappear. Only the single-slit diffraction pattern remains: a broad central bright band with much fainter side bands, and the overall intensity is lower.
+**A1629.** The two-source interference fringes disappear. Only the single-slit diffraction pattern remains: a broad central bright band with much fainter side bands, and the overall intensity is lower.
 <!-- id: physics-6-2-22 -->
 
 Explanation: Interference requires two coherent sources; with one slit only diffraction occurs.
 
-**A1611.** Δx = 25 mm ÷ 10 = 2.5 mm. λ = Δx d / L = (2.5 × 10^-3 × 0.20 × 10^-3)/1.0 = 5.0 × 10^-7 m = 500 nm.
+**A1630.** Δx = 25 mm ÷ 10 = 2.5 mm. λ = Δx d / L = (2.5 × 10^-3 × 0.20 × 10^-3)/1.0 = 5.0 × 10^-7 m = 500 nm.
 <!-- id: physics-6-2-23 -->
 
 Explanation: Measuring across many fringes reduces the uncertainty in Δx.
 
-**A1612.** The central fringe is white because all wavelengths have zero path difference there. Either side are coloured fringes, with violet/blue on the inner edge and red on the outer edge, because Δx = λL/d is larger for longer wavelengths. Further out the colours overlap and the pattern washes out.
+**A1631.** The central fringe is white because all wavelengths have zero path difference there. Either side are coloured fringes, with violet/blue on the inner edge and red on the outer edge, because Δx = λL/d is larger for longer wavelengths. Further out the colours overlap and the pattern washes out.
 <!-- id: physics-6-2-24 -->
 
 Explanation: Key idea: fringe spacing is proportional to wavelength, so colours separate.
 
-**A1613.** Newton's particle model predicted just two bright bands behind the two slits. Young observed many alternating bright and dark fringes, including darkness where light from both slits overlapped. Adding light to light to produce darkness can only be explained by wave interference.
+**A1632.** Newton's particle model predicted just two bright bands behind the two slits. Young observed many alternating bright and dark fringes, including darkness where light from both slits overlapped. Adding light to light to produce darkness can only be explained by wave interference.
 <!-- id: physics-6-2-25 -->
 
 Explanation: Highlight that particles cannot cancel each other to give dark regions.
 
-**A1614.** 4.0 mm; it decreases
+**A1633.** 4.0 mm; it decreases
 <!-- id: physics-6-2-c1 -->
 
 Explanation: Δx = λL/d = 600 × 10⁻⁹ × 2.0 ÷ 0.30 × 10⁻³ = 4.0 × 10⁻³ m. Blue light has a shorter wavelength, so the fringes move closer together.
 
 #### Diffraction and the λ/w ratio
 
-**A1615.** A. the wavelength is similar to or larger than the gap width
+**A1634.** A. the wavelength is similar to or larger than the gap width
 <!-- id: physics-6-3-1 -->
 
 Explanation: The extent of diffraction depends on λ/w; significant spreading occurs when λ/w is about 1 or greater.
 
-**A1616.** B. A 0.5 µm slit
+**A1635.** B. A 0.5 µm slit
 <!-- id: physics-6-3-2 -->
 
 Explanation: λ/w = 500 nm / 0.5 µm = 1, the largest ratio of the options.
 
-**A1617.** C. become wider
+**A1636.** C. become wider
 <!-- id: physics-6-3-3 -->
 
 Explanation: Decreasing w increases λ/w, so the light spreads more.
 
-**A1618.** D. sound wavelengths are comparable to the doorway width, but light wavelengths are far smaller
+**A1637.** D. sound wavelengths are comparable to the doorway width, but light wavelengths are far smaller
 <!-- id: physics-6-3-4 -->
 
 Explanation: Sound (λ ≈ 1 m) diffracts significantly through a doorway; light (λ ≈ 500 nm) has a tiny λ/w and barely diffracts.
 
-**A1619.** A. wider
+**A1638.** A. wider
 <!-- id: physics-6-3-5 -->
 
 Explanation: Red has the longer wavelength, so λ/w is larger and diffraction is greater.
 
-**A1620.** B. Its wavelength, frequency and speed are all unchanged.
+**A1639.** B. Its wavelength, frequency and speed are all unchanged.
 <!-- id: physics-6-3-6 -->
 
 Explanation: Diffraction changes the direction of travel (spreading) but not the wave's speed, frequency or wavelength in the same medium.
 
-**A1621.** C. longer-wavelength AM waves diffract more around hills
+**A1640.** C. longer-wavelength AM waves diffract more around hills
 <!-- id: physics-6-3-7 -->
 
 Explanation: Hills are hundreds of metres across, comparable to AM wavelengths, so AM signals bend around them much more.
 
-**A1622.** D. 0.50
+**A1641.** D. 0.50
 <!-- id: physics-6-3-8 -->
 
 Explanation: λ/w = 3.0 cm / 6.0 cm = 0.50, which gives noticeable diffraction.
 
-**A1623.** A. Negligible, because λ/w is about 2.5 × 10^-4
+**A1642.** A. Negligible, because λ/w is about 2.5 × 10^-4
 <!-- id: physics-6-3-9 -->
 
 Explanation: λ/w = (500 × 10^-9)/(2.0 × 10^-3) = 2.5 × 10^-4, far less than 1.
 
-**A1624.** B. reduces diffraction, allowing finer detail to be resolved
+**A1643.** B. reduces diffraction, allowing finer detail to be resolved
 <!-- id: physics-6-3-10 -->
 
 Explanation: A larger aperture gives a smaller λ/w, so less diffraction blurs the image and closer objects can be distinguished.
 
-**A1625.** C. spread out significantly into the harbour
+**A1644.** C. spread out significantly into the harbour
 <!-- id: physics-6-3-11 -->
 
 Explanation: λ/w = 1, so diffraction is significant and the waves spread widely behind the entrance.
 
-**A1626.** D. the same
+**A1645.** D. the same
 <!-- id: physics-6-3-12 -->
 
 Explanation: Diffraction depends on the ratio λ/w, which is unchanged (2λ/2w = λ/w).
 
-**A1627.** A. Using light of a longer wavelength
+**A1646.** A. Using light of a longer wavelength
 <!-- id: physics-6-3-13 -->
 
 Explanation: Increasing λ increases λ/w. Higher frequency means shorter λ, and a wider slit reduces λ/w.
 
-**A1628.** B. brighter, but the same width
+**A1647.** B. brighter, but the same width
 <!-- id: physics-6-3-14 -->
 
 Explanation: Intensity does not affect λ or w, so the angular spread is unchanged; only brightness increases.
 
-**A1629.** C. a broad, bright central band with much fainter, narrower side bands
+**A1648.** C. a broad, bright central band with much fainter, narrower side bands
 <!-- id: physics-6-3-15 -->
 
 Explanation: A single-slit pattern has a dominant central maximum about twice the width of the weaker side maxima.
 
-**A1630.** D. diffraction
+**A1649.** D. diffraction
 <!-- id: physics-6-3-16 -->
 
 Explanation: Light bends around the edge into the geometric shadow, producing diffraction bands.
 
-**A1631.** A. Sound of frequency 340 Hz (λ = 1.0 m)
+**A1650.** A. Sound of frequency 340 Hz (λ = 1.0 m)
 <!-- id: physics-6-3-17 -->
 
 Explanation: The 340 Hz sound has λ/w = 1, the largest ratio of the options.
 
-**A1632.** B. Light spreads into the region of geometric shadow after passing through a narrow gap.
+**A1651.** B. Light spreads into the region of geometric shadow after passing through a narrow gap.
 <!-- id: physics-6-3-18 -->
 
 Explanation: A simple particle model predicts sharp shadows; spreading into the shadow is a characteristic wave behaviour.
 
-**A1633.** Diffraction depends on the ratio λ/w. It is significant when λ/w is about 1 or greater, and becomes negligible when λ/w is much less than 1. Increasing λ or decreasing w increases diffraction.
+**A1652.** Diffraction depends on the ratio λ/w. It is significant when λ/w is about 1 or greater, and becomes negligible when λ/w is much less than 1. Increasing λ or decreasing w increases diffraction.
 <!-- id: physics-6-3-19 -->
 
 Explanation: Students should refer to the ratio, not just one variable.
 
-**A1634.** λ = c/f = (3.0 × 10^8)/(2.4 × 10^9) = 0.125 m. λ/w = 0.125/0.125 = 1.0, so the signal diffracts significantly and spreads widely beyond the gap.
+**A1653.** λ = c/f = (3.0 × 10^8)/(2.4 × 10^9) = 0.125 m. λ/w = 0.125/0.125 = 1.0, so the signal diffracts significantly and spreads widely beyond the gap.
 <!-- id: physics-6-3-20 -->
 
 Explanation: Show the wavelength calculation first, then the ratio.
 
-**A1635.** Sound waves have wavelengths around 0.1–3 m, comparable to the doorway width, so λ/w is close to 1 and they diffract strongly around the edges. Light has wavelengths around 400–700 nm, so λ/w is tiny and it hardly diffracts, travelling almost in straight lines.
+**A1654.** Sound waves have wavelengths around 0.1–3 m, comparable to the doorway width, so λ/w is close to 1 and they diffract strongly around the edges. Light has wavelengths around 400–700 nm, so λ/w is tiny and it hardly diffracts, travelling almost in straight lines.
 <!-- id: physics-6-3-21 -->
 
 Explanation: Must compare both wavelengths to the gap size.
 
-**A1636.** The pattern is a wide, bright central band with fainter, narrower bands on either side. As the slit narrows, λ/w increases, so the whole pattern spreads out: the central band becomes wider (and dimmer, because less light passes through).
+**A1655.** The pattern is a wide, bright central band with fainter, narrower bands on either side. As the slit narrows, λ/w increases, so the whole pattern spreads out: the central band becomes wider (and dimmer, because less light passes through).
 <!-- id: physics-6-3-22 -->
 
 Explanation: Marks for describing the pattern and the widening with narrower slits.
 
-**A1637.** Keep λ/w constant: w = 0.10 mm × (450/650) ≈ 0.069 mm (about 69 µm).
+**A1656.** Keep λ/w constant: w = 0.10 mm × (450/650) ≈ 0.069 mm (about 69 µm).
 <!-- id: physics-6-3-23 -->
 
 Explanation: Same diffraction means the same λ/w ratio.
 
-**A1638.** UV light has a shorter wavelength than visible light. For tiny features of a given width, λ/w is smaller, so there is less diffraction and spreading of the light, allowing sharper, smaller features to be produced.
+**A1657.** UV light has a shorter wavelength than visible light. For tiny features of a given width, λ/w is smaller, so there is less diffraction and spreading of the light, allowing sharper, smaller features to be produced.
 <!-- id: physics-6-3-24 -->
 
 Explanation: Link shorter λ to smaller λ/w and less blurring.
 
-**A1639.** Newton's particle model predicts that light travels in straight lines and casts sharp-edged shadows. When light passes through a narrow gap it spreads into the geometric shadow and forms bright and dark bands, which is characteristic of waves and is explained by Huygens' wavelets interfering.
+**A1658.** Newton's particle model predicts that light travels in straight lines and casts sharp-edged shadows. When light passes through a narrow gap it spreads into the geometric shadow and forms bright and dark bands, which is characteristic of waves and is explained by Huygens' wavelets interfering.
 <!-- id: physics-6-3-25 -->
 
 Explanation: Mention spreading into the shadow and the banded pattern.
 
-**A1640.** A. Wavelength 500 nm, gap 1.0 µm
+**A1659.** A. The wavelength is larger than the virus, so diffraction blurs the image
+<!-- id: physics-6-3-26 -->
+
+Explanation: Detail much smaller than the wavelength can’t be resolved. Electrons with a much shorter wavelength can be used instead.
+
+**A1660.** The ship is much larger than the wavelength, so waves reflect from it with little diffraction, which gives a clear echo; the bolt is similar in size to or smaller than the wavelength, so waves diffract around it and its details can’t be resolved.
+<!-- id: physics-6-3-27 -->
+
+Explanation: Compare the wavelength with the size of the object each time.
+
+**A1661.** A. Wavelength 500 nm, gap 1.0 µm
 <!-- id: physics-6-3-c1 -->
 
 Explanation: Diffraction is significant when λ/w is close to or above 1. Here λ/w = 0.5, much larger than the others.
 
 #### Polarisation of light
 
-**A1641.** C. a transverse wave
+**A1662.** C. a transverse wave
 <!-- id: physics-6-4-1 -->
 
 Explanation: Only transverse waves have an oscillation direction that can be restricted to a single plane.
 
-**A1642.** D. half the original intensity
+**A1663.** D. half the original intensity
 <!-- id: physics-6-4-2 -->
 
 Explanation: On average only the component of the electric field along the transmission axis passes, so half the intensity is transmitted.
 
-**A1643.** A. zero
+**A1664.** A. zero
 <!-- id: physics-6-4-3 -->
 
 Explanation: The first filter polarises the light; the second, crossed filter blocks all of that polarised light.
 
-**A1644.** B. longitudinal
+**A1665.** B. longitudinal
 <!-- id: physics-6-4-4 -->
 
 Explanation: In a longitudinal wave the oscillation is along the direction of travel, so there is no perpendicular direction to select.
 
-**A1645.** C. reflected light is partly horizontally polarised and the lenses only transmit vertically polarised light
+**A1666.** C. reflected light is partly horizontally polarised and the lenses only transmit vertically polarised light
 <!-- id: physics-6-4-5 -->
 
 Explanation: Light reflected from horizontal surfaces is largely horizontally polarised; vertical transmission axes block it.
 
-**A1646.** D. the electric field oscillates in only one plane
+**A1667.** D. the electric field oscillates in only one plane
 <!-- id: physics-6-4-6 -->
 
 Explanation: Polarisation describes the direction of the electric field oscillation; in plane-polarised light it is confined to one plane.
 
-**A1647.** A. goes from maximum to zero twice
+**A1668.** A. goes from maximum to zero twice
 <!-- id: physics-6-4-7 -->
 
 Explanation: Maximum transmission occurs at 0° and 180°, and zero at 90° and 270°.
 
-**A1648.** B. stays constant at half the original
+**A1669.** B. stays constant at half the original
 <!-- id: physics-6-4-8 -->
 
 Explanation: Unpolarised light has electric field components in all directions equally, so every orientation transmits half.
 
-**A1649.** C. Some light now emerges from the final filter.
+**A1670.** C. Some light now emerges from the final filter.
 <!-- id: physics-6-4-9 -->
 
 Explanation: The middle filter transmits a component at 45°, which then has a component along the final filter's axis, so some light passes.
 
-**A1650.** D. Microwaves
+**A1671.** D. Microwaves
 <!-- id: physics-6-4-10 -->
 
 Explanation: Microwaves are transverse EM waves; the others are longitudinal mechanical waves.
 
-**A1651.** A. electric field
+**A1672.** A. electric field
 <!-- id: physics-6-4-11 -->
 
 Explanation: Polarisation is defined by the electric field, which is perpendicular to the magnetic field.
 
-**A1652.** B. horizontal
+**A1673.** B. horizontal
 <!-- id: physics-6-4-12 -->
 
 Explanation: The electric field is horizontal, so it drives charges most effectively along horizontal rods.
 
-**A1653.** C. polarised
+**A1674.** C. polarised
 <!-- id: physics-6-4-13 -->
 
 Explanation: LCD screens emit polarised light, so rotating the polarising lenses relative to it reduces transmission.
 
-**A1654.** D. 40 W m⁻²
+**A1675.** D. 40 W m⁻²
 <!-- id: physics-6-4-14 -->
 
 Explanation: The first filter halves the intensity to 40 W m⁻²; the second, parallel filter transmits all of this already polarised light.
 
-**A1655.** A. Light can be polarised.
+**A1676.** A. Light can be polarised.
 <!-- id: physics-6-4-15 -->
 
 Explanation: Diffraction, refraction and interference occur for longitudinal waves too, but polarisation only occurs for transverse waves.
 
-**A1656.** B. scattered skylight is partly polarised
+**A1677.** B. scattered skylight is partly polarised
 <!-- id: physics-6-4-16 -->
 
 Explanation: Light scattered by the atmosphere is partly polarised, so a suitably oriented filter blocks much of it.
 
-**A1657.** C. z-axis
+**A1678.** C. z-axis
 <!-- id: physics-6-4-17 -->
 
 Explanation: In an EM wave E, B and the direction of travel are mutually perpendicular, so B is along z.
 
-**A1658.** D. its electric field oscillates in all directions perpendicular to its direction of travel
+**A1679.** D. its electric field oscillates in all directions perpendicular to its direction of travel
 <!-- id: physics-6-4-18 -->
 
 Explanation: Unpolarised light is a random mixture of all transverse oscillation directions.
 
-**A1659.** Polarisation means restricting the oscillation to a single plane. This is only possible for transverse waves, where oscillations can occur in many directions perpendicular to the direction of travel. In a longitudinal wave the oscillation is always along the direction of travel, so there is nothing to filter. Because light can be polarised, it must be transverse.
+**A1680.** Polarisation means restricting the oscillation to a single plane. This is only possible for transverse waves, where oscillations can occur in many directions perpendicular to the direction of travel. In a longitudinal wave the oscillation is always along the direction of travel, so there is nothing to filter. Because light can be polarised, it must be transverse.
 <!-- id: physics-6-4-19 -->
 
 Explanation: Contrast transverse with longitudinal waves.
 
-**A1660.** Light reflecting off a horizontal surface such as a wet road is largely horizontally polarised. The lenses have vertical transmission axes, so they block most of this horizontally polarised reflected light while still transmitting about half of the unpolarised light from other objects.
+**A1681.** Light reflecting off a horizontal surface such as a wet road is largely horizontally polarised. The lenses have vertical transmission axes, so they block most of this horizontally polarised reflected light while still transmitting about half of the unpolarised light from other objects.
 <!-- id: physics-6-4-20 -->
 
 Explanation: Must mention the polarisation of the reflected light and the orientation of the lenses.
 
-**A1661.** After the first filter: 60 W m⁻² (half). After the second, crossed filter: 0 W m⁻².
+**A1682.** After the first filter: 60 W m⁻² (half). After the second, crossed filter: 0 W m⁻².
 <!-- id: physics-6-4-21 -->
 
 Explanation: The first filter always halves unpolarised light; crossed filters transmit nothing.
 
-**A1662.** Look at the light through a single polarising filter and rotate the filter through 180°. If the brightness stays constant, the light is unpolarised. If the brightness varies, dropping to (near) zero at one orientation, the light is plane-polarised.
+**A1683.** Look at the light through a single polarising filter and rotate the filter through 180°. If the brightness stays constant, the light is unpolarised. If the brightness varies, dropping to (near) zero at one orientation, the light is plane-polarised.
 <!-- id: physics-6-4-22 -->
 
 Explanation: The rotating filter is the key step.
 
-**A1663.** In unpolarised light the electric field oscillates in all directions perpendicular to the direction of travel. In plane-polarised light the electric field oscillates in only one plane.
+**A1684.** In unpolarised light the electric field oscillates in all directions perpendicular to the direction of travel. In plane-polarised light the electric field oscillates in only one plane.
 <!-- id: physics-6-4-23 -->
 
 Explanation: Refer to the electric field direction relative to the direction of travel.
 
-**A1664.** Sound in air is a longitudinal wave: the air particles oscillate parallel to the direction of travel. There is only one possible oscillation direction, so it cannot be restricted to a particular plane perpendicular to the motion.
+**A1685.** Sound in air is a longitudinal wave: the air particles oscillate parallel to the direction of travel. There is only one possible oscillation direction, so it cannot be restricted to a particular plane perpendicular to the motion.
 <!-- id: physics-6-4-24 -->
 
 Explanation: Link the inability to polarise directly to the longitudinal nature.
 
-**A1665.** Maxwell's theory describes light as oscillating electric and magnetic fields perpendicular to the direction of travel, which is a transverse wave. Polarisation filters can select one direction of the electric field oscillation, which is only possible for a transverse wave, so polarisation is consistent with Maxwell's model.
+**A1686.** Maxwell's theory describes light as oscillating electric and magnetic fields perpendicular to the direction of travel, which is a transverse wave. Polarisation filters can select one direction of the electric field oscillation, which is only possible for a transverse wave, so polarisation is consistent with Maxwell's model.
 <!-- id: physics-6-4-25 -->
 
 Explanation: Link the perpendicular E field in Maxwell's model to the ability to polarise.
 
-**A1666.** A. Some light emerges, because the middle filter passes a component the last filter can transmit
+**A1687.** A. Some light emerges, because the middle filter passes a component the last filter can transmit
 <!-- id: physics-6-4-c1 -->
 
 Explanation: Each polariser transmits the component parallel to its axis. The 45° filter creates light with a component along the final axis. Polarisation shows light is a transverse wave.
+
+#### Standing waves
+
+**A1688.** A. The travelling wave and its reflection superpose
+<!-- id: physics-6-5-1 -->
+
+Explanation: Two waves of the same frequency and amplitude travel in opposite directions. Their superposition gives fixed nodes and antinodes.
+
+**A1689.** D. A point where the displacement is always zero
+<!-- id: physics-6-5-2 -->
+
+Explanation: The two waves cancel at a node at all times. Midway between nodes are the antinodes, where the amplitude is largest.
+
+**A1690.** D. λ/2
+<!-- id: physics-6-5-3 -->
+
+Explanation: Nodes are half a wavelength apart. A node and the nearest antinode are λ/4 apart.
+
+**A1691.** B. 1.20 m
+<!-- id: physics-6-5-4 -->
+
+Explanation: The string holds half a wavelength, so λ = 2L = 2 × 0.60 = 1.20 m.
+
+**A1692.** A. 0.60 m
+<!-- id: physics-6-5-5 -->
+
+Explanation: Four nodes make three loops, so 3 × λ/2 = 0.90 m and λ = 0.60 m.
+
+**A1693.** A. 165 Hz
+<!-- id: physics-6-5-6 -->
+
+Explanation: With nodes at both ends, the frequencies are whole-number multiples of 110 Hz. 165 Hz is 1.5 times the fundamental.
+
+**A1694.** C. 60 Hz
+<!-- id: physics-6-5-7 -->
+
+Explanation: In the second harmonic, λ = L = 0.80 m. f = v/λ = 48/0.80 = 60 Hz.
+
+**A1695.** C. 3.0 cm
+<!-- id: physics-6-5-8 -->
+
+Explanation: The minimum signals are at nodes of the standing wave, which are λ/2 apart. λ = 2 × 1.5 = 3.0 cm.
+
+**A1696.** A. It has points that never move, and it doesn’t carry energy along the medium
+<!-- id: physics-6-5-9 -->
+
+Explanation: In a travelling wave, each point in turn reaches the full amplitude. In a standing wave, the amplitude depends on position and is zero at the nodes.
+
+**A1697.** Two waves with the same frequency and amplitude travel in opposite directions and superpose; at the nodes, they are always out of phase and cancel (destructive interference); at the antinodes, they are always in phase and add (constructive interference), giving the largest amplitude.
+<!-- id: physics-6-5-10 -->
+
+Explanation: “Always” matters. In a standing wave, these places stay fixed.
+
+**A1698.** λ = 2L = 1.30 m; v = fλ = 196 × 1.30 = 255 m s⁻¹ (2.5 × 10² m s⁻¹); f₃ = 3 × 196 = 588 Hz.
+<!-- id: physics-6-5-11 -->
+
+Explanation: The wave speed is the same for each harmonic, because it depends on the string and its tension.
+
+**A1699.** The new length L is shorter, so the fundamental wavelength, λ = 2L, is shorter; the wave speed on the string is unchanged, so the frequency f = v/λ is higher.
+<!-- id: physics-6-5-12 -->
+
+Explanation: State that the speed stays the same, or the argument is incomplete.
+
+**A1700.** Neighbouring harmonics differ by the fundamental frequency; f₁ = 200 − 150 = 50 Hz; 150 Hz is the third harmonic and 200 Hz is the fourth.
+<!-- id: physics-6-5-13 -->
+
+Explanation: Check: both are whole-number multiples of 50 Hz.
+
+**A1701.** Microwaves reflect from the metal walls and superpose to form a standing wave; most heating is at the antinodes, where the amplitude is largest; λ = c/f = 3.0 × 10⁸ ÷ 2.45 × 10⁹ = 0.122 m; neighbouring antinodes are λ/2 = 0.061 m (6.1 cm) apart.
+<!-- id: physics-6-5-14 -->
+
+Explanation: A turntable moves the food through the nodes and antinodes so that it heats more evenly.
+
+**A1702.** Both ends must be nodes, as they cannot move; so a whole number of half-wavelengths must fit the length of the string: L = nλ/2, which allows only λ = 2L/n.
+<!-- id: physics-6-5-15 -->
+
+Explanation: Atoms are often compared with this idea: only whole numbers of electron wavelengths fit an orbit.
+
+**A1703.** D. 4L/3; no, as L isn’t a whole number of half-wavelengths
+<!-- id: physics-6-5-c1 -->
+
+Explanation: At first λ = 2L/3. At the same frequency, doubling v doubles λ to 4L/3. Then L ÷ (λ/2) = L ÷ (2L/3) = 1.5, which isn’t a whole number.
 
 ### Light & matter
 
 #### Photoelectric effect and photons
 
-**A1667.** A. 2.48 eV
+**A1704.** A. 2.48 eV
 <!-- id: physics-7-1-1 -->
 
 Explanation: E = hc/λ = (1.24 × 10^-6)/(500 × 10^-9) = 2.48 eV. The value 3.98 × 10^-19 is the energy in joules, not eV.
 
-**A1668.** B. 5.56 × 10^14 Hz
+**A1705.** B. 5.56 × 10^14 Hz
 <!-- id: physics-7-1-2 -->
 
 Explanation: f₀ = W/h = 2.30/(4.14 × 10^-15) = 5.56 × 10^14 Hz. Using h in J s with W in eV gives the nonsensical 3.47 × 10^33 Hz.
 
-**A1669.** C. 0.80 eV
+**A1706.** C. 0.80 eV
 <!-- id: physics-7-1-3 -->
 
 Explanation: Photon energy = 1.24 × 10^-6/400 × 10^-9 = 3.10 eV, so Ek max = 3.10 − 2.30 = 0.80 eV.
 
-**A1670.** Each red photon has energy hf less than the work function. Electrons absorb one photon at a time, so increasing intensity only increases the number of photons, not the energy of each, and no electron gains enough energy to escape.
+**A1707.** Each red photon has energy hf less than the work function. Electrons absorb one photon at a time, so increasing intensity only increases the number of photons, not the energy of each, and no electron gains enough energy to escape.
 <!-- id: physics-7-1-4 -->
 
 Explanation: Key marks: photon energy hf < W; one photon–one electron interaction; intensity = number of photons.
 
-**A1671.** D. 1.5 V
+**A1708.** D. 1.5 V
 <!-- id: physics-7-1-5 -->
 
 Explanation: Ek max = hf − W = 1.5 eV, and the stopping voltage satisfies eV₀ = Ek max, so V₀ = 1.5 V.
 
-**A1672.** A. The photocurrent increases but the maximum kinetic energy of the photoelectrons is unchanged.
+**A1709.** A. The photocurrent increases but the maximum kinetic energy of the photoelectrons is unchanged.
 <!-- id: physics-7-1-6 -->
 
 Explanation: More intense light delivers more photons per second, ejecting more electrons, but each photon still has the same energy hf.
 
-**A1673.** B. No photoelectrons are emitted at any intensity.
+**A1710.** B. No photoelectrons are emitted at any intensity.
 <!-- id: physics-7-1-7 -->
 
 Explanation: Each photon has energy hf less than the work function, and an electron absorbs one photon at a time, so no electron can escape regardless of intensity.
 
-**A1674.** Photon energy = 1.24 × 10^-6/250 × 10^-9 = 4.96 eV. Ek max = 4.96 − 4.3 ≈ 0.66 eV (about 1.1 × 10^-19 J).
+**A1711.** Photon energy = 1.24 × 10^-6/250 × 10^-9 = 4.96 eV. Ek max = 4.96 − 4.3 ≈ 0.66 eV (about 1.1 × 10^-19 J).
 <!-- id: physics-7-1-8 -->
 
 Explanation: Use Ek max = hc/λ − W. Accept 0.66–0.67 eV.
 
-**A1675.** C. Planck's constant
+**A1712.** C. Planck's constant
 <!-- id: physics-7-1-9 -->
 
 Explanation: Ek max = hf − W has the form y = mx + c with gradient h.
 
-**A1676.** D. the negative of the work function
+**A1713.** D. the negative of the work function
 <!-- id: physics-7-1-10 -->
 
 Explanation: From Ek max = hf − W, setting f = 0 gives Ek max = −W.
 
-**A1677.** A. are parallel but have different frequency-axis intercepts
+**A1714.** A. are parallel but have different frequency-axis intercepts
 <!-- id: physics-7-1-11 -->
 
 Explanation: Both have gradient h, which is a universal constant; the different work functions give different threshold frequencies (x-intercepts).
 
-**A1678.** Once the anode is positive enough, every photoelectron emitted from the cathode is collected. Further increasing the voltage cannot increase the current because the rate of emission is fixed by the number of photons arriving per second.
+**A1715.** Once the anode is positive enough, every photoelectron emitted from the cathode is collected. Further increasing the voltage cannot increase the current because the rate of emission is fixed by the number of photons arriving per second.
 <!-- id: physics-7-1-12 -->
 
 Explanation: Link the saturation current to the photon arrival rate (intensity), not to the voltage.
 
-**A1679.** B. No electrons are emitted below a certain frequency, however intense the light.
+**A1716.** B. No electrons are emitted below a certain frequency, however intense the light.
 <!-- id: physics-7-1-13 -->
 
 Explanation: The wave model predicts any frequency would eventually emit electrons if intense enough; the existence of a threshold frequency requires light to be quantised into photons.
 
-**A1680.** C. 1.11 × 10^-27 kg m s^-1
+**A1717.** C. 1.11 × 10^-27 kg m s^-1
 <!-- id: physics-7-1-14 -->
 
 Explanation: p = h/λ = 6.63 × 10^-34/6.00 × 10^-7 = 1.11 × 10^-27 kg m s^-1.
 
-**A1681.** D. 1.6 × 10^16
+**A1718.** D. 1.6 × 10^16
 <!-- id: physics-7-1-15 -->
 
 Explanation: E photon = hc/λ = 3.06 × 10^-19 J; N = P/E = 5.0 × 10^-3/3.06 × 10^-19 ≈ 1.6 × 10^16 photons per second.
 
-**A1682.** h = Δ(eV₀)/Δf = 0.83 eV/2.0 × 10^14 Hz = 4.15 × 10^-15 eV s. W = hf − eV₀ = (4.15 × 10^-15)(6.0 × 10^14) − 0.50 ≈ 2.0 eV.
+**A1719.** h = Δ(eV₀)/Δf = 0.83 eV/2.0 × 10^14 Hz = 4.15 × 10^-15 eV s. W = hf − eV₀ = (4.15 × 10^-15)(6.0 × 10^14) − 0.50 ≈ 2.0 eV.
 <!-- id: physics-7-1-16 -->
 
 Explanation: Gradient of Ek max versus f gives h; the work function follows from either data point.
 
-**A1683.** A. Using light of shorter wavelength
+**A1720.** A. Using light of shorter wavelength
 <!-- id: physics-7-1-17 -->
 
 Explanation: Shorter wavelength means higher frequency and therefore higher photon energy hf; the other changes only alter the number of photons.
 
-**A1684.** B. 414 nm
+**A1721.** B. 414 nm
 <!-- id: physics-7-1-18 -->
 
 Explanation: λ = hc/E = 1.24 × 10^-6/3.0 = 4.13 × 10^-7 m ≈ 414 nm.
 
-**A1685.** C. the frequency of the light and the work function of the metal
+**A1722.** C. the frequency of the light and the work function of the metal
 <!-- id: physics-7-1-19 -->
 
 Explanation: eV₀ = hf − W, so only the photon frequency and the work function determine the stopping voltage.
 
-**A1686.** The wave model predicts that with dim light, energy would spread over the surface and an electron would need time to accumulate enough to escape. In fact electrons are emitted instantly, consistent with each electron absorbing a whole photon's energy in one interaction.
+**A1723.** The wave model predicts that with dim light, energy would spread over the surface and an electron would need time to accumulate enough to escape. In fact electrons are emitted instantly, consistent with each electron absorbing a whole photon's energy in one interaction.
 <!-- id: physics-7-1-20 -->
 
 Explanation: Contrast the wave prediction (gradual accumulation) with the observation (instant emission).
 
-**A1687.** D. electrons further below the surface or more tightly bound lose extra energy escaping
+**A1724.** D. electrons further below the surface or more tightly bound lose extra energy escaping
 <!-- id: physics-7-1-21 -->
 
 Explanation: The work function is the minimum energy to free the least-bound surface electrons; others need more energy, so they emerge with less kinetic energy.
 
-**A1688.** A. 2.30 eV
+**A1725.** A. 2.30 eV
 <!-- id: physics-7-1-22 -->
 
 Explanation: W = hc/λ₀ = 1.24 × 10^-6/540 × 10^-9 = 2.30 eV.
 
-**A1689.** B. doubles
+**A1726.** B. doubles
 <!-- id: physics-7-1-23 -->
 
 Explanation: E = hc/λ, so energy is inversely proportional to wavelength.
 
-**A1690.** A reverse voltage is applied so the anode is negative relative to the photoemissive cathode. The voltage is increased until the photocurrent just falls to zero; this voltage is the stopping voltage, where eV₀ equals the maximum kinetic energy of the photoelectrons.
+**A1727.** A reverse voltage is applied so the anode is negative relative to the photoemissive cathode. The voltage is increased until the photocurrent just falls to zero; this voltage is the stopping voltage, where eV₀ equals the maximum kinetic energy of the photoelectrons.
 <!-- id: physics-7-1-24 -->
 
 Explanation: Mention reverse potential, current reaching zero, and eV₀ = Ek max.
 
-**A1691.** E photon = hc/λ = (6.63 × 10^-34 × 3.00 × 10^8)/5.30 × 10^-7 = 3.75 × 10^-19 J. N = 1.0/3.75 × 10^-19 ≈ 2.7 × 10^18 photons per second.
+**A1728.** E photon = hc/λ = (6.63 × 10^-34 × 3.00 × 10^8)/5.30 × 10^-7 = 3.75 × 10^-19 J. N = 1.0/3.75 × 10^-19 ≈ 2.7 × 10^18 photons per second.
 <!-- id: physics-7-1-25 -->
 
 Explanation: Number per second = power ÷ energy per photon.
 
-**A1692.** 0.80 eV; 0.80 V
+**A1729.** 0.80 eV; 0.80 V
 <!-- id: physics-7-1-c1 -->
 
 Explanation: E(photon) = hc/λ = 1240 eV nm ÷ 400 nm = 3.1 eV. KE(max) = 3.1 − 2.3 = 0.80 eV, so a stopping voltage of 0.80 V is needed.
 
 #### De Broglie wavelength and diffraction
 
-**A1693.** C. 3.6 × 10^-10 m
+**A1730.** C. 3.6 × 10^-10 m
 <!-- id: physics-7-2-1 -->
 
 Explanation: λ = h/(mv) = 6.63 × 10^-34/(9.11 × 10^-31 × 2.0 × 10^6) = 3.6 × 10^-10 m.
 
-**A1694.** D. 1.23 × 10^-10 m
+**A1731.** D. 1.23 × 10^-10 m
 <!-- id: physics-7-2-2 -->
 
 Explanation: Ek = 1.60 × 10^-17 J, p = √(2mEk) = 5.40 × 10^-24 kg m s^-1, λ = h/p = 1.23 × 10^-10 m.
 
-**A1695.** A. much shorter
+**A1732.** A. much shorter
 <!-- id: physics-7-2-3 -->
 
 Explanation: λ = h/(mv); at the same speed the proton, being about 1836 times more massive, has a wavelength about 1836 times shorter.
 
-**A1696.** Ek = 54 × 1.60 × 10^-19 = 8.64 × 10^-18 J; p = √(2mEk) = √(2 × 9.11 × 10^-31 × 8.64 × 10^-18) = 3.97 × 10^-24 kg m s^-1; λ = h/p = 1.67 × 10^-10 m (0.167 nm).
+**A1733.** Ek = 54 × 1.60 × 10^-19 = 8.64 × 10^-18 J; p = √(2mEk) = √(2 × 9.11 × 10^-31 × 8.64 × 10^-18) = 3.97 × 10^-24 kg m s^-1; λ = h/p = 1.67 × 10^-10 m (0.167 nm).
 <!-- id: physics-7-2-4 -->
 
 Explanation: Steps: Ek = qV, p = √(2mEk), λ = h/p.
 
-**A1697.** B. The electron's wavelength is about 43 times longer than the proton's.
+**A1734.** B. The electron's wavelength is about 43 times longer than the proton's.
 <!-- id: physics-7-2-5 -->
 
 Explanation: p = √(2mEk), so λ ∝ 1/√m; √1836 ≈ 43, so the lighter electron has the longer wavelength.
 
-**A1698.** C. halves
+**A1735.** C. halves
 <!-- id: physics-7-2-6 -->
 
 Explanation: λ = h/(mv), so λ is inversely proportional to v.
 
-**A1699.** D. halves
+**A1736.** D. halves
 <!-- id: physics-7-2-7 -->
 
 Explanation: Ek ∝ V, p ∝ √Ek ∝ √V, so λ ∝ 1/√V; four times the voltage halves the wavelength.
 
-**A1700.** A diffraction pattern of bright and dark rings forms because electron waves scattered by regularly spaced atoms interfere constructively and destructively. Interference and diffraction are wave properties, and the ring spacing matches the de Broglie wavelength λ = h/p.
+**A1737.** A diffraction pattern of bright and dark rings forms because electron waves scattered by regularly spaced atoms interfere constructively and destructively. Interference and diffraction are wave properties, and the ring spacing matches the de Broglie wavelength λ = h/p.
 <!-- id: physics-7-2-8 -->
 
 Explanation: Refer to interference and to agreement with λ = h/p.
 
-**A1701.** A. wavelength
+**A1738.** A. wavelength
 <!-- id: physics-7-2-9 -->
 
 Explanation: Diffraction pattern spacing depends only on wavelength relative to the atomic spacing.
 
-**A1702.** B. the electrons' de Broglie wavelength is much shorter than visible light wavelengths
+**A1739.** B. the electrons' de Broglie wavelength is much shorter than visible light wavelengths
 <!-- id: physics-7-2-10 -->
 
 Explanation: Diffraction limits resolution; a shorter wavelength produces less diffraction blurring, so smaller features can be distinguished.
 
-**A1703.** C. electrons have wave-like properties
+**A1740.** C. electrons have wave-like properties
 <!-- id: physics-7-2-11 -->
 
 Explanation: Diffraction is a wave phenomenon, so electron diffraction confirms de Broglie's hypothesis of matter waves.
 
-**A1704.** Same pattern means same wavelength and hence the same momentum. p = E/c = (8000 × 1.60 × 10^-19)/3.00 × 10^8 = 4.27 × 10^-24 kg m s^-1. Electron Ek = p²/(2m) = 1.0 × 10^-17 J ≈ 62 eV.
+**A1741.** Same pattern means same wavelength and hence the same momentum. p = E/c = (8000 × 1.60 × 10^-19)/3.00 × 10^8 = 4.27 × 10^-24 kg m s^-1. Electron Ek = p²/(2m) = 1.0 × 10^-17 J ≈ 62 eV.
 <!-- id: physics-7-2-12 -->
 
 Explanation: Common error: assuming the electron has the same energy (8.0 keV) as the photon.
 
-**A1705.** D. 1.0 × 10^-34 m
+**A1742.** D. 1.0 × 10^-34 m
 <!-- id: physics-7-2-13 -->
 
 Explanation: λ = h/(mv) = 6.63 × 10^-34/(0.16 × 40) = 1.0 × 10^-34 m, far too small to observe.
 
-**A1706.** A. 3.3 × 10^-24 kg m s^-1
+**A1743.** A. 3.3 × 10^-24 kg m s^-1
 <!-- id: physics-7-2-14 -->
 
 Explanation: p = h/λ = 6.63 × 10^-34/2.0 × 10^-10 = 3.3 × 10^-24 kg m s^-1.
 
-**A1707.** B. 1.5 × 10^6 m s^-1
+**A1744.** B. 1.5 × 10^6 m s^-1
 <!-- id: physics-7-2-15 -->
 
 Explanation: v = h/(mλ) = 6.63 × 10^-34/(9.11 × 10^-31 × 5.0 × 10^-10) = 1.46 × 10^6 m s^-1.
 
-**A1708.** Electrons accelerated through thousands of volts have de Broglie wavelengths far shorter than visible light (around 400–700 nm). Less diffraction occurs for a given aperture or feature size, so finer detail can be resolved.
+**A1745.** Electrons accelerated through thousands of volts have de Broglie wavelengths far shorter than visible light (around 400–700 nm). Less diffraction occurs for a given aperture or feature size, so finer detail can be resolved.
 <!-- id: physics-7-2-16 -->
 
 Explanation: Link shorter wavelength to less diffraction and better resolution.
 
-**A1709.** C. 38 eV
+**A1746.** C. 38 eV
 <!-- id: physics-7-2-17 -->
 
 Explanation: p = h/λ = 3.3 × 10^-24; Ek = p²/(2m) = 6.0 × 10^-18 J ≈ 38 eV. 6200 eV is the energy of a photon of this wavelength.
 
-**A1710.** D. similar to the spacing between atoms, around 10^-10 m
+**A1747.** D. similar to the spacing between atoms, around 10^-10 m
 <!-- id: physics-7-2-18 -->
 
 Explanation: Significant diffraction occurs when λ is comparable to the gap or spacing, and atomic spacings are around 0.1 nm.
 
-**A1711.** A. move closer together
+**A1748.** A. move closer together
 <!-- id: physics-7-2-19 -->
 
 Explanation: Higher voltage gives higher momentum and a shorter wavelength, so electrons diffract through smaller angles.
 
-**A1712.** v = h/(mλ) = 6.63 × 10^-34/(1.67 × 10^-27 × 1.0 × 10^-10) ≈ 4.0 × 10^3 m s^-1.
+**A1749.** v = h/(mλ) = 6.63 × 10^-34/(1.67 × 10^-27 × 1.0 × 10^-10) ≈ 4.0 × 10^3 m s^-1.
 <!-- id: physics-7-2-20 -->
 
 Explanation: Rearrange λ = h/(mv).
 
-**A1713.** B. They have the same momentum, but the photon has more energy.
+**A1750.** B. They have the same momentum, but the photon has more energy.
 <!-- id: physics-7-2-21 -->
 
 Explanation: p = h/λ for both. The photon's energy is pc while the electron's kinetic energy is p²/(2m) = pv/2, which is far smaller since v ≪ c.
 
-**A1714.** C. 0.25 nm
+**A1751.** C. 0.25 nm
 <!-- id: physics-7-2-22 -->
 
 Explanation: λ = hc/E = 1.24 × 10^-6/5000 = 2.5 × 10^-10 m = 0.25 nm.
 
-**A1715.** D. 150 V
+**A1752.** D. 150 V
 <!-- id: physics-7-2-23 -->
 
 Explanation: p = h/λ = 6.63 × 10^-24; Ek = p²/(2m) = 2.4 × 10^-17 J ≈ 151 eV, so about 150 V. 12 400 V is the photon energy in eV for this wavelength.
 
-**A1716.** A car's momentum is very large, so its de Broglie wavelength λ = h/(mv) is extremely small (around 10^-38 m), far smaller than any gap or obstacle. Diffraction is therefore negligible and no wave effects can be detected.
+**A1753.** A car's momentum is very large, so its de Broglie wavelength λ = h/(mv) is extremely small (around 10^-38 m), far smaller than any gap or obstacle. Diffraction is therefore negligible and no wave effects can be detected.
 <!-- id: physics-7-2-24 -->
 
 Explanation: Must compare wavelength with the size of gaps or obstacles.
 
-**A1717.** The de Broglie wavelength halves because λ = h/(mv). Electrons diffract through smaller angles, so the rings become smaller and closer together (roughly half the radius for small angles).
+**A1754.** The de Broglie wavelength halves because λ = h/(mv). Electrons diffract through smaller angles, so the rings become smaller and closer together (roughly half the radius for small angles).
 <!-- id: physics-7-2-25 -->
 
 Explanation: Accept 'rings closer together/smaller' with the reason λ ∝ 1/v.
 
-**A1718.** C. About 43 times longer
+**A1755.** C. momentum
+<!-- id: physics-7-2-26 -->
+
+Explanation: Both obey p = h/λ. The photon travels at c and has far more energy than the electron.
+
+**A1756.** p = h/λ = 6.63 × 10⁻³⁴ ÷ 1.0 × 10⁻¹⁰ = 6.6 × 10⁻²⁴ kg m s⁻¹ for both; electron: E_{k} = p²/2m = (6.63 × 10⁻²⁴)² ÷ (2 × 9.1 × 10⁻³¹) = 2.4 × 10⁻¹⁷ J; photon: E = pc = 6.63 × 10⁻²⁴ × 3.0 × 10⁸ = 2.0 × 10⁻¹⁵ J; the photon has about 80 times as much energy.
+<!-- id: physics-7-2-27 -->
+
+Explanation: In electron-volts, these are about 150 eV and 12 keV.
+
+**A1757.** C. About 43 times longer
 <!-- id: physics-7-2-c1 -->
 
 Explanation: p = √(2mK), so λ = h/√(2mK) ∝ 1/√m. √(1840) ≈ 43, and the lighter electron has the longer wavelength.
 
 #### Atomic energy levels and spectra
 
-**A1719.** A. 1.89 eV
+**A1758.** A. 1.89 eV
 <!-- id: physics-7-3-1 -->
 
 Explanation: Photon energy = E₃ − E₂ = −1.51 − (−3.40) = 1.89 eV.
 
-**A1720.** B. 486 nm
+**A1759.** B. 486 nm
 <!-- id: physics-7-3-2 -->
 
 Explanation: ΔE = 3.40 − 0.85 = 2.55 eV; λ = 1.24 × 10^-6/2.55 = 4.86 × 10^-7 m.
 
-**A1721.** C. 13.6 eV
+**A1760.** C. 13.6 eV
 <!-- id: physics-7-3-3 -->
 
 Explanation: Ionisation moves the electron from −13.6 eV to 0 eV, requiring 13.6 eV.
 
-**A1722.** ΔE = 13.6 − 1.51 = 12.09 eV. f = ΔE/h = 12.09/4.14 × 10^-15 = 2.92 × 10^15 Hz.
+**A1761.** ΔE = 13.6 − 1.51 = 12.09 eV. f = ΔE/h = 12.09/4.14 × 10^-15 = 2.92 × 10^15 Hz.
 <!-- id: physics-7-3-4 -->
 
 Explanation: Accept 2.9 × 10^15 Hz.
 
-**A1723.** D. 6
+**A1762.** D. 6
 <!-- id: physics-7-3-5 -->
 
 Explanation: Possible transitions: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1, giving 6 distinct lines.
 
-**A1724.** A. The photon is not absorbed.
+**A1763.** A. The photon is not absorbed.
 <!-- id: physics-7-3-6 -->
 
 Explanation: A photon must be absorbed whole and its energy must exactly match a transition (10.2 or 12.09 eV); 11.0 eV matches none.
 
-**A1725.** B. a continuous spectrum with dark lines at specific wavelengths
+**A1764.** B. a continuous spectrum with dark lines at specific wavelengths
 <!-- id: physics-7-3-7 -->
 
 Explanation: Atoms absorb photons only at energies matching their level differences, removing those wavelengths and leaving dark absorption lines.
 
-**A1726.** Electrons in the atoms can only occupy specific, quantised energy levels. When an electron drops from a higher level to a lower level it emits a photon with energy equal to the difference, E = hf, so only specific frequencies and wavelengths appear.
+**A1765.** Electrons in the atoms can only occupy specific, quantised energy levels. When an electron drops from a higher level to a lower level it emits a photon with energy equal to the difference, E = hf, so only specific frequencies and wavelengths appear.
 <!-- id: physics-7-3-8 -->
 
 Explanation: Key ideas: quantised levels, photon energy equals level difference.
 
-**A1727.** C. the atoms' electron energy levels are quantised
+**A1766.** C. the atoms' electron energy levels are quantised
 <!-- id: physics-7-3-9 -->
 
 Explanation: Transitions occur between fixed levels, so only specific photon energies, and hence wavelengths, are emitted.
 
-**A1728.** D. Ultraviolet
+**A1767.** D. Ultraviolet
 <!-- id: physics-7-3-10 -->
 
 Explanation: The smallest such transition (2→1) is 10.2 eV, about 122 nm, which is ultraviolet; the others are even higher in energy.
 
-**A1729.** A. n = 4 to n = 1
+**A1768.** A. n = 4 to n = 1
 <!-- id: physics-7-3-11 -->
 
 Explanation: The 4→1 transition has the largest energy difference (12.75 eV), and f = E/h.
 
-**A1730.** Atoms in the gas absorb only photons whose energies exactly match differences between their energy levels. Those wavelengths are removed from the beam, and the re-emitted light goes in all directions, so dark lines appear on the continuous spectrum at those wavelengths.
+**A1769.** Atoms in the gas absorb only photons whose energies exactly match differences between their energy levels. Those wavelengths are removed from the beam, and the re-emitted light goes in all directions, so dark lines appear on the continuous spectrum at those wavelengths.
 <!-- id: physics-7-3-12 -->
 
 Explanation: Mention exact energy match and re-emission in random directions.
 
-**A1731.** B. 7.0 eV
+**A1770.** B. 7.0 eV
 <!-- id: physics-7-3-13 -->
 
 Explanation: Possible differences are 4.0, 6.0, 9.0, 2.0, 5.0 and 3.0 eV; 7.0 eV is not one of them.
 
-**A1732.** C. 10.0 eV
+**A1771.** C. 10.0 eV
 <!-- id: physics-7-3-14 -->
 
 Explanation: Ionisation takes the electron from −10.0 eV to 0 eV.
 
-**A1733.** D. a whole number of electron wavelengths
+**A1772.** D. a whole number of electron wavelengths
 <!-- id: physics-7-3-15 -->
 
 Explanation: An allowed orbit supports a standing wave, nλ = 2πr, so the electron does not radiate energy.
 
-**A1734.** E₃ → E₂: 2.5 eV; E₂ → E₁: 3.5 eV; E₃ → E₁: 6.0 eV.
+**A1773.** E₃ → E₂: 2.5 eV; E₂ → E₁: 3.5 eV; E₃ → E₁: 6.0 eV.
 <!-- id: physics-7-3-16 -->
 
 Explanation: Three transitions give three distinct photon energies.
 
-**A1735.** A. electrons dropping back to the ground state through intermediate energy levels
+**A1774.** A. electrons dropping back to the ground state through intermediate energy levels
 <!-- id: physics-7-3-17 -->
 
 Explanation: Each smaller downward step releases a lower-energy photon, which can be in the visible range.
 
-**A1736.** B. 620 nm
+**A1775.** B. 620 nm
 <!-- id: physics-7-3-18 -->
 
 Explanation: λ = hc/E = 1.24 × 10^-6/2.0 = 6.2 × 10^-7 m = 620 nm.
 
-**A1737.** C. 2.11 eV
+**A1776.** C. 2.11 eV
 <!-- id: physics-7-3-19 -->
 
 Explanation: ΔE = hc/λ = 1.24 × 10^-6/589 × 10^-9 = 2.11 eV. The value 3.37 × 10^-19 is the energy in joules.
 
-**A1738.** A photon must be absorbed completely, so its energy must exactly equal a transition energy, and 11.0 eV matches none. A colliding electron can transfer only part of its kinetic energy, so it can give 10.2 eV to raise the atom to n = 2 and keep 0.8 eV.
+**A1777.** A photon must be absorbed completely, so its energy must exactly equal a transition energy, and 11.0 eV matches none. A colliding electron can transfer only part of its kinetic energy, so it can give 10.2 eV to raise the atom to n = 2 and keep 0.8 eV.
 <!-- id: physics-7-3-20 -->
 
 Explanation: Contrast all-or-nothing photon absorption with partial energy transfer in collisions.
 
-**A1739.** D. the electron is bound to the atom and energy must be supplied to free it
+**A1778.** D. the electron is bound to the atom and energy must be supplied to free it
 <!-- id: physics-7-3-21 -->
 
 Explanation: Zero is defined as a free electron at rest; bound states have less energy, so they are negative.
 
-**A1740.** A. each element absorbs a unique set of wavelengths matching its energy level differences
+**A1779.** A. each element absorbs a unique set of wavelengths matching its energy level differences
 <!-- id: physics-7-3-22 -->
 
 Explanation: Each element's level structure is unique, so its absorption lines act as a fingerprint.
 
-**A1741.** B. n = 3
+**A1780.** B. n = 3
 <!-- id: physics-7-3-23 -->
 
 Explanation: A colliding electron can transfer part of its energy: 12.09 eV is needed for n = 3, but n = 4 requires 12.75 eV, which is more than 12.5 eV.
 
-**A1742.** ΔE = 10.2 eV; λ = 1.24 × 10^-6/10.2 = 1.22 × 10^-7 m (about 122 nm), which is ultraviolet.
+**A1781.** ΔE = 10.2 eV; λ = 1.24 × 10^-6/10.2 = 1.22 × 10^-7 m (about 122 nm), which is ultraviolet.
 <!-- id: physics-7-3-24 -->
 
 Explanation: Both the value and the region are needed.
 
-**A1743.** An electron in an orbit behaves as a wave, and a stable orbit is one where a whole number of wavelengths fits around the circumference (nλ = 2πr), forming a standing wave. Other orbits would cause destructive interference, so only certain orbits and energies are allowed.
+**A1782.** An electron in an orbit behaves as a wave, and a stable orbit is one where a whole number of wavelengths fits around the circumference (nλ = 2πr), forming a standing wave. Other orbits would cause destructive interference, so only certain orbits and energies are allowed.
 <!-- id: physics-7-3-25 -->
 
 Explanation: Key terms: standing wave, whole number of wavelengths, quantised energy.
 
-**A1744.** A. 6 energies; about 656 nm
+**A1783.** B. Separate bright lines at certain wavelengths on a dark background
+<!-- id: physics-7-3-26 -->
+
+Explanation: Electrons in excited mercury atoms drop between fixed energy levels, so only certain photon energies are emitted.
+
+**A1784.** An electric current passes through the vapour, and moving electrons collide with sodium atoms and excite them to higher energy levels; the atoms’ electrons drop back to lower levels and emit photons with energy equal to the difference between the levels (E = hf); in sodium, the strongest transitions have an energy that corresponds to yellow light (about 589 nm).
+<!-- id: physics-7-3-27 -->
+
+Explanation: The set of energy levels is unique to each element.
+
+**A1785.** A. 6 energies; about 656 nm
 <!-- id: physics-7-3-c1 -->
 
 Explanation: From n = 4 the possible drops are 4→3, 4→2, 4→1, 3→2, 3→1 and 2→1. For 3 → 2: E = 3.4 − 1.51 = 1.89 eV, λ = 1240 ÷ 1.89 ≈ 656 nm.
 
 #### Wave-particle duality of light
 
-**A1745.** C. behaves as a wave
+**A1786.** C. behaves as a wave
 <!-- id: physics-7-4-1 -->
 
 Explanation: The interference pattern of bright and dark bands comes from superposition of waves, which a simple particle model cannot explain.
 
-**A1746.** D. The photoelectric effect
+**A1787.** D. The photoelectric effect
 <!-- id: physics-7-4-2 -->
 
 Explanation: The threshold frequency and instant emission require light to arrive in discrete packets of energy hf.
 
-**A1747.** A. Light shows wave or particle behaviour depending on the experiment, and neither model alone explains all observations.
+**A1788.** A. Light shows wave or particle behaviour depending on the experiment, and neither model alone explains all observations.
 <!-- id: physics-7-4-3 -->
 
 Explanation: This is wave-particle duality: interference needs the wave model, while the photoelectric effect needs the photon model.
 
-**A1748.** Light shows both wave and particle behaviour, and which appears depends on the experiment. Young's double-slit interference pattern is evidence for the wave model; the photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model.
+**A1789.** Light shows both wave and particle behaviour, and which appears depends on the experiment. Young's double-slit interference pattern is evidence for the wave model; the photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model.
 <!-- id: physics-7-4-4 -->
 
 Explanation: One wave and one particle experiment, each correctly linked to its model.
 
-**A1749.** B. individual dots that gradually build up an interference pattern
+**A1790.** B. individual dots that gradually build up an interference pattern
 <!-- id: physics-7-4-5 -->
 
 Explanation: Each photon arrives as a localised particle, yet the probability of arrival follows the wave interference pattern.
 
-**A1750.** C. slows down in water, supporting the wave model
+**A1791.** C. slows down in water, supporting the wave model
 <!-- id: physics-7-4-6 -->
 
 Explanation: Newton's model needed light to speed up in a denser medium to explain refraction; measurements showed it slows down, as the wave model predicts.
 
-**A1751.** D. 4.0 mm
+**A1792.** D. 4.0 mm
 <!-- id: physics-7-4-7 -->
 
 Explanation: Δx = λL/d = (6.0 × 10^-7 × 2.0)/3.0 × 10^-4 = 4.0 × 10^-3 m.
 
-**A1752.** Each photon is detected at a single point on the screen, showing particle behaviour. As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference.
+**A1793.** Each photon is detected at a single point on the screen, showing particle behaviour. As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference.
 <!-- id: physics-7-4-8 -->
 
 Explanation: Both aspects needed: localised detection and build-up of fringes.
 
-**A1753.** A. 1.5λ
+**A1794.** A. 1.5λ
 <!-- id: physics-7-4-9 -->
 
 Explanation: Dark bands occur at path differences of (n − ½)λ: 0.5λ for the first and 1.5λ for the second.
 
-**A1754.** B. the wavelength is similar to or larger than the gap width
+**A1795.** B. the wavelength is similar to or larger than the gap width
 <!-- id: physics-7-4-10 -->
 
 Explanation: The amount of spreading depends on the ratio λ/w; it is significant when λ/w is around 1 or greater.
 
-**A1755.** C. carry momentum, which is transferred to the sail when they reflect
+**A1796.** C. carry momentum, which is transferred to the sail when they reflect
 <!-- id: physics-7-4-11 -->
 
 Explanation: Photons have momentum p = h/λ; reflection reverses their momentum, exerting a force on the sail.
 
-**A1756.** Δx = λL/d = (5.32 × 10^-7 × 1.5)/2.5 × 10^-4 = 3.2 × 10^-3 m (3.2 mm).
+**A1797.** Δx = λL/d = (5.32 × 10^-7 × 1.5)/2.5 × 10^-4 = 3.2 × 10^-3 m (3.2 mm).
 <!-- id: physics-7-4-12 -->
 
 Explanation: Convert nm and mm to metres before substituting.
 
-**A1757.** D. becomes wider
+**A1798.** D. becomes wider
 <!-- id: physics-7-4-13 -->
 
 Explanation: Narrower slits increase λ/w, so the light spreads through larger angles.
 
-**A1758.** A. E (photon energy) and f (frequency)
+**A1799.** A. E (photon energy) and f (frequency)
 <!-- id: physics-7-4-14 -->
 
 Explanation: Photon energy is a particle (quantum) idea, frequency is a wave property, and h links the two models.
 
-**A1759.** B. doubles
+**A1800.** B. doubles
 <!-- id: physics-7-4-15 -->
 
 Explanation: Δx = λL/d, so the fringe spacing is directly proportional to L.
 
-**A1760.** Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap. Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce.
+**A1801.** Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap. Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce.
 <!-- id: physics-7-4-16 -->
 
 Explanation: Focus on the dark bands as the key evidence for interference.
 
-**A1761.** C. move closer together
+**A1802.** C. move closer together
 <!-- id: physics-7-4-17 -->
 
 Explanation: Blue light has a shorter wavelength, and Δx = λL/d.
 
-**A1762.** D. Dark bands appear where light from both slits arrives
+**A1803.** D. Dark bands appear where light from both slits arrives
 <!-- id: physics-7-4-18 -->
 
 Explanation: Dark bands come from destructive interference, where waves arriving half a wavelength out of phase cancel; particles alone would simply add.
 
-**A1763.** A. Light of any frequency should eventually eject electrons if it is intense enough.
+**A1804.** A. Light of any frequency should eventually eject electrons if it is intense enough.
 <!-- id: physics-7-4-19 -->
 
 Explanation: The wave model links energy to intensity, so it predicts no threshold and a time delay with dim light, which contradicts the observations.
 
-**A1764.** Each photon of a given frequency carries the same energy, E = hf. A more intense beam contains more photons arriving each second, so the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged.
+**A1805.** Each photon of a given frequency carries the same energy, E = hf. A more intense beam contains more photons arriving each second, so the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged.
 <!-- id: physics-7-4-20 -->
 
 Explanation: Intensity is related to photon number, not photon energy.
 
-**A1765.** B. 1.1 × 10^-27 kg m s^-1
+**A1806.** B. 1.1 × 10^-27 kg m s^-1
 <!-- id: physics-7-4-21 -->
 
 Explanation: p = E/c = (2.0 × 1.60 × 10^-19)/3.00 × 10^8 = 1.07 × 10^-27 kg m s^-1.
 
-**A1766.** C. 600 nm
+**A1807.** C. 600 nm
 <!-- id: physics-7-4-22 -->
 
 Explanation: λ = Δx·d/L = (3.0 × 10^-3 × 4.0 × 10^-4)/2.0 = 6.0 × 10^-7 m.
 
-**A1767.** D. matter, as well as light, displays wave-particle duality
+**A1808.** D. matter, as well as light, displays wave-particle duality
 <!-- id: physics-7-4-23 -->
 
 Explanation: Each electron is detected at a point (particle) but the distribution forms interference fringes (wave), just like single photons.
 
-**A1768.** Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths. The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band).
+**A1809.** Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths. The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band).
 <!-- id: physics-7-4-24 -->
 
 Explanation: Whole numbers of λ give bright bands; half-integers give dark bands.
 
-**A1769.** The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons). Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p. Together they show both light and matter have dual natures.
+**A1810.** The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons). Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p. Together they show both light and matter have dual natures.
 <!-- id: physics-7-4-25 -->
 
 Explanation: Need the 'reverse' behaviour shown for each.
 
-**A1770.** B. Below the threshold frequency, no photoelectrons are emitted however intense the light
+**A1811.** B. Below the threshold frequency, no photoelectrons are emitted however intense the light
 <!-- id: physics-7-4-c1 -->
 
 Explanation: In a wave model, enough intensity should eventually free electrons at any frequency. Photons of energy hf explain the threshold.
@@ -9307,589 +9516,666 @@ Explanation: In a wave model, enough intensity should eventually free electrons 
 
 #### Experimental design and variables
 
-**A1771.** A. The length of the pendulum
+**A1812.** A. The length of the pendulum
 <!-- id: physics-8-1-1 -->
 
 Explanation: The independent variable is the one deliberately changed by the experimenter, here the pendulum length.
 
-**A1772.** B. The period of oscillation
+**A1813.** B. The period of oscillation
 <!-- id: physics-8-1-2 -->
 
 Explanation: The dependent variable is the one measured in response to changes in the independent variable, here the period.
 
-**A1773.** C. The temperature of the resistor
+**A1814.** C. The temperature of the resistor
 <!-- id: physics-8-1-3 -->
 
 Explanation: Resistance changes with temperature, so temperature must be kept constant; current and voltage are the dependent and independent variables.
 
-**A1774.** D. So that any change in the dependent variable can be attributed to the independent variable
+**A1815.** D. So that any change in the dependent variable can be attributed to the independent variable
 <!-- id: physics-8-1-4 -->
 
 Explanation: Keeping other variables constant ensures a fair test, so the observed effect is caused by the independent variable alone.
 
-**A1775.** A. If the drop height increases, then the bounce height will increase proportionally, because a constant fraction of the ball's energy is lost in each bounce
+**A1816.** A. If the drop height increases, then the bounce height will increase proportionally, because a constant fraction of the ball's energy is lost in each bounce
 <!-- id: physics-8-1-5 -->
 
 Explanation: A good hypothesis is testable, states the predicted relationship between the variables and gives a reason.
 
-**A1776.** B. The extent to which the experiment actually investigates what it claims to investigate
+**A1817.** B. The extent to which the experiment actually investigates what it claims to investigate
 <!-- id: physics-8-1-6 -->
 
 Explanation: Validity is about whether the method and data genuinely address the aim, e.g. a fair test with controlled variables.
 
-**A1777.** C. The closeness of agreement between successive measurements made by the same person, with the same method and equipment, under the same conditions
+**A1818.** C. The closeness of agreement between successive measurements made by the same person, with the same method and equipment, under the same conditions
 <!-- id: physics-8-1-7 -->
 
 Explanation: Repeatability refers to repeated measurements under the same conditions; reproducibility involves changed conditions, people or equipment.
 
-**A1778.** D. reproducibility
+**A1819.** D. reproducibility
 <!-- id: physics-8-1-8 -->
 
 Explanation: Agreement between results obtained by different experimenters with different equipment and locations is reproducibility.
 
-**A1779.** A. Dropping every stack from the same height in the same draught-free room
+**A1820.** A. Dropping every stack from the same height in the same draught-free room
 <!-- id: physics-8-1-9 -->
 
 Explanation: Controlling drop height and air movement means only mass varies, so changes in terminal velocity can be attributed to mass.
 
-**A1780.** B. Two variables have been changed, so a change in period cannot be attributed to either one
+**A1821.** B. Two variables have been changed, so a change in period cannot be attributed to either one
 <!-- id: physics-8-1-10 -->
 
 Explanation: Only one independent variable should be changed at a time; otherwise the effects are confounded.
 
-**A1781.** C. Use a low-power (Class 2) laser and never look directly into the beam or its reflections
+**A1822.** C. Use a low-power (Class 2) laser and never look directly into the beam or its reflections
 <!-- id: physics-8-1-11 -->
 
 Explanation: Low-power lasers combined with avoiding direct and reflected beams minimise the risk of eye damage.
 
-**A1782.** D. The wire became noticeably warm to the touch
+**A1823.** D. The wire became noticeably warm to the touch
 <!-- id: physics-8-1-12 -->
 
 Explanation: Qualitative observations describe properties without numerical measurement; the others are quantitative.
 
-**A1783.** A. Use at least five lengths spread over a wider range, such as 0.20 m to 1.20 m
+**A1824.** A. Use at least five lengths spread over a wider range, such as 0.20 m to 1.20 m
 <!-- id: physics-8-1-13 -->
 
 Explanation: A wide range with enough data points is needed to reveal the true relationship between length and period.
 
-**A1784.** B. It reduces the percentage uncertainty in the period caused by reaction time
+**A1825.** B. It reduces the percentage uncertainty in the period caused by reaction time
 <!-- id: physics-8-1-14 -->
 
 Explanation: The reaction-time uncertainty is about the same for any timing, so spreading it over 10 periods makes the percentage uncertainty much smaller.
 
-**A1785.** C. Values of g at different latitudes taken from a published scientific database
+**A1826.** C. Values of g at different latitudes taken from a published scientific database
 <!-- id: physics-8-1-15 -->
 
 Explanation: Secondary data are collected by someone else; primary data are collected first-hand by the investigator.
 
-**A1786.** D. The distance between the magnet and the sensor
+**A1827.** D. The distance between the magnet and the sensor
 <!-- id: physics-8-1-16 -->
 
 Explanation: Field strength varies strongly with distance, so distance must be held constant; temperature is the independent variable and the sensor reading is the dependent variable.
 
-**A1787.** A. The acceleration of the trolley
+**A1828.** A. The acceleration of the trolley
 <!-- id: physics-8-1-17 -->
 
 Explanation: The quantity measured in response to the changed angle is the trolley's acceleration.
 
-**A1788.** B. Measure the resistance of at least five different lengths of the same wire at constant temperature and plot R against L
+**A1829.** B. Measure the resistance of at least five different lengths of the same wire at constant temperature and plot R against L
 <!-- id: physics-8-1-18 -->
 
 Explanation: Varying length only, keeping material, thickness and temperature constant, and graphing R against L directly tests proportionality.
 
-**A1789.** Independent: number of turns in the coil. Dependent: peak induced EMF. Controlled (any two): strength of the magnet, drop height, coil diameter/area, orientation of the magnet, type of wire.
+**A1830.** Independent: number of turns in the coil. Dependent: peak induced EMF. Controlled (any two): strength of the magnet, drop height, coil diameter/area, orientation of the magnet, type of wire.
 <!-- id: physics-8-1-19 -->
 
 Explanation: Award marks for correctly identifying each; controlled variables must be things that could plausibly affect the EMF.
 
-**A1790.** If the angle of the incline increases, then the acceleration of the trolley will increase, because the component of the gravitational force down the slope (mg sin θ) increases.
+**A1831.** If the angle of the incline increases, then the acceleration of the trolley will increase, because the component of the gravitational force down the slope (mg sin θ) increases.
 <!-- id: physics-8-1-20 -->
 
 Explanation: A good hypothesis is an 'if... then... because' statement linking the independent and dependent variables with a physics reason.
 
-**A1791.** Repeated measurements allow the effect of random errors to be reduced by averaging, help identify outliers and indicate the precision/repeatability of the data. However, repeating does not reduce systematic errors.
+**A1832.** Repeated measurements allow the effect of random errors to be reduced by averaging, help identify outliers and indicate the precision/repeatability of the data. However, repeating does not reduce systematic errors.
 <!-- id: physics-8-1-21 -->
 
 Explanation: Mention of averaging random error plus the limitation about systematic error gains full marks.
 
-**A1792.** Repeatability is the closeness of agreement of results when the same person repeats a measurement with the same method, equipment and conditions. Reproducibility is the closeness of agreement when the measurement is repeated by different people, with different equipment or in different locations.
+**A1833.** Repeatability is the closeness of agreement of results when the same person repeats a measurement with the same method, equipment and conditions. Reproducibility is the closeness of agreement when the measurement is repeated by different people, with different equipment or in different locations.
 <!-- id: physics-8-1-22 -->
 
 Explanation: The key distinction is same conditions (repeatability) versus changed conditions (reproducibility).
 
-**A1793.** Any two: increase the distance to the wall so the time is longer; clap in rhythm with the echoes and time many (e.g. 20) intervals, then divide; use microphones and a data logger instead of a hand-held stopwatch; repeat and average.
+**A1834.** Any two: increase the distance to the wall so the time is longer; clap in rhythm with the echoes and time many (e.g. 20) intervals, then divide; use microphones and a data logger instead of a hand-held stopwatch; repeat and average.
 <!-- id: physics-8-1-23 -->
 
 Explanation: The round-trip time of about 0.12 s is similar to human reaction time, so the improvements should reduce the percentage uncertainty in time.
 
-**A1794.** A wide range with enough values allows the trend or relationship to be identified reliably, reveals any non-linearity, reduces the influence of any single uncertain point on the line of best fit and allows a meaningful gradient to be found.
+**A1835.** A wide range with enough values allows the trend or relationship to be identified reliably, reveals any non-linearity, reduces the influence of any single uncertain point on the line of best fit and allows a meaningful gradient to be found.
 <!-- id: physics-8-1-24 -->
 
 Explanation: Refer to both the number of points and the spread across the range.
 
-**A1795.** A controlled variable is a variable that could affect the dependent variable and so is kept constant throughout the experiment. If it is not controlled, changes in the dependent variable may be caused by it rather than the independent variable, so the conclusion is not valid.
+**A1836.** A controlled variable is a variable that could affect the dependent variable and so is kept constant throughout the experiment. If it is not controlled, changes in the dependent variable may be caused by it rather than the independent variable, so the conclusion is not valid.
 <!-- id: physics-8-1-25 -->
 
 Explanation: Linking an uncontrolled variable to reduced validity is the key point.
 
-**A1796.** D. The effect of reaction-time uncertainty on each period is reduced by a factor of 10
+**A1837.** D. The effect of reaction-time uncertainty on each period is reduced by a factor of 10
 <!-- id: physics-8-1-c1 -->
 
 Explanation: Human reaction time adds a similar absolute uncertainty to any timing; spread over 10 periods its effect per period is one-tenth.
 
 #### Accuracy, precision and uncertainty
 
-**A1797.** A. How close a measurement is to the true value
+**A1838.** A. How close a measurement is to the true value
 <!-- id: physics-8-2-1 -->
 
 Explanation: Accuracy is closeness to the true value; precision is closeness of repeated measurements to each other.
 
-**A1798.** B. How closely a set of repeated measurements agree with each other
+**A1839.** B. How closely a set of repeated measurements agree with each other
 <!-- id: physics-8-2-2 -->
 
 Explanation: Precise measurements have little spread, regardless of whether they are close to the true value.
 
-**A1799.** C. precise but not accurate
+**A1840.** C. precise but not accurate
 <!-- id: physics-8-2-3 -->
 
 Explanation: The values are tightly clustered (precise) but about 0.28 m/s² below the accepted value (not accurate).
 
-**A1800.** D. accurate but not precise
+**A1841.** D. accurate but not precise
 <!-- id: physics-8-2-4 -->
 
 Explanation: The mean is 39.2 ÷ 4 = 9.8 m/s², matching the accepted value, but the values are widely spread.
 
-**A1801.** A. 1 mm
+**A1842.** A. 1 mm
 <!-- id: physics-8-2-5 -->
 
 Explanation: Resolution is the smallest change the instrument can display, which is one scale division of 1 mm.
 
-**A1802.** B. ±0.5 mm
+**A1843.** B. ±0.5 mm
 <!-- id: physics-8-2-6 -->
 
 Explanation: Half of the smallest division of 1 mm gives ±0.5 mm.
 
-**A1803.** C. 3.47 ± 0.01 V
+**A1844.** C. 3.47 ± 0.01 V
 <!-- id: physics-8-2-7 -->
 
 Explanation: The last displayed digit is in the hundredths place, so the resolution and uncertainty are ±0.01 V.
 
-**A1804.** D. 2%
+**A1845.** D. 2%
 <!-- id: physics-8-2-8 -->
 
 Explanation: Percentage uncertainty = 0.05 ÷ 2.50 × 100 = 2%.
 
-**A1805.** A. 8.0 ± 0.6 cm²
+**A1846.** A. 8.0 ± 0.6 cm²
 <!-- id: physics-8-2-9 -->
 
 Explanation: Percentage uncertainties add when multiplying: 2.5% + 5% = 7.5%, and 7.5% of 8.0 cm² is 0.6 cm².
 
-**A1806.** B. 20.0 ± 0.3 cm
+**A1847.** B. 20.0 ± 0.3 cm
 <!-- id: physics-8-2-10 -->
 
 Explanation: When quantities are added, their absolute uncertainties are added: 0.2 + 0.1 = 0.3 cm.
 
-**A1807.** C. 15.0 ± 1.0 °C
+**A1848.** C. 15.0 ± 1.0 °C
 <!-- id: physics-8-2-11 -->
 
 Explanation: When subtracting, absolute uncertainties still add: 0.5 + 0.5 = 1.0 °C.
 
-**A1808.** D. 6.7%
+**A1849.** D. 6.7%
 <!-- id: physics-8-2-12 -->
 
 Explanation: The percentage uncertainty in v is 0.1 ÷ 3.0 = 3.3%; squaring doubles it to about 6.7%.
 
-**A1809.** A. 16 J ± 11%
+**A1850.** A. 16 J ± 11%
 <!-- id: physics-8-2-13 -->
 
 Explanation: KE = ½ × 2.00 × 4.0² = 16 J; uncertainty = 1% (mass) + 2 × 5% (speed) = 11%.
 
-**A1810.** B. 1.56 ± 0.02 s
+**A1851.** B. 1.56 ± 0.02 s
 <!-- id: physics-8-2-14 -->
 
 Explanation: Dividing by an exact number divides both the value and its absolute uncertainty by 10.
 
-**A1811.** C. 34 Ω
+**A1852.** C. 34 Ω
 <!-- id: physics-8-2-15 -->
 
 Explanation: R = 12.0 ÷ 0.35 = 34.29 Ω, but the current has only 2 significant figures, so the answer is given to 2 significant figures.
 
-**A1812.** D. A micrometer screw gauge
+**A1853.** D. A micrometer screw gauge
 <!-- id: physics-8-2-16 -->
 
 Explanation: A micrometer has a resolution of about 0.01 mm, giving a much smaller percentage uncertainty for a small diameter.
 
-**A1813.** A. 8.0 ± 0.1 m/s
+**A1854.** A. 8.0 ± 0.1 m/s
 <!-- id: physics-8-2-17 -->
 
 Explanation: Percentage uncertainty = 0.5% + 0.8% = 1.3%, and 1.3% of 8.0 m/s is about 0.1 m/s.
 
-**A1814.** B. The value that would be obtained by an ideal measurement with no errors
+**A1855.** B. The value that would be obtained by an ideal measurement with no errors
 <!-- id: physics-8-2-18 -->
 
 Explanation: The true value is the ideal value, which can only be estimated because all real measurements contain some uncertainty.
 
-**A1815.** Accuracy is how close a measurement is to the true value; precision is how closely repeated measurements agree with each other. For example, readings of g of 9.51, 9.52 and 9.53 m/s² are precise but not accurate, because they are clustered but well below 9.80 m/s².
+**A1856.** Accuracy is how close a measurement is to the true value; precision is how closely repeated measurements agree with each other. For example, readings of g of 9.51, 9.52 and 9.53 m/s² are precise but not accurate, because they are clustered but well below 9.80 m/s².
 <!-- id: physics-8-2-19 -->
 
 Explanation: Any valid example that separates the two ideas gains full marks.
 
-**A1816.** Mean = 22.0 ÷ 5 = 4.4 cm. Half range = (4.6 − 4.2) ÷ 2 = 0.2 cm. Extension = 4.4 ± 0.2 cm.
+**A1857.** Mean = 22.0 ÷ 5 = 4.4 cm. Half range = (4.6 − 4.2) ÷ 2 = 0.2 cm. Extension = 4.4 ± 0.2 cm.
 <!-- id: physics-8-2-20 -->
 
 Explanation: Show both the mean and the half-range calculation.
 
-**A1817.** g = 4π² × 0.800 ÷ 1.80² = 9.75 m/s². Percentage uncertainty = 0.625% + 2 × 1.11% ≈ 2.8%, so the uncertainty is about ±0.3 m/s². g = 9.7 ± 0.3 m/s².
+**A1858.** g = 4π² × 0.800 ÷ 1.80² = 9.75 m/s². Percentage uncertainty = 0.625% + 2 × 1.11% ≈ 2.8%, so the uncertainty is about ±0.3 m/s². g = 9.7 ± 0.3 m/s².
 <!-- id: physics-8-2-21 -->
 
 Explanation: Remember to double the percentage uncertainty in T because T is squared.
 
-**A1818.** R = 6.0 ÷ 0.50 = 12 Ω. Percentage uncertainty = 1.7% + 4.0% = 5.7%, so ΔR ≈ 0.7 Ω. R = 12.0 ± 0.7 Ω.
+**A1859.** R = 6.0 ÷ 0.50 = 12 Ω. Percentage uncertainty = 1.7% + 4.0% = 5.7%, so ΔR ≈ 0.7 Ω. R = 12.0 ± 0.7 Ω.
 <!-- id: physics-8-2-22 -->
 
 Explanation: Percentage uncertainties add when dividing.
 
-**A1819.** Volume = 2.00³ = 8.00 cm³ with 3 × 1% = 3% uncertainty. Mass uncertainty = 0.46%. Density = 21.6 ÷ 8.00 = 2.70 g/cm³ with about 3.5% uncertainty, so ρ = 2.70 ± 0.09 g/cm³.
+**A1860.** Volume = 2.00³ = 8.00 cm³ with 3 × 1% = 3% uncertainty. Mass uncertainty = 0.46%. Density = 21.6 ÷ 8.00 = 2.70 g/cm³ with about 3.5% uncertainty, so ρ = 2.70 ± 0.09 g/cm³.
 <!-- id: physics-8-2-23 -->
 
 Explanation: The cube of the side triples its percentage uncertainty.
 
-**A1820.** Extra significant figures imply a higher precision than the measurements can support. The result should be given to the same number of significant figures as the least precise data used.
+**A1861.** Extra significant figures imply a higher precision than the measurements can support. The result should be given to the same number of significant figures as the least precise data used.
 <!-- id: physics-8-2-24 -->
 
 Explanation: Link significant figures to the precision or uncertainty of the original measurements.
 
-**A1821.** One oscillation: 0.2 ÷ 1.5 × 100 ≈ 13%. Twenty oscillations take 30 s: 0.2 ÷ 30 × 100 ≈ 0.67%. Timing 20 oscillations reduces the percentage uncertainty by a factor of 20.
+**A1862.** One oscillation: 0.2 ÷ 1.5 × 100 ≈ 13%. Twenty oscillations take 30 s: 0.2 ÷ 30 × 100 ≈ 0.67%. Timing 20 oscillations reduces the percentage uncertainty by a factor of 20.
 <!-- id: physics-8-2-25 -->
 
 Explanation: The absolute uncertainty stays the same, so a longer measured time gives a smaller percentage uncertainty.
 
-**A1822.** A. Precise but not accurate
+**A1863.** A. Precise but not accurate
 <!-- id: physics-8-2-c1 -->
 
 Explanation: They agree closely with each other (precise) but are consistently below the accepted value (inaccurate), which suggests a systematic error.
 
 #### Random and systematic errors
 
-**A1823.** A. Unpredictable variations that scatter readings either side of the true value
+**A1864.** A. Unpredictable variations that scatter readings either side of the true value
 <!-- id: physics-8-3-1 -->
 
 Explanation: Random errors vary unpredictably from reading to reading, so their effect can be reduced by averaging.
 
-**A1824.** B. An error that shifts every reading in the same direction by the same amount or proportion
+**A1865.** B. An error that shifts every reading in the same direction by the same amount or proportion
 <!-- id: physics-8-3-2 -->
 
 Explanation: Systematic errors are consistent biases, such as a zero error or a miscalibrated instrument.
 
-**A1825.** C. a systematic (zero) error
+**A1866.** C. a systematic (zero) error
 <!-- id: physics-8-3-3 -->
 
 Explanation: A zero offset adds the same amount to every reading, which is a systematic error.
 
-**A1826.** D. random error
+**A1867.** D. random error
 <!-- id: physics-8-3-4 -->
 
 Explanation: The reaction delay varies unpredictably from trial to trial, causing scatter, which is random error.
 
-**A1827.** A. random errors only
+**A1868.** A. random errors only
 <!-- id: physics-8-3-5 -->
 
 Explanation: Random errors tend to cancel when averaged, but a systematic bias is the same in every reading and remains.
 
-**A1828.** B. a mistake (personal error) that should be avoided or the reading repeated, not treated as an experimental error
+**A1869.** B. a mistake (personal error) that should be avoided or the reading repeated, not treated as an experimental error
 <!-- id: physics-8-3-6 -->
 
 Explanation: Mistakes are not part of uncertainty analysis; the reading should be identified, excluded or repeated.
 
-**A1829.** C. a systematic error due to parallax
+**A1870.** C. a systematic error due to parallax
 <!-- id: physics-8-3-7 -->
 
 Explanation: Reading consistently from the same off-normal angle biases every reading in the same direction.
 
-**A1830.** D. Every reading is 2 mm too large, a systematic error
+**A1871.** D. Every reading is 2 mm too large, a systematic error
 <!-- id: physics-8-3-8 -->
 
 Explanation: The physical end now sits where the 2 mm mark used to be, so each length reads 2 mm more than the true value.
 
-**A1831.** A. a systematic error
+**A1872.** A. a systematic error
 <!-- id: physics-8-3-9 -->
 
 Explanation: A consistent offset in every reading shifts the whole line, producing a non-zero intercept.
 
-**A1832.** B. Check for a mistake, repeat the measurement if possible, and exclude it from the mean with a note in the report if it is clearly anomalous
+**A1873.** B. Check for a mistake, repeat the measurement if possible, and exclude it from the mean with a note in the report if it is clearly anomalous
 <!-- id: physics-8-3-10 -->
 
 Explanation: Outliers should be investigated and, if justified, excluded transparently; data must never be altered.
 
-**A1833.** C. Calibrating the instrument against a known standard
+**A1874.** C. Calibrating the instrument against a known standard
 <!-- id: physics-8-3-11 -->
 
 Explanation: Calibration identifies and corrects consistent offsets; repetition only reduces random error.
 
-**A1834.** D. consistently lower than the true value, a systematic error
+**A1875.** D. consistently lower than the true value, a systematic error
 <!-- id: physics-8-3-12 -->
 
 Explanation: Air resistance always opposes motion, reducing the measured acceleration in every trial.
 
-**A1835.** A. random error
+**A1876.** A. random error
 <!-- id: physics-8-3-13 -->
 
 Explanation: Fluctuations above and below the true value are unpredictable and are random errors.
 
-**A1836.** B. The results may still be precise but they will be inaccurate
+**A1877.** B. The results may still be precise but they will be inaccurate
 <!-- id: physics-8-3-14 -->
 
 Explanation: A systematic error shifts all values equally, so it reduces accuracy while leaving the spread (precision) unchanged.
 
-**A1837.** C. reduce the effect of random errors on the mean, but not change any systematic error
+**A1878.** C. reduce the effect of random errors on the mean, but not change any systematic error
 <!-- id: physics-8-3-15 -->
 
 Explanation: More trials improve the reliability of the mean against random scatter, but a systematic bias remains in every reading.
 
-**A1838.** D. No effect, because the offset cancels when the initial temperature is subtracted from the final
+**A1879.** D. No effect, because the offset cancels when the initial temperature is subtracted from the final
 <!-- id: physics-8-3-16 -->
 
 Explanation: Both readings are 1.5 °C too high, so their difference is unaffected.
 
-**A1839.** A. All speeds are 25% too high, a systematic error
+**A1880.** A. All speeds are 25% too high, a systematic error
 <!-- id: physics-8-3-17 -->
 
 Explanation: Speed is proportional to the entered length, and 5.0 ÷ 4.0 = 1.25, so every speed is 25% too high.
 
-**A1840.** B. Random errors mainly affect precision; systematic errors mainly affect accuracy
+**A1881.** B. Random errors mainly affect precision; systematic errors mainly affect accuracy
 <!-- id: physics-8-3-18 -->
 
 Explanation: Scatter (random error) reduces precision, while a consistent bias (systematic error) moves results away from the true value.
 
-**A1841.** Random errors cause unpredictable scatter of readings either side of the true value, e.g. variation in reaction time when using a stopwatch. Systematic errors shift every reading in the same direction by a consistent amount, e.g. a balance with a zero error or a miscalibrated thermometer.
+**A1882.** Random errors cause unpredictable scatter of readings either side of the true value, e.g. variation in reaction time when using a stopwatch. Systematic errors shift every reading in the same direction by a consistent amount, e.g. a balance with a zero error or a miscalibrated thermometer.
 <!-- id: physics-8-3-19 -->
 
 Explanation: A clear definition and a valid example for each are needed.
 
-**A1842.** The accepted value lies outside the range 9.37 to 9.47 m/s², so random error alone cannot explain the difference and a systematic error is likely. For example, measuring the length only to the top of the bob (making L too short) would make g consistently too low.
+**A1883.** The accepted value lies outside the range 9.37 to 9.47 m/s², so random error alone cannot explain the difference and a systematic error is likely. For example, measuring the length only to the top of the bob (making L too short) would make g consistently too low.
 <!-- id: physics-8-3-20 -->
 
 Explanation: Compare the accepted value with the uncertainty range, then suggest a plausible systematic error in the right direction.
 
-**A1843.** A systematic error affects every reading in the same direction by the same amount, so the mean is shifted by the same amount. Averaging only reduces errors that vary randomly above and below the true value.
+**A1884.** A systematic error affects every reading in the same direction by the same amount, so the mean is shifted by the same amount. Averaging only reduces errors that vary randomly above and below the true value.
 <!-- id: physics-8-3-21 -->
 
 Explanation: Key idea: systematic errors do not cancel.
 
-**A1844.** True diameter = 1.27 − 0.03 = 1.24 mm.
+**A1885.** True diameter = 1.27 − 0.03 = 1.24 mm.
 <!-- id: physics-8-3-22 -->
 
 Explanation: Correct a zero error by subtracting the zero reading from every measurement.
 
-**A1845.** 3.10 s is the outlier. Mean of the remaining values = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+**A1886.** 3.10 s is the outlier. Mean of the remaining values = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
 <!-- id: physics-8-3-23 -->
 
 Explanation: The outlier should be checked, noted and excluded rather than deleted silently.
 
-**A1846.** It is too vague. Genuine mistakes (such as misreading a scale) should be avoided or the reading repeated, and are not part of the error analysis. The report should instead identify specific random or systematic errors and their effect on the results.
+**A1887.** It is too vague. Genuine mistakes (such as misreading a scale) should be avoided or the reading repeated, and are not part of the error analysis. The report should instead identify specific random or systematic errors and their effect on the results.
 <!-- id: physics-8-3-24 -->
 
 Explanation: Show that you understand the difference between mistakes and experimental errors.
 
-**A1847.** This is a systematic error: friction always opposes motion, so the measured acceleration will be consistently less than g sin θ. It could be reduced by friction-compensating the track (tilting it slightly until the trolley moves at constant velocity) or including friction in the model.
+**A1888.** This is a systematic error: friction always opposes motion, so the measured acceleration will be consistently less than g sin θ. It could be reduced by friction-compensating the track (tilting it slightly until the trolley moves at constant velocity) or including friction in the model.
 <!-- id: physics-8-3-25 -->
 
 Explanation: State the error type, the direction of the effect and a reasonable fix.
 
-**A1848.** B. It causes a systematic error that repeating measurements cannot reduce
+**A1889.** B. It causes a systematic error that repeating measurements cannot reduce
 <!-- id: physics-8-3-c1 -->
 
 Explanation: A zero offset shifts every reading by the same amount. Averaging does not remove it; correcting the zero does.
 
 #### Graphing and linearisation
 
-**A1849.** A. The independent variable
+**A1890.** A. The independent variable
 <!-- id: physics-8-4-1 -->
 
 Explanation: The independent variable goes on the x-axis and the dependent variable on the y-axis.
 
-**A1850.** B. T² against L
+**A1891.** B. T² against L
 <!-- id: physics-8-4-2 -->
 
 Explanation: Squaring gives T² = (4π²/g)L, which is linear in L with a gradient of 4π²/g.
 
-**A1851.** C. 9.9 m/s²
+**A1892.** C. 9.9 m/s²
 <!-- id: physics-8-4-3 -->
 
 Explanation: Gradient = 4π²/g, so g = 4π² ÷ 4.0 = 9.87 ≈ 9.9 m/s².
 
-**A1852.** D. I against 1/r²
+**A1893.** D. I against 1/r²
 <!-- id: physics-8-4-4 -->
 
 Explanation: If I = k/r², a graph of I against 1/r² is a straight line through the origin with gradient k.
 
-**A1853.** A. F against v², gradient m/r
+**A1894.** A. F against v², gradient m/r
 <!-- id: physics-8-4-5 -->
 
 Explanation: F is directly proportional to v², with constant of proportionality m/r.
 
-**A1854.** B. 25 Ω
+**A1895.** B. 25 Ω
 <!-- id: physics-8-4-6 -->
 
 Explanation: Gradient = I/V = 1/R, so R = 1 ÷ 0.040 = 25 Ω.
 
-**A1855.** C. A straight line with points scattered roughly evenly on either side, not necessarily passing through every point or the origin
+**A1896.** C. A straight line with points scattered roughly evenly on either side, not necessarily passing through every point or the origin
 <!-- id: physics-8-4-7 -->
 
 Explanation: A line of best fit represents the overall trend and balances the scatter of the points.
 
-**A1856.** D. a systematic error in the measurements
+**A1897.** D. a systematic error in the measurements
 <!-- id: physics-8-4-8 -->
 
 Explanation: A constant offset in every measurement shifts the line, giving a non-zero intercept.
 
-**A1857.** A. The threshold frequency
+**A1898.** A. The threshold frequency
 <!-- id: physics-8-4-9 -->
 
 Explanation: Since E_{k} = hf − φ, E_{k} = 0 when f = f₀, the threshold frequency.
 
-**A1858.** B. 3.0 m/s²
+**A1899.** B. 3.0 m/s²
 <!-- id: physics-8-4-10 -->
 
 Explanation: With u = 0, s = ½at², so the gradient = a/2 and a = 2 × 1.5 = 3.0 m/s².
 
-**A1859.** C. λ against 1/p
+**A1900.** C. λ against 1/p
 <!-- id: physics-8-4-11 -->
 
 Explanation: Since λ = h × (1/p), a graph of λ against 1/p is linear with gradient h.
 
-**A1860.** D. The elastic potential energy stored in the spring
+**A1901.** D. The elastic potential energy stored in the spring
 <!-- id: physics-8-4-12 -->
 
 Explanation: Work done = area under the F–x graph, which equals the elastic potential energy stored.
 
-**A1861.** A. To show the uncertainty in each plotted value
+**A1902.** A. To show the uncertainty in each plotted value
 <!-- id: physics-8-4-13 -->
 
 Explanation: Error bars show the range within which each true value is likely to lie.
 
-**A1862.** B. Estimating the uncertainty in the gradient
+**A1903.** B. Estimating the uncertainty in the gradient
 <!-- id: physics-8-4-14 -->
 
 Explanation: Half the difference between the maximum and minimum gradients gives an estimate of the gradient's uncertainty.
 
-**A1863.** C. 4.0
+**A1904.** C. 4.0
 <!-- id: physics-8-4-15 -->
 
 Explanation: Gradient = (2.05 − 0.45) ÷ (0.50 − 0.10) = 1.60 ÷ 0.40 = 4.0.
 
-**A1864.** D. T² against r³
+**A1905.** D. T² against r³
 <!-- id: physics-8-4-16 -->
 
 Explanation: T² is directly proportional to r³, with gradient 4π²/GM.
 
-**A1865.** A. 6.0 × 10²⁴ kg
+**A1906.** A. 6.0 × 10²⁴ kg
 <!-- id: physics-8-4-17 -->
 
 Explanation: M = 4π² ÷ (G × gradient) = 39.48 ÷ (6.67 × 10⁻¹¹ × 9.9 × 10⁻¹⁴) ≈ 6.0 × 10²⁴ kg.
 
-**A1866.** B. The change in velocity
+**A1907.** B. The change in velocity
 <!-- id: physics-8-4-18 -->
 
 Explanation: Area = acceleration × time, which equals the change in velocity.
 
-**A1867.** Square both sides: T² = (4π²/k)m. Plot T² (y-axis) against m (x-axis); the graph is a straight line through the origin with gradient 4π²/k, so k = 4π² ÷ gradient.
+**A1908.** Square both sides: T² = (4π²/k)m. Plot T² (y-axis) against m (x-axis); the graph is a straight line through the origin with gradient 4π²/k, so k = 4π² ÷ gradient.
 <!-- id: physics-8-4-19 -->
 
 Explanation: State the variables plotted, the gradient expression and how k is obtained.
 
-**A1868.** k = 4π² ÷ 0.20 = 39.5 ÷ 0.20 ≈ 2.0 × 10² N/m.
+**A1909.** k = 4π² ÷ 0.20 = 39.5 ÷ 0.20 ≈ 2.0 × 10² N/m.
 <!-- id: physics-8-4-20 -->
 
 Explanation: Gradient = 4π²/k, so rearrange for k.
 
-**A1869.** Measure I at several distances, then plot I against 1/r². If the graph is a straight line through the origin, then I ∝ 1/r² is supported; the gradient gives the constant of proportionality.
+**A1910.** Measure I at several distances, then plot I against 1/r². If the graph is a straight line through the origin, then I ∝ 1/r² is supported; the gradient gives the constant of proportionality.
 <!-- id: physics-8-4-21 -->
 
 Explanation: The key is choosing axes that would give a straight line through the origin if the relationship holds.
 
-**A1870.** Gradient = (5.2 + 4.6) ÷ 2 = 4.9, uncertainty = (5.2 − 4.6) ÷ 2 = 0.3. Gradient = 4.9 ± 0.3.
+**A1911.** Gradient = (5.2 + 4.6) ÷ 2 = 4.9, uncertainty = (5.2 − 4.6) ÷ 2 = 0.3. Gradient = 4.9 ± 0.3.
 <!-- id: physics-8-4-22 -->
 
 Explanation: Use the mean of the extreme gradients and half their difference.
 
-**A1871.** φ = hf₀ = 4.14 × 10⁻¹⁵ × 5.5 × 10¹⁴ ≈ 2.3 eV.
+**A1912.** φ = hf₀ = 4.14 × 10⁻¹⁵ × 5.5 × 10¹⁴ ≈ 2.3 eV.
 <!-- id: physics-8-4-23 -->
 
 Explanation: The x-intercept is the threshold frequency f₀ and the work function is φ = hf₀.
 
-**A1872.** A straight line makes the relationship easy to recognise and test, deviations from the model are easy to see, and the gradient and intercept can be used to find physical constants (such as g or k) using all the data rather than one point.
+**A1913.** A straight line makes the relationship easy to recognise and test, deviations from the model are easy to see, and the gradient and intercept can be used to find physical constants (such as g or k) using all the data rather than one point.
 <!-- id: physics-8-4-24 -->
 
 Explanation: Mention both identifying the relationship and extracting constants from the gradient or intercept.
 
-**A1873.** d = ½at², so the gradient = a/2. a = 2 × 0.60 = 1.2 m/s².
+**A1914.** d = ½at², so the gradient = a/2. a = 2 × 0.60 = 1.2 m/s².
 <!-- id: physics-8-4-25 -->
 
 Explanation: Recognise that the gradient is half the acceleration.
 
-**A1874.** Plot T² against L; g = 4π²/gradient ≈ 9.80 m/s²
+**A1915.** Plot T² against L; g = 4π²/gradient ≈ 9.80 m/s²
 <!-- id: physics-8-4-c1 -->
 
 Explanation: Squaring gives T² = (4π²/g)L, a line through the origin with gradient 4π²/g. g = 4π² ÷ 4.03 ≈ 9.80 m/s².
+
+#### Safety, evidence and communication
+
+**A1916.** A. Using a low voltage and switching off the current between readings
+<!-- id: physics-8-5-1 -->
+
+Explanation: A low voltage and short current times stop the wire from getting hot. This also keeps its temperature, a controlled variable, steady.
+
+**A1917.** C. To authenticate the data by recording the work as it is done
+<!-- id: physics-8-5-2 -->
+
+Explanation: Dated entries show that the data were generated by the student, and include trials that didn’t work.
+
+**A1918.** B. The data support the model for the masses that were tested
+<!-- id: physics-8-5-3 -->
+
+Explanation: Evidence supports a model within the conditions tested. A null result, where nothing changes, is still useful evidence.
+
+**A1919.** C. 4.50 × 10⁻² m, with three significant figures
+<!-- id: physics-8-5-4 -->
+
+Explanation: Leading zeros aren’t significant, but the final zero is, so 0.0450 has three significant figures.
+
+**A1920.** B. A one-sentence answer to the investigation question
+<!-- id: physics-8-5-5 -->
+
+Explanation: The major finding takes the central position. The method, results and discussion go around it.
+
+**A1921.** C. Air resistance was ignored, although the ball was light and fast
+<!-- id: physics-8-5-6 -->
+
+Explanation: A limitation comes from the method or model itself. Mistakes should be corrected by repeating the trial.
+
+**A1922.** D. The result agrees with the accepted value within its uncertainty
+<!-- id: physics-8-5-7 -->
+
+Explanation: The range is 9.3 to 9.9 m s⁻², which includes 9.8 m s⁻².
+
+**A1923.** B. Asking for permission and keeping identities private
+<!-- id: physics-8-5-8 -->
+
+Explanation: People have a right to know that they’re being filmed, and to refuse. The other steps improve data quality.
+
+**A1924.** Hazard: the ball could hit someone’s eye; control: wear safety glasses and keep people out of the launch path. Hazard: balls on the floor could cause a fall; control: catch them in a tray of sand and pick them up after each launch.
+<!-- id: physics-8-5-9 -->
+
+Explanation: Each control should match its hazard.
+
+**A1925.** Error is the difference between a measured value and the true value; uncertainty is the range within which the true value is expected to lie, because of limits of the instrument and method.
+<!-- id: physics-8-5-10 -->
+
+Explanation: The size of an error is often unknown, because the true value is unknown. Uncertainty can be estimated.
+
+**A1926.** It is an extrapolation beyond the range tested, so the data don’t support it; the relationship may not be linear, and the force is likely to become very small and not exactly zero, so readings at larger separations are needed.
+<!-- id: physics-8-5-11 -->
+
+Explanation: Conclusions should stay within the range of the data.
+
+**A1927.** For example: “A current of 0.50 A produced a force of 3.0 N.” The units are given as symbols and the language is precise and objective.
+<!-- id: physics-8-5-12 -->
+
+Explanation: Give only as many significant figures as the instruments justify.
+
+**A1928.** Finding: the force on the wire increased in direct proportion to the current, for the range tested; implication: the force in a device such as a motor can be controlled by changing the current.
+<!-- id: physics-8-5-13 -->
+
+Explanation: A finding is what the data show. An implication is why it matters.
+
+**A1929.** The 45° prediction assumes no air resistance and equal launch and landing heights; air resistance has little effect on a dense steel ball, so Group A’s result fits the model; it has a large effect on a light ball, which lowers the best angle, so Group B’s result shows a limit of the model and not necessarily a mistake.
+<!-- id: physics-8-5-14 -->
+
+Explanation: A result that doesn’t fit can show where a model stops working.
+
+**A1930.** B. A systematic error, as the result is precise but its range misses the accepted value
+<!-- id: physics-8-5-c1 -->
+
+Explanation: Little scatter means good precision, but 5.9 to 6.3 doesn’t include 6.63. Something has shifted the gradient, such as a poorly calibrated voltmeter.
 
 ### Challenge questions
 
 #### Challenge set
 
-**A1875.** C. They and the station are in free fall together, though gravity there is still about 90% of its surface value
+**A1931.** C. They and the station are in free fall together, though gravity there is still about 90% of its surface value
 <!-- id: physics-challenge-1 -->
 
 Explanation: Gravity provides the centripetal force for the orbit. Since everything accelerates together, there is no normal force: apparent weightlessness.
 
-**A1876.** B. 2.0 × 10⁵ m/s
+**A1932.** B. 2.0 × 10⁵ m/s
 <!-- id: physics-challenge-2 -->
 
 Explanation: Undeflected means qE = qvB, so v = E/B = 2.0 × 10⁴ ÷ 0.10 = 2.0 × 10⁵ m/s, whatever the charge or mass.
 
-**A1877.** About 15 m/s
+**A1933.** About 15 m/s
 <!-- id: physics-challenge-3 -->
 
 Explanation: Friction provides the centripetal force: 0.60mg = mv²/r, so v = √(0.60 × 9.8 × 40) ≈ 15.3 m/s. The mass cancels.
 
-**A1878.** About 6.3 m/s
+**A1934.** About 6.3 m/s
 <!-- id: physics-challenge-4 -->
 
 Explanation: ½kx² = ½mv²: 1.0 J = ½ × 0.050 × v², so v = √40 ≈ 6.3 m/s.
 
-**A1879.** D. 2.0 × 10⁻¹⁴ J
+**A1935.** D. 2.0 × 10⁻¹⁴ J
 <!-- id: physics-challenge-5 -->
 
 Explanation: KE = (γ − 1)mc² = 0.25 × 8.2 × 10⁻¹⁴ ≈ 2.0 × 10⁻¹⁴ J. The classical ½mv² gives 1.5 × 10⁻¹⁴ J, which is too small.
 
-**A1880.** B. 0.10 A; 20 : 1
+**A1936.** B. 0.10 A; 20 : 1
 <!-- id: physics-challenge-6 -->
 
 Explanation: Power in = power out: 240 × I = 12 × 2.0, so I = 0.10 A. Voltage ratio = turns ratio = 240 : 12 = 20 : 1.
 
-**A1881.** About 1.7 × 10⁻¹⁰ m; it is similar to the atomic spacing, so diffraction is noticeable
+**A1937.** About 1.7 × 10⁻¹⁰ m; it is similar to the atomic spacing, so diffraction is noticeable
 <!-- id: physics-challenge-7 -->
 
 Explanation: p = √(2mqV) = √(2 × 9.11 × 10⁻³¹ × 1.6 × 10⁻¹⁹ × 54) ≈ 3.97 × 10⁻²⁴ kg m/s. λ = h/p ≈ 1.7 × 10⁻¹⁰ m, so λ/w ≈ 1.
 
-**A1882.** A. 2.00 ± 0.02 s
+**A1938.** A. 2.00 ± 0.02 s
 <!-- id: physics-challenge-8 -->
 
 Explanation: Dividing by an exact number divides the value and the absolute uncertainty: 2.00 ± 0.02 s (1% either way).
 
-**A1883.** The falling magnet changes the flux through the copper, inducing eddy currents. By Lenz's law their fields oppose the motion, slowing the magnet. Gravitational potential energy becomes heat in the copper, not just kinetic energy.
+**A1939.** The falling magnet changes the flux through the copper, inducing eddy currents. By Lenz's law their fields oppose the motion, slowing the magnet. Gravitational potential energy becomes heat in the copper, not just kinetic energy.
 <!-- id: physics-challenge-9 -->
 
 Explanation: Plastic is an insulator, so no current is induced. A full answer names induction, Lenz's law and the energy transfer.
 
-**A1884.** About 3.1 × 10¹⁰ J; g is not constant over this distance (it falls to g/4 at 2R)
+**A1940.** About 3.1 × 10¹⁰ J; g is not constant over this distance (it falls to g/4 at 2R)
 <!-- id: physics-challenge-10 -->
 
 Explanation: ΔU = GMm(1/R − 1/2R) = GMm/(2R) = 6.67 × 10⁻¹¹ × 5.98 × 10²⁴ × 1000 ÷ (2 × 6.37 × 10⁶) ≈ 3.1 × 10¹⁰ J. mgh with g = 9.8 would give about 6.2 × 10¹⁰ J, double the answer.
 
 ### Exam-style questions (mixed topics)
 
-**A1885.** Satellites in orbit
+**A1941.** Satellites in orbit
 <!-- id: physics-x1 -->
 *Multi-part question · 11 marks*
 
@@ -9946,7 +10232,7 @@ Common mistake: Treating GHz as 10⁶ Hz. Giga means 10⁹.
 
 Topic: Wave properties and electromagnetic waves (physics-6-1)
 
-**A1886.** Electrons: accelerated, turned and diffracted
+**A1942.** Electrons: accelerated, turned and diffracted
 <!-- id: physics-x2 -->
 *Multi-part question · 13 marks*
 
@@ -10012,7 +10298,7 @@ Common mistake: Giving the electrons' energy, 2.00 keV. A photon and an electron
 
 Topic: Wave-particle duality of light (physics-7-4)
 
-**A1887.** From generator to town
+**A1943.** From generator to town
 <!-- id: physics-x3 -->
 *Multi-part question · 10 marks*
 
@@ -10075,7 +10361,7 @@ Common mistake: Dividing by √2. The peak is larger than the RMS value.
 
 Topic: Generators, alternators and AC/RMS (physics-5-3)
 
-**A1888.** Green light: waves and photons
+**A1944.** Green light: waves and photons
 <!-- id: physics-x4 -->
 *Multi-part question · 10 marks*
 
@@ -10131,7 +10417,7 @@ Common mistake: Saying brighter light gives faster electrons, as the wave model 
 
 Topic: Photoelectric effect and photons (physics-7-1)
 
-**A1889.** Challenge: electrons as particles and waves
+**A1945.** Challenge: electrons as particles and waves
 <!-- id: physics-cx1 -->
 *Multi-part question · 11 marks*
 
@@ -10195,7 +10481,7 @@ Common mistake: Assuming equal wavelengths mean equal energies.
 
 Topic: Wave-particle duality of light (physics-7-4)
 
-**A1890.** Challenge: from wind turbine to town
+**A1946.** Challenge: from wind turbine to town
 <!-- id: physics-cx2 -->
 *Multi-part question · 11 marks*
 
