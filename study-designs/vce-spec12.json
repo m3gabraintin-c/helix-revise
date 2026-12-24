@@ -1,0 +1,291 @@
+{
+ "subject": "vce-spec12",
+ "name": "Specialist Mathematics",
+ "title": "VCE Mathematics Study Design (Specialist Mathematics Units 1 and 2)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "Specialist Mathematics Unit 1",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "Algebra, number and structure",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "number systems and their properties"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "set notation and the power set"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "primes, the fundamental theorem of arithmetic and the infinity of primes"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "converting between fractions and decimals"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "principles of proof: conjecture, connectives, quantifiers, contrapositive, contradiction and induction"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "simple proofs in number, geometry and algebra"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "graphs: representation, contexts and the handshaking lemma"
+      },
+      {
+       "id": "U1A1-K8",
+       "text": "types of graph: isomorphic, complete, bipartite, regular, trees and Platonic"
+      },
+      {
+       "id": "U1A1-K9",
+       "text": "planar graphs and Euler’s formula"
+      },
+      {
+       "id": "U1A1-K10",
+       "text": "Euler and Hamilton trails, circuits and cycles"
+      },
+      {
+       "id": "U1A1-K11",
+       "text": "truth tables, tautologies and validity of arguments"
+      },
+      {
+       "id": "U1A1-K12",
+       "text": "Karnaugh maps and Boolean algebra"
+      },
+      {
+       "id": "U1A1-K13",
+       "text": "binary numbers"
+      },
+      {
+       "id": "U1A1-K14",
+       "text": "logic gates and simplifying circuits"
+      },
+      {
+       "id": "U1A1-K15",
+       "text": "algorithm constructs and pseudocode"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "Discrete mathematics",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "arithmetic and geometric sequences and series"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "limiting behaviour of sequences and series"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "sequences defined by recursion"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "first-order linear recurrence relations, with finance and population applications"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "the pigeonhole principle"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "inclusion–exclusion for two and three sets"
+      },
+      {
+       "id": "U1A2-K7",
+       "text": "permutations and combinations"
+      },
+      {
+       "id": "U1A2-K8",
+       "text": "combinatorial identities"
+      },
+      {
+       "id": "U1A2-K9",
+       "text": "matrices: notation and representing data"
+      },
+      {
+       "id": "U1A2-K10",
+       "text": "matrix operations"
+      },
+      {
+       "id": "U1A2-K11",
+       "text": "determinants, inverses and matrix equations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "Specialist Mathematics Unit 2",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "mean, variance and standard deviation of a discrete random variable"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "sums of independent, identically distributed random variables"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "comparing 2X with X₁ + X₂"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "simulation to generate random samples"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "population parameters and sample statistics"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "sampling distributions and the effect of sample size"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "displays and descriptions of simulated sample means"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "mean and standard deviation of sample means"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "Space and measurement",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "radian measure, arcs, sectors and segments"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "sine and cosine rules in two and three dimensions, and angles between planes"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "compound and double angle formulas"
+      },
+      {
+       "id": "U2A2-K4",
+       "text": "identities: a sin x + b cos x, products and sums, and proofs"
+      },
+      {
+       "id": "U2A2-K5",
+       "text": "points as column vectors, and translations"
+      },
+      {
+       "id": "U2A2-K6",
+       "text": "linear transformations: dilations, rotations and reflections"
+      },
+      {
+       "id": "U2A2-K7",
+       "text": "inverse and composite transformations, and the determinant as an area factor"
+      },
+      {
+       "id": "U2A2-K8",
+       "text": "vectors: representation, operations and component form"
+      },
+      {
+       "id": "U2A2-K9",
+       "text": "scalar product and projections"
+      },
+      {
+       "id": "U2A2-K10",
+       "text": "geometric proofs with vectors"
+      },
+      {
+       "id": "U2A2-K11",
+       "text": "vector applications: displacement, relative velocity, statics and constant force"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "Algebra, number and structure: complex numbers",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "complex arithmetic, conjugate and modulus"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "the Argand diagram"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "quadratic and other polynomial equations over C"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "lines, rays, circles, ellipses and regions in the complex plane"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "proving identities for modulus and conjugate"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "converting between Cartesian and polar form"
+      },
+      {
+       "id": "U2A3-K7",
+       "text": "multiplication, division and powers in polar form"
+      }
+     ]
+    },
+    {
+     "code": "U2A4",
+     "title": "Functions, relations and graphs",
+     "points": [
+      {
+       "id": "U2A4-K1",
+       "text": "rational functions and partial fractions"
+      },
+      {
+       "id": "U2A4-K2",
+       "text": "graphs of reciprocal functions, including reciprocal circular functions"
+      },
+      {
+       "id": "U2A4-K3",
+       "text": "inverse circular functions and their graphs"
+      },
+      {
+       "id": "U2A4-K4",
+       "text": "locus definitions of lines, circles, parabolas, ellipses and hyperbolas"
+      },
+      {
+       "id": "U2A4-K5",
+       "text": "Cartesian, polar and parametric forms of curves"
+      },
+      {
+       "id": "U2A4-K6",
+       "text": "the absolute value function, equations and inequalities"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
