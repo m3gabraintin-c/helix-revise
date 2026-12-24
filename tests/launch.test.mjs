@@ -1,13 +1,13 @@
-// Unit tests for practice-set links (?subject=&subtopic=&n=). parseLaunch lives in index.html between
+// Unit tests for practice-set links (?subject=&subtopic=&n=). parseLaunch lives in js/launch.js between
 // /* <launch-params> */ and /* </launch-params> */. Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <launch-params> */"), end = html.indexOf("/* </launch-params> */");
-assert.ok(start > 0 && end > start, "launch-params markers not found in index.html");
-const { parseLaunch } = new Function(html.slice(start, end) + "\nreturn { parseLaunch };")();
+const source = readFileSync(new URL("../js/launch.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <launch-params> */"), end = source.indexOf("/* </launch-params> */");
+assert.ok(start > 0 && end > start, "launch-params markers not found in js/launch.js");
+const { parseLaunch } = new Function(source.slice(start, end) + "\nreturn { parseLaunch };")();
 
 const SUBS = { "vce-spec12": ["vce-spec12-polynomials-and-partial-fractions", "vce-spec12-complex-arithmetic"], methods: ["methods-6-1"] };
 const look = {

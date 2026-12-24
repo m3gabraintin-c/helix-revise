@@ -1,0 +1,379 @@
+{
+ "id": "methods",
+ "name": "Mathematical Methods",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "methods",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "proof"
+  ],
+  "pack": "methods",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Polynomials & transformations",
+   "subtopics": [
+    {
+     "slug": "methods-1-1",
+     "name": "Polynomial graphs and key features",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K1"
+     ]
+    },
+    {
+     "slug": "methods-1-2",
+     "name": "Factor and remainder theorems",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K1"
+     ]
+    },
+    {
+     "slug": "methods-1-3",
+     "name": "Dilations, reflections and translations",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K3",
+      "U34A1-K4"
+     ]
+    },
+    {
+     "slug": "methods-1-4",
+     "name": "Transformation mapping notation",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K3"
+     ]
+    },
+    {
+     "slug": "methods-1-5",
+     "name": "Power function graphs",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exponential, log & circular functions",
+   "subtopics": [
+    {
+     "slug": "methods-2-1",
+     "name": "Exponential and logarithmic graphs",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K2",
+      "U34A1-K6"
+     ]
+    },
+    {
+     "slug": "methods-2-2",
+     "name": "Log laws and exponential equations",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K4"
+     ]
+    },
+    {
+     "slug": "methods-2-3",
+     "name": "Circular function graphs and transformations",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K2",
+      "U34A1-K6"
+     ]
+    },
+    {
+     "slug": "methods-2-4",
+     "name": "Exact values and general solutions",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K4"
+     ]
+    },
+    {
+     "slug": "methods-2-5",
+     "name": "Hybrid functions and modelling",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Algebra of functions",
+   "subtopics": [
+    {
+     "slug": "methods-3-1",
+     "name": "Domain, range and composite functions",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K3"
+     ]
+    },
+    {
+     "slug": "methods-3-2",
+     "name": "Inverse functions",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K2"
+     ]
+    },
+    {
+     "slug": "methods-3-3",
+     "name": "Sum, product and functional equations",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K5"
+     ]
+    },
+    {
+     "slug": "methods-3-4",
+     "name": "Simultaneous equations with parameters",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K6"
+     ]
+    },
+    {
+     "slug": "methods-3-5",
+     "name": "Literal equations and parameters",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Differentiation",
+   "subtopics": [
+    {
+     "slug": "methods-4-1",
+     "name": "First principles and differentiability",
+     "weight": 2,
+     "dot_points": [
+      "U34A3-K2"
+     ]
+    },
+    {
+     "slug": "methods-4-2",
+     "name": "Chain, product and quotient rules",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K3"
+     ]
+    },
+    {
+     "slug": "methods-4-3",
+     "name": "Exponential, logarithmic and circular derivatives",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K2"
+     ]
+    },
+    {
+     "slug": "methods-4-4",
+     "name": "Tangents, normals and rates of change",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Applications of differentiation",
+   "subtopics": [
+    {
+     "slug": "methods-5-1",
+     "name": "Stationary points and their nature",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K4"
+     ]
+    },
+    {
+     "slug": "methods-5-2",
+     "name": "Optimisation problems",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K5"
+     ]
+    },
+    {
+     "slug": "methods-5-3",
+     "name": "Increasing, decreasing and derivative graphs",
+     "weight": 2,
+     "dot_points": [
+      "U34A3-K1",
+      "U34A3-K4"
+     ]
+    },
+    {
+     "slug": "methods-5-4",
+     "name": "Newton's method",
+     "weight": 1,
+     "dot_points": [
+      "U34A2-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Integration",
+   "subtopics": [
+    {
+     "slug": "methods-6-1",
+     "name": "Antiderivatives and integration rules",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K6",
+      "U34A3-K8"
+     ]
+    },
+    {
+     "slug": "methods-6-2",
+     "name": "Definite integrals and fundamental theorem",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K8",
+      "U34A3-K9"
+     ]
+    },
+    {
+     "slug": "methods-6-3",
+     "name": "Area under and between curves",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K10"
+     ]
+    },
+    {
+     "slug": "methods-6-4",
+     "name": "Trapezium approximation and average value",
+     "weight": 2,
+     "dot_points": [
+      "U34A3-K7",
+      "U34A3-K10"
+     ]
+    },
+    {
+     "slug": "methods-6-5",
+     "name": "Graphs of antiderivative functions",
+     "weight": 2,
+     "dot_points": [
+      "U34A3-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Discrete probability & binomial",
+   "subtopics": [
+    {
+     "slug": "methods-7-1",
+     "name": "Discrete random variables and distributions",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K1",
+      "U34A4-K2"
+     ]
+    },
+    {
+     "slug": "methods-7-2",
+     "name": "Expected value and variance",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K3"
+     ]
+    },
+    {
+     "slug": "methods-7-3",
+     "name": "Binomial distribution",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K4",
+      "U34A4-K6"
+     ]
+    },
+    {
+     "slug": "methods-7-4",
+     "name": "Conditional probability and independence",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Continuous random variables & inference",
+   "subtopics": [
+    {
+     "slug": "methods-8-1",
+     "name": "Probability density functions",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K1",
+      "U34A4-K7",
+      "U34A4-K8",
+      "U34A4-K11"
+     ]
+    },
+    {
+     "slug": "methods-8-2",
+     "name": "Normal distribution and standardisation",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K9",
+      "U34A4-K11"
+     ]
+    },
+    {
+     "slug": "methods-8-3",
+     "name": "Distribution of sample proportions",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K12",
+      "U34A4-K13",
+      "U34A4-K14",
+      "U34A4-K15"
+     ]
+    },
+    {
+     "slug": "methods-8-4",
+     "name": "Approximate confidence intervals for p",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K13",
+      "U34A4-K16"
+     ]
+    },
+    {
+     "slug": "methods-8-5",
+     "name": "Parameters and distribution graphs",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K5",
+      "U34A4-K10"
+     ]
+    }
+   ]
+  }
+ ]
+}

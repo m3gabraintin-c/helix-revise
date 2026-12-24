@@ -1,5 +1,5 @@
 // Browser smoke tests: load the real site in Chromium and check that the core flows still work end to end.
-// The unit tests in tests/*.test.mjs cover the pure blocks of index.html; these catch what they can't: a page that
+// The unit tests in tests/*.test.mjs cover the pure blocks in js/; these catch what they can't: a page that
 // throws while rendering, a quiz that marks against the wrong option, progress that is never saved, a broken route.
 //
 // Run (needs Playwright and its Chromium; CI installs both):
@@ -28,15 +28,15 @@ for (const s of subjects) {
   const d = json(`data/${s.id}.json`);
   for (const [slug, qs] of Object.entries(d.Q)) for (const q of qs) bank.set(Array.isArray(q) ? q[0] : q.id, { q, slug, sid: s.id });
 }
-const HTML = readFileSync(join(ROOT, "index.html"), "utf8");
-const share = (() => { // the share codec, loaded from index.html as tests/share.test.mjs does
-  const a = HTML.indexOf("/* <share-codec> */"), b = HTML.indexOf("/* </share-codec> */");
-  return new Function(HTML.slice(a, b) + "\nreturn shareEncode;")();
+const source = f => readFileSync(join(ROOT, "js", f), "utf8");
+const share = (() => { // the share codec, loaded from js/share.js as tests/share.test.mjs does
+  const s = source("share.js"), a = s.indexOf("/* <share-codec> */"), b = s.indexOf("/* </share-codec> */");
+  return new Function(s.slice(a, b) + "\nreturn shareEncode;")();
 })();
 // English texts no longer studied are hidden from the site: HIDDEN_PREFIXES (whole subtopics) and HIDDEN_Q (single questions).
 const [HIDDEN_PREFIXES, HIDDEN_Q] = ["HIDDEN_PREFIXES", "HIDDEN_Q"].map(n => {
-  const m = HTML.match(new RegExp(`const ${n} = ([\\[{][\\s\\S]*?[\\]}]);`));
-  assert.ok(m, `${n} not found in index.html`);
+  const m = source("data.js").match(new RegExp(`const ${n} = ([\\[{][\\s\\S]*?[\\]}]);`));
+  assert.ok(m, `${n} not found in js/data.js`);
   return new Function("return " + m[1])();
 });
 
@@ -130,6 +130,38 @@ test("a shared quiz marks multiple choice against the data and saves the history
   await close();
 });
 
+test("content outside the current course is labelled, and other content isn't", async () => {
+  const label = /Not in the current course/i, { page, errors, close } = await open("#specialist-6-2");
+  await page.waitForSelector(".qcard");
+  assert.match(await page.locator("#app h1 + p").innerText(), label, "quiz page header");
+  assert.match(await page.locator(".qchips").innerText(), label, "question chips should show the label");
+  assert.doesNotMatch(await page.locator(".qchips").innerText(), /relevance/i, "the label replaces exam relevance");
+  await go(page, "s-specialist");
+  await page.click("#toggleAll");
+  const labelled = await page.locator(".subs li", { hasText: label }).locator("a").evaluateAll(l => l.map(a => a.getAttribute("href")));
+  assert.deepEqual(labelled, ["#specialist-6-2", "#specialist-6-3", "#specialist-6-4"]);
+  await go(page, "specialist-6-1");
+  await page.waitForSelector(".qchips");
+  assert.doesNotMatch(await page.locator("#app").innerText(), label);
+  assert.deepEqual(errors, []);
+  await close();
+});
+
+test("exam readiness leaves out content outside the current course", async () => {
+  // Twelve right answers in a labelled subtopic rate it, but add nothing to readiness; the same in a normal one do.
+  for (const [slug, counts] of [["specialist-6-2", false], ["specialist-6-1", true]]) {
+    const { page, close } = await open();
+    await page.evaluate(sl => { const t = Math.floor(Date.now() / 1000);
+      localStorage.setItem("helix-activity-v1", JSON.stringify({ since: t, legacy: false, trimmed: false, s: [], a: Array.from({ length: 12 }, (_, k) => [t - 60 * k, `${sl}-${k + 1}`, -1, sl, 1, 1, 30, 0]) })); }, slug);
+    await page.reload();
+    await page.waitForSelector("#app h1");
+    const r = await page.evaluate(async sl => { const m = (await import("/js/mastery.js")).masteryNow(); return { rated: m.subs[sl]?.sufficient, covered: m.readiness("specialist").coveredWeight }; }, slug);
+    assert.equal(r.rated, true, `${slug} should have a mastery rating`);
+    assert.equal(r.covered > 0, counts, `${slug} in exam readiness`);
+    await close();
+  }
+});
+
 test("a subtopic sprint draws only from that subtopic and raises its progress", async () => {
   const slug = "methods-1-1";
   const { page, errors, close } = await open("#" + slug);
@@ -148,7 +180,7 @@ test("a subtopic sprint draws only from that subtopic and raises its progress", 
   }
   await page.waitForSelector(".result");
   assert.match(await page.locator(".result").innerText(), /\b5\b[^\n]*\b5\b/, "results card should show 5 out of 5 marks");
-  // Answered all 5 right, so the subtopic bar rises to 5 of its 26 marks (raiseCover in index.html).
+  // Answered all 5 right, so the subtopic bar rises to 5 of its 26 marks (raiseCover in js/activity.js).
   const prog = await store(page, "helix-progress-v2");
   assert.deepEqual({ best: prog?.[slug]?.best, total: prog?.[slug]?.total }, { best: 5, total: CAT.N[slug][1] },
     `helix-progress-v2 for ${slug} after a 5/5 sprint`);

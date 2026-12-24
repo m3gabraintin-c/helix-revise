@@ -1,0 +1,231 @@
+{
+ "subject": "vce-legal34",
+ "name": "Legal Studies",
+ "title": "VCE Legal Studies Study Design",
+ "accredited_from": 2024,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-03/2024LegalStudiesSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber. version 1.2, January 2024",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Rights and justice",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "The Victorian criminal justice system",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "summary and indictable offences"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "burden of proof, standard of proof and presumption of innocence in criminal cases"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "rights of an accused: trial without unreasonable delay, silence, trial by jury"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "rights of victims: alternative arrangements for evidence, being informed of proceedings and of the offender's likely release"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "the principles of justice (fairness, equality, access) in a criminal case"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "Victoria Legal Aid and community legal centres helping an accused and victims"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "purposes and appropriateness of plea negotiations"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "reasons for the court hierarchy in criminal cases: specialisation and appeals"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "roles of the judge or magistrate, jury and parties in a criminal case"
+      },
+      {
+       "id": "U3A1-K10",
+       "text": "the need for legal practitioners in a criminal case"
+      },
+      {
+       "id": "U3A1-K11",
+       "text": "how costs, time and cultural differences affect the principles of justice"
+      },
+      {
+       "id": "U3A1-K12",
+       "text": "purposes of sanctions: rehabilitation, punishment, deterrence, denunciation, protection"
+      },
+      {
+       "id": "U3A1-K13",
+       "text": "fines, community correction orders and imprisonment and their purposes"
+      },
+      {
+       "id": "U3A1-K14",
+       "text": "sentencing factors: aggravating and mitigating factors, guilty pleas, victim impact statements"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "The Victorian civil justice system",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "burden and standard of proof in civil disputes"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "factors before starting a civil claim: costs, limitation of actions, enforcement"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "the principles of justice (fairness, equality, access) in a civil dispute"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "purposes and appropriateness of mediation, conciliation and arbitration"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "reasons for the court hierarchy in civil disputes: administrative convenience and appeals"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "roles of the judge or magistrate (including case management), jury and parties in a civil dispute"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "the need for legal practitioners in a civil dispute"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "class actions"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "Consumer Affairs Victoria, VCAT and the courts as dispute resolution institutions"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "how costs and time affect the principles of justice in a civil dispute"
+      },
+      {
+       "id": "U3A2-K11",
+       "text": "damages and injunctions and their purposes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "The people, the law and reform",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "The people and the law-makers",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "roles of the Crown and the Houses of Parliament in law-making"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "exclusive, concurrent and residual law-making powers"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "significance of section 109 of the Constitution"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "one High Court case affecting state and Commonwealth law-making powers"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "factors affecting parliament's law-making: bicameral structure, international pressures, representative nature"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "Constitutional checks on parliament: High Court and representative government, separation of powers, express rights"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "reasons for and effects of statutory interpretation"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "doctrine of precedent: binding and persuasive precedent; reversing, overruling, distinguishing, disapproving"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "factors affecting courts' law-making: precedent, judicial conservatism and activism, costs and time, standing"
+      },
+      {
+       "id": "U4A1-K10",
+       "text": "relationship between courts and parliament: supremacy of parliament, courts influencing parliament, codification, abrogation"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "The people and reform",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "reasons for law reform"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "influencing law reform: petitions, demonstrations, use of the courts"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "role of the media, including social media, in law reform"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "the Victorian Law Reform Commission and its influence"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "one recent VLRC inquiry into the civil or criminal justice system"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "Royal Commissions and parliamentary committees in law reform"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "one recent Royal Commission or parliamentary committee inquiry"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "reasons for constitutional reform"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "referendum requirements: passage through both Houses and a double majority"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "factors affecting the success of a referendum"
+      },
+      {
+       "id": "U4A2-K11",
+       "text": "the 1967 referendum and the 2023 Voice referendum"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

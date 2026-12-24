@@ -20,8 +20,8 @@ New questions go to `pending/` as drafts. **Never edit `data/`, `db/` or `questi
 Each draft is `{"slug": …, "q": …, "t": …, "verify": […]}`:
 
 - `q` is the row exactly as it would sit in `Q[slug]`:
-  - multiple choice: `[id, 0, prompt, [options], answerIndex, explanation, 0]`
-  - written: `[id, 1, prompt ending "(n marks)", model answer with "[1]" after each mark, common-mistake note, 0]`
+  - multiple choice: `[id, 0, prompt, [options], answerIndex, explanation]`
+  - written: `[id, 1, prompt ending "(n marks)", model answer with "[1]" after each mark, common-mistake note]`
   - multi-part: an object; copy the shape of an existing one in the same subject.
 - `t` is its `T` entry: `[type, marks, minutes]`, type from `recall concept calc apply data eval proof design text write read lang speak` (or a list for multi-part). MCQ is 1 mark, 1.5 min; written is about 1.5 min a mark.
 - Ids reuse the subtopic's stem and continue its numbering (for example `vce-spec12-pp-55` after `-pp-54`). A new stem fails validation. `-cN` ids are challenge items; don't use them.
@@ -44,7 +44,7 @@ Rules from `CLAUDE.md` that apply to every question:
    ```
 
    It checks the row format against `schema/subject.schema.json`, the subtopic, id stem and uniqueness, `T`, "(n marks)" against `t`, distinct options, `$` maths and balanced delimiters, re-runs every `verify`, and renders all LaTeX with the site's KaTeX (0.19.1, strict). For the KaTeX step install it first if it isn't there: `npm i --no-save katex@0.19.1`. Fix everything it reports and run it again until it says `all drafts pass`.
-3. Add a short section to `pending/README.md`: file, count, subtopic, how the answers were checked.
+3. Add a short section to `pending/README.md`: file, count, subtopic, how the answers were checked. Then run `python3 scripts/pending_report.py --write` to refresh its tables.
 
 ## 4. Hand over
 

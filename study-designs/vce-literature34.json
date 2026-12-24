@@ -1,0 +1,139 @@
+{
+ "subject": "vce-literature34",
+ "name": "Literature",
+ "title": "VCE Literature Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023LiteratureSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber. Unit 3 and Unit 4 have no titles in the study design.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Unit 3",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "Adaptations and transformations",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "how literary form, features and language make meaning"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "how a text's context informs its viewpoints, assumptions and ideas"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "how creators' viewpoints shape adaptations"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "differences in meaning when a text is adapted or transformed"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "conventions of presentation, discussion and debate"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "features of analytical responses: structure, conventions, language"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Developing interpretations",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "historical, social and cultural context of a text"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "a text's ideas and how they are presented"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "views, values and assumptions endorsed, challenged or marginalised"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "interpreting a set text through close reading and context"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "a second interpretation through supplementary reading"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "how literary form, features and language make meaning"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "conventions of presentation, discussion and debate"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "features of analytical responses: structure, conventions, language"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Unit 4",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Creative responses to texts",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "point of view, context and form of the original text"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "conventions of presentation, discussion and debate"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "how form, features and language convey the original text's ideas"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "techniques for creating or adapting a text and the views they represent"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Close analysis of texts",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "how nuances of language shape understanding of the whole text"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "links between key passages in building a coherent view"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "views and values suggested in a text"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "conventions of presentation, discussion and debate"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "language conventions of formal textual analysis"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

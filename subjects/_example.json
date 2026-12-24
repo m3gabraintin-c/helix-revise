@@ -1,0 +1,16 @@
+{
+  "id": "vce-example34",
+  "name": "Example Subject",
+  "label": "VCE · Units 3 & 4",
+  "group": "VCE · Units 3 & 4",
+  "settings": { "area": "Humanities", "calc": false, "types": ["recall", "concept", "apply", "data", "eval"] },
+  "topics": [
+    { "name": "Unit 3 Area of Study 1", "subtopics": [
+      { "name": "First key knowledge cluster", "weight": 3, "dot_points": ["U3-AOS1-K1", "U3-AOS1-K2"] },
+      { "name": "Second key knowledge cluster", "weight": 2, "prereqs": ["vce-example34-first-key-knowledge-cluster"], "dot_points": ["U3-AOS1-K3"] }
+    ] },
+    { "name": "Unit 4 Area of Study 1", "subtopics": [
+      { "name": "Third key knowledge cluster", "weight": 1, "prior": "Unit 3 Area of Study 1", "dot_points": ["U4-AOS1-K1"] }
+    ] }
+  ]
+}

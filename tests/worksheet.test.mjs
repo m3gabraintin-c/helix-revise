@@ -1,12 +1,12 @@
-// Printable worksheets. The builder lives in index.html between /* <worksheet> */ and /* </worksheet> */.
+// Printable worksheets. The builder lives in js/print.js between /* <worksheet> */ and /* </worksheet> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <worksheet> */"), end = html.indexOf("/* </worksheet> */");
-assert.ok(start > 0 && end > start, "worksheet markers not found in index.html");
-const { worksheetHtml } = new Function(html.slice(start, end) + "\nreturn { worksheetHtml };")();
+const source = readFileSync(new URL("../js/print.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <worksheet> */"), end = source.indexOf("/* </worksheet> */");
+assert.ok(start > 0 && end > start, "worksheet markers not found in js/print.js");
+const { worksheetHtml } = new Function(source.slice(start, end) + "\nreturn { worksheetHtml };")();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const deps = { txt: esc, esc, marksOf: q => q.marks || 2 };
 

@@ -1,0 +1,193 @@
+{
+ "subject": "methods",
+ "name": "Mathematical Methods",
+ "title": "VCE Mathematics Study Design (Mathematical Methods)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-23",
+ "note": "Area of study content paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber. Areas of study span Units 3 and 4 together.",
+ "units": [
+  {
+   "unit": 34,
+   "title": "Units 3 and 4: Mathematical Methods",
+   "areas": [
+    {
+     "code": "U34A1",
+     "title": "Functions, relations and graphs",
+     "points": [
+      {
+       "id": "U34A1-K1",
+       "text": "graphs of polynomial functions and their key features"
+      },
+      {
+       "id": "U34A1-K2",
+       "text": "graphs of power, exponential, logarithmic and circular functions and their key features"
+      },
+      {
+       "id": "U34A1-K3",
+       "text": "transforming a graph to y = Af(n(x + b)) + c, and the inverse transformation"
+      },
+      {
+       "id": "U34A1-K4",
+       "text": "how the graph of a function relates to the graph of its image, including families from one changing parameter"
+      },
+      {
+       "id": "U34A1-K5",
+       "text": "graphs of sum, difference, product and composite functions"
+      },
+      {
+       "id": "U34A1-K6",
+       "text": "modelling with polynomial, power, circular, exponential and logarithmic functions, including simple hybrid functions"
+      }
+     ]
+    },
+    {
+     "code": "U34A2",
+     "title": "Algebra, number and structure",
+     "points": [
+      {
+       "id": "U34A2-K1",
+       "text": "solving polynomial equations, including numerically"
+      },
+      {
+       "id": "U34A2-K2",
+       "text": "inverse functions: when they exist, and using them to solve equations"
+      },
+      {
+       "id": "U34A2-K3",
+       "text": "composite functions and when they are defined"
+      },
+      {
+       "id": "U34A2-K4",
+       "text": "solving f(x) = g(x) over an interval by graphical, numerical and algebraic methods"
+      },
+      {
+       "id": "U34A2-K5",
+       "text": "literal equations, and general solutions of equations with one parameter"
+      },
+      {
+       "id": "U34A2-K6",
+       "text": "systems of simultaneous linear equations, including no solution and infinitely many solutions"
+      }
+     ]
+    },
+    {
+     "code": "U34A3",
+     "title": "Calculus",
+     "points": [
+      {
+       "id": "U34A3-K1",
+       "text": "graphs of the derivative and of an anti-derivative, deduced from the graph of a function"
+      },
+      {
+       "id": "U34A3-K2",
+       "text": "derivatives of power, exponential, logarithmic and circular functions, including tan"
+      },
+      {
+       "id": "U34A3-K3",
+       "text": "sum, product, quotient and chain rules"
+      },
+      {
+       "id": "U34A3-K4",
+       "text": "using differentiation to sketch graphs: stationary points, points of inflection, strictly increasing and decreasing intervals"
+      },
+      {
+       "id": "U34A3-K5",
+       "text": "maximum and minimum values over an interval, including end points, and optimisation"
+      },
+      {
+       "id": "U34A3-K6",
+       "text": "anti-derivatives of polynomials, powers, exponentials, sine and cosine, including linear arguments"
+      },
+      {
+       "id": "U34A3-K7",
+       "text": "the definite integral as a limit of a sum; the trapezium rule"
+      },
+      {
+       "id": "U34A3-K8",
+       "text": "anti-differentiation by recognition; the fundamental theorem of calculus"
+      },
+      {
+       "id": "U34A3-K9",
+       "text": "properties of anti-derivatives and definite integrals"
+      },
+      {
+       "id": "U34A3-K10",
+       "text": "applying integration: rates of change, areas under and between curves, average value"
+      }
+     ]
+    },
+    {
+     "code": "U34A4",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U34A4-K1",
+       "text": "random variables, discrete and continuous"
+      },
+      {
+       "id": "U34A4-K2",
+       "text": "discrete distributions given by graphs, tables and probability mass functions"
+      },
+      {
+       "id": "U34A4-K3",
+       "text": "mean, variance and standard deviation of a discrete random variable"
+      },
+      {
+       "id": "U34A4-K4",
+       "text": "Bernoulli trials and the binomial distribution"
+      },
+      {
+       "id": "U34A4-K5",
+       "text": "effect of the parameters on the graph of a probability mass function"
+      },
+      {
+       "id": "U34A4-K6",
+       "text": "discrete probabilities over values and intervals, including conditional probability"
+      },
+      {
+       "id": "U34A4-K7",
+       "text": "probability density functions: constructing them and using them to define a distribution"
+      },
+      {
+       "id": "U34A4-K8",
+       "text": "mean, variance and standard deviation of a continuous random variable"
+      },
+      {
+       "id": "U34A4-K9",
+       "text": "standard normal and transformed normal distributions"
+      },
+      {
+       "id": "U34A4-K10",
+       "text": "effect of the parameters on the graph of a probability density function"
+      },
+      {
+       "id": "U34A4-K11",
+       "text": "continuous probabilities over intervals, including conditional probability"
+      },
+      {
+       "id": "U34A4-K12",
+       "text": "population parameters and sample statistics"
+      },
+      {
+       "id": "U34A4-K13",
+       "text": "simulating random samples to show the distribution of the sample proportion and variation in confidence intervals"
+      },
+      {
+       "id": "U34A4-K14",
+       "text": "the sample proportion as a random variable"
+      },
+      {
+       "id": "U34A4-K15",
+       "text": "approximate normality, mean and standard deviation of the sample proportion"
+      },
+      {
+       "id": "U34A4-K16",
+       "text": "approximate confidence intervals for a population proportion"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

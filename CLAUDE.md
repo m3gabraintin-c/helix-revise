@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
+Helix Revise is a free VCE revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
 
 `README.md` is the full reference for how every feature behaves. Read the section for the feature you're changing before you change it, and update that section in the same PR when behaviour changes.
 
@@ -8,7 +8,8 @@ Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `i
 
 | Path | What it is |
 |---|---|
-| `index.html` | The whole app: HTML, CSS and one inline script (~300 KB). |
+| `index.html` | The page shell and all the CSS. |
+| `js/` | The app, as plain ES modules loaded directly by the browser. `main.js` starts it. See "Code layout" in `README.md`. |
 | `data/index.json` | Catalogue fetched at startup: `S` subjects/topics/subtopics, `E`, `C` challenge ids, `M` subtopic weights and prerequisites, and the derived `N`, `X`, `P`, `D`. |
 | `data/<subjectId>.json` | One subject's `Q` (questions by subtopic slug), `X` (exam-style), `T` (type, marks, minutes), `DIFF` (difficulty). Fetched on demand. |
 | `content/` | Optional AI-written refreshers (`notes/`), hints (`hints/`), glossary, and `answers.json` (auto-marked numeric answers). |
@@ -42,13 +43,13 @@ node --test tests/e2e/*.test.mjs
 
 In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall them. axe-core isn't preinstalled: `npm i axe-core@4.14.1` into a scratch folder and add its `node_modules` to `NODE_PATH`.
 
-To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
+To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses modules and `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
 
 The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). CI runs both.
 
 ## How the tests work, and what a failure means
 
-The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine> */ … /* </mastery-engine> */`. Each unit test slices its block out of `index.html` and evaluates it alone with `new Function`, so a block must stay self-contained: no DOM, no `localStorage`, no references to variables outside it. Keep the markers when you edit a block. If a test says "markers not found", a marker was renamed or deleted.
+The pure logic in `js/` sits in marked blocks such as `/* <mastery-engine> */ … /* </mastery-engine> */`. Each unit test slices its block out of the module it lives in and evaluates it alone with `new Function`, so a block must stay self-contained: no DOM, no `localStorage`, no references to variables outside it. Keep the markers when you edit a block. If a test says "markers not found", a marker was renamed or deleted.
 
 | Block | Test |
 |---|---|
@@ -62,7 +63,7 @@ The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine
 | `share-codec` | `share.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
 
-`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `index.html` loads: when you upgrade KaTeX, bump `package.json` too.
+`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `modules.test.mjs` checks that every import in `js/` matches an export and that `index.html` and `sw.js` list every module. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `js/maths.js` loads: when you upgrade KaTeX, bump `package.json` too.
 
 New pure logic should go in a new marked block with its own test file. Logic tangled with the DOM or storage is covered by `tests/e2e/smoke.test.mjs`, which serves the repo, loads the real page in Chromium with all other hosts blocked and `Math.random` seeded, and checks:
 
@@ -86,15 +87,15 @@ A smoke failure with "uncaught errors" usually means a view threw while renderin
 
 Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
 
-- MCQ is `[id, 0, prompt, options, answerIndex, explanation, higherOnly]`; written is `[id, 1, prompt, answer, explanation, higherOnly]`; multi-part is an object (format in README, "Contributing").
+- MCQ is `[id, 0, prompt, options, answerIndex, explanation]`; written is `[id, 1, prompt, answer, explanation]`; multi-part is an object (format in README, "Contributing").
 - Every new question needs a `T` entry in its subject file; every new subtopic needs an `M` entry in the catalogue. `N`, `X`, `P` and `D` are derived by `helix_data.write_data`; don't hand-edit them.
 - A part's step marks add up to its `marks`. Challenge question ids go in `C`. New questions go before a subtopic's `-cN` challenge item.
 - LaTeX goes in `\( \)` or `\[ \]`, with every backslash doubled in JSON. `$` is money, never a maths delimiter.
 - Vary the correct option's position and keep distractors about as long as the answer.
 - Write original questions. A source label must never claim a question is a VCAA question.
-- Tag every new question with the study-design dot point it tests (study designs as dot points live in `study-designs/` once PR 26 merges).
+- Tag every new question with the study-design dot point it tests (study designs as dot points are in `study-designs/`).
 - Literature uses public-domain passages only. English quotations must be exact; in-copyright texts get short, few quotes or none.
-- Questions that come in as drafts go to `pending/` until reviewed.
+- Questions that come in as drafts go to `pending/` until reviewed. `pending/README.md` has the steps; refresh its tables with `python3 scripts/pending_report.py --write`.
 
 Optional content (`content/notes`, `content/hints`, glossary) isn't in the database, so it needs no `db.py sync`.
 
@@ -102,16 +103,27 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 
 - Keep it one dependency-free page (`package.json` is dev-only, for tests). KaTeX 0.19.1 from jsDelivr is the only third-party script; upgrading it means changing the version and all three `integrity` hashes together.
 - `localStorage` keys are `helix-<name>-v<n>`. Bump the version when the stored shape changes incompatibly, and add an import from the old key. Writes merge with what is stored so two open tabs never undo each other; keep that when touching the activity, mistakes or error-log code.
-- Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page and data updates don't need a bump.
-- Hard-coded per-subject lists exist (for example `NO_CALC`, `HIDDEN_PREFIXES` in `index.html`). Check them when adding a subject.
+- Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page, module and data updates don't need a bump.
+- In `js/`, imports are read-only: change another module's value through a function it exports. Avoid reading an import while a module is loading unless the import comes from a module that can't import yours back.
+- Per-subject settings live in `data/index.json` under `F` (see README, "Adding a subject"). `HIDDEN_PREFIXES` in `js/data.js` is still hard-coded.
 - Accessibility target is WCAG 2.1 AA: labelled controls, visible focus, text as well as colour for right and wrong, focus moved to the new `h1` on each page change, no motion under `prefers-reduced-motion`.
 - UI text and docs use Australian English (practise as a verb, colour) and plain, short sentences.
 - Python scripts use the standard library (plus `jsonschema` for validation) and run from any directory.
 
+## graphify
+
+Graphify keeps a searchable map of the code in `graphify-out/`. The folder is gitignored, so each checkout builds its own. If `graphify` isn't installed, skip this section and search as normal. If it is installed but `graphify-out/graph.json` is missing, build it (about 4 seconds, offline, code only): `GRAPHIFY_BACKEND=none graphify extract . --code-only`.
+
+Rules:
+- When `graphify-out/graph.json` exists, use the graph before your first grep, search or source-file read for a codebase question, and put this rule in every subagent prompt that explores code. For a precise structural lookup, run a terse `file:line` command: `graphify def NAME`, `graphify callers NAME` / `graphify callees NAME` (add `--depth 3` for callers of callers), `graphify chain FROM TO`, `graphify importers FILE`, `graphify tests NAME`, or `graphify outline FILE`; `callers` already cross-checks with rg, so do not grep again to confirm. Use `graphify query "<question>"` for a broad question about how a feature spans files. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. Read raw files only for the lines these commands point to.
+- The graph covers code only. For questions, `content/`, docs and SQL, search the files directly.
+- After modifying code, run `graphify update .` to keep the graph current (no API cost).
+- The hooks in `.claude/settings.json` only add reminders, and do nothing when Graphify or the graph is missing. Re-running `graphify install --project` overwrites those guards and this section, so check the diff.
+
 ## Workflow
 
 - Work on a branch and open a PR against `main`. CI must be green; once it is, the PR is merged without further review, so CI is the gate. Don't weaken or skip a check to get green.
-- Many PRs are often open at once and most touch `index.html` or `data/`. Keep diffs tight, and avoid reformatting or reordering code you aren't changing.
+- Many PRs are often open at once and most touch `js/` or `data/`. Keep diffs tight, and avoid reformatting or reordering code you aren't changing.
 - If `orchestrator/` exists, tasks are queued through it: read `orchestrator/README.md` first.
 
 ## How to work

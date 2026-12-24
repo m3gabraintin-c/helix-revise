@@ -20,11 +20,8 @@ rating = lambda f: f.replace(os.sep + "batches" + os.sep, os.sep + "ratings" + o
 import helix_data
 d = helix_data.read_data()
 
-# course id -> VCAA evidence pack (Units 1&2 have no VCAA exam, so they borrow the 3&4 pack).
-# Deliberately strict: a new subject must be added here, or this script stops with a KeyError.
-PACK = {"methods": "methods", "general": "general", "specialist": "specialist", "chem": "chem", "physics": "physics",
-        "vce-bio34": "biology", "vce-psych34": "psychology", "vce-english34": "english", "vce-chinese-sl34": "chinese-sl", "vce-chem12": "chem", "vce-bio12": "biology",
-        "vce-psych12": "psychology", "vce-methods12": "methods", "vce-spec12": "specialist", "vce-physics12": "physics"}
+# course id -> VCAA evidence pack, from data/index.json F[sid]["pack"] (Units 1&2 borrow the 3&4 pack).
+PACK = {sid: v["pack"] for sid, v in helix_data.read_settings().items()}
 MARKS = re.compile(r"\((\d+) marks?\)\s*$")
 
 manifest, total, skipped, held = [], 0, 0, set()

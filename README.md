@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/m3gabraintin-c/helix-revise/actions/workflows/ci.yml/badge.svg)](https://github.com/m3gabraintin-c/helix-revise/actions/workflows/ci.yml)
 
-A free, independent revision site, built as a single self-contained HTML page.
+A free, independent revision site, built as one static page with no build step.
 
 **Live site: https://m3gabraintin-c.github.io/helix-revise/** · Found a wrong answer? [Report it](https://github.com/m3gabraintin-c/helix-revise/issues/new).
 
@@ -10,18 +10,18 @@ A free, independent revision site, built as a single self-contained HTML page.
 
 Topic-by-topic practice quizzes for:
 
-- **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language
+- **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language, Legal Studies, Business Management, Economics, Health and Human Development, Foundation Mathematics, Literature
 - **VCE Units 1 & 2:** Chemistry, Biology, Psychology, Mathematical Methods, Specialist Mathematics, Physics, English and EAL
 
 Each subject is split into topics and subtopics. Each subtopic shows its mastery level (Not started, Not enough data yet, Beginning, Developing, Secure or Mastered), and each topic shows how many of its subtopics are Secure or better, out of all the subtopics in the topic header. You can quiz one subtopic at a time or use **Build a quiz** to mix several. Progress is stored only in your browser (`localStorage`). Nothing is sent to a server.
 
-**Searching questions**: `#search?q=<words or id>&s=<subject id or all>` searches question text (prompts, options, multi-part info and parts) and ids, with results grouped by subtopic and a link to practise each one. The header search box offers it as its last suggestion. Only the chosen subject is searched; "All subjects" fetches every subject file first. The matching is `qsFind` in `index.html` between `/* <qsearch> */` and `/* </qsearch> */`, tested in `tests/search.test.mjs` (including a speed check over every question).
+**Searching questions**: `#search?q=<words or id>&s=<subject id or all>` searches question text (prompts, options, multi-part info and parts) and ids, with results grouped by subtopic and a link to practise each one. The header search box offers it as its last suggestion. Only the chosen subject is searched; "All subjects" fetches every subject file first. The matching is `qsFind` in `js/search.js` between `/* <qsearch> */` and `/* </qsearch> */`, tested in `tests/search.test.mjs` (including a speed check over every question).
 
-**Backing up progress**: because progress lives only in one browser, clearing the browser's data or switching phones loses it. **Settings** (`#settings`) has a **Download backup** button that saves every `helix-` key from `localStorage` to a `helix-revise-backup-YYYY-MM-DD.json` file. **Restore from a backup** checks the file (a Helix Revise backup under 5 MB, with only `helix-` keys and string values), refuses files written by a newer backup format (`version` above `BK_VERSION`), asks for confirmation, then merges the backup into the progress on the device and reloads the page. Merging loses nothing on the device: activity history and mistake records are combined without duplicates, the better score wins, the error log, exam dates, subject list and mastery snapshots are combined, and single settings (theme, goal, reading options) keep the device's value. The check and the merge are `backupCheck` and `backupMerge` in `index.html`, between `/* <backup-check> */` and `/* </backup-check> */`, and `tests/backup.test.mjs` covers them.
+**Backing up progress**: because progress lives only in one browser, clearing the browser's data or switching phones loses it. **Settings** (`#settings`) has a **Download backup** button that saves every `helix-` key from `localStorage` to a `helix-revise-backup-YYYY-MM-DD.json` file. **Restore from a backup** checks the file (a Helix Revise backup under 5 MB, with only `helix-` keys and string values), refuses files written by a newer backup format (`version` above `BK_VERSION`), asks for confirmation, then merges the backup into the progress on the device and reloads the page. Merging loses nothing on the device: activity history and mistake records are combined without duplicates, the better score wins, the error log, exam dates, subject list and mastery snapshots are combined, and single settings (theme, goal, reading options) keep the device's value. The check and the merge are `backupCheck` and `backupMerge` in `js/settings.js`, between `/* <backup-check> */` and `/* </backup-check> */`, and `tests/backup.test.mjs` covers them.
 
 **Shared quizzes:** after building a quiz, choose **Share this quiz** to get a link (up to 30 questions). The question ids are stored in the link itself (`#share=…`), so anyone can open the same quiz with no account and nothing sent to a server. Exam-style questions are not included, and questions that have since been removed are skipped with a note. When a shared quiz ends, **Share your score** lets a friend try to beat it.
 
-**Printable worksheets:** on the first question of any quiz, **Print this set as a worksheet** opens `#print=…` (up to 50 question ids in the link). It shows the questions numbered with their marks, answer lines for written parts and a Name/Date line, then the answers and explanations on a separate A4 page. The site header, footer and buttons are hidden when printing. The layout is `worksheetHtml` in `index.html`, between `/* <worksheet> */` and `/* </worksheet> */`, and `tests/worksheet.test.mjs` covers it.
+**Printable worksheets:** on the first question of any quiz, **Print this set as a worksheet** opens `#print=…` (up to 50 question ids in the link). It shows the questions numbered with their marks, answer lines for written parts and a Name/Date line, then the answers and explanations on a separate A4 page. The site header, footer and buttons are hidden when printing. The layout is `worksheetHtml` in `js/print.js`, between `/* <worksheet> */` and `/* </worksheet> */`, and `tests/worksheet.test.mjs` covers it.
 
 Question types:
 
@@ -30,7 +30,7 @@ Question types:
 - **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor. Some Methods and Specialist 1&2 questions (derivatives, antiderivatives, finding f(x), tangent and line equations) take an algebraic answer instead: the entry is `{"expr": ...}` (plus `"anti": true` for an antiderivative, where any constant is accepted), and Check accepts anything equivalent, such as `2(x+1)` for `2x + 2`, by evaluating both at 16 sample points. The parser is a few dozen lines inside the `<automark>` block, with no library. `extract_answers.py` only picks questions that don't ask for a particular form, since an unfactorised answer would also be accepted.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
 - **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (626 challenge questions in all).
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (809 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -50,6 +50,8 @@ Scores are counted in marks: multiple-choice and written questions are worth 1 m
 - **Exam relevance**: how often the subtopic comes up (High, Medium or Low) and how close the question is to the exam's format, for example "Multiple choice, as in Exam 2 Section A". For Units 1 & 2, which have no external exam, it says how central the subtopic is and how much Units 3 & 4 build on it.
 - **Prerequisites**: earlier subtopics, linked, sometimes from the Units 1 & 2 subject, plus any outside knowledge needed.
 - **Question type**: one or more of recall, conceptual, calculation, application, data analysis, evaluation, proof, investigation design, text analysis, extended writing, reading comprehension, language use and speaking.
+
+**Not in the current course**: four maths subtopics cover content the current study design leaves out (Newton's laws, friction and momentum in Specialist Mathematics; simultaneous equations using matrices in General Mathematics). They're listed in `OFF_COURSE` in `js/data.js`. The label shows on the subject page, on the subtopic's quiz page, and in place of exam relevance under each question. Their questions still count towards progress and mastery, but not exam readiness.
 
 Marks, times and relevance are estimates, not predictions. Question types were tagged by rules and checked by sampling, so a few may be debatable; corrections are welcome.
 
@@ -119,7 +121,7 @@ A figure only shows once it has enough data behind it; otherwise the page says h
 
 The history behind it is in `localStorage` under `helix-activity-v1`. It holds one row per marked question or part (question, subtopic, marks, seconds and session) and one row per finished quiz or exam page. Study time counts only while a question is on screen and the tab is visible, capped at three times the question's estimated time. Writes are batched, and each write adds to what is already stored, so two open tabs do not undo each other. Nothing is sent anywhere, and the history can be deleted from the bottom of the dashboard. History starts when this version is first opened, so earlier quizzes count towards mastery but not towards accuracy, time or trends.
 
-**Subject stats** (`#stats-<subjectId>`, linked from each subject page): accuracy and attempts for every practised subtopic over the last 7 days (or 30, with `?days=30`), as a bar list with the numbers beside each bar, grouped by topic. Accuracy is marks gained over marks available; an attempt is one marked question or part. Above the list, the three weakest subtopics of the last 30 days (lowest accuracy among those with at least 3 attempts; ties go to the one with more attempts) each have a **Practise** button. It reads the same `helix-activity-v1` history, so answers from before that history began don't count. The maths is `subtopicStats` and `weakestSubtopics` in `index.html`, between `/* <subject-stats> */` and `/* </subject-stats> */`, tested in `tests/stats.test.mjs`.
+**Subject stats** (`#stats-<subjectId>`, linked from each subject page): accuracy and attempts for every practised subtopic over the last 7 days (or 30, with `?days=30`), as a bar list with the numbers beside each bar, grouped by topic. Accuracy is marks gained over marks available; an attempt is one marked question or part. Above the list, the three weakest subtopics of the last 30 days (lowest accuracy among those with at least 3 attempts; ties go to the one with more attempts) each have a **Practise** button. It reads the same `helix-activity-v1` history, so answers from before that history began don't count. The maths is `subtopicStats` and `weakestSubtopics` in `js/stats.js`, between `/* <subject-stats> */` and `/* </subject-stats> */`, tested in `tests/stats.test.mjs`.
 
 ## Exam dates and the weekly plan
 
@@ -131,7 +133,7 @@ Students usually take four to six subjects, so Settings has a **My subjects** se
 
 ## Topic mastery
 
-`#mastery` explains the model to students and lists every practised subtopic's figures. The engine is a block in `index.html`, between `/* <mastery-engine> */` and `/* </mastery-engine> */`. It is pure: it has no page, storage or DOM, so the unit tests load it on its own. It is a transparent weighted statistical model, not machine learning:
+`#mastery` explains the model to students and lists every practised subtopic's figures. The engine is a block in `js/mastery-engine.js`, between `/* <mastery-engine> */` and `/* </mastery-engine> */`. It is pure: it has no page, storage or DOM, so the unit tests load it on its own. It is a transparent weighted statistical model, not machine learning:
 
 ```
 M = 0.45 P + 0.25 R + 0.15 D + 0.15 K        (each 0-100)
@@ -168,7 +170,7 @@ M = 0.45 P + 0.25 R + 0.15 D + 0.15 K        (each 0-100)
   - moderate: from 6 questions and 1 delayed attempt;
   - good: from 12 questions, 3 delayed attempts and 3 practice days.
 
-**Exam readiness** is separate from mastery. It covers every examinable subtopic in the course, weighted by its exam relevance (`DATA.M`). A subtopic without a rating counts as 0. The result is scaled from 85% to 100% by the share of answers within 1.5 times their estimated time. Units 1 & 2 have no external exam, so they show mastery only.
+**Exam readiness** is separate from mastery. It covers every examinable subtopic in the course (not those labelled "Not in the current course"), weighted by its exam relevance (`DATA.M`). A subtopic without a rating counts as 0. The result is scaled from 85% to 100% by the share of answers within 1.5 times their estimated time. Units 1 & 2 have no external exam, so they show mastery only.
 
 The engine also tracks:
 - recent (21-day) and all-time accuracy;
@@ -218,11 +220,11 @@ Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared qui
   - an explicit group: `x^{...}`.
 - **Subscripts:** need the explicit form `_{...}`, for example `log_{e}(x)`, `V_{RMS}` or `x_{n+1}`. A bare underscore is shown as it is, because Biology uses it for "any allele" (`A_bb`), Psychology for a missing letter (`ch_ir`) and Chinese for blanks (`___`).
 - **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before; CI fails if any of it doesn't parse.
-- **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `index.html`, tested in `tests/maths-text.test.mjs`.
+- **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `js/helpers.js`, tested in `tests/maths-text.test.mjs`.
 
 ## Refreshers, hints and glossary
 
-Three AI-written pilots live in `content/` and are fetched only when a page needs them: a "60-second refresher" on subtopic pages (and after a wrong answer), a "Show a hint" button on multi-part questions, and glossary pop-ups on key terms in questions. Methods and Chemistry have notes and hints; Chemistry and Psychology Units 3 & 4 have a glossary. Subjects without a file simply show nothing. Each is labelled as AI-written with a link to report a mistake. The matching helpers sit between `/* <content-helpers> */` markers in `index.html` and are tested in `tests/content.test.mjs`.
+Three AI-written pilots live in `content/` and are fetched only when a page needs them: a "60-second refresher" on subtopic pages (and after a wrong answer), a "Show a hint" button on multi-part questions, and glossary pop-ups on key terms in questions. Methods, Chemistry and Specialist Units 1 & 2 have notes and hints; Chemistry and Psychology Units 3 & 4 have a glossary. Subjects without a file simply show nothing. Each is labelled as AI-written with a link to report a mistake. The matching helpers sit between `/* <content-helpers> */` markers in `js/content.js` and are tested in `tests/content.test.mjs`.
 
 ## Question files
 
@@ -257,7 +259,7 @@ Questions and their metadata are also kept in a SQLite database. It covers:
 - source and provenance, and a marking rubric for every question;
 - questions tagged to several subtopics, and a history of edits.
 
-`db/data.sql` is the tracked copy. A local admin page (`python admin/server.py`) filters questions by every attribute and edits their metadata, refusing any change that breaks a consistency rule. **Publish to files** writes the result back into `index.html` and `questions/`. See [db/README.md](db/README.md).
+`db/data.sql` is the tracked copy. A local admin page (`python admin/server.py`) filters questions by every attribute and edits their metadata, refusing any change that breaks a consistency rule. **Publish to files** writes the result back into `data/` and `questions/`. See [db/README.md](db/README.md).
 
 ```bash
 python scripts/db.py build && python admin/server.py
@@ -265,7 +267,7 @@ python scripts/db.py build && python admin/server.py
 
 ## Running it
 
-No build step, but **opening `index.html` straight from the file system (`file://`) no longer works**: the page loads its questions with `fetch()`, which browsers only allow over http. Serve the folder instead:
+No build step, but **opening `index.html` straight from the file system (`file://`) no longer works**: the page is made of JavaScript modules and loads its questions with `fetch()`, and browsers only allow both over http. Serve the folder instead:
 
 ```bash
 python3 -m http.server 8000
@@ -273,9 +275,9 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000. (Opened as a file, the page says so and shows how to fix it.) Web fonts load from Google Fonts. Without a connection the page falls back to system fonts.
 
-The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes (`KATEX` and `KATEX_FILES` in `index.html`, and `KATEX` in `sw.js`); to upgrade, change the version and the three `integrity` values together. It loads on demand: `typeset` adds the stylesheet and both scripts the first time a page shows `\(` or `\[`, so pages without maths never download it (about 80 KB compressed). Without a connection the quizzes still work, but maths shows as raw LaTeX.
+The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes (`KATEX` and `KATEX_FILES` in `js/maths.js`, and `KATEX` in `sw.js`); to upgrade, change the version and the three `integrity` values together. It loads on demand: `typeset` adds the stylesheet and both scripts the first time a page shows `\(` or `\[`, so pages without maths never download it (about 80 KB compressed). Without a connection the quizzes still work, but maths shows as raw LaTeX.
 
-**First load.** A first visit to the home page downloads `index.html` (about 100 KB compressed) and `data/index.json` (about 35 KB), plus web fonts. The catalogue is preloaded from the `<head>` so it downloads alongside the page, and the font stylesheet doesn't block the first paint. Lighthouse mobile, local server with compression, median of 3: first contentful paint 1.8 s → 1.2 s, largest contentful paint 2.2 s → 2.1 s (Dec 2026, PR for tracker prompt H29).
+**First load.** A first visit to the home page downloads `index.html` and the modules in `js/` (about 145 KB compressed in all) and `data/index.json` (about 35 KB), plus web fonts. The catalogue is preloaded from the `<head>` and every module has a `modulepreload` link, so they all download alongside the page, and the font stylesheet doesn't block the first paint. Lighthouse mobile, local server with compression, median of 3: first contentful paint 1.8 s → 1.2 s, largest contentful paint 2.2 s → 2.1 s (Dec 2026, PR for tracker prompt H29). Splitting the script into modules (H30) added about 27 KB and, on the same kind of test over HTTP/1.1, moved first contentful paint from 1.3 s to 1.6 s and left largest contentful paint about the same (1.5 s to 1.6 s).
 
 ## Links that open a practice set
 
@@ -304,24 +306,38 @@ A 10-question Methods 3&4 mix: `?subject=methods`. The parameters are removed fr
 
 ## Offline use
 
-A service worker (`sw.js`, registered from `index.html` only over http(s)) makes the site work without internet after the first visit. Request by request:
+A service worker (`sw.js`, registered from `js/offline.js` only over http(s)) makes the site work without internet after the first visit. Request by request:
 
 - The page (`index.html`, navigations): network first, cached copy if offline, so updates arrive as soon as you are online.
+- The modules in `js/`: network first too, always checked with the server, so the page never mixes modules from two versions. Offline they come from the cache.
 - `data/` and `content/` JSON: stale-while-revalidate. The cached copy is served at once and refreshed in the background. A 404 (most `content/` files are optional) is never cached.
 - Fonts (Google Fonts, KaTeX) and the icons and manifest: cache first.
-- Precached on install: the page, `data/index.json`, the manifest and the icons. The KaTeX files are precached too when the CDN answers; if it doesn't, the worker still installs and they are cached on a later visit. Subject files are cached when first opened, or all at once with **Settings > Offline use > Download all subjects**. On a first visit the subject opened before the worker took control is fetched again through it, so it works offline without a reload.
+- Precached on install: the page, its modules, `data/index.json`, the manifest and the icons. The KaTeX files are precached too when the CDN answers; if it doesn't, the worker still installs and they are cached on a later visit. Subject files are cached when first opened, or all at once with **Settings > Offline use > Download all subjects**. On a first visit the subject opened before the worker took control is fetched again through it, so it works offline without a reload.
 - Nothing else is cached: no non-GET requests and no other hosts.
 
 While the browser reports no connection, a small **Offline** tab shows at the top of the screen (also during a quiz, when the header is hidden). `tests/sw-offline.test.mjs` runs `sw.js` against a fake cache and network, and `tests/e2e/offline.test.mjs` checks the real worker in Chromium: open a subject, go offline, reload and start a set.
 
-**Bump `CACHE` in `sw.js` (`helix-v1`, `helix-v2`, ...) whenever the precached shell assets change** (icons, manifest, KaTeX version). The page and data refresh on their own without a bump. A new worker activates immediately and deletes older caches. `file://` still does not work, and service workers do not run there. The PNG icons come from `python3 scripts/make-icons.py`.
+**Bump `CACHE` in `sw.js` (`helix-v1`, `helix-v2`, ...) whenever the precached shell assets change** (icons, manifest, KaTeX version). The page, its modules and the data refresh on their own without a bump. A new worker activates immediately and deletes older caches. `file://` still does not work, and service workers do not run there. The PNG icons come from `python3 scripts/make-icons.py`.
+
+## Code layout
+
+`index.html` holds the page shell and the CSS. The code is in `js/`, as plain ES modules that the browser loads directly. `js/main.js` fetches the catalogue, then imports `js/app.js`, which draws the first page. Each file starts with a line saying what it does:
+
+- Data: `catalogue`, `data`, `content`.
+- Saved progress: `progress` (scores and error log), `activity`, `attempts`, `mistakes`.
+- Marking and mastery: `marking`, `mastery-engine`, `mastery`, `plan`.
+- Questions: `quiz`, `multi-part`, `exams`, `question-info`, `maths`, `shortcuts`.
+- Pages: `home`, `subjects`, `custom`, `dashboard`, `stats`, `mistakes-page`, `mastery-page`, `error-log`, `search`, `share`, `print`, `settings`, `about`.
+- Everything around them: `router`, `launch`, `header-search`, `offline`, `helpers`, `format`.
+
+A module can read a value it imports but can't assign to it. To change one, call a function from the module that owns it (for example `setProgress` in `js/progress.js`). When you add a module, add it to the `modulepreload` links in `index.html` and to `MODULES` in `sw.js`; `tests/modules.test.mjs` fails until both lists are complete.
 
 ## Data layout
 
-`index.html` is only the app (about 300 KB). The questions live in `data/`, per subject, and are fetched on demand:
+The questions live in `data/`, per subject, and are fetched on demand:
 
-- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
-- `data/<subjectId>.json` (65 KB to 580 KB each, 16 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
+- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `F` (per-subject settings, see [Adding a subject](#adding-a-subject)), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
+- `data/<subjectId>.json` (65 KB to 580 KB each, 22 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
 
 The page loads the subject files a view needs with `ensureSubjects(ids)` (cached; a failed fetch shows a message with **Try again**). A subject, subtopic or exam page loads that one subject. The quiz builder loads the subject being built. Shared links (`#share=`) load the subjects their question ids belong to. The dashboard, error log, mistake analysis, mastery page and the Today card load the subjects the student's history, error log, mistake records and best scores refer to, plus (for the Today card) their chosen My subjects. Home, Subjects, the exam-style list and search use the catalogue alone.
 
@@ -329,9 +345,40 @@ The previous `DATA` and `DIFF` objects are rebuilt exactly by `scripts/helix_dat
 
 The difficulty pipeline's large scratch folders, `difficulty/reports/` and `difficulty/work/`, live on the `difficulty-archive` branch, not `main` (see `difficulty/README.md`).
 
+## Adding a subject
+
+Nothing in `index.html` or `scripts/` names a subject. Everything that differs between subjects is in `data/index.json`, under `F`:
+
+| Setting | Meaning |
+|---|---|
+| `area` | Learning area (Mathematics, Science, English, Languages, Humanities, Business, ...). When a group such as "VCE · Units 3 & 4" lists more than 8 subjects, the home page, subjects list and My subjects picker split it by area. |
+| `discipline` | Links a course's Units 1 & 2 and Units 3 & 4 (`subject.discipline` in the database). |
+| `exam` | Has an external exam, so it gets exam dates, the weekly plan and exam readiness. |
+| `calc` | Questions can involve calculations, so "calculation or algebra error" is offered after a wrong answer. |
+| `types` | The question types allowed (`subject_question_type` in the database). |
+| `pack` | The evidence pack the difficulty raters use, or `null`. |
+| `cap` | The highest confidence a difficulty rating can have: `low`, `medium` or `high`. |
+
+To add one, write a spec in `subjects/<id>.json` (see `subjects/_example.json` and the top of `scripts/new_subject.py`) with its topics and subtopics taken from the study design, then:
+
+```bash
+python3 scripts/new_subject.py subjects/<id>.json --dry-run   # check it
+python3 scripts/new_subject.py subjects/<id>.json             # adds S, E, F and M entries and an empty data/<id>.json
+```
+
+The subject is not ready until every subtopic has questions: `scripts/validate_data.py` fails on an empty subtopic, so a subject goes live in the same pull request as its questions. Add them (through the admin page or `helix_data.write_data`), then run the usual checks: `python3 scripts/validate_data.py`, `python3 scripts/build_questions.py`, `python3 scripts/extract_answers.py`, `python3 scripts/verify.py`, `node --test tests/*.test.mjs`, and `python3 scripts/db.py sync` (commit `db/data.sql`). Update the subject lists in this README and the page's `<meta>` description by hand. `python3 scripts/new_subject.py --selftest` (run in CI) scaffolds the example in a temporary copy and checks it round-trips and validates.
+
+### Study designs and coverage
+
+New questions are written from the VCAA study design. `study-designs/<subjectId>.json` holds a subject's Units 3 & 4 key knowledge as dot points with stable ids (`U3A1-K4` is Unit 3, Area of Study 1, point 4; Foundation Mathematics uses `U34A…` because its areas span both units). The text is a short paraphrase; the `source` link is the official document. Each subtopic in `subjects/<subjectId>.json` lists the dot points it teaches under `dot_points`, and its questions are written for those points. Append new points rather than renumbering, so existing tags stay valid.
+
+`python3 scripts/study_designs.py` checks the files and writes `study-designs/COVERAGE.md`: every dot point, the subtopics that cover it and how many questions they hold. CI runs `python3 scripts/study_designs.py check`, which fails if a spec names a dot point that doesn't exist, if a subject on the site leaves a dot point uncovered, or if `COVERAGE.md` is out of date.
+
+Study designs so far (from vcaa.vic.edu.au, checked December 2026): General Mathematics, Mathematical Methods and Specialist Mathematics Units 3 & 4 (from 2023), Legal Studies (from 2024), Business Management, Economics, Literature and Foundation Mathematics (from 2023), Health and Human Development (from 2025). The VCAA site is blocked from the cloud build environment, so they were fetched through a browser.
+
 ## Hosting
 
-`index.html` and `data/` sit at the repo root, so GitHub Pages works as is: **Settings → Pages → Deploy from a branch → `main` / root**.
+`index.html`, `js/` and `data/` sit at the repo root, so GitHub Pages works as is: **Settings → Pages → Deploy from a branch → `main` / root**.
 
 ## Accessibility
 
@@ -345,7 +392,7 @@ The Settings page has a **Reading** section for text size, line spacing, an easy
 
 Corrections and new questions are welcome as [issues](https://github.com/m3gabraintin-c/helix-revise/issues) or pull requests. Edit questions through the admin page, or directly in the subject's file in `data/` (see Data layout), then regenerate `questions/` with the command above.
 
-`Q` in a subject file maps each of its subtopic slugs to its questions (`DATA.Q`). Multiple-choice and written questions are positional arrays (see the comment above the data loading code in `index.html`). Multi-part questions are objects with named fields, and they also make up `X`, the subject's exam-style questions (`DATA.X`, keyed by subject id):
+`Q` in a subject file maps each of its subtopic slugs to its questions (`DATA.Q`). Multiple-choice and written questions are positional arrays (see the comment above the data loading code in `js/data.js`). Multi-part questions are objects with named fields, and they also make up `X`, the subject's exam-style questions (`DATA.X`, keyed by subject id):
 
 ```json
 {"id": "methods-6-3-m1", "type": "multi", "title": "Area between a parabola and a line",
@@ -365,7 +412,7 @@ Corrections and new questions are welcome as [issues](https://github.com/m3gabra
 - `C` (in `data/index.json`) lists the ids of the challenge questions. The quiz, exam-style and full-test pages tag those questions "Challenge", and `questions.md` marks them with *Challenge question*. `scripts/verify.py` checks that every listed id exists and that the marks in `questions.md` match the list.
 - Question info lives in three maps (`M` and `E` in the catalogue, `T` in each subject file; written below as `DATA.M`, `DATA.T` and `DATA.E`):
   - `DATA.M` maps each subtopic slug to `[weight, [prerequisite slugs], "prior knowledge", "format note"?]`. The weight is 3 (high), 2 (medium) or 1 (low). The optional format note replaces the subject's wording for the question format, as the English essay subtopics do.
-  - `DATA.T` maps each question id to `[type or [types], exam marks, minutes]`. The types are the codes in `QTYPES` in `index.html`. Challenge-set questions add a fourth element: the subtopic slug they test, or the name of a syllabus area that has no subtopic.
+  - `DATA.T` maps each question id to `[type or [types], exam marks, minutes]`. The types are the codes in `QTYPES` in `js/question-info.js`. Challenge-set questions add a fourth element: the subtopic slug they test, or the name of a syllabus area that has no subtopic.
   - `DATA.E` maps each subject id to `{"w": [low, medium, high], "mcq", "short", "multi", "free"?}`, how that subject words exam relevance.
 
   A new question needs an entry in `DATA.T`, and a new subtopic an entry in `DATA.M`; the counts, stubs and id stems in the catalogue are filled in by `write_data`. `scripts/verify.py` checks all three maps and the *Info* line that `questions.md` prints under each question.

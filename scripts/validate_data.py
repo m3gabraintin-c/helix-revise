@@ -167,6 +167,11 @@ def main(base=ROOT):
     for sid, f in files.items():
         for slug in f["Q"]:
             check_topic(slug, sid, f"data/{sid}.json Q")
+    # A subject goes live with its questions (scripts/new_subject.py makes empty subtopics), so none may be empty.
+    for s in S:
+        empty = [sub[0] for t in s[4] for sub in t[2] if not files[s[0]]["Q"].get(sub[0])]
+        if empty:
+            err(f"data/{s[0]}.json: {len(empty)} subtopic(s) have no questions: {', '.join(empty[:5])}{' …' if len(empty) > 5 else ''}")
     for i, (sid, slug, q) in qs.items():
         if isinstance(q, dict):
             for k, p in enumerate(parts(q)):
@@ -187,12 +192,13 @@ def main(base=ROOT):
                 err(f"data/index.json M[{slug}]: unknown prerequisite {p}")
             elif p == slug:
                 err(f"data/index.json M[{slug}]: lists itself as a prerequisite")
-    for sid in cat["E"]:
-        if sid not in files:
-            err(f"data/index.json E: unknown subject {sid}")
-    for sid in sids:
-        if sid not in cat["E"]:
-            err(f"data/index.json E: no entry for subject {sid}")
+    for key in ("E", "F"):
+        for sid in cat[key]:
+            if sid not in files:
+                err(f"data/index.json {key}: unknown subject {sid}")
+        for sid in sids:
+            if sid not in cat[key]:
+                err(f"data/index.json {key}: no entry for subject {sid}")
 
     # ---- 5. C, T, DIFF name real questions ----
     for i in cat["C"]:
@@ -265,7 +271,7 @@ def main(base=ROOT):
                 err(f"content/answers.json[{key!r}]: {i} is multiple choice, not a written question")
 
     # ---- 8. images and diagrams have useful alt text ----
-    # The only way to show a picture is an info piece's diagram: {svg, alt}. index.html draws it as role="img" with the alt as
+    # The only way to show a picture is an info piece's diagram: {svg, alt}. js/multi-part.js draws it as role="img" with the alt as
     # its accessible name, so the SVG itself must be aria-hidden, and the alt must say what a student needs from the picture.
     for i, (sid, _, q) in qs.items():
         for path, text in strings(q):
@@ -300,6 +306,9 @@ def selftest():
         ("answer for MCQ", lambda c, f, a: a.__setitem__("chem-1-1-1", {"v": 1, "tol": 0}), "is multiple choice"),
         ("answer part out of range", lambda c, f, a: a.__setitem__(f["chem"]["X"][0]["id"] + "#99", {"v": 1, "tol": 0}), "parts (numbered from 0)"),
         ("answer schema", lambda c, f, a: a.__setitem__(next(iter(a)), {"v": "1", "tol": 0}), "is not of type 'number'"),
+        ("missing subject settings", lambda c, f, a: c["F"].pop("chem"), "F: no entry for subject chem"),
+        ("bad subject setting", lambda c, f, a: c["F"]["chem"].__setitem__("cap", "huge"), "is not one of"),
+        ("empty subtopic", lambda c, f, a: f["chem"]["Q"].__setitem__("chem-1-1", []), "have no questions: chem-1-1"),
         ("stale catalogue count", lambda c, f, a: c["N"].__setitem__("chem-1-1", [0, 0]), "N[chem-1-1]"),
         ("T for missing question", lambda c, f, a: f["chem"]["T"].__setitem__("nope-1", ["recall", 1, 1.0]), "T: unknown question nope-1"),
         ("diagram without alt", lambda c, f, a: f["methods"]["X"][0]["pieces"][0]["diagram"].pop("alt"), "methods.json['X'][0]['pieces'][0]"),

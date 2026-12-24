@@ -1088,7 +1088,22 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Written answer*
 
-**Q130.** For a sample of suburbs, the correlation between number of cafés and number of burglaries is r = 0.85. The most valid conclusion is:
+**Q130.** Researchers want to show that a new fertiliser causes tomato plants to grow taller. The best approach is to
+<!-- id: general-2-1-26 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. randomly choose which plants get the fertiliser and compare the two groups
+- B. ask gardeners whether they use the fertiliser and how tall their plants are
+- C. measure the plants of people who already use the fertiliser
+- D. find the correlation between fertiliser sales and plant height in ten towns
+
+**Q131.** Explain the difference between an observational study and an experiment, and state which one can establish cause and effect.
+<!-- id: general-2-1-27 -->
+*Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q132.** For a sample of suburbs, the correlation between number of cafés and number of burglaries is r = 0.85. The most valid conclusion is:
 <!-- id: general-2-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -1102,7 +1117,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Scatterplots, association and correlation; Mean and standard deviation; Gradient and intercept of a straight line*
 
-**Q131.** For a bivariate data set, r = 0.8, s_{x} = 2 and s_{y} = 5. The slope of the least squares regression line of y on x is:
+**Q133.** For a bivariate data set, r = 0.8, s_{x} = 2 and s_{y} = 5. The slope of the least squares regression line of y on x is:
 <!-- id: general-2-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1111,7 +1126,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.6
 - D. 3.125
 
-**Q132.** The least squares regression line of y on x has slope 3. If x̄ = 10 and ȳ = 50, the y-intercept is:
+**Q134.** The least squares regression line of y on x has slope 3. If x̄ = 10 and ȳ = 50, the y-intercept is:
 <!-- id: general-2-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1120,7 +1135,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. −20
 
-**Q133.** The least squares regression line is the line that minimises the:
+**Q135.** The least squares regression line is the line that minimises the:
 <!-- id: general-2-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1129,7 +1144,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. number of outliers
 - D. sum of the squared residuals
 
-**Q134.** The least squares regression line always passes through the point:
+**Q136.** The least squares regression line always passes through the point:
 <!-- id: general-2-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1138,7 +1153,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the first data point
 - D. (median of x, median of y)
 
-**Q135.** For used cars, price ($) = 12 000 − 850 × age (years). The slope tells us that, on average:
+**Q137.** For used cars, price ($) = 12 000 − 850 × age (years). The slope tells us that, on average:
 <!-- id: general-2-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1147,7 +1162,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a new car costs $850
 - D. age decreases by 1 year for every $850 increase in price
 
-**Q136.** Using price ($) = 12 000 − 850 × age (years), the predicted price of a 6-year-old car is:
+**Q138.** Using price ($) = 12 000 − 850 × age (years), the predicted price of a 6-year-old car is:
 <!-- id: general-2-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1156,7 +1171,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $6900
 - D. $11 150
 
-**Q137.** For infants aged 0 to 12 months, length (cm) = 50 + 2.5 × age (months). The intercept tells us that:
+**Q139.** For infants aged 0 to 12 months, length (cm) = 50 + 2.5 × age (months). The intercept tells us that:
 <!-- id: general-2-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1165,7 +1180,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. infants grow 2.5 cm in total
 - D. the predicted length of a newborn (age 0 months) is 50 cm
 
-**Q138.** Using a regression line to predict a response value for an explanatory value within the range of the data is called:
+**Q140.** Using a regression line to predict a response value for an explanatory value within the range of the data is called:
 <!-- id: general-2-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1174,7 +1189,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. residual analysis
 - D. transformation
 
-**Q139.** A regression of reaction time on age was fitted to data from people aged 20 to 60. Using it to predict the reaction time of a 90-year-old is:
+**Q141.** A regression of reaction time on age was fitted to data from people aged 20 to 60. Using it to predict the reaction time of a 90-year-old is:
 <!-- id: general-2-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1183,7 +1198,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. interpolation, and the prediction may be unreliable
 - D. extrapolation, and the prediction is always reliable
 
-**Q140.** Using the regression equation y = 3.4 + 1.2x, the predicted value of y when x = 15 is:
+**Q142.** Using the regression equation y = 3.4 + 1.2x, the predicted value of y when x = 15 is:
 <!-- id: general-2-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1192,7 +1207,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 21.4
 - D. 22.08
 
-**Q141.** For a data set, r = −0.65. Which of the following could be the equation of its least squares regression line?
+**Q143.** For a data set, r = −0.65. Which of the following could be the equation of its least squares regression line?
 <!-- id: general-2-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1201,7 +1216,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = 2.3 + 0.65x
 - D. y = 40 − 2.3x
 
-**Q142.** For a bivariate data set, r = −0.6, s_{x} = 4 and s_{y} = 10. The slope of the least squares regression line of y on x is:
+**Q144.** For a bivariate data set, r = −0.6, s_{x} = 4 and s_{y} = 10. The slope of the least squares regression line of y on x is:
 <!-- id: general-2-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1210,7 +1225,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.5
 - D. −2.4
 
-**Q143.** For a data set, x̄ = 20, ȳ = 64, r = 0.9, s_{x} = 5 and s_{y} = 12. The equation of the least squares regression line of y on x is:
+**Q145.** For a data set, x̄ = 20, ȳ = 64, r = 0.9, s_{x} = 5 and s_{y} = 12. The equation of the least squares regression line of y on x is:
 <!-- id: general-2-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1219,7 +1234,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = 107.2 + 2.16x
 - D. y = −20.8 + 2.16x
 
-**Q144.** In the regression equation fuel cost ($) = 15 + 0.12 × distance (km), the response variable is:
+**Q146.** In the regression equation fuel cost ($) = 15 + 0.12 × distance (km), the response variable is:
 <!-- id: general-2-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1228,7 +1243,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. fuel cost
 - D. 0.12
 
-**Q145.** In the regression equation electricity bill ($) = 85 + 0.28 × usage (kWh), the units of the slope are:
+**Q147.** In the regression equation electricity bill ($) = 85 + 0.28 × usage (kWh), the units of the slope are:
 <!-- id: general-2-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1237,7 +1252,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. kWh
 - D. dollars per kWh
 
-**Q146.** Which of the following statements about the least squares regression line is always true?
+**Q148.** Which of the following statements about the least squares regression line is always true?
 <!-- id: general-2-2-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1246,7 +1261,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The line passes through the origin
 - D. The line passes through at least two data points
 
-**Q147.** For a Melbourne café, hot drink sales = 320 − 9.5 × temperature (°C). The predicted number of hot drinks sold on a 22°C day is:
+**Q149.** For a Melbourne café, hot drink sales = 320 − 9.5 × temperature (°C). The predicted number of hot drinks sold on a 22°C day is:
 <!-- id: general-2-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1255,7 +1270,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 209
 - D. 310.5
 
-**Q148.** The café model hot drink sales = 320 − 9.5 × temperature (°C) was fitted to temperatures from 8°C to 30°C. At 35°C it predicts −12.5 hot drinks. This illustrates that:
+**Q150.** The café model hot drink sales = 320 − 9.5 × temperature (°C) was fitted to temperatures from 8°C to 30°C. At 35°C it predicts −12.5 hot drinks. This illustrates that:
 <!-- id: general-2-2-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1264,49 +1279,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. extrapolating beyond the range of the data can give unrealistic predictions
 - D. the café sells drinks at a loss on hot days
 
-**Q149.** For a data set, x̄ = 5, ȳ = 30, r = 0.75, s_{x} = 2 and s_{y} = 8. Find the equation of the least squares regression line of y on x.
+**Q151.** For a data set, x̄ = 5, ȳ = 30, r = 0.75, s_{x} = 2 and s_{y} = 8. Find the equation of the least squares regression line of y on x.
 <!-- id: general-2-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q150.** For hospitality workers in Victoria, hourly wage ($) = 18 + 1.6 × years of experience. Interpret the slope in context.
+**Q152.** For hospitality workers in Victoria, hourly wage ($) = 18 + 1.6 × years of experience. Interpret the slope in context.
 <!-- id: general-2-2-20 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q151.** For a sample of adult dogs, weight (kg) = −2 + 0.5 × length (cm). Interpret the intercept and comment on whether it is meaningful.
+**Q153.** For a sample of adult dogs, weight (kg) = −2 + 0.5 × length (cm). Interpret the intercept and comment on whether it is meaningful.
 <!-- id: general-2-2-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q152.** Explain why predictions made by extrapolation are less reliable than those made by interpolation.
+**Q154.** Explain why predictions made by extrapolation are less reliable than those made by interpolation.
 <!-- id: general-2-2-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q153.** A least squares line was fitted with height as the explanatory variable and weight as the response variable. Explain why it should not be rearranged to predict height from a given weight.
+**Q155.** A least squares line was fitted with height as the explanatory variable and weight as the response variable. Explain why it should not be rearranged to predict height from a given weight.
 <!-- id: general-2-2-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q154.** For Year 12 students studying between 2 and 20 hours per week, score = 42 + 2.1 × hours. Predict the score of a student who studies 12 hours per week and state whether this is interpolation or extrapolation.
+**Q156.** For Year 12 students studying between 2 and 20 hours per week, score = 42 + 2.1 × hours. Predict the score of a student who studies 12 hours per week and state whether this is interpolation or extrapolation.
 <!-- id: general-2-2-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q155.** Explain what is meant by the term 'least squares' in least squares regression.
+**Q157.** Explain what is meant by the term 'least squares' in least squares regression.
 <!-- id: general-2-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q156.** For a data set, r = 0.8, the mean and standard deviation of x are 20 and 5, and of y are 50 and 10. Find the equation of the least squares line of y on x.
+**Q158.** For a data set, r = 0.8, the mean and standard deviation of x are 20 and 5, and of y are 50 and 10. Find the equation of the least squares line of y on x.
 <!-- id: general-2-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -1317,7 +1332,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Least squares regression line*
 
-**Q157.** A residual is calculated as:
+**Q159.** A residual is calculated as:
 <!-- id: general-2-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1326,7 +1341,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. actual value − predicted value
 - D. explanatory value − response value
 
-**Q158.** A regression line predicts a value of 54 but the actual value is 50. The residual is:
+**Q160.** A regression line predicts a value of 54 but the actual value is 50. The residual is:
 <!-- id: general-2-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1335,7 +1350,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.08
 - D. −4
 
-**Q159.** Using the regression line y = 10 + 2x, the residual for the data point (7, 21) is:
+**Q161.** Using the regression line y = 10 + 2x, the residual for the data point (7, 21) is:
 <!-- id: general-2-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1344,7 +1359,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. 45
 
-**Q160.** A data point with a positive residual:
+**Q162.** A data point with a positive residual:
 <!-- id: general-2-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1353,7 +1368,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. lies exactly on the regression line
 - D. must be an outlier
 
-**Q161.** For a bivariate data set, r = 0.9. The percentage of variation in the response variable explained by the explanatory variable is:
+**Q163.** For a bivariate data set, r = 0.9. The percentage of variation in the response variable explained by the explanatory variable is:
 <!-- id: general-2-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1362,7 +1377,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 81%
 - D. 19%
 
-**Q162.** For a group of Victorian commuters, the coefficient of determination between distance from the CBD and travel time is 0.64. This means that:
+**Q164.** For a group of Victorian commuters, the coefficient of determination between distance from the CBD and travel time is 0.64. This means that:
 <!-- id: general-2-3-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1371,7 +1386,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the correlation coefficient is 0.64
 - D. 64% of the variation in travel time can be explained by the variation in distance from the CBD
 
-**Q163.** A least squares regression line has a negative slope and r² = 0.49. The value of r is:
+**Q165.** A least squares regression line has a negative slope and r² = 0.49. The value of r is:
 <!-- id: general-2-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1380,7 +1395,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −0.49
 - D. −0.2401
 
-**Q164.** A residual plot shows the residuals randomly scattered around zero with no clear pattern. This suggests that:
+**Q166.** A residual plot shows the residuals randomly scattered around zero with no clear pattern. This suggests that:
 <!-- id: general-2-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1389,7 +1404,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the correlation coefficient is zero
 - D. all the residuals are equal
 
-**Q165.** A residual plot shows a clear U-shaped pattern. This indicates that:
+**Q167.** A residual plot shows a clear U-shaped pattern. This indicates that:
 <!-- id: general-2-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1398,7 +1413,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the association is non-linear, so a linear model is not appropriate
 - D. r must equal zero
 
-**Q166.** A residual plot is a graph of:
+**Q168.** A residual plot is a graph of:
 <!-- id: general-2-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1407,7 +1422,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the explanatory variable against the response variable
 - D. residuals against the explanatory variable
 
-**Q167.** For daily temperature and ice-cream sales at a Mornington Peninsula kiosk, r² = 0.36. The percentage of variation in ice-cream sales NOT explained by temperature is:
+**Q169.** For daily temperature and ice-cream sales at a Mornington Peninsula kiosk, r² = 0.36. The percentage of variation in ice-cream sales NOT explained by temperature is:
 <!-- id: general-2-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1416,7 +1431,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 40%
 - D. 60%
 
-**Q168.** For a bivariate data set, r = −0.85. The coefficient of determination, as a percentage correct to one decimal place, is:
+**Q170.** For a bivariate data set, r = −0.85. The coefficient of determination, as a percentage correct to one decimal place, is:
 <!-- id: general-2-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1425,7 +1440,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −72.3%
 - D. 15.0%
 
-**Q169.** Using the regression line y = 5 + 3x, which of the data points (2, 12), (4, 15), (6, 26), (8, 28) has the residual with the largest magnitude?
+**Q171.** Using the regression line y = 5 + 3x, which of the data points (2, 12), (4, 15), (6, 26), (8, 28) has the residual with the largest magnitude?
 <!-- id: general-2-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1434,7 +1449,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (6, 26)
 - D. (8, 28)
 
-**Q170.** Which of the following could NOT be a value of the coefficient of determination?
+**Q172.** Which of the following could NOT be a value of the coefficient of determination?
 <!-- id: general-2-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1443,7 +1458,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. −0.25
 
-**Q171.** When y is regressed on x, the coefficient of determination is 0.8. If instead x is regressed on y, the coefficient of determination will be:
+**Q173.** When y is regressed on x, the coefficient of determination is 0.8. If instead x is regressed on y, the coefficient of determination will be:
 <!-- id: general-2-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1452,7 +1467,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.25
 - D. 0.2
 
-**Q172.** A data point has a residual of 0. This means that the point:
+**Q174.** A data point has a residual of 0. This means that the point:
 <!-- id: general-2-3-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1461,7 +1476,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. lies at the origin
 - D. has an x-value of 0
 
-**Q173.** A regression model predicts a weekly wage of $1240 for a worker whose actual weekly wage is $1180. The residual is:
+**Q175.** A regression model predicts a weekly wage of $1240 for a worker whose actual weekly wage is $1180. The residual is:
 <!-- id: general-2-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1470,7 +1485,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −$60
 - D. −$1180
 
-**Q174.** A least squares regression line has a positive slope and r² = 0.16. Using the VCE guidelines, the strength of the linear association is:
+**Q176.** A least squares regression line has a positive slope and r² = 0.16. Using the VCE guidelines, the strength of the linear association is:
 <!-- id: general-2-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1479,49 +1494,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. strong
 - D. weak
 
-**Q175.** For bike couriers in Melbourne, delivery time (min) = 4 + 1.5 × distance (km). A 10 km delivery took 21 minutes. Calculate the residual and interpret its sign.
+**Q177.** For bike couriers in Melbourne, delivery time (min) = 4 + 1.5 × distance (km). A 10 km delivery took 21 minutes. Calculate the residual and interpret its sign.
 <!-- id: general-2-3-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q176.** For a group of Year 12 students, the coefficient of determination between arm span and height is 0.72, with height as the response variable. Interpret this value in context.
+**Q178.** For a group of Year 12 students, the coefficient of determination between arm span and height is 0.72, with height as the response variable. Interpret this value in context.
 <!-- id: general-2-3-20 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q177.** A least squares regression line has a negative slope and r² = 0.5625. Find r and describe the strength and direction of the association.
+**Q179.** A least squares regression line has a negative slope and r² = 0.5625. Find r and describe the strength and direction of the association.
 <!-- id: general-2-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q178.** Describe what a residual plot should look like if a linear model is appropriate, and what feature would suggest it is not.
+**Q180.** Describe what a residual plot should look like if a linear model is appropriate, and what feature would suggest it is not.
 <!-- id: general-2-3-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q179.** A model predicting house prices in a Melbourne suburb gives a residual of +$45 000 for one house. Interpret this residual.
+**Q181.** A model predicting house prices in a Melbourne suburb gives a residual of +$45 000 for one house. Interpret this residual.
 <!-- id: general-2-3-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q180.** For a data set, r = 0.6. Calculate the coefficient of determination and state what percentage of variation in the response variable is due to other factors.
+**Q182.** For a data set, r = 0.6. Calculate the coefficient of determination and state what percentage of variation in the response variable is due to other factors.
 <!-- id: general-2-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q181.** Explain why a high value of r² alone is not enough to conclude that a linear model is appropriate.
+**Q183.** Explain why a high value of r² alone is not enough to conclude that a linear model is appropriate.
 <!-- id: general-2-3-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q182.** A residual plot for a least squares line shows a clear U-shaped pattern. This suggests that:
+**Q184.** A residual plot for a least squares line shows a clear U-shaped pattern. This suggests that:
 <!-- id: general-2-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -1535,7 +1550,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Residuals and coefficient of determination; Squares, logarithms and reciprocals of numbers*
 
-**Q183.** The main purpose of applying a transformation such as log x or y² to bivariate data is to:
+**Q185.** The main purpose of applying a transformation such as log x or y² to bivariate data is to:
 <!-- id: general-2-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1544,7 +1559,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. remove the need for a scatterplot
 - D. linearise a non-linear association so that a least squares line can be fitted
 
-**Q184.** A transformed model is y = 4 + 2 × log(x), where log is base 10. The predicted value of y when x = 100 is:
+**Q186.** A transformed model is y = 4 + 2 × log(x), where log is base 10. The predicted value of y when x = 100 is:
 <!-- id: general-2-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1553,7 +1568,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6
 - D. 404
 
-**Q185.** A transformed model is y = 3 + 0.5x². The predicted value of y when x = 6 is:
+**Q187.** A transformed model is y = 3 + 0.5x². The predicted value of y when x = 6 is:
 <!-- id: general-2-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1562,7 +1577,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12
 - D. 36
 
-**Q186.** A transformed model is y = 20 + 60 × (1/x). The predicted value of y when x = 4 is:
+**Q188.** A transformed model is y = 20 + 60 × (1/x). The predicted value of y when x = 4 is:
 <!-- id: general-2-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1571,7 +1586,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 35
 - D. 95
 
-**Q187.** A transformed model is log(y) = 1.2 + 0.3x, where log is base 10. The predicted value of y when x = 4, correct to the nearest whole number, is:
+**Q189.** A transformed model is log(y) = 1.2 + 0.3x, where log is base 10. The predicted value of y when x = 4, correct to the nearest whole number, is:
 <!-- id: general-2-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1580,7 +1595,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 251
 
-**Q188.** A scatterplot shows an increasing association that rises steeply at first and then flattens out (concave down). Which transformation is most likely to linearise the data?
+**Q190.** A scatterplot shows an increasing association that rises steeply at first and then flattens out (concave down). Which transformation is most likely to linearise the data?
 <!-- id: general-2-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1589,7 +1604,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. log y
 - D. 1/y
 
-**Q189.** A scatterplot shows an increasing association that becomes steeper as x increases (concave up). Which transformation is most likely to linearise the data?
+**Q191.** A scatterplot shows an increasing association that becomes steeper as x increases (concave up). Which transformation is most likely to linearise the data?
 <!-- id: general-2-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1598,7 +1613,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/x
 - D. y²
 
-**Q190.** A scatterplot shows a decreasing association that falls steeply at first and then levels off (concave up). Which transformation is most likely to linearise the data?
+**Q192.** A scatterplot shows a decreasing association that falls steeply at first and then levels off (concave up). Which transformation is most likely to linearise the data?
 <!-- id: general-2-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1607,7 +1622,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/x
 - D. no transformation is needed
 
-**Q191.** A scatterplot shows a decreasing association that falls slowly at first and then more steeply (concave down). Which transformation is most likely to linearise the data?
+**Q193.** A scatterplot shows a decreasing association that falls slowly at first and then more steeply (concave down). Which transformation is most likely to linearise the data?
 <!-- id: general-2-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1616,7 +1631,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. log y
 - D. y²
 
-**Q192.** After applying a log x transformation, which result best indicates the transformation has been successful?
+**Q194.** After applying a log x transformation, which result best indicates the transformation has been successful?
 <!-- id: general-2-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1625,7 +1640,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. All the residuals are positive
 - D. The slope of the new line equals 1
 
-**Q193.** A model for plant height is height (cm) = 12 + 8 × log(age in days), where log is base 10. According to the model, height increases by 8 cm when:
+**Q195.** A model for plant height is height (cm) = 12 + 8 × log(age in days), where log is base 10. According to the model, height increases by 8 cm when:
 <!-- id: general-2-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1634,7 +1649,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. age increases by 8 days
 - D. age is doubled
 
-**Q194.** A transformed model is 1/y = 0.05 + 0.01x. The predicted value of y when x = 5 is:
+**Q196.** A transformed model is 1/y = 0.05 + 0.01x. The predicted value of y when x = 5 is:
 <!-- id: general-2-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1643,7 +1658,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 16.67
 
-**Q195.** A transformed model is y² = 9 + 5x, where y > 0. The predicted value of y when x = 8 is:
+**Q197.** A transformed model is y² = 9 + 5x, where y > 0. The predicted value of y when x = 8 is:
 <!-- id: general-2-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1652,7 +1667,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24.5
 - D. 7
 
-**Q196.** When a log y transformation is applied, the variable plotted on the vertical axis is:
+**Q198.** When a log y transformation is applied, the variable plotted on the vertical axis is:
 <!-- id: general-2-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1661,7 +1676,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. log x
 - D. x
 
-**Q197.** A log x transformation cannot be applied to a data set if:
+**Q199.** A log x transformation cannot be applied to a data set if:
 <!-- id: general-2-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1670,7 +1685,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. some y-values are negative
 - D. the data set has more than 10 points
 
-**Q198.** A linear model fitted to some data gives r² = 0.71. An x² transformation gives r² = 0.93 and a log y transformation gives r² = 0.88. Based on r² alone, which model is preferred?
+**Q200.** A linear model fitted to some data gives r² = 0.71. An x² transformation gives r² = 0.93 and a log y transformation gives r² = 0.88. Based on r² alone, which model is preferred?
 <!-- id: general-2-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1679,7 +1694,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the x² model
 - D. all three are equally good
 
-**Q199.** A transformed model is y = 50 − 12 × log(x), where log is base 10. The predicted value of y when x = 1000 is:
+**Q201.** A transformed model is y = 50 − 12 × log(x), where log is base 10. The predicted value of y when x = 1000 is:
 <!-- id: general-2-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1688,7 +1703,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 38
 - D. 14
 
-**Q200.** The population of a regional Victorian town grows by a constant percentage each year. When population is plotted against year, which transformation is most likely to linearise the data?
+**Q202.** The population of a regional Victorian town grows by a constant percentage each year. When population is plotted against year, which transformation is most likely to linearise the data?
 <!-- id: general-2-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1697,49 +1712,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y²
 - D. log x
 
-**Q201.** A transformed model is log(y) = 0.5 + 0.2x, where log is base 10. Predict y when x = 10, correct to one decimal place.
+**Q203.** A transformed model is log(y) = 0.5 + 0.2x, where log is base 10. Predict y when x = 10, correct to one decimal place.
 <!-- id: general-2-4-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q202.** A transformed model is y = 15 + 4x². Predict y when x = 3.
+**Q204.** A transformed model is y = 15 + 4x². Predict y when x = 3.
 <!-- id: general-2-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q203.** Explain why data showing a clearly curved pattern should be transformed before a least squares regression line is used for prediction.
+**Q205.** Explain why data showing a clearly curved pattern should be transformed before a least squares regression line is used for prediction.
 <!-- id: general-2-4-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q204.** On a Victorian building site, the time (hours) to finish a job is modelled by time = 2 + 60 × (1/number of workers). Predict the time taken with 12 workers.
+**Q206.** On a Victorian building site, the time (hours) to finish a job is modelled by time = 2 + 60 × (1/number of workers). Predict the time taken with 12 workers.
 <!-- id: general-2-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q205.** A scatterplot shows a decreasing, concave-up pattern. List the transformations that could linearise the data and describe how to choose the best one.
+**Q207.** A scatterplot shows a decreasing, concave-up pattern. List the transformations that could linearise the data and describe how to choose the best one.
 <!-- id: general-2-4-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q206.** A linear model gives r² = 0.62. After a log x transformation, r² = 0.91. Interpret the value 0.91 in terms of the variables.
+**Q208.** A linear model gives r² = 0.62. After a log x transformation, r² = 0.91. Interpret the value 0.91 in terms of the variables.
 <!-- id: general-2-4-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q207.** A transformed model is y² = 10 + 2.5x, where y > 0. Predict y when x = 6.
+**Q209.** A transformed model is y² = 10 + 2.5x, where y > 0. Predict y when x = 6.
 <!-- id: general-2-4-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q208.** A scatterplot shows y increasing with x at a decreasing rate (concave down). Which transformation is most likely to linearise it?
+**Q210.** A scatterplot shows y increasing with x at a decreasing rate (concave down). Which transformation is most likely to linearise it?
 <!-- id: general-2-4-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -1749,13 +1764,275 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Plot y against log(x)
 - D. Plot 1/y against x
 
+#### Two-way tables and segmented bar charts
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Types of data and displays; Percentages*
+
+**Q211.** The table shows how a sample of students travels to school. \[\small\begin{array}{l|cc} & \text{Year 7} & \text{Year 12} \\ \hline \text{Bus} & 60 & 30 \\ \text{Car} & 100 & 75 \\ \text{Walk or cycle} & 40 & 45 \\ \hline \text{Total} & 200 & 150 \end{array}\] What percentage of the Year 12 students walk or cycle?
+<!-- id: general-2-5-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 45%
+- B. 13%
+- C. 30%
+- D. 53%
+
+**Q212.** The table shows how a sample of students travels to school. \[\small\begin{array}{l|cc} & \text{Year 7} & \text{Year 12} \\ \hline \text{Bus} & 60 & 30 \\ \text{Car} & 100 & 75 \\ \text{Walk or cycle} & 40 & 45 \\ \hline \text{Total} & 200 & 150 \end{array}\] In an investigation of whether the way students travel depends on year level, the explanatory variable is
+<!-- id: general-2-5-2 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. the number of students
+- B. year level
+- C. method of travel
+- D. the percentage who travel by bus
+
+**Q213.** The table shows how a sample of students travels to school. \[\small\begin{array}{l|cc} & \text{Year 7} & \text{Year 12} \\ \hline \text{Bus} & 60 & 30 \\ \text{Car} & 100 & 75 \\ \text{Walk or cycle} & 40 & 45 \\ \hline \text{Total} & 200 & 150 \end{array}\] Which statement best supports an association between method of travel and year level?
+<!-- id: general-2-5-3 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 60 Year 7 students travel by bus, compared with 30 Year 12 students
+- B. 30% of Year 7 students travel by bus, compared with 20% of Year 12 students
+- C. More students travel by car than by any other method
+- D. 50% of Year 7 students and 50% of Year 12 students travel by car
+
+**Q214.** A percentage segmented bar chart shows favourite sport for three different schools. If there is no association between school and favourite sport, the three bars will
+<!-- id: general-2-5-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. have no segments in common
+- B. have segments of about the same size
+- C. have different heights
+- D. each have segments of equal size
+
+**Q215.** In a percentage segmented bar chart, the column for Year 7 has segments for bus (30%), car (50%) and walk or cycle (20%), in that order from the bottom. The car segment runs from
+<!-- id: general-2-5-5 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 30% to 80%
+- B. 0% to 50%
+- C. 50% to 80%
+- D. 30% to 50%
+
+**Q216.** Which pair of variables could be displayed in a two-way frequency table without grouping any values?
+<!-- id: general-2-5-6 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. height and weight
+- B. age in days and blood type
+- C. reaction time and hours of sleep
+- D. blood type and gender
+
+**Q217.** The two-way table is missing some values. \[\small\begin{array}{l|cc|c} & \text{City} & \text{Country} & \text{Total} \\ \hline \text{Yes} & 84 & & 120 \\ \text{No} & & 44 & \\ \hline \text{Total} & 150 & & \end{array}\] The total number of people surveyed is
+<!-- id: general-2-5-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 230
+- B. 264
+- C. 194
+- D. 270
+
+**Q218.** Percentages are used instead of frequencies to compare two groups in a two-way table mainly because
+<!-- id: general-2-5-8 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. frequencies can't be displayed in a bar chart
+- B. percentages are always larger
+- C. the groups may be different sizes
+- D. percentages show cause and effect
+
+**Q219.** The table shows the percentage of people in two age groups who do and don't own a pet. \[\small\begin{array}{l|cc} & \text{Under 40} & \text{40 and over} \\ \hline \text{Pet} & 48 & 71 \\ \text{No pet} & 52 & 29 \end{array}\] There were 250 people aged 40 and over in the sample. How many of them do not own a pet, to the nearest whole number?
+<!-- id: general-2-5-9 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 130
+- B. 29
+- C. 178
+- D. 73
+
+**Q220.** The table shows the percentage of people in two age groups who do and don't own a pet. \[\small\begin{array}{l|cc} & \text{Under 40} & \text{40 and over} \\ \hline \text{Pet} & 48 & 71 \\ \text{No pet} & 52 & 29 \end{array}\] The percentages in this table were calculated by dividing each frequency by
+<!-- id: general-2-5-10 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. the total number of pet owners
+- B. the total for its row
+- C. the total for its age group
+- D. the total number of people surveyed
+
+**Q221.** The table shows how a sample of students travels to school. \[\small\begin{array}{l|cc} & \text{Year 7} & \text{Year 12} \\ \hline \text{Bus} & 60 & 30 \\ \text{Car} & 100 & 75 \\ \text{Walk or cycle} & 40 & 45 \\ \hline \text{Total} & 200 & 150 \end{array}\] Construct the percentage frequency table, using percentages of each year level.
+<!-- id: general-2-5-11 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q222.** The table shows the percentage of people in two age groups who do and don't own a pet. \[\small\begin{array}{l|cc} & \text{Under 40} & \text{40 and over} \\ \hline \text{Pet} & 48 & 71 \\ \text{No pet} & 52 & 29 \end{array}\] Does the table support the contention that pet ownership is associated with age group? Justify your answer by quoting appropriate percentages.
+<!-- id: general-2-5-12 -->
+*Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q223.** In a survey, 36 of 90 swimmers and 28 of 80 runners said they train before 7 am. Calculate the percentage of each group that trains before 7 am, and comment on whether training time appears to be associated with sport.
+<!-- id: general-2-5-13 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q224.** In a sample of 400 people, 35% are aged under 25. Of those under 25, 60% use a certain app. Of those aged 25 or over, 20% use it. Find the number of people in the sample who use the app.
+<!-- id: general-2-5-14 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q225.** A segmented bar chart that uses frequencies shows two bars of different heights. Explain why a percentage segmented bar chart would be a better way to see whether the two variables are associated.
+<!-- id: general-2-5-15 -->
+*Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q226.** A school reports how many students passed a first-aid test. Each entry is the number who passed out of the number who sat the test. \[\small\begin{array}{l|cc} & \text{Boys} & \text{Girls} \\ \hline \text{Morning} & \text{18 of 20} & \text{64 of 80} \\ \text{Afternoon} & \text{40 of 80} & \text{8 of 20} \end{array}\] Show that boys have the higher pass rate in each session but the lower pass rate overall, and explain how this can happen.
+<!-- id: general-2-5-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
+
+*Written answer*
+
+#### Comparing groups: stem plots and boxplots
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Five-number summary and boxplots*
+
+**Q227.** The back-to-back stem plot shows the ages, in years, of the members of two clubs. Key: \(2\,|\,1 = 21\). \[\begin{array}{r|c|l} \text{Chess} & & \text{Running} \\ \hline & 1 & 8 \\ 8\ 4\ 1 & 2 & 6 \\ 7\ 5\ 3\ 0 & 3 & 1\ 4\ 8\ 9 \\ 6\ 2 & 4 & 3\ 7\ 9 \\ & 5 & 1 \end{array}\] The median age of the chess club members is
+<!-- id: general-2-6-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 34
+- B. 33
+- C. 30
+- D. 35
+
+**Q228.** The back-to-back stem plot shows the ages, in years, of the members of two clubs. Key: \(2\,|\,1 = 21\). \[\begin{array}{r|c|l} \text{Chess} & & \text{Running} \\ \hline & 1 & 8 \\ 8\ 4\ 1 & 2 & 6 \\ 7\ 5\ 3\ 0 & 3 & 1\ 4\ 8\ 9 \\ 6\ 2 & 4 & 3\ 7\ 9 \\ & 5 & 1 \end{array}\] The median age of the running club members is
+<!-- id: general-2-6-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 39
+- B. 38
+- C. 36
+- D. 38.5
+
+**Q229.** The back-to-back stem plot shows the ages, in years, of the members of two clubs. Key: \(2\,|\,1 = 21\). \[\begin{array}{r|c|l} \text{Chess} & & \text{Running} \\ \hline & 1 & 8 \\ 8\ 4\ 1 & 2 & 6 \\ 7\ 5\ 3\ 0 & 3 & 1\ 4\ 8\ 9 \\ 6\ 2 & 4 & 3\ 7\ 9 \\ & 5 & 1 \end{array}\] The range of the ages of the running club members is
+<!-- id: general-2-6-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 33
+- B. 51
+- C. 25
+- D. 31
+
+**Q230.** A back-to-back stem plot can be used to investigate the association between
+<!-- id: general-2-6-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. a numerical variable and a categorical variable with two categories
+- B. two numerical variables
+- C. two categorical variables
+- D. a numerical variable and a categorical variable with five categories
+
+**Q231.** Parallel boxplots would be the best display for the association between
+<!-- id: general-2-6-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. monthly rainfall over ten years
+- B. resting heart rate and exercise level (low, medium, high)
+- C. eye colour and hair colour
+- D. height and arm span
+
+**Q232.** The five-number summaries for the daily output, in items, of two machines, A and B, are shown. There are no outliers. \[\footnotesize\begin{array}{c|ccccc} & \text{Min} & Q_1 & \text{Median} & Q_3 & \text{Max} \\ \hline \text{A} & 12 & 20 & 25 & 31 & 40 \\ \text{B} & 18 & 26 & 34 & 38 & 45 \end{array}\] The interquartile range for Machine B is
+<!-- id: general-2-6-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 8
+- B. 11
+- C. 27
+- D. 12
+
+**Q233.** The five-number summaries for the daily output, in items, of two machines, A and B, are shown. There are no outliers. \[\footnotesize\begin{array}{c|ccccc} & \text{Min} & Q_1 & \text{Median} & Q_3 & \text{Max} \\ \hline \text{A} & 12 & 20 & 25 & 31 & 40 \\ \text{B} & 18 & 26 & 34 & 38 & 45 \end{array}\] On what percentage of days did Machine B make more than 26 items?
+<!-- id: general-2-6-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. about 100%
+- B. about 25%
+- C. about 50%
+- D. about 75%
+
+**Q234.** The five-number summaries for the daily output, in items, of two machines, A and B, are shown. There are no outliers. \[\footnotesize\begin{array}{c|ccccc} & \text{Min} & Q_1 & \text{Median} & Q_3 & \text{Max} \\ \hline \text{A} & 12 & 20 & 25 & 31 & 40 \\ \text{B} & 18 & 26 & 34 & 38 & 45 \end{array}\] Which statement best supports an association between daily output and machine?
+<!-- id: general-2-6-8 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. The median for Machine B (34) is higher than the median for Machine A (25)
+- B. Machine A has a minimum of 12
+- C. The maximum for Machine B is 45
+- D. The interquartile ranges are 11 and 12
+
+**Q235.** Parallel boxplots of test scores for three classes have medians of 61, 62 and 61 and very similar interquartile ranges. This suggests that test score
+<!-- id: general-2-6-9 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. is the same for every student
+- B. is not associated with class
+- C. causes class
+- D. is strongly associated with class
+
+**Q236.** In a study of whether reaction time differs between left-handed and right-handed people, the response variable is
+<!-- id: general-2-6-10 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. handedness, which is numerical
+- B. reaction time, which is categorical
+- C. handedness, which is categorical
+- D. reaction time, which is numerical
+
+**Q237.** The back-to-back stem plot shows the ages, in years, of the members of two clubs. Key: \(2\,|\,1 = 21\). \[\begin{array}{r|c|l} \text{Chess} & & \text{Running} \\ \hline & 1 & 8 \\ 8\ 4\ 1 & 2 & 6 \\ 7\ 5\ 3\ 0 & 3 & 1\ 4\ 8\ 9 \\ 6\ 2 & 4 & 3\ 7\ 9 \\ & 5 & 1 \end{array}\] Find the interquartile range of the ages for each club.
+<!-- id: general-2-6-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q238.** The five-number summaries for the daily output, in items, of two machines, A and B, are shown. There are no outliers. \[\footnotesize\begin{array}{c|ccccc} & \text{Min} & Q_1 & \text{Median} & Q_3 & \text{Max} \\ \hline \text{A} & 12 & 20 & 25 & 31 & 40 \\ \text{B} & 18 & 26 & 34 & 38 & 45 \end{array}\] Compare the two distributions in terms of centre and spread, quoting appropriate statistics.
+<!-- id: general-2-6-12 -->
+*Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q239.** The five-number summaries for the daily output, in items, of two machines, A and B, are shown. There are no outliers. \[\footnotesize\begin{array}{c|ccccc} & \text{Min} & Q_1 & \text{Median} & Q_3 & \text{Max} \\ \hline \text{A} & 12 & 20 & 25 & 31 & 40 \\ \text{B} & 18 & 26 & 34 & 38 & 45 \end{array}\] Machine A then records a day with 50 items. Show that this value would be an outlier if the quartiles stay the same.
+<!-- id: general-2-6-13 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q240.** The monthly mean maximum temperatures of two towns have the same median, 21 °C, but interquartile ranges of 4 °C and 13 °C. Does this support an association between temperature and town? Explain.
+<!-- id: general-2-6-14 -->
+*Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q241.** Waiting times, in minutes, at a clinic are recorded in the morning (4, 7, 9, 10, 12, 15, 18) and in the afternoon (11, 14, 16, 19, 22, 25, 31). Find the median for each session and state what they suggest about the association between waiting time and session.
+<!-- id: general-2-6-15 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q242.** Parallel boxplots compare the weekly screen time, in hours, of students in Years 7, 9 and 11. The five-number summaries are Year 7: 5, 10, 14, 18, 26; Year 9: 8, 14, 19, 24, 35; Year 11: 6, 17, 24, 29, 44. Describe the association between screen time and year level, and find the percentage of Year 11 students, at least, whose screen time is more than the median for Year 7.
+<!-- id: general-2-6-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
+
+*Written answer*
+
 ### Time series
 
 #### Time series features and plots
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Types of data and displays*
 
-**Q209.** A pattern in a time series that repeats at regular, fixed intervals of one year or less is called
+**Q243.** A pattern in a time series that repeats at regular, fixed intervals of one year or less is called
 <!-- id: general-3-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1764,7 +2041,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. trend
 - D. irregular fluctuations
 
-**Q210.** Fluctuations in a time series that rise and fall over periods longer than one year, but not of a fixed length, are best described as
+**Q244.** Fluctuations in a time series that rise and fall over periods longer than one year, but not of a fixed length, are best described as
 <!-- id: general-3-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1773,7 +2050,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. structural change
 - D. an outlier
 
-**Q211.** A Victorian council changes the method it uses to count pedestrians in the CBD, causing a sudden and permanent jump in the recorded counts. This feature of the time series is called
+**Q245.** A Victorian council changes the method it uses to count pedestrians in the CBD, causing a sudden and permanent jump in the recorded counts. This feature of the time series is called
 <!-- id: general-3-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1782,7 +2059,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a structural change
 - D. an increasing trend
 
-**Q212.** Unpredictable, short-term variation in a time series that has no pattern is called
+**Q246.** Unpredictable, short-term variation in a time series that has no pattern is called
 <!-- id: general-3-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1791,7 +2068,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. trend
 - D. irregular (random) fluctuation
 
-**Q213.** Quarterly ice-cream sales at a St Kilda kiosk are highest in the January–March quarter every year. This pattern is evidence of
+**Q247.** Quarterly ice-cream sales at a St Kilda kiosk are highest in the January–March quarter every year. This pattern is evidence of
 <!-- id: general-3-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1800,7 +2077,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a decreasing trend
 - D. structural change
 
-**Q214.** The number of sunspots recorded each year rises and falls over a period of roughly 11 years. This is an example of
+**Q248.** The number of sunspots recorded each year rises and falls over a period of roughly 11 years. This is an example of
 <!-- id: general-3-1-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1809,7 +2086,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. irregular fluctuations
 - D. structural change
 
-**Q215.** Monthly visitor numbers at a Melbourne museum were unusually high in one single month because of a one-off international exhibition, and returned to normal the next month. This data point is best described as
+**Q249.** Monthly visitor numbers at a Melbourne museum were unusually high in one single month because of a one-off international exhibition, and returned to normal the next month. This data point is best described as
 <!-- id: general-3-1-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1818,7 +2095,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an outlier
 - D. a cycle
 
-**Q216.** In a time series plot, the variable plotted on the horizontal axis is
+**Q250.** In a time series plot, the variable plotted on the horizontal axis is
 <!-- id: general-3-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1827,7 +2104,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the residual
 - D. time, the explanatory variable
 
-**Q217.** Quarterly household electricity use in Ballarat has gradually risen over ten years, with a peak every winter quarter. The best description of the time series is
+**Q251.** Quarterly household electricity use in Ballarat has gradually risen over ten years, with a peak every winter quarter. The best description of the time series is
 <!-- id: general-3-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1836,7 +2113,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an increasing trend with no seasonality
 - D. no trend, only irregular fluctuations
 
-**Q218.** A time series shows a clear structural change in 2018, with a steady increasing trend after that. To forecast future values, the most appropriate approach is to fit a trend line to
+**Q252.** A time series shows a clear structural change in 2018, with a steady increasing trend after that. To forecast future values, the most appropriate approach is to fit a trend line to
 <!-- id: general-3-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1845,7 +2122,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. only the data before the structural change
 - D. the data either side of the change, averaged together
 
-**Q219.** The monthly rainfall at Mildura over 20 years shows values going up and down with no repeating pattern and no long-term increase or decrease. This series is best described as showing
+**Q253.** The monthly rainfall at Mildura over 20 years shows values going up and down with no repeating pattern and no long-term increase or decrease. This series is best described as showing
 <!-- id: general-3-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1854,7 +2131,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. irregular fluctuations only
 - D. a structural change
 
-**Q220.** Which of the following time series is most likely to display seasonality?
+**Q254.** Which of the following time series is most likely to display seasonality?
 <!-- id: general-3-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1863,7 +2140,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Annual national road toll figures from 1990 to 2025
 - D. Monthly electricity use by Ballarat households over five years
 
-**Q221.** Which of the following time series is most likely to show a decreasing trend?
+**Q255.** Which of the following time series is most likely to show a decreasing trend?
 <!-- id: general-3-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1872,7 +2149,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The number of smartphone users in Australia each year from 2010 to 2025
 - D. Daily maximum temperatures in Melbourne over one year
 
-**Q222.** A time series is described as having 'no trend'. This means that
+**Q256.** A time series is described as having 'no trend'. This means that
 <!-- id: general-3-1-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1881,7 +2158,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. there is no seasonality
 - D. every data value is identical to the previous one
 
-**Q223.** Seasonality cannot be identified in a time series in which the data values are recorded
+**Q257.** Seasonality cannot be identified in a time series in which the data values are recorded
 <!-- id: general-3-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1890,7 +2167,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. annually
 - D. weekly
 
-**Q224.** Which statement about irregular fluctuations in a time series is correct?
+**Q258.** Which statement about irregular fluctuations in a time series is correct?
 <!-- id: general-3-1-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1899,7 +2176,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They only occur when the series has a trend
 - D. They are present to some degree in almost all time series data
 
-**Q225.** Quarterly sales data show a peak every four quarters. The period of this seasonality is
+**Q259.** Quarterly sales data show a peak every four quarters. The period of this seasonality is
 <!-- id: general-3-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1908,7 +2185,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. two years
 - D. four years
 
-**Q226.** Which of the following data sets is a time series?
+**Q260.** Which of the following data sets is a time series?
 <!-- id: general-3-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -1917,49 +2194,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The number of siblings of each student in a class
 - D. The shoe sizes of players in an AFL squad
 
-**Q227.** Define the term 'trend' in the context of a time series.
+**Q261.** Define the term 'trend' in the context of a time series.
 <!-- id: general-3-1-19 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q228.** Explain the difference between seasonality and cycles in a time series.
+**Q262.** Explain the difference between seasonality and cycles in a time series.
 <!-- id: general-3-1-20 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q229.** Monthly sales of air conditioners at a Melbourne store have risen steadily over six years, with a peak in January each year. Describe the features of this time series.
+**Q263.** Monthly sales of air conditioners at a Melbourne store have risen steadily over six years, with a peak in January each year. Describe the features of this time series.
 <!-- id: general-3-1-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q230.** A time series of weekly attendance at a Geelong swimming pool contains one week with an extremely high value due to a free-entry promotion. Explain why this value should be considered before fitting a least squares trend line.
+**Q264.** A time series of weekly attendance at a Geelong swimming pool contains one week with an extremely high value due to a free-entry promotion. Explain why this value should be considered before fitting a least squares trend line.
 <!-- id: general-3-1-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q231.** A café's weekly revenue drops suddenly and permanently to a lower level after a nearby office building closes. Name this feature and state how it affects the fitting of a trend line.
+**Q265.** A café's weekly revenue drops suddenly and permanently to a lower level after a nearby office building closes. Name this feature and state how it affects the fitting of a trend line.
 <!-- id: general-3-1-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q232.** A time series plot shows the quarterly average price of unleaded petrol in Melbourne from 2015 to 2025. Identify the explanatory and response variables.
+**Q266.** A time series plot shows the quarterly average price of unleaded petrol in Melbourne from 2015 to 2025. Identify the explanatory and response variables.
 <!-- id: general-3-1-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q233.** Explain why it is important to identify seasonality in a time series before fitting a least squares trend line.
+**Q267.** Explain why it is important to identify seasonality in a time series before fitting a least squares trend line.
 <!-- id: general-3-1-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q234.** Monthly ice-cream sales rise every summer and fall every winter, while overall sales slowly increase over ten years. These features are:
+**Q268.** Monthly ice-cream sales rise every summer and fall every winter, while overall sales slowly increase over ten years. These features are:
 <!-- id: general-3-1-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -1973,7 +2250,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Time series features and plots; Five-number summary and boxplots*
 
-**Q235.** The data values 12, 15, 18, 14, 20 are recorded at times t = 1 to 5. The 3-point moving mean smoothed value at t = 3 is closest to
+**Q269.** The data values 12, 15, 18, 14, 20 are recorded at times t = 1 to 5. The 3-point moving mean smoothed value at t = 3 is closest to
 <!-- id: general-3-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1982,7 +2259,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15.7
 - D. 17.3
 
-**Q236.** Weekly sales of a product at a Bendigo shop for five consecutive weeks are 8, 11, 9, 14 and 18. The 5-point moving mean smoothed value for week 3 is
+**Q270.** Weekly sales of a product at a Bendigo shop for five consecutive weeks are 8, 11, 9, 14 and 18. The 5-point moving mean smoothed value for week 3 is
 <!-- id: general-3-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -1991,7 +2268,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15
 - D. 12
 
-**Q237.** Three consecutive values in a time series are 22, 31 and 27. The 3-median smoothed value for the middle time period is
+**Q271.** Three consecutive values in a time series are 22, 31 and 27. The 3-median smoothed value for the middle time period is
 <!-- id: general-3-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2000,7 +2277,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 31
 - D. 22
 
-**Q238.** A 3-point moving mean is applied to a time series of 12 data values. How many smoothed values are obtained?
+**Q272.** A 3-point moving mean is applied to a time series of 12 data values. How many smoothed values are obtained?
 <!-- id: general-3-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2009,7 +2286,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 11
 - D. 9
 
-**Q239.** Two consecutive 4-point moving means in a quarterly time series are 52.5 and 55.5. The centred 4-point moving mean is
+**Q273.** Two consecutive 4-point moving means in a quarterly time series are 52.5 and 55.5. The centred 4-point moving mean is
 <!-- id: general-3-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2018,7 +2295,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 54
 - D. 108
 
-**Q240.** When an even number of points (such as 4) is used for moving mean smoothing, centring is required because
+**Q274.** When an even number of points (such as 4) is used for moving mean smoothing, centring is required because
 <!-- id: general-3-2-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2027,7 +2304,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the median cannot be calculated for an even number of values
 - D. the smoothed values would otherwise fall between the original time periods
 
-**Q241.** Increasing the number of points used in moving mean smoothing (e.g. from 3 to 7) generally
+**Q275.** Increasing the number of points used in moving mean smoothing (e.g. from 3 to 7) generally
 <!-- id: general-3-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2036,7 +2313,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. has no effect on the smoothness of the plot
 - D. increases the number of smoothed values obtained
 
-**Q242.** Which smoothing method is most appropriate for removing seasonality from quarterly data?
+**Q276.** Which smoothing method is most appropriate for removing seasonality from quarterly data?
 <!-- id: general-3-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2045,7 +2322,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3-median smoothing
 - D. 5-median smoothing
 
-**Q243.** For monthly data that show seasonality, the most appropriate moving mean to remove the seasonal pattern is a
+**Q277.** For monthly data that show seasonality, the most appropriate moving mean to remove the seasonal pattern is a
 <!-- id: general-3-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2054,7 +2331,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12-point centred moving mean
 - D. 5-point moving mean
 
-**Q244.** Five consecutive values in a time series are 6, 9, 4, 12 and 7. The 5-median smoothed value for the middle time period is
+**Q278.** Five consecutive values in a time series are 6, 9, 4, 12 and 7. The 5-median smoothed value for the middle time period is
 <!-- id: general-3-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2063,7 +2340,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 7
 
-**Q245.** Quarterly sales (in $'000) for five consecutive quarters are 20, 24, 30, 26 and 28. The centred 4-point moving mean for the third quarter is
+**Q279.** Quarterly sales (in $'000) for five consecutive quarters are 20, 24, 30, 26 and 28. The centred 4-point moving mean for the third quarter is
 <!-- id: general-3-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2072,7 +2349,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 27
 - D. 25.6
 
-**Q246.** When 3-point moving mean smoothing is applied to a time series, the first data value
+**Q280.** When 3-point moving mean smoothing is applied to a time series, the first data value
 <!-- id: general-3-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2081,7 +2358,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. is doubled
 - D. is replaced by the overall mean
 
-**Q247.** When 7-point moving mean smoothing is applied to a time series, how many values are lost at each end of the series?
+**Q281.** When 7-point moving mean smoothing is applied to a time series, how many values are lost at each end of the series?
 <!-- id: general-3-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2090,7 +2367,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3
 - D. 1
 
-**Q248.** An advantage of median smoothing over moving mean smoothing is that median smoothing
+**Q282.** An advantage of median smoothing over moving mean smoothing is that median smoothing
 <!-- id: general-3-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2099,7 +2376,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. can be used only with an even number of points
 - D. is less affected by outliers
 
-**Q249.** The values 5, 9, 2, 8, 6 are recorded at t = 1 to 5. The 3-median smoothed value at t = 3 is
+**Q283.** The values 5, 9, 2, 8, 6 are recorded at t = 1 to 5. The 3-median smoothed value at t = 3 is
 <!-- id: general-3-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2108,7 +2385,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. 6
 
-**Q250.** Daily maximum temperatures (°C) in Shepparton on three consecutive days were 18.2, 21.5 and 23.0. The 3-point moving mean smoothed temperature for the middle day, correct to one decimal place, is
+**Q284.** Daily maximum temperatures (°C) in Shepparton on three consecutive days were 18.2, 21.5 and 23.0. The 3-point moving mean smoothed temperature for the middle day, correct to one decimal place, is
 <!-- id: general-3-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2117,7 +2394,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 31.4
 - D. 20.2
 
-**Q251.** Weekly gym attendances for weeks 1 to 4 were 132, 145, 138 and 150. The 5-point moving mean smoothed value for week 3 is 140. The attendance in week 5 was
+**Q285.** Weekly gym attendances for weeks 1 to 4 were 132, 145, 138 and 150. The 5-point moving mean smoothed value for week 3 is 140. The attendance in week 5 was
 <!-- id: general-3-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2126,7 +2403,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 135
 - D. 128
 
-**Q252.** A 12-point centred moving mean is applied to 36 consecutive monthly values. How many smoothed values are obtained?
+**Q286.** A 12-point centred moving mean is applied to 36 consecutive monthly values. How many smoothed values are obtained?
 <!-- id: general-3-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2135,49 +2412,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 33
 - D. 24
 
-**Q253.** The values 4, 7, 10, 7, 13 are recorded at t = 1 to 5. Calculate the 3-point moving mean smoothed values.
+**Q287.** The values 4, 7, 10, 7, 13 are recorded at t = 1 to 5. Calculate the 3-point moving mean smoothed values.
 <!-- id: general-3-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q254.** The values 15, 22, 18, 30, 25, 19, 27 are recorded at t = 1 to 7. Find the 5-median smoothed value at t = 4.
+**Q288.** The values 15, 22, 18, 30, 25, 19, 27 are recorded at t = 1 to 7. Find the 5-median smoothed value at t = 4.
 <!-- id: general-3-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q255.** Quarterly sales at a Ballarat store were Q1: 40, Q2: 52, Q3: 48, Q4: 60, then the next Q1: 44. Calculate the centred 4-point moving mean for Q3.
+**Q289.** Quarterly sales at a Ballarat store were Q1: 40, Q2: 52, Q3: 48, Q4: 60, then the next Q1: 44. Calculate the centred 4-point moving mean for Q3.
 <!-- id: general-3-2-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q256.** Explain why median smoothing may be preferred to moving mean smoothing for a time series containing an outlier.
+**Q290.** Explain why median smoothing may be preferred to moving mean smoothing for a time series containing an outlier.
 <!-- id: general-3-2-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q257.** Explain why centring is needed when smoothing with an even number of points.
+**Q291.** Explain why centring is needed when smoothing with an even number of points.
 <!-- id: general-3-2-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q258.** Explain why a 12-point centred moving mean is suitable for smoothing monthly data that display seasonality.
+**Q292.** Explain why a 12-point centred moving mean is suitable for smoothing monthly data that display seasonality.
 <!-- id: general-3-2-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q259.** In a time series, the 3-point moving mean smoothed value at t = 5 is 24. The values at t = 4 and t = 5 are 20 and 27. Find the value at t = 6.
+**Q293.** In a time series, the 3-point moving mean smoothed value at t = 5 is 24. The values at t = 4 and t = 5 are 20 and 27. Find the value at t = 6.
 <!-- id: general-3-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q260.** Quarterly values are 10, 14, 18, 12, 16. Find the four-point centred moving mean for the third value.
+**Q294.** Quarterly values are 10, 14, 18, 12, 16. Find the four-point centred moving mean for the third value.
 <!-- id: general-3-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -2188,7 +2465,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Time series features and plots; Mean and standard deviation; Percentages*
 
-**Q261.** The seasonal index for summer sales at a Torquay surf shop is 1.20. This means that summer sales are typically
+**Q295.** The seasonal index for summer sales at a Torquay surf shop is 1.20. This means that summer sales are typically
 <!-- id: general-3-3-1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2197,7 +2474,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.20 times the annual total
 - D. 120 units above the seasonal average
 
-**Q262.** The seasonal index for the June quarter is 0.85. This means that June-quarter values are typically
+**Q296.** The seasonal index for the June quarter is 0.85. This means that June-quarter values are typically
 <!-- id: general-3-3-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2206,7 +2483,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15% above the quarterly average
 - D. 85% of the annual total
 
-**Q263.** The seasonal indices for quarters 1, 2 and 3 are 1.10, 0.95 and 0.80. The seasonal index for quarter 4 is
+**Q297.** The seasonal indices for quarters 1, 2 and 3 are 1.10, 0.95 and 0.80. The seasonal index for quarter 4 is
 <!-- id: general-3-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2215,7 +2492,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.15
 - D. 1.25
 
-**Q264.** For monthly data, the seasonal indices for all twelve months must add to
+**Q298.** For monthly data, the seasonal indices for all twelve months must add to
 <!-- id: general-3-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2224,7 +2501,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 12
 
-**Q265.** Sales in a quarter were 480 units and the seasonal index for that quarter is 1.2. The deseasonalised sales figure is
+**Q299.** Sales in a quarter were 480 units and the seasonal index for that quarter is 1.2. The deseasonalised sales figure is
 <!-- id: general-3-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2233,7 +2510,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 384
 - D. 360
 
-**Q266.** The deseasonalised number of visitors to a Grampians campground in autumn is 250. The autumn seasonal index is 0.9. The actual number of visitors is
+**Q300.** The deseasonalised number of visitors to a Grampians campground in autumn is 250. The autumn seasonal index is 0.9. The actual number of visitors is
 <!-- id: general-3-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2242,7 +2519,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 250
 - D. 230
 
-**Q267.** A business recorded quarterly sales of 30, 50, 40 and 40 (in $'000) in one year. Using this year's data, the seasonal index for quarter 2 is
+**Q301.** A business recorded quarterly sales of 30, 50, 40 and 40 (in $'000) in one year. Using this year's data, the seasonal index for quarter 2 is
 <!-- id: general-3-3-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2251,7 +2528,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.25
 - D. 1.50
 
-**Q268.** The seasonal index for the third quarter is 0.80. To deseasonalise third-quarter figures, they must be
+**Q302.** The seasonal index for the third quarter is 0.80. To deseasonalise third-quarter figures, they must be
 <!-- id: general-3-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2260,7 +2537,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. decreased by 80%
 - D. increased by 25%
 
-**Q269.** The seasonal index for December sales is 1.30. To deseasonalise December sales, the actual figure must be reduced by approximately
+**Q303.** The seasonal index for December sales is 1.30. To deseasonalise December sales, the actual figure must be reduced by approximately
 <!-- id: general-3-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2269,7 +2546,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 70%
 - D. 77%
 
-**Q270.** A seasonal index of 1.00 for a particular month indicates that
+**Q304.** A seasonal index of 1.00 for a particular month indicates that
 <!-- id: general-3-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2278,7 +2555,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. there is no trend in the data
 - D. that month has the largest seasonal effect
 
-**Q271.** The main reason for deseasonalising time series data is to
+**Q305.** The main reason for deseasonalising time series data is to
 <!-- id: general-3-3-11 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2287,7 +2564,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. remove the seasonal effect so that the underlying trend can be seen
 - D. increase the number of data values
 
-**Q272.** The seasonal indices for summer, autumn and spring are 1.4, 0.9 and 1.0. Which of the following gives the winter seasonal index and its correct interpretation?
+**Q306.** The seasonal indices for summer, autumn and spring are 1.4, 0.9 and 1.0. Which of the following gives the winter seasonal index and its correct interpretation?
 <!-- id: general-3-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2296,7 +2573,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.7; winter values are typically 30% above the seasonal average
 - D. 0.7; winter values are typically 30% below the seasonal average
 
-**Q273.** The mean of a complete set of quarterly seasonal indices is always
+**Q307.** The mean of a complete set of quarterly seasonal indices is always
 <!-- id: general-3-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2305,7 +2582,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 0.25
 
-**Q274.** In year 1, quarterly values were 20, 30, 25, 25; in year 2 they were 36, 44, 40, 40. Seasonal indices are found by averaging each year's ratio of the quarterly value to that year's quarterly mean. The seasonal index for quarter 1 is
+**Q308.** In year 1, quarterly values were 20, 30, 25, 25; in year 2 they were 36, 44, 40, 40. Seasonal indices are found by averaging each year's ratio of the quarterly value to that year's quarterly mean. The seasonal index for quarter 1 is
 <!-- id: general-3-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2314,7 +2591,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.90
 - D. 1.15
 
-**Q275.** Actual sales for July were $18 000 and the deseasonalised sales for July were $20 000. The seasonal index for July is
+**Q309.** Actual sales for July were $18 000 and the deseasonalised sales for July were $20 000. The seasonal index for July is
 <!-- id: general-3-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2323,7 +2600,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.9
 - D. 2000
 
-**Q276.** The seasonal index for quarter 4 is 1.25 and the deseasonalised value for that quarter is 640. The actual value is
+**Q310.** The seasonal index for quarter 4 is 1.25 and the deseasonalised value for that quarter is 640. The actual value is
 <!-- id: general-3-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2332,7 +2609,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 160
 - D. 800
 
-**Q277.** Between quarter 2 and quarter 3, actual sales at a café fell, but deseasonalised sales rose from 820 to 860. This suggests that
+**Q311.** Between quarter 2 and quarter 3, actual sales at a café fell, but deseasonalised sales rose from 820 to 860. This suggests that
 <!-- id: general-3-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2341,7 +2618,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the seasonal indices were calculated incorrectly
 - D. there is no seasonality in the café's sales
 
-**Q278.** The quarterly seasonal indices for a business are Q1: 1.05, Q2: 0.70, Q3: 1.10, Q4: 1.15. In which quarter do values differ most from the quarterly average?
+**Q312.** The quarterly seasonal indices for a business are Q1: 1.05, Q2: 0.70, Q3: 1.10, Q4: 1.15. In which quarter do values differ most from the quarterly average?
 <!-- id: general-3-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2350,49 +2627,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Quarter 3
 - D. Quarter 1
 
-**Q279.** A Phillip Island tour company had seasonal visitor numbers (in hundreds) of summer 120, autumn 90, winter 60, spring 130 in one year. Calculate the seasonal index for each season.
+**Q313.** A Phillip Island tour company had seasonal visitor numbers (in hundreds) of summer 120, autumn 90, winter 60, spring 130 in one year. Calculate the seasonal index for each season.
 <!-- id: general-3-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q280.** Actual sales for a quarter were 1530 units and the seasonal index for that quarter is 0.85. Calculate the deseasonalised sales.
+**Q314.** Actual sales for a quarter were 1530 units and the seasonal index for that quarter is 0.85. Calculate the deseasonalised sales.
 <!-- id: general-3-3-20 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q281.** The seasonal indices for eleven months of the year add to 11.08. Find the seasonal index for the remaining month.
+**Q315.** The seasonal indices for eleven months of the year add to 11.08. Find the seasonal index for the remaining month.
 <!-- id: general-3-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q282.** A Torquay surf shop has a seasonal index of 1.35 for January. Interpret this value.
+**Q316.** A Torquay surf shop has a seasonal index of 1.35 for January. Interpret this value.
 <!-- id: general-3-3-22 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q283.** Actual sales in quarter 4 were $56 000 and the Q4 seasonal index is 1.12. Calculate the deseasonalised sales and interpret the result.
+**Q317.** Actual sales in quarter 4 were $56 000 and the Q4 seasonal index is 1.12. Calculate the deseasonalised sales and interpret the result.
 <!-- id: general-3-3-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q284.** The seasonal index for winter is 0.6. By what percentage must winter figures be increased to deseasonalise them? Give your answer correct to one decimal place.
+**Q318.** The seasonal index for winter is 0.6. By what percentage must winter figures be increased to deseasonalise them? Give your answer correct to one decimal place.
 <!-- id: general-3-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q285.** Explain why a deseasonalised value can be greater than the actual value.
+**Q319.** Explain why a deseasonalised value can be greater than the actual value.
 <!-- id: general-3-3-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q286.** A business's quarterly sales in one year were 80, 120, 100 and 100. Find the seasonal indices, and then deseasonalise sales of 150 in a later Q2.
+**Q320.** A business's quarterly sales in one year were 80, 120, 100 and 100. Find the seasonal indices, and then deseasonalise sales of 150 in a later Q2.
 <!-- id: general-3-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -2403,7 +2680,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Seasonal indices and deseasonalising; Least squares regression line*
 
-**Q287.** The number of visitors to a regional Victorian gallery is modelled by visitors = 1250 + 35t, where t = 1 represents 2015. The predicted number of visitors in 2030 is
+**Q321.** The number of visitors to a regional Victorian gallery is modelled by visitors = 1250 + 35t, where t = 1 represents 2015. The predicted number of visitors in 2030 is
 <!-- id: general-3-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2412,7 +2689,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1810
 - D. 1285
 
-**Q288.** For the trend line visitors = 1250 + 35t, where t is the year number, the slope indicates that
+**Q322.** For the trend line visitors = 1250 + 35t, where t is the year number, the slope indicates that
 <!-- id: general-3-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2421,7 +2698,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the number of visitors will be 1250 after 35 years
 - D. the number of visitors increases by an average of 35 each year
 
-**Q289.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 420 + 12.5t, where t = 1 is quarter 1 of 2022. The seasonal index for quarter 3 is 0.88. The forecast actual sales for quarter 3 of 2026, correct to one decimal place, are
+**Q323.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 420 + 12.5t, where t = 1 is quarter 1 of 2022. The seasonal index for quarter 3 is 0.88. The forecast actual sales for quarter 3 of 2026, correct to one decimal place, are
 <!-- id: general-3-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2430,7 +2707,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 747.2
 - D. 567.6
 
-**Q290.** Forecasts made using a trend line far beyond the time period of the data are less reliable because
+**Q324.** Forecasts made using a trend line far beyond the time period of the data are less reliable because
 <!-- id: general-3-4-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2439,7 +2716,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the slope of the line changes over time
 - D. trend lines cannot be used for forecasting
 
-**Q291.** Quarterly data showing strong seasonality should be deseasonalised before fitting a least squares trend line because
+**Q325.** Quarterly data showing strong seasonality should be deseasonalised before fitting a least squares trend line because
 <!-- id: general-3-4-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2448,7 +2725,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. seasonal variation can distort the slope and intercept of the trend line
 - D. it increases the number of data values
 
-**Q292.** Monthly data are numbered with t = 1 for January 2023. The value of t for September 2025 is
+**Q326.** Monthly data are numbered with t = 1 for January 2023. The value of t for September 2025 is
 <!-- id: general-3-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2457,7 +2734,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 34
 - D. 33
 
-**Q293.** The annual number of newspaper subscribers (in thousands) in a Victorian town is modelled by subscribers = 86.4 − 1.8t, where t = 1 is 2011. According to the model, the first year in which subscribers will fall below 50 thousand is
+**Q327.** The annual number of newspaper subscribers (in thousands) in a Victorian town is modelled by subscribers = 86.4 − 1.8t, where t = 1 is 2011. According to the model, the first year in which subscribers will fall below 50 thousand is
 <!-- id: general-3-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2466,7 +2743,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2020
 - D. 2032
 
-**Q294.** Deseasonalised quarterly sales (in thousands) are modelled by deseasonalised sales = 2.4 + 0.15t. The seasonal index for quarter 4 is 1.25. The forecast actual sales for the quarter 4 period with t = 12 are
+**Q328.** Deseasonalised quarterly sales (in thousands) are modelled by deseasonalised sales = 2.4 + 0.15t. The seasonal index for quarter 4 is 1.25. The forecast actual sales for the quarter 4 period with t = 12 are
 <!-- id: general-3-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2475,7 +2752,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4200
 - D. 5437.5
 
-**Q295.** A least squares trend line fitted to deseasonalised sales against time has a coefficient of determination of 0.92. This means that
+**Q329.** A least squares trend line fitted to deseasonalised sales against time has a coefficient of determination of 0.92. This means that
 <!-- id: general-3-4-9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2484,7 +2761,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 92% of the variation in deseasonalised sales is explained by the variation in time
 - D. the correlation coefficient is 0.92
 
-**Q296.** A trend line is given by y = 340 + 22t. At t = 8 the actual value was 530. The residual at t = 8 is
+**Q330.** A trend line is given by y = 340 + 22t. At t = 8 the actual value was 530. The residual at t = 8 is
 <!-- id: general-3-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2493,7 +2770,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 516
 - D. 14
 
-**Q297.** A trend line fitted to annual data from 2010 to 2024 is used to predict a value for 2050. This prediction
+**Q331.** A trend line fitted to annual data from 2010 to 2024 is used to predict a value for 2050. This prediction
 <!-- id: general-3-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2502,7 +2779,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. is exact because it lies on the line
 - D. cannot be calculated from a trend line
 
-**Q298.** Deseasonalised monthly sales are modelled by deseasonalised sales = 1500 − 20t, where t = 1 is January 2024. The December seasonal index is 1.4. The forecast actual sales for December 2025 are
+**Q332.** Deseasonalised monthly sales are modelled by deseasonalised sales = 1500 − 20t, where t = 1 is January 2024. The December seasonal index is 1.4. The forecast actual sales for December 2025 are
 <!-- id: general-3-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2511,7 +2788,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1020
 - D. 1456
 
-**Q299.** The average price of a product (in dollars) is modelled by price = −3550 + 1.8 × year. The predicted price in 2030 is
+**Q333.** The average price of a product (in dollars) is modelled by price = −3550 + 1.8 × year. The predicted price in 2030 is
 <!-- id: general-3-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2520,7 +2797,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $104.00
 - D. $105.80
 
-**Q300.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 860 + 14.2t, where t is the quarter number. The value 14.2 indicates that
+**Q334.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 860 + 14.2t, where t is the quarter number. The value 14.2 indicates that
 <!-- id: general-3-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2529,7 +2806,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. deseasonalised sales were 14.2 in the first quarter
 - D. deseasonalised sales increase by an average of 14.2 per quarter
 
-**Q301.** Using a trend line fitted to quarterly data up to the end of 2025, which forecast is likely to be the most reliable?
+**Q335.** Using a trend line fitted to quarterly data up to the end of 2025, which forecast is likely to be the most reliable?
 <!-- id: general-3-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2538,7 +2815,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A forecast for the last quarter of 2035
 - D. All forecasts are equally reliable
 
-**Q302.** A forecast made from a trend line fitted to deseasonalised data is converted into a forecast of actual values by
+**Q336.** A forecast made from a trend line fitted to deseasonalised data is converted into a forecast of actual values by
 <!-- id: general-3-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2547,7 +2824,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. adding the seasonal index
 - D. subtracting the seasonal index
 
-**Q303.** For the trend line visitors = 1250 + 35t, where t = 1 represents 2015, the intercept 1250 represents the predicted number of visitors in
+**Q337.** For the trend line visitors = 1250 + 35t, where t = 1 represents 2015, the intercept 1250 represents the predicted number of visitors in
 <!-- id: general-3-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2556,7 +2833,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2014
 - D. 2050
 
-**Q304.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 520 + 8t, where t = 1 is quarter 1 of 2020. The first quarter in which deseasonalised sales are predicted to reach at least 700 is
+**Q338.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 520 + 8t, where t = 1 is quarter 1 of 2020. The first quarter in which deseasonalised sales are predicted to reach at least 700 is
 <!-- id: general-3-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -2565,49 +2842,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. quarter 3 of 2026
 - D. quarter 3 of 2025
 
-**Q305.** The annual sales (in thousands) of a product are modelled by sales = 52.4 + 3.1t, where t = 1 represents 2016. Predict the sales in 2027.
+**Q339.** The annual sales (in thousands) of a product are modelled by sales = 52.4 + 3.1t, where t = 1 represents 2016. Predict the sales in 2027.
 <!-- id: general-3-4-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q306.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 150 + 4t, where t = 1 is quarter 1 of 2023. The quarter 2 seasonal index is 1.08. Forecast the actual sales for quarter 2 of 2027.
+**Q340.** Deseasonalised quarterly sales are modelled by deseasonalised sales = 150 + 4t, where t = 1 is quarter 1 of 2023. The quarter 2 seasonal index is 1.08. Forecast the actual sales for quarter 2 of 2027.
 <!-- id: general-3-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q307.** State two limitations of using a least squares trend line to forecast future values of a time series.
+**Q341.** State two limitations of using a least squares trend line to forecast future values of a time series.
 <!-- id: general-3-4-21 -->
 *Info: Recall · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q308.** Deseasonalised monthly electricity use (kWh) for a Bendigo business is modelled by deseasonalised use = 4280 − 36.5t, where t is the month number. Interpret the slope.
+**Q342.** Deseasonalised monthly electricity use (kWh) for a Bendigo business is modelled by deseasonalised use = 4280 − 36.5t, where t is the month number. Interpret the slope.
 <!-- id: general-3-4-22 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q309.** Explain why a forecast obtained from a trend line fitted to deseasonalised data must be reseasonalised.
+**Q343.** Explain why a forecast obtained from a trend line fitted to deseasonalised data must be reseasonalised.
 <!-- id: general-3-4-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q310.** The number of electric vehicles registered in Victoria (in thousands) is modelled by EVs = 12.6 + 0.85t, where t = 1 represents 2010. In which year does the model first predict at least 30 thousand EVs?
+**Q344.** The number of electric vehicles registered in Victoria (in thousands) is modelled by EVs = 12.6 + 0.85t, where t = 1 represents 2010. In which year does the model first predict at least 30 thousand EVs?
 <!-- id: general-3-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q311.** A forecast of actual winter sales is 2.7 million using a winter seasonal index of 0.9. What was the deseasonalised forecast?
+**Q345.** A forecast of actual winter sales is 2.7 million using a winter seasonal index of 0.9. What was the deseasonalised forecast?
 <!-- id: general-3-4-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q312.** Deseasonalised quarterly sales follow y = 200 + 5t. The seasonal index for Q4 is 1.1. If t = 12 is a Q4, the forecast actual sales are:
+**Q346.** Deseasonalised quarterly sales follow y = 200 + 5t. The seasonal index for Q4 is 1.1. If t = 12 is a Q4, the forecast actual sales are:
 <!-- id: general-3-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -2623,7 +2900,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Substituting values into a rule*
 
-**Q313.** A sequence is defined by u₀ = 5, uₙ₊₁ = uₙ + 3. What is the value of u₄?
+**Q347.** A sequence is defined by u₀ = 5, uₙ₊₁ = uₙ + 3. What is the value of u₄?
 <!-- id: general-4-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2632,7 +2909,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 15
 
-**Q314.** A sequence is defined by u₀ = 2, uₙ₊₁ = 3uₙ. What is the value of u₃?
+**Q348.** A sequence is defined by u₀ = 2, uₙ₊₁ = 3uₙ. What is the value of u₃?
 <!-- id: general-4-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2641,7 +2918,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 162
 - D. 11
 
-**Q315.** A sequence is defined by u₀ = 10, uₙ₊₁ = 2uₙ − 4. What is the value of u₃?
+**Q349.** A sequence is defined by u₀ = 10, uₙ₊₁ = 2uₙ − 4. What is the value of u₃?
 <!-- id: general-4-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2650,7 +2927,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 52
 - D. 44
 
-**Q316.** Which recurrence relation generates the sequence 7, 11, 15, 19, …?
+**Q350.** Which recurrence relation generates the sequence 7, 11, 15, 19, …?
 <!-- id: general-4-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2659,7 +2936,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 11, Vₙ₊₁ = Vₙ + 4
 - D. V₀ = 7, Vₙ₊₁ = Vₙ + 4
 
-**Q317.** A sequence is defined by u₀ = 12, uₙ₊₁ = uₙ − 1.5. What is the value of u₁₀?
+**Q351.** A sequence is defined by u₀ = 12, uₙ₊₁ = uₙ − 1.5. What is the value of u₁₀?
 <!-- id: general-4-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2668,7 +2945,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.5
 - D. −4.5
 
-**Q318.** A sequence is defined by V₀ = 800, Vₙ₊₁ = 0.9Vₙ. Which rule gives the nth term?
+**Q352.** A sequence is defined by V₀ = 800, Vₙ₊₁ = 0.9Vₙ. Which rule gives the nth term?
 <!-- id: general-4-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2677,7 +2954,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Vₙ = 0.9 × 800ⁿ
 - D. Vₙ = 800 × 0.1ⁿ
 
-**Q319.** Which recurrence relation models geometric decay?
+**Q353.** Which recurrence relation models geometric decay?
 <!-- id: general-4-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2686,7 +2963,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Vₙ₊₁ = 0.85Vₙ
 - D. Vₙ₊₁ = Vₙ + 0.85
 
-**Q320.** An account is modelled by V₀ = 4000, Vₙ₊₁ = 1.05Vₙ − 200. Which statement describes the value of Vₙ over time?
+**Q354.** An account is modelled by V₀ = 4000, Vₙ₊₁ = 1.05Vₙ − 200. Which statement describes the value of Vₙ over time?
 <!-- id: general-4-1-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2695,7 +2972,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It increases by 5% each step
 - D. It stays constant at 4000
 
-**Q321.** A sequence is defined by u₀ = 2, uₙ₊₁ = 0.5uₙ + 6. In the long term, the values of uₙ approach
+**Q355.** A sequence is defined by u₀ = 2, uₙ₊₁ = 0.5uₙ + 6. In the long term, the values of uₙ approach
 <!-- id: general-4-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2704,7 +2981,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 24
 
-**Q322.** The recurrence relation V₀ = 20 000, Vₙ₊₁ = Vₙ − 1500 could be used to model
+**Q356.** The recurrence relation V₀ = 20 000, Vₙ₊₁ = Vₙ − 1500 could be used to model
 <!-- id: general-4-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2713,7 +2990,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. compound interest at 15% per year
 - D. simple interest of $1500 per year
 
-**Q323.** A lake contains 2000 fish. Each year the population decreases by 8% and then 150 fish are added by restocking. Which recurrence relation models the number of fish, Pₙ, after n years?
+**Q357.** A lake contains 2000 fish. Each year the population decreases by 8% and then 150 fish are added by restocking. Which recurrence relation models the number of fish, Pₙ, after n years?
 <!-- id: general-4-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2722,7 +2999,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. P₀ = 2000, Pₙ₊₁ = 0.92Pₙ + 150
 - D. P₀ = 2000, Pₙ₊₁ = 0.92Pₙ − 150
 
-**Q324.** Using P₀ = 2000, Pₙ₊₁ = 0.92Pₙ + 150, the number of fish after 2 years is closest to
+**Q358.** Using P₀ = 2000, Pₙ₊₁ = 0.92Pₙ + 150, the number of fish after 2 years is closest to
 <!-- id: general-4-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2731,7 +3008,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2300
 - D. 1981
 
-**Q325.** A sequence is defined by u₀ = 3, uₙ₊₁ = −2uₙ. What is the value of u₄?
+**Q359.** A sequence is defined by u₀ = 3, uₙ₊₁ = −2uₙ. What is the value of u₄?
 <!-- id: general-4-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2740,7 +3017,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. −24
 
-**Q326.** Which recurrence relation generates the sequence 64, 48, 36, 27, …?
+**Q360.** Which recurrence relation generates the sequence 64, 48, 36, 27, …?
 <!-- id: general-4-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2749,7 +3026,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 64, Vₙ₊₁ = 0.25Vₙ
 - D. V₀ = 64, Vₙ₊₁ = 1.25Vₙ
 
-**Q327.** A sequence is defined by u₀ = 50, uₙ₊₁ = uₙ − 4. What is the smallest value of n for which uₙ is negative?
+**Q361.** A sequence is defined by u₀ = 50, uₙ₊₁ = uₙ − 4. What is the smallest value of n for which uₙ is negative?
 <!-- id: general-4-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2758,7 +3035,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 13
 - D. 50
 
-**Q328.** A sequence is defined by u₀ = 100, uₙ₊₁ = 1.2uₙ. What is the smallest value of n for which uₙ exceeds 300?
+**Q362.** A sequence is defined by u₀ = 100, uₙ₊₁ = 1.2uₙ. What is the smallest value of n for which uₙ exceeds 300?
 <!-- id: general-4-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2767,7 +3044,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 7
 
-**Q329.** For a recurrence relation of the form uₙ₊₁ = uₙ + d (d ≠ 0), a graph of uₙ against n shows points that
+**Q363.** For a recurrence relation of the form uₙ₊₁ = uₙ + d (d ≠ 0), a graph of uₙ against n shows points that
 <!-- id: general-4-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2776,7 +3053,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. lie on a horizontal line
 - D. lie on a parabola
 
-**Q330.** A sequence is defined by V₀ = 500, Vₙ₊₁ = 0.8Vₙ. Which statement is true?
+**Q364.** A sequence is defined by V₀ = 500, Vₙ₊₁ = 0.8Vₙ. Which statement is true?
 <!-- id: general-4-1-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2785,49 +3062,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The terms increase without limit
 - D. The terms decrease in a straight line
 
-**Q331.** A sequence is defined by u₀ = 4, uₙ₊₁ = 3uₙ − 2. Find u₁, u₂ and u₃.
+**Q365.** A sequence is defined by u₀ = 4, uₙ₊₁ = 3uₙ − 2. Find u₁, u₂ and u₃.
 <!-- id: general-4-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q332.** A sequence is defined by V₀ = 250, Vₙ₊₁ = Vₙ + 35. Write a rule for Vₙ in terms of n and use it to find V₂₀.
+**Q366.** A sequence is defined by V₀ = 250, Vₙ₊₁ = Vₙ + 35. Write a rule for Vₙ in terms of n and use it to find V₂₀.
 <!-- id: general-4-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q333.** A reservoir holds 12 000 ML. Each month 5% of the water is lost through use and evaporation, and then 300 ML flows in. Write a recurrence relation for the volume Vₙ after n months and find V₁.
+**Q367.** A reservoir holds 12 000 ML. Each month 5% of the water is lost through use and evaporation, and then 300 ML flows in. Write a recurrence relation for the volume Vₙ after n months and find V₁.
 <!-- id: general-4-1-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q334.** The sequence 2, 6, 18, 54, … is generated by a recurrence relation with u₀ = 2. Write the recurrence relation and a rule for uₙ, then find u₈.
+**Q368.** The sequence 2, 6, 18, 54, … is generated by a recurrence relation with u₀ = 2. Write the recurrence relation and a rule for uₙ, then find u₈.
 <!-- id: general-4-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q335.** Explain the difference between the recurrence relations that model linear growth and geometric growth, giving an example of each.
+**Q369.** Explain the difference between the recurrence relations that model linear growth and geometric growth, giving an example of each.
 <!-- id: general-4-1-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q336.** A sequence is defined by u₀ = 80, uₙ₊₁ = 0.5uₙ + 20. Find u₁ and u₂, and state the value the sequence approaches in the long term.
+**Q370.** A sequence is defined by u₀ = 80, uₙ₊₁ = 0.5uₙ + 20. Find u₁ and u₂, and state the value the sequence approaches in the long term.
 <!-- id: general-4-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q337.** A sequence is defined by u₀ = −7, uₙ₊₁ = uₙ + 2.5. For what value of n is uₙ = 43?
+**Q371.** A sequence is defined by u₀ = −7, uₙ₊₁ = uₙ + 2.5. For what value of n is uₙ = 43?
 <!-- id: general-4-1-25 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q338.** A quantity follows V₀ = 1000, Vₙ₊₁ = 0.9Vₙ + 200. In the long term, V approaches:
+**Q372.** A quantity follows V₀ = 1000, Vₙ₊₁ = 0.9Vₙ + 200. In the long term, V approaches:
 <!-- id: general-4-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -2841,7 +3118,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: First-order linear recurrence relations; Percentages*
 
-**Q339.** Kiara invests $5000 in an account paying simple interest at 4% per annum. How much interest does she earn in 3 years?
+**Q373.** Kiara invests $5000 in an account paying simple interest at 4% per annum. How much interest does she earn in 3 years?
 <!-- id: general-4-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2850,7 +3127,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $624.32
 - D. $200
 
-**Q340.** Which recurrence relation models the value of $8000 invested at 3.5% per annum simple interest, with Vₙ the value after n years?
+**Q374.** Which recurrence relation models the value of $8000 invested at 3.5% per annum simple interest, with Vₙ the value after n years?
 <!-- id: general-4-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2859,7 +3136,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 8000, Vₙ₊₁ = Vₙ + 0.035
 - D. V₀ = 8000, Vₙ₊₁ = Vₙ + 2800
 
-**Q341.** $10 000 is invested at 6% per annum, compounding annually. The value of the investment after 5 years, to the nearest cent, is
+**Q375.** $10 000 is invested at 6% per annum, compounding annually. The value of the investment after 5 years, to the nearest cent, is
 <!-- id: general-4-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2868,7 +3145,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $13 382.26
 - D. $3382.26
 
-**Q342.** An investment earns 6% per annum, compounding monthly. Which recurrence relation models its value Vₙ after n months?
+**Q376.** An investment earns 6% per annum, compounding monthly. Which recurrence relation models its value Vₙ after n months?
 <!-- id: general-4-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2877,7 +3154,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Vₙ₊₁ = 1.05Vₙ
 - D. Vₙ₊₁ = 1.005Vₙ
 
-**Q343.** $2000 invested at simple interest grows to $2360 after 4 years. The annual interest rate is
+**Q377.** $2000 invested at simple interest grows to $2360 after 4 years. The annual interest rate is
 <!-- id: general-4-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2886,7 +3163,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4%
 - D. 3.6%
 
-**Q344.** The effective annual interest rate for a loan at 6% per annum compounding monthly is closest to
+**Q378.** The effective annual interest rate for a loan at 6% per annum compounding monthly is closest to
 <!-- id: general-4-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2895,7 +3172,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.14%
 - D. 6.50%
 
-**Q345.** $15 000 is invested at 5% per annum. Which option gives the greatest value after 3 years?
+**Q379.** $15 000 is invested at 5% per annum. Which option gives the greatest value after 3 years?
 <!-- id: general-4-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2904,7 +3181,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Compounding weekly
 - D. Simple interest
 
-**Q346.** The value of an investment is modelled by V₀ = 15 000, Vₙ₊₁ = 1.0025Vₙ, where n is the number of months. The annual interest rate is
+**Q380.** The value of an investment is modelled by V₀ = 15 000, Vₙ₊₁ = 1.0025Vₙ, where n is the number of months. The annual interest rate is
 <!-- id: general-4-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2913,7 +3190,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.3%
 - D. 3%
 
-**Q347.** Jack invests $12 000 at 5% per annum simple interest for 18 months. The interest earned is
+**Q381.** Jack invests $12 000 at 5% per annum simple interest for 18 months. The interest earned is
 <!-- id: general-4-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2922,7 +3199,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $1080
 - D. $50
 
-**Q348.** $4000 is invested at 8% per annum, compounding quarterly. After how many quarters does the value first exceed $8000?
+**Q382.** $4000 is invested at 8% per annum, compounding quarterly. After how many quarters does the value first exceed $8000?
 <!-- id: general-4-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2931,7 +3208,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50
 - D. 25
 
-**Q349.** $4000 is invested at 4.8% per annum, compounding monthly. The value after one month is
+**Q383.** $4000 is invested at 4.8% per annum, compounding monthly. The value after one month is
 <!-- id: general-4-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2940,7 +3217,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $4016.00
 - D. $4004.80
 
-**Q350.** A graph of the value of an investment earning simple interest plotted against time is
+**Q384.** A graph of the value of an investment earning simple interest plotted against time is
 <!-- id: general-4-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2949,7 +3226,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a horizontal line
 - D. an increasing straight line
 
-**Q351.** How much must be invested now at 5% per annum, compounding annually, to have $20 000 in 4 years? (nearest cent)
+**Q385.** How much must be invested now at 5% per annum, compounding annually, to have $20 000 in 4 years? (nearest cent)
 <!-- id: general-4-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2958,7 +3235,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $16 000.00
 - D. $24 310.13
 
-**Q352.** An investment is modelled by V₀ = 6000, Vₙ₊₁ = 1.012Vₙ, where n is in quarters. Its value after 2 quarters, to the nearest cent, is
+**Q386.** An investment is modelled by V₀ = 6000, Vₙ₊₁ = 1.012Vₙ, where n is in quarters. Its value after 2 quarters, to the nearest cent, is
 <!-- id: general-4-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2967,7 +3244,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $6072.00
 - D. $7440.00
 
-**Q353.** $7500 is invested at 4% per annum, compounding annually. The total interest earned after 3 years is
+**Q387.** $7500 is invested at 4% per annum, compounding annually. The total interest earned after 3 years is
 <!-- id: general-4-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2976,7 +3253,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $936.48
 - D. $975.00
 
-**Q354.** $3000 is invested at 2.4% per annum simple interest, with interest added monthly. Which recurrence relation models the value Vₙ after n months?
+**Q388.** $3000 is invested at 2.4% per annum simple interest, with interest added monthly. Which recurrence relation models the value Vₙ after n months?
 <!-- id: general-4-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2985,7 +3262,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Vₙ₊₁ = Vₙ + 0.2
 - D. Vₙ₊₁ = Vₙ + 6
 
-**Q355.** $5000 grows to $5800 in 3 years with interest compounding annually. The annual interest rate is closest to
+**Q389.** $5000 grows to $5800 in 3 years with interest compounding annually. The annual interest rate is closest to
 <!-- id: general-4-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -2994,7 +3271,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16%
 - D. 5.00%
 
-**Q356.** Bank A offers 4.5% per annum compounding annually. Bank B offers 4.4% per annum compounding monthly. Which statement is correct?
+**Q390.** Bank A offers 4.5% per annum compounding annually. Bank B offers 4.4% per annum compounding monthly. Which statement is correct?
 <!-- id: general-4-2-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3003,49 +3280,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Both banks give exactly the same return
 - D. Bank B is better, as its effective annual rate is about 4.60%
 
-**Q357.** Sam invests $9000 at 3.2% per annum simple interest for 5 years. Find the interest earned and the final value.
+**Q391.** Sam invests $9000 at 3.2% per annum simple interest for 5 years. Find the interest earned and the final value.
 <!-- id: general-4-2-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q358.** $25 000 is invested at 4.2% per annum, compounding monthly. Write a recurrence relation for the value Vₙ after n months and find the value after 3 months (nearest cent).
+**Q392.** $25 000 is invested at 4.2% per annum, compounding monthly. Write a recurrence relation for the value Vₙ after n months and find the value after 3 months (nearest cent).
 <!-- id: general-4-2-20 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q359.** Explain why an investment at 6% per annum compounding monthly earns more than one at 6% per annum compounding annually.
+**Q393.** Explain why an investment at 6% per annum compounding monthly earns more than one at 6% per annum compounding annually.
 <!-- id: general-4-2-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q360.** $12 000 is invested at 5.5% per annum, compounding annually. After how many whole years will the value first exceed $16 000?
+**Q394.** $12 000 is invested at 5.5% per annum, compounding annually. After how many whole years will the value first exceed $16 000?
 <!-- id: general-4-2-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q361.** Find the effective annual interest rate, correct to two decimal places, for 7.2% per annum compounding quarterly.
+**Q395.** Find the effective annual interest rate, correct to two decimal places, for 7.2% per annum compounding quarterly.
 <!-- id: general-4-2-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q362.** How long will it take $6000 to earn $1350 interest at 4.5% per annum simple interest?
+**Q396.** How long will it take $6000 to earn $1350 interest at 4.5% per annum simple interest?
 <!-- id: general-4-2-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q363.** An investment is modelled by V₀ = 4000, Vₙ₊₁ = 1.03Vₙ, where n is in years. Write a rule for Vₙ and find the value after 10 years (nearest cent).
+**Q397.** An investment is modelled by V₀ = 4000, Vₙ₊₁ = 1.03Vₙ, where n is in years. Write a rule for Vₙ and find the value after 10 years (nearest cent).
 <!-- id: general-4-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q364.** $5000 is invested for 2 years at 6% p.a. Compare the interest earned with simple interest and with interest compounding monthly.
+**Q398.** $5000 is invested for 2 years at 6% p.a. Compare the interest earned with simple interest and with interest compounding monthly.
 <!-- id: general-4-2-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -3056,7 +3333,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: First-order linear recurrence relations*
 
-**Q365.** A car purchased for $32 000 depreciates at a flat rate of 15% of its purchase price per year. Its value after 3 years is
+**Q399.** A car purchased for $32 000 depreciates at a flat rate of 15% of its purchase price per year. Its value after 3 years is
 <!-- id: general-4-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3065,7 +3342,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $27 200
 - D. $14 400
 
-**Q366.** A machine purchased for $45 000 depreciates by $3600 per year. Which recurrence relation models its value Vₙ after n years?
+**Q400.** A machine purchased for $45 000 depreciates by $3600 per year. Which recurrence relation models its value Vₙ after n years?
 <!-- id: general-4-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3074,7 +3351,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 45 000, Vₙ₊₁ = Vₙ − 0.08
 - D. V₀ = 45 000, Vₙ₊₁ = Vₙ + 3600
 
-**Q367.** The value of a forklift after n years is given by Vₙ = 28 000 − 2500n. After how many years will it be worth $8000?
+**Q401.** The value of a forklift after n years is given by Vₙ = 28 000 − 2500n. After how many years will it be worth $8000?
 <!-- id: general-4-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3083,7 +3360,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8
 - D. 3.2
 
-**Q368.** A Melbourne taxi bought for $40 000 depreciates by 12 cents per kilometre travelled. Its value after travelling 85 000 km is
+**Q402.** A Melbourne taxi bought for $40 000 depreciates by 12 cents per kilometre travelled. Its value after travelling 85 000 km is
 <!-- id: general-4-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3092,7 +3369,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $28 000
 - D. $29 800
 
-**Q369.** A photocopier costing $6000 depreciates by 2 cents per copy. How many copies must be made for its value to reach its scrap value of $1000?
+**Q403.** A photocopier costing $6000 depreciates by 2 cents per copy. How many copies must be made for its value to reach its scrap value of $1000?
 <!-- id: general-4-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3101,7 +3378,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 300 000
 - D. 2 500 000
 
-**Q370.** Equipment bought for $18 000 is valued at $11 000 after 4 years using flat-rate depreciation. The annual depreciation is
+**Q404.** Equipment bought for $18 000 is valued at $11 000 after 4 years using flat-rate depreciation. The annual depreciation is
 <!-- id: general-4-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3110,7 +3387,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $1833.33
 - D. $7000
 
-**Q371.** A machine costing $120 000 depreciates at $0.75 per hour of use and is used for 2000 hours each year. Which recurrence relation models its value Vₙ after n years?
+**Q405.** A machine costing $120 000 depreciates at $0.75 per hour of use and is used for 2000 hours each year. Which recurrence relation models its value Vₙ after n years?
 <!-- id: general-4-3-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3119,7 +3396,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Vₙ₊₁ = Vₙ − 1500
 - D. Vₙ₊₁ = 0.75Vₙ
 
-**Q372.** A graph of the value of an asset depreciating at a flat rate plotted against time is
+**Q406.** A graph of the value of an asset depreciating at a flat rate plotted against time is
 <!-- id: general-4-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3128,7 +3405,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a horizontal line
 - D. a decreasing straight line
 
-**Q373.** Which statement about unit-cost depreciation is correct?
+**Q407.** Which statement about unit-cost depreciation is correct?
 <!-- id: general-4-3-9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3137,7 +3414,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The asset's value can never reach zero
 - D. The depreciation is the same every year regardless of use
 
-**Q374.** A truck purchased for $85 000 depreciates at a flat rate of 12% of its purchase price each year. Its value after 5 years is
+**Q408.** A truck purchased for $85 000 depreciates at a flat rate of 12% of its purchase price each year. Its value after 5 years is
 <!-- id: general-4-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3146,7 +3423,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $44 857.21
 - D. $74 800
 
-**Q375.** A laptop costing $2400 depreciates at a flat rate of 20% of its purchase price per year. After how many years will it reach its scrap value of $480?
+**Q409.** A laptop costing $2400 depreciates at a flat rate of 20% of its purchase price per year. After how many years will it reach its scrap value of $480?
 <!-- id: general-4-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3155,7 +3432,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 2.4
 
-**Q376.** A delivery van bought for $52 000 was valued at $34 000 after travelling 120 000 km. The unit-cost depreciation rate is
+**Q410.** A delivery van bought for $52 000 was valued at $34 000 after travelling 120 000 km. The unit-cost depreciation rate is
 <!-- id: general-4-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3164,7 +3441,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.5 cents per km
 - D. 15 cents per km
 
-**Q377.** A van costing $52 000 depreciates at 15 cents per km and travels an average of 25 000 km per year. Its value after 3 years is
+**Q411.** A van costing $52 000 depreciates at 15 cents per km and travels an average of 25 000 km per year. Its value after 3 years is
 <!-- id: general-4-3-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3173,7 +3450,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $51 988.75
 - D. $11 250
 
-**Q378.** The value of an asset is modelled by V₀ = 60 000, Vₙ₊₁ = Vₙ − 4500. The flat rate of depreciation, as a percentage of the purchase price, is
+**Q412.** The value of an asset is modelled by V₀ = 60 000, Vₙ₊₁ = Vₙ − 4500. The flat rate of depreciation, as a percentage of the purchase price, is
 <!-- id: general-4-3-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3182,7 +3459,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 13.3%
 - D. 92.5%
 
-**Q379.** The value of equipment after n years is Vₙ = 15 000 − 1200n. After how many whole years is it first worth less than $5000?
+**Q413.** The value of equipment after n years is Vₙ = 15 000 − 1200n. After how many whole years is it first worth less than $5000?
 <!-- id: general-4-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3191,7 +3468,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 12
 
-**Q380.** An asset is depreciated at 10% per year by flat rate (of the purchase price) or by reducing balance. Which statement is true?
+**Q414.** An asset is depreciated at 10% per year by flat rate (of the purchase price) or by reducing balance. Which statement is true?
 <!-- id: general-4-3-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3200,7 +3477,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The flat-rate depreciation amount decreases each year
 - D. Both methods give the same depreciation in the first year
 
-**Q381.** The value at which an asset is no longer useful to its owner and is sold or disposed of is called its
+**Q415.** The value at which an asset is no longer useful to its owner and is sold or disposed of is called its
 <!-- id: general-4-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3209,7 +3486,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. depreciation
 - D. principal
 
-**Q382.** A printer costing $900 depreciates by 0.5 cents per page printed. If 3000 pages are printed each month, its value after one year is
+**Q416.** A printer costing $900 depreciates by 0.5 cents per page printed. If 3000 pages are printed each month, its value after one year is
 <!-- id: general-4-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3218,49 +3495,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $885
 - D. $540
 
-**Q383.** A tractor is purchased for $95 000 and depreciates at a flat rate of 8% of its purchase price per year. Write a recurrence relation for its value Vₙ after n years and find its value after 4 years.
+**Q417.** A tractor is purchased for $95 000 and depreciates at a flat rate of 8% of its purchase price per year. Write a recurrence relation for its value Vₙ after n years and find its value after 4 years.
 <!-- id: general-4-3-19 -->
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q384.** A courier's motorbike costing $14 000 depreciates at 9 cents per kilometre. How many kilometres must it travel for its value to fall to $5000?
+**Q418.** A courier's motorbike costing $14 000 depreciates at 9 cents per kilometre. How many kilometres must it travel for its value to fall to $5000?
 <!-- id: general-4-3-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q385.** A machine costing $27 000 depreciates by $2250 per year. Write a rule for its value Vₙ after n years and find when it will be worth nothing.
+**Q419.** A machine costing $27 000 depreciates by $2250 per year. Write a rule for its value Vₙ after n years and find when it will be worth nothing.
 <!-- id: general-4-3-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q386.** Explain the difference between flat-rate depreciation and unit-cost depreciation.
+**Q420.** Explain the difference between flat-rate depreciation and unit-cost depreciation.
 <!-- id: general-4-3-22 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q387.** A café's coffee machine costs $8500 and depreciates by 1.2 cents per cup made. If it makes 40 000 cups per year, find its value after 3 years.
+**Q421.** A café's coffee machine costs $8500 and depreciates by 1.2 cents per cup made. If it makes 40 000 cups per year, find its value after 3 years.
 <!-- id: general-4-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q388.** A piece of equipment was bought for $36 000 and is worth $27 900 after 3 years using flat-rate depreciation. Find the annual depreciation and the flat rate as a percentage of the purchase price.
+**Q422.** A piece of equipment was bought for $36 000 and is worth $27 900 after 3 years using flat-rate depreciation. Find the annual depreciation and the flat rate as a percentage of the purchase price.
 <!-- id: general-4-3-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q389.** A $20 000 generator can be depreciated at a flat rate of 15% of its purchase price per year, or at $2.20 per hour of use. It is used for 1500 hours per year. Find its value after 2 years under each method and state which gives the lower value.
+**Q423.** A $20 000 generator can be depreciated at a flat rate of 15% of its purchase price per year, or at $2.20 per hour of use. It is used for 1500 hours per year. Find its value after 2 years under each method and state which gives the lower value.
 <!-- id: general-4-3-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q390.** A $40 000 machine depreciates by $0.25 for every hour it is used. It is used 2400 hours a year. Its value after 3 years is:
+**Q424.** A $40 000 machine depreciates by $0.25 for every hour it is used. It is used 2400 hours a year. Its value after 3 years is:
 <!-- id: general-4-3-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -3274,7 +3551,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: First-order linear recurrence relations; Simple and compound interest*
 
-**Q391.** A car purchased for $30 000 depreciates at 20% per year using reducing-balance depreciation. Its value after 3 years is
+**Q425.** A car purchased for $30 000 depreciates at 20% per year using reducing-balance depreciation. Its value after 3 years is
 <!-- id: general-4-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3283,7 +3560,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $19 200
 - D. $24 000
 
-**Q392.** A machine costing $50 000 depreciates at 12% per year by reducing balance. Which recurrence relation models its value Vₙ after n years?
+**Q426.** A machine costing $50 000 depreciates at 12% per year by reducing balance. Which recurrence relation models its value Vₙ after n years?
 <!-- id: general-4-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3292,7 +3569,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 50 000, Vₙ₊₁ = 0.12Vₙ
 - D. V₀ = 50 000, Vₙ₊₁ = Vₙ − 6000
 
-**Q393.** The value of an asset after n years is Vₙ = 18 000 × 0.85ⁿ. The annual rate of reducing-balance depreciation is
+**Q427.** The value of an asset after n years is Vₙ = 18 000 × 0.85ⁿ. The annual rate of reducing-balance depreciation is
 <!-- id: general-4-4-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3301,7 +3578,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15%
 - D. 1.5%
 
-**Q394.** Equipment costing $40 000 depreciates at 25% per year by reducing balance. The depreciation in the second year is
+**Q428.** Equipment costing $40 000 depreciates at 25% per year by reducing balance. The depreciation in the second year is
 <!-- id: general-4-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3310,7 +3587,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $2500
 - D. $7500
 
-**Q395.** A bus purchased for $60 000 depreciates at 18% per year by reducing balance. After how many whole years will its value first be less than $20 000?
+**Q429.** A bus purchased for $60 000 depreciates at 18% per year by reducing balance. After how many whole years will its value first be less than $20 000?
 <!-- id: general-4-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3319,7 +3596,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 7
 
-**Q396.** A machine bought for $25 000 is worth $16 000 after 2 years using reducing-balance depreciation. The annual depreciation rate is
+**Q430.** A machine bought for $25 000 is worth $16 000 after 2 years using reducing-balance depreciation. The annual depreciation rate is
 <!-- id: general-4-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3328,7 +3605,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36%
 - D. 64%
 
-**Q397.** Which depreciation method results in an asset's value approaching, but never reaching, zero?
+**Q431.** Which depreciation method results in an asset's value approaching, but never reaching, zero?
 <!-- id: general-4-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3337,7 +3614,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Reducing-balance depreciation
 - D. Simple depreciation of a fixed amount
 
-**Q398.** A graph of the value of an asset depreciating by reducing balance against time shows
+**Q432.** A graph of the value of an asset depreciating by reducing balance against time shows
 <!-- id: general-4-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3346,7 +3623,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an increasing curve
 - D. a decreasing curve that falls more slowly over time
 
-**Q399.** A computer system costing $12 500 depreciates at 30% per year by reducing balance. Its value after 4 years is
+**Q433.** A computer system costing $12 500 depreciates at 30% per year by reducing balance. Its value after 4 years is
 <!-- id: general-4-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3355,7 +3632,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $8750.00
 - D. $2100.88
 
-**Q400.** Equipment costing $22 000 depreciates at 10% per year by reducing balance. The total depreciation over 3 years is
+**Q434.** Equipment costing $22 000 depreciates at 10% per year by reducing balance. The total depreciation over 3 years is
 <!-- id: general-4-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3364,7 +3641,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $16 038
 - D. $2200
 
-**Q401.** After 2 years of reducing-balance depreciation at 20% per year, a jet ski is worth $10 240. Its purchase price was
+**Q435.** After 2 years of reducing-balance depreciation at 20% per year, a jet ski is worth $10 240. Its purchase price was
 <!-- id: general-4-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3373,7 +3650,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $16 000
 - D. $14 336
 
-**Q402.** The value of an asset is modelled by V₀ = 8000, Vₙ₊₁ = 0.9Vₙ. What is V₃?
+**Q436.** The value of an asset is modelled by V₀ = 8000, Vₙ₊₁ = 0.9Vₙ. What is V₃?
 <!-- id: general-4-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3382,7 +3659,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6480
 - D. 5832
 
-**Q403.** A $40 000 asset can be depreciated by flat rate at 15% of its purchase price per year, or by reducing balance at 15% per year. After 3 years, the difference between the two values is
+**Q437.** A $40 000 asset can be depreciated by flat rate at 15% of its purchase price per year, or by reducing balance at 15% per year. After 3 years, the difference between the two values is
 <!-- id: general-4-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3391,7 +3668,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $6000
 - D. $1800
 
-**Q404.** Under reducing-balance depreciation, the dollar amount of depreciation each year
+**Q438.** Under reducing-balance depreciation, the dollar amount of depreciation each year
 <!-- id: general-4-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3400,7 +3677,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increases each year
 - D. is always half the previous year's amount
 
-**Q405.** An asset loses half its value in 4 years under reducing-balance depreciation. The annual rate of depreciation is closest to
+**Q439.** An asset loses half its value in 4 years under reducing-balance depreciation. The annual rate of depreciation is closest to
 <!-- id: general-4-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3409,7 +3686,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15.9%
 - D. 8.4%
 
-**Q406.** A boat trailer costing $15 000 depreciates at 20% per year by reducing balance. The depreciation in the third year is
+**Q440.** A boat trailer costing $15 000 depreciates at 20% per year by reducing balance. The depreciation in the third year is
 <!-- id: general-4-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3418,7 +3695,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $7680
 - D. $1920
 
-**Q407.** A boat's value is modelled by V₀ = 72 000, Vₙ₊₁ = 0.92Vₙ. Its value after 5 years, to the nearest dollar, is
+**Q441.** A boat's value is modelled by V₀ = 72 000, Vₙ₊₁ = 0.92Vₙ. Its value after 5 years, to the nearest dollar, is
 <!-- id: general-4-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3427,7 +3704,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $51 580
 - D. $66 240
 
-**Q408.** Reducing-balance depreciation is most suitable for modelling an asset that
+**Q442.** Reducing-balance depreciation is most suitable for modelling an asset that
 <!-- id: general-4-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -3436,49 +3713,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. loses value only according to how much it is used
 - D. increases in value over time
 
-**Q409.** A ute purchased for $48 000 depreciates at 15% per year by reducing balance. Write a recurrence relation for its value Vₙ after n years and find its value after 2 years.
+**Q443.** A ute purchased for $48 000 depreciates at 15% per year by reducing balance. Write a recurrence relation for its value Vₙ after n years and find its value after 2 years.
 <!-- id: general-4-4-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q410.** For the ute in Vₙ = 48 000 × 0.85ⁿ, after how many whole years will its value first fall below $10 000?
+**Q444.** For the ute in Vₙ = 48 000 × 0.85ⁿ, after how many whole years will its value first fall below $10 000?
 <!-- id: general-4-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q411.** An excavator bought for $90 000 is valued at $57 600 after 2 years using reducing-balance depreciation. Find the annual depreciation rate.
+**Q445.** An excavator bought for $90 000 is valued at $57 600 after 2 years using reducing-balance depreciation. Find the annual depreciation rate.
 <!-- id: general-4-4-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q412.** Explain why the dollar amount of depreciation decreases each year under reducing-balance depreciation.
+**Q446.** Explain why the dollar amount of depreciation decreases each year under reducing-balance depreciation.
 <!-- id: general-4-4-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q413.** Equipment costing $20 000 depreciates at 25% per year by reducing balance. Find the depreciation in the first year and in the fourth year (nearest cent).
+**Q447.** Equipment costing $20 000 depreciates at 25% per year by reducing balance. Find the depreciation in the first year and in the fourth year (nearest cent).
 <!-- id: general-4-4-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q414.** A $36 000 car can be depreciated by flat rate at 12% of its purchase price per year, or by reducing balance at 20% per year. Find its value after 3 years under each method and state which is lower and by how much.
+**Q448.** A $36 000 car can be depreciated by flat rate at 12% of its purchase price per year, or by reducing balance at 20% per year. Find its value after 3 years under each method and state which is lower and by how much.
 <!-- id: general-4-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q415.** The value of a drone is modelled by V₀ = 5000, Vₙ₊₁ = 0.75Vₙ. Describe the type of depreciation, write a rule for Vₙ and find the value after 6 years (nearest cent).
+**Q449.** The value of a drone is modelled by V₀ = 5000, Vₙ₊₁ = 0.75Vₙ. Describe the type of depreciation, write a rule for Vₙ and find the value after 6 years (nearest cent).
 <!-- id: general-4-4-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q416.** A $30 000 car depreciates by 15% of its value each year. After how many whole years is it first worth less than $15 000?
+**Q450.** A $30 000 car depreciates by 15% of its value each year. After how many whole years is it first worth less than $15 000?
 <!-- id: general-4-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
@@ -3491,7 +3768,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Simple and compound interest*
 
-**Q417.** Ava invests $5000 in an account paying 4.8% per annum, compounding monthly. Correct to the nearest cent, what is the value of her investment after 3 years?
+**Q451.** Ava invests $5000 in an account paying 4.8% per annum, compounding monthly. Correct to the nearest cent, what is the value of her investment after 3 years?
 <!-- id: general-5-1-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3500,7 +3777,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $5,720.00
 - D. $5,060.24
 
-**Q418.** Correct to three decimal places, what is the effective annual interest rate for a nominal rate of 6% per annum compounding monthly?
+**Q452.** Correct to three decimal places, what is the effective annual interest rate for a nominal rate of 6% per annum compounding monthly?
 <!-- id: general-5-1-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3509,7 +3786,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.136%
 - D. 0.500%
 
-**Q419.** The value of a savings account is modelled by V₀ = 12 000, V_{n+1} = 1.0025 V_{n}, where n is the number of months. What is the nominal annual interest rate?
+**Q453.** The value of a savings account is modelled by V₀ = 12 000, V_{n+1} = 1.0025 V_{n}, where n is the number of months. What is the nominal annual interest rate?
 <!-- id: general-5-1-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3518,7 +3795,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.00%
 - D. 3.04%
 
-**Q420.** An investment earns a nominal rate of 5.2% per annum. Which compounding frequency gives the highest effective annual rate?
+**Q454.** An investment earns a nominal rate of 5.2% per annum. Which compounding frequency gives the highest effective annual rate?
 <!-- id: general-5-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3527,7 +3804,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Monthly
 - D. Daily
 
-**Q421.** Ben invests $8000 at 5.4% per annum, compounding quarterly. Which recurrence relation models the value V_{n} of the investment after n quarters?
+**Q455.** Ben invests $8000 at 5.4% per annum, compounding quarterly. Which recurrence relation models the value V_{n} of the investment after n quarters?
 <!-- id: general-5-1-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3536,7 +3813,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 8000, V_{n+1} = 1.0045 V_{n}
 - D. V₀ = 8000, V_{n+1} = 1.135 V_{n}
 
-**Q422.** $10 000 is invested at 4% per annum, compounding annually. How much interest is earned during the third year?
+**Q456.** $10 000 is invested at 4% per annum, compounding annually. How much interest is earned during the third year?
 <!-- id: general-5-1-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3545,7 +3822,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $416.00
 - D. $1,248.64
 
-**Q423.** Money is invested at 6% per annum, compounding monthly. What is the minimum whole number of months needed for the investment to double in value?
+**Q457.** Money is invested at 6% per annum, compounding monthly. What is the minimum whole number of months needed for the investment to double in value?
 <!-- id: general-5-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3554,7 +3831,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 139
 - D. 167
 
-**Q424.** An investment of $15 000 grows to $18 000 over 4 years with interest compounding monthly. Correct to two decimal places, what is the nominal annual interest rate?
+**Q458.** An investment of $15 000 grows to $18 000 over 4 years with interest compounding monthly. Correct to two decimal places, what is the nominal annual interest rate?
 <!-- id: general-5-1-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3563,7 +3840,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.38%
 - D. 4.57%
 
-**Q425.** Account A pays 4.5% per annum compounding monthly. Account B pays 4.55% per annum compounding annually. Which statement is true?
+**Q459.** Account A pays 4.5% per annum compounding monthly. Account B pays 4.55% per annum compounding annually. Which statement is true?
 <!-- id: general-5-1-9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3572,7 +3849,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Both accounts are equivalent because their rates are within 0.05%.
 - D. Account B is better because its effective rate is about 4.59%.
 
-**Q426.** Correct to two decimal places, what is the effective annual rate for 7.2% per annum compounding quarterly?
+**Q460.** Correct to two decimal places, what is the effective annual rate for 7.2% per annum compounding quarterly?
 <!-- id: general-5-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3581,7 +3858,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7.44%
 - D. 1.80%
 
-**Q427.** How much must be invested now at 3.6% per annum, compounding monthly, to have $20 000 in 5 years? (Nearest cent.)
+**Q461.** How much must be invested now at 3.6% per annum, compounding monthly, to have $20 000 in 5 years? (Nearest cent.)
 <!-- id: general-5-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3590,7 +3867,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $16,709.91
 - D. $16,400.00
 
-**Q428.** Mia deposits $6000 into an account paying 4.2% per annum compounding monthly. Which rule gives the value V_{n} after n months?
+**Q462.** Mia deposits $6000 into an account paying 4.2% per annum compounding monthly. Which rule gives the value V_{n} after n months?
 <!-- id: general-5-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3599,7 +3876,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V_{n} = 6000 × 1.035^n
 - D. V_{n} = 6000 × 1.0035^n
 
-**Q429.** $10 000 is invested for 2 years at 5% per annum. How much more interest is earned with annual compounding than with simple interest?
+**Q463.** $10 000 is invested for 2 years at 5% per annum. How much more interest is earned with annual compounding than with simple interest?
 <!-- id: general-5-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3608,7 +3885,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $50.00
 - D. $102.50
 
-**Q430.** An account compounding monthly has an effective annual rate of approximately 5.116%. What is the nominal annual interest rate?
+**Q464.** An account compounding monthly has an effective annual rate of approximately 5.116%. What is the nominal annual interest rate?
 <!-- id: general-5-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3617,7 +3894,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.116%
 - D. 5.2%
 
-**Q431.** $24 000 is deposited at 3.3% per annum compounding monthly. How much interest is earned in the first month?
+**Q465.** $24 000 is deposited at 3.3% per annum compounding monthly. How much interest is earned in the first month?
 <!-- id: general-5-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3626,7 +3903,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $66.00
 - D. $72.60
 
-**Q432.** Using a finance solver for a compound interest investment where $10 000 is deposited and no further payments are made, which entries are correct?
+**Q466.** Using a finance solver for a compound interest investment where $10 000 is deposited and no further payments are made, which entries are correct?
 <!-- id: general-5-1-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3635,7 +3912,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. PV = 0, PMT = −10 000, FV positive
 - D. PV = −10 000, PMT = 0, FV positive
 
-**Q433.** $4000 is invested at 5.5% per annum, compounding annually. After how many complete years will the value first exceed $6000?
+**Q467.** $4000 is invested at 5.5% per annum, compounding annually. After how many complete years will the value first exceed $6000?
 <!-- id: general-5-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3644,7 +3921,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 10
 
-**Q434.** Which statement about effective annual interest rates is correct?
+**Q468.** Which statement about effective annual interest rates is correct?
 <!-- id: general-5-1-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3653,49 +3930,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They equal the nominal rate whenever interest compounds more than once a year.
 - D. They do not depend on how often interest compounds.
 
-**Q435.** Find the effective annual interest rate, correct to two decimal places, for 5.4% per annum compounding monthly.
+**Q469.** Find the effective annual interest rate, correct to two decimal places, for 5.4% per annum compounding monthly.
 <!-- id: general-5-1-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q436.** $7500 is invested at 4.4% per annum compounding quarterly. Find its value after 6 years, correct to the nearest cent.
+**Q470.** $7500 is invested at 4.4% per annum compounding quarterly. Find its value after 6 years, correct to the nearest cent.
 <!-- id: general-5-1-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q437.** Write a recurrence relation for the value V_{n} of $3000 invested at 6.6% per annum compounding monthly, where n is the number of months.
+**Q471.** Write a recurrence relation for the value V_{n} of $3000 invested at 6.6% per annum compounding monthly, where n is the number of months.
 <!-- id: general-5-1-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q438.** Find the total interest earned when $12 000 is invested for 5 years at 3.9% per annum compounding monthly (nearest cent).
+**Q472.** Find the total interest earned when $12 000 is invested for 5 years at 3.9% per annum compounding monthly (nearest cent).
 <!-- id: general-5-1-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q439.** Explain why the effective annual rate for 5% p.a. compounding daily is greater than for 5% p.a. compounding monthly.
+**Q473.** Explain why the effective annual rate for 5% p.a. compounding daily is greater than for 5% p.a. compounding monthly.
 <!-- id: general-5-1-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q440.** Find the nominal annual rate, compounding monthly, that gives an effective annual rate of 6%. Give your answer correct to three decimal places.
+**Q474.** Find the nominal annual rate, compounding monthly, that gives an effective annual rate of 6%. Give your answer correct to three decimal places.
 <!-- id: general-5-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q441.** Kim invests $9000 at 4.8% per annum compounding monthly. How many whole months until the investment first exceeds $10 000?
+**Q475.** Kim invests $9000 at 4.8% per annum compounding monthly. How many whole months until the investment first exceeds $10 000?
 <!-- id: general-5-1-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q442.** The effective annual interest rate for 6% p.a. compounding monthly is closest to:
+**Q476.** The effective annual interest rate for 6% p.a. compounding monthly is closest to:
 <!-- id: general-5-1-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -3709,7 +3986,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Compound interest and effective rates; First-order linear recurrence relations; Using a finance solver on a CAS calculator*
 
-**Q443.** Sam borrows $350 000 to buy a house at 6.0% per annum compounding monthly, with monthly repayments over 25 years. Correct to the nearest cent, what is the monthly repayment?
+**Q477.** Sam borrows $350 000 to buy a house at 6.0% per annum compounding monthly, with monthly repayments over 25 years. Correct to the nearest cent, what is the monthly repayment?
 <!-- id: general-5-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3718,7 +3995,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $2,255.05
 - D. $2,507.51
 
-**Q444.** A car loan of $20 000 is charged 7.2% per annum compounding monthly, with repayments of $400 per month. Which recurrence relation models the balance B_{n} after n months?
+**Q478.** A car loan of $20 000 is charged 7.2% per annum compounding monthly, with repayments of $400 per month. Which recurrence relation models the balance B_{n} after n months?
 <!-- id: general-5-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3727,7 +4004,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. B₀ = 20 000, B_{n+1} = 0.994 B_{n} − 400
 - D. B₀ = 20 000, B_{n+1} = 1.006 B_{n} − 400
 
-**Q445.** A home loan of $280 000 is charged 5.4% per annum compounding monthly. How much interest is charged in the first month?
+**Q479.** A home loan of $280 000 is charged 5.4% per annum compounding monthly. How much interest is charged in the first month?
 <!-- id: general-5-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3736,7 +4013,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $126.00
 - D. $1,512.00
 
-**Q446.** A personal loan of $15 000 is charged 8.4% per annum compounding monthly. After the first repayment of $500, what is the balance?
+**Q480.** A personal loan of $15 000 is charged 8.4% per annum compounding monthly. After the first repayment of $500, what is the balance?
 <!-- id: general-5-2-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3745,7 +4022,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $15,105.00
 - D. $14,395.00
 
-**Q447.** A loan of $400 000 at 6.0% per annum compounding monthly is repaid with monthly repayments of $2,577.21 over 25 years. Correct to the nearest dollar, what is the balance after 5 years?
+**Q481.** A loan of $400 000 at 6.0% per annum compounding monthly is repaid with monthly repayments of $2,577.21 over 25 years. Correct to the nearest dollar, what is the balance after 5 years?
 <!-- id: general-5-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3754,7 +4031,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $359,728
 - D. $368,774
 
-**Q448.** A loan of $250 000 at 5.4% per annum compounding monthly has monthly repayments of $1,705.63. By how much is the principal reduced by the first repayment?
+**Q482.** A loan of $250 000 at 5.4% per annum compounding monthly has monthly repayments of $1,705.63. By how much is the principal reduced by the first repayment?
 <!-- id: general-5-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3763,7 +4040,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $2,830.63
 - D. $580.63
 
-**Q449.** A loan of $180 000 at 4.8% per annum compounding monthly is fully repaid with 180 monthly repayments of $1,404.75. What is the total interest paid, to the nearest dollar?
+**Q483.** A loan of $180 000 at 4.8% per annum compounding monthly is fully repaid with 180 monthly repayments of $1,404.75. What is the total interest paid, to the nearest dollar?
 <!-- id: general-5-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3772,7 +4049,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $252,855
 - D. $189,267
 
-**Q450.** A loan of $30 000 at 6.6% per annum compounding monthly is repaid at $600 per month. How many repayments are needed to repay the loan in full (including any smaller final repayment)?
+**Q484.** A loan of $30 000 at 6.6% per annum compounding monthly is repaid at $600 per month. How many repayments are needed to repay the loan in full (including any smaller final repayment)?
 <!-- id: general-5-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3781,7 +4058,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 55
 - D. 65
 
-**Q451.** Compared with the original plan, what is the effect of increasing the regular repayment on a reducible loan (rate unchanged)?
+**Q485.** Compared with the original plan, what is the effect of increasing the regular repayment on a reducible loan (rate unchanged)?
 <!-- id: general-5-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3790,7 +4067,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The loan is repaid sooner and less total interest is paid.
 - D. The interest rate charged on the loan decreases.
 
-**Q452.** An interest-only loan of $500 000 is charged 6.12% per annum compounding monthly. What is the balance owing after 3 years?
+**Q486.** An interest-only loan of $500 000 is charged 6.12% per annum compounding monthly. What is the balance owing after 3 years?
 <!-- id: general-5-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3799,7 +4076,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $591,800.00
 - D. $500,000.00
 
-**Q453.** A loan of $250 000 is taken at 5.2% per annum compounding fortnightly, with fortnightly repayments over 20 years. Correct to the nearest cent, what is the fortnightly repayment?
+**Q487.** A loan of $250 000 is taken at 5.2% per annum compounding fortnightly, with fortnightly repayments over 20 years. Correct to the nearest cent, what is the fortnightly repayment?
 <!-- id: general-5-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3808,7 +4085,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $480.77
 - D. $1,234.05
 
-**Q454.** For a reducible loan with constant repayments, how does the part of each repayment that reduces the principal change over the term of the loan?
+**Q488.** For a reducible loan with constant repayments, how does the part of each repayment that reduces the principal change over the term of the loan?
 <!-- id: general-5-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3817,7 +4094,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It stays the same for every repayment.
 - D. It is zero until the final repayment.
 
-**Q455.** A loan of $320 000 at 6.0% per annum compounding monthly has repayments of $2,061.76 per month. How much interest is charged in the 13th month (nearest cent)?
+**Q489.** A loan of $320 000 at 6.0% per annum compounding monthly has repayments of $2,061.76 per month. How much interest is charged in the 13th month (nearest cent)?
 <!-- id: general-5-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3826,7 +4103,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $1,571.52
 - D. $18,858.24
 
-**Q456.** Lena buys a $42 000 car, pays a 10% deposit and borrows the rest at 9.6% per annum compounding monthly over 5 years. What is her monthly repayment, to the nearest cent?
+**Q490.** Lena buys a $42 000 car, pays a 10% deposit and borrows the rest at 9.6% per annum compounding monthly over 5 years. What is her monthly repayment, to the nearest cent?
 <!-- id: general-5-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3835,7 +4112,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $822.49
 - D. $795.72
 
-**Q457.** A loan of $60 000 at 7.2% per annum compounding monthly is repaid at $1200 per month. What is the balance after 3 years, to the nearest cent?
+**Q491.** A loan of $60 000 at 7.2% per annum compounding monthly is repaid at $1200 per month. What is the balance after 3 years, to the nearest cent?
 <!-- id: general-5-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3844,7 +4121,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $27,530.47
 - D. $38,385.78
 
-**Q458.** When a finance solver is used to find the repayment on a reducible loan that is fully repaid, which set of signs is correct?
+**Q492.** When a finance solver is used to find the repayment on a reducible loan that is fully repaid, which set of signs is correct?
 <!-- id: general-5-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3853,7 +4130,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. PV positive, PMT positive, FV = 0
 - D. PV negative, PMT positive, FV positive
 
-**Q459.** A $450 000 loan at 6.6% per annum compounding monthly has monthly repayments of $2,873.96 over 30 years. How much of the principal has been repaid after 10 years (nearest dollar)?
+**Q493.** A $450 000 loan at 6.6% per annum compounding monthly has monthly repayments of $2,873.96 over 30 years. How much of the principal has been repaid after 10 years (nearest dollar)?
 <!-- id: general-5-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3862,7 +4139,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $67,555
 - D. $150,000
 
-**Q460.** A loan balance is modelled by B₀ = 45 000, B_{n+1} = 1.0075 B_{n} − 900, where n is in months. Which statement is correct?
+**Q494.** A loan balance is modelled by B₀ = 45 000, B_{n+1} = 1.0075 B_{n} − 900, where n is in months. Which statement is correct?
 <!-- id: general-5-2-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3871,49 +4148,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The interest rate is 9% per annum and $900 is added each month.
 - D. The interest rate is 9% per annum and the monthly repayment is $900.
 
-**Q461.** A loan of $20 000 at 7.2% per annum compounding monthly is repaid at $500 per month. Find the number of full repayments and the value of the final, smaller repayment (nearest cent).
+**Q495.** A loan of $20 000 at 7.2% per annum compounding monthly is repaid at $500 per month. Find the number of full repayments and the value of the final, smaller repayment (nearest cent).
 <!-- id: general-5-2-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q462.** A $300 000 loan at 5.4% p.a. compounding monthly has repayments of $1,824.39 over 25 years. After 2 years the rate rises to 6.0% p.a. Find the new monthly repayment needed to finish the loan on time.
+**Q496.** A $300 000 loan at 5.4% p.a. compounding monthly has repayments of $1,824.39 over 25 years. After 2 years the rate rises to 6.0% p.a. Find the new monthly repayment needed to finish the loan on time.
 <!-- id: general-5-2-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q463.** A $200 000 loan at 6% p.a. compounding monthly has repayments of $1,432.86. Find the interest paid in the first year (nearest cent).
+**Q497.** A $200 000 loan at 6% p.a. compounding monthly has repayments of $1,432.86. Find the interest paid in the first year (nearest cent).
 <!-- id: general-5-2-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q464.** Explain why, for a reducible loan with constant repayments, the interest part of each repayment decreases over time.
+**Q498.** Explain why, for a reducible loan with constant repayments, the interest part of each repayment decreases over time.
 <!-- id: general-5-2-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q465.** A $300 000 loan at 6% p.a. compounding monthly can be repaid at $2000 per month or at $2500 per month. How many fewer repayments are needed at $2500 per month?
+**Q499.** A $300 000 loan at 6% p.a. compounding monthly can be repaid at $2000 per month or at $2500 per month. How many fewer repayments are needed at $2500 per month?
 <!-- id: general-5-2-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q466.** A loan is modelled by B₀ = 10 000, B_{n+1} = 1.008 B_{n} − 350. Find B₂ and state the annual interest rate.
+**Q500.** A loan is modelled by B₀ = 10 000, B_{n+1} = 1.008 B_{n} − 350. Find B₂ and state the annual interest rate.
 <!-- id: general-5-2-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q467.** An interest-only loan of $500 000 is charged 6.12% p.a. compounding monthly for 5 years. Find the monthly repayment and the total interest paid over the 5 years.
+**Q501.** An interest-only loan of $500 000 is charged 6.12% p.a. compounding monthly for 5 years. Find the monthly repayment and the total interest paid over the 5 years.
 <!-- id: general-5-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q468.** A $300 000 home loan at 6% p.a. compounding monthly is repaid with equal monthly repayments over 25 years. Find the monthly repayment and the total interest paid.
+**Q502.** A $300 000 home loan at 6% p.a. compounding monthly is repaid with equal monthly repayments over 25 years. Find the monthly repayment and the total interest paid.
 <!-- id: general-5-2-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -3924,7 +4201,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Reducible loans and amortisation*
 
-**Q469.** $500 000 is invested in a perpetuity paying 4.2% per annum compounding monthly. What monthly payment can be received forever?
+**Q503.** $500 000 is invested in a perpetuity paying 4.2% per annum compounding monthly. What monthly payment can be received forever?
 <!-- id: general-5-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3933,7 +4210,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $41,666.67
 - D. $2,100.00
 
-**Q470.** How much must be invested at 4.8% per annum compounding monthly to provide a perpetuity of $2500 per month?
+**Q504.** How much must be invested at 4.8% per annum compounding monthly to provide a perpetuity of $2500 per month?
 <!-- id: general-5-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3942,7 +4219,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $120,000.00
 - D. $600,000.00
 
-**Q471.** Raj invests $250 000 in an annuity paying 5.4% per annum compounding monthly and withdraws $2000 each month. Which recurrence relation models the balance?
+**Q505.** Raj invests $250 000 in an annuity paying 5.4% per annum compounding monthly and withdraws $2000 each month. Which recurrence relation models the balance?
 <!-- id: general-5-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3951,7 +4228,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 250 000, V_{n+1} = 1.0045 V_{n} − 2000
 - D. V₀ = 250 000, V_{n+1} = 1.0045(V_{n} − 2000) + 2000
 
-**Q472.** A school sets up a scholarship of $8000 per year, paid forever. Interest is 3.2% per annum compounding annually. What is the minimum amount that must be invested?
+**Q506.** A school sets up a scholarship of $8000 per year, paid forever. Interest is 3.2% per annum compounding annually. What is the minimum amount that must be invested?
 <!-- id: general-5-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3960,7 +4237,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $25,000.00
 - D. $250,000.00
 
-**Q473.** A retiree invests $400 000 in an annuity paying 4.5% per annum compounding monthly. What monthly payment will make the annuity last exactly 20 years?
+**Q507.** A retiree invests $400 000 in an annuity paying 4.5% per annum compounding monthly. What monthly payment will make the annuity last exactly 20 years?
 <!-- id: general-5-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3969,7 +4246,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $1,500.00
 - D. $2,562.54
 
-**Q474.** An annuity of $300 000 earns 5.1% per annum compounding monthly, and $2500 is withdrawn monthly. What is the balance after 5 years (nearest cent)?
+**Q508.** An annuity of $300 000 earns 5.1% per annum compounding monthly, and $2500 is withdrawn monthly. What is the balance after 5 years (nearest cent)?
 <!-- id: general-5-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3978,7 +4255,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $218,610.80
 - D. $234,925.65
 
-**Q475.** Which recurrence relation models a perpetuity?
+**Q509.** Which recurrence relation models a perpetuity?
 <!-- id: general-5-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3987,7 +4264,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 200 000, V_{n+1} = 1.003 V_{n} − 600
 - D. V₀ = 200 000, V_{n+1} = 1.03 V_{n} − 600
 
-**Q476.** $360 000 is invested in a perpetuity at 4.4% per annum compounding quarterly. What is the quarterly payment?
+**Q510.** $360 000 is invested in a perpetuity at 4.4% per annum compounding quarterly. What is the quarterly payment?
 <!-- id: general-5-3-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -3996,7 +4273,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $3,600.00
 - D. $3,960.00
 
-**Q477.** An annuity of $180 000 earns 4.2% per annum compounding monthly, and $1500 is withdrawn each month. Approximately how long will the annuity last?
+**Q511.** An annuity of $180 000 earns 4.2% per annum compounding monthly, and $1500 is withdrawn each month. Approximately how long will the annuity last?
 <!-- id: general-5-3-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4005,7 +4282,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15 years
 - D. 20 years
 
-**Q478.** An account earns monthly interest that is greater than the monthly withdrawal. What happens to the balance over time?
+**Q512.** An account earns monthly interest that is greater than the monthly withdrawal. What happens to the balance over time?
 <!-- id: general-5-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4014,7 +4291,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It stays exactly the same.
 - D. It decreases, but never reaches zero.
 
-**Q479.** Joan invests $500 000 at 4.8% per annum compounding monthly. She wants $100 000 remaining after 15 years. What monthly payment can she receive?
+**Q513.** Joan invests $500 000 at 4.8% per annum compounding monthly. She wants $100 000 remaining after 15 years. What monthly payment can she receive?
 <!-- id: general-5-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4023,7 +4300,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $3,521.66
 - D. $2,000.00
 
-**Q480.** How much must be invested now at 4.2% per annum compounding monthly to fund payments of $3000 per month for 25 years?
+**Q514.** How much must be invested now at 4.2% per annum compounding monthly to fund payments of $3000 per month for 25 years?
 <!-- id: general-5-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4032,7 +4309,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $321,772.95
 - D. $556,645.84
 
-**Q481.** $450 000 is invested in an annuity at 3.6% per annum compounding monthly. How much interest is earned in the first month?
+**Q515.** $450 000 is invested in an annuity at 3.6% per annum compounding monthly. How much interest is earned in the first month?
 <!-- id: general-5-3-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4041,7 +4318,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $135.00
 - D. $1,620.00
 
-**Q482.** An investment of $750 000 provides a perpetuity of $2625 per month. What is the annual interest rate, compounding monthly?
+**Q516.** An investment of $750 000 provides a perpetuity of $2625 per month. What is the annual interest rate, compounding monthly?
 <!-- id: general-5-3-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4050,7 +4327,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.5%
 - D. 4.5%
 
-**Q483.** $640 000 is invested in a perpetuity. What is the balance of the investment after 10 years?
+**Q517.** $640 000 is invested in a perpetuity. What is the balance of the investment after 10 years?
 <!-- id: general-5-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4059,7 +4336,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $640,000.00
 - D. $1,280,000.00
 
-**Q484.** What is the key difference between an annuity and a perpetuity?
+**Q518.** What is the key difference between an annuity and a perpetuity?
 <!-- id: general-5-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4068,7 +4345,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. An annuity's balance stays the same; a perpetuity's balance reduces to zero.
 - D. An annuity's balance reduces to zero; a perpetuity's balance stays the same.
 
-**Q485.** An annuity of $400 000 at 4.5% p.a. compounding monthly pays $2,530.60 per month for 20 years. How much interest is earned over the life of the annuity (nearest dollar)?
+**Q519.** An annuity of $400 000 at 4.5% p.a. compounding monthly pays $2,530.60 per month for 20 years. How much interest is earned over the life of the annuity (nearest dollar)?
 <!-- id: general-5-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4077,7 +4354,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $360,000
 - D. $582,187
 
-**Q486.** When using a finance solver for an annuity where money is invested and then received as regular payments until the balance is zero, which signs are correct?
+**Q520.** When using a finance solver for an annuity where money is invested and then received as regular payments until the balance is zero, which signs are correct?
 <!-- id: general-5-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4086,49 +4363,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. PV negative, PMT negative, FV positive
 - D. PV positive, PMT positive, FV = 0
 
-**Q487.** $520 000 is invested in a perpetuity at 3.9% p.a. compounding fortnightly (26 fortnights per year). Find the fortnightly payment.
+**Q521.** $520 000 is invested in a perpetuity at 3.9% p.a. compounding fortnightly (26 fortnights per year). Find the fortnightly payment.
 <!-- id: general-5-3-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q488.** An annuity is modelled by V₀ = 100 000, V_{n+1} = 1.005 V_{n} − 1200 (n in months). Find V₂.
+**Q522.** An annuity is modelled by V₀ = 100 000, V_{n+1} = 1.005 V_{n} − 1200 (n in months). Find V₂.
 <!-- id: general-5-3-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q489.** Explain why a perpetuity can make payments indefinitely.
+**Q523.** Explain why a perpetuity can make payments indefinitely.
 <!-- id: general-5-3-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q490.** $250 000 is invested in an annuity at 4.8% p.a. compounding quarterly. Find the quarterly payment that will exhaust the annuity in exactly 10 years.
+**Q524.** $250 000 is invested in an annuity at 4.8% p.a. compounding quarterly. Find the quarterly payment that will exhaust the annuity in exactly 10 years.
 <!-- id: general-5-3-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q491.** An annuity of $150 000 earns 4.8% p.a. compounding monthly and pays $2000 per month. Find the number of full payments and the value of the final, smaller payment (nearest cent).
+**Q525.** An annuity of $150 000 earns 4.8% p.a. compounding monthly and pays $2000 per month. Find the number of full payments and the value of the final, smaller payment (nearest cent).
 <!-- id: general-5-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q492.** Find the amount needed to provide $45 000 per year in perpetuity at 3.75% p.a. compounding annually.
+**Q526.** Find the amount needed to provide $45 000 per year in perpetuity at 3.75% p.a. compounding annually.
 <!-- id: general-5-3-24 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q493.** Gina invests $600 000 in an annuity at 4.8% p.a. compounding monthly and withdraws $4000 per month. How many months will it take for the annuity to run out (including a final partial payment)?
+**Q527.** Gina invests $600 000 in an annuity at 4.8% p.a. compounding monthly and withdraws $4000 per month. How many months will it take for the annuity to run out (including a final partial payment)?
 <!-- id: general-5-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q494.** An investment pays a perpetuity of $1000 per month at 4.8% p.a. compounding monthly. The amount invested is:
+**Q528.** An investment pays a perpetuity of $1000 per month at 4.8% p.a. compounding monthly. The amount invested is:
 <!-- id: general-5-3-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -4142,7 +4419,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Compound interest and effective rates; Reducible loans and amortisation*
 
-**Q495.** Ella invests $5000 at 4.8% per annum compounding monthly and adds $200 at the end of each month. Which recurrence relation models her balance?
+**Q529.** Ella invests $5000 at 4.8% per annum compounding monthly and adds $200 at the end of each month. Which recurrence relation models her balance?
 <!-- id: general-5-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4151,7 +4428,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200
 - D. V₀ = 5000, V_{n+1} = 1.004(V_{n} + 200) + 200
 
-**Q496.** $10 000 is invested at 4.2% per annum compounding monthly, with $300 added at the end of each month. What is the value after 5 years (nearest cent)?
+**Q530.** $10 000 is invested at 4.2% per annum compounding monthly, with $300 added at the end of each month. What is the value after 5 years (nearest cent)?
 <!-- id: general-5-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4160,7 +4437,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $31,860.81
 - D. $32,323.04
 
-**Q497.** A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. What is V₁?
+**Q531.** A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. What is V₁?
 <!-- id: general-5-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4169,7 +4446,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $5,020.80
 - D. $5,180.00
 
-**Q498.** Starting with nothing, what monthly deposit is needed to save $50 000 in 5 years at 4.5% per annum compounding monthly?
+**Q532.** Starting with nothing, what monthly deposit is needed to save $50 000 in 5 years at 4.5% per annum compounding monthly?
 <!-- id: general-5-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4178,7 +4455,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $932.15
 - D. $8,935.81
 
-**Q499.** $10 000 is invested at 4.2% per annum compounding monthly, with $300 added monthly for 5 years. How much interest is earned in total (nearest dollar)?
+**Q533.** $10 000 is invested at 4.2% per annum compounding monthly, with $300 added monthly for 5 years. How much interest is earned in total (nearest dollar)?
 <!-- id: general-5-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4187,7 +4464,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $4,323
 - D. $5,880
 
-**Q500.** Leo has $2000 in an account paying 3.6% per annum compounding monthly and adds $250 per month. How many months until his balance first reaches $20 000?
+**Q534.** Leo has $2000 in an account paying 3.6% per annum compounding monthly and adds $250 per month. How many months until his balance first reaches $20 000?
 <!-- id: general-5-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4196,7 +4473,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80
 - D. 64
 
-**Q501.** Starting from zero, $1000 is deposited at the end of each quarter into an account paying 5.2% per annum compounding quarterly. What is the balance after 10 years (nearest cent)?
+**Q535.** Starting from zero, $1000 is deposited at the end of each quarter into an account paying 5.2% per annum compounding quarterly. What is the balance after 10 years (nearest cent)?
 <!-- id: general-5-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4205,7 +4482,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $50,783.73
 - D. $36,405.65
 
-**Q502.** Using a finance solver for an investment with an initial deposit of $5000 and regular additions of $200, which entries are correct?
+**Q536.** Using a finance solver for an investment with an initial deposit of $5000 and regular additions of $200, which entries are correct?
 <!-- id: general-5-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4214,7 +4491,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. PV = −5000, PMT = 200, FV positive
 - D. PV = 5000, PMT = −200, FV = 0
 
-**Q503.** A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. How much interest is earned in the second month?
+**Q537.** A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. How much interest is earned in the second month?
 <!-- id: general-5-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4223,7 +4500,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $20.88
 - D. $220.88
 
-**Q504.** How much must be invested initially so that, with $500 added each month at 4.8% per annum compounding monthly, the balance is $100 000 after 10 years?
+**Q538.** How much must be invested initially so that, with $500 added each month at 4.8% per annum compounding monthly, the balance is $100 000 after 10 years?
 <!-- id: general-5-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4232,7 +4509,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $25,029.21
 - D. $14,359.63
 
-**Q505.** Starting with nothing, $400 is deposited each month for 8 years and the account balance reaches $50 000. Correct to one decimal place, what is the annual interest rate, compounding monthly?
+**Q539.** Starting with nothing, $400 is deposited each month for 8 years and the account balance reaches $50 000. Correct to one decimal place, what is the annual interest rate, compounding monthly?
 <!-- id: general-5-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4241,7 +4518,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8.4%
 - D. 1.9%
 
-**Q506.** Starting with nothing, Zoe deposits $50 each week into an account paying 3.12% per annum compounding weekly. What is the balance after 3 years (nearest cent)?
+**Q540.** Starting with nothing, Zoe deposits $50 each week into an account paying 3.12% per annum compounding weekly. What is the balance after 3 years (nearest cent)?
 <!-- id: general-5-4-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4250,7 +4527,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $1,884.37
 - D. $2,640.18
 
-**Q507.** A superannuation balance of $80 000 earns 6.6% per annum compounding monthly, and $600 is contributed each month. What is the balance after 20 years, to the nearest dollar?
+**Q541.** A superannuation balance of $80 000 earns 6.6% per annum compounding monthly, and $600 is contributed each month. What is the balance after 20 years, to the nearest dollar?
 <!-- id: general-5-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4259,7 +4536,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $596,201
 - D. $256,100
 
-**Q508.** An investment is modelled by V₀ = 8000, V_{n+1} = 1.0055 V_{n} + 150, where n is in months. Which description matches this model?
+**Q542.** An investment is modelled by V₀ = 8000, V_{n+1} = 1.0055 V_{n} + 150, where n is in months. Which description matches this model?
 <!-- id: general-5-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4268,7 +4545,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $8000 invested at 6.6% p.a. compounding monthly, with $150 withdrawn each month
 - D. $8000 invested at 6.6% p.a. compounding monthly, with $150 added each month
 
-**Q509.** $15 000 is invested at 4.8% per annum compounding quarterly, with $1200 added at the end of each quarter. What is the value after 6 years (nearest cent)?
+**Q543.** $15 000 is invested at 4.8% per annum compounding quarterly, with $1200 added at the end of each quarter. What is the value after 6 years (nearest cent)?
 <!-- id: general-5-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4277,7 +4554,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $23,532.41
 - D. $119,892.27
 
-**Q510.** $10 000 is invested at 4.2% per annum compounding monthly with $200 added monthly. After 2 years, the monthly addition is increased to $400. What is the balance after a further 3 years (nearest cent)?
+**Q544.** $10 000 is invested at 4.2% per annum compounding monthly with $200 added monthly. After 2 years, the monthly addition is increased to $400. What is the balance after a further 3 years (nearest cent)?
 <!-- id: general-5-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4286,7 +4563,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $25,659.45
 - D. $32,323.04
 
-**Q511.** For an investment with constant regular additions, why does the interest earned each month increase over time?
+**Q545.** For an investment with constant regular additions, why does the interest earned each month increase over time?
 <!-- id: general-5-4-17 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4295,7 +4572,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The balance grows from both deposits and interest, so interest is calculated on a larger amount.
 - D. Interest is calculated only on the original principal.
 
-**Q512.** Starting from zero, $500 is saved each month at 4.8% per annum compounding monthly. Approximately how many years will it take to reach $60 000?
+**Q546.** Starting from zero, $500 is saved each month at 4.8% per annum compounding monthly. Approximately how many years will it take to reach $60 000?
 <!-- id: general-5-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4304,52 +4581,183 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9.1 years
 - D. 8.2 years
 
-**Q513.** An investment is modelled by V₀ = 1000, V_{n+1} = 1.003 V_{n} + 100. Find V₂, correct to the nearest cent.
+**Q547.** An investment is modelled by V₀ = 1000, V_{n+1} = 1.003 V_{n} + 100. Find V₂, correct to the nearest cent.
 <!-- id: general-5-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q514.** $20 000 is invested at 4.8% p.a. compounding monthly, with $250 added monthly. Find the total interest earned after 10 years (nearest cent).
+**Q548.** $20 000 is invested at 4.8% p.a. compounding monthly, with $250 added monthly. Find the total interest earned after 10 years (nearest cent).
 <!-- id: general-5-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q515.** Priya has $5000 and wants $30 000 in 3 years for a house deposit. Her account pays 3.6% p.a. compounding monthly. Find the monthly deposit she needs (nearest cent).
+**Q549.** Priya has $5000 and wants $30 000 in 3 years for a house deposit. Her account pays 3.6% p.a. compounding monthly. Find the monthly deposit she needs (nearest cent).
 <!-- id: general-5-4-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q516.** Tom has $3000 at 3% p.a. compounding monthly and adds $400 per month. How many months until his balance first exceeds $25 000?
+**Q550.** Tom has $3000 at 3% p.a. compounding monthly and adds $400 per month. How many months until his balance first exceeds $25 000?
 <!-- id: general-5-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q517.** At 4.8% p.a. compounding monthly, which gives a larger balance after 5 years: (A) $500 deposited monthly from zero, or (B) a single $30 000 deposit now? Show values.
+**Q551.** At 4.8% p.a. compounding monthly, which gives a larger balance after 5 years: (A) $500 deposited monthly from zero, or (B) a single $30 000 deposit now? Show values.
 <!-- id: general-5-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q518.** Starting from zero, $100 is deposited at the end of each month for 1 year at 6% p.a. compounding monthly. Find the balance after 12 months and the interest earned.
+**Q552.** Starting from zero, $100 is deposited at the end of each month for 1 year at 6% p.a. compounding monthly. Find the balance after 12 months and the interest earned.
 <!-- id: general-5-4-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q519.** Describe how the graph of the balance of an investment with regular additions differs from one with no additions, using the same principal and rate.
+**Q553.** Describe how the graph of the balance of an investment with regular additions differs from one with no additions, using the same principal and rate.
 <!-- id: general-5-4-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q520.** $10 000 is invested at 3.6% p.a. compounding monthly, with $500 added at the end of each month. After how many months does it first exceed $50 000?
+**Q554.** $10 000 is invested at 3.6% p.a. compounding monthly, with $500 added at the end of each month. After how many months does it first exceed $50 000?
 <!-- id: general-5-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
+
+*Written answer*
+
+#### Amortisation tables
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Reducible loans and amortisation; Annuities and perpetuities*
+
+**Q555.** The amortisation table shows a loan with monthly repayments. Interest is charged at 6% per annum, compounding monthly. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 20\,000.00 \\ 1 & 600.00 & 100.00 & 500.00 & 19\,500.00 \\ 2 & 600.00 & 97.50 & 502.50 & 18\,997.50 \\ 3 & 600.00 & & & \end{array}\] The interest charged with payment 3, to the nearest cent, is
+<!-- id: general-5-5-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. $97.50
+- B. $95.00
+- C. $113.99
+- D. $94.99
+
+**Q556.** The amortisation table shows a loan with monthly repayments. Interest is charged at 6% per annum, compounding monthly. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 20\,000.00 \\ 1 & 600.00 & 100.00 & 500.00 & 19\,500.00 \\ 2 & 600.00 & 97.50 & 502.50 & 18\,997.50 \\ 3 & 600.00 & & & \end{array}\] The principal reduction for payment 3, to the nearest cent, is
+<!-- id: general-5-5-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. $505.01
+- B. $502.50
+- C. $600.00
+- D. $505.00
+
+**Q557.** The amortisation table shows a loan with monthly repayments. Interest is charged at 6% per annum, compounding monthly. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 20\,000.00 \\ 1 & 600.00 & 100.00 & 500.00 & 19\,500.00 \\ 2 & 600.00 & 97.50 & 502.50 & 18\,997.50 \\ 3 & 600.00 & & & \end{array}\] The balance after payment 3, to the nearest cent, is
+<!-- id: general-5-5-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. $19,092.49
+- B. $18,492.49
+- C. $18,397.50
+- D. $18,494.99
+
+**Q558.** In an amortisation table for a reducing balance loan with equal repayments, as the payment number increases,
+<!-- id: general-5-5-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. interest increases and principal reduction decreases
+- B. interest and principal reduction both stay the same
+- C. interest decreases and principal reduction increases
+- D. interest and principal reduction both decrease
+
+**Q559.** The table shows an annuity that pays $1200 each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 50\,000.00 \\ 1 & 1200.00 & 200.00 & 1000.00 & 49\,000.00 \\ 2 & 1200.00 & 196.00 & 1004.00 & 47\,996.00 \end{array}\] The annual interest rate for this annuity, compounding monthly, is
+<!-- id: general-5-5-5 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. 0.4%
+- B. 2.4%
+- C. 4.0%
+- D. 4.8%
+
+**Q560.** The table shows an annuity that pays $1200 each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 50\,000.00 \\ 1 & 1200.00 & 200.00 & 1000.00 & 49\,000.00 \\ 2 & 1200.00 & 196.00 & 1004.00 & 47\,996.00 \end{array}\] The balance after payment 3, to the nearest cent, is
+<!-- id: general-5-5-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. $46,796.00
+- B. $46,987.98
+- C. $48,987.98
+- D. $46,992.00
+
+**Q561.** The table shows an investment with an extra payment added each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{increase} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 10\,000.00 \\ 1 & 250.00 & 30.00 & 280.00 & 10\,280.00 \\ 2 & 250.00 & 30.84 & 280.84 & 10\,560.84 \end{array}\] The monthly interest rate for this investment is
+<!-- id: general-5-5-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. 3.6%
+- B. 2.8%
+- C. 0.3%
+- D. 3%
+
+**Q562.** The table shows an investment with an extra payment added each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{increase} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 10\,000.00 \\ 1 & 250.00 & 30.00 & 280.00 & 10\,280.00 \\ 2 & 250.00 & 30.84 & 280.84 & 10\,560.84 \end{array}\] The balance after payment 3, to the nearest cent, is
+<!-- id: general-5-5-8 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. $10,841.68
+- B. $10,810.84
+- C. $10,592.52
+- D. $10,842.52
+
+**Q563.** One line of an amortisation table for a loan shows a payment of $850.00 and a principal reduction of $610.00. The balance before this payment was $48,000. The annual interest rate, compounding monthly, is
+<!-- id: general-5-5-9 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. 6.0%
+- B. 21.3%
+- C. 15.3%
+- D. 0.5%
+
+**Q564.** A line of an amortisation table for a loan has a principal reduction of $0.00. This means the loan is
+<!-- id: general-5-5-10 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. charged no interest
+- B. interest-only for that payment
+- C. fully repaid
+- D. growing in value
+
+**Q565.** The amortisation table shows a loan with monthly repayments. Interest is charged at 6% per annum, compounding monthly. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 20\,000.00 \\ 1 & 600.00 & 100.00 & 500.00 & 19\,500.00 \\ 2 & 600.00 & 97.50 & 502.50 & 18\,997.50 \\ 3 & 600.00 & & & \end{array}\] Complete the row for payment 3 and find the total interest paid with the first three payments.
+<!-- id: general-5-5-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q566.** The table shows an annuity that pays $1200 each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{reduction} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 50\,000.00 \\ 1 & 1200.00 & 200.00 & 1000.00 & 49\,000.00 \\ 2 & 1200.00 & 196.00 & 1004.00 & 47\,996.00 \end{array}\] Write a recurrence relation for the balance, \(A_n\), in dollars, after \(n\) payments.
+<!-- id: general-5-5-12 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q567.** The table shows an investment with an extra payment added each month. Amounts are in dollars. \[\footnotesize\begin{array}{c|cccc} \text{No.} & \text{Payment} & \text{Interest} & \begin{array}{c} \text{Principal} \\ \text{increase} \end{array} & \text{Balance} \\ \hline 0 & 0.00 & 0.00 & 0.00 & 10\,000.00 \\ 1 & 250.00 & 30.00 & 280.00 & 10\,280.00 \\ 2 & 250.00 & 30.84 & 280.84 & 10\,560.84 \end{array}\] Find the principal increase for payment 3, and explain why it is greater than the principal increase for payment 2.
+<!-- id: general-5-5-13 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q568.** The last line of an amortisation table for a loan must show a balance of $0.00. Before the final payment the balance is $412.60 and the monthly interest rate is 0.5%. Find the final payment, to the nearest cent.
+<!-- id: general-5-5-14 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q569.** A loan of $30 000 is charged interest at 7.2% per annum, compounding monthly. The first line of the amortisation table shows a principal reduction of $420. Find the monthly payment and the balance after the second payment, to the nearest cent.
+<!-- id: general-5-5-15 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q570.** In an amortisation table for a loan with equal monthly payments, the interest for payments 1 and 2 is $450.00 and $447.75, and the balance at the start is $90,000. Find the monthly interest rate, the balance after payment 1, the monthly payment and the principal reduction for payment 2.
+<!-- id: general-5-5-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
 
 *Written answer*
 
@@ -4359,7 +4767,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Arithmetic with negative numbers*
 
-**Q521.** Matrix A has order 3 × 2 and matrix B has order 2 × 4. What is the order of the product AB?
+**Q571.** Matrix A has order 3 × 2 and matrix B has order 2 × 4. What is the order of the product AB?
 <!-- id: general-6-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4368,7 +4776,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4 × 3
 - D. AB is not defined
 
-**Q522.** Matrices A and B both have order 2 × 3. Which one of the following is defined?
+**Q572.** Matrices A and B both have order 2 × 3. Which one of the following is defined?
 <!-- id: general-6-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4377,7 +4785,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. BA
 - D. A²
 
-**Q523.** Given A = [[2, -1], [0, 3]] and B = [[4, 5], [-2, 1]], find A + B. (Matrices are written row by row, e.g. [[1, 2], [3, 4]] has first row 1, 2.)
+**Q573.** Given A = [[2, -1], [0, 3]] and B = [[4, 5], [-2, 1]], find A + B. (Matrices are written row by row, e.g. [[1, 2], [3, 4]] has first row 1, 2.)
 <!-- id: general-6-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4386,7 +4794,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[6, 4], [-2, 4]]
 - D. [[8, -5], [0, 3]]
 
-**Q524.** If A = [[1, -2], [4, 0]], then 3A equals
+**Q574.** If A = [[1, -2], [4, 0]], then 3A equals
 <!-- id: general-6-1-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4395,7 +4803,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[3, -6], [12, 3]]
 - D. [[3, -6], [12, 0]]
 
-**Q525.** Given A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find AB.
+**Q575.** Given A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find AB.
 <!-- id: general-6-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4404,7 +4812,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 2], [3, 0]]
 - D. [[1, 3], [2, 4]]
 
-**Q526.** For A = [[5, 7, 1], [2, 9, 6]], what is the element a₂₃?
+**Q576.** For A = [[5, 7, 1], [2, 9, 6]], what is the element a₂₃?
 <!-- id: general-6-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4413,7 +4821,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 7
 
-**Q527.** A 2 × 2 matrix A has elements defined by aᵢⱼ = i + 2j. Which matrix is A?
+**Q577.** A 2 × 2 matrix A has elements defined by aᵢⱼ = i + 2j. Which matrix is A?
 <!-- id: general-6-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4422,7 +4830,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[3, 5], [4, 6]]
 - D. [[3, 5], [5, 7]]
 
-**Q528.** Which one of the following orders describes a column matrix?
+**Q578.** Which one of the following orders describes a column matrix?
 <!-- id: general-6-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4431,7 +4839,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2 × 2
 - D. 4 × 1
 
-**Q529.** How many elements are in a matrix of order 3 × 5?
+**Q579.** How many elements are in a matrix of order 3 × 5?
 <!-- id: general-6-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4440,7 +4848,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 30
 
-**Q530.** The row matrix [[2, 1, 3]] is multiplied by the column matrix [[4], [0], [−1]]. The result is
+**Q580.** The row matrix [[2, 1, 3]] is multiplied by the column matrix [[4], [0], [−1]]. The result is
 <!-- id: general-6-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4449,7 +4857,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[11]]
 - D. not defined
 
-**Q531.** For any 2 × 2 matrix A and the 2 × 2 identity matrix I, which statement is always true?
+**Q581.** For any 2 × 2 matrix A and the 2 × 2 identity matrix I, which statement is always true?
 <!-- id: general-6-1-11 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4458,7 +4866,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AI = IA = A
 - D. A² = 2A
 
-**Q532.** Two Bendigo bakeries hold stock given by S = [[10, 4], [6, 8]], where rows are Shop 1 and Shop 2 and columns are pies and sausage rolls. The price matrix is P = [[4.50], [3.00]] (dollars per pie, per sausage roll). Using SP, what is the total value of the stock at Shop 2?
+**Q582.** Two Bendigo bakeries hold stock given by S = [[10, 4], [6, 8]], where rows are Shop 1 and Shop 2 and columns are pies and sausage rolls. The price matrix is P = [[4.50], [3.00]] (dollars per pie, per sausage roll). Using SP, what is the total value of the stock at Shop 2?
 <!-- id: general-6-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4467,7 +4875,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $108
 - D. $51
 
-**Q533.** If A = [[1, 4, 7], [2, 5, 8]], which matrix is the transpose Aᵀ?
+**Q583.** If A = [[1, 4, 7], [2, 5, 8]], which matrix is the transpose Aᵀ?
 <!-- id: general-6-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4476,7 +4884,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[1, 4], [7, 2], [5, 8]]
 - D. [[2, 5, 8], [1, 4, 7]]
 
-**Q534.** If A = [[1, 2], [0, 3]], then A² equals
+**Q584.** If A = [[1, 2], [0, 3]], then A² equals
 <!-- id: general-6-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4485,7 +4893,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[2, 4], [0, 6]]
 - D. [[1, 6], [0, 9]]
 
-**Q535.** A square matrix in which every element not on the leading diagonal is zero is called
+**Q585.** A square matrix in which every element not on the leading diagonal is zero is called
 <!-- id: general-6-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4494,7 +4902,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a diagonal matrix
 - D. a zero matrix
 
-**Q536.** Which one of the following is a symmetric matrix?
+**Q586.** Which one of the following is a symmetric matrix?
 <!-- id: general-6-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4503,7 +4911,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 1], [0, 0]]
 - D. [[2, 5], [5, 1]]
 
-**Q537.** Which one of the following is an upper triangular matrix?
+**Q587.** Which one of the following is an upper triangular matrix?
 <!-- id: general-6-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4512,7 +4920,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 1, 4], [0, 0, 5], [1, 0, 0]]
 - D. [[1, 1, 1], [1, 1, 0], [1, 0, 0]]
 
-**Q538.** Matrix A has order m × n. If the product AB has order m × p, what is the order of B?
+**Q588.** Matrix A has order m × n. If the product AB has order m × p, what is the order of B?
 <!-- id: general-6-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -4521,49 +4929,64 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. m × p
 - D. n × m
 
-**Q539.** Given A = [[3, -1], [2, 4]] and B = [[1, 0], [5, -2]], find 2A − B.
+**Q589.** Given A = [[3, -1], [2, 4]] and B = [[1, 0], [5, -2]], find 2A − B.
 <!-- id: general-6-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q540.** Given A = [[2, 1, 0], [1, 3, 2]] and B = [[1, 2], [0, 1], [4, -1]], state the order of AB and calculate it.
+**Q590.** Given A = [[2, 1, 0], [1, 3, 2]] and B = [[1, 2], [0, 1], [4, -1]], state the order of AB and calculate it.
 <!-- id: general-6-1-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q541.** Using A = [[1, 1], [0, 1]] and B = [[1, 0], [1, 1]], show that matrix multiplication is not commutative.
+**Q591.** Using A = [[1, 1], [0, 1]] and B = [[1, 0], [1, 1]], show that matrix multiplication is not commutative.
 <!-- id: general-6-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q542.** A Geelong café records daily sales in a 3 × 4 matrix S (rows = Friday, Saturday, Sunday; columns = four menu items). What matrix should S be multiplied by, and on which side, to produce the total number of items sold each day?
+**Q592.** A Geelong café records daily sales in a 3 × 4 matrix S (rows = Friday, Saturday, Sunday; columns = four menu items). What matrix should S be multiplied by, and on which side, to produce the total number of items sold each day?
 <!-- id: general-6-1-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q543.** Find x and y given [[x + 2, 5], [3, 2y]] = [[7, 5], [3, -8]].
+**Q593.** Find x and y given [[x + 2, 5], [3, 2y]] = [[7, 5], [3, -8]].
 <!-- id: general-6-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q544.** A has order 2 × 3, B has order 3 × 3 and C has order 3 × 1. State the order of ABC and determine whether CA is defined.
+**Q594.** A has order 2 × 3, B has order 3 × 3 and C has order 3 × 1. State the order of ABC and determine whether CA is defined.
 <!-- id: general-6-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q545.** Given A = [[1, 1], [0, 1]], find A³.
+**Q595.** Given A = [[1, 1], [0, 1]], find A³.
 <!-- id: general-6-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q546.** A is 2 × 3 and B is 3 × 4. Which of these products is defined, and what is its order?
+**Q596.** The element in row \(i\) and column \(j\) of a \(3 \times 3\) matrix is given by \(a_{ij} = (i - j)^2\). The matrix is
+<!-- id: general-6-1-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. \(\begin{bmatrix} 0 & 1 & 4 \\ 1 & 0 & 1 \\ 4 & 1 & 0 \end{bmatrix}\)
+- B. \(\begin{bmatrix} 1 & 4 & 9 \\ 4 & 1 & 4 \\ 9 & 4 & 1 \end{bmatrix}\)
+- C. \(\begin{bmatrix} 0 & -1 & -2 \\ 1 & 0 & -1 \\ 2 & 1 & 0 \end{bmatrix}\)
+- D. \(\begin{bmatrix} 0 & 1 & 2 \\ 1 & 0 & 1 \\ 2 & 1 & 0 \end{bmatrix}\)
+
+**Q597.** A \(2 \times 3\) matrix has elements \(a_{ij} = 3i - j\). Write down the matrix.
+<!-- id: general-6-1-27 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q598.** A is 2 × 3 and B is 3 × 4. Which of these products is defined, and what is its order?
 <!-- id: general-6-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -4577,7 +5000,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Matrix arithmetic and order*
 
-**Q547.** The determinant of [[5, 2], [3, 4]] is
+**Q599.** The determinant of [[5, 2], [3, 4]] is
 <!-- id: general-6-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4586,7 +5009,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 14
 - D. −14
 
-**Q548.** The determinant of [[-2, 3], [4, -1]] is
+**Q600.** The determinant of [[-2, 3], [4, -1]] is
 <!-- id: general-6-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4595,7 +5018,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −14
 - D. −10
 
-**Q549.** The inverse of [[4, 3], [1, 1]] is
+**Q601.** The inverse of [[4, 3], [1, 1]] is
 <!-- id: general-6-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4604,7 +5027,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[1, -1], [-3, 4]]
 - D. [[4, -3], [-1, 1]]
 
-**Q550.** The inverse of [[2, 1], [4, 3]] is
+**Q602.** The inverse of [[2, 1], [4, 3]] is
 <!-- id: general-6-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4613,7 +5036,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[-1.5, 0.5], [2, -1]]
 - D. [[1.5, 0.5], [2, 1]]
 
-**Q551.** Which one of the following matrices does not have an inverse?
+**Q603.** Which one of the following matrices does not have an inverse?
 <!-- id: general-6-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4622,7 +5045,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[6, 4], [3, 2]]
 - D. [[1, 0], [0, -1]]
 
-**Q552.** For what value of k is the matrix [[k, 6], [2, 3]] singular?
+**Q604.** For what value of k is the matrix [[k, 6], [2, 3]] singular?
 <!-- id: general-6-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4631,7 +5054,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. k = 9
 - D. k = 4
 
-**Q553.** If A is a 2 × 2 matrix with an inverse, which statement is true?
+**Q605.** If A is a 2 × 2 matrix with an inverse, which statement is true?
 <!-- id: general-6-2-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4640,7 +5063,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. every square matrix has an inverse
 - D. a non-square matrix has an inverse when its determinant is non-zero
 
-**Q554.** The determinant of [[3, 0], [0, -4]] is
+**Q606.** The determinant of [[3, 0], [0, -4]] is
 <!-- id: general-6-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4649,7 +5072,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12
 - D. 7
 
-**Q555.** A, B and X are 2 × 2 matrices, A has an inverse, and AX = B. Then X equals
+**Q607.** A, B and X are 2 × 2 matrices, A has an inverse, and AX = B. Then X equals
 <!-- id: general-6-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4658,7 +5081,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A⁻¹B
 - D. B⁻¹A
 
-**Q556.** A, B and X are 2 × 2 matrices, A has an inverse, and XA = B. Then X equals
+**Q608.** A, B and X are 2 × 2 matrices, A has an inverse, and XA = B. Then X equals
 <!-- id: general-6-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4667,7 +5090,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. B⁻¹A
 - D. BA⁻¹
 
-**Q557.** If A = [[3, 5], [1, 2]], what is the element in row 1, column 2 of A⁻¹?
+**Q609.** If A = [[3, 5], [1, 2]], what is the element in row 1, column 2 of A⁻¹?
 <!-- id: general-6-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4676,7 +5099,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −1
 - D. 2
 
-**Q558.** The determinant of [[0.5, 2], [1.5, 4]] is
+**Q610.** The determinant of [[0.5, 2], [1.5, 4]] is
 <!-- id: general-6-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4685,7 +5108,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. −5
 
-**Q559.** If A is an invertible 2 × 2 matrix, then AA⁻¹ equals
+**Q611.** If A is an invertible 2 × 2 matrix, then AA⁻¹ equals
 <!-- id: general-6-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4694,7 +5117,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[1, 0], [0, 1]]
 - D. [[0, 1], [1, 0]]
 
-**Q560.** The inverse of [[1, 0], [0, 4]] is
+**Q612.** The inverse of [[1, 0], [0, 4]] is
 <!-- id: general-6-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4703,7 +5126,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[4, 0], [0, 1]]
 - D. [[1, 0], [0, 0.25]]
 
-**Q561.** Matrix P has order 2 × 3. Which statement is true?
+**Q613.** Matrix P has order 2 × 3. Which statement is true?
 <!-- id: general-6-2-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4712,7 +5135,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. P⁻¹ exists if no element of P is zero
 - D. P⁻¹ exists and has order 2 × 3
 
-**Q562.** The matrix [[a, 2], [3, a]] has a determinant of 10. The possible values of a are
+**Q614.** The matrix [[a, 2], [3, a]] has a determinant of 10. The possible values of a are
 <!-- id: general-6-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4721,7 +5144,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a = 2 or a = −2
 - D. a = √10 or a = −√10
 
-**Q563.** The coefficient matrix of a pair of simultaneous linear equations has determinant 0. What can be concluded?
+**Q615.** The coefficient matrix of a pair of simultaneous linear equations has determinant 0. What can be concluded?
 <!-- id: general-6-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4730,7 +5153,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The equations do not have a unique solution
 - D. The solution is X = B
 
-**Q564.** The inverse of [[2, -3], [-1, 2]] is
+**Q616.** The inverse of [[2, -3], [-1, 2]] is
 <!-- id: general-6-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4739,49 +5162,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[2, 1], [3, 2]]
 - D. [[2, 3], [1, 2]]
 
-**Q565.** Find the determinant and inverse of A = [[6, 2], [5, 2]].
+**Q617.** Find the determinant and inverse of A = [[6, 2], [5, 2]].
 <!-- id: general-6-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q566.** Show that B = [[3, -1], [-5, 2]] is the inverse of A = [[2, 1], [5, 3]].
+**Q618.** Show that B = [[3, -1], [-5, 2]] is the inverse of A = [[2, 1], [5, 3]].
 <!-- id: general-6-2-20 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q567.** Find the values of m for which [[m, 4], [m, m]] has no inverse.
+**Q619.** Find the values of m for which [[m, 4], [m, m]] has no inverse.
 <!-- id: general-6-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q568.** Explain why the matrix [[3, -6], [-1, 2]] has no inverse.
+**Q620.** Explain why the matrix [[3, -6], [-1, 2]] has no inverse.
 <!-- id: general-6-2-22 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q569.** Solve for the 2 × 2 matrix X: [[2, 1], [1, 1]]X = [[5, 3], [3, 2]].
+**Q621.** Solve for the 2 × 2 matrix X: [[2, 1], [1, 1]]X = [[5, 3], [3, 2]].
 <!-- id: general-6-2-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q570.** Solve for the 2 × 2 matrix X: X[[1, 2], [0, 1]] = [[3, 4], [1, 5]].
+**Q622.** Solve for the 2 × 2 matrix X: X[[1, 2], [0, 1]] = [[3, 4], [1, 5]].
 <!-- id: general-6-2-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q571.** The matrix [[4, x], [2, 3]] has a determinant of 2. Find x.
+**Q623.** The matrix [[4, x], [2, 3]] has a determinant of 2. Find x.
 <!-- id: general-6-2-25 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q572.** For which value of k does the matrix [[2, k], [3, 6]] have no inverse?
+**Q624.** For which value of k does the matrix [[2, k], [3, 6]] have no inverse?
 <!-- id: general-6-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -4795,7 +5218,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Determinants and inverse matrices; Solving simultaneous linear equations*
 
-**Q573.** Which matrix equation represents the simultaneous equations 2x + 3y = 13 and x − y = 4?
+**Q625.** Which matrix equation represents the simultaneous equations 2x + 3y = 13 and x − y = 4?
 <!-- id: general-6-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4804,7 +5227,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[2, 3], [1, 1]][[x], [y]] = [[13], [4]]
 - D. [[2, 3], [1, -1]][[x], [y]] = [[4], [13]]
 
-**Q574.** The solution to 2x + 3y = 13 and x − y = 4 is
+**Q626.** The solution to 2x + 3y = 13 and x − y = 4 is
 <!-- id: general-6-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4813,7 +5236,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = 2, y = 3
 - D. x = 4, y = 0
 
-**Q575.** For a system AX = B, A⁻¹ = [[3, -1], [-2, 1]] and B = [[7], [9]]. Then X is
+**Q627.** For a system AX = B, A⁻¹ = [[3, -1], [-2, 1]] and B = [[7], [9]]. Then X is
 <!-- id: general-6-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4822,7 +5245,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[12], [−5]]
 - D. [[−12], [5]]
 
-**Q576.** Which pair of simultaneous equations does not have a unique solution?
+**Q628.** Which pair of simultaneous equations does not have a unique solution?
 <!-- id: general-6-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4831,7 +5254,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3x + y = 7 and x + 3y = 5
 - D. x + 2y = 5 and 2x + 4y = 8
 
-**Q577.** A Ballarat theatre sold 40 tickets: adult tickets at $25 and child tickets at $15, for a total of $820. How many adult tickets were sold?
+**Q629.** A Ballarat theatre sold 40 tickets: adult tickets at $25 and child tickets at $15, for a total of $820. How many adult tickets were sold?
 <!-- id: general-6-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4840,7 +5263,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 24
 
-**Q578.** The system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 has a unique solution. What is the value of z?
+**Q630.** The system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 has a unique solution. What is the value of z?
 <!-- id: general-6-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4849,7 +5272,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. 6
 
-**Q579.** Three simultaneous equations in three unknowns are written as AX = B. What is the order of B?
+**Q631.** Three simultaneous equations in three unknowns are written as AX = B. What is the order of B?
 <!-- id: general-6-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4858,7 +5281,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3 × 1
 - D. 3 × 2
 
-**Q580.** What is the coefficient matrix for the equations 4x − y = 2 and 3y + x = 7?
+**Q632.** What is the coefficient matrix for the equations 4x − y = 2 and 3y + x = 7?
 <!-- id: general-6-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4867,7 +5290,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[4, -1], [7, 2]]
 - D. [[4, -1], [1, 3]]
 
-**Q581.** For which value of k do kx + 2y = 3 and 6x + 4y = 1 not have a unique solution?
+**Q633.** For which value of k do kx + 2y = 3 and 6x + 4y = 1 not have a unique solution?
 <!-- id: general-6-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4876,7 +5299,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. k = 6
 - D. k = 12
 
-**Q582.** Which best describes the solutions of 2x + y = 4 and 4x + 2y = 8?
+**Q634.** Which best describes the solutions of 2x + y = 4 and 4x + 2y = 8?
 <!-- id: general-6-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4885,7 +5308,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. no solutions
 - D. exactly two solutions
 
-**Q583.** Which best describes the solutions of x + y = 3 and x + y = 5?
+**Q635.** Which best describes the solutions of x + y = 3 and x + y = 5?
 <!-- id: general-6-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4894,7 +5317,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. no solutions
 - D. exactly two solutions
 
-**Q584.** At a Melbourne café, 3 coffees and 2 muffins cost $20.50, and 2 coffees and 4 muffins cost $23.00. What is the price of one muffin?
+**Q636.** At a Melbourne café, 3 coffees and 2 muffins cost $20.50, and 2 coffees and 4 muffins cost $23.00. What is the price of one muffin?
 <!-- id: general-6-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4903,7 +5326,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $4.00
 - D. $3.50
 
-**Q585.** The system AX = B has A = [[1, 2], [3, 4]] and B = [[5], [11]]. The solution is
+**Q637.** The system AX = B has A = [[1, 2], [3, 4]] and B = [[5], [11]]. The solution is
 <!-- id: general-6-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4912,7 +5335,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = −1, y = 3
 - D. x = 3, y = 1
 
-**Q586.** What is the coefficient matrix for the system 3a − 2b + c = 4, a + 4c = 9, 2b − c = 1?
+**Q638.** What is the coefficient matrix for the system 3a − 2b + c = 4, a + 4c = 9, 2b − c = 1?
 <!-- id: general-6-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4921,7 +5344,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[3, 1, 0], [-2, 0, 2], [1, 4, -1]]
 - D. [[3, -2, 1], [1, 4, 9], [2, -1, 1]]
 
-**Q587.** A school canteen prices satisfy s + d + f = 9.50, 2s + d = 13 and s + 2d + 2f = 14, where s, d and f are the prices (in dollars) of a sandwich, a drink and a piece of fruit. What is the price of a drink?
+**Q639.** A school canteen prices satisfy s + d + f = 9.50, 2s + d = 13 and s + 2d + 2f = 14, where s, d and f are the prices (in dollars) of a sandwich, a drink and a piece of fruit. What is the price of a drink?
 <!-- id: general-6-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4930,7 +5353,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $3.00
 - D. $2.50
 
-**Q588.** The values x = 2 and y = −1 are the solution of which system?
+**Q640.** The values x = 2 and y = −1 are the solution of which system?
 <!-- id: general-6-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4939,7 +5362,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3x + y = 7 and x − y = 3
 - D. x + 3y = −1 and 2x − y = 5
 
-**Q589.** What is the determinant of the coefficient matrix for 5x − 2y = 1 and 3x + 4y = 24?
+**Q641.** What is the determinant of the coefficient matrix for 5x − 2y = 1 and 3x + 4y = 24?
 <!-- id: general-6-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4948,7 +5371,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −14
 - D. 23
 
-**Q590.** A Gippsland farmer has cows and chickens with 50 heads and 140 legs in total. How many chickens are there?
+**Q642.** A Gippsland farmer has cows and chickens with 50 heads and 140 legs in total. How many chickens are there?
 <!-- id: general-6-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -4957,49 +5380,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 25
 - D. 35
 
-**Q591.** Write 3x + 2y = 12 and x − y = −1 as a matrix equation and solve it.
+**Q643.** Write 3x + 2y = 12 and x − y = −1 as a matrix equation and solve it.
 <!-- id: general-6-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q592.** A concert at Rod Laver Arena sells 500 tickets: adult tickets at $40 and concession tickets at $25. Takings total $17 000. Set up a pair of equations and find the number of each ticket type sold.
+**Q644.** A concert at Rod Laver Arena sells 500 tickets: adult tickets at $40 and concession tickets at $25. Takings total $17 000. Set up a pair of equations and find the number of each ticket type sold.
 <!-- id: general-6-3-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q593.** Show that 3x − 6y = 9 and x − 2y = 3 do not have a unique solution, and describe the solution set.
+**Q645.** Show that 3x − 6y = 9 and x − 2y = 3 do not have a unique solution, and describe the solution set.
 <!-- id: general-6-3-21 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q594.** Find k such that 2x + ky = 5 and 4x + 6y = 1 have no unique solution, and state whether the system then has no solutions or infinitely many.
+**Q646.** Find k such that 2x + ky = 5 and 4x + 6y = 1 have no unique solution, and state whether the system then has no solutions or infinitely many.
 <!-- id: general-6-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q595.** Solve the system x + y + z = 10, x − y = 1, y + 2z = 9.
+**Q647.** Solve the system x + y + z = 10, x − y = 1, y + 2z = 9.
 <!-- id: general-6-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q596.** Use the inverse matrix method to solve AX = B where A = [[2, 1], [5, 3]] and B = [[4], [11]].
+**Q648.** Use the inverse matrix method to solve AX = B where A = [[2, 1], [5, 3]] and B = [[4], [11]].
 <!-- id: general-6-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q597.** A Melbourne bakery makes 120 loaves of sourdough and rye each day. A sourdough loaf uses 0.5 kg of flour and a rye loaf uses 0.4 kg, and 56 kg of flour is used in total. How many of each loaf are made?
+**Q649.** A Melbourne bakery makes 120 loaves of sourdough and rye each day. A sourdough loaf uses 0.5 kg of flour and a rye loaf uses 0.4 kg, and 56 kg of flour is used in total. How many of each loaf are made?
 <!-- id: general-6-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q598.** Solve x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 using matrices.
+**Q650.** Solve x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 using matrices.
 <!-- id: general-6-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
@@ -5010,7 +5433,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Matrix arithmetic and order*
 
-**Q599.** Which one of the following is a binary matrix?
+**Q651.** Which one of the following is a binary matrix?
 <!-- id: general-6-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5019,7 +5442,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 1], [1, 0]]
 - D. [[0.5, 1], [1, 0]]
 
-**Q600.** Which one of the following is a permutation matrix?
+**Q652.** Which one of the following is a permutation matrix?
 <!-- id: general-6-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5028,7 +5451,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 1, 0], [1, 0, 1], [0, 0, 0]]
 - D. [[0, 0, 1], [1, 0, 0], [0, 1, 0]]
 
-**Q601.** P = [[0, 1, 0], [0, 0, 1], [1, 0, 0]] and X = [[A], [B], [C]]. The product PX is
+**Q653.** P = [[0, 1, 0], [0, 0, 1], [1, 0, 0]] and X = [[A], [B], [C]]. The product PX is
 <!-- id: general-6-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5037,7 +5460,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[A], [C], [B]]
 - D. [[B], [A], [C]]
 
-**Q602.** Which permutation matrix P, when pre-multiplying a 3-row matrix M, swaps the first and second rows of M?
+**Q654.** Which permutation matrix P, when pre-multiplying a 3-row matrix M, swaps the first and second rows of M?
 <!-- id: general-6-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5046,7 +5469,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[0, 0, 1], [0, 1, 0], [1, 0, 0]]
 - D. [[1, 1, 0], [0, 0, 0], [0, 0, 1]]
 
-**Q603.** The row matrix [[W, X, Y, Z]] is post-multiplied by P = [[0, 1, 0, 0], [0, 0, 0, 1], [1, 0, 0, 0], [0, 0, 1, 0]]. The result is
+**Q655.** The row matrix [[W, X, Y, Z]] is post-multiplied by P = [[0, 1, 0, 0], [0, 0, 0, 1], [1, 0, 0, 0], [0, 0, 1, 0]]. The result is
 <!-- id: general-6-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5055,7 +5478,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [[Y, W, Z, X]]
 - D. [[Z, Y, X, W]]
 
-**Q604.** In a communication matrix where rows represent senders and columns represent receivers, an element cᵢⱼ = 1 means
+**Q656.** In a communication matrix where rows represent senders and columns represent receivers, an element cᵢⱼ = 1 means
 <!-- id: general-6-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5064,7 +5487,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. person i and person j cannot communicate
 - D. person i can send a message directly to person j
 
-**Q605.** Why are the elements on the leading diagonal of a communication matrix normally 0?
+**Q657.** Why are the elements on the leading diagonal of a communication matrix normally 0?
 <!-- id: general-6-4-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5073,7 +5496,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Communication must be two-way
 - D. The matrix must be symmetric
 
-**Q606.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many one-step communication links are there in total?
+**Q658.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many one-step communication links are there in total?
 <!-- id: general-6-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5082,7 +5505,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6
 - D. 8
 
-**Q607.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many two-step communication links are there from A to D?
+**Q659.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many two-step communication links are there from A to D?
 <!-- id: general-6-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5091,7 +5514,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. 3
 
-**Q608.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), who can send a message directly to A?
+**Q660.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), who can send a message directly to A?
 <!-- id: general-6-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5100,7 +5523,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. B and D
 - D. C and D
 
-**Q609.** For a communication matrix C, each element of T = C + C² gives
+**Q661.** For a communication matrix C, each element of T = C + C² gives
 <!-- id: general-6-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5109,7 +5532,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. only the two-step links
 - D. the number of people who cannot be contacted
 
-**Q610.** In a dominance matrix D where a 1 in row i, column j means i defeated j, the row sums of D give each competitor's
+**Q662.** In a dominance matrix D where a 1 in row i, column j means i defeated j, the row sums of D give each competitor's
 <!-- id: general-6-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5118,7 +5541,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. two-step dominances
 - D. total number of games played
 
-**Q611.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), rank the players using the row sums of D + D² (highest first).
+**Q663.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), rank the players using the row sums of D + D² (highest first).
 <!-- id: general-6-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5127,7 +5550,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. P, Q, S, R
 - D. P, S, Q, R
 
-**Q612.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), what is the two-step dominance score of player S?
+**Q664.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), what is the two-step dominance score of player S?
 <!-- id: general-6-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5136,7 +5559,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 2
 
-**Q613.** Five tennis players at a Victorian club each play every other player once, with no draws. How many 1s appear in the dominance matrix?
+**Q665.** Five tennis players at a Victorian club each play every other player once, with no draws. How many 1s appear in the dominance matrix?
 <!-- id: general-6-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5145,7 +5568,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 25
 
-**Q614.** In a dominance matrix, a two-step dominance of player A over player B means
+**Q666.** In a dominance matrix, a two-step dominance of player A over player B means
 <!-- id: general-6-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5154,7 +5577,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. B defeated a player who defeated A
 - D. A and B both defeated the same player
 
-**Q615.** A communication matrix C is symmetric. What does this tell you?
+**Q667.** A communication matrix C is symmetric. What does this tell you?
 <!-- id: general-6-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5163,7 +5586,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Every direct communication link is two-way
 - D. The matrix has 1s on its leading diagonal
 
-**Q616.** What is the effect of pre-multiplying a matrix M by a permutation matrix P (forming PM)?
+**Q668.** What is the effect of pre-multiplying a matrix M by a permutation matrix P (forming PM)?
 <!-- id: general-6-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5172,49 +5595,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. M is transposed
 - D. The rows of M are rearranged
 
-**Q617.** Define a permutation matrix and give an example of a 3 × 3 permutation matrix other than the identity matrix.
+**Q669.** Define a permutation matrix and give an example of a 3 × 3 permutation matrix other than the identity matrix.
 <!-- id: general-6-4-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q618.** Find PM where P = [[0, 1], [1, 0]] and M = [[3, 8], [5, 2]], and describe the effect of P.
+**Q670.** Find PM where P = [[0, 1], [1, 0]] and M = [[3, 8], [5, 2]], and describe the effect of P.
 <!-- id: general-6-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q619.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), find the number of two-step communication links from B to A and list them.
+**Q671.** Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), find the number of two-step communication links from B to A and list them.
 <!-- id: general-6-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q620.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), find the total dominance score (row sums of D + D²) for each player and rank them.
+**Q672.** Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), find the total dominance score (row sums of D + D²) for each player and rank them.
 <!-- id: general-6-4-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q621.** The word MATH is written as the row matrix [[M, A, T, H]] and post-multiplied by P = [[0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 1, 0, 0]]. What is the coded word?
+**Q673.** The word MATH is written as the row matrix [[M, A, T, H]] and post-multiplied by P = [[0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 1, 0, 0]]. What is the coded word?
 <!-- id: general-6-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q622.** In a round-robin tournament with no draws, explain why the leading diagonal of the dominance matrix is all 0s and why dᵢⱼ + dⱼᵢ = 1 for i ≠ j.
+**Q674.** In a round-robin tournament with no draws, explain why the leading diagonal of the dominance matrix is all 0s and why dᵢⱼ + dⱼᵢ = 1 for i ≠ j.
 <!-- id: general-6-4-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q623.** Kim can call Lee; Lee can call Kim and Mo; Mo can call Kim. Write the communication matrix (order Kim, Lee, Mo) and find the number of two-step links from Mo to Lee.
+**Q675.** Kim can call Lee; Lee can call Kim and Mo; Mo can call Kim. Write the communication matrix (order Kim, Lee, Mo) and find the number of two-step links from Mo to Lee.
 <!-- id: general-6-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q624.** In a round-robin, A beat B and C; B beat C and D; C beat D; D beat A. Rank the players using one-step plus two-step dominances.
+**Q676.** In a round-robin, A beat B and C; B beat C and D; C beat D; D beat A. Rank the players using one-step plus two-step dominances.
 <!-- id: general-6-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
@@ -5227,7 +5650,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Matrix arithmetic and order; Percentages as decimals*
 
-**Q625.** In VCE General Mathematics, a transition matrix T is set up so that the columns represent the 'from' states and the rows represent the 'to' states. Which property must every column of T satisfy?
+**Q677.** In VCE General Mathematics, a transition matrix T is set up so that the columns represent the 'from' states and the rows represent the 'to' states. Which property must every column of T satisfy?
 <!-- id: general-7-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5236,7 +5659,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Its elements sum to 100
 - D. Its elements sum to the number of states
 
-**Q626.** Melbourne commuters each week either take the train (T) or drive (C). The transition matrix is T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons), where column 1 is 'from train', column 2 is 'from car', row 1 is 'to train' and row 2 is 'to car'. What percentage of this week's train users will drive next week?
+**Q678.** Melbourne commuters each week either take the train (T) or drive (C). The transition matrix is T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons), where column 1 is 'from train', column 2 is 'from car', row 1 is 'to train' and row 2 is 'to car'. What percentage of this week's train users will drive next week?
 <!-- id: general-7-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5245,7 +5668,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80%
 - D. 70%
 
-**Q627.** Using T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) for commuters (state 1 = train, state 2 = car) and initial state matrix S0 = [800; 200], how many commuters take the train after one week?
+**Q679.** Using T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) for commuters (state 1 = train, state 2 = car) and initial state matrix S0 = [800; 200], how many commuters take the train after one week?
 <!-- id: general-7-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5254,7 +5677,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 700
 - D. 760
 
-**Q628.** For the commuters with T = [0.8 0.3; 0.2 0.7] and S1 = [700; 300] (matrices written row by row, rows separated by semicolons), how many take the train after two weeks (S2)?
+**Q680.** For the commuters with T = [0.8 0.3; 0.2 0.7] and S1 = [700; 300] (matrices written row by row, rows separated by semicolons), how many take the train after two weeks (S2)?
 <!-- id: general-7-1-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5263,7 +5686,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 675
 - D. 650
 
-**Q629.** A 3×3 transition matrix has a first column with elements 0.5, x and 0.2 (top to bottom). What is the value of x?
+**Q681.** A 3×3 transition matrix has a first column with elements 0.5, x and 0.2 (top to bottom). What is the value of x?
 <!-- id: general-7-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5272,7 +5695,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.5
 - D. 0.2
 
-**Q630.** In a transition matrix where columns are 'from' states and rows are 'to' states, the element in row 2, column 1 represents the proportion that:
+**Q682.** In a transition matrix where columns are 'from' states and rows are 'to' states, the element in row 2, column 1 represents the proportion that:
 <!-- id: general-7-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5281,7 +5704,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. remain in state 2
 - D. remain in state 1
 
-**Q631.** Members of a Geelong gym are classified each month as attending regularly (A), occasionally (O) or not attending (N). The transition matrix (columns from A, O, N; rows to A, O, N) is G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). Initially S0 = [200; 150; 150]. How many members attend occasionally after one month?
+**Q683.** Members of a Geelong gym are classified each month as attending regularly (A), occasionally (O) or not attending (N). The transition matrix (columns from A, O, N; rows to A, O, N) is G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). Initially S0 = [200; 150; 150]. How many members attend occasionally after one month?
 <!-- id: general-7-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5290,7 +5713,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 175
 - D. 160
 
-**Q632.** For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S0 = [200; 150; 150] (A, O, N), how many members move from not attending (N) to attending regularly (A) in the first month?
+**Q684.** For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S0 = [200; 150; 150] (A, O, N), how many members move from not attending (N) to attending regularly (A) in the first month?
 <!-- id: general-7-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5299,7 +5722,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 15
 
-**Q633.** For the same gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with S0 = [200; 150; 150], how many regular attenders (A) remain regular attenders after one month?
+**Q685.** For the same gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with S0 = [200; 150; 150], how many regular attenders (A) remain regular attenders after one month?
 <!-- id: general-7-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5308,7 +5731,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 200
 - D. 160
 
-**Q634.** Which one of the following matrices (matrices written row by row, rows separated by semicolons) CANNOT be a transition matrix?
+**Q686.** Which one of the following matrices (matrices written row by row, rows separated by semicolons) CANNOT be a transition matrix?
 <!-- id: general-7-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5317,7 +5740,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [0.5 0.5; 0.5 0.5]
 - D. [0.9 0.2; 0.1 0.8]
 
-**Q635.** Given a transition matrix T and an initial state matrix S0, which expression gives the state matrix after 4 steps?
+**Q687.** Given a transition matrix T and an initial state matrix S0, which expression gives the state matrix after 4 steps?
 <!-- id: general-7-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5326,7 +5749,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. T⁴S0
 - D. T⁴ + S0
 
-**Q636.** Customers of two Ballarat cafés, Bean (B) and Crema (C), choose a café each week according to T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (columns from B, C; rows to B, C). If 500 customers go to each café this week, how many go to Bean next week?
+**Q688.** Customers of two Ballarat cafés, Bean (B) and Crema (C), choose a café each week according to T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (columns from B, C; rows to B, C). If 500 customers go to each café this week, how many go to Bean next week?
 <!-- id: general-7-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5335,7 +5758,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 550
 - D. 575
 
-**Q637.** For the cafés with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [575; 425], how many customers are expected at Bean in week 2, correct to the nearest whole number?
+**Q689.** For the cafés with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [575; 425], how many customers are expected at Bean in week 2, correct to the nearest whole number?
 <!-- id: general-7-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5344,7 +5767,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 625
 - D. 612
 
-**Q638.** Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons), what is the probability that a customer who goes to Bean this week also goes to Bean two weeks from now?
+**Q690.** Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons), what is the probability that a customer who goes to Bean this week also goes to Bean two weeks from now?
 <!-- id: general-7-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5353,7 +5776,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.75
 - D. 0.7
 
-**Q639.** A transition model has 4 states. What is the order of the state matrix S?
+**Q691.** A transition model has 4 states. What is the order of the state matrix S?
 <!-- id: general-7-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5362,7 +5785,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4 × 1
 - D. 2 × 2
 
-**Q640.** In a transition diagram, an arrow from state A to state B is labelled 0.3. Where does 0.3 appear in the transition matrix (columns 'from', rows 'to')?
+**Q692.** In a transition diagram, an arrow from state A to state B is labelled 0.3. Where does 0.3 appear in the transition matrix (columns 'from', rows 'to')?
 <!-- id: general-7-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5371,7 +5794,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Row B, column B
 - D. Row B, column A
 
-**Q641.** A closed population of 1000 is modelled by S(n+1) = TS(n), where T is a transition matrix. Which statement is always true?
+**Q693.** A closed population of 1000 is modelled by S(n+1) = TS(n), where T is a transition matrix. Which statement is always true?
 <!-- id: general-7-1-17 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5380,7 +5803,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. S1 always equals S0
 - D. The total decreases each step
 
-**Q642.** If T is a transition matrix, the element in row i, column j of T² represents:
+**Q694.** If T is a transition matrix, the element in row i, column j of T² represents:
 <!-- id: general-7-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5389,49 +5812,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the square of the element in row i, column j of T
 - D. the proportion remaining in state j for two steps
 
-**Q643.** Write the transition matrix T (columns from B, C; rows to B, C) for two cafés if 75% of Bean customers return to Bean next week and 40% of Crema customers switch to Bean next week.
+**Q695.** Write the transition matrix T (columns from B, C; rows to B, C) for two cafés if 75% of Bean customers return to Bean next week and 40% of Crema customers switch to Bean next week.
 <!-- id: general-7-1-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q644.** For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S1 = [700; 300], find S0.
+**Q696.** For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S1 = [700; 300], find S0.
 <!-- id: general-7-1-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q645.** In a three-party voting model for a Victorian electorate, the transition matrix (columns from Labor, Liberal, Greens; rows to Labor, Liberal, Greens) has 0.12 in row 3, column 1. Interpret this element.
+**Q697.** In a three-party voting model for a Victorian electorate, the transition matrix (columns from Labor, Liberal, Greens; rows to Labor, Liberal, Greens) has 0.12 in row 3, column 1. Interpret this element.
 <!-- id: general-7-1-21 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q646.** For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S0 = [800; 200] (train, car), how many drivers switch to the train in the first week?
+**Q698.** For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S0 = [800; 200] (train, car), how many drivers switch to the train in the first week?
 <!-- id: general-7-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q647.** A Bendigo library has two branches, X and Y. Each week 10% of the books at X are returned to Y and 15% of the books at Y are returned to X; all other books stay where they are. Initially X holds 2000 books and Y holds 1000. Write the transition matrix and find the number of books at each branch after one week.
+**Q699.** A Bendigo library has two branches, X and Y. Each week 10% of the books at X are returned to Y and 15% of the books at Y are returned to X; all other books stay where they are. Initially X holds 2000 books and Y holds 1000. Write the transition matrix and find the number of books at each branch after one week.
 <!-- id: general-7-1-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q648.** A transition model uses state proportions. With T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and initial proportions [0.5; 0.5], what percentage are in state 1 after one step?
+**Q700.** A transition model uses state proportions. With T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and initial proportions [0.5; 0.5], what percentage are in state 1 after one step?
 <!-- id: general-7-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q649.** For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [185; 175; 140] (A, O, N), find the number attending regularly (A) after two months, correct to one decimal place.
+**Q701.** For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [185; 175; 140] (A, O, N), find the number attending regularly (A) after two months, correct to one decimal place.
 <!-- id: general-7-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q650.** T = [[0.7, 0.4], [0.3, 0.6]] and S₀ = [100, 200]ᵀ with Sₙ₊₁ = TSₙ. S₂ is:
+**Q702.** T = [[0.7, 0.4], [0.3, 0.6]] and S₀ = [100, 200]ᵀ with Sₙ₊₁ = TSₙ. S₂ is:
 <!-- id: general-7-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -5445,7 +5868,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transition matrices and state matrices*
 
-**Q651.** Commuters switch between train and car each week according to T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) (state 1 = train). In a closed group of 1000 commuters, how many use the train in the long term?
+**Q703.** Commuters switch between train and car each week according to T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) (state 1 = train). In a closed group of 1000 commuters, how many use the train in the long term?
 <!-- id: general-7-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5454,7 +5877,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 600
 - D. 800
 
-**Q652.** Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean), what percentage of customers go to Bean in the long term, correct to one decimal place?
+**Q704.** Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean), what percentage of customers go to Bean in the long term, correct to one decimal place?
 <!-- id: general-7-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5463,7 +5886,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 40.0%
 - D. 61.5%
 
-**Q653.** A steady-state matrix S for transition matrix T satisfies:
+**Q705.** A steady-state matrix S for transition matrix T satisfies:
 <!-- id: general-7-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5472,7 +5895,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. T = S
 - D. T²S = 2S
 
-**Q654.** Without solving equations, which calculation gives a good approximation of the steady-state matrix for transition matrix T and initial state S0?
+**Q706.** Without solving equations, which calculation gives a good approximation of the steady-state matrix for transition matrix T and initial state S0?
 <!-- id: general-7-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5481,7 +5904,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. T S0⁵⁰
 - D. S0 − T
 
-**Q655.** For a regular transition matrix, the steady-state proportions depend on:
+**Q707.** For a regular transition matrix, the steady-state proportions depend on:
 <!-- id: general-7-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5490,7 +5913,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the transition matrix only
 - D. the number of states only
 
-**Q656.** A column of a 3×3 transition matrix (columns 'from', rows 'to') which shows an absorbing state is:
+**Q708.** A column of a 3×3 transition matrix (columns 'from', rows 'to') which shows an absorbing state is:
 <!-- id: general-7-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5499,7 +5922,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. row 2 equal to [0 1 0]
 - D. column 2 equal to [0; 1; 0]
 
-**Q657.** Students learning a new skill are classified weekly as Mastered (M), Learning (L) or Not started (N). The transition matrix (columns from M, L, N; rows to M, L, N) is T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons). In the long term:
+**Q709.** Students learning a new skill are classified weekly as Mastered (M), Learning (L) or Not started (N). The transition matrix (columns from M, L, N; rows to M, L, N) is T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons). In the long term:
 <!-- id: general-7-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5508,7 +5931,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all students will be in Learning
 - D. no students will reach Mastered
 
-**Q658.** Gym members move between A, O and N according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). The steady-state proportions (A, O, N) are 10/29, 11/29 and 8/29. For 500 members, the long-term number in O is closest to:
+**Q710.** Gym members move between A, O and N according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). The steady-state proportions (A, O, N) are 10/29, 11/29 and 8/29. For 500 members, the long-term number in O is closest to:
 <!-- id: general-7-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5517,7 +5940,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 172
 - D. 138
 
-**Q659.** For the transition matrix T = [0.9 0.4; 0.1 0.6] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1 is:
+**Q711.** For the transition matrix T = [0.9 0.4; 0.1 0.6] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1 is:
 <!-- id: general-7-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5526,7 +5949,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80%
 - D. 40%
 
-**Q660.** Which transition matrix (matrices written row by row, rows separated by semicolons) will NOT lead to a stable long-term state for the initial state S0 = [100; 0]?
+**Q712.** Which transition matrix (matrices written row by row, rows separated by semicolons) will NOT lead to a stable long-term state for the initial state S0 = [100; 0]?
 <!-- id: general-7-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5535,7 +5958,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [0.6 0.3; 0.4 0.7]
 - D. [0 1; 1 0]
 
-**Q661.** Among 5000 Victorian voters, support moves between party X and party Y each year according to T = [0.85 0.1; 0.15 0.9] (matrices written row by row, rows separated by semicolons) (state 1 = X). In the long term, how many voters support party X?
+**Q713.** Among 5000 Victorian voters, support moves between party X and party Y each year according to T = [0.85 0.1; 0.15 0.9] (matrices written row by row, rows separated by semicolons) (state 1 = X). In the long term, how many voters support party X?
 <!-- id: general-7-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5544,7 +5967,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3000
 - D. 4250
 
-**Q662.** For T = [0.6 0.3; 0.4 0.7] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1, correct to the nearest whole number, is:
+**Q714.** For T = [0.6 0.3; 0.4 0.7] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1, correct to the nearest whole number, is:
 <!-- id: general-7-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5553,7 +5976,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 57%
 - D. 30%
 
-**Q663.** To find the steady state of T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) as proportions x and y, which pair of equations should be solved?
+**Q715.** To find the steady state of T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) as proportions x and y, which pair of equations should be solved?
 <!-- id: general-7-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5562,7 +5985,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.2x = 0.3y and x + y = 1
 - D. 0.8x + 0.3y = 0 and x + y = 1
 
-**Q664.** When a Markov system has reached steady state, which statement is correct?
+**Q716.** When a Markov system has reached steady state, which statement is correct?
 <!-- id: general-7-2-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5571,7 +5994,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The transition matrix becomes the identity matrix
 - D. The number in each state stays constant, but individuals still move between states
 
-**Q665.** The steady-state proportions for T = [0.8 b; 0.2 1−b] (matrices written row by row, rows separated by semicolons) are [0.6; 0.4]. What is the value of b?
+**Q717.** The steady-state proportions for T = [0.8 b; 0.2 1−b] (matrices written row by row, rows separated by semicolons) are [0.6; 0.4]. What is the value of b?
 <!-- id: general-7-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5580,7 +6003,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.4
 - D. 0.6
 
-**Q666.** For a regular transition matrix T, as n becomes very large, Tⁿ approaches a matrix in which:
+**Q718.** For a regular transition matrix T, as n becomes very large, Tⁿ approaches a matrix in which:
 <!-- id: general-7-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5589,7 +6012,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. every element is 1
 - D. it equals the identity matrix
 
-**Q667.** Commuters follow T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) with S0 = [800; 200] (train, car). The number of train users after n weeks is 600 + 200(0.5)ⁿ. After how many weeks does the number of train users first fall below 610?
+**Q719.** Commuters follow T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) with S0 = [800; 200] (train, car). The number of train users after n weeks is 600 + 200(0.5)ⁿ. After how many weeks does the number of train users first fall below 610?
 <!-- id: general-7-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5598,7 +6021,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5
 - D. 3
 
-**Q668.** A transition matrix has a state from which no individuals ever leave. This state is called:
+**Q720.** A transition matrix has a state from which no individuals ever leave. This state is called:
 <!-- id: general-7-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -5607,49 +6030,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a regular state
 - D. an absorbing state
 
-**Q669.** Melbourne households switch internet provider each year according to T = [0.9 0.25; 0.1 0.75] (matrices written row by row, rows separated by semicolons) (columns from A, B; rows to A, B). Find the long-term percentage of households with each provider, correct to one decimal place.
+**Q721.** Melbourne households switch internet provider each year according to T = [0.9 0.25; 0.1 0.75] (matrices written row by row, rows separated by semicolons) (columns from A, B; rows to A, B). Find the long-term percentage of households with each provider, correct to one decimal place.
 <!-- id: general-7-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q670.** Show that S = [600; 400] is the steady-state matrix for T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons).
+**Q722.** Show that S = [600; 400] is the steady-state matrix for T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons).
 <!-- id: general-7-2-20 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q671.** Explain why, after many steps, the state matrix of a regular Markov chain stops changing noticeably.
+**Q723.** Explain why, after many steps, the state matrix of a regular Markov chain stops changing noticeably.
 <!-- id: general-7-2-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q672.** A total of 2500 people move between states A and B according to T = [0.7 0.2; 0.3 0.8] (matrices written row by row, rows separated by semicolons) (state 1 = A). Find the steady-state numbers in A and B.
+**Q724.** A total of 2500 people move between states A and B according to T = [0.7 0.2; 0.3 0.8] (matrices written row by row, rows separated by semicolons) (state 1 = A). Find the steady-state numbers in A and B.
 <!-- id: general-7-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q673.** For the gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with 500 members, the steady-state proportions are 10/29, 11/29 and 8/29. Find the long-term number in each state (A, O, N), correct to one decimal place.
+**Q725.** For the gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with 500 members, the steady-state proportions are 10/29, 11/29 and 8/29. Find the long-term number in each state (A, O, N), correct to one decimal place.
 <!-- id: general-7-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q674.** Café owners model weekly customer choice with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean). The owner of Bean claims that eventually more than two-thirds of customers will choose Bean. Is the claim correct? Justify.
+**Q726.** Café owners model weekly customer choice with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean). The owner of Bean claims that eventually more than two-thirds of customers will choose Bean. Is the claim correct? Justify.
 <!-- id: general-7-2-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q675.** For the skill matrix T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons) (states M, L, N) with S0 = [0; 100; 200], how many students are in Mastered after one week?
+**Q727.** For the skill matrix T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons) (states M, L, N) with S0 = [0; 100; 200], how many students are in Mastered after one week?
 <!-- id: general-7-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q676.** T = [[0.8, 0.3], [0.2, 0.7]] describes 500 people moving between A and B each week (columns are 'from'). In the long term, the number in A is:
+**Q728.** T = [[0.8, 0.3], [0.2, 0.7]] describes 500 people moving between A and B each week (columns are 'from'). In the long term, the number in A is:
 <!-- id: general-7-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -5663,7 +6086,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Transition matrices and state matrices; Matrix arithmetic and order*
 
-**Q677.** In a Leslie matrix, the first row contains the:
+**Q729.** In a Leslie matrix, the first row contains the:
 <!-- id: general-7-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5672,7 +6095,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. initial population of each age group
 - D. proportion that die in each age group
 
-**Q678.** In a Leslie matrix, the survival rates appear:
+**Q730.** In a Leslie matrix, the survival rates appear:
 <!-- id: general-7-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5681,7 +6104,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. in the last column
 - D. on the main diagonal
 
-**Q679.** A female possum population in the Dandenong Ranges is modelled with Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50] (age groups 0–1, 1–2, 2–3 years). How many possums are in the 0–1 age group after one year?
+**Q731.** A female possum population in the Dandenong Ranges is modelled with Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50] (age groups 0–1, 1–2, 2–3 years). How many possums are in the 0–1 age group after one year?
 <!-- id: general-7-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5690,7 +6113,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 160
 - D. 240
 
-**Q680.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many are in the 1–2 age group after one year?
+**Q732.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many are in the 1–2 age group after one year?
 <!-- id: general-7-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5699,7 +6122,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 160
 - D. 120
 
-**Q681.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], what is the total population after two years (S2)?
+**Q733.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], what is the total population after two years (S2)?
 <!-- id: general-7-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5708,7 +6131,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 350
 - D. 360
 
-**Q682.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], how many possums are aged 0–1 after two years?
+**Q734.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], how many possums are aged 0–1 after two years?
 <!-- id: general-7-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5717,7 +6140,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 144
 - D. 200
 
-**Q683.** Leslie matrix models usually count only the females in a population because:
+**Q735.** Leslie matrix models usually count only the females in a population because:
 <!-- id: general-7-3-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5726,7 +6149,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the number of births depends on the number of females
 - D. it makes the matrix square
 
-**Q684.** A population is divided into 4 age groups. What is the order of its Leslie matrix?
+**Q736.** A population is divided into 4 age groups. What is the order of its Leslie matrix?
 <!-- id: general-7-3-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5735,7 +6158,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5 × 5
 - D. 4 × 4
 
-**Q685.** A species has 3 age groups. Females in group 1 do not breed, group 2 females average 1.5 female offspring and group 3 females average 0.4. 70% of group 1 survive to group 2 and 30% of group 2 survive to group 3. The Leslie matrix (matrices written row by row, rows separated by semicolons) is:
+**Q737.** A species has 3 age groups. Females in group 1 do not breed, group 2 females average 1.5 female offspring and group 3 females average 0.4. 70% of group 1 survive to group 2 and 30% of group 2 survive to group 3. The Leslie matrix (matrices written row by row, rows separated by semicolons) is:
 <!-- id: general-7-3-9 -->
 *Info: Calculation · 1 mark · about 2 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5744,7 +6167,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [0.7 0.3 0; 0 1.5 0; 0 0 0.4]
 - D. [0 1.5 0.4; 0 0.7 0; 0 0 0.3]
 
-**Q686.** Which statement about Leslie matrices is correct?
+**Q738.** Which statement about Leslie matrices is correct?
 <!-- id: general-7-3-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5753,7 +6176,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. All their elements must be less than 1
 - D. The total population never changes
 
-**Q687.** For a population modelled with a Leslie matrix, after many time periods the ratio of successive total populations settles to a constant value r. The population will grow in the long term when:
+**Q739.** For a population modelled with a Leslie matrix, after many time periods the ratio of successive total populations settles to a constant value r. The population will grow in the long term when:
 <!-- id: general-7-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5762,7 +6185,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. r > 1
 - D. r = 0
 
-**Q688.** A female kangaroo population totals 1000 one year and 1050 the next. If this ratio stays constant, the yearly growth rate is:
+**Q740.** A female kangaroo population totals 1000 one year and 1050 the next. If this ratio stays constant, the yearly growth rate is:
 <!-- id: general-7-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5771,7 +6194,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.5%
 - D. 5%
 
-**Q689.** A population is modelled with L = [0.2 0.5; 0.6 0] (matrices written row by row, rows separated by semicolons), S0 = [100; 100]. Calculating further state matrices shows that each total is about 0.66 times the one before. In the long term the population will:
+**Q741.** A population is modelled with L = [0.2 0.5; 0.6 0] (matrices written row by row, rows separated by semicolons), S0 = [100; 100]. Calculating further state matrices shows that each total is about 0.66 times the one before. In the long term the population will:
 <!-- id: general-7-3-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5780,7 +6203,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. stay constant
 - D. alternate between two values
 
-**Q690.** A Leslie matrix has survival rate 0.5 from age group 2 to age group 3. If there are 100 females in group 2 now, how many will be in group 3 next period?
+**Q742.** A Leslie matrix has survival rate 0.5 from age group 2 to age group 3. If there are 100 females in group 2 now, how many will be in group 3 next period?
 <!-- id: general-7-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5789,7 +6212,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 150
 - D. 200
 
-**Q691.** In a standard Leslie matrix, the element in the bottom-right corner is 0 because:
+**Q743.** In a standard Leslie matrix, the element in the bottom-right corner is 0 because:
 <!-- id: general-7-3-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5798,7 +6221,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. females in the oldest age group do not survive into another age group
 - D. it is the total survival rate
 
-**Q692.** A fish population with 4 age groups has L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40]. How many fish are in age group 1 after one period?
+**Q744.** A fish population with 4 age groups has L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40]. How many fish are in age group 1 after one period?
 <!-- id: general-7-3-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5807,7 +6230,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 100
 - D. 168
 
-**Q693.** For the fish with L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40], what is the total population after one period?
+**Q745.** For the fish with L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40], what is the total population after one period?
 <!-- id: general-7-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5816,7 +6239,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 306
 - D. 346
 
-**Q694.** The possums (L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0], S0 = [200; 100; 50]) total 350 initially and 330 after one year. The percentage decrease in the first year, correct to one decimal place, is:
+**Q746.** The possums (L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0], S0 = [200; 100; 50]) total 350 initially and 330 after one year. The percentage decrease in the first year, correct to one decimal place, is:
 <!-- id: general-7-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5825,49 +6248,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.0%
 - D. 5.0%
 
-**Q695.** For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 0.6.
+**Q747.** For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 0.6.
 <!-- id: general-7-3-19 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q696.** For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 1.2.
+**Q748.** For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 1.2.
 <!-- id: general-7-3-20 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q697.** A population is modelled with L = [0.5 2; 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 100]. Find S2.
+**Q749.** A population is modelled with L = [0.5 2; 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 100]. Find S2.
 <!-- id: general-7-3-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q698.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many female possums are born during the first year?
+**Q750.** For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many female possums are born during the first year?
 <!-- id: general-7-3-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q699.** The possum population totals 330 after one year and 340 after two years. Find the percentage increase from year 1 to year 2, correct to two decimal places.
+**Q751.** The possum population totals 330 after one year and 340 after two years. Find the percentage increase from year 1 to year 2, correct to two decimal places.
 <!-- id: general-7-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q700.** A population is modelled with L = [0 1.5; s 0] (matrices written row by row, rows separated by semicolons). With S0 = [400; 200] the next state is S1 = [300; 300]. Find s.
+**Q752.** A population is modelled with L = [0 1.5; s 0] (matrices written row by row, rows separated by semicolons). With S0 = [400; 200] the next state is S1 = [300; 300]. Find s.
 <!-- id: general-7-3-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q701.** State two assumptions or limitations of using a Leslie matrix to predict a wild animal population.
+**Q753.** State two assumptions or limitations of using a Leslie matrix to predict a wild animal population.
 <!-- id: general-7-3-25 -->
 *Info: Recall · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q702.** A Leslie matrix L = [[0, 2, 1.5], [0.6, 0, 0], [0, 0.5, 0]] acts on S₀ = [100, 50, 20]ᵀ (age groups 1 to 3). Find S₁ and the total population.
+**Q754.** A Leslie matrix L = [[0, 2, 1.5], [0.6, 0, 0], [0, 0.5, 0]] acts on S₀ = [100, 50, 20]ᵀ (age groups 1 to 3). Find S₁ and the total population.
 <!-- id: general-7-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
@@ -5878,7 +6301,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Transition matrices and state matrices; First-order linear recurrence relations*
 
-**Q703.** In the matrix recurrence relation S(n+1) = TS(n) + B, the matrix B represents:
+**Q755.** In the matrix recurrence relation S(n+1) = TS(n) + B, the matrix B represents:
 <!-- id: general-7-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5887,7 +6310,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a fixed number added to (or removed from) each state every step
 - D. the proportions moving between states
 
-**Q704.** Members of two sporting clubs are modelled by S(n+1) = TS(n) + B, where T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons). What is the first element of S1?
+**Q756.** Members of two sporting clubs are modelled by S(n+1) = TS(n) + B, where T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons). What is the first element of S1?
 <!-- id: general-7-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5896,7 +6319,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 850
 - D. 750
 
-**Q705.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the second element of S1?
+**Q757.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the second element of S1?
 <!-- id: general-7-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5905,7 +6328,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 324
 - D. 220
 
-**Q706.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] (matrices written row by row, rows separated by semicolons) and S1 = [750; 320], what is the first element of S2?
+**Q758.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] (matrices written row by row, rows separated by semicolons) and S1 = [750; 320], what is the first element of S2?
 <!-- id: general-7-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5914,7 +6337,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 750
 - D. 796
 
-**Q707.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the total of the elements of S2?
+**Q759.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the total of the elements of S2?
 <!-- id: general-7-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5923,7 +6346,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1140
 - D. 1210
 
-**Q708.** For S(n+1) = TS(n) + B, where T is a transition matrix, B = [50; 20] (matrices written row by row, rows separated by semicolons) and the elements of S0 total 1000, what is the total after 10 steps?
+**Q760.** For S(n+1) = TS(n) + B, where T is a transition matrix, B = [50; 20] (matrices written row by row, rows separated by semicolons) and the elements of S0 total 1000, what is the total after 10 steps?
 <!-- id: general-7-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5932,7 +6355,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1200
 - D. 1700
 
-**Q709.** With T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), a student found the first element of S1 to be 746 instead of 750. The most likely error is that the student calculated:
+**Q761.** With T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), a student found the first element of S1 to be 746 instead of 750. The most likely error is that the student calculated:
 <!-- id: general-7-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5941,7 +6364,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. T²S0 + B
 - D. S0 + B
 
-**Q710.** A trout farm is modelled by S(n+1) = TS(n) + B with B = [−30; 10]. This means that every step:
+**Q762.** A trout farm is modelled by S(n+1) = TS(n) + B with B = [−30; 10]. This means that every step:
 <!-- id: general-7-4-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5950,7 +6373,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30 fish move from pond 1 to pond 2
 - D. 10 fish are removed from pond 2 and 30 are added to pond 1
 
-**Q711.** A female bandicoot population is modelled by S(n+1) = LS(n) + B with L = [0 1.2; 0.5 0], S0 = [100; 80] and B = [0; 20] (matrices written row by row, rows separated by semicolons), where 20 adult females are released each year. What is the second element of S1?
+**Q763.** A female bandicoot population is modelled by S(n+1) = LS(n) + B with L = [0 1.2; 0.5 0], S0 = [100; 80] and B = [0; 20] (matrices written row by row, rows separated by semicolons), where 20 adult females are released each year. What is the second element of S1?
 <!-- id: general-7-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5959,7 +6382,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 70
 - D. 96
 
-**Q712.** A system is modelled by S(n+1) = TS(n) + B where T is a transition matrix and B = [50; 20] (matrices written row by row, rows separated by semicolons). Why can this system never reach a steady state?
+**Q764.** A system is modelled by S(n+1) = TS(n) + B where T is a transition matrix and B = [50; 20] (matrices written row by row, rows separated by semicolons). Why can this system never reach a steady state?
 <!-- id: general-7-4-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5968,7 +6391,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The initial state is not given
 - D. The total increases by 70 every step
 
-**Q713.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [30; −30] (matrices written row by row, rows separated by semicolons) and a total of 1000, the steady-state value in state 1 is:
+**Q765.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [30; −30] (matrices written row by row, rows separated by semicolons) and a total of 1000, the steady-state value in state 1 is:
 <!-- id: general-7-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5977,7 +6400,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 630
 - D. 690
 
-**Q714.** Two gyms are modelled by S(n+1) = TS(n) + B. Each month, 40 new members join Gym A only and no-one joins Gym B. Which matrix B is correct?
+**Q766.** Two gyms are modelled by S(n+1) = TS(n) + B. Each month, 40 new members join Gym A only and no-one joins Gym B. Which matrix B is correct?
 <!-- id: general-7-4-12 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5986,7 +6409,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [40; 40]
 - D. [0.4; 0]
 
-**Q715.** A system with 3 states is modelled by S(n+1) = TS(n) + B. The order of B must be:
+**Q767.** A system with 3 states is modelled by S(n+1) = TS(n) + B. The order of B must be:
 <!-- id: general-7-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -5995,7 +6418,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3 × 1
 - D. 1 × 1
 
-**Q716.** Given S(n+1) = TS(n) + B, where T is invertible, which expression gives S0 from S1?
+**Q768.** Given S(n+1) = TS(n) + B, where T is invertible, which expression gives S0 from S1?
 <!-- id: general-7-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6004,7 +6427,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. T⁻¹S1 + B
 - D. T⁻¹(S1 − B)
 
-**Q717.** Gym members move according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S(n+1) = GS(n) + B, where B = [0; 0; 10] and S0 = [200; 150; 150] (A, O, N). How many are in N after one month?
+**Q769.** Gym members move according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S(n+1) = GS(n) + B, where B = [0; 0; 10] and S0 = [200; 150; 150] (A, O, N). How many are in N after one month?
 <!-- id: general-7-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6013,7 +6436,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 160
 - D. 10
 
-**Q718.** For the trout farm with T = [0.6 0.2; 0.4 0.8], B = [−30; 10] (matrices written row by row, rows separated by semicolons) and S1 = [370; 610], what is the first element of S2?
+**Q770.** For the trout farm with T = [0.6 0.2; 0.4 0.8], B = [−30; 10] (matrices written row by row, rows separated by semicolons) and S1 = [370; 610], what is the first element of S2?
 <!-- id: general-7-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6022,7 +6445,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 370
 - D. 284
 
-**Q719.** A population is modelled by S(n+1) = LS(n) − H with L = [0.5 2; 0.4 0], H = [0; 10] and S0 = [100; 100] (matrices written row by row, rows separated by semicolons), where 10 adults are harvested each period. What is the second element of S1?
+**Q771.** A population is modelled by S(n+1) = LS(n) − H with L = [0.5 2; 0.4 0], H = [0; 10] and S0 = [100; 100] (matrices written row by row, rows separated by semicolons), where 10 adults are harvested each period. What is the second element of S1?
 <!-- id: general-7-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6031,7 +6454,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30
 - D. 90
 
-**Q720.** A wildlife program releases 15 newborn females into a population with 3 age groups each year. Which recurrence relation models this, where L is the Leslie matrix?
+**Q772.** A wildlife program releases 15 newborn females into a population with 3 age groups each year. Which recurrence relation models this, where L is the Leslie matrix?
 <!-- id: general-7-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6040,49 +6463,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. S(n+1) = 15LS(n)
 - D. S(n+1) = LS(n) + [15; 0; 0]
 
-**Q721.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] (matrices written row by row, rows separated by semicolons) and S1 = [750; 320], find the second element of S2.
+**Q773.** Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] (matrices written row by row, rows separated by semicolons) and S1 = [750; 320], find the second element of S2.
 <!-- id: general-7-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q722.** A trout farm has two ponds. S(n+1) = TS(n) + B with T = [0.6 0.2; 0.4 0.8], B = [−30; 10] and S0 = [500; 500] (matrices written row by row, rows separated by semicolons). Find S1.
+**Q774.** A trout farm has two ponds. S(n+1) = TS(n) + B with T = [0.6 0.2; 0.4 0.8], B = [−30; 10] and S0 = [500; 500] (matrices written row by row, rows separated by semicolons). Find S1.
 <!-- id: general-7-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q723.** Verify that S = [660; 340] is a steady state of S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7] and B = [30; −30] (matrices written row by row, rows separated by semicolons).
+**Q775.** Verify that S = [660; 340] is a steady state of S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7] and B = [30; −30] (matrices written row by row, rows separated by semicolons).
 <!-- id: general-7-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q724.** Given S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S1 = [750; 320] (matrices written row by row, rows separated by semicolons), find S0.
+**Q776.** Given S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S1 = [750; 320] (matrices written row by row, rows separated by semicolons), find S0.
 <!-- id: general-7-4-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q725.** In the context of the trout farm modelled by S(n+1) = TS(n) + B with B = [−30; 10], explain what B means.
+**Q777.** In the context of the trout farm modelled by S(n+1) = TS(n) + B with B = [−30; 10], explain what B means.
 <!-- id: general-7-4-23 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q726.** For gym members modelled by S(n+1) = GS(n) + B with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6], B = [0; 0; 10] and S0 = [200; 150; 150] (matrices written row by row, rows separated by semicolons), find the total number of members after one month and explain your answer.
+**Q778.** For gym members modelled by S(n+1) = GS(n) + B with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6], B = [0; 0; 10] and S0 = [200; 150; 150] (matrices written row by row, rows separated by semicolons), find the total number of members after one month and explain your answer.
 <!-- id: general-7-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q727.** Membership is modelled by S(n+1) = TS(n) + B with T a 2×2 transition matrix, B = [50; 20] and S0 totalling 1000. Find the total membership after 5 steps.
+**Q779.** Membership is modelled by S(n+1) = TS(n) + B with T a 2×2 transition matrix, B = [50; 20] and S0 totalling 1000. Find the total membership after 5 steps.
 <!-- id: general-7-4-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q728.** Sₙ₊₁ = TSₙ + B with T = [[0.9, 0.1], [0.1, 0.9]], B = [50, −20]ᵀ and S₀ = [500, 500]ᵀ. S₁ is:
+**Q780.** Sₙ₊₁ = TSₙ + B with T = [[0.9, 0.1], [0.1, 0.9]], B = [50, −20]ᵀ and S₀ = [500, 500]ᵀ. S₁ is:
 <!-- id: general-7-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -6092,13 +6515,144 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [450, 520]ᵀ
 - D. [530, 500]ᵀ
 
+#### Transition diagrams
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Transition matrices and state matrices*
+
+**Q781.** Each week, customers of two cafés, X and Y, move as shown in a transition diagram with these arrows: X to X, 0.8; X to Y, 0.2; Y to Y, 0.7; Y to X, 0.3. With columns showing 'this week' and rows showing 'next week', in the order X, Y, the transition matrix is
+<!-- id: general-7-5-1 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. \(\begin{bmatrix} 0.8 & 0.7 \\ 0.2 & 0.3 \end{bmatrix}\)
+- B. \(\begin{bmatrix} 0.3 & 0.8 \\ 0.7 & 0.2 \end{bmatrix}\)
+- C. \(\begin{bmatrix} 0.8 & 0.3 \\ 0.2 & 0.7 \end{bmatrix}\)
+- D. \(\begin{bmatrix} 0.8 & 0.2 \\ 0.3 & 0.7 \end{bmatrix}\)
+
+**Q782.** Each week, customers of two cafés, X and Y, move as shown in a transition diagram with these arrows: X to X, 0.8; X to Y, 0.2; Y to Y, 0.7; Y to X, 0.3. This week 100 customers visit X and 150 visit Y. The number expected at X next week is
+<!-- id: general-7-5-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 80
+- B. 110
+- C. 105
+- D. 125
+
+**Q783.** In a transition diagram, the arrows leaving one state must have proportions that add to
+<!-- id: general-7-5-3 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 1
+- B. the number of states
+- C. the sum of the arrows entering it
+- D. 0
+
+**Q784.** In a transition diagram, state P has arrows to Q (0.25) and R (0.35), and a loop. The proportion on the loop is
+<!-- id: general-7-5-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 0.40
+- B. 0.60
+- C. 0.10
+- D. 1.00
+
+**Q785.** The transition matrix has rows and columns in the order F, G, H, with columns for 'this month'. \[T = \begin{bmatrix} 0.6 & 0 & 0.1 \\ 0.4 & 0.7 & 0 \\ 0 & 0.3 & 0.9 \end{bmatrix}\] In the transition diagram there is no arrow from
+<!-- id: general-7-5-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. F to G
+- B. G to H
+- C. G to F
+- D. H to F
+
+**Q786.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. The proportion of eggs that become adults two weeks later is
+<!-- id: general-7-5-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 0.12
+- B. 0.30
+- C. 0.50
+- D. 1.10
+
+**Q787.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. The loop on D with proportion 1 means that
+<!-- id: general-7-5-7 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. the population of live insects is constant
+- B. dead insects are replaced by eggs
+- C. every insect dies each week
+- D. dead insects stay in that state
+
+**Q788.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. There are 200 juveniles and 80 adults this week. The number of adults expected next week is
+<!-- id: general-7-5-8 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 156
+- B. 100
+- C. 196
+- D. 56
+
+**Q789.** A transition diagram has 3 states and every possible arrow, including loops, has a proportion greater than 0. The number of arrows is
+<!-- id: general-7-5-9 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 9
+- B. 12
+- C. 6
+- D. 3
+
+**Q790.** In the diagram for a transition matrix, state K has a loop with proportion 1 and other states have arrows to K. In the long run
+<!-- id: general-7-5-10 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. the state matrices swap between two values
+- B. the states share the total equally
+- C. everything ends up in K if every state has a path to K
+- D. K becomes empty
+
+**Q791.** Each week, customers of two cafés, X and Y, move as shown in a transition diagram with these arrows: X to X, 0.8; X to Y, 0.2; Y to Y, 0.7; Y to X, 0.3. Draw up the transition matrix with columns for 'this week', and find the number of customers at each café after two weeks if 100 start at X and 150 at Y.
+<!-- id: general-7-5-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q792.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. Write the transition matrix with rows and columns in the order E, J, A, D and columns for 'this week'.
+<!-- id: general-7-5-12 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q793.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. The population starts with 1000 eggs and no juveniles or adults. Find the expected number of juveniles and adults after two weeks.
+<!-- id: general-7-5-13 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q794.** Students choose between a bus (B) and a tram (T) each day. 90% of bus users use the bus again the next day, and 25% of tram users change to the bus. List all four arrows and their proportions for the transition diagram.
+<!-- id: general-7-5-14 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q795.** A transition diagram for the members of a gym has the states active (A), paused (P) and left (L). The arrows each month are A to A 0.8, A to P 0.15, A to L 0.05, P to A 0.4, P to P 0.4, P to L 0.2 and L to L 1. This month there are 600 active and 100 paused members. Find the number expected to leave next month, and the numbers active and paused after that.
+<!-- id: general-7-5-15 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q796.** An insect population has eggs (E), juveniles (J) and adults (A). In the weekly transition diagram the arrows are: E to J, 0.6; E to D, 0.4; J to A, 0.5; J to J, 0.2; J to D, 0.3; A to A, 0.7; A to D, 0.3; D to D, 1. D means dead. To keep the colony going, 500 new eggs are added at the end of every week. Find the numbers of eggs, juveniles and adults that stay the same from week to week.
+<!-- id: general-7-5-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
+
+*Written answer*
+
 ### Networks & decision mathematics
 
 #### Graphs, Euler and Hamiltonian routes
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q729.** A graph has 9 edges. What is the sum of the degrees of its vertices?
+**Q797.** A graph has 9 edges. What is the sum of the degrees of its vertices?
 <!-- id: general-8-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6107,7 +6661,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 27
 - D. 81
 
-**Q730.** A connected planar graph has 7 vertices and 11 edges. How many faces does it have (including the outer face)?
+**Q798.** A connected planar graph has 7 vertices and 11 edges. How many faces does it have (including the outer face)?
 <!-- id: general-8-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6116,7 +6670,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5
 - D. 20
 
-**Q731.** A connected planar graph has 8 vertices and 6 faces. How many edges does it have?
+**Q799.** A connected planar graph has 8 vertices and 6 faces. How many edges does it have?
 <!-- id: general-8-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6125,7 +6679,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12
 - D. 16
 
-**Q732.** A connected graph has an Euler trail that is not an Euler circuit exactly when it has
+**Q800.** A connected graph has an Euler trail that is not an Euler circuit exactly when it has
 <!-- id: general-8-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6134,7 +6688,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. exactly one vertex of odd degree
 - D. every vertex of degree at least two
 
-**Q733.** Which condition guarantees a graph has an Euler circuit?
+**Q801.** Which condition guarantees a graph has an Euler circuit?
 <!-- id: general-8-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6143,7 +6697,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is a complete graph
 - D. Every vertex has degree at least 2
 
-**Q734.** A connected graph has vertex degrees 2, 3, 4, 3 and 2. Which statement is true?
+**Q802.** A connected graph has vertex degrees 2, 3, 4, 3 and 2. Which statement is true?
 <!-- id: general-8-1-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6152,7 +6706,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It has an Euler trail but not an Euler circuit
 - D. It has an Euler trail that can start at any vertex
 
-**Q735.** A connected graph has exactly four vertices of odd degree. What is the minimum number of edges that must be added so that it has an Euler circuit?
+**Q803.** A connected graph has exactly four vertices of odd degree. What is the minimum number of edges that must be added so that it has an Euler circuit?
 <!-- id: general-8-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6161,7 +6715,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. 4
 
-**Q736.** A Hamiltonian path is a path that
+**Q804.** A Hamiltonian path is a path that
 <!-- id: general-8-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6170,7 +6724,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. uses every edge and returns to the start
 - D. visits only vertices of even degree
 
-**Q737.** A simple graph is one that has
+**Q805.** A simple graph is one that has
 <!-- id: general-8-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6179,7 +6733,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. every vertex connected to every other vertex
 - D. exactly one bridge
 
-**Q738.** How many edges does the complete graph K6 have?
+**Q806.** How many edges does the complete graph K6 have?
 <!-- id: general-8-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6188,7 +6742,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 15
 
-**Q739.** A loop at a vertex contributes how much to the degree of that vertex?
+**Q807.** A loop at a vertex contributes how much to the degree of that vertex?
 <!-- id: general-8-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6197,7 +6751,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. It depends on the weight of the loop
 
-**Q740.** Which degree sequence is impossible for any graph?
+**Q808.** Which degree sequence is impossible for any graph?
 <!-- id: general-8-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6206,7 +6760,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3, 3, 2, 1
 - D. 3, 2, 2, 1
 
-**Q741.** The adjacency matrix of an undirected graph is always
+**Q809.** The adjacency matrix of an undirected graph is always
 <!-- id: general-8-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6215,7 +6769,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an identity matrix
 - D. upper triangular
 
-**Q742.** In a connected graph, a bridge is
+**Q810.** In a connected graph, a bridge is
 <!-- id: general-8-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6224,7 +6778,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the edge with the largest weight
 - D. an edge between two odd-degree vertices
 
-**Q743.** A walk in which no edge is repeated, but vertices may be repeated, is called a
+**Q811.** A walk in which no edge is repeated, but vertices may be repeated, is called a
 <!-- id: general-8-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6233,7 +6787,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. cycle
 - D. Hamiltonian path
 
-**Q744.** A connected planar graph has 10 edges and 6 faces. How many vertices does it have?
+**Q812.** A connected planar graph has 10 edges and 6 faces. How many vertices does it have?
 <!-- id: general-8-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6242,7 +6796,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 14
 - D. 6
 
-**Q745.** A Bendigo postal worker wants to walk along every street in a suburb exactly once and finish back at the post office. The route required is
+**Q813.** A Bendigo postal worker wants to walk along every street in a suburb exactly once and finish back at the post office. The route required is
 <!-- id: general-8-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6251,7 +6805,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an Euler circuit
 - D. a shortest path
 
-**Q746.** A tourist wants to visit each of six Victorian towns exactly once and return to the starting town. The route required is
+**Q814.** A tourist wants to visit each of six Victorian towns exactly once and return to the starting town. The route required is
 <!-- id: general-8-1-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6260,49 +6814,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an Euler trail
 - D. a spanning tree
 
-**Q747.** A graph has six vertices with degrees 1, 2, 2, 3, 3 and 1. How many edges does it have?
+**Q815.** A graph has six vertices with degrees 1, 2, 2, 3, 3 and 1. How many edges does it have?
 <!-- id: general-8-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q748.** The complete graph K4 has every vertex of degree 3. Explain why K4 has no Euler trail.
+**Q816.** The complete graph K4 has every vertex of degree 3. Explain why K4 has no Euler trail.
 <!-- id: general-8-1-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q749.** A graph has edges AB, BC, CD, DA and AC. Write down an Euler trail for this graph.
+**Q817.** A graph has edges AB, BC, CD, DA and AC. Write down an Euler trail for this graph.
 <!-- id: general-8-1-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q750.** Does the complete graph K5 have an Euler circuit? Justify your answer.
+**Q818.** Does the complete graph K5 have an Euler circuit? Justify your answer.
 <!-- id: general-8-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q751.** A connected planar graph has 12 edges and 7 faces. How many vertices does it have?
+**Q819.** A connected planar graph has 12 edges and 7 faces. How many vertices does it have?
 <!-- id: general-8-1-23 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q752.** A graph has edges AB, BC, CD, DE, EA and AC. Write down a Hamiltonian cycle starting and ending at A.
+**Q820.** A graph has edges AB, BC, CD, DE, EA and AC. Write down a Hamiltonian cycle starting and ending at A.
 <!-- id: general-8-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q753.** Explain the difference between an Euler circuit and a Hamiltonian cycle.
+**Q821.** Explain the difference between an Euler circuit and a Hamiltonian cycle.
 <!-- id: general-8-1-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q754.** A connected graph has vertex degrees 2, 3, 3, 4 and 2. What is the minimum number of edges to add so that it has an Euler circuit?
+**Q822.** The adjacency matrix of a graph with vertices P, Q, R and S, in that order, is \[\begin{bmatrix} 0 & 2 & 1 & 0 \\ 2 & 0 & 1 & 1 \\ 1 & 1 & 0 & 1 \\ 0 & 1 & 1 & 0 \end{bmatrix}\] The number of edges in the graph is
+<!-- id: general-8-1-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. 5
+- B. 4
+- C. 12
+- D. 6
+
+**Q823.** The adjacency matrix of a graph with vertices P, Q, R and S, in that order, is \[\begin{bmatrix} 0 & 2 & 1 & 0 \\ 2 & 0 & 1 & 1 \\ 1 & 1 & 0 & 1 \\ 0 & 1 & 1 & 0 \end{bmatrix}\] The degree of vertex Q is
+<!-- id: general-8-1-27 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. 6
+- B. 2
+- C. 4
+- D. 3
+
+**Q824.** The adjacency matrix of a graph with vertices P, Q, R and S, in that order, is \[\begin{bmatrix} 0 & 2 & 1 & 0 \\ 2 & 0 & 1 & 1 \\ 1 & 1 & 0 & 1 \\ 0 & 1 & 1 & 0 \end{bmatrix}\] State whether the graph has an Eulerian trail, an Eulerian circuit or neither. Give a reason.
+<!-- id: general-8-1-28 -->
+*Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q825.** A connected graph has vertex degrees 2, 3, 3, 4 and 2. What is the minimum number of edges to add so that it has an Euler circuit?
 <!-- id: general-8-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -6316,7 +6894,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Graphs, Euler and Hamiltonian routes*
 
-**Q755.** A tree has 12 vertices. How many edges does it have?
+**Q826.** A tree has 12 vertices. How many edges does it have?
 <!-- id: general-8-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6325,7 +6903,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 11
 
-**Q756.** A connected graph has 9 vertices and 15 edges. How many edges must be removed to form a spanning tree?
+**Q827.** A connected graph has 9 vertices and 15 edges. How many edges must be removed to form a spanning tree?
 <!-- id: general-8-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6334,7 +6912,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 7
 
-**Q757.** Which statement is NOT true of a tree?
+**Q828.** Which statement is NOT true of a tree?
 <!-- id: general-8-2-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6343,7 +6921,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. There is exactly one path between any two vertices
 - D. It contains exactly one cycle
 
-**Q758.** Prim's algorithm builds a minimum spanning tree by
+**Q829.** Prim's algorithm builds a minimum spanning tree by
 <!-- id: general-8-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6352,7 +6930,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. adding edges in order of decreasing weight
 - D. repeatedly adding the cheapest edge joining a vertex in the tree to a vertex not yet in the tree
 
-**Q759.** A weighted graph has vertices A, B, C and D. Edges: AB = 4, AC = 2, AD = 7, BC = 3, BD = 5, CD = 6. What is the total weight of the minimum spanning tree?
+**Q830.** A weighted graph has vertices A, B, C and D. Edges: AB = 4, AC = 2, AD = 7, BC = 3, BD = 5, CD = 6. What is the total weight of the minimum spanning tree?
 <!-- id: general-8-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6361,7 +6939,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 14
 
-**Q760.** A weighted graph has vertices A to E. Edges: AB = 5, AC = 3, BC = 4, BD = 6, CD = 2, CE = 7, DE = 8. What is the total weight of the minimum spanning tree?
+**Q831.** A weighted graph has vertices A to E. Edges: AB = 5, AC = 3, BC = 4, BD = 6, CD = 2, CE = 7, DE = 8. What is the total weight of the minimum spanning tree?
 <!-- id: general-8-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6370,7 +6948,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 17
 - D. 21
 
-**Q761.** Kruskal's algorithm for a minimum spanning tree
+**Q832.** Kruskal's algorithm for a minimum spanning tree
 <!-- id: general-8-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6379,7 +6957,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. finds the shortest path between two given vertices
 - D. selects the heaviest edges first
 
-**Q762.** A network has edges SA = 4, SB = 2, AB = 1, AT = 5, BC = 7 and CT = 2. What is the length of the shortest path from S to T?
+**Q833.** A network has edges SA = 4, SB = 2, AB = 1, AT = 5, BC = 7 and CT = 2. What is the length of the shortest path from S to T?
 <!-- id: general-8-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6388,7 +6966,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 11
 
-**Q763.** A network has edges PQ = 3, PR = 7, QR = 2, QS = 6, RS = 3, ST = 2 and RT = 8. Which is the shortest path from P to T?
+**Q834.** A network has edges PQ = 3, PR = 7, QR = 2, QS = 6, RS = 3, ST = 2 and RT = 8. Which is the shortest path from P to T?
 <!-- id: general-8-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6397,7 +6975,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. P–Q–R–T
 - D. P–Q–R–S–T
 
-**Q764.** Dijkstra's algorithm for finding shortest paths requires that
+**Q835.** Dijkstra's algorithm for finding shortest paths requires that
 <!-- id: general-8-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6406,7 +6984,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all edge weights are non-negative
 - D. all edge weights are distinct
 
-**Q765.** A connected graph has 7 vertices and 6 edges. The graph must be
+**Q836.** A connected graph has 7 vertices and 6 edges. The graph must be
 <!-- id: general-8-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6415,7 +6993,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a tree
 - D. a graph containing exactly one cycle
 
-**Q766.** The City of Ballarat wants to link 8 parks with walking paths so every park is reachable, using the least total length of path. This problem is solved by finding
+**Q837.** The City of Ballarat wants to link 8 parks with walking paths so every park is reachable, using the least total length of path. This problem is solved by finding
 <!-- id: general-8-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6424,7 +7002,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a minimum spanning tree
 - D. a maximum flow
 
-**Q767.** If one new edge is added between two existing vertices of a tree, the resulting graph
+**Q838.** If one new edge is added between two existing vertices of a tree, the resulting graph
 <!-- id: general-8-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6433,7 +7011,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. becomes disconnected
 - D. contains no cycles but more vertices
 
-**Q768.** If any one edge is removed from a tree, the resulting graph
+**Q839.** If any one edge is removed from a tree, the resulting graph
 <!-- id: general-8-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6442,7 +7020,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. becomes a complete graph
 - D. is disconnected
 
-**Q769.** A weighted graph has vertices A, B, C and D. Edges: AB = 4, AC = 2, AD = 7, BC = 3, BD = 5, CD = 6. Using Prim's algorithm starting at A, which edge is chosen first?
+**Q840.** A weighted graph has vertices A, B, C and D. Edges: AB = 4, AC = 2, AD = 7, BC = 3, BD = 5, CD = 6. Using Prim's algorithm starting at A, which edge is chosen first?
 <!-- id: general-8-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6451,7 +7029,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AC
 - D. BC
 
-**Q770.** A weighted graph has vertices A to E. Edges: AB = 5, AC = 3, BC = 4, BD = 6, CD = 2, CE = 7, DE = 8. Which of these edges is NOT in the minimum spanning tree?
+**Q841.** A weighted graph has vertices A to E. Edges: AB = 5, AC = 3, BC = 4, BD = 6, CD = 2, CE = 7, DE = 8. Which of these edges is NOT in the minimum spanning tree?
 <!-- id: general-8-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6460,7 +7038,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AB
 - D. CE
 
-**Q771.** Roads join Melbourne (M), Werribee (W), Bacchus Marsh (B) and Geelong (G) with lengths MW = 32 km, WG = 43 km, MB = 50 km, BG = 55 km and WB = 35 km. What is the shortest distance by road from M to G?
+**Q842.** Roads join Melbourne (M), Werribee (W), Bacchus Marsh (B) and Geelong (G) with lengths MW = 32 km, WG = 43 km, MB = 50 km, BG = 55 km and WB = 35 km. What is the shortest distance by road from M to G?
 <!-- id: general-8-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6469,7 +7047,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 110 km
 - D. 75 km
 
-**Q772.** A spanning tree is formed from a connected graph with 10 vertices. How many edges does the spanning tree have?
+**Q843.** A spanning tree is formed from a connected graph with 10 vertices. How many edges does the spanning tree have?
 <!-- id: general-8-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6478,49 +7056,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 11
 - D. 8
 
-**Q773.** A connected graph has 6 vertices and 10 edges. How many edges must be removed to leave a spanning tree?
+**Q844.** A connected graph has 6 vertices and 10 edges. How many edges must be removed to leave a spanning tree?
 <!-- id: general-8-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q774.** A weighted graph has edges AB = 6, AC = 1, BC = 5, BD = 3, CD = 4, CE = 6, DE = 2, DF = 6 and EF = 3. Find the total weight of the minimum spanning tree.
+**Q845.** A weighted graph has edges AB = 6, AC = 1, BC = 5, BD = 3, CD = 4, CE = 6, DE = 2, DF = 6 and EF = 3. Find the total weight of the minimum spanning tree.
 <!-- id: general-8-2-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q775.** A network has edges AB = 2, AC = 5, BC = 1, BD = 4, CD = 1, DE = 3 and CE = 6. Find the shortest path and its length from A to E.
+**Q846.** A network has edges AB = 2, AC = 5, BC = 1, BD = 4, CD = 1, DE = 3 and CE = 6. Find the shortest path and its length from A to E.
 <!-- id: general-8-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q776.** Explain why a minimum spanning tree does not necessarily give the shortest route between two particular vertices.
+**Q847.** Explain why a minimum spanning tree does not necessarily give the shortest route between two particular vertices.
 <!-- id: general-8-2-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q777.** A tree has 15 vertices. How many edges does it have, and why?
+**Q848.** A tree has 15 vertices. How many edges does it have, and why?
 <!-- id: general-8-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q778.** A tree has 20 edges. How many vertices does it have?
+**Q849.** A tree has 20 edges. How many vertices does it have?
 <!-- id: general-8-2-24 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q779.** A network has edges JK = 4, JL = 1, LK = 2, KM = 5, LM = 8, MN = 3 and KN = 9. Find the shortest path and its length from J to N.
+**Q850.** A network has edges JK = 4, JL = 1, LK = 2, KM = 5, LM = 8, MN = 3 and KN = 9. Find the shortest path and its length from J to N.
 <!-- id: general-8-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q780.** A connected graph has 8 vertices and 12 edges. How many edges must be removed to leave a spanning tree?
+**Q851.** A connected graph has 8 vertices and 12 edges. How many edges must be removed to leave a spanning tree?
 <!-- id: general-8-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -6534,7 +7112,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Graphs, Euler and Hamiltonian routes*
 
-**Q781.** The maximum-flow minimum-cut theorem states that the maximum flow through a network equals
+**Q852.** The maximum-flow minimum-cut theorem states that the maximum flow through a network equals
 <!-- id: general-8-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6543,7 +7121,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the capacity of the minimum cut
 - D. the capacity of the largest edge leaving the source
 
-**Q782.** A cut crosses three edges: capacity 8 directed from the source side to the sink side, capacity 5 directed from the sink side to the source side, and capacity 6 directed from the source side to the sink side. What is the capacity of the cut?
+**Q853.** A cut crosses three edges: capacity 8 directed from the source side to the sink side, capacity 5 directed from the sink side to the source side, and capacity 6 directed from the source side to the sink side. What is the capacity of the cut?
 <!-- id: general-8-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6552,7 +7130,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8
 - D. 3
 
-**Q783.** A directed network has capacities S→A = 10, S→B = 8, A→B = 4, A→T = 6 and B→T = 12. What is the maximum flow from S to T?
+**Q854.** A directed network has capacities S→A = 10, S→B = 8, A→B = 4, A→T = 6 and B→T = 12. What is the maximum flow from S to T?
 <!-- id: general-8-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6561,7 +7139,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30
 - D. 18
 
-**Q784.** A directed network has capacities S→A = 7, S→B = 9, A→B = 3, A→T = 5 and B→T = 6. What is the maximum flow from S to T?
+**Q855.** A directed network has capacities S→A = 7, S→B = 9, A→B = 3, A→T = 5 and B→T = 6. What is the maximum flow from S to T?
 <!-- id: general-8-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6570,7 +7148,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16
 - D. 17
 
-**Q785.** In a flow network modelling water pipes in Mildura, the number on each directed edge represents
+**Q856.** In a flow network modelling water pipes in Mildura, the number on each directed edge represents
 <!-- id: general-8-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6579,7 +7157,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the maximum rate at which water can flow through that pipe
 - D. the amount of water stored at a vertex
 
-**Q786.** A bipartite graph is one in which
+**Q857.** A bipartite graph is one in which
 <!-- id: general-8-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6588,7 +7166,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the vertices can be split into two groups with edges only between the groups
 - D. the graph can be drawn without crossing edges
 
-**Q787.** The Hungarian algorithm is used to
+**Q858.** The Hungarian algorithm is used to
 <!-- id: general-8-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6597,7 +7175,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. find the maximum flow through a network
 - D. find the critical path of a project
 
-**Q788.** In the Hungarian algorithm, the first step for a cost matrix is usually to
+**Q859.** In the Hungarian algorithm, the first step for a cost matrix is usually to
 <!-- id: general-8-3-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6606,7 +7184,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. delete the row with the largest total
 - D. divide every element by the smallest element
 
-**Q789.** In the Hungarian algorithm for an n × n matrix, an optimal allocation can be made when
+**Q860.** In the Hungarian algorithm for an n × n matrix, an optimal allocation can be made when
 <!-- id: general-8-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6615,7 +7193,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the minimum number of lines needed to cover all zeros is 1
 - D. all elements of the matrix are zero
 
-**Q790.** To use the Hungarian algorithm to maximise total profit, the first step is to
+**Q861.** To use the Hungarian algorithm to maximise total profit, the first step is to
 <!-- id: general-8-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6624,7 +7202,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. multiply every element by 2
 - D. add a dummy row of zeros
 
-**Q791.** Three workers are allocated one job each. Costs ($100s): A: job 1 = 4, job 2 = 2, job 3 = 8; B: job 1 = 4, job 2 = 3, job 3 = 7; C: job 1 = 3, job 2 = 1, job 3 = 6. What is the minimum total cost?
+**Q862.** Three workers are allocated one job each. Costs ($100s): A: job 1 = 4, job 2 = 2, job 3 = 8; B: job 1 = 4, job 2 = 3, job 3 = 7; C: job 1 = 3, job 2 = 1, job 3 = 6. What is the minimum total cost?
 <!-- id: general-8-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6633,7 +7211,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12
 - D. 14
 
-**Q792.** Three staff at a Shepparton cafe are allocated one task each. Times (minutes): A: task 1 = 9, task 2 = 6, task 3 = 7; B: task 1 = 5, task 2 = 8, task 3 = 4; C: task 1 = 6, task 2 = 3, task 3 = 9. Which allocation minimises the total time?
+**Q863.** Three staff at a Shepparton cafe are allocated one task each. Times (minutes): A: task 1 = 9, task 2 = 6, task 3 = 7; B: task 1 = 5, task 2 = 8, task 3 = 4; C: task 1 = 6, task 2 = 3, task 3 = 9. Which allocation minimises the total time?
 <!-- id: general-8-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6642,7 +7220,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A–1, B–3, C–2
 - D. A–2, B–1, C–3
 
-**Q793.** How many edges does the complete bipartite graph K3,4 have?
+**Q864.** How many edges does the complete bipartite graph K3,4 have?
 <!-- id: general-8-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6651,7 +7229,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12
 - D. 14
 
-**Q794.** In a flow network, for every vertex other than the source and sink,
+**Q865.** In a flow network, for every vertex other than the source and sink,
 <!-- id: general-8-3-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6660,7 +7238,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the flow in equals the largest capacity
 - D. the total flow in equals the total flow out
 
-**Q795.** A cut in a flow network is
+**Q866.** A cut in a flow network is
 <!-- id: general-8-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6669,7 +7247,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the edge with the smallest capacity
 - D. a cycle containing the source
 
-**Q796.** The Hungarian algorithm is to be applied with 4 workers but only 3 jobs. The usual approach is to
+**Q867.** The Hungarian algorithm is to be applied with 4 workers but only 3 jobs. The usual approach is to
 <!-- id: general-8-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6678,7 +7256,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. add a row of very large numbers
 - D. halve every cost
 
-**Q797.** The cuts in a flow network have capacities 23, 19, 27 and 21. What is the maximum flow through the network?
+**Q868.** The cuts in a flow network have capacities 23, 19, 27 and 21. What is the maximum flow through the network?
 <!-- id: general-8-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6687,7 +7265,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 27
 - D. 19
 
-**Q798.** When calculating the capacity of a cut, an edge directed from the sink side back to the source side
+**Q869.** When calculating the capacity of a cut, an edge directed from the sink side back to the source side
 <!-- id: general-8-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
 
@@ -6696,49 +7274,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. is subtracted twice
 - D. contributes nothing to the capacity
 
-**Q799.** A directed network has capacities S→A = 6, S→B = 4, A→B = 2, A→T = 3 and B→T = 7. Find the maximum flow from S to T.
+**Q870.** A directed network has capacities S→A = 6, S→B = 4, A→B = 2, A→T = 3 and B→T = 7. Find the maximum flow from S to T.
 <!-- id: general-8-3-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q800.** Explain why an edge directed from the sink side to the source side of a cut is not included in the cut's capacity.
+**Q871.** Explain why an edge directed from the sink side to the source side of a cut is not included in the cut's capacity.
 <!-- id: general-8-3-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q801.** Three Geelong plumbers P, Q and R each take one job. Costs ($): P: job 1 = 50, job 2 = 40, job 3 = 60; Q: job 1 = 45, job 2 = 55, job 3 = 50; R: job 1 = 55, job 2 = 45, job 3 = 40. Find the allocation with the minimum total cost.
+**Q872.** Three Geelong plumbers P, Q and R each take one job. Costs ($): P: job 1 = 50, job 2 = 40, job 3 = 60; Q: job 1 = 45, job 2 = 55, job 3 = 50; R: job 1 = 55, job 2 = 45, job 3 = 40. Find the allocation with the minimum total cost.
 <!-- id: general-8-3-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q802.** In the Hungarian algorithm, a row of a cost matrix is 4, 9, 6. Write the row after row reduction.
+**Q873.** In the Hungarian algorithm, a row of a cost matrix is 4, 9, 6. Write the row after row reduction.
 <!-- id: general-8-3-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q803.** Three swimmers A, B and C each swim one leg of a relay. Points scored: A: leg 1 = 7, leg 2 = 5, leg 3 = 8; B: leg 1 = 6, leg 2 = 9, leg 3 = 4; C: leg 1 = 8, leg 2 = 7, leg 3 = 6. Find the allocation that maximises the total points.
+**Q874.** Three swimmers A, B and C each swim one leg of a relay. Points scored: A: leg 1 = 7, leg 2 = 5, leg 3 = 8; B: leg 1 = 6, leg 2 = 9, leg 3 = 4; C: leg 1 = 8, leg 2 = 7, leg 3 = 6. Find the allocation that maximises the total points.
 <!-- id: general-8-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q804.** In an allocation problem modelled by a bipartite graph, what is meant by a complete matching?
+**Q875.** In an allocation problem modelled by a bipartite graph, what is meant by a complete matching?
 <!-- id: general-8-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q805.** A cut crosses four edges: capacities 12, 9 and 4 directed from the source side to the sink side, and capacity 7 directed from the sink side to the source side. Find the capacity of the cut.
+**Q876.** A cut crosses four edges: capacities 12, 9 and 4 directed from the source side to the sink side, and capacity 7 directed from the sink side to the source side. Find the capacity of the cut.
 <!-- id: general-8-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q806.** When calculating the capacity of a cut in a flow network, you should:
+**Q877.** When calculating the capacity of a cut in a flow network, you should:
 <!-- id: general-8-3-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions*
@@ -6752,7 +7330,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Graphs, Euler and Hamiltonian routes*
 
-**Q807.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the minimum completion time?
+**Q878.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the minimum completion time?
 <!-- id: general-8-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6761,7 +7339,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 13 weeks
 - D. 21 weeks
 
-**Q808.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the float of activity B?
+**Q879.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the float of activity B?
 <!-- id: general-8-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6770,7 +7348,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4 weeks
 - D. 1 week
 
-**Q809.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the earliest start time of activity E?
+**Q880.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the earliest start time of activity E?
 <!-- id: general-8-4-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6779,7 +7357,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8 weeks
 - D. 5 weeks
 
-**Q810.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Which activity is NOT critical?
+**Q881.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Which activity is NOT critical?
 <!-- id: general-8-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6788,7 +7366,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. D
 - D. F
 
-**Q811.** The float of an activity is calculated as
+**Q882.** The float of an activity is calculated as
 <!-- id: general-8-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6797,7 +7375,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. duration − earliest start time
 - D. latest finish time + duration
 
-**Q812.** The critical path of a project is
+**Q883.** The critical path of a project is
 <!-- id: general-8-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6806,7 +7384,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the path containing the most activities
 - D. the path with the most float
 
-**Q813.** A dummy activity in a project network
+**Q884.** A dummy activity in a project network
 <!-- id: general-8-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6815,7 +7393,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. always has the longest duration
 - D. has unlimited float
 
-**Q814.** Crashing a project means
+**Q885.** Crashing a project means
 <!-- id: general-8-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6824,7 +7402,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. adding dummy activities
 - D. starting every activity at its latest start time
 
-**Q815.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Which is the critical path?
+**Q886.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Which is the critical path?
 <!-- id: general-8-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6833,7 +7411,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. B–C–E
 - D. B–D–E
 
-**Q816.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the minimum completion time?
+**Q887.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the minimum completion time?
 <!-- id: general-8-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6842,7 +7420,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 21 days
 - D. 12 days
 
-**Q817.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the latest start time of activity C?
+**Q888.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the latest start time of activity C?
 <!-- id: general-8-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6851,7 +7429,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Day 10
 - D. Day 1
 
-**Q818.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). If activity D is crashed by 2 days, what is the new minimum completion time?
+**Q889.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). If activity D is crashed by 2 days, what is the new minimum completion time?
 <!-- id: general-8-4-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6860,7 +7438,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 11 days
 - D. 9 days
 
-**Q819.** In critical path analysis, backward scanning is used to find
+**Q890.** In critical path analysis, backward scanning is used to find
 <!-- id: general-8-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6869,7 +7447,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the number of dummy activities
 - D. the cost of crashing
 
-**Q820.** An activity's immediate predecessors finish at weeks 7, 9 and 4. What is the activity's earliest start time?
+**Q891.** An activity's immediate predecessors finish at weeks 7, 9 and 4. What is the activity's earliest start time?
 <!-- id: general-8-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6878,7 +7456,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Week 7
 - D. Week 20
 
-**Q821.** An activity of duration 3 weeks has two immediate successors with latest start times of week 12 and week 10. What is its latest start time?
+**Q892.** An activity of duration 3 weeks has two immediate successors with latest start times of week 12 and week 10. What is its latest start time?
 <!-- id: general-8-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6887,7 +7465,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Week 10
 - D. Week 4
 
-**Q822.** An activity has an earliest start time of 4 days, a duration of 6 days and a latest start time of 7 days. What is its float?
+**Q893.** An activity has an earliest start time of 4 days, a duration of 6 days and a latest start time of 7 days. What is its float?
 <!-- id: general-8-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6896,7 +7474,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 day
 - D. 9 days
 
-**Q823.** In the activity networks used in VCE General Mathematics, each activity is represented by
+**Q894.** In the activity networks used in VCE General Mathematics, each activity is represented by
 <!-- id: general-8-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6905,7 +7483,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a loop
 - D. a directed edge
 
-**Q824.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Reducing which one of these activities by 1 week would reduce the minimum completion time to 11 weeks?
+**Q895.** Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Reducing which one of these activities by 1 week would reduce the minimum completion time to 11 weeks?
 <!-- id: general-8-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
@@ -6914,52 +7492,198 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. C
 - D. D
 
-**Q825.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the minimum completion time and the critical path.
+**Q896.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the minimum completion time and the critical path.
 <!-- id: general-8-4-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q826.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the float of activity B.
+**Q897.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the float of activity B.
 <!-- id: general-8-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q827.** Explain why crashing a non-critical activity does not reduce the minimum completion time of a project.
+**Q898.** Explain why crashing a non-critical activity does not reduce the minimum completion time of a project.
 <!-- id: general-8-4-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q828.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the earliest start time of activity E.
+**Q899.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the earliest start time of activity E.
 <!-- id: general-8-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q829.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Activity D is crashed by 2 weeks. Find the new minimum completion time and the new critical path.
+**Q900.** Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Activity D is crashed by 2 weeks. Find the new minimum completion time and the new critical path.
 <!-- id: general-8-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q830.** What is a dummy activity and why is it needed in a project network?
+**Q901.** What is a dummy activity and why is it needed in a project network?
 <!-- id: general-8-4-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q831.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Find the float of activity A.
+**Q902.** Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Find the float of activity A.
 <!-- id: general-8-4-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
 
 *Written answer*
 
-**Q832.** A project has activities A (3 days), B (4, after A), C (2, after A), D (5, after B and C) and E (1, after C). Find the minimum completion time and the float of C.
+**Q903.** In a project, activity C follows A only, and activity D follows both A and B. In the activity network, the dummy activity goes
+<!-- id: general-8-4-26 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
+
+- A. from the end of B to the start of C
+- B. from the start of A to the start of B
+- C. from the end of A to the start of D
+- D. from the end of C to the start of D
+
+**Q904.** A project has the activities in the table. \[\small\begin{array}{c|c|c} \text{Activity} & \text{Days} & \text{Predecessors} \\ \hline A & 4 & - \\ B & 6 & - \\ C & 5 & A \\ D & 3 & A, B \\ E & 2 & C, D \end{array}\] Find the earliest starting times of D and E, and state the critical path or paths.
+<!-- id: general-8-4-27 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q905.** A project has activities A (3 days), B (4, after A), C (2, after A), D (5, after B and C) and E (1, after C). Find the minimum completion time and the float of C.
 <!-- id: general-8-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions*
+
+*Written answer*
+
+#### Prim's and Dijkstra's algorithms
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Trees, spanning trees and shortest paths*
+
+**Q906.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. The length of the shortest path from A to D is
+<!-- id: general-8-5-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 8 km
+- B. 7 km
+- C. 9 km
+- D. 10 km
+
+**Q907.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. When Dijkstra's algorithm starts at A, the final value given to vertex B is
+<!-- id: general-8-5-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 1
+- B. 3
+- C. 4
+- D. 5
+
+**Q908.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. When Prim's algorithm starts at A, the first three edges chosen, in order, are
+<!-- id: general-8-5-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. AB, BC, AC
+- B. BC, AC, DE
+- C. AC, AB, BD
+- D. AC, BC, BD
+
+**Q909.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. The total weight of the minimum spanning tree is
+<!-- id: general-8-5-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 12 km
+- B. 14 km
+- C. 13 km
+- D. 17 km
+
+**Q910.** Dijkstra's algorithm is used to find
+<!-- id: general-8-5-5 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. the maximum flow through a network
+- B. the spanning tree with the smallest total weight
+- C. the shortest path from one vertex to each other vertex
+- D. the best allocation of people to tasks
+
+**Q911.** Which problem is solved by Prim's algorithm?
+<!-- id: general-8-5-6 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. finding the quickest drive between two towns
+- B. finding the earliest finishing time of a project
+- C. connecting eight towns with the least total length of cable
+- D. visiting every town once and returning home
+
+**Q912.** In Prim's algorithm, the edge added at each step is the one of least weight that
+<!-- id: general-8-5-7 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. joins a vertex in the tree to a vertex not yet in the tree
+- B. completes a cycle
+- C. has not yet been used, anywhere in the network
+- D. leaves the vertex that was added last
+
+**Q913.** A network has these edges and weights, in minutes: PQ 3, PR 7, QR 2, QS 8, RS 4, RT 9, ST 1. The length of the shortest path from P to T is
+<!-- id: general-8-5-8 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 14 minutes
+- B. 10 minutes
+- C. 12 minutes
+- D. 16 minutes
+
+**Q914.** In Dijkstra's algorithm a vertex has the value 14. From another vertex with final value 9, an edge of weight 3 leads to it. The value should be changed to
+<!-- id: general-8-5-9 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 17
+- B. 3
+- C. 14
+- D. 12
+
+**Q915.** A connected weighted graph has 10 vertices. Prim's algorithm adds
+<!-- id: general-8-5-10 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1*
+
+- A. 11 edges
+- B. 9 edges
+- C. 45 edges
+- D. 10 edges
+
+**Q916.** A network has these edges and weights, in minutes: PQ 3, PR 7, QR 2, QS 8, RS 4, RT 9, ST 1. Use Dijkstra's algorithm to find the shortest distance from P to each other vertex.
+<!-- id: general-8-5-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q917.** A network has these edges and weights, in minutes: PQ 3, PR 7, QR 2, QS 8, RS 4, RT 9, ST 1. Use Prim's algorithm, starting at P, to find the minimum spanning tree. List the edges in the order they are added and give the total weight.
+<!-- id: general-8-5-12 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q918.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. State the shortest path from A to F and its length.
+<!-- id: general-8-5-13 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q919.** A network has these edges and weights, in kilometres: AB 4, AC 2, BC 1, BD 5, CD 8, CE 10, DE 2, DF 6, EF 3. The road BD is closed. Find the new shortest distance from A to D.
+<!-- id: general-8-5-14 -->
+*Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q920.** Explain why the path between two vertices in a minimum spanning tree is not always the shortest path between them in the network. Use the triangle with edges XY 4, YZ 4 and XZ 5 as an example.
+<!-- id: general-8-5-15 -->
+*Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2*
+
+*Written answer*
+
+**Q921.** A network has these edges and weights: AB 6, AC 3, BC 2, BD 4, CD x, DE 5, CE 12. The shortest path from A to E has length 13. Find the value of x, and find the total weight of the minimum spanning tree for that value.
+<!-- id: general-8-5-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions*
 
 *Written answer*
 
@@ -6967,7 +7691,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 #### Challenge set
 
-**Q833.** A model is y = 2 + 3 log₁₀(x). The predicted value of y when x = 100 is:
+**Q922.** A model is y = 2 + 3 log₁₀(x). The predicted value of y when x = 100 is:
 <!-- id: general-challenge-1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Data transformations for linearity*
@@ -6977,7 +7701,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.6
 - D. 5
 
-**Q834.** A least squares line has a negative slope and r² = 0.49. The correlation coefficient is:
+**Q923.** A least squares line has a negative slope and r² = 0.49. The correlation coefficient is:
 <!-- id: general-challenge-2 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Residuals and coefficient of determination*
@@ -6987,7 +7711,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.49
 - D. −0.7
 
-**Q835.** A connected planar graph has 8 vertices and 12 edges. The number of faces is:
+**Q924.** A connected planar graph has 8 vertices and 12 edges. The number of faces is:
 <!-- id: general-challenge-3 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Graphs, Euler and Hamiltonian routes*
@@ -6997,21 +7721,21 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 2
 
-**Q836.** A retiree invests $500 000 at 4.2% p.a. compounding monthly and withdraws $3000 at the end of each month. About how many years will the money last?
+**Q925.** A retiree invests $500 000 at 4.2% p.a. compounding monthly and withdraws $3000 at the end of each month. About how many years will the money last?
 <!-- id: general-challenge-4 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions · Topic: Annuities and perpetuities*
 
 *Written answer*
 
-**Q837.** A $20 000 machine is depreciated either at a flat rate of 10% of its purchase price per year or by 15% reducing balance. Find the difference between the two values after 5 years.
+**Q926.** A $20 000 machine is depreciated either at a flat rate of 10% of its purchase price per year or by 15% reducing balance. Find the difference between the two values after 5 years.
 <!-- id: general-challenge-5 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 2; harder than most exam questions · Topic: Reducing-balance depreciation*
 
 *Written answer*
 
-**Q838.** Multiplying the column matrix [a, b, c]ᵀ by the permutation matrix [[0, 0, 1], [1, 0, 0], [0, 1, 0]] gives:
+**Q927.** Multiplying the column matrix [a, b, c]ᵀ by the permutation matrix [[0, 0, 1], [1, 0, 0], [0, 1, 0]] gives:
 <!-- id: general-challenge-6 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Binary, permutation, communication, dominance matrices*
@@ -7021,7 +7745,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [c, b, a]ᵀ
 - D. [a, c, b]ᵀ
 
-**Q839.** In the project from the critical-path subtopic (A 3, B 4, C 2, D 5, E 1), D is shortened by 2 days at $500 per day. The new minimum completion time and cost are:
+**Q928.** In the project from the critical-path subtopic (A 3, B 4, C 2, D 5, E 1), D is shortened by 2 days at $500 per day. The new minimum completion time and cost are:
 <!-- id: general-challenge-7 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Critical path analysis*
@@ -7031,7 +7755,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10 days, $1000
 - D. 12 days, $1000
 
-**Q840.** Using the 68–95–99.7% rule, the percentage of a normal distribution above z = −1 is:
+**Q929.** Using the 68–95–99.7% rule, the percentage of a normal distribution above z = −1 is:
 <!-- id: general-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: Normal distribution and z-scores*
@@ -7041,14 +7765,14 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 68%
 - D. 34%
 
-**Q841.** Explain why a residual can be large even when r is close to 1.
+**Q930.** Explain why a residual can be large even when r is close to 1.
 <!-- id: general-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 2; harder than most exam questions · Topic: Residuals and coefficient of determination*
 
 *Written answer*
 
-**Q842.** A quantity follows Vₙ₊₁ = 1.02Vₙ − 300 with V₀ = 10 000. This could model:
+**Q931.** A quantity follows Vₙ₊₁ = 1.02Vₙ − 300 with V₀ = 10 000. This could model:
 <!-- id: general-challenge-10 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1; harder than most exam questions · Topic: First-order linear recurrence relations*
@@ -7060,7 +7784,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 ### Exam-style questions (mixed topics)
 
-**Q843.** A café's hot drinks and a coffee machine loan
+**Q932.** A café's hot drinks and a coffee machine loan
 <!-- id: general-x1 -->
 *Info: Calculation, Application, Recall, Conceptual · 9 marks · about 14 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2 · Topics: Scatterplots, association and correlation, Least squares regression line, Residuals and coefficient of determination, First-order linear recurrence relations, Reducible loans and amortisation*
 *Multi-part question · 9 marks · Technology-active (CAS) · Original question in the style of VCAA General Mathematics Exam 2*
@@ -7089,7 +7813,7 @@ The café borrows $12 000 to buy a coffee machine. Interest is charged at 6.6% p
 
 **f.iii.** How many monthly repayments are needed to repay the loan in full? *(1 mark)*
 
-**Q844.** Planning a school fair
+**Q933.** Planning a school fair
 <!-- id: general-x2 -->
 *Info: Calculation, Application, Recall · 10 marks · about 16 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2 · Topics: Critical path analysis, Matrix arithmetic and order, Transition matrices and state matrices, Steady state and long-term behaviour*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of VCAA General Mathematics Exam 2*
@@ -7121,7 +7845,7 @@ At the fair, each hour 80% of visitors in the food area stay there and 20% move 
 
 **g.** In the long term, how many of the 200 visitors are in the food area? *(1 mark)*
 
-**Q845.** A running club's times, members and savings
+**Q934.** A running club's times, members and savings
 <!-- id: general-x3 -->
 *Info: Application, Calculation, Conceptual · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2 · Topics: Normal distribution and z-scores, Seasonal indices and deseasonalising, Investments with regular additions*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of VCAA General Mathematics Exam 2*
@@ -7152,7 +7876,7 @@ The club invests $5000 in an account that pays interest of 4.2% per annum, compo
 
 **h.** How much interest does the account earn over the 3 years? *(1 mark)*
 
-**Q846.** A delivery business: routes, prices and customers
+**Q935.** A delivery business: routes, prices and customers
 <!-- id: general-x4 -->
 *Info: Application, Calculation, Conceptual · 10 marks · about 16 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2 · Topics: Trees, spanning trees and shortest paths, Graphs, Euler and Hamiltonian routes, Determinants and inverse matrices, Simultaneous equations using matrices, Transition matrices and state matrices, Steady state and long-term behaviour*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of VCAA General Mathematics Exam 2*
@@ -7177,7 +7901,7 @@ Customers choose between two delivery companies, Fast (F) and Swift (S). Each mo
 
 **g.** In the long term, how many customers will Fast have, to the nearest whole number? *(1 mark)*
 
-**Q847.** Challenge: a car loan and a falling car value
+**Q936.** Challenge: a car loan and a falling car value
 <!-- id: general-cx1 -->
 *Challenge question*
 *Info: Application, Calculation, Conceptual · 9 marks · about 14 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2; harder than most exam questions · Topics: First-order linear recurrence relations, Reducible loans and amortisation, Reducing-balance depreciation*
@@ -7199,7 +7923,7 @@ The car cost $28 000 and loses 18% of its value each year (reducing balance).
 
 **f.** Write a rule for the value Vₙ after n years, and explain why it never reaches zero. *(2 marks)*
 
-**Q848.** Challenge: forecasting seasonal sales
+**Q937.** Challenge: forecasting seasonal sales
 <!-- id: general-cx2 -->
 *Challenge question*
 *Info: Calculation, Conceptual · 7 marks · about 11 min · Exam relevance: High (comes up in most exams); extended answer, as in Exam 2; harder than most exam questions · Topics: Seasonal indices and deseasonalising, Forecasting with trend lines, Residuals and coefficient of determination*

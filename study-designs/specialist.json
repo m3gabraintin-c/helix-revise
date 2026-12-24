@@ -1,0 +1,273 @@
+{
+ "subject": "specialist",
+ "name": "Specialist Mathematics",
+ "title": "VCE Mathematics Study Design (Specialist Mathematics)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-23",
+ "note": "Area of study content paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber. Areas of study span Units 3 and 4 together.",
+ "units": [
+  {
+   "unit": 34,
+   "title": "Units 3 and 4: Specialist Mathematics",
+   "areas": [
+    {
+     "code": "U34A1",
+     "title": "Discrete mathematics: logic and proof",
+     "points": [
+      {
+       "id": "U34A1-K1",
+       "text": "conjecture: making a statement to prove or disprove"
+      },
+      {
+       "id": "U34A1-K2",
+       "text": "implication, equivalence, if and only if; necessary and sufficient conditions"
+      },
+      {
+       "id": "U34A1-K3",
+       "text": "direct proof, proof by cases, contradiction and contrapositive"
+      },
+      {
+       "id": "U34A1-K4",
+       "text": "quantifiers 'for all' and 'there exists'; examples and counter-examples"
+      },
+      {
+       "id": "U34A1-K5",
+       "text": "proof by mathematical induction"
+      }
+     ]
+    },
+    {
+     "code": "U34A2",
+     "title": "Functions, relations and graphs",
+     "points": [
+      {
+       "id": "U34A2-K1",
+       "text": "rational functions and partial fractions"
+      },
+      {
+       "id": "U34A2-K2",
+       "text": "graphs of rational functions: asymptotes, stationary points, points of inflection"
+      },
+      {
+       "id": "U34A2-K3",
+       "text": "graphs of simple quotient functions and their key features"
+      }
+     ]
+    },
+    {
+     "code": "U34A3",
+     "title": "Algebra, number and structure: complex numbers",
+     "points": [
+      {
+       "id": "U34A3-K1",
+       "text": "De Moivre's theorem, powers and roots in polar form, geometric meaning"
+      },
+      {
+       "id": "U34A3-K2",
+       "text": "nth roots of unity and of other complex numbers in the complex plane"
+      },
+      {
+       "id": "U34A3-K3",
+       "text": "factorising polynomials over C; the fundamental theorem of algebra"
+      },
+      {
+       "id": "U34A3-K4",
+       "text": "solving polynomial equations over C: completing the square, quadratics, conjugate roots"
+      }
+     ]
+    },
+    {
+     "code": "U34A4",
+     "title": "Calculus",
+     "points": [
+      {
+       "id": "U34A4-K1",
+       "text": "how the graph of a function relates to the graphs of its anti-derivatives"
+      },
+      {
+       "id": "U34A4-K2",
+       "text": "derivatives of inverse circular functions"
+      },
+      {
+       "id": "U34A4-K3",
+       "text": "second derivatives, concavity and points of inflection"
+      },
+      {
+       "id": "U34A4-K4",
+       "text": "related rates of change and implicit differentiation"
+      },
+      {
+       "id": "U34A4-K5",
+       "text": "anti-differentiating 1/x and forms that give inverse circular functions"
+      },
+      {
+       "id": "U34A4-K6",
+       "text": "integration by substitution"
+      },
+      {
+       "id": "U34A4-K7",
+       "text": "using sin² and cos² identities to anti-differentiate"
+      },
+      {
+       "id": "U34A4-K8",
+       "text": "integration using partial fractions"
+      },
+      {
+       "id": "U34A4-K9",
+       "text": "integration by parts"
+      },
+      {
+       "id": "U34A4-K10",
+       "text": "numerical and symbolic integration with technology"
+      },
+      {
+       "id": "U34A4-K11",
+       "text": "areas, arc lengths of parametric curves, surface areas and volumes of revolution"
+      },
+      {
+       "id": "U34A4-K12",
+       "text": "forming differential equations from contexts involving rates"
+      },
+      {
+       "id": "U34A4-K13",
+       "text": "the logistic differential equation"
+      },
+      {
+       "id": "U34A4-K14",
+       "text": "verifying solutions of differential equations; slope fields"
+      },
+      {
+       "id": "U34A4-K15",
+       "text": "solving differential equations by direct integration and separation of variables, including second-order equations of the form y'' = f(x)"
+      },
+      {
+       "id": "U34A4-K16",
+       "text": "Euler's method"
+      },
+      {
+       "id": "U34A4-K17",
+       "text": "velocity-time graphs"
+      },
+      {
+       "id": "U34A4-K18",
+       "text": "rectilinear motion and the different forms of acceleration"
+      }
+     ]
+    },
+    {
+     "code": "U34A5",
+     "title": "Space and measurement: vectors",
+     "points": [
+      {
+       "id": "U34A5-K1",
+       "text": "vector addition, scalar multiples and position vectors"
+      },
+      {
+       "id": "U34A5-K2",
+       "text": "linear dependence and independence and their geometric meaning"
+      },
+      {
+       "id": "U34A5-K3",
+       "text": "magnitude, unit vectors and rectangular components"
+      },
+      {
+       "id": "U34A5-K4",
+       "text": "scalar product, scalar and vector resolutes"
+      },
+      {
+       "id": "U34A5-K5",
+       "text": "vector product, including the determinant form"
+      },
+      {
+       "id": "U34A5-K6",
+       "text": "parallel and perpendicular vectors"
+      },
+      {
+       "id": "U34A5-K7",
+       "text": "vector proofs of geometric results"
+      },
+      {
+       "id": "U34A5-K8",
+       "text": "vector, parametric and Cartesian equations of curves"
+      },
+      {
+       "id": "U34A5-K9",
+       "text": "vector equation of a straight line in two and three dimensions"
+      },
+      {
+       "id": "U34A5-K10",
+       "text": "normals and vector, parametric and Cartesian equations of planes"
+      },
+      {
+       "id": "U34A5-K11",
+       "text": "position as a function of time and sketching the path"
+      },
+      {
+       "id": "U34A5-K12",
+       "text": "two moving particles: whether paths cross or particles meet"
+      },
+      {
+       "id": "U34A5-K13",
+       "text": "differentiating and anti-differentiating vector functions; motion in two and three dimensions"
+      }
+     ]
+    },
+    {
+     "code": "U34A6",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U34A6-K1",
+       "text": "mean and variance of a sum of independent, identically distributed variables"
+      },
+      {
+       "id": "U34A6-K2",
+       "text": "mean and variance of linear combinations of independent variables"
+      },
+      {
+       "id": "U34A6-K3",
+       "text": "linear combinations of independent normal variables are normal"
+      },
+      {
+       "id": "U34A6-K4",
+       "text": "the sample mean as a random variable"
+      },
+      {
+       "id": "U34A6-K5",
+       "text": "simulating sampling to show the mean, spread and approximate normality of the sample mean"
+      },
+      {
+       "id": "U34A6-K6",
+       "text": "confidence intervals for a mean, how they vary between samples and with the confidence level"
+      },
+      {
+       "id": "U34A6-K7",
+       "text": "constructing an approximate confidence interval for a mean"
+      },
+      {
+       "id": "U34A6-K8",
+       "text": "null and alternative hypotheses and the test statistic"
+      },
+      {
+       "id": "U34A6-K9",
+       "text": "level of significance and p-value"
+      },
+      {
+       "id": "U34A6-K10",
+       "text": "testing a mean with one- and two-tail tests"
+      },
+      {
+       "id": "U34A6-K11",
+       "text": "interpreting a test in context"
+      },
+      {
+       "id": "U34A6-K12",
+       "text": "errors in hypothesis tests as conditional probabilities"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -27,6 +27,7 @@ def fresh_db(path, sql=None):
 def write_to(folder, data, diff):
     """helix_data.write_data into another folder (it writes to its module-level DIR and CATALOGUE)."""
     os.makedirs(folder, exist_ok=True)
+    data = {"F": helix_data.read_settings(), **data}  # the per-subject settings aren't in the database, so carry them over
     saved = helix_data.DIR, helix_data.CATALOGUE
     helix_data.DIR, helix_data.CATALOGUE = folder, os.path.join(folder, "index.json")
     try: helix_data.write_data(data, diff)
@@ -58,7 +59,7 @@ def short(v):
 
 # Collections the site only uses as lookups, so their order carries no meaning and the database doesn't keep it: the
 # subtopic keys of a subject file's Q and of the catalogue's M and N (S sets the order shown), T's keys, E's subject keys,
-# and C (a Set in index.html).
+# and C (a Set in js/data.js).
 def canonical(name, obj, slug_order, subject_order):
     obj = dict(obj)
     if name == "index.json":

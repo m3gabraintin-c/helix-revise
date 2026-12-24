@@ -413,6 +413,24 @@
   },
   "watch": "Giving a repeated factor only one term. \\((x - 1)^2\\) needs both \\(\\dfrac{A}{x - 1}\\) and \\(\\dfrac{B}{(x - 1)^2}\\)."
  },
+ "vce-spec12-inequalities-and-absolute-value": {
+  "points": [
+   "Multiplying or dividing an inequality by a negative number reverses the sign.",
+   "For polynomial inequalities, get 0 on one side, factorise, mark the zeros on a sign diagram and read off the intervals. The sign does not change at a zero of even power.",
+   "For \\(a > 0\\): \\(|x - h| < a\\) means \\(h - a < x < h + a\\), and \\(|x - h| > a\\) means \\(x < h - a\\) or \\(x > h + a\\). \\(|x - h|\\) is the distance from \\(x\\) to \\(h\\).",
+   "For equations such as \\(|x + 2| = 2x - 1\\), split into cases where the inside is \\(\\ge 0\\) and \\(< 0\\), then check each solution fits its case. Triangle inequality: \\(|a + b| \\le |a| + |b|\\)."
+  ],
+  "example": {
+   "question": "Solve \\(\\dfrac{x + 4}{x - 2} \\ge 3\\).",
+   "steps": [
+    "Move everything to one side: \\(\\dfrac{x + 4 - 3(x - 2)}{x - 2} \\ge 0\\), so \\(\\dfrac{10 - 2x}{x - 2} \\ge 0\\).",
+    "Critical values: \\(x = 5\\) (numerator zero, included) and \\(x = 2\\) (denominator zero, excluded).",
+    "Test a value in each interval: \\(x = 0\\) gives \\(-5\\), \\(x = 3\\) gives \\(4\\), \\(x = 6\\) gives \\(-\\dfrac{1}{2}\\)."
+   ],
+   "answer": "\\(2 < x \\le 5\\)"
+  },
+  "watch": "Multiplying both sides by an expression such as \\(x - 2\\) when its sign is unknown. Move everything to one side and use a sign diagram instead."
+ },
  "vce-spec12-reciprocal-and-rational-functions": {
   "points": [
    "For \\(y = \\dfrac{1}{f(x)}\\): zeros of \\(f\\) become vertical asymptotes, and \\(y = \\pm 1\\) points stay fixed.",
@@ -535,5 +553,39 @@
    "answer": "\\(k = 2\\) or \\(k = -2\\)"
   },
   "watch": "Stopping one step short in a 'hence' chain. A challenge part usually needs a result from an earlier part, so reuse it rather than starting again."
+ },
+ "vce-spec12-circle-geometry-and-proof": {
+  "points": [
+   "The angle at the centre is twice the angle at the circumference on the same arc. So angles in the same segment are equal, and the angle in a semicircle is \\(90^\\circ\\).",
+   "Opposite angles of a cyclic quadrilateral add to \\(180^\\circ\\).",
+   "A tangent is perpendicular to the radius, two tangents from one point are equal, and the angle between a tangent and a chord equals the angle in the alternate segment.",
+   "For chords meeting at \\(P\\), \\(PA \\times PB = PC \\times PD\\). For a tangent \\(PT\\) and a secant, \\(PT^2 = PA \\times PB\\)."
+  ],
+  "example": {
+   "question": "Chords \\(AB\\) and \\(CD\\) meet at \\(P\\) inside a circle, with \\(AP = 3\\), \\(PB = 8\\) and \\(CP = 4\\). Find \\(PD\\).",
+   "steps": [
+    "Use \\(AP \\times PB = CP \\times PD\\).",
+    "\\(3 \\times 8 = 4 \\times PD\\)."
+   ],
+   "answer": "\\(PD = 6\\)"
+  },
+  "watch": "In a proof, name the theorem behind each step, and don't assume the result you are proving."
+ },
+ "vce-spec12-graph-theory": {
+  "points": [
+   "The degrees add to twice the number of edges, so there is always an even number of odd vertices.",
+   "A connected graph has an Eulerian circuit when every degree is even, and a trail but no circuit when exactly two are odd. A Hamiltonian cycle visits every vertex once.",
+   "A tree is connected with no cycles and has \\(n - 1\\) edges. \\(K_n\\) has \\(\\frac{n(n-1)}{2}\\) edges and \\(K_{m,n}\\) has \\(mn\\).",
+   "For a connected planar graph, \\(v - e + f = 2\\), counting the outer face. If it is simple with \\(v \\ge 3\\), then \\(e \\le 3v - 6\\)."
+  ],
+  "example": {
+   "question": "A connected planar graph has 7 vertices, each of degree 4. How many faces does it have?",
+   "steps": [
+    "\\(e = \\frac{7 \\times 4}{2} = 14\\).",
+    "\\(f = 2 - v + e = 2 - 7 + 14\\)."
+   ],
+   "answer": "9 faces"
+  },
+  "watch": "Eulerian is about using every edge; Hamiltonian is about visiting every vertex."
  }
 }
