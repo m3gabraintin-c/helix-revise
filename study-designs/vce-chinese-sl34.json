@@ -1,0 +1,151 @@
+{
+ "subject": "vce-chinese-sl34",
+ "name": "Chinese Second Language",
+ "title": "VCE Chinese Second Language Study Design",
+ "accredited_from": 2020,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-04/2019ChineseSLSD.pdf",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Chinese Second Language Unit 3",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "Interpersonal communication",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "ideas and vocabulary related to the chosen subtopic"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "negotiating, persuading and expressing a point of view or preference"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "starting, keeping up and closing a spoken exchange; returning to unresolved issues and confirming outcomes"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "suitable forms of address, turn-taking and other culturally appropriate behaviour"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Interpretive communication",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "vocabulary and grammar for understanding and conveying information"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "finding key ideas and details in texts in Chinese"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "linking and comparing information from several texts in a written response"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "terms and concepts without a direct English equivalent"
+      }
+     ]
+    },
+    {
+     "code": "U3A3",
+     "title": "Presentational communication",
+     "points": [
+      {
+       "id": "U3A3-K1",
+       "text": "features of personal, informative and imaginative writing and text types"
+      },
+      {
+       "id": "U3A3-K2",
+       "text": "vocabulary and grammar for expressing personal ideas, retelling information or telling a story"
+      },
+      {
+       "id": "U3A3-K3",
+       "text": "direct and reported speech"
+      },
+      {
+       "id": "U3A3-K4",
+       "text": "tense, time words, register, characters and punctuation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Chinese Second Language Unit 4",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Interpersonal communication",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "a cultural product or practice and its social and cultural context"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "presenting information in an interview and responding to questions"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "comparing cultural contexts across time, place and communities"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "separating fact from personal opinion; explaining terms without a direct English equivalent"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Interpretive communication",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "analysing ideas and points of view in several texts"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "using information from texts in a different text type"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "features of text types; characters, layout and punctuation"
+      }
+     ]
+    },
+    {
+     "code": "U4A3",
+     "title": "Presentational communication",
+     "points": [
+      {
+       "id": "U4A3-K1",
+       "text": "issues related to the chosen subtopic"
+      },
+      {
+       "id": "U4A3-K2",
+       "text": "evaluative writing: comparing positions and justifying conclusions"
+      },
+      {
+       "id": "U4A3-K3",
+       "text": "persuasive writing: justifying opinions and describing hypothetical outcomes"
+      },
+      {
+       "id": "U4A3-K4",
+       "text": "register and language that suit the audience, purpose and text type"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

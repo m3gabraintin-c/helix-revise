@@ -1,0 +1,175 @@
+{
+ "id": "vce-chinese-sl34",
+ "name": "Chinese Second Language",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Languages",
+  "discipline": "chinese-sl",
+  "exam": true,
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "data",
+   "eval",
+   "write",
+   "read",
+   "lang",
+   "speak"
+  ],
+  "pack": "chinese-sl",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Reading and responding",
+   "subtopics": [
+    {
+     "slug": "vce-chinese-sl34-reading-english",
+     "name": "Reading: answer in English",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2",
+      "U4A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-reading-chinese",
+     "name": "Reading: answer in Chinese",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2",
+      "U4A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-using-several-texts",
+     "name": "Comparing and using several texts",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K2",
+      "U3A2-K3",
+      "U4A2-K1",
+      "U4A2-K2",
+      "U4A2-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Writing in Chinese",
+   "subtopics": [
+    {
+     "slug": "vce-chinese-sl34-writing-personal-imaginative",
+     "name": "Personal and imaginative writing",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K1",
+      "U3A3-K2",
+      "U3A3-K4"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-writing-persuasive-informative",
+     "name": "Persuasive and informative writing",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K1",
+      "U4A3-K1",
+      "U4A3-K3",
+      "U4A3-K4"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-writing-register-and-reporting",
+     "name": "Register, reported speech and evaluating",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K3",
+      "U3A3-K4",
+      "U4A2-K3",
+      "U4A3-K2",
+      "U4A3-K3",
+      "U4A3-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oral exam: conversation (GC)",
+   "subtopics": [
+    {
+     "slug": "vce-chinese-sl34-gc-personal",
+     "name": "Conversation: family, friends and interests",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-gc-school-future",
+     "name": "Conversation: school, learning Chinese and the future",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Speaking tasks (Units 3 & 4 coursework)",
+   "subtopics": [
+    {
+     "slug": "vce-chinese-sl34-role-play-solving-a-problem",
+     "name": "Role-play: solving a problem",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1",
+      "U3A1-K2",
+      "U3A1-K3",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-interview-culture",
+     "name": "Interview: a cultural product or practice",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K4",
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K3",
+      "U4A1-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grammar",
+   "subtopics": [
+    {
+     "slug": "vce-chinese-sl34-grammar-verbs-and-complements",
+     "name": "Verbs, aspect and complements",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A3-K2"
+     ]
+    },
+    {
+     "slug": "vce-chinese-sl34-grammar-sentence-patterns",
+     "name": "Sentence patterns and connectives",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A3-K2"
+     ]
+    }
+   ]
+  }
+ ]
+}
