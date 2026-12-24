@@ -1,0 +1,420 @@
+{
+ "id": "vce-spec12",
+ "name": "Specialist Mathematics",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "specialist",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "proof"
+  ],
+  "pack": "specialist",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Logic and proof",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-propositional-logic-and-truth-tables",
+     "name": "Propositional logic and truth tables",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K11"
+     ]
+    },
+    {
+     "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
+     "name": "Boolean algebra and logic circuits",
+     "weight": 1,
+     "dot_points": [
+      "U1A1-K12",
+      "U1A1-K14"
+     ]
+    },
+    {
+     "slug": "vce-spec12-direct-proof-and-counterexamples",
+     "name": "Direct proof and counterexamples",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-spec12-contrapositive-and-contradiction",
+     "name": "Proof by contrapositive and contradiction",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K3",
+      "U1A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-mathematical-induction",
+     "name": "Mathematical induction",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-spec12-circle-geometry-and-proof",
+     "name": "Circle geometry and geometric proof",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-spec12-karnaugh-maps-and-binary-numbers",
+     "name": "Karnaugh maps and binary numbers",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K12",
+      "U1A1-K13",
+      "U1A1-K14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Number, algorithms and sequences",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-number-systems-and-divisibility",
+     "name": "Number systems and divisibility",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K2",
+      "U1A1-K3",
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-spec12-algorithms-and-pseudocode",
+     "name": "Algorithms and pseudocode",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K15"
+     ]
+    },
+    {
+     "slug": "vce-spec12-graph-theory",
+     "name": "Graph theory",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K7",
+      "U1A1-K8",
+      "U1A1-K9",
+      "U1A1-K10"
+     ]
+    },
+    {
+     "slug": "vce-spec12-sequences-and-series",
+     "name": "Sequences, series and recurrence relations",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K1",
+      "U1A2-K2",
+      "U1A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-spec12-recurrence-relations-and-finance",
+     "name": "Recurrence relations and finance",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K3",
+      "U1A2-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Combinatorics",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-counting-principles-and-permutations",
+     "name": "Counting principles and permutations",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K7"
+     ]
+    },
+    {
+     "slug": "vce-spec12-combinations-and-the-binomial-theorem",
+     "name": "Combinations and the binomial theorem",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K7",
+      "U1A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
+     "name": "Pigeonhole principle and inclusion–exclusion",
+     "weight": 1,
+     "dot_points": [
+      "U1A2-K5",
+      "U1A2-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Matrices and transformations",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-matrix-arithmetic-and-inverses",
+     "name": "Matrix arithmetic and inverses",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K9",
+      "U1A2-K10",
+      "U1A2-K11"
+     ]
+    },
+    {
+     "slug": "vce-spec12-linear-transformations-of-the-plane",
+     "name": "Linear transformations of the plane",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K5",
+      "U2A2-K6",
+      "U2A2-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Trigonometry",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-sine-and-cosine-rules",
+     "name": "Sine and cosine rules",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-spec12-circular-functions-and-identities",
+     "name": "Circular functions and identities",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K1",
+      "U2A2-K3",
+      "U2A2-K4",
+      "U2A4-K2"
+     ]
+    },
+    {
+     "slug": "vce-spec12-trigonometric-equations",
+     "name": "Trigonometric equations and general solutions",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K3",
+      "U2A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-spec12-three-dimensional-trigonometry",
+     "name": "Trigonometry in three dimensions",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-spec12-inverse-circular-functions-and-sum-formulas",
+     "name": "Inverse circular functions and sum formulas",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K4",
+      "U2A4-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vectors in the plane",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-vector-operations",
+     "name": "Vector operations",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-spec12-scalar-product-and-projections",
+     "name": "Scalar product and projections",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K9"
+     ]
+    },
+    {
+     "slug": "vce-spec12-vector-geometry-and-proof",
+     "name": "Vector geometry and proof",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K10"
+     ]
+    },
+    {
+     "slug": "vce-spec12-relative-velocity-and-statics",
+     "name": "Relative velocity and statics",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Complex numbers",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-complex-arithmetic",
+     "name": "Complex arithmetic",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K1",
+      "U2A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-argand-diagram-and-polar-form",
+     "name": "Argand diagram and polar form",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K2",
+      "U2A3-K4",
+      "U2A3-K6",
+      "U2A3-K7"
+     ]
+    },
+    {
+     "slug": "vce-spec12-solving-equations-over-c",
+     "name": "Solving equations over C",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graphs of non-linear relations",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-polynomials-and-partial-fractions",
+     "name": "Polynomials and partial fractions",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K1"
+     ]
+    },
+    {
+     "slug": "vce-spec12-inequalities-and-absolute-value",
+     "name": "Inequalities and absolute value",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K6"
+     ]
+    },
+    {
+     "slug": "vce-spec12-reciprocal-and-rational-functions",
+     "name": "Reciprocal and rational functions",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K1",
+      "U2A4-K2"
+     ]
+    },
+    {
+     "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
+     "name": "Circles, ellipses and hyperbolas",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-parametric-equations",
+     "name": "Parametric equations",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-polar-coordinates-and-curves",
+     "name": "Polar coordinates and curves",
+     "weight": 1,
+     "dot_points": [
+      "U2A4-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-loci-and-conics",
+     "name": "Loci and conics",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K4",
+      "U2A4-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Simulation, sampling and sample means",
+   "subtopics": [
+    {
+     "slug": "vce-spec12-simulation-and-random-sampling",
+     "name": "Simulation and random sampling",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K4",
+      "U2A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-spec12-distribution-of-sample-means",
+     "name": "Distribution of sample means",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K6",
+      "U2A1-K7",
+      "U2A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-spec12-discrete-random-variables-and-sums",
+     "name": "Discrete random variables and sums",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K2",
+      "U2A1-K3"
+     ]
+    }
+   ]
+  }
+ ]
+}

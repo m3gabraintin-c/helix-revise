@@ -1,0 +1,239 @@
+{
+ "subject": "vce-methods12",
+ "name": "Mathematical Methods",
+ "title": "VCE Mathematics Study Design (Mathematical Methods Units 1 and 2)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "Mathematical Methods Unit 1",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "Functions, relations and graphs",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "function notation, domain, co-domain, range and inverse functions"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "qualitative interpretation of features of graphs, including those from real data"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "graphs of power functions and their transformations"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "graphs of polynomial functions of low degree"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "Algebra, number and structure",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "symbolic notation, and equations and simultaneous equations as models"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "substitution into and manipulation of expressions"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "equivalent expressions for polynomials and exponent laws"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "parameters and families of functions; finding rules from given information"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "transformations of the plane applied to functions"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "roots, factors and intercepts; remainder, factor and rational root theorems"
+      },
+      {
+       "id": "U1A2-K7",
+       "text": "solving polynomial equations, including numerically by bisection"
+      },
+      {
+       "id": "U1A2-K8",
+       "text": "solving simultaneous linear equations and f(x) = g(x) by hand, graph or technology"
+      }
+     ]
+    },
+    {
+     "code": "U1A3",
+     "title": "Calculus",
+     "points": [
+      {
+       "id": "U1A3-K1",
+       "text": "average and instantaneous rates of change"
+      },
+      {
+       "id": "U1A3-K2",
+       "text": "interpreting graphs from real data by rate of change, continuity and smoothness"
+      },
+      {
+       "id": "U1A3-K3",
+       "text": "gradient of the tangent, and the link between a graph and its gradient function"
+      }
+     ]
+    },
+    {
+     "code": "U1A4",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U1A4-K1",
+       "text": "random experiments, sample spaces, outcomes, events and random variables"
+      },
+      {
+       "id": "U1A4-K2",
+       "text": "simulation with simple generators, and proportions in samples"
+      },
+      {
+       "id": "U1A4-K3",
+       "text": "addition and multiplication principles for counting"
+      },
+      {
+       "id": "U1A4-K4",
+       "text": "combinations, and their use in probability"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "Mathematical Methods Unit 2",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "Functions, relations and graphs",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "unit circle, radian measure, arc length and the definitions of sine, cosine and tangent"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "sin x ≈ x for small x, sin²x + cos²x = 1 and tan x = sin x / cos x"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "exact values of circular functions"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "symmetry, complementary relations and periodicity"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "graphs of circular functions"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "modelling with sine and cosine functions"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "graphs of exponential functions"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "logarithmic functions as inverses of exponential functions"
+      },
+      {
+       "id": "U2A1-K9",
+       "text": "exponential modelling, half-life and doubling time"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "Algebra, number and structure",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "inverse functions and transformations in solving equations with circular, exponential, logarithmic and power functions"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "exponent and logarithm laws"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "Newton’s method for roots of a cubic polynomial"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "Calculus",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "the derivative as a limit, by first principles"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "central difference approximation of a derivative"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "the derivative as a gradient function and as a rate of change"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "differentiating polynomial functions by rule"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "applications of differentiation, including maximum and minimum values and points of inflection"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "antidifferentiation with a boundary condition"
+      }
+     ]
+    },
+    {
+     "code": "U2A4",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U2A4-K1",
+       "text": "events by lists, grids, Venn diagrams, tables and tree diagrams"
+      },
+      {
+       "id": "U2A4-K2",
+       "text": "the addition rule for probabilities"
+      },
+      {
+       "id": "U2A4-K3",
+       "text": "conditional probability and the law of total probability"
+      },
+      {
+       "id": "U2A4-K4",
+       "text": "independence"
+      },
+      {
+       "id": "U2A4-K5",
+       "text": "simulation of selection with and without replacement"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

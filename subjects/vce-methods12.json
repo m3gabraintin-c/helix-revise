@@ -1,0 +1,338 @@
+{
+ "id": "vce-methods12",
+ "name": "Mathematical Methods",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "methods",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "proof"
+  ],
+  "pack": "methods",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Functions and relations",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-linear-functions-and-coordinate-geometry",
+     "name": "Linear functions and coordinate geometry",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4",
+      "U1A2-K1",
+      "U1A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-methods12-functions-relations-domain-and-range",
+     "name": "Functions, relations, domain and range",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-methods12-quadratic-functions",
+     "name": "Quadratic functions",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4",
+      "U1A2-K3",
+      "U1A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-methods12-families-of-functions-and-real-world-graphs",
+     "name": "Families of functions and real-world graphs",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K2",
+      "U1A2-K1",
+      "U1A2-K4",
+      "U1A2-K8",
+      "U1A3-K2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Polynomials",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-cubic-and-quartic-graphs",
+     "name": "Cubic and quartic graphs",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4",
+      "U1A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-methods12-factor-and-remainder-theorems",
+     "name": "Factor and remainder theorems",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K2",
+      "U1A2-K3",
+      "U1A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-methods12-solving-polynomial-equations",
+     "name": "Solving polynomial equations",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K6",
+      "U1A2-K7",
+      "U1A2-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Transformations and other functions",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-power-functions-and-hyperbolas",
+     "name": "Power functions and hyperbolas",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-methods12-transformations-of-graphs",
+     "name": "Transformations of graphs",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K3",
+      "U1A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-methods12-inverse-functions",
+     "name": "Inverse functions",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K1",
+      "U2A2-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exponential and logarithmic functions",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-index-laws",
+     "name": "Index laws",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K3",
+      "U2A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-methods12-exponential-graphs",
+     "name": "Exponential graphs",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K7"
+     ]
+    },
+    {
+     "slug": "vce-methods12-logarithms-and-log-laws",
+     "name": "Logarithms and log laws",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K8",
+      "U2A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-methods12-exponential-equations-and-modelling",
+     "name": "Exponential equations and modelling",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K9",
+      "U2A2-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Circular functions",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-unit-circle-and-exact-values",
+     "name": "Unit circle and exact values",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K2",
+      "U2A1-K3",
+      "U2A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-methods12-graphs-of-sine-and-cosine",
+     "name": "Graphs of sine and cosine",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K5",
+      "U2A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-methods12-the-tangent-function",
+     "name": "The tangent function",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K2",
+      "U2A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-methods12-solving-trigonometric-equations",
+     "name": "Solving trigonometric equations",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K4",
+      "U2A2-K1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Probability and counting",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-probability-rules-and-venn-diagrams",
+     "name": "Probability rules and Venn diagrams",
+     "weight": 3,
+     "dot_points": [
+      "U1A4-K1",
+      "U2A4-K1",
+      "U2A4-K2"
+     ]
+    },
+    {
+     "slug": "vce-methods12-conditional-probability-and-independence",
+     "name": "Conditional probability and independence",
+     "weight": 3,
+     "dot_points": [
+      "U2A4-K3",
+      "U2A4-K4"
+     ]
+    },
+    {
+     "slug": "vce-methods12-permutations-and-combinations",
+     "name": "Permutations and combinations",
+     "weight": 2,
+     "dot_points": [
+      "U1A4-K3",
+      "U1A4-K4"
+     ]
+    },
+    {
+     "slug": "vce-methods12-tree-diagrams-and-total-probability",
+     "name": "Tree diagrams and total probability",
+     "weight": 2,
+     "dot_points": [
+      "U2A4-K1",
+      "U2A4-K3",
+      "U2A4-K4"
+     ]
+    },
+    {
+     "slug": "vce-methods12-random-variables-and-simulation",
+     "name": "Random variables and simulation",
+     "weight": 2,
+     "dot_points": [
+      "U1A4-K1",
+      "U1A4-K2",
+      "U2A4-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Introductory calculus",
+   "subtopics": [
+    {
+     "slug": "vce-methods12-rates-of-change",
+     "name": "Rates of change",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K2"
+     ]
+    },
+    {
+     "slug": "vce-methods12-differentiation-from-first-principles",
+     "name": "Differentiation from first principles",
+     "weight": 2,
+     "dot_points": [
+      "U2A3-K1"
+     ]
+    },
+    {
+     "slug": "vce-methods12-derivatives-of-polynomials",
+     "name": "Derivatives of polynomials",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K3",
+      "U2A3-K4"
+     ]
+    },
+    {
+     "slug": "vce-methods12-tangents-and-stationary-points",
+     "name": "Tangents and stationary points",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K3",
+      "U2A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-methods12-applications-of-differentiation",
+     "name": "Applications of differentiation",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K3",
+      "U2A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-methods12-antidifferentiation",
+     "name": "Antidifferentiation",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K6"
+     ]
+    },
+    {
+     "slug": "vce-methods12-numerical-methods-and-algorithms",
+     "name": "Numerical methods and algorithms",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K7",
+      "U2A2-K3",
+      "U2A3-K2"
+     ]
+    }
+   ]
+  }
+ ]
+}
