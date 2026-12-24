@@ -1,0 +1,179 @@
+{
+ "subject": "vce-english12",
+ "name": "English and EAL",
+ "title": "VCE English and English as an Additional Language Study Design (Units 1 and 2)",
+ "accredited_from": 2024,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024EnglishEALSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "English Unit 1",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "Reading and exploring texts",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "inferential reading and viewing strategies"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "ideas, concerns and tensions in a text"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "vocabulary, text structures and language features, and how they make meaning"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "features of personal and analytical writing about texts"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "discussion, and building on the ideas of others"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "conventions of discussion and debate"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "syntax, punctuation and spelling of Standard Australian English"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "Crafting texts",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "features of effective and cohesive writing"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "ways to generate and develop ideas"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "purpose, context and audience"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "modes of language: written, spoken and multimodal"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "the power of language to create meaning"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "ideas and techniques in mentor texts"
+      },
+      {
+       "id": "U1A2-K7",
+       "text": "writing processes: drafting, feedback, revising and editing"
+      },
+      {
+       "id": "U1A2-K8",
+       "text": "the value of working with other writers"
+      },
+      {
+       "id": "U1A2-K9",
+       "text": "standard and non-standard language conventions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "English Unit 2",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "Reading and exploring texts",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "inferential reading and viewing strategies"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "ideas, concerns and tensions in a text"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "historical context, and social and cultural values, in a text"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "vocabulary, text structures and language features, and how they make meaning"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "features of analytical writing about texts: structure, evidence and discussion"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "conventions of discussion about texts"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "syntax, punctuation and spelling of Standard Australian English"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "Exploring argument",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "contention and supporting arguments: sequence, evidence and reasoning"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "language and persuasive strategies"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "the role of visuals in argument"
+      },
+      {
+       "id": "U2A2-K4",
+       "text": "how arguments position audiences"
+      },
+      {
+       "id": "U2A2-K5",
+       "text": "features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound"
+      },
+      {
+       "id": "U2A2-K6",
+       "text": "the effect of context on argument"
+      },
+      {
+       "id": "U2A2-K7",
+       "text": "conventions of discussion, including active listening and questioning"
+      },
+      {
+       "id": "U2A2-K8",
+       "text": "features of analytical responses to argument"
+      },
+      {
+       "id": "U2A2-K9",
+       "text": "features of a point of view text for oral presentation"
+      },
+      {
+       "id": "U2A2-K10",
+       "text": "conventions of Standard Australian English"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

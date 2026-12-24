@@ -1,0 +1,179 @@
+{
+ "id": "vce-english12",
+ "name": "English and EAL",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "English",
+  "discipline": "english",
+  "exam": false,
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "data",
+   "eval",
+   "text",
+   "write"
+  ],
+  "pack": "english",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Burial Rites (Hannah Kent)",
+   "subtopics": [
+    {
+     "slug": "vce-english12-burial-rites-plot",
+     "name": "Plot and key moments",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K2",
+      "U2A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-english12-burial-rites-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K2",
+      "U2A1-K2",
+      "U2A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english12-burial-rites-personal",
+     "name": "Personal response",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-english12-burial-rites-craft",
+     "name": "Context, structure and style",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3",
+      "U2A1-K3",
+      "U2A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-english12-burial-rites-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4",
+      "U2A1-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crafting texts",
+   "subtopics": [
+    {
+     "slug": "vce-english12-crafting",
+     "name": "Writing with mentor texts",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K1",
+      "U1A2-K3",
+      "U1A2-K5",
+      "U1A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-english12-writing-process-and-language-choices",
+     "name": "Writing process and language choices",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K2",
+      "U1A2-K3",
+      "U1A2-K4",
+      "U1A2-K6",
+      "U1A2-K7",
+      "U1A2-K8",
+      "U1A2-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Exploring argument",
+   "subtopics": [
+    {
+     "slug": "vce-english12-argument",
+     "name": "Persuasive language and point of view",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K1",
+      "U2A2-K2",
+      "U2A2-K4",
+      "U2A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-english12-visuals-and-spoken-argument",
+     "name": "Visuals and spoken argument",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K3",
+      "U2A2-K4",
+      "U2A2-K5",
+      "U2A2-K6",
+      "U2A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-english12-presenting-a-point-of-view",
+     "name": "Presenting a point of view",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K1",
+      "U2A2-K2",
+      "U2A2-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reading and discussion skills",
+   "subtopics": [
+    {
+     "slug": "vce-english12-reading-unseen-passages",
+     "name": "Reading unseen passages",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K2",
+      "U1A1-K3",
+      "U1A1-K4",
+      "U2A1-K1",
+      "U2A1-K2",
+      "U2A1-K3",
+      "U2A1-K4",
+      "U2A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english12-discussion-and-sentence-skills",
+     "name": "Discussion and sentence skills",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K6",
+      "U1A1-K7",
+      "U2A1-K6",
+      "U2A1-K7",
+      "U2A2-K7",
+      "U2A2-K10"
+     ]
+    }
+   ]
+  }
+ ]
+}
