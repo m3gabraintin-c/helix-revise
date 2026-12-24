@@ -1,0 +1,361 @@
+{
+ "id": "vce-psych34",
+ "name": "Psychology",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Science",
+  "discipline": "psychology",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "psychology",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-divisions-of-the-nervous-system",
+     "name": "Divisions of the nervous system",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-conscious-and-unconscious-responses",
+     "name": "Conscious and unconscious responses",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
+     "name": "Neurotransmitters and neuromodulators",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
+     "name": "Synaptic plasticity and long-term potentiation",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych34-stress-responses-and-the-gas",
+     "name": "Stress responses and the GAS",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych34-transactional-model-of-stress-and-coping",
+     "name": "Transactional model of stress and coping",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K7"
+     ]
+    },
+    {
+     "slug": "vce-psych34-gut-brain-axis",
+     "name": "Gut-brain axis",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych34-coping-strategies-and-flexibility",
+     "name": "Coping strategies and flexibility",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 AOS 2: Learning",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-classical-conditioning",
+     "name": "Classical conditioning",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-operant-conditioning",
+     "name": "Operant conditioning",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-observational-learning",
+     "name": "Observational learning",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
+     "name": "Aboriginal and Torres Strait Islander approaches to learning",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 AOS 2: Memory",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
+     "name": "Atkinson-Shiffrin multi-store model",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych34-explicit-and-implicit-memory",
+     "name": "Explicit and implicit memory",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K4",
+      "U3A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych34-brain-regions-in-memory",
+     "name": "Brain regions in memory",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
+     "name": "Autobiographical memory and aphantasia",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych34-alzheimers-disease",
+     "name": "Alzheimer's disease",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych34-mnemonics",
+     "name": "Mnemonics",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 AOS 1: Sleep",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-consciousness-and-measuring-sleep",
+     "name": "Consciousness and measuring sleep",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-nrem-and-rem-sleep",
+     "name": "NREM and REM sleep",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych34-circadian-and-ultradian-rhythms",
+     "name": "Circadian and ultradian rhythms",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych34-sleep-across-the-lifespan",
+     "name": "Sleep across the lifespan",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych34-sleep-deprivation",
+     "name": "Sleep deprivation",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
+     "name": "Circadian rhythm sleep disorders and treatments",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
+     "name": "Sleep hygiene and zeitgebers",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
+     "name": "Mental wellbeing and the mental health continuum",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych34-social-and-emotional-wellbeing",
+     "name": "Social and emotional wellbeing",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych34-specific-phobia-contributing-factors",
+     "name": "Specific phobia: contributing factors",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
+     "name": "Specific phobia: evidence-based interventions",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
+     "name": "Protective factors for mental wellbeing",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Research methods",
+   "subtopics": [
+    {
+     "slug": "vce-psych34-experimental-design-and-variables",
+     "name": "Experimental design and variables",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K1",
+      "U4A3-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych34-data-statistics-and-conclusions",
+     "name": "Data, statistics and conclusions",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K6",
+      "U4A3-K7",
+      "U4A3-K13"
+     ]
+    },
+    {
+     "slug": "vce-psych34-ethics-and-validity",
+     "name": "Ethics and validity",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K4",
+      "U4A3-K5",
+      "U4A3-K10"
+     ]
+    },
+    {
+     "slug": "vce-psych34-investigation-methodologies-and-sampling",
+     "name": "Investigation methodologies and sampling",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K2",
+      "U4A3-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych34-measurement-error-and-describing-data",
+     "name": "Measurement, error and describing data",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K3",
+      "U4A3-K4",
+      "U4A3-K7"
+     ]
+    },
+    {
+     "slug": "vce-psych34-evaluating-and-communicating-research",
+     "name": "Evaluating and communicating research",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K6",
+      "U4A3-K8",
+      "U4A3-K9",
+      "U4A3-K10",
+      "U4A3-K11",
+      "U4A3-K12",
+      "U4A3-K13"
+     ]
+    }
+   ]
+  }
+ ]
+}
