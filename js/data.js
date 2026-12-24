@@ -9,7 +9,7 @@ const HIDDEN_PREFIXES = ["vce-english34-jane-eyre-", "vce-english34-twelfth-nigh
   "vce-english34-memory-police-", "vce-english34-educated-"];
 const HIDDEN_Q = { "vce-english34-challenge": ["vce-english34-challenge-3", "vce-english34-challenge-7", "vce-english34-challenge-8", "vce-english34-challenge-9"] };
 // Subtopics whose content isn't in the current VCAA study design. They stay on the site with a "Not in the current course" label.
-const OFF_COURSE = new Set(["specialist-6-2", "specialist-6-3", "specialist-6-4", "general-6-3"]);
+const OFF_COURSE = new Set(["specialist-6-2", "specialist-6-3", "specialist-6-4", "general-6-3", "physics-6-4"]);
 const OFF_LABEL = "Not in the current course";
 const hiddenQ = new Set(Object.values(HIDDEN_Q).flat());
 const hiddenSlug = slug => HIDDEN_PREFIXES.some(p => slug.startsWith(p));

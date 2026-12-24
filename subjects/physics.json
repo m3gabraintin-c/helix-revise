@@ -1,0 +1,383 @@
+{
+ "id": "physics",
+ "name": "Physics",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Science",
+  "discipline": "physics",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "physics",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Gravitational fields",
+   "subtopics": [
+    {
+     "slug": "physics-1-1",
+     "name": "Newton's law of gravitation",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K2",
+      "U3A2-K10"
+     ]
+    },
+    {
+     "slug": "physics-1-2",
+     "name": "Gravitational field strength",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K2",
+      "U3A2-K8"
+     ]
+    },
+    {
+     "slug": "physics-1-3",
+     "name": "Satellites, orbits and Kepler's law",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A2-K9"
+     ]
+    },
+    {
+     "slug": "physics-1-4",
+     "name": "Gravitational potential energy from graphs",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Electric & magnetic fields",
+   "subtopics": [
+    {
+     "slug": "physics-2-1",
+     "name": "Coulomb's law and electric fields",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2",
+      "U3A2-K3",
+      "U3A2-K6"
+     ]
+    },
+    {
+     "slug": "physics-2-2",
+     "name": "Magnetic fields of wires and solenoids",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K4",
+      "U3A2-K5",
+      "U3A2-K10"
+     ]
+    },
+    {
+     "slug": "physics-2-3",
+     "name": "Forces on moving charges and currents",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K7",
+      "U3A2-K11",
+      "U3A2-K12"
+     ]
+    },
+    {
+     "slug": "physics-2-4",
+     "name": "Particle accelerators and the synchrotron",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K6",
+      "U3A2-K13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Motion & Newton's laws",
+   "subtopics": [
+    {
+     "slug": "physics-3-1",
+     "name": "Newton's laws and forces",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "slug": "physics-3-2",
+     "name": "Projectile motion",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5"
+     ]
+    },
+    {
+     "slug": "physics-3-3",
+     "name": "Circular motion and banked tracks",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "slug": "physics-3-4",
+     "name": "Momentum, impulse, work and energy",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U3A1-K7",
+      "U3A1-K8",
+      "U3A1-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Special relativity",
+   "subtopics": [
+    {
+     "slug": "physics-4-1",
+     "name": "Einstein's postulates and frames",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K12",
+      "U4A1-K13",
+      "U4A1-K14"
+     ]
+    },
+    {
+     "slug": "physics-4-2",
+     "name": "Time dilation and Lorentz factor",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K14",
+      "U4A1-K15",
+      "U4A1-K16"
+     ]
+    },
+    {
+     "slug": "physics-4-3",
+     "name": "Length contraction and muon evidence",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K14",
+      "U4A1-K15",
+      "U4A1-K16"
+     ]
+    },
+    {
+     "slug": "physics-4-4",
+     "name": "Mass–energy equivalence",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K17",
+      "U4A1-K18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Electricity generation & transmission",
+   "subtopics": [
+    {
+     "slug": "physics-5-1",
+     "name": "Magnetic flux and Faraday's law",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K1",
+      "U3A3-K2"
+     ]
+    },
+    {
+     "slug": "physics-5-2",
+     "name": "Lenz's law and induced currents",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K2"
+     ]
+    },
+    {
+     "slug": "physics-5-3",
+     "name": "Generators, alternators and AC/RMS",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K3",
+      "U3A3-K5",
+      "U3A3-K6"
+     ]
+    },
+    {
+     "slug": "physics-5-4",
+     "name": "Transformers and transmission losses",
+     "weight": 3,
+     "dot_points": [
+      "U3A3-K7",
+      "U3A3-K8"
+     ]
+    },
+    {
+     "slug": "physics-5-5",
+     "name": "Solar electricity and inverters",
+     "weight": 2,
+     "dot_points": [
+      "U3A3-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Light as a wave",
+   "subtopics": [
+    {
+     "slug": "physics-6-1",
+     "name": "Wave properties and electromagnetic waves",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1"
+     ]
+    },
+    {
+     "slug": "physics-6-2",
+     "name": "Interference and Young's double slit",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K4"
+     ]
+    },
+    {
+     "slug": "physics-6-3",
+     "name": "Diffraction and the λ/w ratio",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "physics-6-4",
+     "name": "Polarisation of light",
+     "weight": 1,
+     "dot_points": []
+    },
+    {
+     "slug": "physics-6-5",
+     "name": "Standing waves",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Light & matter",
+   "subtopics": [
+    {
+     "slug": "physics-7-1",
+     "name": "Photoelectric effect and photons",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K5",
+      "U4A1-K6"
+     ]
+    },
+    {
+     "slug": "physics-7-2",
+     "name": "De Broglie wavelength and diffraction",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K7",
+      "U4A1-K9"
+     ]
+    },
+    {
+     "slug": "physics-7-3",
+     "name": "Atomic energy levels and spectra",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K8",
+      "U4A1-K10"
+     ]
+    },
+    {
+     "slug": "physics-7-4",
+     "name": "Wave-particle duality of light",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K6",
+      "U4A1-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Practical investigations",
+   "subtopics": [
+    {
+     "slug": "physics-8-1",
+     "name": "Experimental design and variables",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2",
+      "U4A2-K4"
+     ]
+    },
+    {
+     "slug": "physics-8-2",
+     "name": "Accuracy, precision and uncertainty",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K3",
+      "U4A2-K8"
+     ]
+    },
+    {
+     "slug": "physics-8-3",
+     "name": "Random and systematic errors",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K3"
+     ]
+    },
+    {
+     "slug": "physics-8-4",
+     "name": "Graphing and linearisation",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K6"
+     ]
+    },
+    {
+     "slug": "physics-8-5",
+     "name": "Safety, evidence and communication",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K4",
+      "U4A2-K5",
+      "U4A2-K7",
+      "U4A2-K8",
+      "U4A2-K9",
+      "U4A2-K10"
+     ]
+    }
+   ]
+  }
+ ]
+}

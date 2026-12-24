@@ -14,6 +14,6 @@ These files are generated from the data/ files; question and answer text is verb
 - [Legal-Studies](Legal-Studies/questions.md) — 186 questions ([answers](Legal-Studies/answers.md))
 - [Literature](Literature/questions.md) — 98 questions ([answers](Literature/answers.md))
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 1960 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
-- [Physics](Physics/questions.md) — 1890 questions (12 multi-part) ([answers](Physics/answers.md))
+- [Physics](Physics/questions.md) — 1946 questions (12 multi-part) ([answers](Physics/answers.md))
 - [Psychology](Psychology/questions.md) — 1354 questions (12 multi-part) ([answers](Psychology/answers.md))
 - [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 1943 questions (32 multi-part) ([answers](Specialist-Mathematics/answers.md))
