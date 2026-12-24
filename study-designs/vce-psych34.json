@@ -1,0 +1,213 @@
+{
+ "subject": "vce-psych34",
+ "name": "Psychology",
+ "title": "VCE Psychology Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023PsychologySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "How does experience affect behaviour and mental processes?",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "How does the nervous system enable psychological functioning?",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "the central and peripheral nervous systems; conscious and unconscious responses, including spinal reflexes"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "neurotransmitters (glutamate, GABA) and neuromodulators (dopamine, serotonin)"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "synaptic plasticity: long-term potentiation and depression; sprouting, rerouting and pruning"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "stressors and acute and chronic stress: fight-flight-freeze and cortisol"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "the gut–brain axis"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "the general adaptation syndrome: alarm reaction (shock, countershock), resistance, exhaustion"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "the Transactional Model of Stress and Coping: primary and secondary appraisal"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "approach and avoidance strategies, context-specific effectiveness and coping flexibility"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "How do people learn and remember?",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "classical and operant conditioning as three-phase models"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "observational learning"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "Aboriginal and Torres Strait Islander ways of knowing: learning as a multimodal system patterned on Country"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "the Atkinson-Shiffrin multi-store model"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "brain regions in explicit and implicit memory: hippocampus, amygdala, neocortex, basal ganglia, cerebellum"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "episodic and semantic memory in autobiographical events and imagined futures; evidence from Alzheimer’s disease and aphantasia"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "mnemonics: acronyms, acrostics, the method of loci, and sung narrative such as Songlines in oral cultures"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "How is mental wellbeing supported and maintained?",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "How does sleep affect mental processes and behaviour?",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "sleep as an altered state of consciousness: REM and NREM, and ways of measuring sleep"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "circadian and ultradian rhythms, the suprachiasmatic nucleus and melatonin"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "changes in sleep across the life span"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "effects of partial and full sleep deprivation, including comparison with blood alcohol concentration"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "circadian rhythm disorders: delayed and advanced sleep phase, shift work; bright light therapy"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "sleep hygiene and zeitgebers"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "What influences mental wellbeing?",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "mental wellbeing: levels of functioning, resilience, and social and emotional wellbeing"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "mental wellbeing as a continuum: internal and external factors; stress, anxiety and phobia"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "biological, psychological and social factors that contribute to specific phobia"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "evidence-based interventions for specific phobia"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "biological, psychological and social protective factors"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "cultural determinants: cultural continuity and self-determination"
+      }
+     ]
+    },
+    {
+     "code": "U4A3",
+     "title": "How is scientific inquiry used to investigate mental processes and psychological functioning?",
+     "points": [
+      {
+       "id": "U4A3-K1",
+       "text": "concepts and key terms of the chosen investigation"
+      },
+      {
+       "id": "U4A3-K2",
+       "text": "scientific methodology, including independent, dependent and controlled variables and types of design"
+      },
+      {
+       "id": "U4A3-K3",
+       "text": "techniques for generating primary quantitative data"
+      },
+      {
+       "id": "U4A3-K4",
+       "text": "accuracy, precision, reproducibility, repeatability and validity of measurements"
+      },
+      {
+       "id": "U4A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U4A3-K6",
+       "text": "evidence that supports or refutes a hypothesis, model or theory"
+      },
+      {
+       "id": "U4A3-K7",
+       "text": "organising, analysing and evaluating data; sources of error and uncertainty"
+      },
+      {
+       "id": "U4A3-K8",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U4A3-K9",
+       "text": "assumptions and limitations of methods and data"
+      },
+      {
+       "id": "U4A3-K10",
+       "text": "criteria for evaluating the validity of measurements and research"
+      },
+      {
+       "id": "U4A3-K11",
+       "text": "conventions of science communication: terms, representations, units, references"
+      },
+      {
+       "id": "U4A3-K12",
+       "text": "the scientific poster"
+      },
+      {
+       "id": "U4A3-K13",
+       "text": "key findings, their implications and links to key concepts"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

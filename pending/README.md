@@ -21,8 +21,8 @@ python3 scripts/pending_report.py --write
 | `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 27 |
 | `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 27 |
 | `vce-psych12-drafts-2.json` | Psychology (Units 1 & 2) | 40 | 0 | 27 of 27 |
-| `vce-psych34-drafts-2.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 34 |
-| `vce-psych34-drafts.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 34 |
+| `vce-psych34-drafts-2.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 37 |
+| `vce-psych34-drafts.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 37 |
 | `vce-spec12-drafts-2.json` | Specialist Mathematics (Units 1 & 2) | 110 | 0 | 31 of 33 |
 | `vce-spec12-partial-fractions-drafts.json` | Specialist Mathematics (Units 1 & 2) | 5 | 0 | 1 of 33 |
 | `vce12-unreviewed.json` | Biology (Units 1 & 2) | 77 | 0 | 27 of 33 |
@@ -33,7 +33,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 | Subject | On the site | Room left | Drafts to review | Drafts with no room |
 |---|---|---|---|---|
 | Biology (Units 3 & 4) | 384 | 616 | 600 | 0 |
-| Psychology (Units 3 & 4) | 307 | 693 | 600 | 0 |
+| Psychology (Units 3 & 4) | 387 | 613 | 600 | 0 |
 | Chinese Second Language (Units 3 & 4) | 46 | 954 | 150 | 0 |
 | Biology (Units 1 & 2) | 964 | 36 | 117 | 81 |
 | Psychology (Units 1 & 2) | 955 | 45 | 119 | 74 |
