@@ -5530,242 +5530,432 @@ Explanation: First mark: the complementary sequence with both ends labelled corr
 
 Explanation: A mark for a shared feature such as being single-stranded RNA with ribose and uracil, a mark for mRNA's role carrying codons, and a mark for tRNA's cloverleaf shape, anticodon and amino acid. Describing each separately with no similarity misses the comparison.
 
-**A1029.** C. Single-stranded RNA
+**A1029.** D. They run antiparallel and are held together by hydrogen bonds between complementary bases.
+<!-- id: bio34a1-nas-9 -->
+
+Explanation: The two strands run in opposite directions (antiparallel) and complementary bases on opposite strands are joined by hydrogen bonds. Phosphodiester bonds link nucleotides within one strand, not the bases across the helix, and peptide bonds are found in proteins.
+
+**A1030.** C. Hydrogen bonds between complementary bases
+<!-- id: bio34a1-nas-10 -->
+
+Explanation: Heat disrupts the weak hydrogen bonds holding the complementary bases together, so the strands separate without breaking the covalent backbone. The strong phosphodiester bonds stay intact, which is why the strands can re-form when cooled.
+
+**A1031.** A. Three
+<!-- id: bio34a1-nas-11 -->
+
+Explanation: A cytosine-guanine pair is held by three hydrogen bonds, whereas an adenine-thymine pair has only two. The extra bond is why DNA rich in G-C pairs is more stable and needs a higher temperature to separate.
+
+**A1032.** B. 2400
+<!-- id: bio34a1-nas-12 -->
+
+Explanation: Of the 2000 bases, 600 are adenine and 600 are thymine, giving 600 A-T pairs with 2 bonds each (1200), while the remaining 400 G-C pairs have 3 bonds each (1200). The total is therefore 2400 hydrogen bonds, not 1200 or 3000.
+
+**A1033.** C. It lies on the outside of the helix and is joined by covalent phosphodiester bonds.
+<!-- id: bio34a1-nas-13 -->
+
+Explanation: The backbone runs along the outside of the double helix and consists of alternating sugar and phosphate groups joined by strong covalent phosphodiester bonds. The bases, which carry the code, point inwards and are held by hydrogen bonds; amino acids and peptide bonds belong to proteins.
+
+**A1034.** The order (sequence) of bases along the strand stores information in the form of genes, much like letters forming a code. Complementary base pairing (A with T, C with G) means that each strand can act as a template for building a new strand during replication, so the sequence is copied accurately. The weak hydrogen bonds can be broken to open the helix, while the strong covalent sugar-phosphate backbone protects the information.
+<!-- id: bio34a1-nas-14 -->
+
+Explanation: Marks come from linking base sequence to information, complementary base pairing to accurate copying, and the sugar-phosphate backbone to stability.
+
+**A1035.** Both are nucleic acids made of nucleotides, each containing a phosphate group, a five-carbon sugar and a nitrogenous base. DNA contains deoxyribose while RNA contains ribose, and DNA has the bases A, T, C and G while RNA has A, U, C and G (uracil replaces thymine). DNA is usually double-stranded (two antiparallel strands forming a helix) while RNA is usually single-stranded and shorter.
+<!-- id: bio34a1-nas-15 -->
+
+Explanation: One mark each for comparing the sugar, the bases, and the number of strands.
+
+**A1036.** C. Single-stranded RNA
 <!-- id: vce-bio34-nas-c1 -->
 
 Explanation: Uracil means RNA. In a double strand, A would equal U and G would equal C; here they do not, so it is single-stranded.
 
 #### Transcription and RNA processing
 
-**A1030.** B. binds to the promoter and synthesises RNA in the 5′ to 3′ direction using the template strand.
+**A1037.** B. binds to the promoter and synthesises RNA in the 5′ to 3′ direction using the template strand.
 <!-- id: bio34a1-trp-1 -->
 
 Explanation: RNA polymerase binds to the promoter upstream of the gene, unwinds the DNA and adds complementary ribonucleotides to the 3′ end of the growing RNA, reading the template strand 3′ to 5′. Start codons are recognised by ribosomes in translation, not by RNA polymerase.
 
-**A1031.** C. 5′-AUGCCUAAG-3′
+**A1038.** C. 5′-AUGCCUAAG-3′
 <!-- id: bio34a1-trp-2 -->
 
 Explanation: mRNA is complementary and antiparallel to the template strand, with U replacing T: template 3′-TACGGATTC-5′ gives mRNA 5′-AUGCCUAAG-3′. Option A contains thymine, so it is DNA, not RNA.
 
-**A1032.** A. Addition of a poly-A tail
+**A1039.** A. Addition of a poly-A tail
 <!-- id: bio34a1-trp-3 -->
 
 Explanation: A poly-A tail (a long chain of adenine nucleotides) is added to the 3′ end. The methyl-guanine cap is added to the 5′ end, not the 3′ end. Splicing removes introns, not exons.
 
-**A1033.** D. It may contain different combinations of exons in different cells due to alternative splicing.
+**A1040.** D. It may contain different combinations of exons in different cells due to alternative splicing.
 <!-- id: bio34a1-trp-4 -->
 
 Explanation: Introns are removed and exons are joined. Through alternative splicing, some exons may be included or excluded, so one gene can produce several mature mRNAs and therefore several proteins. Removing introns usually makes the mature mRNA much shorter than the gene.
 
-**A1034.** B. introns, which make up most of the gene, were removed from the pre-mRNA during splicing.
+**A1041.** B. introns, which make up most of the gene, were removed from the pre-mRNA during splicing.
 <!-- id: bio34a1-trp-5 -->
 
 Explanation: Eukaryotic genes often contain long introns that are transcribed into pre-mRNA and then spliced out, leaving only the exons in mature mRNA. Translation occurs in the cytoplasm, not before export, and only the template strand is ever transcribed.
 
-**A1035.** A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment; a poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export; introns are removed and exons are joined together by spliceosomes (splicing).
+**A1042.** A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment; a poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export; introns are removed and exons are joined together by spliceosomes (splicing).
 <!-- id: bio34a1-trp-6 -->
 
 Explanation: One mark per step, each naming the modification and its purpose: the 5′ cap, the poly-A tail and splicing out introns. Saying exons are removed reverses splicing and loses the mark.
 
-**A1036.** During splicing, different combinations of exons from the same pre-mRNA can be retained or removed; this produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes.
+**A1043.** During splicing, different combinations of exons from the same pre-mRNA can be retained or removed; this produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes.
 <!-- id: bio34a1-trp-7 -->
 
 Explanation: First mark: different combinations of exons are kept from one pre-mRNA. Second mark: each mature mRNA produces a different polypeptide, so proteins outnumber genes. Saying introns are kept as extra code misunderstands the process.
 
-**A1037.** Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm); as a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export.
+**A1044.** Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm); as a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export.
 <!-- id: bio34a1-trp-8 -->
 
 Explanation: One mark for prokaryotes lacking a nucleus, so ribosomes reach mRNA immediately. One for the consequence that prokaryotic mRNA isn't capped, tailed or spliced. Stating the structural reason without any consequence for processing earns one mark.
 
-**A1038.** D. 5′-AUG CCU AAG-3′
+**A1045.** D. RNA polymerase
+<!-- id: bio34a1-trp-9 -->
+
+Explanation: RNA polymerase binds to the promoter and builds the mRNA molecule from ribonucleotides using the template strand. DNA polymerase copies DNA during replication, while ligase and restriction enzymes cut or join DNA rather than make RNA.
+
+**A1046.** B. introns.
+<!-- id: bio34a1-trp-10 -->
+
+Explanation: Introns are the intervening sequences transcribed into pre-mRNA and then cut out during splicing. Exons are the sequences that are kept and joined together, while a promoter is a DNA sequence where transcription starts and a codon is a three-base unit of mRNA.
+
+**A1047.** C. It helps the mRNA bind to a ribosome and protects it from breakdown.
+<!-- id: bio34a1-trp-11 -->
+
+Explanation: The 5′ cap helps the ribosome recognise and attach to the mRNA and protects the mRNA from degradation. The chain of adenine nucleotides is the poly-A tail added at the 3′ end, and introns are removed by splicing, not by the cap.
+
+**A1048.** D. The spliceosome removes introns and joins exons together.
+<!-- id: bio34a1-trp-12 -->
+
+Explanation: The spliceosome cuts out the introns and joins the exons to form mature mRNA. Introns are never translated, and splicing happens in the nucleus before the mature mRNA is exported to the cytoplasm.
+
+**A1049.** A. 5′ to 3′, reading the template from 3′ to 5′
+<!-- id: bio34a1-trp-13 -->
+
+Explanation: New ribonucleotides are added to the 3′ end of the growing RNA, so mRNA is made in the 5′ to 3′ direction while the template strand is read from its 3′ end towards its 5′ end. The other options reverse the direction of synthesis or read the wrong end of the template.
+
+**A1050.** B. Addition of a signal peptide to the polypeptide
+<!-- id: bio34a1-trp-14 -->
+
+Explanation: A signal peptide is a short sequence of amino acids added during translation that directs the protein to the rough endoplasmic reticulum; it is not an RNA processing step. The cap, the poly-A tail and splicing all occur on pre-mRNA in the nucleus.
+
+**A1051.** The promoter is a non-coding sequence of DNA near the start of the gene where RNA polymerase binds, marking where transcription begins. RNA polymerase then unwinds the DNA and synthesises mRNA that is complementary to the template strand, adding nucleotides in the 5′ to 3′ direction.
+<!-- id: bio34a1-trp-15 -->
+
+Explanation: One mark for the promoter as the RNA polymerase binding site and one for RNA polymerase making complementary mRNA.
+
+**A1052.** D. 5′-AUG CCU AAG-3′
 <!-- id: vce-bio34-trp-c1 -->
 
 Explanation: mRNA is complementary and antiparallel to the template strand, with U replacing T. Read 5′ to 3′: AUG CCU AAG.
 
 #### Translation and the genetic code
 
-**A1039.** C. most amino acids are coded for by more than one codon.
+**A1053.** C. most amino acids are coded for by more than one codon.
 <!-- id: bio34a1-tgc-1 -->
 
 Explanation: Degeneracy (redundancy) means that more than one codon can specify the same amino acid, e.g. GGU, GGC, GGA and GGG all code for glycine. Option B describes universality, and the code is non-overlapping.
 
-**A1040.** A. 5′-AUG-3′
+**A1054.** A. 5′-AUG-3′
 <!-- id: bio34a1-tgc-2 -->
 
 Explanation: The anticodon pairs complementarily and antiparallel with the codon: 3′-UAC-5′ pairs with 5′-AUG-3′, the start codon for methionine. ATG contains thymine, which is not found in mRNA.
 
-**A1041.** D. 299
+**A1055.** D. 299
 <!-- id: bio34a1-tgc-3 -->
 
 Explanation: 900 nucleotides = 300 codons. The final codon is a stop codon, which does not code for an amino acid, leaving 299 amino acids (the start codon AUG codes for methionine and is counted).
 
-**A1042.** B. Peptide bonds form between adjacent amino acids delivered by tRNA.
+**A1056.** B. Peptide bonds form between adjacent amino acids delivered by tRNA.
 <!-- id: bio34a1-tgc-4 -->
 
 Explanation: tRNAs bring specific amino acids to the ribosome, where anticodons pair with mRNA codons and peptide bonds form between adjacent amino acids by condensation. The ribosome reads mRNA 5′ to 3′, and splicing happens in the nucleus.
 
-**A1043.** D. Translation stops early, producing a shortened, likely non-functional polypeptide.
+**A1057.** D. Translation stops early, producing a shortened, likely non-functional polypeptide.
 <!-- id: bio34a1-tgc-5 -->
 
 Explanation: UAA is a stop codon, so this is a nonsense mutation that terminates translation early. A substitution does not shift the reading frame, which is what an insertion or deletion would do.
 
-**A1044.** Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end; it carries this amino acid to the ribosome; its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA.
+**A1058.** Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end; it carries this amino acid to the ribosome; its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA.
 <!-- id: bio34a1-tgc-6 -->
 
 Explanation: Award a mark for each tRNA carrying a specific amino acid, a mark for delivering it to the ribosome, and a mark for its anticodon pairing with the mRNA codon to set the order. Saying tRNA reads DNA is incorrect.
 
-**A1045.** Met–Ala–Trp–Lys; UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide.
+**A1059.** Met–Ala–Trp–Lys; UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide.
 <!-- id: bio34a1-tgc-7 -->
 
 Explanation: First mark: the sequence Met–Ala–Trp–Lys. Second mark: UGA is a stop codon with no matching tRNA, so a release factor ends translation. Adding a fifth amino acid for UGA loses the first mark.
 
-**A1046.** The genetic code is universal; the same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence.
+**A1060.** The genetic code is universal; the same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence.
 <!-- id: bio34a1-tgc-8 -->
 
 Explanation: One mark for naming the code as universal. One for explaining that the same codons give the same amino acids, so bacterial machinery produces the same protein. Calling the code 'degenerate' names a different property.
 
-**A1047.** A. 1
+**A1061.** A. On ribosomes, either free in the cytoplasm or on the rough ER
+<!-- id: bio34a1-tgc-9 -->
+
+Explanation: Mature mRNA leaves the nucleus and translation occurs on ribosomes, either free in the cytoplasm (for proteins used in the cell) or attached to the rough endoplasmic reticulum (for secreted or membrane proteins). Transcription, not translation, happens in the nucleus, and the Golgi modifies and packages proteins.
+
+**A1062.** B. Each codon codes for one amino acid, but most amino acids have several codons.
+<!-- id: bio34a1-tgc-10 -->
+
+Explanation: The code is a triplet code and is degenerate: a given codon always specifies the same amino acid, but most amino acids have more than one codon. Saying each amino acid has exactly one codon describes the opposite of degeneracy, and changing the reading direction would give a completely different protein.
+
+**A1063.** C. 453
+<!-- id: bio34a1-tgc-11 -->
+
+Explanation: Each amino acid is coded for by one codon (3 nucleotides), and one extra stop codon is needed to finish translation: (150 + 1) × 3 = 453 nucleotides. The answer 450 forgets the stop codon, while 456 adds two extra codons rather than one.
+
+**A1064.** D. one or two nucleotides are inserted or deleted.
+<!-- id: bio34a1-tgc-12 -->
+
+Explanation: Inserting or deleting a number of bases that is not a multiple of three shifts the reading frame, so every codon after the mutation is changed. A substitution alters only one codon, and inserting three bases adds a whole codon without shifting the rest of the frame.
+
+**A1065.** A. Almost all organisms use the same codons to specify the same amino acids.
+<!-- id: bio34a1-tgc-13 -->
+
+Explanation: The same codon-amino acid assignments apply in almost all living things, which is strong evidence for a common ancestor. Universality does not mean organisms share the same genes (that would be false), and having more than one codon per amino acid is degeneracy, a separate feature.
+
+**A1066.** It pairs with the mRNA codon 5′-GCA-3′. The ribosome forms a peptide bond between alanine and the growing polypeptide chain, then moves on to the next codon; the empty tRNA is released to collect another amino acid.
+<!-- id: bio34a1-tgc-14 -->
+
+Explanation: One mark for the correct antiparallel codon 5′-GCA-3′ and one for peptide bond formation to the growing chain.
+
+**A1067.** The ribosome binds to the mRNA and moves along it, bringing each codon into position next to a matching tRNA. It catalyses the formation of peptide bonds between the amino acids, building the polypeptide chain, and releases the finished chain when it reaches a stop codon.
+<!-- id: bio34a1-tgc-15 -->
+
+Explanation: One mark for matching codons with tRNAs and one for catalysing peptide bond formation between amino acids.
+
+**A1068.** Because the genetic code is degenerate, several codons can code for the same amino acid, so the changed codon may still specify the same amino acid and the protein is unchanged (a silent mutation). The change may also fall in a non-coding region or an intron that is removed by splicing.
+<!-- id: bio34a1-tgc-16 -->
+
+Explanation: Marks for linking the degenerate code to the unchanged amino acid, and for a second valid reason such as a non-coding or intron location.
+
+**A1069.** A. 1
 <!-- id: vce-bio34-tgc-c1 -->
 
 Explanation: Each amino acid here has only one codon, so only AUG UGG AUG works. For most amino acids degeneracy would allow several sequences.
 
 #### Gene regulation and the trp operon
 
-**A1048.** A. corepressor that binds to the repressor protein, allowing it to bind the operator.
+**A1070.** A. corepressor that binds to the repressor protein, allowing it to bind the operator.
 <!-- id: bio34a1-gro-1 -->
 
 Explanation: When tryptophan levels are high, tryptophan binds to the inactive repressor, changing its shape so that it binds the operator and blocks RNA polymerase. Removing a repressor in response to a molecule describes an inducible operon such as lac, not trp.
 
-**A1049.** B. Regulatory genes code for proteins such as repressors that control the expression of structural genes.
+**A1071.** B. Regulatory genes code for proteins such as repressors that control the expression of structural genes.
 <!-- id: bio34a1-gro-2 -->
 
 Explanation: Regulatory genes (such as trpR) code for proteins that switch other genes on or off. Structural genes (such as trpE–trpA) code for proteins with other cell functions, such as enzymes. Regulatory genes are transcribed to produce their proteins.
 
-**A1050.** C. the structural genes continue to be transcribed even though tryptophan is abundant.
+**A1072.** C. the structural genes continue to be transcribed even though tryptophan is abundant.
 <!-- id: bio34a1-gro-3 -->
 
 Explanation: Without bound tryptophan, the repressor stays inactive and cannot bind the operator, so RNA polymerase continues to transcribe the structural genes (attenuation may reduce, but not fully stop, transcription). The repressor could only bind the operator when tryptophan is bound.
 
-**A1051.** D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
+**A1073.** D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
 <!-- id: bio34a1-gro-4 -->
 
 Explanation: With plenty of tryptophan-carrying tRNA, the ribosome passes the two trp codons rapidly and covers region 2, so regions 3 and 4 pair to form a terminator hairpin and RNA polymerase detaches. Stalling and antiterminator formation occur when tryptophan is low.
 
-**A1052.** A. the added tryptophan acted as a corepressor and also enabled attenuation, both reducing transcription of the structural genes.
+**A1074.** A. the added tryptophan acted as a corepressor and also enabled attenuation, both reducing transcription of the structural genes.
 <!-- id: bio34a1-gro-5 -->
 
 Explanation: Added tryptophan binds the repressor so it blocks the operator, and high tryptophan also causes early termination by attenuation; both reduce transcription quickly. Genes are not deleted and the repressor is a protein coded by trpR, not made from tryptophan.
 
-**A1053.** When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator; RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan.
+**A1075.** When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator; RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan.
 <!-- id: bio34a1-gro-6 -->
 
 Explanation: First mark: with low tryptophan, the repressor stays inactive and can't bind the operator. Second mark: RNA polymerase binds the promoter and transcribes the structural genes. Saying the repressor binds the promoter is a common error.
 
-**A1054.** Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides); by switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction.
+**A1076.** Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides); by switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction.
 <!-- id: bio34a1-gro-7 -->
 
 Explanation: One mark for enzyme production costing energy and resources. One for switching it off when tryptophan is available, freeing resources for growth. Answers that just say 'it saves energy' without the context of tryptophan availability earn one mark.
 
-**A1055.** Transcription and translation are coupled in bacteria, so a ribosome begins translating the leader (trpL) sequence while it is being transcribed; when tryptophan (and tRNA carrying tryptophan) is abundant, the ribosome moves quickly past the trp codons in region 1 and covers region 2; this allows regions 3 and 4 to pair, forming a terminator hairpin loop that causes RNA polymerase to detach before the structural genes are transcribed.
+**A1077.** Transcription and translation are coupled in bacteria, so a ribosome begins translating the leader (trpL) sequence while it is being transcribed; when tryptophan (and tRNA carrying tryptophan) is abundant, the ribosome moves quickly past the trp codons in region 1 and covers region 2; this allows regions 3 and 4 to pair, forming a terminator hairpin loop that causes RNA polymerase to detach before the structural genes are transcribed.
 <!-- id: bio34a1-gro-8 -->
 
 Explanation: Award marks for coupled transcription and translation, for the ribosome moving quickly past trp codons when tryptophan is plentiful, and for regions 3 and 4 forming a terminator hairpin. Confusing attenuation with repressor binding loses marks.
 
-**A1056.** B. The structural genes are still transcribed, wasting energy
+**A1078.** B. a cluster of genes controlled by one promoter.
+<!-- id: bio34a1-gro-9 -->
+
+Explanation: An operon is a group of structural genes that share a promoter and an operator, so they are switched on or off together. A repressor is a protein that binds DNA, not an operon, and introns (spliced out of pre-mRNA) are not operons.
+
+**A1079.** D. It binds to the operator, so RNA polymerase is blocked.
+<!-- id: bio34a1-gro-10 -->
+
+Explanation: The active repressor binds to the operator, which lies between the promoter and the structural genes, so RNA polymerase cannot pass through and transcribe them. It acts on DNA rather than on mRNA, and it does not destroy any DNA sequence.
+
+**A1080.** C. A leader region in the mRNA that can fold into different hairpins
+<!-- id: bio34a1-gro-11 -->
+
+Explanation: When tryptophan is plentiful, the leader region of the trp mRNA folds into a terminator hairpin and transcription ends early. When it is scarce, a different hairpin forms and transcription continues. Poly-A tails and 5′ caps are added to eukaryotic mRNA, not bacterial mRNA.
+
+**A1081.** Tryptophan binds to the repressor protein as a corepressor, changing the repressor's shape so that it can bind to the operator. The bound repressor blocks RNA polymerase from transcribing the structural genes, so the enzymes for tryptophan synthesis are not produced.
+<!-- id: bio34a1-gro-12 -->
+
+Explanation: One mark for tryptophan activating the repressor and one for the repressor blocking transcription at the operator.
+
+**A1082.** B. The structural genes are still transcribed, wasting energy
 <!-- id: vce-bio34-gr-c1 -->
 
 Explanation: Tryptophan activates the repressor, but the repressor cannot bind the mutated operator, so RNA polymerase still transcribes trpE–trpA.
 
 #### Protein structure and the proteome
 
-**A1057.** C. the sequence of amino acids in the polypeptide chain.
+**A1083.** C. the sequence of amino acids in the polypeptide chain.
 <!-- id: bio34a1-psp-1 -->
 
 Explanation: Primary structure is the linear sequence of amino acids joined by peptide bonds. α-helices and β-pleated sheets are secondary structure, 3D shape is tertiary structure and multiple polypeptides is quaternary structure.
 
-**A1058.** B. Hydrogen bonds between atoms of the polypeptide backbone
+**A1084.** B. Hydrogen bonds between atoms of the polypeptide backbone
 <!-- id: bio34a1-psp-2 -->
 
 Explanation: α-helices and β-pleated sheets are stabilised by hydrogen bonds between the C=O and N–H groups of the backbone. Disulfide bridges and other R-group interactions are mainly associated with tertiary structure.
 
-**A1059.** D. Quaternary
+**A1085.** D. Quaternary
 <!-- id: bio34a1-psp-3 -->
 
 Explanation: Quaternary structure is the association of two or more polypeptide chains into one functional protein. Myoglobin is a single polypeptide, so its highest level is tertiary structure.
 
-**A1060.** A. the complete set of proteins expressed by a cell, tissue or organism at a particular time.
+**A1086.** A. the complete set of proteins expressed by a cell, tissue or organism at a particular time.
 <!-- id: bio34a1-psp-4 -->
 
 Explanation: The proteome is the full set of proteins expressed by a cell, tissue or organism at a given time under given conditions. The complete set of genes is the genome. Unlike the genome, the proteome varies between cell types and over time.
 
-**A1061.** C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
+**A1087.** C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
 <!-- id: bio34a1-psp-5 -->
 
 Explanation: Heat disrupts the weaker bonds that hold tertiary structure, changing the active site (denaturation). Extra stabilising interactions help the bacterial enzyme keep its shape. Peptide bonds are not broken by denaturation, and the genetic code is universal.
 
-**A1062.** A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next; a molecule of water is released and a covalent peptide bond (C–N) forms between them.
+**A1088.** A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next; a molecule of water is released and a covalent peptide bond (C–N) forms between them.
 <!-- id: bio34a1-psp-6 -->
 
 Explanation: First mark: a condensation reaction between the carboxyl group of one amino acid and the amino group of the next. Second mark: water is released and a covalent peptide bond forms. Calling it hydrolysis reverses the reaction.
 
-**A1063.** The change alters the primary structure of the polypeptide; this changes the interactions between R groups (e.g. hydrophobic interactions, ionic bonds) and therefore the way the polypeptide folds into its tertiary structure; if the shape of the active site changes, the substrate may no longer be complementary, so enzyme activity is reduced or lost.
+**A1089.** The change alters the primary structure of the polypeptide; this changes the interactions between R groups (e.g. hydrophobic interactions, ionic bonds) and therefore the way the polypeptide folds into its tertiary structure; if the shape of the active site changes, the substrate may no longer be complementary, so enzyme activity is reduced or lost.
 <!-- id: bio34a1-psp-7 -->
 
 Explanation: One mark for the change in primary structure, one for altered R group interactions changing tertiary folding, and one for the active site losing its complementary shape. Jumping straight to 'the enzyme won't work' skips the structural chain.
 
-**A1064.** Different genes are switched on (expressed) or off in different cell types due to gene regulation; in addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins.
+**A1090.** Different genes are switched on (expressed) or off in different cell types due to gene regulation; in addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins.
 <!-- id: bio34a1-psp-8 -->
 
 Explanation: First mark: different genes are expressed in each cell type through gene regulation. Second mark: alternative splicing or post-translational modification may also differ. Saying the cells have different DNA contradicts the question.
 
-**A1065.** D. Alternative splicing of pre-mRNA and post-translational modification
+**A1091.** B. Phosphodiester bonds between adjacent amino acids
+<!-- id: bio34a1-psp-9 -->
+
+Explanation: Phosphodiester bonds join nucleotides in DNA and RNA, so they play no part in protein structure. Ionic bonds, hydrophobic interactions and disulfide bridges between R groups are all genuine stabilising interactions of tertiary structure.
+
+**A1092.** A. Tertiary structure
+<!-- id: bio34a1-psp-10 -->
+
+Explanation: Tertiary structure is the overall three-dimensional folding of one polypeptide chain, held by interactions between R groups. Primary structure is the amino acid sequence, secondary structure is local helices and sheets, and quaternary structure needs more than one polypeptide.
+
+**A1093.** B. 199
+<!-- id: bio34a1-psp-11 -->
+
+Explanation: Each peptide bond joins one amino acid to the next, so a chain of 200 amino acids has 200 − 1 = 199 peptide bonds. The answer 200 counts the amino acids rather than the links between them, and 201 would need two extra amino acids.
+
+**A1094.** C. Hydrogen and ionic bonds are disrupted, so the tertiary structure changes.
+<!-- id: bio34a1-psp-12 -->
+
+Explanation: High temperature disrupts the weak hydrogen and ionic bonds that hold the folded shape, so the tertiary structure and the active site change shape (denaturation). The strong covalent peptide bonds between amino acids are not broken by heat alone, so the primary structure stays the same.
+
+**A1095.** The genome is all of the genetic material (DNA) of an organism, and it is essentially the same in every body cell. The proteome is all of the proteins expressed by a cell or organism at a particular time, so it differs between cell types and changes with conditions.
+<!-- id: bio34a1-psp-13 -->
+
+Explanation: One mark for DNA that is the same in every cell, and one for expressed proteins that vary with cell type or time. Defining only one of the two terms earns one mark.
+
+**A1096.** The primary structure is the sequence of amino acids joined by peptide bonds. Interactions between the R groups (hydrophobic interactions, ionic bonds, hydrogen bonds and disulfide bridges) determine how the chain folds, so the sequence decides the tertiary structure. The folded shape determines the function, for example the shape of an enzyme's active site must be complementary to its substrate.
+<!-- id: bio34a1-psp-14 -->
+
+Explanation: Marks for the amino acid sequence as primary structure, interactions between R groups producing folding, and shape determining function.
+
+**A1097.** D. Alternative splicing of pre-mRNA and post-translational modification
 <!-- id: vce-bio34-ps-c1 -->
 
 Explanation: Different combinations of exons can be joined from one gene, and proteins can be modified after translation, so the proteome is larger than the genome.
 
 #### Protein secretory pathway
 
-**A1066.** B. Rough endoplasmic reticulum → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
+**A1098.** B. Rough endoplasmic reticulum → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
 <!-- id: bio34a1-sec-1 -->
 
 Explanation: Secreted proteins are made by ribosomes on the rough ER, enter the ER lumen, travel in transport vesicles to the Golgi apparatus for modification and packaging, and leave in secretory vesicles that fuse with the plasma membrane (exocytosis).
 
-**A1067.** C. modify, sort and package proteins into vesicles.
+**A1099.** C. modify, sort and package proteins into vesicles.
 <!-- id: bio34a1-sec-2 -->
 
 Explanation: The Golgi apparatus receives proteins from the rough ER, modifies them (for example by adding carbohydrate groups), sorts them and packages them into vesicles. Polypeptide synthesis happens at ribosomes, and ATP comes mainly from mitochondria.
 
-**A1068.** A. exocytosis.
+**A1100.** A. exocytosis.
 <!-- id: bio34a1-sec-3 -->
 
 Explanation: Exocytosis releases vesicle contents to the outside as the vesicle membrane fuses with the plasma membrane. Endocytosis and phagocytosis bring material into the cell.
 
-**A1069.** D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
+**A1101.** D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
 <!-- id: bio34a1-sec-4 -->
 
 Explanation: The labelled amino acid is built into proteins at ribosomes on the rough ER first, then moves to the Golgi, then into secretory vesicles, and finally outside the cell. Proteins are not made in the nucleus.
 
-**A1070.** A. the secreted protein accumulates in the rough ER and is not secreted.
+**A1102.** A. the secreted protein accumulates in the rough ER and is not secreted.
 <!-- id: bio34a1-sec-5 -->
 
 Explanation: Without vesicles to carry proteins from the rough ER to the Golgi, the protein builds up in the ER and does not reach the plasma membrane. Transcription in the nucleus is not affected by vesicle transport.
 
-**A1071.** Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen; within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus.
+**A1103.** Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen; within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus.
 <!-- id: bio34a1-sec-6 -->
 
 Explanation: One mark for ribosomes on the rough ER translating mRNA into the ER lumen. One for folding and packaging into vesicles bound for the Golgi. Saying the rough ER secretes insulin directly skips the Golgi stage.
 
-**A1072.** Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion; many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis.
+**A1104.** Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion; many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis.
 <!-- id: bio34a1-sec-7 -->
 
 Explanation: One mark per feature, each linked to the cell's function: rough ER for making and folding large amounts of protein, mitochondria for the ATP needed for synthesis and transport. Describing the organelles without linking to secretion loses marks.
 
-**A1073.** The gene is transcribed into mRNA in the nucleus, which is processed and exported to the cytoplasm; the mRNA is translated by ribosomes on the rough ER and the polypeptide enters the ER lumen where it folds, then travels in a transport vesicle to the Golgi apparatus; the Golgi modifies and packages the protein into a secretory vesicle, which moves to and fuses with the plasma membrane, releasing the protein by exocytosis.
+**A1105.** The gene is transcribed into mRNA in the nucleus, which is processed and exported to the cytoplasm; the mRNA is translated by ribosomes on the rough ER and the polypeptide enters the ER lumen where it folds, then travels in a transport vesicle to the Golgi apparatus; the Golgi modifies and packages the protein into a secretory vesicle, which moves to and fuses with the plasma membrane, releasing the protein by exocytosis.
 <!-- id: bio34a1-sec-8 -->
 
 Explanation: A mark for transcription and mRNA export, a mark for translation on rough ER and transport to the Golgi, and a mark for packaging, vesicle fusion and exocytosis. Missing a stage or putting the Golgi before the ER loses marks.
 
-**A1074.** A. Rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
+**A1106.** D. secreted from the cell, or sent to membranes or lysosomes.
+<!-- id: bio34a1-sec-9 -->
+
+Explanation: Ribosomes on the rough ER make proteins destined for secretion, membranes or lysosomes, which enter the ER lumen and pass through the secretory pathway. Proteins that work in the cytosol are made by free ribosomes instead, and proteins are never sent back into the nucleus for secretion.
+
+**A1107.** C. It is surrounded by membrane that can fuse with the membrane of the Golgi apparatus.
+<!-- id: bio34a1-sec-10 -->
+
+Explanation: A transport vesicle buds off the rough ER and is enclosed by a phospholipid bilayer. The Golgi membrane has a similar structure, so the two fuse and the protein is delivered inside. The mRNA has already been translated at the rough ER, and the vesicle stays inside the cell.
+
+**A1108.** A. Inside the cytosol or nucleus
+<!-- id: bio34a1-sec-11 -->
+
+Explanation: Free ribosomes make proteins that stay and work inside the cell, such as enzymes of glycolysis in the cytosol or proteins for the nucleus. Secreted proteins, membrane proteins and lysosomal enzymes are made on the rough ER because they must enter the secretory pathway.
+
+**A1109.** D. The enzymes would not reach the plasma membrane to be secreted.
+<!-- id: bio34a1-sec-12 -->
+
+Explanation: Secretory vesicles carry the enzymes from the Golgi apparatus to the plasma membrane, so without them the enzymes stay in the cell. The rough ER has no direct route out of the cell. Free ribosomes and mitochondria are not affected directly.
+
+**A1110.** Vesicles are small membrane-bound sacs that bud off one membrane and fuse with another, carrying proteins from the rough ER to the Golgi apparatus and then from the Golgi to the plasma membrane. When a secretory vesicle fuses with the plasma membrane, it releases the protein outside the cell by exocytosis.
+<!-- id: bio34a1-sec-13 -->
+
+Explanation: One mark for vesicles transporting proteins between organelles and one for fusion with the plasma membrane to release them.
+
+**A1111.** Without a signal peptide the ribosome would not be directed to the rough endoplasmic reticulum, so the protein would be made by free ribosomes in the cytosol. It would not enter the secretory pathway, so it would not pass through the Golgi apparatus or be packaged into vesicles and would not be secreted from the cell.
+<!-- id: bio34a1-sec-14 -->
+
+Explanation: One mark for the protein being made on free ribosomes and one for it not entering the secretory pathway or being secreted.
+
+**A1112.** A. Rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
 <!-- id: vce-bio34-psp-c1 -->
 
 Explanation: Secreted proteins are made by ribosomes on the rough ER, carried in vesicles to the Golgi to be modified and packaged, then exported by exocytosis.
@@ -5774,235 +5964,340 @@ Explanation: Secreted proteins are made by ribosomes on the rough ER, carried in
 
 #### Enzymes for DNA manipulation
 
-**A1075.** B. sticky ends with single-stranded 5′-AATT overhangs.
+**A1113.** B. sticky ends with single-stranded 5′-AATT overhangs.
 <!-- id: bio34a1-edm-1 -->
 
 Explanation: Cutting G^AATTC on both antiparallel strands leaves staggered cuts with complementary 5′-AATT single-stranded overhangs (sticky ends). Blunt ends occur when both strands are cut at the same position, e.g. SmaI.
 
-**A1076.** C. Reverse transcriptase
+**A1114.** C. Reverse transcriptase
 <!-- id: bio34a1-edm-2 -->
 
 Explanation: Reverse transcriptase synthesises complementary DNA (cDNA) from an mRNA template. Since mature mRNA has had its introns removed, the cDNA lacks introns, which is useful for expressing human genes in bacteria.
 
-**A1077.** D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
+**A1115.** D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
 <!-- id: bio34a1-edm-3 -->
 
 Explanation: DNA ligase catalyses formation of phosphodiester bonds between adjacent nucleotides, sealing the backbone of joined fragments. Cutting at recognition sites is done by restriction enzymes; copying is done by DNA polymerase.
 
-**A1078.** A. Linear: 4 fragments; circular: 3 fragments
+**A1116.** A. Linear: 4 fragments; circular: 3 fragments
 <!-- id: bio34a1-edm-4 -->
 
 Explanation: Cutting a linear molecule n times produces n + 1 fragments (4), whereas cutting a circular molecule n times produces n fragments (3), because there are no free ends to begin with.
 
-**A1079.** B. Using the same enzyme produces complementary sticky ends that can base pair with each other.
+**A1117.** B. Using the same enzyme produces complementary sticky ends that can base pair with each other.
 <!-- id: bio34a1-edm-5 -->
 
 Explanation: Cutting both with the same restriction enzyme produces complementary sticky ends, so the gene and plasmid ends can base pair by hydrogen bonding before ligase seals the backbone. Restriction enzymes do not join DNA.
 
-**A1080.** DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer; DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template.
+**A1118.** DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer; DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template.
 <!-- id: bio34a1-edm-6 -->
 
 Explanation: One mark per enzyme, written as a contrast: polymerase builds a new strand from free nucleotides using a template, ligase joins existing fragments with a phosphodiester bond and no template. Saying ligase 'adds nucleotides' confuses the two.
 
-**A1081.** Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites; the bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them.
+**A1119.** Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites; the bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them.
 <!-- id: bio34a1-edm-7 -->
 
 Explanation: First mark: they evolved to cut invading bacteriophage DNA. Second mark: the bacterium's own sites are methylated, so they aren't cut. Saying bacterial DNA lacks the recognition sequences is generally inaccurate.
 
-**A1082.** Probability = (1/4)⁶ = 1/4096, so on average once every 4096 bp; a four-base-pair site has a probability of (1/4)⁴ = 1/256, occurring once every 256 bp on average; it therefore occurs more often, cutting the DNA at more sites and producing more, smaller fragments.
+**A1120.** Probability = (1/4)⁶ = 1/4096, so on average once every 4096 bp; a four-base-pair site has a probability of (1/4)⁴ = 1/256, occurring once every 256 bp on average; it therefore occurs more often, cutting the DNA at more sites and producing more, smaller fragments.
 <!-- id: bio34a1-edm-8 -->
 
 Explanation: One mark for (1/4)⁶ = 1/4096, one for (1/4)⁴ = 1/256, and one for explaining that the shorter site occurs more often, giving more, smaller fragments. Calculating 6 × 4 = 24 shows the probability rule was misapplied.
 
-**A1083.** B. The gene can only insert in one orientation and the plasmid cannot rejoin itself
+**A1121.** C. Restriction endonuclease
+<!-- id: bio34a1-edm-9 -->
+
+Explanation: A restriction endonuclease cuts a specific base sequence in DNA, often producing short single-stranded overhangs (sticky ends) or blunt ends. DNA ligase joins fragments, reverse transcriptase copies RNA into DNA, and RNA polymerase makes RNA during transcription.
+
+**A1122.** D. It cuts both strands at the same position, leaving no overhang.
+<!-- id: bio34a1-edm-10 -->
+
+Explanation: With blunt ends both strands of the DNA are cut at the same place, so the ends are flat with no overhanging single strand. Overhangs are produced by enzymes that make staggered cuts (sticky ends), and restriction enzymes cut both strands at a specific site rather than cutting every base.
+
+**A1123.** Reverse transcriptase makes a DNA copy (cDNA) from mature mRNA. Because the mRNA has already had its introns removed during splicing, the cDNA contains only exons, so a bacterium, which cannot splice introns, can translate it into the correct protein.
+<!-- id: bio34a1-edm-11 -->
+
+Explanation: One mark for cDNA containing no introns and one for bacteria being unable to splice introns or express the eukaryotic gene otherwise.
+
+**A1124.** Taq polymerase is obtained from a heat-tolerant bacterium (Thermus aquaticus) that lives in hot springs. It is heat-stable, so it is not denatured by the high temperature (about 90–95 °C) used to separate the DNA strands in each PCR cycle, and it can go on adding nucleotides to the primers when the mixture is cooled.
+<!-- id: bio34a1-edm-12 -->
+
+Explanation: One mark for heat stability and one for its bacterial source or the reason it survives the denaturation step.
+
+**A1125.** B. The gene can only insert in one orientation and the plasmid cannot rejoin itself
 <!-- id: vce-bio34-edm-c1 -->
 
 Explanation: The two different sticky ends are not complementary to each other, which stops self-ligation and forces directional insertion. Ligase is still needed to seal the backbone.
 
 #### CRISPR-Cas9
 
-**A1084.** C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
+**A1126.** C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
 <!-- id: bio34a1-cas-1 -->
 
 Explanation: CRISPR-Cas is a bacterial immune system: fragments of phage DNA are stored as spacers in the CRISPR array, and on reinfection the transcribed crRNA guides Cas9 to cut the matching viral DNA. It is not involved in operon regulation or conjugation.
 
-**A1085.** D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
+**A1127.** D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
 <!-- id: bio34a1-cas-2 -->
 
 Explanation: The sgRNA contains a spacer sequence (about 20 nucleotides) complementary to the target DNA and binds Cas9, guiding it to the correct location. Cas9 is the endonuclease that cuts DNA; repair is done by the cell.
 
-**A1086.** A. protospacer adjacent motif (PAM).
+**A1128.** A. protospacer adjacent motif (PAM).
 <!-- id: bio34a1-cas-3 -->
 
 Explanation: Cas9 must recognise a PAM (5′-NGG-3′ for S. pyogenes Cas9) adjacent to the target before it cuts. This prevents bacteria from cutting the spacers in their own CRISPR array, which lack PAMs.
 
-**A1087.** B. small insertions or deletions that can shift the reading frame and knock out the gene.
+**A1129.** B. small insertions or deletions that can shift the reading frame and knock out the gene.
 <!-- id: bio34a1-cas-4 -->
 
 Explanation: NHEJ joins broken ends without a template and is error-prone, often adding or deleting a few nucleotides. These indels can cause a frameshift and a non-functional protein (a gene knockout). Precise insertion requires homology-directed repair with a template.
 
-**A1088.** D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
+**A1130.** D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
 <!-- id: bio34a1-cas-5 -->
 
 Explanation: Cas9 requires a PAM adjacent to the target sequence to cut. Without one, no double-stranded break is made at that site. Cas9 does not cut randomly; it is directed by sgRNA complementarity plus the PAM.
 
-**A1089.** When a bacteriophage injects its DNA, Cas proteins (Cas1 and Cas2) cut out a short segment of the viral DNA; this segment is inserted as a new spacer into the bacterium's CRISPR array between repeat sequences; on a later infection the array is transcribed into crRNA, which guides Cas9 to the matching viral DNA so it is cut and destroyed.
+**A1131.** When a bacteriophage injects its DNA, Cas proteins (Cas1 and Cas2) cut out a short segment of the viral DNA; this segment is inserted as a new spacer into the bacterium's CRISPR array between repeat sequences; on a later infection the array is transcribed into crRNA, which guides Cas9 to the matching viral DNA so it is cut and destroyed.
 <!-- id: bio34a1-cas-6 -->
 
 Explanation: Award a mark for Cas1 and Cas2 cutting out a segment of phage DNA, a mark for it being inserted as a spacer in the CRISPR array, and a mark for later transcription into crRNA guiding Cas9. Omitting the spacer step loses the 'memory' mark.
 
-**A1090.** After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break; the cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence.
+**A1132.** After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break; the cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence.
 <!-- id: bio34a1-cas-7 -->
 
 Explanation: First mark: Cas9 makes a double-stranded break at the target. Second mark: a supplied template with homologous ends is copied in by homology-directed repair. Describing only the cut describes a knockout, not an insertion.
 
-**A1091.** Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene; concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent.
+**A1133.** Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene; concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent.
 <!-- id: bio34a1-cas-8 -->
 
 Explanation: One mark for an advantage such as precision or ease of retargeting by changing the guide RNA. One for a concern such as off-target effects or heritable germline changes. Answers that just say 'it's unnatural' don't give a specific concern.
 
-**A1092.** C. There is no PAM sequence next to the target
+**A1134.** B. It cuts both strands of the DNA at that site.
+<!-- id: bio34a1-cas-9 -->
+
+Explanation: Cas9 acts as molecular scissors: once the guide RNA has paired with the target, Cas9 cuts both strands of the DNA there. The guide RNA only finds the site and does no cutting. Cas9 does not methylate or transcribe DNA.
+
+**A1135.** D. Cas9 may cut similar sequences elsewhere in the genome.
+<!-- id: bio34a1-cas-10 -->
+
+Explanation: The guide RNA may also match similar sequences elsewhere, so Cas9 can cut off-target sites and introduce harmful mutations. CRISPR works in many kinds of cells including human cells, the guide RNA does not usually integrate, and changing the guide sequence allows a different gene to be targeted.
+
+**A1136.** A guide RNA is designed so that it is complementary to the target gene, and it binds to the Cas9 protein. The guide RNA directs Cas9 to the matching DNA sequence, and Cas9 makes a double-stranded cut. When the cell repairs the break, small insertions or deletions usually disrupt the reading frame, so the gene is knocked out and no longer makes a working protein.
+<!-- id: bio34a1-cas-11 -->
+
+Explanation: One mark each for the guide RNA targeting the site, Cas9 cutting the DNA, and the error-prone repair disrupting the gene.
+
+**A1137.** The guide RNA finds its target through complementary base pairing with the DNA, so it can only direct Cas9 to a sequence that matches its bases. Changing the guide RNA sequence makes it complementary to a different DNA sequence, so Cas9 is directed to cut a different gene.
+<!-- id: bio34a1-cas-12 -->
+
+Explanation: One mark for complementary base pairing identifying the target and one for a changed guide RNA redirecting Cas9 to a different sequence.
+
+**A1138.** Benefit: a genetic condition such as sickle cell disease could be treated by editing the person's own blood stem cells, so the cause is treated rather than only the symptoms. Risk: Cas9 may cut at off-target sites and cause unintended mutations with unknown long-term effects. Ethical concerns about editing embryos, which would affect future generations, are also accepted.
+<!-- id: bio34a1-cas-13 -->
+
+Explanation: One mark for a plausible benefit and one for a plausible risk such as off-target effects, mosaicism or ethical issues.
+
+**A1139.** C. There is no PAM sequence next to the target
 <!-- id: vce-bio34-cr-c1 -->
 
 Explanation: Cas9 needs a short protospacer-adjacent motif (PAM, such as NGG) next to the target sequence before it will cut.
 
 #### PCR and gel electrophoresis
 
-**A1093.** C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
+**A1140.** C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
 <!-- id: bio34a1-pcr-1 -->
 
 Explanation: DNA strands separate at about 95 °C, primers anneal at about 50–65 °C (e.g. 55 °C), and Taq polymerase extends the primers at its optimum of about 72 °C.
 
-**A1094.** A. is stable at the high temperatures used to denature DNA.
+**A1141.** A. is stable at the high temperatures used to denature DNA.
 <!-- id: bio34a1-pcr-2 -->
 
 Explanation: Taq polymerase comes from the thermophilic bacterium Thermus aquaticus, so it does not denature at around 95 °C and is not destroyed in each cycle. It still requires primers.
 
-**A1095.** D. 5120
+**A1142.** D. 5120
 <!-- id: bio34a1-pcr-3 -->
 
 Explanation: Copies = initial × 2ⁿ = 5 × 2¹⁰ = 5 × 1024 = 5120. 1024 is the result from a single starting copy.
 
-**A1096.** B. the phosphate groups in the DNA backbone are negatively charged.
+**A1143.** B. the phosphate groups in the DNA backbone are negatively charged.
 <!-- id: bio34a1-pcr-4 -->
 
 Explanation: DNA carries a negative charge from its phosphate groups, so it migrates towards the positive electrode (anode). Fragment size affects speed through the gel matrix, not the direction of movement.
 
-**A1097.** C. 200 bp
+**A1144.** C. 200 bp
 <!-- id: bio34a1-pcr-5 -->
 
 Explanation: Smaller fragments travel further through the gel. A band between the 300 bp and 100 bp markers is between those sizes, so about 200 bp. 400 bp would lie between the 300 and 500 bp bands.
 
-**A1098.** Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides; two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified.
+**A1145.** Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides; two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified.
 <!-- id: bio34a1-pcr-6 -->
 
 Explanation: First mark: primers are complementary to the target ends and give polymerase a 3′ start point. Second mark: two are needed because each binds a different strand at opposite ends. Saying primers 'cut' the DNA is wrong.
 
-**A1099.** PCR with primers flanking specific STR loci is used to amplify these regions from the small amounts of DNA in each sample; because individuals have different numbers of repeats, the amplified fragments differ in length; the fragments are separated by size using gel electrophoresis and the banding patterns of the crime scene sample and suspect are compared (matching bands at all loci indicate a match).
+**A1146.** PCR with primers flanking specific STR loci is used to amplify these regions from the small amounts of DNA in each sample; because individuals have different numbers of repeats, the amplified fragments differ in length; the fragments are separated by size using gel electrophoresis and the banding patterns of the crime scene sample and suspect are compared (matching bands at all loci indicate a match).
 <!-- id: bio34a1-pcr-7 -->
 
 Explanation: Award a mark for PCR amplifying STR loci, a mark for differing repeat numbers giving different fragment lengths, and a mark for comparing band patterns on a gel. Confusing STRs with genes that code for traits loses marks.
 
-**A1100.** Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions); a negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA.
+**A1147.** Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions); a negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA.
 <!-- id: bio34a1-pcr-8 -->
 
 Explanation: One mark for the ladder being needed to determine fragment sizes. One for a negative control with no template DNA to check for contamination. Suggesting a second sample run without explaining its purpose won't earn the second mark.
 
-**A1101.** A. 3072
+**A1148.** B. It moves more easily through the pores of the gel.
+<!-- id: bio34a1-pcr-9 -->
+
+Explanation: The phosphate groups give every DNA fragment a negative charge in proportion to its length, so charge alone does not separate them. The gel acts as a sieve: smaller fragments pass through its pores more easily and travel further. No DNA fragment carries a positive charge.
+
+**A1149.** The mixture is heated to about 95 °C so that hydrogen bonds break and the two strands separate (denaturation). It is cooled to about 55 °C so that primers anneal to complementary sequences at the ends of the target region. At about 72 °C, Taq polymerase adds nucleotides to extend the primers and build new complementary strands. Repeating this cycle many times doubles the number of copies each time, so the target DNA is amplified exponentially.
+<!-- id: bio34a1-pcr-10 -->
+
+Explanation: One mark each for denaturation, primer annealing and extension by Taq polymerase, with a mention of repeated cycles doubling the DNA.
+
+**A1150.** The PCR product is loaded into a well and an electric current is applied, so the negatively charged DNA fragments move towards the positive electrode and are separated by size through the gel sieve. Comparing the position of the band with a DNA ladder of known fragment sizes shows whether the amplified fragment matches the expected size.
+<!-- id: bio34a1-pcr-11 -->
+
+Explanation: One mark for separating fragments by size through the gel and one for comparing the band positions with a ladder of known sizes.
+
+**A1151.** Each cycle doubles the number of double-stranded DNA molecules, because both strands of every molecule act as templates, so the number after n cycles is 2ⁿ. After 5 cycles there are 2⁵ = 32 copies.
+<!-- id: bio34a1-pcr-12 -->
+
+Explanation: One mark for doubling every cycle because both strands are copied, and one for 32. Multiplying 2 × 5 = 10 treats the growth as linear and loses the second mark.
+
+**A1152.** A. 3072
 <!-- id: vce-bio34-pcr-c1 -->
 
 Explanation: Copies = starting number × 2ⁿ = 3 × 2¹⁰ = 3 × 1024 = 3072.
 
 #### Recombinant plasmids and transformation
 
-**A1102.** D. are small circular DNA molecules that replicate independently and can carry inserted genes.
+**A1153.** D. are small circular DNA molecules that replicate independently and can carry inserted genes.
 <!-- id: bio34a1-rpt-1 -->
 
 Explanation: Plasmids are small, circular, double-stranded DNA molecules with their own origin of replication, so they copy independently of the chromosome and can carry a gene of interest into a host cell.
 
-**A1103.** A. Treating cells with calcium chloride and applying a heat shock
+**A1154.** A. Treating cells with calcium chloride and applying a heat shock
 <!-- id: bio34a1-rpt-2 -->
 
 Explanation: Calcium chloride treatment followed by a brief heat shock (e.g. 42 °C) makes the bacterial membrane more permeable to plasmids. Electroporation is another method. Restriction enzymes cut DNA, not cells.
 
-**A1104.** B. have taken up a plasmid, which may or may not contain the gene of interest.
+**A1155.** B. have taken up a plasmid, which may or may not contain the gene of interest.
 <!-- id: bio34a1-rpt-3 -->
 
 Explanation: Only bacteria containing a plasmid (with its ampicillin-resistance gene) survive. Both recombinant and non-recombinant plasmids carry the resistance gene, so a second marker (e.g. lacZ) is needed to identify colonies with the insert.
 
-**A1105.** C. took up a recombinant plasmid in which the insert disrupted lacZ.
+**A1156.** C. took up a recombinant plasmid in which the insert disrupted lacZ.
 <!-- id: bio34a1-rpt-4 -->
 
 Explanation: Inserting the gene into lacZ disrupts it, so no functional β-galactosidase is made and X-gal is not broken down into a blue product, leaving white colonies. Blue colonies contain plasmids without the insert. Bacteria with no plasmid do not grow on ampicillin.
 
-**A1106.** D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
+**A1157.** D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
 <!-- id: bio34a1-rpt-5 -->
 
 Explanation: Bacteria lack the spliceosomes needed to remove introns, so a genomic eukaryotic gene would be translated incorrectly. cDNA (from mature mRNA) or synthetic DNA lacks introns. The genetic code is universal, so the codons themselves are not the problem.
 
-**A1107.** The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends; the gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding; DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid.
+**A1158.** The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends; the gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding; DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid.
 <!-- id: bio34a1-rpt-6 -->
 
 Explanation: One mark per step: cutting gene and plasmid with the same restriction enzyme, sticky ends base pairing, and ligase sealing with phosphodiester bonds. Using different enzymes, or saying ligase forms hydrogen bonds, loses marks.
 
-**A1108.** Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation; a selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic.
+**A1159.** Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation; a selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic.
 <!-- id: bio34a1-rpt-7 -->
 
 Explanation: First mark: uptake is inefficient even after heat shock or electroporation. Second mark: an antibiotic-resistance marker lets only transformed cells grow on selective agar. Describing selection without explaining low uptake earns one mark.
 
-**A1109.** Any two: the gene was inserted in the reverse orientation relative to the promoter, so it is not transcribed correctly; the plasmid lacks a bacterial promoter or ribosome binding site upstream of the gene; the gene contains introns that bacteria cannot remove; the protein is degraded by bacterial proteases or requires post-translational modification the bacteria cannot perform.
+**A1160.** Any two: the gene was inserted in the reverse orientation relative to the promoter, so it is not transcribed correctly; the plasmid lacks a bacterial promoter or ribosome binding site upstream of the gene; the gene contains introns that bacteria cannot remove; the protein is degraded by bacterial proteases or requires post-translational modification the bacteria cannot perform.
 <!-- id: bio34a1-rpt-8 -->
 
 Explanation: One mark per valid reason, such as reverse orientation, no bacterial promoter, introns the bacteria can't remove, or missing post-translational modification. Two reasons that both relate to orientation count once.
 
-**A1110.** C. White, because the inserted gene disrupts lacZ
+**A1161.** A. A DNA molecule made by joining DNA from two different sources.
+<!-- id: bio34a1-rpt-9 -->
+
+Explanation: Recombinant DNA is formed when DNA from different sources, such as a human gene and a bacterial plasmid, is joined into one molecule. A cut molecule or a PCR copy contains DNA from only one source, and an RNA copy is not DNA.
+
+**A1162.** A. Its own ribosomes can translate the gene into the human protein.
+<!-- id: bio34a1-rpt-10 -->
+
+Explanation: The genetic code is universal, so bacterial RNA polymerase and ribosomes can transcribe and translate the inserted gene. cDNA is made from mature mRNA and has no introns, which matters because bacteria cannot splice them out.
+
+**A1163.** The bacteria are grown on a medium containing the antibiotic, so only those that have taken up a plasmid survive. The surviving bacteria are grown in large numbers (for example in a fermenter), where they transcribe and translate the insulin gene. The insulin protein is then extracted from the culture and purified.
+<!-- id: bio34a1-rpt-11 -->
+
+Explanation: One mark for selecting transformed bacteria with the antibiotic, one for growing them so that they express the gene, and one for extracting and purifying the protein. Describing how the plasmid was made does not earn marks, because the question starts after that step.
+
+**A1164.** The marker gene (for example an antibiotic-resistance gene) lets bacteria that have taken up the plasmid be selected, because only they survive on a medium containing the antibiotic. The promoter is the sequence where RNA polymerase binds so that the inserted gene is transcribed, allowing the host cell to express the protein.
+<!-- id: bio34a1-rpt-12 -->
+
+Explanation: One mark for selection of transformed bacteria using the marker and one for the promoter allowing transcription of the inserted gene.
+
+**A1165.** The bacterial cell surface and the plasmid DNA both carry negative charges, so they repel each other, and the cell wall and membrane are barriers. Scientists treat the bacteria with calcium ions and a short heat shock (or an electric pulse, called electroporation), which lets plasmids pass through the membrane.
+<!-- id: bio34a1-rpt-13 -->
+
+Explanation: One mark for the charge/barrier reason and one for making the cells permeable (calcium ions and heat shock or electroporation).
+
+**A1166.** C. White, because the inserted gene disrupts lacZ
 <!-- id: vce-bio34-rp-c1 -->
 
 Explanation: Only transformed bacteria grow on ampicillin. A working lacZ breaks down X-gal to give a blue colour; an insert in lacZ disrupts it, so recombinant colonies are white.
 
 #### GMOs and transgenic organisms in agriculture
 
-**A1111.** A. A transgenic organism contains a gene that has been transferred from a different species.
+**A1167.** A. A transgenic organism contains a gene that has been transferred from a different species.
 <!-- id: bio34a1-gmo-1 -->
 
 Explanation: All transgenic organisms are GMOs, but a GMO is only transgenic if it contains DNA from another species. Switching off an organism's own gene (e.g. with CRISPR) produces a GMO that is not transgenic.
 
-**A1112.** B. produces a protein that is toxic to certain caterpillar pests, reducing the need for insecticide sprays.
+**A1168.** B. produces a protein that is toxic to certain caterpillar pests, reducing the need for insecticide sprays.
 <!-- id: bio34a1-gmo-2 -->
 
 Explanation: The Bt gene codes for a Cry protein that is toxic to particular insect larvae such as the cotton bollworm, so growers spray less insecticide. Glyphosate tolerance is a different trait found in herbicide-tolerant crops such as some canola.
 
-**A1113.** C. synthesise β-carotene, a precursor of vitamin A.
+**A1169.** C. synthesise β-carotene, a precursor of vitamin A.
 <!-- id: bio34a1-gmo-3 -->
 
 Explanation: Genes from daffodil (or maize) and a soil bacterium were inserted so that rice endosperm produces β-carotene, which the body converts to vitamin A. Herbicide resistance and salt tolerance are different traits.
 
-**A1114.** D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
+**A1170.** D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
 <!-- id: bio34a1-gmo-4 -->
 
 Explanation: Agrobacterium transfers T-DNA from its Ti plasmid into plant chromosomes. Scientists replace tumour-causing genes in the T-DNA with the gene of interest so it is integrated into the plant genome.
 
-**A1115.** A. repeated spraying selected for ryegrass plants that carried variations giving glyphosate resistance, which survived and reproduced.
+**A1171.** A. repeated spraying selected for ryegrass plants that carried variations giving glyphosate resistance, which survived and reproduced.
 <!-- id: bio34a1-gmo-5 -->
 
 Explanation: Glyphosate acts as a selection pressure: resistant ryegrass individuals survive and reproduce, so resistance increases in the population over time. Organisms do not change their genes deliberately, and gene flow to every weed plant is very unlikely.
 
-**A1116.** The gene of interest (with a marker gene) is inserted into the T-DNA region of a Ti plasmid, replacing the tumour-causing genes, using restriction enzymes and ligase; the recombinant plasmid is put into Agrobacterium, which is used to infect plant cells or tissue, transferring the T-DNA into the plant genome; transformed cells are selected (e.g. on antibiotic or herbicide media) and grown by tissue culture into whole plants that carry the gene.
+**A1172.** The gene of interest (with a marker gene) is inserted into the T-DNA region of a Ti plasmid, replacing the tumour-causing genes, using restriction enzymes and ligase; the recombinant plasmid is put into Agrobacterium, which is used to infect plant cells or tissue, transferring the T-DNA into the plant genome; transformed cells are selected (e.g. on antibiotic or herbicide media) and grown by tissue culture into whole plants that carry the gene.
 <!-- id: bio34a1-gmo-6 -->
 
 Explanation: Award a mark for inserting the gene into the Ti plasmid's T-DNA, a mark for Agrobacterium transferring it into plant cells, and a mark for selection and tissue culture into whole plants. Skipping selection or regeneration loses the third mark.
 
-**A1117.** Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield; risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination.
+**A1173.** Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield; risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination.
 <!-- id: bio34a1-gmo-7 -->
 
 Explanation: One mark for a biological benefit such as reduced insecticide spraying. One for a biological risk such as pests evolving resistance. Economic points such as seed costs don't count, since the question asks for biological effects.
 
-**A1118.** For: GM crops can increase yields, resist pests or drought, or improve nutrition (e.g. Golden Rice), helping feed growing populations; against: patented GM seed may need to be bought each season, increasing costs and dependence of farmers on a few large companies, and some consumers and export markets reject GM products.
+**A1174.** For: GM crops can increase yields, resist pests or drought, or improve nutrition (e.g. Golden Rice), helping feed growing populations; against: patented GM seed may need to be bought each season, increasing costs and dependence of farmers on a few large companies, and some consumers and export markets reject GM products.
 <!-- id: bio34a1-gmo-8 -->
 
 Explanation: One mark for a social or economic argument for GM crops, one for an argument against. Biological arguments such as gene flow don't answer the question, which asks for social or economic points.
 
-**A1119.** A. Every transgenic organism is a GMO, but not every GMO is transgenic
+**A1175.** C. Pollen may carry the inserted gene to wild relatives.
+<!-- id: bio34a1-gmo-9 -->
+
+Explanation: Pollen carrying the inserted gene to wild relatives is gene flow, which can change wild populations or create problem weeds. Seed costs and lost export markets are economic concerns, and shoppers avoiding GM food is a social one.
+
+**A1176.** D. Using CRISPR-Cas9 to knock out a gene that limits drought tolerance
+<!-- id: bio34a1-gmo-10 -->
+
+Explanation: Gene editing with CRISPR-Cas9 changes the plant's DNA directly and is a form of genetic modification. Crossing varieties and choosing the best survivors are selective breeding, and simply growing plants in a greenhouse is a change in farming practice, not a genetic change.
+
+**A1177.** Selective breeding crosses members of the same (or a closely related) species that show a desirable trait, so it uses only genes already present in the breeding population and takes many generations. Genetic modification changes the DNA directly and can add a gene from another species, so a completely new trait such as Bt toxin production can be added in far fewer generations. GM raises concerns about gene flow and effects on non-target species, while selective breeding can reduce genetic diversity through inbreeding.
+<!-- id: bio34a1-gmo-11 -->
+
+Explanation: Marks for the different source of genes, the different time scale, and a valid advantage or concern of each method.
+
+**A1178.** A. Every transgenic organism is a GMO, but not every GMO is transgenic
 <!-- id: vce-bio34-gmo-c1 -->
 
 Explanation: A GMO has had its genome altered in any way (including editing its own genes); a transgenic organism contains DNA from a different species.
@@ -6011,344 +6306,449 @@ Explanation: A GMO has had its genome altered in any way (including editing its 
 
 #### Enzymes and coenzymes
 
-**A1120.** D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
+**A1179.** D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
 <!-- id: bio34a2-enz-1 -->
 
 Explanation: In the induced fit model the active site is complementary but flexible, moulding around the substrate as it binds. The rigid, exact-match idea describes the older lock-and-key model, and enzymes are not consumed or permanently changed.
 
-**A1121.** A. lowering the activation energy of the reaction
+**A1180.** A. lowering the activation energy of the reaction
 <!-- id: bio34a2-enz-2 -->
 
 Explanation: Enzymes are biological catalysts that provide an alternative pathway with a lower activation energy. They do not supply energy and do not change the final position of equilibrium; they only speed up attainment of it.
 
-**A1122.** C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
+**A1181.** C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
 <!-- id: bio34a2-enz-3 -->
 
 Explanation: NADP⁺ accepts electrons and a proton to become NADPH in the light-dependent stage, and NADPH is unloaded in the Calvin cycle. NADH is made in cellular respiration, not the light-independent stage, and the Calvin cycle uses ATP rather than producing it.
 
-**A1123.** B. a non-protein organic molecule that assists an enzyme, often by carrying electrons, protons or chemical groups between reactions
+**A1182.** B. a non-protein organic molecule that assists an enzyme, often by carrying electrons, protons or chemical groups between reactions
 <!-- id: bio34a2-enz-4 -->
 
 Explanation: Coenzymes are organic, non-protein molecules (e.g. NAD⁺, NADP⁺, FAD, ATP/ADP) that bind temporarily and shuttle electrons, protons or phosphate groups between reactions. Inorganic helpers such as Mg²⁺ are cofactors but not coenzymes.
 
-**A1124.** D. B
+**A1183.** D. B
 <!-- id: bio34a2-enz-5 -->
 
 Explanation: E2 converts B into C. Without functional E2, B cannot be converted, so B builds up while C and D are depleted. A still converts to B because E1 is functional.
 
-**A1125.** Enzymes are proteins whose tertiary structure is determined by the sequence of amino acids (primary structure); folding produces an active site with a specific three-dimensional shape and chemical properties (charge, hydrophobicity); only a substrate with a complementary shape and chemistry can bind to the active site to form an enzyme–substrate complex, so each enzyme is specific to one substrate/reaction.
+**A1184.** Enzymes are proteins whose tertiary structure is determined by the sequence of amino acids (primary structure); folding produces an active site with a specific three-dimensional shape and chemical properties (charge, hydrophobicity); only a substrate with a complementary shape and chemistry can bind to the active site to form an enzyme–substrate complex, so each enzyme is specific to one substrate/reaction.
 <!-- id: bio34a2-enz-6 -->
 
 Explanation: A mark for primary structure determining folding, a mark for the active site's specific shape and chemistry, and a mark for only a complementary substrate binding. Saying the enzyme and substrate are identical in shape is a common misconception.
 
-**A1126.** Energy released from catabolic reactions such as cellular respiration is used to add an inorganic phosphate (Pi) to ADP, forming ATP; ATP diffuses to sites where energy is needed; hydrolysis of ATP to ADP + Pi releases energy that drives anabolic or energy-requiring processes such as active transport, muscle contraction or protein synthesis; ADP + Pi are then recycled back to respiration to be reloaded.
+**A1185.** Energy released from catabolic reactions such as cellular respiration is used to add an inorganic phosphate (Pi) to ADP, forming ATP; ATP diffuses to sites where energy is needed; hydrolysis of ATP to ADP + Pi releases energy that drives anabolic or energy-requiring processes such as active transport, muscle contraction or protein synthesis; ADP + Pi are then recycled back to respiration to be reloaded.
 <!-- id: bio34a2-enz-7 -->
 
 Explanation: Award a mark for energy from catabolic reactions forming ATP from ADP and Pi, a mark for ATP hydrolysis releasing energy to drive cell processes, and a mark for ADP and Pi being recycled. Saying energy is stored 'in the phosphate' is imprecise but usually accepted.
 
-**A1127.** Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH); loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP.
+**A1186.** Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH); loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP.
 <!-- id: bio34a2-enz-8 -->
 
 Explanation: First mark: NAD⁺ accepts electrons and H⁺ in glycolysis and Krebs, becoming NADH. Second mark: NADH unloads them at the electron transport chain, releasing NAD⁺. Swapping which form is loaded loses both marks.
 
-**A1128.** B. NADP⁺ accepts electrons and H⁺ in the light-dependent stage; NADPH donates them in the Calvin cycle
+**A1187.** D. NAD⁺
+<!-- id: bio34a2-enz-9 -->
+
+Explanation: NAD⁺ accepts electrons and hydrogen during glycolysis and the Krebs cycle, becoming NADH, which carries them to the electron transport chain. NADP⁺ is the similar coenzyme used in photosynthesis, rubisco is an enzyme, and pyruvate is a product of glycolysis.
+
+**A1188.** B. Without one, too few molecules would reach the activation energy.
+<!-- id: bio34a2-enz-10 -->
+
+Explanation: Large molecules are stable, so breaking them down has a high activation energy that few molecules reach at about 37 °C. The enzyme lowers this barrier so the reaction is fast enough. It does not supply energy, and it is unchanged at the end.
+
+**A1189.** The substrate binds to the enzyme's active site, where the enzyme lowers the activation energy and strains the bonds, converting the substrate into products. The products are released, and the enzyme is unchanged, so it can bind another substrate molecule and be reused.
+<!-- id: bio34a2-enz-11 -->
+
+Explanation: One mark for substrate binding and conversion at the active site and one for the enzyme being unchanged and reusable.
+
+**A1190.** B. NADP⁺ accepts electrons and H⁺ in the light-dependent stage; NADPH donates them in the Calvin cycle
 <!-- id: vce-bio34-ec-c1 -->
 
 Explanation: Coenzymes cycle between loaded and unloaded forms, carrying electrons and protons from one stage to the next.
 
 #### Factors affecting enzymes and inhibition
 
-**A1129.** C. non-competitive inhibitor
+**A1191.** C. non-competitive inhibitor
 <!-- id: bio34a2-inh-1 -->
 
 Explanation: Binding at a site other than the active site (an allosteric site) and altering active site shape is non-competitive inhibition. Competitive inhibitors and substrate analogues bind the active site itself.
 
-**A1130.** A. the enzyme was denatured, permanently changing the shape of its active site
+**A1192.** A. the enzyme was denatured, permanently changing the shape of its active site
 <!-- id: bio34a2-inh-2 -->
 
 Explanation: High temperatures break the hydrogen bonds and other interactions holding the tertiary structure, denaturing the enzyme. The change is irreversible here, so cooling does not restore activity. Peptide bonds (primary structure) are not broken by denaturation.
 
-**A1131.** D. Enzyme concentration (all active sites were occupied)
+**A1193.** D. Enzyme concentration (all active sites were occupied)
 <!-- id: bio34a2-inh-3 -->
 
 Explanation: At the plateau all active sites are saturated, so adding substrate has no effect; the rate is limited by the number of enzyme molecules. Adding more enzyme provides more active sites and raises the maximum rate, confirming enzyme concentration was limiting.
 
-**A1132.** B. increasing the concentration of substrate
+**A1194.** B. increasing the concentration of substrate
 <!-- id: bio34a2-inh-4 -->
 
 Explanation: Competitive inhibitors compete with the substrate for the active site. Raising substrate concentration increases the likelihood that substrate, rather than inhibitor, occupies the active site. This does not overcome non-competitive inhibition.
 
-**A1133.** C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
+**A1195.** C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
 <!-- id: bio34a2-inh-5 -->
 
 Explanation: Changes in pH alter the ionisation of R groups, disrupting ionic and hydrogen bonds that hold the tertiary structure, so the active site loses its complementary shape. Each enzyme has an optimum pH matched to its environment.
 
-**A1134.** An irreversible inhibitor forms strong (often covalent) bonds with the enzyme, permanently inactivating it; a reversible inhibitor binds with weak bonds and can detach, so enzyme activity can be restored; because the insect's acetylcholinesterase is permanently inactivated, enzyme activity cannot recover (new enzyme must be synthesised), so nerve function fails and the insect dies.
+**A1196.** An irreversible inhibitor forms strong (often covalent) bonds with the enzyme, permanently inactivating it; a reversible inhibitor binds with weak bonds and can detach, so enzyme activity can be restored; because the insect's acetylcholinesterase is permanently inactivated, enzyme activity cannot recover (new enzyme must be synthesised), so nerve function fails and the insect dies.
 <!-- id: bio34a2-inh-6 -->
 
 Explanation: One mark for irreversible inhibitors forming strong, permanent bonds, one for reversible inhibitors binding weakly and detaching, and one for permanent inactivation killing the insect. Confusing reversible with competitive inhibition is a frequent slip.
 
-**A1135.** At 10 °C the enzyme and substrate molecules have low kinetic energy, so there are fewer successful collisions between substrate and active site and fewer enzyme–substrate complexes form per unit time, giving low activity; the enzyme is not denatured at 10 °C, so activity would increase if warmed; at 60 °C heat disrupts the hydrogen bonds maintaining tertiary structure, so the enzyme denatures, the active site loses its shape and substrate can no longer bind, so activity is near zero.
+**A1197.** At 10 °C the enzyme and substrate molecules have low kinetic energy, so there are fewer successful collisions between substrate and active site and fewer enzyme–substrate complexes form per unit time, giving low activity; the enzyme is not denatured at 10 °C, so activity would increase if warmed; at 60 °C heat disrupts the hydrogen bonds maintaining tertiary structure, so the enzyme denatures, the active site loses its shape and substrate can no longer bind, so activity is near zero.
 <!-- id: bio34a2-inh-7 -->
 
 Explanation: Award a mark for low kinetic energy and fewer collisions at 10 °C, a mark for the enzyme not being denatured at 10 °C, and a mark for denaturation at 60 °C changing the active site. Saying the enzyme is denatured by cold loses the second mark.
 
-**A1136.** The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high; this prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall.
+**A1198.** The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high; this prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall.
 <!-- id: bio34a2-inh-8 -->
 
 Explanation: First mark: the end product inhibits an enzyme early in the pathway when product levels are high. Second mark: this prevents over-production and waste. Saying the product inhibits the last enzyme misses the efficiency of early control.
 
-**A1137.** D. Competitive, binding to the active site
+**A1199.** Each enzyme has an optimum pH at which its active site is the right shape. At pH 8, far from this enzyme's optimum of about pH 2, the much lower H⁺ concentration changes the charges on the amino acid R groups, which disrupts ionic and hydrogen bonds. The active site changes shape (the enzyme is denatured), so the substrate can no longer bind.
+<!-- id: bio34a2-inh-9 -->
+
+Explanation: One mark for the optimum pH and one for the change in active site shape (denaturation) at a different pH.
+
+**A1200.** A. It levels off at a lower maximum than without the inhibitor.
+<!-- id: bio34a2-inh-10 -->
+
+Explanation: A non-competitive inhibitor changes the shape of the active site, so adding more substrate cannot displace it; the rate levels off at a lower maximum. Only a competitive inhibitor's effect can be overcome by increasing the substrate concentration.
+
+**A1201.** A competitive inhibitor has a shape similar to the substrate, so it binds to the active site and blocks the substrate from entering. When the substrate concentration is increased, substrate molecules are more likely than inhibitor molecules to collide with and bind to the free active sites, so the rate of reaction increases towards the uninhibited rate.
+<!-- id: bio34a2-inh-11 -->
+
+Explanation: One mark for the inhibitor binding to the active site, and one for more substrate out-competing the inhibitor at higher substrate concentration.
+
+**A1202.** Both reduce the rate of an enzyme-controlled reaction. A competitive inhibitor binds directly to the active site and competes with the substrate, so its effect can be reduced by increasing the substrate concentration and the maximum rate can still be reached. A non-competitive inhibitor binds at a different (allosteric) site and changes the shape of the active site, so increasing substrate concentration does not overcome it and the maximum rate is lower.
+<!-- id: bio34a2-inh-12 -->
+
+Explanation: One mark for the site of binding, one for the effect of substrate concentration, and one for the effect on the maximum rate.
+
+**A1203.** Keep amylase and starch solutions separately at the test temperature in a water bath, then mix them and time how long the starch takes to disappear, by testing drops with iodine on a spotting tile until it no longer turns blue-black. Test a range of temperatures such as 20, 30, 40, 50, 60 and 70 °C, keeping the pH, volumes and concentrations the same, and repeat each one. Calculate rate as 1 ÷ time and graph it against temperature; the peak shows the optimum, and the rate falls above it as the enzyme denatures.
+<!-- id: bio34a2-inh-13 -->
+
+Explanation: One mark for changing the temperature and timing the iodine endpoint, one for controlling variables and repeating, and one for calculating the rate or graphing it to find the optimum.
+
+**A1204.** D. Competitive, binding to the active site
 <!-- id: vce-bio34-fe-c1 -->
 
 Explanation: Extra substrate out-competes a competitive inhibitor for the active site. A non-competitive inhibitor changes the active site's shape, so more substrate cannot help.
 
 #### Photosynthesis
 
-**A1138.** A. thylakoid membranes of the chloroplast
+**A1205.** A. thylakoid membranes of the chloroplast
 <!-- id: bio34a2-ps-1 -->
 
 Explanation: Chlorophyll and the electron transport proteins of the light-dependent stage are embedded in the thylakoid membranes (stacked into grana). The stroma is the site of the light-independent stage (Calvin cycle).
 
-**A1139.** D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
+**A1206.** D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
 <!-- id: bio34a2-ps-2 -->
 
 Explanation: The Calvin cycle fixes CO₂ using energy from ATP and electrons/protons from NADPH, producing glucose and returning NADP⁺ and ADP + Pi to the light-dependent stage. The option with H₂O, NADP⁺ and ADP + Pi as inputs describes the light-dependent stage.
 
-**A1140.** D. Oxygen gas released from the leaf
+**A1207.** D. Oxygen gas released from the leaf
 <!-- id: bio34a2-ps-3 -->
 
 Explanation: In the light-dependent stage, water is split (photolysis) to provide electrons and H⁺; the oxygen atoms from water are released as O₂. The oxygen atoms in glucose come from CO₂.
 
-**A1141.** A. the supply of ATP and NADPH from the light-dependent stage stops
+**A1208.** A. the supply of ATP and NADPH from the light-dependent stage stops
 <!-- id: bio34a2-ps-4 -->
 
 Explanation: The Calvin cycle does not use light directly, but it depends on ATP and NADPH from the light-dependent stage. In darkness these are no longer produced, so the light-independent reactions slow and stop once existing supplies are used.
 
-**A1142.** C. CO₂ concentration
+**A1209.** C. CO₂ concentration
 <!-- id: bio34a2-ps-5 -->
 
 Explanation: At the plateau, increasing light has no effect, so light is not limiting. Because adding CO₂ increased the rate, CO₂ concentration was the factor limiting the Calvin cycle at that point.
 
-**A1143.** Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle; like other enzymes it has an optimum temperature; below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation.
+**A1210.** Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle; like other enzymes it has an optimum temperature; below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation.
 <!-- id: bio34a2-ps-6 -->
 
 Explanation: One mark for rubisco fixing CO₂ with RuBP in the stroma at the start of the Calvin cycle. One for the slower rate below the optimum and one for denaturation above it. Placing rubisco in the thylakoids is the usual error.
 
-**A1144.** 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of light and chlorophyll; 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ also accepted); water is split in the light-dependent stage in the thylakoid membranes (grana); carbon dioxide is fixed in the light-independent stage (Calvin cycle) in the stroma.
+**A1211.** 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of light and chlorophyll; 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ also accepted); water is split in the light-dependent stage in the thylakoid membranes (grana); carbon dioxide is fixed in the light-independent stage (Calvin cycle) in the stroma.
 <!-- id: bio34a2-ps-7 -->
 
 Explanation: One mark for a balanced equation, one for water being split in the thylakoid membranes, and one for CO₂ being fixed in the stroma. Swapping the locations of the two stages loses both location marks.
 
-**A1145.** The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage; the light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other.
+**A1212.** The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage; the light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other.
 <!-- id: bio34a2-ps-8 -->
 
 Explanation: First mark: the light-dependent stage supplies ATP and NADPH to the light-independent stage. Second mark: the light-independent stage returns ADP, Pi and NADP⁺. Describing only one direction of the exchange earns one mark.
 
-**A1146.** D. Oxygen gas released by the plant
+**A1213.** A. RuBP (ribulose bisphosphate)
+<!-- id: bio34a2-ps-9 -->
+
+Explanation: The enzyme rubisco fixes carbon dioxide onto RuBP (a five-carbon compound), and the unstable six-carbon product immediately splits into two molecules of 3-PGA. Glucose and G3P are products of the cycle, and pyruvate is an end product of glycolysis.
+
+**A1214.** B. Chlorophyll; red and blue light
+<!-- id: bio34a2-ps-10 -->
+
+Explanation: Chlorophyll absorbs mainly red and blue-violet light and reflects green light, which is why leaves look green. Carotenes are accessory pigments that absorb mainly blue light and pass the energy on to chlorophyll.
+
+**A1215.** Chlorophyll in the thylakoid membranes absorbs light energy and excites electrons. Water is split (photolysis) into oxygen, H⁺ ions and electrons; the electrons replace those lost by chlorophyll and oxygen is released. The electrons and H⁺ ions are passed along the electron transport chain, which reduces NADP⁺ to NADPH and generates ATP from ADP and Pi for use in the Calvin cycle.
+<!-- id: bio34a2-ps-11 -->
+
+Explanation: One mark each for light absorption by chlorophyll, photolysis of water releasing oxygen, and production of ATP and NADPH.
+
+**A1216.** ATP supplies the energy and NADPH supplies the reducing power (electrons and hydrogen) needed to convert the carbon compounds formed after carbon dioxide fixation (3-PGA) into triose phosphate, from which glucose is built. After this the ADP, Pi and NADP⁺ return to the thylakoids to be recharged in the light-dependent stage.
+<!-- id: bio34a2-ps-12 -->
+
+Explanation: One mark for ATP providing energy and one for NADPH providing hydrogen/electrons for reducing carbon compounds.
+
+**A1217.** At high light intensity another factor, such as carbon dioxide concentration or temperature, becomes limiting, so the light-dependent stage cannot use any more light energy. Adding more light then has no effect because the rate is limited by the other factor or by the amount of chlorophyll.
+<!-- id: bio34a2-ps-13 -->
+
+Explanation: One mark for naming another limiting factor and one for explaining that the extra light cannot be used once that factor limits the rate.
+
+**A1218.** D. Oxygen gas released by the plant
 <!-- id: vce-bio34-ph-c1 -->
 
 Explanation: Water is split in the light-dependent stage, and its oxygen atoms are released as O₂. The oxygen in glucose comes from CO₂.
 
 #### C3, C4 and CAM plants
 
-**A1147.** B. rubisco binds oxygen instead of carbon dioxide, reducing the efficiency of carbon fixation
+**A1219.** B. rubisco binds oxygen instead of carbon dioxide, reducing the efficiency of carbon fixation
 <!-- id: bio34a2-c4-1 -->
 
 Explanation: Rubisco can bind O₂ as well as CO₂. When O₂ binds, energy and fixed carbon are wasted and CO₂ is released, lowering photosynthetic efficiency. PEP carboxylase does not bind O₂, which is why C4 plants use it.
 
-**A1148.** D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
+**A1220.** D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
 <!-- id: bio34a2-c4-2 -->
 
 Explanation: In C4 plants PEP carboxylase fixes CO₂ into a 4-carbon compound in mesophyll cells; this is moved to bundle sheath cells, where CO₂ is released at high concentration around rubisco. Separating stages in time (night/day) describes CAM plants.
 
-**A1149.** C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
+**A1221.** C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
 <!-- id: bio34a2-c4-3 -->
 
 Explanation: Pineapple is a CAM plant. At night, PEP carboxylase fixes CO₂ into organic acids (malate) stored in vacuoles. During the day, with stomata closed, CO₂ is released internally and enters the Calvin cycle, which needs ATP and NADPH from light.
 
-**A1150.** A. A hot, arid desert with very low water availability
+**A1222.** A. A hot, arid desert with very low water availability
 <!-- id: bio34a2-c4-4 -->
 
 Explanation: CAM plants keep stomata closed during the hot day, greatly reducing water loss while still fixing carbon. This trade-off is most beneficial in hot, dry environments. In cool, moist conditions C3 plants are generally more efficient.
 
-**A1151.** D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
+**A1223.** D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
 <!-- id: bio34a2-c4-5 -->
 
 Explanation: Concentrating CO₂ in C4 plants costs extra ATP. When it is cool, rubisco binds O₂ less often and stomata can stay open, so C3 plants lose little to photorespiration and avoid this energy cost.
 
-**A1152.** In hot, dry conditions C3 plants close their stomata to reduce water loss by transpiration; this prevents CO₂ from diffusing into the leaf while O₂ produced by the light-dependent stage builds up, so the ratio of O₂ to CO₂ around rubisco increases; rubisco therefore binds O₂ more often (and its affinity for O₂ relative to CO₂ increases at higher temperatures), increasing photorespiration and reducing glucose production.
+**A1224.** In hot, dry conditions C3 plants close their stomata to reduce water loss by transpiration; this prevents CO₂ from diffusing into the leaf while O₂ produced by the light-dependent stage builds up, so the ratio of O₂ to CO₂ around rubisco increases; rubisco therefore binds O₂ more often (and its affinity for O₂ relative to CO₂ increases at higher temperatures), increasing photorespiration and reducing glucose production.
 <!-- id: bio34a2-c4-6 -->
 
 Explanation: Award a mark for stomata closing to save water, a mark for the O₂ to CO₂ ratio rising around rubisco, and a mark for rubisco binding O₂ more often and reducing glucose output. Saying photorespiration produces energy is a misconception.
 
-**A1153.** Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle; difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell.
+**A1225.** Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle; difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell.
 <!-- id: bio34a2-c4-7 -->
 
 Explanation: One mark for the shared use of PEP carboxylase to fix CO₂ into a four-carbon compound. One for the difference: C4 separates steps spatially, CAM separates them in time. Reversing which plant uses time and which uses space loses the second mark.
 
-**A1154.** Recommend the C4 crop; in hot, sunny, dry conditions stomata may partially close, and a C3 crop would suffer high photorespiration, reducing yield; the C4 crop concentrates CO₂ around rubisco in bundle sheath cells, so photorespiration is minimised and it can photosynthesise efficiently with stomata only partly open, giving higher yield and better water use efficiency.
+**A1226.** Recommend the C4 crop; in hot, sunny, dry conditions stomata may partially close, and a C3 crop would suffer high photorespiration, reducing yield; the C4 crop concentrates CO₂ around rubisco in bundle sheath cells, so photorespiration is minimised and it can photosynthesise efficiently with stomata only partly open, giving higher yield and better water use efficiency.
 <!-- id: bio34a2-c4-8 -->
 
 Explanation: One mark for recommending the C4 crop, one for C3 suffering high photorespiration in heat and drought, and one for C4 concentrating CO₂ around rubisco with better water use. Recommending C3 for cooler seasons doesn't fit the scenario.
 
-**A1155.** A. C4 plants separate initial CO₂ fixation and the Calvin cycle in space; CAM plants separate them in time
+**A1227.** C. 3-PGA (3-phosphoglycerate, 3-carbon)
+<!-- id: bio34a2-c4-9 -->
+
+Explanation: In C3 plants rubisco fixes CO₂ onto RuBP and the unstable product splits straight away into two molecules of 3-phosphoglycerate, a 3-carbon compound (hence C3). Oxaloacetate is the first product in C4 plants, RuBP is the acceptor molecule rather than the product, and glucose is made later.
+
+**A1228.** A. It fixes CO₂ into a 4-carbon compound in mesophyll cells.
+<!-- id: bio34a2-c4-10 -->
+
+Explanation: PEP carboxylase has a high affinity for CO₂ (and does not bind oxygen), so it can capture CO₂ efficiently in mesophyll cells and form oxaloacetate. Rubisco, not PEP carboxylase, fixes CO₂ onto RuBP in the bundle sheath cells; water splitting and glycolysis involve different enzymes.
+
+**A1229.** In mesophyll cells, PEP carboxylase fixes carbon dioxide onto a three-carbon acceptor to form a four-carbon compound (oxaloacetate), because PEP carboxylase has a high affinity for CO₂ and does not bind oxygen. This compound is transported to the bundle sheath cells, where it releases CO₂, giving a high carbon dioxide concentration around rubisco. Rubisco therefore binds mostly CO₂ rather than oxygen, so photorespiration is greatly reduced even in hot, dry conditions when stomata are partly closed.
+<!-- id: bio34a2-c4-11 -->
+
+Explanation: One mark for initial fixation by PEP carboxylase in mesophyll cells, one for the release of CO₂ in bundle sheath cells, and one for the resulting high CO₂ around rubisco reducing photorespiration.
+
+**A1230.** At night, when it is cooler, CAM plants open their stomata so carbon dioxide enters the leaf with little water loss, and PEP carboxylase fixes it into organic acids such as malate that are stored in vacuoles. During the day the stomata stay closed to conserve water, and the stored acids release carbon dioxide inside the leaf. This CO₂ is then fixed by rubisco in the Calvin cycle, using ATP and NADPH from the light-dependent stage that runs during the day.
+<!-- id: bio34a2-c4-12 -->
+
+Explanation: One mark for night-time CO₂ uptake and storage as organic acids, one for day-time stomatal closure and release of CO₂, and one for the Calvin cycle using the light-reaction products.
+
+**A1231.** In C3 plants rubisco fixes CO₂ directly onto RuBP in mesophyll cells to give a 3-carbon compound, and photorespiration increases when it is hot and dry. In C4 plants CO₂ is first fixed by PEP carboxylase into a 4-carbon compound in mesophyll cells and then concentrated around rubisco in bundle sheath cells, so there is very little photorespiration and C4 plants grow better in hot, sunny regions.
+<!-- id: bio34a2-c4-13 -->
+
+Explanation: One mark for the difference in the first fixed product or enzyme, and one for the link between C4 anatomy/CO₂ concentration and hot environments.
+
+**A1232.** A. C4 plants separate initial CO₂ fixation and the Calvin cycle in space; CAM plants separate them in time
 <!-- id: vce-bio34-c4-c1 -->
 
 Explanation: C4: CO₂ is fixed in mesophyll cells and released to rubisco in bundle-sheath cells. CAM: CO₂ is fixed at night (stomata open) and used in the Calvin cycle by day.
 
 #### Cellular respiration
 
-**A1156.** B. cytosol
+**A1233.** B. cytosol
 <!-- id: bio34a2-cr-1 -->
 
 Explanation: Glycolysis occurs in the cytosol and does not need oxygen. The Krebs cycle occurs in the mitochondrial matrix and the electron transport chain on the inner mitochondrial membrane (cristae).
 
-**A1157.** C. 2 pyruvate, 2 ATP and 2 NADH
+**A1234.** C. 2 pyruvate, 2 ATP and 2 NADH
 <!-- id: bio34a2-cr-2 -->
 
 Explanation: Glycolysis splits glucose into 2 pyruvate, producing a net 2 ATP (4 made, 2 used) and 2 NADH. CO₂ is released in the link reaction and Krebs cycle, not glycolysis.
 
-**A1158.** A. is the final electron acceptor at the end of the electron transport chain, combining with electrons and H⁺ to form water
+**A1235.** A. is the final electron acceptor at the end of the electron transport chain, combining with electrons and H⁺ to form water
 <!-- id: bio34a2-cr-3 -->
 
 Explanation: At the end of the electron transport chain, O₂ accepts electrons and H⁺ to form H₂O. Without O₂ the chain stops, NADH cannot be unloaded and most ATP production ceases. The CO₂ released in the Krebs cycle comes from the carbon skeletons of the fuel molecules.
 
-**A1159.** D. The concentration of NADH would increase and ATP production would fall sharply
+**A1236.** D. The concentration of NADH would increase and ATP production would fall sharply
 <!-- id: bio34a2-cr-4 -->
 
 Explanation: If the chain is blocked, NADH and FADH₂ cannot be unloaded, so NADH accumulates and NAD⁺ is depleted. The electron transport chain produces most ATP, so ATP levels fall sharply. Glycolysis does not need oxygen directly.
 
-**A1160.** D. Electron transport chain, on the inner mitochondrial membrane (cristae)
+**A1237.** D. Electron transport chain, on the inner mitochondrial membrane (cristae)
 <!-- id: bio34a2-cr-5 -->
 
 Explanation: Glycolysis and the Krebs cycle each produce only 2 ATP per glucose. The electron transport chain on the cristae uses energy from loaded coenzymes to produce the large majority of ATP (approximately 26–34 ATP).
 
-**A1161.** Location: mitochondrial matrix; inputs: acetyl CoA (derived from 2 pyruvate), NAD⁺, FAD, ADP + Pi; outputs: CO₂ (released as waste), 2 ATP, loaded coenzymes NADH and FADH₂ (which carry electrons and H⁺ to the electron transport chain).
+**A1238.** Location: mitochondrial matrix; inputs: acetyl CoA (derived from 2 pyruvate), NAD⁺, FAD, ADP + Pi; outputs: CO₂ (released as waste), 2 ATP, loaded coenzymes NADH and FADH₂ (which carry electrons and H⁺ to the electron transport chain).
 <!-- id: bio34a2-cr-6 -->
 
 Explanation: One mark for the matrix, one for the inputs (acetyl CoA, NAD⁺, FAD, ADP and Pi), and one for the outputs (CO₂, 2 ATP, NADH and FADH₂). Placing the Krebs cycle on the cristae confuses it with the electron transport chain.
 
-**A1162.** More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases; more ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up.
+**A1239.** More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases; more ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up.
 <!-- id: bio34a2-cr-7 -->
 
 Explanation: First mark: more mitochondria allow a higher rate of aerobic respiration. Second mark: more ATP supports sustained contraction and less reliance on anaerobic respiration. Saying mitochondria 'make energy' without mentioning ATP is too vague.
 
-**A1163.** The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane; folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion.
+**A1240.** The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane; folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion.
 <!-- id: bio34a2-cr-8 -->
 
 Explanation: One mark for the electron transport chain and ATP synthase sitting in the inner membrane. One for cristae increasing that surface area so more ATP is made. Placing these proteins in the outer membrane loses the first mark.
 
-**A1164.** B. Another factor, such as enzyme or oxygen availability, has become limiting
+**A1241.** B. Another factor, such as enzyme or oxygen availability, has become limiting
 <!-- id: bio34a2-cr-9 -->
 
 Explanation: Once enzymes are saturated or oxygen is limiting, adding more glucose can’t raise the rate any further.
 
-**A1165.** Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows; NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle; the rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation).
+**A1242.** Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows; NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle; the rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation).
 <!-- id: bio34a2-cr-10 -->
 
 Explanation: Work backwards from the electron transport chain to the earlier stages.
 
-**A1166.** From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy; so there are more frequent successful collisions between enzymes and substrates; at 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate.
+**A1243.** From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy; so there are more frequent successful collisions between enzymes and substrates; at 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate.
 <!-- id: bio34a2-cr-11 -->
 
 Explanation: Quote the data, and treat the rise and the fall separately.
 
-**A1167.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
+**A1244.** B. The H⁺ ions flow back through ATP synthase, which drives ATP formation.
+<!-- id: bio34a2-cr-12 -->
+
+Explanation: The electron transport chain pumps H⁺ ions out of the matrix, creating a steep gradient. The ions flow back through ATP synthase, which uses this flow to join ADP and Pi (chemiosmosis). Joining H⁺ with oxygen makes water, not ATP, and the chain pumps the ions out of the matrix, not into it.
+
+**A1245.** Glycolysis occurs in the cytoplasm: glucose is split into two pyruvate molecules, giving a net gain of 2 ATP and 2 NADH. The Krebs cycle occurs in the mitochondrial matrix: pyruvate is converted to acetyl-CoA, which enters the cycle, releasing CO₂ and producing NADH, FADH₂ and a small amount of ATP. The electron transport chain on the inner mitochondrial membrane (cristae) uses electrons from NADH and FADH₂ to pump H⁺ ions, and as they flow back through ATP synthase most of the ATP is made, with oxygen forming water at the end.
+<!-- id: bio34a2-cr-13 -->
+
+Explanation: One mark for each stage with its correct location: glycolysis in the cytoplasm, Krebs cycle in the matrix, electron transport chain on the cristae.
+
+**A1246.** Glucose + oxygen → carbon dioxide + water. Carbon dioxide and water store less chemical energy than glucose and oxygen. The difference is released as the new bonds form; some of it is used to make ATP and the rest is lost as heat.
+<!-- id: bio34a2-cr-14 -->
+
+Explanation: One mark for the correct word equation and one for the products storing less chemical energy than the reactants. Breaking the bonds in glucose takes energy in, so saying that breaking bonds releases energy does not earn the second mark.
+
+**A1247.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
 <!-- id: vce-bio34-cr2-c1 -->
 
 Explanation: The ETC unloads NADH and FADH₂. Without it, NAD⁺ and FAD run out and the Krebs cycle stops. Glycolysis can continue through fermentation.
 
 #### Anaerobic respiration and fermentation
 
-**A1168.** A. lactate (lactic acid) and 2 ATP
+**A1248.** A. lactate (lactic acid) and 2 ATP
 <!-- id: bio34a2-an-1 -->
 
 Explanation: Anaerobic respiration in animals converts glucose to lactate, with a net yield of 2 ATP from glycolysis. Ethanol and CO₂ are the products in yeast (alcoholic fermentation). No CO₂ is produced in lactic acid fermentation.
 
-**A1169.** C. regenerate NAD⁺ so that glycolysis can continue
+**A1249.** C. regenerate NAD⁺ so that glycolysis can continue
 <!-- id: bio34a2-an-2 -->
 
 Explanation: Glycolysis requires NAD⁺. Without oxygen the electron transport chain cannot unload NADH, so pyruvate is reduced to lactate or ethanol, unloading NADH back to NAD⁺. No extra ATP is made in this step.
 
-**A1170.** B. cytosol
+**A1250.** B. cytosol
 <!-- id: bio34a2-an-3 -->
 
 Explanation: Both glycolysis and the fermentation step that produces ethanol and CO₂ occur in the cytosol. Mitochondria are not used because the Krebs cycle and electron transport chain depend on oxygen.
 
-**A1171.** D. respiring anaerobically, producing ethanol and CO₂
+**A1251.** D. respiring anaerobically, producing ethanol and CO₂
 <!-- id: bio34a2-an-4 -->
 
 Explanation: Once O₂ is used up, yeast switches to anaerobic respiration (alcoholic fermentation), which still releases CO₂ along with ethanol. Lactate is produced by animal cells and some bacteria, not yeast.
 
-**A1172.** C. produces much less ATP because glucose is only partially broken down
+**A1252.** C. produces much less ATP because glucose is only partially broken down
 <!-- id: bio34a2-an-5 -->
 
 Explanation: Anaerobic respiration yields only 2 ATP per glucose because much of the chemical energy remains in lactate or ethanol. Aerobic respiration fully oxidises glucose to CO₂ and H₂O, producing far more ATP.
 
-**A1173.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
+**A1253.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
 <!-- id: bio34a2-an-6 -->
 
 Explanation: Award a mark for glycolysis producing pyruvate, ATP and NADH, a mark for pyruvate becoming ethanol and CO₂ to regenerate NAD⁺, and a mark for a fuel advantage. Saying yeast produces lactate confuses it with animal anaerobic respiration.
 
-**A1174.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
+**A1254.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
 <!-- id: bio34a2-an-7 -->
 
 Explanation: One mark for low ATP yield (2 per glucose) failing to meet demand. One for lactate and H⁺ build-up lowering pH and causing fatigue. Saying lactic acid is toxic waste that 'poisons' muscle is outdated and imprecise.
 
-**A1175.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
+**A1255.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
 <!-- id: bio34a2-an-8 -->
 
 Explanation: One mark for linking the rise to CO₂ from yeast respiration. One for higher temperature, nearer the enzymes' optimum, giving more collisions and a faster rate. Saying 30 °C is 'warmer so yeast grow' without the enzyme or CO₂ link earns little.
 
-**A1176.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
+**A1256.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
 <!-- id: vce-bio34-an-c1 -->
 
 Explanation: Without NAD⁺ regeneration glycolysis would stop; the lactate step itself makes no ATP.
 
 #### Biotechnology to improve yield
 
-**A1177.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
+**A1257.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
 <!-- id: bio34a2-bt-1 -->
 
 Explanation: Reducing rubisco's tendency to bind O₂ would lower photorespiration, so more carbon is fixed into glucose, increasing growth and yield. Increased O₂ binding would worsen photorespiration.
 
-**A1178.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
+**A1258.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
 <!-- id: bio34a2-bt-2 -->
 
 Explanation: The guide RNA has a sequence complementary to the target DNA, directing Cas9 to the correct site. Cas9 is the endonuclease that makes the double-stranded cut, adjacent to a PAM sequence.
 
-**A1179.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
+**A1259.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
 <!-- id: bio34a2-bt-3 -->
 
 Explanation: Research projects aim to engineer C4-like features into rice so CO₂ is concentrated around rubisco, reducing photorespiration and increasing photosynthetic efficiency. The other options would reduce photosynthesis.
 
-**A1180.** C. does not compete directly with food production for crops
+**A1260.** C. does not compete directly with food production for crops
 <!-- id: bio34a2-bt-4 -->
 
 Explanation: Using agricultural waste and non-food biomass avoids diverting food crops (and the land they need) to fuel production. All bioethanol releases CO₂ when burned, and breaking down cellulose requires enzymes (cellulases) before fermentation.
 
-**A1181.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
+**A1261.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
 <!-- id: bio34a2-bt-5 -->
 
 Explanation: Cellulose is a polymer of glucose. Yeast lacks cellulases, so enzymes (or other pretreatments) must hydrolyse cellulose into glucose that yeast can take up and ferment to ethanol and CO₂.
 
-**A1182.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
+**A1262.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
 <!-- id: bio34a2-bt-6 -->
 
 Explanation: Award a mark for designing a guide RNA and delivering it with Cas9, a mark for the double-stranded cut and error-prone repair disabling the gene, and a mark for a plausible yield benefit. Describing gene insertion rather than knockout misses the question.
 
-**A1183.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
+**A1263.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
 <!-- id: bio34a2-bt-7 -->
 
 Explanation: One mark for naming photorespiration or rubisco inefficiency, one for a specific biotechnological approach, and one for how it increases carbon fixation and yield. Suggesting more fertiliser or water isn't a biotechnological approach.
 
-**A1184.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
+**A1264.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
 <!-- id: bio34a2-bt-8 -->
 
 Explanation: One mark for an advantage such as renewability and lower net emissions. One for a disadvantage such as competing with food crops for land and water. Both points need a brief reason, not just a label.
 
-**A1185.** C. Less photorespiration, so more carbon is fixed per unit of water lost
+**A1265.** C. Less photorespiration, so more carbon is fixed per unit of water lost
 <!-- id: vce-bio34-by-c1 -->
 
 Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more often. A C4 pathway concentrates CO₂ around rubisco.
@@ -6357,456 +6757,456 @@ Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more 
 
 #### Pathogens and physical and chemical barriers
 
-**A1186.** D. A prion
+**A1266.** D. A prion
 <!-- id: bio34a2-pb-1 -->
 
 Explanation: Prions are misfolded proteins and viruses are also non-cellular. Bacteria, fungi and protozoa are cellular pathogens.
 
-**A1187.** D. chemical barrier that breaks down bacterial cell walls
+**A1267.** D. chemical barrier that breaks down bacterial cell walls
 <!-- id: bio34a2-pb-2 -->
 
 Explanation: Lysozyme is an enzyme that hydrolyses peptidoglycan in bacterial cell walls, making it a chemical barrier in the first line of defence. Physical barriers include skin and mucus; microbiological barriers are normal flora.
 
-**A1188.** A. killed many of the normal bacterial flora that usually outcompete fungi
+**A1268.** A. killed many of the normal bacterial flora that usually outcompete fungi
 <!-- id: bio34a2-pb-3 -->
 
 Explanation: Normal flora act as a microbiological barrier by competing for space and nutrients. Antibiotics kill bacteria but not fungi, so removing the normal flora allows fungi such as Candida to overgrow.
 
-**A1189.** C. A waxy cuticle on the leaf surface
+**A1269.** C. A waxy cuticle on the leaf surface
 <!-- id: bio34a2-pb-4 -->
 
 Explanation: The waxy cuticle physically blocks pathogens and prevents water films that help fungal spores germinate. Saponins, chitinases and hydrogen peroxide are chemical defences.
 
-**A1190.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
+**A1270.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
 <!-- id: bio34a2-pb-5 -->
 
 Explanation: Mucus traps pathogens and cilia sweep the mucus up and out of the airways (the mucociliary escalator). Damaged cilia mean mucus and trapped pathogens accumulate, increasing infection risk.
 
-**A1191.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
+**A1271.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
 <!-- id: bio34a2-pb-6 -->
 
 Explanation: One mark per term with an example. A pathogen causes disease; an antigen is a molecule that triggers an immune response. Giving the virus itself as the antigen example blurs the distinction and usually loses that mark.
 
-**A1192.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
+**A1272.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
 <!-- id: bio34a2-pb-7 -->
 
 Explanation: One mark per barrier, each with how it blocks the fungus. A physical barrier such as bark or cuticle and a chemical one such as antifungal oils are both acceptable. Describing animal barriers such as skin or mucus ignores the plant context.
 
-**A1193.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
+**A1273.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
 <!-- id: bio34a2-pb-8 -->
 
 Explanation: First mark: hydrochloric acid gives a very low pH. Second mark: the acid denatures microbial proteins, killing them before they colonise the gut. Saying stomach acid 'digests' bacteria without the denaturation idea earns one mark.
 
-**A1194.** D. They compete with pathogens for space and nutrients
+**A1274.** D. They compete with pathogens for space and nutrients
 <!-- id: bio34a2-pb-9 -->
 
 Explanation: These microbiota form a microbiological barrier. Some also release substances, such as acids, that make conditions poor for pathogens. Antibodies, phagocytosis and antigen presentation are jobs of host immune cells.
 
-**A1195.** A gall is a swelling of plant tissue that encloses the pathogen and limits its spread; dropping an infected leaf removes the pathogen from the rest of the plant.
+**A1275.** A gall is a swelling of plant tissue that encloses the pathogen and limits its spread; dropping an infected leaf removes the pathogen from the rest of the plant.
 <!-- id: bio34a2-pb-10 -->
 
 Explanation: Plants have no immune cells that move around the body, so they depend on barriers and on walling off infection.
 
-**A1196.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
+**A1276.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
 <!-- id: vce-bio34-pb-c1 -->
 
 Explanation: Bacteria, fungi and protozoa are cellular; viruses contain nucleic acid; prions are protein only.
 
 #### Innate immunity
 
-**A1197.** D. It is non-specific, responds rapidly and does not produce immunological memory
+**A1277.** D. It is non-specific, responds rapidly and does not produce immunological memory
 <!-- id: bio34a2-inn-1 -->
 
 Explanation: The innate response (second line of defence) responds to general features shared by many pathogens, acts within minutes to hours and does not create memory. Specificity and memory are features of adaptive immunity carried out by lymphocytes.
 
-**A1198.** C. cause vasodilation and increased permeability of capillaries
+**A1278.** C. cause vasodilation and increased permeability of capillaries
 <!-- id: bio34a2-inn-2 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and increased capillary permeability, allowing fluid, complement proteins and phagocytes to move into the infected tissue (swelling). Natural killer cells and cytotoxic T cells release perforin.
 
-**A1199.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
+**A1279.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
 <!-- id: bio34a2-inn-3 -->
 
 Explanation: NK cells detect cells with reduced or abnormal MHC I (common in virus-infected and cancer cells) and induce apoptosis by releasing perforin and granzymes. They are part of innate immunity and do not need prior sensitisation.
 
-**A1200.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
+**A1280.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
 <!-- id: bio34a2-inn-4 -->
 
 Explanation: Interferons are cytokines released by virus-infected host cells. They signal neighbouring uninfected cells to produce antiviral proteins, slowing the spread of the virus. They are not antibodies.
 
-**A1201.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
+**A1281.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
 <!-- id: bio34a2-inn-5 -->
 
 Explanation: A moderate fever, triggered by chemicals acting on the hypothalamus, creates conditions less favourable for many pathogens to reproduce and enhances some immune responses. Very high fevers can be harmful, but 39 °C does not denature most human enzymes.
 
-**A1202.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
+**A1282.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
 <!-- id: bio34a2-inn-6 -->
 
 Explanation: Award a mark for chemotaxis and recognition, a mark for engulfing to form a phagosome, and a mark for fusion with a lysosome and enzymatic digestion. Leaving out the lysosome step is the most common gap.
 
-**A1203.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
+**A1283.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
 <!-- id: bio34a2-inn-7 -->
 
 Explanation: One mark for histamine causing vasodilation (redness, heat), one for increased permeability causing swelling and pain, and one for phagocytes and complement entering to clear pathogens. Explaining the signs without how they help clear infection caps at two.
 
-**A1204.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
+**A1284.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
 <!-- id: bio34a2-inn-8 -->
 
 Explanation: One mark per role, such as forming membrane attack complexes, opsonisation, or attracting phagocytes. Two descriptions of the same role in different words count once.
 
-**A1205.** A. parasitic worms that are too large to be engulfed
+**A1285.** A. parasitic worms that are too large to be engulfed
 <!-- id: bio34a2-inn-9 -->
 
 Explanation: Eosinophils release toxic chemicals from granules onto large parasites. Neutrophils and macrophages engulf bacteria, and natural killer cells kill infected cells.
 
-**A1206.** C. Dendritic cell: engulfs pathogens and presents their antigens
+**A1286.** C. Dendritic cell: engulfs pathogens and presents their antigens
 <!-- id: bio34a2-inn-10 -->
 
 Explanation: Dendritic cells link the innate and adaptive responses. Mast cells release histamine, neutrophils are phagocytes and natural killer cells trigger the death of abnormal cells.
 
-**A1207.** Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication; natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death.
+**A1287.** Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication; natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death.
 <!-- id: bio34a2-inn-11 -->
 
 Explanation: One protects cells that aren’t yet infected, and the other removes cells that are.
 
-**A1208.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
+**A1288.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
 <!-- id: vce-bio34-ii-c1 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and leaky capillaries (swelling), letting phagocytes and complement reach the site.
 
 #### Antigen presentation and the lymphatic system
 
-**A1209.** C. all nucleated body cells
+**A1289.** C. all nucleated body cells
 <!-- id: bio34a2-ap-1 -->
 
 Explanation: MHC I markers are present on all nucleated cells and display fragments of proteins made inside the cell (self or, if infected, viral peptides). MHC II is restricted to antigen-presenting cells such as dendritic cells, macrophages and B cells. Mature red blood cells lack a nucleus and MHC I.
 
-**A1210.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
+**A1290.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
 <!-- id: bio34a2-ap-2 -->
 
 Explanation: Dendritic cells are antigen-presenting cells that carry antigen through lymphatic vessels to lymph nodes, where many naive T cells are concentrated. There, a T helper cell with a complementary receptor binds the MHC II–antigen complex and is activated.
 
-**A1211.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
+**A1291.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
 <!-- id: bio34a2-ap-3 -->
 
 Explanation: The lymphatic system collects excess tissue fluid (lymph) and returns it to the bloodstream, and its lymph nodes and spleen are secondary lymphoid tissues where lymphocytes are activated. It has no pump and does not make red blood cells.
 
-**A1212.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
+**A1292.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
 <!-- id: bio34a2-ap-4 -->
 
 Explanation: When lymphocytes with receptors complementary to an antigen are activated in a lymph node, they proliferate rapidly (clonal expansion), increasing the size of the node. Swollen nodes are a sign that the adaptive response is under way.
 
-**A1213.** A. B cells in the bone marrow; T cells in the thymus
+**A1293.** A. B cells in the bone marrow; T cells in the thymus
 <!-- id: bio34a2-ap-5 -->
 
 Explanation: Both B and T cells originate from stem cells in bone marrow. B cells mature in the bone marrow, while T cells migrate to and mature in the thymus. Both are primary lymphoid organs.
 
-**A1214.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
+**A1294.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
 <!-- id: bio34a2-ap-6 -->
 
 Explanation: Award a mark for which cells carry each class, a mark for MHC I presenting internal antigens to cytotoxic T cells, and a mark for MHC II presenting engulfed antigens to helper T cells. Swapping the T cell types is a frequent error.
 
-**A1215.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
+**A1295.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
 <!-- id: bio34a2-ap-7 -->
 
 Explanation: First mark: donor cells carry different MHC markers. Second mark: the recipient's T cells and antibodies recognise them as non-self and attack. Saying the organ is rejected because of different blood type alone doesn't address MHC.
 
-**A1216.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
+**A1296.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
 <!-- id: bio34a2-ap-8 -->
 
 Explanation: One mark for dendritic cells or bacteria travelling in lymph, one for antigen presentation to helper T cells and B cells in a lymph node, and one for clonal expansion and effectors leaving. Omitting the lymph node as the meeting point loses marks.
 
-**A1217.** B. A harmless substance from outside the body that triggers an immune response in some people
+**A1297.** B. A harmless substance from outside the body that triggers an immune response in some people
 <!-- id: bio34a2-ap-9 -->
 
 Explanation: Pollen and peanut proteins are examples. They are antigens, but they don’t come from a pathogen. The other options describe a toxin, a self-antigen and a mast cell.
 
-**A1218.** On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation); on later exposure, the pollen binds to and cross-links the IgE on the mast cells; the mast cells release histamine, which increases vessel permeability and mucus production.
+**A1298.** On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation); on later exposure, the pollen binds to and cross-links the IgE on the mast cells; the mast cells release histamine, which increases vessel permeability and mucus production.
 <!-- id: bio34a2-ap-10 -->
 
 Explanation: The symptoms come from histamine, not from the pollen itself.
 
-**A1219.** C. Mature red blood cells have no nucleus and do not display MHC class I
+**A1299.** C. Mature red blood cells have no nucleus and do not display MHC class I
 <!-- id: vce-bio34-ap-c1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I, which nucleated cells display. Mature red blood cells lack nuclei and MHC I.
 
 #### Humoral immunity
 
-**A1220.** C. pathogens and antigens in extracellular fluids such as blood and lymph
+**A1300.** C. pathogens and antigens in extracellular fluids such as blood and lymph
 <!-- id: bio34a2-hum-1 -->
 
 Explanation: The humoral response produces antibodies that circulate in body fluids and act on extracellular pathogens and toxins. Infected and cancerous cells are targeted by cell-mediated immunity (cytotoxic T cells).
 
-**A1221.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
+**A1301.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
 <!-- id: bio34a2-hum-2 -->
 
 Explanation: The B cell internalises the antigen and presents fragments on MHC II. A T helper cell with a complementary receptor binds and releases cytokines (e.g. interleukins), stimulating the B cell to undergo clonal expansion and differentiation.
 
-**A1222.** D. variable region at the tips of the heavy and light chains
+**A1302.** D. variable region at the tips of the heavy and light chains
 <!-- id: bio34a2-hum-3 -->
 
 Explanation: Each antibody has two antigen-binding sites formed by the variable regions of a heavy and a light chain. Differences in amino acid sequence here give each antibody its specificity. The constant region determines the antibody class and its interactions with other immune components.
 
-**A1223.** C. neutralisation
+**A1303.** C. neutralisation
 <!-- id: bio34a2-hum-4 -->
 
 Explanation: Neutralisation occurs when antibodies cover the parts of a pathogen or toxin needed to bind host cells. Agglutination is the clumping of pathogens by antibodies; opsonisation is coating pathogens to enhance phagocytosis.
 
-**A1224.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
+**A1304.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
 <!-- id: bio34a2-hum-5 -->
 
 Explanation: During the primary response, clonal expansion produces memory B cells as well as plasma cells. On re-exposure, the larger population of memory B cells responds quickly, differentiating into plasma cells that produce more antibody, sooner.
 
-**A1225.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
+**A1305.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
 <!-- id: bio34a2-hum-6 -->
 
 Explanation: Four marks, one per stage: clonal selection with antigen presented on MHC II, helper T cell activation and cytokines, clonal expansion, and differentiation into plasma and memory cells. Missing the helper T cell step is the usual gap.
 
-**A1226.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
+**A1306.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
 <!-- id: bio34a2-hum-7 -->
 
 Explanation: One mark for agglutination, with multiple binding sites clumping bacteria. One for opsonisation, with antibody coating making phagocytosis faster. Describing neutralisation instead answers a different mechanism.
 
-**A1227.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
+**A1307.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
 <!-- id: bio34a2-hum-8 -->
 
 Explanation: First mark: antibodies are specific, with variable regions complementary to one antigen. Second mark: chickenpox antigens have a different shape, so measles antibodies can't bind. Saying the viruses are 'different diseases' gives no mechanism.
 
-**A1228.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
+**A1308.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
 <!-- id: vce-bio34-hi-c1 -->
 
 Explanation: Helper T cells release cytokines that activate the selected B cells (clonal expansion into plasma and memory cells) and cytotoxic T cells.
 
 #### Cell-mediated immunity
 
-**A1229.** B. Cytotoxic T cell
+**A1309.** B. Cytotoxic T cell
 <!-- id: bio34a3-cmi-1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I of infected cells and induce apoptosis. Plasma cells secrete antibodies (humoral immunity) and helper T cells coordinate the response but do not kill infected cells themselves.
 
-**A1230.** C. viral antigen fragments on MHC class I markers.
+**A1310.** C. viral antigen fragments on MHC class I markers.
 <!-- id: bio34a3-cmi-2 -->
 
 Explanation: Almost all nucleated cells display endogenous (internal) antigen fragments on MHC I, which is recognised by the T cell receptor and CD8 of cytotoxic T cells. MHC II is found on professional antigen-presenting cells and is recognised by helper T cells.
 
-**A1231.** A. undergo apoptosis.
+**A1311.** A. undergo apoptosis.
 <!-- id: bio34a3-cmi-3 -->
 
 Explanation: Perforin forms pores in the target cell membrane, allowing granzymes to enter and activate caspases, which trigger apoptosis (programmed cell death). Interferon is released by infected cells, not as a result of granzyme action.
 
-**A1232.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
+**A1312.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
 <!-- id: bio34a3-cmi-4 -->
 
 Explanation: Helper T cells release cytokines (interleukins) that stimulate clonal expansion and differentiation of both selected B cells and cytotoxic T cells, so both arms of adaptive immunity are weakened (as in advanced HIV infection). Innate barriers and MHC expression are not dependent on helper T cells.
 
-**A1233.** D. memory T cells.
+**A1313.** D. memory T cells.
 <!-- id: bio34a3-cmi-5 -->
 
 Explanation: Memory T cells are produced during clonal expansion and persist long-term, enabling a faster, larger secondary response. Plasma cells are antibody-secreting B cell derivatives and naive T cells have not yet encountered their antigen.
 
-**A1234.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
+**A1314.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
 <!-- id: bio34a3-cmi-6 -->
 
 Explanation: Award marks for antigen presentation to complementary helper and cytotoxic T cells, cytokine release, clonal selection and expansion, and cytotoxic T cells binding MHC I and inducing apoptosis. Saying cytotoxic T cells make antibodies confuses the two arms.
 
-**A1235.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
+**A1315.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
 <!-- id: bio34a3-cmi-7 -->
 
 Explanation: One mark for antibodies working only outside cells. One for cytotoxic T cells recognising infected cells via MHC I and destroying them. Answers that ignore where the virus is located miss the first mark.
 
-**A1236.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
+**A1316.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
 <!-- id: bio34a3-cmi-8 -->
 
 Explanation: A mark for donor MHC being non-self, a mark for T cells attacking the organ, and a mark for a risk such as infection or cancer. Saying the drugs 'switch off immunity completely' overstates the effect.
 
-**A1237.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
+**A1317.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
 <!-- id: vce-bio34-cm-c1 -->
 
 Explanation: Mention MHC I, receptor specificity, apoptosis, and the location of the virus.
 
 #### Types of immunity and vaccination
 
-**A1238.** B. natural passive immunity.
+**A1318.** B. natural passive immunity.
 <!-- id: bio34a3-tiv-1 -->
 
 Explanation: The antibodies are received naturally (not by medical intervention) and made by another individual, so it is natural passive immunity. Active immunity requires the person's own B cells to make antibodies and memory cells.
 
-**A1239.** C. It provides immediate but short-term protection.
+**A1319.** C. It provides immediate but short-term protection.
 <!-- id: bio34a3-tiv-2 -->
 
 Explanation: Antivenom contains pre-made antibodies, giving artificial passive immunity: it acts immediately but no memory cells are formed, and the antibodies are broken down within weeks. The bushwalker's own B cells are not involved.
 
-**A1240.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
+**A1320.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
 <!-- id: bio34a3-tiv-3 -->
 
 Explanation: A booster exposes memory cells to the antigen again, producing a faster, larger secondary response with higher antibody titres and more memory cells, extending protection. Vaccines produce active, not passive, immunity.
 
-**A1241.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
+**A1321.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
 <!-- id: bio34a3-tiv-4 -->
 
 Explanation: mRNA in lipid nanoparticles enters cells and is translated into a viral protein (antigen), which is presented to lymphocytes, stimulating antibody production and memory cells. mRNA does not enter the nucleus or integrate into DNA, and it is not an attenuated or passive vaccine.
 
-**A1242.** B. the chain of transmission is broken, as most contacts cannot become infected.
+**A1322.** B. the chain of transmission is broken, as most contacts cannot become infected.
 <!-- id: bio34a3-tiv-5 -->
 
 Explanation: This is herd immunity: when a high proportion of the population is immune, the pathogen cannot spread efficiently, protecting those who cannot be vaccinated. Antibodies are not transferred by casual contact.
 
-**A1243.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
+**A1323.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
 <!-- id: bio34a3-tiv-6 -->
 
 Explanation: Award marks for active immunity involving the person's own response with memory cells, its long duration, and passive immunity's immediate but short-lived protection with no memory cells. Omitting the reason for each duration loses a mark.
 
-**A1244.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
+**A1324.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
 <!-- id: bio34a3-tiv-7 -->
 
 Explanation: One mark for the primary response's lag and small peak, one for memory cells forming during it, and one for memory cells producing a faster, larger secondary response. Saying antibodies from the first dose 'build up' misses the memory cell mechanism.
 
-**A1245.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
+**A1325.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
 <!-- id: bio34a3-tiv-8 -->
 
 Explanation: First mark: below the threshold, each case can infect more than one susceptible person. Second mark: the pathogen spreads through clusters of unvaccinated people. Saying the vaccine 'stops working' misreads the cause.
 
-**A1246.** A. About 93%
+**A1326.** A. About 93%
 <!-- id: vce-bio34-tv-c1 -->
 
 Explanation: 1 − 1/15 ≈ 0.93. Highly infectious diseases need very high vaccination coverage.
 
 #### Emerging diseases and immunotherapy
 
-**A1247.** B. Measles returning to a region after vaccination rates fall
+**A1327.** B. Measles returning to a region after vaccination rates fall
 <!-- id: bio34a3-edi-1 -->
 
 Explanation: A re-emerging disease is a known disease that had declined but is increasing again, e.g. measles after falling vaccination rates. A new coronavirus jumping species is an emerging disease; genetic and lifestyle conditions are not infectious diseases.
 
-**A1248.** A. International air travel
+**A1328.** A. International air travel
 <!-- id: bio34a3-edi-2 -->
 
 Explanation: Air travel allows infected people to move between continents within the incubation period, spreading the pathogen rapidly, as occurred with COVID-19. The other options reduce disease spread.
 
-**A1249.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
+**A1329.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
 <!-- id: bio34a3-edi-3 -->
 
 Explanation: A hybridoma combines the ability of a plasma cell to make one specific antibody with the ability of a myeloma cell to divide indefinitely; clones produce identical (monoclonal) antibodies. Pooled donor antibodies would be polyclonal.
 
-**A1250.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
+**A1330.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
 <!-- id: bio34a3-edi-4 -->
 
 Explanation: This is a checkpoint inhibitor: blocking PD-1 stops the cancer cell's PD-L1 from inactivating the T cell, so the patient's cytotoxic T cells can recognise and destroy the cancer. The antibody targets PD-1 on T cells, not PD-L1 on cancer cells, and does not itself kill cells.
 
-**A1251.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
+**A1331.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
 <!-- id: bio34a3-edi-5 -->
 
 Explanation: Ethical research respects Indigenous cultural and intellectual property, involving genuine partnership, informed consent and benefit-sharing with the communities who hold the knowledge.
 
-**A1252.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
+**A1332.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
 <!-- id: bio34a3-edi-6 -->
 
 Explanation: Two marks per factor: one for naming it and one for explaining how it increased transmission. Factors such as travel, dense populations, no prior immunity or asymptomatic spread are all valid. Naming four factors without explanation caps at two.
 
-**A1253.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
+**A1333.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
 <!-- id: bio34a3-edi-7 -->
 
 Explanation: A mark for the antibody binding only cancer cells because it's complementary to their antigen, a mark for blocking growth signals, and a mark for tagging the cell for destruction or delivering a drug. Saying the antibody 'kills' the cell directly is vague.
 
-**A1254.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
+**A1334.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
 <!-- id: bio34a3-edi-8 -->
 
 Explanation: First mark: transmission from an animal reservoir through close contact. Second mark: mutations allowing human-to-human spread, with no prior immunity. Describing any new disease without the animal origin misses the zoonotic idea.
 
-**A1255.** B. blocks a signal that drives inflammation in the joints
+**A1335.** B. blocks a signal that drives inflammation in the joints
 <!-- id: bio34a3-edi-9 -->
 
 Explanation: Autoimmune disease is caused by a response to self-antigens, not by a pathogen. Blocking the cytokine reduces inflammation and further damage.
 
-**A1256.** Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug; risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections.
+**A1336.** Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug; risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections.
 <!-- id: bio34a3-edi-10 -->
 
 Explanation: Specificity gives the benefit, and the target’s normal role gives the risk.
 
-**A1257.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
+**A1337.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
 <!-- id: vce-bio34-ed-c1 -->
 
 Explanation: Checkpoint inhibitors release the brakes on the patient's own T cells. This is immunotherapy, a form of passive treatment, not vaccination.
 
 #### Spread and control of pathogens
 
-**A1258.** C. vehicle-borne (through contaminated water)
+**A1338.** C. vehicle-borne (through contaminated water)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-1 -->
 
 Explanation: A vehicle is a non-living material, such as water or food, that carries the pathogen to many people. A vector is a living organism, such as a mosquito.
 
-**A1259.** B. Draining still water where mosquitoes breed
+**A1339.** B. Draining still water where mosquitoes breed
 <!-- id: vce-bio34-spread-and-control-of-pathogens-2 -->
 
 Explanation: Ross River virus is vector-borne, so removing breeding sites reduces the number of vectors. The other measures target vehicle-borne, airborne or contact transmission.
 
-**A1260.** D. Sequencing its genetic material and comparing it with a database
+**A1340.** D. Sequencing its genetic material and comparing it with a database
 <!-- id: vce-bio34-spread-and-control-of-pathogens-3 -->
 
 Explanation: Sequencing matches the nucleotide sequence to known pathogens. Viruses are too small to see with a light microscope and don’t grow on nutrient agar, because they need host cells.
 
-**A1261.** C. find exposed people early so they can be tested or quarantined
+**A1341.** C. find exposed people early so they can be tested or quarantined
 <!-- id: vce-bio34-spread-and-control-of-pathogens-4 -->
 
 Explanation: Finding contacts early means they can be separated from others before they pass the pathogen on, which breaks the chain of transmission.
 
-**A1262.** A. Isolation separates people known to be infected; quarantine separates people who may have been exposed
+**A1342.** A. Isolation separates people known to be infected; quarantine separates people who may have been exposed
 <!-- id: vce-bio34-spread-and-control-of-pathogens-5 -->
 
 Explanation: Both limit contact with susceptible people. Isolation is for confirmed cases, and quarantine is for exposed people who may still be incubating the disease.
 
-**A1263.** C. The population had no previous exposure, so few people had immune memory of the virus
+**A1343.** C. The population had no previous exposure, so few people had immune memory of the virus
 <!-- id: vce-bio34-spread-and-control-of-pathogens-6 -->
 
 Explanation: Smallpox had not circulated in Australia, so there were no memory B and T cells against it in the population. Loss of food, land and care as communities were disrupted made the impact worse.
 
-**A1264.** B. The chicken is the likely source, as 80% of those who ate it fell ill compared with 4%
+**A1344.** B. The chicken is the likely source, as 80% of those who ate it fell ill compared with 4%
 <!-- id: vce-bio34-spread-and-control-of-pathogens-7 -->
 
 Explanation: Use percentages to compare groups of different sizes: 20/25 = 80% and 2/50 = 4%. The two other cases could have caught it from an infected student.
 
-**A1265.** A. Isolating only the people who have symptoms
+**A1345.** A. Isolating only the people who have symptoms
 <!-- id: vce-bio34-spread-and-control-of-pathogens-8 -->
 
 Explanation: People without symptoms would keep transmitting the virus. The other measures reduce transmission from everyone, whether or not they feel ill.
 
-**A1266.** D. It brings people and livestock into closer contact with wild animals that carry the pathogen
+**A1346.** D. It brings people and livestock into closer contact with wild animals that carry the pathogen
 <!-- id: vce-bio34-spread-and-control-of-pathogens-9 -->
 
 Explanation: More contact gives a pathogen more chances to cross from its animal reservoir into people. Hendra and Nipah viruses emerged after contact with bats increased.
 
-**A1267.** Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres; airborne transmission is by very small particles that stay suspended and travel further; ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced.
+**A1347.** Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres; airborne transmission is by very small particles that stay suspended and travel further; ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-10 -->
 
 Explanation: One mark for each mode, and one for linking particle size to why ventilation works.
 
-**A1268.** Sample water from the town’s cooling towers and samples from patients; compare the DNA of the bacteria, as a match between a tower and the patients identifies the source; control by shutting down and disinfecting the tower (or treating its water regularly).
+**A1348.** Sample water from the town’s cooling towers and samples from patients; compare the DNA of the bacteria, as a match between a tower and the patients identifies the source; control by shutting down and disinfecting the tower (or treating its water regularly).
 <!-- id: vce-bio34-spread-and-control-of-pathogens-11 -->
 
 Explanation: Finding the bacteria in a tower isn’t enough, because Legionella is common. The DNA match links that tower to these patients.
 
-**A1269.** Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia; Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity; the diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge.
+**A1349.** Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia; Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity; the diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-12 -->
 
 Explanation: Link the absence of prior exposure to the lack of immunological memory. Don’t write that people had “weak immune systems”.
 
-**A1270.** Closing schools: works immediately, as it reduces contact between susceptible people; but it disrupts learning and work and does not create immunity, so cases can rise again when schools reopen. Vaccination: gives long-lasting active immunity and can build herd immunity; but it takes time to develop, deliver and take effect, and depends on enough people accepting it.
+**A1350.** Closing schools: works immediately, as it reduces contact between susceptible people; but it disrupts learning and work and does not create immunity, so cases can rise again when schools reopen. Vaccination: gives long-lasting active immunity and can build herd immunity; but it takes time to develop, deliver and take effect, and depends on enough people accepting it.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-13 -->
 
 Explanation: One mark for each strength and each limitation. Tie each point to transmission or immunity.
 
-**A1271.** Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold; when a traveller brings the virus in, it can now spread between susceptible people.
+**A1351.** Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold; when a traveller brings the virus in, it can now spread between susceptible people.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-14 -->
 
 Explanation: Re-emergence here comes from a change in the host population, not a new virus.
 
-**A1272.** Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease; other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity; there was no comparable town without the mask rule to act as a control.
+**A1352.** Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease; other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity; there was no comparable town without the mask rule to act as a control.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-15 -->
 
 Explanation: One mark for the calculation, one for an alternative explanation and one for the missing control.
 
-**A1273.** C. Promote handwashing and isolate cases, as contact transmission is probably continuing
+**A1353.** C. Promote handwashing and isolate cases, as contact transmission is probably continuing
 <!-- id: vce-bio34-spread-and-control-of-pathogens-c1 -->
 
 Explanation: Treating the water removed one mode of transmission. The steady number of cases that remains is best explained by the other known mode, direct contact.
@@ -6815,379 +7215,379 @@ Explanation: Treating the water removed one mode of transmission. The steady num
 
 #### Mutations, gene flow and genetic drift
 
-**A1274.** A. Mutation
+**A1354.** A. Mutation
 <!-- id: bio34a3-mgd-1 -->
 
 Explanation: Mutation changes DNA sequences and creates new alleles. Gene flow can introduce alleles that are new to a particular population, but they already existed elsewhere; drift and selection only change existing allele frequencies.
 
-**A1275.** C. causes a frameshift that alters every codon downstream.
+**A1355.** C. causes a frameshift that alters every codon downstream.
 <!-- id: bio34a3-mgd-2 -->
 
 Explanation: Deleting one base shifts the reading frame, so all downstream codons are changed, often producing a non-functional protein or an early stop codon. A substitution affects at most one codon.
 
-**A1276.** C. a bottleneck effect.
+**A1356.** C. a bottleneck effect.
 <!-- id: bio34a3-mgd-3 -->
 
 Explanation: A bottleneck occurs when a population is drastically reduced, so the surviving gene pool is a small, random sample of the original, reducing diversity. The founder effect involves a small group colonising a new area.
 
-**A1277.** B. A population of 25 rock-wallabies isolated on an island
+**A1357.** B. A population of 25 rock-wallabies isolated on an island
 <!-- id: bio34a3-mgd-4 -->
 
 Explanation: Genetic drift is random change in allele frequency and has the greatest effect in small, isolated populations, where chance events strongly change the proportions of alleles passed on. Gene flow counteracts drift.
 
-**A1278.** D. gene flow, which makes the gene pools of the two populations more similar.
+**A1358.** D. gene flow, which makes the gene pools of the two populations more similar.
 <!-- id: bio34a3-mgd-5 -->
 
 Explanation: Movement of alleles between populations via gametes (pollen) is gene flow; it tends to make populations more genetically similar. No new mutation occurs in this process.
 
-**A1279.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
+**A1359.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
 <!-- id: bio34a3-mgd-6 -->
 
 Explanation: One mark for each effect defined accurately, and one for a similarity such as both being genetic drift that reduces diversity. Saying a bottleneck involves migration confuses it with the founder effect.
 
-**A1280.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
+**A1360.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
 <!-- id: bio34a3-mgd-7 -->
 
 Explanation: First mark: genetic drift, specifically a bottleneck. Second mark: random deaths meant survivors carried fewer B alleles by chance. Calling it natural selection ignores that the deaths were random.
 
-**A1281.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
+**A1361.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
 <!-- id: bio34a3-mgd-8 -->
 
 Explanation: One mark for somatic mutations not being inherited, so the gene pool doesn't change. One for germline mutations entering gametes and adding alleles to the gene pool. Saying somatic mutations have no effect on the individual is wrong.
 
-**A1282.** B. The founder effect, a form of genetic drift
+**A1362.** B. The founder effect, a form of genetic drift
 <!-- id: vce-bio34-mg-c1 -->
 
 Explanation: A small founding group carries a non-representative sample of alleles by chance. Gene flow would make the frequencies more similar.
 
 #### Natural selection and selective breeding
 
-**A1283.** C. Individuals deliberately changing their traits to suit the environment
+**A1363.** C. Individuals deliberately changing their traits to suit the environment
 <!-- id: bio34a3-nss-1 -->
 
 Explanation: Natural selection acts on existing heritable variation; individuals cannot choose to acquire inherited traits. Variation, a selection pressure and differential reproduction are all required.
 
-**A1284.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
+**A1364.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
 <!-- id: bio34a3-nss-2 -->
 
 Explanation: At the front, toads with heritable longer legs travel further and arrive first, so they breed together and pass on the alleles, increasing their frequency (spatial sorting/selection). Acquired characteristics are not inherited, and mutations do not arise in response to need.
 
-**A1285.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
+**A1365.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
 <!-- id: bio34a3-nss-3 -->
 
 Explanation: In selective breeding, humans are the selecting agent and breed individuals with desired traits, which increases desired allele frequencies but narrows the gene pool, reducing diversity.
 
-**A1286.** D. predation by birds that see contrasting moths more easily.
+**A1366.** D. predation by birds that see contrasting moths more easily.
 <!-- id: bio34a3-nss-4 -->
 
 Explanation: The selection pressure is the environmental factor that affects survival: birds preferentially eat moths that contrast with the bark. The dark colour is the advantageous phenotype, not the pressure.
 
-**A1287.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
+**A1367.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
 <!-- id: bio34a3-nss-5 -->
 
 Explanation: Selective breeding narrows genetic diversity; with uniform genotypes, a pathogen able to infect one plant can infect most of the crop, risking total crop failure.
 
-**A1288.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
+**A1368.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
 <!-- id: bio34a3-nss-6 -->
 
 Explanation: Four marks for the chain: variation in shell thickness from different alleles, crab predation as the selection pressure, thick-shelled snails surviving and reproducing more, and inheritance raising the allele's frequency. Saying snails grow thicker shells in response is Lamarckian.
 
-**A1289.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
+**A1369.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
 <!-- id: bio34a3-nss-7 -->
 
 Explanation: First mark: humans apply strong, consistent selection and choose which individuals breed. Second mark: natural selection pressures vary and less-fit individuals still reproduce. Saying selective breeding causes mutations is incorrect.
 
-**A1290.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
+**A1370.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
 <!-- id: bio34a3-nss-8 -->
 
 Explanation: One mark for reduced genetic diversity from breeding few individuals. One for a consequence such as lower adaptability or more recessive disorders. Stating diversity increases reverses the effect.
 
-**A1291.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
+**A1371.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
 <!-- id: vce-bio34-ns-c1 -->
 
 Explanation: Low diversity means one pathogen can affect most of the population, as in the Irish potato famine.
 
 #### Antibiotic and antiviral resistance
 
-**A1292.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
+**A1372.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
 <!-- id: bio34a3-aar-1 -->
 
 Explanation: Resistance alleles arise by random mutation (or are acquired by horizontal gene transfer) before exposure; the antibiotic acts as a selection pressure, killing susceptible bacteria. Bacteria, not patients, become resistant.
 
-**A1293.** B. transfer of plasmids by conjugation.
+**A1373.** B. transfer of plasmids by conjugation.
 <!-- id: bio34a3-aar-2 -->
 
 Explanation: Horizontal gene transfer via plasmids (conjugation) spreads resistance genes between bacteria. Binary fission passes genes only to daughter cells (vertical transfer), and bacteria do not undergo meiosis.
 
-**A1294.** A. It allows the more-resistant bacteria that survived early doses to multiply.
+**A1374.** A. It allows the more-resistant bacteria that survived early doses to multiply.
 <!-- id: bio34a3-aar-3 -->
 
 Explanation: Early doses kill the most susceptible bacteria; stopping early leaves those with partial resistance alive to reproduce, so resistance alleles increase in frequency.
 
-**A1295.** D. increase, as the drug selects for viruses with the mutation.
+**A1375.** D. increase, as the drug selects for viruses with the mutation.
 <!-- id: bio34a3-aar-4 -->
 
 Explanation: The drug is a selection pressure: susceptible viruses are inhibited while resistant variants replicate and spread, increasing their frequency. Viruses evolve rapidly because of high mutation rates and short replication times.
 
-**A1296.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
+**A1376.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
 <!-- id: bio34a3-aar-5 -->
 
 Explanation: Reducing unnecessary use lowers the selection pressure for resistance. Antibiotics are ineffective against viruses, and routine use in livestock and relying on one drug increase selection for resistance.
 
-**A1297.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
+**A1377.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
 <!-- id: bio34a3-aar-6 -->
 
 Explanation: Award marks for variation from mutation or plasmid transfer, methicillin as the selection pressure, resistant survivors reproducing and passing on the gene, and the resistant proportion rising over generations. Saying bacteria 'become used to' the drug is a misconception.
 
-**A1298.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
+**A1378.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
 <!-- id: bio34a3-aar-7 -->
 
 Explanation: First mark: a virus would need resistance to all three drugs at once, which is very unlikely. Second mark: this slows selection of resistant variants. Saying three drugs are simply 'stronger' misses the evolutionary logic.
 
-**A1299.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
+**A1379.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
 <!-- id: bio34a3-aar-8 -->
 
 Explanation: One mark for bacteria's short generation time and huge populations. One for humans' long generation time and fewer offspring. Mentioning only mutation rates without generation time earns one mark at most.
 
-**A1300.** B. Drift is small changes from mutation; shift is a sudden change when strains exchange gene segments
+**A1380.** B. Drift is small changes from mutation; shift is a sudden change when strains exchange gene segments
 <!-- id: bio34a3-aar-9 -->
 
 Explanation: Drift builds up through point mutations in the genes for surface antigens. Shift happens when two strains infect the same cell and their genome segments are mixed.
 
-**A1301.** D. can produce a new surface antigen that very few people have memory cells for
+**A1381.** D. can produce a new surface antigen that very few people have memory cells for
 <!-- id: bio34a3-aar-10 -->
 
 Explanation: If almost nobody has immunological memory of the new antigen, the virus can spread quickly through the population.
 
-**A1302.** Mutations change the shape of the virus’s surface antigens (antigenic drift); memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones; so a vaccine with antigens from the strains now circulating is needed to produce matching memory cells.
+**A1382.** Mutations change the shape of the virus’s surface antigens (antigenic drift); memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones; so a vaccine with antigens from the strains now circulating is needed to produce matching memory cells.
 <!-- id: bio34a3-aar-11 -->
 
 Explanation: The point to make is specificity. The old immunity still exists, but it no longer fits.
 
-**A1303.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
+**A1383.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
 <!-- id: vce-bio34-ar-c1 -->
 
 Explanation: The antibiotic does not cause the mutation; it selects for it. Horizontal gene transfer (plasmids) can spread resistance too.
 
 #### Speciation
 
-**A1304.** D. can interbreed under natural conditions to produce viable, fertile offspring.
+**A1384.** D. can interbreed under natural conditions to produce viable, fertile offspring.
 <!-- id: bio34a3-spe-1 -->
 
 Explanation: The biological species concept is based on reproductive compatibility producing viable, fertile offspring. Similar appearance and shared habitat are not sufficient, and individuals within a species have different DNA sequences.
 
-**A1305.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
+**A1385.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
 <!-- id: bio34a3-spe-2 -->
 
 Explanation: A geographical barrier prevents gene flow; each population experiences different selection pressures, mutations and drift, so gene pools diverge until the populations can no longer interbreed even if brought together.
 
-**A1306.** B. are separate species, as their hybrid offspring are not fertile.
+**A1386.** B. are separate species, as their hybrid offspring are not fertile.
 <!-- id: bio34a3-spe-3 -->
 
 Explanation: Mules are infertile, so horses and donkeys cannot produce fertile offspring and are separate species (post-zygotic isolation). Their ability to hybridise reflects a relatively recent common ancestor.
 
-**A1307.** C. temporal (seasonal) reproductive isolation.
+**A1387.** C. temporal (seasonal) reproductive isolation.
 <!-- id: bio34a3-spe-4 -->
 
 Explanation: Breeding at different times prevents interbreeding even though the populations share a habitat; this is a pre-zygotic temporal isolating mechanism, which can lead to sympatric speciation.
 
-**A1308.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
+**A1388.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
 <!-- id: bio34a3-spe-5 -->
 
 Explanation: A polyploid (e.g. tetraploid) crossed with a diploid parent produces triploid offspring that are usually sterile because chromosomes cannot pair in meiosis, so the polyploid is reproductively isolated in the same location.
 
-**A1309.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
+**A1389.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
 <!-- id: bio34a3-spe-6 -->
 
 Explanation: Four marks: the barrier stopping gene flow, different selection pressures, mutation and drift changing allele frequencies, and divergence leading to reproductive isolation. Answers that stop before reproductive isolation miss the final mark.
 
-**A1310.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
+**A1390.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
 <!-- id: bio34a3-spe-7 -->
 
 Explanation: One mark for allopatric speciation involving a geographical barrier. One for sympatric speciation occurring in the same area without one, with a mechanism such as polyploidy. Describing only allopatric speciation earns one mark.
 
-**A1311.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
+**A1391.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
 <!-- id: bio34a3-spe-8 -->
 
 Explanation: First mark: observe or allow interbreeding. Second mark: interpret it, with no mating or infertile offspring showing separate species. Comparing appearance alone doesn't test reproductive isolation.
 
-**A1312.** A. Living on different islands, with ocean limiting gene flow between them
+**A1392.** A. Living on different islands, with ocean limiting gene flow between them
 <!-- id: bio34a3-spe-9 -->
 
 Explanation: This is allopatric speciation. The islands had different foods, so different beak shapes were selected for on each one.
 
-**A1313.** D. Growing on different soils led to flowering at different times of year
+**A1393.** D. Growing on different soils led to flowering at different times of year
 <!-- id: bio34a3-spe-10 -->
 
 Explanation: The palms share one small island with no geographical barrier. Flowering at different times means that pollen from one rarely reaches receptive flowers of the other.
 
-**A1314.** The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier; palms on the two soils flowered at different times, so there was little gene flow between the groups; different selection pressures on each soil favoured different alleles; genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature.
+**A1394.** The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier; palms on the two soils flowered at different times, so there was little gene flow between the groups; different selection pressures on each soil favoured different alleles; genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature.
 <!-- id: bio34a3-spe-11 -->
 
 Explanation: State clearly that this happened in the same place, which is what makes it sympatric.
 
-**A1315.** Beak size varies within each population and is heritable; on the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island); alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them.
+**A1395.** Beak size varies within each population and is heritable; on the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island); alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them.
 <!-- id: bio34a3-spe-12 -->
 
 Explanation: Selection acts on variation that is already there. The birds don’t grow bigger beaks because they need them.
 
-**A1316.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
+**A1396.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
 <!-- id: vce-bio34-sp-c1 -->
 
 Explanation: The biological species concept asks whether populations interbreed in nature. Different breeding seasons are a prezygotic barrier.
 
 #### Fossil record and dating
 
-**A1317.** B. Rapid burial in fine sediment with low oxygen
+**A1397.** B. Rapid burial in fine sediment with low oxygen
 <!-- id: bio34a3-frd-1 -->
 
 Explanation: Rapid burial in fine sediment (e.g. mud, volcanic ash) in anoxic conditions protects remains from scavengers, decomposers and oxygen, allowing mineralisation. Oxygen and decomposers break remains down.
 
-**A1318.** B. Fossil X is older than fossil Y.
+**A1398.** B. Fossil X is older than fossil Y.
 <!-- id: bio34a3-frd-2 -->
 
 Explanation: The law of superposition states that, in undisturbed strata, lower layers were deposited earlier and are older. This is relative dating, which gives order but not an absolute age.
 
-**A1319.** C. 17 190 years.
+**A1399.** C. 17 190 years.
 <!-- id: bio34a3-frd-3 -->
 
 Explanation: One-eighth remaining = (1/2)³, so three half-lives have passed: 3 × 5730 = 17 190 years. Two half-lives (11 460 years) would leave one-quarter.
 
-**A1320.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
+**A1400.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
 <!-- id: bio34a3-frd-4 -->
 
 Explanation: Carbon-14 is useful up to about 50 000 years; after that too little remains to measure. Older fossils are dated by measuring isotopes with long half-lives (e.g. potassium-40 → argon-40) in volcanic layers above and below the fossil.
 
-**A1321.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
+**A1401.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
 <!-- id: bio34a3-frd-5 -->
 
 Explanation: Stromatolites are layered structures built by cyanobacterial mats trapping sediment; fossil examples from the Pilbara are about 3.5 billion years old, and living Shark Bay stromatolites help scientists interpret them.
 
-**A1322.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
+**A1402.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
 <!-- id: bio34a3-frd-6 -->
 
 Explanation: One mark per reason, such as rare fossilisation conditions, soft bodies rarely preserving, or fossils destroyed or undiscovered. Two reasons that both describe decomposition count once.
 
-**A1323.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
+**A1403.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
 <!-- id: bio34a3-frd-7 -->
 
 Explanation: Award a mark for radiometric dating of the ash, such as potassium-argon with half-life, a mark for superposition, and a mark for the fossil being 3.2–3.6 million years old. Saying the fossil itself was carbon-dated is wrong at this age.
 
-**A1324.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
+**A1404.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
 <!-- id: bio34a3-frd-8 -->
 
 Explanation: First mark: an index fossil comes from a widespread species that lived briefly. Second mark: finding it at both sites shows the layers are similar in age. Omitting the short time span loses the first mark.
 
-**A1325.** B. 17 190 years
+**A1405.** B. 17 190 years
 <!-- id: vce-bio34-fd-c1 -->
 
 Explanation: 12.5% = (1/2)³, so three half-lives: 3 × 5730 = 17 190 years. Dinosaur fossils are far too old for ¹⁴C dating.
 
 #### Evidence of relatedness and phylogenetic trees
 
-**A1326.** C. homologous structures, showing divergent evolution from a common ancestor.
+**A1406.** C. homologous structures, showing divergent evolution from a common ancestor.
 <!-- id: bio34a3-erp-1 -->
 
 Explanation: Homologous structures share the same underlying structure inherited from a common ancestor but have been modified for different functions (divergent evolution). Analogous structures have similar functions but different origins.
 
-**A1327.** B. analogous structures.
+**A1407.** B. analogous structures.
 <!-- id: bio34a3-erp-2 -->
 
 Explanation: Bird and insect wings both enable flight but have entirely different structures and evolutionary origins, so they are analogous, resulting from convergent evolution under similar selection pressures.
 
-**A1328.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
+**A1408.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
 <!-- id: bio34a3-erp-3 -->
 
 Explanation: The fewer amino acid differences, the more recent the common ancestor. Rhesus monkey has only 1 difference. The data compare each species with humans, so they do not show how kangaroos relate to dogs.
 
-**A1329.** B. a common ancestor from which two or more lineages diverged.
+**A1409.** B. a common ancestor from which two or more lineages diverged.
 <!-- id: bio34a3-erp-4 -->
 
 Explanation: Each node (branch point) represents a hypothetical common ancestor where lineages split. The tips of branches represent the taxa being compared.
 
-**A1330.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
+**A1410.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
 <!-- id: bio34a3-erp-5 -->
 
 Explanation: Because the genetic code is degenerate, some DNA changes do not change the amino acid sequence; DNA also includes non-coding regions. DNA comparisons therefore reveal more differences and give finer resolution of relatedness.
 
-**A1331.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
+**A1411.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
 <!-- id: bio34a3-erp-6 -->
 
 Explanation: One mark for defining vestigial structures, one for a valid example, and one for explaining that they show common ancestry with organisms where the structure works. Calling a structure vestigial just because it's small isn't enough.
 
-**A1332.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
+**A1412.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
 <!-- id: bio34a3-erp-7 -->
 
 Explanation: A mark for P and Q as the closest pair, a mark for R and S forming a second group, and a mark for the two groups sharing an older common ancestor. Grouping by smallest single value without checking all pairs can misplace a species.
 
-**A1333.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
+**A1413.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
 <!-- id: bio34a3-erp-8 -->
 
 Explanation: One mark for counting differences between species, one for dividing by a fossil-calibrated mutation rate to estimate time, and one for a limitation such as rates varying. Saying the clock gives exact dates overstates it.
 
-**A1334.** A. A human arm and a whale flipper
+**A1414.** A. A human arm and a whale flipper
 <!-- id: vce-bio34-er-c1 -->
 
 Explanation: Homologous structures share a bone pattern from a common ancestor but have different functions. The other pairs are analogous (convergent evolution).
 
 #### Human evolution
 
-**A1335.** B. A foramen magnum positioned centrally underneath the skull
+**A1415.** B. A foramen magnum positioned centrally underneath the skull
 <!-- id: bio34a3-hev-1 -->
 
 Explanation: A centrally placed foramen magnum allows the skull to balance on top of a vertical spine, indicating bipedalism. In quadrupedal apes it is positioned further back. The other features relate to diet or general morphology.
 
-**A1336.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
+**A1416.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
 <!-- id: bio34a3-hev-2 -->
 
 Explanation: The human pelvis is short and bowl-shaped, supporting abdominal organs during upright posture and positioning muscles for efficient bipedal walking. Chimpanzees have a long, narrow pelvis suited to quadrupedal locomotion.
 
-**A1337.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
+**A1417.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
 <!-- id: bio34a3-hev-3 -->
 
 Explanation: Shared DNA segments indicate interbreeding (gene flow) between Homo sapiens and archaic hominins in Eurasia after the out-of-Africa migration. Homo sapiens evolved in Africa, not from Neanderthals.
 
-**A1338.** C. 65 000 years.
+**A1418.** C. 65 000 years.
 <!-- id: bio34a3-hev-4 -->
 
 Explanation: Artefacts at Madjedbebe have been dated to around 65 000 years ago, supporting the long, continuous presence of Aboriginal peoples in Australia. Homo sapiens has existed for only about 300 000 years.
 
-**A1339.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
+**A1419.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
 <!-- id: bio34a3-hev-5 -->
 
 Explanation: Hominins are the group consisting of modern humans and extinct relatives on the human lineage after its split from the chimpanzee lineage (e.g. Australopithecus, Homo erectus). Hominids include all great apes.
 
-**A1340.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
+**A1420.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
 <!-- id: bio34a3-hev-6 -->
 
 Explanation: Two marks per feature: name it and explain how it supports upright walking. The valgus angle, a bowl-shaped pelvis, an S-shaped spine and an arched foot all qualify. Skull features such as foramen magnum position are excluded by the question.
 
-**A1341.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
+**A1421.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
 <!-- id: bio34a3-hev-7 -->
 
 Explanation: Award a mark for mtDNA's maternal, non-recombining inheritance, a mark for African populations showing the greatest diversity, and a mark for non-African lineages being a subset tracing to Africa. Saying mtDNA comes from both parents loses the first mark.
 
-**A1342.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
+**A1422.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
 <!-- id: bio34a3-hev-8 -->
 
 Explanation: First mark: models depend on an incomplete fossil record. Second mark: an unexpected species shows coexistence and a more branched tree. Describing Homo floresiensis without saying how understanding changed earns one mark.
 
-**A1343.** B. larger brains relative to body size and shorter arms relative to legs
+**A1423.** B. larger brains relative to body size and shorter arms relative to legs
 <!-- id: bio34a3-hev-9 -->
 
 Explanation: Cranial capacity increased and the arm-to-leg ratio fell, which fits a life spent walking on the ground and not climbing.
 
-**A1344.** The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth; there is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species; DNA is often too degraded to test how closely related the fossils are to known species.
+**A1424.** The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth; there is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species; DNA is often too degraded to test how closely related the fossils are to known species.
 <!-- id: bio34a3-hev-10 -->
 
 Explanation: A new find or new DNA evidence can change the classification. That’s how the model improves.
 
-**A1345.** Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding; Neanderthals lived in Europe and Asia; so the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA.
+**A1425.** Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding; Neanderthals lived in Europe and Asia; so the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA.
 <!-- id: bio34a3-hev-11 -->
 
 Explanation: Use the location and the timing of the meeting to explain the pattern.
 
-**A1346.** B. Walked upright (habitually bipedal)
+**A1426.** B. Walked upright (habitually bipedal)
 <!-- id: vce-bio34-he-c1 -->
 
 Explanation: A central foramen magnum balances the skull on a vertical spine. In quadrupeds it is towards the back of the skull.
@@ -7196,246 +7596,246 @@ Explanation: A central foramen magnum balances the skull on a vertical spine. In
 
 #### Designing investigations
 
-**A1347.** B. The volume of oxygen produced each minute
+**A1427.** B. The volume of oxygen produced each minute
 <!-- id: vce-bio34-designing-investigations-1 -->
 
 Explanation: The dependent variable is what is measured. Temperature is the independent variable, and the plant and light distance should be controlled.
 
-**A1348.** D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
+**A1428.** D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
 <!-- id: vce-bio34-designing-investigations-2 -->
 
 Explanation: A hypothesis is a testable statement that predicts how the independent variable affects the dependent variable. The others are an opinion, a question and an aim.
 
-**A1349.** C. Fieldwork
+**A1429.** C. Fieldwork
 <!-- id: vce-bio34-designing-investigations-3 -->
 
 Explanation: Fieldwork gathers data in the natural environment, here by observing and recording along a transect.
 
-**A1350.** C. Correlational study; it cannot show that one variable causes the other
+**A1430.** C. Correlational study; it cannot show that one variable causes the other
 <!-- id: vce-bio34-designing-investigations-4 -->
 
 Explanation: No variable is manipulated, so the relationship found might be explained by another factor.
 
-**A1351.** A. show that any gas produced in the other flasks comes from living yeast
+**A1431.** A. show that any gas produced in the other flasks comes from living yeast
 <!-- id: vce-bio34-designing-investigations-5 -->
 
 Explanation: Boiling denatures the enzymes. If this control produces no gas, the gas in the other flasks must be due to active yeast.
 
-**A1352.** D. make sure that only the independent variable can explain any change in the results
+**A1432.** D. make sure that only the independent variable can explain any change in the results
 <!-- id: vce-bio34-designing-investigations-6 -->
 
 Explanation: Controlled variables make the test valid. They don’t remove random error, so repeats are still needed.
 
-**A1353.** B. The hazards of the chemical and how to store, handle and dispose of it
+**A1433.** B. The hazards of the chemical and how to store, handle and dispose of it
 <!-- id: vce-bio34-designing-investigations-7 -->
 
 Explanation: An SDS lists hazards, protective equipment, first aid, storage and disposal. It informs the risk assessment for the investigation.
 
-**A1354.** B. Testing several leaves at each light intensity and calculating the means
+**A1434.** B. Testing several leaves at each light intensity and calculating the means
 <!-- id: vce-bio34-designing-investigations-8 -->
 
 Explanation: Several leaves at each value reduce the effect of variation between individual leaves. Changing species would add a second variable.
 
-**A1355.** D. Gas volumes that a student measured in their own fermentation experiment
+**A1435.** D. Gas volumes that a student measured in their own fermentation experiment
 <!-- id: vce-bio34-designing-investigations-9 -->
 
 Explanation: Primary data are generated first-hand by the investigator. The other examples are secondary data, collected by someone else.
 
-**A1356.** Independent: concentration of the inhibitor; dependent: initial rate of reaction (for example, product formed per minute); controlled: substrate concentration (or temperature, pH, enzyme concentration); a change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated.
+**A1436.** Independent: concentration of the inhibitor; dependent: initial rate of reaction (for example, product formed per minute); controlled: substrate concentration (or temperature, pH, enzyme concentration); a change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated.
 <!-- id: vce-bio34-designing-investigations-10 -->
 
 Explanation: The best answers explain how the chosen variable would affect this particular reaction.
 
-**A1357.** If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau; because light energy drives the light-dependent reactions, until another factor becomes limiting.
+**A1437.** If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau; because light energy drives the light-dependent reactions, until another factor becomes limiting.
 <!-- id: vce-bio34-designing-investigations-11 -->
 
 Explanation: Include both variables and a direction, then the reason.
 
-**A1358.** Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown; incubate below body temperature (about 25 °C), to discourage the growth of human pathogens.
+**A1438.** Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown; incubate below body temperature (about 25 °C), to discourage the growth of human pathogens.
 <!-- id: vce-bio34-designing-investigations-12 -->
 
 Explanation: Other good answers: sterilise the plates before disposal so that no living bacteria are released, or wash hands and disinfect benches to avoid contamination.
 
-**A1359.** A controlled variable is a factor kept the same in every group, such as the volume of water given; a control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison.
+**A1439.** A controlled variable is a factor kept the same in every group, such as the volume of water given; a control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison.
 <!-- id: vce-bio34-designing-investigations-13 -->
 
 Explanation: The two terms are often mixed up. One is a factor, and the other is a set of plants.
 
-**A1360.** Classification and identification (a literature review of DNA databases is also acceptable); collect data on shared features, such as homologous structures or a DNA sequence, for all three species; the species with fewer differences from the new beetle is more likely to be the closer relative.
+**A1440.** Classification and identification (a literature review of DNA databases is also acceptable); collect data on shared features, such as homologous structures or a DNA sequence, for all three species; the species with fewer differences from the new beetle is more likely to be the closer relative.
 <!-- id: vce-bio34-designing-investigations-14 -->
 
 Explanation: Name the methodology, state the data and say how the data would answer the question.
 
-**A1361.** Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms; limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population.
+**A1441.** Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms; limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population.
 <!-- id: vce-bio34-designing-investigations-15 -->
 
 Explanation: Refer to genetic drift or populations, not just “it’s faster”.
 
-**A1362.** D. Temperature changed along with caffeine, so either could explain a change in heart rate
+**A1442.** D. Temperature changed along with caffeine, so either could explain a change in heart rate
 <!-- id: vce-bio34-designing-investigations-c1 -->
 
 Explanation: An uncontrolled variable changed at the same time as the independent variable, so the test isn’t valid. Using the same fleas is a strength, because it removes differences between individuals.
 
 #### Data, errors and conclusions
 
-**A1363.** D. Systematic error, which reduces the accuracy of every reading
+**A1443.** D. Systematic error, which reduces the accuracy of every reading
 <!-- id: vce-bio34-data-errors-and-conclusions-1 -->
 
 Explanation: Every reading is shifted by the same amount in the same direction. Repeating and averaging doesn’t help; the balance has to be zeroed.
 
-**A1364.** C. precise but not accurate
+**A1444.** C. precise but not accurate
 <!-- id: vce-bio34-data-errors-and-conclusions-2 -->
 
 Explanation: The readings are close to each other, so they are precise, but they are far from the true value, so they are not accurate.
 
-**A1365.** B. reproducible
+**A1445.** B. reproducible
 <!-- id: vce-bio34-data-errors-and-conclusions-3 -->
 
 Explanation: Reproducibility is agreement under changed conditions, such as a different person, place or set of equipment. Repeatability is agreement when the same person repeats it under the same conditions.
 
-**A1366.** A. Check for a possible cause, repeat the trial and report how the value was treated
+**A1446.** A. Check for a possible cause, repeat the trial and report how the value was treated
 <!-- id: vce-bio34-data-errors-and-conclusions-4 -->
 
 Explanation: An outlier should be investigated and accounted for, not hidden. Further trials show whether it is likely to be a mistake.
 
-**A1367.** A. Taking more readings at each temperature and calculating the mean
+**A1447.** A. Taking more readings at each temperature and calculating the mean
 <!-- id: vce-bio34-data-errors-and-conclusions-5 -->
 
 Explanation: Random errors scatter readings above and below the true value, so they partly cancel in a mean. A constant correction is used for systematic errors.
 
-**A1368.** C. 75%
+**A1448.** C. 75%
 <!-- id: vce-bio34-data-errors-and-conclusions-6 -->
 
 Explanation: Percentage change = (14.0 − 8.0) ÷ 8.0 × 100 = 75%. Divide by the original height, not the final height.
 
-**A1369.** A. A line graph, with light intensity on the horizontal axis
+**A1449.** A. A line graph, with light intensity on the horizontal axis
 <!-- id: vce-bio34-data-errors-and-conclusions-7 -->
 
 Explanation: Both variables are continuous, so a line graph suits them. The independent variable goes on the horizontal axis.
 
-**A1370.** B. They authenticate the data and let others check how the results were produced
+**A1450.** B. They authenticate the data and let others check how the results were produced
 <!-- id: vce-bio34-data-errors-and-conclusions-8 -->
 
 Explanation: A logbook is evidence that the data are the student’s own. Recording failed trials as well is part of honest reporting.
 
-**A1371.** B. The result supports the hypothesis, but a larger sample is needed to be more certain
+**A1451.** B. The result supports the hypothesis, but a larger sample is needed to be more certain
 <!-- id: vce-bio34-data-errors-and-conclusions-9 -->
 
 Explanation: Evidence can support a hypothesis without proving it. In a small sample, chance differences between people can have a large effect.
 
-**A1372.** Random errors are unpredictable variations that scatter readings and reduce precision; reduce their effect with more readings and a mean. Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy; reduce them by calibrating the instrument (or using a different instrument or method).
+**A1452.** Random errors are unpredictable variations that scatter readings and reduce precision; reduce their effect with more readings and a mean. Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy; reduce them by calibrating the instrument (or using a different instrument or method).
 <!-- id: vce-bio34-data-errors-and-conclusions-10 -->
 
 Explanation: Mistakes such as spilling a solution are personal errors. They belong in neither group, and the trial should be repeated.
 
-**A1373.** Means: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C (2 marks for all three, 1 mark for two correct); at 60 °C most of the enzymes used in fermentation are denatured; the active sites change shape and no longer bind substrate, so little carbon dioxide is produced.
+**A1453.** Means: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C (2 marks for all three, 1 mark for two correct); at 60 °C most of the enzymes used in fermentation are denatured; the active sites change shape and no longer bind substrate, so little carbon dioxide is produced.
 <!-- id: vce-bio34-data-errors-and-conclusions-11 -->
 
 Explanation: Use the enzyme explanation, and quote the data.
 
-**A1374.** Only three temperatures, 20 °C apart, were tested; so the true optimum could lie anywhere between 20 °C and 60 °C; test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C.
+**A1454.** Only three temperatures, 20 °C apart, were tested; so the true optimum could lie anywhere between 20 °C and 60 °C; test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C.
 <!-- id: vce-bio34-data-errors-and-conclusions-12 -->
 
 Explanation: A conclusion can’t be more exact than the intervals tested.
 
-**A1375.** An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable; results are repeatable if the same person gets closely agreeing results under the same conditions.
+**A1455.** An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable; results are repeatable if the same person gets closely agreeing results under the same conditions.
 <!-- id: vce-bio34-data-errors-and-conclusions-13 -->
 
 Explanation: Results can be repeatable without the investigation being valid, for example when an uncontrolled variable is always present.
 
-**A1376.** It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence; it lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions.
+**A1456.** It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence; it lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions.
 <!-- id: vce-bio34-data-errors-and-conclusions-14 -->
 
 Explanation: Refer to honest reporting and to the way scientific knowledge changes.
 
-**A1377.** It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds; the induced-fit model describes the active site adjusting its shape around the substrate.
+**A1457.** It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds; the induced-fit model describes the active site adjusting its shape around the substrate.
 <!-- id: vce-bio34-data-errors-and-conclusions-15 -->
 
 Explanation: Models simplify. They are kept while they explain the evidence and are replaced when something else explains it better.
 
-**A1378.** B. Group 1 has the more accurate mean, and Group 2 has the more precise results
+**A1458.** B. Group 1 has the more accurate mean, and Group 2 has the more precise results
 <!-- id: vce-bio34-data-errors-and-conclusions-c1 -->
 
 Explanation: Group 1’s mean is 20, the true value, but its readings are widely spread. Group 2’s readings agree but are all 3 units too high, which suggests a systematic error.
 
 #### Bioethics and science communication
 
-**A1379.** B. Consequences-based
+**A1459.** B. Consequences-based
 <!-- id: vce-bio34-bioethics-and-science-communication-1 -->
 
 Explanation: A consequences-based approach judges an action by its outcomes, aiming for the most benefit and least harm.
 
-**A1380.** C. Duty-based, as the action itself is judged and not its results
+**A1460.** C. Duty-based, as the action itself is judged and not its results
 <!-- id: vce-bio34-bioethics-and-science-communication-2 -->
 
 Explanation: “Whatever the benefits” shows that the outcome isn’t being weighed. The scientist is following a duty or rule that applies in every case.
 
-**A1381.** A. Justice
+**A1461.** A. Justice
 <!-- id: vce-bio34-bioethics-and-science-communication-3 -->
 
 Explanation: Justice is about sharing burdens and benefits fairly. Here one group carries the risks and another gets the benefits.
 
-**A1382.** C. Publishing all the results of a trial, including those that didn’t support the hypothesis
+**A1462.** C. Publishing all the results of a trial, including those that didn’t support the hypothesis
 <!-- id: vce-bio34-bioethics-and-science-communication-4 -->
 
 Explanation: Integrity is the honest reporting of all results, favourable or not. The others show non-maleficence, respect and justice.
 
-**A1383.** A. Consulting the Traditional Owners and working with them on whether and how to proceed
+**A1463.** A. Consulting the Traditional Owners and working with them on whether and how to proceed
 <!-- id: vce-bio34-bioethics-and-science-communication-5 -->
 
 Explanation: Respect includes regard for the beliefs, customs and cultural heritage of a community and its right to decide. Consultation has to come before sampling.
 
-**A1384.** A. A one-sentence summary of the key finding of the investigation
+**A1464.** A. A one-sentence summary of the key finding of the investigation
 <!-- id: vce-bio34-bioethics-and-science-communication-6 -->
 
 Explanation: The communication statement in the centre reports the key finding in one sentence, so a reader gets the main message first.
 
-**A1385.** C. Discussion
+**A1465.** C. Discussion
 <!-- id: vce-bio34-bioethics-and-science-communication-7 -->
 
 Explanation: The discussion interprets the results, evaluates errors and limitations and links to theory. The results section presents the data without interpreting it.
 
-**A1386.** B. Escherichia coli (E. coli) was incubated at 25 °C for 48 h.
+**A1466.** B. Escherichia coli (E. coli) was incubated at 25 °C for 48 h.
 <!-- id: vce-bio34-bioethics-and-science-communication-8 -->
 
 Explanation: The genus has a capital letter and the species does not, the name can be shortened after first use, and units use standard symbols such as °C and h.
 
-**A1387.** B. It extends a result from cells in a dish to a cure for disease in people
+**A1467.** B. It extends a result from cells in a dish to a cure for disease in people
 <!-- id: vce-bio34-bioethics-and-science-communication-9 -->
 
 Explanation: Cells in a dish aren’t a whole human body, and slower growth isn’t a cure. The claim goes far beyond the evidence.
 
-**A1388.** Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used; harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse; a consequences-based approach weighs these against each other; conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk.
+**A1468.** Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used; harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse; a consequences-based approach weighs these against each other; conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk.
 <!-- id: vce-bio34-bioethics-and-science-communication-10 -->
 
 Explanation: Reach a judgement based on outcomes. Arguments about what is always right or wrong belong to a duty-based approach.
 
-**A1389.** Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug; non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe.
+**A1469.** Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug; non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe.
 <!-- id: vce-bio34-bioethics-and-science-communication-11 -->
 
 Explanation: They work together, but one is about doing good and the other is about not doing harm.
 
-**A1390.** A single-sentence key finding in the centre gives the main message first; labelled graphs or tables with units show the trend without long passages of text.
+**A1470.** A single-sentence key finding in the centre gives the main message first; labelled graphs or tables with units show the trend without long passages of text.
 <!-- id: vce-bio34-bioethics-and-science-communication-12 -->
 
 Explanation: Clear headings and concise sentences are also acceptable if you explain how they help.
 
-**A1391.** It gives credit to the people whose ideas or data were used, and so avoids plagiarism; it lets readers find the original source and check its quality.
+**A1471.** It gives credit to the people whose ideas or data were used, and so avoids plagiarism; it lets readers find the original source and check its quality.
 <!-- id: vce-bio34-bioethics-and-science-communication-13 -->
 
 Explanation: One mark is for honesty and one is for being able to check.
 
-**A1392.** The company benefits from a positive result, so there may be bias; 15 participants is a small sample, so chance variation has a large effect; without a control group, any improvement can’t be linked to the drink, as it could have happened anyway.
+**A1472.** The company benefits from a positive result, so there may be bias; 15 participants is a small sample, so chance variation has a large effect; without a control group, any improvement can’t be linked to the drink, as it could have happened anyway.
 <!-- id: vce-bio34-bioethics-and-science-communication-14 -->
 
 Explanation: Look at who paid, how many took part and what the result was compared with.
 
-**A1393.** Social: whether consumers accept food from genetically modified plants; economic: the cost of seed compared with the extra yield or lower pesticide costs; legal: whether the crop has been approved by the gene technology regulator, or must be labelled.
+**A1473.** Social: whether consumers accept food from genetically modified plants; economic: the cost of seed compared with the extra yield or lower pesticide costs; legal: whether the crop has been approved by the gene technology regulator, or must be labelled.
 <!-- id: vce-bio34-bioethics-and-science-communication-15 -->
 
 Explanation: Name a factor of each type and tie it to the farmer’s decision.
 
-**A1394.** D. Virtues-based, then consequences-based
+**A1474.** D. Virtues-based, then consequences-based
 <!-- id: vce-bio34-bioethics-and-science-communication-c1 -->
 
 Explanation: The first person reasons from the character of a good doctor, which is virtues-based. The second compares outcomes, which is consequences-based. They reach the same decision for different reasons.
@@ -7444,59 +7844,59 @@ Explanation: The first person reasons from the character of a good doctor, which
 
 #### Challenge set
 
-**A1395.** C. Near the start of the coding sequence
+**A1475.** C. Near the start of the coding sequence
 <!-- id: vce-bio34-challenge-1 -->
 
 Explanation: A deletion shifts the reading frame for every codon after it, so an early deletion changes almost every amino acid. Introns are removed before translation.
 
-**A1396.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
+**A1476.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
 <!-- id: vce-bio34-challenge-2 -->
 
 Explanation: Mention PCR of STRs, separation by size, and the inheritance of one allele from each parent.
 
-**A1397.** A. Not restore the maximum rate, because the active site's shape has changed
+**A1477.** A. Not restore the maximum rate, because the active site's shape has changed
 <!-- id: vce-bio34-challenge-3 -->
 
 Explanation: Non-competitive inhibitors change the active site from elsewhere; more substrate cannot outcompete them.
 
-**A1398.** C. Make little difference, because light is the limiting factor
+**A1478.** C. Make little difference, because light is the limiting factor
 <!-- id: vce-bio34-challenge-4 -->
 
 Explanation: The rate is limited by whichever factor is in shortest supply. With little light, few ATP and NADPH are available for the Calvin cycle.
 
-**A1399.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
+**A1479.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
 <!-- id: vce-bio34-challenge-5 -->
 
 Explanation: Mitochondria take up pyruvate, not glucose. Supplying pyruvate would allow ATP production.
 
-**A1400.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
+**A1480.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
 <!-- id: vce-bio34-challenge-6 -->
 
 Explanation: The patient's immune system did not make the antibodies, so no memory cells form.
 
-**A1401.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
+**A1481.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
 <!-- id: vce-bio34-challenge-7 -->
 
 Explanation: The mRNA is translated by ribosomes into an antigen, then degraded; it does not enter the nucleus or become DNA.
 
-**A1402.** D. A very short generation time, huge population sizes and a high mutation rate
+**A1482.** D. A very short generation time, huge population sizes and a high mutation rate
 <!-- id: vce-bio34-challenge-8 -->
 
 Explanation: Selection acts on variation each generation; many generations, many individuals and error-prone RNA replication mean resistant variants appear and spread quickly.
 
-**A1403.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
+**A1483.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
 <!-- id: vce-bio34-challenge-9 -->
 
 Explanation: Give a named mutation type and the reason for each outcome.
 
-**A1404.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
+**A1484.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
 <!-- id: vce-bio34-challenge-10 -->
 
 Explanation: A good design states measurable variables, a range of values, controls and repetition.
 
 ### Exam-style questions (mixed topics)
 
-**A1405.** Human insulin, from gene to bacteria
+**A1485.** Human insulin, from gene to bacteria
 <!-- id: vce-bio34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -7553,7 +7953,7 @@ Common mistake: Assuming every resistant colony has the recombinant plasmid. Res
 
 Topic: Recombinant plasmids and transformation (vce-bio34-recombinant-plasmids-and-transformation)
 
-**A1406.** A new virus: immunity, vaccines and resistance
+**A1486.** A new virus: immunity, vaccines and resistance
 <!-- id: vce-bio34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -7603,7 +8003,7 @@ Common mistake: Saying the virus 'became resistant because of the drug' or 'adap
 
 Topic: Antibiotic and antiviral resistance (vce-bio34-antibiotic-and-antiviral-resistance)
 
-**A1407.** Photosynthesis, Rubisco and a gene-edited crop
+**A1487.** Photosynthesis, Rubisco and a gene-edited crop
 <!-- id: vce-bio34-x3 -->
 *Multi-part question · 11 marks*
 
@@ -7660,7 +8060,7 @@ Common mistake: Giving vague answers such as 'it is unnatural'. Name a specific 
 
 Topic: Biotechnology to improve yield (vce-bio34-biotechnology-to-improve-yield)
 
-**A1408.** Birds on two islands
+**A1488.** Birds on two islands
 <!-- id: vce-bio34-x4 -->
 *Multi-part question · 9 marks*
 
@@ -7708,7 +8108,7 @@ Common mistake: Saying the fossil itself was radiometrically dated. Here its age
 
 Topic: Fossil record and dating (vce-bio34-fossil-record-and-dating)
 
-**A1409.** Challenge: insulin from bacteria
+**A1489.** Challenge: insulin from bacteria
 <!-- id: vce-bio34-cx1 -->
 *Multi-part question · 11 marks*
 
@@ -7758,7 +8158,7 @@ Common mistake: Saying bacteria have a Golgi apparatus.
 
 Topic: Protein secretory pathway (vce-bio34-protein-secretory-pathway)
 
-**A1410.** Challenge: responding to a new virus
+**A1490.** Challenge: responding to a new virus
 <!-- id: vce-bio34-cx2 -->
 *Multi-part question · 12 marks*
 
