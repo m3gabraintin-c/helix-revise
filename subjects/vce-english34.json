@@ -1,0 +1,478 @@
+{
+ "id": "vce-english34",
+ "name": "English and EAL",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "English",
+  "discipline": "english",
+  "exam": true,
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "data",
+   "eval",
+   "text",
+   "write"
+  ],
+  "pack": "english",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Jane Eyre (Charlotte Brontë)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-jane-eyre-quotes",
+     "name": "Key quotes",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-jane-eyre-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-jane-eyre-craft",
+     "name": "Structure, style and techniques",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-jane-eyre-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Twelfth Night (William Shakespeare)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-twelfth-night-quotes",
+     "name": "Key quotes",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-twelfth-night-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-twelfth-night-craft",
+     "name": "Structure, style and techniques",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-twelfth-night-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "My Brilliant Career (Miles Franklin)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-my-brilliant-career-quotes",
+     "name": "Key quotes",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-my-brilliant-career-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-my-brilliant-career-craft",
+     "name": "Structure, style and techniques",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-my-brilliant-career-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The Memory Police (Yoko Ogawa)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-memory-police-quotes",
+     "name": "Key quotes",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-memory-police-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-memory-police-craft",
+     "name": "Structure, style and techniques",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-memory-police-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Educated (Tara Westover)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-educated-quotes",
+     "name": "Key quotes",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-educated-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-educated-craft",
+     "name": "Structure, style and techniques",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-educated-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Regeneration (Pat Barker)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-regeneration-plot",
+     "name": "Plot and key moments",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-regeneration-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-regeneration-craft",
+     "name": "Context, structure and style",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-regeneration-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The Three Theban Plays (Sophocles, trans. Robert Fagles)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-theban-plays-plot",
+     "name": "Plot and key moments",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3",
+      "U4A1-K2",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-theban-plays-ideas",
+     "name": "Characters, themes and values",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K5",
+      "U4A1-K3",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-theban-plays-craft",
+     "name": "Context, structure and style",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K4",
+      "U3A1-K5",
+      "U4A1-K4",
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-theban-plays-essays",
+     "name": "Practice essays",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Analysing argument (Section C)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-argument-techniques",
+     "name": "Persuasive techniques",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-english34-argument-practice",
+     "name": "Practice analyses",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K3",
+      "U4A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-english34-argument-visuals-audio-and-digital",
+     "name": "Visuals, audio and digital texts",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K2",
+      "U4A2-K4",
+      "U4A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-english34-argument-presenting-a-point-of-view",
+     "name": "Presenting a point of view",
+     "weight": 1,
+     "dot_points": [
+      "U4A2-K6",
+      "U4A2-K7",
+      "U4A2-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Creating texts (Section B)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-creating-purpose-audience-context",
+     "name": "Purpose, audience and context",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K5",
+      "U3A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-english34-creating-voice-structure-and-language",
+     "name": "Voice, structure and language",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K2",
+      "U3A2-K5",
+      "U3A2-K10"
+     ]
+    },
+    {
+     "slug": "vce-english34-creating-process-and-commentary",
+     "name": "Mentor texts, drafting and commentary",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K7",
+      "U3A2-K8",
+      "U3A2-K9"
+     ]
+    },
+    {
+     "slug": "vce-english34-creating-practice",
+     "name": "Practice writing tasks",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K2",
+      "U3A2-K3",
+      "U3A2-K4",
+      "U3A2-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reading and responding skills (Section A)",
+   "subtopics": [
+    {
+     "slug": "vce-english34-reading-listening-and-discussion",
+     "name": "Reading closely, listening and discussion",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1",
+      "U3A1-K2",
+      "U3A1-K7",
+      "U3A1-K8",
+      "U3A1-K9",
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K7",
+      "U4A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-english34-analytical-writing-skills",
+     "name": "Analytical writing and Standard English",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U3A1-K10",
+      "U4A1-K6",
+      "U4A1-K9",
+      "U4A2-K10"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -2283,56 +2283,644 @@ Explanation: Credibility can come from several sources. Name at least two.
 
 Explanation: Comparing two arguments on related issues helps you see a writer's typical strategies, and how each piece adapts to its moment.
 
+#### Visuals, audio and digital texts
+
+**A296.** C. appealing to readers’ protective feelings about children’s safety
+<!-- id: vce-english34-argument-visuals-audio-and-digital-1 -->
+
+Explanation: The difference in scale between the child and the traffic makes the danger feel personal. A photograph like this isn’t statistical evidence.
+
+**A297.** B. It builds tension and puts stress on the correction that follows
+<!-- id: vce-english34-argument-visuals-audio-and-digital-2 -->
+
+Explanation: Silence makes listeners wait, so the blunt second statement lands harder.
+
+**A298.** C. Money is being spent without fixing the underlying problem
+<!-- id: vce-english34-argument-visuals-audio-and-digital-3 -->
+
+Explanation: The holes suggest waste: effort goes in, but nothing stays. Read the labels and the action together.
+
+**A299.** D. It suggests that the claim can be checked, which makes the writer seem credible
+<!-- id: vce-english34-argument-visuals-audio-and-digital-4 -->
+
+Explanation: A link signals openness and authority even for readers who never click on it. It isn’t proof that the source has been used fairly.
+
+**A300.** D. A small increase is made to look like a very large one
+<!-- id: vce-english34-argument-visuals-audio-and-digital-5 -->
+
+Explanation: Starting the axis at 99 exaggerates the difference. The numbers are accurate, but the display misleads.
+
+**A301.** A. make the damage visible and present the speaker as someone directly affected
+<!-- id: vce-english34-argument-visuals-audio-and-digital-6 -->
+
+Explanation: The setting acts as evidence and builds the speaker’s credibility. Visual context is part of the argument.
+
+**A302.** B. They may trust her more, as she has first-hand knowledge of the issue
+<!-- id: vce-english34-argument-visuals-audio-and-digital-7 -->
+
+Explanation: An author’s identity shapes how the audience responds. A reader could also ask whether she has something to gain, which is worth noting in an analysis.
+
+**A303.** The contrast lets readers see the proposed change as a simple before and after; the shade and green of the second image suggest comfort and make the writer’s solution look attractive and achievable.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-8 -->
+
+Explanation: Describe what is in the images, then link it to the contention.
+
+**A304.** The quiet opening sounds personal and draws listeners in; the louder repetition, with a pause between the words, stresses the length of the wait; the shift from sadness to anger positions listeners to share her outrage and see the wait as unacceptable.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-9 -->
+
+Explanation: Use terms such as volume, pace, pausing and stress, and link each one to an effect.
+
+**A305.** Any two: the contention needs to come in the first few seconds, before viewers scroll away; images, captions or music can do work that description did in print; sentences need to be shorter and closer to speech; only one or two arguments can fit.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-10 -->
+
+Explanation: Each change should be linked to how the audience meets the text.
+
+**A306.** The image encourages readers to link skate parks with vandalism, and so it supports the writer’s contention through fear; it isn’t evidence about the proposal, as it shows a different place; the missing caption may lead readers to assume that the photograph is local, so some would find it misleading, and it could damage the writer’s credibility if they noticed.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-11 -->
+
+Explanation: A Section C analysis explains how the image is meant to persuade. Judging whether it’s fair is a further critical skill.
+
+**A307.** The close-up and the pronoun “her” present the animal as an individual, inviting empathy; the dark background removes distractions and creates a serious, mournful mood; the imperative “Look at her” challenges viewers not to turn away, which may cause guilt; the red button stands out and offers a way to act on that feeling at once. Together they lead the viewer from emotion to action.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-c1 -->
+
+Explanation: The top answers explain how the features depend on one another. They don’t just list them.
+
+#### Presenting a point of view
+
+**A308.** D. Victoria should make public transport free for everyone under 18.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-1 -->
+
+Explanation: A contention is a debatable position. The others are a fact, a topic announcement and a question.
+
+**A309.** B. “I understand the concern about cost, but the figures show that it would be repaid within three years.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-2 -->
+
+Explanation: It acknowledges the concern and answers it with evidence. The others attack the person or dismiss the point.
+
+**A310.** B. An answer that shows why an opposing argument is weak
+<!-- id: vce-english34-argument-presenting-a-point-of-view-3 -->
+
+Explanation: A concession admits that an opposing point has some merit. A rebuttal goes on to answer it.
+
+**A311.** B. Problem, its effects, a solution, an answer to objections, a call to action
+<!-- id: vce-english34-argument-presenting-a-point-of-view-4 -->
+
+Explanation: Listeners need to accept that there is a problem before a solution makes sense. The call to action belongs where it will be remembered.
+
+**A312.** D. It attacks the person and does not deal with what she has argued
+<!-- id: vce-english34-argument-presenting-a-point-of-view-5 -->
+
+Explanation: This is a personal attack (ad hominem). A strong response focuses on the claims and evidence.
+
+**A313.** A. “When you said that it was unfair, did you mean unfair to the workers or to the customers?”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-6 -->
+
+Explanation: It refers to what the speaker said and asks for something specific to be made clear.
+
+**A314.** B. The pause and stress on one word create urgency
+<!-- id: vce-english34-argument-presenting-a-point-of-view-7 -->
+
+Explanation: A one-word sentence is emphatic in speech, and it turns agreement into something to do straight away.
+
+**A315.** For example: “Self-expression matters, but clothes aren’t the only way to express yourself. A uniform takes away the daily pressure to afford the right brands, so students can be known for what they say and do instead.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-8 -->
+
+Explanation: One mark for acknowledging the point fairly and one for answering it with a reason. You don’t have to agree with your rebuttal.
+
+**A316.** For example: “We had a CHANCE to fix this / and we did NOTHING.” The pause before “and” makes the audience wait for the result, so the failure sounds worse.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-9 -->
+
+Explanation: Other choices are fine if the explanation fits the meaning.
+
+**A317.** For example: “Teenagers who don’t sleep enough do worse at school. That’s not my opinion. That’s what the research shows.” It uses shorter sentences, active voice and everyday words.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-10 -->
+
+Explanation: One mark for clear spoken language and one for keeping the meaning.
+
+**A318.** An example from a place where 16-year-olds can vote, which makes the change seem realistic; an anecdote about a 16-year-old who works and pays tax, which the audience can identify with and which makes the current rule seem unfair.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-11 -->
+
+Explanation: Others: statistics on turnout, or an expert on politics. Name the type, give the content and explain the effect on this audience.
+
+**A319.** For example: “Thank you for raising that, because nobody here wants shops to close. If people couldn’t reach you, I’d be worried too. But people on foot walk past your window slowly, and can stop, while drivers can’t. We’re also asking for a loading zone and a six-month trial, so that if trade does fall, the council has to act on it.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-c1 -->
+
+Explanation: One mark each for acknowledging the concern sincerely, rebutting it with a reason, keeping the focus on the argument and offering a constructive way forward.
+
+### Creating texts (Section B)
+
+#### Purpose, audience and context
+
+**A320.** D. To reflect
+<!-- id: vce-english34-creating-purpose-audience-context-1 -->
+
+Explanation: Reflective writing looks back on an experience and works out what it means. The focus here is on what was learnt.
+
+**A321.** B. Our town needs a public pool, and it needs one before next summer.
+<!-- id: vce-english34-creating-purpose-audience-context-2 -->
+
+Explanation: It states a position and calls for something to happen. The other openings express, explain and reflect.
+
+**A322.** A. Shorter sentences and repeated key phrases, so that listeners can follow
+<!-- id: vce-english34-creating-purpose-audience-context-3 -->
+
+Explanation: Listeners can’t reread, so a speech needs signposts, rhythm and repetition. Footnotes and subheadings only help on a page.
+
+**A323.** D. Year 7 students who are about to start at a new school
+<!-- id: vce-english34-creating-purpose-audience-context-4 -->
+
+Explanation: A specific audience has needs and knowledge the writer can plan for. The others are too broad to guide any choice.
+
+**A324.** C. Whether the audience will read, hear or view the text
+<!-- id: vce-english34-creating-purpose-audience-context-5 -->
+
+Explanation: Mode is the channel of communication: written, spoken, visual or a mixture. It affects structure and language.
+
+**A325.** C. The register is too formal for the audience and the context
+<!-- id: vce-english34-creating-purpose-audience-context-6 -->
+
+Explanation: “You need to keep your body calm” would say the same thing in a way that suits a blog. Register is the level of formality.
+
+**A326.** B. An article that shows how fast fashion is made and ends by urging readers to buy less
+<!-- id: vce-english34-creating-purpose-audience-context-7 -->
+
+Explanation: Most of the article explains a process, and the ending asks for action. Many strong pieces combine purposes, with one leading.
+
+**A327.** Express: for example, a short story or poem; reflect: for example, a memoir or personal essay; explain: for example, a feature article; argue: for example, an opinion piece or speech.
+<!-- id: vce-english34-creating-purpose-audience-context-8 -->
+
+Explanation: Other forms are fine. Purpose and form don’t have to match one-to-one, as a speech can also reflect.
+
+**A328.** Story: “The tickets were still in Dad’s wallet, soft as cloth from twenty years of folding.” Article: “Many people, like my father, keep tickets because an object can bring back a day more quickly than a photograph.” Difference: the story uses a concrete image to suggest emotion, while the article states a general idea and uses Dad as an example.
+<!-- id: vce-english34-creating-purpose-audience-context-9 -->
+
+Explanation: One mark for each sentence that suits its form and one for the explanation. Your wording will differ.
+
+**A329.** For readers who live in the country, the writer can use local terms and shared references without explaining them; for city readers, the writer may need to describe places and routines or compare them with something familiar.
+<!-- id: vce-english34-creating-purpose-audience-context-10 -->
+
+Explanation: Link each audience to a specific choice, such as vocabulary, detail or tone.
+
+**A330.** Use “we” and shared memories, which includes the audience and suits a group event; use a repeated phrase, such as “the first time we…”, which gives listeners a structure to follow and builds emotion as the speech looks back.
+<!-- id: vce-english34-creating-purpose-audience-context-11 -->
+
+Explanation: One mark for each choice and one for each explanation. Don’t only name the technique.
+
+**A331.** Voice: respectful and practical, avoiding blame, so readers don’t become defensive; evidence: local examples of what matters to farmers, such as flood control and water quality, instead of only wildlife; structure: open with shared ground or the farmers’ concern, then rebut it before making the request. Together, these choices make a sceptical audience more likely to keep reading.
+<!-- id: vce-english34-creating-purpose-audience-context-c1 -->
+
+Explanation: This is harder because the audience disagrees at the start. Every choice should answer that problem.
+
+#### Voice, structure and language
+
+**A332.** C. Specific sensory detail places the reader in the room
+<!-- id: vce-english34-creating-voice-structure-and-language-1 -->
+
+Explanation: Two precise smells do more than an adjective such as “nice” or “old” could do. Nothing in the sentence is figurative.
+
+**A333.** D. Starting in the middle of the action, then using a flashback
+<!-- id: vce-english34-creating-voice-structure-and-language-2 -->
+
+Explanation: Beginning in the action (in medias res) raises questions, and the flashback answers them. A cyclical structure would return to the opening at the end.
+
+**A334.** B. It creates a steady rhythm that mimics her running
+<!-- id: vce-english34-creating-voice-structure-and-language-3 -->
+
+Explanation: Repeating “She ran” with longer and longer sentences builds momentum. Repetition works when it is deliberate.
+
+**A335.** B. He folded the bus ticket into smaller and smaller squares.
+<!-- id: vce-english34-creating-voice-structure-and-language-4 -->
+
+Explanation: The action lets the reader work out the feeling. The other sentences all name it.
+
+**A336.** C. To create a believable voice for the character
+<!-- id: vce-english34-creating-voice-structure-and-language-5 -->
+
+Explanation: Non-standard spelling, vocabulary and syntax can suit a character’s voice and place. It should be a choice and not an accident.
+
+**A337.** C. As a result, people were angry.
+<!-- id: vce-english34-creating-voice-structure-and-language-6 -->
+
+Explanation: “As a result” shows that the anger was caused by the closure. The other connectives signal contrast, example and time.
+
+**A338.** B. shows how the narrator’s understanding has changed
+<!-- id: vce-english34-creating-voice-structure-and-language-7 -->
+
+Explanation: Returning to an image makes the piece feel complete, and the changed view gives it a point.
+
+**A339.** For example: “By noon the tar was soft, and even the dogs had stopped barking.” Two specific images suggest heat and tiredness, so the reader works them out without being told.
+<!-- id: vce-english34-creating-voice-structure-and-language-8 -->
+
+Explanation: One mark for a sentence with specific detail and one for the explanation.
+
+**A340.** First person gives direct access to one person’s feelings and bias, so the reader is close to them but sees only their side; third person can stand back and show more than one person’s view, which creates distance or balance.
+<!-- id: vce-english34-creating-voice-structure-and-language-9 -->
+
+Explanation: Refer to the argument. Whose side do we hear?
+
+**A341.** Repetition (anaphora) of “We were the kids” builds a shared identity and a rhythm like a chant; the concrete detail of “keys on strings around our necks” suggests children who let themselves in to empty homes, without saying so directly.
+<!-- id: vce-english34-creating-voice-structure-and-language-10 -->
+
+Explanation: Other good points: the plural “we”, or the plain vocabulary. Name it, quote it, then explain it.
+
+**A342.** For example: “The market had barely opened when the rain started, but nobody left.” The time relationship and the contrast are now clear.
+<!-- id: vce-english34-creating-voice-structure-and-language-11 -->
+
+Explanation: Keeping “Nobody left.” as a short final sentence for emphasis would work well too.
+
+**A343.** The images compete with each other, so no single idea comes through and the voice sounds forced; choose the one that best fits the experience; extend it through the piece, for example by returning to the garden in a later season, so that it develops with the narrator’s understanding.
+<!-- id: vce-english34-creating-voice-structure-and-language-c1 -->
+
+Explanation: Better control matters more than more techniques.
+
+#### Mentor texts, drafting and commentary
+
+**A344.** D. To model how effective writing works, so that students can try its techniques
+<!-- id: vce-english34-creating-process-and-commentary-1 -->
+
+Explanation: Students read mentor texts for how they are made as well as what they say. The aim is to learn from them, not to copy them.
+
+**A345.** B. “The ending explains too much; try stopping at the line about the gate.”
+<!-- id: vce-english34-creating-process-and-commentary-2 -->
+
+Explanation: It names a place, a problem and a possible fix. The others don’t tell the writer what to do next.
+
+**A346.** D. Cutting a paragraph that doesn’t add to the main idea of the piece
+<!-- id: vce-english34-creating-process-and-commentary-3 -->
+
+Explanation: Redrafting changes what the piece says or how it’s built. Proofreading fixes surface errors, and is best left until last.
+
+**A347.** C. I used short sentences in the crash scene to make the reader feel how fast it happened.
+<!-- id: vce-english34-creating-process-and-commentary-4 -->
+
+Explanation: It names a choice, where it is and why it was made. The others retell the plot, argue a view or don’t explain an effect.
+
+**A348.** A. Who washes the banners the day after the march?
+<!-- id: vce-english34-creating-process-and-commentary-5 -->
+
+Explanation: A specific, unexpected angle gives a person, a place and a moment. The other questions lead to general or predictable pieces.
+
+**A349.** D. To hear awkward rhythm, repetition and missing words
+<!-- id: vce-english34-creating-process-and-commentary-6 -->
+
+Explanation: The ear picks up clumsy sentences that the eye skips. Spelling can’t be heard.
+
+**A350.** List concrete details in the image and ask who, when and why about each, which finds a specific starting point; write without stopping for five minutes about a memory it brings up, which gets past the first obvious idea and can uncover a personal angle.
+<!-- id: vce-english34-creating-process-and-commentary-7 -->
+
+Explanation: Others: mapping links to the key idea, or taking the view of someone outside the frame.
+
+**A351.** For example: “I described the river as ‘holding its breath’ so that the reader senses danger before Mia does, which builds tension.”
+<!-- id: vce-english34-creating-process-and-commentary-8 -->
+
+Explanation: Quote the choice and explain its effect on the reader. “More interesting” could be said about anything.
+
+**A352.** Check the feedback against the purpose of the piece, asking whether the sentence adds anything that the earlier one doesn’t; read the piece without it, or ask a second reader, then keep it only if something is lost.
+<!-- id: vce-english34-creating-process-and-commentary-9 -->
+
+Explanation: Considering feedback doesn’t mean accepting all of it. You need a reason either way.
+
+**A353.** Use the structure but supply your own idea, characters, setting and language; change it where your purpose calls for it, for example by having the times run backwards so the reader finds the cause last.
+<!-- id: vce-english34-creating-process-and-commentary-10 -->
+
+Explanation: Structure and technique can be borrowed. Wording and content must be your own.
+
+**A354.** For example: “I open with instructions so that my audience takes part instead of just listening, which suits a speech in a school hall. The short imperatives, ‘Keep it up’ and ‘Now look around’, leave pauses in which students see how many others have raised their hands. This lets the audience discover my idea, that loneliness is common, before I state it. I chose the everyday detail of ‘lunch alone’ because every student will recognise it.”
+<!-- id: vce-english34-creating-process-and-commentary-c1 -->
+
+Explanation: One mark each for a named choice with a quotation, its effect, a second choice, and a link to audience, purpose or mode.
+
+#### Practice writing tasks
+
+**A355.** Creating a text: “The way back”
+<!-- id: vce-english34-creating-practice-1 -->
+*Multi-part question · 20 marks*
+
+**a.** Purpose: to reflect. Audience: adult readers of a regional magazine. Context: a printed personal essay. Angle: knowing a place is a kind of belonging that can be lost when the place changes. *(3 marks)*
+
+1. A clear main purpose: to express, explain, reflect or argue. *(1 mark)*
+2. A specific audience and a context, including the form and mode. *(1 mark)*
+3. An angle that uses the title and stimulus to say something about the idea. *(1 mark)*
+
+Common mistake: Writing “the general public” as the audience. A specific audience gives you decisions to make about voice and vocabulary.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**b.** Sample opening: “The sign says the track is closed. My grandfather doesn’t slow down. ‘That’s for visitors,’ he says, and turns left where there’s nothing to turn onto.” The piece then follows the drive, uses his knowledge of the land to show belonging, and ends at the estate, where he can’t find the way. *(12 marks)*
+
+1. Ideas: develops a clear idea about place or belonging, using the title and stimulus with purpose. *(3 marks)*
+2. Structure: a shape that suits the form, with an opening that draws the reader in and an ending that adds meaning. *(3 marks)*
+3. Voice and language: precise vocabulary and controlled features that suit the audience and mode. *(3 marks)*
+4. Conventions: accurate and varied sentences; any non-standard language is a deliberate choice. *(3 marks)*
+
+Common mistake: Retelling the stimulus. Use it as a way in, then develop your own idea.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**c.** For example: I wrote in the present tense (“My grandfather doesn’t slow down”) so that the reader discovers each turn as the narrator does. This suits a reflective essay, because the meaning becomes clear only at the end. I also kept his dialogue short (“That’s for visitors”), which shows without explanation that he feels the land is his to know. Readers in the country are likely to recognise that voice. *(5 marks)*
+
+1. Names one specific choice of vocabulary, structure or language feature, with an example from the piece. *(1 mark)*
+2. Explains how that choice serves the purpose, audience or context. *(1 mark)*
+3. Names a second specific choice, with an example. *(1 mark)*
+4. Explains how the second choice serves the purpose, audience or context. *(1 mark)*
+5. Uses accurate metalanguage and clear Standard Australian English. *(1 mark)*
+
+Common mistake: Describing what happens in the piece. A commentary explains why you wrote it that way.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**A356.** Creating a text: “After the march”
+<!-- id: vce-english34-creating-practice-2 -->
+*Multi-part question · 20 marks*
+
+**a.** Purpose: to express. Audience: readers of a short story collection for young adults. Context: written, a short story. Angle: a protest can change someone who wasn’t part of it. *(3 marks)*
+
+1. A clear main purpose: to express, explain, reflect or argue. *(1 mark)*
+2. A specific audience and a context, including the form and mode. *(1 mark)*
+3. An angle that uses the title and stimulus to say something about the idea. *(1 mark)*
+
+Common mistake: Writing “the general public” as the audience. A specific audience gives you decisions to make about voice and vocabulary.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**b.** Sample opening: “By ten o’clock the street belongs to Marko and his broom. He reads the signs as he stacks them. He has never been to a march. He has cleaned up after eleven.” The piece then lets the signs change what he notices, and ends with one he takes home. *(12 marks)*
+
+1. Ideas: develops a clear idea about protest and its effects, using the title and stimulus with purpose. *(3 marks)*
+2. Structure: a shape that suits the form, with development and an ending that adds meaning. *(3 marks)*
+3. Voice and language: precise vocabulary and controlled features that suit the audience and mode. *(3 marks)*
+4. Conventions: accurate and varied sentences; any non-standard language is a deliberate choice. *(3 marks)*
+
+Common mistake: Retelling the stimulus. Use it as a way in, then develop your own idea.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**c.** For example: I chose a street sweeper’s point of view, because an outsider lets the reader see the march by what it leaves behind. The line “He has cleaned up after eleven” gives the number without comment, so readers can decide if he is tired or proud. I used short sentences with a steady rhythm to match his work, and broke the pattern only when he stops to read one sign twice. *(5 marks)*
+
+1. Names one specific choice of vocabulary, structure or language feature, with an example from the piece. *(1 mark)*
+2. Explains how that choice serves the purpose, audience or context. *(1 mark)*
+3. Names a second specific choice, with an example. *(1 mark)*
+4. Explains how the second choice serves the purpose, audience or context. *(1 mark)*
+5. Uses accurate metalanguage and clear Standard Australian English. *(1 mark)*
+
+Common mistake: Describing what happens in the piece. A commentary explains why you wrote it that way.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**A357.** Creating a text: “The version I tell”
+<!-- id: vce-english34-creating-practice-3 -->
+*Multi-part question · 20 marks*
+
+**a.** Purpose: to reflect. Audience: Year 12 students and their families. Context: a speech at a storytelling evening. Angle: the changes people make to their own stories show what they needed at the time. *(3 marks)*
+
+1. A clear main purpose: to express, explain, reflect or argue. *(1 mark)*
+2. A specific audience and a context, including the form and mode. *(1 mark)*
+3. An angle that uses the title and stimulus to say something about the idea. *(1 mark)*
+
+Common mistake: Writing “the general public” as the audience. A specific audience gives you decisions to make about voice and vocabulary.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**b.** Sample opening: “In the version I tell, we were never frightened. In the version I tell, the plane was exciting and the apartment was cosy and my mother sang.” The speech then corrects each claim in turn, and asks why people tidy the stories they tell about themselves. *(12 marks)*
+
+1. Ideas: develops a clear idea about telling life stories, using the title and stimulus with purpose. *(3 marks)*
+2. Structure: a shape that suits the form and mode, such as claims that are later corrected. *(3 marks)*
+3. Voice and language: a convincing voice, with features that suit listeners or readers. *(3 marks)*
+4. Conventions: accurate and varied sentences; any non-standard language is a deliberate choice. *(3 marks)*
+
+Common mistake: Retelling the stimulus. Use it as a way in, then develop your own idea.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**c.** For example: I repeated “In the version I tell” at the start of each section, because listeners can’t reread and need a signpost. The phrase also changes meaning, as it sounds proud at first and apologetic later. I used plain words such as “cosy” because the audience includes young people, and because the word becomes ironic when I describe the apartment honestly. *(5 marks)*
+
+1. Names one specific choice of vocabulary, structure or language feature, with an example from the piece. *(1 mark)*
+2. Explains how that choice serves the purpose, audience or context. *(1 mark)*
+3. Names a second specific choice, with an example. *(1 mark)*
+4. Explains how the second choice serves the purpose, audience or context. *(1 mark)*
+5. Uses accurate metalanguage and clear Standard Australian English. *(1 mark)*
+
+Common mistake: Describing what happens in the piece. A commentary explains why you wrote it that way.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**A358.** Creating a text: “House rules”
+<!-- id: vce-english34-creating-practice-4 -->
+*Multi-part question · 20 marks*
+
+**a.** Purpose: to explain, and then to argue. Audience: parents of primary school children. Context: an online feature article. Angle: arguing about the rules is how children learn fairness. *(3 marks)*
+
+1. A clear main purpose: to express, explain, reflect or argue. *(1 mark)*
+2. A specific audience and a context, including the form and mode. *(1 mark)*
+3. An angle that uses the title and stimulus to say something about the idea. *(1 mark)*
+
+Common mistake: Writing “the general public” as the audience. A specific audience gives you decisions to make about voice and vocabulary.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**b.** Sample opening: “Watch any group of children invent a game and you’ll see a parliament at work. Laws are proposed, disputed and repealed, usually before anyone has thrown the ball.” The article then explains what children learn by making rules, with examples, and argues that adults should step in less often. *(12 marks)*
+
+1. Ideas: develops a clear idea about play, using the title and stimulus with purpose. *(3 marks)*
+2. Structure: a logical shape that suits the form, moving from example to idea. *(3 marks)*
+3. Voice and language: precise vocabulary and controlled features that suit the audience and mode. *(3 marks)*
+4. Conventions: accurate and varied sentences; any non-standard language is a deliberate choice. *(3 marks)*
+
+Common mistake: Retelling the stimulus. Use it as a way in, then develop your own idea.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**c.** For example: I extended a metaphor of government (“a parliament at work”, “laws are proposed”) so that parents would see arguments over rules as something serious and useful. It also adds humour, which suits an online feature. I explained the idea before I made my argument, because parents who enjoyed the examples are more likely to accept the suggestion that they step in less often. *(5 marks)*
+
+1. Names one specific choice of vocabulary, structure or language feature, with an example from the piece. *(1 mark)*
+2. Explains how that choice serves the purpose, audience or context. *(1 mark)*
+3. Names a second specific choice, with an example. *(1 mark)*
+4. Explains how the second choice serves the purpose, audience or context. *(1 mark)*
+5. Uses accurate metalanguage and clear Standard Australian English. *(1 mark)*
+
+Common mistake: Describing what happens in the piece. A commentary explains why you wrote it that way.
+
+Topic: Practice writing tasks (vce-english34-creating-practice)
+
+**A359.** Cut the plan to one scene, so there is less to resolve; bring the turning point or the change in the character into that scene; finish with an image that returns to the title or the opening, so that the ending feels chosen. Leave a few minutes to proofread.
+<!-- id: vce-english34-creating-practice-c1 -->
+
+Explanation: A short, complete piece usually reads better than a long, unfinished one.
+
+### Reading and responding skills (Section A)
+
+#### Reading closely, listening and discussion
+
+**A360.** B. The laugh hid his shock, and he hasn’t taken in the news
+<!-- id: vce-english34-reading-listening-and-discussion-1 -->
+
+Explanation: Asking to hear it again changes how we read the laugh. Reading on and revising your first idea is a reading strategy.
+
+**A361.** D. Readers have to weigh two limited points of view against each other
+<!-- id: vce-english34-reading-listening-and-discussion-2 -->
+
+Explanation: Each narrator is partial. The gap between the accounts tells us about the relationship.
+
+**A362.** C. How the place and time shape characters, conflict and meaning
+<!-- id: vce-english34-reading-listening-and-discussion-3 -->
+
+Explanation: Setting can limit characters, reflect feelings or represent values. Saying where the story happens is only the start.
+
+**A363.** C. Which behaviour does the text reward, and which does it punish?
+<!-- id: vce-english34-reading-listening-and-discussion-4 -->
+
+Explanation: What happens to characters, and how it is presented, shows what a text endorses or criticises. The others are factual questions.
+
+**A364.** C. “But what really mattered”
+<!-- id: vce-english34-reading-listening-and-discussion-5 -->
+
+Explanation: “But” marks a contrast with what came before, and “what really mattered” flags importance. These are discourse markers.
+
+**A365.** D. Existing knowledge gives a frame for predicting and understanding what is said
+<!-- id: vce-english34-reading-listening-and-discussion-6 -->
+
+Explanation: Using what you know to frame, infer and predict is a comprehension strategy. You then check it against what you hear.
+
+**A366.** D. “Yes, and the dates don’t match in Part Two, so maybe she is lying to herself too.”
+<!-- id: vce-english34-reading-listening-and-discussion-7 -->
+
+Explanation: It adds evidence and takes the idea further. The others change the subject, shut it down or stop at agreement.
+
+**A367.** She may be poor, or may never have felt settled in the street; “still used newspaper” after “thirty years” suggests something meant to be temporary that became permanent; the contrast with the neighbours, who have curtains “by lunchtime”, makes her situation stand out and hints at envy or isolation.
+<!-- id: vce-english34-reading-listening-and-discussion-8 -->
+
+Explanation: One mark for an inference, one for evidence and one for explaining how the contrast works.
+
+**A368.** Stressing “I” suggests that somebody else said it; stressing “she” suggests that a different person took it. The words are the same, but the listener takes a different meaning.
+<!-- id: vce-english34-reading-listening-and-discussion-9 -->
+
+Explanation: Stressing “say” (I only hinted) or “took” (perhaps she borrowed it) also works.
+
+**A369.** Reread the difficult section and annotate it with questions, which finds exactly where the meaning is lost; map who is speaking, where and when, which makes a shift in time or point of view clear.
+<!-- id: vce-english34-reading-listening-and-discussion-10 -->
+
+Explanation: Others: read it aloud, summarise each paragraph in a line, or look up the period. Explain how each one helps.
+
+**A370.** Each should point to specific evidence, such as the character’s words, the reactions of others or how the scene is described; they should define “brave” and “selfish”, as they may mean different things; they can ask whether the text supports both readings, and so reach a more developed interpretation, such as a choice that costs others but takes courage.
+<!-- id: vce-english34-reading-listening-and-discussion-11 -->
+
+Explanation: The aim is to test ideas against evidence. It isn’t to win.
+
+**A371.** The guide’s phrase “opened up” assumes that the valley was empty or unused before settlers came, which celebrates settlement; Aunty June’s reply takes the phrase literally and rejects that assumption, implying that people already lived there and used the land; her position “at the back of the group” suggests that this view is pushed to the edge of the official story; giving her the short, final line positions the reader to see its force and question the guide’s version.
+<!-- id: vce-english34-reading-listening-and-discussion-c1 -->
+
+Explanation: Look at word choice, position in the scene and who has the last word.
+
+#### Analytical writing and Standard English
+
+**A372.** D. Work out what “defeated” and “pride” could mean for different characters
+<!-- id: vce-english34-analytical-writing-skills-1 -->
+
+Explanation: Key words are open to interpretation. How you define them gives you the argument.
+
+**A373.** D. The author uses the storm to expose how fragile the family’s peace has always been.
+<!-- id: vce-english34-analytical-writing-skills-2 -->
+
+Explanation: It makes a claim about how a feature creates meaning. The others retell, announce or generalise.
+
+**A374.** A. The narrator calls the house “a held breath”, which suggests that the family is waiting for bad news.
+<!-- id: vce-english34-analytical-writing-skills-3 -->
+
+Explanation: The quoted words fit into the grammar of the sentence, and the analysis follows. The last option joins two sentences with a comma.
+
+**A375.** A. suggests
+<!-- id: vce-english34-analytical-writing-skills-4 -->
+
+Explanation: “Suggests” shows that you’re interpreting an implicit idea. Nothing is said aloud in the silence, and a play can’t prove a claim like this.
+
+**A376.** B. The author’s choices, including the setting, shape the reader’s response.
+<!-- id: vce-english34-analytical-writing-skills-5 -->
+
+Explanation: “Choices” is plural, so the verb is “shape”. Apostrophes show ownership: one author and one reader. A pair of commas sets off the extra phrase.
+
+**A377.** D. Because
+<!-- id: vce-english34-analytical-writing-skills-6 -->
+
+Explanation: “Because” makes the first clause depend on the second. “However” and “therefore” would need a full sentence before them, and “despite” is followed by a noun phrase.
+
+**A378.** A. “Yet power in the text is not only held by the wealthy.”
+<!-- id: vce-english34-analytical-writing-skills-7 -->
+
+Explanation: “Yet” and “not only” connect the new idea to the one before and show how the argument is developing.
+
+**A379.** For example: “While the setting shapes what the characters are able to do, the text is finally more interested in how they choose to respond.” It answers “to what extent” and gives a clear line of argument.
+<!-- id: vce-english34-analytical-writing-skills-8 -->
+
+Explanation: One mark for a direct answer to the topic and one for a reason or qualification. Use your own text’s details.
+
+**A380.** An explicit idea is stated directly, such as the fact that she sets two places every night; an implicit idea is suggested, such as that she has not accepted the death and finds comfort in routine.
+<!-- id: vce-english34-analytical-writing-skills-9 -->
+
+Explanation: Implicit ideas need evidence too. Point to the words “since the funeral”.
+
+**A381.** “The text’s main character refuses to forgive his brother. This affects everyone around them.” Corrections: apostrophe in “text’s”; no comma between the subject and the verb; a full stop in place of the comma splice, and “affects” (verb) for “effects”.
+<!-- id: vce-english34-analytical-writing-skills-10 -->
+
+Explanation: One mark for each of the first two corrections, and one for fixing both the comma splice and “affects”.
+
+**A382.** For example: “By reducing his speech to single words, the author presents his grief as something he can’t share.” It names a specific technique and replaces “sad” with a more precise interpretation.
+<!-- id: vce-english34-analytical-writing-skills-11 -->
+
+Explanation: One mark for the improved sentence and one for the explanation. Use a feature from your own text.
+
+**A383.** It can strengthen an essay by explaining why a character’s choice would have been shocking or limited at the time, or what values the author is endorsing or criticising; the point must be linked to a detail in the text and to the topic; it weakens an essay when it becomes a history paragraph with facts that don’t support the argument.
+<!-- id: vce-english34-analytical-writing-skills-c1 -->
+
+Explanation: One sentence of context that changes how we read a scene is worth more than a paragraph of background.
+
 ### Challenge questions
 
 #### Challenge set
 
-**A296.** D. The ideas about people and society that the text suggests the author holds, endorses or criticises
+**A384.** D. The ideas about people and society that the text suggests the author holds, endorses or criticises
 <!-- id: vce-english34-challenge-1 -->
 
 Explanation: Views and values are inferred from how the author constructs the text, not just from what characters say.
 
-**A297.** B. A short embedded quotation, followed by analysis of a key word and a link to the contention
+**A385.** B. A short embedded quotation, followed by analysis of a key word and a link to the contention
 <!-- id: vce-english34-challenge-2 -->
 
 Explanation: Brief, embedded quotations leave room for analysis, which is where marks are earned.
 
-**A298.** For example: ‘Brontë uses the orchard proposal to show that Jane will accept love only as Rochester's equal, never as his possession.’
+**A386.** For example: ‘Brontë uses the orchard proposal to show that Jane will accept love only as Rochester's equal, never as his possession.’
 <!-- id: vce-english34-challenge-3 -->
 
 Explanation: A topic sentence makes a claim about the author's purpose, not a statement of plot.
 
-**A299.** C. Appear fair and reasonable, which makes the rebuttal more convincing
+**A387.** C. Appear fair and reasonable, which makes the rebuttal more convincing
 <!-- id: vce-english34-challenge-4 -->
 
 Explanation: Acknowledging the opposing view builds credibility (ethos) before the writer dismantles it.
 
-**A300.** A. Explain how the shift in tone moves readers from sympathy to a sense of obligation
+**A388.** A. Explain how the shift in tone moves readers from sympathy to a sense of obligation
 <!-- id: vce-english34-challenge-5 -->
 
 Explanation: Analysing the progression of an argument (how it builds) is a mark of higher-level Section C responses.
 
-**A301.** An image can reinforce the contention emotionally or make an abstract issue concrete. For example, a photo of a fenced-off, empty playground beside an article calling for park funding makes the loss visible and invites parents' sympathy.
+**A389.** An image can reinforce the contention emotionally or make an abstract issue concrete. For example, a photo of a fenced-off, empty playground beside an article calling for park funding makes the loss visible and invites parents' sympathy.
 <!-- id: vce-english34-challenge-6 -->
 
 Explanation: Link the visual's details (framing, focus, colour) to the written contention and the audience.
 
-**A302.** Helen embodies patient endurance and Christian forgiveness, in contrast with young Jane's rebellion against injustice. Her death at Lowood exposes the cruelty of Brocklehurst's regime. Jane learns from her but does not copy her: Brontë suggests faith and self-respect can coexist with resistance.
+**A390.** Helen embodies patient endurance and Christian forgiveness, in contrast with young Jane's rebellion against injustice. Her death at Lowood exposes the cruelty of Brocklehurst's regime. Jane learns from her but does not copy her: Brontë suggests faith and self-respect can coexist with resistance.
 <!-- id: vce-english34-challenge-7 -->
 
 Explanation: Minor characters are constructed to test or contrast the protagonist's values.
 
-**A303.** A. Unpack the key terms and test the absolute word ‘everyone’, for example against Viola's steady love
+**A391.** A. Unpack the key terms and test the absolute word ‘everyone’, for example against Viola's steady love
 <!-- id: vce-english34-challenge-8 -->
 
 Explanation: Absolute words in a topic invite a qualified contention.
 
-**A304.** Malvolio's self-deception about Olivia's love mirrors the self-deception of Orsino and Olivia. The forged letter is another form of disguise and misreading. The subplot exaggerates the main plot's follies, and its harsher ending exposes what the romantic plot glosses over.
+**A392.** Malvolio's self-deception about Olivia's love mirrors the self-deception of Orsino and Olivia. The forged letter is another form of disguise and misreading. The subplot exaggerates the main plot's follies, and its harsher ending exposes what the romantic plot glosses over.
 <!-- id: vce-english34-challenge-9 -->
 
 Explanation: Show parallels, then show what the difference in tone adds.
 
-**A305.** The writer might use emotive anecdotes and inclusive language (‘our children’) to stir parents' concern, while using statistics, cost arguments and appeals to responsibility to pressure the council to act.
+**A393.** The writer might use emotive anecdotes and inclusive language (‘our children’) to stir parents' concern, while using statistics, cost arguments and appeals to responsibility to pressure the council to act.
 <!-- id: vce-english34-challenge-10 -->
 
 Explanation: Name each audience, the language aimed at them, and the intended response.
