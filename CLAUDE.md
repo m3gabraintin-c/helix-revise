@@ -120,6 +120,14 @@ Rules:
 - After modifying code, run `graphify update .` to keep the graph current (no API cost).
 - The hooks in `.claude/settings.json` only add reminders, and do nothing when Graphify or the graph is missing. Re-running `graphify install --project` overwrites those guards and this section, so check the diff.
 
+## rtk and caveman
+
+- **rtk** shortens the output of common shell commands (`git`, `grep`, `ls`, `cat`, `npm run`) before Claude reads it. `.claude/hooks/install-rtk.sh` installs a pinned version at the start of cloud sessions. If rtk isn't installed, commands run as normal.
+- Project threads on claude.ai don't run this repo's hooks, so rtk is neither installed nor applied there. If `command -v rtk` finds it anyway (from the environment's setup script), type it yourself for noisy commands, such as `rtk git log`.
+- Shortened output says so and gives a command that prints the rest. To run one command untouched, put `RTK_DISABLED=1` in front of it; do that for `git diff --exit-code`, which rtk prints without the diff. `node --test` and the `python3 scripts/…` checks are never shortened.
+- **caveman** (`/caveman`) makes chat replies shorter. It's off until someone asks for it by name, and it never applies to site text, questions, docs, commits, PRs or messages sent through a tool. Those stay in normal English.
+- Usage stats for both are turned off in `.claude/settings.json`. Leave them off. Don't install the caveman CLI or plugin, or run `rtk init`: they add more hooks and settings than we use.
+
 ## Workflow
 
 - Work on a branch and open a PR against `main`. CI must be green; once it is, the PR is merged without further review, so CI is the gate. Don't weaken or skip a check to get green.
