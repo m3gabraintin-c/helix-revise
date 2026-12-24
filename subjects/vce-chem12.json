@@ -1,0 +1,415 @@
+{
+ "id": "vce-chem12",
+ "name": "Chemistry",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Science",
+  "discipline": "chemistry",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "chem",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-atomic-structure-and-isotopes",
+     "name": "Atomic structure and isotopes",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-chem12-electron-configuration-and-subshells",
+     "name": "Electron configuration and subshells",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-chem12-periodic-table-trends",
+     "name": "Periodic table trends",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-chem12-metallic-bonding-and-properties-of-metals",
+     "name": "Metallic bonding and properties of metals",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K10"
+     ]
+    },
+    {
+     "slug": "vce-chem12-ionic-bonding-and-ionic-compounds",
+     "name": "Ionic bonding and ionic compounds",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K13",
+      "U1A1-K14",
+      "U1A1-K15"
+     ]
+    },
+    {
+     "slug": "vce-chem12-nanomaterials-and-reactivity-of-metals",
+     "name": "Nanomaterials and reactivity of metals",
+     "weight": 1,
+     "dot_points": [
+      "U1A1-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 1: Covalent substances",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-lewis-structures-and-covalent-bonding",
+     "name": "Lewis structures and covalent bonding",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-chem12-vsepr-and-molecular-shape",
+     "name": "VSEPR and molecular shape",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-chem12-electronegativity-and-polarity",
+     "name": "Electronegativity and polarity",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K2",
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-chem12-intermolecular-forces",
+     "name": "Intermolecular forces",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K7",
+      "U1A1-K8",
+      "U1A1-K17"
+     ]
+    },
+    {
+     "slug": "vce-chem12-covalent-lattices-and-carbon-allotropes",
+     "name": "Covalent lattices and carbon allotropes",
+     "weight": 1,
+     "dot_points": [
+      "U1A1-K9"
+     ]
+    },
+    {
+     "slug": "vce-chem12-chromatography",
+     "name": "Chromatography",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K17",
+      "U1A1-K18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-relative-masses-and-mass-spectrometry",
+     "name": "Relative masses and mass spectrometry",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K1",
+      "U1A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-chem12-the-mole-and-molar-mass",
+     "name": "The mole and molar mass",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K3",
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-chem12-percentage-composition-and-empirical-formulas",
+     "name": "Percentage composition and empirical formulas",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-chem12-hydrocarbons-and-iupac-naming",
+     "name": "Hydrocarbons and IUPAC naming",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K5",
+      "U1A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-chem12-functional-groups-and-homologous-series",
+     "name": "Functional groups and homologous series",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K5",
+      "U1A2-K6",
+      "U1A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-chem12-addition-polymers",
+     "name": "Addition polymers",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K9",
+      "U1A2-K10",
+      "U1A2-K12"
+     ]
+    },
+    {
+     "slug": "vce-chem12-thermoplastics-thermosets-and-the-circular-economy",
+     "name": "Thermoplastics, thermosets and the circular economy",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K11",
+      "U1A2-K13"
+     ]
+    },
+    {
+     "slug": "vce-chem12-critical-elements-biomass-and-bioplastics",
+     "name": "Critical elements, biomass and bioplastics",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3",
+      "U1A1-K12",
+      "U1A2-K7",
+      "U1A2-K9",
+      "U1A2-K13",
+      "U1A2-K14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 1: Chemicals and water",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-properties-of-water-and-hydrogen-bonding",
+     "name": "Properties of water and hydrogen bonding",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K2",
+      "U2A1-K3",
+      "U2A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-chem12-solubility-and-precipitation-reactions",
+     "name": "Solubility and precipitation reactions",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K16",
+      "U2A2-K2",
+      "U2A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-chem12-bronsted-lowry-acids-and-bases",
+     "name": "Brønsted-Lowry acids and bases",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-chem12-ph-and-strong-vs-weak-acids",
+     "name": "pH and strong vs weak acids",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K6",
+      "U2A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-chem12-redox-reactions-and-half-equations",
+     "name": "Redox reactions and half-equations",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K11"
+     ]
+    },
+    {
+     "slug": "vce-chem12-reactivity-series-and-metal-displacement",
+     "name": "Reactivity series and metal displacement",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K12",
+      "U1A1-K11"
+     ]
+    },
+    {
+     "slug": "vce-chem12-acids-and-redox-in-society",
+     "name": "Acids and redox in society",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K7",
+      "U2A1-K9",
+      "U2A1-K10",
+      "U2A1-K13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-concentration-units-and-dilution",
+     "name": "Concentration units and dilution",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-chem12-stoichiometry-and-limiting-reactants",
+     "name": "Stoichiometry and limiting reactants",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K12"
+     ]
+    },
+    {
+     "slug": "vce-chem12-gas-laws-and-molar-volume",
+     "name": "Gas laws and molar volume",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K6",
+      "U2A2-K7",
+      "U2A2-K8",
+      "U2A2-K9"
+     ]
+    },
+    {
+     "slug": "vce-chem12-volumetric-analysis-and-titration",
+     "name": "Volumetric analysis and titration",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-chem12-gravimetric-analysis",
+     "name": "Gravimetric analysis",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K11",
+      "U2A2-K12"
+     ]
+    },
+    {
+     "slug": "vce-chem12-colorimetry-and-uv-visible-spectroscopy",
+     "name": "Colorimetry and UV-visible spectroscopy",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K13"
+     ]
+    },
+    {
+     "slug": "vce-chem12-greenhouse-gases-and-ocean-acidification",
+     "name": "Greenhouse gases and ocean acidification",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K10",
+      "U2A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-chem12-solubility-curves-salinity-and-water-quality",
+     "name": "Solubility curves, salinity and water quality",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A2-K2",
+      "U2A2-K3",
+      "U2A2-K10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 3: Chemistry for a sustainable future",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-green-chemistry-and-research",
+     "name": "Green chemistry and evaluating research",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K2",
+      "U1A3-K3",
+      "U1A3-K4",
+      "U1A3-K5",
+      "U1A3-K6",
+      "U1A3-K7",
+      "U1A3-K8",
+      "U1A3-K9",
+      "U1A3-K10",
+      "U1A3-K11",
+      "U1A3-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 3: Chemistry investigations",
+   "subtopics": [
+    {
+     "slug": "vce-chem12-designing-a-chemistry-investigation",
+     "name": "Designing a chemistry investigation",
+     "weight": 2,
+     "dot_points": [
+      "U2A3-K1",
+      "U2A3-K2",
+      "U2A3-K3",
+      "U2A3-K4",
+      "U2A3-K5",
+      "U2A3-K6",
+      "U2A3-K7",
+      "U2A3-K8",
+      "U2A3-K9",
+      "U2A3-K10",
+      "U2A3-K11",
+      "U2A3-K12",
+      "U2A3-K13"
+     ]
+    }
+   ]
+  }
+ ]
+}

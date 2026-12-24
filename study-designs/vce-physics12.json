@@ -1,0 +1,387 @@
+{
+ "subject": "vce-physics12",
+ "name": "Physics",
+ "title": "VCE Physics Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023PhysicsSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "How is energy useful to society?",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "How are light and heat explained?",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "electromagnetic waves as transverse waves that travel at c in a vacuum"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "amplitude, wavelength, period and frequency"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "calculations with the wave equation"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "what determines wavelength: speed in the medium and frequency of the source"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "radiation from the Sun"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "regions of the electromagnetic spectrum and their uses"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "refraction, total internal reflection and critical angle"
+      },
+      {
+       "id": "U1A1-K8",
+       "text": "dispersion of white light"
+      },
+      {
+       "id": "U1A1-K9",
+       "text": "rainbows and mirages"
+      },
+      {
+       "id": "U1A1-K10",
+       "text": "optical fibres for communication"
+      },
+      {
+       "id": "U1A1-K11",
+       "text": "Celsius and kelvin scales"
+      },
+      {
+       "id": "U1A1-K12",
+       "text": "temperature and the energy of particles"
+      },
+      {
+       "id": "U1A1-K13",
+       "text": "conduction, convection and radiation"
+      },
+      {
+       "id": "U1A1-K14",
+       "text": "cooling by evaporation"
+      },
+      {
+       "id": "U1A1-K15",
+       "text": "specific heat capacity and latent heat"
+      },
+      {
+       "id": "U1A1-K16",
+       "text": "Wien’s law"
+      },
+      {
+       "id": "U1A1-K17",
+       "text": "total energy emitted at different temperatures"
+      },
+      {
+       "id": "U1A1-K18",
+       "text": "energy transfer applied to climate change and global warming"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "How is energy from the nucleus utilised?",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "nuclear stability and forces in the nucleus"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "random decay and half-life"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "properties of α, β⁻, β⁺ and γ radiation"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "decay equations"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "decay series diagrams"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "effects of radiation on humans"
+      },
+      {
+       "id": "U1A2-K7",
+       "text": "absorbed, equivalent and effective dose"
+      },
+      {
+       "id": "U1A2-K8",
+       "text": "medical radioisotopes in therapy"
+      },
+      {
+       "id": "U1A2-K9",
+       "text": "nuclear energy from the conversion of mass"
+      },
+      {
+       "id": "U1A2-K10",
+       "text": "fission chain reactions: criticality, absorption and moderation"
+      },
+      {
+       "id": "U1A2-K11",
+       "text": "fission compared with fusion"
+      },
+      {
+       "id": "U1A2-K12",
+       "text": "the binding energy curve"
+      },
+      {
+       "id": "U1A2-K13",
+       "text": "viability of nuclear energy for Australia"
+      }
+     ]
+    },
+    {
+     "code": "U1A3",
+     "title": "How can electricity be used to transfer energy?",
+     "points": [
+      {
+       "id": "U1A3-K1",
+       "text": "charge, current, potential difference, energy and power"
+      },
+      {
+       "id": "U1A3-K2",
+       "text": "analogies for current and potential difference"
+      },
+      {
+       "id": "U1A3-K3",
+       "text": "circuit relationships"
+      },
+      {
+       "id": "U1A3-K4",
+       "text": "ammeters, voltmeters and multimeters"
+      },
+      {
+       "id": "U1A3-K5",
+       "text": "the kilowatt-hour"
+      },
+      {
+       "id": "U1A3-K6",
+       "text": "I–V graphs and ohmic devices"
+      },
+      {
+       "id": "U1A3-K7",
+       "text": "series and parallel resistance"
+      },
+      {
+       "id": "U1A3-K8",
+       "text": "circuits that combine series and parallel"
+      },
+      {
+       "id": "U1A3-K9",
+       "text": "voltage dividers"
+      },
+      {
+       "id": "U1A3-K10",
+       "text": "household systems as simple DC circuits, and why they are mostly parallel"
+      },
+      {
+       "id": "U1A3-K11",
+       "text": "power in series and parallel circuits"
+      },
+      {
+       "id": "U1A3-K12",
+       "text": "circuits with resistors, bulbs, diodes, thermistors, LDRs, LEDs and potentiometers"
+      },
+      {
+       "id": "U1A3-K13",
+       "text": "energy transformations in circuit components"
+      },
+      {
+       "id": "U1A3-K14",
+       "text": "household connections: fuses, switches, circuit breakers and earth"
+      },
+      {
+       "id": "U1A3-K15",
+       "text": "comparing fuses, circuit breakers and RCDs"
+      },
+      {
+       "id": "U1A3-K16",
+       "text": "electric shock: causes, effects, first aid and danger thresholds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "How does physics help us to understand the world?",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "How is motion understood?",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "vectors and scalars"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "straight-line motion with constant acceleration"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "graphs of non-uniform motion"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "momentum"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "change in momentum caused by a net force"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "force due to gravity, mg, at the centre of mass"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "forces as vectors and the ‘on A by B’ convention"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "Newton’s three laws"
+      },
+      {
+       "id": "U2A1-K9",
+       "text": "vector addition and components of forces; friction and normal forces"
+      },
+      {
+       "id": "U2A1-K10",
+       "text": "work, including the area under a force–distance graph"
+      },
+      {
+       "id": "U2A1-K11",
+       "text": "Hooke’s law"
+      },
+      {
+       "id": "U2A1-K12",
+       "text": "mechanical energy: gravitational, elastic and kinetic"
+      },
+      {
+       "id": "U2A1-K13",
+       "text": "power"
+      },
+      {
+       "id": "U2A1-K14",
+       "text": "efficiency"
+      },
+      {
+       "id": "U2A1-K15",
+       "text": "impulse in collisions"
+      },
+      {
+       "id": "U2A1-K16",
+       "text": "conservation of momentum in one dimension"
+      },
+      {
+       "id": "U2A1-K17",
+       "text": "torque"
+      },
+      {
+       "id": "U2A1-K18",
+       "text": "translational and rotational equilibrium"
+      },
+      {
+       "id": "U2A1-K19",
+       "text": "applying motion concepts in a case study"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "How does physics inform contemporary issues and applications in society? (one of eighteen options)",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "applying physics ideas from a chosen option to a contemporary issue or application"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "evaluating claims and sources about the issue"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "justifying and communicating a stance or solution"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "How do physicists investigate questions?",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "key biological concepts and terms of the chosen investigation"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "scientific methodologies, including controlled experiments, fieldwork, modelling and simulation"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "generating primary qualitative and quantitative data"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "accuracy, precision, repeatability, reproducibility and validity"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "aims, hypotheses, models, theories and laws"
+      },
+      {
+       "id": "U2A3-K7",
+       "text": "evidence that supports or challenges models and theories"
+      },
+      {
+       "id": "U2A3-K8",
+       "text": "characteristics of primary data"
+      },
+      {
+       "id": "U2A3-K9",
+       "text": "organising, analysing and evaluating primary data, including sources of error"
+      },
+      {
+       "id": "U2A3-K10",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U2A3-K11",
+       "text": "limitations of methods, data and analysis"
+      },
+      {
+       "id": "U2A3-K12",
+       "text": "conventions of scientific report writing"
+      },
+      {
+       "id": "U2A3-K13",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

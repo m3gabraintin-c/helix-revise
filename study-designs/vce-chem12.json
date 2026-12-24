@@ -1,0 +1,391 @@
+{
+ "subject": "vce-chem12",
+ "name": "Chemistry",
+ "title": "VCE Chemistry Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2023ChemistrySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "How can the diversity of materials be explained?",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "How do the chemical structures of materials explain their properties and reactions?",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "elements, isotopes and ions, and their notation"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "the periodic table: electronic configurations, trends and patterns"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "critical elements and recycling for element recovery"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "Lewis structures, structural and molecular formulas"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "shapes of molecules and VSEPR theory"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "polar and non-polar molecules"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "intramolecular bonds and intermolecular forces"
+      },
+      {
+       "id": "U1A1-K8",
+       "text": "physical properties of molecular substances"
+      },
+      {
+       "id": "U1A1-K9",
+       "text": "diamond and graphite"
+      },
+      {
+       "id": "U1A1-K10",
+       "text": "properties of metals and metallic bonding"
+      },
+      {
+       "id": "U1A1-K11",
+       "text": "the reactivity series from reactions with water, acids and oxygen"
+      },
+      {
+       "id": "U1A1-K12",
+       "text": "metal recycling and the circular economy"
+      },
+      {
+       "id": "U1A1-K13",
+       "text": "properties of ionic compounds and their structure"
+      },
+      {
+       "id": "U1A1-K14",
+       "text": "formulas and names of ionic compounds"
+      },
+      {
+       "id": "U1A1-K15",
+       "text": "formation of ionic compounds by electron transfer"
+      },
+      {
+       "id": "U1A1-K16",
+       "text": "solubility tables and precipitation reactions"
+      },
+      {
+       "id": "U1A1-K17",
+       "text": "polarity and solubility"
+      },
+      {
+       "id": "U1A1-K18",
+       "text": "chromatography and R_{f} values"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "How are materials quantified and classified?",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "relative isotopic mass and the carbon-12 scale"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "relative atomic mass from mass spectrometry"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "Avogadro’s constant and amount in moles"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "molar mass, percentage composition, empirical and molecular formulas"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "families of organic compounds"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "structural formulas, IUPAC names and isomers"
+      },
+      {
+       "id": "U1A2-K7",
+       "text": "plant-based biomass as a source of organic chemicals"
+      },
+      {
+       "id": "U1A2-K8",
+       "text": "everyday organic products: benefits and hazards"
+      },
+      {
+       "id": "U1A2-K9",
+       "text": "addition and condensation reactions that form polymers"
+      },
+      {
+       "id": "U1A2-K10",
+       "text": "addition polymers from alkenes"
+      },
+      {
+       "id": "U1A2-K11",
+       "text": "linear and cross-linked polymers"
+      },
+      {
+       "id": "U1A2-K12",
+       "text": "designing linear polymers for a purpose"
+      },
+      {
+       "id": "U1A2-K13",
+       "text": "fossil fuel plastics, bioplastics and recycling"
+      },
+      {
+       "id": "U1A2-K14",
+       "text": "condensation polymers, hydrolysis and the circular economy"
+      }
+     ]
+    },
+    {
+     "code": "U1A3",
+     "title": "How can chemical principles be applied to create a more sustainable future?",
+     "points": [
+      {
+       "id": "U1A3-K1",
+       "text": "primary and secondary data"
+      },
+      {
+       "id": "U1A3-K2",
+       "text": "evidence compared with opinion and anecdote; scientific and non-scientific ideas"
+      },
+      {
+       "id": "U1A3-K3",
+       "text": "quality of evidence: validity, authority, error and bias"
+      },
+      {
+       "id": "U1A3-K4",
+       "text": "organising, analysing and evaluating secondary data"
+      },
+      {
+       "id": "U1A3-K5",
+       "text": "authenticating collated data with a logbook"
+      },
+      {
+       "id": "U1A3-K6",
+       "text": "green chemistry, sustainable development and the circular economy"
+      },
+      {
+       "id": "U1A3-K7",
+       "text": "sustainability in the chosen research question"
+      },
+      {
+       "id": "U1A3-K8",
+       "text": "key terms, conventions and representations"
+      },
+      {
+       "id": "U1A3-K9",
+       "text": "characteristics of effective science communication"
+      },
+      {
+       "id": "U1A3-K10",
+       "text": "data representations, models and theories, and their limitations"
+      },
+      {
+       "id": "U1A3-K11",
+       "text": "social, economic, legal and political factors"
+      },
+      {
+       "id": "U1A3-K12",
+       "text": "referencing and acknowledging sources"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "How do chemical reactions shape the natural world?",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "How do chemicals interact with water?",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "water on Earth and available drinking water"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "hydrogen bonding, boiling points of Group 16 hydrides and density of ice"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "specific heat capacity of water"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "latent heat of vaporisation of water"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "Brønsted-Lowry acids and bases; polyprotic and amphiprotic species"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "strong and weak, concentrated and dilute"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "neutralisation by carbonates and hydroxides; antacids"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "the pH scale and the ionic product of water"
+      },
+      {
+       "id": "U2A1-K9",
+       "text": "indicators and pH meters: accuracy and precision"
+      },
+      {
+       "id": "U2A1-K10",
+       "text": "acid-base reactions in society: rain and oceans"
+      },
+      {
+       "id": "U2A1-K11",
+       "text": "oxidising and reducing agents; half and overall equations"
+      },
+      {
+       "id": "U2A1-K12",
+       "text": "the reactivity series and metal displacement"
+      },
+      {
+       "id": "U2A1-K13",
+       "text": "redox reactions in society: corrosion and simple primary cells"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "How are chemicals measured and analysed?",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "units of concentration and conversions"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "solubility tables and graphs; effect of temperature"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "precipitation to remove impurities from water"
+      },
+      {
+       "id": "U2A2-K4",
+       "text": "volumetric analysis, standard solutions, dilution and titration"
+      },
+      {
+       "id": "U2A2-K5",
+       "text": "greenhouse gases"
+      },
+      {
+       "id": "U2A2-K6",
+       "text": "gas pressure and standard laboratory conditions"
+      },
+      {
+       "id": "U2A2-K7",
+       "text": "the ideal gas equation"
+      },
+      {
+       "id": "U2A2-K8",
+       "text": "stoichiometry with gases"
+      },
+      {
+       "id": "U2A2-K9",
+       "text": "molar volume and molar mass of a gas"
+      },
+      {
+       "id": "U2A2-K10",
+       "text": "sources of salts, and electrical conductivity as a measure of salinity"
+      },
+      {
+       "id": "U2A2-K11",
+       "text": "water of hydration"
+      },
+      {
+       "id": "U2A2-K12",
+       "text": "mass–mass stoichiometry"
+      },
+      {
+       "id": "U2A2-K13",
+       "text": "colorimetry, UV-visible spectroscopy and calibration curves"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "How do quantitative scientific investigations develop our understanding of chemical reactions?",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "key biological concepts and terms of the chosen investigation"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "scientific methodologies, including controlled experiments, fieldwork, modelling and simulation"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "generating primary qualitative and quantitative data"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "accuracy, precision, repeatability, reproducibility and validity"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "aims, hypotheses, models, theories and laws"
+      },
+      {
+       "id": "U2A3-K7",
+       "text": "evidence that supports or challenges models and theories"
+      },
+      {
+       "id": "U2A3-K8",
+       "text": "characteristics of primary data"
+      },
+      {
+       "id": "U2A3-K9",
+       "text": "organising, analysing and evaluating primary data, including sources of error"
+      },
+      {
+       "id": "U2A3-K10",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U2A3-K11",
+       "text": "limitations of methods, data and analysis"
+      },
+      {
+       "id": "U2A3-K12",
+       "text": "conventions of scientific report writing"
+      },
+      {
+       "id": "U2A3-K13",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

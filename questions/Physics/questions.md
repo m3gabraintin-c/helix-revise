@@ -4516,7 +4516,22 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Written answer*
 
-**Q558.** In one fission reaction, the mass of the products is 3.1 × 10⁻²⁸ kg less than the mass of the reactants. How much energy is released?
+**Q558.** A piece of uranium-235 has just less than its critical mass when it is a flat sheet. Why might it become critical if it is shaped into a sphere?
+<!-- id: physics12a2-nff-39 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A sphere has more mass, so more neutrons are released
+- B. A sphere has more surface area, so more neutrons escape
+- C. A sphere is hotter, so the uranium decays more quickly
+- D. A sphere has less surface area, so fewer neutrons escape
+
+**Q559.** Evaluate nuclear fission as an energy source for Australia. Give two arguments for it and two against it. (4 marks)
+<!-- id: physics12a2-nff-40 -->
+*Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q560.** In one fission reaction, the mass of the products is 3.1 × 10⁻²⁸ kg less than the mass of the reactants. How much energy is released?
 <!-- id: vce-physics12-nf-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -4527,7 +4542,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Alpha, beta and gamma radiation*
 
-**Q559.** The gray (Gy), the unit of absorbed dose, is equivalent to
+**Q561.** The gray (Gy), the unit of absorbed dose, is equivalent to
 <!-- id: physics12a2-rdb-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4536,7 +4551,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. one joule per kilogram
 - D. one joule per coulomb
 
-**Q560.** A patient's tissue of mass 5.0 kg absorbs 0.40 J of radiation energy. The absorbed dose is
+**Q562.** A patient's tissue of mass 5.0 kg absorbs 0.40 J of radiation energy. The absorbed dose is
 <!-- id: physics12a2-rdb-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4545,7 +4560,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12.5 Gy
 - D. 0.080 Gy
 
-**Q561.** For the same absorbed dose, alpha radiation causes more biological damage than gamma radiation when absorbed inside the body mainly because alpha particles
+**Q563.** For the same absorbed dose, alpha radiation causes more biological damage than gamma radiation when absorbed inside the body mainly because alpha particles
 <!-- id: physics12a2-rdb-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4554,7 +4569,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. have no charge
 - D. deposit their energy over a very short path, producing dense ionisation
 
-**Q562.** A technician stands 1.0 m from a small gamma source and measures a dose rate of 40 µSv h⁻¹. Treating the source as a point source, the dose rate at 2.0 m would be
+**Q564.** A technician stands 1.0 m from a small gamma source and measures a dose rate of 40 µSv h⁻¹. Treating the source as a point source, the dose rate at 2.0 m would be
 <!-- id: physics12a2-rdb-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4563,7 +4578,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80 µSv h⁻¹
 - D. 5.0 µSv h⁻¹
 
-**Q563.** Which of the following is a long-term (chronic) effect of exposure to ionising radiation?
+**Q565.** Which of the following is a long-term (chronic) effect of exposure to ionising radiation?
 <!-- id: physics12a2-rdb-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4572,25 +4587,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Skin burns appearing within hours
 - D. Nausea and vomiting within a day
 
-**Q564.** A worker's tissue of mass 50 kg absorbs 2.5 mJ of energy from alpha particles. (a) Calculate the absorbed dose. (b) The radiation weighting factor for alpha radiation is 20. Calculate the equivalent dose. (3 marks)
+**Q566.** A worker's tissue of mass 50 kg absorbs 2.5 mJ of energy from alpha particles. (a) Calculate the absorbed dose. (b) The radiation weighting factor for alpha radiation is 20. Calculate the equivalent dose. (3 marks)
 <!-- id: physics12a2-rdb-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q565.** A gamma source gives a dose rate of 80 µSv h⁻¹ at a distance of 1.0 m. (a) State the three main ways of reducing exposure to a radiation source. (b) Calculate the dose received by a person who works 3.0 hours at a distance of 2.0 m (assume a point source and no shielding). (3 marks)
+**Q567.** A gamma source gives a dose rate of 80 µSv h⁻¹ at a distance of 1.0 m. (a) State the three main ways of reducing exposure to a radiation source. (b) Calculate the dose received by a person who works 3.0 hours at a distance of 2.0 m (assume a point source and no shielding). (3 marks)
 <!-- id: physics12a2-rdb-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q566.** Explain how ionising radiation can damage living cells, and why radiotherapy is able to destroy tumours. (3 marks)
+**Q568.** Explain how ionising radiation can damage living cells, and why radiotherapy is able to destroy tumours. (3 marks)
 <!-- id: physics12a2-rdb-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q567.** Equivalent dose is measured in sieverts rather than grays because the sievert
+**Q569.** Equivalent dose is measured in sieverts rather than grays because the sievert
 <!-- id: physics12a2-rdb-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4599,7 +4614,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. is a larger unit that is used when the energy absorbed is very high
 - D. measures only the dose received from gamma radiation
 
-**Q568.** A tissue sample is exposed to 0.30 mGy of alpha radiation, which has a radiation weighting factor of 20. The equivalent dose is
+**Q570.** A tissue sample is exposed to 0.30 mGy of alpha radiation, which has a radiation weighting factor of 20. The equivalent dose is
 <!-- id: physics12a2-rdb-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4608,7 +4623,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 mSv
 - D. 20 mSv
 
-**Q569.** A 60 kg person absorbs a total of 3.0 mJ of energy from radiation across the whole body. The absorbed dose is
+**Q571.** A 60 kg person absorbs a total of 3.0 mJ of energy from radiation across the whole body. The absorbed dose is
 <!-- id: physics12a2-rdb-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4617,7 +4632,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.0 × 10⁻² Gy
 - D. 5.0 × 10⁻⁵ Gy
 
-**Q570.** A worker receives an absorbed dose of 0.10 mGy of gamma radiation (weighting factor 1) and 0.010 mGy of alpha radiation (weighting factor 20). The total equivalent dose is
+**Q572.** A worker receives an absorbed dose of 0.10 mGy of gamma radiation (weighting factor 1) and 0.010 mGy of alpha radiation (weighting factor 20). The total equivalent dose is
 <!-- id: physics12a2-rdb-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4626,7 +4641,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.20 mSv
 - D. 2.0 mSv
 
-**Q571.** Radiation sickness (nausea, vomiting, hair loss) is most likely to occur when a person receives
+**Q573.** Radiation sickness (nausea, vomiting, hair loss) is most likely to occur when a person receives
 <!-- id: physics12a2-rdb-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4635,7 +4650,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. only a dose of alpha radiation from outside the body
 - D. a dose of visible light
 
-**Q572.** Under the linear no-threshold model of radiation harm, the risk of developing cancer from radiation
+**Q574.** Under the linear no-threshold model of radiation harm, the risk of developing cancer from radiation
 <!-- id: physics12a2-rdb-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4644,7 +4659,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increases in proportion to the dose, with no dose assumed to be completely safe
 - D. is the same for every dose above zero
 
-**Q573.** A small gamma source produces a dose rate of 90 µSv h⁻¹ at 1.0 m. Ignoring shielding, the dose rate at 3.0 m is
+**Q575.** A small gamma source produces a dose rate of 90 µSv h⁻¹ at 1.0 m. Ignoring shielding, the dose rate at 3.0 m is
 <!-- id: physics12a2-rdb-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4653,7 +4668,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 270 µSv h⁻¹
 - D. 45 µSv h⁻¹
 
-**Q574.** The dose rate from a point source is 72 µSv h⁻¹ at 2.0 m. At what distance would it fall to 8.0 µSv h⁻¹?
+**Q576.** The dose rate from a point source is 72 µSv h⁻¹ at 2.0 m. At what distance would it fall to 8.0 µSv h⁻¹?
 <!-- id: physics12a2-rdb-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4662,7 +4677,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 m
 - D. 6.0 m
 
-**Q575.** Which shielding would be most effective at reducing a worker's exposure to a strong gamma source?
+**Q577.** Which shielding would be most effective at reducing a worker's exposure to a strong gamma source?
 <!-- id: physics12a2-rdb-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4671,7 +4686,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A thin sheet of plastic
 - D. A layer of cloth
 
-**Q576.** A sealed alpha source is handled with tweezers at arm's length. Compared with swallowing the same source, the external hazard is much lower because alpha particles
+**Q578.** A sealed alpha source is handled with tweezers at arm's length. Compared with swallowing the same source, the external hazard is much lower because alpha particles
 <!-- id: physics12a2-rdb-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4680,7 +4695,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. cannot penetrate the outer layer of dead skin cells
 - D. are completely absorbed by the air only 1 mm away
 
-**Q577.** In radiotherapy, a tumour is usually irradiated from several different directions mainly to
+**Q579.** In radiotherapy, a tumour is usually irradiated from several different directions mainly to
 <!-- id: physics12a2-rdb-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4689,7 +4704,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increase the radiation weighting factor of the beam
 - D. reduce the half-life of the source
 
-**Q578.** A radiographer works in an area with a constant dose rate of 2.5 µSv h⁻¹ for 40 h per week for 50 weeks. The annual equivalent dose is
+**Q580.** A radiographer works in an area with a constant dose rate of 2.5 µSv h⁻¹ for 40 h per week for 50 weeks. The annual equivalent dose is
 <!-- id: physics12a2-rdb-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4698,7 +4713,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 125 mSv
 - D. 5.0 mSv
 
-**Q579.** A technician is working near a source where the dose rate is 12 µSv h⁻¹. To keep the dose below 50 µSv, the maximum time the technician can stay is closest to
+**Q581.** A technician is working near a source where the dose rate is 12 µSv h⁻¹. To keep the dose below 50 µSv, the maximum time the technician can stay is closest to
 <!-- id: physics12a2-rdb-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4707,7 +4722,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 600 h
 - D. 62 h
 
-**Q580.** Which of the following tissues is generally the most sensitive to damage from ionising radiation?
+**Q582.** Which of the following tissues is generally the most sensitive to damage from ionising radiation?
 <!-- id: physics12a2-rdb-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4716,7 +4731,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Bone marrow, where cells divide rapidly
 - D. Tooth enamel, which contains no living cells
 
-**Q581.** Radiation X has a weighting factor of 5 and radiation Y has a weighting factor of 1. For the same absorbed dose in the same tissue, this means that
+**Q583.** Radiation X has a weighting factor of 5 and radiation Y has a weighting factor of 1. For the same absorbed dose in the same tissue, this means that
 <!-- id: physics12a2-rdb-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4725,7 +4740,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. X is five times more penetrating than Y
 - D. Y deposits five times more energy per kilogram than X
 
-**Q582.** A patient of mass 75 kg receives a uniform whole-body absorbed dose of 4.0 Gy. The total energy absorbed is
+**Q584.** A patient of mass 75 kg receives a uniform whole-body absorbed dose of 4.0 Gy. The total energy absorbed is
 <!-- id: physics12a2-rdb-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4734,7 +4749,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 19 J
 - D. 300 J
 
-**Q583.** Much of the damage that gamma radiation does to DNA in a cell occurs because the radiation
+**Q585.** Much of the damage that gamma radiation does to DNA in a cell occurs because the radiation
 <!-- id: physics12a2-rdb-25 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4743,7 +4758,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. heats the cell until its proteins denature
 - D. adds extra neutrons to the DNA atoms
 
-**Q584.** The ALARA principle in radiation safety states that exposure should be
+**Q586.** The ALARA principle in radiation safety states that exposure should be
 <!-- id: physics12a2-rdb-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4752,7 +4767,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. kept as low as reasonably achievable
 - D. measured only after a worker feels ill
 
-**Q585.** Workers in nuclear medicine wear dosimeter badges mainly so that
+**Q587.** Workers in nuclear medicine wear dosimeter badges mainly so that
 <!-- id: physics12a2-rdb-27 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4761,73 +4776,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. they can detect radiation before it reaches them
 - D. their risk of acute radiation sickness is removed
 
-**Q586.** Define absorbed dose and equivalent dose, giving the unit of each. (2 marks)
+**Q588.** Define absorbed dose and equivalent dose, giving the unit of each. (2 marks)
 <!-- id: physics12a2-rdb-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q587.** An organ of mass 0.80 kg absorbs 6.0 mJ of beta radiation, which has a radiation weighting factor of 1. Calculate the absorbed dose and the equivalent dose. (3 marks)
+**Q589.** An organ of mass 0.80 kg absorbs 6.0 mJ of beta radiation, which has a radiation weighting factor of 1. Calculate the absorbed dose and the equivalent dose. (3 marks)
 <!-- id: physics12a2-rdb-29 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q588.** A source gives a dose rate of 160 µSv h⁻¹ at 0.50 m. Calculate (a) the dose rate at 2.0 m and (b) the maximum time a person can spend at 2.0 m if the dose is to stay below 25 µSv. Assume a point source and no shielding. (3 marks)
+**Q590.** A source gives a dose rate of 160 µSv h⁻¹ at 0.50 m. Calculate (a) the dose rate at 2.0 m and (b) the maximum time a person can spend at 2.0 m if the dose is to stay below 25 µSv. Assume a point source and no shielding. (3 marks)
 <!-- id: physics12a2-rdb-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q589.** Distinguish between the acute and chronic effects of exposure to ionising radiation, giving one example of each. (4 marks)
+**Q591.** Distinguish between the acute and chronic effects of exposure to ionising radiation, giving one example of each. (4 marks)
 <!-- id: physics12a2-rdb-31 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q590.** Explain why an alpha-emitting source is far more hazardous when inhaled or swallowed than when held outside the body. (3 marks)
+**Q592.** Explain why an alpha-emitting source is far more hazardous when inhaled or swallowed than when held outside the body. (3 marks)
 <!-- id: physics12a2-rdb-32 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q591.** A radiographer stands behind a lead screen during an X-ray examination. Explain how this reduces the radiographer's equivalent dose, and state why the radiographer also stands as far from the patient as practical. (2 marks)
+**Q593.** A radiographer stands behind a lead screen during an X-ray examination. Explain how this reduces the radiographer's equivalent dose, and state why the radiographer also stands as far from the patient as practical. (2 marks)
 <!-- id: physics12a2-rdb-33 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q592.** A worker receives an absorbed dose of 0.20 mGy of gamma radiation (weighting factor 1) and 0.050 mGy of alpha radiation (weighting factor 20). Calculate the total equivalent dose and explain which type of radiation contributes more to it, despite delivering the smaller absorbed dose. (4 marks)
+**Q594.** A worker receives an absorbed dose of 0.20 mGy of gamma radiation (weighting factor 1) and 0.050 mGy of alpha radiation (weighting factor 20). Calculate the total equivalent dose and explain which type of radiation contributes more to it, despite delivering the smaller absorbed dose. (4 marks)
 <!-- id: physics12a2-rdb-34 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q593.** A tumour of mass 0.15 kg is to receive an absorbed dose of 4.0 Gy. Calculate the energy that must be absorbed, and explain why the beam is delivered from several directions. (3 marks)
+**Q595.** A tumour of mass 0.15 kg is to receive an absorbed dose of 4.0 Gy. Calculate the energy that must be absorbed, and explain why the beam is delivered from several directions. (3 marks)
 <!-- id: physics12a2-rdb-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q594.** Explain what the linear no-threshold model says about the risk from low doses of radiation, and why it leads to the practice of keeping exposure as low as reasonably achievable. (2 marks)
+**Q596.** Explain what the linear no-threshold model says about the risk from low doses of radiation, and why it leads to the practice of keeping exposure as low as reasonably achievable. (2 marks)
 <!-- id: physics12a2-rdb-36 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q595.** The dose rate in a work area is 6.0 µSv h⁻¹ and an employee works 7.5 hours a day for 220 days in a year. (a) Calculate the employee's annual equivalent dose. (b) By what factor must the distance from the source be increased to halve the dose rate, assuming a point source? (3 marks)
+**Q597.** The dose rate in a work area is 6.0 µSv h⁻¹ and an employee works 7.5 hours a day for 220 days in a year. (a) Calculate the employee's annual equivalent dose. (b) By what factor must the distance from the source be increased to halve the dose rate, assuming a point source? (3 marks)
 <!-- id: physics12a2-rdb-37 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q596.** Explain why children are generally at greater risk from a given dose of ionising radiation than adults. (2 marks)
+**Q598.** Explain why children are generally at greater risk from a given dose of ionising radiation than adults. (2 marks)
 <!-- id: physics12a2-rdb-38 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q597.** Tissue absorbs a dose of 2.0 mGy of alpha radiation (radiation weighting factor 20). The equivalent dose is:
+**Q599.** Tissue absorbs a dose of 2.0 mGy of alpha radiation (radiation weighting factor 20). The equivalent dose is:
 <!-- id: vce-physics12-rd-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -4837,13 +4852,114 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 22 mSv
 - D. 40 mSv
 
+#### Decay series and nuclear medicine
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Alpha, beta and gamma radiation; Half-life and activity*
+
+**Q600.** What does a decay series show?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The time that each of the protons in a nucleus takes to become a neutron
+- B. The steps by which an unstable nucleus changes until it becomes stable
+- C. The number of patients that were treated with a radioisotope each year
+- D. The order in which the electrons of an atom move to a lower energy level
+
+**Q601.** On a decay series diagram with atomic number across and mass number up, how is an α decay shown?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-2 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A step of 1 to the right, at the same level
+- B. A step of 4 to the left and 2 down
+- C. A step of 2 to the right and 4 up
+- D. A step of 2 to the left and 4 down
+
+**Q602.** Thorium-232 (Z = 90) decays by α, then β⁻, then β⁻. What is the result?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-3 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Thorium-228 (Z = 90)
+- B. Thorium-232 (Z = 90)
+- C. Radium-228 (Z = 88)
+- D. Actinium-228 (Z = 89)
+
+**Q603.** How many α and β⁻ decays take uranium-238 (Z = 92) to lead-206 (Z = 82)?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-4 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 8 α and 6 β⁻
+- B. 6 α and 8 β⁻
+- C. 10 α and 6 β⁻
+- D. 8 α and 10 β⁻
+
+**Q604.** Effective dose allows for one more factor than equivalent dose. What is it?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-5 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. How long each source takes to reach its half-life
+- B. How much energy each kilogram of tissue absorbs
+- C. How much damage each type of radiation can cause
+- D. How sensitive each type of tissue is to radiation
+
+**Q605.** Which radioisotope suits imaging of the body best?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-6 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A β⁻ emitter with a half-life of 6 seconds
+- B. A γ emitter with a half-life of 6 years
+- C. An α emitter with a half-life of 6 hours
+- D. A γ emitter with a half-life of 6 hours
+
+**Q606.** Why can an α emitter that attaches to cancer cells be useful in therapy?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-7 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. α particles don’t ionise, so healthy cells are not affected
+- B. α particles make the cancer cells become radioactive forever
+- C. α particles deposit a lot of energy in a very short distance
+- D. α particles pass easily through the body and into a detector
+
+**Q607.** A patient’s lungs receive an equivalent dose of 5.0 mSv, and their thyroid receives 10 mSv. The tissue weighting factors are 0.12 for the lungs and 0.04 for the thyroid. Calculate the effective dose. (2 marks)
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-8 -->
+*Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q608.** Bismuth-212 (Z = 83) can decay to lead-208 (Z = 82) in two ways: α then β⁻, or β⁻ then α. Write the mass number and atomic number of the nucleus in the middle of each path, and explain why both paths end at the same isotope. (3 marks)
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-9 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q609.** Technetium-99m has a half-life of 6.0 hours. A dose has an activity of 800 MBq at 8 am. Calculate its activity at 8 am the next day, and explain why this short half-life is useful but also a problem for hospitals. (4 marks)
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-10 -->
+*Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q610.** Explain why radiotherapy affects healthy cells as well as cancer cells, and describe one way to limit the damage. (3 marks)
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-11 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q611.** A proposed medical isotope for bone cancer emits β⁻ particles with a range of 3 mm and weak γ rays, has a half-life of 2 days and collects in growing bone. Which evaluation is best?
+<!-- id: vce-physics12-decay-series-and-nuclear-medicine-c1 -->
+*Challenge question*
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
+
+- A. Suitable: the β⁻ particles treat the tumour, and the γ rays let doctors check where the isotope has gone
+- B. Unsuitable: the β⁻ particles would all leave the body before they could reach any of the cancer cells
+- C. Unsuitable: a source of γ rays can’t be used in medicine, as it would make the patient’s bones radioactive
+- D. Suitable: the isotope would stay active for many years, so that a single treatment would be needed
+
 ### Unit 1: Electricity
 
 #### Charge, current and potential difference
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: none*
 
-**Q598.** A current of 3.0 A flows through a heater for 20 s. How much charge passes through the heater?
+**Q612.** A current of 3.0 A flows through a heater for 20 s. How much charge passes through the heater?
 <!-- id: physics12a2-cpd-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4852,7 +4968,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.7 C
 - D. 23 C
 
-**Q599.** A 12 V battery moves 5.0 C of charge around a circuit. The total energy transferred to the circuit is
+**Q613.** A 12 V battery moves 5.0 C of charge around a circuit. The total energy transferred to the circuit is
 <!-- id: physics12a2-cpd-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4861,7 +4977,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.42 J
 - D. 2.4 J
 
-**Q600.** In a simple circuit with a cell and a lamp, conventional current flows
+**Q614.** In a simple circuit with a cell and a lamp, conventional current flows
 <!-- id: physics12a2-cpd-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4870,7 +4986,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. from the positive terminal to the negative terminal outside the cell
 - D. in the same direction as the electron flow
 
-**Q601.** A charge of 4.8 C passes a point in a wire. The charge on one electron is 1.60 × 10⁻¹⁹ C. How many electrons passed the point?
+**Q615.** A charge of 4.8 C passes a point in a wire. The charge on one electron is 1.60 × 10⁻¹⁹ C. How many electrons passed the point?
 <!-- id: physics12a2-cpd-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4879,7 +4995,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 × 10¹⁹
 - D. 3.0 × 10²⁰
 
-**Q602.** To measure the current through a lamp and the potential difference across it, the meters should be connected so that
+**Q616.** To measure the current through a lamp and the potential difference across it, the meters should be connected so that
 <!-- id: physics12a2-cpd-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4888,25 +5004,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the ammeter is in series with the lamp and the voltmeter is in parallel with it
 - D. both meters are in series with the lamp
 
-**Q603.** A current of 0.25 A flows in a circuit for 2.0 minutes. (a) Calculate the charge that passes. (b) Calculate the number of electrons that this charge represents (e = 1.60 × 10⁻¹⁹ C). (c) If the supply is 6.0 V, calculate the energy transferred. (3 marks)
+**Q617.** A current of 0.25 A flows in a circuit for 2.0 minutes. (a) Calculate the charge that passes. (b) Calculate the number of electrons that this charge represents (e = 1.60 × 10⁻¹⁹ C). (c) If the supply is 6.0 V, calculate the energy transferred. (3 marks)
 <!-- id: physics12a2-cpd-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q604.** Distinguish between electric current and potential difference in a circuit. (3 marks)
+**Q618.** Distinguish between electric current and potential difference in a circuit. (3 marks)
 <!-- id: physics12a2-cpd-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q605.** A lamp passes 90 C of charge in 5.0 minutes while transferring 540 J of electrical energy. Calculate (a) the current in the lamp, (b) the potential difference across it and (c) its power. (3 marks)
+**Q619.** A lamp passes 90 C of charge in 5.0 minutes while transferring 540 J of electrical energy. Calculate (a) the current in the lamp, (b) the potential difference across it and (c) its power. (3 marks)
 <!-- id: physics12a2-cpd-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q606.** A current of 2.5 A flows through a wire for 4.0 minutes. How much charge passes a point in the wire?
+**Q620.** A current of 2.5 A flows through a wire for 4.0 minutes. How much charge passes a point in the wire?
 <!-- id: physics12a2-cpd-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4915,7 +5031,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.010 C
 - D. 150 C
 
-**Q607.** A total charge of 90 C passes through a lamp in 15 s. The average current in the lamp is
+**Q621.** A total charge of 90 C passes through a lamp in 15 s. The average current in the lamp is
 <!-- id: physics12a2-cpd-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4924,7 +5040,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 A
 - D. 105 A
 
-**Q608.** A battery transfers 480 J of energy to 40 C of charge as it passes through a resistor. The potential difference across the resistor is
+**Q622.** A battery transfers 480 J of energy to 40 C of charge as it passes through a resistor. The potential difference across the resistor is
 <!-- id: physics12a2-cpd-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4933,7 +5049,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.083 V
 - D. 520 V
 
-**Q609.** The current in a conductor is 0.80 A. The number of electrons passing a point each second is closest to (e = 1.60 × 10⁻¹⁹ C)
+**Q623.** The current in a conductor is 0.80 A. The number of electrons passing a point each second is closest to (e = 1.60 × 10⁻¹⁹ C)
 <!-- id: physics12a2-cpd-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4942,7 +5058,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.0 × 10¹⁸
 - D. 5.0 × 10¹⁹
 
-**Q610.** An ideal voltmeter is made with a very high resistance so that it
+**Q624.** An ideal voltmeter is made with a very high resistance so that it
 <!-- id: physics12a2-cpd-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4951,7 +5067,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. adds extra potential difference to the component being measured
 - D. draws almost no current and so does not change the circuit it measures
 
-**Q611.** A student accidentally connects an ammeter in parallel across a lamp. The most likely result is that
+**Q625.** A student accidentally connects an ammeter in parallel across a lamp. The most likely result is that
 <!-- id: physics12a2-cpd-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4960,7 +5076,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the lamp becomes brighter
 - D. the ammeter reads the potential difference across the lamp
 
-**Q612.** In a metal wire connected across a battery, the free electrons drift
+**Q626.** In a metal wire connected across a battery, the free electrons drift
 <!-- id: physics12a2-cpd-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4969,7 +5085,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. back and forth with no overall direction
 - D. only inside the battery, not in the wire
 
-**Q613.** A potential difference of 1 volt between two points means that
+**Q627.** A potential difference of 1 volt between two points means that
 <!-- id: physics12a2-cpd-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4978,7 +5094,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 joule of energy is transferred for each coulomb of charge moving between them
 - D. 1 ampere of current flows between them
 
-**Q614.** Two lamps are connected in series with a cell. The current at a point just before the first lamp is 0.50 A. The current at a point between the two lamps is
+**Q628.** Two lamps are connected in series with a cell. The current at a point just before the first lamp is 0.50 A. The current at a point between the two lamps is
 <!-- id: physics12a2-cpd-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4987,7 +5103,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.25 A, because the current is shared between the lamps
 - D. 0.50 A
 
-**Q615.** A current of 750 mA flows through a heater for 2.0 minutes. The charge that passes through the heater is
+**Q629.** A current of 750 mA flows through a heater for 2.0 minutes. The charge that passes through the heater is
 <!-- id: physics12a2-cpd-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4996,7 +5112,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.3 C
 - D. 1.5 C
 
-**Q616.** The charge that has passed a point in a circuit increases uniformly from 0 C to 12 C over 8.0 s. The current is
+**Q630.** The charge that has passed a point in a circuit increases uniformly from 0 C to 12 C over 8.0 s. The current is
 <!-- id: physics12a2-cpd-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5005,7 +5121,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 96 A
 - D. 12 A
 
-**Q617.** A phone charger delivers 2.0 A at 5.0 V for 1.0 hour. The electrical energy transferred is
+**Q631.** A phone charger delivers 2.0 A at 5.0 V for 1.0 hour. The electrical energy transferred is
 <!-- id: physics12a2-cpd-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5014,7 +5130,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 600 J
 - D. 0.0028 J
 
-**Q618.** A charged object carries 2.4 × 10⁻⁸ C of excess electron charge. The number of excess electrons is
+**Q632.** A charged object carries 2.4 × 10⁻⁸ C of excess electron charge. The number of excess electrons is
 <!-- id: physics12a2-cpd-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5023,7 +5139,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.5 × 10⁻¹¹
 - D. 3.8 × 10²⁷
 
-**Q619.** A lamp lights almost the instant a switch is closed, even though the free electrons drift very slowly. This is because
+**Q633.** A lamp lights almost the instant a switch is closed, even though the free electrons drift very slowly. This is because
 <!-- id: physics12a2-cpd-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5032,7 +5148,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the electrons are used up in the lamp and replaced by new ones from the battery
 - D. the lamp itself contains no electrons until the switch is closed
 
-**Q620.** A 9.0 V battery transfers 270 J of energy to a circuit. The charge that has moved through the battery is
+**Q634.** A 9.0 V battery transfers 270 J of energy to a circuit. The charge that has moved through the battery is
 <!-- id: physics12a2-cpd-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5041,7 +5157,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.033 C
 - D. 279 C
 
-**Q621.** Which of the following is equivalent to one volt?
+**Q635.** Which of the following is equivalent to one volt?
 <!-- id: physics12a2-cpd-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5050,7 +5166,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 J C⁻¹
 - D. 1 J s⁻¹
 
-**Q622.** In a wire, 2.0 × 10¹⁹ electrons pass a point each second. The current is closest to (e = 1.60 × 10⁻¹⁹ C)
+**Q636.** In a wire, 2.0 × 10¹⁹ electrons pass a point each second. The current is closest to (e = 1.60 × 10⁻¹⁹ C)
 <!-- id: physics12a2-cpd-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5059,7 +5175,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 32 A
 - D. 1.3 × 10³⁸ A
 
-**Q623.** An electron moves through a potential difference of 6.0 V. The energy it gains is
+**Q637.** An electron moves through a potential difference of 6.0 V. The energy it gains is
 <!-- id: physics12a2-cpd-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5068,7 +5184,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.7 × 10⁻²⁰ J
 - D. 6.0 J
 
-**Q624.** A student connects a voltmeter in series with a lamp and a 6.0 V cell. The most likely observation is that
+**Q638.** A student connects a voltmeter in series with a lamp and a 6.0 V cell. The most likely observation is that
 <!-- id: physics12a2-cpd-27 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5077,73 +5193,88 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the voltmeter reads 0 V and the lamp does not light
 - D. the voltmeter reads about 6.0 V and the lamp does not light
 
-**Q625.** A wire carries a current of 4.0 A for 25 s. (a) Calculate the charge that passes a point in the wire. (b) Calculate the number of electrons this represents (e = 1.60 × 10⁻¹⁹ C). (2 marks)
+**Q639.** A wire carries a current of 4.0 A for 25 s. (a) Calculate the charge that passes a point in the wire. (b) Calculate the number of electrons this represents (e = 1.60 × 10⁻¹⁹ C). (2 marks)
 <!-- id: physics12a2-cpd-28 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q626.** Explain why an ammeter should have a very low resistance and a voltmeter a very high resistance. (2 marks)
+**Q640.** Explain why an ammeter should have a very low resistance and a voltmeter a very high resistance. (2 marks)
 <!-- id: physics12a2-cpd-29 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q627.** A motor transfers 1800 J of electrical energy while 150 C of charge passes through it in 30 s. Calculate (a) the potential difference across the motor, (b) the current in the motor and (c) the power of the motor. (3 marks)
+**Q641.** A motor transfers 1800 J of electrical energy while 150 C of charge passes through it in 30 s. Calculate (a) the potential difference across the motor, (b) the current in the motor and (c) the power of the motor. (3 marks)
 <!-- id: physics12a2-cpd-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q628.** In a circuit with a cell and a lamp, electrons and conventional current move in different directions. Describe each. (2 marks)
+**Q642.** In a circuit with a cell and a lamp, electrons and conventional current move in different directions. Describe each. (2 marks)
 <!-- id: physics12a2-cpd-31 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q629.** A student claims that the current is smaller after a lamp than before it because the lamp uses up charge. Explain why the student is incorrect. (2 marks)
+**Q643.** A student claims that the current is smaller after a lamp than before it because the lamp uses up charge. Explain why the student is incorrect. (2 marks)
 <!-- id: physics12a2-cpd-32 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q630.** A current of 2.0 A flows in a heater element for 10 s, then falls to 0.50 A for the next 20 s. (a) Calculate the charge passing in each stage. (b) Calculate the average current over the 30 s. (3 marks)
+**Q644.** A current of 2.0 A flows in a heater element for 10 s, then falls to 0.50 A for the next 20 s. (a) Calculate the charge passing in each stage. (b) Calculate the average current over the 30 s. (3 marks)
 <!-- id: physics12a2-cpd-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q631.** Define potential difference. A potential difference of 4.5 V exists across a lamp. State what this means and calculate the energy transferred when 8.0 C of charge passes through the lamp. (3 marks)
+**Q645.** Define potential difference. A potential difference of 4.5 V exists across a lamp. State what this means and calculate the energy transferred when 8.0 C of charge passes through the lamp. (3 marks)
 <!-- id: physics12a2-cpd-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q632.** A metal sphere carries 3.0 × 10¹² excess electrons (e = 1.60 × 10⁻¹⁹ C). (a) Calculate the charge on the sphere, including its sign. (b) The sphere discharges completely through a wire in 2.0 μs. Calculate the average current. (3 marks)
+**Q646.** A metal sphere carries 3.0 × 10¹² excess electrons (e = 1.60 × 10⁻¹⁹ C). (a) Calculate the charge on the sphere, including its sign. (b) The sphere discharges completely through a wire in 2.0 μs. Calculate the average current. (3 marks)
 <!-- id: physics12a2-cpd-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q633.** A voltmeter is connected in series with a lamp and a cell. Explain why the voltmeter reads close to the cell's potential difference and the lamp does not light. (2 marks)
+**Q647.** A voltmeter is connected in series with a lamp and a cell. Explain why the voltmeter reads close to the cell's potential difference and the lamp does not light. (2 marks)
 <!-- id: physics12a2-cpd-36 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q634.** A phone charger delivers 2.0 A at 5.0 V for 30 minutes. Calculate (a) the charge that passes, (b) the electrical energy transferred and (c) the power delivered. (3 marks)
+**Q648.** A phone charger delivers 2.0 A at 5.0 V for 30 minutes. Calculate (a) the charge that passes, (b) the electrical energy transferred and (c) the power delivered. (3 marks)
 <!-- id: physics12a2-cpd-37 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q635.** A car starter motor draws 150 A from a 12 V battery for 2.0 s. Calculate (a) the charge that passes through the motor, (b) the number of electrons this represents (e = 1.60 × 10⁻¹⁹ C), (c) the energy transferred and (d) the average power. (4 marks)
+**Q649.** A car starter motor draws 150 A from a 12 V battery for 2.0 s. Calculate (a) the charge that passes through the motor, (b) the number of electrons this represents (e = 1.60 × 10⁻¹⁹ C), (c) the energy transferred and (d) the average power. (4 marks)
 <!-- id: physics12a2-cpd-38 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q636.** A current of 2.0 A flows for 3.0 minutes. How much charge passes, and how many electrons is that?
+**Q650.** In a water-pipe analogy for a circuit, the pump represents the battery. What does the flow rate of the water represent?
+<!-- id: physics12a2-cpd-39 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. potential difference
+- B. resistance
+- C. current
+- D. charge
+
+**Q651.** In one analogy, trucks (charges) carry loads of bread (energy) from a bakery to shops. State one way in which this analogy helps and one way in which it fails. (2 marks)
+<!-- id: physics12a2-cpd-40 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q652.** A current of 2.0 A flows for 3.0 minutes. How much charge passes, and how many electrons is that?
 <!-- id: vce-physics12-cp-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -5154,7 +5285,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Charge, current and potential difference*
 
-**Q637.** A resistor has a potential difference of 9.0 V across it and a current of 0.30 A through it. Its resistance is
+**Q653.** A resistor has a potential difference of 9.0 V across it and a current of 0.30 A through it. Its resistance is
 <!-- id: physics12a2-rol-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5163,7 +5294,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.033 Ω
 - D. 27 Ω
 
-**Q638.** A metal wire has resistance R. A second wire of the same material has twice the length and twice the diameter. Its resistance is
+**Q654.** A metal wire has resistance R. A second wire of the same material has twice the length and twice the diameter. Its resistance is
 <!-- id: physics12a2-rol-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5172,7 +5303,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. R/2
 - D. R
 
-**Q639.** An ohmic conductor at constant temperature has a current-potential difference graph that is
+**Q655.** An ohmic conductor at constant temperature has a current-potential difference graph that is
 <!-- id: physics12a2-rol-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5181,7 +5312,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a straight line through the origin
 - D. a horizontal straight line
 
-**Q640.** As the current through the filament of a lamp increases, its resistance increases. This is mainly because
+**Q656.** As the current through the filament of a lamp increases, its resistance increases. This is mainly because
 <!-- id: physics12a2-rol-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5190,7 +5321,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the number of charge carriers decreases
 - D. the higher temperature causes more frequent collisions between charge carriers and the vibrating lattice
 
-**Q641.** A 4.0 Ω heating element is connected to a 12 V supply. The power dissipated is
+**Q657.** A 4.0 Ω heating element is connected to a 12 V supply. The power dissipated is
 <!-- id: physics12a2-rol-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5199,25 +5330,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36 W
 - D. 3.0 W
 
-**Q642.** A length of uniform wire of length 1.5 m has a resistance of 6.0 Ω. A second wire of the same material has a length of 4.5 m and half the diameter. (a) Calculate the resistance of the second wire. (b) State the relationships you used. (3 marks)
+**Q658.** A length of uniform wire of length 1.5 m has a resistance of 6.0 Ω. A second wire of the same material has a length of 4.5 m and half the diameter. (a) Calculate the resistance of the second wire. (b) State the relationships you used. (3 marks)
 <!-- id: physics12a2-rol-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q643.** A student measures the following for a component: 1.0 V, 0.10 A; 2.0 V, 0.18 A; 3.0 V, 0.24 A. (a) Calculate the resistance at each point. (b) State whether the component is ohmic and justify your answer. (3 marks)
+**Q659.** A student measures the following for a component: 1.0 V, 0.10 A; 2.0 V, 0.18 A; 3.0 V, 0.24 A. (a) Calculate the resistance at each point. (b) State whether the component is ohmic and justify your answer. (3 marks)
 <!-- id: physics12a2-rol-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q644.** An electric heater is rated at 230 V and draws a current of 8.0 A. Calculate (a) its resistance, (b) its power, and (c) the energy it transfers in 30 minutes, in joules. (3 marks)
+**Q660.** An electric heater is rated at 230 V and draws a current of 8.0 A. Calculate (a) its resistance, (b) its power, and (c) the energy it transfers in 30 minutes, in joules. (3 marks)
 <!-- id: physics12a2-rol-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q645.** A 8.0 Ω resistor is connected across a 24 V supply. The current through it is
+**Q661.** A 8.0 Ω resistor is connected across a 24 V supply. The current through it is
 <!-- id: physics12a2-rol-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5226,7 +5357,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.33 A
 - D. 16 A
 
-**Q646.** The I–V graph for an ohmic resistor, with current in amperes on the vertical axis, has a gradient of 0.25 A V⁻¹. The resistance of the resistor is
+**Q662.** The I–V graph for an ohmic resistor, with current in amperes on the vertical axis, has a gradient of 0.25 A V⁻¹. The resistance of the resistor is
 <!-- id: physics12a2-rol-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5235,7 +5366,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.0 Ω
 - D. 0.040 Ω
 
-**Q647.** A copper wire is drawn out (stretched) to twice its original length without any loss of material. Assuming its temperature is unchanged, its resistance becomes
+**Q663.** A copper wire is drawn out (stretched) to twice its original length without any loss of material. Assuming its temperature is unchanged, its resistance becomes
 <!-- id: physics12a2-rol-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5244,7 +5375,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8 times the original
 - D. 4 times the original
 
-**Q648.** The resistance of a metal wire at constant temperature does NOT depend on its
+**Q664.** The resistance of a metal wire at constant temperature does NOT depend on its
 <!-- id: physics12a2-rol-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5253,7 +5384,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. potential difference across it
 - D. material
 
-**Q649.** A current of 20 mA flows through a 100 Ω resistor. The potential difference across the resistor is
+**Q665.** A current of 20 mA flows through a 100 Ω resistor. The potential difference across the resistor is
 <!-- id: physics12a2-rol-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5262,7 +5393,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2000 V
 - D. 0.20 V
 
-**Q650.** A 2.0 kΩ resistor carries a current of 0.050 A. The power dissipated in it is
+**Q666.** A 2.0 kΩ resistor carries a current of 0.050 A. The power dissipated in it is
 <!-- id: physics12a2-rol-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5271,7 +5402,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 40 000 W
 - D. 5.0 W
 
-**Q651.** As the temperature of a negative temperature coefficient (NTC) thermistor increases, its resistance decreases because
+**Q667.** As the temperature of a negative temperature coefficient (NTC) thermistor increases, its resistance decreases because
 <!-- id: physics12a2-rol-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5280,7 +5411,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the thermistor gets shorter
 - D. the potential difference across it must rise
 
-**Q652.** To measure the resistance of a resistor using V = IR, the meters should be connected so that the
+**Q668.** To measure the resistance of a resistor using V = IR, the meters should be connected so that the
 <!-- id: physics12a2-rol-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5289,7 +5420,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. ammeter is in series and the voltmeter is in parallel with the resistor
 - D. both meters are in parallel with the resistor
 
-**Q653.** Two wires have identical lengths and cross-sectional areas. Wire X has a resistance of 5.0 Ω. Wire Y is made of a material with three times the resistivity of X. The resistance of Y is
+**Q669.** Two wires have identical lengths and cross-sectional areas. Wire X has a resistance of 5.0 Ω. Wire Y is made of a material with three times the resistivity of X. The resistance of Y is
 <!-- id: physics12a2-rol-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5298,7 +5429,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 45 Ω
 - D. 8.0 Ω
 
-**Q654.** A resistor of constant resistance has its potential difference doubled. The power dissipated in it
+**Q670.** A resistor of constant resistance has its potential difference doubled. The power dissipated in it
 <!-- id: physics12a2-rol-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5307,7 +5438,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. stays the same
 - D. halves
 
-**Q655.** A heating element dissipates 18 W when connected to a 6.0 V supply. Its resistance is
+**Q671.** A heating element dissipates 18 W when connected to a 6.0 V supply. Its resistance is
 <!-- id: physics12a2-rol-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5316,7 +5447,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 108 Ω
 - D. 2.0 Ω
 
-**Q656.** The V–I graph for an ohmic resistor, with V on the vertical axis and I on the horizontal axis, has a gradient equal to its
+**Q672.** The V–I graph for an ohmic resistor, with V on the vertical axis and I on the horizontal axis, has a gradient equal to its
 <!-- id: physics12a2-rol-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5325,7 +5456,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. resistance
 - D. charge
 
-**Q657.** The diameter of a wire is tripled while its length and material stay the same. Its resistance becomes
+**Q673.** The diameter of a wire is tripled while its length and material stay the same. Its resistance becomes
 <!-- id: physics12a2-rol-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5334,7 +5465,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. three times the original
 - D. nine times the original
 
-**Q658.** A uniform wire has a resistance of 0.20 Ω for every metre of its length. The resistance of 15 m of this wire is
+**Q674.** A uniform wire has a resistance of 0.20 Ω for every metre of its length. The resistance of 15 m of this wire is
 <!-- id: physics12a2-rol-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5343,7 +5474,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.013 Ω
 - D. 15 Ω
 
-**Q659.** A 10 Ω resistor carries a steady current of 0.50 A for 2.0 minutes. The energy transferred as heat is
+**Q675.** A 10 Ω resistor carries a steady current of 0.50 A for 2.0 minutes. The energy transferred as heat is
 <!-- id: physics12a2-rol-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5352,7 +5483,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.0 J
 - D. 300 J
 
-**Q660.** A student says a lamp obeys Ohm's law because R = V/I can be calculated at every point on its I–V graph. This reasoning is incorrect because
+**Q676.** A student says a lamp obeys Ohm's law because R = V/I can be calculated at every point on its I–V graph. This reasoning is incorrect because
 <!-- id: physics12a2-rol-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5361,7 +5492,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a lamp has no resistance when switched off
 - D. Ohm's law only applies when the current is alternating
 
-**Q661.** A light-dependent resistor (LDR) is moved from a dimly lit room into bright sunlight. Its resistance
+**Q677.** A light-dependent resistor (LDR) is moved from a dimly lit room into bright sunlight. Its resistance
 <!-- id: physics12a2-rol-25 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5370,7 +5501,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. decreases because more charge carriers are released
 - D. increases because fewer charge carriers are released
 
-**Q662.** A 10 Ω resistor and a 40 Ω resistor are each connected across the same 12 V supply. The ratio of current in the 10 Ω resistor to current in the 40 Ω resistor is
+**Q678.** A 10 Ω resistor and a 40 Ω resistor are each connected across the same 12 V supply. The ratio of current in the 10 Ω resistor to current in the 40 Ω resistor is
 <!-- id: physics12a2-rol-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5379,7 +5510,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 : 1
 - D. 16 : 1
 
-**Q663.** A student records V = 2.0, 4.0 and 6.0 V with I = 0.50, 1.0 and 1.5 A respectively. The data show that the component
+**Q679.** A student records V = 2.0, 4.0 and 6.0 V with I = 0.50, 1.0 and 1.5 A respectively. The data show that the component
 <!-- id: physics12a2-rol-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5388,73 +5519,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. has a resistance that doubles when V doubles
 - D. is ohmic with a resistance of 4.0 Ω
 
-**Q664.** A wire of length 3.0 m has a resistance of 9.0 Ω. A second wire of the same material and diameter has a length of 5.0 m. (a) Calculate the resistance of the second wire. (b) Calculate the resistance if the second wire also had twice the diameter. (3 marks)
+**Q680.** A wire of length 3.0 m has a resistance of 9.0 Ω. A second wire of the same material and diameter has a length of 5.0 m. (a) Calculate the resistance of the second wire. (b) Calculate the resistance if the second wire also had twice the diameter. (3 marks)
 <!-- id: physics12a2-rol-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q665.** Explain why the resistance of a filament lamp is greater when it is glowing at its operating temperature than when it is cold. (2 marks)
+**Q681.** Explain why the resistance of a filament lamp is greater when it is glowing at its operating temperature than when it is cold. (2 marks)
 <!-- id: physics12a2-rol-29 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q666.** A resistor draws a current of 0.60 A from a 12 V supply. (a) Calculate its resistance. (b) Calculate the power dissipated. (c) Calculate the power if the supply is reduced to 6.0 V, assuming the resistance is constant. (3 marks)
+**Q682.** A resistor draws a current of 0.60 A from a 12 V supply. (a) Calculate its resistance. (b) Calculate the power dissipated. (c) Calculate the power if the supply is reduced to 6.0 V, assuming the resistance is constant. (3 marks)
 <!-- id: physics12a2-rol-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q667.** Describe an experiment to determine whether a resistor is ohmic. Include the circuit arrangement, what you would measure and how you would interpret your results. (3 marks)
+**Q683.** Describe an experiment to determine whether a resistor is ohmic. Include the circuit arrangement, what you would measure and how you would interpret your results. (3 marks)
 <!-- id: physics12a2-rol-31 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q668.** An electric kettle is rated at 2.4 kW when connected to a 240 V supply. Calculate (a) the current it draws and (b) its resistance. (2 marks)
+**Q684.** An electric kettle is rated at 2.4 kW when connected to a 240 V supply. Calculate (a) the current it draws and (b) its resistance. (2 marks)
 <!-- id: physics12a2-rol-32 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q669.** A component is tested and the following results recorded: 2.0 V, 0.10 A; 4.0 V, 0.20 A; 6.0 V, 0.30 A; 8.0 V, 0.40 A. (a) Determine the gradient of an I–V graph. (b) Use it to find the resistance. (c) Justify whether the component is ohmic. (3 marks)
+**Q685.** A component is tested and the following results recorded: 2.0 V, 0.10 A; 4.0 V, 0.20 A; 6.0 V, 0.30 A; 8.0 V, 0.40 A. (a) Determine the gradient of an I–V graph. (b) Use it to find the resistance. (c) Justify whether the component is ohmic. (3 marks)
 <!-- id: physics12a2-rol-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q670.** Using the idea of charge carriers moving through a metal, explain why a longer wire of the same material and cross-sectional area has a greater resistance. (2 marks)
+**Q686.** Using the idea of charge carriers moving through a metal, explain why a longer wire of the same material and cross-sectional area has a greater resistance. (2 marks)
 <!-- id: physics12a2-rol-34 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q671.** An NTC thermistor has a resistance of 2000 Ω at 25 °C and 500 Ω at 60 °C. It is connected across a 5.0 V supply. (a) Calculate the current at each temperature. (b) Explain the change in resistance. (3 marks)
+**Q687.** An NTC thermistor has a resistance of 2000 Ω at 25 °C and 500 Ω at 60 °C. It is connected across a 5.0 V supply. (a) Calculate the current at each temperature. (b) Explain the change in resistance. (3 marks)
 <!-- id: physics12a2-rol-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q672.** A 6.0 Ω resistor and an 18 Ω resistor are each connected separately across a 9.0 V supply. Calculate the current in each resistor. (2 marks)
+**Q688.** A 6.0 Ω resistor and an 18 Ω resistor are each connected separately across a 9.0 V supply. Calculate the current in each resistor. (2 marks)
 <!-- id: physics12a2-rol-36 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q673.** A wire of resistance 8.0 Ω is drawn out uniformly to three times its original length, with no change in volume or temperature. (a) Calculate its new resistance. (b) Calculate the power dissipated by the wire when connected to a 12 V supply before and after stretching. (4 marks)
+**Q689.** A wire of resistance 8.0 Ω is drawn out uniformly to three times its original length, with no change in volume or temperature. (a) Calculate its new resistance. (b) Calculate the power dissipated by the wire when connected to a 12 V supply before and after stretching. (4 marks)
 <!-- id: physics12a2-rol-37 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q674.** A lamp is rated 12 V, 6.0 W. (a) Calculate its resistance at its operating temperature. (b) Explain whether the current drawn at the instant it is switched on is greater or less than its operating current. (3 marks)
+**Q690.** A lamp is rated 12 V, 6.0 W. (a) Calculate its resistance at its operating temperature. (b) Explain whether the current drawn at the instant it is switched on is greater or less than its operating current. (3 marks)
 <!-- id: physics12a2-rol-38 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q675.** The I–V graph of a filament lamp curves so that current increases less and less as voltage rises. This shows that:
+**Q691.** The I–V graph of a filament lamp curves so that current increases less and less as voltage rises. This shows that:
 <!-- id: vce-physics12-ro-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -5468,7 +5599,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Resistance and Ohm's law*
 
-**Q676.** A 10 Ω resistor and a 20 Ω resistor are connected in series to a 12 V supply. The current in the circuit is
+**Q692.** A 10 Ω resistor and a 20 Ω resistor are connected in series to a 12 V supply. The current in the circuit is
 <!-- id: physics12a2-spc-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5477,7 +5608,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 A
 - D. 2.5 A
 
-**Q677.** A 6.0 Ω resistor and a 12 Ω resistor are connected in parallel. The equivalent resistance is
+**Q693.** A 6.0 Ω resistor and a 12 Ω resistor are connected in parallel. The equivalent resistance is
 <!-- id: physics12a2-spc-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5486,7 +5617,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 18 Ω
 - D. 9.0 Ω
 
-**Q678.** Two identical lamps are connected in parallel across a 12 V supply. The potential difference across each lamp is
+**Q694.** Two identical lamps are connected in parallel across a 12 V supply. The potential difference across each lamp is
 <!-- id: physics12a2-spc-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5495,7 +5626,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24 V
 - D. 0 V
 
-**Q679.** One lamp burns out (becomes an open circuit) in a circuit with three lamps. All three lamps go out. The lamps must have been connected
+**Q695.** One lamp burns out (becomes an open circuit) in a circuit with three lamps. All three lamps go out. The lamps must have been connected
 <!-- id: physics12a2-spc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5504,7 +5635,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. in series with each other
 - D. in a mix of series and parallel with the burnt lamp in a branch
 
-**Q680.** A third resistor is added in parallel to a two-resistor parallel network connected across a fixed supply. Compared with before, the total resistance and the supply current are
+**Q696.** A third resistor is added in parallel to a two-resistor parallel network connected across a fixed supply. Compared with before, the total resistance and the supply current are
 <!-- id: physics12a2-spc-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5513,25 +5644,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. total resistance increases and supply current increases
 - D. total resistance decreases and supply current increases
 
-**Q681.** A 12 V supply is connected to a 4.0 Ω resistor in series with a parallel combination of a 6.0 Ω resistor and a 3.0 Ω resistor. Calculate (a) the total resistance, (b) the supply current, (c) the potential difference across the 4.0 Ω resistor and (d) the current in the 6.0 Ω resistor. (4 marks)
+**Q697.** A 12 V supply is connected to a 4.0 Ω resistor in series with a parallel combination of a 6.0 Ω resistor and a 3.0 Ω resistor. Calculate (a) the total resistance, (b) the supply current, (c) the potential difference across the 4.0 Ω resistor and (d) the current in the 6.0 Ω resistor. (4 marks)
 <!-- id: physics12a2-spc-6 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q682.** A 100 Ω resistor and a 200 Ω resistor are connected in series across a 9.0 V supply. Calculate the current and the potential difference across each resistor. (3 marks)
+**Q698.** A 100 Ω resistor and a 200 Ω resistor are connected in series across a 9.0 V supply. Calculate the current and the potential difference across each resistor. (3 marks)
 <!-- id: physics12a2-spc-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q683.** Explain why household appliances are connected in parallel rather than in series. (3 marks)
+**Q699.** Explain why household appliances are connected in parallel rather than in series. (3 marks)
 <!-- id: physics12a2-spc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q684.** An 8.0 Ω resistor and a 24 Ω resistor are connected in parallel. The equivalent resistance is
+**Q700.** An 8.0 Ω resistor and a 24 Ω resistor are connected in parallel. The equivalent resistance is
 <!-- id: physics12a2-spc-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5540,7 +5671,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 32 Ω
 - D. 3.0 Ω
 
-**Q685.** Three identical 12 Ω resistors are connected in parallel. The equivalent resistance is
+**Q701.** Three identical 12 Ω resistors are connected in parallel. The equivalent resistance is
 <!-- id: physics12a2-spc-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5549,7 +5680,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 Ω
 - D. 0.25 Ω
 
-**Q686.** A 15 V supply is connected across a 30 Ω resistor and a 60 Ω resistor in series. The potential difference across the 60 Ω resistor is
+**Q702.** A 15 V supply is connected across a 30 Ω resistor and a 60 Ω resistor in series. The potential difference across the 60 Ω resistor is
 <!-- id: physics12a2-spc-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5558,7 +5689,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10 V
 - D. 15 V
 
-**Q687.** To measure the current in a resistor and the potential difference across it, an ideal ammeter and an ideal voltmeter should be connected respectively
+**Q703.** To measure the current in a resistor and the potential difference across it, an ideal ammeter and an ideal voltmeter should be connected respectively
 <!-- id: physics12a2-spc-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5567,7 +5698,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. in parallel and in series
 - D. in parallel and in parallel
 
-**Q688.** A 20 Ω resistor and a 30 Ω resistor are connected in parallel across a 12 V supply. The current drawn from the supply is
+**Q704.** A 20 Ω resistor and a 30 Ω resistor are connected in parallel across a 12 V supply. The current drawn from the supply is
 <!-- id: physics12a2-spc-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5576,7 +5707,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.24 A
 - D. 1.0 A
 
-**Q689.** A 2.0 Ω resistor and a 6.0 Ω resistor are connected in series with a battery. The ratio of the power dissipated in the 2.0 Ω resistor to that in the 6.0 Ω resistor is
+**Q705.** A 2.0 Ω resistor and a 6.0 Ω resistor are connected in series with a battery. The ratio of the power dissipated in the 2.0 Ω resistor to that in the 6.0 Ω resistor is
 <!-- id: physics12a2-spc-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5585,7 +5716,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1:9
 - D. 1:1
 
-**Q690.** A 4.0 Ω resistor and a 12 Ω resistor are connected in parallel across a battery. The ratio of the current in the 4.0 Ω resistor to the current in the 12 Ω resistor is
+**Q706.** A 4.0 Ω resistor and a 12 Ω resistor are connected in parallel across a battery. The ratio of the current in the 4.0 Ω resistor to the current in the 12 Ω resistor is
 <!-- id: physics12a2-spc-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5594,7 +5725,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9:1
 - D. 1:1
 
-**Q691.** A current of 0.50 A flows in a series circuit containing an 8.0 Ω resistor and a 12 Ω resistor. The supply voltage is
+**Q707.** A current of 0.50 A flows in a series circuit containing an 8.0 Ω resistor and a 12 Ω resistor. The supply voltage is
 <!-- id: physics12a2-spc-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5603,7 +5734,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10 V
 - D. 20 V
 
-**Q692.** Three identical lamps are connected in parallel to a battery. One lamp is unscrewed from its socket. The brightness of the other two lamps
+**Q708.** Three identical lamps are connected in parallel to a battery. One lamp is unscrewed from its socket. The brightness of the other two lamps
 <!-- id: physics12a2-spc-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5612,7 +5743,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increases
 - D. drops to zero
 
-**Q693.** A current of 3.0 A flows towards a junction and splits into two branches. The current in one branch is 1.2 A. The current in the other branch is
+**Q709.** A current of 3.0 A flows towards a junction and splits into two branches. The current in one branch is 1.2 A. The current in the other branch is
 <!-- id: physics12a2-spc-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5621,7 +5752,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 A
 - D. 1.8 A
 
-**Q694.** Two identical lamps, A and B, are connected in series to a 12 V battery. A wire of negligible resistance is then connected across lamp B. Lamp A becomes
+**Q710.** Two identical lamps, A and B, are connected in series to a 12 V battery. A wire of negligible resistance is then connected across lamp B. Lamp A becomes
 <!-- id: physics12a2-spc-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5630,7 +5761,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. dark
 - D. brighter
 
-**Q695.** Two 5.0 Ω resistors are connected in parallel and this combination is connected in series with a third 5.0 Ω resistor. The total resistance is
+**Q711.** Two 5.0 Ω resistors are connected in parallel and this combination is connected in series with a third 5.0 Ω resistor. The total resistance is
 <!-- id: physics12a2-spc-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5639,7 +5770,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.5 Ω
 - D. 3.3 Ω
 
-**Q696.** A 12 V supply is connected across a 2.0 kΩ resistor in series with a 4.0 kΩ resistor. The potential difference across the 2.0 kΩ resistor is
+**Q712.** A 12 V supply is connected across a 2.0 kΩ resistor in series with a 4.0 kΩ resistor. The potential difference across the 2.0 kΩ resistor is
 <!-- id: physics12a2-spc-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5648,7 +5779,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 V
 - D. 2.0 V
 
-**Q697.** Two appliances rated 1000 W and 800 W are plugged into the same 240 V household circuit and operated together. The total current drawn from the supply is
+**Q713.** Two appliances rated 1000 W and 800 W are plugged into the same 240 V household circuit and operated together. The total current drawn from the supply is
 <!-- id: physics12a2-spc-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5657,7 +5788,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7.5 A
 - D. 0.13 A
 
-**Q698.** A 12 V battery drives a current of 0.048 A through a 100 Ω resistor in series with an unknown resistor R. The value of R is
+**Q714.** A 12 V battery drives a current of 0.048 A through a 100 Ω resistor in series with an unknown resistor R. The value of R is
 <!-- id: physics12a2-spc-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5666,7 +5797,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 100 Ω
 - D. 150 Ω
 
-**Q699.** The current is the same at every point in a series circuit because
+**Q715.** The current is the same at every point in a series circuit because
 <!-- id: physics12a2-spc-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5675,7 +5806,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. each resistor uses up some of the current
 - D. the potential difference across each resistor is equal
 
-**Q700.** A 2.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. The equivalent resistance is
+**Q716.** A 2.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. The equivalent resistance is
 <!-- id: physics12a2-spc-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5684,7 +5815,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.5 Ω
 - D. 0.83 Ω
 
-**Q701.** A lamp rated 6.0 V, 3.0 W is operated from a 9.0 V supply with a resistor in series so that it runs at its rated values. The resistor value is
+**Q717.** A lamp rated 6.0 V, 3.0 W is operated from a 9.0 V supply with a resistor in series so that it runs at its rated values. The resistor value is
 <!-- id: physics12a2-spc-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5693,7 +5824,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 Ω
 - D. 18 Ω
 
-**Q702.** Two resistors are connected in parallel across a 6.0 V battery. The battery supplies 2.0 A in total and one of the resistors is 4.0 Ω. The other resistor is
+**Q718.** Two resistors are connected in parallel across a 6.0 V battery. The battery supplies 2.0 A in total and one of the resistors is 4.0 Ω. The other resistor is
 <!-- id: physics12a2-spc-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5702,73 +5833,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.0 Ω
 - D. 8.0 Ω
 
-**Q703.** A 18 V supply is connected to two branches in parallel. One branch contains a 10 Ω resistor in series with a 20 Ω resistor, and the other branch is a single 60 Ω resistor. Calculate the equivalent resistance of the circuit, the total current from the supply and the current in the 10 Ω resistor. (3 marks)
+**Q719.** A 18 V supply is connected to two branches in parallel. One branch contains a 10 Ω resistor in series with a 20 Ω resistor, and the other branch is a single 60 Ω resistor. Calculate the equivalent resistance of the circuit, the total current from the supply and the current in the 10 Ω resistor. (3 marks)
 <!-- id: physics12a2-spc-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q704.** Explain why switching on more appliances in a household circuit increases the total current drawn from the supply. (2 marks)
+**Q720.** Explain why switching on more appliances in a household circuit increases the total current drawn from the supply. (2 marks)
 <!-- id: physics12a2-spc-29 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q705.** A lamp rated 6.0 V, 2.4 W is to operate normally from a 9.0 V supply with a resistor in series. Calculate the resistance of the resistor required. (3 marks)
+**Q721.** A lamp rated 6.0 V, 2.4 W is to operate normally from a 9.0 V supply with a resistor in series. Calculate the resistance of the resistor required. (3 marks)
 <!-- id: physics12a2-spc-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q706.** A string of decorative lights is wired in series. When one bulb fails by breaking its filament, the whole string goes out. Explain why, and state how the string would behave if the bulbs were wired in parallel. (2 marks)
+**Q722.** A string of decorative lights is wired in series. When one bulb fails by breaking its filament, the whole string goes out. Explain why, and state how the string would behave if the bulbs were wired in parallel. (2 marks)
 <!-- id: physics12a2-spc-31 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q707.** Describe how an ammeter and a voltmeter should be connected to determine the resistance of a resistor, and explain the required resistance of each meter. (4 marks)
+**Q723.** Describe how an ammeter and a voltmeter should be connected to determine the resistance of a resistor, and explain the required resistance of each meter. (4 marks)
 <!-- id: physics12a2-spc-32 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q708.** A 15 Ω resistor and a 10 Ω resistor are connected in parallel across a 30 V supply. Calculate the current in each resistor, the total current and the equivalent resistance. (3 marks)
+**Q724.** A 15 Ω resistor and a 10 Ω resistor are connected in parallel across a 30 V supply. Calculate the current in each resistor, the total current and the equivalent resistance. (3 marks)
 <!-- id: physics12a2-spc-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q709.** Two identical lamps, each of resistance R, are connected first in series and then in parallel to the same supply of voltage V. Compare the brightness of each lamp and the total power in the two arrangements. (4 marks)
+**Q725.** Two identical lamps, each of resistance R, are connected first in series and then in parallel to the same supply of voltage V. Compare the brightness of each lamp and the total power in the two arrangements. (4 marks)
 <!-- id: physics12a2-spc-34 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q710.** Two resistors are connected in parallel. Their equivalent resistance is 2.4 Ω and one of them is 4.0 Ω. Calculate the value of the other resistor. (2 marks)
+**Q726.** Two resistors are connected in parallel. Their equivalent resistance is 2.4 Ω and one of them is 4.0 Ω. Calculate the value of the other resistor. (2 marks)
 <!-- id: physics12a2-spc-35 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q711.** A 6.0 V supply is connected across a 12 kΩ fixed resistor in series with a thermistor. The thermistor resistance is 6.0 kΩ at room temperature and falls to 3.0 kΩ when it is warmed. Calculate the potential difference across the thermistor in each case and state how the reading changes as it warms. (3 marks)
+**Q727.** A 6.0 V supply is connected across a 12 kΩ fixed resistor in series with a thermistor. The thermistor resistance is 6.0 kΩ at room temperature and falls to 3.0 kΩ when it is warmed. Calculate the potential difference across the thermistor in each case and state how the reading changes as it warms. (3 marks)
 <!-- id: physics12a2-spc-36 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q712.** Three resistors of 2.0 Ω, 3.0 Ω and 6.0 Ω are connected in parallel across a 12 V supply. Calculate the current in each resistor, the total current and the equivalent resistance. (4 marks)
+**Q728.** Three resistors of 2.0 Ω, 3.0 Ω and 6.0 Ω are connected in parallel across a 12 V supply. Calculate the current in each resistor, the total current and the equivalent resistance. (4 marks)
 <!-- id: physics12a2-spc-37 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q713.** A faulty wire of negligible resistance accidentally connects across the two terminals of an appliance in a parallel household circuit. Explain why this causes the fuse to blow. (3 marks)
+**Q729.** A faulty wire of negligible resistance accidentally connects across the two terminals of an appliance in a parallel household circuit. Explain why this causes the fuse to blow. (3 marks)
 <!-- id: physics12a2-spc-38 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q714.** Three resistors of 10 Ω, 20 Ω and 30 Ω are connected in series. What is the equivalent resistance?
+**Q730.** Three resistors of 10 Ω, 20 Ω and 30 Ω are connected in series. What is the equivalent resistance?
 <!-- id: physics12a2-spc-39 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5777,7 +5908,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 60 Ω
 - D. 6000 Ω
 
-**Q715.** A 6.0 Ω and a 3.0 Ω resistor are in parallel, and this combination is in series with a 4.0 Ω resistor across a 12 V supply. Find the current from the supply and the current in the 3.0 Ω resistor.
+**Q731.** A 6.0 Ω and a 3.0 Ω resistor are in parallel, and this combination is in series with a 4.0 Ω resistor across a 12 V supply. Find the current from the supply and the current in the 3.0 Ω resistor.
 <!-- id: vce-physics12-sp-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -5788,7 +5919,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Resistance and Ohm's law*
 
-**Q716.** A heater connected to the 230 V mains supply draws a current of 8.0 A. What is the power of the heater?
+**Q732.** A heater connected to the 230 V mains supply draws a current of 8.0 A. What is the power of the heater?
 <!-- id: physics12a3-epe-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5797,7 +5928,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.035 W
 - D. 1.8 × 10⁴ W
 
-**Q717.** A 1200 W kettle operates for 5.0 minutes. How much electrical energy does it transfer?
+**Q733.** A 1200 W kettle operates for 5.0 minutes. How much electrical energy does it transfer?
 <!-- id: physics12a3-epe-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5806,7 +5937,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 × 10³ J
 - D. 1.2 × 10³ J
 
-**Q718.** The current through a fixed ohmic resistor is doubled. What happens to the power dissipated in the resistor?
+**Q734.** The current through a fixed ohmic resistor is doubled. What happens to the power dissipated in the resistor?
 <!-- id: physics12a3-epe-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5815,7 +5946,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is unchanged.
 - D. It becomes four times larger.
 
-**Q719.** A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. What is the equivalent resistance?
+**Q735.** A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. What is the equivalent resistance?
 <!-- id: physics12a3-epe-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5824,7 +5955,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.5 Ω
 - D. 9.0 Ω
 
-**Q720.** A 2.0 kW heater runs for 3.0 hours. Electricity costs 30 cents per kWh. What is the cost?
+**Q736.** A 2.0 kW heater runs for 3.0 hours. Electricity costs 30 cents per kWh. What is the cost?
 <!-- id: physics12a3-epe-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5833,25 +5964,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $0.60
 - D. $0.18
 
-**Q721.** A 12 V battery of negligible internal resistance is connected across a 4.0 Ω resistor and an 8.0 Ω resistor in series. Calculate (a) the current in the circuit, (b) the potential difference across the 8.0 Ω resistor, and (c) the power dissipated in the 8.0 Ω resistor. (3 marks)
+**Q737.** A 12 V battery of negligible internal resistance is connected across a 4.0 Ω resistor and an 8.0 Ω resistor in series. Calculate (a) the current in the circuit, (b) the potential difference across the 8.0 Ω resistor, and (c) the power dissipated in the 8.0 Ω resistor. (3 marks)
 <!-- id: physics12a3-epe-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q722.** A 60 Ω resistor and a 120 Ω resistor are connected in parallel across a 240 V supply. Calculate (a) the current in each resistor, (b) the total current drawn from the supply, and (c) the total power dissipated. (4 marks)
+**Q738.** A 60 Ω resistor and a 120 Ω resistor are connected in parallel across a 240 V supply. Calculate (a) the current in each resistor, (b) the total current drawn from the supply, and (c) the total power dissipated. (4 marks)
 <!-- id: physics12a3-epe-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q723.** An electric motor draws 500 W of electrical power and delivers 350 W of useful mechanical power. (a) Calculate its efficiency. (b) Calculate the energy transferred as waste heat in 10 minutes of operation. (3 marks)
+**Q739.** An electric motor draws 500 W of electrical power and delivers 350 W of useful mechanical power. (a) Calculate its efficiency. (b) Calculate the energy transferred as waste heat in 10 minutes of operation. (3 marks)
 <!-- id: physics12a3-epe-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q724.** A lamp is rated 12 V, 36 W. What current does it draw when operating at its rated voltage?
+**Q740.** A lamp is rated 12 V, 36 W. What current does it draw when operating at its rated voltage?
 <!-- id: physics12a3-epe-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5860,7 +5991,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24 A
 - D. 4.3 × 10² A
 
-**Q725.** A 150 Ω resistor is connected across a 9.0 V battery of negligible internal resistance. What power does the resistor dissipate?
+**Q741.** A 150 Ω resistor is connected across a 9.0 V battery of negligible internal resistance. What power does the resistor dissipate?
 <!-- id: physics12a3-epe-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5869,7 +6000,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 17 W
 - D. 1.4 × 10³ W
 
-**Q726.** A 2.5 kW heater runs for 40 minutes. How much energy does it transfer, in kWh?
+**Q742.** A 2.5 kW heater runs for 40 minutes. How much energy does it transfer, in kWh?
 <!-- id: physics12a3-epe-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5878,7 +6009,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.015 kWh
 - D. 1.7 kWh
 
-**Q727.** An LED lamp has an input power of 10 W and is 80% efficient. What is its useful light output power?
+**Q743.** An LED lamp has an input power of 10 W and is 80% efficient. What is its useful light output power?
 <!-- id: physics12a3-epe-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5887,7 +6018,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12.5 W
 - D. 0.80 W
 
-**Q728.** A fixed voltage supply is connected across one resistor. A second identical resistor is then added in parallel with the first. What happens to the total power drawn from the supply?
+**Q744.** A fixed voltage supply is connected across one resistor. A second identical resistor is then added in parallel with the first. What happens to the total power drawn from the supply?
 <!-- id: physics12a3-epe-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5896,7 +6027,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is unchanged.
 - D. It becomes four times larger.
 
-**Q729.** An appliance is rated 1.5 kW and is operated from the 230 V mains. What current does it draw?
+**Q745.** An appliance is rated 1.5 kW and is operated from the 230 V mains. What current does it draw?
 <!-- id: physics12a3-epe-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5905,7 +6036,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.5 A
 - D. 13 A
 
-**Q730.** How many joules are transferred when 2.0 kWh of electrical energy is used?
+**Q746.** How many joules are transferred when 2.0 kWh of electrical energy is used?
 <!-- id: physics12a3-epe-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5914,7 +6045,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.0 × 10³ J
 - D. 7.2 × 10⁶ J
 
-**Q731.** A current of 0.50 A flows through a 20 Ω resistor. What is the power dissipated?
+**Q747.** A current of 0.50 A flows through a 20 Ω resistor. What is the power dissipated?
 <!-- id: physics12a3-epe-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5923,7 +6054,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.5 W
 - D. 200 W
 
-**Q732.** A bulb is marked 230 V, 100 W. What is its resistance at its operating temperature?
+**Q748.** A bulb is marked 230 V, 100 W. What is its resistance at its operating temperature?
 <!-- id: physics12a3-epe-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5932,7 +6063,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.3 × 10⁴ Ω
 - D. 2.3 Ω
 
-**Q733.** A 100 W device runs continuously for 24 hours. Electricity costs 28 cents per kWh. What is the cost?
+**Q749.** A 100 W device runs continuously for 24 hours. Electricity costs 28 cents per kWh. What is the cost?
 <!-- id: physics12a3-epe-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5941,7 +6072,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 67 cents
 - D. $6.72
 
-**Q734.** Which description best fits a graph of power dissipated against current for a fixed ohmic resistor?
+**Q750.** Which description best fits a graph of power dissipated against current for a fixed ohmic resistor?
 <!-- id: physics12a3-epe-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5950,7 +6081,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A curve that falls as current increases
 - D. A curve that rises increasingly steeply (parabola) from the origin
 
-**Q735.** A 60 W lamp and a 100 W lamp, both rated for 230 V, are connected in parallel across a 230 V supply. Which statement is correct?
+**Q751.** A 60 W lamp and a 100 W lamp, both rated for 230 V, are connected in parallel across a 230 V supply. Which statement is correct?
 <!-- id: physics12a3-epe-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5959,7 +6090,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Both are equally bright because the voltage is the same.
 - D. The 60 W lamp is brighter because it draws more current.
 
-**Q736.** A 60 W and a 100 W lamp, both rated for 230 V, are connected in series across a 230 V supply. Which lamp dissipates more power?
+**Q752.** A 60 W and a 100 W lamp, both rated for 230 V, are connected in series across a 230 V supply. Which lamp dissipates more power?
 <!-- id: physics12a3-epe-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5968,7 +6099,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They dissipate equal power because the current is the same.
 - D. The 100 W lamp, because it has the larger resistance.
 
-**Q737.** A 12 V battery delivers a steady 2.0 A for 30 minutes. How much energy does it transfer to the circuit?
+**Q753.** A 12 V battery delivers a steady 2.0 A for 30 minutes. How much energy does it transfer to the circuit?
 <!-- id: physics12a3-epe-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5977,7 +6108,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.3 × 10⁴ J
 - D. 8.6 × 10⁴ J
 
-**Q738.** A heating element is replaced by one of half the resistance, with the same supply voltage. What happens to its power?
+**Q754.** A heating element is replaced by one of half the resistance, with the same supply voltage. What happens to its power?
 <!-- id: physics12a3-epe-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5986,7 +6117,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It becomes four times larger.
 - D. It doubles.
 
-**Q739.** A 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s (c = 4180 J kg⁻¹ K⁻¹). What is the kettle's efficiency?
+**Q755.** A 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s (c = 4180 J kg⁻¹ K⁻¹). What is the kettle's efficiency?
 <!-- id: physics12a3-epe-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5995,7 +6126,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16%
 - D. 8.4%
 
-**Q740.** A transmission cable of resistance 0.50 Ω carries a current of 20 A. What is the power lost as heat in the cable?
+**Q756.** A transmission cable of resistance 0.50 Ω carries a current of 20 A. What is the power lost as heat in the cable?
 <!-- id: physics12a3-epe-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6004,7 +6135,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 40 W
 - D. 8.0 × 10² W
 
-**Q741.** The kilowatt-hour is a unit of which quantity?
+**Q757.** The kilowatt-hour is a unit of which quantity?
 <!-- id: physics12a3-epe-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6013,73 +6144,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Energy
 - D. Potential difference
 
-**Q742.** A toaster is rated 1100 W on the 230 V mains. Calculate (a) the current it draws and (b) its resistance. (2 marks)
+**Q758.** A toaster is rated 1100 W on the 230 V mains. Calculate (a) the current it draws and (b) its resistance. (2 marks)
 <!-- id: physics12a3-epe-27 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q743.** Explain why electricity is transmitted over long distances at high voltage rather than low voltage. (3 marks)
+**Q759.** Explain why electricity is transmitted over long distances at high voltage rather than low voltage. (3 marks)
 <!-- id: physics12a3-epe-28 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q744.** A 15 Ω resistor and a 25 Ω resistor are connected in series across a 20 V supply of negligible internal resistance. Calculate (a) the current, (b) the potential difference across the 15 Ω resistor, (c) the power dissipated in the 25 Ω resistor and (d) the total power supplied. (4 marks)
+**Q760.** A 15 Ω resistor and a 25 Ω resistor are connected in series across a 20 V supply of negligible internal resistance. Calculate (a) the current, (b) the potential difference across the 15 Ω resistor, (c) the power dissipated in the 25 Ω resistor and (d) the total power supplied. (4 marks)
 <!-- id: physics12a3-epe-29 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q745.** An oven rated 2.4 kW is used for 90 minutes. Electricity costs 32 cents per kWh. Calculate (a) the energy used in kWh, (b) the cost and (c) the energy in joules. (3 marks)
+**Q761.** An oven rated 2.4 kW is used for 90 minutes. Electricity costs 32 cents per kWh. Calculate (a) the energy used in kWh, (b) the cost and (c) the energy in joules. (3 marks)
 <!-- id: physics12a3-epe-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q746.** A 1.8 kW appliance is connected to the 230 V mains. Fuses of 5 A, 10 A and 15 A are available. Calculate the operating current and state, with a reason, which fuse is most suitable. (2 marks)
+**Q762.** A 1.8 kW appliance is connected to the 230 V mains. Fuses of 5 A, 10 A and 15 A are available. Calculate the operating current and state, with a reason, which fuse is most suitable. (2 marks)
 <!-- id: physics12a3-epe-31 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q747.** An incandescent lamp of power 60 W is 5.0% efficient at producing light. An LED of power 9.0 W produces the same light output. (a) Calculate the light output of the incandescent lamp. (b) Calculate the efficiency of the LED. (c) Calculate the energy saved, in kWh, by using the LED for 1000 hours. (3 marks)
+**Q763.** An incandescent lamp of power 60 W is 5.0% efficient at producing light. An LED of power 9.0 W produces the same light output. (a) Calculate the light output of the incandescent lamp. (b) Calculate the efficiency of the LED. (c) Calculate the energy saved, in kWh, by using the LED for 1000 hours. (3 marks)
 <!-- id: physics12a3-epe-32 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q748.** An 8.0 Ω resistor and a 24 Ω resistor are connected in parallel across a 12 V supply. Calculate (a) the current in each resistor, (b) the total current and (c) the total power dissipated. (3 marks)
+**Q764.** An 8.0 Ω resistor and a 24 Ω resistor are connected in parallel across a 12 V supply. Calculate (a) the current in each resistor, (b) the total current and (c) the total power dissipated. (3 marks)
 <!-- id: physics12a3-epe-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q749.** A 1500 W heater is 80% efficient in transferring energy to 2.0 kg of water (c = 4180 J kg⁻¹ K⁻¹). Calculate the time taken to raise the water temperature by 30 °C. (3 marks)
+**Q765.** A 1500 W heater is 80% efficient in transferring energy to 2.0 kg of water (c = 4180 J kg⁻¹ K⁻¹). Calculate the time taken to raise the water temperature by 30 °C. (3 marks)
 <!-- id: physics12a3-epe-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q750.** Explain, at the particle level, why a metal wire carrying a current becomes hot. (2 marks)
+**Q766.** Explain, at the particle level, why a metal wire carrying a current becomes hot. (2 marks)
 <!-- id: physics12a3-epe-35 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q751.** A car headlight is rated 12 V, 55 W. Calculate (a) the current, (b) the resistance of the filament in operation and (c) the energy transferred in 20 minutes. (3 marks)
+**Q767.** A car headlight is rated 12 V, 55 W. Calculate (a) the current, (b) the resistance of the filament in operation and (c) the energy transferred in 20 minutes. (3 marks)
 <!-- id: physics12a3-epe-36 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q752.** Two identical resistors, each of resistance R, are connected first in series and then in parallel across the same supply voltage V. Show that the parallel arrangement dissipates four times as much total power as the series arrangement. (2 marks)
+**Q768.** Two identical resistors, each of resistance R, are connected first in series and then in parallel across the same supply voltage V. Show that the parallel arrangement dissipates four times as much total power as the series arrangement. (2 marks)
 <!-- id: physics12a3-epe-37 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q753.** A 2000 W heater runs for 3 hours a day for 30 days. At $0.30 per kWh, the cost is:
+**Q769.** A 2000 W heater runs for 3 hours a day for 30 days. At $0.30 per kWh, the cost is:
 <!-- id: vce-physics12-pe-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -6093,7 +6224,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Series and parallel circuits*
 
-**Q754.** What is the main safety function of the earth wire in a mains-powered appliance with a metal casing?
+**Q770.** What is the main safety function of the earth wire in a mains-powered appliance with a metal casing?
 <!-- id: physics12a3-es-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6102,7 +6233,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It limits the normal operating current of the appliance.
 - D. It supplies the return path for the normal operating current.
 
-**Q755.** A 230 V appliance has a power rating of 1.15 kW. Which fuse rating is most appropriate to protect it?
+**Q771.** A 230 V appliance has a power rating of 1.15 kW. Which fuse rating is most appropriate to protect it?
 <!-- id: physics12a3-es-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6111,7 +6242,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10 A
 - D. 2 A
 
-**Q756.** A residual current device (RCD) disconnects the supply when it detects
+**Q772.** A residual current device (RCD) disconnects the supply when it detects
 <!-- id: physics12a3-es-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6120,7 +6251,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a voltage drop across the neutral wire.
 - D. a difference between the current in the live and neutral wires of a few tens of milliamperes.
 
-**Q757.** Why does a double-insulated appliance not require an earth wire?
+**Q773.** Why does a double-insulated appliance not require an earth wire?
 <!-- id: physics12a3-es-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6129,7 +6260,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It operates at a lower voltage than other appliances.
 - D. The neutral wire acts as the earth.
 
-**Q758.** Which statement best explains the danger of electric shock to a person?
+**Q774.** Which statement best explains the danger of electric shock to a person?
 <!-- id: physics12a3-es-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6138,25 +6269,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The danger depends only on the supply voltage and not on the current.
 - D. A shock is dangerous only if it lasts longer than one hour.
 
-**Q759.** Explain how a fuse protects a household appliance circuit, and why the fuse is placed in the live wire rather than the neutral wire. (3 marks)
+**Q775.** Explain how a fuse protects a household appliance circuit, and why the fuse is placed in the live wire rather than the neutral wire. (3 marks)
 <!-- id: physics12a3-es-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q760.** A toaster with a metal casing is connected to the mains through a three-pin plug. A fault causes the live wire inside the toaster to touch the casing. Describe what happens if (a) the casing is connected to the earth wire, and (b) the toaster is not earthed. (3 marks)
+**Q776.** A toaster with a metal casing is connected to the mains through a three-pin plug. A fault causes the live wire inside the toaster to touch the casing. Describe what happens if (a) the casing is connected to the earth wire, and (b) the toaster is not earthed. (3 marks)
 <!-- id: physics12a3-es-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q761.** A person with wet hands, with a body resistance of 1500 Ω, touches a live conductor at 230 V and a good earth. (a) Calculate the current through the person. (b) Explain why an RCD with a 30 mA trip threshold would protect the person but a 15 A circuit breaker would not. (3 marks)
+**Q777.** A person with wet hands, with a body resistance of 1500 Ω, touches a live conductor at 230 V and a good earth. (a) Calculate the current through the person. (b) Explain why an RCD with a 30 mA trip threshold would protect the person but a 15 A circuit breaker would not. (3 marks)
 <!-- id: physics12a3-es-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q762.** In Australian mains wiring, which insulation colour is used for the earth wire?
+**Q778.** In Australian mains wiring, which insulation colour is used for the earth wire?
 <!-- id: physics12a3-es-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6165,7 +6296,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Blue
 - D. Red
 
-**Q763.** Several high-power appliances are plugged into one power board and the circuit breaker trips. What is the most likely reason?
+**Q779.** Several high-power appliances are plugged into one power board and the circuit breaker trips. What is the most likely reason?
 <!-- id: physics12a3-es-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6174,7 +6305,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The voltage of the mains supply has dropped below 230 V.
 - D. The earth wire has become too hot.
 
-**Q764.** At 230 V, a person's skin resistance is 100 kΩ when dry and 1.0 kΩ when wet. How does the current through the person compare in the wet case?
+**Q780.** At 230 V, a person's skin resistance is 100 kΩ when dry and 1.0 kΩ when wet. How does the current through the person compare in the wet case?
 <!-- id: physics12a3-es-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6183,7 +6314,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 100 times larger
 - D. 10 times larger
 
-**Q765.** Which description best matches the effect of a 5 mA current passing through a person's body?
+**Q781.** Which description best matches the effect of a 5 mA current passing through a person's body?
 <!-- id: physics12a3-es-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6192,7 +6323,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It causes severe burns at the point of contact within a second.
 - D. It is felt as a tingle or mild shock but is unlikely to cause lasting harm.
 
-**Q766.** What is one advantage of a circuit breaker over a fuse?
+**Q782.** What is one advantage of a circuit breaker over a fuse?
 <!-- id: physics12a3-es-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6201,7 +6332,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It protects against current in the neutral wire only.
 - D. It allows a larger current to flow before disconnecting.
 
-**Q767.** A 230 V heater has a power rating of 3.45 kW. Which fuse rating from the list is the most suitable?
+**Q783.** A 230 V heater has a power rating of 3.45 kW. Which fuse rating from the list is the most suitable?
 <!-- id: physics12a3-es-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6210,7 +6341,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15 A
 - D. 60 A
 
-**Q768.** A faulty, properly earthed appliance has its live wire touch the metal casing. Immediately after the large fault current begins, the casing is
+**Q784.** A faulty, properly earthed appliance has its live wire touch the metal casing. Immediately after the large fault current begins, the casing is
 <!-- id: physics12a3-es-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6219,7 +6350,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. at a potential close to that of earth, because the earth wire connects it to earth.
 - D. insulated from earth and so floating at a high potential.
 
-**Q769.** Why is the wire in a fuse made of a material with a low melting point and a thin cross-section?
+**Q785.** Why is the wire in a fuse made of a material with a low melting point and a thin cross-section?
 <!-- id: physics12a3-es-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6228,7 +6359,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. So that it conducts current in both directions equally.
 - D. So that it heats up and melts quickly when the current exceeds the rated value.
 
-**Q770.** Birds can safely perch on a bare high-voltage power line because
+**Q786.** Birds can safely perch on a bare high-voltage power line because
 <!-- id: physics12a3-es-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6237,7 +6368,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. birds have very high body resistance, so the line voltage is irrelevant.
 - D. the line is at zero potential relative to the air.
 
-**Q771.** A person touches the live wire with one hand and the neutral wire with the other hand. Why might an RCD not trip?
+**Q787.** A person touches the live wire with one hand and the neutral wire with the other hand. Why might an RCD not trip?
 <!-- id: physics12a3-es-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6246,7 +6377,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The current through the person is too large for an RCD to detect.
 - D. An RCD detects voltage rather than current.
 
-**Q772.** Why should an appliance's switch be placed in the live wire rather than the neutral wire?
+**Q788.** Why should an appliance's switch be placed in the live wire rather than the neutral wire?
 <!-- id: physics12a3-es-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6255,7 +6386,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. When the switch is off, the appliance is disconnected from the high-potential live supply.
 - D. It keeps the neutral wire at 230 V.
 
-**Q773.** A 16 A circuit breaker supplies a 230 V power point. A toaster (1.0 kW), a kettle (2.4 kW) and a heater (1.2 kW) are all plugged in and operated together. What happens?
+**Q789.** A 16 A circuit breaker supplies a 230 V power point. A toaster (1.0 kW), a kettle (2.4 kW) and a heater (1.2 kW) are all plugged in and operated together. What happens?
 <!-- id: physics12a3-es-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6264,7 +6395,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The breaker does not trip, because the total power is below 16 kW.
 - D. The breaker trips, because the total current is about 20 A.
 
-**Q774.** Why is it dangerous to run a high-power heater from a very thin extension lead?
+**Q790.** Why is it dangerous to run a high-power heater from a very thin extension lead?
 <!-- id: physics12a3-es-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6273,7 +6404,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The thin lead reduces the current to the heater, making it unsafe.
 - D. The thin lead makes the earth wire carry the whole current.
 
-**Q775.** In a short circuit, the live wire touches the neutral wire and the total resistance of the fault path is 0.50 Ω. What is the approximate fault current in a 230 V circuit?
+**Q791.** In a short circuit, the live wire touches the neutral wire and the total resistance of the fault path is 0.50 Ω. What is the approximate fault current in a 230 V circuit?
 <!-- id: physics12a3-es-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6282,7 +6413,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 115 A
 - D. 2.2 A
 
-**Q776.** The neutral wire is normally close to earth potential. Why is it still unsafe to touch a neutral wire in a faulty circuit?
+**Q792.** The neutral wire is normally close to earth potential. Why is it still unsafe to touch a neutral wire in a faulty circuit?
 <!-- id: physics12a3-es-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6291,7 +6422,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A break or fault can leave it connected to the live side, so it may be at a high potential.
 - D. It is at 230 V relative to earth at all times.
 
-**Q777.** Why is the fuse rating chosen to be a little above an appliance's normal operating current, not equal to it?
+**Q793.** Why is the fuse rating chosen to be a little above an appliance's normal operating current, not equal to it?
 <!-- id: physics12a3-es-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6300,7 +6431,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. So that the earth wire carries less current.
 - D. So that normal fluctuations or brief starting surges do not blow the fuse needlessly.
 
-**Q778.** What does pressing the test button on an RCD do?
+**Q794.** What does pressing the test button on an RCD do?
 <!-- id: physics12a3-es-25 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6309,7 +6440,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It disconnects the earth wire so the appliance is tested.
 - D. It resets the fuse in the live wire.
 
-**Q779.** A 10 A fuse in a heater circuit keeps blowing, so a householder replaces it with a 40 A fuse. Why is this unsafe?
+**Q795.** A 10 A fuse in a heater circuit keeps blowing, so a householder replaces it with a 40 A fuse. Why is this unsafe?
 <!-- id: physics12a3-es-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6318,7 +6449,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The heater then no longer needs an earth wire.
 - D. The fuse would now blow at normal operating current.
 
-**Q780.** A person stands on a dry rubber mat and touches a live wire with one hand. Why is the current through the person small?
+**Q796.** A person stands on a dry rubber mat and touches a live wire with one hand. Why is the current through the person small?
 <!-- id: physics12a3-es-27 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6327,73 +6458,88 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The rubber has a very high resistance, so little current can flow to earth.
 - D. The person's body is then at the same potential as the live wire, which stops all current.
 
-**Q781.** Explain why wet skin makes an electric shock more dangerous than dry skin. (2 marks)
+**Q797.** Explain why wet skin makes an electric shock more dangerous than dry skin. (2 marks)
 <!-- id: physics12a3-es-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q782.** A kettle is rated at 2.76 kW and operates from a 230 V supply. (a) Calculate its normal operating current. (b) Which fuse should be used: 10 A, 15 A or 30 A? Justify your choice. (3 marks)
+**Q798.** A kettle is rated at 2.76 kW and operates from a 230 V supply. (a) Calculate its normal operating current. (b) Which fuse should be used: 10 A, 15 A or 30 A? Justify your choice. (3 marks)
 <!-- id: physics12a3-es-29 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q783.** Four appliances rated 1.2 kW, 1.8 kW, 0.9 kW and 0.5 kW are plugged into one power board, which is rated at 10 A and is connected to a 230 V supply. Calculate the total current if all are used together, and state whether the board is overloaded. (3 marks)
+**Q799.** Four appliances rated 1.2 kW, 1.8 kW, 0.9 kW and 0.5 kW are plugged into one power board, which is rated at 10 A and is connected to a 230 V supply. Calculate the total current if all are used together, and state whether the board is overloaded. (3 marks)
 <!-- id: physics12a3-es-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q784.** Explain why RCDs are particularly valuable on bathroom and outdoor power circuits. (2 marks)
+**Q800.** Explain why RCDs are particularly valuable on bathroom and outdoor power circuits. (2 marks)
 <!-- id: physics12a3-es-31 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q785.** Describe the function of each of the active (live), neutral and earth wires in an appliance connected through a three-pin plug. (3 marks)
+**Q801.** Describe the function of each of the active (live), neutral and earth wires in an appliance connected through a three-pin plug. (3 marks)
 <!-- id: physics12a3-es-32 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q786.** Compare the safety of a metal-cased appliance with an earth wire and a double-insulated appliance with a plastic casing. (3 marks)
+**Q802.** Compare the safety of a metal-cased appliance with an earth wire and a double-insulated appliance with a plastic casing. (3 marks)
 <!-- id: physics12a3-es-33 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q787.** A 20 A circuit breaker protects a 230 V circuit. How many 1.38 kW appliances can operate together on this circuit without tripping the breaker? Show your working. (3 marks)
+**Q803.** A 20 A circuit breaker protects a 230 V circuit. How many 1.38 kW appliances can operate together on this circuit without tripping the breaker? Show your working. (3 marks)
 <!-- id: physics12a3-es-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q788.** Give two differences between how a fuse and a circuit breaker operate when a fault current flows. (2 marks)
+**Q804.** Give two differences between how a fuse and a circuit breaker operate when a fault current flows. (2 marks)
 <!-- id: physics12a3-es-35 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q789.** An extension lead has a resistance of 2.5 Ω and carries a current of 8.0 A to a heater. (a) Calculate the power dissipated as heat in the lead. (b) Explain why a lead of this resistance should not be used. (3 marks)
+**Q805.** An extension lead has a resistance of 2.5 Ω and carries a current of 8.0 A to a heater. (a) Calculate the power dissipated as heat in the lead. (b) Explain why a lead of this resistance should not be used. (3 marks)
 <!-- id: physics12a3-es-36 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q790.** Outline two precautions that reduce the risk of electric shock when using a hair dryer in a bathroom. (2 marks)
+**Q806.** Outline two precautions that reduce the risk of electric shock when using a hair dryer in a bathroom. (2 marks)
 <!-- id: physics12a3-es-37 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q791.** Explain why an electric current passing through the chest is more dangerous than the same current passing through a hand and forearm only. (2 marks)
+**Q807.** Explain why an electric current passing through the chest is more dangerous than the same current passing through a hand and forearm only. (2 marks)
 <!-- id: physics12a3-es-38 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q792.** A residual current device (RCD) protects people by:
+**Q808.** You find a person who is unconscious and still in contact with a faulty appliance. Describe, in order, the first three things that you should do. (3 marks)
+<!-- id: physics12a3-es-39 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q809.** Which shock is most likely to be fatal?
+<!-- id: physics12a3-es-40 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 100 mA from finger to thumb for 0.01 s
+- B. 1 mA from hand to hand for 2 s
+- C. 5 mA from hand to foot for 0.01 s
+- D. 100 mA from hand to hand for 2 s
+
+**Q810.** A residual current device (RCD) protects people by:
 <!-- id: vce-physics12-es-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -6403,13 +6549,138 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Detecting a difference between the currents in the active and neutral wires, then cutting the power
 - D. Lowering the supply voltage whenever someone touches an exposed live part
 
+#### Electronic components and voltage dividers
+
+*Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Series and parallel circuits*
+
+**Q811.** Which component lets current flow in only one direction?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. a potentiometer
+- B. a diode
+- C. a resistor
+- D. a thermistor
+
+**Q812.** What happens to the resistance of an LDR when the light falling on it gets brighter?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-2 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. It drops to zero
+- B. It increases
+- C. It stays constant
+- D. It decreases
+
+**Q813.** What energy transformation takes place in an LED when it is working?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-3 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. Chemical energy to light, with a little sound
+- B. Light energy to electrical energy, with a little heat
+- C. Electrical energy to light, with a little heat
+- D. Heat energy to light, with a little sound
+
+**Q814.** What is a potentiometer?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-4 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. A resistor with a sliding contact that can vary the output voltage
+- B. A meter with a very high resistance that measures current directly
+- C. A diode that gives out light when it is connected the right way
+- D. A switch that opens a circuit when the current is too large
+
+**Q815.** A 9.0 V battery is connected to a 2.0 kΩ resistor in series with a 1.0 kΩ resistor. What is the voltage across the 1.0 kΩ resistor?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-5 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. 3.0 V
+- B. 6.0 V
+- C. 4.5 V
+- D. 9.0 V
+
+**Q816.** An LED has a voltage drop of 2.0 V and needs a current of 20 mA. Which series resistor suits a 5.0 V supply?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-6 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. 100 Ω
+- B. 150 Ω
+- C. 15 Ω
+- D. 250 Ω
+
+**Q817.** A fixed resistor and an NTC thermistor are in series across a battery. The output is taken across the fixed resistor. What happens as the thermistor gets hotter?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-7 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. Its resistance rises, so the output voltage falls
+- B. Its resistance rises, so the output voltage rises
+- C. Its resistance falls, so the output voltage falls
+- D. Its resistance falls, so the output voltage rises
+
+**Q818.** An I–V graph shows almost no current until about 0.7 V, and then the current rises steeply. Which component is this?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-8 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. a filament lamp
+- B. a silicon diode
+- C. a fixed resistor
+- D. a closed switch
+
+**Q819.** Why does an LED need a resistor in series with it?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. To make the LED conduct in both directions, so that it is brighter
+- B. To change the alternating current of the battery to direct current
+- C. To limit the current, which rises steeply once the LED conducts
+- D. To raise the voltage of the battery to the value the LED needs
+
+**Q820.** An LDR and a 10 kΩ resistor are in series across 6.0 V. The LDR has a resistance of 2.0 kΩ in bright light and 50 kΩ in the dark. Calculate the voltage across the LDR in each case. (2 marks)
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-10 -->
+*Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q821.** Use the circuit described here to explain how a night-light could switch on by itself: an LDR and a fixed resistor form a voltage divider, and the lamp’s control circuit turns on when its input voltage is above 3.0 V. State where the input should be connected. (3 marks)
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-11 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q822.** A diode with a voltage drop of 0.70 V is in series with a 220 Ω resistor and a 5.1 V supply. Calculate the current, in mA, and state the current if the diode is reversed. (3 marks)
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-12 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q823.** Describe how to collect data for the I–V graph of a diode in both directions. Name the meters that you would use and how you would connect them. (4 marks)
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-13 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q824.** A 12 V supply is connected across the ends of a potentiometer with a total resistance of 500 Ω. Calculate the output voltage when the contact is 30% of the way from the 0 V end, and explain what happens to the output if a 100 Ω lamp is connected to it. (4 marks)
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-14 -->
+*Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q825.** A voltage divider has a 3.0 kΩ resistor in series with a 6.0 kΩ resistor across 9.0 V. A voltmeter with a resistance of 6.0 kΩ is put across the 6.0 kΩ resistor. What does it read?
+<!-- id: vce-physics12-electronic-components-and-voltage-dividers-c1 -->
+*Challenge question*
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
+
+- A. 9.0 V
+- B. 3.0 V
+- C. 6.0 V
+- D. 4.5 V
+
 ### Unit 2: Motion
 
 #### Motion graphs
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Gradient of a line and area under a graph*
 
-**Q793.** On a position-time graph, the gradient of the graph at an instant represents
+**Q826.** On a position-time graph, the gradient of the graph at an instant represents
 <!-- id: physics12a3-mg-1 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6418,7 +6689,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. velocity.
 - D. distance travelled.
 
-**Q794.** The area between a velocity-time graph and the time axis for an interval represents
+**Q827.** The area between a velocity-time graph and the time axis for an interval represents
 <!-- id: physics12a3-mg-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6427,7 +6698,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the acceleration.
 - D. the displacement during the interval.
 
-**Q795.** A cyclist's velocity increases uniformly from 0 to 20 m s⁻¹ in 5.0 s, then stays constant at 20 m s⁻¹ for a further 10 s. What is the total displacement over the 15 s?
+**Q828.** A cyclist's velocity increases uniformly from 0 to 20 m s⁻¹ in 5.0 s, then stays constant at 20 m s⁻¹ for a further 10 s. What is the total displacement over the 15 s?
 <!-- id: physics12a3-mg-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6436,7 +6707,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 300 m
 - D. 250 m
 
-**Q796.** The graph of position against time for an object is a curve with a gradient that becomes steadily more positive. The object is
+**Q829.** The graph of position against time for an object is a curve with a gradient that becomes steadily more positive. The object is
 <!-- id: physics12a3-mg-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6445,7 +6716,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. accelerating in the positive direction.
 - D. decelerating while moving in the positive direction.
 
-**Q797.** An object's velocity changes uniformly from +6.0 m s⁻¹ to −6.0 m s⁻¹ over 6.0 s. What is the total distance travelled in this time?
+**Q830.** An object's velocity changes uniformly from +6.0 m s⁻¹ to −6.0 m s⁻¹ over 6.0 s. What is the total distance travelled in this time?
 <!-- id: physics12a3-mg-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6454,25 +6725,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36 m
 - D. 0 m
 
-**Q798.** A velocity-time graph for a train consists of three straight sections: velocity rises uniformly from 0 to 12 m s⁻¹ in 4.0 s, stays at 12 m s⁻¹ for 6.0 s, then falls uniformly to 0 in the final 4.0 s. (a) Calculate the acceleration in each section. (b) Calculate the total displacement and the average velocity for the 14 s journey. (4 marks)
+**Q831.** A velocity-time graph for a train consists of three straight sections: velocity rises uniformly from 0 to 12 m s⁻¹ in 4.0 s, stays at 12 m s⁻¹ for 6.0 s, then falls uniformly to 0 in the final 4.0 s. (a) Calculate the acceleration in each section. (b) Calculate the total displacement and the average velocity for the 14 s journey. (4 marks)
 <!-- id: physics12a3-mg-6 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q799.** A position-time graph for a car shows: x = 0 at t = 0 rising in a straight line to x = 40 m at t = 8.0 s; constant at 40 m until t = 12 s; then a straight line back to x = 0 at t = 20 s. (a) Find the velocity in each of the three sections. (b) State the total displacement and the total distance travelled. (3 marks)
+**Q832.** A position-time graph for a car shows: x = 0 at t = 0 rising in a straight line to x = 40 m at t = 8.0 s; constant at 40 m until t = 12 s; then a straight line back to x = 0 at t = 20 s. (a) Find the velocity in each of the three sections. (b) State the total displacement and the total distance travelled. (3 marks)
 <!-- id: physics12a3-mg-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q800.** A ball is thrown vertically upwards and returns to the launch height. Ignoring air resistance, with upwards taken as positive, describe the shape of its velocity-time graph and explain what the gradient, the time-axis intercept and the areas above and below the axis tell you. (3 marks)
+**Q833.** A ball is thrown vertically upwards and returns to the launch height. Ignoring air resistance, with upwards taken as positive, describe the shape of its velocity-time graph and explain what the gradient, the time-axis intercept and the areas above and below the axis tell you. (3 marks)
 <!-- id: physics12a3-mg-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q801.** A trolley's velocity increases uniformly from 4.0 m s⁻¹ to 16 m s⁻¹ in 6.0 s. What is its acceleration?
+**Q834.** A trolley's velocity increases uniformly from 4.0 m s⁻¹ to 16 m s⁻¹ in 6.0 s. What is its acceleration?
 <!-- id: physics12a3-mg-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6481,7 +6752,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 m s⁻²
 - D. 0.50 m s⁻²
 
-**Q802.** A runner's velocity increases uniformly from 2.0 m s⁻¹ to 8.0 m s⁻¹ in 10 s. What is the runner's displacement in this time?
+**Q835.** A runner's velocity increases uniformly from 2.0 m s⁻¹ to 8.0 m s⁻¹ in 10 s. What is the runner's displacement in this time?
 <!-- id: physics12a3-mg-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6490,7 +6761,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30 m
 - D. 60 m
 
-**Q803.** A horizontal straight line on a position-time graph indicates that the object is
+**Q836.** A horizontal straight line on a position-time graph indicates that the object is
 <!-- id: physics12a3-mg-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6499,7 +6770,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. stationary.
 - D. moving at constant speed.
 
-**Q804.** On a position-time graph, a straight line runs from (0 s, 10 m) to (4.0 s, 2.0 m). What is the velocity of the object?
+**Q837.** On a position-time graph, a straight line runs from (0 s, 10 m) to (4.0 s, 2.0 m). What is the velocity of the object?
 <!-- id: physics12a3-mg-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6508,7 +6779,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −0.50 m s⁻¹
 - D. −2.0 m s⁻¹
 
-**Q805.** A velocity-time graph is a horizontal line at −3.0 m s⁻¹. The object is
+**Q838.** A velocity-time graph is a horizontal line at −3.0 m s⁻¹. The object is
 <!-- id: physics12a3-mg-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6517,7 +6788,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. accelerating in the negative direction.
 - D. decelerating in the positive direction.
 
-**Q806.** A velocity-time graph for an object crosses the time axis, going from positive to negative values, at t = 5.0 s. Which statement about that instant is correct?
+**Q839.** A velocity-time graph for an object crosses the time axis, going from positive to negative values, at t = 5.0 s. Which statement about that instant is correct?
 <!-- id: physics12a3-mg-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6526,7 +6797,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The object has stopped and stays at rest.
 - D. The object is momentarily at rest and reverses its direction.
 
-**Q807.** An acceleration-time graph shows a constant acceleration of 2.0 m s⁻² for 5.0 s. The object's initial velocity is 3.0 m s⁻¹. What is its velocity at the end of this time?
+**Q840.** An acceleration-time graph shows a constant acceleration of 2.0 m s⁻² for 5.0 s. The object's initial velocity is 3.0 m s⁻¹. What is its velocity at the end of this time?
 <!-- id: physics12a3-mg-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6535,7 +6806,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 25 m s⁻¹
 - D. 13 m s⁻¹
 
-**Q808.** A car brakes uniformly from 25 m s⁻¹ to rest in 5.0 s. What distance does it travel while braking?
+**Q841.** A car brakes uniformly from 25 m s⁻¹ to rest in 5.0 s. What distance does it travel while braking?
 <!-- id: physics12a3-mg-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6544,7 +6815,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 25 m
 - D. 12.5 m
 
-**Q809.** A position-time graph is a curve that slopes upward, and the slope gets steadily smaller (but stays positive). The object is
+**Q842.** A position-time graph is a curve that slopes upward, and the slope gets steadily smaller (but stays positive). The object is
 <!-- id: physics12a3-mg-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6553,7 +6824,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. moving at constant velocity.
 - D. moving in the negative direction.
 
-**Q810.** A velocity-time graph is a straight line rising from −8.0 m s⁻¹ at t = 0 to 0 at t = 4.0 s. Which description is correct for this interval?
+**Q843.** A velocity-time graph is a straight line rising from −8.0 m s⁻¹ at t = 0 to 0 at t = 4.0 s. Which description is correct for this interval?
 <!-- id: physics12a3-mg-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6562,7 +6833,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The object has a constant velocity.
 - D. The object moves in the negative direction and slows down.
 
-**Q811.** A runner travels 30 m east in 10 s and then 30 m west in 10 s. What is the runner's average velocity for the 20 s?
+**Q844.** A runner travels 30 m east in 10 s and then 30 m west in 10 s. What is the runner's average velocity for the 20 s?
 <!-- id: physics12a3-mg-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6571,7 +6842,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0 m s⁻¹
 - D. 1.5 m s⁻¹
 
-**Q812.** To find the instantaneous acceleration at one moment on a curved velocity-time graph, you should
+**Q845.** To find the instantaneous acceleration at one moment on a curved velocity-time graph, you should
 <!-- id: physics12a3-mg-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6580,7 +6851,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. divide the velocity at that time by the time.
 - D. read the value of velocity at that time.
 
-**Q813.** The position-time graphs for two cars on a straight road cross at t = 8.0 s. What does the crossing point show?
+**Q846.** The position-time graphs for two cars on a straight road cross at t = 8.0 s. What does the crossing point show?
 <!-- id: physics12a3-mg-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6589,7 +6860,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The cars have the same acceleration at that time.
 - D. The cars have travelled the same distance since t = 0.
 
-**Q814.** The velocity-time graphs for two cyclists cross at t = 6.0 s. What does the crossing point show?
+**Q847.** The velocity-time graphs for two cyclists cross at t = 6.0 s. What does the crossing point show?
 <!-- id: physics12a3-mg-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6598,7 +6869,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The cyclists have travelled the same distance since t = 0.
 - D. The cyclists have the same velocity at that time.
 
-**Q815.** An object starts from rest and moves with constant positive acceleration. Its position-time graph is
+**Q848.** An object starts from rest and moves with constant positive acceleration. Its position-time graph is
 <!-- id: physics12a3-mg-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6607,7 +6878,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a curve that becomes steeper with time.
 - D. a curve that becomes less steep with time.
 
-**Q816.** A lift's velocity rises uniformly from 0 to 3.0 m s⁻¹ in 2.0 s, stays constant for 6.0 s, then falls uniformly to 0 in 2.0 s. How far does the lift travel?
+**Q849.** A lift's velocity rises uniformly from 0 to 3.0 m s⁻¹ in 2.0 s, stays constant for 6.0 s, then falls uniformly to 0 in 2.0 s. How far does the lift travel?
 <!-- id: physics12a3-mg-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6616,7 +6887,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 18 m
 - D. 48 m
 
-**Q817.** The area under an acceleration-time graph has units equivalent to
+**Q850.** The area under an acceleration-time graph has units equivalent to
 <!-- id: physics12a3-mg-25 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6625,7 +6896,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. m s⁻².
 - D. m s.
 
-**Q818.** On a velocity-time graph, a straight line passes through (2.0 s, 5.0 m s⁻¹) and (8.0 s, 23 m s⁻¹). What is the acceleration?
+**Q851.** On a velocity-time graph, a straight line passes through (2.0 s, 5.0 m s⁻¹) and (8.0 s, 23 m s⁻¹). What is the acceleration?
 <!-- id: physics12a3-mg-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6634,7 +6905,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 m s⁻²
 - D. 18 m s⁻²
 
-**Q819.** Why can the gradient of a distance-time graph never be negative?
+**Q852.** Why can the gradient of a distance-time graph never be negative?
 <!-- id: physics12a3-mg-27 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6643,73 +6914,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The gradient of a distance-time graph is acceleration.
 - D. Distance cannot decrease, so the gradient (speed) is never negative.
 
-**Q820.** A sprinter's velocity increases uniformly from 0 to 10 m s⁻¹ in 2.5 s, and then stays constant for a further 7.5 s. (a) Calculate the acceleration during the first 2.5 s. (b) Calculate the total distance covered in the 10 s. (3 marks)
+**Q853.** A sprinter's velocity increases uniformly from 0 to 10 m s⁻¹ in 2.5 s, and then stays constant for a further 7.5 s. (a) Calculate the acceleration during the first 2.5 s. (b) Calculate the total distance covered in the 10 s. (3 marks)
 <!-- id: physics12a3-mg-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q821.** Describe how the instantaneous velocity at t = 3.0 s is found from a curved position-time graph. (2 marks)
+**Q854.** Describe how the instantaneous velocity at t = 3.0 s is found from a curved position-time graph. (2 marks)
 <!-- id: physics12a3-mg-29 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q822.** A train travelling at 30 m s⁻¹ brakes uniformly and stops in 12 s. (a) Calculate its acceleration. (b) Calculate the stopping distance. (c) State its average velocity during braking. (3 marks)
+**Q855.** A train travelling at 30 m s⁻¹ brakes uniformly and stops in 12 s. (a) Calculate its acceleration. (b) Calculate the stopping distance. (c) State its average velocity during braking. (3 marks)
 <!-- id: physics12a3-mg-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q823.** On a position-time graph, cyclist A is a straight line from (0 s, 0 m) to (10 s, 50 m). Cyclist B is a straight line from (0 s, 20 m) to (10 s, 30 m). (a) Calculate the velocity of each cyclist. (b) Determine when and where A passes B. (3 marks)
+**Q856.** On a position-time graph, cyclist A is a straight line from (0 s, 0 m) to (10 s, 50 m). Cyclist B is a straight line from (0 s, 20 m) to (10 s, 30 m). (a) Calculate the velocity of each cyclist. (b) Determine when and where A passes B. (3 marks)
 <!-- id: physics12a3-mg-31 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q824.** A velocity-time graph has an area of 12 m above the time axis and an area of 5.0 m below the time axis. Calculate the object's displacement and the distance it travelled. (2 marks)
+**Q857.** A velocity-time graph has an area of 12 m above the time axis and an area of 5.0 m below the time axis. Calculate the object's displacement and the distance it travelled. (2 marks)
 <!-- id: physics12a3-mg-32 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q825.** An object starts from rest. Its acceleration is +3.0 m s⁻² for 4.0 s, then 0 for 6.0 s, then −2.0 m s⁻² for 3.0 s. Use the areas under the acceleration-time graph to find its velocity at t = 4.0 s, 10 s and 13 s. (4 marks)
+**Q858.** An object starts from rest. Its acceleration is +3.0 m s⁻² for 4.0 s, then 0 for 6.0 s, then −2.0 m s⁻² for 3.0 s. Use the areas under the acceleration-time graph to find its velocity at t = 4.0 s, 10 s and 13 s. (4 marks)
 <!-- id: physics12a3-mg-33 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q826.** A student records an object's position as 0 m at 0 s, 4.0 m at 2.0 s, 16 m at 4.0 s and 36 m at 6.0 s. (a) Calculate the average velocity over each 2.0 s interval and state what this shows about the motion. (b) Calculate the average velocity between 2.0 s and 6.0 s. (3 marks)
+**Q859.** A student records an object's position as 0 m at 0 s, 4.0 m at 2.0 s, 16 m at 4.0 s and 36 m at 6.0 s. (a) Calculate the average velocity over each 2.0 s interval and state what this shows about the motion. (b) Calculate the average velocity between 2.0 s and 6.0 s. (3 marks)
 <!-- id: physics12a3-mg-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q827.** A position-time graph has a horizontal line, then a straight upward-sloping line, then another horizontal line. Describe the corresponding velocity-time graph for each section, and state what the motion is in each. (3 marks)
+**Q860.** A position-time graph has a horizontal line, then a straight upward-sloping line, then another horizontal line. Describe the corresponding velocity-time graph for each section, and state what the motion is in each. (3 marks)
 <!-- id: physics12a3-mg-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q828.** A cart starts from rest and accelerates at 1.5 m s⁻² for 8.0 s, then coasts at constant velocity for 5.0 s, then brakes uniformly at −3.0 m s⁻² until it stops. Calculate (a) its maximum speed, (b) the braking time, (c) the total distance travelled, and (d) its average speed for the whole motion. (4 marks)
+**Q861.** A cart starts from rest and accelerates at 1.5 m s⁻² for 8.0 s, then coasts at constant velocity for 5.0 s, then brakes uniformly at −3.0 m s⁻² until it stops. Calculate (a) its maximum speed, (b) the braking time, (c) the total distance travelled, and (d) its average speed for the whole motion. (4 marks)
 <!-- id: physics12a3-mg-36 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q829.** Explain why a position-time graph can never contain a vertical section. (2 marks)
+**Q862.** Explain why a position-time graph can never contain a vertical section. (2 marks)
 <!-- id: physics12a3-mg-37 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q830.** An object's velocity decreases uniformly from +8.0 m s⁻¹ at t = 0 to −4.0 m s⁻¹ at t = 6.0 s. Calculate (a) its acceleration, (b) the time at which it is momentarily at rest, (c) its displacement over the 6.0 s, and (d) the distance travelled. (4 marks)
+**Q863.** An object's velocity decreases uniformly from +8.0 m s⁻¹ at t = 0 to −4.0 m s⁻¹ at t = 6.0 s. Calculate (a) its acceleration, (b) the time at which it is momentarily at rest, (c) its displacement over the 6.0 s, and (d) the distance travelled. (4 marks)
 <!-- id: physics12a3-mg-38 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q831.** A car speeds up uniformly from rest to 10 m/s in 4.0 s, then travels at 10 m/s for 6.0 s. Its displacement is:
+**Q864.** A car speeds up uniformly from rest to 10 m/s in 4.0 s, then travels at 10 m/s for 6.0 s. Its displacement is:
 <!-- id: vce-physics12-mg-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -6723,7 +6994,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Motion graphs*
 
-**Q832.** A car starts from rest and accelerates uniformly at 2.5 m s⁻² for 8.0 s. What is its final speed?
+**Q865.** A car starts from rest and accelerates uniformly at 2.5 m s⁻² for 8.0 s. What is its final speed?
 <!-- id: physics12a3-eca-1 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6732,7 +7003,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80 m s⁻¹
 - D. 20 m s⁻¹
 
-**Q833.** A car travelling at 25 m s⁻¹ brakes uniformly at 5.0 m s⁻² until it stops. What distance does it travel while braking?
+**Q866.** A car travelling at 25 m s⁻¹ brakes uniformly at 5.0 m s⁻² until it stops. What distance does it travel while braking?
 <!-- id: physics12a3-eca-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6741,7 +7012,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 125 m
 - D. 31 m
 
-**Q834.** A stone is dropped from rest. Ignoring air resistance and using g = 9.8 m s⁻², how far does it fall in 2.0 s?
+**Q867.** A stone is dropped from rest. Ignoring air resistance and using g = 9.8 m s⁻², how far does it fall in 2.0 s?
 <!-- id: physics12a3-eca-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6750,7 +7021,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.9 m
 - D. 9.8 m
 
-**Q835.** An object has known initial velocity u, acceleration a (constant) and displacement s. Which equation gives the final velocity v directly, without needing the time?
+**Q868.** An object has known initial velocity u, acceleration a (constant) and displacement s. Which equation gives the final velocity v directly, without needing the time?
 <!-- id: physics12a3-eca-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6759,7 +7030,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. v = u + at
 - D. v² = u² + 2as
 
-**Q836.** A ball is thrown vertically upwards at 14.7 m s⁻¹ from ground level. Taking g = 9.8 m s⁻² and ignoring air resistance, how long until it returns to ground level?
+**Q869.** A ball is thrown vertically upwards at 14.7 m s⁻¹ from ground level. Taking g = 9.8 m s⁻² and ignoring air resistance, how long until it returns to ground level?
 <!-- id: physics12a3-eca-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6768,25 +7039,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 s
 - D. 4.5 s
 
-**Q837.** A train moving at 12 m s⁻¹ accelerates uniformly and covers 400 m in 20 s. Calculate (a) its acceleration and (b) its final speed. (3 marks)
+**Q870.** A train moving at 12 m s⁻¹ accelerates uniformly and covers 400 m in 20 s. Calculate (a) its acceleration and (b) its final speed. (3 marks)
 <!-- id: physics12a3-eca-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q838.** A driver travelling at 20 m s⁻¹ sees an obstacle. The driver's reaction time is 0.60 s, during which the speed stays constant, then the car brakes with a constant deceleration of 8.0 m s⁻² until it stops. Calculate the total stopping distance. (4 marks)
+**Q871.** A driver travelling at 20 m s⁻¹ sees an obstacle. The driver's reaction time is 0.60 s, during which the speed stays constant, then the car brakes with a constant deceleration of 8.0 m s⁻² until it stops. Calculate the total stopping distance. (4 marks)
 <!-- id: physics12a3-eca-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q839.** A stone is dropped from the top of a cliff and hits the water below after 3.0 s. Ignoring air resistance and using g = 9.8 m s⁻², calculate (a) the height of the cliff and (b) the speed of the stone as it hits the water. (3 marks)
+**Q872.** A stone is dropped from the top of a cliff and hits the water below after 3.0 s. Ignoring air resistance and using g = 9.8 m s⁻², calculate (a) the height of the cliff and (b) the speed of the stone as it hits the water. (3 marks)
 <!-- id: physics12a3-eca-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q840.** A cyclist travelling at 4.0 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 6.0 s. What is the final speed?
+**Q873.** A cyclist travelling at 4.0 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 6.0 s. What is the final speed?
 <!-- id: physics12a3-eca-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6795,7 +7066,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.5 m s⁻¹
 - D. 54 m s⁻¹
 
-**Q841.** A trolley's speed increases uniformly from 6.0 m s⁻¹ to 14 m s⁻¹ in 5.0 s. What distance does it travel in this time?
+**Q874.** A trolley's speed increases uniformly from 6.0 m s⁻¹ to 14 m s⁻¹ in 5.0 s. What distance does it travel in this time?
 <!-- id: physics12a3-eca-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6804,7 +7075,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 70 m
 - D. 100 m
 
-**Q842.** A sled starts from rest and accelerates uniformly at 3.0 m s⁻² over a distance of 24 m. What is its final speed?
+**Q875.** A sled starts from rest and accelerates uniformly at 3.0 m s⁻² over a distance of 24 m. What is its final speed?
 <!-- id: physics12a3-eca-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6813,7 +7084,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 m s⁻¹
 - D. 6.0 m s⁻¹
 
-**Q843.** A bus starts from rest and accelerates uniformly at 4.0 m s⁻². How far does it travel in the first 3.0 s?
+**Q876.** A bus starts from rest and accelerates uniformly at 4.0 m s⁻². How far does it travel in the first 3.0 s?
 <!-- id: physics12a3-eca-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6822,7 +7093,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 m
 - D. 18 m
 
-**Q844.** Why can s = ½(u + v)t not be used for a car whose acceleration changes during the journey?
+**Q877.** Why can s = ½(u + v)t not be used for a car whose acceleration changes during the journey?
 <!-- id: physics12a3-eca-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6831,7 +7102,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The equation applies only to vertical motion.
 - D. The final velocity is undefined when acceleration changes.
 
-**Q845.** A ball is thrown vertically upwards at 19.6 m s⁻¹. Taking g = 9.8 m s⁻² and ignoring air resistance, what is its maximum height above the launch point?
+**Q878.** A ball is thrown vertically upwards at 19.6 m s⁻¹. Taking g = 9.8 m s⁻² and ignoring air resistance, what is its maximum height above the launch point?
 <!-- id: physics12a3-eca-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6840,7 +7111,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9.8 m
 - D. 1.96 m
 
-**Q846.** A stone is dropped from rest and falls 19.6 m. Taking g = 9.8 m s⁻² and ignoring air resistance, what is its speed just before impact?
+**Q879.** A stone is dropped from rest and falls 19.6 m. Taking g = 9.8 m s⁻² and ignoring air resistance, what is its speed just before impact?
 <!-- id: physics12a3-eca-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6849,7 +7120,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 19.6 m s⁻¹
 - D. 39 m s⁻¹
 
-**Q847.** A ball is thrown vertically upwards. Taking up as positive, what is its acceleration at the highest point of its flight?
+**Q880.** A ball is thrown vertically upwards. Taking up as positive, what is its acceleration at the highest point of its flight?
 <!-- id: physics12a3-eca-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6858,7 +7129,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −4.9 m s⁻²
 - D. −9.8 m s⁻²
 
-**Q848.** A car increases its speed uniformly from 10 m s⁻¹ to 30 m s⁻¹ over a distance of 100 m. What is its acceleration?
+**Q881.** A car increases its speed uniformly from 10 m s⁻¹ to 30 m s⁻¹ over a distance of 100 m. What is its acceleration?
 <!-- id: physics12a3-eca-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6867,7 +7138,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8.0 m s⁻²
 - D. 0.20 m s⁻²
 
-**Q849.** A skateboarder moving at 5.0 m s⁻¹ accelerates uniformly at 2.0 m s⁻² until reaching 25 m s⁻¹. How long does this take?
+**Q882.** A skateboarder moving at 5.0 m s⁻¹ accelerates uniformly at 2.0 m s⁻² until reaching 25 m s⁻¹. How long does this take?
 <!-- id: physics12a3-eca-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6876,7 +7147,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.5 s
 - D. 12.5 s
 
-**Q850.** A car brakes to a stop with constant deceleration. If its initial speed is doubled and the deceleration is unchanged, how does the braking distance change?
+**Q883.** A car brakes to a stop with constant deceleration. If its initial speed is doubled and the deceleration is unchanged, how does the braking distance change?
 <!-- id: physics12a3-eca-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6885,7 +7156,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It becomes four times as large.
 - D. It stays the same.
 
-**Q851.** A train travelling at 30 m s⁻¹ brakes uniformly and stops after 200 m. What is the magnitude of its deceleration?
+**Q884.** A train travelling at 30 m s⁻¹ brakes uniformly and stops after 200 m. What is the magnitude of its deceleration?
 <!-- id: physics12a3-eca-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6894,7 +7165,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.7 m s⁻²
 - D. 2.25 m s⁻²
 
-**Q852.** A stone is thrown vertically downwards at 5.0 m s⁻¹ from a bridge and hits the water after 2.0 s. Taking g = 9.8 m s⁻² and ignoring air resistance, what is the height of the bridge above the water?
+**Q885.** A stone is thrown vertically downwards at 5.0 m s⁻¹ from a bridge and hits the water after 2.0 s. Taking g = 9.8 m s⁻² and ignoring air resistance, what is the height of the bridge above the water?
 <!-- id: physics12a3-eca-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6903,7 +7174,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10 m
 - D. 39.2 m
 
-**Q853.** A ball is dropped from rest from a height of 78.4 m. Taking g = 9.8 m s⁻² and ignoring air resistance, how long does it take to reach the ground?
+**Q886.** A ball is dropped from rest from a height of 78.4 m. Taking g = 9.8 m s⁻² and ignoring air resistance, how long does it take to reach the ground?
 <!-- id: physics12a3-eca-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6912,7 +7183,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16 s
 - D. 2.0 s
 
-**Q854.** A trolley moving at +6.0 m s⁻¹ decelerates uniformly at 2.0 m s⁻². What is its velocity after 5.0 s?
+**Q887.** A trolley moving at +6.0 m s⁻¹ decelerates uniformly at 2.0 m s⁻². What is its velocity after 5.0 s?
 <!-- id: physics12a3-eca-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6921,7 +7192,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −4.0 m s⁻¹
 - D. +16 m s⁻¹
 
-**Q855.** A cricket ball is hit vertically upwards. Ignoring air resistance, which quantity stays constant during its flight?
+**Q888.** A cricket ball is hit vertically upwards. Ignoring air resistance, which quantity stays constant during its flight?
 <!-- id: physics12a3-eca-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6930,7 +7201,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Kinetic energy
 - D. Acceleration
 
-**Q856.** A car starts from rest and accelerates uniformly at 2.5 m s⁻² while covering 45 m. How long does this take?
+**Q889.** A car starts from rest and accelerates uniformly at 2.5 m s⁻² while covering 45 m. How long does this take?
 <!-- id: physics12a3-eca-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6939,7 +7210,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 18 s
 - D. 3.0 s
 
-**Q857.** A ball rolls up a slope at 6.0 m s⁻¹ and decelerates uniformly at 1.5 m s⁻². How far up the slope does it travel before stopping momentarily?
+**Q890.** A ball rolls up a slope at 6.0 m s⁻¹ and decelerates uniformly at 1.5 m s⁻². How far up the slope does it travel before stopping momentarily?
 <!-- id: physics12a3-eca-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6948,7 +7219,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.0 m
 - D. 18 m
 
-**Q858.** An astronaut drops a hammer from rest on the Moon, where g = 1.6 m s⁻². How far does it fall in 5.0 s?
+**Q891.** An astronaut drops a hammer from rest on the Moon, where g = 1.6 m s⁻². How far does it fall in 5.0 s?
 <!-- id: physics12a3-eca-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6957,73 +7228,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20 m
 - D. 4.0 m
 
-**Q859.** A car accelerates uniformly from rest at 2.4 m s⁻² for 5.0 s. Calculate (a) its final speed and (b) the distance it travels. (2 marks)
+**Q892.** A car accelerates uniformly from rest at 2.4 m s⁻² for 5.0 s. Calculate (a) its final speed and (b) the distance it travels. (2 marks)
 <!-- id: physics12a3-eca-28 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q860.** A cyclist slows uniformly from 15 m s⁻¹ to 5.0 m s⁻¹ over a distance of 40 m. Calculate (a) the acceleration and (b) the time taken. (3 marks)
+**Q893.** A cyclist slows uniformly from 15 m s⁻¹ to 5.0 m s⁻¹ over a distance of 40 m. Calculate (a) the acceleration and (b) the time taken. (3 marks)
 <!-- id: physics12a3-eca-29 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q861.** A ball is thrown vertically upwards from ground level at 24.5 m s⁻¹. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) the time to reach its highest point, (b) its maximum height, and (c) the total time of flight. (4 marks)
+**Q894.** A ball is thrown vertically upwards from ground level at 24.5 m s⁻¹. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) the time to reach its highest point, (b) its maximum height, and (c) the total time of flight. (4 marks)
 <!-- id: physics12a3-eca-30 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q862.** Using s = ut + ½at², explain why doubling the time for which an object accelerates uniformly from rest makes its displacement four times as large. (2 marks)
+**Q895.** Using s = ut + ½at², explain why doubling the time for which an object accelerates uniformly from rest makes its displacement four times as large. (2 marks)
 <!-- id: physics12a3-eca-31 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q863.** A car travelling at 10 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 8.0 s, then continues at constant speed for a further 10 s. Calculate the total distance travelled. (4 marks)
+**Q896.** A car travelling at 10 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 8.0 s, then continues at constant speed for a further 10 s. Calculate the total distance travelled. (4 marks)
 <!-- id: physics12a3-eca-32 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q864.** A ball is thrown vertically downwards at 6.0 m s⁻¹ from the top of a 40 m building. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) its speed just before it hits the ground and (b) the time taken to reach the ground. (4 marks)
+**Q897.** A ball is thrown vertically downwards at 6.0 m s⁻¹ from the top of a 40 m building. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) its speed just before it hits the ground and (b) the time taken to reach the ground. (4 marks)
 <!-- id: physics12a3-eca-33 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q865.** A trolley starts from rest and accelerates uniformly. It travels 2.0 m in the first 1.0 s. Calculate (a) its acceleration and (b) the distance it travels in the first 3.0 s. (3 marks)
+**Q898.** A trolley starts from rest and accelerates uniformly. It travels 2.0 m in the first 1.0 s. Calculate (a) its acceleration and (b) the distance it travels in the first 3.0 s. (3 marks)
 <!-- id: physics12a3-eca-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q866.** A ball is thrown vertically upwards at 12 m s⁻¹. Taking up as positive and g = 9.8 m s⁻², calculate its velocity after 2.0 s and state whether it is moving up or down at that instant. (2 marks)
+**Q899.** A ball is thrown vertically upwards at 12 m s⁻¹. Taking up as positive and g = 9.8 m s⁻², calculate its velocity after 2.0 s and state whether it is moving up or down at that instant. (2 marks)
 <!-- id: physics12a3-eca-35 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q867.** Car A travels at a constant 20 m s⁻¹ and passes a stationary car B. At that instant B starts to accelerate uniformly from rest at 4.0 m s⁻² in the same direction. Calculate (a) the time at which B catches A, (b) the distance travelled when this happens, and (c) B's speed at that moment. (4 marks)
+**Q900.** Car A travels at a constant 20 m s⁻¹ and passes a stationary car B. At that instant B starts to accelerate uniformly from rest at 4.0 m s⁻² in the same direction. Calculate (a) the time at which B catches A, (b) the distance travelled when this happens, and (c) B's speed at that moment. (4 marks)
 <!-- id: physics12a3-eca-36 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q868.** A sprinter accelerates uniformly from rest and reaches 6.0 m s⁻¹ after running 12 m. Calculate (a) the acceleration and (b) the time taken to cover the 12 m. (3 marks)
+**Q901.** A sprinter accelerates uniformly from rest and reaches 6.0 m s⁻¹ after running 12 m. Calculate (a) the acceleration and (b) the time taken to cover the 12 m. (3 marks)
 <!-- id: physics12a3-eca-37 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q869.** A student says that s = ut + ½at² with a = −9.8 m s⁻² cannot be used for a ball's whole flight when it is thrown upwards, because the ball changes direction. Is the student correct? Explain. (2 marks)
+**Q902.** A student says that s = ut + ½at² with a = −9.8 m s⁻² cannot be used for a ball's whole flight when it is thrown upwards, because the ball changes direction. Is the student correct? Explain. (2 marks)
 <!-- id: physics12a3-eca-38 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q870.** A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.
+**Q903.** A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.
 <!-- id: vce-physics12-ca-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -7034,7 +7305,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Equations of constant acceleration*
 
-**Q871.** A net force of 12 N acts on a 3.0 kg object on a smooth horizontal surface. What is the acceleration?
+**Q904.** A net force of 12 N acts on a 3.0 kg object on a smooth horizontal surface. What is the acceleration?
 <!-- id: physics12a3-nlm-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7043,7 +7314,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36 m s⁻²
 - D. 0.25 m s⁻²
 
-**Q872.** A book rests on a table. Which force forms the Newton's third law pair with the gravitational force of Earth on the book?
+**Q905.** A book rests on a table. Which force forms the Newton's third law pair with the gravitational force of Earth on the book?
 <!-- id: physics12a3-nlm-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7052,7 +7323,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The force of the book on the table.
 - D. The weight force of the table.
 
-**Q873.** A 60 kg person stands on a bathroom scale in a lift that accelerates upwards at 1.5 m s⁻². Taking g = 9.8 m s⁻², what is the magnitude of the normal force on the person (the scale reading in newtons)?
+**Q906.** A 60 kg person stands on a bathroom scale in a lift that accelerates upwards at 1.5 m s⁻². Taking g = 9.8 m s⁻², what is the magnitude of the normal force on the person (the scale reading in newtons)?
 <!-- id: physics12a3-nlm-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7061,7 +7332,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 588 N
 - D. 498 N
 
-**Q874.** A crate is dragged at constant velocity across a rough floor by a horizontal 20 N force. What is the magnitude of the friction force acting on the crate?
+**Q907.** A crate is dragged at constant velocity across a rough floor by a horizontal 20 N force. What is the magnitude of the friction force acting on the crate?
 <!-- id: physics12a3-nlm-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7070,7 +7341,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. less than 20 N
 - D. 20 N
 
-**Q875.** A block slides from rest down a frictionless 30° incline. Taking g = 9.8 m s⁻², what is the magnitude of its acceleration?
+**Q908.** A block slides from rest down a frictionless 30° incline. Taking g = 9.8 m s⁻², what is the magnitude of its acceleration?
 <!-- id: physics12a3-nlm-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7079,25 +7350,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8.5 m s⁻²
 - D. 4.9 m s⁻²
 
-**Q876.** Two blocks of mass 2.0 kg and 3.0 kg are in contact on a frictionless horizontal surface. A horizontal 10 N force pushes the 2.0 kg block, which in turn pushes the 3.0 kg block. Calculate (a) the acceleration of the blocks and (b) the magnitude of the force the 2.0 kg block exerts on the 3.0 kg block. (3 marks)
+**Q909.** Two blocks of mass 2.0 kg and 3.0 kg are in contact on a frictionless horizontal surface. A horizontal 10 N force pushes the 2.0 kg block, which in turn pushes the 3.0 kg block. Calculate (a) the acceleration of the blocks and (b) the magnitude of the force the 2.0 kg block exerts on the 3.0 kg block. (3 marks)
 <!-- id: physics12a3-nlm-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q877.** A 1200 kg car starts from rest. The engine produces a forward force of 3000 N while resistive forces total 1000 N. Calculate (a) the acceleration, (b) the speed after 10 s, and (c) the distance travelled in 10 s. (4 marks)
+**Q910.** A 1200 kg car starts from rest. The engine produces a forward force of 3000 N while resistive forces total 1000 N. Calculate (a) the acceleration, (b) the speed after 10 s, and (c) the distance travelled in 10 s. (4 marks)
 <!-- id: physics12a3-nlm-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q878.** A car brakes suddenly and an unrestrained passenger continues to move forward relative to the car. Use Newton's laws to explain why this happens and how a seatbelt reduces the risk of injury. (3 marks)
+**Q911.** A car brakes suddenly and an unrestrained passenger continues to move forward relative to the car. Use Newton's laws to explain why this happens and how a seatbelt reduces the risk of injury. (3 marks)
 <!-- id: physics12a3-nlm-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q879.** A 70 kg person stands on a set of scales in a lift that accelerates downwards at 2.0 m s⁻². Taking g = 9.8 m s⁻², what is the scale reading in newtons?
+**Q912.** A 70 kg person stands on a set of scales in a lift that accelerates downwards at 2.0 m s⁻². Taking g = 9.8 m s⁻², what is the scale reading in newtons?
 <!-- id: physics12a3-nlm-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7106,7 +7377,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 826 N
 - D. 140 N
 
-**Q880.** An astronaut has a mass of 80 kg on Earth. On the Moon, where g = 1.6 N kg⁻¹, which pair of values is correct?
+**Q913.** An astronaut has a mass of 80 kg on Earth. On the Moon, where g = 1.6 N kg⁻¹, which pair of values is correct?
 <!-- id: physics12a3-nlm-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7115,7 +7386,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mass 13 kg, weight 128 N
 - D. mass 128 kg, weight 128 N
 
-**Q881.** A 2.0 kg object is acted on by two perpendicular forces on a frictionless horizontal surface: 6.0 N east and 8.0 N north. What is the magnitude of its acceleration?
+**Q914.** A 2.0 kg object is acted on by two perpendicular forces on a frictionless horizontal surface: 6.0 N east and 8.0 N north. What is the magnitude of its acceleration?
 <!-- id: physics12a3-nlm-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7124,7 +7395,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.0 m s⁻²
 - D. 4.0 m s⁻²
 
-**Q882.** A swimmer pushes backwards against the pool wall with her feet to start a lap. Which force makes her accelerate away from the wall?
+**Q915.** A swimmer pushes backwards against the pool wall with her feet to start a lap. Which force makes her accelerate away from the wall?
 <!-- id: physics12a3-nlm-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7133,7 +7404,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The buoyancy force of the water on the swimmer.
 - D. The force of the wall on the swimmer.
 
-**Q883.** An 8000 kg truck collides head-on with a 1000 kg car. During the collision, how does the magnitude of the force of the truck on the car compare with the force of the car on the truck?
+**Q916.** An 8000 kg truck collides head-on with a 1000 kg car. During the collision, how does the magnitude of the force of the truck on the car compare with the force of the car on the truck?
 <!-- id: physics12a3-nlm-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7142,7 +7413,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The force of the car on the truck is larger.
 - D. It depends on which vehicle was moving faster.
 
-**Q884.** A 2.0 kg mass hangs from a light rope and is accelerated upwards at 3.0 m s⁻². Taking g = 9.8 m s⁻², what is the tension in the rope?
+**Q917.** A 2.0 kg mass hangs from a light rope and is accelerated upwards at 3.0 m s⁻². Taking g = 9.8 m s⁻², what is the tension in the rope?
 <!-- id: physics12a3-nlm-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7151,7 +7422,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 13.6 N
 - D. 6.0 N
 
-**Q885.** A 75 kg skydiver falls at terminal velocity. Taking g = 9.8 m s⁻², what is the magnitude of the air resistance on the skydiver?
+**Q918.** A 75 kg skydiver falls at terminal velocity. Taking g = 9.8 m s⁻², what is the magnitude of the air resistance on the skydiver?
 <!-- id: physics12a3-nlm-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7160,7 +7431,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 735 N
 - D. greater than 735 N
 
-**Q886.** Which object has the greatest inertia?
+**Q919.** Which object has the greatest inertia?
 <!-- id: physics12a3-nlm-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7169,7 +7440,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A 3.0 kg trolley moving at 8 m s⁻¹.
 - D. A 5.0 kg trolley at rest.
 
-**Q887.** A constant net force of 8.0 N acts on a 2.0 kg object initially at rest. What is the speed of the object after 3.0 s?
+**Q920.** A constant net force of 8.0 N acts on a 2.0 kg object initially at rest. What is the speed of the object after 3.0 s?
 <!-- id: physics12a3-nlm-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7178,7 +7449,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24 m s⁻¹
 - D. 6.0 m s⁻¹
 
-**Q888.** The net force on an object is doubled and its mass is also doubled. What happens to the acceleration of the object?
+**Q921.** The net force on an object is doubled and its mass is also doubled. What happens to the acceleration of the object?
 <!-- id: physics12a3-nlm-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7187,7 +7458,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It halves.
 - D. It quadruples.
 
-**Q889.** A 10 kg box on a rough floor does not move when a horizontal 30 N force is applied to it. What is the magnitude of the friction force on the box?
+**Q922.** A 10 kg box on a rough floor does not move when a horizontal 30 N force is applied to it. What is the magnitude of the friction force on the box?
 <!-- id: physics12a3-nlm-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7196,7 +7467,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30 N
 - D. 10 N
 
-**Q890.** A 5.0 kg block slides at constant speed down a rough incline at 30° to the horizontal. Taking g = 9.8 m s⁻², what is the magnitude of the friction force on the block?
+**Q923.** A 5.0 kg block slides at constant speed down a rough incline at 30° to the horizontal. Taking g = 9.8 m s⁻², what is the magnitude of the friction force on the block?
 <!-- id: physics12a3-nlm-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7205,7 +7476,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0 N
 - D. 24.5 N
 
-**Q891.** A 1500 kg car travelling at 12 m s⁻¹ is brought to rest in 3.0 s with constant deceleration. What is the magnitude of the net braking force?
+**Q924.** A 1500 kg car travelling at 12 m s⁻¹ is brought to rest in 3.0 s with constant deceleration. What is the magnitude of the net braking force?
 <!-- id: physics12a3-nlm-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7214,7 +7485,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4500 N
 - D. 500 N
 
-**Q892.** A 800 kg car travelling at 15 m s⁻¹ is brought to rest over a distance of 30 m with constant deceleration. What is the magnitude of the braking force?
+**Q925.** A 800 kg car travelling at 15 m s⁻¹ is brought to rest over a distance of 30 m with constant deceleration. What is the magnitude of the braking force?
 <!-- id: physics12a3-nlm-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7223,7 +7494,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 000 N
 - D. 1500 N
 
-**Q893.** The velocity of a 4.0 kg trolley changes uniformly from 2.0 m s⁻¹ to 10.0 m s⁻¹ in 4.0 s. What is the magnitude of the net force on the trolley?
+**Q926.** The velocity of a 4.0 kg trolley changes uniformly from 2.0 m s⁻¹ to 10.0 m s⁻¹ in 4.0 s. What is the magnitude of the net force on the trolley?
 <!-- id: physics12a3-nlm-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7232,7 +7503,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8.0 N
 - D. 16 N
 
-**Q894.** A 50 kg person stands on scales in a lift moving upwards at a constant 3.0 m s⁻¹. Taking g = 9.8 m s⁻², what is the scale reading?
+**Q927.** A 50 kg person stands on scales in a lift moving upwards at a constant 3.0 m s⁻¹. Taking g = 9.8 m s⁻², what is the scale reading?
 <!-- id: physics12a3-nlm-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7241,7 +7512,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 150 N
 - D. 490 N
 
-**Q895.** A student pushes a 20 kg trolley along a level floor with a horizontal force of 50 N. Friction on the trolley totals 30 N. What is the acceleration of the trolley?
+**Q928.** A student pushes a 20 kg trolley along a level floor with a horizontal force of 50 N. Friction on the trolley totals 30 N. What is the acceleration of the trolley?
 <!-- id: physics12a3-nlm-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7250,7 +7521,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.0 m s⁻²
 - D. 1.5 m s⁻²
 
-**Q896.** A ball is thrown vertically upwards and is momentarily at rest at the top of its flight. Ignoring air resistance, which statement is correct at that instant?
+**Q929.** A ball is thrown vertically upwards and is momentarily at rest at the top of its flight. Ignoring air resistance, which statement is correct at that instant?
 <!-- id: physics12a3-nlm-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7259,7 +7530,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The net force is upwards because the ball was thrown upwards.
 - D. The acceleration is zero because the ball is at rest.
 
-**Q897.** A 3.0 kg block and a 2.0 kg block hang from either side of a light string over a frictionless pulley and are released from rest. Taking g = 9.8 m s⁻², what is the magnitude of the acceleration?
+**Q930.** A 3.0 kg block and a 2.0 kg block hang from either side of a light string over a frictionless pulley and are released from rest. Taking g = 9.8 m s⁻², what is the magnitude of the acceleration?
 <!-- id: physics12a3-nlm-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7268,73 +7539,97 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.96 m s⁻²
 - D. 9.8 m s⁻²
 
-**Q898.** A skydiver jumps from a plane and later reaches terminal velocity. Explain, using Newton's laws, why her acceleration decreases as she falls and why she eventually falls at constant velocity. (3 marks)
+**Q931.** A skydiver jumps from a plane and later reaches terminal velocity. Explain, using Newton's laws, why her acceleration decreases as she falls and why she eventually falls at constant velocity. (3 marks)
 <!-- id: physics12a3-nlm-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q899.** A truck of mass 2000 kg tows a trailer of mass 500 kg along a level road. The driving force on the truck is 6000 N. Resistive forces total 1000 N on the truck and 500 N on the trailer. Calculate (a) the acceleration of the truck and trailer, and (b) the tension in the coupling between them. (4 marks)
+**Q932.** A truck of mass 2000 kg tows a trailer of mass 500 kg along a level road. The driving force on the truck is 6000 N. Resistive forces total 1000 N on the truck and 500 N on the trailer. Calculate (a) the acceleration of the truck and trailer, and (b) the tension in the coupling between them. (4 marks)
 <!-- id: physics12a3-nlm-29 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q900.** A 55 kg person stands on scales in a lift. Taking g = 9.8 m s⁻², calculate the scale reading (a) when the lift accelerates upwards at 1.2 m s⁻², and (b) when the lift is moving upwards and slowing at 1.5 m s⁻². (3 marks)
+**Q933.** A 55 kg person stands on scales in a lift. Taking g = 9.8 m s⁻², calculate the scale reading (a) when the lift accelerates upwards at 1.2 m s⁻², and (b) when the lift is moving upwards and slowing at 1.5 m s⁻². (3 marks)
 <!-- id: physics12a3-nlm-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q901.** A rocket in deep space fires its engine and accelerates, even though there is no air or ground to push against. Use Newton's laws to explain how this is possible. (3 marks)
+**Q934.** A rocket in deep space fires its engine and accelerates, even though there is no air or ground to push against. Use Newton's laws to explain how this is possible. (3 marks)
 <!-- id: physics12a3-nlm-31 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q902.** A 12 kg box is pulled along a horizontal floor by a rope that makes an angle of 30° above the horizontal. The tension in the rope is 50 N and the friction force on the box is 15 N. Taking g = 9.8 m s⁻², calculate (a) the horizontal component of the tension, (b) the acceleration of the box, and (c) the normal force of the floor on the box. (4 marks)
+**Q935.** A 12 kg box is pulled along a horizontal floor by a rope that makes an angle of 30° above the horizontal. The tension in the rope is 50 N and the friction force on the box is 15 N. Taking g = 9.8 m s⁻², calculate (a) the horizontal component of the tension, (b) the acceleration of the box, and (c) the normal force of the floor on the box. (4 marks)
 <!-- id: physics12a3-nlm-32 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q903.** An 8.0 kg block slides down a 25° incline. The friction force on the block is 15 N. Taking g = 9.8 m s⁻², calculate (a) the component of the weight acting down the slope, and (b) the acceleration of the block. (3 marks)
+**Q936.** An 8.0 kg block slides down a 25° incline. The friction force on the block is 15 N. Taking g = 9.8 m s⁻², calculate (a) the component of the weight acting down the slope, and (b) the acceleration of the block. (3 marks)
 <!-- id: physics12a3-nlm-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q904.** In the absence of air resistance, a heavy hammer and a light feather released together from the same height hit the ground at the same time. Use Newton's second law to explain why. (2 marks)
+**Q937.** In the absence of air resistance, a heavy hammer and a light feather released together from the same height hit the ground at the same time. Use Newton's second law to explain why. (2 marks)
 <!-- id: physics12a3-nlm-34 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q905.** A 5.0 kg block rests on a frictionless table and is connected by a light string over a frictionless pulley at the table's edge to a 2.0 kg mass hanging freely. The system is released from rest. Taking g = 9.8 m s⁻², calculate (a) the acceleration of the blocks and (b) the tension in the string. (4 marks)
+**Q938.** A 5.0 kg block rests on a frictionless table and is connected by a light string over a frictionless pulley at the table's edge to a 2.0 kg mass hanging freely. The system is released from rest. Taking g = 9.8 m s⁻², calculate (a) the acceleration of the blocks and (b) the tension in the string. (4 marks)
 <!-- id: physics12a3-nlm-35 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q906.** In a head-on collision between a large truck and a small car, the occupants of the car are much more likely to be seriously injured. Explain why, using Newton's second and third laws. (2 marks)
+**Q939.** In a head-on collision between a large truck and a small car, the occupants of the car are much more likely to be seriously injured. Explain why, using Newton's second and third laws. (2 marks)
 <!-- id: physics12a3-nlm-36 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q907.** Skater A has a mass of 70 kg and skater B has a mass of 40 kg. They stand at rest facing each other on frictionless ice. Skater A pushes skater B with a constant force of 80 N for a short time. Calculate the magnitude of the acceleration of each skater during the push. (3 marks)
+**Q940.** Skater A has a mass of 70 kg and skater B has a mass of 40 kg. They stand at rest facing each other on frictionless ice. Skater A pushes skater B with a constant force of 80 N for a short time. Calculate the magnitude of the acceleration of each skater during the push. (3 marks)
 <!-- id: physics12a3-nlm-37 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q908.** A 1.5 kg trolley travelling at 0.80 m s⁻¹ on a horizontal track is acted on by a constant horizontal force in the direction of motion, and speeds up to 2.0 m s⁻¹ in 3.0 s. Calculate (a) the magnitude of the force and (b) the distance travelled in this time. (3 marks)
+**Q941.** A 1.5 kg trolley travelling at 0.80 m s⁻¹ on a horizontal track is acted on by a constant horizontal force in the direction of motion, and speeds up to 2.0 m s⁻¹ in 3.0 s. Calculate (a) the magnitude of the force and (b) the distance travelled in this time. (3 marks)
 <!-- id: physics12a3-nlm-38 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q909.** A 60 kg person stands on scales in a lift that accelerates upwards at 2.0 m/s². The scales read:
+**Q942.** Which list contains only vector quantities?
+<!-- id: physics12a3-nlm-39 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. force, energy, momentum
+- B. distance, speed, energy
+- C. mass, acceleration, time
+- D. displacement, velocity, force
+
+**Q943.** A 4.0 kg box slides down a smooth slope at 30° to the horizontal. Resolve the force due to gravity into components parallel and perpendicular to the slope, and calculate the acceleration. (g = 9.8 N kg⁻¹) (3 marks)
+<!-- id: physics12a3-nlm-40 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q944.** A book rests on a table. The force due to gravity on the book by Earth is one force of an action–reaction pair. What is the other?
+<!-- id: physics12a3-nlm-41 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. The normal force on the book by the table
+- B. The normal force on the table by the book
+- C. The force of friction on the book by the table
+- D. The force due to gravity on Earth by the book
+
+**Q945.** A 60 kg person stands on scales in a lift that accelerates upwards at 2.0 m/s². The scales read:
 <!-- id: vce-physics12-nl-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -7348,7 +7643,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Newton's laws of motion*
 
-**Q910.** What is the magnitude of the momentum of a 0.50 kg ball moving at 12 m s⁻¹?
+**Q946.** What is the magnitude of the momentum of a 0.50 kg ball moving at 12 m s⁻¹?
 <!-- id: physics12a3-mi-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7357,7 +7652,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24 kg m s⁻¹
 - D. 3.0 kg m s⁻¹
 
-**Q911.** A 2.0 kg trolley moving at 3.0 m s⁻¹ collides with a stationary 1.0 kg trolley and they stick together. What is their common velocity immediately after the collision?
+**Q947.** A 2.0 kg trolley moving at 3.0 m s⁻¹ collides with a stationary 1.0 kg trolley and they stick together. What is their common velocity immediately after the collision?
 <!-- id: physics12a3-mi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7366,7 +7661,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 m s⁻¹
 - D. 2.0 m s⁻¹
 
-**Q912.** A 0.15 kg ball hits a wall at 20 m s⁻¹ and rebounds in the opposite direction at 15 m s⁻¹. What is the magnitude of the impulse on the ball?
+**Q948.** A 0.15 kg ball hits a wall at 20 m s⁻¹ and rebounds in the opposite direction at 15 m s⁻¹. What is the magnitude of the impulse on the ball?
 <!-- id: physics12a3-mi-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7375,7 +7670,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.75 N s
 - D. 5.25 N s
 
-**Q913.** Why do crumple zones in cars reduce the injury to occupants in a collision?
+**Q949.** Why do crumple zones in cars reduce the injury to occupants in a collision?
 <!-- id: physics12a3-mi-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7384,7 +7679,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They make the collision perfectly elastic.
 - D. They increase the time over which the car stops, reducing the average force for the same change in momentum.
 
-**Q914.** A 1.0 kg trolley moving at 4.0 m s⁻¹ collides with an identical stationary trolley. Afterwards, the first moves at 1.0 m s⁻¹ and the second at 3.0 m s⁻¹, both in the original direction. The collision is best described as
+**Q950.** A 1.0 kg trolley moving at 4.0 m s⁻¹ collides with an identical stationary trolley. Afterwards, the first moves at 1.0 m s⁻¹ and the second at 3.0 m s⁻¹, both in the original direction. The collision is best described as
 <!-- id: physics12a3-mi-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7393,25 +7688,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. elastic, because the trolleys separate afterwards.
 - D. inelastic, because momentum is not conserved.
 
-**Q915.** A cricket ball of mass 0.16 kg travelling at 30 m s⁻¹ is hit straight back, leaving the bat at 40 m s⁻¹. The contact time is 5.0 ms. Calculate (a) the impulse delivered to the ball and (b) the average force exerted by the bat. (3 marks)
+**Q951.** A cricket ball of mass 0.16 kg travelling at 30 m s⁻¹ is hit straight back, leaving the bat at 40 m s⁻¹. The contact time is 5.0 ms. Calculate (a) the impulse delivered to the ball and (b) the average force exerted by the bat. (3 marks)
 <!-- id: physics12a3-mi-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q916.** A 1000 kg car moving at 15 m s⁻¹ collides with a stationary 2000 kg truck and the two vehicles lock together. (a) Calculate the speed of the combined wreckage immediately afterwards. (b) Calculate the kinetic energy lost. (c) Classify the collision. (4 marks)
+**Q952.** A 1000 kg car moving at 15 m s⁻¹ collides with a stationary 2000 kg truck and the two vehicles lock together. (a) Calculate the speed of the combined wreckage immediately afterwards. (b) Calculate the kinetic energy lost. (c) Classify the collision. (4 marks)
 <!-- id: physics12a3-mi-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q917.** Two skaters, of mass 60 kg and 40 kg, stand at rest on frictionless ice and push apart. The 40 kg skater moves away at 3.0 m s⁻¹. (a) Find the velocity of the 60 kg skater. (b) Calculate the total kinetic energy after the push and state its source. (3 marks)
+**Q953.** Two skaters, of mass 60 kg and 40 kg, stand at rest on frictionless ice and push apart. The 40 kg skater moves away at 3.0 m s⁻¹. (a) Find the velocity of the 60 kg skater. (b) Calculate the total kinetic energy after the push and state its source. (3 marks)
 <!-- id: physics12a3-mi-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q918.** A 1200 kg car travels at 25 m s⁻¹. What is the magnitude of its momentum?
+**Q954.** A 1200 kg car travels at 25 m s⁻¹. What is the magnitude of its momentum?
 <!-- id: physics12a3-mi-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7420,7 +7715,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 × 10⁴ kg m s⁻¹
 - D. 1.5 × 10⁴ kg m s⁻¹
 
-**Q919.** Which of the following is an equivalent unit for impulse?
+**Q955.** Which of the following is an equivalent unit for impulse?
 <!-- id: physics12a3-mi-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7429,7 +7724,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. kg m² s⁻²
 - D. kg m⁻¹ s⁻¹
 
-**Q920.** The area under a force–time graph for a collision represents the
+**Q956.** The area under a force–time graph for a collision represents the
 <!-- id: physics12a3-mi-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7438,7 +7733,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. work done on the object.
 - D. change in kinetic energy of the object.
 
-**Q921.** A 0.20 kg ball hits the ground at 6.0 m s⁻¹ and rebounds upwards at 4.0 m s⁻¹. What is the magnitude of the impulse on the ball?
+**Q957.** A 0.20 kg ball hits the ground at 6.0 m s⁻¹ and rebounds upwards at 4.0 m s⁻¹. What is the magnitude of the impulse on the ball?
 <!-- id: physics12a3-mi-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7447,7 +7742,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.80 N s
 - D. 2.0 N s
 
-**Q922.** A 3.0 kg trolley moving at 2.0 m s⁻¹ is pushed by a constant 4.0 N force in its direction of motion for 5.0 s. What is its final speed?
+**Q958.** A 3.0 kg trolley moving at 2.0 m s⁻¹ is pushed by a constant 4.0 N force in its direction of motion for 5.0 s. What is its final speed?
 <!-- id: physics12a3-mi-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7456,7 +7751,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.7 m s⁻¹
 - D. 10 m s⁻¹
 
-**Q923.** A 4.0 kg rifle fires a 0.020 kg bullet at 600 m s⁻¹. What is the recoil speed of the rifle?
+**Q959.** A 4.0 kg rifle fires a 0.020 kg bullet at 600 m s⁻¹. What is the recoil speed of the rifle?
 <!-- id: physics12a3-mi-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7465,7 +7760,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 m s⁻¹
 - D. 150 m s⁻¹
 
-**Q924.** Two objects collide in an isolated system. Which quantity is always conserved, whether the collision is elastic or inelastic?
+**Q960.** Two objects collide in an isolated system. Which quantity is always conserved, whether the collision is elastic or inelastic?
 <!-- id: physics12a3-mi-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7474,7 +7769,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The speed of each object
 - D. Total momentum
 
-**Q925.** A 2.0 kg trolley moving at 4.0 m s⁻¹ collides head-on with a 1.0 kg trolley moving at 2.0 m s⁻¹ in the opposite direction. They stick together. What is their common velocity?
+**Q961.** A 2.0 kg trolley moving at 4.0 m s⁻¹ collides head-on with a 1.0 kg trolley moving at 2.0 m s⁻¹ in the opposite direction. They stick together. What is their common velocity?
 <!-- id: physics12a3-mi-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7483,7 +7778,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 m s⁻¹ in the original direction of the 2.0 kg trolley
 - D. 2.0 m s⁻¹ in the direction of the 1.0 kg trolley
 
-**Q926.** A 0.10 kg clay lump and a 0.10 kg rubber ball each strike a wall at 10 m s⁻¹. The clay sticks, and the ball rebounds at 10 m s⁻¹. What is the ratio of the impulse on the ball to that on the clay?
+**Q962.** A 0.10 kg clay lump and a 0.10 kg rubber ball each strike a wall at 10 m s⁻¹. The clay sticks, and the ball rebounds at 10 m s⁻¹. What is the ratio of the impulse on the ball to that on the clay?
 <!-- id: physics12a3-mi-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7492,7 +7787,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 : 2
 - D. 4 : 1
 
-**Q927.** A 0.058 kg tennis ball, initially at rest, leaves the racquet at 40 m s⁻¹. The contact time is 4.0 ms. What is the average force on the ball?
+**Q963.** A 0.058 kg tennis ball, initially at rest, leaves the racquet at 40 m s⁻¹. The contact time is 4.0 ms. What is the average force on the ball?
 <!-- id: physics12a3-mi-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7501,7 +7796,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5800 N
 - D. 580 N
 
-**Q928.** During a collision between two bodies A and B, which statement about the forces and impulses is correct?
+**Q964.** During a collision between two bodies A and B, which statement about the forces and impulses is correct?
 <!-- id: physics12a3-mi-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7510,7 +7805,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The impulses on A and B are equal in magnitude and in the same direction.
 - D. The faster body exerts a larger force on the slower body.
 
-**Q929.** A 6.0 kg object at rest breaks apart into a 4.0 kg piece and a 2.0 kg piece. The 4.0 kg piece moves west at 3.0 m s⁻¹. What is the velocity of the 2.0 kg piece?
+**Q965.** A 6.0 kg object at rest breaks apart into a 4.0 kg piece and a 2.0 kg piece. The 4.0 kg piece moves west at 3.0 m s⁻¹. What is the velocity of the 2.0 kg piece?
 <!-- id: physics12a3-mi-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7519,7 +7814,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 m s⁻¹ east
 - D. 3.0 m s⁻¹ east
 
-**Q930.** A 800 kg car travelling at 20 m s⁻¹ is brought to rest in 0.40 s. What is the average net force on the car?
+**Q966.** A 800 kg car travelling at 20 m s⁻¹ is brought to rest in 0.40 s. What is the average net force on the car?
 <!-- id: physics12a3-mi-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7528,7 +7823,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.6 × 10⁴ N
 - D. 3.2 × 10⁵ N
 
-**Q931.** The speed of a moving object is doubled. What happens to its momentum and kinetic energy?
+**Q967.** The speed of a moving object is doubled. What happens to its momentum and kinetic energy?
 <!-- id: physics12a3-mi-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7537,7 +7832,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Both momentum and kinetic energy double.
 - D. Both momentum and kinetic energy quadruple.
 
-**Q932.** A collision force rises linearly from 0 to a peak of 600 N and then falls linearly back to 0, all over a total time of 0.020 s. What is the impulse?
+**Q968.** A collision force rises linearly from 0 to a peak of 600 N and then falls linearly back to 0, all over a total time of 0.020 s. What is the impulse?
 <!-- id: physics12a3-mi-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7546,7 +7841,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 N s
 - D. 1.2 × 10⁴ N s
 
-**Q933.** A 2.0 kg ball moving at 5.0 m s⁻¹ collides head-on and elastically with an identical stationary 2.0 kg ball. What happens?
+**Q969.** A 2.0 kg ball moving at 5.0 m s⁻¹ collides head-on and elastically with an identical stationary 2.0 kg ball. What happens?
 <!-- id: physics12a3-mi-24 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7555,7 +7850,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Both balls move off at 5.0 m s⁻¹.
 - D. The first ball stops and the second moves off at 5.0 m s⁻¹.
 
-**Q934.** A 1.5 kg trolley at 2.0 m s⁻¹ collides with a stationary 0.50 kg trolley and they stick together. How much kinetic energy is lost?
+**Q970.** A 1.5 kg trolley at 2.0 m s⁻¹ collides with a stationary 0.50 kg trolley and they stick together. How much kinetic energy is lost?
 <!-- id: physics12a3-mi-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7564,7 +7859,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.25 J
 - D. 1.5 J
 
-**Q935.** A 55 kg student stands on frictionless ice and throws a 2.0 kg ball horizontally at 11 m s⁻¹. What is the student's recoil speed?
+**Q971.** A 55 kg student stands on frictionless ice and throws a 2.0 kg ball horizontally at 11 m s⁻¹. What is the student's recoil speed?
 <!-- id: physics12a3-mi-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7573,7 +7868,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.5 m s⁻¹
 - D. 11 m s⁻¹
 
-**Q936.** A tennis ball travelling east is hit by a racquet and returns travelling west. In which direction is the impulse on the ball?
+**Q972.** A tennis ball travelling east is hit by a racquet and returns travelling west. In which direction is the impulse on the ball?
 <!-- id: physics12a3-mi-27 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7582,73 +7877,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. West
 - D. Zero, because the ball's speed is unchanged
 
-**Q937.** A 0.045 kg golf ball, initially at rest, is struck and leaves the club at 60 m s⁻¹. The contact time is 1.0 ms. Calculate (a) the impulse on the ball and (b) the average force of the club on the ball. (2 marks)
+**Q973.** A 0.045 kg golf ball, initially at rest, is struck and leaves the club at 60 m s⁻¹. The contact time is 1.0 ms. Calculate (a) the impulse on the ball and (b) the average force of the club on the ball. (2 marks)
 <!-- id: physics12a3-mi-28 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q938.** Explain, using the concept of impulse, why bending your knees when you land from a jump reduces the risk of injury. (3 marks)
+**Q974.** Explain, using the concept of impulse, why bending your knees when you land from a jump reduces the risk of injury. (3 marks)
 <!-- id: physics12a3-mi-29 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q939.** A 0.60 kg ball hits the floor at 5.0 m s⁻¹ downwards and rebounds at 3.0 m s⁻¹ upwards. The contact time is 0.020 s. Take g = 9.8 m s⁻². Calculate (a) the magnitude and direction of the impulse on the ball, (b) the average net force on the ball and (c) the average force exerted by the floor on the ball. (4 marks)
+**Q975.** A 0.60 kg ball hits the floor at 5.0 m s⁻¹ downwards and rebounds at 3.0 m s⁻¹ upwards. The contact time is 0.020 s. Take g = 9.8 m s⁻². Calculate (a) the magnitude and direction of the impulse on the ball, (b) the average net force on the ball and (c) the average force exerted by the floor on the ball. (4 marks)
 <!-- id: physics12a3-mi-30 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q940.** A 1.2 kg trolley moving east at 3.0 m s⁻¹ collides head-on with a 0.80 kg trolley moving west at 1.0 m s⁻¹. They stick together. Calculate (a) their common velocity and (b) the kinetic energy lost. (3 marks)
+**Q976.** A 1.2 kg trolley moving east at 3.0 m s⁻¹ collides head-on with a 0.80 kg trolley moving west at 1.0 m s⁻¹. They stick together. Calculate (a) their common velocity and (b) the kinetic energy lost. (3 marks)
 <!-- id: physics12a3-mi-31 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q941.** A 3.0 kg rifle fires a 0.015 kg bullet at 400 m s⁻¹. (a) Calculate the recoil speed of the rifle. (b) The shooter's shoulder brings the rifle to rest in 0.050 s. Calculate the average force on the rifle. (4 marks)
+**Q977.** A 3.0 kg rifle fires a 0.015 kg bullet at 400 m s⁻¹. (a) Calculate the recoil speed of the rifle. (b) The shooter's shoulder brings the rifle to rest in 0.050 s. Calculate the average force on the rifle. (4 marks)
 <!-- id: physics12a3-mi-32 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q942.** Distinguish between an elastic and an inelastic collision, and state which quantities are conserved in each in an isolated system. (3 marks)
+**Q978.** Distinguish between an elastic and an inelastic collision, and state which quantities are conserved in each in an isolated system. (3 marks)
 <!-- id: physics12a3-mi-33 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q943.** A force on a 0.40 kg ball, initially at rest, rises linearly from 0 to 800 N in 0.010 s, then falls linearly to 0 N at 0.030 s. (a) Calculate the impulse using the force–time graph. (b) Calculate the speed of the ball after the force. (3 marks)
+**Q979.** A force on a 0.40 kg ball, initially at rest, rises linearly from 0 to 800 N in 0.010 s, then falls linearly to 0 N at 0.030 s. (a) Calculate the impulse using the force–time graph. (b) Calculate the speed of the ball after the force. (3 marks)
 <!-- id: physics12a3-mi-34 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q944.** A 1.0 kg trolley moving at 6.0 m s⁻¹ collides with a stationary 2.0 kg trolley. Afterwards, the 1.0 kg trolley moves at 2.0 m s⁻¹ in the reverse direction and the 2.0 kg trolley moves at 4.0 m s⁻¹ forwards. Show that this collision is elastic. (3 marks)
+**Q980.** A 1.0 kg trolley moving at 6.0 m s⁻¹ collides with a stationary 2.0 kg trolley. Afterwards, the 1.0 kg trolley moves at 2.0 m s⁻¹ in the reverse direction and the 2.0 kg trolley moves at 4.0 m s⁻¹ forwards. Show that this collision is elastic. (3 marks)
 <!-- id: physics12a3-mi-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q945.** A 1200 kg car travelling at 18 m s⁻¹ is stopped by a collision lasting 0.15 s. (a) Calculate the average force on the car. (b) Calculate the average force on a 70 kg passenger wearing a seatbelt who stops in the same time. (c) State the effect on the passenger's force if the stopping time were doubled. (4 marks)
+**Q981.** A 1200 kg car travelling at 18 m s⁻¹ is stopped by a collision lasting 0.15 s. (a) Calculate the average force on the car. (b) Calculate the average force on a 70 kg passenger wearing a seatbelt who stops in the same time. (c) State the effect on the passenger's force if the stopping time were doubled. (4 marks)
 <!-- id: physics12a3-mi-36 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q946.** Using Newton's third law and the relationship between force and change in momentum, show that total momentum is conserved when two objects A and B collide in an isolated system. (3 marks)
+**Q982.** Using Newton's third law and the relationship between force and change in momentum, show that total momentum is conserved when two objects A and B collide in an isolated system. (3 marks)
 <!-- id: physics12a3-mi-37 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q947.** A 0.25 kg ball moving east at 6.0 m s⁻¹ is struck so that it moves north at 8.0 m s⁻¹. Calculate the magnitude and direction of the impulse on the ball. (3 marks)
+**Q983.** A 0.25 kg ball moving east at 6.0 m s⁻¹ is struck so that it moves north at 8.0 m s⁻¹. Calculate the magnitude and direction of the impulse on the ball. (3 marks)
 <!-- id: physics12a3-mi-38 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q948.** A 0.15 kg ball arrives at 20 m/s and is hit straight back at 30 m/s. Find the impulse on the ball, and the average force if contact lasts 0.010 s.
+**Q984.** A 0.15 kg ball arrives at 20 m/s and is hit straight back at 30 m/s. Find the impulse on the ball, and the average force if contact lasts 0.010 s.
 <!-- id: vce-physics12-mi-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -7659,7 +7954,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Newton's laws of motion*
 
-**Q949.** A 50 N force acts at 60° to the horizontal on a box, moving it 4.0 m along the horizontal floor. How much work does the force do on the box?
+**Q985.** A 50 N force acts at 60° to the horizontal on a box, moving it 4.0 m along the horizontal floor. How much work does the force do on the box?
 <!-- id: physics12a3-wep-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7668,7 +7963,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 100 J
 - D. 50 J
 
-**Q950.** What is the kinetic energy of a 1000 kg car travelling at 20 m s⁻¹?
+**Q986.** What is the kinetic energy of a 1000 kg car travelling at 20 m s⁻¹?
 <!-- id: physics12a3-wep-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7677,7 +7972,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.0 × 10⁴ J
 - D. 4.0 × 10⁵ J
 
-**Q951.** The speed of a moving object is doubled. Its kinetic energy
+**Q987.** The speed of a moving object is doubled. Its kinetic energy
 <!-- id: physics12a3-wep-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7686,7 +7981,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increases by a factor of √2.
 - D. stays the same.
 
-**Q952.** A 0.20 kg ball is dropped from rest from a height of 5.0 m. Ignoring air resistance and taking g = 9.8 m s⁻², what is its speed just before hitting the ground?
+**Q988.** A 0.20 kg ball is dropped from rest from a height of 5.0 m. Ignoring air resistance and taking g = 9.8 m s⁻², what is its speed just before hitting the ground?
 <!-- id: physics12a3-wep-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7695,7 +7990,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7.0 m s⁻¹
 - D. 49 m s⁻¹
 
-**Q953.** A crane lifts a 500 kg load vertically at a constant speed of 0.40 m s⁻¹. Taking g = 9.8 m s⁻², what is the power output of the crane's lifting force?
+**Q989.** A crane lifts a 500 kg load vertically at a constant speed of 0.40 m s⁻¹. Taking g = 9.8 m s⁻², what is the power output of the crane's lifting force?
 <!-- id: physics12a3-wep-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7704,25 +7999,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.9 kW
 - D. 200 W
 
-**Q954.** A spring with spring constant 200 N m⁻¹ is compressed by 0.10 m and used to launch a 0.050 kg mass along a frictionless horizontal surface. Calculate (a) the elastic potential energy stored and (b) the speed of the mass as it leaves the spring. (3 marks)
+**Q990.** A spring with spring constant 200 N m⁻¹ is compressed by 0.10 m and used to launch a 0.050 kg mass along a frictionless horizontal surface. Calculate (a) the elastic potential energy stored and (b) the speed of the mass as it leaves the spring. (3 marks)
 <!-- id: physics12a3-wep-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q955.** A 2.0 kg block slides from rest down a 5.0 m long ramp from a height of 3.0 m, reaching the bottom at 6.0 m s⁻¹. Take g = 9.8 m s⁻². (a) Calculate the energy transformed to thermal energy by friction. (b) Calculate the average friction force on the block. (4 marks)
+**Q991.** A 2.0 kg block slides from rest down a 5.0 m long ramp from a height of 3.0 m, reaching the bottom at 6.0 m s⁻¹. Take g = 9.8 m s⁻². (a) Calculate the energy transformed to thermal energy by friction. (b) Calculate the average friction force on the block. (4 marks)
 <!-- id: physics12a3-wep-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q956.** A 70 kg person climbs stairs with a vertical height of 12 m in 30 s at a steady pace. Take g = 9.8 m s⁻². (a) Calculate the gain in gravitational potential energy. (b) Calculate the average useful power output. (c) If the person's body is 25% efficient, calculate the chemical energy used. (4 marks)
+**Q992.** A 70 kg person climbs stairs with a vertical height of 12 m in 30 s at a steady pace. Take g = 9.8 m s⁻². (a) Calculate the gain in gravitational potential energy. (b) Calculate the average useful power output. (c) If the person's body is 25% efficient, calculate the chemical energy used. (4 marks)
 <!-- id: physics12a3-wep-8 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q957.** A force of 12 N is applied to a sled by a rope at 30° above the horizontal. The sled moves 5.0 m along level snow. How much work does the rope's force do on the sled?
+**Q993.** A force of 12 N is applied to a sled by a rope at 30° above the horizontal. The sled moves 5.0 m along level snow. How much work does the rope's force do on the sled?
 <!-- id: physics12a3-wep-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7731,7 +8026,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30 J
 - D. 104 J
 
-**Q958.** A 0.145 kg baseball is thrown at 40 m s⁻¹. What is its kinetic energy?
+**Q994.** A 0.145 kg baseball is thrown at 40 m s⁻¹. What is its kinetic energy?
 <!-- id: physics12a3-wep-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7740,7 +8035,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.8 J
 - D. 46 J
 
-**Q959.** A motor does 3000 J of work in 12 s. What is its average power output?
+**Q995.** A motor does 3000 J of work in 12 s. What is its average power output?
 <!-- id: physics12a3-wep-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7749,7 +8044,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 250 W
 - D. 3000 W
 
-**Q960.** On a graph of force against displacement, what represents the work done by the force?
+**Q996.** On a graph of force against displacement, what represents the work done by the force?
 <!-- id: physics12a3-wep-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7758,7 +8053,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The horizontal intercept
 - D. The area under the graph
 
-**Q961.** A 3.0 kg box is lifted to a shelf 8.0 m above the ground. Taking g = 9.8 m s⁻², what is its gain in gravitational potential energy?
+**Q997.** A 3.0 kg box is lifted to a shelf 8.0 m above the ground. Taking g = 9.8 m s⁻², what is its gain in gravitational potential energy?
 <!-- id: physics12a3-wep-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7767,7 +8062,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 × 10² J
 - D. 29 J
 
-**Q962.** A 1200 kg car speeds up from 10 m s⁻¹ to 20 m s⁻¹. How much work must the net force do on it?
+**Q998.** A 1200 kg car speeds up from 10 m s⁻¹ to 20 m s⁻¹. How much work must the net force do on it?
 <!-- id: physics12a3-wep-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7776,7 +8071,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6.0 × 10⁴ J
 - D. 2.4 × 10⁵ J
 
-**Q963.** A spring with spring constant 400 N m⁻¹ is extended by 0.050 m. How much elastic potential energy is stored?
+**Q999.** A spring with spring constant 400 N m⁻¹ is extended by 0.050 m. How much elastic potential energy is stored?
 <!-- id: physics12a3-wep-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7785,7 +8080,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.50 J
 - D. 0.025 J
 
-**Q964.** A satellite moves at constant speed in a circular orbit. How much work does the gravitational force do on it during one orbit?
+**Q1000.** A satellite moves at constant speed in a circular orbit. How much work does the gravitational force do on it during one orbit?
 <!-- id: physics12a3-wep-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7794,7 +8089,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Equal to the satellite's kinetic energy
 - D. Zero, because the force is always perpendicular to the displacement
 
-**Q965.** A car travels at a constant 25 m s⁻¹ on a level road against a total resistive force of 600 N. What power must the engine deliver to the wheels?
+**Q1001.** A car travels at a constant 25 m s⁻¹ on a level road against a total resistive force of 600 N. What power must the engine deliver to the wheels?
 <!-- id: physics12a3-wep-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7803,7 +8098,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7.5 kW
 - D. 600 W
 
-**Q966.** An engine is 40% efficient and is supplied with 5.0 MJ of fuel energy. How much useful work does it do?
+**Q1002.** An engine is 40% efficient and is supplied with 5.0 MJ of fuel energy. How much useful work does it do?
 <!-- id: physics12a3-wep-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7812,7 +8107,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12.5 MJ
 - D. 0.40 MJ
 
-**Q967.** A pendulum bob is released from rest at a point 0.45 m above its lowest position. Ignoring air resistance and taking g = 9.8 m s⁻², what is its speed at the lowest point?
+**Q1003.** A pendulum bob is released from rest at a point 0.45 m above its lowest position. Ignoring air resistance and taking g = 9.8 m s⁻², what is its speed at the lowest point?
 <!-- id: physics12a3-wep-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7821,7 +8116,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 m s⁻¹
 - D. 4.4 m s⁻¹
 
-**Q968.** A 2.0 kg block slides at 8.0 m s⁻¹ across a rough horizontal surface and stops after 16 m. What is the average friction force?
+**Q1004.** A 2.0 kg block slides at 8.0 m s⁻¹ across a rough horizontal surface and stops after 16 m. What is the average friction force?
 <!-- id: physics12a3-wep-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7830,7 +8125,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 64 N
 - D. 4.0 N
 
-**Q969.** A car brakes to a stop with a constant braking force. If its initial speed is doubled, its stopping distance
+**Q1005.** A car brakes to a stop with a constant braking force. If its initial speed is doubled, its stopping distance
 <!-- id: physics12a3-wep-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7839,7 +8134,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. increases by a factor of √2.
 - D. stays the same.
 
-**Q970.** A 2.0 kW heater runs for 3.0 hours. How much energy does it transfer?
+**Q1006.** A 2.0 kW heater runs for 3.0 hours. How much energy does it transfer?
 <!-- id: physics12a3-wep-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7848,7 +8143,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 × 10⁴ J
 - D. 3.6 × 10⁶ J
 
-**Q971.** A frictionless roller-coaster car is released from rest at the top of a 40 m hill. Taking g = 9.8 m s⁻², what is its speed when it is 10 m above the ground?
+**Q1007.** A frictionless roller-coaster car is released from rest at the top of a 40 m hill. Taking g = 9.8 m s⁻², what is its speed when it is 10 m above the ground?
 <!-- id: physics12a3-wep-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7857,7 +8152,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24 m s⁻¹
 - D. 14 m s⁻¹
 
-**Q972.** A ball is thrown vertically upwards at 20 m s⁻¹. Ignoring air resistance and taking g = 9.8 m s⁻², what is the maximum height reached above the launch point?
+**Q1008.** A ball is thrown vertically upwards at 20 m s⁻¹. Ignoring air resistance and taking g = 9.8 m s⁻², what is the maximum height reached above the launch point?
 <!-- id: physics12a3-wep-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7866,7 +8161,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2.0 m
 - D. 20 m
 
-**Q973.** On a graph of energy transferred against time, the gradient of the graph represents
+**Q1009.** On a graph of energy transferred against time, the gradient of the graph represents
 <!-- id: physics12a3-wep-25 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7875,7 +8170,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. force.
 - D. efficiency.
 
-**Q974.** A person weighing 600 N climbs 20 steps, each 0.18 m high, in 5.0 s. What is the average power used to raise their body?
+**Q1010.** A person weighing 600 N climbs 20 steps, each 0.18 m high, in 5.0 s. What is the average power used to raise their body?
 <!-- id: physics12a3-wep-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7884,7 +8179,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.2 × 10² W
 - D. 86 W
 
-**Q975.** A 20 kg crate is pushed at constant speed for 6.0 m along a rough floor by a horizontal force of 45 N. How much energy is transformed to thermal energy?
+**Q1011.** A 20 kg crate is pushed at constant speed for 6.0 m along a rough floor by a horizontal force of 45 N. How much energy is transformed to thermal energy?
 <!-- id: physics12a3-wep-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -7893,73 +8188,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 270 J
 - D. 7.5 J
 
-**Q976.** A trolley is pulled along level ground by a rope exerting 80 N at 35° above the horizontal. The trolley moves 12 m at constant speed. (a) Calculate the work done by the rope. (b) State how much energy is transformed to thermal energy and why. (3 marks)
+**Q1012.** A trolley is pulled along level ground by a rope exerting 80 N at 35° above the horizontal. The trolley moves 12 m at constant speed. (a) Calculate the work done by the rope. (b) State how much energy is transformed to thermal energy and why. (3 marks)
 <!-- id: physics12a3-wep-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q977.** A 0.40 kg ball is thrown vertically upwards at 18 m s⁻¹. Ignore air resistance and take g = 9.8 m s⁻². (a) Calculate the initial kinetic energy. (b) Calculate the maximum height reached. (c) Calculate the kinetic energy when the ball is 5.0 m above the launch point. (4 marks)
+**Q1013.** A 0.40 kg ball is thrown vertically upwards at 18 m s⁻¹. Ignore air resistance and take g = 9.8 m s⁻². (a) Calculate the initial kinetic energy. (b) Calculate the maximum height reached. (c) Calculate the kinetic energy when the ball is 5.0 m above the launch point. (4 marks)
 <!-- id: physics12a3-wep-29 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q978.** A spring is stretched, and the force required is found to increase linearly from 0 N to 30 N as the extension increases from 0 to 0.15 m. (a) Calculate the work done in stretching the spring. (b) Calculate the spring constant. (3 marks)
+**Q1014.** A spring is stretched, and the force required is found to increase linearly from 0 N to 30 N as the extension increases from 0 to 0.15 m. (a) Calculate the work done in stretching the spring. (b) Calculate the spring constant. (3 marks)
 <!-- id: physics12a3-wep-30 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q979.** A 1200 kg car travelling at 20 m s⁻¹ brakes to rest over a distance of 40 m. (a) Calculate the kinetic energy lost. (b) Calculate the average braking force. (c) Using the same braking force, calculate the stopping distance from 30 m s⁻¹. (4 marks)
+**Q1015.** A 1200 kg car travelling at 20 m s⁻¹ brakes to rest over a distance of 40 m. (a) Calculate the kinetic energy lost. (b) Calculate the average braking force. (c) Using the same braking force, calculate the stopping distance from 30 m s⁻¹. (4 marks)
 <!-- id: physics12a3-wep-31 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q980.** A lift motor raises a 800 kg lift 15 m at constant speed in 20 s. Take g = 9.8 m s⁻². (a) Calculate the work done on the lift. (b) Calculate the useful power output. (c) The motor is 60% efficient. Calculate the power it draws. (4 marks)
+**Q1016.** A lift motor raises a 800 kg lift 15 m at constant speed in 20 s. Take g = 9.8 m s⁻². (a) Calculate the work done on the lift. (b) Calculate the useful power output. (c) The motor is 60% efficient. Calculate the power it draws. (4 marks)
 <!-- id: physics12a3-wep-32 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q981.** A pendulum bob of mass 0.50 kg on a 1.2 m string is released from rest with the string horizontal. Ignore air resistance and take g = 9.8 m s⁻². (a) Calculate the speed of the bob at its lowest point. (b) Explain why the mass of the bob does not affect this speed. (3 marks)
+**Q1017.** A pendulum bob of mass 0.50 kg on a 1.2 m string is released from rest with the string horizontal. Ignore air resistance and take g = 9.8 m s⁻². (a) Calculate the speed of the bob at its lowest point. (b) Explain why the mass of the bob does not affect this speed. (3 marks)
 <!-- id: physics12a3-wep-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q982.** Water falls 50 m through a hydroelectric station at a rate of 2000 kg every second. Take g = 9.8 m s⁻². The turbines and generator are 85% efficient overall. (a) Calculate the power released by the falling water. (b) Calculate the electrical power output. (c) Calculate the electrical energy produced in one hour. (4 marks)
+**Q1018.** Water falls 50 m through a hydroelectric station at a rate of 2000 kg every second. Take g = 9.8 m s⁻². The turbines and generator are 85% efficient overall. (a) Calculate the power released by the falling water. (b) Calculate the electrical power output. (c) Calculate the electrical energy produced in one hour. (4 marks)
 <!-- id: physics12a3-wep-34 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q983.** A weightlifter holds a 60 kg barbell stationary above their head for 10 s. (a) Calculate the work done by the weightlifter on the barbell during this time. (b) Explain why the weightlifter still becomes tired. (2 marks)
+**Q1019.** A weightlifter holds a 60 kg barbell stationary above their head for 10 s. (a) Calculate the work done by the weightlifter on the barbell during this time. (b) Explain why the weightlifter still becomes tired. (2 marks)
 <!-- id: physics12a3-wep-35 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q984.** A car brakes to a stop using a constant braking force. Explain, using the work–energy relationship, why doubling the initial speed makes the stopping distance four times as great. (3 marks)
+**Q1020.** A car brakes to a stop using a constant braking force. Explain, using the work–energy relationship, why doubling the initial speed makes the stopping distance four times as great. (3 marks)
 <!-- id: physics12a3-wep-36 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q985.** A 1000 kg car climbs a straight road at a constant 15 m s⁻¹. The road rises 1.0 m for every 20 m travelled along the slope, and the total resistive force from friction and air is 400 N. Take g = 9.8 m s⁻². (a) Calculate the rate at which the car gains gravitational potential energy. (b) Calculate the total power the engine delivers. (3 marks)
+**Q1021.** A 1000 kg car climbs a straight road at a constant 15 m s⁻¹. The road rises 1.0 m for every 20 m travelled along the slope, and the total resistive force from friction and air is 400 N. Take g = 9.8 m s⁻². (a) Calculate the rate at which the car gains gravitational potential energy. (b) Calculate the total power the engine delivers. (3 marks)
 <!-- id: physics12a3-wep-37 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q986.** A cyclist rides on level ground at a constant 10 m s⁻¹ against a total resistive force of 36 N. (a) Calculate the power the cyclist delivers to the bicycle. (b) Calculate the work done in 5.0 minutes. (c) The cyclist's body is 24% efficient. Calculate the rate at which chemical energy is used. (3 marks)
+**Q1022.** A cyclist rides on level ground at a constant 10 m s⁻¹ against a total resistive force of 36 N. (a) Calculate the power the cyclist delivers to the bicycle. (b) Calculate the work done in 5.0 minutes. (c) The cyclist's body is 24% efficient. Calculate the rate at which chemical energy is used. (3 marks)
 <!-- id: physics12a3-wep-38 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q987.** A 70 kg student runs up stairs 3.0 m high in 4.0 s. Their useful power output is about:
+**Q1023.** A 70 kg student runs up stairs 3.0 m high in 4.0 s. Their useful power output is about:
 <!-- id: vce-physics12-we-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -7973,7 +8268,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Newton's laws of motion*
 
-**Q988.** A 40 N force is applied perpendicular to a spanner at a distance of 0.30 m from the nut. What is the torque about the nut?
+**Q1024.** A 40 N force is applied perpendicular to a spanner at a distance of 0.30 m from the nut. What is the torque about the nut?
 <!-- id: physics12a3-te-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7982,7 +8277,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 133 N m
 - D. 0.0075 N m
 
-**Q989.** For an extended object to be in static equilibrium, which conditions must be satisfied?
+**Q1025.** For an extended object to be in static equilibrium, which conditions must be satisfied?
 <!-- id: physics12a3-te-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7991,7 +8286,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The net force must equal the weight of the object.
 - D. The net force must be zero only.
 
-**Q990.** A 30 kg child sits 2.0 m from the pivot of a light, balanced seesaw. A 40 kg child sits on the other side. How far from the pivot must the 40 kg child sit to balance it?
+**Q1026.** A 30 kg child sits 2.0 m from the pivot of a light, balanced seesaw. A 40 kg child sits on the other side. How far from the pivot must the 40 kg child sit to balance it?
 <!-- id: physics12a3-te-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8000,7 +8295,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.5 m
 - D. 1.0 m
 
-**Q991.** A 60 N force is applied to the end of a 0.25 m spanner at an angle of 30° to the spanner's length. What is the torque about the nut?
+**Q1027.** A 60 N force is applied to the end of a 0.25 m spanner at an angle of 30° to the spanner's length. What is the torque about the nut?
 <!-- id: physics12a3-te-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8009,7 +8304,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30 N m
 - D. 7.5 N m
 
-**Q992.** Why is it easier to loosen a tight nut with a longer spanner?
+**Q1028.** Why is it easier to loosen a tight nut with a longer spanner?
 <!-- id: physics12a3-te-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8018,25 +8313,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A longer spanner increases the force the person applies.
 - D. A longer spanner reduces the torque needed to loosen the nut.
 
-**Q993.** A uniform horizontal beam of length 4.0 m and mass 20 kg rests on supports at its two ends, A (left) and B (right). A 30 kg load sits 1.0 m from A. Taking g = 9.8 m s⁻², calculate the upward force exerted by each support. (4 marks)
+**Q1029.** A uniform horizontal beam of length 4.0 m and mass 20 kg rests on supports at its two ends, A (left) and B (right). A 30 kg load sits 1.0 m from A. Taking g = 9.8 m s⁻², calculate the upward force exerted by each support. (4 marks)
 <!-- id: physics12a3-te-6 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q994.** A uniform horizontal beam of length 2.0 m and mass 10 kg is hinged to a wall at one end. A 4.0 kg mass hangs from its free end, and a vertical cable attached to the free end holds the beam horizontal. Taking g = 9.8 m s⁻², calculate (a) the tension in the cable and (b) the vertical force exerted by the hinge. (4 marks)
+**Q1030.** A uniform horizontal beam of length 2.0 m and mass 10 kg is hinged to a wall at one end. A 4.0 kg mass hangs from its free end, and a vertical cable attached to the free end holds the beam horizontal. Taking g = 9.8 m s⁻², calculate (a) the tension in the cable and (b) the vertical force exerted by the hinge. (4 marks)
 <!-- id: physics12a3-te-7 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q995.** A tall, narrow cupboard is tilted slowly about one bottom edge. Explain, using centre of mass and torque, why it topples at a smaller tilt angle than a short, wide cupboard of the same mass. (3 marks)
+**Q1031.** A tall, narrow cupboard is tilted slowly about one bottom edge. Explain, using centre of mass and torque, why it topples at a smaller tilt angle than a short, wide cupboard of the same mass. (3 marks)
 <!-- id: physics12a3-te-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q996.** A 50 N force is applied at 45° to a lever, 0.60 m from the pivot. What is the torque about the pivot?
+**Q1032.** A 50 N force is applied at 45° to a lever, 0.60 m from the pivot. What is the torque about the pivot?
 <!-- id: physics12a3-te-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8045,7 +8340,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 83 N m
 - D. 25 N m
 
-**Q997.** Which of the following is equivalent to the SI base-unit form of torque (N m)?
+**Q1033.** Which of the following is equivalent to the SI base-unit form of torque (N m)?
 <!-- id: physics12a3-te-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8054,7 +8349,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. kg m² s⁻¹
 - D. kg m s⁻¹
 
-**Q998.** A light metre ruler is pivoted at its 30 cm mark. A 0.50 kg mass hangs from the 10 cm mark. What mass hung from the 80 cm mark balances the ruler?
+**Q1034.** A light metre ruler is pivoted at its 30 cm mark. A 0.50 kg mass hangs from the 10 cm mark. What mass hung from the 80 cm mark balances the ruler?
 <!-- id: physics12a3-te-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8063,7 +8358,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.20 kg
 - D. 0.80 kg
 
-**Q999.** A uniform beam is balanced on a pivot placed exactly at its centre. What is the torque of the beam's own weight about the pivot?
+**Q1035.** A uniform beam is balanced on a pivot placed exactly at its centre. What is the torque of the beam's own weight about the pivot?
 <!-- id: physics12a3-te-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8072,7 +8367,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mg × L, where L is the length of the beam.
 - D. Zero, because the weight acts through the pivot so its lever arm is zero.
 
-**Q1000.** Two equal and opposite parallel forces of 10 N act on a rod, 0.20 m apart (a couple). What are the net force and the net torque?
+**Q1036.** Two equal and opposite parallel forces of 10 N act on a rod, 0.20 m apart (a couple). What are the net force and the net torque?
 <!-- id: physics12a3-te-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8081,7 +8376,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Net force 20 N; net torque 2.0 N m
 - D. Net force 0 N; net torque 50 N m
 
-**Q1001.** A uniform plank of mass 30 kg is supported at each end. A 60 kg person stands at its midpoint. Taking g = 9.8 m s⁻², what upward force does each support exert?
+**Q1037.** A uniform plank of mass 30 kg is supported at each end. A 60 kg person stands at its midpoint. Taking g = 9.8 m s⁻², what upward force does each support exert?
 <!-- id: physics12a3-te-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8090,7 +8385,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 294 N
 - D. 147 N
 
-**Q1002.** A uniform horizontal beam of length 3.0 m and mass 8.0 kg is hinged to a wall and held horizontal by a vertical cable at its free end. Taking g = 9.8 m s⁻², what is the tension in the cable?
+**Q1038.** A uniform horizontal beam of length 3.0 m and mass 8.0 kg is hinged to a wall and held horizontal by a vertical cable at its free end. Taking g = 9.8 m s⁻², what is the tension in the cable?
 <!-- id: physics12a3-te-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8099,7 +8394,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 39 N
 - D. 24 N
 
-**Q1003.** Which change would make a double-decker bus less likely to topple when driving round a corner?
+**Q1039.** Which change would make a double-decker bus less likely to topple when driving round a corner?
 <!-- id: physics12a3-te-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8108,7 +8403,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Seating more passengers on the upper deck
 - D. Loading heavy luggage in the floor-level hold
 
-**Q1004.** A 100 N force acts on a door along a line passing straight through the hinge axis. What is the torque about the hinge?
+**Q1040.** A 100 N force acts on a door along a line passing straight through the hinge axis. What is the torque about the hinge?
 <!-- id: physics12a3-te-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8117,7 +8412,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50 N m
 - D. Cannot be determined without the width of the door
 
-**Q1005.** A 20 N force acts at a point 0.50 m from a pivot and produces a torque of 5.0 N m. What is the angle between the force and the line from the pivot to the point?
+**Q1041.** A 20 N force acts at a point 0.50 m from a pivot and produces a torque of 5.0 N m. What is the angle between the force and the line from the pivot to the point?
 <!-- id: physics12a3-te-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8126,7 +8421,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 45°
 - D. 15°
 
-**Q1006.** A light seesaw has a 20 kg child 1.8 m to the left of the pivot and a 30 kg child 1.0 m to the right. What happens?
+**Q1042.** A light seesaw has a 20 kg child 1.8 m to the left of the pivot and a 30 kg child 1.0 m to the right. What happens?
 <!-- id: physics12a3-te-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8135,7 +8430,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The left side goes down because its torque is larger.
 - D. It cannot be predicted without knowing the length of the seesaw.
 
-**Q1007.** Two masses, 0.10 kg and 0.30 kg, are fixed to the 0 cm and 100 cm ends of a very light rod. At which mark does the rod balance on a pivot?
+**Q1043.** Two masses, 0.10 kg and 0.30 kg, are fixed to the 0 cm and 100 cm ends of a very light rod. At which mark does the rod balance on a pivot?
 <!-- id: physics12a3-te-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8144,7 +8439,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 67 cm
 - D. 75 cm
 
-**Q1008.** A ladder rests against a smooth vertical wall, with its foot on rough ground, and is in equilibrium. What force balances the horizontal push of the wall on the ladder?
+**Q1044.** A ladder rests against a smooth vertical wall, with its foot on rough ground, and is in equilibrium. What force balances the horizontal push of the wall on the ladder?
 <!-- id: physics12a3-te-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8153,7 +8448,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The normal force from the ground
 - D. The weight of the wall
 
-**Q1009.** A cyclist pushes vertically down with 300 N on a pedal when the 0.17 m crank is horizontal. What torque is applied about the crank axis?
+**Q1045.** A cyclist pushes vertically down with 300 N on a pedal when the 0.17 m crank is horizontal. What torque is applied about the crank axis?
 <!-- id: physics12a3-te-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8162,7 +8457,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5.7 × 10⁻⁴ N m
 - D. 300 N m
 
-**Q1010.** A 50 N weight hangs 0.20 m to the left of a pivot and a 20 N weight hangs 0.30 m to the right of the same pivot on a light rod. What is the net torque about the pivot?
+**Q1046.** A 50 N weight hangs 0.20 m to the left of a pivot and a 20 N weight hangs 0.30 m to the right of the same pivot on a light rod. What is the net torque about the pivot?
 <!-- id: physics12a3-te-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8171,7 +8466,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.0 N m anticlockwise
 - D. 0 N m
 
-**Q1011.** A force of 12 N applied perpendicular at 0.50 m from a pivot gives a certain torque. What perpendicular force at 0.25 m from the pivot gives the same torque?
+**Q1047.** A force of 12 N applied perpendicular at 0.50 m from a pivot gives a certain torque. What perpendicular force at 0.25 m from the pivot gives the same torque?
 <!-- id: physics12a3-te-24 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8180,7 +8475,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 48 N
 - D. 24 N
 
-**Q1012.** A wheelbarrow load of 400 N acts 0.50 m from the wheel axle. The handles are lifted at 1.25 m from the axle. What vertical force is needed to hold the barrow level?
+**Q1048.** A wheelbarrow load of 400 N acts 0.50 m from the wheel axle. The handles are lifted at 1.25 m from the axle. What vertical force is needed to hold the barrow level?
 <!-- id: physics12a3-te-25 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8189,7 +8484,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 400 N
 - D. 250 N
 
-**Q1013.** A ball rests on a flat horizontal table. If it is nudged slightly it rolls to a new position and stays there. What type of equilibrium is this?
+**Q1049.** A ball rests on a flat horizontal table. If it is nudged slightly it rolls to a new position and stays there. What type of equilibrium is this?
 <!-- id: physics12a3-te-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8198,7 +8493,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Unstable equilibrium
 - D. It is not in equilibrium
 
-**Q1014.** A crowbar acts as a lever with the effort 1.2 m from the fulcrum and the load 0.30 m from the fulcrum on the other side. What is the largest load force that an 80 N effort can balance?
+**Q1050.** A crowbar acts as a lever with the effort 1.2 m from the fulcrum and the load 0.30 m from the fulcrum on the other side. What is the largest load force that an 80 N effort can balance?
 <!-- id: physics12a3-te-27 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -8207,73 +8502,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 320 N
 - D. 96 N
 
-**Q1015.** A uniform plank of length 5.0 m and mass 25 kg rests on two supports: A at its left end and B at 4.0 m from A. Taking g = 9.8 m s⁻², calculate the upward force at each support. (3 marks)
+**Q1051.** A uniform plank of length 5.0 m and mass 25 kg rests on two supports: A at its left end and B at 4.0 m from A. Taking g = 9.8 m s⁻², calculate the upward force at each support. (3 marks)
 <!-- id: physics12a3-te-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1016.** A 80 N force is applied to a lever at 40° to its length, at a point 0.35 m from the pivot. Calculate the torque about the pivot. (2 marks)
+**Q1052.** A 80 N force is applied to a lever at 40° to its length, at a point 0.35 m from the pivot. Calculate the torque about the pivot. (2 marks)
 <!-- id: physics12a3-te-29 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1017.** A uniform ruler of length 1.00 m and mass 0.15 kg is pivoted at its 0.20 m mark. A mass is hung from the 0.05 m mark so that the ruler balances horizontally. Taking g = 9.8 m s⁻², calculate (a) the hung mass and (b) the upward force exerted by the pivot. (4 marks)
+**Q1053.** A uniform ruler of length 1.00 m and mass 0.15 kg is pivoted at its 0.20 m mark. A mass is hung from the 0.05 m mark so that the ruler balances horizontally. Taking g = 9.8 m s⁻², calculate (a) the hung mass and (b) the upward force exerted by the pivot. (4 marks)
 <!-- id: physics12a3-te-30 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1018.** A uniform horizontal beam of length 3.0 m and mass 12 kg is hinged to a wall. A cable attached to its free end makes an angle of 30° above the horizontal and holds the beam horizontal. Taking g = 9.8 m s⁻², calculate (a) the tension in the cable and (b) the vertical force exerted by the hinge. (4 marks)
+**Q1054.** A uniform horizontal beam of length 3.0 m and mass 12 kg is hinged to a wall. A cable attached to its free end makes an angle of 30° above the horizontal and holds the beam horizontal. Taking g = 9.8 m s⁻², calculate (a) the tension in the cable and (b) the vertical force exerted by the hinge. (4 marks)
 <!-- id: physics12a3-te-31 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1019.** A person carrying a heavy bucket in one hand stretches the other arm out to the opposite side. Use the idea of torque to explain why this helps them stay upright. (2 marks)
+**Q1055.** A person carrying a heavy bucket in one hand stretches the other arm out to the opposite side. Use the idea of torque to explain why this helps them stay upright. (2 marks)
 <!-- id: physics12a3-te-32 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1020.** A person turns a steering wheel of diameter 0.38 m by pushing with a 15 N force on one side and pulling with a 15 N force on the opposite side, each tangential to the rim. Calculate the net force and the net torque on the wheel, and state whether the wheel is in equilibrium. (3 marks)
+**Q1056.** A person turns a steering wheel of diameter 0.38 m by pushing with a 15 N force on one side and pulling with a 15 N force on the opposite side, each tangential to the rim. Calculate the net force and the net torque on the wheel, and state whether the wheel is in equilibrium. (3 marks)
 <!-- id: physics12a3-te-33 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1021.** Distinguish between stable, unstable and neutral equilibrium by describing what happens, when each is displaced slightly, to (i) a pencil balanced on its sharpened tip, (ii) a hexagonal pencil lying on one of its flat faces on a table and (iii) a ball resting on a flat table. (3 marks)
+**Q1057.** Distinguish between stable, unstable and neutral equilibrium by describing what happens, when each is displaced slightly, to (i) a pencil balanced on its sharpened tip, (ii) a hexagonal pencil lying on one of its flat faces on a table and (iii) a ball resting on a flat table. (3 marks)
 <!-- id: physics12a3-te-34 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1022.** A crowbar is used to remove a nail. The 150 N effort is applied perpendicular to the bar at 0.90 m from the fulcrum, and the nail acts 0.060 m from the fulcrum on the other side. Calculate (a) the force exerted on the nail and (b) the mechanical advantage of the crowbar. (3 marks)
+**Q1058.** A crowbar is used to remove a nail. The 150 N effort is applied perpendicular to the bar at 0.90 m from the fulcrum, and the nail acts 0.060 m from the fulcrum on the other side. Calculate (a) the force exerted on the nail and (b) the mechanical advantage of the crowbar. (3 marks)
 <!-- id: physics12a3-te-35 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1023.** A uniform plank of length 4.0 m and mass 18 kg rests on two supports: A at 0.50 m from its left end and B at 0.50 m from its right end. A 40 kg person stands at the right end of the plank. Taking g = 9.8 m s⁻², calculate the upward force at each support. (4 marks)
+**Q1059.** A uniform plank of length 4.0 m and mass 18 kg rests on two supports: A at 0.50 m from its left end and B at 0.50 m from its right end. A 40 kg person stands at the right end of the plank. Taking g = 9.8 m s⁻², calculate the upward force at each support. (4 marks)
 <!-- id: physics12a3-te-36 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1024.** A stiff door hinge resists opening with a torque of 6.0 N m. Calculate the minimum perpendicular force needed (a) at the handle, 0.90 m from the hinge, and (b) at a point only 0.10 m from the hinge. (2 marks)
+**Q1060.** A stiff door hinge resists opening with a torque of 6.0 N m. Calculate the minimum perpendicular force needed (a) at the handle, 0.90 m from the hinge, and (b) at a point only 0.10 m from the hinge. (2 marks)
 <!-- id: physics12a3-te-37 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1025.** A light rod 1.0 m long is pivoted at its left end. A 6.0 N force acts downward at 0.40 m from the pivot and a 10 N force acts upward at 0.80 m from the pivot. Calculate the net torque about the pivot, stating its direction. (3 marks)
+**Q1061.** A light rod 1.0 m long is pivoted at its left end. A 6.0 N force acts downward at 0.40 m from the pivot and a 10 N force acts upward at 0.80 m from the pivot. Calculate the net torque about the pivot, stating its direction. (3 marks)
 <!-- id: physics12a3-te-38 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q1026.** A 30 kg child sits 2.0 m from the pivot of a seesaw. Where must a 40 kg child sit on the other side to balance it?
+**Q1062.** A 30 kg child sits 2.0 m from the pivot of a seesaw. Where must a 40 kg child sit on the other side to balance it?
 <!-- id: vce-physics12-te-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -8283,11 +8578,321 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.0 m from the pivot
 - D. 1.5 m from the pivot
 
+#### Springs and Hooke’s law
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Work, energy and power*
+
+**Q1063.** What does Hooke’s law state for an ideal spring?
+<!-- id: vce-physics12-springs-and-hookes-law-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The force is proportional to the spring’s length
+- B. The extension is the same for every force
+- C. The energy is proportional to the extension
+- D. The force is proportional to the extension
+
+**Q1064.** What does the negative sign in F = −kx mean?
+<!-- id: vce-physics12-springs-and-hookes-law-2 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The spring loses energy whenever it is stretched or squashed
+- B. The spring’s force becomes smaller as the extension increases
+- C. The spring constant is a negative number for any real spring
+- D. The spring’s force is opposite in direction to its displacement
+
+**Q1065.** A 0.50 kg mass hangs at rest from a spring and extends it by 0.10 m. What is the spring constant? (g = 9.8 N kg⁻¹)
+<!-- id: vce-physics12-springs-and-hookes-law-3 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 5.0 N m⁻¹
+- B. 0.49 N m⁻¹
+- C. 4.9 N m⁻¹
+- D. 49 N m⁻¹
+
+**Q1066.** A spring is 12 cm long with no load and 18 cm long when a force of 3.0 N pulls it. What force makes it 22 cm long, if it obeys Hooke’s law?
+<!-- id: vce-physics12-springs-and-hookes-law-4 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 4.0 N
+- B. 5.5 N
+- C. 3.7 N
+- D. 5.0 N
+
+**Q1067.** On a graph of force (vertical) against extension (horizontal) for a spring, what do the gradient and the area under the line give?
+<!-- id: vce-physics12-springs-and-hookes-law-5 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Gradient: mass of the load; area: energy stored
+- B. Gradient: spring constant; area: extension
+- C. Gradient: spring constant; area: energy stored
+- D. Gradient: energy stored; area: spring constant
+
+**Q1068.** The extension of a spring is tripled, and it still obeys Hooke’s law. How does its stored energy change?
+<!-- id: vce-physics12-springs-and-hookes-law-6 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. It becomes nine times as large
+- B. It becomes one-third as large
+- C. It becomes three times as large
+- D. It becomes six times as large
+
+**Q1069.** Spring A has twice the spring constant of spring B. The same mass hangs from each. Which statement is correct?
+<!-- id: vce-physics12-springs-and-hookes-law-7 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A extends twice as far as B
+- B. A extends half as far as B
+- C. A and B extend by the same amount
+- D. A stores twice as much energy as B
+
+**Q1070.** A toy uses a spring with k = 320 N m⁻¹ that is compressed by 5.0 cm to launch a 0.010 kg ball straight up. Calculate the maximum height that the ball could reach above its lowest point, ignoring air resistance. (g = 9.8 N kg⁻¹) (3 marks)
+<!-- id: vce-physics12-springs-and-hookes-law-8 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1071.** Forces of 0, 2.0, 4.0, 6.0 and 8.0 N give a spring extensions of 0, 2.5, 5.0, 7.5 and 12.0 cm. State the range over which it obeys Hooke’s law, and calculate the spring constant in N m⁻¹. (3 marks)
+<!-- id: vce-physics12-springs-and-hookes-law-9 -->
+*Info: Data analysis · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1072.** Explain the energy transformations as a person on a bungee cord falls from a platform to the lowest point. (3 marks)
+<!-- id: vce-physics12-springs-and-hookes-law-10 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1073.** Describe how to find the spring constant of a spring by using a graph. Include one way to reduce uncertainty. (4 marks)
+<!-- id: vce-physics12-springs-and-hookes-law-11 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1074.** A 2.0 kg trolley moving at 3.0 m s⁻¹ is stopped by a spring with k = 450 N m⁻¹ on a level track without friction. What is the greatest compression of the spring?
+<!-- id: vce-physics12-springs-and-hookes-law-c1 -->
+*Challenge question*
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
+
+- A. 0.040 m
+- B. 0.45 m
+- C. 0.013 m
+- D. 0.20 m
+
+### Unit 2 AOS 2: Physics and contemporary issues
+
+#### Using physics to respond to an issue
+
+*Exam relevance: Low (less central; assessed less often) · Prerequisites: none*
+
+**Q1075.** In Unit 2, students use physics to respond to an issue linked to a chosen option. Which response is best supported?
+<!-- id: vce-physics12-physics-of-contemporary-issues-1 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. Bike helmets should not be required, as one rider had a fall without wearing one and was not hurt at all
+- B. Bike helmets should be required, as foam that crushes increases the stopping time and so reduces the force on the head
+- C. Bike helmets should be required, as any sensible person can see that wearing one is better than not wearing one
+- D. Bike helmets should not be required, as most of the people in an online poll said that they feel uncomfortable
+
+**Q1076.** A media article says: “Nuclear power stations produce no carbon dioxide at all.” Which is the best response?
+<!-- id: vce-physics12-physics-of-contemporary-issues-2 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. The claim is wrong, as fission of uranium produces large amounts of CO₂ in the reactor
+- B. The claim is correct, as every stage from mining to storage of waste is free of emissions
+- C. The claim is wrong, as nuclear power stations burn coal to heat the uranium in the core
+- D. The reaction releases no CO₂, but building, mining and fuel processing cause some emissions
+
+**Q1077.** An aircraft flies level at constant speed. Which statement about the forces is correct?
+<!-- id: vce-physics12-physics-of-contemporary-issues-3 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. Lift is greater than weight, and thrust equals drag
+- B. Lift equals thrust, and weight is equal to drag
+- C. Lift equals weight, and thrust equals drag
+- D. Lift equals weight, and thrust is greater than drag
+
+**Q1078.** A guitar string is tightened. What happens to its sound, and why?
+<!-- id: vce-physics12-physics-of-contemporary-issues-4 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. The pitch rises, as waves travel faster along the string
+- B. The pitch stays the same, but the sound becomes louder
+- C. The pitch rises, as the wavelength on the string is shorter
+- D. The pitch falls, as waves travel slower along the string
+
+**Q1079.** A short-sighted person sees distant objects as blurred because the eye focuses the light in front of the retina. Which lens corrects this?
+<!-- id: vce-physics12-physics-of-contemporary-issues-5 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. A converging lens, which bends the light inwards before it enters
+- B. A diverging lens, which spreads the light before it enters the eye
+- C. A flat piece of glass, which slows the light before it enters the eye
+- D. A coloured filter, which removes the light with the longest wavelengths
+
+**Q1080.** A returning boomerang and a woomera (spear-thrower) are often studied as applications of physics. How does a woomera let a person throw a spear faster?
+<!-- id: vce-physics12-physics-of-contemporary-issues-6 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
+
+- A. It reduces the mass of the spear, so that the same force from the arm gives it more acceleration
+- B. It makes the arm effectively longer, so the end of the spear moves faster and is pushed for further
+- C. It stores heat from the hand, and this is changed into kinetic energy when the spear is released
+- D. It removes the force of gravity on the spear, so that the spear can travel in a straight line
+
+**Q1081.** A phone charger takes in 230 V AC at 0.10 A and provides 5.0 V DC at 3.0 A. Calculate its efficiency, and explain why the charger feels warm. (3 marks)
+<!-- id: vce-physics12-physics-of-contemporary-issues-7 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1082.** A council wants to replace dark roofs with white ones to keep a suburb cooler. Use physics to write a short argument for the plan, and give one limitation. (4 marks)
+<!-- id: vce-physics12-physics-of-contemporary-issues-8 -->
+*Info: Application · about 4 marks · about 5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1083.** Two sources discuss whether Australia should build nuclear power stations. Source 1 is a peer-reviewed cost comparison. Source 2 is a speech by a local candidate. State one use and one limitation of each source. (4 marks)
+<!-- id: vce-physics12-physics-of-contemporary-issues-9 -->
+*Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1084.** Explain to a Year 8 student, in two or three sentences, why a longer crumple zone makes a car safer. Then name one physics term that you avoided and say why. (3 marks)
+<!-- id: vce-physics12-physics-of-contemporary-issues-10 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1085.** A company claims that its bat adds 20% to the kinetic energy of a ball. A student’s tests show that the ball leaves 5% faster than with an ordinary bat. What does this suggest?
+<!-- id: vce-physics12-physics-of-contemporary-issues-c1 -->
+*Challenge question*
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams; harder than most exam questions*
+
+- A. The kinetic energy rose by about 20%, so the claim is supported
+- B. The kinetic energy rose by about 25%, so the claim is supported
+- C. The kinetic energy rose by about 10%, so the claim isn’t supported
+- D. The kinetic energy rose by about 5%, so the claim isn’t supported
+
+### Unit 2 AOS 3: Physics investigations
+
+#### Designing a physics investigation
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: none*
+
+**Q1086.** Students investigate how the height of a ramp affects the speed of a trolley at the bottom. Which is a controlled variable?
+<!-- id: vce-physics12-designing-a-physics-investigation-1 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The gradient of the graph
+- B. The height of the ramp
+- C. The speed at the bottom
+- D. The mass of the trolley
+
+**Q1087.** Which change reduces the effect of reaction time when timing a pendulum?
+<!-- id: vce-physics12-designing-a-physics-investigation-2 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Timing one swing with a more expensive stopwatch
+- B. Using a heavier bob and timing half of one swing
+- C. Timing 20 swings and dividing the total by 20
+- D. Timing one swing and recording it to three decimals
+
+**Q1088.** A metre ruler has worn away by 2 mm at the zero end, and all lengths are measured from that end. What type of error is this?
+<!-- id: vce-physics12-designing-a-physics-investigation-3 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Systematic: every reading is too large by 2 mm
+- B. Random: readings are sometimes 2 mm too large
+- C. Systematic: only the longest reading is affected
+- D. Random: the error gets smaller after more trials
+
+**Q1089.** Four measurements of g are 9.6, 9.9, 9.7 and 9.8 m s⁻². What is the mean, with an uncertainty of half the range?
+<!-- id: vce-physics12-designing-a-physics-investigation-4 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 9.70 ± 0.10 m s⁻²
+- B. 9.75 ± 0.15 m s⁻²
+- C. 9.80 ± 0.15 m s⁻²
+- D. 9.75 ± 0.30 m s⁻²
+
+**Q1090.** How many significant figures does 0.00820 m have?
+<!-- id: vce-physics12-designing-a-physics-investigation-5 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 6
+- B. 2
+- C. 3
+- D. 5
+
+**Q1091.** Which is a model and not a theory, a law or a hypothesis?
+<!-- id: vce-physics12-designing-a-physics-investigation-6 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A set of balls and springs that represents atoms in a solid
+- B. A rule that says that energy is conserved in a closed system
+- C. A prediction that a hotter wire will have more resistance
+- D. A tested explanation of how particle motion relates to heat
+
+**Q1092.** A theory predicts that a graph of v² against h passes through the origin. The student’s line of best fit cuts the h-axis at 2 cm. What is a likely cause?
+<!-- id: vce-physics12-designing-a-physics-investigation-7 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Random error that changes direction in each of the trials
+- B. A mass that was too small to be affected by gravity at first
+- C. The use of too many data points on the line of best fit
+- D. Friction or a height that was measured from the wrong point
+
+**Q1093.** Students drop paper cones to find how mass affects terminal speed. Write a hypothesis, and name the independent variable, the dependent variable and one controlled variable. (4 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-8 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1094.** Describe two hazards in an experiment that heats water with an immersion heater, and give one control for each. (4 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-9 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1095.** A student measures the time for a ball to fall as 0.64 ± 0.02 s from a height of 2.00 m. Calculate g from h = ½gt², and explain whether the result agrees with 9.8 m s⁻². (3 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-10 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1096.** Explain why each entry in a logbook should be dated, and why a crossed-out result should still be readable. (2 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-11 -->
+*Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1097.** A report states: “The extension was 5 and the graph proves Hooke’s law is always true.” Identify two faults, and rewrite the sentence. (3 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-12 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1098.** State one limitation of using phone video at 30 frames per second to study a tennis ball that moves at 30 m s⁻¹. Support your answer with a calculation. (2 marks)
+<!-- id: vce-physics12-designing-a-physics-investigation-13 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1099.** A student plots force (0 to 5 N) against acceleration for a trolley and finds a gradient of 0.52 ± 0.03 kg. A balance gives the trolley’s mass as 0.500 ± 0.001 kg. Which conclusion is best?
+<!-- id: vce-physics12-designing-a-physics-investigation-c1 -->
+*Challenge question*
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
+
+- A. The two values disagree, as 0.52 and 0.500 are not written with the same final digit
+- B. The two values disagree, so Newton’s second law can’t be applied to this trolley
+- C. The two values agree within uncertainty, and the balance gives the more precise value
+- D. The two values agree within uncertainty, and the graph gives the more precise value
+
 ### Challenge questions
 
 #### Challenge set
 
-**Q1027.** How much energy is needed to turn 0.20 kg of water at 100 °C completely into steam (L = 2.26 × 10⁶ J/kg)?
+**Q1100.** How much energy is needed to turn 0.20 kg of water at 100 °C completely into steam (L = 2.26 × 10⁶ J/kg)?
 <!-- id: vce-physics12-challenge-1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Latent heat and phase change*
@@ -8297,7 +8902,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4.5 × 10⁷ J
 - D. 2.3 × 10⁶ J
 
-**Q1028.** Star X's emission peaks at 300 nm and star Y's at 900 nm. Which statement is correct?
+**Q1101.** Star X's emission peaks at 300 nm and star Y's at 900 nm. Which statement is correct?
 <!-- id: vce-physics12-challenge-2 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Thermal radiation and Wien's law*
@@ -8307,7 +8912,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. X is nine times hotter than Y
 - D. X is about three times hotter than Y
 
-**Q1029.** The speed of light in glass with a refractive index of 1.50 is:
+**Q1102.** The speed of light in glass with a refractive index of 1.50 is:
 <!-- id: vce-physics12-challenge-3 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Refraction and Snell's law*
@@ -8317,7 +8922,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3.0 × 10⁸ m/s
 - D. 1.5 × 10⁸ m/s
 
-**Q1030.** What is the minimum number of half-lives needed for a sample's activity to fall below 1% of its starting value?
+**Q1103.** What is the minimum number of half-lives needed for a sample's activity to fall below 1% of its starting value?
 <!-- id: vce-physics12-challenge-4 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Half-life and activity*
@@ -8327,7 +8932,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 100
 - D. 5
 
-**Q1031.** Identical bulbs are connected in parallel across an ideal battery. Adding another identical bulb in parallel:
+**Q1104.** Identical bulbs are connected in parallel across an ideal battery. Adding another identical bulb in parallel:
 <!-- id: vce-physics12-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Series and parallel circuits*
@@ -8337,7 +8942,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Increases the total resistance, because another resistor has been added
 - D. Increases the total current, and each bulb stays equally bright
 
-**Q1032.** 1 kWh is equal to:
+**Q1105.** 1 kWh is equal to:
 <!-- id: vce-physics12-challenge-6 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Electrical power and energy*
@@ -8347,14 +8952,14 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3600 J
 - D. 3.6 × 10³ kJ per second
 
-**Q1033.** A car accelerates uniformly from rest at 3.0 m/s² for 5.0 s. Find its final speed and the distance travelled.
+**Q1106.** A car accelerates uniformly from rest at 3.0 m/s² for 5.0 s. Find its final speed and the distance travelled.
 <!-- id: vce-physics12-challenge-7 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions · Topic: Equations of constant acceleration*
 
 *Written answer*
 
-**Q1034.** Two carts of mass 2.0 kg and 3.0 kg are at rest, then pushed apart by a spring. The 2.0 kg cart moves at 6.0 m/s. The 3.0 kg cart moves at:
+**Q1107.** Two carts of mass 2.0 kg and 3.0 kg are at rest, then pushed apart by a spring. The 2.0 kg cart moves at 6.0 m/s. The 3.0 kg cart moves at:
 <!-- id: vce-physics12-challenge-8 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Momentum and impulse*
@@ -8364,14 +8969,14 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9.0 m/s in the same direction
 - D. 4.0 m/s in the same direction
 
-**Q1035.** A motor that is 75% efficient lifts a 50 kg load through 10 m. How much electrical energy does it use?
+**Q1108.** A motor that is 75% efficient lifts a 50 kg load through 10 m. How much electrical energy does it use?
 <!-- id: vce-physics12-challenge-9 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions · Topic: Work, energy and power*
 
 *Written answer*
 
-**Q1036.** A 20 N force is applied 0.30 m from a hinge. The torque is 6.0 N m when the force is perpendicular to the door. If the force acts at 30° to the door instead, the torque is:
+**Q1109.** A 20 N force is applied 0.30 m from a hinge. The torque is 6.0 N m when the force is perpendicular to the door. If the force acts at 30° to the door instead, the torque is:
 <!-- id: vce-physics12-challenge-10 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Torque and equilibrium*
@@ -8383,7 +8988,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 ### Exam-style questions (mixed topics)
 
-**Q1037.** An electric kettle
+**Q1110.** An electric kettle
 <!-- id: vce-physics12-x1 -->
 *Info: Calculation, Conceptual, Recall · 11 marks · about 14 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Resistance and Ohm's law, Specific heat capacity, Electrical power and energy, Latent heat and phase change, Conduction, convection and radiation, Electrical safety*
 *Multi-part question · 11 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -8406,7 +9011,7 @@ The kettle is left on, and 0.100 kg of the water boils away. The specific latent
 
 **f.** The kettle has a metal case connected to the earth wire. Explain how the earth wire, together with a fuse or circuit breaker, protects the user if the live wire touches the case. *(2 marks)*
 
-**Q1038.** A cyclist on the road
+**Q1111.** A cyclist on the road
 <!-- id: vce-physics12-x2 -->
 *Info: Calculation, Conceptual · 11 marks · about 14 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Equations of constant acceleration, Newton's laws of motion, Work, energy and power, Momentum and impulse*
 *Multi-part question · 11 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -8427,7 +9032,7 @@ A cyclist and bicycle have a combined mass of 80 kg. Starting from rest, they ac
 
 **g.** Use Newton's first law to explain why the cyclist's body tends to move forward when the bicycle stops suddenly. *(1 mark)*
 
-**Q1039.** Radiation in medicine
+**Q1112.** Radiation in medicine
 <!-- id: vce-physics12-x3 -->
 *Info: Conceptual, Calculation, Recall · 10 marks · about 13 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Half-life and activity, Alpha, beta and gamma radiation, Radiation dose and biological effects, Nuclear stability and isotopes, Nuclear fission and fusion*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -8446,7 +9051,7 @@ Technetium-99m is a gamma emitter with a half-life of 6.0 hours. A patient is in
 
 **f.** One fission of uranium-235 releases about 200 MeV. Convert this energy to joules. *(1 mark)*
 
-**Q1040.** Light bending and splitting
+**Q1113.** Light bending and splitting
 <!-- id: vce-physics12-x4 -->
 *Info: Calculation, Conceptual · 10 marks · about 13 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs · Topics: Refraction and Snell's law, Total internal reflection and dispersion, The electromagnetic spectrum*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -8465,7 +9070,7 @@ Light travels from air (refractive index 1.00) into glass (refractive index 1.50
 
 **f.** Calculate the wavelength of a 100 MHz radio wave. *(1 mark)*
 
-**Q1041.** Challenge: a kettle, a fuse and the power bill
+**Q1114.** Challenge: a kettle, a fuse and the power bill
 <!-- id: vce-physics12-cx1 -->
 *Challenge question*
 *Info: Calculation, Conceptual · 11 marks · about 14 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs; harder than most exam questions · Topics: Resistance and Ohm's law, Specific heat capacity, Latent heat and phase change, Electrical safety, Electrical power and energy*
@@ -8483,7 +9088,7 @@ An electric kettle is rated at 2400 W when connected to a 240 V supply. It trans
 
 **e.** The kettle is used for 4 minutes, 6 times a day, for 30 days. At $0.30 per kWh, how much does it cost? *(2 marks)*
 
-**Q1042.** Challenge: braking and collisions
+**Q1115.** Challenge: braking and collisions
 <!-- id: vce-physics12-cx2 -->
 *Challenge question*
 *Info: Conceptual, Calculation · 10 marks · about 13 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs; harder than most exam questions · Topics: Newton's laws of motion, Equations of constant acceleration, Work, energy and power, Momentum and impulse*
@@ -8511,7 +9116,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Newton's laws of motion (Physics, Units 1 & 2); Scientific notation*
 
-**Q1043.** Two asteroids attract each other with a gravitational force F. If the distance between their centres is doubled, the new force is:
+**Q1116.** Two asteroids attract each other with a gravitational force F. If the distance between their centres is doubled, the new force is:
 <!-- id: physics-1-1-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8520,7 +9125,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2F
 - D. 4F
 
-**Q1044.** The masses of two objects are both doubled and the distance between their centres is also doubled. The gravitational force between them:
+**Q1117.** The masses of two objects are both doubled and the distance between their centres is also doubled. The gravitational force between them:
 <!-- id: physics-1-1-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8529,7 +9134,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. quadruples
 - D. halves
 
-**Q1045.** What is the gravitational force exerted by Earth on a 70 kg bushwalker standing at Earth's surface? (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
+**Q1118.** What is the gravitational force exerted by Earth on a 70 kg bushwalker standing at Earth's surface? (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
 <!-- id: physics-1-1-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8538,13 +9143,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 687 N
 - D. 2.74 × 10³ N
 
-**Q1046.** Calculate the gravitational force exerted by Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m) on a 2.0 kg rock sample sitting on its surface. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1119.** Calculate the gravitational force exerted by Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m) on a 2.0 kg rock sample sitting on its surface. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-1-4 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1047.** Two 1000 kg cars are parked with their centres 5.0 m apart in a Melbourne car park. The gravitational force between them is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1120.** Two 1000 kg cars are parked with their centres 5.0 m apart in a Melbourne car park. The gravitational force between them is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8553,7 +9158,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.7 × 10⁻⁵ N
 - D. 2.7 × 10⁻⁶ N
 
-**Q1048.** An apple falls from a tree in a Yarra Valley orchard. Compared with the force Earth exerts on the apple, the force the apple exerts on Earth is:
+**Q1121.** An apple falls from a tree in a Yarra Valley orchard. Compared with the force Earth exerts on the apple, the force the apple exerts on Earth is:
 <!-- id: physics-1-1-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8562,7 +9167,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. much larger, because Earth's mass is larger
 - D. zero, because the apple is falling
 
-**Q1049.** The SI units of the universal gravitational constant G are:
+**Q1122.** The SI units of the universal gravitational constant G are:
 <!-- id: physics-1-1-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8571,13 +9176,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. N m kg⁻²
 - D. N m² kg²
 
-**Q1050.** When a ball is dropped, Earth and the ball exert equal and opposite gravitational forces on each other. Explain why we observe the ball accelerating but not Earth.
+**Q1123.** When a ball is dropped, Earth and the ball exert equal and opposite gravitational forces on each other. Explain why we observe the ball accelerating but not Earth.
 <!-- id: physics-1-1-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1051.** The Moon (mass 7.35 × 10²² kg) orbits Earth at a mean centre-to-centre distance of 3.84 × 10⁸ m. The gravitational force between Earth and the Moon is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1124.** The Moon (mass 7.35 × 10²² kg) orbits Earth at a mean centre-to-centre distance of 3.84 × 10⁸ m. The gravitational force between Earth and the Moon is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-1-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8586,7 +9191,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.98 × 10²⁰ N
 - D. 3.52 × 10²² N
 
-**Q1052.** If the distance between two spherical masses is tripled, the gravitational force between them becomes:
+**Q1125.** If the distance between two spherical masses is tripled, the gravitational force between them becomes:
 <!-- id: physics-1-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8595,7 +9200,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1/6 of the original
 - D. 1/9 of the original
 
-**Q1053.** One of two masses is halved and the separation of their centres is also halved. The gravitational force:
+**Q1126.** One of two masses is halved and the separation of their centres is also halved. The gravitational force:
 <!-- id: physics-1-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8604,13 +9209,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stays the same
 - D. quadruples
 
-**Q1054.** Jupiter (mass 1.90 × 10²⁷ kg) and its moon Io (mass 8.93 × 10²² kg) are 4.22 × 10⁸ m apart, centre to centre. Calculate the gravitational force between them. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1127.** Jupiter (mass 1.90 × 10²⁷ kg) and its moon Io (mass 8.93 × 10²² kg) are 4.22 × 10⁸ m apart, centre to centre. Calculate the gravitational force between them. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-1-12 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1055.** The Sun (mass 1.99 × 10³⁰ kg) is 1.50 × 10¹¹ m from Earth. The gravitational force of the Sun on Earth is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1128.** The Sun (mass 1.99 × 10³⁰ kg) is 1.50 × 10¹¹ m from Earth. The gravitational force of the Sun on Earth is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-1-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8619,7 +9224,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.98 × 10²⁰ N
 - D. 5.90 × 10⁻³ N
 
-**Q1056.** A spacecraft travels directly from Earth to the Moon (mass of Earth ≈ 81 × mass of the Moon). The point where the net gravitational force from Earth and the Moon is zero is located:
+**Q1129.** A spacecraft travels directly from Earth to the Moon (mass of Earth ≈ 81 × mass of the Moon). The point where the net gravitational force from Earth and the Moon is zero is located:
 <!-- id: physics-1-1-14 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8628,7 +9233,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. about 90% of the way from Earth to the Moon
 - D. about 99% of the way from Earth to the Moon
 
-**Q1057.** Which statement about the gravitational force between two masses is correct?
+**Q1130.** Which statement about the gravitational force between two masses is correct?
 <!-- id: physics-1-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8637,13 +9242,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It depends on the medium between the two masses
 - D. It is always attractive and acts along the line joining their centres
 
-**Q1058.** Gravity is described as the weakest of the fundamental forces, yet it holds us firmly on the ground. Explain this apparent contradiction.
+**Q1131.** Gravity is described as the weakest of the fundamental forces, yet it holds us firmly on the ground. Explain this apparent contradiction.
 <!-- id: physics-1-1-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1059.** A 1500 kg satellite orbits at an altitude equal to one Earth radius above the surface. The gravitational force on it is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m)
+**Q1132.** A 1500 kg satellite orbits at an altitude equal to one Earth radius above the surface. The gravitational force on it is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m)
 <!-- id: physics-1-1-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8652,7 +9257,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 7.36 × 10³ N
 - D. 1.64 × 10³ N
 
-**Q1060.** The gravitational force between two lead spheres in a Cavendish-type experiment is 8.0 × 10⁻⁹ N when their centres are 2.0 m apart. What is the force when their centres are 4.0 m apart?
+**Q1133.** The gravitational force between two lead spheres in a Cavendish-type experiment is 8.0 × 10⁻⁹ N when their centres are 2.0 m apart. What is the force when their centres are 4.0 m apart?
 <!-- id: physics-1-1-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8661,7 +9266,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.6 × 10⁻⁸ N
 - D. 3.2 × 10⁻⁸ N
 
-**Q1061.** In 1971 an Apollo astronaut dropped a hammer and a feather together on the Moon and they landed at the same time. The best explanation is that:
+**Q1134.** In 1971 an Apollo astronaut dropped a hammer and a feather together on the Moon and they landed at the same time. The best explanation is that:
 <!-- id: physics-1-1-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8670,13 +9275,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the gravitational acceleration a = GM/r² does not depend on the mass of the falling object
 - D. the feather and hammer have the same mass on the Moon
 
-**Q1062.** A student claims that Earth pulls on the Moon with a larger force than the Moon pulls on Earth because Earth is more massive. Evaluate this claim.
+**Q1135.** A student claims that Earth pulls on the Moon with a larger force than the Moon pulls on Earth because Earth is more massive. Evaluate this claim.
 <!-- id: physics-1-1-20 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1063.** Using g = 9.8 N kg⁻¹ at Earth's surface, R = 6.37 × 10⁶ m and G = 6.67 × 10⁻¹¹ N m² kg⁻², the mass of Earth is calculated to be closest to:
+**Q1136.** Using g = 9.8 N kg⁻¹ at Earth's surface, R = 6.37 × 10⁶ m and G = 6.67 × 10⁻¹¹ N m² kg⁻², the mass of Earth is calculated to be closest to:
 <!-- id: physics-1-1-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8685,7 +9290,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.96 × 10³⁰ kg
 - D. 5.96 × 10²⁴ kg
 
-**Q1064.** A student plots the gravitational force F between two fixed masses against 1/r², where r is their separation. The graph should be:
+**Q1137.** A student plots the gravitational force F between two fixed masses against 1/r², where r is their separation. The graph should be:
 <!-- id: physics-1-1-22 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8694,7 +9299,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a curve that rises then flattens
 - D. a horizontal line
 
-**Q1065.** Two 5.0 kg bowling balls sit with their centres 0.50 m apart. The gravitational force between them is: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1138.** Two 5.0 kg bowling balls sit with their centres 0.50 m apart. The gravitational force between them is: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-1-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8703,19 +9308,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.7 × 10⁻⁹ N
 - D. 6.7 × 10⁻¹⁰ N
 
-**Q1066.** A spacecraft moves from an orbital radius of 7.0 × 10⁶ m out to 4.2 × 10⁷ m from Earth's centre. By what factor does the gravitational force on it decrease?
+**Q1139.** A spacecraft moves from an orbital radius of 7.0 × 10⁶ m out to 4.2 × 10⁷ m from Earth's centre. By what factor does the gravitational force on it decrease?
 <!-- id: physics-1-1-24 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1067.** Two 50 kg masses attract each other with a gravitational force of 1.0 × 10⁻⁸ N. Calculate the distance between their centres. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1140.** Two 50 kg masses attract each other with a gravitational force of 1.0 × 10⁻⁸ N. Calculate the distance between their centres. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-1-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1068.** The distance between two masses is tripled and one of the masses is doubled. The gravitational force between them becomes:
+**Q1141.** The distance between two masses is tripled and one of the masses is doubled. The gravitational force between them becomes:
 <!-- id: physics-1-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8729,7 +9334,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Newton's law of gravitation*
 
-**Q1069.** Using g = GM/R², the gravitational field strength at Earth's surface is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
+**Q1142.** Using g = GM/R², the gravitational field strength at Earth's surface is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
 <!-- id: physics-1-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8738,7 +9343,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.81 N kg⁻¹
 - D. 4.91 N kg⁻¹
 
-**Q1070.** The unit N kg⁻¹ for gravitational field strength is equivalent to:
+**Q1143.** The unit N kg⁻¹ for gravitational field strength is equivalent to:
 <!-- id: physics-1-2-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8747,7 +9352,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. m s⁻¹
 - D. m s⁻²
 
-**Q1071.** The International Space Station orbits about 400 km above Earth's surface. The gravitational field strength at its altitude is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
+**Q1144.** The International Space Station orbits about 400 km above Earth's surface. The gravitational field strength at its altitude is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
 <!-- id: physics-1-2-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8756,13 +9361,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.8 N kg⁻¹
 - D. 2.5 N kg⁻¹
 
-**Q1072.** Calculate the gravitational field strength at the 'surface' of Jupiter (mass 1.90 × 10²⁷ kg, radius 6.99 × 10⁷ m). (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1145.** Calculate the gravitational field strength at the 'surface' of Jupiter (mass 1.90 × 10²⁷ kg, radius 6.99 × 10⁷ m). (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-2-4 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1073.** At a height above Earth's surface equal to one Earth radius, the gravitational field strength is approximately:
+**Q1146.** At a height above Earth's surface equal to one Earth radius, the gravitational field strength is approximately:
 <!-- id: physics-1-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8771,7 +9376,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.8 N kg⁻¹
 - D. 1.09 N kg⁻¹
 
-**Q1074.** The Moon has mass 7.35 × 10²² kg and radius 1.74 × 10⁶ m. The gravitational field strength at its surface is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1147.** The Moon has mass 7.35 × 10²² kg and radius 1.74 × 10⁶ m. The gravitational field strength at its surface is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-2-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8780,7 +9385,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.62 N kg⁻¹
 - D. 0.27 N kg⁻¹
 
-**Q1075.** Planet P has twice the mass and twice the radius of Earth. The gravitational field strength at its surface, compared with Earth's, is:
+**Q1148.** Planet P has twice the mass and twice the radius of Earth. The gravitational field strength at its surface, compared with Earth's, is:
 <!-- id: physics-1-2-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8789,13 +9394,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. one quarter
 - D. half
 
-**Q1076.** Distinguish between mass and weight, using an astronaut travelling from Earth to the Moon as an example.
+**Q1149.** Distinguish between mass and weight, using an astronaut travelling from Earth to the Moon as an example.
 <!-- id: physics-1-2-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1077.** A planet has the same average density as Earth but twice Earth's radius. Its surface gravitational field strength is:
+**Q1150.** A planet has the same average density as Earth but twice Earth's radius. Its surface gravitational field strength is:
 <!-- id: physics-1-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8804,7 +9409,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. four times Earth's
 - D. eight times Earth's
 
-**Q1078.** The direction of the gravitational field at any point near a planet is:
+**Q1151.** The direction of the gravitational field at any point near a planet is:
 <!-- id: physics-1-2-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8813,7 +9418,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. tangential to the planet's surface
 - D. in the direction the planet rotates
 
-**Q1079.** An 80 kg astronaut stands on Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m). Her weight on Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1152.** An 80 kg astronaut stands on Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m). Her weight on Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-2-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8822,13 +9427,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 298 N
 - D. 3.73 N
 
-**Q1080.** Planet X has 4 times the mass and 2 times the radius of Earth. Determine the gravitational field strength at its surface (g_{Earth} = 9.8 N kg⁻¹).
+**Q1153.** Planet X has 4 times the mass and 2 times the radius of Earth. Determine the gravitational field strength at its surface (g_{Earth} = 9.8 N kg⁻¹).
 <!-- id: physics-1-2-12 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1081.** In a gravitational field diagram, regions where the field lines are closer together indicate:
+**Q1154.** In a gravitational field diagram, regions where the field lines are closer together indicate:
 <!-- id: physics-1-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8837,7 +9442,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero gravitational field
 - D. a stronger gravitational field
 
-**Q1082.** Gravitational field strength at a point is best defined as:
+**Q1155.** Gravitational field strength at a point is best defined as:
 <!-- id: physics-1-2-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8846,7 +9451,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the gravitational potential energy of a 1 kg mass at that point
 - D. the speed a falling object reaches at that point
 
-**Q1083.** At what altitude above Earth's surface is the gravitational field strength half its surface value? (R_{Earth} = 6.37 × 10⁶ m)
+**Q1156.** At what altitude above Earth's surface is the gravitational field strength half its surface value? (R_{Earth} = 6.37 × 10⁶ m)
 <!-- id: physics-1-2-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8855,13 +9460,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.19 × 10⁶ m
 - D. 9.01 × 10⁶ m
 
-**Q1084.** Show how the expression g = GM/r² follows from Newton's law of universal gravitation.
+**Q1157.** Show how the expression g = GM/r² follows from Newton's law of universal gravitation.
 <!-- id: physics-1-2-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1085.** Two identical stars are some distance apart. The net gravitational field strength at the midpoint between them is:
+**Q1158.** Two identical stars are some distance apart. The net gravitational field strength at the midpoint between them is:
 <!-- id: physics-1-2-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8870,7 +9475,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. directed towards one of the stars
 
-**Q1086.** Over a region the size of a sports oval near Earth's surface, the gravitational field is modelled as uniform. This means the field lines are drawn:
+**Q1159.** Over a region the size of a sports oval near Earth's surface, the gravitational field is modelled as uniform. This means the field lines are drawn:
 <!-- id: physics-1-2-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8879,7 +9484,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. curved, closer together at the edges
 - D. parallel, equally spaced and pointing downwards
 
-**Q1087.** Astronauts on the International Space Station float freely inside the cabin. This is because:
+**Q1160.** Astronauts on the International Space Station float freely inside the cabin. This is because:
 <!-- id: physics-1-2-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8888,13 +9493,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the station is beyond the reach of Earth's gravity
 - D. the station's mass cancels Earth's gravity
 
-**Q1088.** A planet has a surface gravitational field strength of 3.7 N kg⁻¹ and a radius of 3.39 × 10⁶ m. Calculate its mass. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1161.** A planet has a surface gravitational field strength of 3.7 N kg⁻¹ and a radius of 3.39 × 10⁶ m. Calculate its mass. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1089.** A 10 kg box of equipment is taken from Earth to the Moon. On the Moon its mass is:
+**Q1162.** A 10 kg box of equipment is taken from Earth to the Moon. On the Moon its mass is:
 <!-- id: physics-1-2-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8903,7 +9508,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 16 kg
 - D. 62 kg
 
-**Q1090.** Geostationary satellites orbit 4.22 × 10⁷ m from Earth's centre. The gravitational field strength at this radius is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1163.** Geostationary satellites orbit 4.22 × 10⁷ m from Earth's centre. The gravitational field strength at this radius is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-2-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8912,7 +9517,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.224 N kg⁻¹
 - D. 1.47 N kg⁻¹
 
-**Q1091.** A space probe is at a distance of 3R from Earth's centre, where R is Earth's radius. The field strength there, as a fraction of the surface value, is:
+**Q1164.** A space probe is at a distance of 3R from Earth's centre, where R is Earth's radius. The field strength there, as a fraction of the surface value, is:
 <!-- id: physics-1-2-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8921,19 +9526,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1/16
 - D. 1/9
 
-**Q1092.** The measured value of g at Earth's poles (about 9.83 N kg⁻¹) is slightly greater than at the equator (about 9.78 N kg⁻¹). Give one reason for this.
+**Q1165.** The measured value of g at Earth's poles (about 9.83 N kg⁻¹) is slightly greater than at the equator (about 9.78 N kg⁻¹). Give one reason for this.
 <!-- id: physics-1-2-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1093.** A spacecraft lies on the line between Earth and the Moon, 3.0 × 10⁸ m from Earth's centre and 8.4 × 10⁷ m from the Moon's centre. Calculate the net gravitational field strength there and state its direction. (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, M_{Moon} = 7.35 × 10²² kg)
+**Q1166.** A spacecraft lies on the line between Earth and the Moon, 3.0 × 10⁸ m from Earth's centre and 8.4 × 10⁷ m from the Moon's centre. Calculate the net gravitational field strength there and state its direction. (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, M_{Moon} = 7.35 × 10²² kg)
 <!-- id: physics-1-2-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1094.** A planet has twice the mass of Earth and twice its radius. The gravitational field strength at its surface is about:
+**Q1167.** A planet has twice the mass of Earth and twice its radius. The gravitational field strength at its surface is about:
 <!-- id: physics-1-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8947,7 +9552,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Gravitational field strength; Circular motion and banked tracks*
 
-**Q1095.** The ISS orbits at a radius of 6.77 × 10⁶ m from Earth's centre. Its orbital speed is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1168.** The ISS orbits at a radius of 6.77 × 10⁶ m from Earth's centre. Its orbital speed is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-3-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8956,7 +9561,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.08 × 10⁴ m s⁻¹
 - D. 2.42 × 10³ m s⁻¹
 
-**Q1096.** The ISS (orbital radius 6.77 × 10⁶ m, speed 7.67 × 10³ m s⁻¹) has an orbital period closest to:
+**Q1169.** The ISS (orbital radius 6.77 × 10⁶ m, speed 7.67 × 10³ m s⁻¹) has an orbital period closest to:
 <!-- id: physics-1-3-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8965,7 +9570,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 24 hours
 - D. 46 minutes
 
-**Q1097.** A geostationary satellite has a period of 24 hours. Its orbital radius from Earth's centre is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1170.** A geostationary satellite has a period of 24 hours. Its orbital radius from Earth's centre is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8974,13 +9579,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.22 × 10⁷ m
 - D. 1.78 × 10¹⁵ m
 
-**Q1098.** Starting from Newton's law of gravitation and the centripetal force, derive Kepler's third law, T² = 4π²r³/(GM), for a satellite in circular orbit.
+**Q1171.** Starting from Newton's law of gravitation and the centripetal force, derive Kepler's third law, T² = 4π²r³/(GM), for a satellite in circular orbit.
 <!-- id: physics-1-3-4 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1099.** A satellite is moved to a circular orbit with four times the original radius. According to Kepler's third law, its period becomes:
+**Q1172.** A satellite is moved to a circular orbit with four times the original radius. According to Kepler's third law, its period becomes:
 <!-- id: physics-1-3-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8989,7 +9594,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2 times as long
 - D. 8 times as long
 
-**Q1100.** Two satellites, one of 500 kg and one of 2000 kg, are in circular orbits of the same radius around Earth. Compared with the lighter satellite, the heavier one has:
+**Q1173.** Two satellites, one of 500 kg and one of 2000 kg, are in circular orbits of the same radius around Earth. Compared with the lighter satellite, the heavier one has:
 <!-- id: physics-1-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8998,7 +9603,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. twice the period
 - D. a quarter of the speed
 
-**Q1101.** For a satellite in uniform circular orbit around Earth, the net force on the satellite is:
+**Q1174.** For a satellite in uniform circular orbit around Earth, the net force on the satellite is:
 <!-- id: physics-1-3-7 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9007,13 +9612,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. directed along its velocity
 - D. directed outwards, balancing gravity
 
-**Q1102.** A weather satellite is in a circular orbit with a period of 100 minutes. Calculate its altitude above Earth's surface. (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
+**Q1175.** A weather satellite is in a circular orbit with a period of 100 minutes. Calculate its altitude above Earth's surface. (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)
 <!-- id: physics-1-3-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1103.** A satellite is boosted from a low circular orbit to a higher circular orbit. In the higher orbit its orbital speed is:
+**Q1176.** A satellite is boosted from a low circular orbit to a higher circular orbit. In the higher orbit its orbital speed is:
 <!-- id: physics-1-3-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9022,7 +9627,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. lower
 - D. zero
 
-**Q1104.** Which set of conditions is required for a geostationary orbit?
+**Q1177.** Which set of conditions is required for a geostationary orbit?
 <!-- id: physics-1-3-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9031,7 +9636,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Above the equator, period of 90 minutes, any direction
 - D. Above the equator, period of 24 hours, orbiting in the same direction as Earth's rotation
 
-**Q1105.** The centripetal acceleration of a satellite in circular orbit is equal to:
+**Q1178.** The centripetal acceleration of a satellite in circular orbit is equal to:
 <!-- id: physics-1-3-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9040,13 +9645,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.8 m s⁻² at all altitudes
 - D. its orbital speed divided by its period
 
-**Q1106.** Explain why geostationary satellites, such as the NBN Sky Muster satellites serving rural Australia, are well suited to communications.
+**Q1179.** Explain why geostationary satellites, such as the NBN Sky Muster satellites serving rural Australia, are well suited to communications.
 <!-- id: physics-1-3-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1107.** The Moon orbits Earth at a radius of 3.84 × 10⁸ m. Using Kepler's third law, its period is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
+**Q1180.** The Moon orbits Earth at a radius of 3.84 × 10⁸ m. Using Kepler's third law, its period is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)
 <!-- id: physics-1-3-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9055,7 +9660,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 365 days
 - D. 4.4 days
 
-**Q1108.** Mars' moon Phobos orbits at a radius of 9.38 × 10⁶ m with a period of 2.76 × 10⁴ s. The mass of Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1181.** Mars' moon Phobos orbits at a radius of 9.38 × 10⁶ m with a period of 2.76 × 10⁴ s. The mass of Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9064,7 +9669,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.4 × 10²³ kg
 - D. 2.5 × 10²⁵ kg
 
-**Q1109.** If a satellite's orbital radius is doubled, its orbital speed changes by a factor of:
+**Q1182.** If a satellite's orbital radius is doubled, its orbital speed changes by a factor of:
 <!-- id: physics-1-3-15 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9073,13 +9678,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1/4
 - D. 1/√2
 
-**Q1110.** Mars orbits the Sun at a mean radius of 2.28 × 10¹¹ m and Earth at 1.50 × 10¹¹ m. Use Kepler's third law to find the orbital period of Mars in Earth years.
+**Q1183.** Mars orbits the Sun at a mean radius of 2.28 × 10¹¹ m and Earth at 1.50 × 10¹¹ m. Use Kepler's third law to find the orbital period of Mars in Earth years.
 <!-- id: physics-1-3-16 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1111.** The work done by Earth's gravitational force on a satellite during one complete uniform circular orbit is:
+**Q1184.** The work done by Earth's gravitational force on a satellite during one complete uniform circular orbit is:
 <!-- id: physics-1-3-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9088,7 +9693,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. negative, because gravity slows it down
 - D. equal to its kinetic energy
 
-**Q1112.** The kinetic energy of a satellite of mass m in a circular orbit of radius r around a planet of mass M is:
+**Q1185.** The kinetic energy of a satellite of mass m in a circular orbit of radius r around a planet of mass M is:
 <!-- id: physics-1-3-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9097,7 +9702,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. GMm/r²
 - D. 2GMm/r
 
-**Q1113.** Satellite A orbits Earth at radius r and satellite B at radius 4r. The ratio of their speeds v_{A} : v_{B} is:
+**Q1186.** Satellite A orbits Earth at radius r and satellite B at radius 4r. The ratio of their speeds v_{A} : v_{B} is:
 <!-- id: physics-1-3-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9106,13 +9711,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2 : 1
 - D. 16 : 1
 
-**Q1114.** The Moon orbits Earth at radius 3.84 × 10⁸ m with a period of 27.3 days. Calculate its orbital speed.
+**Q1187.** The Moon orbits Earth at radius 3.84 × 10⁸ m with a period of 27.3 days. Calculate its orbital speed.
 <!-- id: physics-1-3-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1115.** Two moons orbit the same planet. Moon Q's orbital radius is 9 times Moon P's. The ratio of their periods T_{Q} : T_{P} is:
+**Q1188.** Two moons orbit the same planet. Moon Q's orbital radius is 9 times Moon P's. The ratio of their periods T_{Q} : T_{P} is:
 <!-- id: physics-1-3-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9121,7 +9726,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3 : 1
 - D. 27 : 1
 
-**Q1116.** GPS satellites have an orbital period of 12 hours. Given that the geostationary orbital radius (24-hour period) is 4.22 × 10⁷ m, the radius of a GPS orbit is closest to:
+**Q1189.** GPS satellites have an orbital period of 12 hours. Given that the geostationary orbital radius (24-hour period) is 4.22 × 10⁷ m, the radius of a GPS orbit is closest to:
 <!-- id: physics-1-3-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9130,7 +9735,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.06 × 10⁷ m
 - D. 2.98 × 10⁷ m
 
-**Q1117.** An astronaut on a bathroom scale inside an orbiting spacecraft reads zero. This is because:
+**Q1190.** An astronaut on a bathroom scale inside an orbiting spacecraft reads zero. This is because:
 <!-- id: physics-1-3-23 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9139,19 +9744,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the astronaut's mass becomes zero in orbit
 - D. the spacecraft's engines cancel gravity
 
-**Q1118.** Earth orbits the Sun at a radius of 1.50 × 10¹¹ m with a period of 3.16 × 10⁷ s. Calculate the mass of the Sun. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
+**Q1191.** Earth orbits the Sun at a radius of 1.50 × 10¹¹ m with a period of 3.16 × 10⁷ s. Calculate the mass of the Sun. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)
 <!-- id: physics-1-3-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1119.** A satellite in a low orbit experiences slight atmospheric drag. Explain what happens to its orbital radius and its speed over time.
+**Q1192.** A satellite in a low orbit experiences slight atmospheric drag. Explain what happens to its orbital radius and its speed over time.
 <!-- id: physics-1-3-25 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1120.** A satellite orbits Earth at a radius of 7.0 × 10⁶ m. Calculate its orbital speed and its period in minutes.
+**Q1193.** A satellite orbits Earth at a radius of 7.0 × 10⁶ m. Calculate its orbital speed and its period in minutes.
 <!-- id: physics-1-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -9162,7 +9767,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Gravitational field strength; Area under a graph*
 
-**Q1121.** The area under a gravitational force versus distance graph between two radii represents:
+**Q1194.** The area under a gravitational force versus distance graph between two radii represents:
 <!-- id: physics-1-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9171,7 +9776,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the change in gravitational potential energy of the object between those radii
 - D. the power required to move the object
 
-**Q1122.** The area under a gravitational field strength versus distance graph between two radii represents:
+**Q1195.** The area under a gravitational field strength versus distance graph between two radii represents:
 <!-- id: physics-1-4-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9180,7 +9785,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the gravitational force per metre
 - D. the change in gravitational potential energy per kilogram
 
-**Q1123.** The units of the area under a gravitational field strength (N kg⁻¹) versus distance (m) graph are:
+**Q1196.** The units of the area under a gravitational field strength (N kg⁻¹) versus distance (m) graph are:
 <!-- id: physics-1-4-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9189,13 +9794,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. J
 - D. N kg⁻¹ m⁻¹
 
-**Q1124.** Describe how a gravitational force–distance graph can be used to find the energy needed to move a satellite from one orbital radius to a higher one.
+**Q1197.** Describe how a gravitational force–distance graph can be used to find the energy needed to move a satellite from one orbital radius to a higher one.
 <!-- id: physics-1-4-4 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1125.** A 2.0 kg bag is lifted 5.0 m onto a mezzanine floor. Taking g = 9.8 N kg⁻¹, its gravitational potential energy increases by:
+**Q1198.** A 2.0 kg bag is lifted 5.0 m onto a mezzanine floor. Taking g = 9.8 N kg⁻¹, its gravitational potential energy increases by:
 <!-- id: physics-1-4-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9204,7 +9809,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 49 J
 - D. 196 J
 
-**Q1126.** On a g–r graph, g is 9.8 N kg⁻¹ at r = 6.4 × 10⁶ m and 8.2 N kg⁻¹ at r = 7.0 × 10⁶ m. Treating the graph as a straight line between these points, the energy needed to raise a 1000 kg satellite between these radii is about:
+**Q1199.** On a g–r graph, g is 9.8 N kg⁻¹ at r = 6.4 × 10⁶ m and 8.2 N kg⁻¹ at r = 7.0 × 10⁶ m. Treating the graph as a straight line between these points, the energy needed to raise a 1000 kg satellite between these radii is about:
 <!-- id: physics-1-4-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9213,7 +9818,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.4 × 10⁹ J
 - D. 9.0 × 10³ J
 
-**Q1127.** Why is ΔU = mgΔh unsuitable for calculating the energy needed to lift a satellite to an altitude of 20 000 km?
+**Q1200.** Why is ΔU = mgΔh unsuitable for calculating the energy needed to lift a satellite to an altitude of 20 000 km?
 <!-- id: physics-1-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9222,13 +9827,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. mgh ignores Newton's third law
 - D. g decreases significantly over that distance, so it cannot be treated as constant
 
-**Q1128.** The gravitational field strength is 8.13 N kg⁻¹ at r = 7.0 × 10⁶ m and 6.22 N kg⁻¹ at r = 8.0 × 10⁶ m from Earth's centre. Using a single trapezium, estimate the energy required to raise a 250 kg satellite between these radii.
+**Q1201.** The gravitational field strength is 8.13 N kg⁻¹ at r = 7.0 × 10⁶ m and 6.22 N kg⁻¹ at r = 8.0 × 10⁶ m from Earth's centre. Using a single trapezium, estimate the energy required to raise a 250 kg satellite between these radii.
 <!-- id: physics-1-4-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1129.** A probe moves from radius r₁ to a larger radius r₂ from Earth's centre. Ignoring changes in kinetic energy, the minimum energy needed equals:
+**Q1202.** A probe moves from radius r₁ to a larger radius r₂ from Earth's centre. Ignoring changes in kinetic energy, the minimum energy needed equals:
 <!-- id: physics-1-4-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9237,7 +9842,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the area under the g–r graph from 0 to r₁
 - D. the gradient of the F–r graph at r₂
 
-**Q1130.** A model rocket at Woomera rises vertically after its engine has stopped. As it rises, ignoring air resistance:
+**Q1203.** A model rocket at Woomera rises vertically after its engine has stopped. As it rises, ignoring air resistance:
 <!-- id: physics-1-4-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9246,7 +9851,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. its gravitational potential energy decreases and its kinetic energy increases
 - D. its total mechanical energy decreases
 
-**Q1131.** On a g–r graph, each grid square represents 0.5 N kg⁻¹ by 1.0 × 10⁶ m. The region under the curve between two radii covers about 12 squares. The change in gravitational potential energy of a 200 kg satellite between those radii is:
+**Q1204.** On a g–r graph, each grid square represents 0.5 N kg⁻¹ by 1.0 × 10⁶ m. The region under the curve between two radii covers about 12 squares. The change in gravitational potential energy of a 200 kg satellite between those radii is:
 <!-- id: physics-1-4-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9255,13 +9860,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.2 × 10⁹ J
 - D. 2.4 × 10⁹ J
 
-**Q1132.** A student uses ΔU = mgΔh with g = 9.8 N kg⁻¹ to find the GPE gain of a payload lifted to 400 km altitude. Is the answer too high or too low? Explain.
+**Q1205.** A student uses ΔU = mgΔh with g = 9.8 N kg⁻¹ to find the GPE gain of a payload lifted to 400 km altitude. Is the answer too high or too low? Explain.
 <!-- id: physics-1-4-12 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1133.** A meteoroid starts from rest far from Earth. The area under the g–r graph from its starting point to the top of the atmosphere is 3.2 × 10⁶ J kg⁻¹. Ignoring other forces, its speed on reaching the atmosphere is about:
+**Q1206.** A meteoroid starts from rest far from Earth. The area under the g–r graph from its starting point to the top of the atmosphere is 3.2 × 10⁶ J kg⁻¹. Ignoring other forces, its speed on reaching the atmosphere is about:
 <!-- id: physics-1-4-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9270,7 +9875,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.4 × 10⁶ m s⁻¹
 - D. 2.5 × 10³ m s⁻¹
 
-**Q1134.** Above Earth's surface, a graph of gravitational field strength g against distance r from Earth's centre is best described as:
+**Q1207.** Above Earth's surface, a graph of gravitational field strength g against distance r from Earth's centre is best described as:
 <!-- id: physics-1-4-14 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9279,7 +9884,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a horizontal line at 9.8 N kg⁻¹
 - D. a straight line increasing with r
 
-**Q1135.** For a 500 kg satellite, the area under its gravitational force–distance graph between two radii, compared with the area under the g–r graph between the same radii, is:
+**Q1208.** For a 500 kg satellite, the area under its gravitational force–distance graph between two radii, compared with the area under the g–r graph between the same radii, is:
 <!-- id: physics-1-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9288,13 +9893,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 500 times smaller
 - D. larger by a factor of 500²
 
-**Q1136.** A 450 kg module is lifted from Earth's surface (g = 9.8 N kg⁻¹) to the ISS altitude of 400 km (g = 8.69 N kg⁻¹). Using the average field strength, estimate its increase in gravitational potential energy.
+**Q1209.** A 450 kg module is lifted from Earth's surface (g = 9.8 N kg⁻¹) to the ISS altitude of 400 km (g = 8.69 N kg⁻¹). Using the average field strength, estimate its increase in gravitational potential energy.
 <!-- id: physics-1-4-16 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1137.** A meteorite falls towards Earth from rest at a great distance. Ignoring air resistance, the kinetic energy it gains equals:
+**Q1210.** A meteorite falls towards Earth from rest at a great distance. Ignoring air resistance, the kinetic energy it gains equals:
 <!-- id: physics-1-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9303,7 +9908,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the area under the force–distance graph over the distance it falls
 - D. zero, because gravity is a conservative force
 
-**Q1138.** A student estimates the area under a curved g–r graph (decreasing and concave up) by joining the end points with a straight line and finding the trapezium area. This estimate will be:
+**Q1211.** A student estimates the area under a curved g–r graph (decreasing and concave up) by joining the end points with a straight line and finding the trapezium area. This estimate will be:
 <!-- id: physics-1-4-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9312,7 +9917,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. an overestimate, because g increases with r
 - D. an overestimate, because the straight line lies above the curve
 
-**Q1139.** The area under Earth's g–r graph from the surface (R = 6.37 × 10⁶ m) to infinity equals GM/R = 6.25 × 10⁷ J kg⁻¹. The minimum launch speed needed to escape Earth's gravity (ignoring air resistance) is closest to:
+**Q1212.** The area under Earth's g–r graph from the surface (R = 6.37 × 10⁶ m) to infinity equals GM/R = 6.25 × 10⁷ J kg⁻¹. The minimum launch speed needed to escape Earth's gravity (ignoring air resistance) is closest to:
 <!-- id: physics-1-4-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9321,13 +9926,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.25 × 10⁷ m s⁻¹
 - D. 3.13 × 10⁷ m s⁻¹
 
-**Q1140.** On a force–distance graph for a 1200 kg satellite, each grid square represents 100 N by 1.0 × 10⁵ m. The area under the curve between two orbital radii is 35 squares. Calculate the change in gravitational potential energy.
+**Q1213.** On a force–distance graph for a 1200 kg satellite, each grid square represents 100 N by 1.0 × 10⁵ m. The area under the curve between two orbital radii is 35 squares. Calculate the change in gravitational potential energy.
 <!-- id: physics-1-4-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1141.** A cricket ball is thrown vertically upwards at 20 m s⁻¹. Using conservation of energy (g = 9.8 m s⁻²) and ignoring air resistance, its maximum height is closest to:
+**Q1214.** A cricket ball is thrown vertically upwards at 20 m s⁻¹. Using conservation of energy (g = 9.8 m s⁻²) and ignoring air resistance, its maximum height is closest to:
 <!-- id: physics-1-4-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9336,7 +9941,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 41 m
 - D. 10 m
 
-**Q1142.** A 60 kg hiker walks from Thredbo village (1365 m above sea level) to the summit of Mt Kosciuszko (2228 m). Taking g = 9.8 N kg⁻¹, her gain in gravitational potential energy is closest to:
+**Q1215.** A 60 kg hiker walks from Thredbo village (1365 m above sea level) to the summit of Mt Kosciuszko (2228 m). Taking g = 9.8 N kg⁻¹, her gain in gravitational potential energy is closest to:
 <!-- id: physics-1-4-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9345,7 +9950,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.1 × 10⁵ J
 - D. 5.1 × 10⁴ J
 
-**Q1143.** A small mass moves from the surface of a planet out to 2R from its centre. Which graph's area gives the work done per kilogram against gravity?
+**Q1216.** A small mass moves from the surface of a planet out to 2R from its centre. Which graph's area gives the work done per kilogram against gravity?
 <!-- id: physics-1-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9354,19 +9959,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The area under the field strength–distance graph from 0 to 2R
 - D. The area under the gravitational field strength–distance graph from R to 2R
 
-**Q1144.** A coin is dropped from the Eureka Skydeck in Melbourne, 285 m above the ground. Ignoring air resistance and taking g = 9.8 m s⁻², use energy conservation to find its speed just before hitting the ground.
+**Q1217.** A coin is dropped from the Eureka Skydeck in Melbourne, 285 m above the ground. Ignoring air resistance and taking g = 9.8 m s⁻², use energy conservation to find its speed just before hitting the ground.
 <!-- id: physics-1-4-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1145.** Explain why the gravitational potential energy of a satellite increases as it moves to a larger orbital radius, with reference to work done.
+**Q1218.** Explain why the gravitational potential energy of a satellite increases as it moves to a larger orbital radius, with reference to work done.
 <!-- id: physics-1-4-25 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1146.** On a graph of gravitational field strength against distance from a planet's centre, the area under the graph between r₁ and r₂ is 2.0 × 10⁶ J/kg. The minimum energy needed to move a 500 kg probe from r₁ to r₂ is:
+**Q1219.** On a graph of gravitational field strength against distance from a planet's centre, the area under the graph between r₁ and r₂ is 2.0 × 10⁶ J/kg. The minimum energy needed to move a 500 kg probe from r₁ to r₂ is:
 <!-- id: physics-1-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9382,7 +9987,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Charge, current and potential difference (Physics, Units 1 & 2)*
 
-**Q1147.** Two small spheres carrying charges of +2.0 μC and +3.0 μC are 0.30 m apart. What is the magnitude and nature of the electrostatic force between them? (k = 8.99 × 10⁹ N m² C⁻²)
+**Q1220.** Two small spheres carrying charges of +2.0 μC and +3.0 μC are 0.30 m apart. What is the magnitude and nature of the electrostatic force between them? (k = 8.99 × 10⁹ N m² C⁻²)
 <!-- id: physics-2-1-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9391,7 +9996,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.18 N, repulsive
 - D. 1.8 N, repulsive
 
-**Q1148.** The distance between two point charges is tripled. The electrostatic force between them becomes:
+**Q1221.** The distance between two point charges is tripled. The electrostatic force between them becomes:
 <!-- id: physics-2-1-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9400,7 +10005,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. three times its original value
 - D. nine times its original value
 
-**Q1149.** Both point charges are doubled in magnitude and the distance between them is also doubled. The force between them:
+**Q1222.** Both point charges are doubled in magnitude and the distance between them is also doubled. The force between them:
 <!-- id: physics-2-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9409,7 +10014,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. is unchanged
 - D. halves
 
-**Q1150.** What is the electric field at a point 0.50 m from a point charge of +4.0 nC? (k = 8.99 × 10⁹ N m² C⁻²)
+**Q1223.** What is the electric field at a point 0.50 m from a point charge of +4.0 nC? (k = 8.99 × 10⁹ N m² C⁻²)
 <!-- id: physics-2-1-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9418,7 +10023,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.9 × 10² N C⁻¹ directed away from the charge
 - D. 1.4 × 10² N C⁻¹ directed away from the charge
 
-**Q1151.** Two parallel plates 2.0 cm apart have a potential difference of 500 V across them. What is the electric field strength between the plates?
+**Q1224.** Two parallel plates 2.0 cm apart have a potential difference of 500 V across them. What is the electric field strength between the plates?
 <!-- id: physics-2-1-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9427,7 +10032,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.0 × 10¹ V m⁻¹
 - D. 1.0 × 10³ V m⁻¹
 
-**Q1152.** An electron is placed between two parallel plates where the uniform field strength is 2.5 × 10⁴ V m⁻¹. What is the magnitude of the force on the electron?
+**Q1225.** An electron is placed between two parallel plates where the uniform field strength is 2.5 × 10⁴ V m⁻¹. What is the magnitude of the force on the electron?
 <!-- id: physics-2-1-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9436,7 +10041,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.0 × 10⁻¹⁷ N
 - D. 1.6 × 10⁻¹⁸ N
 
-**Q1153.** An electron is released from rest midway between two charged parallel plates. In which direction does it accelerate?
+**Q1226.** An electron is released from rest midway between two charged parallel plates. In which direction does it accelerate?
 <!-- id: physics-2-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9445,7 +10050,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Towards the positive plate
 - D. It does not accelerate because the field is uniform
 
-**Q1154.** Which statement about electric field lines is correct?
+**Q1227.** Which statement about electric field lines is correct?
 <!-- id: physics-2-1-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9454,7 +10059,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. They always show the actual path taken by a charged particle.
 - D. They begin on positive charges and end on negative charges.
 
-**Q1155.** Which statement best describes the electric field between two large, oppositely charged parallel plates, away from the edges?
+**Q1228.** Which statement best describes the electric field between two large, oppositely charged parallel plates, away from the edges?
 <!-- id: physics-2-1-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9463,7 +10068,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It decreases with the inverse square of distance from each plate.
 - D. It is zero at the midpoint between the plates.
 
-**Q1156.** How much work is done by the electric field on an electron accelerated from rest through a potential difference of 2000 V?
+**Q1229.** How much work is done by the electric field on an electron accelerated from rest through a potential difference of 2000 V?
 <!-- id: physics-2-1-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9472,7 +10077,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.6 × 10⁻¹⁶ J
 - D. 6.4 × 10⁻¹⁶ J
 
-**Q1157.** Charges +Q and −Q of equal magnitude are fixed a distance apart. At the midpoint between them, the electric field is:
+**Q1230.** Charges +Q and −Q of equal magnitude are fixed a distance apart. At the midpoint between them, the electric field is:
 <!-- id: physics-2-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9481,7 +10086,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. non-zero and directed towards −Q
 - D. non-zero and perpendicular to the line joining the charges
 
-**Q1158.** A charge of +4q and a charge of +q are separated by a distance d. At what point on the line between them is the electric field zero?
+**Q1231.** A charge of +4q and a charge of +q are separated by a distance d. At what point on the line between them is the electric field zero?
 <!-- id: physics-2-1-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9490,7 +10095,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. d/2 from either charge
 - D. d/3 from the +q charge
 
-**Q1159.** At a distance r from a point charge the electric field strength is E. What is the field strength at a distance 2r?
+**Q1232.** At a distance r from a point charge the electric field strength is E. What is the field strength at a distance 2r?
 <!-- id: physics-2-1-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9499,7 +10104,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2E
 - D. 4E
 
-**Q1160.** A proton is placed in a uniform electric field of 3.0 × 10³ N C⁻¹. What is the magnitude of its acceleration? (mₚ = 1.67 × 10⁻²⁷ kg)
+**Q1233.** A proton is placed in a uniform electric field of 3.0 × 10³ N C⁻¹. What is the magnitude of its acceleration? (mₚ = 1.67 × 10⁻²⁷ kg)
 <!-- id: physics-2-1-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9508,7 +10113,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.8 × 10⁻¹⁶ m s⁻²
 - D. 2.9 × 10⁸ m s⁻²
 
-**Q1161.** Which statement correctly compares electric and gravitational fields?
+**Q1234.** Which statement correctly compares electric and gravitational fields?
 <!-- id: physics-2-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9517,7 +10122,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Electric forces can be attractive or repulsive, whereas gravitational forces are only attractive.
 - D. The gravitational force between two protons is greater than the electric force between them.
 
-**Q1162.** Two identical small conducting spheres carry charges of +6 μC and −2 μC. They are touched together and then returned to their original separation. Compared with the original force, the new force is:
+**Q1235.** Two identical small conducting spheres carry charges of +6 μC and −2 μC. They are touched together and then returned to their original separation. Compared with the original force, the new force is:
 <!-- id: physics-2-1-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9526,7 +10131,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. two-thirds of the original magnitude, and repulsive
 - D. one-third of the original magnitude, and repulsive
 
-**Q1163.** The unit N C⁻¹ for electric field strength is equivalent to:
+**Q1236.** The unit N C⁻¹ for electric field strength is equivalent to:
 <!-- id: physics-2-1-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9535,7 +10140,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. C m⁻¹
 - D. N m C⁻¹
 
-**Q1164.** An electron is accelerated from rest through a potential difference of 500 V. What is its final speed? (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1237.** An electron is accelerated from rest through a potential difference of 500 V. What is its final speed? (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9544,49 +10149,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.8 × 10¹⁴ m s⁻¹
 - D. 3.1 × 10⁵ m s⁻¹
 
-**Q1165.** Calculate the magnitude of the electrostatic force between the electron and proton in a hydrogen atom, given their separation is 5.3 × 10⁻¹¹ m. State whether the force is attractive or repulsive.
+**Q1238.** Calculate the magnitude of the electrostatic force between the electron and proton in a hydrogen atom, given their separation is 5.3 × 10⁻¹¹ m. State whether the force is attractive or repulsive.
 <!-- id: physics-2-1-19 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1166.** Describe in words the electric field pattern around two equal positive point charges placed near each other.
+**Q1239.** Describe in words the electric field pattern around two equal positive point charges placed near each other.
 <!-- id: physics-2-1-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1167.** An electron enters the region between two horizontal charged parallel plates travelling horizontally. Explain why its path between the plates is parabolic.
+**Q1240.** An electron enters the region between two horizontal charged parallel plates travelling horizontally. Explain why its path between the plates is parabolic.
 <!-- id: physics-2-1-21 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1168.** Two parallel plates are 5.0 mm apart. What potential difference must be applied to produce a uniform electric field of 4.0 × 10⁵ V m⁻¹ between them?
+**Q1241.** Two parallel plates are 5.0 mm apart. What potential difference must be applied to produce a uniform electric field of 4.0 × 10⁵ V m⁻¹ between them?
 <!-- id: physics-2-1-22 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1169.** A small charged sphere experiences a force of 2.4 × 10⁻³ N at a point where the electric field strength is 8.0 × 10³ N C⁻¹. Calculate the magnitude of the charge on the sphere.
+**Q1242.** A small charged sphere experiences a force of 2.4 × 10⁻³ N at a point where the electric field strength is 8.0 × 10³ N C⁻¹. Calculate the magnitude of the charge on the sphere.
 <!-- id: physics-2-1-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1170.** Calculate the ratio of the electrostatic force to the gravitational force between two protons, and comment on the result. (k = 8.99 × 10⁹ N m² C⁻², G = 6.67 × 10⁻¹¹ N m² kg⁻², mₚ = 1.67 × 10⁻²⁷ kg)
+**Q1243.** Calculate the ratio of the electrostatic force to the gravitational force between two protons, and comment on the result. (k = 8.99 × 10⁹ N m² C⁻², G = 6.67 × 10⁻¹¹ N m² kg⁻², mₚ = 1.67 × 10⁻²⁷ kg)
 <!-- id: physics-2-1-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1171.** Point charges of +3.0 nC and −3.0 nC are 0.20 m apart. Calculate the magnitude and direction of the electric field at the midpoint between them.
+**Q1244.** Point charges of +3.0 nC and −3.0 nC are 0.20 m apart. Calculate the magnitude and direction of the electric field at the midpoint between them.
 <!-- id: physics-2-1-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1172.** A proton is released from rest near a fixed positive charge. What happens to the electric potential energy of the system as the proton moves?
+**Q1245.** A proton is released from rest near a fixed positive charge. What happens to the electric potential energy of the system as the proton moves?
 <!-- id: physics-2-1-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9595,13 +10200,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It decreases, as the proton moves away and gains kinetic energy
 - D. It stays the same, as the electric force does no work on the proton
 
-**Q1173.** Compare what happens to the potential energy when a mass moves away from a planet and when an electron moves away from another electron. (2 marks)
+**Q1246.** Compare what happens to the potential energy when a mass moves away from a planet and when an electron moves away from another electron. (2 marks)
 <!-- id: physics-2-1-27 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1174.** A +2 µC charge and a −8 µC charge are 0.30 m apart. Where is the electric field zero?
+**Q1247.** A +2 µC charge and a −8 µC charge are 0.30 m apart. Where is the electric field zero?
 <!-- id: physics-2-1-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9615,7 +10220,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Charge, current and potential difference (Physics, Units 1 & 2)*
 
-**Q1175.** A long straight wire lies horizontally on a bench and carries a current towards the north. What is the direction of the magnetic field at a point directly above the wire?
+**Q1248.** A long straight wire lies horizontally on a bench and carries a current towards the north. What is the direction of the magnetic field at a point directly above the wire?
 <!-- id: physics-2-2-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9624,7 +10229,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. East
 - D. Vertically upwards
 
-**Q1176.** Which description best matches the magnetic field around a long straight current-carrying wire?
+**Q1249.** Which description best matches the magnetic field around a long straight current-carrying wire?
 <!-- id: physics-2-2-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9633,7 +10238,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A uniform field directed along the wire
 - D. Concentric circles centred on the wire, in planes perpendicular to it
 
-**Q1177.** The distance from a long straight current-carrying wire is doubled. The magnetic field strength:
+**Q1250.** The distance from a long straight current-carrying wire is doubled. The magnetic field strength:
 <!-- id: physics-2-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9642,7 +10247,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. doubles
 - D. stays the same
 
-**Q1178.** Which statement best describes the magnetic field inside a long solenoid carrying a steady current?
+**Q1251.** Which statement best describes the magnetic field inside a long solenoid carrying a steady current?
 <!-- id: physics-2-2-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9651,7 +10256,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It forms circles around the axis of the solenoid.
 - D. It is strongest close to the windings and zero on the axis.
 
-**Q1179.** Looking at one end of a solenoid, the current is seen to flow anticlockwise. That end of the solenoid behaves as:
+**Q1252.** Looking at one end of a solenoid, the current is seen to flow anticlockwise. That end of the solenoid behaves as:
 <!-- id: physics-2-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9660,7 +10265,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a north pole
 - D. a north or south pole depending on the number of turns
 
-**Q1180.** Which change would NOT increase the magnetic field strength inside a solenoid?
+**Q1253.** Which change would NOT increase the magnetic field strength inside a solenoid?
 <!-- id: physics-2-2-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9669,7 +10274,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Inserting a soft iron core
 - D. Stretching it to twice its length while keeping the same number of turns and current
 
-**Q1181.** Inside a bar magnet, the magnetic field lines are directed:
+**Q1254.** Inside a bar magnet, the magnetic field lines are directed:
 <!-- id: physics-2-2-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9678,7 +10283,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. radially outwards from the centre
 - D. nowhere, because the field inside is zero
 
-**Q1182.** Which statement correctly distinguishes magnetic field lines from electric field lines?
+**Q1255.** Which statement correctly distinguishes magnetic field lines from electric field lines?
 <!-- id: physics-2-2-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9687,7 +10292,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Magnetic field lines can cross, but electric field lines cannot.
 - D. Electric field lines form closed loops around stationary charges.
 
-**Q1183.** Two long parallel wires carry currents in the same direction. The wires will:
+**Q1256.** Two long parallel wires carry currents in the same direction. The wires will:
 <!-- id: physics-2-2-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9696,7 +10301,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. attract each other
 - D. twist so that they become perpendicular
 
-**Q1184.** Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:
+**Q1257.** Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:
 <!-- id: physics-2-2-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9705,7 +10310,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. directed parallel to the wires
 - D. zero
 
-**Q1185.** The tesla (T), the unit of magnetic field strength, is equivalent to:
+**Q1258.** The tesla (T), the unit of magnetic field strength, is equivalent to:
 <!-- id: physics-2-2-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9714,7 +10319,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. V m⁻¹
 - D. A m N⁻¹
 
-**Q1186.** The north pole of a compass needle points towards Earth's geographic North Pole. This means that near Earth's geographic North Pole there is:
+**Q1259.** The north pole of a compass needle points towards Earth's geographic North Pole. This means that near Earth's geographic North Pole there is:
 <!-- id: physics-2-2-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9723,7 +10328,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a region where Earth's magnetic field is zero
 - D. a magnetic pole that alternates between north and south daily
 
-**Q1187.** In a magnetic field diagram, a region of stronger magnetic field is shown by:
+**Q1260.** In a magnetic field diagram, a region of stronger magnetic field is shown by:
 <!-- id: physics-2-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9732,7 +10337,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. field lines drawn closer together
 - D. field lines that end at a point
 
-**Q1188.** The current in a solenoid is doubled and the number of turns per metre is halved. The magnetic field inside the solenoid:
+**Q1261.** The current in a solenoid is doubled and the number of turns per metre is halved. The magnetic field inside the solenoid:
 <!-- id: physics-2-2-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9741,7 +10346,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. halves
 - D. is unchanged
 
-**Q1189.** A long straight wire is vertical and carries current upwards. Viewed from above, the magnetic field lines around it circulate:
+**Q1262.** A long straight wire is vertical and carries current upwards. Viewed from above, the magnetic field lines around it circulate:
 <!-- id: physics-2-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9750,7 +10355,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. radially outward
 - D. vertically upwards, parallel to the wire
 
-**Q1190.** A long vertical wire carries current upwards. What is the direction of the magnetic field at a point 2.0 cm due east of the wire?
+**Q1263.** A long vertical wire carries current upwards. What is the direction of the magnetic field at a point 2.0 cm due east of the wire?
 <!-- id: physics-2-2-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9759,7 +10364,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. East
 - D. Vertically upwards
 
-**Q1191.** What is the fundamental source of magnetic fields?
+**Q1264.** What is the fundamental source of magnetic fields?
 <!-- id: physics-2-2-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9768,7 +10373,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Moving electric charges
 - D. Only permanent magnets
 
-**Q1192.** Iron filings are sprinkled around a current-carrying solenoid. The pattern outside the solenoid most closely resembles that of:
+**Q1265.** Iron filings are sprinkled around a current-carrying solenoid. The pattern outside the solenoid most closely resembles that of:
 <!-- id: physics-2-2-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9777,49 +10382,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. nothing, because the entire field is confined inside the solenoid
 - D. a bar magnet, with poles at each end
 
-**Q1193.** Describe the magnetic field around a long straight current-carrying wire and explain how its direction is found.
+**Q1266.** Describe the magnetic field around a long straight current-carrying wire and explain how its direction is found.
 <!-- id: physics-2-2-19 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1194.** Explain why the magnetic field inside a long solenoid is strong and nearly uniform, while the field outside is relatively weak.
+**Q1267.** Explain why the magnetic field inside a long solenoid is strong and nearly uniform, while the field outside is relatively weak.
 <!-- id: physics-2-2-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1195.** State two differences between magnetic field lines and electric field lines from static charges.
+**Q1268.** State two differences between magnetic field lines and electric field lines from static charges.
 <!-- id: physics-2-2-21 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1196.** A wire perpendicular to this page carries current into the page. Describe the direction of the magnetic field around it as seen by someone looking at the page.
+**Q1269.** A wire perpendicular to this page carries current into the page. Describe the direction of the magnetic field around it as seen by someone looking at the page.
 <!-- id: physics-2-2-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1197.** Two long parallel wires 10 cm apart carry equal currents in opposite directions. Explain what the magnetic field is like at the point midway between them.
+**Q1270.** Two long parallel wires 10 cm apart carry equal currents in opposite directions. Explain what the magnetic field is like at the point midway between them.
 <!-- id: physics-2-2-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1198.** A solenoid produces a magnetic field of 4.0 mT inside it when the current is 2.0 A. What is the field when the current is increased to 5.0 A, with all else unchanged?
+**Q1271.** A solenoid produces a magnetic field of 4.0 mT inside it when the current is 2.0 A. What is the field when the current is increased to 5.0 A, with all else unchanged?
 <!-- id: physics-2-2-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1199.** Explain how the polarity of an electromagnet can be reversed and why a soft iron core is commonly used.
+**Q1272.** Explain how the polarity of an electromagnet can be reversed and why a soft iron core is commonly used.
 <!-- id: physics-2-2-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1200.** Which statement about field sources is supported by all observations so far?
+**Q1273.** Which statement about field sources is supported by all observations so far?
 <!-- id: physics-2-2-26 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9828,7 +10433,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both electric and magnetic monopoles exist on their own
 - D. Electric monopoles exist, but magnetic poles are only found in pairs
 
-**Q1201.** Two objects are placed near each other, and the force between them can only be attractive. Which field is responsible?
+**Q1274.** Two objects are placed near each other, and the force between them can only be attractive. Which field is responsible?
 <!-- id: physics-2-2-27 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9837,13 +10442,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. magnetic
 - D. electric
 
-**Q1202.** Classify the magnetic field in each case as uniform or non-uniform, and as static or changing: (a) near the end of a bar magnet at rest; (b) inside a long solenoid that carries an alternating current. (2 marks)
+**Q1275.** Classify the magnetic field in each case as uniform or non-uniform, and as static or changing: (a) near the end of a bar magnet at rest; (b) inside a long solenoid that carries an alternating current. (2 marks)
 <!-- id: physics-2-2-28 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1203.** Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:
+**Q1276.** Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:
 <!-- id: physics-2-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9857,7 +10462,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Magnetic fields of wires and solenoids; Circular motion and banked tracks*
 
-**Q1204.** A straight wire 0.50 m long carries a current of 3.0 A at right angles to a uniform magnetic field of 0.20 T. What is the magnitude of the force on the wire?
+**Q1277.** A straight wire 0.50 m long carries a current of 3.0 A at right angles to a uniform magnetic field of 0.20 T. What is the magnitude of the force on the wire?
 <!-- id: physics-2-3-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9866,7 +10471,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 N
 - D. 7.5 N
 
-**Q1205.** A current-carrying wire is placed parallel to a uniform magnetic field. The magnetic force on the wire is:
+**Q1278.** A current-carrying wire is placed parallel to a uniform magnetic field. The magnetic force on the wire is:
 <!-- id: physics-2-3-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9875,7 +10480,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. equal to IlB, directed along the wire
 - D. equal to IlB, perpendicular to the wire
 
-**Q1206.** A rectangular coil of 50 turns has a side of length 0.10 m perpendicular to a 0.40 T magnetic field. The coil carries 2.0 A. What is the force on that side?
+**Q1279.** A rectangular coil of 50 turns has a side of length 0.10 m perpendicular to a 0.40 T magnetic field. The coil carries 2.0 A. What is the force on that side?
 <!-- id: physics-2-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9884,7 +10489,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.0 N
 - D. 8.0 N
 
-**Q1207.** A horizontal wire carries current towards the east in a magnetic field directed vertically downwards. What is the direction of the force on the wire?
+**Q1280.** A horizontal wire carries current towards the east in a magnetic field directed vertically downwards. What is the direction of the force on the wire?
 <!-- id: physics-2-3-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9893,7 +10498,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. West
 - D. North
 
-**Q1208.** An electron travels north through a uniform magnetic field directed vertically upwards. What is the direction of the magnetic force on the electron when it enters the field?
+**Q1281.** An electron travels north through a uniform magnetic field directed vertically upwards. What is the direction of the magnetic force on the electron when it enters the field?
 <!-- id: physics-2-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9902,7 +10507,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. South
 - D. Vertically downwards
 
-**Q1209.** A proton moves at 2.0 × 10⁶ m s⁻¹ perpendicular to a 0.50 T magnetic field. What is the magnitude of the magnetic force on it?
+**Q1282.** A proton moves at 2.0 × 10⁶ m s⁻¹ perpendicular to a 0.50 T magnetic field. What is the magnitude of the magnetic force on it?
 <!-- id: physics-2-3-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9911,7 +10516,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.2 × 10⁻¹³ N
 - D. 1.6 × 10⁻¹⁹ N
 
-**Q1210.** An electron travelling at 3.0 × 10⁶ m s⁻¹ enters a uniform magnetic field of 2.0 × 10⁻³ T at right angles. What is the radius of its circular path? (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1283.** An electron travelling at 3.0 × 10⁶ m s⁻¹ enters a uniform magnetic field of 2.0 × 10⁻³ T at right angles. What is the radius of its circular path? (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9920,7 +10525,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.5 mm
 - D. 1.2 × 10² m
 
-**Q1211.** A charged particle moves in a circle in a uniform magnetic field. How much work does the magnetic force do on the particle during one revolution?
+**Q1284.** A charged particle moves in a circle in a uniform magnetic field. How much work does the magnetic force do on the particle during one revolution?
 <!-- id: physics-2-3-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9929,7 +10534,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A negative amount, because the force points towards the centre
 - D. Zero, because the force is always perpendicular to the velocity
 
-**Q1212.** A charged particle moving perpendicular to a uniform magnetic field has its speed doubled. The radius of its circular path:
+**Q1285.** A charged particle moving perpendicular to a uniform magnetic field has its speed doubled. The radius of its circular path:
 <!-- id: physics-2-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9938,7 +10543,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. quadruples
 - D. is unchanged
 
-**Q1213.** A proton and an electron enter the same uniform magnetic field with the same velocity, perpendicular to the field. Which statement is correct?
+**Q1286.** A proton and an electron enter the same uniform magnetic field with the same velocity, perpendicular to the field. Which statement is correct?
 <!-- id: physics-2-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9947,7 +10552,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The electron's path has the larger radius and both curve in the same sense.
 - D. The proton's path has the larger radius and both curve in the same sense.
 
-**Q1214.** A charged particle passes undeflected through a region where a uniform electric field of 2.0 × 10⁴ V m⁻¹ is perpendicular to a uniform magnetic field of 0.10 T (both perpendicular to its velocity). What is the particle's speed?
+**Q1287.** A charged particle passes undeflected through a region where a uniform electric field of 2.0 × 10⁴ V m⁻¹ is perpendicular to a uniform magnetic field of 0.10 T (both perpendicular to its velocity). What is the particle's speed?
 <!-- id: physics-2-3-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9956,7 +10561,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.0 × 10⁵ m s⁻¹
 - D. 2.0 × 10⁴ m s⁻¹
 
-**Q1215.** A charged particle moves in the same direction as a uniform magnetic field. Its subsequent motion is:
+**Q1288.** A charged particle moves in the same direction as a uniform magnetic field. Its subsequent motion is:
 <!-- id: physics-2-3-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9965,7 +10570,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a decelerating straight line
 - D. a straight line at constant speed
 
-**Q1216.** In a simple DC motor, what is the purpose of the split-ring commutator?
+**Q1289.** In a simple DC motor, what is the purpose of the split-ring commutator?
 <!-- id: physics-2-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9974,7 +10579,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To increase the strength of the magnetic field
 - D. To keep the current in the coil flowing in the same direction at all times
 
-**Q1217.** In a DC motor, the coil sides that are parallel to the magnetic field at a given instant experience a force that is:
+**Q1290.** In a DC motor, the coil sides that are parallel to the magnetic field at a given instant experience a force that is:
 <!-- id: physics-2-3-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9983,7 +10588,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. directed along the wire
 - D. directed parallel to the field
 
-**Q1218.** An alpha particle (charge +2e, mass 4 u) and a proton (charge +e, mass 1 u) enter the same magnetic field with the same speed, perpendicular to the field. What is the ratio of the radius of the alpha particle's path to the proton's?
+**Q1291.** An alpha particle (charge +2e, mass 4 u) and a proton (charge +e, mass 1 u) enter the same magnetic field with the same speed, perpendicular to the field. What is the ratio of the radius of the alpha particle's path to the proton's?
 <!-- id: physics-2-3-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9992,7 +10597,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2
 - D. 1
 
-**Q1219.** For a current-carrying wire in a magnetic field, both the current direction and the magnetic field direction are reversed. The force on the wire:
+**Q1292.** For a current-carrying wire in a magnetic field, both the current direction and the magnetic field direction are reversed. The force on the wire:
 <!-- id: physics-2-3-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10001,7 +10606,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. doubles in magnitude
 - D. stays in the same direction with the same magnitude
 
-**Q1220.** A charged particle moves in a circle perpendicular to a uniform magnetic field. If its speed is increased, which statement is correct?
+**Q1293.** A charged particle moves in a circle perpendicular to a uniform magnetic field. If its speed is increased, which statement is correct?
 <!-- id: physics-2-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10010,7 +10615,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The radius decreases and the period increases.
 - D. The radius stays the same but the period decreases.
 
-**Q1221.** A singly charged positive ion travelling at 1.0 × 10⁵ m s⁻¹ follows a circular path of radius 0.10 m in a 0.50 T magnetic field. What is the mass of the ion?
+**Q1294.** A singly charged positive ion travelling at 1.0 × 10⁵ m s⁻¹ follows a circular path of radius 0.10 m in a 0.50 T magnetic field. What is the mass of the ion?
 <!-- id: physics-2-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10019,49 +10624,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.0 × 10⁻¹⁶ kg
 - D. 8.0 × 10⁻²⁴ kg
 
-**Q1222.** Show that a particle of mass m and charge q moving at speed v perpendicular to a uniform magnetic field B travels in a circle of radius r = mv/(qB).
+**Q1295.** Show that a particle of mass m and charge q moving at speed v perpendicular to a uniform magnetic field B travels in a circle of radius r = mv/(qB).
 <!-- id: physics-2-3-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1223.** An electron travelling at 4.0 × 10⁶ m s⁻¹ is to move in a circle of radius 0.050 m. What magnetic field strength is required? (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1296.** An electron travelling at 4.0 × 10⁶ m s⁻¹ is to move in a circle of radius 0.050 m. What magnetic field strength is required? (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-3-20 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1224.** Explain why a magnetic field can change the direction of a moving charged particle but cannot change its speed.
+**Q1297.** Explain why a magnetic field can change the direction of a moving charged particle but cannot change its speed.
 <!-- id: physics-2-3-21 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1225.** A 20-turn rectangular coil has a side 5.0 cm long perpendicular to a 0.30 T magnetic field. If the coil carries 1.5 A, calculate the force on that side.
+**Q1298.** A 20-turn rectangular coil has a side 5.0 cm long perpendicular to a 0.30 T magnetic field. If the coil carries 1.5 A, calculate the force on that side.
 <!-- id: physics-2-3-22 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1226.** Explain the role of the split-ring commutator and brushes in a DC motor.
+**Q1299.** Explain the role of the split-ring commutator and brushes in a DC motor.
 <!-- id: physics-2-3-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1227.** A horizontal wire of length 0.20 m and mass 6.0 g lies perpendicular to a horizontal magnetic field of 0.50 T. What current is needed in the wire for the magnetic force to support its weight? (g = 9.8 m s⁻²)
+**Q1300.** A horizontal wire of length 0.20 m and mass 6.0 g lies perpendicular to a horizontal magnetic field of 0.50 T. What current is needed in the wire for the magnetic force to support its weight? (g = 9.8 m s⁻²)
 <!-- id: physics-2-3-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1228.** A positive ion travels horizontally towards the east and enters a region where the magnetic field points vertically upwards. In which direction is the ion initially deflected? Justify your answer.
+**Q1301.** A positive ion travels horizontally towards the east and enters a region where the magnetic field points vertically upwards. In which direction is the ion initially deflected? Justify your answer.
 <!-- id: physics-2-3-25 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1229.** An electron moves at 2.0 × 10⁶ m/s perpendicular to a uniform magnetic field of 5.0 mT. Find the radius of its path.
+**Q1302.** An electron moves at 2.0 × 10⁶ m/s perpendicular to a uniform magnetic field of 5.0 mT. Find the radius of its path.
 <!-- id: physics-2-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -10072,7 +10677,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Coulomb's law and electric fields; Forces on moving charges and currents*
 
-**Q1230.** Where is the Australian Synchrotron located?
+**Q1303.** Where is the Australian Synchrotron located?
 <!-- id: physics-2-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10081,7 +10686,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Clayton, Victoria
 - D. Hobart, Tasmania
 
-**Q1231.** In the storage ring of a synchrotron, what is the main purpose of the bending magnets?
+**Q1304.** In the storage ring of a synchrotron, what is the main purpose of the bending magnets?
 <!-- id: physics-2-4-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10090,7 +10695,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To slow the electrons before they reach the beamlines
 - D. To change the direction of the electrons so they follow a closed path
 
-**Q1232.** What is the function of the radio-frequency (RF) cavities in a synchrotron storage ring?
+**Q1305.** What is the function of the radio-frequency (RF) cavities in a synchrotron storage ring?
 <!-- id: physics-2-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10099,7 +10704,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To focus the X-rays onto samples
 - D. To remove unwanted electrons from the beam
 
-**Q1233.** Synchrotron radiation is emitted when:
+**Q1306.** Synchrotron radiation is emitted when:
 <!-- id: physics-2-4-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10108,7 +10713,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. electrons travel in a straight line at constant velocity
 - D. electrons are absorbed by the walls of the storage ring
 
-**Q1234.** In an electron gun, electrons released from a heated filament are accelerated by:
+**Q1307.** In an electron gun, electrons released from a heated filament are accelerated by:
 <!-- id: physics-2-4-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10117,7 +10722,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the electric field between the cathode and the anode
 - D. collisions with gas molecules in the tube
 
-**Q1235.** An electron gun accelerates electrons from rest through 15 kV. What kinetic energy does each electron gain?
+**Q1308.** An electron gun accelerates electrons from rest through 15 kV. What kinetic energy does each electron gain?
 <!-- id: physics-2-4-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10126,7 +10731,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.4 × 10⁻¹⁸ J
 - D. 2.4 × 10⁻¹⁵ J
 
-**Q1236.** Why are magnetic fields used to steer charged particles in accelerators, but not to increase their kinetic energy?
+**Q1309.** Why are magnetic fields used to steer charged particles in accelerators, but not to increase their kinetic energy?
 <!-- id: physics-2-4-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10135,7 +10740,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Magnetic fields are too weak to affect electrons.
 - D. The magnetic force always acts opposite to the velocity, slowing the particles.
 
-**Q1237.** Why are electric fields used to accelerate charged particles in a linear accelerator?
+**Q1310.** Why are electric fields used to accelerate charged particles in a linear accelerator?
 <!-- id: physics-2-4-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10144,7 +10749,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Electric fields keep the particles moving in a circle.
 - D. Electric fields reduce the mass of the particles.
 
-**Q1238.** As electrons gain speed in a synchrotron's booster ring, what must happen to the magnetic field in the bending magnets for the electrons to stay on the same circular path?
+**Q1311.** As electrons gain speed in a synchrotron's booster ring, what must happen to the magnetic field in the bending magnets for the electrons to stay on the same circular path?
 <!-- id: physics-2-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10153,7 +10758,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It must increase.
 - D. It must reverse direction every lap.
 
-**Q1239.** What is the role of the linear accelerator (linac) at the start of a synchrotron?
+**Q1312.** What is the role of the linear accelerator (linac) at the start of a synchrotron?
 <!-- id: physics-2-4-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10162,7 +10767,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To convert electrons into X-ray photons
 - D. To accelerate electrons from the electron gun to very high speed in a straight line using electric fields
 
-**Q1240.** An electron is accelerated from rest through 100 V and then enters a 1.0 × 10⁻³ T magnetic field at right angles. What is the radius of its path? (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1313.** An electron is accelerated from rest through 100 V and then enters a 1.0 × 10⁻³ T magnetic field at right angles. What is the radius of its path? (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-4-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10171,7 +10776,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.7 cm
 - D. 1.7 cm
 
-**Q1241.** In a mass spectrometer, ions with the same charge and speed enter a uniform magnetic field. Compared with lighter ions, heavier ions:
+**Q1314.** In a mass spectrometer, ions with the same charge and speed enter a uniform magnetic field. Compared with lighter ions, heavier ions:
 <!-- id: physics-2-4-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10180,7 +10785,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. follow the same path
 - D. travel in a straight line
 
-**Q1242.** Which is a common use of synchrotron light at facilities such as the Australian Synchrotron?
+**Q1315.** Which is a common use of synchrotron light at facilities such as the Australian Synchrotron?
 <!-- id: physics-2-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10189,7 +10794,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Determining the structure of proteins using X-ray diffraction
 - D. Powering nuclear fission reactions
 
-**Q1243.** The accelerating voltage of an electron gun is increased by a factor of 4. Assuming non-relativistic speeds, the final speed of the electrons:
+**Q1316.** The accelerating voltage of an electron gun is increased by a factor of 4. Assuming non-relativistic speeds, the final speed of the electrons:
 <!-- id: physics-2-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10198,7 +10803,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. increases by a factor of √2
 - D. doubles
 
-**Q1244.** Electrons in a synchrotron storage ring of circumference 216 m travel at very nearly the speed of light (3.0 × 10⁸ m s⁻¹). Approximately how long does each lap take?
+**Q1317.** Electrons in a synchrotron storage ring of circumference 216 m travel at very nearly the speed of light (3.0 × 10⁸ m s⁻¹). Approximately how long does each lap take?
 <!-- id: physics-2-4-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10207,7 +10812,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.4 μs
 - D. 7.2 ms
 
-**Q1245.** An alpha particle (charge +2e) is accelerated from rest through a potential difference of 50 kV. How much kinetic energy does it gain?
+**Q1318.** An alpha particle (charge +2e) is accelerated from rest through a potential difference of 50 kV. How much kinetic energy does it gain?
 <!-- id: physics-2-4-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10216,7 +10821,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.2 × 10⁻¹⁴ J
 - D. 1.0 × 10⁵ J
 
-**Q1246.** An electron enters the region between two charged parallel plates moving parallel to the plates. While between the plates, its velocity component parallel to the plates:
+**Q1319.** An electron enters the region between two charged parallel plates moving parallel to the plates. While between the plates, its velocity component parallel to the plates:
 <!-- id: physics-2-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10225,7 +10830,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stays constant
 - D. becomes zero
 
-**Q1247.** An electron moves in a circular path in a uniform magnetic field directed into the page. As seen by someone looking at the page, the electron circulates:
+**Q1320.** An electron moves in a circular path in a uniform magnetic field directed into the page. As seen by someone looking at the page, the electron circulates:
 <!-- id: physics-2-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10234,49 +10839,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. in an outward spiral at constant speed
 - D. clockwise
 
-**Q1248.** Outline the role of each of these parts of the Australian Synchrotron: electron gun, linac, booster ring, storage ring and beamlines.
+**Q1321.** Outline the role of each of these parts of the Australian Synchrotron: electron gun, linac, booster ring, storage ring and beamlines.
 <!-- id: physics-2-4-19 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1249.** Explain why electrons in a synchrotron storage ring emit synchrotron radiation and why energy must be continually supplied to them.
+**Q1322.** Explain why electrons in a synchrotron storage ring emit synchrotron radiation and why energy must be continually supplied to them.
 <!-- id: physics-2-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1250.** An electron gun accelerates electrons from rest through 3.0 kV. Calculate the speed of the electrons leaving the gun. (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1323.** An electron gun accelerates electrons from rest through 3.0 kV. Calculate the speed of the electrons leaving the gun. (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-4-21 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1251.** Electrons travelling at 3.2 × 10⁷ m s⁻¹ enter a uniform magnetic field of 5.0 × 10⁻³ T at right angles. Calculate the radius of their circular path. (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1324.** Electrons travelling at 3.2 × 10⁷ m s⁻¹ enter a uniform magnetic field of 5.0 × 10⁻³ T at right angles. Calculate the radius of their circular path. (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-4-22 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1252.** In a mass spectrometer, singly charged carbon-12 and carbon-14 ions enter the same magnetic field with the same speed. Find the ratio of the radius of the carbon-14 path to the carbon-12 path.
+**Q1325.** In a mass spectrometer, singly charged carbon-12 and carbon-14 ions enter the same magnetic field with the same speed. Find the ratio of the radius of the carbon-14 path to the carbon-12 path.
 <!-- id: physics-2-4-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1253.** Explain why the tubes in which electrons travel in a particle accelerator must be kept at a very high vacuum.
+**Q1326.** Explain why the tubes in which electrons travel in a particle accelerator must be kept at a very high vacuum.
 <!-- id: physics-2-4-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1254.** Two parallel plates 4.0 cm apart have a potential difference of 200 V. Calculate the acceleration of an electron between the plates. (mₑ = 9.1 × 10⁻³¹ kg)
+**Q1327.** Two parallel plates 4.0 cm apart have a potential difference of 200 V. Calculate the acceleration of an electron between the plates. (mₑ = 9.1 × 10⁻³¹ kg)
 <!-- id: physics-2-4-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1255.** In an electron gun, electrons are accelerated from rest through 5000 V. Find their kinetic energy in joules and their speed (non-relativistic).
+**Q1328.** In an electron gun, electrons are accelerated from rest through 5000 V. Find their kinetic energy in joules and their speed (non-relativistic).
 <!-- id: physics-2-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -10289,7 +10894,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Newton's laws of motion (Physics, Units 1 & 2); Equations of constant acceleration (Physics, Units 1 & 2)*
 
-**Q1256.** A 1200 kg car accelerates uniformly from rest to 20 m/s in 8.0 s. What is the magnitude of the net force on the car?
+**Q1329.** A 1200 kg car accelerates uniformly from rest to 20 m/s in 8.0 s. What is the magnitude of the net force on the car?
 <!-- id: physics-3-1-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10298,7 +10903,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9600 N
 - D. 150 N
 
-**Q1257.** A book rests on a table. According to Newton's third law, the reaction force to the book's weight is:
+**Q1330.** A book rests on a table. According to Newton's third law, the reaction force to the book's weight is:
 <!-- id: physics-3-1-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10307,7 +10912,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the force exerted by the book on the table
 - D. the friction force between the book and the table
 
-**Q1258.** A 70 kg student stands in a lift that is accelerating upwards at 1.5 m/s². What is the normal force from the floor on the student? Take g = 9.8 m/s².
+**Q1331.** A 70 kg student stands in a lift that is accelerating upwards at 1.5 m/s². What is the normal force from the floor on the student? Take g = 9.8 m/s².
 <!-- id: physics-3-1-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10316,7 +10921,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 791 N
 - D. 105 N
 
-**Q1259.** A 50 kg person stands in a lift moving downwards at a constant 3.0 m/s. What is the normal force on the person? Take g = 9.8 m/s².
+**Q1332.** A 50 kg person stands in a lift moving downwards at a constant 3.0 m/s. What is the normal force on the person? Take g = 9.8 m/s².
 <!-- id: physics-3-1-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10325,7 +10930,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0 N
 - D. 490 N
 
-**Q1260.** A block slides down a frictionless ramp inclined at 30° to the horizontal. What is its acceleration? Take g = 9.8 m/s².
+**Q1333.** A block slides down a frictionless ramp inclined at 30° to the horizontal. What is its acceleration? Take g = 9.8 m/s².
 <!-- id: physics-3-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10334,7 +10939,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.8 m/s²
 - D. 2.5 m/s²
 
-**Q1261.** Two blocks of mass 3.0 kg and 2.0 kg sit side by side on a frictionless surface. A 20 N horizontal force pushes the 3.0 kg block, which pushes the 2.0 kg block. What is the force between the blocks?
+**Q1334.** Two blocks of mass 3.0 kg and 2.0 kg sit side by side on a frictionless surface. A 20 N horizontal force pushes the 3.0 kg block, which pushes the 2.0 kg block. What is the force between the blocks?
 <!-- id: physics-3-1-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10343,7 +10948,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20 N
 - D. 10 N
 
-**Q1262.** A 2.0 kg trolley on a frictionless bench is connected by a light string over a frictionless pulley to a 0.50 kg mass hanging freely. What is the acceleration of the system? Take g = 9.8 m/s².
+**Q1335.** A 2.0 kg trolley on a frictionless bench is connected by a light string over a frictionless pulley to a 0.50 kg mass hanging freely. What is the acceleration of the system? Take g = 9.8 m/s².
 <!-- id: physics-3-1-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10352,7 +10957,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.96 m/s²
 - D. 4.9 m/s²
 
-**Q1263.** For a 2.0 kg trolley on a frictionless bench pulled by a 0.50 kg hanging mass (system acceleration 1.96 m/s²), what is the tension in the string?
+**Q1336.** For a 2.0 kg trolley on a frictionless bench pulled by a 0.50 kg hanging mass (system acceleration 1.96 m/s²), what is the tension in the string?
 <!-- id: physics-3-1-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10361,7 +10966,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.9 N
 - D. 3.9 N
 
-**Q1264.** A passenger on a Melbourne tram lurches forward when the tram brakes suddenly. The best explanation is that:
+**Q1337.** A passenger on a Melbourne tram lurches forward when the tram brakes suddenly. The best explanation is that:
 <!-- id: physics-3-1-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10370,7 +10975,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. momentum is transferred from the tram to the passenger
 - D. the braking force on the tram is also applied to the passenger
 
-**Q1265.** A ute tows a trailer along a straight highway and speeds up. How does the force of the ute on the trailer compare with the force of the trailer on the ute?
+**Q1338.** A ute tows a trailer along a straight highway and speeds up. How does the force of the ute on the trailer compare with the force of the trailer on the ute?
 <!-- id: physics-3-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10379,7 +10984,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The trailer's force on the ute is larger because the trailer resists motion
 - D. They are equal only when the speed is constant
 
-**Q1266.** A 5.0 kg box rests on a ramp inclined at 25° to the horizontal. What is the normal force on the box? Take g = 9.8 m/s².
+**Q1339.** A 5.0 kg box rests on a ramp inclined at 25° to the horizontal. What is the normal force on the box? Take g = 9.8 m/s².
 <!-- id: physics-3-1-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10388,7 +10993,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 44 N
 - D. 54 N
 
-**Q1267.** A 10 kg box slides down a ramp inclined at 20° at constant velocity. What is the magnitude of the friction force on the box? Take g = 9.8 m/s².
+**Q1340.** A 10 kg box slides down a ramp inclined at 20° at constant velocity. What is the magnitude of the friction force on the box? Take g = 9.8 m/s².
 <!-- id: physics-3-1-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10397,7 +11002,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0 N
 - D. 34 N
 
-**Q1268.** A skydiver falls at terminal velocity. Which statement is correct?
+**Q1341.** A skydiver falls at terminal velocity. Which statement is correct?
 <!-- id: physics-3-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10406,7 +11011,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The acceleration of the skydiver is 9.8 m/s² downwards
 - D. The net force on the skydiver equals the skydiver's weight
 
-**Q1269.** A 1500 kg car travelling at 25 m/s brakes with a constant net braking force of 6000 N. What is its stopping distance?
+**Q1342.** A 1500 kg car travelling at 25 m/s brakes with a constant net braking force of 6000 N. What is its stopping distance?
 <!-- id: physics-3-1-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10415,7 +11020,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 156 m
 - D. 39 m
 
-**Q1270.** A child pulls a 40 kg toboggan across frictionless snow with a rope that makes 30° above the horizontal and has a tension of 150 N. What is the horizontal acceleration of the toboggan?
+**Q1343.** A child pulls a 40 kg toboggan across frictionless snow with a rope that makes 30° above the horizontal and has a tension of 150 N. What is the horizontal acceleration of the toboggan?
 <!-- id: physics-3-1-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10424,7 +11029,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.2 m/s²
 - D. 6.5 m/s²
 
-**Q1271.** A locomotive pulls three identical 20 000 kg carriages along a frictionless level track with an acceleration of 0.50 m/s². What is the tension in the coupling between the first and second carriages?
+**Q1344.** A locomotive pulls three identical 20 000 kg carriages along a frictionless level track with an acceleration of 0.50 m/s². What is the tension in the coupling between the first and second carriages?
 <!-- id: physics-3-1-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10433,7 +11038,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 60 000 N
 - D. 20 000 N
 
-**Q1272.** An 80 kg astronaut stands on the Moon, where g = 1.6 m/s². Which describes the astronaut's mass and weight there?
+**Q1345.** An 80 kg astronaut stands on the Moon, where g = 1.6 m/s². Which describes the astronaut's mass and weight there?
 <!-- id: physics-3-1-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10442,7 +11047,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Mass 80 kg, weight 784 N
 - D. Mass 13 kg, weight 784 N
 
-**Q1273.** A person whose true weight is 600 N stands on bathroom scales in a lift. The scales read 500 N. The lift could be:
+**Q1346.** A person whose true weight is 600 N stands on bathroom scales in a lift. The scales read 500 N. The lift could be:
 <!-- id: physics-3-1-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10451,49 +11056,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. moving upwards and speeding up
 - D. moving downwards and slowing down
 
-**Q1274.** A child pulls a 40 kg toboggan across level snow with a rope at 30° above the horizontal and a tension of 150 N. Calculate the normal force from the snow on the toboggan. (g = 9.8 m/s²)
+**Q1347.** A child pulls a 40 kg toboggan across level snow with a rope at 30° above the horizontal and a tension of 150 N. Calculate the normal force from the snow on the toboggan. (g = 9.8 m/s²)
 <!-- id: physics-3-1-19 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1275.** A horse pulls a cart. A student argues that by Newton's third law the cart pulls back on the horse with an equal force, so they can never move. Explain the error in this argument.
+**Q1348.** A horse pulls a cart. A student argues that by Newton's third law the cart pulls back on the horse with an equal force, so they can never move. Explain the error in this argument.
 <!-- id: physics-3-1-20 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1276.** A 65 kg passenger is in a lift moving downwards that slows down at 1.2 m/s². Calculate the normal force on the passenger. (g = 9.8 m/s²)
+**Q1349.** A 65 kg passenger is in a lift moving downwards that slows down at 1.2 m/s². Calculate the normal force on the passenger. (g = 9.8 m/s²)
 <!-- id: physics-3-1-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1277.** A 4.0 kg block slides down a ramp inclined at 35°, with a constant friction force of 10 N acting on it. Calculate its acceleration. (g = 9.8 m/s²)
+**Q1350.** A 4.0 kg block slides down a ramp inclined at 35°, with a constant friction force of 10 N acting on it. Calculate its acceleration. (g = 9.8 m/s²)
 <!-- id: physics-3-1-22 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1278.** Masses of 5.0 kg and 3.0 kg hang on either side of a light, frictionless pulley (an Atwood machine). Calculate the acceleration and the tension in the string. (g = 9.8 m/s²)
+**Q1351.** Masses of 5.0 kg and 3.0 kg hang on either side of a light, frictionless pulley (an Atwood machine). Calculate the acceleration and the tension in the string. (g = 9.8 m/s²)
 <!-- id: physics-3-1-23 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1279.** A student claims that while a ball thrown upwards is rising, an upward force of the throw keeps acting on it. Evaluate this claim, ignoring air resistance.
+**Q1352.** A student claims that while a ball thrown upwards is rising, an upward force of the throw keeps acting on it. Evaluate this claim, ignoring air resistance.
 <!-- id: physics-3-1-24 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1280.** A car tows a 500 kg trailer with a horizontal force of 1500 N. The trailer experiences 300 N of resistance. Calculate the trailer's acceleration.
+**Q1353.** A car tows a 500 kg trailer with a horizontal force of 1500 N. The trailer experiences 300 N of resistance. Calculate the trailer's acceleration.
 <!-- id: physics-3-1-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1281.** A 20 N horizontal force pushes a 3.0 kg block, which pushes a 2.0 kg block in front of it across a frictionless floor. The force the 3.0 kg block exerts on the 2.0 kg block is:
+**Q1354.** A 20 N horizontal force pushes a 3.0 kg block, which pushes a 2.0 kg block in front of it across a frictionless floor. The force the 3.0 kg block exerts on the 2.0 kg block is:
 <!-- id: physics-3-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10507,7 +11112,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Equations of constant acceleration (Physics, Units 1 & 2); Resolving vectors into components*
 
-**Q1282.** A ball rolls horizontally off a wall 4.9 m high at 3.0 m/s. How far from the base of the wall does it land? Take g = 9.8 m/s². Ignore air resistance.
+**Q1355.** A ball rolls horizontally off a wall 4.9 m high at 3.0 m/s. How far from the base of the wall does it land? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10516,7 +11121,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 m
 - D. 14.7 m
 
-**Q1283.** A stone is thrown horizontally from the top of a 20 m sea cliff. How long does it take to reach the water below? Take g = 9.8 m/s². Ignore air resistance.
+**Q1356.** A stone is thrown horizontally from the top of a 20 m sea cliff. How long does it take to reach the water below? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10525,7 +11130,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.9 s
 - D. 2.0 s
 
-**Q1284.** A football is kicked at 40° above the horizontal. At the highest point of its flight, ignoring air resistance:
+**Q1357.** A football is kicked at 40° above the horizontal. At the highest point of its flight, ignoring air resistance:
 <!-- id: physics-3-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10534,7 +11139,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. its velocity is zero and its acceleration is 9.8 m/s² downwards
 - D. its velocity is horizontal and its acceleration is zero
 
-**Q1285.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its maximum height? Take g = 9.8 m/s². Ignore air resistance.
+**Q1358.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its maximum height? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10543,7 +11148,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20.4 m
 - D. 10.2 m
 
-**Q1286.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its time of flight? Take g = 9.8 m/s². Ignore air resistance.
+**Q1359.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its time of flight? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10552,7 +11157,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.0 s
 - D. 4.1 s
 
-**Q1287.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its horizontal range? Take g = 9.8 m/s². Ignore air resistance.
+**Q1360.** A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its horizontal range? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10561,7 +11166,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20 m
 - D. 35 m
 
-**Q1288.** Ignoring air resistance, which launch angle gives the maximum range for a projectile launched from and landing on level ground?
+**Q1361.** Ignoring air resistance, which launch angle gives the maximum range for a projectile launched from and landing on level ground?
 <!-- id: physics-3-2-7 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10570,7 +11175,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 60°
 - D. 90°
 
-**Q1289.** On level ground with no air resistance, which pair of launch angles gives the same range for the same launch speed?
+**Q1362.** On level ground with no air resistance, which pair of launch angles gives the same range for the same launch speed?
 <!-- id: physics-3-2-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10579,7 +11184,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 30° and 45°
 - D. 20° and 80°
 
-**Q1290.** Ignoring air resistance, how does the horizontal component of a projectile's velocity change during its flight?
+**Q1363.** Ignoring air resistance, how does the horizontal component of a projectile's velocity change during its flight?
 <!-- id: physics-3-2-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10588,7 +11193,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It remains constant
 - D. It decreases uniformly throughout the flight
 
-**Q1291.** From the same height and at the same instant, one ball is dropped and an identical ball is launched horizontally at 10 m/s. Ignoring air resistance, which reaches the level ground first?
+**Q1364.** From the same height and at the same instant, one ball is dropped and an identical ball is launched horizontally at 10 m/s. Ignoring air resistance, which reaches the level ground first?
 <!-- id: physics-3-2-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10597,7 +11202,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It depends on the height of release
 - D. Both land at the same time
 
-**Q1292.** A ball is thrown vertically upwards at 14.7 m/s. How long does it take to reach its highest point? Take g = 9.8 m/s². Ignore air resistance.
+**Q1365.** A ball is thrown vertically upwards at 14.7 m/s. How long does it take to reach its highest point? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10606,7 +11211,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.67 s
 - D. 2.3 s
 
-**Q1293.** A netball is thrown horizontally at 8.0 m/s and is in the air for 0.60 s before it is caught at a lower height. What is its speed just before it is caught? Take g = 9.8 m/s². Ignore air resistance.
+**Q1366.** A netball is thrown horizontally at 8.0 m/s and is in the air for 0.60 s before it is caught at a lower height. What is its speed just before it is caught? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10615,7 +11220,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.9 m/s
 - D. 8.0 m/s
 
-**Q1294.** An archer fires an arrow horizontally at 50 m/s at a target 25 m away. How far does the arrow drop vertically before it hits the target? Take g = 9.8 m/s². Ignore air resistance.
+**Q1367.** An archer fires an arrow horizontally at 50 m/s at a target 25 m away. How far does the arrow drop vertically before it hits the target? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10624,7 +11229,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.2 m
 - D. 0.61 m
 
-**Q1295.** A projectile is launched on level ground. If the launch speed is doubled with the angle unchanged, the range (ignoring air resistance) is:
+**Q1368.** A projectile is launched on level ground. If the launch speed is doubled with the angle unchanged, the range (ignoring air resistance) is:
 <!-- id: physics-3-2-14 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10633,7 +11238,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. multiplied by 8
 - D. multiplied by 4
 
-**Q1296.** A ball is launched at 15 m/s at 60° above the horizontal. What is the horizontal component of its velocity?
+**Q1369.** A ball is launched at 15 m/s at 60° above the horizontal. What is the horizontal component of its velocity?
 <!-- id: physics-3-2-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10642,7 +11247,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 15 m/s
 - D. 9.8 m/s
 
-**Q1297.** A projectile is launched with a horizontal velocity component of 15 m/s and a vertical component of 20 m/s upwards. What is its speed 1.0 s after launch? Take g = 9.8 m/s². Ignore air resistance.
+**Q1370.** A projectile is launched with a horizontal velocity component of 15 m/s and a vertical component of 20 m/s upwards. What is its speed 1.0 s after launch? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10651,7 +11256,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 15 m/s
 - D. 10 m/s
 
-**Q1298.** Compared with the ideal (no air resistance) path, a real cricket ball hit at the same speed and angle has:
+**Q1371.** Compared with the ideal (no air resistance) path, a real cricket ball hit at the same speed and angle has:
 <!-- id: physics-3-2-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10660,7 +11265,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a lower maximum height, a shorter range and a steeper descent than ascent
 - D. a symmetrical path with a shorter range
 
-**Q1299.** A marble rolls horizontally off a bench 1.8 m high and lands 1.2 m from the base of the bench. What was its launch speed? Take g = 9.8 m/s². Ignore air resistance.
+**Q1372.** A marble rolls horizontally off a bench 1.8 m high and lands 1.2 m from the base of the bench. What was its launch speed? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10669,49 +11274,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.2 m/s
 - D. 2.0 m/s
 
-**Q1300.** A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its horizontal range. (g = 9.8 m/s²)
+**Q1373.** A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its horizontal range. (g = 9.8 m/s²)
 <!-- id: physics-3-2-19 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1301.** A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its maximum height. (g = 9.8 m/s²)
+**Q1374.** A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its maximum height. (g = 9.8 m/s²)
 <!-- id: physics-3-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1302.** A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate the time of flight and how far horizontally it travels. (g = 9.8 m/s², ignore air resistance)
+**Q1375.** A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate the time of flight and how far horizontally it travels. (g = 9.8 m/s², ignore air resistance)
 <!-- id: physics-3-2-21 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1303.** Explain why the horizontal and vertical components of a projectile's motion can be analysed independently.
+**Q1376.** Explain why the horizontal and vertical components of a projectile's motion can be analysed independently.
 <!-- id: physics-3-2-22 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1304.** A footballer kicks a ball at 18 m/s at 35° above the horizontal towards goalposts 20 m away. The crossbar is 2.4 m high. Determine whether the ball passes over the crossbar. (g = 9.8 m/s², ignore air resistance)
+**Q1377.** A footballer kicks a ball at 18 m/s at 35° above the horizontal towards goalposts 20 m away. The crossbar is 2.4 m high. Determine whether the ball passes over the crossbar. (g = 9.8 m/s², ignore air resistance)
 <!-- id: physics-3-2-23 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1305.** A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate its speed just before it hits the water. (g = 9.8 m/s², ignore air resistance)
+**Q1378.** A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate its speed just before it hits the water. (g = 9.8 m/s², ignore air resistance)
 <!-- id: physics-3-2-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1306.** A supply package is released from a plane flying horizontally at 60 m/s at an altitude of 500 m. Ignoring air resistance, how far horizontally from the release point does it land, and where is the plane when it lands?
+**Q1379.** A supply package is released from a plane flying horizontally at 60 m/s at an altitude of 500 m. Ignoring air resistance, how far horizontally from the release point does it land, and where is the plane when it lands?
 <!-- id: physics-3-2-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1307.** A ball is thrown horizontally at 15 m/s from the top of a 20 m cliff. How long is it in the air and how far from the base of the cliff does it land? (Ignore air resistance.)
+**Q1380.** A ball is thrown horizontally at 15 m/s from the top of a 20 m cliff. How long is it in the air and how far from the base of the cliff does it land? (Ignore air resistance.)
 <!-- id: physics-3-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -10722,7 +11327,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Newton's laws and forces*
 
-**Q1308.** A 1000 kg car travels around a flat curve of radius 50 m at a constant 15 m/s. What friction force is needed to keep it on the curve?
+**Q1381.** A 1000 kg car travels around a flat curve of radius 50 m at a constant 15 m/s. What friction force is needed to keep it on the curve?
 <!-- id: physics-3-3-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10731,7 +11336,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9800 N
 - D. 2250 N
 
-**Q1309.** For an object in uniform circular motion, the net force on it is directed:
+**Q1382.** For an object in uniform circular motion, the net force on it is directed:
 <!-- id: physics-3-3-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10740,7 +11345,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. away from the centre of the circle
 - D. in the direction of the velocity
 
-**Q1310.** A ball on a string moves in a horizontal circle of radius 0.80 m, completing 2.0 revolutions per second. What is its speed?
+**Q1383.** A ball on a string moves in a horizontal circle of radius 0.80 m, completing 2.0 revolutions per second. What is its speed?
 <!-- id: physics-3-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10749,7 +11354,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 10 m/s
 - D. 1.6 m/s
 
-**Q1311.** A curve of radius 80 m is to be banked so that cars at 20 m/s need no sideways friction. What is the required banking angle? Take g = 9.8 m/s².
+**Q1384.** A curve of radius 80 m is to be banked so that cars at 20 m/s need no sideways friction. What is the required banking angle? Take g = 9.8 m/s².
 <!-- id: physics-3-3-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10758,7 +11363,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 14°
 - D. 27°
 
-**Q1312.** A car travels around a banked track at exactly its design speed. Ignoring friction and air resistance, which statement is correct?
+**Q1385.** A car travels around a banked track at exactly its design speed. Ignoring friction and air resistance, which statement is correct?
 <!-- id: physics-3-3-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10767,7 +11372,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The resultant force points down the slope of the bank
 - D. The normal force equals the car's weight
 
-**Q1313.** A car rounds a flat curve. If its speed doubles while the radius stays the same, the required centripetal force:
+**Q1386.** A car rounds a flat curve. If its speed doubles while the radius stays the same, the required centripetal force:
 <!-- id: physics-3-3-6 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10776,7 +11381,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. is unchanged
 - D. is halved
 
-**Q1314.** A roller-coaster car goes over the top of a vertical loop of radius 10 m on the inside of the track. What is the minimum speed at the top for it to stay in contact with the track? Take g = 9.8 m/s².
+**Q1387.** A roller-coaster car goes over the top of a vertical loop of radius 10 m on the inside of the track. What is the minimum speed at the top for it to stay in contact with the track? Take g = 9.8 m/s².
 <!-- id: physics-3-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10785,7 +11390,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.9 m/s
 - D. 98 m/s
 
-**Q1315.** A 0.50 kg ball on a string moves in a vertical circle of radius 1.0 m. At the lowest point its speed is 6.0 m/s. What is the tension in the string there? Take g = 9.8 m/s².
+**Q1388.** A 0.50 kg ball on a string moves in a vertical circle of radius 1.0 m. At the lowest point its speed is 6.0 m/s. What is the tension in the string there? Take g = 9.8 m/s².
 <!-- id: physics-3-3-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10794,7 +11399,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.9 N
 - D. 22.9 N
 
-**Q1316.** A 1200 kg car drives over the top of a hump-back bridge (radius 40 m) at 12 m/s. What is the normal force on the car at the top? Take g = 9.8 m/s².
+**Q1389.** A 1200 kg car drives over the top of a hump-back bridge (radius 40 m) at 12 m/s. What is the normal force on the car at the top? Take g = 9.8 m/s².
 <!-- id: physics-3-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10803,7 +11408,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 11 760 N
 - D. 4320 N
 
-**Q1317.** What is the maximum speed at which a car can drive over the top of a hump of radius 25 m without losing contact with the road? Take g = 9.8 m/s².
+**Q1390.** What is the maximum speed at which a car can drive over the top of a hump of radius 25 m without losing contact with the road? Take g = 9.8 m/s².
 <!-- id: physics-3-3-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10812,7 +11417,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 245 m/s
 - D. 7.8 m/s
 
-**Q1318.** A car travels around a banked curve faster than its design speed. Sideways friction on the tyres acts:
+**Q1391.** A car travels around a banked curve faster than its design speed. Sideways friction on the tyres acts:
 <!-- id: physics-3-3-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10821,7 +11426,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. down the slope of the bank
 - D. nowhere, because friction is not needed
 
-**Q1319.** A cyclist rounds a flat corner at Albert Park. What provides the centripetal force?
+**Q1392.** A cyclist rounds a flat corner at Albert Park. What provides the centripetal force?
 <!-- id: physics-3-3-12 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10830,7 +11435,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A centrifugal force acting outwards
 - D. Friction between the tyres and the road
 
-**Q1320.** Which statement about an object in uniform circular motion is correct?
+**Q1393.** Which statement about an object in uniform circular motion is correct?
 <!-- id: physics-3-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10839,7 +11444,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both its speed and its velocity are constant
 - D. Its acceleration is zero because its speed is constant
 
-**Q1321.** A curve of radius 120 m is banked at 15°. What is its design speed? Take g = 9.8 m/s².
+**Q1394.** A curve of radius 120 m is banked at 15°. What is its design speed? Take g = 9.8 m/s².
 <!-- id: physics-3-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10848,7 +11453,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 315 m/s
 - D. 8.9 m/s
 
-**Q1322.** A child rides a merry-go-round at a radius of 2.0 m and completes one revolution every 4.0 s. What is the child's centripetal acceleration?
+**Q1395.** A child rides a merry-go-round at a radius of 2.0 m and completes one revolution every 4.0 s. What is the child's centripetal acceleration?
 <!-- id: physics-3-3-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10857,7 +11462,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.9 m/s²
 - D. 1.6 m/s²
 
-**Q1323.** A car rounds a frictionless banked curve at its design speed. Compared with the car's weight, the normal force on the car is:
+**Q1396.** A car rounds a frictionless banked curve at its design speed. Compared with the car's weight, the normal force on the car is:
 <!-- id: physics-3-3-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10866,7 +11471,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. greater than the weight
 
-**Q1324.** A hammer thrower releases the hammer while it moves in a horizontal circle. Immediately after release, viewed from above, the hammer moves:
+**Q1397.** A hammer thrower releases the hammer while it moves in a horizontal circle. Immediately after release, viewed from above, the hammer moves:
 <!-- id: physics-3-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10875,7 +11480,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. along a curved path continuing the circle
 - D. radially inwards towards the centre
 
-**Q1325.** A 0.20 kg puck on a frictionless air table moves in a circle of radius 0.50 m on a string, with a period of 0.50 s. What is the tension in the string?
+**Q1398.** A 0.20 kg puck on a frictionless air table moves in a circle of radius 0.50 m on a string, with a period of 0.50 s. What is the tension in the string?
 <!-- id: physics-3-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10884,49 +11489,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 7.9 N
 - D. 2.0 N
 
-**Q1326.** Show that the design speed v of a curve of radius r banked at angle θ satisfies tan θ = v²/(rg).
+**Q1399.** Show that the design speed v of a curve of radius r banked at angle θ satisfies tan θ = v²/(rg).
 <!-- id: physics-3-3-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1327.** A racetrack curve of radius 200 m is to be designed for cars travelling at 108 km/h. Calculate the banking angle needed so that no friction is required. (g = 9.8 m/s²)
+**Q1400.** A racetrack curve of radius 200 m is to be designed for cars travelling at 108 km/h. Calculate the banking angle needed so that no friction is required. (g = 9.8 m/s²)
 <!-- id: physics-3-3-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1328.** A student swings a bucket of water in a vertical circle of radius 0.90 m. Calculate the minimum speed at the top so the water stays in the bucket, and explain why. (g = 9.8 m/s²)
+**Q1401.** A student swings a bucket of water in a vertical circle of radius 0.90 m. Calculate the minimum speed at the top so the water stays in the bucket, and explain why. (g = 9.8 m/s²)
 <!-- id: physics-3-3-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1329.** A 60 kg passenger passes through the bottom of a roller-coaster loop of radius 12 m at 20 m/s. Calculate the normal force on the passenger. (g = 9.8 m/s²)
+**Q1402.** A 60 kg passenger passes through the bottom of a roller-coaster loop of radius 12 m at 20 m/s. Calculate the normal force on the passenger. (g = 9.8 m/s²)
 <!-- id: physics-3-3-22 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1330.** A 1400 kg car rounds a flat curve of radius 40 m. The maximum sideways friction available is 7000 N. Calculate the maximum speed for the curve.
+**Q1403.** A 1400 kg car rounds a flat curve of radius 40 m. The maximum sideways friction available is 7000 N. Calculate the maximum speed for the curve.
 <!-- id: physics-3-3-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1331.** Passengers in a car going around a sharp corner feel 'thrown outwards'. Explain why this is not caused by a real outward force.
+**Q1404.** Passengers in a car going around a sharp corner feel 'thrown outwards'. Explain why this is not caused by a real outward force.
 <!-- id: physics-3-3-24 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1332.** A 1500 kg car travels around a banked curve of radius 100 m at its design speed of 25 m/s. State the magnitude and direction of the net force on the car.
+**Q1405.** A 1500 kg car travels around a banked curve of radius 100 m at its design speed of 25 m/s. State the magnitude and direction of the net force on the car.
 <!-- id: physics-3-3-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1333.** At what angle should a curve of radius 50 m be banked so that a car travelling at 20 m/s needs no sideways friction?
+**Q1406.** At what angle should a curve of radius 50 m be banked so that a car travelling at 20 m/s needs no sideways friction?
 <!-- id: physics-3-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -10937,7 +11542,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Momentum and impulse (Physics, Units 1 & 2); Work, energy and power (Physics, Units 1 & 2)*
 
-**Q1334.** A 0.16 kg cricket ball travelling at 30 m/s is hit straight back at 40 m/s. What is the magnitude of the impulse on the ball?
+**Q1407.** A 0.16 kg cricket ball travelling at 30 m/s is hit straight back at 40 m/s. What is the magnitude of the impulse on the ball?
 <!-- id: physics-3-4-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10946,7 +11551,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 11.2 N s
 - D. 6.4 N s
 
-**Q1335.** A 58 g tennis ball hits a racquet at 20 m/s and leaves in the opposite direction at 30 m/s. The contact time is 5.0 ms. What is the average force on the ball?
+**Q1408.** A 58 g tennis ball hits a racquet at 20 m/s and leaves in the opposite direction at 30 m/s. The contact time is 5.0 ms. What is the average force on the ball?
 <!-- id: physics-3-4-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10955,7 +11560,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 232 N
 - D. 580 N
 
-**Q1336.** A 1200 kg car travelling at 15 m/s collides with a stationary 800 kg car, and they lock together. What is their speed just after the collision?
+**Q1409.** A 1200 kg car travelling at 15 m/s collides with a stationary 800 kg car, and they lock together. What is their speed just after the collision?
 <!-- id: physics-3-4-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10964,7 +11569,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.0 m/s
 - D. 7.5 m/s
 
-**Q1337.** A 1200 kg car at 15 m/s collides with a stationary 800 kg car and they move off together at 9.0 m/s. How much kinetic energy is transformed in the collision?
+**Q1410.** A 1200 kg car at 15 m/s collides with a stationary 800 kg car and they move off together at 9.0 m/s. How much kinetic energy is transformed in the collision?
 <!-- id: physics-3-4-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10973,7 +11578,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 135 000 J
 - D. 0 J
 
-**Q1338.** Which statement best describes an elastic collision?
+**Q1411.** Which statement best describes an elastic collision?
 <!-- id: physics-3-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10982,7 +11587,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both momentum and total kinetic energy are conserved
 - D. The objects stick together after colliding
 
-**Q1339.** Car airbags reduce injuries in a crash mainly because they:
+**Q1412.** Car airbags reduce injuries in a crash mainly because they:
 <!-- id: physics-3-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10991,7 +11596,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. reduce the occupant's kinetic energy before the crash
 - D. increase the time over which the occupant's momentum changes, reducing the average force
 
-**Q1340.** A shopper pushes a 30 kg trolley 15 m across a level car park with a constant 80 N force directed 20° below the horizontal. How much work does this force do on the trolley?
+**Q1413.** A shopper pushes a 30 kg trolley 15 m across a level car park with a constant 80 N force directed 20° below the horizontal. How much work does this force do on the trolley?
 <!-- id: physics-3-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11000,7 +11605,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.41 kJ
 - D. 4.4 kJ
 
-**Q1341.** A spring with spring constant 200 N/m is compressed by 0.15 m. How much elastic potential energy does it store?
+**Q1414.** A spring with spring constant 200 N/m is compressed by 0.15 m. How much elastic potential energy does it store?
 <!-- id: physics-3-4-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11009,7 +11614,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 30 J
 - D. 15 J
 
-**Q1342.** A ball is dropped from rest from a height of 5.0 m. What is its speed just before it hits the ground? Take g = 9.8 m/s². Ignore air resistance.
+**Q1415.** A ball is dropped from rest from a height of 5.0 m. What is its speed just before it hits the ground? Take g = 9.8 m/s². Ignore air resistance.
 <!-- id: physics-3-4-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11018,7 +11623,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.9 m/s
 - D. 98 m/s
 
-**Q1343.** A 4.0 kg rifle fires a 10 g bullet horizontally at 400 m/s. What is the rifle's recoil speed?
+**Q1416.** A 4.0 kg rifle fires a 10 g bullet horizontally at 400 m/s. What is the rifle's recoil speed?
 <!-- id: physics-3-4-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11027,7 +11632,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 100 m/s
 - D. 1.0 m/s
 
-**Q1344.** The impulse acting on an object is equal to:
+**Q1417.** The impulse acting on an object is equal to:
 <!-- id: physics-3-4-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11036,7 +11641,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the force divided by the time
 - D. its final momentum multiplied by the time
 
-**Q1345.** A lift raises an 800 kg load 20 m at constant speed in 16 s. What is the minimum average power output of the lift motor? Take g = 9.8 m/s².
+**Q1418.** A lift raises an 800 kg load 20 m at constant speed in 16 s. What is the minimum average power output of the lift motor? Take g = 9.8 m/s².
 <!-- id: physics-3-4-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11045,7 +11650,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 157 kW
 - D. 4.9 kW
 
-**Q1346.** A 0.50 kg mass hung from a spring stretches it by 4.9 cm. What is the spring constant? Take g = 9.8 m/s².
+**Q1419.** A 0.50 kg mass hung from a spring stretches it by 4.9 cm. What is the spring constant? Take g = 9.8 m/s².
 <!-- id: physics-3-4-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11054,7 +11659,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 100 N/m
 - D. 1000 N/m
 
-**Q1347.** A 50 kg skateboarder rolls at 3.0 m/s at the bottom of a frictionless ramp. What maximum height can they reach up the ramp? Take g = 9.8 m/s².
+**Q1420.** A 50 kg skateboarder rolls at 3.0 m/s at the bottom of a frictionless ramp. What maximum height can they reach up the ramp? Take g = 9.8 m/s².
 <!-- id: physics-3-4-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11063,7 +11668,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.31 m
 - D. 0.46 m
 
-**Q1348.** Two ice skaters of mass 60 kg and 40 kg stand at rest and push off each other. The 40 kg skater moves off at 3.0 m/s. What is the speed of the 60 kg skater?
+**Q1421.** Two ice skaters of mass 60 kg and 40 kg stand at rest and push off each other. The 40 kg skater moves off at 3.0 m/s. What is the speed of the 60 kg skater?
 <!-- id: physics-3-4-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11072,7 +11677,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.5 m/s
 - D. 1.2 m/s
 
-**Q1349.** The total momentum of a system of colliding objects is conserved when:
+**Q1422.** The total momentum of a system of colliding objects is conserved when:
 <!-- id: physics-3-4-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11081,7 +11686,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the objects stick together
 - D. the objects have equal masses
 
-**Q1350.** A car's braking force is constant. If the car's initial speed is doubled, its braking distance:
+**Q1423.** A car's braking force is constant. If the car's initial speed is doubled, its braking distance:
 <!-- id: physics-3-4-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11090,7 +11695,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. is multiplied by 4
 - D. is multiplied by √2
 
-**Q1351.** An object of mass 3.0 kg has a momentum of 12 kg m/s. What is its kinetic energy?
+**Q1424.** An object of mass 3.0 kg has a momentum of 12 kg m/s. What is its kinetic energy?
 <!-- id: physics-3-4-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11099,49 +11704,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.0 J
 - D. 24 J
 
-**Q1352.** A 3000 kg truck travelling at 10 m/s collides with a stationary 1000 kg car. Immediately after, the car moves forward at 12 m/s. Calculate the truck's velocity after the collision and determine whether the collision is elastic.
+**Q1425.** A 3000 kg truck travelling at 10 m/s collides with a stationary 1000 kg car. Immediately after, the car moves forward at 12 m/s. Calculate the truck's velocity after the collision and determine whether the collision is elastic.
 <!-- id: physics-3-4-19 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1353.** Explain how the crumple zones of a car reduce the force on occupants in a collision.
+**Q1426.** Explain how the crumple zones of a car reduce the force on occupants in a collision.
 <!-- id: physics-3-4-20 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1354.** A toy launcher uses a spring with k = 400 N/m compressed by 0.10 m to fire a 50 g ball horizontally. Assuming all the elastic energy becomes kinetic energy, calculate the launch speed.
+**Q1427.** A toy launcher uses a spring with k = 400 N/m compressed by 0.10 m to fire a 50 g ball horizontally. Assuming all the elastic energy becomes kinetic energy, calculate the launch speed.
 <!-- id: physics-3-4-21 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1355.** A 1500 kg car travelling at 20 m/s brakes to a stop in 40 m. Calculate the average braking force using energy methods.
+**Q1428.** A 1500 kg car travelling at 20 m/s brakes to a stop in 40 m. Calculate the average braking force using energy methods.
 <!-- id: physics-3-4-22 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1356.** A 0.45 kg football is kicked from rest to 25 m/s, with a foot contact time of 0.010 s. Calculate the impulse on the ball and the average force from the foot.
+**Q1429.** A 0.45 kg football is kicked from rest to 25 m/s, with a foot contact time of 0.010 s. Calculate the impulse on the ball and the average force from the foot.
 <!-- id: physics-3-4-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1357.** A 2.0 kg ball is dropped from 1.25 m onto a floor and rebounds to 0.80 m. Calculate the impulse the floor exerts on the ball. (g = 9.8 m/s², ignore air resistance)
+**Q1430.** A 2.0 kg ball is dropped from 1.25 m onto a floor and rebounds to 0.80 m. Calculate the impulse the floor exerts on the ball. (g = 9.8 m/s², ignore air resistance)
 <!-- id: physics-3-4-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1358.** A 500 kg roller-coaster car starts from rest at a height of 30 m. Ignoring friction, calculate its speed at a point 12 m above the ground. (g = 9.8 m/s²)
+**Q1431.** A 500 kg roller-coaster car starts from rest at a height of 30 m. Ignoring friction, calculate its speed at a point 12 m above the ground. (g = 9.8 m/s²)
 <!-- id: physics-3-4-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1359.** A 2.0 kg trolley moving at 4.0 m/s hits a stationary 2.0 kg trolley. Afterwards they move in the same direction at 1.0 m/s and 3.0 m/s. Which describes the collision?
+**Q1432.** A 2.0 kg trolley moving at 4.0 m/s hits a stationary 2.0 kg trolley. Afterwards they move in the same direction at 1.0 m/s and 3.0 m/s. Which describes the collision?
 <!-- id: physics-3-4-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11150,13 +11755,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Elastic, as the total momentum of 8.0 kg m/s is conserved
 - D. Inelastic, as 6.0 J of kinetic energy is transformed
 
-**Q1360.** The force on a 0.20 kg arrow falls evenly from 150 N to zero as the bowstring moves forward 0.60 m. Use the area under the force–distance graph to find the work done on the arrow, and its launch speed if all of this becomes kinetic energy. (3 marks)
+**Q1433.** The force on a 0.20 kg arrow falls evenly from 150 N to zero as the bowstring moves forward 0.60 m. Use the area under the force–distance graph to find the work done on the arrow, and its launch speed if all of this becomes kinetic energy. (3 marks)
 <!-- id: physics-3-4-27 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1361.** A 2.0 kg trolley at 6.0 m/s collides with and sticks to a 1.0 kg trolley at rest. The kinetic energy lost is:
+**Q1434.** A 2.0 kg trolley at 6.0 m/s collides with and sticks to a 1.0 kg trolley at rest. The kinetic energy lost is:
 <!-- id: physics-3-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11172,7 +11777,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1362.** Which statement is Einstein's first postulate of special relativity?
+**Q1435.** Which statement is Einstein's first postulate of special relativity?
 <!-- id: physics-4-1-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11181,7 +11786,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Time passes at the same rate for all observers.
 - D. All motion is measured relative to a stationary aether.
 
-**Q1363.** Which statement is Einstein's second postulate of special relativity?
+**Q1436.** Which statement is Einstein's second postulate of special relativity?
 <!-- id: physics-4-1-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11190,7 +11795,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light requires a medium, the aether, to travel through.
 - D. Nothing can travel at the speed of light, including light pulses in a vacuum.
 
-**Q1364.** An inertial frame of reference is best described as a frame that is:
+**Q1437.** An inertial frame of reference is best described as a frame that is:
 <!-- id: physics-4-1-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11199,7 +11804,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. not accelerating, so it is at rest or moving at constant velocity
 - D. attached to the surface of the Sun
 
-**Q1365.** Which of the following is NOT an inertial frame of reference?
+**Q1438.** Which of the following is NOT an inertial frame of reference?
 <!-- id: physics-4-1-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11208,7 +11813,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A laboratory bench at rest on Earth's surface (to a good approximation)
 - D. A car travelling around a roundabout at a constant 40 km/h
 
-**Q1366.** A spacecraft travelling at 0.50c relative to Earth switches on a forward-pointing headlight. What speed does an observer on Earth measure for the light from the headlight?
+**Q1439.** A spacecraft travelling at 0.50c relative to Earth switches on a forward-pointing headlight. What speed does an observer on Earth measure for the light from the headlight?
 <!-- id: physics-4-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11217,7 +11822,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.50c
 - D. 1.25c
 
-**Q1367.** A spacecraft moves away from Earth at 0.60c. A laser pulse is sent from Earth towards the spacecraft. What speed does the astronaut on the spacecraft measure for the pulse?
+**Q1440.** A spacecraft moves away from Earth at 0.60c. A laser pulse is sent from Earth towards the spacecraft. What speed does the astronaut on the spacecraft measure for the pulse?
 <!-- id: physics-4-1-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11226,7 +11831,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.6c
 - D. 0.60c
 
-**Q1368.** What was the main result of the Michelson–Morley experiment?
+**Q1441.** What was the main result of the Michelson–Morley experiment?
 <!-- id: physics-4-1-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11235,7 +11840,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. No significant change in the interference pattern was detected, giving no evidence for the aether.
 - D. Light was shown to need a medium to travel through space.
 
-**Q1369.** A passenger in a windowless carriage of a smoothly moving train at constant velocity drops a ball and does several pendulum experiments. Which idea explains why she cannot work out the train's speed from these experiments?
+**Q1442.** A passenger in a windowless carriage of a smoothly moving train at constant velocity drops a ball and does several pendulum experiments. Which idea explains why she cannot work out the train's speed from these experiments?
 <!-- id: physics-4-1-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11244,7 +11849,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Time dilation makes moving clocks run slow.
 - D. The laws of physics are the same in all inertial frames.
 
-**Q1370.** Proper time is the time interval between two events measured by an observer:
+**Q1443.** Proper time is the time interval between two events measured by an observer:
 <!-- id: physics-4-1-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11253,7 +11858,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. who is moving fastest relative to the events
 - D. who measures the longest time interval
 
-**Q1371.** The proper length of an object is the length measured by an observer who is:
+**Q1444.** The proper length of an object is the length measured by an observer who is:
 <!-- id: physics-4-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11262,7 +11867,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. moving at the greatest possible speed relative to the object
 - D. on Earth, regardless of the object's motion
 
-**Q1372.** Two lightning strikes hit opposite ends of a long platform at the same time according to an observer standing on the platform. According to a passenger on a train moving rapidly along the platform, the strikes:
+**Q1445.** Two lightning strikes hit opposite ends of a long platform at the same time according to an observer standing on the platform. According to a passenger on a train moving rapidly along the platform, the strikes:
 <!-- id: physics-4-1-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11271,7 +11876,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. generally do not occur at the same time
 - D. occur at the same location
 
-**Q1373.** Einstein was motivated to develop special relativity mainly by a conflict between:
+**Q1446.** Einstein was motivated to develop special relativity mainly by a conflict between:
 <!-- id: physics-4-1-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11280,7 +11885,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Ohm's law and Faraday's law
 - D. Maxwell's electromagnetism, which predicts a fixed speed of light, and Galilean (classical) velocity addition
 
-**Q1374.** Which quantity is measured to have the same value by all inertial observers, whatever their relative motion?
+**Q1447.** Which quantity is measured to have the same value by all inertial observers, whatever their relative motion?
 <!-- id: physics-4-1-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11289,7 +11894,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The length of a moving rod
 - D. The kinetic energy of a moving particle
 
-**Q1375.** A train moves at speed v relative to the track and turns on its headlight. Using classical Galilean velocity addition, what speed would a trackside observer be predicted to measure for the light?
+**Q1448.** A train moves at speed v relative to the track and turns on its headlight. Using classical Galilean velocity addition, what speed would a trackside observer be predicted to measure for the light?
 <!-- id: physics-4-1-14 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11298,7 +11903,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. c − v
 - D. v
 
-**Q1376.** Which statement about the scope of special relativity is correct?
+**Q1449.** Which statement about the scope of special relativity is correct?
 <!-- id: physics-4-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11307,7 +11912,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It applies to observers in inertial (non-accelerating) frames of reference.
 - D. It applies only to light and not to objects with mass.
 
-**Q1377.** Why can a spacecraft with mass never reach the speed of light?
+**Q1450.** Why can a spacecraft with mass never reach the speed of light?
 <!-- id: physics-4-1-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11316,7 +11921,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The second postulate forbids objects from moving faster than 0.5c.
 - D. As v approaches c, the Lorentz factor approaches infinity, so infinite energy would be needed.
 
-**Q1378.** Lightning strikes the front and back of a fast-moving train simultaneously in the ground frame. A passenger sits exactly in the middle of the train. According to the passenger, which strike happened first?
+**Q1451.** Lightning strikes the front and back of a fast-moving train simultaneously in the ground frame. A passenger sits exactly in the middle of the train. According to the passenger, which strike happened first?
 <!-- id: physics-4-1-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11325,7 +11930,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both strikes happened at the same time
 - D. It depends on the colour of the light
 
-**Q1379.** Astronauts Ana and Ben pass each other in spacecraft moving at constant relative velocity. Each finds that the other's clock is running slow. Which statement is correct?
+**Q1452.** Astronauts Ana and Ben pass each other in spacecraft moving at constant relative velocity. Each finds that the other's clock is running slow. Which statement is correct?
 <!-- id: physics-4-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11334,55 +11939,55 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Only the faster astronaut is correct.
 - D. Neither is correct, because clocks always run at the same rate.
 
-**Q1380.** State Einstein's two postulates of special relativity.
+**Q1453.** State Einstein's two postulates of special relativity.
 <!-- id: physics-4-1-19 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1381.** Galileo argued that a person below deck on a smoothly sailing ship could not tell whether the ship was moving. Explain this using Einstein's first postulate.
+**Q1454.** Galileo argued that a person below deck on a smoothly sailing ship could not tell whether the ship was moving. Explain this using Einstein's first postulate.
 <!-- id: physics-4-1-20 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1382.** Explain the significance of the null result of the Michelson–Morley experiment for the development of special relativity.
+**Q1455.** Explain the significance of the null result of the Michelson–Morley experiment for the development of special relativity.
 <!-- id: physics-4-1-21 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1383.** Use the second postulate to explain why two events that are simultaneous for one observer may not be simultaneous for another observer moving relative to the first.
+**Q1456.** Use the second postulate to explain why two events that are simultaneous for one observer may not be simultaneous for another observer moving relative to the first.
 <!-- id: physics-4-1-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1384.** Distinguish between an inertial and a non-inertial frame of reference, giving one example of each.
+**Q1457.** Distinguish between an inertial and a non-inertial frame of reference, giving one example of each.
 <!-- id: physics-4-1-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1385.** A rocket travelling at 0.90c relative to Earth fires a laser pulse backwards, towards Earth. What speed does an observer on Earth measure for the pulse? Justify your answer.
+**Q1458.** A rocket travelling at 0.90c relative to Earth fires a laser pulse backwards, towards Earth. What speed does an observer on Earth measure for the pulse? Justify your answer.
 <!-- id: physics-4-1-24 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1386.** Two observers in relative motion measure different time intervals between the same pair of events. Explain why this is not a contradiction.
+**Q1459.** Two observers in relative motion measure different time intervals between the same pair of events. Explain why this is not a contradiction.
 <!-- id: physics-4-1-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1387.** State one prediction of classical physics about the motion of objects that fails at speeds close to c, and describe what is observed instead. (2 marks)
+**Q1460.** State one prediction of classical physics about the motion of objects that fails at speeds close to c, and describe what is observed instead. (2 marks)
 <!-- id: physics-4-1-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1388.** A spaceship moving at 0.5c relative to Earth switches on its headlight. An observer on Earth measures the speed of the light as:
+**Q1461.** A spaceship moving at 0.5c relative to Earth switches on its headlight. An observer on Earth measures the speed of the light as:
 <!-- id: physics-4-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11396,7 +12001,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Einstein's postulates and frames*
 
-**Q1389.** What is the Lorentz factor γ for a spacecraft travelling at 0.60c?
+**Q1462.** What is the Lorentz factor γ for a spacecraft travelling at 0.60c?
 <!-- id: physics-4-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11405,7 +12010,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.67
 - D. 1.6
 
-**Q1390.** What is the Lorentz factor γ for a particle travelling at 0.80c?
+**Q1463.** What is the Lorentz factor γ for a particle travelling at 0.80c?
 <!-- id: physics-4-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11414,7 +12019,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.25
 - D. 2.78
 
-**Q1391.** A proton in the Australian Synchrotron's booster ring is travelling at 0.99c. What is its Lorentz factor, to three significant figures?
+**Q1464.** A proton in the Australian Synchrotron's booster ring is travelling at 0.99c. What is its Lorentz factor, to three significant figures?
 <!-- id: physics-4-2-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11423,7 +12028,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 7.09
 - D. 0.141
 
-**Q1392.** At what speed is the Lorentz factor equal to 2.0?
+**Q1465.** At what speed is the Lorentz factor equal to 2.0?
 <!-- id: physics-4-2-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11432,7 +12037,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.707c
 - D. 0.866c
 
-**Q1393.** Which equation correctly relates the dilated time Δt to the proper time Δt₀?
+**Q1466.** Which equation correctly relates the dilated time Δt to the proper time Δt₀?
 <!-- id: physics-4-2-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11441,7 +12046,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Δt = γ²Δt₀
 - D. Δt = Δt₀ − γ
 
-**Q1394.** An astronaut on a spacecraft travelling at 0.60c relative to Earth measures the time between her heartbeats as 1.00 s. What time between heartbeats would an observer on Earth measure?
+**Q1467.** An astronaut on a spacecraft travelling at 0.60c relative to Earth measures the time between her heartbeats as 1.00 s. What time between heartbeats would an observer on Earth measure?
 <!-- id: physics-4-2-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11450,7 +12055,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.00 s
 - D. 1.56 s
 
-**Q1395.** A spacecraft travels at 0.80c. The journey takes 6.0 years according to clocks on the spacecraft. How long does the journey take according to clocks on Earth?
+**Q1468.** A spacecraft travels at 0.80c. The journey takes 6.0 years according to clocks on the spacecraft. How long does the journey take according to clocks on Earth?
 <!-- id: physics-4-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11459,7 +12064,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 10 years
 - D. 16.7 years
 
-**Q1396.** Observers on Earth measure a spacecraft's journey at 0.80c to take 20 years. How much does the astronaut age during the journey?
+**Q1469.** Observers on Earth measure a spacecraft's journey at 0.80c to take 20 years. How much does the astronaut age during the journey?
 <!-- id: physics-4-2-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11468,7 +12073,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 7.2 years
 - D. 12 years
 
-**Q1397.** A Qantas aircraft cruises at 300 m/s. Which best describes the Lorentz factor for the aircraft relative to the ground?
+**Q1470.** A Qantas aircraft cruises at 300 m/s. Which best describes the Lorentz factor for the aircraft relative to the ground?
 <!-- id: physics-4-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11477,7 +12082,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. About 1.001
 - D. Slightly less than 1
 
-**Q1398.** A clock on a spacecraft ticks once per second. Which observer measures the proper time between two ticks?
+**Q1471.** A clock on a spacecraft ticks once per second. Which observer measures the proper time between two ticks?
 <!-- id: physics-4-2-10 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11486,7 +12091,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. An observer on a second spacecraft moving relative to the first
 - D. Any observer, because all observers measure the same interval
 
-**Q1399.** Which statement about the Lorentz factor γ is always true?
+**Q1472.** Which statement about the Lorentz factor γ is always true?
 <!-- id: physics-4-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11495,7 +12100,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. γ ≥ 1
 - D. γ = 1 only at the speed of light
 
-**Q1400.** What is the Lorentz factor for an object moving at 0.50c?
+**Q1473.** What is the Lorentz factor for an object moving at 0.50c?
 <!-- id: physics-4-2-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11504,7 +12109,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.87
 - D. 1.15
 
-**Q1401.** A particle in an accelerator has a Lorentz factor of 5.0. What is its speed?
+**Q1474.** A particle in an accelerator has a Lorentz factor of 5.0. What is its speed?
 <!-- id: physics-4-2-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11513,7 +12118,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.960c
 - D. 0.800c
 
-**Q1402.** A pion has a mean lifetime of 26 ns when at rest. Pions in a beam travel at 0.95c. What mean lifetime is measured in the laboratory?
+**Q1475.** A pion has a mean lifetime of 26 ns when at rest. Pions in a beam travel at 0.95c. What mean lifetime is measured in the laboratory?
 <!-- id: physics-4-2-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11522,7 +12127,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 26 ns
 - D. 25 ns
 
-**Q1403.** GPS satellites orbit at about 3.9 km/s. Considering special relativity alone, how do the satellite clocks behave compared with clocks on the ground?
+**Q1476.** GPS satellites orbit at about 3.9 km/s. Considering special relativity alone, how do the satellite clocks behave compared with clocks on the ground?
 <!-- id: physics-4-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11531,7 +12136,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. They run slow, as seen from the ground.
 - D. They stop completely.
 
-**Q1404.** A spacecraft's speed increases from 0.40c to 0.80c. Which describes the change in its Lorentz factor?
+**Q1477.** A spacecraft's speed increases from 0.40c to 0.80c. Which describes the change in its Lorentz factor?
 <!-- id: physics-4-2-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11540,7 +12145,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It stays the same, because γ only depends on acceleration.
 - D. It increases from about 1.09 to about 1.67.
 
-**Q1405.** A spacecraft passes Earth at 0.60c. While 50 minutes pass on Earth clocks, how much time do Earth observers measure passing on the spacecraft's clock?
+**Q1478.** A spacecraft passes Earth at 0.60c. While 50 minutes pass on Earth clocks, how much time do Earth observers measure passing on the spacecraft's clock?
 <!-- id: physics-4-2-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11549,7 +12154,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 50 minutes
 - D. 30 minutes
 
-**Q1406.** In the 'twin paradox', a twin travels to a distant star at high speed and returns, while her brother stays on Earth. Why is it the travelling twin who is younger when they reunite?
+**Q1479.** In the 'twin paradox', a twin travels to a distant star at high speed and returns, while her brother stays on Earth. Why is it the travelling twin who is younger when they reunite?
 <!-- id: physics-4-2-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11558,55 +12163,55 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light travels faster on the return journey.
 - D. Her spacecraft gains mass, which slows down biological processes.
 
-**Q1407.** Calculate the Lorentz factor for a spacecraft travelling at 0.90c.
+**Q1480.** Calculate the Lorentz factor for a spacecraft travelling at 0.90c.
 <!-- id: physics-4-2-19 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1408.** A spacecraft travels at 0.70c to a distant star. The journey takes 20.0 years according to Earth observers. How much does the astronaut age during the journey?
+**Q1481.** A spacecraft travels at 0.70c to a distant star. The journey takes 20.0 years according to Earth observers. How much does the astronaut age during the journey?
 <!-- id: physics-4-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1409.** An unstable particle has a lifetime of 1.8 μs in its own rest frame. In the laboratory its lifetime is measured as 9.0 μs. Calculate the Lorentz factor and the particle's speed.
+**Q1482.** An unstable particle has a lifetime of 1.8 μs in its own rest frame. In the laboratory its lifetime is measured as 9.0 μs. Calculate the Lorentz factor and the particle's speed.
 <!-- id: physics-4-2-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1410.** Using the idea of a light clock (a light pulse bouncing between two mirrors), explain why a moving clock is measured to run slow.
+**Q1483.** Using the idea of a light clock (a light pulse bouncing between two mirrors), explain why a moving clock is measured to run slow.
 <!-- id: physics-4-2-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1411.** At what speed, in m/s, would a moving clock be measured to run at half the rate of an identical stationary clock?
+**Q1484.** At what speed, in m/s, would a moving clock be measured to run at half the rate of an identical stationary clock?
 <!-- id: physics-4-2-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1412.** Explain why time dilation is not noticed in everyday life, using a car travelling at 30 m/s on the Monash Freeway as an example.
+**Q1485.** Explain why time dilation is not noticed in everyday life, using a car travelling at 30 m/s on the Monash Freeway as an example.
 <!-- id: physics-4-2-24 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1413.** An astronaut on a spacecraft travelling at 0.80c relative to Earth takes 30 minutes to eat a meal, measured on her own clock. How long does the meal take according to observers on Earth?
+**Q1486.** An astronaut on a spacecraft travelling at 0.80c relative to Earth takes 30 minutes to eat a meal, measured on her own clock. How long does the meal take according to observers on Earth?
 <!-- id: physics-4-2-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1414.** Special relativity makes a clock on a GPS satellite run slow by about 7 μs each day compared with a clock on the ground. Explain why this happens, and calculate the position error that would build up in one day if it were not corrected. (3 marks)
+**Q1487.** Special relativity makes a clock on a GPS satellite run slow by about 7 μs each day compared with a clock on the ground. Explain why this happens, and calculate the position error that would build up in one day if it were not corrected. (3 marks)
 <!-- id: physics-4-2-26 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1415.** A spaceship travels at 0.80c. Clocks on board record a 6.0-year journey. How long does the journey take according to Earth observers?
+**Q1488.** A spaceship travels at 0.80c. Clocks on board record a 6.0-year journey. How long does the journey take according to Earth observers?
 <!-- id: physics-4-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11620,7 +12225,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Time dilation and Lorentz factor*
 
-**Q1416.** Which equation gives the length L of a moving object measured by an observer, where L₀ is its proper length?
+**Q1489.** Which equation gives the length L of a moving object measured by an observer, where L₀ is its proper length?
 <!-- id: physics-4-3-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11629,7 +12234,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. L = L₀ − γ
 - D. L = γ²L₀
 
-**Q1417.** Length contraction of a moving object occurs:
+**Q1490.** Length contraction of a moving object occurs:
 <!-- id: physics-4-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11638,7 +12243,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. equally in all directions
 - D. only when the object is accelerating
 
-**Q1418.** A spacecraft has a proper length of 100 m. What length does an observer on Earth measure as it flies past at 0.60c?
+**Q1491.** A spacecraft has a proper length of 100 m. What length does an observer on Earth measure as it flies past at 0.60c?
 <!-- id: physics-4-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11647,7 +12252,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 80 m
 - D. 64 m
 
-**Q1419.** A rod has a proper length of 2.0 m and moves lengthwise at 0.80c past an observer. What length does the observer measure?
+**Q1492.** A rod has a proper length of 2.0 m and moves lengthwise at 0.80c past an observer. What length does the observer measure?
 <!-- id: physics-4-3-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11656,7 +12261,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.6 m
 - D. 1.2 m
 
-**Q1420.** A spacecraft with a proper length of 50 m and a proper width of 10 m flies lengthwise past Earth at 0.80c. What width do Earth observers measure?
+**Q1493.** A spacecraft with a proper length of 50 m and a proper width of 10 m flies lengthwise past Earth at 0.80c. What width do Earth observers measure?
 <!-- id: physics-4-3-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11665,7 +12270,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 16.7 m
 - D. 3.6 m
 
-**Q1421.** A star is 4.0 light-years from Earth, measured in Earth's frame. An astronaut travels to it at 0.60c. What distance to the star does the astronaut measure?
+**Q1494.** A star is 4.0 light-years from Earth, measured in Earth's frame. An astronaut travels to it at 0.60c. What distance to the star does the astronaut measure?
 <!-- id: physics-4-3-6 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11674,7 +12279,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.0 light-years
 - D. 2.4 light-years
 
-**Q1422.** A star is 4.0 light-years from Earth in Earth's frame. An astronaut travels there at 0.60c. How long does the trip take according to the astronaut's clock?
+**Q1495.** A star is 4.0 light-years from Earth in Earth's frame. An astronaut travels there at 0.60c. How long does the trip take according to the astronaut's clock?
 <!-- id: physics-4-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11683,7 +12288,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.3 years
 - D. 8.3 years
 
-**Q1423.** Which observer measures the proper length of a spacecraft?
+**Q1496.** Which observer measures the proper length of a spacecraft?
 <!-- id: physics-4-3-8 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11692,7 +12297,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Any observer, because all measure the same length
 - D. An observer at rest relative to the spacecraft
 
-**Q1424.** Where are most of the muons detected at Earth's surface produced?
+**Q1497.** Where are most of the muons detected at Earth's surface produced?
 <!-- id: physics-4-3-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11701,7 +12306,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Inside Earth's crust, by radioactive decay
 - D. In thunderclouds, by lightning
 
-**Q1425.** A muon has a mean lifetime of 2.2 μs at rest and travels at 0.99c. Ignoring relativity, what mean distance would it travel before decaying?
+**Q1498.** A muon has a mean lifetime of 2.2 μs at rest and travels at 0.99c. Ignoring relativity, what mean distance would it travel before decaying?
 <!-- id: physics-4-3-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11710,7 +12315,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 92 m
 - D. 2.2 km
 
-**Q1426.** A muon with a rest-frame mean lifetime of 2.2 μs travels at 0.99c (γ = 7.09). Taking time dilation into account, what mean distance does it travel in Earth's frame before decaying?
+**Q1499.** A muon with a rest-frame mean lifetime of 2.2 μs travels at 0.99c (γ = 7.09). Taking time dilation into account, what mean distance does it travel in Earth's frame before decaying?
 <!-- id: physics-4-3-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11719,7 +12324,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.6 km
 - D. 46 km
 
-**Q1427.** In the muon's own frame of reference, the muon lives for only about 2.2 μs. How does an observer in the muon's frame explain the muon reaching Earth's surface?
+**Q1500.** In the muon's own frame of reference, the muon lives for only about 2.2 μs. How does an observer in the muon's frame explain the muon reaching Earth's surface?
 <!-- id: physics-4-3-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11728,7 +12333,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The muon's lifetime is time dilated in its own frame.
 - D. The atmosphere is moving relative to the muon, so its thickness is length contracted.
 
-**Q1428.** Muons travel at 0.995c (γ = 10.0). In the muon's frame, how thick is a 10 km layer of atmosphere?
+**Q1501.** Muons travel at 0.995c (γ = 10.0). In the muon's frame, how thick is a 10 km layer of atmosphere?
 <!-- id: physics-4-3-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11737,7 +12342,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 10 km
 - D. 0.10 km
 
-**Q1429.** Why does the detection of muons at sea level provide evidence for special relativity?
+**Q1502.** Why does the detection of muons at sea level provide evidence for special relativity?
 <!-- id: physics-4-3-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11746,7 +12351,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Muons are detected at the same rate at all altitudes.
 - D. Muons have no mass, so they do not decay.
 
-**Q1430.** An observer on Earth and an observer travelling with a muon analyse its journey through the atmosphere. On which quantity do they agree?
+**Q1503.** An observer on Earth and an observer travelling with a muon analyse its journey through the atmosphere. On which quantity do they agree?
 <!-- id: physics-4-3-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11755,7 +12360,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The speed of the muon relative to Earth
 - D. The time taken for the muon to reach the ground
 
-**Q1431.** At what speed would a metre ruler moving lengthwise be measured to be 60 cm long?
+**Q1504.** At what speed would a metre ruler moving lengthwise be measured to be 60 cm long?
 <!-- id: physics-4-3-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11764,7 +12369,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.36c
 - D. 0.80c
 
-**Q1432.** A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the train's length in the tunnel's frame?
+**Q1505.** A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the train's length in the tunnel's frame?
 <!-- id: physics-4-3-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11773,7 +12378,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 200 m
 - D. 128 m
 
-**Q1433.** A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the tunnel's length in the train's frame?
+**Q1506.** A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the tunnel's length in the train's frame?
 <!-- id: physics-4-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11782,49 +12387,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 160 m
 - D. 250 m
 
-**Q1434.** A spacecraft has a proper length of 120 m. Calculate its length as measured by an observer it passes at 0.90c.
+**Q1507.** A spacecraft has a proper length of 120 m. Calculate its length as measured by an observer it passes at 0.90c.
 <!-- id: physics-4-3-19 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1435.** An astronaut travelling at 0.95c measures the length of her own spacecraft. Explain whether she observes it to be contracted.
+**Q1508.** An astronaut travelling at 0.95c measures the length of her own spacecraft. Explain whether she observes it to be contracted.
 <!-- id: physics-4-3-20 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1436.** Muons produced 12 km above the ground travel at 0.98c and have a mean lifetime of 2.2 μs in their rest frame. Calculate the mean distance they travel in Earth's frame before decaying.
+**Q1509.** Muons produced 12 km above the ground travel at 0.98c and have a mean lifetime of 2.2 μs in their rest frame. Calculate the mean distance they travel in Earth's frame before decaying.
 <!-- id: physics-4-3-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1437.** A muon travels at 0.98c (γ = 5.03) relative to Earth. In the muon's frame, how thick is a 12 km layer of atmosphere?
+**Q1510.** A muon travels at 0.98c (γ = 5.03) relative to Earth. In the muon's frame, how thick is a 12 km layer of atmosphere?
 <!-- id: physics-4-3-22 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1438.** Explain how the detection of large numbers of muons at sea level is evidence for both time dilation and length contraction.
+**Q1511.** Explain how the detection of large numbers of muons at sea level is evidence for both time dilation and length contraction.
 <!-- id: physics-4-3-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1439.** A star is 8.0 light-years from Earth in Earth's frame. At what speed must an astronaut travel for her to measure the distance as 4.8 light-years?
+**Q1512.** A star is 8.0 light-years from Earth in Earth's frame. At what speed must an astronaut travel for her to measure the distance as 4.8 light-years?
 <!-- id: physics-4-3-24 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1440.** A spacecraft flies from Earth to the Moon. Identify which observer measures the proper length of the spacecraft and which measures the proper length of the Earth–Moon distance, explaining why.
+**Q1513.** A spacecraft flies from Earth to the Moon. Identify which observer measures the proper length of the spacecraft and which measures the proper length of the Earth–Moon distance, explaining why.
 <!-- id: physics-4-3-25 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1441.** Electrons with γ = 1000 travel along a straight accelerator tube that is 3.0 km long in the laboratory frame. How long is the tube in the electrons’ frame?
+**Q1514.** Electrons with γ = 1000 travel along a straight accelerator tube that is 3.0 km long in the laboratory frame. How long is the tube in the electrons’ frame?
 <!-- id: physics-4-3-26 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11833,7 +12438,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 km
 - D. 3.0 m
 
-**Q1442.** A muon has a mean lifetime of 2.2 µs in its own frame and travels at 0.995c. How far does it travel in one mean lifetime, as measured from Earth?
+**Q1515.** A muon has a mean lifetime of 2.2 µs in its own frame and travels at 0.995c. How far does it travel in one mean lifetime, as measured from Earth?
 <!-- id: physics-4-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -11844,7 +12449,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Time dilation and Lorentz factor; Nuclear fission and fusion (Physics, Units 1 & 2)*
 
-**Q1443.** In the equation E = mc², where m is the rest mass of a body, the equation states that:
+**Q1516.** In the equation E = mc², where m is the rest mass of a body, the equation states that:
 <!-- id: physics-4-4-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11853,7 +12458,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a body's energy depends only on its speed
 - D. energy can be created from nothing
 
-**Q1444.** What is the rest energy of an electron (mass 9.1 × 10⁻³¹ kg)?
+**Q1517.** What is the rest energy of an electron (mass 9.1 × 10⁻³¹ kg)?
 <!-- id: physics-4-4-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11862,7 +12467,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.1 × 10⁻¹⁴ J
 - D. 8.2 × 10⁻¹⁷ J
 
-**Q1445.** An electron (rest energy 8.19 × 10⁻¹⁴ J) travels at 0.60c. What is its kinetic energy?
+**Q1518.** An electron (rest energy 8.19 × 10⁻¹⁴ J) travels at 0.60c. What is its kinetic energy?
 <!-- id: physics-4-4-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11871,7 +12476,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.0 × 10⁻¹⁴ J
 - D. 8.2 × 10⁻¹⁴ J
 
-**Q1446.** Which expression gives the total energy of a particle of rest mass m moving with Lorentz factor γ?
+**Q1519.** Which expression gives the total energy of a particle of rest mass m moving with Lorentz factor γ?
 <!-- id: physics-4-4-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11880,7 +12485,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. ½mv²
 - D. γmc²
 
-**Q1447.** Which expression gives the relativistic kinetic energy of a particle of rest mass m?
+**Q1520.** Which expression gives the relativistic kinetic energy of a particle of rest mass m?
 <!-- id: physics-4-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11889,7 +12494,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. ½γmv
 - D. mc²/γ
 
-**Q1448.** The Sun radiates energy at a rate of about 3.8 × 10²⁶ W. At what rate does the Sun's mass decrease as a result?
+**Q1521.** The Sun radiates energy at a rate of about 3.8 × 10²⁶ W. At what rate does the Sun's mass decrease as a result?
 <!-- id: physics-4-4-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11898,7 +12503,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.4 × 10⁴³ kg/s
 - D. 4.2 × 10⁶ kg/s
 
-**Q1449.** In a nuclear fission reaction, the total mass of the products compared with the total mass of the reactants is:
+**Q1522.** In a nuclear fission reaction, the total mass of the products compared with the total mass of the reactants is:
 <!-- id: physics-4-4-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11907,7 +12512,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. smaller, with the mass difference released as energy
 - D. smaller, with the lost mass converted into extra neutrons
 
-**Q1450.** How much work must be done to accelerate a proton (mass 1.67 × 10⁻²⁷ kg) from rest to 0.80c?
+**Q1523.** How much work must be done to accelerate a proton (mass 1.67 × 10⁻²⁷ kg) from rest to 0.80c?
 <!-- id: physics-4-4-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11916,7 +12521,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.5 × 10⁻¹⁰ J
 - D. 1.0 × 10⁻¹⁰ J
 
-**Q1451.** Why does the classical formula Ek = ½mv² fail for particles moving close to the speed of light?
+**Q1524.** Why does the classical formula Ek = ½mv² fail for particles moving close to the speed of light?
 <!-- id: physics-4-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11925,7 +12530,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It gives the correct energy but the wrong direction.
 - D. It only fails for particles with no charge.
 
-**Q1452.** A proton has a rest energy of 938 MeV. What is its total energy when it travels at 0.60c?
+**Q1525.** A proton has a rest energy of 938 MeV. What is its total energy when it travels at 0.60c?
 <!-- id: physics-4-4-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11934,7 +12539,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 750 MeV
 - D. 938 MeV
 
-**Q1453.** An electron and a positron, each with mass 9.1 × 10⁻³¹ kg, annihilate while at rest. How much energy is released?
+**Q1526.** An electron and a positron, each with mass 9.1 × 10⁻³¹ kg, annihilate while at rest. How much energy is released?
 <!-- id: physics-4-4-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11943,7 +12548,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.6 × 10⁻¹³ J
 - D. 3.3 × 10⁻¹³ J
 
-**Q1454.** A cup of hot coffee cools down on a bench. According to mass–energy equivalence, which statement is correct?
+**Q1527.** A cup of hot coffee cools down on a bench. According to mass–energy equivalence, which statement is correct?
 <!-- id: physics-4-4-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11952,7 +12557,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Its mass decreases by about 1%.
 - D. Its mass decreases very slightly, by an amount too small to measure.
 
-**Q1455.** In the Sun, about 0.7% of the mass of hydrogen is converted to energy when it fuses to form helium. How much energy is released when 1.0 kg of hydrogen fuses?
+**Q1528.** In the Sun, about 0.7% of the mass of hydrogen is converted to energy when it fuses to form helium. How much energy is released when 1.0 kg of hydrogen fuses?
 <!-- id: physics-4-4-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11961,7 +12566,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.3 × 10¹¹ J
 - D. 2.1 × 10⁶ J
 
-**Q1456.** An electron gains kinetic energy equal to its rest energy. What is its Lorentz factor?
+**Q1529.** An electron gains kinetic energy equal to its rest energy. What is its Lorentz factor?
 <!-- id: physics-4-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11970,7 +12575,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.41
 - D. 4
 
-**Q1457.** An electron (rest energy 0.511 MeV) is accelerated until γ = 3.0. What is its kinetic energy?
+**Q1530.** An electron (rest energy 0.511 MeV) is accelerated until γ = 3.0. What is its kinetic energy?
 <!-- id: physics-4-4-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11979,7 +12584,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.02 MeV
 - D. 0.170 MeV
 
-**Q1458.** If 1.0 g of mass were converted completely into energy, how much energy would be released?
+**Q1531.** If 1.0 g of mass were converted completely into energy, how much energy would be released?
 <!-- id: physics-4-4-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11988,7 +12593,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.0 × 10¹⁰ J
 - D. 9.0 × 10¹³ J
 
-**Q1459.** Protons in a particle accelerator are already travelling at 0.999c. More energy is supplied to them. Which statement is correct?
+**Q1532.** Protons in a particle accelerator are already travelling at 0.999c. More energy is supplied to them. Which statement is correct?
 <!-- id: physics-4-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11997,7 +12602,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Their energy stays the same, because they cannot go faster.
 - D. Their rest mass increases while their kinetic energy stays the same.
 
-**Q1460.** The fission of one uranium-235 nucleus releases about 3.2 × 10⁻¹¹ J (200 MeV). What mass is converted into energy in one fission?
+**Q1533.** The fission of one uranium-235 nucleus releases about 3.2 × 10⁻¹¹ J (200 MeV). What mass is converted into energy in one fission?
 <!-- id: physics-4-4-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12006,49 +12611,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.9 × 10⁶ kg
 - D. 3.6 × 10⁻²⁵ kg
 
-**Q1461.** The Loy Yang power stations in the Latrobe Valley produce about 2.2 GW of electrical power. If this energy came entirely from converting mass, how much mass would be converted each day?
+**Q1534.** The Loy Yang power stations in the Latrobe Valley produce about 2.2 GW of electrical power. If this energy came entirely from converting mass, how much mass would be converted each day?
 <!-- id: physics-4-4-19 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1462.** An electron (mass 9.1 × 10⁻³¹ kg) travels at 0.80c. Calculate its total energy and its kinetic energy.
+**Q1535.** An electron (mass 9.1 × 10⁻³¹ kg) travels at 0.80c. Calculate its total energy and its kinetic energy.
 <!-- id: physics-4-4-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1463.** Using the relativistic kinetic energy equation, explain why an object with mass can never reach the speed of light.
+**Q1536.** Using the relativistic kinetic energy equation, explain why an object with mass can never reach the speed of light.
 <!-- id: physics-4-4-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1464.** Explain why, at everyday speeds, the classical kinetic energy ½mv² gives practically the same result as the relativistic kinetic energy (γ − 1)mc².
+**Q1537.** Explain why, at everyday speeds, the classical kinetic energy ½mv² gives practically the same result as the relativistic kinetic energy (γ − 1)mc².
 <!-- id: physics-4-4-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1465.** A proton (rest energy 938 MeV) is given 938 MeV of kinetic energy. Find its Lorentz factor and its speed.
+**Q1538.** A proton (rest energy 938 MeV) is given 938 MeV of kinetic energy. Find its Lorentz factor and its speed.
 <!-- id: physics-4-4-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1466.** Explain, using mass–energy equivalence, where the energy released by nuclear fusion in the Sun comes from.
+**Q1539.** Explain, using mass–energy equivalence, where the energy released by nuclear fusion in the Sun comes from.
 <!-- id: physics-4-4-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1467.** An electron's total energy is three times its rest energy. Calculate its speed.
+**Q1540.** An electron's total energy is three times its rest energy. Calculate its speed.
 <!-- id: physics-4-4-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1468.** The Sun radiates about 3.8 × 10²⁶ J every second. How much mass does it lose each second?
+**Q1541.** The Sun radiates about 3.8 × 10²⁶ J every second. How much mass does it lose each second?
 <!-- id: physics-4-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12064,7 +12669,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Magnetic fields of wires and solenoids*
 
-**Q1469.** What is the SI unit of magnetic flux?
+**Q1542.** What is the SI unit of magnetic flux?
 <!-- id: physics-5-1-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12073,7 +12678,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. tesla per square metre (T m⁻²)
 - D. henry (H)
 
-**Q1470.** A flat loop of area 0.020 m² sits perpendicular to a uniform magnetic field of 0.50 T. What is the magnetic flux through the loop?
+**Q1543.** A flat loop of area 0.020 m² sits perpendicular to a uniform magnetic field of 0.50 T. What is the magnetic flux through the loop?
 <!-- id: physics-5-1-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12082,7 +12687,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.010 Wb
 - D. 25 Wb
 
-**Q1471.** A loop is oriented so that its plane is parallel to a uniform magnetic field of strength B. If the loop has area A, the flux through it is
+**Q1544.** A loop is oriented so that its plane is parallel to a uniform magnetic field of strength B. If the loop has area A, the flux through it is
 <!-- id: physics-5-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12091,13 +12696,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. BA/√2
 
-**Q1472.** Define magnetic flux and state the equation used to calculate it for a flat loop in a uniform field.
+**Q1545.** Define magnetic flux and state the equation used to calculate it for a flat loop in a uniform field.
 <!-- id: physics-5-1-4 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1473.** A square coil of side 10 cm is placed perpendicular to a 0.40 T magnetic field. What is the flux through one turn of the coil?
+**Q1546.** A square coil of side 10 cm is placed perpendicular to a 0.40 T magnetic field. What is the flux through one turn of the coil?
 <!-- id: physics-5-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12106,7 +12711,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 40 Wb
 - D. 4.0 × 10⁻⁴ Wb
 
-**Q1474.** The flux through each turn of a 200-turn coil increases uniformly from 0 to 3.0 × 10⁻³ Wb in 0.050 s. What is the magnitude of the average induced emf?
+**Q1547.** The flux through each turn of a 200-turn coil increases uniformly from 0 to 3.0 × 10⁻³ Wb in 0.050 s. What is the magnitude of the average induced emf?
 <!-- id: physics-5-1-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12115,7 +12720,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.030 V
 - D. 120 V
 
-**Q1475.** A 50-turn coil of area 0.010 m² is perpendicular to a magnetic field that falls uniformly from 0.80 T to zero in 0.20 s. What is the magnitude of the average induced emf?
+**Q1548.** A 50-turn coil of area 0.010 m² is perpendicular to a magnetic field that falls uniformly from 0.80 T to zero in 0.20 s. What is the magnitude of the average induced emf?
 <!-- id: physics-5-1-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12124,13 +12729,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.80 V
 - D. 20 V
 
-**Q1476.** A circular loop of radius 5.0 cm is perpendicular to a uniform 0.60 T magnetic field. Calculate the flux through the loop.
+**Q1549.** A circular loop of radius 5.0 cm is perpendicular to a uniform 0.60 T magnetic field. Calculate the flux through the loop.
 <!-- id: physics-5-1-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1477.** Which of the following will NOT induce an emf in a flat coil?
+**Q1550.** Which of the following will NOT induce an emf in a flat coil?
 <!-- id: physics-5-1-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12139,7 +12744,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Increasing the strength of the field through the stationary coil
 - D. Pulling the coil out of the field region
 
-**Q1478.** According to Faraday's law, the magnitude of the induced emf in a coil is proportional to
+**Q1551.** According to Faraday's law, the magnitude of the induced emf in a coil is proportional to
 <!-- id: physics-5-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12148,7 +12753,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the magnetic field strength at the coil
 - D. the resistance of the coil
 
-**Q1479.** A coil experiences a given flux change. If the number of turns is doubled and the time taken for the same flux change is halved, the average induced emf becomes
+**Q1552.** A coil experiences a given flux change. If the number of turns is doubled and the time taken for the same flux change is halved, the average induced emf becomes
 <!-- id: physics-5-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12157,13 +12762,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. twice as large
 - D. eight times as large
 
-**Q1480.** A 150-turn coil of area 4.0 × 10⁻³ m² is perpendicular to a 0.50 T field. It is pulled completely out of the field in 0.080 s. Calculate the average emf induced.
+**Q1553.** A 150-turn coil of area 4.0 × 10⁻³ m² is perpendicular to a 0.50 T field. It is pulled completely out of the field in 0.080 s. Calculate the average emf induced.
 <!-- id: physics-5-1-12 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1481.** A 100-turn coil of area 0.050 m² in a 0.20 T field is rotated from having its plane perpendicular to the field to having its plane parallel to the field in 0.10 s. What is the average induced emf?
+**Q1554.** A 100-turn coil of area 0.050 m² in a 0.20 T field is rotated from having its plane perpendicular to the field to having its plane parallel to the field in 0.10 s. What is the average induced emf?
 <!-- id: physics-5-1-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12172,7 +12777,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20 V
 - D. 5.0 V
 
-**Q1482.** A single loop of area 0.040 m² is perpendicular to a 0.25 T field. It is flipped through 180° in 0.020 s. What is the average induced emf?
+**Q1555.** A single loop of area 0.040 m² is perpendicular to a 0.25 T field. It is flipped through 180° in 0.020 s. What is the average induced emf?
 <!-- id: physics-5-1-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12181,7 +12786,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0 V
 - D. 2.0 V
 
-**Q1483.** A loop of area 0.30 m² is in a uniform 0.20 T field. The normal to the loop makes an angle of 60° with the field. What is the flux through the loop?
+**Q1556.** A loop of area 0.30 m² is in a uniform 0.20 T field. The normal to the loop makes an angle of 60° with the field. What is the flux through the loop?
 <!-- id: physics-5-1-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12190,13 +12795,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.060 Wb
 - D. 0.12 Wb
 
-**Q1484.** A rectangular loop moves at constant speed through a large region of uniform magnetic field, staying entirely inside the field. Explain why no current is induced in the loop.
+**Q1557.** A rectangular loop moves at constant speed through a large region of uniform magnetic field, staying entirely inside the field. Explain why no current is induced in the loop.
 <!-- id: physics-5-1-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1485.** A student pushes a bar magnet into a coil, first slowly and then quickly, starting and finishing in the same positions. Compared with the slow push, the quick push produces
+**Q1558.** A student pushes a bar magnet into a coil, first slowly and then quickly, starting and finishing in the same positions. Compared with the slow push, the quick push produces
 <!-- id: physics-5-1-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12205,7 +12810,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a smaller emf, because there is less time for current to build up
 - D. a larger emf, but the same total change in flux
 
-**Q1486.** The flux through each turn of a 25-turn coil increases uniformly from 2.0 mWb to 6.0 mWb over 40 ms. What is the average induced emf?
+**Q1559.** The flux through each turn of a 25-turn coil increases uniformly from 2.0 mWb to 6.0 mWb over 40 ms. What is the average induced emf?
 <!-- id: physics-5-1-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12214,7 +12819,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.25 V
 - D. 2.5 V
 
-**Q1487.** While the flux through a coil is held constant at a large non-zero value, the induced emf in the coil is
+**Q1560.** While the flux through a coil is held constant at a large non-zero value, the induced emf in the coil is
 <!-- id: physics-5-1-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12223,13 +12828,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. constant and non-zero
 - D. zero
 
-**Q1488.** State three ways to increase the emf induced in a coil by a moving bar magnet.
+**Q1561.** State three ways to increase the emf induced in a coil by a moving bar magnet.
 <!-- id: physics-5-1-20 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1489.** Which combination of units is equivalent to the volt?
+**Q1562.** Which combination of units is equivalent to the volt?
 <!-- id: physics-5-1-21 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12238,7 +12843,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. T m
 - D. T s m⁻²
 
-**Q1490.** A 400-turn coil has a steady emf of 6.0 V induced in it for 0.30 s while the flux changes at a constant rate. What is the change in flux through each turn?
+**Q1563.** A 400-turn coil has a steady emf of 6.0 V induced in it for 0.30 s while the flux changes at a constant rate. What is the change in flux through each turn?
 <!-- id: physics-5-1-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12247,7 +12852,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.5 × 10⁻¹ Wb
 - D. 4.5 × 10⁻³ Wb
 
-**Q1491.** A coil of fixed area is placed in a magnetic field at Monash's physics lab. Which change would increase the flux through the coil the most?
+**Q1564.** A coil of fixed area is placed in a magnetic field at Monash's physics lab. Which change would increase the flux through the coil the most?
 <!-- id: physics-5-1-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12256,19 +12861,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Rotating the coil from 0° to 60° between its normal and the field
 - D. Halving the field strength while rotating the coil from 60° to 0°
 
-**Q1492.** An 80-turn coil of area 0.025 m² is perpendicular to a magnetic field that increases uniformly from 0.10 T to 0.50 T in 0.20 s. The coil has a resistance of 4.0 Ω. Calculate the induced current.
+**Q1565.** An 80-turn coil of area 0.025 m² is perpendicular to a magnetic field that increases uniformly from 0.10 T to 0.50 T in 0.20 s. The coil has a resistance of 4.0 Ω. Calculate the induced current.
 <!-- id: physics-5-1-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1493.** Distinguish between magnetic flux density (B) and magnetic flux (Φ).
+**Q1566.** Distinguish between magnetic flux density (B) and magnetic flux (Φ).
 <!-- id: physics-5-1-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1494.** A 200-turn coil of area 0.010 m² is perpendicular to a 0.50 T field. The field falls uniformly to zero in 0.20 s. Find the average induced emf.
+**Q1567.** A 200-turn coil of area 0.010 m² is perpendicular to a 0.50 T field. The field falls uniformly to zero in 0.20 s. Find the average induced emf.
 <!-- id: physics-5-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -12279,7 +12884,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Magnetic flux and Faraday's law*
 
-**Q1495.** Lenz's law is a direct consequence of the law of conservation of
+**Q1568.** Lenz's law is a direct consequence of the law of conservation of
 <!-- id: physics-5-2-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12288,7 +12893,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. energy
 - D. mass
 
-**Q1496.** The north pole of a bar magnet is pushed towards one end of a coil connected in a closed circuit. The induced current makes the end of the coil nearest the magnet
+**Q1569.** The north pole of a bar magnet is pushed towards one end of a coil connected in a closed circuit. The induced current makes the end of the coil nearest the magnet
 <!-- id: physics-5-2-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12297,7 +12902,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a south pole, repelling the magnet
 - D. neither pole, as only an emf is produced
 
-**Q1497.** The north pole of a bar magnet is pulled away from one end of a closed coil. The induced current makes the end of the coil nearest the magnet
+**Q1570.** The north pole of a bar magnet is pulled away from one end of a closed coil. The induced current makes the end of the coil nearest the magnet
 <!-- id: physics-5-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12306,13 +12911,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a south pole, attracting the magnet
 - D. a south pole, repelling the magnet
 
-**Q1498.** State Lenz's law.
+**Q1571.** State Lenz's law.
 <!-- id: physics-5-2-4 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1499.** A strong magnet dropped down a vertical copper pipe falls much more slowly than one dropped beside the pipe. The best explanation is that
+**Q1572.** A strong magnet dropped down a vertical copper pipe falls much more slowly than one dropped beside the pipe. The best explanation is that
 <!-- id: physics-5-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12321,7 +12926,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the pipe shields the magnet from gravity
 - D. eddy currents induced in the pipe produce magnetic fields that oppose the magnet's motion
 
-**Q1500.** A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is increasing. Viewed from the front, the induced current in the loop is
+**Q1573.** A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is increasing. Viewed from the front, the induced current in the loop is
 <!-- id: physics-5-2-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12330,7 +12935,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. alternating between clockwise and anticlockwise
 - D. anticlockwise
 
-**Q1501.** A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is decreasing. Viewed from the front, the induced current in the loop is
+**Q1574.** A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is decreasing. Viewed from the front, the induced current in the loop is
 <!-- id: physics-5-2-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12339,13 +12944,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. alternating between clockwise and anticlockwise
 - D. clockwise
 
-**Q1502.** Use the principle of conservation of energy to explain why the induced current in a coil must oppose the motion of a magnet pushed into it.
+**Q1575.** Use the principle of conservation of energy to explain why the induced current in a coil must oppose the motion of a magnet pushed into it.
 <!-- id: physics-5-2-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1503.** A flat loop lies in the plane of the page in a magnetic field directed out of the page. The field strength is increasing. Viewed from the front, the induced current is
+**Q1576.** A flat loop lies in the plane of the page in a magnetic field directed out of the page. The field strength is increasing. Viewed from the front, the induced current is
 <!-- id: physics-5-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12354,7 +12959,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. alternating between clockwise and anticlockwise
 
-**Q1504.** A square loop is pulled at constant speed out of a region where a uniform field points into the page. While the loop is partly out of the field, the induced current, viewed from the front, is
+**Q1577.** A square loop is pulled at constant speed out of a region where a uniform field points into the page. While the loop is partly out of the field, the induced current, viewed from the front, is
 <!-- id: physics-5-2-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12363,7 +12968,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. clockwise then anticlockwise
 
-**Q1505.** A bar magnet is pushed into a coil. Compared with when the coil is open-circuited, when the coil is connected to a resistor the force needed to push the magnet in at the same speed is
+**Q1578.** A bar magnet is pushed into a coil. Compared with when the coil is open-circuited, when the coil is connected to a resistor the force needed to push the magnet in at the same speed is
 <!-- id: physics-5-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12372,13 +12977,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the same, because the flux change is the same
 - D. zero, because the coil does work on the magnet
 
-**Q1506.** A strong magnet is dropped into a long vertical copper pipe. Explain why it reaches a terminal velocity.
+**Q1579.** A strong magnet is dropped into a long vertical copper pipe. Explain why it reaches a terminal velocity.
 <!-- id: physics-5-2-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1507.** An aluminium ring rests over the top of a vertical solenoid with an iron core. When the switch to the solenoid is closed, the ring jumps upwards because
+**Q1580.** An aluminium ring rests over the top of a vertical solenoid with an iron core. When the switch to the solenoid is closed, the ring jumps upwards because
 <!-- id: physics-5-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12387,7 +12992,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the solenoid's field pushes on the ring's own permanent magnetism
 - D. the ring is heated and expands upwards
 
-**Q1508.** The aluminium ring in a 'jumping ring' demonstration is replaced with an identical ring that has a narrow cut through it. When the switch is closed, the cut ring
+**Q1581.** The aluminium ring in a 'jumping ring' demonstration is replaced with an identical ring that has a narrow cut through it. When the switch is closed, the cut ring
 <!-- id: physics-5-2-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12396,7 +13001,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. has a current induced but no emf, so it does not jump
 - D. has an emf induced but no current, so it does not jump
 
-**Q1509.** Some trains use eddy-current brakes, where electromagnets near the steel rails induce currents in the rails. The main energy transformation in this braking is
+**Q1582.** Some trains use eddy-current brakes, where electromagnets near the steel rails induce currents in the rails. The main energy transformation in this braking is
 <!-- id: physics-5-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12405,13 +13010,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. gravitational potential energy to kinetic energy
 - D. kinetic energy to thermal energy in the rails
 
-**Q1510.** A wire loop lies flat on a bench in a vertical magnetic field that points upwards. The field is switched off. Viewed from above, what is the direction of the induced current? Explain.
+**Q1583.** A wire loop lies flat on a bench in a vertical magnetic field that points upwards. The field is switched off. Viewed from above, what is the direction of the induced current? Explain.
 <!-- id: physics-5-2-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1511.** In Faraday's law, ε = −NΔΦ/Δt, the negative sign indicates that
+**Q1584.** In Faraday's law, ε = −NΔΦ/Δt, the negative sign indicates that
 <!-- id: physics-5-2-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12420,7 +13025,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the induced emf opposes the change in flux that produces it
 - D. the induced current flows from negative to positive terminal outside the source
 
-**Q1512.** A coil is connected to a centre-zero galvanometer. Pushing the north pole of a magnet into the coil makes the needle deflect to the right. Which action would also make the needle deflect to the right?
+**Q1585.** A coil is connected to a centre-zero galvanometer. Pushing the north pole of a magnet into the coil makes the needle deflect to the right. Which action would also make the needle deflect to the right?
 <!-- id: physics-5-2-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12429,7 +13034,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Pulling the north pole of the magnet out of the same end of the coil
 - D. Holding the north pole of the magnet stationary inside the coil
 
-**Q1513.** A magnet is dropped through a vertical coil whose ends are not connected to anything. Ignoring air resistance, as it falls through the coil the magnet
+**Q1586.** A magnet is dropped through a vertical coil whose ends are not connected to anything. Ignoring air resistance, as it falls through the coil the magnet
 <!-- id: physics-5-2-19 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12438,13 +13043,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. falls at constant speed
 - D. slows down while inside the coil
 
-**Q1514.** In a jumping-ring demonstration, explain why the ring jumps when the switch is closed but does not jump while a steady DC current flows.
+**Q1587.** In a jumping-ring demonstration, explain why the ring jumps when the switch is closed but does not jump while a steady DC current flows.
 <!-- id: physics-5-2-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1515.** A long straight wire carries a constant current upwards in the plane of the page. A rectangular loop to the right of the wire, in the same plane, moves directly away from the wire. Viewed from the front, the induced current in the loop is
+**Q1588.** A long straight wire carries a constant current upwards in the plane of the page. A rectangular loop to the right of the wire, in the same plane, moves directly away from the wire. Viewed from the front, the induced current in the loop is
 <!-- id: physics-5-2-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12453,7 +13058,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. clockwise then anticlockwise
 
-**Q1516.** A copper plate swinging as a pendulum between the poles of a magnet stops quickly. If many deep slots are cut into the plate, it swings for much longer because
+**Q1589.** A copper plate swinging as a pendulum between the poles of a magnet stops quickly. If many deep slots are cut into the plate, it swings for much longer because
 <!-- id: physics-5-2-22 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12462,7 +13067,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the slots make the plate magnetic
 - D. the slots increase air resistance
 
-**Q1517.** A conducting loop is held stationary near a stationary bar magnet. Which statement is correct?
+**Q1590.** A conducting loop is held stationary near a stationary bar magnet. Which statement is correct?
 <!-- id: physics-5-2-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12471,19 +13076,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. No current is induced because the flux through the loop is not changing
 - D. An alternating current is induced
 
-**Q1518.** Electric vehicles use regenerative braking, where the drive motor acts as a generator. Explain how this slows the car.
+**Q1591.** Electric vehicles use regenerative braking, where the drive motor acts as a generator. Explain how this slows the car.
 <!-- id: physics-5-2-24 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1519.** The north pole of a magnet is moved towards the end of a coil. Viewed from the magnet's side, in which direction does the induced current flow around the coil? Explain.
+**Q1592.** The north pole of a magnet is moved towards the end of a coil. Viewed from the magnet's side, in which direction does the induced current flow around the coil? Explain.
 <!-- id: physics-5-2-25 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1520.** The north pole of a bar magnet is pushed towards one end of a coil. The induced current makes that end of the coil:
+**Q1593.** The north pole of a bar magnet is pushed towards one end of a coil. The induced current makes that end of the coil:
 <!-- id: physics-5-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12497,7 +13102,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Magnetic flux and Faraday's law; Forces on moving charges and currents*
 
-**Q1521.** An alternator (AC generator) connects its rotating coil to the external circuit using
+**Q1594.** An alternator (AC generator) connects its rotating coil to the external circuit using
 <!-- id: physics-5-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12506,7 +13111,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a permanent magnet
 - D. slip rings
 
-**Q1522.** The function of a split-ring commutator in a DC generator is to
+**Q1595.** The function of a split-ring commutator in a DC generator is to
 <!-- id: physics-5-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12515,7 +13120,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. reverse the coil's connection to the external circuit every half turn, so the output has one polarity
 - D. reduce friction between the brushes and the coil
 
-**Q1523.** A coil rotates at constant speed in a uniform magnetic field. The induced emf is at its maximum when
+**Q1596.** A coil rotates at constant speed in a uniform magnetic field. The induced emf is at its maximum when
 <!-- id: physics-5-3-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12524,13 +13129,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the flux through the coil is at its maximum
 - D. the coil has rotated 45° from the perpendicular position
 
-**Q1524.** A coil rotates in a uniform magnetic field. Explain why the induced emf is a maximum when the plane of the coil is parallel to the field, even though the flux through it is zero.
+**Q1597.** A coil rotates in a uniform magnetic field. Explain why the induced emf is a maximum when the plane of the coil is parallel to the field, even though the flux through it is zero.
 <!-- id: physics-5-3-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1525.** A coil rotates at constant speed in a uniform magnetic field. At the instant the flux through the coil is a maximum, the induced emf is
+**Q1598.** A coil rotates at constant speed in a uniform magnetic field. At the instant the flux through the coil is a maximum, the induced emf is
 <!-- id: physics-5-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12539,7 +13144,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. half its maximum
 - D. equal to the RMS value
 
-**Q1526.** The rotation rate of a simple AC generator is doubled. What happens to the peak emf and the frequency of the output?
+**Q1599.** The rotation rate of a simple AC generator is doubled. What happens to the peak emf and the frequency of the output?
 <!-- id: physics-5-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12548,7 +13153,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Peak emf stays the same; frequency doubles
 - D. Peak emf quadruples; frequency doubles
 
-**Q1527.** Australian household mains supply is 230 V RMS. What is the approximate peak voltage?
+**Q1600.** Australian household mains supply is 230 V RMS. What is the approximate peak voltage?
 <!-- id: physics-5-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12557,13 +13162,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 163 V
 - D. 460 V
 
-**Q1528.** Australian mains electricity is 230 V RMS at 50 Hz. Calculate the peak voltage and the period of the supply.
+**Q1601.** Australian mains electricity is 230 V RMS at 50 Hz. Calculate the peak voltage and the period of the supply.
 <!-- id: physics-5-3-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1529.** A generator coil rotates at 50 revolutions per second. What is the period of the AC output?
+**Q1602.** A generator coil rotates at 50 revolutions per second. What is the period of the AC output?
 <!-- id: physics-5-3-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12572,7 +13177,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20 ms
 - D. 10 ms
 
-**Q1530.** What is the peak-to-peak voltage of the 230 V RMS mains supply?
+**Q1603.** What is the peak-to-peak voltage of the 230 V RMS mains supply?
 <!-- id: physics-5-3-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12581,7 +13186,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 650 V
 - D. 230 V
 
-**Q1531.** A 1000 W heater operates from the 230 V RMS mains. What is the peak current through it?
+**Q1604.** A 1000 W heater operates from the 230 V RMS mains. What is the peak current through it?
 <!-- id: physics-5-3-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12590,13 +13195,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.1 A
 - D. 8.7 A
 
-**Q1532.** The rotation speed of a simple AC generator is halved. Describe the effect on the peak emf and on the frequency of the output.
+**Q1605.** The rotation speed of a simple AC generator is halved. Describe the effect on the peak emf and on the frequency of the output.
 <!-- id: physics-5-3-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1533.** The RMS value of an alternating voltage is best described as
+**Q1606.** The RMS value of an alternating voltage is best described as
 <!-- id: physics-5-3-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12605,7 +13210,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. half the peak-to-peak voltage
 - D. the steady DC voltage that would deliver the same average power to a resistor
 
-**Q1534.** A sinusoidal AC voltage with a peak of 20 V is applied across a 10 Ω resistor. What is the average power dissipated?
+**Q1607.** A sinusoidal AC voltage with a peak of 20 V is applied across a 10 Ω resistor. What is the average power dissipated?
 <!-- id: physics-5-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12614,7 +13219,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20 W
 - D. 14 W
 
-**Q1535.** A generator has a 100-turn coil of area 0.020 m² in a 0.50 T field, rotating at 25 revolutions per second. What is the average emf during a quarter turn starting from the position where the plane is perpendicular to the field?
+**Q1608.** A generator has a 100-turn coil of area 0.020 m² in a 0.50 T field, rotating at 25 revolutions per second. What is the average emf during a quarter turn starting from the position where the plane is perpendicular to the field?
 <!-- id: physics-5-3-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12623,13 +13228,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 50 V
 - D. 1.0 V
 
-**Q1536.** A 2400 W electric kettle is connected to the 230 V RMS mains. Calculate the RMS current and the resistance of the heating element.
+**Q1609.** A 2400 W electric kettle is connected to the 230 V RMS mains. Calculate the RMS current and the resistance of the heating element.
 <!-- id: physics-5-3-16 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1537.** A coil rotates at constant speed in a uniform magnetic field. The average emf over one complete revolution is
+**Q1610.** A coil rotates at constant speed in a uniform magnetic field. The average emf over one complete revolution is
 <!-- id: physics-5-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12638,7 +13243,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. equal to the RMS emf
 - D. equal to half the peak emf
 
-**Q1538.** In a generator, the brushes
+**Q1611.** In a generator, the brushes
 <!-- id: physics-5-3-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12647,7 +13252,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. increase the speed of rotation
 - D. provide a sliding electrical contact between the rotating coil and the external circuit
 
-**Q1539.** The output of a simple single-coil DC generator with a split-ring commutator is best described as
+**Q1612.** The output of a simple single-coil DC generator with a split-ring commutator is best described as
 <!-- id: physics-5-3-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12656,13 +13261,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a sinusoidal voltage that alternates in polarity
 - D. a square wave alternating in polarity
 
-**Q1540.** Explain the difference between the output of a generator fitted with slip rings and one fitted with a split-ring commutator.
+**Q1613.** Explain the difference between the output of a generator fitted with slip rings and one fitted with a split-ring commutator.
 <!-- id: physics-5-3-20 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1541.** A wind turbine's generator becomes harder to turn when a load is connected to it. This is because
+**Q1614.** A wind turbine's generator becomes harder to turn when a load is connected to it. This is because
 <!-- id: physics-5-3-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12671,7 +13276,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the magnetic field disappears when current flows
 - D. friction in the brushes increases with current
 
-**Q1542.** Large alternators in Victorian power stations rotate an electromagnet inside stationary output coils. A key advantage of this design is that
+**Q1615.** Large alternators in Victorian power stations rotate an electromagnet inside stationary output coils. A key advantage of this design is that
 <!-- id: physics-5-3-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12680,7 +13285,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the large output current does not need to pass through sliding contacts
 - D. it eliminates the need for a turbine
 
-**Q1543.** An AC supply has a peak voltage of 340 V. What is its RMS voltage?
+**Q1616.** An AC supply has a peak voltage of 340 V. What is its RMS voltage?
 <!-- id: physics-5-3-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12689,19 +13294,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 170 V
 - D. 340 V
 
-**Q1544.** A 50-turn coil of area 0.030 m² is in a uniform 0.20 T field, with its plane perpendicular to the field. It rotates through half a turn in 0.010 s. Calculate the average emf.
+**Q1617.** A 50-turn coil of area 0.030 m² is in a uniform 0.20 T field, with its plane perpendicular to the field. It rotates through half a turn in 0.010 s. Calculate the average emf.
 <!-- id: physics-5-3-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1545.** Explain why RMS values, rather than peak values, are used to rate AC appliances and supplies.
+**Q1618.** Explain why RMS values, rather than peak values, are used to rate AC appliances and supplies.
 <!-- id: physics-5-3-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1546.** An alternator produces a peak voltage of 340 V. Its rotation speed is then doubled. Which statement is correct?
+**Q1619.** An alternator produces a peak voltage of 340 V. Its rotation speed is then doubled. Which statement is correct?
 <!-- id: physics-5-3-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12715,7 +13320,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Generators, alternators and AC/RMS; Electrical power and energy (Physics, Units 1 & 2)*
 
-**Q1547.** An ideal transformer has 1150 turns on its primary and 60 turns on its secondary. It is connected to the 230 V RMS mains. What is the secondary voltage?
+**Q1620.** An ideal transformer has 1150 turns on its primary and 60 turns on its secondary. It is connected to the 230 V RMS mains. What is the secondary voltage?
 <!-- id: physics-5-4-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12724,7 +13329,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.4 V
 - D. 24 V
 
-**Q1548.** A transformer will not work if its primary is connected to a steady DC supply because
+**Q1621.** A transformer will not work if its primary is connected to a steady DC supply because
 <!-- id: physics-5-4-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12733,7 +13338,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the iron core is demagnetised by DC
 - D. DC flows only in the secondary coil
 
-**Q1549.** An ideal step-up transformer has a turns ratio of 1 : 20 (primary : secondary). The primary current is 50 A. What is the secondary current?
+**Q1622.** An ideal step-up transformer has a turns ratio of 1 : 20 (primary : secondary). The primary current is 50 A. What is the secondary current?
 <!-- id: physics-5-4-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12742,13 +13347,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.5 A
 - D. 0.40 A
 
-**Q1550.** Explain how a transformer produces an alternating voltage in its secondary coil.
+**Q1623.** Explain how a transformer produces an alternating voltage in its secondary coil.
 <!-- id: physics-5-4-4 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1551.** Transformer cores are made from thin laminated sheets of soft iron, insulated from each other, in order to
+**Q1624.** Transformer cores are made from thin laminated sheets of soft iron, insulated from each other, in order to
 <!-- id: physics-5-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12757,7 +13362,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. reduce energy losses due to eddy currents
 - D. allow the transformer to work with DC
 
-**Q1552.** The power lost as heat in a transmission line carrying current I with total resistance R is
+**Q1625.** The power lost as heat in a transmission line carrying current I with total resistance R is
 <!-- id: physics-5-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12766,7 +13371,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. I²R
 - D. IR
 
-**Q1553.** A power station transmits 10 MW. If the transmission voltage is increased from 20 kV to 200 kV, the power lost in the lines is
+**Q1626.** A power station transmits 10 MW. If the transmission voltage is increased from 20 kV to 200 kV, the power lost in the lines is
 <!-- id: physics-5-4-7 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12775,13 +13380,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. increased 100 times
 - D. reduced to 1/100 of its original value
 
-**Q1554.** A substation transformer steps 66 kV down to 11 kV. The primary has 1800 turns. Calculate the number of secondary turns, assuming an ideal transformer.
+**Q1627.** A substation transformer steps 66 kV down to 11 kV. The primary has 1800 turns. Calculate the number of secondary turns, assuming an ideal transformer.
 <!-- id: physics-5-4-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1555.** 500 kW of power is transmitted at 10 kV along lines with a total resistance of 4.0 Ω. What is the power lost in the lines?
+**Q1628.** 500 kW of power is transmitted at 10 kV along lines with a total resistance of 4.0 Ω. What is the power lost in the lines?
 <!-- id: physics-5-4-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12790,7 +13395,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 25 MW
 - D. 10 kW
 
-**Q1556.** 500 kW of power is sent at 10 kV along lines with a total resistance of 4.0 Ω. What is the voltage at the load end of the lines?
+**Q1629.** 500 kW of power is sent at 10 kV along lines with a total resistance of 4.0 Ω. What is the voltage at the load end of the lines?
 <!-- id: physics-5-4-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12799,7 +13404,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.8 kV
 - D. 200 V
 
-**Q1557.** A student calculates the power loss in a transmission line using P = V²/R with V equal to the 10 kV transmission voltage. This is incorrect because
+**Q1630.** A student calculates the power loss in a transmission line using P = V²/R with V equal to the 10 kV transmission voltage. This is incorrect because
 <!-- id: physics-5-4-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12808,13 +13413,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the 10 kV is not the voltage across the line resistance; only the much smaller voltage drop across the lines should be used
 - D. the power loss does not depend on resistance
 
-**Q1558.** Explain why electricity is transmitted at very high voltages over long distances.
+**Q1631.** Explain why electricity is transmitted at very high voltages over long distances.
 <!-- id: physics-5-4-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1559.** An ideal transformer has 4800 turns on its primary. It converts 240 V RMS to 12 V RMS. How many turns are on the secondary?
+**Q1632.** An ideal transformer has 4800 turns on its primary. It converts 240 V RMS to 12 V RMS. How many turns are on the secondary?
 <!-- id: physics-5-4-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12823,7 +13428,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 400
 - D. 120
 
-**Q1560.** An ideal transformer supplies 60 W to a 12 V lamp. The primary is connected to 240 V RMS. What is the primary current?
+**Q1633.** An ideal transformer supplies 60 W to a 12 V lamp. The primary is connected to 240 V RMS. What is the primary current?
 <!-- id: physics-5-4-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12832,7 +13437,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.050 A
 - D. 0.25 A
 
-**Q1561.** Transformer cores are made of soft iron mainly because soft iron
+**Q1634.** Transformer cores are made of soft iron mainly because soft iron
 <!-- id: physics-5-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12841,13 +13446,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stays permanently magnetised
 - D. has a high resistance that reduces heat in the coils
 
-**Q1562.** 100 kW is to be transmitted through lines with a total resistance of 0.50 Ω. Calculate the power loss if it is transmitted at (a) 415 V and (b) 11 kV.
+**Q1635.** 100 kW is to be transmitted through lines with a total resistance of 0.50 Ω. Calculate the power loss if it is transmitted at (a) 415 V and (b) 11 kV.
 <!-- id: physics-5-4-16 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1563.** Which statement about an ideal step-down transformer is correct?
+**Q1636.** Which statement about an ideal step-down transformer is correct?
 <!-- id: physics-5-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12856,7 +13461,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The secondary delivers more power than the primary receives
 - D. The secondary has fewer turns and carries a larger current than the primary
 
-**Q1564.** A 1 : 10 step-up transformer is connected to a 50 Hz supply. What is the frequency of the secondary output?
+**Q1637.** A 1 : 10 step-up transformer is connected to a 50 Hz supply. What is the frequency of the secondary output?
 <!-- id: physics-5-4-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12865,7 +13470,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 50 Hz
 - D. 0 Hz
 
-**Q1565.** For the same power delivered, the transmission voltage is doubled. The power lost in the lines becomes
+**Q1638.** For the same power delivered, the transmission voltage is doubled. The power lost in the lines becomes
 <!-- id: physics-5-4-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12874,13 +13479,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. one quarter of its original value
 - D. unchanged
 
-**Q1566.** Explain why transformer cores are laminated.
+**Q1639.** Explain why transformer cores are laminated.
 <!-- id: physics-5-4-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1567.** 2.0 MW is transmitted at 40 kV through lines with a total resistance of 5.0 Ω. Approximately what percentage of the transmitted power is lost in the lines?
+**Q1640.** 2.0 MW is transmitted at 40 kV through lines with a total resistance of 5.0 Ω. Approximately what percentage of the transmitted power is lost in the lines?
 <!-- id: physics-5-4-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12889,7 +13494,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.063%
 - D. 0.63%
 
-**Q1568.** The main reason AC rather than DC has traditionally been used for electricity distribution in Australia is that
+**Q1641.** The main reason AC rather than DC has traditionally been used for electricity distribution in Australia is that
 <!-- id: physics-5-4-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12898,7 +13503,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. AC travels faster along wires than DC
 - D. AC is easier to store in batteries
 
-**Q1569.** A zone substation transformer steps 22 kV down to 415 V. What is the approximate primary : secondary turns ratio?
+**Q1642.** A zone substation transformer steps 22 kV down to 415 V. What is the approximate primary : secondary turns ratio?
 <!-- id: physics-5-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12907,19 +13512,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 530 : 1
 - D. 53 : 1
 
-**Q1570.** An ideal transformer's secondary supplies 4.0 A at 24 V to a load. The primary is connected to 240 V RMS. Calculate the primary current and the turns ratio.
+**Q1643.** An ideal transformer's secondary supplies 4.0 A at 24 V to a load. The primary is connected to 240 V RMS. Calculate the primary current and the turns ratio.
 <!-- id: physics-5-4-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1571.** A farm shed needs 20 kW at 240 V and is supplied by a line of total resistance 0.20 Ω. Calculate the voltage drop along the line and the power lost in it.
+**Q1644.** A farm shed needs 20 kW at 240 V and is supplied by a line of total resistance 0.20 Ω. Calculate the voltage drop along the line and the power lost in it.
 <!-- id: physics-5-4-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1572.** 10 MW is transmitted through lines of total resistance 5.0 Ω. Compare the power lost at 22 kV with the power lost at 220 kV.
+**Q1645.** 10 MW is transmitted through lines of total resistance 5.0 Ω. Compare the power lost at 22 kV with the power lost at 220 kV.
 <!-- id: physics-5-4-c1 -->
 *Challenge question*
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -12930,7 +13535,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Generators, alternators and AC/RMS; Transformers and transmission losses*
 
-**Q1573.** What energy transformation takes place in a photovoltaic (solar) cell?
+**Q1646.** What energy transformation takes place in a photovoltaic (solar) cell?
 <!-- id: physics-5-5-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12939,7 +13544,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Electrical energy to light energy
 - D. Light energy to electrical energy
 
-**Q1574.** Why is an inverter needed between rooftop solar panels and the wiring of a house?
+**Q1647.** Why is an inverter needed between rooftop solar panels and the wiring of a house?
 <!-- id: physics-5-5-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12948,7 +13553,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The panels produce a voltage that is always too high for a transformer
 - D. The panels produce AC, but household appliances and the grid use DC
 
-**Q1575.** How does a photovoltaic cell differ from the generator in a wind turbine?
+**Q1648.** How does a photovoltaic cell differ from the generator in a wind turbine?
 <!-- id: physics-5-5-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12957,7 +13562,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It produces an alternating voltage, and the generator produces a constant one
 - D. It needs no moving parts or changing magnetic flux to produce a voltage
 
-**Q1576.** A solar panel of area 1.7 m² receives light with a power of 1000 W for each square metre and produces 374 W. What is its efficiency?
+**Q1649.** A solar panel of area 1.7 m² receives light with a power of 1000 W for each square metre and produces 374 W. What is its efficiency?
 <!-- id: physics-5-5-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12966,7 +13571,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 64%
 - D. 22%
 
-**Q1577.** An inverter supplies 3680 W to a house at 230 V RMS. What is the RMS current?
+**Q1650.** An inverter supplies 3680 W to a house at 230 V RMS. What is the RMS current?
 <!-- id: physics-5-5-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12975,25 +13580,25 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 22.6 A
 - D. 11.3 A
 
-**Q1578.** A rooftop system of six panels supplies 4.00 kW of DC power to an inverter that is 96.0% efficient. Calculate the AC power delivered and the energy, in kWh, supplied in 5.0 hours at this power. (3 marks)
+**Q1651.** A rooftop system of six panels supplies 4.00 kW of DC power to an inverter that is 96.0% efficient. Calculate the AC power delivered and the energy, in kWh, supplied in 5.0 hours at this power. (3 marks)
 <!-- id: physics-5-5-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1579.** Sketching a graph of voltage against time, describe how the output of a photovoltaic panel in steady sunlight differs from the output of an ideal inverter connected to it. (2 marks)
+**Q1652.** Sketching a graph of voltage against time, describe how the output of a photovoltaic panel in steady sunlight differs from the output of an ideal inverter connected to it. (2 marks)
 <!-- id: physics-5-5-7 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1580.** Explain why a solar farm uses both inverters and step-up transformers before it sends power a long way to a city. (4 marks)
+**Q1653.** Explain why a solar farm uses both inverters and step-up transformers before it sends power a long way to a city. (4 marks)
 <!-- id: physics-5-5-8 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1581.** A solar panel produces a steady 40 V DC. It is connected directly to the primary coil of an ideal transformer with a turns ratio of 1 : 10. After the current becomes steady, the voltage across the secondary coil is
+**Q1654.** A solar panel produces a steady 40 V DC. It is connected directly to the primary coil of an ideal transformer with a turns ratio of 1 : 10. After the current becomes steady, the voltage across the secondary coil is
 <!-- id: physics-5-5-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13009,7 +13614,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Wave model of light (Physics, Units 1 & 2); The electromagnetic spectrum (Physics, Units 1 & 2)*
 
-**Q1582.** A red laser emits light of wavelength 600 nm in a vacuum. What is the frequency of this light? (c = 3.0 × 10^8 m s⁻¹)
+**Q1655.** A red laser emits light of wavelength 600 nm in a vacuum. What is the frequency of this light? (c = 3.0 × 10^8 m s⁻¹)
 <!-- id: physics-6-1-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13018,7 +13623,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.8 × 10^2 Hz
 - D. 5.0 × 10^11 Hz
 
-**Q1583.** Light passes from air into a glass block. Which property of the light remains unchanged?
+**Q1656.** Light passes from air into a glass block. Which property of the light remains unchanged?
 <!-- id: physics-6-1-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13027,7 +13632,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Speed
 - D. Both speed and wavelength
 
-**Q1584.** According to Maxwell's theory, electromagnetic waves are produced by:
+**Q1657.** According to Maxwell's theory, electromagnetic waves are produced by:
 <!-- id: physics-6-1-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13036,7 +13641,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. accelerating (e.g. oscillating) electric charges
 - D. a steady direct current in a straight wire
 
-**Q1585.** In an electromagnetic wave travelling through space, the electric and magnetic fields are:
+**Q1658.** In an electromagnetic wave travelling through space, the electric and magnetic fields are:
 <!-- id: physics-6-1-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13045,7 +13650,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. parallel to each other and to the direction of travel
 - D. perpendicular to each other and to the direction of travel
 
-**Q1586.** Triple J broadcasts on an FM frequency of about 100 MHz. What is the wavelength of these radio waves?
+**Q1659.** Triple J broadcasts on an FM frequency of about 100 MHz. What is the wavelength of these radio waves?
 <!-- id: physics-6-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13054,7 +13659,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 30 m
 - D. 3.0 × 10^16 m
 
-**Q1587.** Which scientist showed theoretically that electromagnetic waves should travel at about 3 × 10^8 m s⁻¹, suggesting that light is an electromagnetic wave?
+**Q1660.** Which scientist showed theoretically that electromagnetic waves should travel at about 3 × 10^8 m s⁻¹, suggesting that light is an electromagnetic wave?
 <!-- id: physics-6-1-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13063,7 +13668,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Thomas Young
 - D. Christiaan Huygens
 
-**Q1588.** Which colour of visible light has the highest frequency?
+**Q1661.** Which colour of visible light has the highest frequency?
 <!-- id: physics-6-1-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13072,7 +13677,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Violet
 - D. Green
 
-**Q1589.** What is the period of a light wave with frequency 5.0 × 10^14 Hz?
+**Q1662.** What is the period of a light wave with frequency 5.0 × 10^14 Hz?
 <!-- id: physics-6-1-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13081,7 +13686,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.0 × 10^-7 s
 - D. 2.0 × 10^-15 s
 
-**Q1590.** A green laser pointer emits light of wavelength 532 nm. What is its frequency?
+**Q1663.** A green laser pointer emits light of wavelength 532 nm. What is its frequency?
 <!-- id: physics-6-1-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13090,7 +13695,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.60 × 10^2 Hz
 - D. 5.64 × 10^5 Hz
 
-**Q1591.** Light of frequency 5.0 × 10^14 Hz travels through a plastic in which its speed is 2.0 × 10^8 m s⁻¹. What is its wavelength in the plastic?
+**Q1664.** Light of frequency 5.0 × 10^14 Hz travels through a plastic in which its speed is 2.0 × 10^8 m s⁻¹. What is its wavelength in the plastic?
 <!-- id: physics-6-1-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13099,7 +13704,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 250 nm
 - D. 1.0 × 10^23 m
 
-**Q1592.** Which statement correctly describes a key difference between light and sound?
+**Q1665.** Which statement correctly describes a key difference between light and sound?
 <!-- id: physics-6-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13108,7 +13713,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light can travel through a vacuum, but sound requires a medium.
 - D. Sound can be polarised, but light cannot.
 
-**Q1593.** In the wave model of light, increasing the amplitude of a light wave of fixed frequency increases its:
+**Q1666.** In the wave model of light, increasing the amplitude of a light wave of fixed frequency increases its:
 <!-- id: physics-6-1-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13117,7 +13722,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. wavelength
 - D. intensity (brightness)
 
-**Q1594.** In the 1850s, Foucault showed that light travels more slowly in water than in air. This result supported:
+**Q1667.** In the 1850s, Foucault showed that light travels more slowly in water than in air. This result supported:
 <!-- id: physics-6-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13126,7 +13731,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the idea that light needs no medium
 - D. the idea that light is a longitudinal wave
 
-**Q1595.** Which observation could NOT be explained by the classical wave model of light?
+**Q1668.** Which observation could NOT be explained by the classical wave model of light?
 <!-- id: physics-6-1-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13135,7 +13740,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Diffraction through a narrow slit
 - D. Refraction at a boundary
 
-**Q1596.** Electromagnetic radiation with a wavelength of 1.0 × 10^-10 m is best classified as:
+**Q1669.** Electromagnetic radiation with a wavelength of 1.0 × 10^-10 m is best classified as:
 <!-- id: physics-6-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13144,7 +13749,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. X-rays
 - D. microwaves
 
-**Q1597.** Two points along the direction of travel of a 600 nm light wave are 900 nm apart. The oscillations at these two points are:
+**Q1670.** Two points along the direction of travel of a 600 nm light wave are 900 nm apart. The oscillations at these two points are:
 <!-- id: physics-6-1-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13153,7 +13758,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. in phase, because all points on a light wave move together
 - D. exactly out of phase (half a cycle apart)
 
-**Q1598.** In Huygens' description of light, a wavefront is:
+**Q1671.** In Huygens' description of light, a wavefront is:
 <!-- id: physics-6-1-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13162,7 +13767,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the leading edge of a light pulse only
 - D. the direction in which the wave's energy travels
 
-**Q1599.** A radio wave, a visible light wave and an X-ray all travel through a vacuum. Which statement is correct?
+**Q1672.** A radio wave, a visible light wave and an X-ray all travel through a vacuum. Which statement is correct?
 <!-- id: physics-6-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13171,49 +13776,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The radio wave travels fastest because it has the longest wavelength.
 - D. They have the same frequency but different speeds.
 
-**Q1600.** Explain why electromagnetic waves, unlike sound, do not need a medium in which to travel.
+**Q1673.** Explain why electromagnetic waves, unlike sound, do not need a medium in which to travel.
 <!-- id: physics-6-1-19 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1601.** Red light with frequency 4.6 × 10^14 Hz travels through water at 2.25 × 10^8 m s⁻¹. Calculate its wavelength in water.
+**Q1674.** Red light with frequency 4.6 × 10^14 Hz travels through water at 2.25 × 10^8 m s⁻¹. Calculate its wavelength in water.
 <!-- id: physics-6-1-20 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1602.** A 4G mobile phone tower transmits at 2.6 GHz. Calculate the wavelength of the signal.
+**Q1675.** A 4G mobile phone tower transmits at 2.6 GHz. Calculate the wavelength of the signal.
 <!-- id: physics-6-1-21 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1603.** Distinguish between transverse and longitudinal waves, giving one example of each.
+**Q1676.** Distinguish between transverse and longitudinal waves, giving one example of each.
 <!-- id: physics-6-1-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1604.** Outline Maxwell's contribution to the understanding of light.
+**Q1677.** Outline Maxwell's contribution to the understanding of light.
 <!-- id: physics-6-1-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1605.** Describe what happens to the speed, frequency and wavelength of light as it passes from air into glass.
+**Q1678.** Describe what happens to the speed, frequency and wavelength of light as it passes from air into glass.
 <!-- id: physics-6-1-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1606.** How many wavelengths of 500 nm light fit into a distance of 1.0 mm?
+**Q1679.** How many wavelengths of 500 nm light fit into a distance of 1.0 mm?
 <!-- id: physics-6-1-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1607.** Light of wavelength 600 nm in air enters glass, where it slows down. Its frequency in air, and what happens to its frequency in glass, are:
+**Q1680.** Light of wavelength 600 nm in air enters glass, where it slows down. Its frequency in air, and what happens to its frequency in glass, are:
 <!-- id: physics-6-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13227,7 +13832,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Wave properties and electromagnetic waves*
 
-**Q1608.** In a Young's double-slit experiment, a bright fringe occurs at a point where the path difference from the two slits is:
+**Q1681.** In a Young's double-slit experiment, a bright fringe occurs at a point where the path difference from the two slits is:
 <!-- id: physics-6-2-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13236,7 +13841,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a whole number of wavelengths, nλ
 - D. zero only
 
-**Q1609.** In a Young's double-slit pattern, a dark fringe occurs where the path difference is:
+**Q1682.** In a Young's double-slit pattern, a dark fringe occurs where the path difference is:
 <!-- id: physics-6-2-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13245,7 +13850,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. λ/n, where n = 1, 2, 3, …
 - D. (n − ½)λ, where n = 1, 2, 3, …
 
-**Q1610.** Light of wavelength 600 nm passes through two slits 0.30 mm apart and falls on a screen 2.0 m away. What is the spacing between adjacent bright fringes?
+**Q1683.** Light of wavelength 600 nm passes through two slits 0.30 mm apart and falls on a screen 2.0 m away. What is the spacing between adjacent bright fringes?
 <!-- id: physics-6-2-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13254,7 +13859,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.0 mm
 - D. 8.0 mm
 
-**Q1611.** In a Young's double-slit experiment, the slit separation is increased while everything else is unchanged. The fringe spacing will:
+**Q1684.** In a Young's double-slit experiment, the slit separation is increased while everything else is unchanged. The fringe spacing will:
 <!-- id: physics-6-2-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13263,7 +13868,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stay the same
 - D. become zero
 
-**Q1612.** A Young's double-slit experiment is repeated with blue light instead of red light. Compared with the red pattern, the blue fringes will be:
+**Q1685.** A Young's double-slit experiment is repeated with blue light instead of red light. Compared with the red pattern, the blue fringes will be:
 <!-- id: physics-6-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13272,7 +13877,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. closer together
 - D. replaced by a single bright band
 
-**Q1613.** The screen in a Young's double-slit experiment is moved further from the slits. The fringe spacing will:
+**Q1686.** The screen in a Young's double-slit experiment is moved further from the slits. The fringe spacing will:
 <!-- id: physics-6-2-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13281,7 +13886,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. decrease, then increase
 - D. increase
 
-**Q1614.** Light of wavelength 500 nm is used in a double-slit experiment. What is the path difference to the third bright fringe either side of the central maximum?
+**Q1687.** Light of wavelength 500 nm is used in a double-slit experiment. What is the path difference to the third bright fringe either side of the central maximum?
 <!-- id: physics-6-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13290,7 +13895,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.0 µm
 - D. 0.75 µm
 
-**Q1615.** Light of wavelength 600 nm is used in a Young's experiment. What is the path difference at the second dark fringe from the centre?
+**Q1688.** Light of wavelength 600 nm is used in a Young's experiment. What is the path difference at the second dark fringe from the centre?
 <!-- id: physics-6-2-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13299,7 +13904,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 600 nm
 - D. 300 nm
 
-**Q1616.** In a double-slit experiment using 500 nm light, point P on the screen has a path difference of 1.25 µm. What is observed at P?
+**Q1689.** In a double-slit experiment using 500 nm light, point P on the screen has a path difference of 1.25 µm. What is observed at P?
 <!-- id: physics-6-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13308,7 +13913,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A dark fringe (the third dark fringe from the centre)
 - D. A bright fringe, because 1.25 µm is greater than λ
 
-**Q1617.** In Young's original experiment, light from a single source was passed through a single slit before the double slits. The main purpose was to make the two slits act as:
+**Q1690.** In Young's original experiment, light from a single source was passed through a single slit before the double slits. The main purpose was to make the two slits act as:
 <!-- id: physics-6-2-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13317,7 +13922,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. polarised sources
 - D. coherent sources with a constant phase relationship
 
-**Q1618.** Two identical car headlights shining on a wall do not produce a visible interference pattern because the light from them is:
+**Q1691.** Two identical car headlights shining on a wall do not produce a visible interference pattern because the light from them is:
 <!-- id: physics-6-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13326,7 +13931,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. travelling too fast
 - D. longitudinal
 
-**Q1619.** A double-slit pattern has a fringe spacing of 2.4 mm when the slits are 0.50 mm apart and the screen is 2.0 m away. What is the wavelength of the light?
+**Q1692.** A double-slit pattern has a fringe spacing of 2.4 mm when the slits are 0.50 mm apart and the screen is 2.0 m away. What is the wavelength of the light?
 <!-- id: physics-6-2-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13335,7 +13940,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.2 × 10^3 nm
 - D. 6.0 × 10^3 nm
 
-**Q1620.** Young's double-slit experiment provided strong evidence that light:
+**Q1693.** Young's double-slit experiment provided strong evidence that light:
 <!-- id: physics-6-2-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13344,7 +13949,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. behaves as a wave
 - D. travels faster in glass than in air
 
-**Q1621.** A Young's double-slit apparatus is completely immersed in water, where light travels more slowly than in air. The fringe spacing will:
+**Q1694.** A Young's double-slit apparatus is completely immersed in water, where light travels more slowly than in air. The fringe spacing will:
 <!-- id: physics-6-2-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13353,7 +13958,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. double
 - D. decrease
 
-**Q1622.** In a double-slit pattern the fringe spacing is 2.0 mm. What is the distance from the centre of the central bright fringe to the centre of the third dark fringe?
+**Q1695.** In a double-slit pattern the fringe spacing is 2.0 mm. What is the distance from the centre of the central bright fringe to the centre of the third dark fringe?
 <!-- id: physics-6-2-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13362,7 +13967,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 mm
 - D. 7.0 mm
 
-**Q1623.** Destructive interference between two light waves of equal amplitude occurs when the waves arrive:
+**Q1696.** Destructive interference between two light waves of equal amplitude occurs when the waves arrive:
 <!-- id: physics-6-2-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13371,7 +13976,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a whole cycle out of phase
 - D. with a path difference of zero
 
-**Q1624.** In a double-slit interference pattern, what happens to the light energy that does not reach the dark fringes?
+**Q1697.** In a double-slit interference pattern, what happens to the light energy that does not reach the dark fringes?
 <!-- id: physics-6-2-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13380,7 +13985,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It is redistributed to the bright fringes.
 - D. It is converted into heat in the slits.
 
-**Q1625.** Light of wavelength 650 nm passes through slits 0.25 mm apart onto a screen 1.5 m away. How far from the centre of the central maximum is the fourth bright fringe?
+**Q1698.** Light of wavelength 650 nm passes through slits 0.25 mm apart onto a screen 1.5 m away. How far from the centre of the central maximum is the fourth bright fringe?
 <!-- id: physics-6-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13389,49 +13994,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 19.5 mm
 - D. 15.6 mm
 
-**Q1626.** Explain, using the idea of path difference, how bright and dark fringes form in Young's double-slit experiment.
+**Q1699.** Explain, using the idea of path difference, how bright and dark fringes form in Young's double-slit experiment.
 <!-- id: physics-6-2-19 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1627.** A 532 nm green laser produces fringes 4.0 mm apart on a screen 3.0 m from a double slit. Calculate the slit separation.
+**Q1700.** A 532 nm green laser produces fringes 4.0 mm apart on a screen 3.0 m from a double slit. Calculate the slit separation.
 <!-- id: physics-6-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1628.** Light of wavelength 640 nm is used in a double-slit experiment. What is the path difference to the first dark fringe?
+**Q1701.** Light of wavelength 640 nm is used in a double-slit experiment. What is the path difference to the first dark fringe?
 <!-- id: physics-6-2-21 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1629.** During a Young's double-slit experiment, one slit is covered. Describe how the pattern on the screen changes.
+**Q1702.** During a Young's double-slit experiment, one slit is covered. Describe how the pattern on the screen changes.
 <!-- id: physics-6-2-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1630.** A student measures that 10 fringe spacings cover 25 mm on a screen 1.0 m from a double slit with separation 0.20 mm. Calculate the wavelength of the light.
+**Q1703.** A student measures that 10 fringe spacings cover 25 mm on a screen 1.0 m from a double slit with separation 0.20 mm. Calculate the wavelength of the light.
 <!-- id: physics-6-2-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1631.** Describe the pattern seen when white light is used in a Young's double-slit experiment, and explain it.
+**Q1704.** Describe the pattern seen when white light is used in a Young's double-slit experiment, and explain it.
 <!-- id: physics-6-2-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1632.** Explain why Young's double-slit result was a problem for Newton's particle model of light.
+**Q1705.** Explain why Young's double-slit result was a problem for Newton's particle model of light.
 <!-- id: physics-6-2-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1633.** In a Young's double-slit experiment, λ = 600 nm, the slit separation is 0.30 mm and the screen is 2.0 m away. Find the fringe spacing, and state what happens to it if blue light is used.
+**Q1706.** In a Young's double-slit experiment, λ = 600 nm, the slit separation is 0.30 mm and the screen is 2.0 m away. Find the fringe spacing, and state what happens to it if blue light is used.
 <!-- id: physics-6-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -13442,7 +14047,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Wave properties and electromagnetic waves*
 
-**Q1634.** Diffraction of a wave through a gap is most noticeable when:
+**Q1707.** Diffraction of a wave through a gap is most noticeable when:
 <!-- id: physics-6-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13451,7 +14056,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the wave has a very high frequency
 - D. the wave has a very large amplitude
 
-**Q1635.** Light of wavelength 500 nm passes through each of the following slits. Which produces the greatest diffraction?
+**Q1708.** Light of wavelength 500 nm passes through each of the following slits. Which produces the greatest diffraction?
 <!-- id: physics-6-3-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13460,7 +14065,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A 50 µm slit
 - D. A 5 mm slit
 
-**Q1636.** A single slit is made narrower while the wavelength of light is unchanged. The central bright band of the diffraction pattern will:
+**Q1709.** A single slit is made narrower while the wavelength of light is unchanged. The central bright band of the diffraction pattern will:
 <!-- id: physics-6-3-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13469,7 +14074,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. become wider
 - D. split into two bands
 
-**Q1637.** You can hear people talking in a corridor around a corner, but cannot see them. The best explanation is that:
+**Q1710.** You can hear people talking in a corridor around a corner, but cannot see them. The best explanation is that:
 <!-- id: physics-6-3-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13478,7 +14083,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. sound is a transverse wave
 - D. sound wavelengths are comparable to the doorway width, but light wavelengths are far smaller
 
-**Q1638.** Red light and blue light pass in turn through the same narrow slit. Compared with the blue pattern, the red diffraction pattern is:
+**Q1711.** Red light and blue light pass in turn through the same narrow slit. Compared with the blue pattern, the red diffraction pattern is:
 <!-- id: physics-6-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13487,7 +14092,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the same width
 - D. not formed at all
 
-**Q1639.** When light diffracts through a narrow slit in air, which statement is correct?
+**Q1712.** When light diffracts through a narrow slit in air, which statement is correct?
 <!-- id: physics-6-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13496,7 +14101,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Its speed decreases.
 - D. Its frequency decreases.
 
-**Q1640.** In hilly regions of country Victoria, AM radio (wavelength about 300 m) is often received better than FM radio (wavelength about 3 m). This is mainly because:
+**Q1713.** In hilly regions of country Victoria, AM radio (wavelength about 300 m) is often received better than FM radio (wavelength about 3 m). This is mainly because:
 <!-- id: physics-6-3-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13505,7 +14110,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. longer-wavelength AM waves diffract more around hills
 - D. AM waves have a higher frequency
 
-**Q1641.** Microwaves of wavelength 3.0 cm pass through a gap of 6.0 cm. What is the value of λ/w?
+**Q1714.** Microwaves of wavelength 3.0 cm pass through a gap of 6.0 cm. What is the value of λ/w?
 <!-- id: physics-6-3-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13514,7 +14119,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 18
 - D. 0.50
 
-**Q1642.** Light of wavelength 500 nm passes through a 2.0 mm wide gap. Which best describes the diffraction?
+**Q1715.** Light of wavelength 500 nm passes through a 2.0 mm wide gap. Which best describes the diffraction?
 <!-- id: physics-6-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13523,7 +14128,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Very significant, because λ/w is about 1
 - D. None at all, because light cannot diffract
 
-**Q1643.** Large telescopes such as those at Siding Spring Observatory have wide apertures partly because a larger aperture:
+**Q1716.** Large telescopes such as those at Siding Spring Observatory have wide apertures partly because a larger aperture:
 <!-- id: physics-6-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13532,7 +14137,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. increases diffraction, making images brighter
 - D. polarises the incoming light
 
-**Q1644.** Ocean waves of wavelength 20 m approach a harbour entrance 20 m wide. Inside the harbour the waves will:
+**Q1717.** Ocean waves of wavelength 20 m approach a harbour entrance 20 m wide. Inside the harbour the waves will:
 <!-- id: physics-6-3-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13541,7 +14146,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. spread out significantly into the harbour
 - D. double in wavelength
 
-**Q1645.** The wavelength of light and the width of a slit are both doubled. Compared with the original, the amount of diffraction will be:
+**Q1718.** The wavelength of light and the width of a slit are both doubled. Compared with the original, the amount of diffraction will be:
 <!-- id: physics-6-3-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13550,7 +14155,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. four times greater
 - D. the same
 
-**Q1646.** Which change will increase the diffraction of light passing through a single slit?
+**Q1719.** Which change will increase the diffraction of light passing through a single slit?
 <!-- id: physics-6-3-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13559,7 +14164,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Making the slit wider
 - D. Increasing the brightness of the light
 
-**Q1647.** The intensity of a laser beam passing through a single slit is increased. The diffraction pattern will be:
+**Q1720.** The intensity of a laser beam passing through a single slit is increased. The diffraction pattern will be:
 <!-- id: physics-6-3-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13568,7 +14173,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. narrower and brighter
 - D. unchanged in brightness but wider
 
-**Q1648.** For monochromatic light passing through a single slit, the pattern on the screen consists of:
+**Q1721.** For monochromatic light passing through a single slit, the pattern on the screen consists of:
 <!-- id: physics-6-3-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13577,7 +14182,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a broad, bright central band with much fainter, narrower side bands
 - D. a continuous spectrum of colours
 
-**Q1649.** Laser light passing the sharp edge of a razor blade produces faint bright and dark bands at the edge of the shadow. This is mainly due to:
+**Q1722.** Laser light passing the sharp edge of a razor blade produces faint bright and dark bands at the edge of the shadow. This is mainly due to:
 <!-- id: physics-6-3-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13586,7 +14191,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. dispersion
 - D. diffraction
 
-**Q1650.** Which wave would diffract MOST when passing through a 1.0 m wide doorway?
+**Q1723.** Which wave would diffract MOST when passing through a 1.0 m wide doorway?
 <!-- id: physics-6-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13595,7 +14200,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Infrared radiation (λ = 10 µm)
 - D. Visible light (λ = 500 nm)
 
-**Q1651.** Which observation is the strongest evidence from diffraction that light behaves as a wave?
+**Q1724.** Which observation is the strongest evidence from diffraction that light behaves as a wave?
 <!-- id: physics-6-3-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13604,49 +14209,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light reflects from a mirror at equal angles.
 - D. Light from the Sun takes about 8 minutes to reach Earth.
 
-**Q1652.** State how the amount of diffraction depends on wavelength and gap width.
+**Q1725.** State how the amount of diffraction depends on wavelength and gap width.
 <!-- id: physics-6-3-19 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1653.** A Wi-Fi router transmits at 2.4 GHz. The signal passes through a 0.125 m gap between two steel shelves. Calculate λ/w and comment on the diffraction.
+**Q1726.** A Wi-Fi router transmits at 2.4 GHz. The signal passes through a 0.125 m gap between two steel shelves. Calculate λ/w and comment on the diffraction.
 <!-- id: physics-6-3-20 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1654.** Explain why you can hear a radio playing in the next room through an open door, even though you cannot see it.
+**Q1727.** Explain why you can hear a radio playing in the next room through an open door, even though you cannot see it.
 <!-- id: physics-6-3-21 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1655.** Describe the single-slit diffraction pattern produced by a red laser, and how it changes as the slit is made narrower.
+**Q1728.** Describe the single-slit diffraction pattern produced by a red laser, and how it changes as the slit is made narrower.
 <!-- id: physics-6-3-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1656.** A red laser (650 nm) passing through a 0.10 mm slit produces a certain amount of diffraction. What slit width would give the same diffraction for blue light of 450 nm?
+**Q1729.** A red laser (650 nm) passing through a 0.10 mm slit produces a certain amount of diffraction. What slit width would give the same diffraction for blue light of 450 nm?
 <!-- id: physics-6-3-23 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1657.** Microchip manufacturers use ultraviolet light rather than visible light to make extremely small circuit features. Explain why, in terms of diffraction.
+**Q1730.** Microchip manufacturers use ultraviolet light rather than visible light to make extremely small circuit features. Explain why, in terms of diffraction.
 <!-- id: physics-6-3-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1658.** Explain how the diffraction of light supports the wave model rather than Newton's particle model.
+**Q1731.** Explain how the diffraction of light supports the wave model rather than Newton's particle model.
 <!-- id: physics-6-3-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1659.** A microscope that uses visible light (about 500 nm) can’t form a clear image of a virus 50 nm wide. What is the main reason?
+**Q1732.** A microscope that uses visible light (about 500 nm) can’t form a clear image of a virus 50 nm wide. What is the main reason?
 <!-- id: physics-6-3-26 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13655,13 +14260,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The speed of light is too great, so the image can’t be recorded in time
 - D. The frequency is too high, so all of the light is absorbed by the virus
 
-**Q1660.** Explain why radar with a wavelength of 3 cm can locate a ship but can’t show the shape of a small bolt on its deck. (2 marks)
+**Q1733.** Explain why radar with a wavelength of 3 cm can locate a ship but can’t show the shape of a small bolt on its deck. (2 marks)
 <!-- id: physics-6-3-27 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1661.** Which combination gives the most noticeable diffraction through a gap?
+**Q1734.** Which combination gives the most noticeable diffraction through a gap?
 <!-- id: physics-6-3-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13675,7 +14280,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Low (comes up less often in exams) · Prerequisites: Wave properties and electromagnetic waves*
 
-**Q1662.** The fact that light can be polarised shows that light is:
+**Q1735.** The fact that light can be polarised shows that light is:
 <!-- id: physics-6-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13684,7 +14289,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a transverse wave
 - D. a mechanical wave
 
-**Q1663.** Unpolarised light passes through an ideal polarising filter. The intensity of the transmitted light is:
+**Q1736.** Unpolarised light passes through an ideal polarising filter. The intensity of the transmitted light is:
 <!-- id: physics-6-4-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13693,7 +14298,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. half the original intensity
 
-**Q1664.** Two ideal polarising filters are placed with their transmission axes at 90° to each other. Unpolarised light is shone through both. The light emerging is:
+**Q1737.** Two ideal polarising filters are placed with their transmission axes at 90° to each other. Unpolarised light is shone through both. The light emerging is:
 <!-- id: physics-6-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13702,7 +14307,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a quarter of the original intensity
 - D. the same as the original intensity
 
-**Q1665.** Sound waves in air cannot be polarised because they are:
+**Q1738.** Sound waves in air cannot be polarised because they are:
 <!-- id: physics-6-4-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13711,7 +14316,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. mechanical waves with long wavelengths
 - D. unable to diffract
 
-**Q1666.** Polarised sunglasses reduce glare from the surface of Port Phillip Bay because:
+**Q1739.** Polarised sunglasses reduce glare from the surface of Port Phillip Bay because:
 <!-- id: physics-6-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13720,7 +14325,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. reflected light is partly horizontally polarised and the lenses only transmit vertically polarised light
 - D. reflected light is vertically polarised and the lenses block vertical light
 
-**Q1667.** Plane-polarised light is light in which:
+**Q1740.** Plane-polarised light is light in which:
 <!-- id: physics-6-4-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13729,7 +14334,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the magnetic field is zero
 - D. the electric field oscillates in only one plane
 
-**Q1668.** A polarising filter is rotated slowly through 360° in front of a beam of plane-polarised light. The transmitted intensity:
+**Q1741.** A polarising filter is rotated slowly through 360° in front of a beam of plane-polarised light. The transmitted intensity:
 <!-- id: physics-6-4-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13738,7 +14343,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. goes from maximum to zero once
 - D. goes from maximum to zero four times
 
-**Q1669.** A polarising filter is rotated in front of an unpolarised light source such as an incandescent globe. The transmitted intensity:
+**Q1742.** A polarising filter is rotated in front of an unpolarised light source such as an incandescent globe. The transmitted intensity:
 <!-- id: physics-6-4-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13747,7 +14352,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stays constant at the original intensity
 - D. drops to zero
 
-**Q1670.** A third polarising filter with its axis at 45° is placed between two crossed polarisers. Unpolarised light is shone through all three. What is observed?
+**Q1743.** A third polarising filter with its axis at 45° is placed between two crossed polarisers. Unpolarised light is shone through all three. What is observed?
 <!-- id: physics-6-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13756,7 +14361,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Some light now emerges from the final filter.
 - D. The light emerges unpolarised.
 
-**Q1671.** Which of these waves can be polarised?
+**Q1744.** Which of these waves can be polarised?
 <!-- id: physics-6-4-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13765,7 +14370,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Seismic P-waves
 - D. Microwaves
 
-**Q1672.** By convention, the direction of polarisation of an electromagnetic wave is the direction of oscillation of its:
+**Q1745.** By convention, the direction of polarisation of an electromagnetic wave is the direction of oscillation of its:
 <!-- id: physics-6-4-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13774,7 +14379,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. wave velocity
 - D. energy transfer
 
-**Q1673.** A TV station broadcasts horizontally polarised signals. For best reception, the rods of a rooftop antenna should be:
+**Q1746.** A TV station broadcasts horizontally polarised signals. For best reception, the rods of a rooftop antenna should be:
 <!-- id: physics-6-4-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13783,7 +14388,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. at 45°
 - D. pointing directly at the transmitter along the line of travel
 
-**Q1674.** A student wearing polarised sunglasses looks at a laptop screen and tilts her head 90°. The screen becomes much darker. This shows that light from the screen is:
+**Q1747.** A student wearing polarised sunglasses looks at a laptop screen and tilts her head 90°. The screen becomes much darker. This shows that light from the screen is:
 <!-- id: physics-6-4-13 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13792,7 +14397,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. polarised
 - D. coherent and monochromatic
 
-**Q1675.** Unpolarised light of intensity 80 W m⁻² passes through two ideal polarisers with parallel transmission axes. The final intensity is:
+**Q1748.** Unpolarised light of intensity 80 W m⁻² passes through two ideal polarisers with parallel transmission axes. The final intensity is:
 <!-- id: physics-6-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13801,7 +14406,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0 W m⁻²
 - D. 40 W m⁻²
 
-**Q1676.** Huygens believed light was a longitudinal wave. Which observation is inconsistent with this belief?
+**Q1749.** Huygens believed light was a longitudinal wave. Which observation is inconsistent with this belief?
 <!-- id: physics-6-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13810,7 +14415,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light can be refracted.
 - D. Light shows interference.
 
-**Q1677.** A photographer uses a polarising filter to darken the blue sky in landscape photos. This works because:
+**Q1750.** A photographer uses a polarising filter to darken the blue sky in landscape photos. This works because:
 <!-- id: physics-6-4-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13819,7 +14424,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the filter refracts blue light away from the lens
 - D. sunlight is fully polarised before entering the atmosphere
 
-**Q1678.** An electromagnetic wave travels in the +x direction with its electric field oscillating along the y-axis. Its magnetic field oscillates along the:
+**Q1751.** An electromagnetic wave travels in the +x direction with its electric field oscillating along the y-axis. Its magnetic field oscillates along the:
 <!-- id: physics-6-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13828,7 +14433,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. z-axis
 - D. y-axis and z-axis equally
 
-**Q1679.** Light from the Sun is described as unpolarised. This means that:
+**Q1752.** Light from the Sun is described as unpolarised. This means that:
 <!-- id: physics-6-4-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A*
 
@@ -13837,49 +14442,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. it contains only one wavelength
 - D. its electric field oscillates in all directions perpendicular to its direction of travel
 
-**Q1680.** Explain why polarisation provides evidence that light is a transverse wave.
+**Q1753.** Explain why polarisation provides evidence that light is a transverse wave.
 <!-- id: physics-6-4-19 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1681.** Explain how polarised sunglasses reduce glare from a wet road.
+**Q1754.** Explain how polarised sunglasses reduce glare from a wet road.
 <!-- id: physics-6-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1682.** Unpolarised light of intensity 120 W m⁻² passes through a polariser, then through a second polariser whose axis is at 90° to the first. State the intensity after each filter.
+**Q1755.** Unpolarised light of intensity 120 W m⁻² passes through a polariser, then through a second polariser whose axis is at 90° to the first. State the intensity after each filter.
 <!-- id: physics-6-4-21 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1683.** Describe a simple test to determine whether a light source is polarised.
+**Q1756.** Describe a simple test to determine whether a light source is polarised.
 <!-- id: physics-6-4-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1684.** Distinguish between polarised and unpolarised light.
+**Q1757.** Distinguish between polarised and unpolarised light.
 <!-- id: physics-6-4-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1685.** Explain why sound waves cannot be polarised.
+**Q1758.** Explain why sound waves cannot be polarised.
 <!-- id: physics-6-4-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1686.** Maxwell's theory predicted that light is a transverse electromagnetic wave. Explain how the polarisation of light supports this prediction.
+**Q1759.** Maxwell's theory predicted that light is a transverse electromagnetic wave. Explain how the polarisation of light supports this prediction.
 <!-- id: physics-6-4-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1687.** Unpolarised light passes through two polarisers at 90° to each other, and no light emerges. A third polariser at 45° is placed between them. Now:
+**Q1760.** Unpolarised light passes through two polarisers at 90° to each other, and no light emerges. A third polariser at 45° is placed between them. Now:
 <!-- id: physics-6-4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13893,7 +14498,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Wave properties and electromagnetic waves*
 
-**Q1688.** How does a standing wave form on a string that is fixed at one end and shaken at the other?
+**Q1761.** How does a standing wave form on a string that is fixed at one end and shaken at the other?
 <!-- id: physics-6-5-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13902,7 +14507,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The string is stretched until it can’t vibrate
 - D. The travelling wave slows down until it stops
 
-**Q1689.** What is a node of a standing wave?
+**Q1762.** What is a node of a standing wave?
 <!-- id: physics-6-5-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13911,7 +14516,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A point that moves along with the wave’s speed
 - D. A point where the displacement is always zero
 
-**Q1690.** What is the distance between neighbouring nodes in a standing wave of wavelength λ?
+**Q1763.** What is the distance between neighbouring nodes in a standing wave of wavelength λ?
 <!-- id: physics-6-5-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13920,7 +14525,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2λ
 - D. λ/2
 
-**Q1691.** A string 0.60 m long, fixed at both ends, vibrates in its fundamental mode (first harmonic). What is the wavelength?
+**Q1764.** A string 0.60 m long, fixed at both ends, vibrates in its fundamental mode (first harmonic). What is the wavelength?
 <!-- id: physics-6-5-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13929,7 +14534,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.60 m
 - D. 0.30 m
 
-**Q1692.** A string 0.90 m long is fixed at both ends. A standing wave on it has four nodes, counting both ends. What is the wavelength?
+**Q1765.** A string 0.90 m long is fixed at both ends. A standing wave on it has four nodes, counting both ends. What is the wavelength?
 <!-- id: physics-6-5-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13938,7 +14543,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.30 m
 - D. 0.90 m
 
-**Q1693.** The fundamental frequency of a string fixed at both ends is 110 Hz. Which of these can’t be a frequency of a standing wave on the string, if the tension stays the same?
+**Q1766.** The fundamental frequency of a string fixed at both ends is 110 Hz. Which of these can’t be a frequency of a standing wave on the string, if the tension stays the same?
 <!-- id: physics-6-5-6 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13947,7 +14552,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 440 Hz
 - D. 220 Hz
 
-**Q1694.** Waves travel at 48 m s⁻¹ along a string 0.80 m long that is fixed at both ends. What is the frequency of its second harmonic?
+**Q1767.** Waves travel at 48 m s⁻¹ along a string 0.80 m long that is fixed at both ends. What is the frequency of its second harmonic?
 <!-- id: physics-6-5-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13956,7 +14561,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 60 Hz
 - D. 120 Hz
 
-**Q1695.** Microwaves reflect from a metal plate back towards their source. A detector moved along the line between them finds minimum signals 1.5 cm apart. What is the wavelength?
+**Q1768.** Microwaves reflect from a metal plate back towards their source. A detector moved along the line between them finds minimum signals 1.5 cm apart. What is the wavelength?
 <!-- id: physics-6-5-8 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13965,7 +14570,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 cm
 - D. 1.5 cm
 
-**Q1696.** How does a standing wave differ from a travelling wave?
+**Q1769.** How does a standing wave differ from a travelling wave?
 <!-- id: physics-6-5-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13974,43 +14579,43 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It has no frequency, as every point on the medium is at rest at all times
 - D. It is always longitudinal, and a travelling wave is always transverse
 
-**Q1697.** Explain, using superposition, how nodes and antinodes form when a wave meets its reflection. (3 marks)
+**Q1770.** Explain, using superposition, how nodes and antinodes form when a wave meets its reflection. (3 marks)
 <!-- id: physics-6-5-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1698.** A guitar string 0.65 m long has a fundamental frequency of 196 Hz. Calculate the speed of waves on the string and the frequency of its third harmonic. (3 marks)
+**Q1771.** A guitar string 0.65 m long has a fundamental frequency of 196 Hz. Calculate the speed of waves on the string and the frequency of its third harmonic. (3 marks)
 <!-- id: physics-6-5-11 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1699.** A player shortens the vibrating part of a string by pressing it against the neck of a guitar. Explain why the pitch rises. (2 marks)
+**Q1772.** A player shortens the vibrating part of a string by pressing it against the neck of a guitar. Explain why the pitch rises. (2 marks)
 <!-- id: physics-6-5-12 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1700.** A string fixed at both ends has standing waves at 150 Hz and 200 Hz, with none in between. Find the fundamental frequency, and state which harmonics these two are. (3 marks)
+**Q1773.** A string fixed at both ends has standing waves at 150 Hz and 200 Hz, with none in between. Find the fundamental frequency, and state which harmonics these two are. (3 marks)
 <!-- id: physics-6-5-13 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1701.** A microwave oven operates at 2.45 GHz. With the turntable removed, melted spots form in a flat block of chocolate. Calculate the expected distance between neighbouring melted spots, and explain why they form. (4 marks)
+**Q1774.** A microwave oven operates at 2.45 GHz. With the turntable removed, melted spots form in a flat block of chocolate. Calculate the expected distance between neighbouring melted spots, and explain why they form. (4 marks)
 <!-- id: physics-6-5-14 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1702.** Explain why only certain wavelengths can form standing waves on a string that is fixed at both ends. (2 marks)
+**Q1775.** Explain why only certain wavelengths can form standing waves on a string that is fixed at both ends. (2 marks)
 <!-- id: physics-6-5-15 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1703.** A string of length L, fixed at both ends, vibrates in its third harmonic. The tension is then changed so that the wave speed doubles, while the vibrator’s frequency stays the same. What is the new wavelength, and can a standing wave form?
+**Q1776.** A string of length L, fixed at both ends, vibrates in its third harmonic. The tension is then changed so that the wave speed doubles, while the vibrator’s frequency stays the same. What is the new wavelength, and can a standing wave form?
 <!-- id: physics-6-5-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14026,7 +14631,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Wave properties and electromagnetic waves*
 
-**Q1704.** Using hc = 1.24 × 10^-6 eV m, what is the energy of a photon of wavelength 500 nm?
+**Q1777.** Using hc = 1.24 × 10^-6 eV m, what is the energy of a photon of wavelength 500 nm?
 <!-- id: physics-7-1-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14035,7 +14640,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.98 × 10^-19 eV
 - D. 6.20 eV
 
-**Q1705.** Sodium has a work function of 2.30 eV. Taking h = 4.14 × 10^-15 eV s, what is its threshold frequency?
+**Q1778.** Sodium has a work function of 2.30 eV. Taking h = 4.14 × 10^-15 eV s, what is its threshold frequency?
 <!-- id: physics-7-1-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14044,7 +14649,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.80 × 10^-15 Hz
 - D. 5.56 × 10^15 Hz
 
-**Q1706.** Light of wavelength 400 nm falls on a metal with work function 2.30 eV. What is the maximum kinetic energy of the photoelectrons? (hc = 1.24 × 10^-6 eV m)
+**Q1779.** Light of wavelength 400 nm falls on a metal with work function 2.30 eV. What is the maximum kinetic energy of the photoelectrons? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-1-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14053,13 +14658,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.80 eV
 - D. 2.30 eV
 
-**Q1707.** Explain why increasing the intensity of red light that is below the threshold frequency of a metal does not cause photoelectrons to be emitted.
+**Q1780.** Explain why increasing the intensity of red light that is below the threshold frequency of a metal does not cause photoelectrons to be emitted.
 <!-- id: physics-7-1-4 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1708.** Photons of energy 4.0 eV eject electrons from a metal with work function 2.5 eV. What is the stopping voltage?
+**Q1781.** Photons of energy 4.0 eV eject electrons from a metal with work function 2.5 eV. What is the stopping voltage?
 <!-- id: physics-7-1-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14068,7 +14673,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.5 V
 - D. 1.5 V
 
-**Q1709.** A metal surface is illuminated with light above its threshold frequency. The intensity is doubled while the frequency is kept constant. Which statement is correct?
+**Q1782.** A metal surface is illuminated with light above its threshold frequency. The intensity is doubled while the frequency is kept constant. Which statement is correct?
 <!-- id: physics-7-1-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14077,7 +14682,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both the photocurrent and the maximum kinetic energy double.
 - D. The stopping voltage doubles.
 
-**Q1710.** Red light below the threshold frequency of a metal shines on it. The intensity is increased greatly. What happens?
+**Q1783.** Red light below the threshold frequency of a metal shines on it. The intensity is increased greatly. What happens?
 <!-- id: physics-7-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14086,13 +14691,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Photoelectrons are emitted with very low kinetic energy.
 - D. The work function of the metal decreases.
 
-**Q1711.** Ultraviolet light of wavelength 250 nm shines on zinc (work function 4.3 eV). Calculate the maximum kinetic energy of the photoelectrons in eV. (hc = 1.24 × 10^-6 eV m)
+**Q1784.** Ultraviolet light of wavelength 250 nm shines on zinc (work function 4.3 eV). Calculate the maximum kinetic energy of the photoelectrons in eV. (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-1-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1712.** A graph of maximum kinetic energy of photoelectrons (y-axis) against frequency of incident light (x-axis) is a straight line. Its gradient equals:
+**Q1785.** A graph of maximum kinetic energy of photoelectrons (y-axis) against frequency of incident light (x-axis) is a straight line. Its gradient equals:
 <!-- id: physics-7-1-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14101,7 +14706,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Planck's constant
 - D. the charge of an electron
 
-**Q1713.** On a graph of maximum kinetic energy of photoelectrons against frequency, the intercept on the energy axis (extrapolated) equals:
+**Q1786.** On a graph of maximum kinetic energy of photoelectrons against frequency, the intercept on the energy axis (extrapolated) equals:
 <!-- id: physics-7-1-10 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14110,7 +14715,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. zero
 - D. the negative of the work function
 
-**Q1714.** Ek max versus frequency graphs are drawn for potassium and for zinc. Compared with each other, the two lines:
+**Q1787.** Ek max versus frequency graphs are drawn for potassium and for zinc. Compared with each other, the two lines:
 <!-- id: physics-7-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14119,13 +14724,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. are identical
 - D. have gradients proportional to the work functions
 
-**Q1715.** In a photocell, the photocurrent reaches a maximum (saturation) value as the anode is made more positive. Explain why.
+**Q1788.** In a photocell, the photocurrent reaches a maximum (saturation) value as the anode is made more positive. Explain why.
 <!-- id: physics-7-1-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1716.** Which observation of the photoelectric effect could NOT be explained by the wave model of light?
+**Q1789.** Which observation of the photoelectric effect could NOT be explained by the wave model of light?
 <!-- id: physics-7-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14134,7 +14739,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Some light is reflected from the metal surface.
 - D. More intense light delivers more energy per second to the surface.
 
-**Q1717.** What is the momentum of a photon of wavelength 600 nm? (h = 6.63 × 10^-34 J s)
+**Q1790.** What is the momentum of a photon of wavelength 600 nm? (h = 6.63 × 10^-34 J s)
 <!-- id: physics-7-1-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14143,7 +14748,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.11 × 10^-27 kg m s^-1
 - D. 3.68 × 10^-36 kg m s^-1
 
-**Q1718.** A 5.0 mW laser pointer emits light of wavelength 650 nm. Approximately how many photons does it emit per second? (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)
+**Q1791.** A 5.0 mW laser pointer emits light of wavelength 650 nm. Approximately how many photons does it emit per second? (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)
 <!-- id: physics-7-1-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14152,13 +14757,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 6.1 × 10^-17
 - D. 1.6 × 10^16
 
-**Q1719.** A student measures stopping voltages of 0.50 V at 6.0 × 10^14 Hz and 1.33 V at 8.0 × 10^14 Hz. Determine Planck's constant in eV s and the work function of the metal.
+**Q1792.** A student measures stopping voltages of 0.50 V at 6.0 × 10^14 Hz and 1.33 V at 8.0 × 10^14 Hz. Determine Planck's constant in eV s and the work function of the metal.
 <!-- id: physics-7-1-16 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1720.** Which change would increase the maximum kinetic energy of photoelectrons emitted from a given metal?
+**Q1793.** Which change would increase the maximum kinetic energy of photoelectrons emitted from a given metal?
 <!-- id: physics-7-1-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14167,7 +14772,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Moving the light source closer to the metal
 - D. Increasing the area of the metal plate
 
-**Q1721.** A photon has an energy of 3.0 eV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
+**Q1794.** A photon has an energy of 3.0 eV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-1-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14176,7 +14781,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.14 μm
 - D. 1.24 μm
 
-**Q1722.** In a photoelectric experiment, the stopping voltage depends on:
+**Q1795.** In a photoelectric experiment, the stopping voltage depends on:
 <!-- id: physics-7-1-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14185,13 +14790,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the frequency of the light and the work function of the metal
 - D. the distance between the light source and the cell
 
-**Q1723.** Explain how the absence of a time delay in photoelectron emission supports the particle model of light.
+**Q1796.** Explain how the absence of a time delay in photoelectron emission supports the particle model of light.
 <!-- id: physics-7-1-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1724.** Photoelectrons are emitted with a range of kinetic energies up to a maximum value. The best explanation is that:
+**Q1797.** Photoelectrons are emitted with a range of kinetic energies up to a maximum value. The best explanation is that:
 <!-- id: physics-7-1-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14200,7 +14805,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. some electrons absorb two photons
 - D. electrons further below the surface or more tightly bound lose extra energy escaping
 
-**Q1725.** A metal has a threshold wavelength of 540 nm. What is its work function? (hc = 1.24 × 10^-6 eV m)
+**Q1798.** A metal has a threshold wavelength of 540 nm. What is its work function? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-1-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14209,7 +14814,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.68 × 10^-19 eV
 - D. 4.60 eV
 
-**Q1726.** If the wavelength of monochromatic light is halved, the energy of each photon:
+**Q1799.** If the wavelength of monochromatic light is halved, the energy of each photon:
 <!-- id: physics-7-1-23 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14218,19 +14823,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. quadruples
 - D. stays the same
 
-**Q1727.** Describe how the stopping voltage is measured in a photoelectric experiment.
+**Q1800.** Describe how the stopping voltage is measured in a photoelectric experiment.
 <!-- id: physics-7-1-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1728.** A 1.0 W green light source emits only light of wavelength 530 nm. Calculate the number of photons emitted per second. (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)
+**Q1801.** A 1.0 W green light source emits only light of wavelength 530 nm. Calculate the number of photons emitted per second. (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)
 <!-- id: physics-7-1-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1729.** Light of wavelength 400 nm falls on a metal with a work function of 2.3 eV. Find the maximum kinetic energy of the photoelectrons and the stopping voltage.
+**Q1802.** Light of wavelength 400 nm falls on a metal with a work function of 2.3 eV. Find the maximum kinetic energy of the photoelectrons and the stopping voltage.
 <!-- id: physics-7-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -14241,7 +14846,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Photoelectric effect and photons; Momentum, impulse, work and energy; Diffraction and the λ/w ratio*
 
-**Q1730.** What is the de Broglie wavelength of an electron travelling at 2.0 × 10^6 m s^-1? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
+**Q1803.** What is the de Broglie wavelength of an electron travelling at 2.0 × 10^6 m s^-1? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
 <!-- id: physics-7-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14250,7 +14855,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.6 × 10^-10 m
 - D. 2.7 × 10^9 m
 
-**Q1731.** An electron is accelerated from rest through 100 V. What is its de Broglie wavelength? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
+**Q1804.** An electron is accelerated from rest through 100 V. What is its de Broglie wavelength? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
 <!-- id: physics-7-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14259,7 +14864,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.14 × 10^-17 m
 - D. 1.23 × 10^-10 m
 
-**Q1732.** An electron and a proton travel at the same speed. Compared with the electron, the proton's de Broglie wavelength is:
+**Q1805.** An electron and a proton travel at the same speed. Compared with the electron, the proton's de Broglie wavelength is:
 <!-- id: physics-7-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14268,13 +14873,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the same
 - D. longer by a factor of about 43
 
-**Q1733.** In the Davisson–Germer experiment, electrons were accelerated through 54 V. Calculate their de Broglie wavelength. (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
+**Q1806.** In the Davisson–Germer experiment, electrons were accelerated through 54 V. Calculate their de Broglie wavelength. (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
 <!-- id: physics-7-2-4 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1734.** An electron and a proton have the same kinetic energy. Which statement is correct?
+**Q1807.** An electron and a proton have the same kinetic energy. Which statement is correct?
 <!-- id: physics-7-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14283,7 +14888,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The electron's wavelength is about 1836 times longer than the proton's.
 - D. They have equal wavelengths.
 
-**Q1735.** The speed of an electron doubles (non-relativistic). Its de Broglie wavelength:
+**Q1808.** The speed of an electron doubles (non-relativistic). Its de Broglie wavelength:
 <!-- id: physics-7-2-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14292,7 +14897,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. halves
 - D. is unchanged
 
-**Q1736.** The accelerating voltage on an electron gun is increased by a factor of four. The de Broglie wavelength of the electrons:
+**Q1809.** The accelerating voltage on an electron gun is increased by a factor of four. The de Broglie wavelength of the electrons:
 <!-- id: physics-7-2-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14301,13 +14906,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. is unchanged
 - D. halves
 
-**Q1737.** Explain how an electron diffraction pattern provides evidence for the wave nature of matter.
+**Q1810.** Explain how an electron diffraction pattern provides evidence for the wave nature of matter.
 <!-- id: physics-7-2-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1738.** An electron beam and an X-ray beam produce identical diffraction patterns when passed through the same crystal. The electrons and X-ray photons must have the same:
+**Q1811.** An electron beam and an X-ray beam produce identical diffraction patterns when passed through the same crystal. The electrons and X-ray photons must have the same:
 <!-- id: physics-7-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14316,7 +14921,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. speed
 - D. frequency
 
-**Q1739.** Electron microscopes can resolve much finer detail than optical microscopes mainly because:
+**Q1812.** Electron microscopes can resolve much finer detail than optical microscopes mainly because:
 <!-- id: physics-7-2-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14325,7 +14930,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. electrons are not diffracted
 - D. electrons have no mass
 
-**Q1740.** The observation that a beam of electrons produces a diffraction pattern when passed through a thin crystal provides evidence that:
+**Q1813.** The observation that a beam of electrons produces a diffraction pattern when passed through a thin crystal provides evidence that:
 <!-- id: physics-7-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14334,13 +14939,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. electrons have wave-like properties
 - D. electrons have no charge
 
-**Q1741.** An X-ray beam of photon energy 8.0 keV and an electron beam produce the same diffraction pattern from a crystal. Calculate the kinetic energy of the electrons in eV. (mₑ = 9.11 × 10^-31 kg, c = 3.00 × 10^8 m s^-1, e = 1.60 × 10^-19 C)
+**Q1814.** An X-ray beam of photon energy 8.0 keV and an electron beam produce the same diffraction pattern from a crystal. Calculate the kinetic energy of the electrons in eV. (mₑ = 9.11 × 10^-31 kg, c = 3.00 × 10^8 m s^-1, e = 1.60 × 10^-19 C)
 <!-- id: physics-7-2-12 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1742.** A 0.16 kg cricket ball is bowled at 40 m s^-1. Its de Broglie wavelength is approximately: (h = 6.63 × 10^-34 J s)
+**Q1815.** A 0.16 kg cricket ball is bowled at 40 m s^-1. Its de Broglie wavelength is approximately: (h = 6.63 × 10^-34 J s)
 <!-- id: physics-7-2-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14349,7 +14954,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.7 × 10^33 m
 - D. 1.0 × 10^-34 m
 
-**Q1743.** What is the momentum of an electron with a de Broglie wavelength of 0.20 nm? (h = 6.63 × 10^-34 J s)
+**Q1816.** What is the momentum of an electron with a de Broglie wavelength of 0.20 nm? (h = 6.63 × 10^-34 J s)
 <!-- id: physics-7-2-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14358,7 +14963,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 × 10^23 kg m s^-1
 - D. 3.3 × 10^-25 kg m s^-1
 
-**Q1744.** What speed must an electron have for its de Broglie wavelength to be 0.50 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
+**Q1817.** What speed must an electron have for its de Broglie wavelength to be 0.50 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
 <!-- id: physics-7-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14367,13 +14972,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.5 × 10^9 m s^-1
 - D. 1.3 × 10^-24 m s^-1
 
-**Q1745.** Explain why an electron microscope can produce images with greater detail than a light microscope.
+**Q1818.** Explain why an electron microscope can produce images with greater detail than a light microscope.
 <!-- id: physics-7-2-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1746.** An electron has a de Broglie wavelength of 0.20 nm. What is its kinetic energy in eV? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
+**Q1819.** An electron has a de Broglie wavelength of 0.20 nm. What is its kinetic energy in eV? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)
 <!-- id: physics-7-2-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14382,7 +14987,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 38 eV
 - D. 3.3 eV
 
-**Q1747.** For a beam of electrons to show noticeable diffraction from a crystal, their de Broglie wavelength should be:
+**Q1820.** For a beam of electrons to show noticeable diffraction from a crystal, their de Broglie wavelength should be:
 <!-- id: physics-7-2-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14391,7 +14996,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. exactly equal to the wavelength of visible light
 - D. similar to the spacing between atoms, around 10^-10 m
 
-**Q1748.** In an electron diffraction tube, the accelerating voltage is increased. The diffraction rings:
+**Q1821.** In an electron diffraction tube, the accelerating voltage is increased. The diffraction rings:
 <!-- id: physics-7-2-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14400,13 +15005,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. stay the same size
 - D. become brighter but do not change size
 
-**Q1749.** A neutron (mass 1.67 × 10^-27 kg) has a de Broglie wavelength of 0.10 nm. Calculate its speed. (h = 6.63 × 10^-34 J s)
+**Q1822.** A neutron (mass 1.67 × 10^-27 kg) has a de Broglie wavelength of 0.10 nm. Calculate its speed. (h = 6.63 × 10^-34 J s)
 <!-- id: physics-7-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1750.** A photon and an electron each have a wavelength of 0.25 nm. Which statement is correct?
+**Q1823.** A photon and an electron each have a wavelength of 0.25 nm. Which statement is correct?
 <!-- id: physics-7-2-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14415,7 +15020,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The electron has more momentum and more energy.
 - D. They have the same energy, but the electron has more momentum.
 
-**Q1751.** An X-ray photon has an energy of 5.0 keV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
+**Q1824.** An X-ray photon has an energy of 5.0 keV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-2-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14424,7 +15029,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.25 nm
 - D. 250 nm
 
-**Q1752.** Approximately what accelerating voltage gives electrons a de Broglie wavelength of 0.10 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
+**Q1825.** Approximately what accelerating voltage gives electrons a de Broglie wavelength of 0.10 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)
 <!-- id: physics-7-2-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14433,19 +15038,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.5 V
 - D. 150 V
 
-**Q1753.** Explain why the wave nature of a moving car is never observed.
+**Q1826.** Explain why the wave nature of a moving car is never observed.
 <!-- id: physics-7-2-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1754.** The speed of electrons in a diffraction tube is doubled. Describe and explain the change in the diffraction pattern.
+**Q1827.** The speed of electrons in a diffraction tube is doubled. Describe and explain the change in the diffraction pattern.
 <!-- id: physics-7-2-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1755.** A photon and an electron have the same wavelength. Which quantity must also be the same for both?
+**Q1828.** A photon and an electron have the same wavelength. Which quantity must also be the same for both?
 <!-- id: physics-7-2-26 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14454,13 +15059,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. momentum
 - D. mass
 
-**Q1756.** An electron and a photon each have a wavelength of 1.0 × 10⁻¹⁰ m. Calculate the momentum of each, and compare their energies. (h = 6.63 × 10⁻³⁴ J s, mₑ = 9.1 × 10⁻³¹ kg) (4 marks)
+**Q1829.** An electron and a photon each have a wavelength of 1.0 × 10⁻¹⁰ m. Calculate the momentum of each, and compare their energies. (h = 6.63 × 10⁻³⁴ J s, mₑ = 9.1 × 10⁻³¹ kg) (4 marks)
 <!-- id: physics-7-2-27 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1757.** An electron and a proton have the same kinetic energy. Compared with the proton, the electron's de Broglie wavelength is:
+**Q1830.** An electron and a proton have the same kinetic energy. Compared with the proton, the electron's de Broglie wavelength is:
 <!-- id: physics-7-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14474,7 +15079,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Photoelectric effect and photons*
 
-**Q1758.** Hydrogen has energy levels E₁ = −13.6 eV, E₂ = −3.40 eV and E₃ = −1.51 eV. What is the energy of the photon emitted when an electron moves from n = 3 to n = 2?
+**Q1831.** Hydrogen has energy levels E₁ = −13.6 eV, E₂ = −3.40 eV and E₃ = −1.51 eV. What is the energy of the photon emitted when an electron moves from n = 3 to n = 2?
 <!-- id: physics-7-3-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14483,7 +15088,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.40 eV
 - D. 4.91 eV
 
-**Q1759.** In hydrogen, E₂ = −3.40 eV and E₄ = −0.85 eV. What is the wavelength of the photon emitted in the n = 4 to n = 2 transition? (hc = 1.24 × 10^-6 eV m)
+**Q1832.** In hydrogen, E₂ = −3.40 eV and E₄ = −0.85 eV. What is the wavelength of the photon emitted in the n = 4 to n = 2 transition? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-3-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14492,7 +15097,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 365 nm
 - D. 1460 nm
 
-**Q1760.** What is the minimum energy needed to ionise a hydrogen atom in its ground state (E₁ = −13.6 eV)?
+**Q1833.** What is the minimum energy needed to ionise a hydrogen atom in its ground state (E₁ = −13.6 eV)?
 <!-- id: physics-7-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14501,13 +15106,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 13.6 eV
 - D. 0 eV
 
-**Q1761.** Calculate the frequency of the photon emitted when an electron in hydrogen moves from n = 3 (−1.51 eV) to n = 1 (−13.6 eV). (h = 4.14 × 10^-15 eV s)
+**Q1834.** Calculate the frequency of the photon emitted when an electron in hydrogen moves from n = 3 (−1.51 eV) to n = 1 (−13.6 eV). (h = 4.14 × 10^-15 eV s)
 <!-- id: physics-7-3-4 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1762.** Hydrogen atoms are excited to the n = 4 level. How many different photon energies can be emitted as they return to the ground state?
+**Q1835.** Hydrogen atoms are excited to the n = 4 level. How many different photon energies can be emitted as they return to the ground state?
 <!-- id: physics-7-3-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14516,7 +15121,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 10
 - D. 6
 
-**Q1763.** A photon of energy 11.0 eV passes through hydrogen gas in the ground state (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV). What is most likely to happen?
+**Q1836.** A photon of energy 11.0 eV passes through hydrogen gas in the ground state (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV). What is most likely to happen?
 <!-- id: physics-7-3-6 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14525,7 +15130,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The photon ionises an atom.
 - D. The photon excites an atom to n = 3.
 
-**Q1764.** When white light passes through a cool gas and is then viewed with a spectroscope, the result is:
+**Q1837.** When white light passes through a cool gas and is then viewed with a spectroscope, the result is:
 <!-- id: physics-7-3-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14534,13 +15139,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a continuous spectrum with no gaps
 - D. a single bright line
 
-**Q1765.** Explain why the emission spectrum of a heated gas consists of discrete bright lines rather than a continuous spectrum.
+**Q1838.** Explain why the emission spectrum of a heated gas consists of discrete bright lines rather than a continuous spectrum.
 <!-- id: physics-7-3-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1766.** The emission spectrum of a gas consists of discrete lines because:
+**Q1839.** The emission spectrum of a gas consists of discrete lines because:
 <!-- id: physics-7-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14549,7 +15154,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the atoms' electron energy levels are quantised
 - D. electrons emit continuously as they orbit
 
-**Q1767.** Transitions in hydrogen ending on the n = 1 level (E₁ = −13.6 eV, E₂ = −3.40 eV) produce photons in which part of the electromagnetic spectrum?
+**Q1840.** Transitions in hydrogen ending on the n = 1 level (E₁ = −13.6 eV, E₂ = −3.40 eV) produce photons in which part of the electromagnetic spectrum?
 <!-- id: physics-7-3-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14558,7 +15163,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Radio
 - D. Ultraviolet
 
-**Q1768.** Which hydrogen transition emits the photon of highest frequency? (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV)
+**Q1841.** Which hydrogen transition emits the photon of highest frequency? (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV)
 <!-- id: physics-7-3-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14567,13 +15172,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. n = 2 to n = 1
 - D. n = 4 to n = 2
 
-**Q1769.** Explain how an absorption spectrum forms when white light passes through a cool gas.
+**Q1842.** Explain how an absorption spectrum forms when white light passes through a cool gas.
 <!-- id: physics-7-3-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1770.** An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV. Which photon energy could NOT be emitted by this atom?
+**Q1843.** An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV. Which photon energy could NOT be emitted by this atom?
 <!-- id: physics-7-3-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14582,7 +15187,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.0 eV
 - D. 9.0 eV
 
-**Q1771.** An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV, and zero energy corresponds to a free electron. What is its ionisation energy from the ground state?
+**Q1844.** An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV, and zero energy corresponds to a free electron. What is its ionisation energy from the ground state?
 <!-- id: physics-7-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14591,7 +15196,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 10.0 eV
 - D. 21.0 eV
 
-**Q1772.** In de Broglie's explanation of the stable electron orbits in the Bohr model, the circumference of an allowed orbit equals:
+**Q1845.** In de Broglie's explanation of the stable electron orbits in the Bohr model, the circumference of an allowed orbit equals:
 <!-- id: physics-7-3-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14600,13 +15205,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the radius of the nucleus
 - D. a whole number of electron wavelengths
 
-**Q1773.** An atom has energy levels E₁ = −8.0 eV, E₂ = −4.5 eV and E₃ = −2.0 eV. Atoms excited to E₃ return to the ground state. List all the photon energies that can be emitted.
+**Q1846.** An atom has energy levels E₁ = −8.0 eV, E₂ = −4.5 eV and E₃ = −2.0 eV. Atoms excited to E₃ return to the ground state. List all the photon energies that can be emitted.
 <!-- id: physics-7-3-16 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1774.** A fluorescent mineral absorbs ultraviolet light and emits visible light. This is best explained by:
+**Q1847.** A fluorescent mineral absorbs ultraviolet light and emits visible light. This is best explained by:
 <!-- id: physics-7-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14615,7 +15220,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the ultraviolet photons slowing down inside the mineral
 - D. the mineral reflecting the ultraviolet light
 
-**Q1775.** A photon of energy 2.0 eV is absorbed by an atom. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
+**Q1848.** A photon of energy 2.0 eV is absorbed by an atom. What is its wavelength? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14624,7 +15229,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1240 nm
 - D. 310 nm
 
-**Q1776.** Sodium street lights emit yellow light of wavelength 589 nm. What energy gap in the sodium atom produces this light? (hc = 1.24 × 10^-6 eV m)
+**Q1849.** Sodium street lights emit yellow light of wavelength 589 nm. What energy gap in the sodium atom produces this light? (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-3-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14633,13 +15238,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.11 eV
 - D. 3.37 × 10^-19 eV
 
-**Q1777.** A ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV) can be excited by an electron with 11.0 eV of kinetic energy, but not by a photon of 11.0 eV. Explain why.
+**Q1850.** A ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV) can be excited by an electron with 11.0 eV of kinetic energy, but not by a photon of 11.0 eV. Explain why.
 <!-- id: physics-7-3-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1778.** Atomic energy levels are usually given negative values. This indicates that:
+**Q1851.** Atomic energy levels are usually given negative values. This indicates that:
 <!-- id: physics-7-3-21 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14648,7 +15253,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. energy is released when an electron is ionised
 - D. the electron is bound to the atom and energy must be supplied to free it
 
-**Q1779.** Dark lines in the spectrum of the Sun can be used to identify elements in its outer atmosphere because:
+**Q1852.** Dark lines in the spectrum of the Sun can be used to identify elements in its outer atmosphere because:
 <!-- id: physics-7-3-22 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14657,7 +15262,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. hotter elements absorb all visible light
 - D. dark lines show where the Sun emits no light at all
 
-**Q1780.** An electron with kinetic energy 12.5 eV collides with a ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV). What is the highest level the atom can be excited to?
+**Q1853.** An electron with kinetic energy 12.5 eV collides with a ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV). What is the highest level the atom can be excited to?
 <!-- id: physics-7-3-23 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14666,19 +15271,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. n = 4
 - D. The atom is ionised.
 
-**Q1781.** Calculate the wavelength of the photon emitted in hydrogen's n = 2 to n = 1 transition (E₁ = −13.6 eV, E₂ = −3.40 eV), and state the region of the spectrum. (hc = 1.24 × 10^-6 eV m)
+**Q1854.** Calculate the wavelength of the photon emitted in hydrogen's n = 2 to n = 1 transition (E₁ = −13.6 eV, E₂ = −3.40 eV), and state the region of the spectrum. (hc = 1.24 × 10^-6 eV m)
 <!-- id: physics-7-3-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1782.** Use de Broglie's matter-wave idea to explain why electrons in an atom occupy only certain orbits.
+**Q1855.** Use de Broglie's matter-wave idea to explain why electrons in an atom occupy only certain orbits.
 <!-- id: physics-7-3-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1783.** Light from a mercury vapour lamp is passed through a prism. What is seen?
+**Q1856.** Light from a mercury vapour lamp is passed through a prism. What is seen?
 <!-- id: physics-7-3-26 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14687,13 +15292,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A continuous band of colours that is crossed by a set of dark lines
 - D. A single white line, as the lamp contains only one type of element
 
-**Q1784.** Explain how light is produced in a sodium vapour lamp, and why the light is mostly one colour. (3 marks)
+**Q1857.** Explain how light is produced in a sodium vapour lamp, and why the light is mostly one colour. (3 marks)
 <!-- id: physics-7-3-27 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1785.** Hydrogen's energy levels are −13.6, −3.4, −1.51 and −0.85 eV. Atoms excited to the −0.85 eV level can emit how many different photon energies, and what is the wavelength of the 3 → 2 transition?
+**Q1858.** Hydrogen's energy levels are −13.6, −3.4, −1.51 and −0.85 eV. Atoms excited to the −0.85 eV level can emit how many different photon energies, and what is the wavelength of the 3 → 2 transition?
 <!-- id: physics-7-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14707,7 +15312,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Interference and Young's double slit; Photoelectric effect and photons; De Broglie wavelength and diffraction*
 
-**Q1786.** Young's double-slit experiment provided strong evidence that light:
+**Q1859.** Young's double-slit experiment provided strong evidence that light:
 <!-- id: physics-7-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14716,7 +15321,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. behaves as a wave
 - D. travels instantly
 
-**Q1787.** Which experiment provides the clearest evidence for the particle nature of light?
+**Q1860.** Which experiment provides the clearest evidence for the particle nature of light?
 <!-- id: physics-7-4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14725,7 +15330,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Polarisation of light by a filter
 - D. The photoelectric effect
 
-**Q1788.** Which statement best describes the current understanding of the nature of light?
+**Q1861.** Which statement best describes the current understanding of the nature of light?
 <!-- id: physics-7-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14734,13 +15339,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light is purely a stream of particles, and interference is caused by photons colliding.
 - D. Light behaves as a wave in a vacuum and as a particle in matter.
 
-**Q1789.** Describe what is meant by the wave-particle duality of light, referring to one piece of evidence for each model.
+**Q1862.** Describe what is meant by the wave-particle duality of light, referring to one piece of evidence for each model.
 <!-- id: physics-7-4-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1790.** A double-slit experiment is performed with light so dim that only one photon is in the apparatus at a time. Over a long time the screen shows:
+**Q1863.** A double-slit experiment is performed with light so dim that only one photon is in the apparatus at a time. Over a long time the screen shows:
 <!-- id: physics-7-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14749,7 +15354,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a uniform glow with no pattern
 - D. no detection, because single photons cannot interfere
 
-**Q1791.** Newton's particle model and Huygens' wave model made different predictions about light entering water. Experiment showed that light:
+**Q1864.** Newton's particle model and Huygens' wave model made different predictions about light entering water. Experiment showed that light:
 <!-- id: physics-7-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14758,7 +15363,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. slows down in water, supporting the wave model
 - D. speeds up in water, supporting the wave model
 
-**Q1792.** In a double-slit experiment, light of wavelength 600 nm passes through slits 0.30 mm apart onto a screen 2.0 m away. What is the fringe spacing?
+**Q1865.** In a double-slit experiment, light of wavelength 600 nm passes through slits 0.30 mm apart onto a screen 2.0 m away. What is the fringe spacing?
 <!-- id: physics-7-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14767,13 +15372,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.0 × 10^-11 m
 - D. 4.0 mm
 
-**Q1793.** Explain how a double-slit experiment performed one photon at a time supports the idea of wave-particle duality.
+**Q1866.** Explain how a double-slit experiment performed one photon at a time supports the idea of wave-particle duality.
 <!-- id: physics-7-4-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1794.** In a double-slit pattern, what is the path difference from the two slits to the second dark band from the centre?
+**Q1867.** In a double-slit pattern, what is the path difference from the two slits to the second dark band from the centre?
 <!-- id: physics-7-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14782,7 +15387,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. λ
 - D. 0.5λ
 
-**Q1795.** Diffraction of a wave through a gap is most noticeable when:
+**Q1868.** Diffraction of a wave through a gap is most noticeable when:
 <!-- id: physics-7-4-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14791,7 +15396,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the wave has a very high frequency
 - D. the wave has a very large amplitude
 
-**Q1796.** Solar sails can propel a spacecraft using sunlight. This works because photons:
+**Q1869.** Solar sails can propel a spacecraft using sunlight. This works because photons:
 <!-- id: physics-7-4-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14800,13 +15405,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. carry momentum, which is transferred to the sail when they reflect
 - D. create a magnetic field around the sail
 
-**Q1797.** A green laser (532 nm) shines on two slits 0.25 mm apart, and the pattern forms on a wall 1.5 m away. Calculate the fringe spacing.
+**Q1870.** A green laser (532 nm) shines on two slits 0.25 mm apart, and the pattern forms on a wall 1.5 m away. Calculate the fringe spacing.
 <!-- id: physics-7-4-12 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1798.** A single slit produces a diffraction pattern on a screen. The slit is made narrower. The central bright band:
+**Q1871.** A single slit produces a diffraction pattern on a screen. The slit is made narrower. The central bright band:
 <!-- id: physics-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14815,7 +15420,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. disappears
 - D. becomes wider
 
-**Q1799.** In the equation E = hf, which quantities describe a particle property and a wave property of light respectively?
+**Q1872.** In the equation E = hf, which quantities describe a particle property and a wave property of light respectively?
 <!-- id: physics-7-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14824,7 +15429,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. h and E
 - D. h and f
 
-**Q1800.** In a double-slit experiment, the distance from the slits to the screen is doubled. The fringe spacing:
+**Q1873.** In a double-slit experiment, the distance from the slits to the screen is doubled. The fringe spacing:
 <!-- id: physics-7-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14833,13 +15438,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. quadruples
 - D. is unchanged
 
-**Q1801.** Explain why the results of Young's double-slit experiment could not be explained by Newton's particle model of light.
+**Q1874.** Explain why the results of Young's double-slit experiment could not be explained by Newton's particle model of light.
 <!-- id: physics-7-4-16 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1802.** Red laser light is replaced with blue laser light in a double-slit experiment, with everything else unchanged. The fringes:
+**Q1875.** Red laser light is replaced with blue laser light in a double-slit experiment, with everything else unchanged. The fringes:
 <!-- id: physics-7-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14848,7 +15453,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. move closer together
 - D. change only in brightness
 
-**Q1803.** Which observation from Young's double-slit experiment cannot be explained by a simple particle model of light?
+**Q1876.** Which observation from Young's double-slit experiment cannot be explained by a simple particle model of light?
 <!-- id: physics-7-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14857,7 +15462,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light carries energy to the screen
 - D. Dark bands appear where light from both slits arrives
 
-**Q1804.** Using the wave model of light, which result would be predicted for the photoelectric effect?
+**Q1877.** Using the wave model of light, which result would be predicted for the photoelectric effect?
 <!-- id: physics-7-4-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14866,13 +15471,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Electrons should be emitted instantly even in dim light.
 - D. Maximum kinetic energy should depend only on frequency.
 
-**Q1805.** Using the photon model, explain why a more intense beam of light of the same colour delivers more energy each second.
+**Q1878.** Using the photon model, explain why a more intense beam of light of the same colour delivers more energy each second.
 <!-- id: physics-7-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1806.** What is the momentum of a photon with energy 2.0 eV? (e = 1.60 × 10^-19 C, c = 3.00 × 10^8 m s^-1)
+**Q1879.** What is the momentum of a photon with energy 2.0 eV? (e = 1.60 × 10^-19 C, c = 3.00 × 10^8 m s^-1)
 <!-- id: physics-7-4-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14881,7 +15486,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.2 × 10^-19 kg m s^-1
 - D. 9.6 × 10^-11 kg m s^-1
 
-**Q1807.** A double-slit pattern has a fringe spacing of 3.0 mm with slits 0.40 mm apart and a screen 2.0 m away. What is the wavelength of the light?
+**Q1880.** A double-slit pattern has a fringe spacing of 3.0 mm with slits 0.40 mm apart and a screen 2.0 m away. What is the wavelength of the light?
 <!-- id: physics-7-4-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14890,7 +15495,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 600 nm
 - D. 267 nm
 
-**Q1808.** Electrons fired one at a time through a double slit produce an interference pattern on a detector. This shows that:
+**Q1881.** Electrons fired one at a time through a double slit produce an interference pattern on a detector. This shows that:
 <!-- id: physics-7-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -14899,19 +15504,19 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the slits emit their own light
 - D. matter, as well as light, displays wave-particle duality
 
-**Q1809.** At a point P on a screen, the path difference from two slits is 1.2 μm. The light has a wavelength of 480 nm. Is P on a bright or dark band? Justify your answer.
+**Q1882.** At a point P on a screen, the path difference from two slits is 1.2 μm. The light has a wavelength of 480 nm. Is P on a bright or dark band? Justify your answer.
 <!-- id: physics-7-4-24 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1810.** Explain how electron diffraction and the photoelectric effect together show that wave-particle duality applies to both light and matter.
+**Q1883.** Explain how electron diffraction and the photoelectric effect together show that wave-particle duality applies to both light and matter.
 <!-- id: physics-7-4-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1811.** Which observation supports a particle model of light and cannot be explained by a wave model?
+**Q1884.** Which observation supports a particle model of light and cannot be explained by a wave model?
 <!-- id: physics-7-4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14927,7 +15532,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1812.** A student investigates how the length of a pendulum affects its period. What is the independent variable?
+**Q1885.** A student investigates how the length of a pendulum affects its period. What is the independent variable?
 <!-- id: physics-8-1-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14936,7 +15541,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The mass of the pendulum bob
 - D. The amplitude of the swing
 
-**Q1813.** In an investigation of how the length of a pendulum affects its period, what is the dependent variable?
+**Q1886.** In an investigation of how the length of a pendulum affects its period, what is the dependent variable?
 <!-- id: physics-8-1-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14945,7 +15550,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The number of swings timed
 - D. The gravitational field strength
 
-**Q1814.** A student investigates how the voltage across a resistor affects the current through it. Which is a controlled variable?
+**Q1887.** A student investigates how the voltage across a resistor affects the current through it. Which is a controlled variable?
 <!-- id: physics-8-1-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14954,7 +15559,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The temperature of the resistor
 - D. The ammeter reading
 
-**Q1815.** Why must controlled variables be kept constant during an experiment?
+**Q1888.** Why must controlled variables be kept constant during an experiment?
 <!-- id: physics-8-1-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14963,7 +15568,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To guarantee that the hypothesis is supported
 - D. So that any change in the dependent variable can be attributed to the independent variable
 
-**Q1816.** Which is the best hypothesis for an investigation of how drop height affects the bounce height of a tennis ball?
+**Q1889.** Which is the best hypothesis for an investigation of how drop height affects the bounce height of a tennis ball?
 <!-- id: physics-8-1-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14972,7 +15577,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Bounce height depends on many different factors
 - D. Drop height is the independent variable and bounce height is the dependent variable
 
-**Q1817.** In VCE Physics, what does the term 'validity' of an investigation refer to?
+**Q1890.** In VCE Physics, what does the term 'validity' of an investigation refer to?
 <!-- id: physics-8-1-6 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14981,7 +15586,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The closeness of a measurement to the true value
 - D. The smallest change in a quantity that an instrument can detect
 
-**Q1818.** Which statement best describes 'repeatability'?
+**Q1891.** Which statement best describes 'repeatability'?
 <!-- id: physics-8-1-7 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14990,7 +15595,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The closeness of agreement between successive measurements made by the same person, with the same method and equipment, under the same conditions
 - D. The number of significant figures given by an instrument
 
-**Q1819.** A Year 12 class in Ballarat obtains a value for g that closely agrees with a value obtained by a class in Geelong using different equipment. This agreement demonstrates good:
+**Q1892.** A Year 12 class in Ballarat obtains a value for g that closely agrees with a value obtained by a class in Geelong using different equipment. This agreement demonstrates good:
 <!-- id: physics-8-1-8 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14999,7 +15604,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. validity of the controlled variables
 - D. reproducibility
 
-**Q1820.** A student investigates how the mass of a stack of paper coffee filters affects their terminal velocity. Which action best improves the validity of the investigation?
+**Q1893.** A student investigates how the mass of a stack of paper coffee filters affects their terminal velocity. Which action best improves the validity of the investigation?
 <!-- id: physics-8-1-9 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15008,7 +15613,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Recording times to more decimal places than the stopwatch displays
 - D. Changing both the number of filters and their shape between trials
 
-**Q1821.** Between trials, a student changes both the length of a pendulum and the mass of its bob. What is the main problem with this design?
+**Q1894.** Between trials, a student changes both the length of a pendulum and the mass of its bob. What is the main problem with this design?
 <!-- id: physics-8-1-10 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15017,7 +15622,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Changing the mass always introduces a systematic error
 - D. The experiment will become more precise but less accurate
 
-**Q1822.** Which is the most appropriate risk control when using a laser to investigate double-slit interference?
+**Q1895.** Which is the most appropriate risk control when using a laser to investigate double-slit interference?
 <!-- id: physics-8-1-11 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15026,7 +15631,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Use a low-power (Class 2) laser and never look directly into the beam or its reflections
 - D. Use the most powerful laser available to make the fringes clearer
 
-**Q1823.** Which of the following is a qualitative observation?
+**Q1896.** Which of the following is a qualitative observation?
 <!-- id: physics-8-1-12 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15035,7 +15640,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The wire was 45.0 cm long
 - D. The wire became noticeably warm to the touch
 
-**Q1824.** A student measures the period of a pendulum for lengths of 0.40 m, 0.42 m and 0.44 m only. Which change would best improve the design?
+**Q1897.** A student measures the period of a pendulum for lengths of 0.40 m, 0.42 m and 0.44 m only. Which change would best improve the design?
 <!-- id: physics-8-1-13 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15044,7 +15649,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Use a heavier bob for each length
 - D. Measure the lengths to the nearest centimetre instead of the nearest millimetre
 
-**Q1825.** Why do students usually time 10 complete oscillations of a pendulum rather than a single oscillation?
+**Q1898.** Why do students usually time 10 complete oscillations of a pendulum rather than a single oscillation?
 <!-- id: physics-8-1-14 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15053,7 +15658,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. It improves the accuracy of the length measurement
 - D. It increases the period of the pendulum
 
-**Q1826.** Which of the following is secondary data?
+**Q1899.** Which of the following is secondary data?
 <!-- id: physics-8-1-15 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15062,7 +15667,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Values of g at different latitudes taken from a published scientific database
 - D. Distances measured by the student with a metre rule
 
-**Q1827.** A student investigates whether the strength of a magnet depends on its temperature, using a magnetic field sensor. Which variable is most important to control?
+**Q1900.** A student investigates whether the strength of a magnet depends on its temperature, using a magnetic field sensor. Which variable is most important to control?
 <!-- id: physics-8-1-16 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15071,7 +15676,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The colour of the magnet
 - D. The distance between the magnet and the sensor
 
-**Q1828.** The aim of an experiment is 'to determine how the angle of an incline affects the acceleration of a trolley'. What is the dependent variable?
+**Q1901.** The aim of an experiment is 'to determine how the angle of an incline affects the acceleration of a trolley'. What is the dependent variable?
 <!-- id: physics-8-1-17 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15080,7 +15685,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The mass of the trolley
 - D. The length of the incline
 
-**Q1829.** A student wants to test whether the resistance of a nichrome wire is proportional to its length. Which design is most appropriate?
+**Q1902.** A student wants to test whether the resistance of a nichrome wire is proportional to its length. Which design is most appropriate?
 <!-- id: physics-8-1-18 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15089,49 +15694,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Measure the resistance of one length of wire many times
 - D. Vary the current through one fixed length of wire
 
-**Q1830.** A student drops a bar magnet through coils with different numbers of turns and records the peak induced EMF. Identify the independent variable, the dependent variable and two controlled variables.
+**Q1903.** A student drops a bar magnet through coils with different numbers of turns and records the peak induced EMF. Identify the independent variable, the dependent variable and two controlled variables.
 <!-- id: physics-8-1-19 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1831.** Write a suitable hypothesis for an investigation into how the angle of an incline affects the acceleration of a trolley rolling down it.
+**Q1904.** Write a suitable hypothesis for an investigation into how the angle of an incline affects the acceleration of a trolley rolling down it.
 <!-- id: physics-8-1-20 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1832.** Explain why a student should take repeated measurements in an investigation, and state one limitation of doing so.
+**Q1905.** Explain why a student should take repeated measurements in an investigation, and state one limitation of doing so.
 <!-- id: physics-8-1-21 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1833.** Explain the difference between repeatability and reproducibility.
+**Q1906.** Explain the difference between repeatability and reproducibility.
 <!-- id: physics-8-1-22 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1834.** A student estimates the speed of sound by clapping once in front of a wall 20 m away and timing the echo with a stopwatch. Suggest two improvements to the method.
+**Q1907.** A student estimates the speed of sound by clapping once in front of a wall 20 m away and timing the echo with a stopwatch. Suggest two improvements to the method.
 <!-- id: physics-8-1-23 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1835.** Why should an investigation use at least five well-spread values of the independent variable?
+**Q1908.** Why should an investigation use at least five well-spread values of the independent variable?
 <!-- id: physics-8-1-24 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1836.** Define a controlled variable and explain what happens to the conclusion if an important controlled variable is not kept constant.
+**Q1909.** Define a controlled variable and explain what happens to the conclusion if an important controlled variable is not kept constant.
 <!-- id: physics-8-1-25 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1837.** Students measure the period of a pendulum by timing 10 oscillations and dividing by 10, rather than timing one. The main benefit is that:
+**Q1910.** Students measure the period of a pendulum by timing 10 oscillations and dividing by 10, rather than timing one. The main benefit is that:
 <!-- id: physics-8-1-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15145,7 +15750,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Experimental design and variables*
 
-**Q1838.** In VCE Physics, what does 'accuracy' describe?
+**Q1911.** In VCE Physics, what does 'accuracy' describe?
 <!-- id: physics-8-2-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15154,7 +15759,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The smallest division on the measuring scale
 - D. The number of significant figures recorded
 
-**Q1839.** In VCE Physics, what does 'precision' describe?
+**Q1912.** In VCE Physics, what does 'precision' describe?
 <!-- id: physics-8-2-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15163,7 +15768,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The size of the systematic error
 - D. The range of the independent variable
 
-**Q1840.** A student obtains values for g of 9.52, 9.53, 9.51 and 9.52 m/s². The accepted value is 9.80 m/s². The results are best described as:
+**Q1913.** A student obtains values for g of 9.52, 9.53, 9.51 and 9.52 m/s². The accepted value is 9.80 m/s². The results are best described as:
 <!-- id: physics-8-2-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15172,7 +15777,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. precise but not accurate
 - D. neither accurate nor precise
 
-**Q1841.** A student obtains values for g of 9.2, 10.4, 9.6 and 10.0 m/s². The accepted value is 9.80 m/s². The results are best described as:
+**Q1914.** A student obtains values for g of 9.2, 10.4, 9.6 and 10.0 m/s². The accepted value is 9.80 m/s². The results are best described as:
 <!-- id: physics-8-2-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15181,7 +15786,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. neither accurate nor precise
 - D. accurate but not precise
 
-**Q1842.** What is the resolution of a metre rule marked in millimetres?
+**Q1915.** What is the resolution of a metre rule marked in millimetres?
 <!-- id: physics-8-2-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15190,7 +15795,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.1 mm
 - D. 1 cm
 
-**Q1843.** Using the convention of half the smallest scale division, what is the uncertainty in a single reading from an analogue ruler graduated in millimetres?
+**Q1916.** Using the convention of half the smallest scale division, what is the uncertainty in a single reading from an analogue ruler graduated in millimetres?
 <!-- id: physics-8-2-6 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15199,7 +15804,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. ±0.1 mm
 - D. ±0.05 mm
 
-**Q1844.** A digital voltmeter reads 3.47 V. Using the convention that the uncertainty of a digital meter equals its resolution, the reading should be recorded as:
+**Q1917.** A digital voltmeter reads 3.47 V. Using the convention that the uncertainty of a digital meter equals its resolution, the reading should be recorded as:
 <!-- id: physics-8-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15208,7 +15813,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.47 ± 0.01 V
 - D. 3.47 ± 0.001 V
 
-**Q1845.** A length is measured as 2.50 ± 0.05 m. What is the percentage uncertainty?
+**Q1918.** A length is measured as 2.50 ± 0.05 m. What is the percentage uncertainty?
 <!-- id: physics-8-2-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15217,7 +15822,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20%
 - D. 2%
 
-**Q1846.** A rectangle is measured as 4.0 ± 0.1 cm long and 2.0 ± 0.1 cm wide. What is its area with absolute uncertainty?
+**Q1919.** A rectangle is measured as 4.0 ± 0.1 cm long and 2.0 ± 0.1 cm wide. What is its area with absolute uncertainty?
 <!-- id: physics-8-2-9 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15226,7 +15831,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.0 ± 0.3 cm²
 - D. 8.0 ± 0.01 cm²
 
-**Q1847.** Two lengths, 12.0 ± 0.2 cm and 8.0 ± 0.1 cm, are added. What is the total length?
+**Q1920.** Two lengths, 12.0 ± 0.2 cm and 8.0 ± 0.1 cm, are added. What is the total length?
 <!-- id: physics-8-2-10 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15235,7 +15840,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 20.0 ± 0.2 cm
 - D. 20.0 ± 0.02 cm
 
-**Q1848.** Water starts at 20.0 ± 0.5 °C and is heated to 35.0 ± 0.5 °C. What is the temperature change?
+**Q1921.** Water starts at 20.0 ± 0.5 °C and is heated to 35.0 ± 0.5 °C. What is the temperature change?
 <!-- id: physics-8-2-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15244,7 +15849,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 15.0 ± 1.0 °C
 - D. 15.0 ± 0.25 °C
 
-**Q1849.** A speed is measured as 3.0 ± 0.1 m/s. What is the percentage uncertainty in v²?
+**Q1922.** A speed is measured as 3.0 ± 0.1 m/s. What is the percentage uncertainty in v²?
 <!-- id: physics-8-2-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15253,7 +15858,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.67%
 - D. 6.7%
 
-**Q1850.** A 2.00 ± 0.02 kg cart moves at 4.0 ± 0.2 m/s. What is its kinetic energy with percentage uncertainty?
+**Q1923.** A 2.00 ± 0.02 kg cart moves at 4.0 ± 0.2 m/s. What is its kinetic energy with percentage uncertainty?
 <!-- id: physics-8-2-13 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15262,7 +15867,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 16 J ± 10%
 - D. 32 J ± 11%
 
-**Q1851.** The time for 10 oscillations of a pendulum is 15.6 ± 0.2 s. What is the period?
+**Q1924.** The time for 10 oscillations of a pendulum is 15.6 ± 0.2 s. What is the period?
 <!-- id: physics-8-2-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15271,7 +15876,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 1.56 ± 0.002 s
 - D. 15.6 ± 0.02 s
 
-**Q1852.** A voltmeter reads 12.0 V and an ammeter reads 0.35 A. The resistance should be reported as:
+**Q1925.** A voltmeter reads 12.0 V and an ammeter reads 0.35 A. The resistance should be reported as:
 <!-- id: physics-8-2-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15280,7 +15885,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 34 Ω
 - D. 30 Ω
 
-**Q1853.** Which instrument choice would most reduce the uncertainty when measuring the diameter of a thin copper wire?
+**Q1926.** Which instrument choice would most reduce the uncertainty when measuring the diameter of a thin copper wire?
 <!-- id: physics-8-2-16 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15289,7 +15894,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A tape measure
 - D. A micrometer screw gauge
 
-**Q1854.** A runner covers 100.0 ± 0.5 m in 12.5 ± 0.1 s. What is the average speed with absolute uncertainty?
+**Q1927.** A runner covers 100.0 ± 0.5 m in 12.5 ± 0.1 s. What is the average speed with absolute uncertainty?
 <!-- id: physics-8-2-17 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15298,7 +15903,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.0 ± 0.5 m/s
 - D. 8.0 ± 0.01 m/s
 
-**Q1855.** Which statement best describes the 'true value' of a quantity?
+**Q1928.** Which statement best describes the 'true value' of a quantity?
 <!-- id: physics-8-2-18 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15307,49 +15912,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The largest value recorded in a set of trials
 - D. The value displayed on the most expensive instrument
 
-**Q1856.** Explain the difference between accuracy and precision, using an example.
+**Q1929.** Explain the difference between accuracy and precision, using an example.
 <!-- id: physics-8-2-19 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1857.** A spring's extension is measured five times: 4.2, 4.5, 4.3, 4.4 and 4.6 cm. Find the mean extension and estimate its uncertainty using half the range.
+**Q1930.** A spring's extension is measured five times: 4.2, 4.5, 4.3, 4.4 and 4.6 cm. Find the mean extension and estimate its uncertainty using half the range.
 <!-- id: physics-8-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1858.** A pendulum of length 0.800 ± 0.005 m has a period of 1.80 ± 0.02 s. Using g = 4π²L/T², find g and its absolute uncertainty.
+**Q1931.** A pendulum of length 0.800 ± 0.005 m has a period of 1.80 ± 0.02 s. Using g = 4π²L/T², find g and its absolute uncertainty.
 <!-- id: physics-8-2-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1859.** A resistor has 6.0 ± 0.1 V across it and 0.50 ± 0.02 A through it. Find its resistance with absolute uncertainty.
+**Q1932.** A resistor has 6.0 ± 0.1 V across it and 0.50 ± 0.02 A through it. Find its resistance with absolute uncertainty.
 <!-- id: physics-8-2-22 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1860.** A metal cube has sides of 2.00 ± 0.02 cm and a mass of 21.6 ± 0.1 g. Find its density with absolute uncertainty.
+**Q1933.** A metal cube has sides of 2.00 ± 0.02 cm and a mass of 21.6 ± 0.1 g. Find its density with absolute uncertainty.
 <!-- id: physics-8-2-23 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1861.** Explain why recording a calculated result with too many significant figures is misleading.
+**Q1934.** Explain why recording a calculated result with too many significant figures is misleading.
 <!-- id: physics-8-2-24 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1862.** A student's reaction time introduces an uncertainty of ±0.2 s in any stopwatch timing. Compare the percentage uncertainty in the period when timing one 1.5 s oscillation with timing 20 oscillations.
+**Q1935.** A student's reaction time introduces an uncertainty of ±0.2 s in any stopwatch timing. Compare the percentage uncertainty in the period when timing one 1.5 s oscillation with timing 20 oscillations.
 <!-- id: physics-8-2-25 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1863.** Four measurements of g are 9.62, 9.64, 9.63 and 9.62 m/s². The accepted value is 9.80 m/s². The results are:
+**Q1936.** Four measurements of g are 9.62, 9.64, 9.63 and 9.62 m/s². The accepted value is 9.80 m/s². The results are:
 <!-- id: physics-8-2-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15363,7 +15968,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Accuracy, precision and uncertainty*
 
-**Q1864.** Which statement best describes random error?
+**Q1937.** Which statement best describes random error?
 <!-- id: physics-8-3-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15372,7 +15977,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. An error caused by misreading a scale once
 - D. An error that can be removed by calibrating the instrument
 
-**Q1865.** Which statement best describes systematic error?
+**Q1938.** Which statement best describes systematic error?
 <!-- id: physics-8-3-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15381,7 +15986,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. An error that is removed by taking more readings
 - D. An error that only affects the precision of results
 
-**Q1866.** An electronic balance reads 0.3 g with nothing on the pan. This is an example of:
+**Q1939.** An electronic balance reads 0.3 g with nothing on the pan. This is an example of:
 <!-- id: physics-8-3-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15390,7 +15995,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a systematic (zero) error
 - D. a resolution limit
 
-**Q1867.** A student's reaction time varies slightly each time they start and stop a stopwatch. This mainly introduces:
+**Q1940.** A student's reaction time varies slightly each time they start and stop a stopwatch. This mainly introduces:
 <!-- id: physics-8-3-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15399,7 +16004,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a calibration error
 - D. random error
 
-**Q1868.** Averaging many repeated measurements reduces the effect of:
+**Q1941.** Averaging many repeated measurements reduces the effect of:
 <!-- id: physics-8-3-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15408,7 +16013,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. both random and systematic errors equally
 - D. neither random nor systematic errors
 
-**Q1869.** A student records a length of 25 cm when the scale actually read 2.5 cm. According to VCE Physics terminology, this is best described as:
+**Q1942.** A student records a length of 25 cm when the scale actually read 2.5 cm. According to VCE Physics terminology, this is best described as:
 <!-- id: physics-8-3-6 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15417,7 +16022,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a systematic error caused by the instrument
 - D. an uncertainty due to the instrument's resolution
 
-**Q1870.** A student always reads a ruler from the same angle above the pointer, so every reading is shifted the same way. This is:
+**Q1943.** A student always reads a ruler from the same angle above the pointer, so every reading is shifted the same way. This is:
 <!-- id: physics-8-3-7 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15426,7 +16031,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a systematic error due to parallax
 - D. an outlier
 
-**Q1871.** The first 2 mm of a metre rule has been worn away, and a student measures lengths starting from the worn end. What is the effect?
+**Q1944.** The first 2 mm of a metre rule has been worn away, and a student measures lengths starting from the worn end. What is the effect?
 <!-- id: physics-8-3-8 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15435,7 +16040,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. There is no effect because the scale is still marked in millimetres
 - D. Every reading is 2 mm too large, a systematic error
 
-**Q1872.** A graph of extension against force for a spring is expected to pass through the origin but has a non-zero intercept. This most likely indicates:
+**Q1945.** A graph of extension against force for a spring is expected to pass through the origin but has a non-zero intercept. This most likely indicates:
 <!-- id: physics-8-3-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15444,7 +16049,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. that the spring obeys Hooke's law exactly
 - D. that more data points are needed to reduce precision
 
-**Q1873.** One measurement in a set of repeated trials is far from the others. What is the most appropriate response?
+**Q1946.** One measurement in a set of repeated trials is far from the others. What is the most appropriate response?
 <!-- id: physics-8-3-10 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15453,7 +16058,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Delete it without comment
 - D. Change it to match the mean of the other values
 
-**Q1874.** Which action reduces systematic error?
+**Q1947.** Which action reduces systematic error?
 <!-- id: physics-8-3-11 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15462,7 +16067,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Calibrating the instrument against a known standard
 - D. Recording more decimal places
 
-**Q1875.** In a free-fall experiment, air resistance on a light ball causes the measured g to be:
+**Q1948.** In a free-fall experiment, air resistance on a light ball causes the measured g to be:
 <!-- id: physics-8-3-12 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15471,7 +16076,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. unaffected because air resistance is negligible for all objects
 - D. consistently lower than the true value, a systematic error
 
-**Q1876.** The reading on a voltmeter fluctuates slightly up and down because of electrical noise in the circuit. This is:
+**Q1949.** The reading on a voltmeter fluctuates slightly up and down because of electrical noise in the circuit. This is:
 <!-- id: physics-8-3-13 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15480,7 +16085,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a zero error
 - D. a mistake
 
-**Q1877.** A stopwatch runs 2% fast, so every time it records is 2% too long. Which statement about the results is correct?
+**Q1950.** A stopwatch runs 2% fast, so every time it records is 2% too long. Which statement about the results is correct?
 <!-- id: physics-8-3-14 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15489,7 +16094,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The results will be both accurate and precise
 - D. Averaging more trials will remove the error
 
-**Q1878.** Increasing the number of trials from 3 to 10 will most likely:
+**Q1951.** Increasing the number of trials from 3 to 10 will most likely:
 <!-- id: physics-8-3-15 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15498,7 +16103,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. reduce the effect of random errors on the mean, but not change any systematic error
 - D. increase the resolution of the instrument
 
-**Q1879.** A thermometer reads 1.5 °C too high at all temperatures. It is used to find the temperature change of water in a specific heat capacity experiment. What is the effect on the calculated temperature change?
+**Q1952.** A thermometer reads 1.5 °C too high at all temperatures. It is used to find the temperature change of water in a specific heat capacity experiment. What is the effect on the calculated temperature change?
 <!-- id: physics-8-3-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15507,7 +16112,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The temperature change will be 1.5 °C too low
 - D. No effect, because the offset cancels when the initial temperature is subtracted from the final
 
-**Q1880.** A light gate calculates speed as card length ÷ time. The card length is entered as 5.0 cm when it is actually 4.0 cm. What is the effect on the calculated speeds?
+**Q1953.** A light gate calculates speed as card length ÷ time. The card length is entered as 5.0 cm when it is actually 4.0 cm. What is the effect on the calculated speeds?
 <!-- id: physics-8-3-17 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15516,7 +16121,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Speeds are randomly too high or too low
 - D. There is no effect because time is measured accurately
 
-**Q1881.** Which pairing is correct?
+**Q1954.** Which pairing is correct?
 <!-- id: physics-8-3-18 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15525,49 +16130,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Both mainly affect resolution
 - D. Neither affects accuracy
 
-**Q1882.** Distinguish between random and systematic errors, giving an example of each.
+**Q1955.** Distinguish between random and systematic errors, giving an example of each.
 <!-- id: physics-8-3-19 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1883.** A student measures g with a pendulum as 9.42 ± 0.05 m/s². The accepted value is 9.80 m/s². Comment on the result.
+**Q1956.** A student measures g with a pendulum as 9.42 ± 0.05 m/s². The accepted value is 9.80 m/s². Comment on the result.
 <!-- id: physics-8-3-20 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1884.** Explain why repeating measurements and averaging does not reduce systematic error.
+**Q1957.** Explain why repeating measurements and averaging does not reduce systematic error.
 <!-- id: physics-8-3-21 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1885.** A micrometer reads +0.03 mm when its jaws are fully closed. It then reads 1.27 mm when measuring a wire. What is the true diameter of the wire?
+**Q1958.** A micrometer reads +0.03 mm when its jaws are fully closed. It then reads 1.27 mm when measuring a wire. What is the true diameter of the wire?
 <!-- id: physics-8-3-22 -->
 *Info: Investigation design · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1886.** Five timings of a trolley down a ramp are 2.31, 2.28, 2.35, 3.10 and 2.30 s. Identify the outlier and find the mean of the remaining values.
+**Q1959.** Five timings of a trolley down a ramp are 2.31, 2.28, 2.35, 3.10 and 2.30 s. Identify the outlier and find the mean of the remaining values.
 <!-- id: physics-8-3-23 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1887.** Why is 'human error' not an acceptable explanation for discrepancies in a VCE Physics practical report?
+**Q1960.** Why is 'human error' not an acceptable explanation for discrepancies in a VCE Physics practical report?
 <!-- id: physics-8-3-24 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1888.** A student predicts a trolley's acceleration down a ramp using a = g sin θ but ignores friction. Identify the type of error and how the measured acceleration compares with the prediction.
+**Q1961.** A student predicts a trolley's acceleration down a ramp using a = g sin θ but ignores friction. Identify the type of error and how the measured acceleration compares with the prediction.
 <!-- id: physics-8-3-25 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1889.** A balance reads 0.20 g with nothing on it, and this is not noticed. Which statement is correct?
+**Q1962.** A balance reads 0.20 g with nothing on it, and this is not noticed. Which statement is correct?
 <!-- id: physics-8-3-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15581,7 +16186,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Accuracy, precision and uncertainty; Gradient of a straight line*
 
-**Q1890.** When graphing experimental data, which variable is conventionally plotted on the horizontal (x) axis?
+**Q1963.** When graphing experimental data, which variable is conventionally plotted on the horizontal (x) axis?
 <!-- id: physics-8-4-1 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15590,7 +16195,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The controlled variable
 - D. The variable with the larger uncertainty
 
-**Q1891.** The period of a pendulum is given by T = 2π√(L/g). Which graph will give a straight line through the origin?
+**Q1964.** The period of a pendulum is given by T = 2π√(L/g). Which graph will give a straight line through the origin?
 <!-- id: physics-8-4-2 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15599,7 +16204,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. T against L²
 - D. √T against L
 
-**Q1892.** A graph of T² against L for a pendulum has a gradient of 4.0 s²/m. What is the value of g?
+**Q1965.** A graph of T² against L for a pendulum has a gradient of 4.0 s²/m. What is the value of g?
 <!-- id: physics-8-4-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15608,7 +16213,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.9 m/s²
 - D. 39 m/s²
 
-**Q1893.** The intensity I of light from a point source is thought to follow I = k/r². Which graph should be plotted to test this?
+**Q1966.** The intensity I of light from a point source is thought to follow I = k/r². Which graph should be plotted to test this?
 <!-- id: physics-8-4-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15617,7 +16222,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. I against 1/r
 - D. I against 1/r²
 
-**Q1894.** For an object in uniform circular motion with fixed mass and radius, F = mv²/r. Which graph gives a straight line, and what is its gradient?
+**Q1967.** For an object in uniform circular motion with fixed mass and radius, F = mv²/r. Which graph gives a straight line, and what is its gradient?
 <!-- id: physics-8-4-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15626,7 +16231,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. F against v², gradient r/m
 - D. F against 1/v², gradient mr
 
-**Q1895.** A graph of current (y-axis) against voltage (x-axis) for a resistor has a gradient of 0.040 A/V. What is the resistance?
+**Q1968.** A graph of current (y-axis) against voltage (x-axis) for a resistor has a gradient of 0.040 A/V. What is the resistance?
 <!-- id: physics-8-4-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15635,7 +16240,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.0 Ω
 - D. 2.5 Ω
 
-**Q1896.** Which best describes a line of best fit for linear data?
+**Q1969.** Which best describes a line of best fit for linear data?
 <!-- id: physics-8-4-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15644,7 +16249,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A straight line with points scattered roughly evenly on either side, not necessarily passing through every point or the origin
 - D. A line that must always pass through the origin
 
-**Q1897.** Theory predicts that a graph should pass through the origin, but the line of best fit has a clear non-zero intercept. This most likely indicates:
+**Q1970.** Theory predicts that a graph should pass through the origin, but the line of best fit has a clear non-zero intercept. This most likely indicates:
 <!-- id: physics-8-4-8 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15653,7 +16258,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. that the gradient is zero
 - D. a systematic error in the measurements
 
-**Q1898.** For the photoelectric effect, a graph of maximum kinetic energy of photoelectrons against frequency of light is a straight line. What does the x-intercept represent?
+**Q1971.** For the photoelectric effect, a graph of maximum kinetic energy of photoelectrons against frequency of light is a straight line. What does the x-intercept represent?
 <!-- id: physics-8-4-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15662,7 +16267,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The work function
 - D. The stopping voltage
 
-**Q1899.** A trolley accelerates uniformly from rest. A graph of displacement s against t² has a gradient of 1.5 m/s². What is the acceleration?
+**Q1972.** A trolley accelerates uniformly from rest. A graph of displacement s against t² has a gradient of 1.5 m/s². What is the acceleration?
 <!-- id: physics-8-4-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15671,7 +16276,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.75 m/s²
 - D. 2.25 m/s²
 
-**Q1900.** According to de Broglie, λ = h/p. Which graph gives a straight line with gradient equal to Planck's constant?
+**Q1973.** According to de Broglie, λ = h/p. Which graph gives a straight line with gradient equal to Planck's constant?
 <!-- id: physics-8-4-11 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15680,7 +16285,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. λ against 1/p
 - D. λ against p²
 
-**Q1901.** What does the area under a force–extension graph for a spring represent?
+**Q1974.** What does the area under a force–extension graph for a spring represent?
 <!-- id: physics-8-4-12 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15689,7 +16294,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The power delivered to the spring
 - D. The elastic potential energy stored in the spring
 
-**Q1902.** What is the purpose of error bars on a graph?
+**Q1975.** What is the purpose of error bars on a graph?
 <!-- id: physics-8-4-13 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15698,7 +16303,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To show which points are outliers
 - D. To show the gradient of the line
 
-**Q1903.** Students draw the steepest and least steep lines that still pass through all the error bars on a graph. What is this used for?
+**Q1976.** Students draw the steepest and least steep lines that still pass through all the error bars on a graph. What is this used for?
 <!-- id: physics-8-4-14 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15707,7 +16312,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Removing systematic errors
 - D. Identifying the independent variable
 
-**Q1904.** A line of best fit passes through the points (0.10, 0.45) and (0.50, 2.05). What is its gradient?
+**Q1977.** A line of best fit passes through the points (0.10, 0.45) and (0.50, 2.05). What is its gradient?
 <!-- id: physics-8-4-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15716,7 +16321,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.0
 - D. 0.25
 
-**Q1905.** For satellites orbiting the same planet, T² = (4π²/GM)r³. Which graph is linear?
+**Q1978.** For satellites orbiting the same planet, T² = (4π²/GM)r³. Which graph is linear?
 <!-- id: physics-8-4-16 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15725,7 +16330,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. T against r
 - D. T² against r³
 
-**Q1906.** A graph of T² against r³ for moons of a planet has a gradient of 9.9 × 10⁻¹⁴ s²/m³. Given G = 6.67 × 10⁻¹¹ N m² kg⁻², what is the mass of the planet?
+**Q1979.** A graph of T² against r³ for moons of a planet has a gradient of 9.9 × 10⁻¹⁴ s²/m³. Given G = 6.67 × 10⁻¹¹ N m² kg⁻², what is the mass of the planet?
 <!-- id: physics-8-4-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15734,7 +16339,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.5 × 10²³ kg
 - D. 5.9 × 10⁻² kg
 
-**Q1907.** What does the area under an acceleration–time graph represent?
+**Q1980.** What does the area under an acceleration–time graph represent?
 <!-- id: physics-8-4-18 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15743,49 +16348,49 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The change in acceleration
 - D. The net force
 
-**Q1908.** The period of a mass on a spring is T = 2π√(m/k). Describe how to linearise this relationship to find k from a graph.
+**Q1981.** The period of a mass on a spring is T = 2π√(m/k). Describe how to linearise this relationship to find k from a graph.
 <!-- id: physics-8-4-19 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1909.** A graph of T² against mass m for a mass–spring system has a gradient of 0.20 s²/kg. Calculate the spring constant k.
+**Q1982.** A graph of T² against mass m for a mass–spring system has a gradient of 0.20 s²/kg. Calculate the spring constant k.
 <!-- id: physics-8-4-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1910.** A student suspects that sound intensity I from a speaker on a sports oval is inversely proportional to the square of the distance r. Describe how a graph could test this.
+**Q1983.** A student suspects that sound intensity I from a speaker on a sports oval is inversely proportional to the square of the distance r. Describe how a graph could test this.
 <!-- id: physics-8-4-21 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1911.** From a graph, the steepest line through the error bars has a gradient of 5.2 and the least steep line has a gradient of 4.6. State the gradient with its uncertainty.
+**Q1984.** From a graph, the steepest line through the error bars has a gradient of 5.2 and the least steep line has a gradient of 4.6. State the gradient with its uncertainty.
 <!-- id: physics-8-4-22 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1912.** A graph of maximum kinetic energy of photoelectrons against frequency has an x-intercept of 5.5 × 10¹⁴ Hz. Calculate the work function of the metal in eV (h = 4.14 × 10⁻¹⁵ eV s).
+**Q1985.** A graph of maximum kinetic energy of photoelectrons against frequency has an x-intercept of 5.5 × 10¹⁴ Hz. Calculate the work function of the metal in eV (h = 4.14 × 10⁻¹⁵ eV s).
 <!-- id: physics-8-4-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1913.** Why do physicists linearise data so that it produces a straight-line graph?
+**Q1986.** Why do physicists linearise data so that it produces a straight-line graph?
 <!-- id: physics-8-4-24 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1914.** A ball rolls from rest down a ramp. A graph of distance d against t² has a gradient of 0.60 m/s². Find the ball's acceleration.
+**Q1987.** A ball rolls from rest down a ramp. A graph of distance d against t² has a gradient of 0.60 m/s². Find the ball's acceleration.
 <!-- id: physics-8-4-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1915.** For a pendulum, T = 2π√(L/g). Explain which graph gives a straight line, and find g if its gradient is 4.03 s²/m.
+**Q1988.** For a pendulum, T = 2π√(L/g). Explain which graph gives a straight line, and find g if its gradient is 4.03 s²/m.
 <!-- id: physics-8-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -15796,7 +16401,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Experimental design and variables*
 
-**Q1916.** Which risk control is best when students measure how a wire’s resistance changes with its length?
+**Q1989.** Which risk control is best when students measure how a wire’s resistance changes with its length?
 <!-- id: physics-8-5-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15805,7 +16410,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Holding the bare wire in place by hand while the current is flowing
 - D. Using a high voltage so that each of the readings takes less time
 
-**Q1917.** What is the main purpose of a logbook in a VCE Physics investigation?
+**Q1990.** What is the main purpose of a logbook in a VCE Physics investigation?
 <!-- id: physics-8-5-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15814,7 +16419,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. To authenticate the data by recording the work as it is done
 - D. To list the formulas that are given on the exam sheet
 
-**Q1918.** A model predicts that the period of a pendulum doesn’t depend on its mass. A student finds the same period, within uncertainty, for five masses. What can the student say?
+**Q1991.** A model predicts that the period of a pendulum doesn’t depend on its mass. A student finds the same period, within uncertainty, for five masses. What can the student say?
 <!-- id: physics-8-5-3 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15823,7 +16428,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The data refute the model, as only five masses were tested
 - D. The data prove that the model is true for all pendulums
 
-**Q1919.** Which value is written correctly for a measured length of 0.0450 m?
+**Q1992.** Which value is written correctly for a measured length of 0.0450 m?
 <!-- id: physics-8-5-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15832,7 +16437,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 4.50 × 10⁻² m, with three significant figures
 - D. 4.5 × 10⁻² m, with three significant figures
 
-**Q1920.** What should the centre of a VCE Physics scientific poster show?
+**Q1993.** What should the centre of a VCE Physics scientific poster show?
 <!-- id: physics-8-5-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15841,7 +16446,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. A complete table of the raw data that was recorded
 - D. A derivation of each of the formulas that was used
 
-**Q1921.** Which statement is a limitation of a method, and not a personal mistake?
+**Q1994.** Which statement is a limitation of a method, and not a personal mistake?
 <!-- id: physics-8-5-6 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15850,7 +16455,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Air resistance was ignored, although the ball was light and fast
 - D. The student forgot to turn on the light gate for the second trial
 
-**Q1922.** Two students compare the gradient of a graph, 9.6 ± 0.3 m s⁻², with the accepted value of g, 9.8 m s⁻². What is the best conclusion?
+**Q1995.** Two students compare the gradient of a graph, 9.6 ± 0.3 m s⁻², with the accepted value of g, 9.8 m s⁻². What is the best conclusion?
 <!-- id: physics-8-5-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15859,7 +16464,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. The result is more accurate than the accepted value of g
 - D. The result agrees with the accepted value within its uncertainty
 
-**Q1923.** Students film passers-by to measure walking speed for a motion investigation. Which ethical step matters most?
+**Q1996.** Students film passers-by to measure walking speed for a motion investigation. Which ethical step matters most?
 <!-- id: physics-8-5-8 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15868,43 +16473,43 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Measuring the distance between markers more than once
 - D. Choosing only the people who walk at a constant speed
 
-**Q1924.** A student launches a ball bearing from a spring launcher to study projectile range. Identify two hazards and give a suitable control for each. (4 marks)
+**Q1997.** A student launches a ball bearing from a spring launcher to study projectile range. Identify two hazards and give a suitable control for each. (4 marks)
 <!-- id: physics-8-5-9 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1925.** Explain the difference between an error and an uncertainty in a measurement. (2 marks)
+**Q1998.** Explain the difference between an error and an uncertainty in a measurement. (2 marks)
 <!-- id: physics-8-5-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1926.** A student finds that the force between two magnets falls as the separation increases, for separations from 2 cm to 6 cm. The student writes: “The force will be zero at 10 cm.” Evaluate this statement. (2 marks)
+**Q1999.** A student finds that the force between two magnets falls as the separation increases, for separations from 2 cm to 6 cm. The student writes: “The force will be zero at 10 cm.” Evaluate this statement. (2 marks)
 <!-- id: physics-8-5-11 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1927.** A physics report includes this sentence: “The current was 0.5 amps and the force was like 3 newtons which is heaps.” Rewrite it using scientific conventions. (2 marks)
+**Q2000.** A physics report includes this sentence: “The current was 0.5 amps and the force was like 3 newtons which is heaps.” Rewrite it using scientific conventions. (2 marks)
 <!-- id: physics-8-5-12 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1928.** State one key finding and one implication for an investigation that showed that a wire’s magnetic force is proportional to the current through it. (2 marks)
+**Q2001.** State one key finding and one implication for an investigation that showed that a wire’s magnetic force is proportional to the current through it. (2 marks)
 <!-- id: physics-8-5-13 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1929.** Two groups test whether the angle for maximum range is 45°. Group A uses a steel ball and gets 45°. Group B uses a table tennis ball and gets 38°. Explain how both results can be valid, and what they show about the model. (3 marks)
+**Q2002.** Two groups test whether the angle for maximum range is 45°. Group A uses a steel ball and gets 45°. Group B uses a table tennis ball and gets 38°. Explain how both results can be valid, and what they show about the model. (3 marks)
 <!-- id: physics-8-5-14 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1930.** A graph of the maximum kinetic energy of photoelectrons against frequency gives h = (6.1 ± 0.2) × 10⁻³⁴ J s. The accepted value is 6.63 × 10⁻³⁴ J s. The five points lie very close to the line. What do the data suggest?
+**Q2003.** A graph of the maximum kinetic energy of photoelectrons against frequency gives h = (6.1 ± 0.2) × 10⁻³⁴ J s. The accepted value is 6.63 × 10⁻³⁴ J s. The five points lie very close to the line. What do the data suggest?
 <!-- id: physics-8-5-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15918,7 +16523,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 #### Challenge set
 
-**Q1931.** Astronauts in a space station 400 km above Earth feel weightless because:
+**Q2004.** Astronauts in a space station 400 km above Earth feel weightless because:
 <!-- id: physics-challenge-1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Satellites, orbits and Kepler's law*
@@ -15928,7 +16533,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. They and the station are in free fall together, though gravity there is still about 90% of its surface value
 - D. They are outside Earth's gravitational field, so only the Moon and the Sun pull on them, weakly
 
-**Q1932.** In a velocity selector, crossed fields of E = 2.0 × 10⁴ V/m and B = 0.10 T let charged particles pass undeflected. Their speed is:
+**Q2005.** In a velocity selector, crossed fields of E = 2.0 × 10⁴ V/m and B = 0.10 T let charged particles pass undeflected. Their speed is:
 <!-- id: physics-challenge-2 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Forces on moving charges and currents*
@@ -15938,21 +16543,21 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 5.0 × 10⁻⁶ m/s
 - D. 2.0 × 10⁴ m/s
 
-**Q1933.** A car drives around a flat (unbanked) curve of radius 40 m. The maximum sideways friction is 0.60 times the car's weight. Find the maximum safe speed.
+**Q2006.** A car drives around a flat (unbanked) curve of radius 40 m. The maximum sideways friction is 0.60 times the car's weight. Find the maximum safe speed.
 <!-- id: physics-challenge-3 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Circular motion and banked tracks*
 
 *Written answer*
 
-**Q1934.** A spring of spring constant 200 N/m is compressed 0.10 m and launches a 0.050 kg ball horizontally. Find the launch speed, assuming no losses.
+**Q2007.** A spring of spring constant 200 N/m is compressed 0.10 m and launches a 0.050 kg ball horizontally. Find the launch speed, assuming no losses.
 <!-- id: physics-challenge-4 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Momentum, impulse, work and energy*
 
 *Written answer*
 
-**Q1935.** An electron (rest energy 8.2 × 10⁻¹⁴ J) travels at 0.60c, so γ = 1.25. Its kinetic energy is about:
+**Q2008.** An electron (rest energy 8.2 × 10⁻¹⁴ J) travels at 0.60c, so γ = 1.25. Its kinetic energy is about:
 <!-- id: physics-challenge-5 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions · Topic: Mass–energy equivalence*
@@ -15962,7 +16567,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 8.2 × 10⁻¹⁴ J
 - D. 2.0 × 10⁻¹⁴ J
 
-**Q1936.** An ideal transformer steps 240 V RMS down to 12 V RMS and supplies 2.0 A to a lamp. The primary current and turns ratio (primary : secondary) are:
+**Q2009.** An ideal transformer steps 240 V RMS down to 12 V RMS and supplies 2.0 A to a lamp. The primary current and turns ratio (primary : secondary) are:
 <!-- id: physics-challenge-6 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Transformers and transmission losses*
@@ -15972,14 +16577,14 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 0.10 A; 1 : 20
 - D. 2.0 A; 20 : 1
 
-**Q1937.** Electrons are accelerated from rest through 54 V. Find their de Broglie wavelength and say why they diffract from a nickel crystal (atomic spacing about 2 × 10⁻¹⁰ m).
+**Q2010.** Electrons are accelerated from rest through 54 V. Find their de Broglie wavelength and say why they diffract from a nickel crystal (atomic spacing about 2 × 10⁻¹⁰ m).
 <!-- id: physics-challenge-7 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: De Broglie wavelength and diffraction*
 
 *Written answer*
 
-**Q1938.** Ten oscillations of a pendulum take 20.0 ± 0.2 s. The period with its uncertainty is:
+**Q2011.** Ten oscillations of a pendulum take 20.0 ± 0.2 s. The period with its uncertainty is:
 <!-- id: physics-challenge-8 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Accuracy, precision and uncertainty*
@@ -15989,14 +16594,14 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 2.0 ± 0.02 s
 - D. 20.0 ± 0.02 s
 
-**Q1939.** A strong magnet is dropped down a vertical copper pipe and falls much more slowly than through a plastic pipe. Explain why, including the energy changes.
+**Q2012.** A strong magnet is dropped down a vertical copper pipe and falls much more slowly than through a plastic pipe. Explain why, including the energy changes.
 <!-- id: physics-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Lenz's law and induced currents*
 
 *Written answer*
 
-**Q1940.** Find the minimum energy needed to lift a 1000 kg probe from Earth's surface to a distance of 2R from Earth's centre (R = 6.37 × 10⁶ m). Why is mgh wrong here?
+**Q2013.** Find the minimum energy needed to lift a 1000 kg probe from Earth's surface to a distance of 2R from Earth's centre (R = 6.37 × 10⁶ m). Why is mgh wrong here?
 <!-- id: physics-challenge-10 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions · Topic: Gravitational potential energy from graphs*
@@ -16005,7 +16610,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 ### Exam-style questions (mixed topics)
 
-**Q1941.** Satellites in orbit
+**Q2014.** Satellites in orbit
 <!-- id: physics-x1 -->
 *Info: Calculation, Application · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Gravitational field strength, Satellites, orbits and Kepler's law, Newton's laws and forces, Wave properties and electromagnetic waves*
 *Multi-part question · 11 marks · Original question in the style of the VCE Physics exam, Section B*
@@ -16028,7 +16633,7 @@ The satellites send data to the ground using radio waves of frequency 1.50 GHz.
 
 **f.** Calculate the wavelength of these radio waves. Use c = 3.00 × 10⁸ m s⁻¹. *(1 mark)*
 
-**Q1942.** Electrons: accelerated, turned and diffracted
+**Q2015.** Electrons: accelerated, turned and diffracted
 <!-- id: physics-x2 -->
 *Info: Calculation, Conceptual · 13 marks · about 17 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Coulomb's law and electric fields, Momentum, impulse, work and energy, Forces on moving charges and currents, De Broglie wavelength and diffraction, Wave-particle duality of light*
 *Multi-part question · 13 marks · Original question in the style of the VCE Physics exam, Section B*
@@ -16053,7 +16658,7 @@ Electrons with this speed are then aimed at a thin crystal, where they produce a
 
 **f.ii.** X-rays produce the same diffraction pattern from this crystal. Calculate the energy of one of these X-ray photons, in keV. *(2 marks)*
 
-**Q1943.** From generator to town
+**Q2016.** From generator to town
 <!-- id: physics-x3 -->
 *Info: Calculation, Recall · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Magnetic flux and Faraday's law, Lenz's law and induced currents, Transformers and transmission losses, Generators, alternators and AC/RMS*
 *Multi-part question · 10 marks · Original question in the style of the VCE Physics exam, Section B*
@@ -16076,7 +16681,7 @@ A power station supplies 250 kW to a town at a transmission voltage of 5.00 kV R
 
 **g.** Calculate the peak voltage corresponding to 5.00 kV RMS. *(1 mark)*
 
-**Q1944.** Green light: waves and photons
+**Q2017.** Green light: waves and photons
 <!-- id: physics-x4 -->
 *Info: Calculation, Conceptual · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Interference and Young's double slit, Photoelectric effect and photons*
 *Multi-part question · 10 marks · Original question in the style of the VCE Physics exam, Section B*
@@ -16097,7 +16702,7 @@ The same light shines on a metal surface with a work function of 2.10 eV. Use h 
 
 **f.** The intensity of the light is doubled. Explain the effect on the number of photoelectrons and on their maximum kinetic energy. *(2 marks)*
 
-**Q1945.** Challenge: electrons as particles and waves
+**Q2018.** Challenge: electrons as particles and waves
 <!-- id: physics-cx1 -->
 *Challenge question*
 *Info: Calculation, Conceptual, Evaluation · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Particle accelerators and the synchrotron, Time dilation and Lorentz factor, Forces on moving charges and currents, De Broglie wavelength and diffraction, Wave-particle duality of light*
@@ -16119,7 +16724,7 @@ In an electron gun, electrons are accelerated from rest through a potential diff
 
 **g.** X-rays with the same wavelength pass through the same crystal. Compare the diffraction patterns and the energy of an X-ray photon with that of an electron. *(2 marks)*
 
-**Q1946.** Challenge: from wind turbine to town
+**Q2019.** Challenge: from wind turbine to town
 <!-- id: physics-cx2 -->
 *Challenge question*
 *Info: Calculation, Conceptual, Recall, Application · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Magnetic flux and Faraday's law, Generators, alternators and AC/RMS, Transformers and transmission losses, Lenz's law and induced currents*

@@ -1,0 +1,372 @@
+{
+ "id": "vce-physics12",
+ "name": "Physics",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Science",
+  "discipline": "physics",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "physics",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Unit 1: Thermal physics",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+     "name": "Temperature and the kinetic particle model",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K11",
+      "U1A1-K12",
+      "U1A1-K14"
+     ]
+    },
+    {
+     "slug": "vce-physics12-specific-heat-capacity",
+     "name": "Specific heat capacity",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K15"
+     ]
+    },
+    {
+     "slug": "vce-physics12-latent-heat-and-phase-change",
+     "name": "Latent heat and phase change",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K14",
+      "U1A1-K15"
+     ]
+    },
+    {
+     "slug": "vce-physics12-conduction-convection-and-radiation",
+     "name": "Conduction, convection and radiation",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K13"
+     ]
+    },
+    {
+     "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+     "name": "Thermal radiation and Wien's law",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K16",
+      "U1A1-K17"
+     ]
+    },
+    {
+     "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+     "name": "Climate and the enhanced greenhouse effect",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1: Light",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-wave-model-of-light",
+     "name": "Wave model of light",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K2",
+      "U1A1-K3",
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-physics12-the-electromagnetic-spectrum",
+     "name": "The electromagnetic spectrum",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K5",
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-physics12-refraction-and-snells-law",
+     "name": "Refraction and Snell's law",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K7"
+     ]
+    },
+    {
+     "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+     "name": "Total internal reflection and dispersion",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K7",
+      "U1A1-K8",
+      "U1A1-K9",
+      "U1A1-K10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1: Nuclear energy",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-nuclear-stability-and-isotopes",
+     "name": "Nuclear stability and isotopes",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K1",
+      "U1A2-K12"
+     ]
+    },
+    {
+     "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+     "name": "Alpha, beta and gamma radiation",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K3",
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-physics12-half-life-and-activity",
+     "name": "Half-life and activity",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-physics12-nuclear-fission-and-fusion",
+     "name": "Nuclear fission and fusion",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K9",
+      "U1A2-K10",
+      "U1A2-K11",
+      "U1A2-K12",
+      "U1A2-K13"
+     ]
+    },
+    {
+     "slug": "vce-physics12-radiation-dose-and-biological-effects",
+     "name": "Radiation dose and biological effects",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K6",
+      "U1A2-K7"
+     ]
+    },
+    {
+     "slug": "vce-physics12-decay-series-and-nuclear-medicine",
+     "name": "Decay series and nuclear medicine",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K4",
+      "U1A2-K5",
+      "U1A2-K7",
+      "U1A2-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1: Electricity",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-charge-current-and-potential-difference",
+     "name": "Charge, current and potential difference",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K2",
+      "U1A3-K3",
+      "U1A3-K4"
+     ]
+    },
+    {
+     "slug": "vce-physics12-resistance-and-ohms-law",
+     "name": "Resistance and Ohm's law",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K3",
+      "U1A3-K6"
+     ]
+    },
+    {
+     "slug": "vce-physics12-series-and-parallel-circuits",
+     "name": "Series and parallel circuits",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K7",
+      "U1A3-K8",
+      "U1A3-K10",
+      "U1A3-K11"
+     ]
+    },
+    {
+     "slug": "vce-physics12-electrical-power-and-energy",
+     "name": "Electrical power and energy",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-physics12-electrical-safety",
+     "name": "Electrical safety",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K14",
+      "U1A3-K15",
+      "U1A3-K16"
+     ]
+    },
+    {
+     "slug": "vce-physics12-electronic-components-and-voltage-dividers",
+     "name": "Electronic components and voltage dividers",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K4",
+      "U1A3-K9",
+      "U1A3-K12",
+      "U1A3-K13"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2: Motion",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-motion-graphs",
+     "name": "Motion graphs",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K2",
+      "U2A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-physics12-equations-of-constant-acceleration",
+     "name": "Equations of constant acceleration",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-physics12-newtons-laws-of-motion",
+     "name": "Newton's laws of motion",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K6",
+      "U2A1-K7",
+      "U2A1-K8",
+      "U2A1-K9"
+     ]
+    },
+    {
+     "slug": "vce-physics12-momentum-and-impulse",
+     "name": "Momentum and impulse",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K4",
+      "U2A1-K5",
+      "U2A1-K15",
+      "U2A1-K16",
+      "U2A1-K19"
+     ]
+    },
+    {
+     "slug": "vce-physics12-work-energy-and-power",
+     "name": "Work, energy and power",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K10",
+      "U2A1-K12",
+      "U2A1-K13",
+      "U2A1-K14"
+     ]
+    },
+    {
+     "slug": "vce-physics12-torque-and-equilibrium",
+     "name": "Torque and equilibrium",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K17",
+      "U2A1-K18"
+     ]
+    },
+    {
+     "slug": "vce-physics12-springs-and-hookes-law",
+     "name": "Springs and Hooke’s law",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K11",
+      "U2A1-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 2: Physics and contemporary issues",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-physics-of-contemporary-issues",
+     "name": "Using physics to respond to an issue",
+     "weight": 1,
+     "dot_points": [
+      "U2A2-K1",
+      "U2A2-K2",
+      "U2A2-K3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 3: Physics investigations",
+   "subtopics": [
+    {
+     "slug": "vce-physics12-designing-a-physics-investigation",
+     "name": "Designing a physics investigation",
+     "weight": 2,
+     "dot_points": [
+      "U2A3-K1",
+      "U2A3-K2",
+      "U2A3-K3",
+      "U2A3-K4",
+      "U2A3-K5",
+      "U2A3-K6",
+      "U2A3-K7",
+      "U2A3-K8",
+      "U2A3-K9",
+      "U2A3-K10",
+      "U2A3-K11",
+      "U2A3-K12",
+      "U2A3-K13"
+     ]
+    }
+   ]
+  }
+ ]
+}
