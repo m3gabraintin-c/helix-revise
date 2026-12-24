@@ -1,0 +1,345 @@
+{
+ "subject": "chem",
+ "name": "Chemistry",
+ "title": "VCE Chemistry Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2026-02/2023ChemistrySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "How can design and innovation help to optimise chemical processes?",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "What are the current and future options for supplying energy?",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "fossil fuels and biofuels, and renewability"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "fuel sources for the body: carbohydrates, proteins and lipids"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "photosynthesis as a source of glucose and oxygen"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "cellular respiration: oxidation of glucose"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "bioethanol from fermentation and distillation"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "exothermic and endothermic reactions, enthalpy changes and energy profile diagrams"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "limiting reactants"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "thermochemical equations for complete and incomplete combustion"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "stoichiometry of combustion: energy, masses and gas volumes at SLC"
+      },
+      {
+       "id": "U3A1-K10",
+       "text": "specific heat capacity of water to estimate the energy in a fuel or food"
+      },
+      {
+       "id": "U3A1-K11",
+       "text": "solution calorimetry: calibration, heat loss and temperature–time graphs"
+      },
+      {
+       "id": "U3A1-K12",
+       "text": "energy efficiency of combustion and energy values of foods"
+      },
+      {
+       "id": "U3A1-K13",
+       "text": "redox reactions, oxidation numbers and conjugate redox pairs"
+      },
+      {
+       "id": "U3A1-K14",
+       "text": "half-equations and overall equations in acidic and basic conditions"
+      },
+      {
+       "id": "U3A1-K15",
+       "text": "design and operation of primary galvanic cells"
+      },
+      {
+       "id": "U3A1-K16",
+       "text": "the electrochemical series: uses and limitations"
+      },
+      {
+       "id": "U3A1-K17",
+       "text": "design and operation of fuel cells, including porous electrodes"
+      },
+      {
+       "id": "U3A1-K18",
+       "text": "Faraday’s Laws for galvanic and fuel cells"
+      },
+      {
+       "id": "U3A1-K19",
+       "text": "innovation in fuel cells and green chemistry principles"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "How can the rate and yield of chemical reactions be optimised?",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "factors affecting the rate of a reaction in open and closed systems"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "catalysts and energy profile diagrams"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "reversible and irreversible reactions; rate and extent"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "dynamic equilibrium and concentration–time graphs"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "changes to a system at equilibrium"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "Le Chatelier’s principle and yield"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "equilibrium expressions and K_{c}"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "the reaction quotient"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "the conflict between rate and yield; green chemistry principles"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "predicting the products of electrolysis"
+      },
+      {
+       "id": "U3A2-K11",
+       "text": "design of commercial electrolytic cells"
+      },
+      {
+       "id": "U3A2-K12",
+       "text": "rechargeable (secondary) cells"
+      },
+      {
+       "id": "U3A2-K13",
+       "text": "green hydrogen: polymer electrolyte membrane electrolysis and artificial photosynthesis"
+      },
+      {
+       "id": "U3A2-K14",
+       "text": "Faraday’s Laws for electrolytic cells"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "How are carbon-based compounds designed for purpose?",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "How are organic compounds categorised and synthesised?",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "features of the carbon atom that lead to diverse compounds"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "formulas and skeletal structures of organic families"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "IUPAC naming of organic compounds up to C8"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "trends in boiling point, melting point and viscosity"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "substitution, addition and esterification reactions"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "hydrolysis of esters"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "pathways to primary amines and carboxylic acids"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "transesterification to make biodiesel"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "hydrolysis of proteins, carbohydrates, fats and oils"
+      },
+      {
+       "id": "U4A1-K10",
+       "text": "condensation reactions that form large biomolecules"
+      },
+      {
+       "id": "U4A1-K11",
+       "text": "percentage yield and atom economy"
+      },
+      {
+       "id": "U4A1-K12",
+       "text": "sustainability of chemical production and green chemistry principles"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "How are organic compounds analysed and used?",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "qualitative tests for C=C, hydroxyl and carboxyl groups"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "melting point determination and distillation to check components and purity"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "measuring the degree of unsaturation with iodine"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "volumetric analysis by redox titration"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "mass spectrometry"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "infrared spectroscopy"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "carbon-13 NMR spectroscopy"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "proton NMR spectroscopy"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "chromatography and HPLC with calibration curves"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "deducing structures from combined data"
+      },
+      {
+       "id": "U4A2-K11",
+       "text": "roles of laboratory and instrumental analysis"
+      },
+      {
+       "id": "U4A2-K12",
+       "text": "extraction and purification of natural compounds for medicines"
+      },
+      {
+       "id": "U4A2-K13",
+       "text": "structure and functional groups of medicines"
+      },
+      {
+       "id": "U4A2-K14",
+       "text": "isomers and chiral centres in medicines"
+      },
+      {
+       "id": "U4A2-K15",
+       "text": "enzymes: structure, denaturation and zwitterions"
+      },
+      {
+       "id": "U4A2-K16",
+       "text": "medicines as competitive enzyme inhibitors"
+      }
+     ]
+    },
+    {
+     "code": "U4A3",
+     "title": "How is scientific inquiry used to investigate the sustainable production of energy and/or materials?",
+     "points": [
+      {
+       "id": "U4A3-K1",
+       "text": "chemical concepts and key terms of the chosen investigation"
+      },
+      {
+       "id": "U4A3-K2",
+       "text": "scientific methodology; independent, dependent and controlled variables"
+      },
+      {
+       "id": "U4A3-K3",
+       "text": "techniques for generating primary quantitative data"
+      },
+      {
+       "id": "U4A3-K4",
+       "text": "accuracy, precision, repeatability, reproducibility, resolution and validity"
+      },
+      {
+       "id": "U4A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U4A3-K6",
+       "text": "evidence that supports or refutes a hypothesis, model or theory"
+      },
+      {
+       "id": "U4A3-K7",
+       "text": "organising, analysing and evaluating data; sources of error and uncertainty"
+      },
+      {
+       "id": "U4A3-K8",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U4A3-K9",
+       "text": "assumptions and limitations of methods and data"
+      },
+      {
+       "id": "U4A3-K10",
+       "text": "conventions of science communication: terms, symbols, formulas, units"
+      },
+      {
+       "id": "U4A3-K11",
+       "text": "the scientific poster, acknowledgements and references"
+      },
+      {
+       "id": "U4A3-K12",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

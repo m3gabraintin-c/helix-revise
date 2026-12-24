@@ -4,7 +4,7 @@ These files are generated from the data/ files; question and answer text is verb
 
 - [Biology](Biology/questions.md) — 1360 questions (12 multi-part) ([answers](Biology/answers.md))
 - [Business-Management](Business-Management/questions.md) — 162 questions ([answers](Business-Management/answers.md))
-- [Chemistry](Chemistry/questions.md) — 2005 questions (12 multi-part) ([answers](Chemistry/answers.md))
+- [Chemistry](Chemistry/questions.md) — 2100 questions (12 multi-part) ([answers](Chemistry/answers.md))
 - [Chinese-Second-Language](Chinese-Second-Language/questions.md) — 46 questions (14 multi-part) ([answers](Chinese-Second-Language/answers.md))
 - [Economics](Economics/questions.md) — 202 questions ([answers](Economics/answers.md))
 - [English-and-EAL](English-and-EAL/questions.md) — 393 questions (31 multi-part) ([answers](English-and-EAL/answers.md))

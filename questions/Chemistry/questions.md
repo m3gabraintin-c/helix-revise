@@ -9491,7 +9491,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Written answer*
 
-**Q1152.** Burning 0.500 g of ethanol (M = 46.0 g/mol) heats 100.0 g of water from 20.0 °C to 45.0 °C. Calculate the experimental molar enthalpy of combustion, and explain why its size is smaller than the data-book value (−1364 kJ/mol).
+**Q1152.** A temperature–time graph from solution calorimetry shows 20.0 °C before mixing at 3.0 min, a highest reading of 27.4 °C at 5.0 min and a straight cooling line that extrapolates back to 28.0 °C at 3.0 min. State the temperature change that should be used, and explain why. (2 marks)
+<!-- id: chem-1-4-26 -->
+*Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1153.** Burning 0.500 g of ethanol (M = 46.0 g/mol) heats 100.0 g of water from 20.0 °C to 45.0 °C. Calculate the experimental molar enthalpy of combustion, and explain why its size is smaller than the data-book value (−1364 kJ/mol).
 <!-- id: chem-1-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -9504,7 +9510,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Redox reactions and half-equations (Chemistry, Units 1 & 2)*
 
-**Q1153.** Using the electrochemical series, which species is the strongest oxidising agent?
+**Q1154.** Using the electrochemical series, which species is the strongest oxidising agent?
 <!-- id: chem34a1-ecs-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9513,7 +9519,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Zn(s)
 - D. Ag⁺(aq)
 
-**Q1154.** A strip of nickel is placed in each of the following 1.0 M solutions. In which will a reaction occur?
+**Q1155.** A strip of nickel is placed in each of the following 1.0 M solutions. In which will a reaction occur?
 <!-- id: chem34a1-ecs-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9522,7 +9528,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Mg²⁺(aq)
 - D. Al³⁺(aq)
 
-**Q1155.** Which metal would NOT react with 1.0 M hydrochloric acid at SLC?
+**Q1156.** Which metal would NOT react with 1.0 M hydrochloric acid at SLC?
 <!-- id: chem34a1-ecs-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9531,7 +9537,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Zinc
 - D. Magnesium
 
-**Q1156.** A predicted reaction using the electrochemical series may not be observed in practice because
+**Q1157.** A predicted reaction using the electrochemical series may not be observed in practice because
 <!-- id: chem34a1-ecs-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9540,7 +9546,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the series applies only to reactions involving gases.
 - D. reactions between metals and ions never occur in solution.
 
-**Q1157.** Iron(II) ions can act as both an oxidising agent and a reducing agent. Which pair of half-equations shows this?
+**Q1158.** Iron(II) ions can act as both an oxidising agent and a reducing agent. Which pair of half-equations shows this?
 <!-- id: chem34a1-ecs-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9549,25 +9555,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Fe(s) → Fe²⁺(aq) + 2e⁻ and Fe(s) → Fe³⁺(aq) + 3e⁻
 - D. Fe²⁺(aq) + 2e⁻ → Fe(s) and Fe³⁺(aq) + e⁻ → Fe²⁺(aq)
 
-**Q1158.** A student adds zinc powder to a blue copper(II) sulfate solution. Predict what is observed, and write the oxidation and reduction half-equations and the overall equation. (3 marks)
+**Q1159.** A student adds zinc powder to a blue copper(II) sulfate solution. Predict what is observed, and write the oxidation and reduction half-equations and the overall equation. (3 marks)
 <!-- id: chem34a1-ecs-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1159.** Three metals X, Y and Z are tested. X displaces Y from a solution of Y²⁺ ions; Z displaces X from a solution of X²⁺ ions; Y does not react with Z²⁺ ions. List the metals in order of increasing strength as reducing agents and justify. (2 marks)
+**Q1160.** Three metals X, Y and Z are tested. X displaces Y from a solution of Y²⁺ ions; Z displaces X from a solution of X²⁺ ions; Y does not react with Z²⁺ ions. List the metals in order of increasing strength as reducing agents and justify. (2 marks)
 <!-- id: chem34a1-ecs-7 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1160.** Explain why bromine water can oxidise iodide ions but cannot oxidise chloride ions. Refer to E° values (Cl₂/Cl⁻ +1.36 V, Br₂/Br⁻ +1.09 V, I₂/I⁻ +0.54 V). (2 marks)
+**Q1161.** Explain why bromine water can oxidise iodide ions but cannot oxidise chloride ions. Refer to E° values (Cl₂/Cl⁻ +1.36 V, Br₂/Br⁻ +1.09 V, I₂/I⁻ +0.54 V). (2 marks)
 <!-- id: chem34a1-ecs-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1161.** Using the electrochemical series, which metal can reduce Fe³⁺(aq) to Fe²⁺(aq) but cannot reduce Fe²⁺(aq) to Fe(s)?
+**Q1162.** What is the oxidation number of chromium in the dichromate ion, Cr₂O₇²⁻?
+<!-- id: chem34a1-ecs-9 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. +6
+- B. +12
+- C. +7
+- D. −2
+
+**Q1163.** In the reaction MnO₂(s) + 4H⁺(aq) + 2Cl⁻(aq) → Mn²⁺(aq) + Cl₂(g) + 2H₂O(l), which species is the reducing agent?
+<!-- id: chem34a1-ecs-10 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. MnO₂, as the oxidation number of Mn falls from +4 to +2
+- B. H⁺, as its oxidation number falls from +1 to 0
+- C. Cl₂, as its oxidation number rises from −1 to 0
+- D. Cl⁻, as its oxidation number rises from −1 to 0
+
+**Q1164.** In a basic solution, permanganate ions, MnO₄⁻, are reduced to solid MnO₂. Write the balanced half-equation, including states. (2 marks)
+<!-- id: chem34a1-ecs-11 -->
+*Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1165.** Using the electrochemical series, which metal can reduce Fe³⁺(aq) to Fe²⁺(aq) but cannot reduce Fe²⁺(aq) to Fe(s)?
 <!-- id: chem-2-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9581,7 +9611,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Electrochemical series*
 
-**Q1162.** In a galvanic cell made from a Zn/Zn²⁺ half-cell and a Cu/Cu²⁺ half-cell under standard conditions, the cathode and the maximum cell voltage are
+**Q1166.** In a galvanic cell made from a Zn/Zn²⁺ half-cell and a Cu/Cu²⁺ half-cell under standard conditions, the cathode and the maximum cell voltage are
 <!-- id: chem34a1-gc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9590,7 +9620,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. copper, 0.42 V
 - D. copper, 1.10 V
 
-**Q1163.** In a galvanic cell, electrons flow
+**Q1167.** In a galvanic cell, electrons flow
 <!-- id: chem34a1-gc-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9599,7 +9629,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. from the cathode to the anode through the external circuit.
 - D. from the anode to the cathode through the salt bridge.
 
-**Q1164.** A salt bridge soaked in KNO₃(aq) connects the half-cells of a galvanic cell. During operation,
+**Q1168.** A salt bridge soaked in KNO₃(aq) connects the half-cells of a galvanic cell. During operation,
 <!-- id: chem34a1-gc-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9608,7 +9638,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. electrons travel through the salt bridge.
 - D. the salt bridge supplies electrons to the cathode.
 
-**Q1165.** A galvanic cell is built from an Ag/Ag⁺ half-cell and a Ni/Ni²⁺ half-cell. Which overall equation represents the cell reaction?
+**Q1169.** A galvanic cell is built from an Ag/Ag⁺ half-cell and a Ni/Ni²⁺ half-cell. Which overall equation represents the cell reaction?
 <!-- id: chem34a1-gc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9617,7 +9647,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2Ag⁺(aq) + Ni(s) → 2Ag(s) + Ni²⁺(aq)
 - D. Ni(s) + Ag(s) → Ni²⁺(aq) + Ag⁺(aq)
 
-**Q1166.** A student builds a cell with Pb/Pb²⁺ and Fe/Fe²⁺ half-cells and measures 0.28 V instead of the predicted 0.31 V. The most likely reason is
+**Q1170.** A student builds a cell with Pb/Pb²⁺ and Fe/Fe²⁺ half-cells and measures 0.28 V instead of the predicted 0.31 V. The most likely reason is
 <!-- id: chem34a1-gc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9626,25 +9656,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the salt bridge is carrying electrons.
 - D. conditions were non-standard, e.g. the solutions were not 1.0 M or the temperature was not 25 °C.
 
-**Q1167.** A galvanic cell is built from a Mg/Mg²⁺ half-cell and an inert carbon electrode in a Fe³⁺/Fe²⁺ solution. Identify the anode and its polarity, write the half-equation at each electrode, and calculate the standard cell potential. (Mg²⁺/Mg −2.37 V; Fe³⁺/Fe²⁺ +0.77 V) (4 marks)
+**Q1171.** A galvanic cell is built from a Mg/Mg²⁺ half-cell and an inert carbon electrode in a Fe³⁺/Fe²⁺ solution. Identify the anode and its polarity, write the half-equation at each electrode, and calculate the standard cell potential. (Mg²⁺/Mg −2.37 V; Fe³⁺/Fe²⁺ +0.77 V) (4 marks)
 <!-- id: chem34a1-gc-6 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1168.** Explain why the oxidising and reducing agents in a galvanic cell must be kept in separate half-cells. (2 marks)
+**Q1172.** Explain why the oxidising and reducing agents in a galvanic cell must be kept in separate half-cells. (2 marks)
 <!-- id: chem34a1-gc-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1169.** Over time in a Zn/Cu galvanic cell, describe what happens to the mass of each electrode and to the colour of the copper(II) sulfate solution. Explain. (3 marks)
+**Q1173.** Over time in a Zn/Cu galvanic cell, describe what happens to the mass of each electrode and to the colour of the copper(II) sulfate solution. Explain. (3 marks)
 <!-- id: chem34a1-gc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1170.** A galvanic cell is made from Zn(s)/Zn²⁺(aq) and Ag(s)/Ag⁺(aq) half-cells under standard conditions. The overall reaction and maximum voltage are:
+**Q1174.** A galvanic cell is made from Zn(s)/Zn²⁺(aq) and Ag(s)/Ag⁺(aq) half-cells under standard conditions. The overall reaction and maximum voltage are:
 <!-- id: chem-2-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9658,7 +9688,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Galvanic cells*
 
-**Q1171.** In a hydrogen–oxygen fuel cell with an acidic electrolyte, the half-equation at the cathode is
+**Q1175.** In a hydrogen–oxygen fuel cell with an acidic electrolyte, the half-equation at the cathode is
 <!-- id: chem34a1-fc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9667,7 +9697,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)
 - D. 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻
 
-**Q1172.** Which feature distinguishes a fuel cell from a primary galvanic cell (non-rechargeable battery)?
+**Q1176.** Which feature distinguishes a fuel cell from a primary galvanic cell (non-rechargeable battery)?
 <!-- id: chem34a1-fc-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9676,7 +9706,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Fuel cells convert chemical energy into electrical energy.
 - D. Reactants are supplied continuously from outside the cell, so it does not run flat while fuel is supplied.
 
-**Q1173.** In an alkaline hydrogen fuel cell, the anode half-equation is
+**Q1177.** In an alkaline hydrogen fuel cell, the anode half-equation is
 <!-- id: chem34a1-fc-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9685,7 +9715,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)
 - D. 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)
 
-**Q1174.** Fuel cell electrodes are usually porous and coated with a catalyst such as platinum. The main purpose is to
+**Q1178.** Fuel cell electrodes are usually porous and coated with a catalyst such as platinum. The main purpose is to
 <!-- id: chem34a1-fc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9694,7 +9724,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. prevent the electrolyte from conducting ions.
 - D. store hydrogen inside the electrode.
 
-**Q1175.** A direct methanol fuel cell with an acidic electrolyte has the overall reaction 2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l). The anode half-equation is
+**Q1179.** A direct methanol fuel cell with an acidic electrolyte has the overall reaction 2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l). The anode half-equation is
 <!-- id: chem34a1-fc-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9703,25 +9733,31 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)
 - D. CH₃OH(l) → CO₂(g) + 4H⁺(aq) + 4e⁻
 
-**Q1176.** Compare a hydrogen fuel cell with a coal-fired power station for producing electricity. Give two advantages and one disadvantage of the fuel cell. (3 marks)
+**Q1180.** Compare a hydrogen fuel cell with a coal-fired power station for producing electricity. Give two advantages and one disadvantage of the fuel cell. (3 marks)
 <!-- id: chem34a1-fc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1177.** Write the anode and cathode half-equations for a methane fuel cell operating with an acidic electrolyte, and the overall equation. (3 marks)
+**Q1181.** Write the anode and cathode half-equations for a methane fuel cell operating with an acidic electrolyte, and the overall equation. (3 marks)
 <!-- id: chem34a1-fc-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1178.** In an acidic hydrogen fuel cell, explain the direction of movement of H⁺ ions through the electrolyte and why this is necessary. (2 marks)
+**Q1182.** In an acidic hydrogen fuel cell, explain the direction of movement of H⁺ ions through the electrolyte and why this is necessary. (2 marks)
 <!-- id: chem34a1-fc-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1179.** In a methanol fuel cell with an acidic electrolyte, the anode half-equation is:
+**Q1183.** A fuel cell can run on ethanol made from sugar cane waste. Evaluate this design using the green chemistry principles of renewable feedstocks and energy efficiency. (3 marks)
+<!-- id: chem34a1-fc-9 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1184.** In a methanol fuel cell with an acidic electrolyte, the anode half-equation is:
 <!-- id: chem-2-3-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9735,7 +9771,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Fuel cells*
 
-**Q1180.** Hydrogen produced by the electrolysis of water using electricity from solar or wind farms is described as
+**Q1185.** Hydrogen produced by the electrolysis of water using electricity from solar or wind farms is described as
 <!-- id: chem34a1-ghs-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9744,7 +9780,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. green hydrogen.
 - D. brown hydrogen.
 
-**Q1181.** Most hydrogen produced today comes from steam methane reforming. Which equation represents the main reforming reaction?
+**Q1186.** Most hydrogen produced today comes from steam methane reforming. Which equation represents the main reforming reaction?
 <!-- id: chem34a1-ghs-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9753,7 +9789,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)
 - D. C(s) + O₂(g) → CO₂(g)
 
-**Q1182.** Which green chemistry principle is best demonstrated by replacing a coal-fired power station with a solar farm that powers an electrolyser?
+**Q1187.** Which green chemistry principle is best demonstrated by replacing a coal-fired power station with a solar farm that powers an electrolyser?
 <!-- id: chem34a1-ghs-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9762,7 +9798,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Catalysis
 - D. Real-time analysis for pollution prevention
 
-**Q1183.** A disadvantage of green hydrogen compared with grey hydrogen at present is that
+**Q1188.** A disadvantage of green hydrogen compared with grey hydrogen at present is that
 <!-- id: chem34a1-ghs-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9771,7 +9807,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. green hydrogen cannot be used in fuel cells.
 - D. green hydrogen is currently more expensive to produce and needs large amounts of renewable electricity.
 
-**Q1184.** Australian projects plan to export hydrogen by converting it into ammonia. A key reason is that ammonia
+**Q1189.** Australian projects plan to export hydrogen by converting it into ammonia. A key reason is that ammonia
 <!-- id: chem34a1-ghs-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9780,25 +9816,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. releases CO₂ when converted back to hydrogen.
 - D. has a lower boiling point than hydrogen.
 
-**Q1185.** Describe how green hydrogen is produced and write the overall equation for the process. Explain why this hydrogen can be described as a sustainable energy carrier. (3 marks)
+**Q1190.** Describe how green hydrogen is produced and write the overall equation for the process. Explain why this hydrogen can be described as a sustainable energy carrier. (3 marks)
 <!-- id: chem34a1-ghs-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1186.** Explain the difference between an energy source and an energy carrier, using hydrogen and solar energy as examples. (2 marks)
+**Q1191.** Explain the difference between an energy source and an energy carrier, using hydrogen and solar energy as examples. (2 marks)
 <!-- id: chem34a1-ghs-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1187.** Steam methane reforming with carbon capture and storage produces 'blue' hydrogen. Evaluate whether blue hydrogen is a sustainable alternative to green hydrogen. (3 marks)
+**Q1192.** Steam methane reforming with carbon capture and storage produces 'blue' hydrogen. Evaluate whether blue hydrogen is a sustainable alternative to green hydrogen. (3 marks)
 <!-- id: chem34a1-ghs-8 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1188.** Renewable electricity is stored by making hydrogen in an electrolyser (70% efficient) and later converting it back in a fuel cell (60% efficient). The overall efficiency is:
+**Q1193.** Renewable electricity is stored by making hydrogen in an electrolyser (70% efficient) and later converting it back in a fuel cell (60% efficient). The overall efficiency is:
 <!-- id: chem-2-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9814,7 +9850,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Particle model of matter*
 
-**Q1189.** According to collision theory, which conditions must be met for a collision between reactant particles to result in a reaction?
+**Q1194.** According to collision theory, which conditions must be met for a collision between reactant particles to result in a reaction?
 <!-- id: chem-3-1-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9823,7 +9859,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The particles must collide with energy exactly equal to the enthalpy change of the reaction
 - D. The particles must collide at least twice before bonds can break
 
-**Q1190.** A student reacts magnesium ribbon with 0.50 M and then 2.0 M hydrochloric acid at the same temperature. The main reason the 2.0 M acid reacts faster is that:
+**Q1195.** A student reacts magnesium ribbon with 0.50 M and then 2.0 M hydrochloric acid at the same temperature. The main reason the 2.0 M acid reacts faster is that:
 <!-- id: chem-3-1-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9832,7 +9868,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a greater proportion of collisions have energy equal to or greater than the activation energy
 - D. each acid particle has a higher average kinetic energy
 
-**Q1191.** Powdered calcium carbonate reacts faster with dilute hydrochloric acid than the same mass of marble chips because the powder:
+**Q1196.** Powdered calcium carbonate reacts faster with dilute hydrochloric acid than the same mass of marble chips because the powder:
 <!-- id: chem-3-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9841,13 +9877,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. raises the temperature of the acid before reacting
 - D. has a larger surface area, increasing the frequency of collisions with acid particles
 
-**Q1192.** Using collision theory, explain why marble chips react faster with 2 M hydrochloric acid than with 1 M hydrochloric acid at the same temperature.
+**Q1197.** Using collision theory, explain why marble chips react faster with 2 M hydrochloric acid than with 1 M hydrochloric acid at the same temperature.
 <!-- id: chem-3-1-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1193.** The volume of a sealed vessel containing a gaseous reaction mixture is halved at constant temperature. The rate of reaction increases mainly because:
+**Q1198.** The volume of a sealed vessel containing a gaseous reaction mixture is halved at constant temperature. The rate of reaction increases mainly because:
 <!-- id: chem-3-1-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9856,7 +9892,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the orientation of every collision becomes favourable
 - D. the frequency of collisions between reactant particles increases
 
-**Q1194.** A 10 °C rise in temperature often roughly doubles the rate of a reaction. The main reason for this large increase is that:
+**Q1199.** A 10 °C rise in temperature often roughly doubles the rate of a reaction. The main reason for this large increase is that:
 <!-- id: chem-3-1-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9865,7 +9901,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a much greater proportion of collisions have energy equal to or greater than the activation energy
 - D. the enthalpy change of the reaction becomes more negative
 
-**Q1195.** Which change would NOT increase the rate of reaction between zinc and dilute sulfuric acid?
+**Q1200.** Which change would NOT increase the rate of reaction between zinc and dilute sulfuric acid?
 <!-- id: chem-3-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9874,13 +9910,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Using zinc powder instead of granules
 - D. Using a more concentrated sulfuric acid solution
 
-**Q1196.** Explain why increasing temperature increases reaction rate by much more than the increase in collision frequency alone would predict.
+**Q1201.** Explain why increasing temperature increases reaction rate by much more than the increase in collision frequency alone would predict.
 <!-- id: chem-3-1-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1197.** Calcium carbonate reacts with hydrochloric acid in an open conical flask sitting on an electronic balance. Which measurement is most suitable for following the rate of this reaction?
+**Q1202.** Calcium carbonate reacts with hydrochloric acid in an open conical flask sitting on an electronic balance. Which measurement is most suitable for following the rate of this reaction?
 <!-- id: chem-3-1-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9889,7 +9925,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The melting point of the calcium chloride produced
 - D. The total volume of the conical flask
 
-**Q1198.** The activation energy of a reaction is best described as:
+**Q1203.** The activation energy of a reaction is best described as:
 <!-- id: chem-3-1-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9898,7 +9934,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the difference in energy between reactants and products
 - D. the average kinetic energy of the reactant particles
 
-**Q1199.** An exothermic reaction has a forward activation energy of 50 kJ mol⁻¹ and ΔH = −120 kJ mol⁻¹. What is the activation energy of the reverse reaction?
+**Q1204.** An exothermic reaction has a forward activation energy of 50 kJ mol⁻¹ and ΔH = −120 kJ mol⁻¹. What is the activation energy of the reverse reaction?
 <!-- id: chem-3-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9907,13 +9943,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 120 kJ mol⁻¹
 - D. 50 kJ mol⁻¹
 
-**Q1200.** The forward activation energy of a reaction is 185 kJ mol⁻¹ and ΔH = −92 kJ mol⁻¹. Calculate the activation energy of the reverse reaction.
+**Q1205.** The forward activation energy of a reaction is 185 kJ mol⁻¹ and ΔH = −92 kJ mol⁻¹. Calculate the activation energy of the reverse reaction.
 <!-- id: chem-3-1-12 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1201.** An endothermic reaction has ΔH = +40 kJ mol⁻¹ and a forward activation energy of 90 kJ mol⁻¹. What is the activation energy of the reverse reaction?
+**Q1206.** An endothermic reaction has ΔH = +40 kJ mol⁻¹ and a forward activation energy of 90 kJ mol⁻¹. What is the activation energy of the reverse reaction?
 <!-- id: chem-3-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9922,7 +9958,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 90 kJ mol⁻¹
 - D. 50 kJ mol⁻¹
 
-**Q1202.** The rate at which hydrogen gas is produced when magnesium reacts with excess hydrochloric acid slows down as the reaction proceeds. The best explanation is that:
+**Q1207.** The rate at which hydrogen gas is produced when magnesium reacts with excess hydrochloric acid slows down as the reaction proceeds. The best explanation is that:
 <!-- id: chem-3-1-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9931,7 +9967,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the catalyst in the mixture is used up
 - D. the reaction becomes endothermic as it proceeds
 
-**Q1203.** Argon gas is injected into a sealed rigid vessel containing a gaseous reaction mixture at constant temperature. What is the effect on the rate of reaction?
+**Q1208.** Argon gas is injected into a sealed rigid vessel containing a gaseous reaction mixture at constant temperature. What is the effect on the rate of reaction?
 <!-- id: chem-3-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9940,13 +9976,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. No change, because the concentrations of the reactant gases are unchanged
 - D. The rate increases because argon reacts with the reactants
 
-**Q1204.** A 1.00 g marble chip (CaCO₃) reacts completely with excess hydrochloric acid in 120 s. Calculate the average rate of CO₂ production in mol s⁻¹.
+**Q1209.** A 1.00 g marble chip (CaCO₃) reacts completely with excess hydrochloric acid in 120 s. Calculate the average rate of CO₂ production in mol s⁻¹.
 <!-- id: chem-3-1-16 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1205.** A 0.0450 g sample of magnesium reacts completely with excess hydrochloric acid at SLC (25 °C, 100 kPa). What volume of hydrogen gas is produced? (Molar volume at SLC = 24.8 L mol⁻¹)
+**Q1210.** A 0.0450 g sample of magnesium reacts completely with excess hydrochloric acid at SLC (25 °C, 100 kPa). What volume of hydrogen gas is produced? (Molar volume at SLC = 24.8 L mol⁻¹)
 <!-- id: chem-3-1-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9955,7 +9991,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 91.9 mL
 - D. 45.9 mL
 
-**Q1206.** In a reaction producing carbon dioxide, 60.0 mL of gas is collected in the first 30 s and a further 20.0 mL in the next 30 s. What is the average rate of gas production over the first 60 s?
+**Q1211.** In a reaction producing carbon dioxide, 60.0 mL of gas is collected in the first 30 s and a further 20.0 mL in the next 30 s. What is the average rate of gas production over the first 60 s?
 <!-- id: chem-3-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9964,7 +10000,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.33 mL s⁻¹
 - D. 1.00 mL s⁻¹
 
-**Q1207.** Milk stored in a refrigerator at 4 °C spoils more slowly than milk left on a kitchen bench in a Melbourne summer. The best explanation is that at the lower temperature:
+**Q1212.** Milk stored in a refrigerator at 4 °C spoils more slowly than milk left on a kitchen bench in a Melbourne summer. The best explanation is that at the lower temperature:
 <!-- id: chem-3-1-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9973,13 +10009,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the spoilage reactions become endothermic
 - D. the reacting particles collide with the correct orientation less often because they are larger
 
-**Q1208.** Describe two experimental methods that could be used to measure the rate of reaction between magnesium ribbon and hydrochloric acid.
+**Q1213.** Describe two experimental methods that could be used to measure the rate of reaction between magnesium ribbon and hydrochloric acid.
 <!-- id: chem-3-1-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1209.** Fine flour dust suspended in the air of a grain silo can explode if ignited, while a bag of flour burns slowly. This is mainly because the dust:
+**Q1214.** Fine flour dust suspended in the air of a grain silo can explode if ignited, while a bag of flour burns slowly. This is mainly because the dust:
 <!-- id: chem-3-1-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9988,7 +10024,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. contains a catalyst that bagged flour does not
 - D. has a higher activation energy than bagged flour
 
-**Q1210.** Which change increases BOTH the frequency of collisions and the proportion of collisions that have energy equal to or greater than the activation energy?
+**Q1215.** Which change increases BOTH the frequency of collisions and the proportion of collisions that have energy equal to or greater than the activation energy?
 <!-- id: chem-3-1-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9997,7 +10033,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Increasing the temperature
 - D. Increasing the surface area of a solid reactant
 
-**Q1211.** Many collisions between reactant particles that have energy greater than the activation energy still do not produce products. The most likely reason is that:
+**Q1216.** Many collisions between reactant particles that have energy greater than the activation energy still do not produce products. The most likely reason is that:
 <!-- id: chem-3-1-23 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10006,19 +10042,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the enthalpy change of the reaction is positive
 - D. the activation energy changes during each collision
 
-**Q1212.** A graph of volume of hydrogen collected against time for magnesium reacting with hydrochloric acid is steep at first, then becomes flatter and finally horizontal. Explain this shape.
+**Q1217.** A graph of volume of hydrogen collected against time for magnesium reacting with hydrochloric acid is steep at first, then becomes flatter and finally horizontal. Explain this shape.
 <!-- id: chem-3-1-24 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1213.** A student writes: 'Heating a reaction mixture increases the rate because it lowers the activation energy.' Correct this statement.
+**Q1218.** A student writes: 'Heating a reaction mixture increases the rate because it lowers the activation energy.' Correct this statement.
 <!-- id: chem-3-1-25 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1214.** According to collision theory, for a reaction to occur, reactant particles must
+**Q1219.** According to collision theory, for a reaction to occur, reactant particles must
 <!-- id: chem34a1-ctr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10027,7 +10063,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. be in the same physical state.
 - D. be at a temperature above 100 °C.
 
-**Q1215.** Marble chips (CaCO₃) react with hydrochloric acid. Which change would NOT increase the initial rate of reaction?
+**Q1220.** Marble chips (CaCO₃) react with hydrochloric acid. Which change would NOT increase the initial rate of reaction?
 <!-- id: chem34a1-ctr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10036,7 +10072,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Increasing the acid concentration
 - D. Warming the acid
 
-**Q1216.** Increasing the temperature by 10 °C often roughly doubles the rate of a reaction. The main reason is that
+**Q1221.** Increasing the temperature by 10 °C often roughly doubles the rate of a reaction. The main reason is that
 <!-- id: chem34a1-ctr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10045,7 +10081,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. particles become larger and collide more often.
 - D. a much greater proportion of collisions have energy equal to or greater than the activation energy.
 
-**Q1217.** A student measures the mass of a flask as CaCO₃ chips react with excess HCl, and graphs mass lost against time. The gradient of the curve
+**Q1222.** A student measures the mass of a flask as CaCO₃ chips react with excess HCl, and graphs mass lost against time. The gradient of the curve
 <!-- id: chem34a1-ctr-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10054,7 +10090,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. remains constant until the reaction stops suddenly.
 - D. increases throughout because products catalyse the reaction.
 
-**Q1218.** Increasing the pressure of a gaseous reaction mixture by reducing its volume increases the rate because
+**Q1223.** Increasing the pressure of a gaseous reaction mixture by reducing its volume increases the rate because
 <!-- id: chem34a1-ctr-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10063,25 +10099,40 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the concentration of gas particles increases, so collisions occur more frequently.
 - D. the orientation of collisions becomes correct.
 
-**Q1219.** Coal dust in an underground mine can explode, while a lump of coal burns slowly. Explain this using collision theory. (2 marks)
+**Q1224.** Coal dust in an underground mine can explode, while a lump of coal burns slowly. Explain this using collision theory. (2 marks)
 <!-- id: chem34a1-ctr-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1220.** Two experiments react 1.0 g magnesium ribbon with excess HCl: Experiment 1 uses 1.0 M HCl, Experiment 2 uses 2.0 M HCl. Describe how a graph of H₂ volume against time for Experiment 2 would compare with Experiment 1, and explain. (3 marks)
+**Q1225.** Two experiments react 1.0 g magnesium ribbon with excess HCl: Experiment 1 uses 1.0 M HCl, Experiment 2 uses 2.0 M HCl. Describe how a graph of H₂ volume against time for Experiment 2 would compare with Experiment 1, and explain. (3 marks)
 <!-- id: chem34a1-ctr-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1221.** Explain why food stored in a refrigerator spoils more slowly than food left on the bench. (2 marks)
+**Q1226.** Explain why food stored in a refrigerator spoils more slowly than food left on the bench. (2 marks)
 <!-- id: chem34a1-ctr-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1222.** A 10 °C rise in temperature can double a reaction rate, although collision frequency rises only a few percent. The main reason is that:
+**Q1227.** Two gases react in a sealed syringe. The plunger is pushed in at constant temperature. Why does the rate of reaction increase?
+<!-- id: chem-3-1-26 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The activation energy falls, so more of the particles are able to react
+- B. The gas pressures rise, so collisions between particles are more frequent
+- C. The particles move faster, so a larger share of the collisions succeed
+- D. The particles are forced to collide with the correct orientation each time
+
+**Q1228.** Marble chips react with acid in an open flask on a balance. Explain why the mass falls, and why it would stay constant in a closed system. (2 marks)
+<!-- id: chem-3-1-27 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1229.** A 10 °C rise in temperature can double a reaction rate, although collision frequency rises only a few percent. The main reason is that:
 <!-- id: chem-3-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10095,7 +10146,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Collision theory and reaction rates*
 
-**Q1223.** In a Maxwell–Boltzmann distribution curve for a gas, the total area under the curve represents:
+**Q1230.** In a Maxwell–Boltzmann distribution curve for a gas, the total area under the curve represents:
 <!-- id: chem-3-2-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10104,7 +10155,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the activation energy of the reaction
 - D. the number of particles with energy greater than the activation energy
 
-**Q1224.** When the temperature of a gas sample is increased, its Maxwell–Boltzmann distribution curve:
+**Q1231.** When the temperature of a gas sample is increased, its Maxwell–Boltzmann distribution curve:
 <!-- id: chem-3-2-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10113,7 +10164,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. flattens and broadens, with the peak moving to higher energy and the area unchanged
 - D. stays the same, but the activation energy line moves to the left
 
-**Q1225.** On a Maxwell–Boltzmann distribution, the area under the curve to the right of the activation energy line represents:
+**Q1232.** On a Maxwell–Boltzmann distribution, the area under the curve to the right of the activation energy line represents:
 <!-- id: chem-3-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10122,13 +10173,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the enthalpy change of the reaction
 - D. the number of particles with the most probable energy
 
-**Q1226.** Describe how the Maxwell–Boltzmann distribution of a gas changes when the temperature is increased from 25 °C to 50 °C, and explain the effect on reaction rate.
+**Q1233.** Describe how the Maxwell–Boltzmann distribution of a gas changes when the temperature is increased from 25 °C to 50 °C, and explain the effect on reaction rate.
 <!-- id: chem-3-2-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1227.** How is the Maxwell–Boltzmann distribution of a reaction mixture affected when a catalyst is added at constant temperature?
+**Q1234.** How is the Maxwell–Boltzmann distribution of a reaction mixture affected when a catalyst is added at constant temperature?
 <!-- id: chem-3-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10137,7 +10188,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The curve is unchanged, but the activation energy is lower, so a larger area lies beyond it
 - D. The curve and the activation energy are both unchanged
 
-**Q1228.** A catalyst increases the rate of a reaction by:
+**Q1235.** A catalyst increases the rate of a reaction by:
 <!-- id: chem-3-2-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10146,7 +10197,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. increasing the concentration of the reactants
 - D. providing an alternative reaction pathway with a lower activation energy
 
-**Q1229.** What effect does adding a catalyst have on the enthalpy change, ΔH, of a reaction?
+**Q1236.** What effect does adding a catalyst have on the enthalpy change, ΔH, of a reaction?
 <!-- id: chem-3-2-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10155,13 +10206,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ΔH is unchanged
 - D. ΔH becomes zero
 
-**Q1230.** With reference to a Maxwell–Boltzmann distribution, explain how a catalyst increases the rate of a reaction.
+**Q1237.** With reference to a Maxwell–Boltzmann distribution, explain how a catalyst increases the rate of a reaction.
 <!-- id: chem-3-2-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1231.** A catalyst is added to a reaction mixture that is already at equilibrium. Which statement is correct?
+**Q1238.** A catalyst is added to a reaction mixture that is already at equilibrium. Which statement is correct?
 <!-- id: chem-3-2-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10170,7 +10221,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The rates of the forward and reverse reactions increase equally and the equilibrium position does not change
 - D. Only the forward reaction rate increases
 
-**Q1232.** The platinum, palladium and rhodium in a car's catalytic converter are best described as:
+**Q1239.** The platinum, palladium and rhodium in a car's catalytic converter are best described as:
 <!-- id: chem-3-2-10 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10179,7 +10230,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. reactants that are consumed as exhaust gases pass over them
 - D. inhibitors that slow the formation of carbon monoxide
 
-**Q1233.** The rate of an enzyme-catalysed reaction falls sharply when the temperature is raised well above about 40 °C. The best explanation is that:
+**Q1240.** The rate of an enzyme-catalysed reaction falls sharply when the temperature is raised well above about 40 °C. The best explanation is that:
 <!-- id: chem-3-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10188,13 +10239,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the reactant particles have less kinetic energy
 - D. the reaction becomes endothermic at high temperature
 
-**Q1234.** Distinguish between a homogeneous and a heterogeneous catalyst, giving an example of each.
+**Q1241.** Distinguish between a homogeneous and a heterogeneous catalyst, giving an example of each.
 <!-- id: chem-3-2-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1235.** Which feature of the Maxwell–Boltzmann distribution of a fixed amount of gas does NOT change when the temperature increases?
+**Q1242.** Which feature of the Maxwell–Boltzmann distribution of a fixed amount of gas does NOT change when the temperature increases?
 <!-- id: chem-3-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10203,7 +10254,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The position of the most probable kinetic energy
 - D. The proportion of particles with energy above the activation energy
 
-**Q1236.** Compared with the distribution at 50 °C, the Maxwell–Boltzmann distribution of the same gas sample at 10 °C has:
+**Q1243.** Compared with the distribution at 50 °C, the Maxwell–Boltzmann distribution of the same gas sample at 10 °C has:
 <!-- id: chem-3-2-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10212,7 +10263,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a taller peak at a lower kinetic energy
 - D. a smaller total area under the curve
 
-**Q1237.** When a catalyst is added to a reversible reaction, the rate of the reverse reaction:
+**Q1244.** When a catalyst is added to a reversible reaction, the rate of the reverse reaction:
 <!-- id: chem-3-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10221,13 +10272,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. is unchanged, because the catalyst only affects the forward reaction
 - D. becomes zero, because the reaction goes to completion
 
-**Q1238.** Explain why adding a catalyst to a reversible reaction does not change the equilibrium yield of product.
+**Q1245.** Explain why adding a catalyst to a reversible reaction does not change the equilibrium yield of product.
 <!-- id: chem-3-2-16 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1239.** Which of the following is an example of a homogeneous catalyst?
+**Q1246.** Which of the following is an example of a homogeneous catalyst?
 <!-- id: chem-3-2-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10236,7 +10287,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Vanadium(V) oxide in the contact process
 - D. Platinum in a car's catalytic converter
 
-**Q1240.** Which statement best describes how a heterogeneous catalyst such as iron works in the Haber process?
+**Q1247.** Which statement best describes how a heterogeneous catalyst such as iron works in the Haber process?
 <!-- id: chem-3-2-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10245,7 +10296,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The catalyst dissolves in the gases to form a single phase
 - D. Reactant molecules adsorb onto the catalyst surface, weakening their bonds and allowing reaction at lower energy
 
-**Q1241.** The iron catalyst used in the Haber process is finely divided or porous. This is because:
+**Q1248.** The iron catalyst used in the Haber process is finely divided or porous. This is because:
 <!-- id: chem-3-2-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10254,13 +10305,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. finely divided iron shifts the equilibrium towards ammonia
 - D. finely divided iron absorbs heat, making the reaction endothermic
 
-**Q1242.** Small amounts of lead or sulfur compounds in exhaust gases can 'poison' a catalytic converter. Explain what this means.
+**Q1249.** Small amounts of lead or sulfur compounds in exhaust gases can 'poison' a catalytic converter. Explain what this means.
 <!-- id: chem-3-2-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1243.** On an energy profile diagram, how does the pathway for a catalysed reaction compare with the uncatalysed pathway?
+**Q1250.** On an energy profile diagram, how does the pathway for a catalysed reaction compare with the uncatalysed pathway?
 <!-- id: chem-3-2-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10269,7 +10320,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It has a lower peak, with the products at a lower energy
 - D. It has a lower peak, but the reactants and products are at the same energy levels
 
-**Q1244.** A catalyst lowers the forward activation energy of an exothermic reaction from 80 kJ mol⁻¹ to 50 kJ mol⁻¹. ΔH for the reaction is −30 kJ mol⁻¹. What is the activation energy of the catalysed reverse reaction?
+**Q1251.** A catalyst lowers the forward activation energy of an exothermic reaction from 80 kJ mol⁻¹ to 50 kJ mol⁻¹. ΔH for the reaction is −30 kJ mol⁻¹. What is the activation energy of the catalysed reverse reaction?
 <!-- id: chem-3-2-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10278,7 +10329,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 20 kJ mol⁻¹
 - D. 50 kJ mol⁻¹
 
-**Q1245.** Raising the temperature of a gas from 25 °C to 35 °C increases the average kinetic energy of its particles by only about 3%, yet the reaction rate may double. Using the Maxwell–Boltzmann distribution, this is explained by:
+**Q1252.** Raising the temperature of a gas from 25 °C to 35 °C increases the average kinetic energy of its particles by only about 3%, yet the reaction rate may double. Using the Maxwell–Boltzmann distribution, this is explained by:
 <!-- id: chem-3-2-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10287,19 +10338,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the peak of the curve becoming taller
 - D. a large relative increase in the number of particles in the high-energy tail beyond the activation energy
 
-**Q1246.** The uncatalysed oxidation of sulfur dioxide has Ea = 240 kJ mol⁻¹; with a V₂O₅ catalyst Ea = 140 kJ mol⁻¹. ΔH for 2SO₂(g) + O₂(g) → 2SO₃(g) is −196 kJ mol⁻¹. Calculate the activation energy of the catalysed reverse reaction.
+**Q1253.** The uncatalysed oxidation of sulfur dioxide has Ea = 240 kJ mol⁻¹; with a V₂O₅ catalyst Ea = 140 kJ mol⁻¹. ΔH for 2SO₂(g) + O₂(g) → 2SO₃(g) is −196 kJ mol⁻¹. Calculate the activation energy of the catalysed reverse reaction.
 <!-- id: chem-3-2-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1247.** Explain why a Maxwell–Boltzmann distribution curve starts at the origin and approaches, but never touches, the energy axis at high energies.
+**Q1254.** Explain why a Maxwell–Boltzmann distribution curve starts at the origin and approaches, but never touches, the energy axis at high energies.
 <!-- id: chem-3-2-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1248.** On a Maxwell–Boltzmann distribution curve, the area under the curve to the right of the activation energy represents
+**Q1255.** On a Maxwell–Boltzmann distribution curve, the area under the curve to the right of the activation energy represents
 <!-- id: chem34a1-mbc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10308,7 +10359,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the number of particles with energy equal to or greater than the activation energy.
 - D. the average kinetic energy of the particles.
 
-**Q1249.** When the temperature of a gas sample is increased, its Maxwell–Boltzmann curve
+**Q1256.** When the temperature of a gas sample is increased, its Maxwell–Boltzmann curve
 <!-- id: chem34a1-mbc-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10317,7 +10368,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. shifts to the right with the total area increasing.
 - D. stays the same but the activation energy decreases.
 
-**Q1250.** A catalyst increases the rate of a reaction by
+**Q1257.** A catalyst increases the rate of a reaction by
 <!-- id: chem34a1-mbc-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10326,7 +10377,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. shifting the Maxwell–Boltzmann curve to higher energies.
 - D. providing an alternative reaction pathway with a lower activation energy.
 
-**Q1251.** Which statement about a catalyst in a reversible reaction is correct?
+**Q1258.** Which statement about a catalyst in a reversible reaction is correct?
 <!-- id: chem34a1-mbc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10335,7 +10386,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It increases the rates of both forward and reverse reactions by lowering the activation energy of each.
 - D. It is consumed during the reaction.
 
-**Q1252.** Platinum and rhodium in a car's catalytic converter speed up the conversion of CO and NO into CO₂ and N₂. These metals are best described as
+**Q1259.** Platinum and rhodium in a car's catalytic converter speed up the conversion of CO and NO into CO₂ and N₂. These metals are best described as
 <!-- id: chem34a1-mbc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10344,25 +10395,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. reactants that are slowly used up.
 - D. enzymes that denature at high temperature.
 
-**Q1253.** Describe (in words) a Maxwell–Boltzmann distribution for a gas at temperature T₁ and the same gas at a higher temperature T₂. Use it to explain why reaction rate increases with temperature. (3 marks)
+**Q1260.** Describe (in words) a Maxwell–Boltzmann distribution for a gas at temperature T₁ and the same gas at a higher temperature T₂. Use it to explain why reaction rate increases with temperature. (3 marks)
 <!-- id: chem34a1-mbc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1254.** On a Maxwell–Boltzmann distribution, show how adding a catalyst changes the proportion of particles able to react. Explain why the curve itself does not change. (2 marks)
+**Q1261.** On a Maxwell–Boltzmann distribution, show how adding a catalyst changes the proportion of particles able to react. Explain why the curve itself does not change. (2 marks)
 <!-- id: chem34a1-mbc-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1255.** Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). Adding manganese(IV) oxide powder causes rapid bubbling, and the MnO₂ can be recovered unchanged in mass. Explain these observations and identify the type of catalyst. (3 marks)
+**Q1262.** Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). Adding manganese(IV) oxide powder causes rapid bubbling, and the MnO₂ can be recovered unchanged in mass. Explain these observations and identify the type of catalyst. (3 marks)
 <!-- id: chem34a1-mbc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1256.** Adding a catalyst to a reaction mixture changes a Maxwell–Boltzmann distribution diagram by:
+**Q1263.** Adding a catalyst to a reaction mixture changes a Maxwell–Boltzmann distribution diagram by:
 <!-- id: chem-3-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10376,7 +10427,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Concentration units and dilution (Chemistry, Units 1 & 2); Balanced equations with states*
 
-**Q1257.** Which is the correct equilibrium expression for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
+**Q1264.** Which is the correct equilibrium expression for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
 <!-- id: chem-3-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10385,7 +10436,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Kc = 2[NH₃] / ([N₂] × 3[H₂])
 - D. Kc = [NH₃] / ([N₂][H₂])
 
-**Q1258.** What are the units of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
+**Q1265.** What are the units of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
 <!-- id: chem-3-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10394,7 +10445,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. M⁻¹
 - D. no units
 
-**Q1259.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for 2SO₃(g) ⇌ 2SO₂(g) + O₂(g) at the same temperature?
+**Q1266.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for 2SO₃(g) ⇌ 2SO₂(g) + O₂(g) at the same temperature?
 <!-- id: chem-3-3-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10403,13 +10454,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1/K
 - D. K²
 
-**Q1260.** Write the equilibrium expression, including units, for 2NO(g) + O₂(g) ⇌ 2NO₂(g).
+**Q1267.** Write the equilibrium expression, including units, for 2NO(g) + O₂(g) ⇌ 2NO₂(g).
 <!-- id: chem-3-3-4 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1261.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for SO₂(g) + ½O₂(g) ⇌ SO₃(g) at the same temperature?
+**Q1268.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for SO₂(g) + ½O₂(g) ⇌ SO₃(g) at the same temperature?
 <!-- id: chem-3-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10418,7 +10469,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. K²
 - D. √K
 
-**Q1262.** A reaction has Kc = 1 × 10²⁰ at 25 °C. Which statement is correct?
+**Q1269.** A reaction has Kc = 1 × 10²⁰ at 25 °C. Which statement is correct?
 <!-- id: chem-3-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10427,7 +10478,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. At equilibrium the mixture consists almost entirely of products
 - D. The reaction is endothermic
 
-**Q1263.** At 450 °C, an equilibrium mixture for H₂(g) + I₂(g) ⇌ 2HI(g) contains [H₂] = 0.100 M, [I₂] = 0.100 M and [HI] = 0.700 M. What is the value of Kc?
+**Q1270.** At 450 °C, an equilibrium mixture for H₂(g) + I₂(g) ⇌ 2HI(g) contains [H₂] = 0.100 M, [I₂] = 0.100 M and [HI] = 0.700 M. What is the value of Kc?
 <!-- id: chem-3-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10436,13 +10487,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 7.00
 - D. 0.0204
 
-**Q1264.** 0.500 mol of H₂ and 0.500 mol of I₂ are placed in a 5.00 L vessel. Kc for H₂(g) + I₂(g) ⇌ 2HI(g) is 64.0 at this temperature. Calculate the equilibrium concentration of HI.
+**Q1271.** 0.500 mol of H₂ and 0.500 mol of I₂ are placed in a 5.00 L vessel. Kc for H₂(g) + I₂(g) ⇌ 2HI(g) is 64.0 at this temperature. Calculate the equilibrium concentration of HI.
 <!-- id: chem-3-3-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1265.** For a reaction mixture that is not at equilibrium, the reaction quotient Q is found to be less than K. What will happen?
+**Q1272.** For a reaction mixture that is not at equilibrium, the reaction quotient Q is found to be less than K. What will happen?
 <!-- id: chem-3-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10451,7 +10502,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The value of K decreases until it equals Q
 - D. No change occurs because the system is already at equilibrium
 
-**Q1266.** For N₂O₄(g) ⇌ 2NO₂(g), Kc = 4.6 × 10⁻³ M at 25 °C. A mixture at 25 °C has [N₂O₄] = 0.50 M and [NO₂] = 0.020 M. Which statement is correct?
+**Q1273.** For N₂O₄(g) ⇌ 2NO₂(g), Kc = 4.6 × 10⁻³ M at 25 °C. A mixture at 25 °C has [N₂O₄] = 0.50 M and [NO₂] = 0.020 M. Which statement is correct?
 <!-- id: chem-3-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10460,7 +10511,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Q = Kc, so the mixture is at equilibrium
 - D. Q = 8.0 × 10⁻⁴, so the net reaction proceeds forward, producing more NO₂
 
-**Q1267.** Which change will alter the value of the equilibrium constant for a reaction?
+**Q1274.** Which change will alter the value of the equilibrium constant for a reaction?
 <!-- id: chem-3-3-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10469,13 +10520,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Decreasing the volume of the container
 - D. Changing the temperature
 
-**Q1268.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), Kc = 280 M⁻¹ at a certain temperature. A mixture contains [SO₂] = 0.10 M, [O₂] = 0.050 M and [SO₃] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, the direction of net reaction.
+**Q1275.** For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), Kc = 280 M⁻¹ at a certain temperature. A mixture contains [SO₂] = 0.10 M, [O₂] = 0.050 M and [SO₃] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, the direction of net reaction.
 <!-- id: chem-3-3-12 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1269.** The temperature of an exothermic equilibrium reaction is increased. What happens to the value of Kc?
+**Q1276.** The temperature of an exothermic equilibrium reaction is increased. What happens to the value of Kc?
 <!-- id: chem-3-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10484,7 +10535,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It stays the same
 - D. It becomes negative
 
-**Q1270.** 2.00 mol of PCl₅ is placed in a 1.00 L flask and allowed to reach equilibrium: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium, 0.40 mol of PCl₃ is present. What is the value of Kc?
+**Q1277.** 2.00 mol of PCl₅ is placed in a 1.00 L flask and allowed to reach equilibrium: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium, 0.40 mol of PCl₃ is present. What is the value of Kc?
 <!-- id: chem-3-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10493,7 +10544,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.080 M
 - D. 10 M
 
-**Q1271.** 1.00 mol of N₂ and 3.00 mol of H₂ are placed in a 2.00 L vessel. At equilibrium, 0.400 mol of NH₃ has formed. What is the value of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
+**Q1278.** 1.00 mol of N₂ and 3.00 mol of H₂ are placed in a 2.00 L vessel. At equilibrium, 0.400 mol of NH₃ has formed. What is the value of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
 <!-- id: chem-3-3-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10502,13 +10553,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 17.3 M⁻²
 - D. 0.0579 M⁻²
 
-**Q1272.** Explain why the value of Kc does not change when extra reactant is added to an equilibrium mixture at constant temperature.
+**Q1279.** Explain why the value of Kc does not change when extra reactant is added to an equilibrium mixture at constant temperature.
 <!-- id: chem-3-3-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1273.** For the reaction X(g) ⇌ Y(g), Kc = 4.0 at a certain temperature. If 1.00 M of X is initially present with no Y, what is the equilibrium concentration of Y?
+**Q1280.** For the reaction X(g) ⇌ Y(g), Kc = 4.0 at a certain temperature. If 1.00 M of X is initially present with no Y, what is the equilibrium concentration of Y?
 <!-- id: chem-3-3-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10517,7 +10568,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.25 M
 - D. 0.75 M
 
-**Q1274.** For 2A(g) ⇌ B(g), Kc = 2.5 × 10⁻³ M⁻¹. What is the value of Kc for 2B(g) ⇌ 4A(g) at the same temperature?
+**Q1281.** For 2A(g) ⇌ B(g), Kc = 2.5 × 10⁻³ M⁻¹. What is the value of Kc for 2B(g) ⇌ 4A(g) at the same temperature?
 <!-- id: chem-3-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10526,7 +10577,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.6 × 10⁵ M²
 - D. 200 M
 
-**Q1275.** What are the units of Kc for CH₃COOH(l) + C₂H₅OH(l) ⇌ CH₃COOC₂H₅(l) + H₂O(l), treating all species as being in the same solution?
+**Q1282.** What are the units of Kc for CH₃COOH(l) + C₂H₅OH(l) ⇌ CH₃COOC₂H₅(l) + H₂O(l), treating all species as being in the same solution?
 <!-- id: chem-3-3-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10535,13 +10586,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. No units
 - D. M²
 
-**Q1276.** For A(g) + B(g) ⇌ C(g), Kc = 2.0 M⁻¹. Determine the value and units of Kc for 2C(g) ⇌ 2A(g) + 2B(g) at the same temperature.
+**Q1283.** For A(g) + B(g) ⇌ C(g), Kc = 2.0 M⁻¹. Determine the value and units of Kc for 2C(g) ⇌ 2A(g) + 2B(g) at the same temperature.
 <!-- id: chem-3-3-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1277.** Which statement is true for a chemical system at dynamic equilibrium?
+**Q1284.** Which statement is true for a chemical system at dynamic equilibrium?
 <!-- id: chem-3-3-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10550,7 +10601,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The value of Kc is always equal to 1
 - D. The rates of the forward and reverse reactions are equal and non-zero
 
-**Q1278.** At a certain temperature, Kc for N₂O₄(g) ⇌ 2NO₂(g) is 4.6 × 10⁻³ M. What is Kc for 2NO₂(g) ⇌ N₂O₄(g) at the same temperature?
+**Q1285.** At a certain temperature, Kc for N₂O₄(g) ⇌ 2NO₂(g) is 4.6 × 10⁻³ M. What is Kc for 2NO₂(g) ⇌ N₂O₄(g) at the same temperature?
 <!-- id: chem-3-3-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10559,7 +10610,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.068 M⁻¹
 - D. 2.1 × 10⁻⁵ M⁻¹
 
-**Q1279.** For which reaction would the units of Kc be M?
+**Q1286.** For which reaction would the units of Kc be M?
 <!-- id: chem-3-3-23 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10568,19 +10619,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)
 - D. N₂(g) + 3H₂(g) ⇌ 2NH₃(g)
 
-**Q1280.** Explain what is meant by the term 'dynamic equilibrium'.
+**Q1287.** Explain what is meant by the term 'dynamic equilibrium'.
 <!-- id: chem-3-3-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1281.** 0.800 mol of NO₂ is placed in a 2.00 L vessel. At equilibrium for 2NO₂(g) ⇌ N₂O₄(g), 0.200 mol of N₂O₄ is present. Calculate Kc.
+**Q1288.** 0.800 mol of NO₂ is placed in a 2.00 L vessel. At equilibrium for 2NO₂(g) ⇌ N₂O₄(g), 0.200 mol of N₂O₄ is present. Calculate Kc.
 <!-- id: chem-3-3-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1282.** Which expression is the equilibrium constant, K, for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
+**Q1289.** Which expression is the equilibrium constant, K, for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?
 <!-- id: chem34a2-eq-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10589,7 +10640,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ([N₂][H₂]³)/[NH₃]²
 - D. 2[NH₃]/([N₂] + 3[H₂])
 
-**Q1283.** What are the units of K for the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)?
+**Q1290.** What are the units of K for the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)?
 <!-- id: chem34a2-eq-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10598,7 +10649,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. No units
 - D. M⁻¹ (L mol⁻¹)
 
-**Q1284.** At a particular temperature, K for the reaction A(g) ⇌ B(g) is 4.0. What is the value of K for 2B(g) ⇌ 2A(g) at the same temperature?
+**Q1291.** At a particular temperature, K for the reaction A(g) ⇌ B(g) is 4.0. What is the value of K for 2B(g) ⇌ 2A(g) at the same temperature?
 <!-- id: chem34a2-eq-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10607,7 +10658,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. −8.0
 - D. 16
 
-**Q1285.** A reaction mixture in a closed vessel has a reaction quotient Q = 2.5 × 10⁻³, while K at that temperature is 1.8 × 10⁻². Which statement is correct?
+**Q1292.** A reaction mixture in a closed vessel has a reaction quotient Q = 2.5 × 10⁻³, while K at that temperature is 1.8 × 10⁻². Which statement is correct?
 <!-- id: chem34a2-eq-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10616,7 +10667,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The net reaction will proceed in the forward direction until Q increases to K.
 - D. K will decrease until it equals Q.
 
-**Q1286.** A reaction has K = 3 × 10¹⁵ at 25 °C. What can be concluded from this value alone?
+**Q1293.** A reaction has K = 3 × 10¹⁵ at 25 °C. What can be concluded from this value alone?
 <!-- id: chem34a2-eq-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10625,25 +10676,40 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The reaction is strongly endothermic.
 - D. The reaction goes to completion almost instantly once a catalyst is added.
 
-**Q1287.** 0.500 mol of H₂(g) and 0.500 mol of I₂(g) were placed in a sealed 2.00 L vessel at 450 °C. At equilibrium, 0.780 mol of HI(g) was present. H₂(g) + I₂(g) ⇌ 2HI(g). Calculate K at 450 °C. (3 marks)
+**Q1294.** 0.500 mol of H₂(g) and 0.500 mol of I₂(g) were placed in a sealed 2.00 L vessel at 450 °C. At equilibrium, 0.780 mol of HI(g) was present. H₂(g) + I₂(g) ⇌ 2HI(g). Calculate K at 450 °C. (3 marks)
 <!-- id: chem34a2-eq-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1288.** For 2NO₂(g) ⇌ N₂O₄(g), K = 6.0 M⁻¹ at a certain temperature. A mixture at this temperature contains [NO₂] = 0.20 M and [N₂O₄] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, predict how [NO₂] will change. (3 marks)
+**Q1295.** For 2NO₂(g) ⇌ N₂O₄(g), K = 6.0 M⁻¹ at a certain temperature. A mixture at this temperature contains [NO₂] = 0.20 M and [N₂O₄] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, predict how [NO₂] will change. (3 marks)
 <!-- id: chem34a2-eq-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1289.** Explain what is meant by 'dynamic equilibrium' and state the only factor that changes the value of K for a given reaction. (2 marks)
+**Q1296.** Explain what is meant by 'dynamic equilibrium' and state the only factor that changes the value of K for a given reaction. (2 marks)
 <!-- id: chem34a2-eq-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1290.** 0.100 mol of N₂O₄ is placed in a sealed 1.00 L flask: N₂O₄(g) ⇌ 2NO₂(g). At equilibrium, [NO₂] = 0.060 M. Calculate K.
+**Q1297.** Which reaction is best described as irreversible under normal conditions?
+<!-- id: chem-3-3-26 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The formation of ammonia from nitrogen and hydrogen
+- B. The reaction of ethanoic acid with water to form ions
+- C. The combustion of methane in excess oxygen
+- D. The conversion of N₂O₄ gas to NO₂ gas in a closed flask
+
+**Q1298.** A student says, “This reaction has a very large equilibrium constant, so it must be fast.” Explain the error. (2 marks)
+<!-- id: chem-3-3-27 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1299.** 0.100 mol of N₂O₄ is placed in a sealed 1.00 L flask: N₂O₄(g) ⇌ 2NO₂(g). At equilibrium, [NO₂] = 0.060 M. Calculate K.
 <!-- id: chem-3-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -10654,7 +10720,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Equilibrium constants and calculations; Collision theory and reaction rates*
 
-**Q1291.** For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, the volume of the vessel is decreased at constant temperature. How does the system respond?
+**Q1300.** For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, the volume of the vessel is decreased at constant temperature. How does the system respond?
 <!-- id: chem-3-4-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10663,7 +10729,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The equilibrium shifts to the right, because the reaction is exothermic
 - D. The equilibrium shifts to the right, because there are fewer gas particles on the product side
 
-**Q1292.** The temperature of an equilibrium mixture of N₂, H₂ and NH₃ (ΔH = −92 kJ mol⁻¹) is increased. Which statement is correct?
+**Q1301.** The temperature of an equilibrium mixture of N₂, H₂ and NH₃ (ΔH = −92 kJ mol⁻¹) is increased. Which statement is correct?
 <!-- id: chem-3-4-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10672,7 +10738,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The rate increases but the equilibrium yield of ammonia decreases
 - D. The rate increases and the yield of ammonia is unchanged
 
-**Q1293.** The Haber process is typically run at about 400–450 °C, even though lower temperatures give a higher equilibrium yield. This is because:
+**Q1302.** The Haber process is typically run at about 400–450 °C, even though lower temperatures give a higher equilibrium yield. This is because:
 <!-- id: chem-3-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10681,13 +10747,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ammonia decomposes completely below 400 °C
 - D. a moderate temperature gives an acceptable yield at a fast enough rate (a compromise)
 
-**Q1294.** Using Le Chatelier's principle, explain why increasing pressure increases the equilibrium yield of ammonia in N₂(g) + 3H₂(g) ⇌ 2NH₃(g).
+**Q1303.** Using Le Chatelier's principle, explain why increasing pressure increases the equilibrium yield of ammonia in N₂(g) + 3H₂(g) ⇌ 2NH₃(g).
 <!-- id: chem-3-4-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1295.** A catalyst is added to an equilibrium mixture of N₂, H₂ and NH₃. What happens to the amount of ammonia?
+**Q1304.** A catalyst is added to an equilibrium mixture of N₂, H₂ and NH₃. What happens to the amount of ammonia?
 <!-- id: chem-3-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10696,7 +10762,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It does not change
 - D. It increases, then returns to its original amount
 
-**Q1296.** Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid sealed vessel at constant temperature. What happens to the equilibrium position?
+**Q1305.** Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid sealed vessel at constant temperature. What happens to the equilibrium position?
 <!-- id: chem-3-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10705,7 +10771,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It shifts to the right because argon acts as a catalyst
 - D. It does not shift
 
-**Q1297.** In an industrial ammonia plant, ammonia is continuously removed by condensing it. The effect of this is to:
+**Q1306.** In an industrial ammonia plant, ammonia is continuously removed by condensing it. The effect of this is to:
 <!-- id: chem-3-4-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10714,13 +10780,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. lower the activation energy of the reaction
 - D. shift the equilibrium to the right, increasing the overall conversion of reactants
 
-**Q1298.** The Haber process (ΔH = −92 kJ mol⁻¹) is operated at about 450 °C. Explain this choice in terms of both rate and yield.
+**Q1307.** The Haber process (ΔH = −92 kJ mol⁻¹) is operated at about 450 °C. Explain this choice in terms of both rate and yield.
 <!-- id: chem-3-4-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1299.** Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) is an equilibrium in which FeSCN²⁺ is deep red. A few crystals of KSCN are dissolved in the mixture. What is observed?
+**Q1308.** Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) is an equilibrium in which FeSCN²⁺ is deep red. A few crystals of KSCN are dissolved in the mixture. What is observed?
 <!-- id: chem-3-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10729,7 +10795,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The colour does not change
 - D. The solution becomes colourless
 
-**Q1300.** For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (deep red), a few drops of AgNO₃ solution are added, precipitating AgSCN. What is observed?
+**Q1309.** For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (deep red), a few drops of AgNO₃ solution are added, precipitating AgSCN. What is observed?
 <!-- id: chem-3-4-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10738,7 +10804,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The colour does not change
 - D. The solution turns blue
 
-**Q1301.** 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. NO₂ is brown and N₂O₄ is colourless. A sealed flask of the equilibrium mixture is placed in hot water. What is observed?
+**Q1310.** 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. NO₂ is brown and N₂O₄ is colourless. A sealed flask of the equilibrium mixture is placed in hot water. What is observed?
 <!-- id: chem-3-4-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10747,13 +10813,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The mixture becomes darker brown
 - D. The mixture becomes colourless
 
-**Q1302.** A syringe contains an equilibrium mixture of 2NO₂(g) (brown) ⇌ N₂O₄(g) (colourless). The plunger is pushed in and held. Describe and explain the colour changes observed.
+**Q1311.** A syringe contains an equilibrium mixture of 2NO₂(g) (brown) ⇌ N₂O₄(g) (colourless). The plunger is pushed in and held. Describe and explain the colour changes observed.
 <!-- id: chem-3-4-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1303.** A gas syringe containing an equilibrium mixture of brown NO₂ and colourless N₂O₄ (2NO₂ ⇌ N₂O₄) is quickly compressed to half its volume. What is observed?
+**Q1312.** A gas syringe containing an equilibrium mixture of brown NO₂ and colourless N₂O₄ (2NO₂ ⇌ N₂O₄) is quickly compressed to half its volume. What is observed?
 <!-- id: chem-3-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10762,7 +10828,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. There is no colour change because the number of molecules is unchanged
 - D. The colour darkens immediately, then lightens somewhat but remains darker than originally
 
-**Q1304.** For H₂(g) + I₂(g) ⇌ 2HI(g), the pressure is increased by decreasing the volume. What is the effect on the equilibrium position?
+**Q1313.** For H₂(g) + I₂(g) ⇌ 2HI(g), the pressure is increased by decreasing the volume. What is the effect on the equilibrium position?
 <!-- id: chem-3-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10771,7 +10837,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It shifts left, because the reactants have fewer gas particles
 - D. It shifts right, because the reaction is exothermic
 
-**Q1305.** In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −197 kJ mol⁻¹. Which conditions would give the highest equilibrium yield of SO₃?
+**Q1314.** In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −197 kJ mol⁻¹. Which conditions would give the highest equilibrium yield of SO₃?
 <!-- id: chem-3-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10780,13 +10846,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Low temperature and low pressure
 - D. High temperature and low pressure
 
-**Q1306.** For CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹, predict the effect of increasing the temperature on the value of Kc and on the yield of hydrogen. Explain.
+**Q1315.** For CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹, predict the effect of increasing the temperature on the value of Kc and on the yield of hydrogen. Explain.
 <!-- id: chem-3-4-16 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1307.** The contact process is usually operated at only slightly above atmospheric pressure, even though high pressure would increase yield. The main reason is that:
+**Q1316.** The contact process is usually operated at only slightly above atmospheric pressure, even though high pressure would increase yield. The main reason is that:
 <!-- id: chem-3-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10795,7 +10861,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the conversion to SO₃ is already very high at low pressure, so the extra cost of high pressure is not justified
 - D. the reaction cannot occur above atmospheric pressure
 
-**Q1308.** Water is added to dilute an equilibrium mixture of Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). How does the equilibrium respond?
+**Q1317.** Water is added to dilute an equilibrium mixture of Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). How does the equilibrium respond?
 <!-- id: chem-3-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10804,7 +10870,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It does not shift, because all species are diluted equally
 - D. It shifts to the right, because water is a product
 
-**Q1309.** Extra H₂ is added to the Haber equilibrium mixture at constant volume and temperature. Once equilibrium is re-established, how does [N₂] compare with its value before the H₂ was added?
+**Q1318.** Extra H₂ is added to the Haber equilibrium mixture at constant volume and temperature. Once equilibrium is re-established, how does [N₂] compare with its value before the H₂ was added?
 <!-- id: chem-3-4-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10813,13 +10879,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It is the same
 - D. It is zero
 
-**Q1310.** Explain why adding a catalyst does not increase the yield of an equilibrium reaction, yet catalysts are still essential in industrial processes such as the Haber process.
+**Q1319.** Explain why adding a catalyst does not increase the yield of an equilibrium reaction, yet catalysts are still essential in industrial processes such as the Haber process.
 <!-- id: chem-3-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1311.** Steam reforming of methane is CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹. Which conditions favour the highest equilibrium yield of hydrogen?
+**Q1320.** Steam reforming of methane is CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹. Which conditions favour the highest equilibrium yield of hydrogen?
 <!-- id: chem-3-4-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10828,7 +10894,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. High temperature and high pressure
 - D. Low temperature and low pressure
 
-**Q1312.** Which statement best expresses Le Chatelier's principle?
+**Q1321.** Which statement best expresses Le Chatelier's principle?
 <!-- id: chem-3-4-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10837,7 +10903,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. An equilibrium system always shifts towards the products when disturbed
 - D. The value of K changes to oppose any change made to an equilibrium system
 
-**Q1313.** The temperature of an equilibrium mixture for an endothermic reaction is increased. Which statement is correct once equilibrium is re-established?
+**Q1322.** The temperature of an equilibrium mixture for an endothermic reaction is increased. Which statement is correct once equilibrium is re-established?
 <!-- id: chem-3-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10846,19 +10912,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The value of K is unchanged but the yield of products is greater
 - D. The value of K has increased but the yield of products is smaller
 
-**Q1314.** For the esterification CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, suggest two ways to increase the yield of ethyl ethanoate and explain each.
+**Q1323.** For the esterification CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, suggest two ways to increase the yield of ethyl ethanoate and explain each.
 <!-- id: chem-3-4-24 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1315.** Extra O₂ is added at constant volume and temperature to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). Describe how [O₂], [SO₂], [SO₃] and Kc compare with their original values once equilibrium is re-established.
+**Q1324.** Extra O₂ is added at constant volume and temperature to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). Describe how [O₂], [SO₂], [SO₃] and Kc compare with their original values once equilibrium is re-established.
 <!-- id: chem-3-4-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1316.** N₂O₄(g) ⇌ 2NO₂(g), ΔH = +58 kJ mol⁻¹. N₂O₄ is colourless and NO₂ is brown. A sealed syringe of the equilibrium mixture is placed in hot water. Which observation and explanation are correct?
+**Q1325.** N₂O₄(g) ⇌ 2NO₂(g), ΔH = +58 kJ mol⁻¹. N₂O₄ is colourless and NO₂ is brown. A sealed syringe of the equilibrium mixture is placed in hot water. Which observation and explanation are correct?
 <!-- id: chem34a2-lc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10867,7 +10933,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The mixture becomes browner but the value of K is unchanged.
 - D. No colour change occurs because temperature only affects rate.
 
-**Q1317.** A catalyst is added to a system already at equilibrium. Which statement is correct?
+**Q1326.** A catalyst is added to a system already at equilibrium. Which statement is correct?
 <!-- id: chem34a2-lc-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10876,7 +10942,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The forward rate increases more than the reverse rate.
 - D. The forward and reverse rates increase equally, so the position does not change.
 
-**Q1318.** The volume of a vessel containing H₂(g) + I₂(g) ⇌ 2HI(g) at equilibrium is suddenly halved at constant temperature. I₂ is purple. What is observed?
+**Q1327.** The volume of a vessel containing H₂(g) + I₂(g) ⇌ 2HI(g) at equilibrium is suddenly halved at constant temperature. I₂ is purple. What is observed?
 <!-- id: chem34a2-lc-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10885,7 +10951,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The colour becomes paler because the reaction shifts right.
 - D. There is no change in colour or concentrations.
 
-**Q1319.** Argon gas is added to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) in a rigid, sealed container at constant temperature. What happens?
+**Q1328.** Argon gas is added to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) in a rigid, sealed container at constant temperature. What happens?
 <!-- id: chem34a2-lc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10894,7 +10960,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The equilibrium position does not change.
 - D. K increases because total pressure increased.
 
-**Q1320.** A concentration–time graph for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) shows that at time t, [SO₃] jumps up vertically and then gradually decreases, while [SO₂] and [O₂] gradually increase from t until new constant values. What change was made at time t?
+**Q1329.** A concentration–time graph for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) shows that at time t, [SO₃] jumps up vertically and then gradually decreases, while [SO₂] and [O₂] gradually increase from t until new constant values. What change was made at time t?
 <!-- id: chem34a2-lc-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10903,25 +10969,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The volume of the vessel was decreased.
 - D. A catalyst was added.
 
-**Q1321.** Methanol is made by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹. Explain the effect of increasing pressure, by decreasing the volume at constant temperature, on the equilibrium yield of methanol and on K. (3 marks)
+**Q1330.** Methanol is made by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹. Explain the effect of increasing pressure, by decreasing the volume at constant temperature, on the equilibrium yield of methanol and on K. (3 marks)
 <!-- id: chem34a2-lc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1322.** Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). FeSCN²⁺ is deep red. Water is added to double the volume of an equilibrium mixture. Using the reaction quotient, explain the direction of the shift and the colour change observed. (3 marks)
+**Q1331.** Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). FeSCN²⁺ is deep red. Water is added to double the volume of an equilibrium mixture. Using the reaction quotient, explain the direction of the shift and the colour change observed. (3 marks)
 <!-- id: chem34a2-lc-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1323.** For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the temperature of an equilibrium mixture is increased at constant volume. Describe the changes you would see on a concentration–time graph for all three species, and state the effect on K. (3 marks)
+**Q1332.** For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the temperature of an equilibrium mixture is increased at constant volume. Describe the changes you would see on a concentration–time graph for all three species, and state the effect on K. (3 marks)
 <!-- id: chem34a2-lc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1324.** The Haber process (N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹) operates at about 400–450 °C. Why is a lower temperature not used?
+**Q1333.** The Haber process (N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹) operates at about 400–450 °C. Why is a lower temperature not used?
 <!-- id: chem34a2-ind-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10930,7 +10996,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Lower temperatures would give a higher yield, but the rate would be too slow to be economical.
 - D. Ammonia decomposes at temperatures below 400 °C.
 
-**Q1325.** Which statement best describes the role of the iron catalyst in the Haber process?
+**Q1334.** Which statement best describes the role of the iron catalyst in the Haber process?
 <!-- id: chem34a2-ind-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10939,7 +11005,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It increases the value of K.
 - D. It makes the reaction more exothermic.
 
-**Q1326.** In the Haber process, the gas mixture leaving the reactor is cooled so that ammonia condenses and is removed; the unreacted N₂ and H₂ are recycled. What is the main effect of this?
+**Q1335.** In the Haber process, the gas mixture leaving the reactor is cooled so that ammonia condenses and is removed; the unreacted N₂ and H₂ are recycled. What is the main effect of this?
 <!-- id: chem34a2-ind-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10948,7 +11014,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It increases the rate by raising the temperature of the reactor.
 - D. It reduces the need for high pressure to zero.
 
-**Q1327.** In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) is exothermic and has fewer gas particles on the product side, yet it is run at only slightly above atmospheric pressure. What is the best reason?
+**Q1336.** In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) is exothermic and has fewer gas particles on the product side, yet it is run at only slightly above atmospheric pressure. What is the best reason?
 <!-- id: chem34a2-ind-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10957,7 +11023,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Pressure has no effect on this equilibrium.
 - D. Conversion is already very high (about 99%) at low pressure, so the extra cost of high-pressure equipment is not justified.
 
-**Q1328.** An engineer proposes raising the temperature of an exothermic equilibrium reaction in an industrial reactor. Which pair of effects is expected?
+**Q1337.** An engineer proposes raising the temperature of an exothermic equilibrium reaction in an industrial reactor. Which pair of effects is expected?
 <!-- id: chem34a2-ind-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10966,25 +11032,31 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Rate increases; equilibrium yield decreases.
 - D. Rate is unchanged; equilibrium yield decreases.
 
-**Q1329.** Methanol is manufactured by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹, at about 250 °C and 50–100 atm with a Cu/ZnO catalyst. Explain why these conditions are a compromise. (3 marks)
+**Q1338.** Methanol is manufactured by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹, at about 250 °C and 50–100 atm with a Cu/ZnO catalyst. Explain why these conditions are a compromise. (3 marks)
 <!-- id: chem34a2-ind-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1330.** A Haber process plant uses 10.0 tonnes of N₂ in excess H₂ and collects 2.50 tonnes of NH₃ in a single pass. Calculate the percentage yield. (3 marks)
+**Q1339.** A Haber process plant uses 10.0 tonnes of N₂ in excess H₂ and collects 2.50 tonnes of NH₃ in a single pass. Calculate the percentage yield. (3 marks)
 <!-- id: chem34a2-ind-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1331.** Explain how the use of a catalyst in an industrial process supports the green chemistry principle of energy efficiency. (2 marks)
+**Q1340.** Explain how the use of a catalyst in an industrial process supports the green chemistry principle of energy efficiency. (2 marks)
 <!-- id: chem34a2-ind-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1332.** Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid container at constant temperature. The equilibrium position:
+**Q1341.** N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is at equilibrium in a sealed container. Extra H₂ is then added at constant volume and temperature. Describe what a concentration–time graph would show for each of the three gases until equilibrium is re-established. (3 marks)
+<!-- id: chem-3-4-26 -->
+*Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1342.** Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid container at constant temperature. The equilibrium position:
 <!-- id: chem-3-4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11000,7 +11072,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Electrochemical series; Galvanic cells*
 
-**Q1333.** In an electrolytic cell, oxidation occurs at the
+**Q1343.** In an electrolytic cell, oxidation occurs at the
 <!-- id: chem-4-1-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11009,7 +11081,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. anode, which is connected to the negative terminal of the power supply
 - D. cathode, which is connected to the positive terminal of the power supply
 
-**Q1334.** Which energy transformation occurs in an electrolytic cell?
+**Q1344.** Which energy transformation occurs in an electrolytic cell?
 <!-- id: chem-4-1-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11018,7 +11090,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Chemical energy to thermal energy only
 - D. Light energy to chemical energy
 
-**Q1335.** Molten sodium chloride is electrolysed using inert electrodes. The product at the cathode is
+**Q1345.** Molten sodium chloride is electrolysed using inert electrodes. The product at the cathode is
 <!-- id: chem-4-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11027,13 +11099,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. sodium liquid
 - D. oxygen gas
 
-**Q1336.** Write the anode and cathode half-equations for the electrolysis of molten potassium bromide.
+**Q1346.** Write the anode and cathode half-equations for the electrolysis of molten potassium bromide.
 <!-- id: chem-4-1-4 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1337.** Molten sodium chloride is electrolysed using inert electrodes. The product at the anode is
+**Q1347.** Molten sodium chloride is electrolysed using inert electrodes. The product at the anode is
 <!-- id: chem-4-1-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11042,7 +11114,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. hydrogen gas
 - D. chlorine gas
 
-**Q1338.** A 1.0 M aqueous sodium chloride solution is electrolysed with inert graphite electrodes. What forms at the cathode?
+**Q1348.** A 1.0 M aqueous sodium chloride solution is electrolysed with inert graphite electrodes. What forms at the cathode?
 <!-- id: chem-4-1-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11051,7 +11123,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Chlorine gas
 - D. Oxygen gas and hydrogen ions
 
-**Q1339.** Dilute aqueous sodium sulfate is electrolysed with platinum electrodes. The ratio of the volume of gas at the cathode to that at the anode (same conditions) is
+**Q1349.** Dilute aqueous sodium sulfate is electrolysed with platinum electrodes. The ratio of the volume of gas at the cathode to that at the anode (same conditions) is
 <!-- id: chem-4-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11060,13 +11132,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1 : 2
 - D. 4 : 1
 
-**Q1340.** Explain why sodium metal is not produced when dilute aqueous sodium chloride is electrolysed.
+**Q1350.** Explain why sodium metal is not produced when dilute aqueous sodium chloride is electrolysed.
 <!-- id: chem-4-1-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1341.** During electrolysis of aqueous copper(II) sulfate with graphite electrodes, which observation is expected over time?
+**Q1351.** During electrolysis of aqueous copper(II) sulfate with graphite electrodes, which observation is expected over time?
 <!-- id: chem-4-1-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11075,7 +11147,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The blue colour fades and the solution becomes more acidic
 - D. A green gas forms at the anode
 
-**Q1342.** Aqueous copper(II) sulfate is electrolysed using copper electrodes. Which statement is correct?
+**Q1352.** Aqueous copper(II) sulfate is electrolysed using copper electrodes. Which statement is correct?
 <!-- id: chem-4-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11084,7 +11156,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The concentration of Cu²⁺ decreases steadily
 - D. The anode is oxidised to Cu²⁺ and the concentration of Cu²⁺ in solution stays approximately constant
 
-**Q1343.** In the industrial electrolysis of concentrated brine, chlorine rather than oxygen is the main anode product. This is mainly because
+**Q1353.** In the industrial electrolysis of concentrated brine, chlorine rather than oxygen is the main anode product. This is mainly because
 <!-- id: chem-4-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11093,13 +11165,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. oxygen cannot be formed in any aqueous electrolysis
 - D. sodium ions block water from reaching the anode
 
-**Q1344.** Write the overall equation for the electrolysis of dilute sulfuric acid using platinum electrodes.
+**Q1354.** Write the overall equation for the electrolysis of dilute sulfuric acid using platinum electrodes.
 <!-- id: chem-4-1-12 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1345.** Aqueous potassium iodide is electrolysed with inert electrodes. The products at the anode and cathode respectively are
+**Q1355.** Aqueous potassium iodide is electrolysed with inert electrodes. The products at the anode and cathode respectively are
 <!-- id: chem-4-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11108,7 +11180,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. iodine and potassium
 - D. oxygen and hydrogen
 
-**Q1346.** Aluminium is produced by electrolysing alumina dissolved in molten cryolite rather than an aqueous solution because
+**Q1356.** Aluminium is produced by electrolysing alumina dissolved in molten cryolite rather than an aqueous solution because
 <!-- id: chem-4-1-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11117,7 +11189,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. water would be reduced in preference to Al³⁺
 - D. molten electrolytes do not conduct electricity
 
-**Q1347.** Using standard electrode potentials (Cu²⁺/Cu = +0.34 V, O₂/H₂O = +1.23 V), the theoretical minimum voltage to electrolyse aqueous CuSO₄ with inert electrodes is
+**Q1357.** Using standard electrode potentials (Cu²⁺/Cu = +0.34 V, O₂/H₂O = +1.23 V), the theoretical minimum voltage to electrolyse aqueous CuSO₄ with inert electrodes is
 <!-- id: chem-4-1-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11126,13 +11198,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.23 V
 - D. 0.89 V
 
-**Q1348.** Aqueous nickel(II) sulfate is electrolysed with inert electrodes. Write the overall equation.
+**Q1358.** Aqueous nickel(II) sulfate is electrolysed with inert electrodes. Write the overall equation.
 <!-- id: chem-4-1-16 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1349.** In an electrolytic cell, electrons in the external circuit flow
+**Q1359.** In an electrolytic cell, electrons in the external circuit flow
 <!-- id: chem-4-1-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11141,7 +11213,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. from the cathode through the power supply to the anode
 - D. through the electrolyte from anode to cathode
 
-**Q1350.** In an electrolytic cell, cations in the electrolyte migrate towards the
+**Q1360.** In an electrolytic cell, cations in the electrolyte migrate towards the
 <!-- id: chem-4-1-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11150,7 +11222,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. cathode, which is positive
 - D. anode, which is positive
 
-**Q1351.** Aqueous silver nitrate is electrolysed using platinum electrodes. The products are
+**Q1361.** Aqueous silver nitrate is electrolysed using platinum electrodes. The products are
 <!-- id: chem-4-1-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11159,13 +11231,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. silver at the cathode and oxygen at the anode
 - D. silver at the anode and oxygen at the cathode
 
-**Q1352.** Using E°(I₂/I⁻) = +0.54 V and E°(H₂O/H₂) = −0.83 V, calculate the minimum theoretical voltage needed to electrolyse aqueous potassium iodide.
+**Q1362.** Using E°(I₂/I⁻) = +0.54 V and E°(H₂O/H₂) = −0.83 V, calculate the minimum theoretical voltage needed to electrolyse aqueous potassium iodide.
 <!-- id: chem-4-1-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1353.** During electrolysis of aqueous sodium chloride, the pH of the solution near the cathode
+**Q1363.** During electrolysis of aqueous sodium chloride, the pH of the solution near the cathode
 <!-- id: chem-4-1-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11174,7 +11246,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. first increases and then returns to 7 immediately
 - D. increases
 
-**Q1354.** In the Downs cell for producing sodium from molten NaCl, calcium chloride is added mainly to
+**Q1364.** In the Downs cell for producing sodium from molten NaCl, calcium chloride is added mainly to
 <!-- id: chem-4-1-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11183,7 +11255,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. increase the melting point so sodium does not boil
 - D. provide calcium ions to be reduced instead of sodium
 
-**Q1355.** In the Downs cell, the sodium and chlorine products must be kept separated mainly because
+**Q1365.** In the Downs cell, the sodium and chlorine products must be kept separated mainly because
 <!-- id: chem-4-1-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11192,19 +11264,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. sodium is a gas at the operating temperature
 - D. chlorine would be reduced back to Cl⁻ at the anode
 
-**Q1356.** Explain why an electrolytic cell requires an external power supply.
+**Q1366.** Explain why an electrolytic cell requires an external power supply.
 <!-- id: chem-4-1-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1357.** Explain why graphite or platinum is often chosen as the electrode material in electrolysis.
+**Q1367.** Explain why graphite or platinum is often chosen as the electrode material in electrolysis.
 <!-- id: chem-4-1-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1358.** Which statement about an electrolytic cell is correct?
+**Q1368.** Which statement about an electrolytic cell is correct?
 <!-- id: chem34a2-ely-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11213,7 +11285,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Reduction occurs at the anode, which is the positive electrode.
 - D. Reduction occurs at the cathode, which is the positive electrode.
 
-**Q1359.** Molten sodium chloride is electrolysed using inert electrodes. What are the products at the cathode and anode?
+**Q1369.** Molten sodium chloride is electrolysed using inert electrodes. What are the products at the cathode and anode?
 <!-- id: chem34a2-ely-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11222,7 +11294,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Cathode: Cl₂(g); anode: Na(l)
 - D. Cathode: Na(l); anode: O₂(g)
 
-**Q1360.** A 1.0 M Na₂SO₄(aq) solution is electrolysed using platinum electrodes. Which products form?
+**Q1370.** A 1.0 M Na₂SO₄(aq) solution is electrolysed using platinum electrodes. Which products form?
 <!-- id: chem34a2-ely-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11231,7 +11303,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. H₂(g) at the anode and O₂(g) at the cathode
 - D. H₂(g) at the cathode and O₂(g) at the anode, in a 2 : 1 volume ratio
 
-**Q1361.** CuSO₄(aq) is electrolysed using copper electrodes. Which statement is correct?
+**Q1371.** CuSO₄(aq) is electrolysed using copper electrodes. Which statement is correct?
 <!-- id: chem34a2-ely-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11240,7 +11312,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The anode loses mass, the cathode gains mass, and [Cu²⁺] stays approximately constant.
 - D. Hydrogen forms at the cathode and the solution becomes basic.
 
-**Q1362.** Which statement correctly compares an electrolytic cell with a galvanic cell?
+**Q1372.** Which statement correctly compares an electrolytic cell with a galvanic cell?
 <!-- id: chem34a2-ely-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11249,25 +11321,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Both cells require a salt bridge to function.
 - D. In both cells the cathode is the negative electrode.
 
-**Q1363.** 1.0 M KI(aq) is electrolysed with inert graphite electrodes. Using the electrochemical series, write the half-equations at each electrode, the overall equation, and one observation at each electrode. (4 marks)
+**Q1373.** 1.0 M KI(aq) is electrolysed with inert graphite electrodes. Using the electrochemical series, write the half-equations at each electrode, the overall equation, and one observation at each electrode. (4 marks)
 <!-- id: chem34a2-ely-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1364.** Explain why sodium metal is produced industrially by electrolysis of molten NaCl rather than aqueous NaCl. (2 marks)
+**Q1374.** Explain why sodium metal is produced industrially by electrolysis of molten NaCl rather than aqueous NaCl. (2 marks)
 <!-- id: chem34a2-ely-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1365.** A steel spoon is to be electroplated with silver. Describe the setup (electrode materials, polarity and electrolyte) and write the half-equations at each electrode. (3 marks)
+**Q1375.** A steel spoon is to be electroplated with silver. Describe the setup (electrode materials, polarity and electrolyte) and write the half-equations at each electrode. (3 marks)
 <!-- id: chem34a2-ely-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1366.** Dilute aqueous potassium iodide is electrolysed with inert electrodes. The main products at the cathode and the anode are:
+**Q1376.** Dilute aqueous potassium iodide is electrolysed with inert electrodes. The main products at the cathode and the anode are:
 <!-- id: chem-4-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11281,7 +11353,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Electrolytic cell design and products; The mole and molar mass (Chemistry, Units 1 & 2)*
 
-**Q1367.** A current of 2.00 A flows for 10.0 minutes. The charge passed is
+**Q1377.** A current of 2.00 A flows for 10.0 minutes. The charge passed is
 <!-- id: chem-4-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11290,7 +11362,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.20 × 10² C
 - D. 1.20 × 10⁴ C
 
-**Q1368.** How many moles of electrons are delivered by 9650 C of charge? (F = 96 500 C mol⁻¹)
+**Q1378.** How many moles of electrons are delivered by 9650 C of charge? (F = 96 500 C mol⁻¹)
 <!-- id: chem-4-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11299,7 +11371,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.0100 mol
 - D. 10.0 mol
 
-**Q1369.** What mass of copper is deposited from Cu²⁺(aq) by 0.200 mol of electrons?
+**Q1379.** What mass of copper is deposited from Cu²⁺(aq) by 0.200 mol of electrons?
 <!-- id: chem-4-2-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11308,13 +11380,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6.35 g
 - D. 63.5 g
 
-**Q1370.** Calculate the mass of nickel deposited from Ni²⁺(aq) when a current of 1.50 A flows for 45.0 minutes.
+**Q1380.** Calculate the mass of nickel deposited from Ni²⁺(aq) when a current of 1.50 A flows for 45.0 minutes.
 <!-- id: chem-4-2-4 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1371.** A current of 5.00 A passes through aqueous silver nitrate for 1.00 hour. The mass of silver deposited is closest to
+**Q1381.** A current of 5.00 A passes through aqueous silver nitrate for 1.00 hour. The mass of silver deposited is closest to
 <!-- id: chem-4-2-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11323,7 +11395,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 40.3 g
 - D. 20.1 g
 
-**Q1372.** Faraday's first law of electrolysis states that the amount of substance produced at an electrode is
+**Q1382.** Faraday's first law of electrolysis states that the amount of substance produced at an electrode is
 <!-- id: chem-4-2-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11332,7 +11404,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. directly proportional to the voltage applied
 - D. independent of the time of electrolysis
 
-**Q1373.** Two cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. If 0.20 mol of silver is deposited, the amount of copper deposited is
+**Q1383.** Two cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. If 0.20 mol of silver is deposited, the amount of copper deposited is
 <!-- id: chem-4-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11341,13 +11413,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.40 mol
 - D. 0.050 mol
 
-**Q1374.** How long, in minutes, is needed to plate 5.00 g of silver from Ag⁺(aq) using a current of 0.750 A?
+**Q1384.** How long, in minutes, is needed to plate 5.00 g of silver from Ag⁺(aq) using a current of 0.750 A?
 <!-- id: chem-4-2-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1375.** How long would it take a current of 3.00 A to deposit 2.00 g of zinc from Zn²⁺(aq)?
+**Q1385.** How long would it take a current of 3.00 A to deposit 2.00 g of zinc from Zn²⁺(aq)?
 <!-- id: chem-4-2-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11356,7 +11428,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 32.8 min
 - D. 1.97 min
 
-**Q1376.** The charge required to produce 1.00 kg of aluminium from Al³⁺ is closest to
+**Q1386.** The charge required to produce 1.00 kg of aluminium from Al³⁺ is closest to
 <!-- id: chem-4-2-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11365,7 +11437,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.07 × 10⁴ C
 - D. 1.07 × 10⁷ C
 
-**Q1377.** A current of 2.00 A for 965 s is used to produce chlorine from molten NaCl. The volume of Cl₂ at SLC (24.8 L mol⁻¹) is
+**Q1387.** A current of 2.00 A for 965 s is used to produce chlorine from molten NaCl. The volume of Cl₂ at SLC (24.8 L mol⁻¹) is
 <!-- id: chem-4-2-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11374,13 +11446,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.124 L
 - D. 24.8 L
 
-**Q1378.** Calculate the volume of oxygen at SLC (24.8 L mol⁻¹) produced at the anode when water is electrolysed with a current of 3.00 A for 20.0 minutes.
+**Q1388.** Calculate the volume of oxygen at SLC (24.8 L mol⁻¹) produced at the anode when water is electrolysed with a current of 3.00 A for 20.0 minutes.
 <!-- id: chem-4-2-12 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1379.** A charge of 1930 C deposits 0.347 g of a metal with molar mass 52.0 g mol⁻¹. The charge on the metal ion is
+**Q1389.** A charge of 1930 C deposits 0.347 g of a metal with molar mass 52.0 g mol⁻¹. The charge on the metal ion is
 <!-- id: chem-4-2-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11389,7 +11461,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. +2
 - D. +4
 
-**Q1380.** The Faraday constant represents
+**Q1390.** The Faraday constant represents
 <!-- id: chem-4-2-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11398,7 +11470,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the charge carried by one mole of electrons
 - D. the number of electrons in one coulomb
 
-**Q1381.** If the current in an electroplating cell is doubled and the time is halved, the mass of metal deposited will
+**Q1391.** If the current in an electroplating cell is doubled and the time is halved, the mass of metal deposited will
 <!-- id: chem-4-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11407,13 +11479,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. increase four times
 - D. stay the same
 
-**Q1382.** An aluminium smelter cell in Portland, Victoria operates at 150 kA for 24.0 hours. Calculate the mass of aluminium produced, in tonnes.
+**Q1392.** An aluminium smelter cell in Portland, Victoria operates at 150 kA for 24.0 hours. Calculate the mass of aluminium produced, in tonnes.
 <!-- id: chem-4-2-16 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1383.** When several electrolytic cells are connected in series, which quantity is the same in every cell?
+**Q1393.** When several electrolytic cells are connected in series, which quantity is the same in every cell?
 <!-- id: chem-4-2-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11422,7 +11494,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The number of moles of product at each cathode
 - D. The voltage across each cell
 
-**Q1384.** In the electrolysis of water, 0.400 mol of electrons passes through the cell. The amount of oxygen gas produced is
+**Q1394.** In the electrolysis of water, 0.400 mol of electrons passes through the cell. The amount of oxygen gas produced is
 <!-- id: chem-4-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11431,7 +11503,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.400 mol
 - D. 0.800 mol
 
-**Q1385.** What current is needed to deposit 0.635 g of copper from Cu²⁺(aq) in 30.0 minutes?
+**Q1395.** What current is needed to deposit 0.635 g of copper from Cu²⁺(aq) in 30.0 minutes?
 <!-- id: chem-4-2-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11440,13 +11512,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.07 A
 - D. 64.3 A
 
-**Q1386.** State Faraday's second law and illustrate it with an example.
+**Q1396.** State Faraday's second law and illustrate it with an example.
 <!-- id: chem-4-2-20 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1387.** How many electrons pass a point in a circuit when 1.00 C of charge flows? (e = 1.60 × 10⁻¹⁹ C)
+**Q1397.** How many electrons pass a point in a circuit when 1.00 C of charge flows? (e = 1.60 × 10⁻¹⁹ C)
 <!-- id: chem-4-2-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11455,7 +11527,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.04 × 10⁻⁵
 - D. 6.24 × 10¹⁸
 
-**Q1388.** A current of 2.00 A is passed through CuSO₄(aq) for 1.00 hour, and 2.13 g of copper is actually deposited. The efficiency of the process is closest to
+**Q1398.** A current of 2.00 A is passed through CuSO₄(aq) for 1.00 hour, and 2.13 g of copper is actually deposited. The efficiency of the process is closest to
 <!-- id: chem-4-2-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11464,7 +11536,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. 111%
 
-**Q1389.** The charge required to produce 0.0500 mol of hydrogen gas by reduction of water is
+**Q1399.** The charge required to produce 0.0500 mol of hydrogen gas by reduction of water is
 <!-- id: chem-4-2-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11473,19 +11545,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.93 × 10⁴ C
 - D. 9.65 × 10⁴ C
 
-**Q1390.** A current of 1.00 A flowing for 1930 s deposits 1.187 g of tin. Determine the charge on the tin ion in the solution.
+**Q1400.** A current of 1.00 A flowing for 1930 s deposits 1.187 g of tin. Determine the charge on the tin ion in the solution.
 <!-- id: chem-4-2-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1391.** Cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. 1.079 g of silver is deposited. Calculate the mass of copper deposited.
+**Q1401.** Cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. 1.079 g of silver is deposited. Calculate the mass of copper deposited.
 <!-- id: chem-4-2-25 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1392.** A current of 2.00 A flows through an electrolytic cell for 10.0 minutes. How much charge passes through the cell?
+**Q1402.** A current of 2.00 A flows through an electrolytic cell for 10.0 minutes. How much charge passes through the cell?
 <!-- id: chem34a2-far-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11494,7 +11566,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.20 × 10³ C
 - D. 1.93 × 10⁵ C
 
-**Q1393.** What mass of copper is deposited at a cathode when 0.200 mol of electrons passes through CuSO₄(aq)?
+**Q1403.** What mass of copper is deposited at a cathode when 0.200 mol of electrons passes through CuSO₄(aq)?
 <!-- id: chem34a2-far-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11503,7 +11575,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3.18 g
 - D. 0.200 g
 
-**Q1394.** Two cells, one containing AgNO₃(aq) and one containing Cu(NO₃)₂(aq), are connected in series. 1.08 g of silver is deposited in the first cell. What mass of copper is deposited in the second?
+**Q1404.** Two cells, one containing AgNO₃(aq) and one containing Cu(NO₃)₂(aq), are connected in series. 1.08 g of silver is deposited in the first cell. What mass of copper is deposited in the second?
 <!-- id: chem34a2-far-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11512,7 +11584,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.08 g
 - D. 1.27 g
 
-**Q1395.** Which statement summarises Faraday's second law of electrolysis?
+**Q1405.** Which statement summarises Faraday's second law of electrolysis?
 <!-- id: chem34a2-far-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11521,7 +11593,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. To deposit one mole of a metal, the number of moles of electrons required equals the charge on the metal ion.
 - D. Equal masses of different metals are deposited by the same quantity of electricity.
 
-**Q1396.** How long would it take a current of 10.0 A to deposit 0.500 mol of aluminium from molten Al₂O₃ (Al³⁺ + 3e⁻ → Al)?
+**Q1406.** How long would it take a current of 10.0 A to deposit 0.500 mol of aluminium from molten Al₂O₃ (Al³⁺ + 3e⁻ → Al)?
 <!-- id: chem34a2-far-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11530,25 +11602,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.45 × 10⁴ s
 - D. 4.34 × 10⁵ s
 
-**Q1397.** A car part is chromium plated from a solution containing Cr³⁺ ions using a current of 3.50 A for 45.0 minutes. Calculate the mass of chromium deposited. (3 marks)
+**Q1407.** A car part is chromium plated from a solution containing Cr³⁺ ions using a current of 3.50 A for 45.0 minutes. Calculate the mass of chromium deposited. (3 marks)
 <!-- id: chem34a2-far-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1398.** A current of 0.500 A was passed through a solution of a nickel salt for 1930 s, depositing 0.300 g of nickel. Use this data to determine the charge on the nickel ion. (3 marks)
+**Q1408.** A current of 0.500 A was passed through a solution of a nickel salt for 1930 s, depositing 0.300 g of nickel. Use this data to determine the charge on the nickel ion. (3 marks)
 <!-- id: chem34a2-far-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1399.** Molten NaCl is electrolysed with a current of 5.00 A for 2.00 hours. Calculate the volume of chlorine gas produced, measured at SLC. (3 marks)
+**Q1409.** Molten NaCl is electrolysed with a current of 5.00 A for 2.00 hours. Calculate the volume of chlorine gas produced, measured at SLC. (3 marks)
 <!-- id: chem34a2-far-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1400.** How long, in minutes, must a current of 1.50 A flow to deposit 2.00 g of silver from a solution of Ag⁺ ions?
+**Q1410.** How long, in minutes, must a current of 1.50 A flow to deposit 2.00 g of silver from a solution of Ag⁺ ions?
 <!-- id: chem-4-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -11559,7 +11631,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Galvanic cells; Electrolytic cell design and products*
 
-**Q1401.** While a secondary cell is being recharged, it operates as
+**Q1411.** While a secondary cell is being recharged, it operates as
 <!-- id: chem-4-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11568,7 +11640,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a fuel cell
 - D. a primary cell
 
-**Q1402.** Which property is essential for a cell to be rechargeable?
+**Q1412.** Which property is essential for a cell to be rechargeable?
 <!-- id: chem-4-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11577,7 +11649,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The products must be gases that escape
 - D. The anode must be made of an inert metal
 
-**Q1403.** During recharging, the electrode that acted as the anode during discharge
+**Q1413.** During recharging, the electrode that acted as the anode during discharge
 <!-- id: chem-4-3-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11586,13 +11658,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. becomes the cathode and is connected to the negative terminal of the charger
 - D. remains the anode and is connected to the negative terminal
 
-**Q1404.** Write the overall equation for the discharge of a lead–acid battery.
+**Q1414.** Write the overall equation for the discharge of a lead–acid battery.
 <!-- id: chem-4-3-4 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1405.** The half-equation at the anode during discharge of a lead–acid battery is
+**Q1415.** The half-equation at the anode during discharge of a lead–acid battery is
 <!-- id: chem-4-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11601,7 +11673,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Pb²⁺(aq) + 2e⁻ → Pb(s)
 - D. Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻
 
-**Q1406.** The half-equation at the cathode during discharge of a lead–acid battery is
+**Q1416.** The half-equation at the cathode during discharge of a lead–acid battery is
 <!-- id: chem-4-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11610,7 +11682,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2H⁺(aq) + 2e⁻ → H₂(g)
 - D. PbSO₄(s) + 2H₂O(l) → PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻
 
-**Q1407.** As a car's lead–acid battery discharges, the density of the electrolyte
+**Q1417.** As a car's lead–acid battery discharges, the density of the electrolyte
 <!-- id: chem-4-3-7 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11619,13 +11691,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. stays constant because the reaction is reversible
 - D. increases because PbSO₄ dissolves
 
-**Q1408.** Explain why the PbSO₄ formed during discharge in a lead–acid battery allows the battery to be recharged.
+**Q1418.** Explain why the PbSO₄ formed during discharge in a lead–acid battery allows the battery to be recharged.
 <!-- id: chem-4-3-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1409.** When a lithium-ion battery in a mobile phone discharges, lithium ions move
+**Q1419.** When a lithium-ion battery in a mobile phone discharges, lithium ions move
 <!-- id: chem-4-3-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11634,7 +11706,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. from the graphite electrode to the metal oxide electrode
 - D. only within the graphite electrode
 
-**Q1410.** Which half-equation occurs at the negative electrode during discharge of a lithium-ion cell?
+**Q1420.** Which half-equation occurs at the negative electrode during discharge of a lithium-ion cell?
 <!-- id: chem-4-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11643,7 +11715,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2Li + 2H₂O → 2LiOH + H₂
 - D. LiC₆ → Li⁺ + C₆ + e⁻
 
-**Q1411.** Lithium is particularly suited to batteries for electric vehicles mainly because it
+**Q1421.** Lithium is particularly suited to batteries for electric vehicles mainly because it
 <!-- id: chem-4-3-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11652,13 +11724,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. is unreactive with air and water
 - D. has a very high reduction potential, making it a strong oxidant
 
-**Q1412.** Write the half-equation at the graphite electrode while a lithium-ion battery is being recharged.
+**Q1422.** Write the half-equation at the graphite electrode while a lithium-ion battery is being recharged.
 <!-- id: chem-4-3-12 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1413.** The electrolyte in a lithium-ion battery is non-aqueous because
+**Q1423.** The electrolyte in a lithium-ion battery is non-aqueous because
 <!-- id: chem-4-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11667,7 +11739,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. lithium salts are insoluble in water
 - D. water would make the battery too heavy
 
-**Q1414.** To recharge a battery, the positive terminal of the charger must be connected to
+**Q1424.** To recharge a battery, the positive terminal of the charger must be connected to
 <!-- id: chem-4-3-14 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11676,7 +11748,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the positive electrode of the battery, which becomes the anode during recharging
 - D. either electrode, as polarity does not matter
 
-**Q1415.** A rechargeable battery gradually loses capacity after hundreds of cycles. A likely reason is
+**Q1425.** A rechargeable battery gradually loses capacity after hundreds of cycles. A likely reason is
 <!-- id: chem-4-3-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11685,13 +11757,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the electrolyte becomes a stronger oxidant over time
 - D. side reactions and physical changes to the electrodes reduce the amount of reactant that can be regenerated
 
-**Q1416.** Explain why the charger voltage must be greater than the battery's voltage during recharging.
+**Q1426.** Explain why the charger voltage must be greater than the battery's voltage during recharging.
 <!-- id: chem-4-3-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1417.** Overcharging a lead–acid battery can produce gases. These gases are
+**Q1427.** Overcharging a lead–acid battery can produce gases. These gases are
 <!-- id: chem-4-3-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11700,7 +11772,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. sulfur dioxide and oxygen
 - D. carbon dioxide and hydrogen
 
-**Q1418.** In a nickel–metal hydride (NiMH) cell, the half-equation at the anode during discharge is
+**Q1428.** In a nickel–metal hydride (NiMH) cell, the half-equation at the anode during discharge is
 <!-- id: chem-4-3-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11709,7 +11781,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. NiOOH + H₂O + e⁻ → Ni(OH)₂ + OH⁻
 - D. Ni²⁺ + 2e⁻ → Ni
 
-**Q1419.** Which equation represents the overall reaction when a lead–acid battery is recharged?
+**Q1429.** Which equation represents the overall reaction when a lead–acid battery is recharged?
 <!-- id: chem-4-3-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11718,13 +11790,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2PbSO₄ + 2H₂O → Pb + PbO₂ + 4H⁺ + 2SO₄²⁻
 - D. Pb + SO₄²⁻ → PbSO₄ + 2e⁻
 
-**Q1420.** Explain how the labels anode/cathode and the polarity of each electrode change when a rechargeable battery switches from discharge to recharge.
+**Q1430.** Explain how the labels anode/cathode and the polarity of each electrode change when a rechargeable battery switches from discharge to recharge.
 <!-- id: chem-4-3-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1421.** In a lithium-ion cell with a LiCoO₂ cathode, what is reduced at the cathode during discharge?
+**Q1431.** In a lithium-ion cell with a LiCoO₂ cathode, what is reduced at the cathode during discharge?
 <!-- id: chem-4-3-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11733,7 +11805,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Carbon in the graphite
 - D. Cobalt, from the +4 to the +3 oxidation state
 
-**Q1422.** Which of the following is a primary (non-rechargeable) cell?
+**Q1432.** Which of the following is a primary (non-rechargeable) cell?
 <!-- id: chem-4-3-22 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11742,7 +11814,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Lithium-ion cell
 - D. Nickel–metal hydride cell
 
-**Q1423.** During discharge of a lead–acid battery, the oxidation number of lead at the positive electrode changes from
+**Q1433.** During discharge of a lead–acid battery, the oxidation number of lead at the positive electrode changes from
 <!-- id: chem-4-3-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11751,19 +11823,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. +2 to +4
 - D. +2 to 0
 
-**Q1424.** A standard car battery is labelled 12 V. Each lead–acid cell produces about 2 V. Explain how the battery achieves 12 V.
+**Q1434.** A standard car battery is labelled 12 V. Each lead–acid cell produces about 2 V. Explain how the battery achieves 12 V.
 <!-- id: chem-4-3-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1425.** Give one advantage and one disadvantage of lithium-ion batteries for electric vehicles in Australia.
+**Q1435.** Give one advantage and one disadvantage of lithium-ion batteries for electric vehicles in Australia.
 <!-- id: chem-4-3-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1426.** When a rechargeable (secondary) cell is being recharged, which statement is correct?
+**Q1436.** When a rechargeable (secondary) cell is being recharged, which statement is correct?
 <!-- id: chem34a2-bat-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11772,7 +11844,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The negative terminal of the charger is connected to the positive electrode of the cell.
 - D. The spontaneous discharge reaction runs faster.
 
-**Q1427.** Why can a lead–acid car battery be recharged, while a standard alkaline cell is not designed to be?
+**Q1437.** Why can a lead–acid car battery be recharged, while a standard alkaline cell is not designed to be?
 <!-- id: chem34a2-bat-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11781,7 +11853,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The discharge product PbSO₄(s) stays in contact with the electrodes, so it can be converted back into reactants.
 - D. Lead is a stronger oxidant than zinc.
 
-**Q1428.** Overall discharge reaction of a lead–acid battery: Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq) → 2PbSO₄(s) + 2H₂O(l). As the battery discharges, what happens to the electrolyte?
+**Q1438.** Overall discharge reaction of a lead–acid battery: Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq) → 2PbSO₄(s) + 2H₂O(l). As the battery discharges, what happens to the electrolyte?
 <!-- id: chem34a2-bat-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11790,7 +11862,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It turns blue as Pb²⁺ ions accumulate.
 - D. Its sulfuric acid concentration and density decrease.
 
-**Q1429.** During discharge of a lithium-ion battery, which describes the movement of lithium ions?
+**Q1439.** During discharge of a lithium-ion battery, which describes the movement of lithium ions?
 <!-- id: chem34a2-bat-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11799,7 +11871,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Li⁺ ions move through the external circuit with the electrons.
 - D. Li atoms move through the separator to the anode.
 
-**Q1430.** Which factor best explains why a rechargeable battery gradually loses its capacity after many charge–discharge cycles?
+**Q1440.** Which factor best explains why a rechargeable battery gradually loses its capacity after many charge–discharge cycles?
 <!-- id: chem34a2-bat-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11808,25 +11880,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The value of E° for each half-cell steadily increases.
 - D. The battery runs as a fuel cell after many cycles.
 
-**Q1431.** A lithium-ion cell discharges according to: anode LiC₆(s) → C₆(s) + Li⁺ + e⁻; cathode CoO₂(s) + Li⁺ + e⁻ → LiCoO₂(s). (a) Write the half-equation occurring at the graphite electrode during recharging. (b) State which terminal of the charger the graphite electrode is connected to, and explain. (3 marks)
+**Q1441.** A lithium-ion cell discharges according to: anode LiC₆(s) → C₆(s) + Li⁺ + e⁻; cathode CoO₂(s) + Li⁺ + e⁻ → LiCoO₂(s). (a) Write the half-equation occurring at the graphite electrode during recharging. (b) State which terminal of the charger the graphite electrode is connected to, and explain. (3 marks)
 <!-- id: chem34a2-bat-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1432.** Write the overall equation for recharging a lead–acid battery, and identify the species oxidised and the species reduced during recharging. (3 marks)
+**Q1442.** Write the overall equation for recharging a lead–acid battery, and identify the species oxidised and the species reduced during recharging. (3 marks)
 <!-- id: chem34a2-bat-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1433.** Explain why lithium-ion batteries use a non-aqueous electrolyte, and give one safety concern associated with them. (2 marks)
+**Q1443.** Explain why lithium-ion batteries use a non-aqueous electrolyte, and give one safety concern associated with them. (2 marks)
 <!-- id: chem34a2-bat-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1434.** The electrode that acts as the anode while a rechargeable cell discharges becomes, during recharging:
+**Q1444.** The electrode that acts as the anode while a rechargeable cell discharges becomes, during recharging:
 <!-- id: chem-4-3-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11840,7 +11912,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Electrolytic cell design and products; Faraday's laws and calculations*
 
-**Q1435.** To electroplate a brass key with silver, the key should be
+**Q1445.** To electroplate a brass key with silver, the key should be
 <!-- id: chem-4-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11849,7 +11921,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the cathode, connected to the positive terminal
 - D. the anode, connected to the negative terminal
 
-**Q1436.** In silver plating, the anode is usually made of
+**Q1446.** In silver plating, the anode is usually made of
 <!-- id: chem-4-4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11858,7 +11930,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the object being plated
 - D. platinum
 
-**Q1437.** A suitable electrolyte for silver electroplating is a solution containing
+**Q1447.** A suitable electrolyte for silver electroplating is a solution containing
 <!-- id: chem-4-4-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11867,13 +11939,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. silver ions, such as silver nitrate
 - D. dilute sulfuric acid only
 
-**Q1438.** Describe how a steel spoon could be electroplated with nickel. Include the electrodes, electrolyte and half-equations.
+**Q1448.** Describe how a steel spoon could be electroplated with nickel. Include the electrodes, electrolyte and half-equations.
 <!-- id: chem-4-4-4 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1439.** When an object is copper-plated using a copper anode and CuSO₄(aq) electrolyte, the concentration of Cu²⁺(aq)
+**Q1449.** When an object is copper-plated using a copper anode and CuSO₄(aq) electrolyte, the concentration of Cu²⁺(aq)
 <!-- id: chem-4-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11882,7 +11954,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. falls to zero
 - D. remains approximately constant
 
-**Q1440.** In electrolytic refining of copper, silver and gold impurities in the impure anode
+**Q1450.** In electrolytic refining of copper, silver and gold impurities in the impure anode
 <!-- id: chem-4-4-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11891,7 +11963,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. are oxidised and remain dissolved in solution
 - D. form gases at the anode
 
-**Q1441.** In copper refining, zinc impurities in the anode
+**Q1451.** In copper refining, zinc impurities in the anode
 <!-- id: chem-4-4-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11900,13 +11972,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. are deposited at the cathode with copper
 - D. are reduced to zinc at the anode
 
-**Q1442.** A watch is gold-plated from a solution containing Au(I) ions using 0.200 A for 15.0 minutes. Calculate the mass of gold deposited.
+**Q1452.** A watch is gold-plated from a solution containing Au(I) ions using 0.200 A for 15.0 minutes. Calculate the mass of gold deposited.
 <!-- id: chem-4-4-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1443.** Which statement correctly compares the anode in galvanic and electrolytic cells?
+**Q1453.** Which statement correctly compares the anode in galvanic and electrolytic cells?
 <!-- id: chem-4-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11915,7 +11987,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The anode is negative in a galvanic cell and positive in an electrolytic cell
 - D. The anode is positive in a galvanic cell and negative in an electrolytic cell
 
-**Q1444.** Which statement about spontaneity is correct?
+**Q1454.** Which statement about spontaneity is correct?
 <!-- id: chem-4-4-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11924,7 +11996,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Neither type of cell involves redox reactions
 - D. Galvanic cell reactions are spontaneous; electrolytic cell reactions are non-spontaneous
 
-**Q1445.** A feature common to both galvanic and electrolytic cells is that
+**Q1455.** A feature common to both galvanic and electrolytic cells is that
 <!-- id: chem-4-4-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11933,13 +12005,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. an external power supply is required
 - D. a salt bridge is always required
 
-**Q1446.** Compare galvanic and electrolytic cells in terms of energy conversion and the polarity of the anode.
+**Q1456.** Compare galvanic and electrolytic cells in terms of energy conversion and the polarity of the anode.
 <!-- id: chem-4-4-12 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1447.** The energy transformation in a galvanic cell is
+**Q1457.** The energy transformation in a galvanic cell is
 <!-- id: chem-4-4-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11948,7 +12020,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. electrical energy to light energy
 - D. thermal energy to chemical energy
 
-**Q1448.** Why does a typical electrolytic cell not need a salt bridge, whereas a galvanic cell does?
+**Q1458.** Why does a typical electrolytic cell not need a salt bridge, whereas a galvanic cell does?
 <!-- id: chem-4-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11957,7 +12029,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. In a galvanic cell the half-cells are separated to stop direct reaction, so a salt bridge completes the circuit; electrolytic electrodes usually share one electrolyte
 - D. Galvanic cells have no electrolyte
 
-**Q1449.** An object is being chrome-plated from a Cr³⁺ solution. The half-equation at the object is
+**Q1459.** An object is being chrome-plated from a Cr³⁺ solution. The half-equation at the object is
 <!-- id: chem-4-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11966,13 +12038,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Cr³⁺(aq) → Cr⁶⁺(aq) + 3e⁻
 - D. Cr³⁺(aq) + 3e⁻ → Cr(s)
 
-**Q1450.** Explain why the copper deposited at the cathode in electrolytic refining is purer than the anode.
+**Q1460.** Explain why the copper deposited at the cathode in electrolytic refining is purer than the anode.
 <!-- id: chem-4-4-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1451.** Before nickel plating, the steel object is thoroughly cleaned. The main reason is to
+**Q1461.** Before nickel plating, the steel object is thoroughly cleaned. The main reason is to
 <!-- id: chem-4-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11981,7 +12053,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. make the object the anode
 - D. prevent nickel ions forming
 
-**Q1452.** In ideal silver plating using a silver anode, how does the mass lost by the anode compare with the mass gained by the cathode?
+**Q1462.** In ideal silver plating using a silver anode, how does the mass lost by the anode compare with the mass gained by the cathode?
 <!-- id: chem-4-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11990,7 +12062,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The cathode gains twice the mass lost by the anode
 - D. The anode does not lose mass
 
-**Q1453.** For the electrolysis of a solution to occur, the applied voltage must be
+**Q1463.** For the electrolysis of a solution to occur, the applied voltage must be
 <!-- id: chem-4-4-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11999,13 +12071,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. greater than the difference between the E° values of the couples involved
 - D. equal to the Faraday constant
 
-**Q1454.** Explain why an inert graphite anode is not used when copper-plating an object from CuSO₄(aq).
+**Q1464.** Explain why an inert graphite anode is not used when copper-plating an object from CuSO₄(aq).
 <!-- id: chem-4-4-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1455.** Steel sheet can be electroplated with zinc. Zinc continues to protect the steel even when the coating is scratched because
+**Q1465.** Steel sheet can be electroplated with zinc. Zinc continues to protect the steel even when the coating is scratched because
 <!-- id: chem-4-4-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12014,7 +12086,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. iron is plated over the zinc
 - D. zinc is a stronger reductant than iron and is oxidised in preference
 
-**Q1456.** Which change would increase the rate at which metal is deposited in an electroplating cell (assuming no side reactions)?
+**Q1466.** Which change would increase the rate at which metal is deposited in an electroplating cell (assuming no side reactions)?
 <!-- id: chem-4-4-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12023,7 +12095,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Using a larger anode at the same current
 - D. Adding more water to dilute the electrolyte
 
-**Q1457.** In both galvanic and electrolytic cells, anions in the electrolyte migrate towards the
+**Q1467.** In both galvanic and electrolytic cells, anions in the electrolyte migrate towards the
 <!-- id: chem-4-4-23 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -12032,19 +12104,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. power supply
 - D. salt bridge only in electrolytic cells
 
-**Q1458.** A plate with surface area 50.0 cm² is silver-plated using 2.00 A for 30.0 minutes. Given the density of silver is 10.5 g cm⁻³, calculate the thickness of the silver layer in micrometres.
+**Q1468.** A plate with surface area 50.0 cm² is silver-plated using 2.00 A for 30.0 minutes. Given the density of silver is 10.5 g cm⁻³, calculate the thickness of the silver layer in micrometres.
 <!-- id: chem-4-4-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1459.** State the polarity of the cathode in a galvanic cell and in an electrolytic cell, and explain the difference.
+**Q1469.** State the polarity of the cathode in a galvanic cell and in an electrolytic cell, and explain the difference.
 <!-- id: chem-4-4-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1460.** A spoon is silver-plated using a silver anode and an AgNO₃ electrolyte. Why does [Ag⁺] stay almost constant?
+**Q1470.** A spoon is silver-plated using a silver anode and an AgNO₃ electrolyte. Why does [Ag⁺] stay almost constant?
 <!-- id: chem-4-4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12054,13 +12126,144 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Nitrate ions are reduced at the cathode, which releases Ag⁺ ions back into the solution
 - D. Water is oxidised at the anode, and this reaction produces new Ag⁺ ions
 
+#### Green hydrogen by electrolysis
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Electrolytic cell design and products; Faraday's laws and calculations*
+
+**Q1471.** In a polymer electrolyte membrane (PEM) electrolyser, which half-equation occurs at the anode?
+<!-- id: chem-4-5-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 2H⁺(aq) + 2e⁻ → H₂(g)
+- B. 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻
+- C. H₂(g) → 2H⁺(aq) + 2e⁻
+- D. O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)
+
+**Q1472.** What crosses the membrane in a PEM electrolyser, and in which direction?
+<!-- id: chem-4-5-2 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. H⁺ ions, from the cathode to the anode
+- B. OH⁻ ions, from the anode to the cathode
+- C. Electrons, from the anode to the cathode
+- D. H⁺ ions, from the anode to the cathode
+
+**Q1473.** Hydrogen made in a PEM electrolyser is called “green” only if
+<!-- id: chem-4-5-3 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. the oxygen that is also produced is collected and then sold
+- B. the electricity comes from a renewable source such as wind or solar
+- C. the water that is used has been purified before it is electrolysed
+- D. the membrane is made from a polymer that can be fully recycled
+
+**Q1474.** Which volume of oxygen is produced when a water electrolyser makes 60 L of hydrogen, with both gases measured at the same temperature and pressure?
+<!-- id: chem-4-5-4 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 30 L
+- B. 15 L
+- C. 60 L
+- D. 120 L
+
+**Q1475.** In artificial photosynthesis, the energy that drives the splitting of water comes directly from
+<!-- id: chem-4-5-5 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. sunlight absorbed within the system
+- B. heat released by the combustion of a fuel
+- C. an external power supply such as a battery
+- D. chemical energy that is stored in glucose
+
+**Q1476.** What is the job of the water oxidation catalyst in an artificial photosynthesis system?
+<!-- id: chem-4-5-6 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It helps to convert water into oxygen, protons and electrons
+- B. It helps to convert carbon dioxide and water into glucose
+- C. It helps to convert hydrogen and oxygen back into water
+- D. It helps to convert protons and electrons into hydrogen gas
+
+**Q1477.** A PEM electrolyser runs at a constant 500 A for 1.00 hour. What mass of hydrogen can it produce at most?
+<!-- id: chem-4-5-7 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 37.3 g
+- B. 18.7 g
+- C. 0.311 g
+- D. 9.33 g
+
+**Q1478.** How is a PEM electrolyser different from an acidic hydrogen fuel cell?
+<!-- id: chem-4-5-8 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It has a negative anode and a positive cathode; a fuel cell has them the other way around
+- B. It produces electrical energy from water; a fuel cell uses electrical energy to form water
+- C. It has its oxidation at the cathode; a fuel cell has its oxidation at the anode
+- D. It uses electrical energy to split water; a fuel cell forms water and produces electrical energy
+
+**Q1479.** Why do PEM electrolysers use catalysts at their electrodes?
+<!-- id: chem-4-5-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. To stop the H⁺ ions from passing through the polymer membrane too quickly
+- B. To increase the amount of hydrogen that each mole of electrons can form
+- C. To supply the electrons needed for the reduction reaction at the cathode
+- D. To lower the activation energy, so hydrogen forms faster at a given voltage
+
+**Q1480.** Write the half-equations at the cathode and the anode of an electrolyser with an acidic electrolyte, and the overall equation. Include states. (3 marks)
+<!-- id: chem-4-5-10 -->
+*Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1481.** An electrolyser operates at 2.00 × 10³ A. Calculate the time, in hours, needed to produce 1.00 kg of hydrogen. (3 marks)
+<!-- id: chem-4-5-11 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1482.** Producing 1.00 kg of hydrogen in an electrolyser uses 188 MJ of electrical energy. The molar heat of combustion of hydrogen is 282 kJ mol⁻¹. Calculate the energy efficiency of the electrolyser. (3 marks)
+<!-- id: chem-4-5-12 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1483.** Compare making hydrogen with a PEM electrolyser connected to solar panels and making it by artificial photosynthesis. Give one similarity and two differences. (3 marks)
+<!-- id: chem-4-5-13 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1484.** Explain why wind-powered hydrogen production fits the green chemistry principles of using renewable feedstocks and designing for energy efficiency, and give one way in which it may not fully meet them. (3 marks)
+<!-- id: chem-4-5-14 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1485.** State one function of the polymer membrane in a PEM electrolyser other than conducting H⁺ ions, and explain why it matters. (2 marks)
+<!-- id: chem-4-5-15 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1486.** An electrolyser uses 4.00 mol of electrons. Some of the hydrogen then leaks, and 1.70 mol of H₂ is collected. What percentage of the theoretical amount of hydrogen was collected?
+<!-- id: chem-4-5-c1 -->
+*Challenge question*
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
+
+- A. 85.0%
+- B. 42.5%
+- C. 68.0%
+- D. 58.8%
+
 ### Organic structure & reactions
 
 #### IUPAC naming and functional groups
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Hydrocarbons and IUPAC naming (Chemistry, Units 1 & 2); Functional groups and homologous series (Chemistry, Units 1 & 2)*
 
-**Q1461.** What is the IUPAC name of CH₃CH₂CH₂OH?
+**Q1487.** What is the IUPAC name of CH₃CH₂CH₂OH?
 <!-- id: chem-5-1-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12069,7 +12272,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanal
 - D. propanoic acid
 
-**Q1462.** What is the IUPAC name of CH₃CH(OH)CH₃?
+**Q1488.** What is the IUPAC name of CH₃CH(OH)CH₃?
 <!-- id: chem-5-1-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12078,7 +12281,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanone
 - D. 1-methylethanol
 
-**Q1463.** What is the IUPAC name of CH₃CH₂COOH?
+**Q1489.** What is the IUPAC name of CH₃CH₂COOH?
 <!-- id: chem-5-1-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12087,7 +12290,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanoic acid
 - D. propanal
 
-**Q1464.** What is the IUPAC name of CH₃CH₂CHO?
+**Q1490.** What is the IUPAC name of CH₃CH₂CHO?
 <!-- id: chem-5-1-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12096,7 +12299,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanoic acid
 - D. propanal
 
-**Q1465.** What is the IUPAC name of CH₃COCH₂CH₃?
+**Q1491.** What is the IUPAC name of CH₃COCH₂CH₃?
 <!-- id: chem-5-1-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12105,7 +12308,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butan-2-ol
 - D. propanone
 
-**Q1466.** What is the IUPAC name of CH₃CH=CHCH₃?
+**Q1492.** What is the IUPAC name of CH₃CH=CHCH₃?
 <!-- id: chem-5-1-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12114,7 +12317,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butane
 - D. but-3-ene
 
-**Q1467.** What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?
+**Q1493.** What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?
 <!-- id: chem-5-1-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12123,7 +12326,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylbutane
 - D. 2-ethylpropane
 
-**Q1468.** What is the IUPAC name of CH₃CH₂CH₂CH₂Cl?
+**Q1494.** What is the IUPAC name of CH₃CH₂CH₂CH₂Cl?
 <!-- id: chem-5-1-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12132,7 +12335,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-chlorobutane
 - D. 1-chlorobutane
 
-**Q1469.** What is the IUPAC name of CH₃CH₂NH₂?
+**Q1495.** What is the IUPAC name of CH₃CH₂NH₂?
 <!-- id: chem-5-1-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12141,7 +12344,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methanamine
 - D. ethylamide
 
-**Q1470.** What is the IUPAC name of CH₃CONH₂?
+**Q1496.** What is the IUPAC name of CH₃CONH₂?
 <!-- id: chem-5-1-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12150,7 +12353,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methanamide
 - D. propanamide
 
-**Q1471.** What is the IUPAC name of CH₃COOCH₂CH₃?
+**Q1497.** What is the IUPAC name of CH₃COOCH₂CH₃?
 <!-- id: chem-5-1-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12159,7 +12362,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethyl ethanoate
 - D. propyl ethanoate
 
-**Q1472.** Which functional group is characteristic of all alcohols?
+**Q1498.** Which functional group is characteristic of all alcohols?
 <!-- id: chem-5-1-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12168,7 +12371,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. amino group (–NH₂)
 - D. hydroxyl group (–OH)
 
-**Q1473.** Which of the following compounds contains a carbonyl (C=O) functional group?
+**Q1499.** Which of the following compounds contains a carbonyl (C=O) functional group?
 <!-- id: chem-5-1-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12177,7 +12380,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethene
 - D. chloroethane
 
-**Q1474.** Butan-2-ol, CH₃CH(OH)CH₂CH₃, is classified as which type of alcohol?
+**Q1500.** Butan-2-ol, CH₃CH(OH)CH₂CH₃, is classified as which type of alcohol?
 <!-- id: chem-5-1-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12186,7 +12389,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. tertiary
 - D. quaternary
 
-**Q1475.** 2-Methylpropan-2-ol, (CH₃)₃COH, is classified as which type of alcohol?
+**Q1501.** 2-Methylpropan-2-ol, (CH₃)₃COH, is classified as which type of alcohol?
 <!-- id: chem-5-1-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12195,7 +12398,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. tertiary
 - D. an aldehyde
 
-**Q1476.** What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂OH?
+**Q1502.** What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂OH?
 <!-- id: chem-5-1-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12204,7 +12407,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-ethylpropan-1-ol
 - D. 2-methylbutan-1-ol
 
-**Q1477.** Which general formula represents the alkane homologous series?
+**Q1503.** Which general formula represents the alkane homologous series?
 <!-- id: chem-5-1-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12213,7 +12416,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CₙH₂ₙ₋₂
 - D. CₙH₂ₙ₊₁OH
 
-**Q1478.** What is the IUPAC name of CH₃CHClCH₂CH₃?
+**Q1504.** What is the IUPAC name of CH₃CHClCH₂CH₃?
 <!-- id: chem-5-1-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12222,49 +12425,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-chloropropane
 - D. 1-chlorobutane
 
-**Q1479.** Give the IUPAC name of CH₃CH₂CH₂CH₂CH₂OH.
+**Q1505.** Give the IUPAC name of CH₃CH₂CH₂CH₂CH₂OH.
 <!-- id: chem-5-1-19 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1480.** Write the condensed structural formula of 3-methylpentane.
+**Q1506.** Write the condensed structural formula of 3-methylpentane.
 <!-- id: chem-5-1-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1481.** A student names a compound '3-methylbutane'. Explain why this name is incorrect and give the correct name.
+**Q1507.** A student names a compound '3-methylbutane'. Explain why this name is incorrect and give the correct name.
 <!-- id: chem-5-1-21 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1482.** Give the IUPAC name of HCOOCH₃.
+**Q1508.** Give the IUPAC name of HCOOCH₃.
 <!-- id: chem-5-1-22 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1483.** Lactic acid, found in sour milk and fatigued muscles, has the formula CH₃CH(OH)COOH. Identify its two functional groups and give its IUPAC name.
+**Q1509.** Lactic acid, found in sour milk and fatigued muscles, has the formula CH₃CH(OH)COOH. Identify its two functional groups and give its IUPAC name.
 <!-- id: chem-5-1-23 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1484.** Give the molecular formula of heptan-1-ol.
+**Q1510.** Give the molecular formula of heptan-1-ol.
 <!-- id: chem-5-1-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1485.** Ethanol (M = 46 g/mol) boils at 78 °C, whereas propane (M = 44 g/mol) boils at –42 °C. Explain the difference.
+**Q1511.** Ethanol (M = 46 g/mol) boils at 78 °C, whereas propane (M = 44 g/mol) boils at –42 °C. Explain the difference.
 <!-- id: chem-5-1-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1486.** What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?
+**Q1512.** What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?
 <!-- id: chem34a2-nom-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12273,7 +12476,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3-methylbutane
 - D. 2-ethylpropane
 
-**Q1487.** What is the IUPAC name of CH₃CH₂CH(OH)CH₃?
+**Q1513.** What is the IUPAC name of CH₃CH₂CH(OH)CH₃?
 <!-- id: chem34a2-nom-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12282,7 +12485,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-hydroxybutane
 - D. Butan-2-ol
 
-**Q1488.** What is the IUPAC name of CH₃COOCH₂CH₃?
+**Q1514.** What is the IUPAC name of CH₃COOCH₂CH₃?
 <!-- id: chem34a2-nom-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12291,7 +12494,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Propyl methanoate
 - D. Ethyl methanoate
 
-**Q1489.** What is the IUPAC name of CH₃CH(NH₂)CH₃?
+**Q1515.** What is the IUPAC name of CH₃CH(NH₂)CH₃?
 <!-- id: chem34a2-nom-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12300,7 +12503,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylethanamine
 - D. Aminopropane-1
 
-**Q1490.** What is the IUPAC name of CH₃CH=C(CH₃)CH₃?
+**Q1516.** What is the IUPAC name of CH₃CH=C(CH₃)CH₃?
 <!-- id: chem34a2-nom-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12309,25 +12512,58 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylbut-2-ene
 - D. Pent-2-ene
 
-**Q1491.** Write the semi-structural (condensed) formula for (a) 3-methylpentanoic acid and (b) 1,2-dichloropropane. (2 marks)
+**Q1517.** Write the semi-structural (condensed) formula for (a) 3-methylpentanoic acid and (b) 1,2-dichloropropane. (2 marks)
 <!-- id: chem34a2-nom-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1492.** A student named a compound '2-ethylbutane'. Explain why this name is incorrect and give the correct IUPAC name. (2 marks)
+**Q1518.** A student named a compound '2-ethylbutane'. Explain why this name is incorrect and give the correct IUPAC name. (2 marks)
 <!-- id: chem34a2-nom-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1493.** Propan-1-ol reacts with butanoic acid. Name the ester produced and write its semi-structural formula. (2 marks)
+**Q1519.** Propan-1-ol reacts with butanoic acid. Name the ester produced and write its semi-structural formula. (2 marks)
 <!-- id: chem34a2-nom-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1494.** The IUPAC name of CH₃CH(CH₃)CH₂CH(OH)CH₃ is:
+**Q1520.** A skeletal structure is a zigzag line with four carbon positions and an –OH group at one end. Which compound is it?
+<!-- id: chem-5-1-26 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. butan-2-ol
+- B. propan-1-ol
+- C. pentan-1-ol
+- D. butan-1-ol
+
+**Q1521.** What is the molecular formula of cyclohexane?
+<!-- id: chem-5-1-27 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. C₆H₁₄
+- B. C₆H₆
+- C. C₆H₁₀
+- D. C₆H₁₂
+
+**Q1522.** Which statement about benzene is correct?
+<!-- id: chem-5-1-28 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Its six carbon–carbon bonds all have the same length
+- B. It is a six-membered ring with two hydrogens on each carbon
+- C. It reacts with bromine water as quickly as hexene does
+- D. It has three short double bonds and three long single bonds
+
+**Q1523.** Explain two features of the carbon atom that allow it to form such a large number of different compounds. (2 marks)
+<!-- id: chem-5-1-29 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1524.** The IUPAC name of CH₃CH(CH₃)CH₂CH(OH)CH₃ is:
 <!-- id: chem-5-1-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12341,7 +12577,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: IUPAC naming and functional groups*
 
-**Q1495.** How many structural isomers have the molecular formula C₄H₁₀?
+**Q1525.** How many structural isomers have the molecular formula C₄H₁₀?
 <!-- id: chem-5-2-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12350,7 +12586,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2
 - D. 4
 
-**Q1496.** How many structural isomers have the molecular formula C₅H₁₂?
+**Q1526.** How many structural isomers have the molecular formula C₅H₁₂?
 <!-- id: chem-5-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12359,7 +12595,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 5
 - D. 3
 
-**Q1497.** How many structural isomers have the molecular formula C₆H₁₄?
+**Q1527.** How many structural isomers have the molecular formula C₆H₁₄?
 <!-- id: chem-5-2-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12368,7 +12604,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6
 - D. 3
 
-**Q1498.** Which pair of compounds are structural isomers?
+**Q1528.** Which pair of compounds are structural isomers?
 <!-- id: chem-5-2-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12377,7 +12613,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methanol and ethanol
 - D. propane and propene
 
-**Q1499.** Which compound is a structural isomer of ethyl ethanoate (C₄H₈O₂)?
+**Q1529.** Which compound is a structural isomer of ethyl ethanoate (C₄H₈O₂)?
 <!-- id: chem-5-2-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12386,7 +12622,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butanoic acid
 - D. propyl ethanoate
 
-**Q1500.** Which compound is a structural isomer of propanal?
+**Q1530.** Which compound is a structural isomer of propanal?
 <!-- id: chem-5-2-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12395,7 +12631,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propene
 - D. propanone
 
-**Q1501.** How many structural isomers have the formula C₃H₇Cl?
+**Q1531.** How many structural isomers have the formula C₃H₇Cl?
 <!-- id: chem-5-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12404,7 +12640,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 4
 
-**Q1502.** How many structural isomers have the formula C₄H₉Br?
+**Q1532.** How many structural isomers have the formula C₄H₉Br?
 <!-- id: chem-5-2-8 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12413,7 +12649,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 5
 
-**Q1503.** Structural isomers are compounds that have
+**Q1533.** Structural isomers are compounds that have
 <!-- id: chem-5-2-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12422,7 +12658,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the same molecular formula but different structural formulas
 - D. different molecular formulas but the same molar mass
 
-**Q1504.** Pentane and 2,2-dimethylpropane are best described as
+**Q1534.** Pentane and 2,2-dimethylpropane are best described as
 <!-- id: chem-5-2-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12431,7 +12667,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. not isomers
 - D. chain isomers
 
-**Q1505.** Propan-1-ol and propan-2-ol are best described as
+**Q1535.** Propan-1-ol and propan-2-ol are best described as
 <!-- id: chem-5-2-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12440,7 +12676,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. functional group isomers
 - D. not isomers
 
-**Q1506.** Propanal and propanone are best described as
+**Q1536.** Propanal and propanone are best described as
 <!-- id: chem-5-2-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12449,7 +12685,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. positional isomers
 - D. not isomers
 
-**Q1507.** Which isomer of C₄H₁₀O is a tertiary alcohol?
+**Q1537.** Which isomer of C₄H₁₀O is a tertiary alcohol?
 <!-- id: chem-5-2-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12458,7 +12694,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylpropan-2-ol
 - D. 2-methylpropan-1-ol
 
-**Q1508.** How many alcohols have the molecular formula C₄H₁₀O?
+**Q1538.** How many alcohols have the molecular formula C₄H₁₀O?
 <!-- id: chem-5-2-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12467,7 +12703,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 5
 - D. 4
 
-**Q1509.** Which isomer of C₅H₁₂ has the lowest boiling point?
+**Q1539.** Which isomer of C₅H₁₂ has the lowest boiling point?
 <!-- id: chem-5-2-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12476,7 +12712,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylbutane
 - D. They all boil at the same temperature as they have the same molar mass
 
-**Q1510.** Ignoring stereoisomers, how many alkenes have the molecular formula C₄H₈?
+**Q1540.** Ignoring stereoisomers, how many alkenes have the molecular formula C₄H₈?
 <!-- id: chem-5-2-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12485,7 +12721,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 5
 
-**Q1511.** Which compound is NOT a structural isomer of hexane?
+**Q1541.** Which compound is NOT a structural isomer of hexane?
 <!-- id: chem-5-2-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12494,7 +12730,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylhexane
 - D. 2,3-dimethylbutane
 
-**Q1512.** How many carboxylic acids have the molecular formula C₄H₈O₂?
+**Q1542.** How many carboxylic acids have the molecular formula C₄H₈O₂?
 <!-- id: chem-5-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12503,49 +12739,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 2
 
-**Q1513.** Name the three structural isomers of C₅H₁₂.
+**Q1543.** Name the three structural isomers of C₅H₁₂.
 <!-- id: chem-5-2-19 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1514.** Name the two esters with the molecular formula C₃H₆O₂.
+**Q1544.** Name the two esters with the molecular formula C₃H₆O₂.
 <!-- id: chem-5-2-20 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1515.** Explain why pentane (36 °C) has a higher boiling point than its isomer 2,2-dimethylpropane (10 °C).
+**Q1545.** Explain why pentane (36 °C) has a higher boiling point than its isomer 2,2-dimethylpropane (10 °C).
 <!-- id: chem-5-2-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1516.** Give the condensed structural formulas and names of the two alcohols with formula C₃H₈O.
+**Q1546.** Give the condensed structural formulas and names of the two alcohols with formula C₃H₈O.
 <!-- id: chem-5-2-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1517.** Explain why but-1-ene and butane are not isomers.
+**Q1547.** Explain why but-1-ene and butane are not isomers.
 <!-- id: chem-5-2-23 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1518.** Give the name of the positional isomer of 1-chloropentane in which the chlorine is on the middle carbon.
+**Q1548.** Give the name of the positional isomer of 1-chloropentane in which the chlorine is on the middle carbon.
 <!-- id: chem-5-2-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1519.** Butanal and 2-methylpropanal are two carbonyl compounds with the formula C₄H₈O. Name the ketone that is also an isomer of these.
+**Q1549.** Butanal and 2-methylpropanal are two carbonyl compounds with the formula C₄H₈O. Name the ketone that is also an isomer of these.
 <!-- id: chem-5-2-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1520.** How many structural isomers have the molecular formula C₄H₁₀?
+**Q1550.** How many structural isomers have the molecular formula C₄H₁₀?
 <!-- id: chem34a2-iso-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12554,7 +12790,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 2
 
-**Q1521.** Which compound can exist as cis and trans isomers?
+**Q1551.** Which compound can exist as cis and trans isomers?
 <!-- id: chem34a2-iso-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12563,7 +12799,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylpropene
 - D. Ethene
 
-**Q1522.** Which molecule contains a chiral carbon atom?
+**Q1552.** Which molecule contains a chiral carbon atom?
 <!-- id: chem34a2-iso-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12572,7 +12808,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Butan-1-ol
 - D. 2-methylpropan-2-ol
 
-**Q1523.** Two enantiomers of a compound are compared. In which property would they differ?
+**Q1553.** Two enantiomers of a compound are compared. In which property would they differ?
 <!-- id: chem34a2-iso-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12581,7 +12817,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Their interaction with plane-polarised light or with other chiral molecules, such as enzymes
 - D. Solubility in water
 
-**Q1524.** How many structural isomers have the formula C₃H₇Cl?
+**Q1554.** How many structural isomers have the formula C₃H₇Cl?
 <!-- id: chem34a2-iso-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12590,25 +12826,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 4
 
-**Q1525.** Explain why but-2-ene exists as cis and trans isomers, but propene (CH₂=CHCH₃) does not. (3 marks)
+**Q1555.** Explain why but-2-ene exists as cis and trans isomers, but propene (CH₂=CHCH₃) does not. (3 marks)
 <!-- id: chem34a2-iso-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1526.** Name the four structural isomers of C₄H₉OH that are alcohols, and identify which one is chiral. (3 marks)
+**Q1556.** Name the four structural isomers of C₄H₉OH that are alcohols, and identify which one is chiral. (3 marks)
 <!-- id: chem34a2-iso-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1527.** Many medicines contain a chiral carbon. Explain why pharmaceutical companies may need to produce a single enantiomer rather than a mixture of both. (2 marks)
+**Q1557.** Many medicines contain a chiral carbon. Explain why pharmaceutical companies may need to produce a single enantiomer rather than a mixture of both. (2 marks)
 <!-- id: chem34a2-iso-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1528.** How many structural isomers have the formula C₄H₉Cl, and how many of them have a chiral carbon?
+**Q1558.** How many structural isomers have the formula C₄H₉Cl, and how many of them have a chiral carbon?
 <!-- id: chem-5-2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12622,7 +12858,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: IUPAC naming and functional groups*
 
-**Q1529.** Ethene reacts with steam in the presence of a phosphoric acid catalyst. What is the organic product?
+**Q1559.** Ethene reacts with steam in the presence of a phosphoric acid catalyst. What is the organic product?
 <!-- id: chem-5-3-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12631,7 +12867,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanoic acid
 - D. ethanal
 
-**Q1530.** What type of reaction occurs when ethene reacts with bromine?
+**Q1560.** What type of reaction occurs when ethene reacts with bromine?
 <!-- id: chem-5-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12640,7 +12876,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. condensation
 - D. hydrolysis
 
-**Q1531.** Propene reacts with hydrogen chloride. Which of the following is a possible organic product?
+**Q1561.** Propene reacts with hydrogen chloride. Which of the following is a possible organic product?
 <!-- id: chem-5-3-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12649,7 +12885,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-chloropropane
 - D. propan-2-ol
 
-**Q1532.** Which catalyst is commonly used for the addition of hydrogen to an alkene?
+**Q1562.** Which catalyst is commonly used for the addition of hydrogen to an alkene?
 <!-- id: chem-5-3-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12658,7 +12894,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. acidified permanganate
 - D. nickel
 
-**Q1533.** Chloroethane reacts with aqueous sodium hydroxide to form ethanol. This reaction is classified as
+**Q1563.** Chloroethane reacts with aqueous sodium hydroxide to form ethanol. This reaction is classified as
 <!-- id: chem-5-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12667,7 +12903,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. condensation
 - D. oxidation
 
-**Q1534.** Chloroethane reacts with ammonia. What is the organic product?
+**Q1564.** Chloroethane reacts with ammonia. What is the organic product?
 <!-- id: chem-5-3-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12676,7 +12912,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanol
 - D. ethene
 
-**Q1535.** Propan-1-ol is heated under reflux with excess acidified potassium dichromate. What is the final organic product?
+**Q1565.** Propan-1-ol is heated under reflux with excess acidified potassium dichromate. What is the final organic product?
 <!-- id: chem-5-3-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12685,7 +12921,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanoic acid
 - D. propene
 
-**Q1536.** Propan-2-ol is heated with acidified potassium permanganate. What is the organic product?
+**Q1566.** Propan-2-ol is heated with acidified potassium permanganate. What is the organic product?
 <!-- id: chem-5-3-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12694,7 +12930,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. no reaction occurs
 - D. propanone
 
-**Q1537.** 2-Methylpropan-2-ol is warmed with acidified potassium dichromate. What is observed?
+**Q1567.** 2-Methylpropan-2-ol is warmed with acidified potassium dichromate. What is observed?
 <!-- id: chem-5-3-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12703,7 +12939,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylpropanoic acid forms and the solution turns green
 - D. butan-2-one forms and the solution turns green
 
-**Q1538.** When acidified potassium dichromate oxidises an alcohol, the colour change observed is
+**Q1568.** When acidified potassium dichromate oxidises an alcohol, the colour change observed is
 <!-- id: chem-5-3-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12712,7 +12948,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. green to orange
 - D. colourless to purple
 
-**Q1539.** When acidified potassium permanganate oxidises an alcohol, the colour change observed is
+**Q1569.** When acidified potassium permanganate oxidises an alcohol, the colour change observed is
 <!-- id: chem-5-3-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12721,7 +12957,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. purple to colourless
 - D. green to orange
 
-**Q1540.** Ethanoic acid reacts with ethanol in the presence of concentrated sulfuric acid. This reaction is classified as
+**Q1570.** Ethanoic acid reacts with ethanol in the presence of concentrated sulfuric acid. This reaction is classified as
 <!-- id: chem-5-3-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12730,7 +12966,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. hydrolysis
 - D. condensation (esterification)
 
-**Q1541.** What is the main role of concentrated sulfuric acid in an esterification reaction?
+**Q1571.** What is the main role of concentrated sulfuric acid in an esterification reaction?
 <!-- id: chem-5-3-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12739,7 +12975,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. source of the ester group
 - D. neutralises the carboxylic acid
 
-**Q1542.** N-methylethanamide, CH₃CONHCH₃, is hydrolysed in acidic solution. What are the products?
+**Q1572.** N-methylethanamide, CH₃CONHCH₃, is hydrolysed in acidic solution. What are the products?
 <!-- id: chem-5-3-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12748,7 +12984,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanol and methanamine
 - D. ethanoic acid and methanol
 
-**Q1543.** Which statement best describes a condensation reaction?
+**Q1573.** Which statement best describes a condensation reaction?
 <!-- id: chem-5-3-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12757,7 +12993,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. two molecules join together with the loss of a small molecule such as water
 - D. one atom or group is replaced by another
 
-**Q1544.** What small molecule is eliminated when an ester forms from a carboxylic acid and an alcohol?
+**Q1574.** What small molecule is eliminated when an ester forms from a carboxylic acid and an alcohol?
 <!-- id: chem-5-3-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12766,7 +13002,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. carbon dioxide
 - D. water
 
-**Q1545.** Ethyl ethanoate is heated with aqueous sodium hydroxide. What are the products?
+**Q1575.** Ethyl ethanoate is heated with aqueous sodium hydroxide. What are the products?
 <!-- id: chem-5-3-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12775,7 +13011,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. sodium ethanoate and water
 - D. ethanol and ethane
 
-**Q1546.** Methane reacts with chlorine in UV light to form chloromethane and hydrogen chloride. This reaction is classified as
+**Q1576.** Methane reacts with chlorine in UV light to form chloromethane and hydrogen chloride. This reaction is classified as
 <!-- id: chem-5-3-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12784,49 +13020,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. condensation
 - D. oxidation
 
-**Q1547.** Write a balanced equation for the reaction of ethene with steam and state the catalyst and reaction type.
+**Q1577.** Write a balanced equation for the reaction of ethene with steam and state the catalyst and reaction type.
 <!-- id: chem-5-3-19 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1548.** Write a balanced equation for the reaction of 1-bromopropane with aqueous sodium hydroxide.
+**Q1578.** Write a balanced equation for the reaction of 1-bromopropane with aqueous sodium hydroxide.
 <!-- id: chem-5-3-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1549.** Explain why alkenes undergo addition reactions but alkanes do not.
+**Q1579.** Explain why alkenes undergo addition reactions but alkanes do not.
 <!-- id: chem-5-3-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1550.** Explain how the conditions of oxidising ethanol with acidified dichromate determine whether ethanal or ethanoic acid is the main product.
+**Q1580.** Explain how the conditions of oxidising ethanol with acidified dichromate determine whether ethanal or ethanoic acid is the main product.
 <!-- id: chem-5-3-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1551.** What is the atom economy for producing ethanol by the hydration of ethene? Explain.
+**Q1581.** What is the atom economy for producing ethanol by the hydration of ethene? Explain.
 <!-- id: chem-5-3-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1552.** Calculate the atom economy for producing ethanol from chloroethane and sodium hydroxide: C₂H₅Cl + NaOH → C₂H₅OH + NaCl. (M: C₂H₅Cl 64.5, NaOH 40.0, C₂H₅OH 46.0 g/mol)
+**Q1582.** Calculate the atom economy for producing ethanol from chloroethane and sodium hydroxide: C₂H₅Cl + NaOH → C₂H₅OH + NaCl. (M: C₂H₅Cl 64.5, NaOH 40.0, C₂H₅OH 46.0 g/mol)
 <!-- id: chem-5-3-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1553.** Describe a simple chemical test to distinguish hexene from hexane.
+**Q1583.** Describe a simple chemical test to distinguish hexene from hexane.
 <!-- id: chem-5-3-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1554.** Ethene reacts with steam at about 300 °C with a phosphoric acid catalyst. What is the product and type of reaction?
+**Q1584.** Ethene reacts with steam at about 300 °C with a phosphoric acid catalyst. What is the product and type of reaction?
 <!-- id: chem34a2-rxn-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12835,7 +13071,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Ethanol; addition
 - D. Ethanol; substitution
 
-**Q1555.** Which reaction is a substitution reaction?
+**Q1585.** Which reaction is a substitution reaction?
 <!-- id: chem34a2-rxn-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12844,7 +13080,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₂=CH₂(g) + Br₂(aq) → CH₂BrCH₂Br(l)
 - D. CH₃CH₂OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(g)
 
-**Q1556.** Propan-1-ol is heated with excess acidified potassium dichromate solution. Which observation and product are correct?
+**Q1586.** Propan-1-ol is heated with excess acidified potassium dichromate solution. Which observation and product are correct?
 <!-- id: chem34a2-rxn-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12853,7 +13089,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The solution changes from purple to colourless; propene forms.
 - D. No colour change; propyl propanoate forms.
 
-**Q1557.** Which statement about the formation of an ester from a carboxylic acid and an alcohol is correct?
+**Q1587.** Which statement about the formation of an ester from a carboxylic acid and an alcohol is correct?
 <!-- id: chem34a2-rxn-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12862,7 +13098,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It requires a strong base such as NaOH as a catalyst.
 - D. It is a condensation reaction catalysed by concentrated H₂SO₄, and water is a by-product.
 
-**Q1558.** Ethane is mixed with chlorine gas and exposed to UV light. Which equation shows the first product formed?
+**Q1588.** Ethane is mixed with chlorine gas and exposed to UV light. Which equation shows the first product formed?
 <!-- id: chem34a2-rxn-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12871,25 +13107,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₂H₆(g) + Cl₂(g) → C₂H₄(g) + 2HCl(g)
 - D. C₂H₆(g) + Cl₂(g) → 2CH₃Cl(g)
 
-**Q1559.** Write a balanced equation, using semi-structural formulas, for the reaction between ethanoic acid and methanol. Name the organic product and state the conditions required. (3 marks)
+**Q1589.** Write a balanced equation, using semi-structural formulas, for the reaction between ethanoic acid and methanol. Name the organic product and state the conditions required. (3 marks)
 <!-- id: chem34a2-rxn-6 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1560.** Chloroethane reacts with ammonia to form an amine. Write the balanced equation, name the organic product and identify the type of reaction. (3 marks)
+**Q1590.** Chloroethane reacts with ammonia to form an amine. Write the balanced equation, name the organic product and identify the type of reaction. (3 marks)
 <!-- id: chem34a2-rxn-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1561.** Bromine water is added to propene and to propane in separate test tubes. Describe and explain the observations, including an equation for any reaction. (3 marks)
+**Q1591.** Bromine water is added to propene and to propane in separate test tubes. Describe and explain the observations, including an equation for any reaction. (3 marks)
 <!-- id: chem34a2-rxn-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1562.** Which alkene gives only one product when it reacts with HCl?
+**Q1592.** Which alkene gives only one product when it reacts with HCl?
 <!-- id: chem-5-3-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -12903,7 +13139,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Addition, substitution, oxidation, condensation, hydrolysis; Percentage yield calculations*
 
-**Q1563.** Which two-step pathway converts ethene into ethanoic acid?
+**Q1593.** Which two-step pathway converts ethene into ethanoic acid?
 <!-- id: chem-5-4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12912,7 +13148,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. react with steam (H₃PO₄ catalyst), then heat under reflux with acidified K₂Cr₂O₇
 - D. react with steam (H₃PO₄ catalyst), then heat with concentrated H₂SO₄ and methanol
 
-**Q1564.** Which pair of reactants produces ethyl propanoate?
+**Q1594.** Which pair of reactants produces ethyl propanoate?
 <!-- id: chem-5-4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12921,7 +13157,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propan-1-ol and propanoic acid
 - D. ethanol and propanoic acid
 
-**Q1565.** What is the name of the ester formed from methanol and butanoic acid?
+**Q1595.** What is the name of the ester formed from methanol and butanoic acid?
 <!-- id: chem-5-4-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12930,7 +13166,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methyl propanoate
 - D. propyl methanoate
 
-**Q1566.** Propyl ethanoate, CH₃COOCH₂CH₂CH₃, is formed from which reactants?
+**Q1596.** Propyl ethanoate, CH₃COOCH₂CH₂CH₃, is formed from which reactants?
 <!-- id: chem-5-4-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12939,7 +13175,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propan-2-ol and ethanoic acid
 - D. propanoic acid and propan-1-ol
 
-**Q1567.** What is the molecular formula of ethyl ethanoate?
+**Q1597.** What is the molecular formula of ethyl ethanoate?
 <!-- id: chem-5-4-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12948,7 +13184,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₄H₈O₂
 - D. C₄H₈O
 
-**Q1568.** Which pathway converts chloroethane into ethanoic acid?
+**Q1598.** Which pathway converts chloroethane into ethanoic acid?
 <!-- id: chem-5-4-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12957,7 +13193,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. heat with acidified KMnO₄, then heat with NaOH(aq)
 - D. heat with NaOH(aq), then heat under reflux with acidified KMnO₄
 
-**Q1569.** Which two-step pathway produces ethanamine from ethene?
+**Q1599.** Which two-step pathway produces ethanamine from ethene?
 <!-- id: chem-5-4-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12966,7 +13202,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. add H₂, then react the ethane with NH₃
 - D. add HCl, then react the chloroethane with NaOH(aq)
 
-**Q1570.** Why does ethyl ethanoate (77 °C) have a lower boiling point than butanoic acid (164 °C), even though they are isomers?
+**Q1600.** Why does ethyl ethanoate (77 °C) have a lower boiling point than butanoic acid (164 °C), even though they are isomers?
 <!-- id: chem-5-4-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12975,7 +13211,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethyl ethanoate has stronger dispersion forces
 - D. esters are ionic compounds
 
-**Q1571.** A student reacted 12.0 g of ethanoic acid (M = 60.0 g/mol) with excess ethanol and obtained 14.1 g of ethyl ethanoate (M = 88.0 g/mol). What is the percentage yield?
+**Q1601.** A student reacted 12.0 g of ethanoic acid (M = 60.0 g/mol) with excess ethanol and obtained 14.1 g of ethyl ethanoate (M = 88.0 g/mol). What is the percentage yield?
 <!-- id: chem-5-4-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12984,7 +13220,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 80.1%
 - D. 68.2%
 
-**Q1572.** A two-step synthesis has a yield of 80% for step 1 and 75% for step 2. What is the overall percentage yield?
+**Q1602.** A two-step synthesis has a yield of 80% for step 1 and 75% for step 2. What is the overall percentage yield?
 <!-- id: chem-5-4-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -12993,7 +13229,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 5%
 - D. 60%
 
-**Q1573.** Biodiesel is made by reacting a triglyceride (vegetable oil) with methanol using a KOH catalyst. The products are
+**Q1603.** Biodiesel is made by reacting a triglyceride (vegetable oil) with methanol using a KOH catalyst. The products are
 <!-- id: chem-5-4-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13002,7 +13238,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glycerol and water
 - D. methyl ethanoate and fatty acids
 
-**Q1574.** Which reagents convert ethanol directly into ethyl ethanoate in one step?
+**Q1604.** Which reagents convert ethanol directly into ethyl ethanoate in one step?
 <!-- id: chem-5-4-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13011,7 +13247,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. NaOH(aq)
 - D. steam with an H₃PO₄ catalyst
 
-**Q1575.** Methyl propanoate is hydrolysed in dilute acid. What are the products?
+**Q1605.** Methyl propanoate is hydrolysed in dilute acid. What are the products?
 <!-- id: chem-5-4-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13020,7 +13256,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methanol and propanoic acid
 - D. ethanol and ethanoic acid
 
-**Q1576.** Which group of atoms is characteristic of an ester?
+**Q1606.** Which group of atoms is characteristic of an ester?
 <!-- id: chem-5-4-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13029,7 +13265,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. –OH
 - D. –COO– (ester linkage)
 
-**Q1577.** What is the IUPAC name of CH₃CH₂COOCH₂CH₂CH₃?
+**Q1607.** What is the IUPAC name of CH₃CH₂COOCH₂CH₂CH₃?
 <!-- id: chem-5-4-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13038,7 +13274,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propyl ethanoate
 - D. propyl butanoate
 
-**Q1578.** 2-Chloropropane is heated with NaOH(aq), and the organic product is then heated with acidified K₂Cr₂O₇. What is the final organic product?
+**Q1608.** 2-Chloropropane is heated with NaOH(aq), and the organic product is then heated with acidified K₂Cr₂O₇. What is the final organic product?
 <!-- id: chem-5-4-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13047,7 +13283,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanoic acid
 - D. propan-1-ol
 
-**Q1579.** Calculate the atom economy for making ethyl ethanoate: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. (M: CH₃COOH 60.0, C₂H₅OH 46.0, CH₃COOC₂H₅ 88.0 g/mol)
+**Q1609.** Calculate the atom economy for making ethyl ethanoate: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. (M: CH₃COOH 60.0, C₂H₅OH 46.0, CH₃COOC₂H₅ 88.0 g/mol)
 <!-- id: chem-5-4-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13056,7 +13292,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 83.0%
 - D. 120.5%
 
-**Q1580.** Pentyl ethanoate has a banana-like odour. Which reactants form it?
+**Q1610.** Pentyl ethanoate has a banana-like odour. Which reactants form it?
 <!-- id: chem-5-4-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13065,49 +13301,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butan-1-ol and ethanoic acid
 - D. pentan-1-ol and ethanoic acid
 
-**Q1581.** Outline a reaction pathway to make ethyl ethanoate using ethene as the only organic starting material. Give reagents for each step.
+**Q1611.** Outline a reaction pathway to make ethyl ethanoate using ethene as the only organic starting material. Give reagents for each step.
 <!-- id: chem-5-4-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1582.** Write a balanced equation for the formation of methyl ethanoate.
+**Q1612.** Write a balanced equation for the formation of methyl ethanoate.
 <!-- id: chem-5-4-20 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1583.** 23.0 g of ethanol (M = 46.0 g/mol) reacts with excess ethanoic acid. If the yield is 65.0%, what mass of ethyl ethanoate (M = 88.0 g/mol) is obtained?
+**Q1613.** 23.0 g of ethanol (M = 46.0 g/mol) reacts with excess ethanoic acid. If the yield is 65.0%, what mass of ethyl ethanoate (M = 88.0 g/mol) is obtained?
 <!-- id: chem-5-4-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1584.** Name CH₃CH₂COOCH₂CH₃ and the products of its acid hydrolysis.
+**Q1614.** Name CH₃CH₂COOCH₂CH₃ and the products of its acid hydrolysis.
 <!-- id: chem-5-4-22 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1585.** Give a two-step pathway, with reagents, to convert chloroethane into ethanoic acid.
+**Q1615.** Give a two-step pathway, with reagents, to convert chloroethane into ethanoic acid.
 <!-- id: chem-5-4-23 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1586.** Name the ester formed from ethanol and methanoic acid and give its condensed formula.
+**Q1616.** Name the ester formed from ethanol and methanoic acid and give its condensed formula.
 <!-- id: chem-5-4-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1587.** A three-step synthesis has yields of 90%, 80% and 75%. Calculate the overall percentage yield.
+**Q1617.** A three-step synthesis has yields of 90%, 80% and 75%. Calculate the overall percentage yield.
 <!-- id: chem-5-4-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1588.** Which reagents would convert ethene into ethanoic acid in two steps?
+**Q1618.** Which reagents would convert ethene into ethanoic acid in two steps?
 <!-- id: chem34a2-syn-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13116,7 +13352,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Step 1: HCl; Step 2: NaOH(aq)
 - D. Step 1: H⁺/Cr₂O₇²⁻; Step 2: H₂O(g)/H₃PO₄
 
-**Q1589.** What is the atom economy for the production of ethanol by the reaction CH₂=CH₂(g) + H₂O(g) → CH₃CH₂OH(g)?
+**Q1619.** What is the atom economy for the production of ethanol by the reaction CH₂=CH₂(g) + H₂O(g) → CH₃CH₂OH(g)?
 <!-- id: chem34a2-syn-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13125,7 +13361,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. Cannot be determined without the percentage yield
 
-**Q1590.** Ethanol can also be made by CH₃CH₂Cl + NaOH → CH₃CH₂OH + NaCl. What is the atom economy for ethanol? (M: C₂H₅Cl = 64.5, NaOH = 40.0, C₂H₅OH = 46.0 g mol⁻¹)
+**Q1620.** Ethanol can also be made by CH₃CH₂Cl + NaOH → CH₃CH₂OH + NaCl. What is the atom economy for ethanol? (M: C₂H₅Cl = 64.5, NaOH = 40.0, C₂H₅OH = 46.0 g mol⁻¹)
 <!-- id: chem34a2-syn-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13134,7 +13370,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 56.0%
 - D. 100%
 
-**Q1591.** A three-step synthesis has step yields of 80%, 70% and 90%. What is the overall percentage yield?
+**Q1621.** A three-step synthesis has step yields of 80%, 70% and 90%. What is the overall percentage yield?
 <!-- id: chem34a2-syn-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13143,7 +13379,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 240%
 - D. 50%
 
-**Q1592.** A reaction has a percentage yield of 95% but an atom economy of 30%. Which statement is correct?
+**Q1622.** A reaction has a percentage yield of 95% but an atom economy of 30%. Which statement is correct?
 <!-- id: chem34a2-syn-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13152,25 +13388,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The yield must be wrong because it cannot be higher than the atom economy.
 - D. The reaction produces no waste.
 
-**Q1593.** 12.0 g of ethanoic acid was heated under reflux with excess ethanol and concentrated H₂SO₄. 11.0 g of ethyl ethanoate was obtained. Calculate the percentage yield. (3 marks)
+**Q1623.** 12.0 g of ethanoic acid was heated under reflux with excess ethanol and concentrated H₂SO₄. 11.0 g of ethyl ethanoate was obtained. Calculate the percentage yield. (3 marks)
 <!-- id: chem34a2-syn-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1594.** Outline a synthetic pathway to produce ethyl ethanoate using ethene as the only organic starting material. Include the reagents and conditions for each step. (3 marks)
+**Q1624.** Outline a synthetic pathway to produce ethyl ethanoate using ethene as the only organic starting material. Include the reagents and conditions for each step. (3 marks)
 <!-- id: chem34a2-syn-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1595.** Calculate the atom economy for producing ethyl ethanoate by CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O, and suggest one way the percentage yield of this equilibrium reaction could be increased. (3 marks)
+**Q1625.** Calculate the atom economy for producing ethyl ethanoate by CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O, and suggest one way the percentage yield of this equilibrium reaction could be increased. (3 marks)
 <!-- id: chem34a2-syn-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1596.** 10.0 g of ethanol reacts with excess propanoic acid. The yield of ethyl propanoate (M = 102.0 g/mol) is 65%. What mass of ester is obtained?
+**Q1626.** 10.0 g of ethanol reacts with excess propanoic acid. The yield of ethyl propanoate (M = 102.0 g/mol) is 65%. What mass of ester is obtained?
 <!-- id: chem-5-4-c1 -->
 *Challenge question*
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -13181,7 +13417,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: IUPAC naming and functional groups; Intermolecular forces (Chemistry, Units 1 & 2)*
 
-**Q1597.** Which compound has the highest boiling point?
+**Q1627.** Which compound has the highest boiling point?
 <!-- id: chem34a2-phys-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13190,7 +13426,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Propan-1-ol, C₃H₇OH
 - D. Ethanoic acid, CH₃COOH
 
-**Q1598.** Why do boiling points increase from methane to octane in the alkane homologous series?
+**Q1628.** Why do boiling points increase from methane to octane in the alkane homologous series?
 <!-- id: chem34a2-phys-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13199,7 +13435,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The C–C covalent bonds become stronger.
 - D. Longer alkanes are more polar.
 
-**Q1599.** Pentane boils at 36 °C and its isomer 2,2-dimethylpropane boils at 10 °C. What is the best explanation?
+**Q1629.** Pentane boils at 36 °C and its isomer 2,2-dimethylpropane boils at 10 °C. What is the best explanation?
 <!-- id: chem34a2-phys-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13208,7 +13444,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The compact, branched shape of 2,2-dimethylpropane gives less surface contact, so its dispersion forces are weaker.
 - D. Branching makes the C–H bonds weaker.
 
-**Q1600.** Which statement explains why the solubility of alcohols in water decreases from methanol to hexan-1-ol?
+**Q1630.** Which statement explains why the solubility of alcohols in water decreases from methanol to hexan-1-ol?
 <!-- id: chem34a2-phys-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13217,7 +13453,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Larger alcohols react with water.
 - D. Larger alcohols have fewer hydrogen atoms.
 
-**Q1601.** Moving from hexane to decane in the alkane series, how do viscosity and flash point change?
+**Q1631.** Moving from hexane to decane in the alkane series, how do viscosity and flash point change?
 <!-- id: chem34a2-phys-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -13226,25 +13462,34 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Viscosity decreases; flash point increases.
 - D. Viscosity increases; flash point increases.
 
-**Q1602.** Ethanol (M = 46 g mol⁻¹) boils at 78 °C, while propane (M = 44 g mol⁻¹) boils at −42 °C. Explain this difference with reference to intermolecular forces. (3 marks)
+**Q1632.** Ethanol (M = 46 g mol⁻¹) boils at 78 °C, while propane (M = 44 g mol⁻¹) boils at −42 °C. Explain this difference with reference to intermolecular forces. (3 marks)
 <!-- id: chem34a2-phys-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1603.** Methyl ethanoate (CH₃COOCH₃) and propanoic acid (CH₃CH₂COOH) are isomers. Explain why methyl ethanoate has a much lower boiling point. (2 marks)
+**Q1633.** Methyl ethanoate (CH₃COOCH₃) and propanoic acid (CH₃CH₂COOH) are isomers. Explain why methyl ethanoate has a much lower boiling point. (2 marks)
 <!-- id: chem34a2-phys-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1604.** Propan-1-amine (CH₃CH₂CH₂NH₂) boils at 48 °C and propan-1-ol boils at 97 °C. Explain why both have higher boiling points than butane (−1 °C), but the amine boils at a lower temperature than the alcohol. (3 marks)
+**Q1634.** Propan-1-amine (CH₃CH₂CH₂NH₂) boils at 48 °C and propan-1-ol boils at 97 °C. Explain why both have higher boiling points than butane (−1 °C), but the amine boils at a lower temperature than the alcohol. (3 marks)
 <!-- id: chem34a2-phys-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1605.** Propan-1-ol (M = 60), propanal (M = 58) and butane (M = 58) have similar molar masses. Their boiling points in decreasing order are:
+**Q1635.** Which of these liquids would be expected to have the highest viscosity at 25 °C?
+<!-- id: chem34a2-phys-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. propanone
+- B. propan-1-ol
+- C. propane-1,2,3-triol
+- D. hexane
+
+**Q1636.** Propan-1-ol (M = 60), propanal (M = 58) and butane (M = 58) have similar molar masses. Their boiling points in decreasing order are:
 <!-- id: chem-5-5-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13260,7 +13505,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Relative masses and mass spectrometry (Chemistry, Units 1 & 2); IUPAC naming and functional groups*
 
-**Q1606.** In a mass spectrum, the molecular ion peak (M⁺) corresponds to:
+**Q1637.** In a mass spectrum, the molecular ion peak (M⁺) corresponds to:
 <!-- id: chem-6-1-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13269,7 +13514,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the smallest fragment ion produced
 - D. the ion formed when a molecule gains one electron
 
-**Q1607.** The base peak in a mass spectrum is best described as the peak:
+**Q1638.** The base peak in a mass spectrum is best described as the peak:
 <!-- id: chem-6-1-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13278,7 +13523,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. due to the molecular ion
 - D. with the lowest m/z value
 
-**Q1608.** The mass spectrum of chloromethane shows peaks at m/z 50 and 52 with relative heights of about 3:1. This is because:
+**Q1639.** The mass spectrum of chloromethane shows peaks at m/z 50 and 52 with relative heights of about 3:1. This is because:
 <!-- id: chem-6-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13287,7 +13532,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. chlorine exists naturally as ³⁵Cl and ³⁷Cl in about a 3:1 ratio
 - D. the m/z 52 peak is a fragment containing two hydrogen atoms more
 
-**Q1609.** The mass spectrum of bromoethane (CH₃CH₂Br) would be expected to show molecular ion peaks at:
+**Q1640.** The mass spectrum of bromoethane (CH₃CH₂Br) would be expected to show molecular ion peaks at:
 <!-- id: chem-6-1-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13296,7 +13541,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. m/z 29 and 79 of equal height
 - D. m/z 108 and 110 of almost equal height
 
-**Q1610.** A peak at m/z 15 in the mass spectrum of an organic compound is most likely due to:
+**Q1641.** A peak at m/z 15 in the mass spectrum of an organic compound is most likely due to:
 <!-- id: chem-6-1-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13305,7 +13550,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₂⁺
 - D. OH⁺
 
-**Q1611.** The difference between the molecular ion peak and a fragment peak is 15 m/z units. This suggests the molecule lost:
+**Q1642.** The difference between the molecular ion peak and a fragment peak is 15 m/z units. This suggests the molecule lost:
 <!-- id: chem-6-1-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13314,7 +13559,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a hydroxyl group (OH)
 - D. a water molecule (H₂O)
 
-**Q1612.** What is the m/z of the molecular ion of ethanol, CH₃CH₂OH?
+**Q1643.** What is the m/z of the molecular ion of ethanol, CH₃CH₂OH?
 <!-- id: chem-6-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13323,7 +13568,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 46
 - D. 47
 
-**Q1613.** Primary alcohols such as propan-1-ol commonly show a fragment peak at m/z 31. This fragment is:
+**Q1644.** Primary alcohols such as propan-1-ol commonly show a fragment peak at m/z 31. This fragment is:
 <!-- id: chem-6-1-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13332,7 +13577,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₃CH₂⁺
 - D. CH₂OH⁺
 
-**Q1614.** In the mass spectrum of butane (M = 58), a large peak at m/z 43 is due to:
+**Q1645.** In the mass spectrum of butane (M = 58), a large peak at m/z 43 is due to:
 <!-- id: chem-6-1-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13341,7 +13586,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₄H₁₀⁺ formed by ionisation
 - D. C₃H₇⁺ formed by loss of a CH₄ molecule
 
-**Q1615.** Only positively charged fragments appear in a mass spectrum because:
+**Q1646.** Only positively charged fragments appear in a mass spectrum because:
 <!-- id: chem-6-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13350,7 +13595,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. negative ions are destroyed by the magnetic field
 - D. radicals always recombine to reform the molecular ion
 
-**Q1616.** The base peak in the mass spectrum of propanone (CH₃COCH₃) is at m/z 43. The ion responsible is:
+**Q1647.** The base peak in the mass spectrum of propanone (CH₃COCH₃) is at m/z 43. The ion responsible is:
 <!-- id: chem-6-1-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13359,7 +13604,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₃CO⁺
 - D. C₂H₃⁺
 
-**Q1617.** A small peak at one m/z unit above the molecular ion (the M+1 peak) in organic compounds is mainly due to:
+**Q1648.** A small peak at one m/z unit above the molecular ion (the M+1 peak) in organic compounds is mainly due to:
 <!-- id: chem-6-1-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13368,7 +13613,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a doubly charged molecular ion
 - D. the presence of the ¹³C isotope
 
-**Q1618.** An organic compound containing C, H and O shows a molecular ion peak at m/z 60. Which compound could it be?
+**Q1649.** An organic compound containing C, H and O shows a molecular ion peak at m/z 60. Which compound could it be?
 <!-- id: chem-6-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13377,7 +13622,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butane
 - D. ethyl ethanoate
 
-**Q1619.** A ketone with molecular ion at m/z 86 shows its base peak at m/z 57. Which ketone is most consistent with this?
+**Q1650.** A ketone with molecular ion at m/z 86 shows its base peak at m/z 57. Which ketone is most consistent with this?
 <!-- id: chem-6-1-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13386,7 +13631,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanone
 - D. butanone
 
-**Q1620.** Which equation correctly represents a fragmentation that occurs in a mass spectrometer?
+**Q1651.** Which equation correctly represents a fragmentation that occurs in a mass spectrometer?
 <!-- id: chem-6-1-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13395,7 +13640,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. [CH₃CH₂OH]⁺ → CH₂OH⁺ + CH₃•
 - D. [CH₃CH₂OH]⁺ → CH₂OH• + CH₃•
 
-**Q1621.** A peak at m/z 45 in the mass spectrum of an organic acid is most likely due to:
+**Q1652.** A peak at m/z 45 in the mass spectrum of an organic acid is most likely due to:
 <!-- id: chem-6-1-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13404,7 +13649,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. CH₃CO⁺
 - D. COOH⁺
 
-**Q1622.** A compound has a molecular ion at m/z 74 and fragment peaks at m/z 45 and 29. The compound is most likely:
+**Q1653.** A compound has a molecular ion at m/z 74 and fragment peaks at m/z 45 and 29. The compound is most likely:
 <!-- id: chem-6-1-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13413,7 +13658,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propan-1-ol
 - D. butanoic acid
 
-**Q1623.** Why is it often difficult to distinguish structural isomers such as propan-1-ol and propan-2-ol by their molecular ion peak alone?
+**Q1654.** Why is it often difficult to distinguish structural isomers such as propan-1-ol and propan-2-ol by their molecular ion peak alone?
 <!-- id: chem-6-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13422,49 +13667,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. isomers always produce identical fragment patterns
 - D. isomers contain different isotopes
 
-**Q1624.** Explain why the molecular ion peak of some organic compounds, such as certain alcohols, is very small or missing from the mass spectrum.
+**Q1655.** Explain why the molecular ion peak of some organic compounds, such as certain alcohols, is very small or missing from the mass spectrum.
 <!-- id: chem-6-1-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1625.** Calculate the m/z value of the fragment ion CH₃CH₂CH₂⁺ and name a compound in whose mass spectrum it would be expected.
+**Q1656.** Calculate the m/z value of the fragment ion CH₃CH₂CH₂⁺ and name a compound in whose mass spectrum it would be expected.
 <!-- id: chem-6-1-20 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1626.** The mass spectrum of propane has a large peak at m/z 29. Identify the ion responsible and write an equation for its formation from the molecular ion.
+**Q1657.** The mass spectrum of propane has a large peak at m/z 29. Identify the ion responsible and write an equation for its formation from the molecular ion.
 <!-- id: chem-6-1-21 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1627.** Chloroethane, C₂H₅Cl, shows two molecular ion peaks. State their m/z values and the approximate ratio of their heights, and explain the pattern.
+**Q1658.** Chloroethane, C₂H₅Cl, shows two molecular ion peaks. State their m/z values and the approximate ratio of their heights, and explain the pattern.
 <!-- id: chem-6-1-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1628.** The mass spectrum of ethanal (CH₃CHO) shows a significant peak at m/z 29. Identify the ion and the neutral species lost.
+**Q1659.** The mass spectrum of ethanal (CH₃CHO) shows a significant peak at m/z 29. Identify the ion and the neutral species lost.
 <!-- id: chem-6-1-23 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1629.** The mass spectrum of butanone (CH₃COCH₂CH₃, M = 72) shows peaks at m/z 57 and 43. Identify the ion causing each peak.
+**Q1660.** The mass spectrum of butanone (CH₃COCH₂CH₃, M = 72) shows peaks at m/z 57 and 43. Identify the ion causing each peak.
 <!-- id: chem-6-1-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1630.** Outline the main steps that occur inside a mass spectrometer, from the sample entering to the spectrum being produced.
+**Q1661.** Outline the main steps that occur inside a mass spectrometer, from the sample entering to the spectrum being produced.
 <!-- id: chem-6-1-25 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1631.** In the mass spectrum of an organic compound, the molecular ion peak (M⁺) is best described as the peak that
+**Q1662.** In the mass spectrum of an organic compound, the molecular ion peak (M⁺) is best described as the peak that
 <!-- id: chem34a3-ms-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13473,7 +13718,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. corresponds to the most stable fragment cation formed
 - D. appears at m/z = 1 more than the molar mass because of ¹³C
 
-**Q1632.** A mass spectrum of a haloalkane shows two molecular ion peaks at m/z = 64 and m/z = 66, with relative heights of about 3 : 1. The compound is most likely
+**Q1663.** A mass spectrum of a haloalkane shows two molecular ion peaks at m/z = 64 and m/z = 66, with relative heights of about 3 : 1. The compound is most likely
 <!-- id: chem34a3-ms-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13482,7 +13727,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. chloroethane
 - D. fluoroethane
 
-**Q1633.** The base peak in the mass spectrum of butanone, CH₃COCH₂CH₃, occurs at m/z = 43. Which species is responsible for this peak?
+**Q1664.** The base peak in the mass spectrum of butanone, CH₃COCH₂CH₃, occurs at m/z = 43. Which species is responsible for this peak?
 <!-- id: chem34a3-ms-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13491,7 +13736,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₂H₅⁺
 - D. CH₃CH₂CO⁺
 
-**Q1634.** A student notices a very small peak at m/z = 47 in the mass spectrum of ethanol (M = 46). The best explanation for this peak is
+**Q1665.** A student notices a very small peak at m/z = 47 in the mass spectrum of ethanol (M = 46). The best explanation for this peak is
 <!-- id: chem34a3-ms-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13500,7 +13745,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the presence of molecules containing one ¹³C atom
 - D. a doubly charged ion of a fragment with mass 94
 
-**Q1635.** An unknown compound has its molecular ion at m/z = 60 and prominent peaks at m/z = 45 and m/z = 15. Which compound is consistent with these data?
+**Q1666.** An unknown compound has its molecular ion at m/z = 60 and prominent peaks at m/z = 45 and m/z = 15. Which compound is consistent with these data?
 <!-- id: chem34a3-ms-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13509,25 +13754,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methyl methanoate
 - D. propanal
 
-**Q1636.** Explain why the m/z value of the molecular ion peak can be used to find the relative molecular mass of a compound, and state one reason why a molecular ion peak may be very small or absent. (2 marks)
+**Q1667.** Explain why the m/z value of the molecular ion peak can be used to find the relative molecular mass of a compound, and state one reason why a molecular ion peak may be very small or absent. (2 marks)
 <!-- id: chem34a3-ms-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1637.** Bromoethane, CH₃CH₂Br, is analysed by mass spectrometry. Bromine exists as ⁷⁹Br and ⁸¹Br in roughly equal amounts. (a) Predict the m/z values and relative heights of the molecular ion peaks. (b) Identify the cation responsible for a peak at m/z = 29. (3 marks)
+**Q1668.** Bromoethane, CH₃CH₂Br, is analysed by mass spectrometry. Bromine exists as ⁷⁹Br and ⁸¹Br in roughly equal amounts. (a) Predict the m/z values and relative heights of the molecular ion peaks. (b) Identify the cation responsible for a peak at m/z = 29. (3 marks)
 <!-- id: chem34a3-ms-7 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1638.** A compound containing only C, H and O has a molecular ion at m/z = 58 and a base peak at m/z = 43. A peak at m/z = 15 is also present, but there is no peak at m/z = 29. Suggest the identity of the compound and justify using the fragments. (3 marks)
+**Q1669.** A compound containing only C, H and O has a molecular ion at m/z = 58 and a base peak at m/z = 43. A peak at m/z = 15 is also present, but there is no peak at m/z = 29. Suggest the identity of the compound and justify using the fragments. (3 marks)
 <!-- id: chem34a3-ms-8 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1639.** A mass spectrum shows peaks at m/z 78 and 80 in an intensity ratio of about 3 : 1. This suggests the molecule:
+**Q1670.** A mass spectrum shows peaks at m/z 78 and 80 in an intensity ratio of about 3 : 1. This suggests the molecule:
 <!-- id: chem-6-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13541,7 +13786,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: IUPAC naming and functional groups*
 
-**Q1640.** A broad absorption between 3200 and 3600 cm⁻¹ in an infrared spectrum indicates the presence of:
+**Q1671.** A broad absorption between 3200 and 3600 cm⁻¹ in an infrared spectrum indicates the presence of:
 <!-- id: chem-6-2-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13550,7 +13795,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. an O–H bond in an alcohol
 - D. a C=C bond in an alkene
 
-**Q1641.** A bond will absorb infrared radiation only if its vibration:
+**Q1672.** A bond will absorb infrared radiation only if its vibration:
 <!-- id: chem-6-2-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13559,7 +13804,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. involves a carbon atom
 - D. causes a change in the dipole moment of the molecule
 
-**Q1642.** A strong, sharp absorption at about 1715 cm⁻¹ is most characteristic of:
+**Q1673.** A strong, sharp absorption at about 1715 cm⁻¹ is most characteristic of:
 <!-- id: chem-6-2-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13568,7 +13813,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. an N–H bond
 - D. a C–O bond
 
-**Q1643.** How can IR spectroscopy distinguish ethanoic acid from ethanol?
+**Q1674.** How can IR spectroscopy distinguish ethanoic acid from ethanol?
 <!-- id: chem-6-2-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13577,7 +13822,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. only ethanol shows C–H absorptions near 3000 cm⁻¹
 - D. ethanoic acid has no O–H absorption at all
 
-**Q1644.** The fingerprint region of an IR spectrum (below about 1500 cm⁻¹) is most useful for:
+**Q1675.** The fingerprint region of an IR spectrum (below about 1500 cm⁻¹) is most useful for:
 <!-- id: chem-6-2-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13586,7 +13831,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. confirming the identity of a compound by matching against a reference spectrum
 - D. counting hydrogen environments
 
-**Q1645.** In IR spectroscopy, absorptions are reported as wavenumbers in cm⁻¹. A higher wavenumber corresponds to:
+**Q1676.** In IR spectroscopy, absorptions are reported as wavenumbers in cm⁻¹. A higher wavenumber corresponds to:
 <!-- id: chem-6-2-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13595,7 +13840,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. lower energy radiation
 - D. higher energy radiation
 
-**Q1646.** When an organic molecule absorbs infrared radiation, the energy is used to:
+**Q1677.** When an organic molecule absorbs infrared radiation, the energy is used to:
 <!-- id: chem-6-2-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13604,7 +13849,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. change the spin state of its nuclei
 - D. promote electrons to higher energy levels
 
-**Q1647.** Propan-1-ol is oxidised with excess acidified dichromate. Which change in the IR spectrum confirms that propanoic acid has formed?
+**Q1678.** Propan-1-ol is oxidised with excess acidified dichromate. Which change in the IR spectrum confirms that propanoic acid has formed?
 <!-- id: chem-6-2-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13613,7 +13858,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a new absorption appears around 3350–3500 cm⁻¹ due to N–H
 - D. the C–H absorption near 3000 cm⁻¹ disappears
 
-**Q1648.** Which of these molecules does NOT absorb infrared radiation?
+**Q1679.** Which of these molecules does NOT absorb infrared radiation?
 <!-- id: chem-6-2-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13622,7 +13867,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. N₂
 - D. CO
 
-**Q1649.** An IR spectrum shows absorptions at about 1650 cm⁻¹ and in the 2850–3300 cm⁻¹ region, with no absorptions above 3300 cm⁻¹ or near 1700 cm⁻¹. The compound is most likely:
+**Q1680.** An IR spectrum shows absorptions at about 1650 cm⁻¹ and in the 2850–3300 cm⁻¹ region, with no absorptions above 3300 cm⁻¹ or near 1700 cm⁻¹. The compound is most likely:
 <!-- id: chem-6-2-10 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13631,7 +13876,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanoic acid
 - D. propene
 
-**Q1650.** How could IR spectroscopy distinguish ethyl ethanoate from butanoic acid?
+**Q1681.** How could IR spectroscopy distinguish ethyl ethanoate from butanoic acid?
 <!-- id: chem-6-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13640,7 +13885,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. only butanoic acid shows C–H absorptions
 - D. the two compounds would give identical IR spectra
 
-**Q1651.** An absorption in the 3350–3500 cm⁻¹ region in the spectrum of a compound containing nitrogen most likely indicates:
+**Q1682.** An absorption in the 3350–3500 cm⁻¹ region in the spectrum of a compound containing nitrogen most likely indicates:
 <!-- id: chem-6-2-12 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13649,7 +13894,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a C=O bond
 - D. a C–N bond
 
-**Q1652.** On a typical IR spectrum with percentage transmittance on the vertical axis, an absorption appears as:
+**Q1683.** On a typical IR spectrum with percentage transmittance on the vertical axis, an absorption appears as:
 <!-- id: chem-6-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13658,7 +13903,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a downward dip where less radiation is transmitted
 - D. a shift of the whole baseline to the left
 
-**Q1653.** The C=O bond absorbs at a higher wavenumber (about 1700 cm⁻¹) than the C–O bond (about 1000–1300 cm⁻¹) mainly because:
+**Q1684.** The C=O bond absorbs at a higher wavenumber (about 1700 cm⁻¹) than the C–O bond (about 1000–1300 cm⁻¹) mainly because:
 <!-- id: chem-6-2-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13667,7 +13912,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. single bonds do not absorb infrared radiation
 - D. the double bond is stronger, so it vibrates at a higher frequency
 
-**Q1654.** How would the IR spectrum of propanone differ from that of propan-2-ol?
+**Q1685.** How would the IR spectrum of propanone differ from that of propan-2-ol?
 <!-- id: chem-6-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13676,7 +13921,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. propanone shows no C–H absorptions
 - D. the spectra would be identical because both contain three carbon atoms
 
-**Q1655.** Propan-1-ol and propan-2-ol have very similar IR spectra above 1500 cm⁻¹. The best way to tell them apart using IR is to:
+**Q1686.** Propan-1-ol and propan-2-ol have very similar IR spectra above 1500 cm⁻¹. The best way to tell them apart using IR is to:
 <!-- id: chem-6-2-16 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13685,7 +13930,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. measure the height of the O–H band
 - D. look for an absorption at 2500–3000 cm⁻¹
 
-**Q1656.** Absorptions in the 2850–3300 cm⁻¹ region appear in the IR spectra of almost all organic compounds. They are due to:
+**Q1687.** Absorptions in the 2850–3300 cm⁻¹ region appear in the IR spectra of almost all organic compounds. They are due to:
 <!-- id: chem-6-2-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13694,7 +13939,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C–H bonds
 - D. O–H bonds in water
 
-**Q1657.** A sample of ethyl ethanoate is hydrolysed completely in acidic solution. Compared with the spectrum of pure ethyl ethanoate, the IR spectrum of the product mixture would show:
+**Q1688.** A sample of ethyl ethanoate is hydrolysed completely in acidic solution. Compared with the spectrum of pure ethyl ethanoate, the IR spectrum of the product mixture would show:
 <!-- id: chem-6-2-18 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13703,49 +13948,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a new N–H absorption
 - D. new broad O–H absorptions from ethanol and ethanoic acid
 
-**Q1658.** Explain why the O–H absorption in the IR spectrum of a carboxylic acid is very broad.
+**Q1689.** Explain why the O–H absorption in the IR spectrum of a carboxylic acid is very broad.
 <!-- id: chem-6-2-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1659.** Describe how IR spectroscopy could be used to distinguish butan-1-ol from butanal.
+**Q1690.** Describe how IR spectroscopy could be used to distinguish butan-1-ol from butanal.
 <!-- id: chem-6-2-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1660.** Carbon dioxide is a non-polar molecule, yet it absorbs infrared radiation. Explain why.
+**Q1691.** Carbon dioxide is a non-polar molecule, yet it absorbs infrared radiation. Explain why.
 <!-- id: chem-6-2-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1661.** Explain how the fingerprint region of an IR spectrum is used in chemical analysis.
+**Q1692.** Explain how the fingerprint region of an IR spectrum is used in chemical analysis.
 <!-- id: chem-6-2-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1662.** Propan-2-ol is heated with acidified potassium dichromate. Name the organic product and describe two changes in the IR spectrum showing the reaction has occurred.
+**Q1693.** Propan-2-ol is heated with acidified potassium dichromate. Name the organic product and describe two changes in the IR spectrum showing the reaction has occurred.
 <!-- id: chem-6-2-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1663.** State one limitation of using IR spectroscopy alone to determine the structure of an unknown organic compound.
+**Q1694.** State one limitation of using IR spectroscopy alone to determine the structure of an unknown organic compound.
 <!-- id: chem-6-2-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1664.** Explain why a given bond absorbs infrared radiation only at particular wavenumbers rather than across the whole IR range.
+**Q1695.** Explain why a given bond absorbs infrared radiation only at particular wavenumbers rather than across the whole IR range.
 <!-- id: chem-6-2-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1665.** Absorption of infrared radiation by an organic molecule causes
+**Q1696.** Absorption of infrared radiation by an organic molecule causes
 <!-- id: chem34a3-ir-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13754,7 +13999,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. nuclei to flip their spin in a magnetic field
 - D. the molecule to ionise and fragment
 
-**Q1666.** An IR spectrum shows a very broad absorption from about 2500 to 3300 cm⁻¹ and a strong, sharp absorption near 1710 cm⁻¹. The compound is most likely
+**Q1697.** An IR spectrum shows a very broad absorption from about 2500 to 3300 cm⁻¹ and a strong, sharp absorption near 1710 cm⁻¹. The compound is most likely
 <!-- id: chem34a3-ir-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13763,7 +14008,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. butanoic acid
 - D. butan-1-amine
 
-**Q1667.** Propan-1-ol is oxidised by acidified potassium dichromate and the product is analysed by IR. Which change in the spectrum would confirm that some propanal has formed while some propan-1-ol remains?
+**Q1698.** Propan-1-ol is oxidised by acidified potassium dichromate and the product is analysed by IR. Which change in the spectrum would confirm that some propanal has formed while some propan-1-ol remains?
 <!-- id: chem34a3-ir-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13772,7 +14017,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. A C≡N band appears near 2250 cm⁻¹
 - D. Only the C–H band near 2900 cm⁻¹ is present
 
-**Q1668.** The region of an IR spectrum below about 1500 cm⁻¹ is called the fingerprint region because
+**Q1699.** The region of an IR spectrum below about 1500 cm⁻¹ is called the fingerprint region because
 <!-- id: chem34a3-ir-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13781,7 +14026,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. it is the only region where C=O bonds absorb
 - D. no absorptions occur there for organic compounds
 
-**Q1669.** Which pair of compounds would be most difficult to distinguish using only the absorptions above 1500 cm⁻¹ in their IR spectra?
+**Q1700.** Which pair of compounds would be most difficult to distinguish using only the absorptions above 1500 cm⁻¹ in their IR spectra?
 <!-- id: chem34a3-ir-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13790,25 +14035,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. pentan-2-one and pentan-3-one
 - D. ethyl ethanoate and ethanol
 
-**Q1670.** A bottle is labelled either propanal, propan-1-ol or propanoic acid. Describe how IR spectroscopy could identify which compound it contains, referring to specific absorptions. (3 marks)
+**Q1701.** A bottle is labelled either propanal, propan-1-ol or propanoic acid. Describe how IR spectroscopy could identify which compound it contains, referring to specific absorptions. (3 marks)
 <!-- id: chem34a3-ir-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1671.** Explain why the O–H absorption in the IR spectrum of a liquid alcohol is broad rather than sharp. (2 marks)
+**Q1702.** Explain why the O–H absorption in the IR spectrum of a liquid alcohol is broad rather than sharp. (2 marks)
 <!-- id: chem34a3-ir-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1672.** An ester, ethyl ethanoate, is made from ethanol and ethanoic acid. A student says the IR spectrum of the purified product should contain no absorption between 3200 and 3600 cm⁻¹. Explain whether the student is correct and identify one absorption that should be present. (2 marks)
+**Q1703.** An ester, ethyl ethanoate, is made from ethanol and ethanoic acid. A student says the IR spectrum of the purified product should contain no absorption between 3200 and 3600 cm⁻¹. Explain whether the student is correct and identify one absorption that should be present. (2 marks)
 <!-- id: chem34a3-ir-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1673.** An IR spectrum shows a very broad absorption from 2500 to 3300 cm⁻¹ and a strong sharp absorption near 1710 cm⁻¹. The compound is most likely:
+**Q1704.** An IR spectrum shows a very broad absorption from 2500 to 3300 cm⁻¹ and a strong sharp absorption near 1710 cm⁻¹. The compound is most likely:
 <!-- id: chem-6-2-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -13822,7 +14067,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: IUPAC naming and functional groups; Structural and stereoisomers*
 
-**Q1674.** Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy because it:
+**Q1705.** Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy because it:
 <!-- id: chem-6-3-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13831,7 +14076,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. has many different hydrogen environments to compare with
 - D. reacts with the sample to produce sharper peaks
 
-**Q1675.** How many different hydrogen environments are there in ethanol, CH₃CH₂OH?
+**Q1706.** How many different hydrogen environments are there in ethanol, CH₃CH₂OH?
 <!-- id: chem-6-3-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13840,7 +14085,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6
 - D. 1
 
-**Q1676.** In the high-resolution ¹H NMR spectrum of chloroethane (CH₃CH₂Cl), the CH₃ signal is split into a:
+**Q1707.** In the high-resolution ¹H NMR spectrum of chloroethane (CH₃CH₂Cl), the CH₃ signal is split into a:
 <!-- id: chem-6-3-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13849,7 +14094,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. triplet
 - D. singlet
 
-**Q1677.** How many peaks would appear in the ¹³C NMR spectrum of propan-2-ol, CH₃CH(OH)CH₃?
+**Q1708.** How many peaks would appear in the ¹³C NMR spectrum of propan-2-ol, CH₃CH(OH)CH₃?
 <!-- id: chem-6-3-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13858,7 +14103,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 2
 
-**Q1678.** How many peaks would appear in the ¹³C NMR spectrum of butanone, CH₃COCH₂CH₃?
+**Q1709.** How many peaks would appear in the ¹³C NMR spectrum of butanone, CH₃COCH₂CH₃?
 <!-- id: chem-6-3-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13867,7 +14112,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2
 - D. 5
 
-**Q1679.** What is the ratio of peak areas in the ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃?
+**Q1710.** What is the ratio of peak areas in the ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃?
 <!-- id: chem-6-3-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13876,7 +14121,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1 : 1 : 1
 - D. 4 : 4
 
-**Q1680.** Deuterated solvents such as CDCl₃ are used in ¹H NMR spectroscopy because:
+**Q1711.** Deuterated solvents such as CDCl₃ are used in ¹H NMR spectroscopy because:
 <!-- id: chem-6-3-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13885,7 +14130,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. they contain no ¹H atoms, so they produce no interfering signals
 - D. they act as the 0 ppm reference
 
-**Q1681.** Which compound shows only one signal in its ¹H NMR spectrum?
+**Q1712.** Which compound shows only one signal in its ¹H NMR spectrum?
 <!-- id: chem-6-3-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13894,7 +14139,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanol, CH₃CH₂OH
 - D. propanone, CH₃COCH₃
 
-**Q1682.** In the ¹H NMR spectrum of 2-methylpropane, (CH₃)₃CH, the signal for the CH₃ hydrogens is a:
+**Q1713.** In the ¹H NMR spectrum of 2-methylpropane, (CH₃)₃CH, the signal for the CH₃ hydrogens is a:
 <!-- id: chem-6-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13903,7 +14148,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. doublet with a relative area of 3
 - D. decet with a relative area of 1
 
-**Q1683.** Hydrogen atoms near an electronegative atom such as oxygen or chlorine appear at higher chemical shifts because they are:
+**Q1714.** Hydrogen atoms near an electronegative atom such as oxygen or chlorine appear at higher chemical shifts because they are:
 <!-- id: chem-6-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13912,7 +14157,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. not affected by the magnetic field
 - D. coupled to more neighbouring hydrogens
 
-**Q1684.** A ¹H NMR signal at about 9.7 ppm is most likely due to a hydrogen in:
+**Q1715.** A ¹H NMR signal at about 9.7 ppm is most likely due to a hydrogen in:
 <!-- id: chem-6-3-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13921,7 +14166,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. an aldehyde group (–CHO)
 - D. the TMS reference
 
-**Q1685.** How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?
+**Q1716.** How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?
 <!-- id: chem-6-3-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13930,7 +14175,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 3
 
-**Q1686.** In the high-resolution ¹H NMR spectrum of 1-chloropropane (CH₃CH₂CH₂Cl), the signal for the middle CH₂ group is a:
+**Q1717.** In the high-resolution ¹H NMR spectrum of 1-chloropropane (CH₃CH₂CH₂Cl), the signal for the middle CH₂ group is a:
 <!-- id: chem-6-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13939,7 +14184,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. quartet
 - D. quintet
 
-**Q1687.** In VCE-level ¹H NMR analysis, the signal from the hydrogen of an alcohol O–H group is usually treated as a:
+**Q1718.** In VCE-level ¹H NMR analysis, the signal from the hydrogen of an alcohol O–H group is usually treated as a:
 <!-- id: chem-6-3-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13948,7 +14193,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. quartet
 - D. doublet
 
-**Q1688.** NMR spectroscopy involves the absorption of which type of electromagnetic radiation?
+**Q1719.** NMR spectroscopy involves the absorption of which type of electromagnetic radiation?
 <!-- id: chem-6-3-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13957,7 +14202,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. radio waves
 - D. X-rays
 
-**Q1689.** Which statement correctly describes how ¹³C NMR distinguishes propan-1-ol from propan-2-ol?
+**Q1720.** Which statement correctly describes how ¹³C NMR distinguishes propan-1-ol from propan-2-ol?
 <!-- id: chem-6-3-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13966,7 +14211,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. both give 1 peak
 - D. propan-1-ol gives 3 peaks and propan-2-ol gives 2 peaks
 
-**Q1690.** A compound with formula C₂H₄O₂ has a ¹H NMR spectrum with two singlets in a 3 : 1 ratio at 2.1 ppm and 11.5 ppm. The compound is:
+**Q1721.** A compound with formula C₂H₄O₂ has a ¹H NMR spectrum with two singlets in a 3 : 1 ratio at 2.1 ppm and 11.5 ppm. The compound is:
 <!-- id: chem-6-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13975,7 +14220,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethane-1,2-diol
 - D. ethanal
 
-**Q1691.** How many hydrogen environments are there in methyl propanoate, CH₃CH₂COOCH₃?
+**Q1722.** How many hydrogen environments are there in methyl propanoate, CH₃CH₂COOCH₃?
 <!-- id: chem-6-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13984,49 +14229,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 8
 
-**Q1692.** Predict the number of signals, their splitting patterns and their relative areas in the high-resolution ¹H NMR spectrum of chloroethane, CH₃CH₂Cl.
+**Q1723.** Predict the number of signals, their splitting patterns and their relative areas in the high-resolution ¹H NMR spectrum of chloroethane, CH₃CH₂Cl.
 <!-- id: chem-6-3-19 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1693.** State two reasons why tetramethylsilane (TMS) is a suitable reference substance for NMR spectroscopy.
+**Q1724.** State two reasons why tetramethylsilane (TMS) is a suitable reference substance for NMR spectroscopy.
 <!-- id: chem-6-3-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1694.** How many peaks would be observed in the ¹³C NMR spectrum of butan-2-ol, CH₃CH(OH)CH₂CH₃? Explain.
+**Q1725.** How many peaks would be observed in the ¹³C NMR spectrum of butan-2-ol, CH₃CH(OH)CH₂CH₃? Explain.
 <!-- id: chem-6-3-21 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1695.** A ¹H NMR spectrum shows a triplet with area 3 and a quartet with area 2. What structural feature does this pattern indicate? Explain.
+**Q1726.** A ¹H NMR spectrum shows a triplet with area 3 and a quartet with area 2. What structural feature does this pattern indicate? Explain.
 <!-- id: chem-6-3-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1696.** A compound with formula C₃H₆O shows only one signal (a singlet) in its ¹H NMR spectrum. Identify the compound and explain your reasoning.
+**Q1727.** A compound with formula C₃H₆O shows only one signal (a singlet) in its ¹H NMR spectrum. Identify the compound and explain your reasoning.
 <!-- id: chem-6-3-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1697.** A compound C₃H₈O shows 2 peaks in its ¹³C NMR spectrum. Identify it and describe its expected high-resolution ¹H NMR spectrum (ignore chemical shift values).
+**Q1728.** A compound C₃H₈O shows 2 peaks in its ¹³C NMR spectrum. Identify it and describe its expected high-resolution ¹H NMR spectrum (ignore chemical shift values).
 <!-- id: chem-6-3-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1698.** Explain how the ratio of peak areas in a ¹H NMR spectrum helps determine the structure of an organic compound.
+**Q1729.** Explain how the ratio of peak areas in a ¹H NMR spectrum helps determine the structure of an organic compound.
 <!-- id: chem-6-3-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1699.** Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy. Which property is NOT a reason for choosing TMS?
+**Q1730.** Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy. Which property is NOT a reason for choosing TMS?
 <!-- id: chem34a3-nmr-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14035,7 +14280,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Its signal appears at a higher chemical shift than most organic compounds
 - D. It gives a strong signal from a small amount
 
-**Q1700.** How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?
+**Q1731.** How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?
 <!-- id: chem34a3-nmr-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14044,7 +14289,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 4
 - D. 5
 
-**Q1701.** In the high-resolution ¹H NMR spectrum of 1-chloropropane, CH₃CH₂CH₂Cl, the signal for the middle CH₂ group would be split into a
+**Q1732.** In the high-resolution ¹H NMR spectrum of 1-chloropropane, CH₃CH₂CH₂Cl, the signal for the middle CH₂ group would be split into a
 <!-- id: chem34a3-nmr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14053,7 +14298,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. quintet
 - D. sextet
 
-**Q1702.** A compound with molecular formula C₂H₄O₂ gives a ¹H NMR spectrum with two singlets, at about 2.1 ppm and about 11.5 ppm, in the area ratio 3 : 1. The compound is
+**Q1733.** A compound with molecular formula C₂H₄O₂ gives a ¹H NMR spectrum with two singlets, at about 2.1 ppm and about 11.5 ppm, in the area ratio 3 : 1. The compound is
 <!-- id: chem34a3-nmr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14062,7 +14307,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-hydroxyethanal
 - D. ethane-1,2-diol
 
-**Q1703.** The relative areas under the peaks in a ¹H NMR spectrum indicate the
+**Q1734.** The relative areas under the peaks in a ¹H NMR spectrum indicate the
 <!-- id: chem34a3-nmr-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14071,25 +14316,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. number of carbon atoms bonded to each hydrogen
 - D. electronegativity of the atoms near each hydrogen
 
-**Q1704.** Predict the high-resolution ¹H NMR spectrum of ethanol, CH₃CH₂OH. For each signal give the splitting pattern and relative peak area. Assume the O–H hydrogen does not couple with other hydrogens. (3 marks)
+**Q1735.** Predict the high-resolution ¹H NMR spectrum of ethanol, CH₃CH₂OH. For each signal give the splitting pattern and relative peak area. Assume the O–H hydrogen does not couple with other hydrogens. (3 marks)
 <!-- id: chem34a3-nmr-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1705.** Ethyl ethanoate (CH₃COOCH₂CH₃) and methyl propanoate (CH₃CH₂COOCH₃) are isomers. Describe two differences in their ¹H NMR spectra that would allow them to be distinguished. (2 marks)
+**Q1736.** Ethyl ethanoate (CH₃COOCH₂CH₃) and methyl propanoate (CH₃CH₂COOCH₃) are isomers. Describe two differences in their ¹H NMR spectra that would allow them to be distinguished. (2 marks)
 <!-- id: chem34a3-nmr-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1706.** An alcohol with molecular formula C₃H₈O gives a ¹³C NMR spectrum with only two peaks. Its ¹H NMR spectrum contains a doublet with relative area 6. Identify the alcohol and explain the evidence. (3 marks)
+**Q1737.** An alcohol with molecular formula C₃H₈O gives a ¹³C NMR spectrum with only two peaks. Its ¹H NMR spectrum contains a doublet with relative area 6. Identify the alcohol and explain the evidence. (3 marks)
 <!-- id: chem34a3-nmr-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1707.** The ¹H NMR spectrum of propan-2-ol, (CH₃)₂CHOH, shows peak areas in the ratio:
+**Q1738.** The ¹H NMR spectrum of propan-2-ol, (CH₃)₂CHOH, shows peak areas in the ratio:
 <!-- id: chem-6-3-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14103,7 +14348,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Volumetric analysis and titration (Chemistry, Units 1 & 2); Stoichiometry and limiting reactants (Chemistry, Units 1 & 2)*
 
-**Q1708.** In HPLC, the components of a mixture are separated because they:
+**Q1739.** In HPLC, the components of a mixture are separated because they:
 <!-- id: chem-6-4-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14112,7 +14357,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. differ in how strongly they adsorb to the stationary phase relative to how well they dissolve in the mobile phase
 - D. absorb different wavelengths of light in the column
 
-**Q1709.** Retention time in HPLC is defined as the time taken for a component to:
+**Q1740.** Retention time in HPLC is defined as the time taken for a component to:
 <!-- id: chem-6-4-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14121,7 +14366,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. evaporate from the column
 - D. travel from the point of injection to the detector
 
-**Q1710.** In reversed-phase HPLC the stationary phase is non-polar and the mobile phase is polar. Which component of a mixture would generally have the shortest retention time?
+**Q1741.** In reversed-phase HPLC the stationary phase is non-polar and the mobile phase is polar. Which component of a mixture would generally have the shortest retention time?
 <!-- id: chem-6-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14130,7 +14375,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the component with the largest molar mass
 - D. the component present in the highest concentration
 
-**Q1711.** In quantitative HPLC analysis, the concentration of a component is determined from:
+**Q1742.** In quantitative HPLC analysis, the concentration of a component is determined from:
 <!-- id: chem-6-4-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14139,7 +14384,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the width of the solvent front
 - D. the number of peaks in the chromatogram
 
-**Q1712.** If the flow rate of the mobile phase in an HPLC column is increased with all other conditions unchanged, the retention times of the components will:
+**Q1743.** If the flow rate of the mobile phase in an HPLC column is increased with all other conditions unchanged, the retention times of the components will:
 <!-- id: chem-6-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14148,7 +14393,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. decrease
 - D. become identical for all components
 
-**Q1713.** An analyst suspects a sports drink contains caffeine. The best way to confirm this using HPLC is to:
+**Q1744.** An analyst suspects a sports drink contains caffeine. The best way to confirm this using HPLC is to:
 <!-- id: chem-6-4-6 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14157,7 +14402,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. compare the sample's peak area with the solvent peak
 - D. run a caffeine standard under identical conditions and compare retention times
 
-**Q1714.** A 25.00 mL aliquot of hydrochloric acid is titrated with 0.100 M sodium hydroxide. The average titre is 20.00 mL. What is the concentration of the hydrochloric acid?
+**Q1745.** A 25.00 mL aliquot of hydrochloric acid is titrated with 0.100 M sodium hydroxide. The average titre is 20.00 mL. What is the concentration of the hydrochloric acid?
 <!-- id: chem-6-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14166,7 +14411,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.100 M
 - D. 0.0400 M
 
-**Q1715.** When ethanoic acid is titrated with sodium hydroxide, the pH at the equivalence point is:
+**Q1746.** When ethanoic acid is titrated with sodium hydroxide, the pH at the equivalence point is:
 <!-- id: chem-6-4-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14175,7 +14420,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. less than 7, so methyl orange is a suitable indicator
 - D. less than 7, so phenolphthalein is a suitable indicator
 
-**Q1716.** Which substance is suitable for use as a primary standard?
+**Q1747.** Which substance is suitable for use as a primary standard?
 <!-- id: chem-6-4-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14184,7 +14429,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. anhydrous sodium carbonate
 - D. potassium permanganate solution left in the light
 
-**Q1717.** Before a titration, the burette should be rinsed with:
+**Q1748.** Before a titration, the burette should be rinsed with:
 <!-- id: chem-6-4-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14193,7 +14438,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanol, then allowed to dry
 - D. the solution it will contain
 
-**Q1718.** A 20.00 mL aliquot of 0.0500 M Na₂CO₃ reacts completely with 18.50 mL of HCl: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. What is the concentration of the HCl?
+**Q1749.** A 20.00 mL aliquot of 0.0500 M Na₂CO₃ reacts completely with 18.50 mL of HCl: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. What is the concentration of the HCl?
 <!-- id: chem-6-4-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14202,7 +14447,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.0925 M
 - D. 0.216 M
 
-**Q1719.** A 25.00 mL aliquot of an Fe²⁺ solution needs 15.00 mL of 0.0200 M KMnO₄ to reach the end point: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. What is the concentration of Fe²⁺?
+**Q1750.** A 25.00 mL aliquot of an Fe²⁺ solution needs 15.00 mL of 0.0200 M KMnO₄ to reach the end point: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. What is the concentration of Fe²⁺?
 <!-- id: chem-6-4-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14211,7 +14456,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.00240 M
 - D. 0.100 M
 
-**Q1720.** A student leaves a few drops of deionised water in the conical flask before adding the aliquot. The effect on the calculated concentration is:
+**Q1751.** A student leaves a few drops of deionised water in the conical flask before adding the aliquot. The effect on the calculated concentration is:
 <!-- id: chem-6-4-13 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14220,7 +14465,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. no effect, because the number of moles in the aliquot is unchanged
 - D. it is too high, because the titre is smaller
 
-**Q1721.** A burette is rinsed with deionised water but not with the NaOH solution before an acid is titrated. The calculated concentration of the acid will be:
+**Q1752.** A burette is rinsed with deionised water but not with the NaOH solution before an acid is titrated. The calculated concentration of the acid will be:
 <!-- id: chem-6-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14229,7 +14474,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. too low, because the indicator changes colour early
 - D. too high, because the diluted NaOH gives a larger titre
 
-**Q1722.** In VCE titrations, titres are usually regarded as concordant if they agree within:
+**Q1753.** In VCE titrations, titres are usually regarded as concordant if they agree within:
 <!-- id: chem-6-4-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14238,7 +14483,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.50 mL
 - D. 5% of the mean
 
-**Q1723.** A 20.00 mL sample of vinegar is diluted to 250.0 mL in a volumetric flask. Titration shows the diluted solution is 0.0880 M ethanoic acid. What is the concentration of ethanoic acid in the original vinegar?
+**Q1754.** A 20.00 mL sample of vinegar is diluted to 250.0 mL in a volumetric flask. Titration shows the diluted solution is 0.0880 M ethanoic acid. What is the concentration of ethanoic acid in the original vinegar?
 <!-- id: chem-6-4-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14247,7 +14492,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.0880 M
 - D. 0.704 M
 
-**Q1724.** The end point of a titration is best described as the point at which:
+**Q1755.** The end point of a titration is best described as the point at which:
 <!-- id: chem-6-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14256,7 +14501,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the indicator changes colour
 - D. the burette is empty
 
-**Q1725.** Aqueous ammonia is titrated with hydrochloric acid. The most suitable indicator is:
+**Q1756.** Aqueous ammonia is titrated with hydrochloric acid. The most suitable indicator is:
 <!-- id: chem-6-4-18 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14265,49 +14510,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. no indicator, because the reaction is self-indicating
 - D. methyl orange, because the equivalence point is acidic
 
-**Q1726.** Standard solutions of caffeine give HPLC peak areas directly proportional to concentration, with a 20.0 mg/L standard giving a peak area of 3000 units. A diluted energy-drink sample gives a caffeine peak area of 4200 units. Calculate the caffeine concentration in the diluted sample.
+**Q1757.** Standard solutions of caffeine give HPLC peak areas directly proportional to concentration, with a 20.0 mg/L standard giving a peak area of 3000 units. A diluted energy-drink sample gives a caffeine peak area of 4200 units. Calculate the caffeine concentration in the diluted sample.
 <!-- id: chem-6-4-19 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1727.** A 10.00 mL sample of vinegar was diluted to 100.0 mL. A 25.00 mL aliquot of the diluted solution needed 21.50 mL of 0.1000 M NaOH. Calculate the concentration of ethanoic acid in the original vinegar in % (w/v). M(CH₃COOH) = 60.05 g/mol.
+**Q1758.** A 10.00 mL sample of vinegar was diluted to 100.0 mL. A 25.00 mL aliquot of the diluted solution needed 21.50 mL of 0.1000 M NaOH. Calculate the concentration of ethanoic acid in the original vinegar in % (w/v). M(CH₃COOH) = 60.05 g/mol.
 <!-- id: chem-6-4-20 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1728.** Explain why sodium hydroxide is not suitable as a primary standard.
+**Q1759.** Explain why sodium hydroxide is not suitable as a primary standard.
 <!-- id: chem-6-4-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1729.** Explain why two different compounds in a mixture have different retention times in HPLC.
+**Q1760.** Explain why two different compounds in a mixture have different retention times in HPLC.
 <!-- id: chem-6-4-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1730.** A student rinses the pipette with deionised water instead of the solution being analysed. Explain the effect on the titre and on the calculated concentration of the analysed solution.
+**Q1761.** A student rinses the pipette with deionised water instead of the solution being analysed. Explain the effect on the titre and on the calculated concentration of the analysed solution.
 <!-- id: chem-6-4-23 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1731.** An iron tablet is dissolved in acid and all its iron is converted to Fe²⁺. The solution needs 12.40 mL of 0.0150 M KMnO₄ to reach the end point (MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O). Calculate the mass of iron in the tablet in mg. M(Fe) = 55.85 g/mol.
+**Q1762.** An iron tablet is dissolved in acid and all its iron is converted to Fe²⁺. The solution needs 12.40 mL of 0.0150 M KMnO₄ to reach the end point (MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O). Calculate the mass of iron in the tablet in mg. M(Fe) = 55.85 g/mol.
 <!-- id: chem-6-4-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1732.** Explain why HPLC columns are packed with very small particles and why this requires high pressure.
+**Q1763.** Explain why HPLC columns are packed with very small particles and why this requires high pressure.
 <!-- id: chem-6-4-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1733.** In a thin-layer chromatogram, a dye spot travels 3.6 cm while the solvent front travels 8.0 cm from the origin. The Rf value of the dye is
+**Q1764.** In a thin-layer chromatogram, a dye spot travels 3.6 cm while the solvent front travels 8.0 cm from the origin. The Rf value of the dye is
 <!-- id: chem34a3-chr-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14316,7 +14561,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2.2
 - D. 4.4
 
-**Q1734.** In reversed-phase HPLC, the stationary phase is non-polar and the mobile phase is a polar solvent mixture. Which compound would be expected to have the shortest retention time?
+**Q1765.** In reversed-phase HPLC, the stationary phase is non-polar and the mobile phase is a polar solvent mixture. Which compound would be expected to have the shortest retention time?
 <!-- id: chem34a3-chr-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14325,7 +14570,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanoic acid
 - D. 1-chlorohexane
 
-**Q1735.** Which statement about the separation of components in chromatography is correct?
+**Q1766.** Which statement about the separation of components in chromatography is correct?
 <!-- id: chem34a3-chr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14334,7 +14579,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Components separate because of differences in their relative attraction to the stationary and mobile phases
 - D. The mobile phase must always be more polar than the stationary phase
 
-**Q1736.** Caffeine standards of 20, 40, 60 and 80 mg L⁻¹ give HPLC peak areas of 1500, 3000, 4500 and 6000 units. A cola sample, diluted by a factor of 10 before injection, gives a caffeine peak area of 3750. The caffeine concentration in the original cola is
+**Q1767.** Caffeine standards of 20, 40, 60 and 80 mg L⁻¹ give HPLC peak areas of 1500, 3000, 4500 and 6000 units. A cola sample, diluted by a factor of 10 before injection, gives a caffeine peak area of 3750. The caffeine concentration in the original cola is
 <!-- id: chem34a3-chr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14343,7 +14588,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 500 mg L⁻¹
 - D. 375 mg L⁻¹
 
-**Q1737.** An analyst changes the mobile phase in a reversed-phase HPLC run from 80% water to 50% water (with the rest methanol, which is less polar). The most likely effect on the retention time of a moderately non-polar compound is that it
+**Q1768.** An analyst changes the mobile phase in a reversed-phase HPLC run from 80% water to 50% water (with the rest methanol, which is less polar). The most likely effect on the retention time of a moderately non-polar compound is that it
 <!-- id: chem34a3-chr-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14352,25 +14597,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. stays the same, because retention time depends only on the column
 - D. increases, because the stationary phase becomes more polar
 
-**Q1738.** State the information that can be obtained from (a) the retention time and (b) the peak area in an HPLC chromatogram, and explain how each is used. (3 marks)
+**Q1769.** State the information that can be obtained from (a) the retention time and (b) the peak area in an HPLC chromatogram, and explain how each is used. (3 marks)
 <!-- id: chem34a3-chr-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1739.** A student identifies a pesticide in a water sample because a peak has the same retention time as a pesticide standard. Explain why this alone is not conclusive and suggest how the identification could be confirmed. (2 marks)
+**Q1770.** A student identifies a pesticide in a water sample because a peak has the same retention time as a pesticide standard. Explain why this alone is not conclusive and suggest how the identification could be confirmed. (2 marks)
 <!-- id: chem34a3-chr-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1740.** A sports drink is analysed for its vitamin B₃ content using HPLC. 10.0 mL of drink is diluted to 50.0 mL. From the calibration curve, the diluted solution contains 12.4 mg L⁻¹ of vitamin B₃. Calculate the mass of vitamin B₃ in a 600 mL bottle of the drink, in mg. (2 marks)
+**Q1771.** A sports drink is analysed for its vitamin B₃ content using HPLC. 10.0 mL of drink is diluted to 50.0 mL. From the calibration curve, the diluted solution contains 12.4 mg L⁻¹ of vitamin B₃. Calculate the mass of vitamin B₃ in a 600 mL bottle of the drink, in mg. (2 marks)
 <!-- id: chem34a3-chr-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1741.** 25.00 mL of vinegar is diluted to 250.0 mL. A 20.00 mL aliquot of the diluted solution requires 17.50 mL of 0.100 mol L⁻¹ NaOH(aq) to reach the endpoint. The concentration of ethanoic acid in the original vinegar is
+**Q1772.** 25.00 mL of vinegar is diluted to 250.0 mL. A 20.00 mL aliquot of the diluted solution requires 17.50 mL of 0.100 mol L⁻¹ NaOH(aq) to reach the endpoint. The concentration of ethanoic acid in the original vinegar is
 <!-- id: chem34a3-vol-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14379,7 +14624,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.875 mol L⁻¹
 - D. 1.09 mol L⁻¹
 
-**Q1742.** Which indicator is most suitable for titrating ethanoic acid (a weak acid) with sodium hydroxide (a strong base)?
+**Q1773.** Which indicator is most suitable for titrating ethanoic acid (a weak acid) with sodium hydroxide (a strong base)?
 <!-- id: chem34a3-vol-2 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14388,7 +14633,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. phenolphthalein (colour change pH 8.3–10.0)
 - D. methyl red (colour change pH 4.4–6.2)
 
-**Q1743.** Ethanol is oxidised by acidified dichromate according to: 3CH₃CH₂OH(aq) + 2Cr₂O₇²⁻(aq) + 16H⁺(aq) → 3CH₃COOH(aq) + 4Cr³⁺(aq) + 11H₂O(l). A 10.00 mL sample of wine is diluted to 100.0 mL, and a 10.00 mL aliquot reacts with 15.20 mL of 0.0500 mol L⁻¹ K₂Cr₂O₇. The ethanol concentration in the wine is
+**Q1774.** Ethanol is oxidised by acidified dichromate according to: 3CH₃CH₂OH(aq) + 2Cr₂O₇²⁻(aq) + 16H⁺(aq) → 3CH₃COOH(aq) + 4Cr³⁺(aq) + 11H₂O(l). A 10.00 mL sample of wine is diluted to 100.0 mL, and a 10.00 mL aliquot reacts with 15.20 mL of 0.0500 mol L⁻¹ K₂Cr₂O₇. The ethanol concentration in the wine is
 <!-- id: chem34a3-vol-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14397,7 +14642,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 0.114 mol L⁻¹
 - D. 1.14 mol L⁻¹
 
-**Q1744.** In a titration, the burette is rinsed with deionised water but not with the titrant solution before being filled. The effect on the calculated concentration of the analyte is that it will be
+**Q1775.** In a titration, the burette is rinsed with deionised water but not with the titrant solution before being filled. The effect on the calculated concentration of the analyte is that it will be
 <!-- id: chem34a3-vol-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14406,7 +14651,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. unaffected, because water does not react
 - D. too high, because the aliquot is diluted
 
-**Q1745.** Vitamin C (ascorbic acid, C₆H₈O₆) reacts with iodine in a 1 : 1 mole ratio. Which indicator is commonly used to detect the endpoint, and what is observed?
+**Q1776.** Vitamin C (ascorbic acid, C₆H₈O₆) reacts with iodine in a 1 : 1 mole ratio. Which indicator is commonly used to detect the endpoint, and what is observed?
 <!-- id: chem34a3-vol-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14415,25 +14660,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. methyl orange; red to yellow
 - D. starch; the blue-black colour disappears as iodine is added
 
-**Q1746.** A vitamin C tablet is dissolved and made up to 100.0 mL in a volumetric flask. 20.00 mL aliquots are titrated with 0.0250 mol L⁻¹ I₂(aq); the average concordant titre is 22.70 mL. Vitamin C (M = 176.0 g mol⁻¹) reacts with I₂ in a 1 : 1 ratio. Calculate the mass of vitamin C in the tablet, in grams, to an appropriate number of significant figures. (3 marks)
+**Q1777.** A vitamin C tablet is dissolved and made up to 100.0 mL in a volumetric flask. 20.00 mL aliquots are titrated with 0.0250 mol L⁻¹ I₂(aq); the average concordant titre is 22.70 mL. Vitamin C (M = 176.0 g mol⁻¹) reacts with I₂ in a 1 : 1 ratio. Calculate the mass of vitamin C in the tablet, in grams, to an appropriate number of significant figures. (3 marks)
 <!-- id: chem34a3-vol-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1747.** Explain the meaning of 'concordant titres' and why the average of concordant titres, rather than all titres, is used in the calculation. (2 marks)
+**Q1778.** Explain the meaning of 'concordant titres' and why the average of concordant titres, rather than all titres, is used in the calculation. (2 marks)
 <!-- id: chem34a3-vol-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1748.** A 0.250 g sample of an unknown monoprotic carboxylic acid is dissolved in water and titrated with 0.115 mol L⁻¹ NaOH(aq). The titre is 24.65 mL. Calculate the molar mass of the acid and suggest its identity from the following: propanoic acid (74.0 g mol⁻¹), butanoic acid (88.0 g mol⁻¹), benzoic acid (122.0 g mol⁻¹). (3 marks)
+**Q1779.** A 0.250 g sample of an unknown monoprotic carboxylic acid is dissolved in water and titrated with 0.115 mol L⁻¹ NaOH(aq). The titre is 24.65 mL. Calculate the molar mass of the acid and suggest its identity from the following: propanoic acid (74.0 g mol⁻¹), butanoic acid (88.0 g mol⁻¹), benzoic acid (122.0 g mol⁻¹). (3 marks)
 <!-- id: chem34a3-vol-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1749.** 10.00 mL of vinegar is diluted to 100.0 mL. A 25.00 mL aliquot needs 21.50 mL of 0.100 M NaOH. Find the concentration of ethanoic acid in the original vinegar.
+**Q1780.** 10.00 mL of vinegar is diluted to 100.0 mL. A 25.00 mL aliquot needs 21.50 mL of 0.100 M NaOH. Find the concentration of ethanoic acid in the original vinegar.
 <!-- id: chem-6-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -14446,7 +14691,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Addition, substitution, oxidation, condensation, hydrolysis; Intermolecular forces (Chemistry, Units 1 & 2)*
 
-**Q1750.** Which two functional groups are present in every 2-amino acid found in proteins?
+**Q1781.** Which two functional groups are present in every 2-amino acid found in proteins?
 <!-- id: chem-7-1-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14455,7 +14700,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Amino and ester
 - D. Amide and hydroxyl
 
-**Q1751.** The bond formed between two amino acids in a condensation reaction is called a:
+**Q1782.** The bond formed between two amino acids in a condensation reaction is called a:
 <!-- id: chem-7-1-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14464,7 +14709,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glycosidic bond
 - D. hydrogen bond
 
-**Q1752.** How many water molecules are released when a single polypeptide chain of 150 amino acid residues is formed?
+**Q1783.** How many water molecules are released when a single polypeptide chain of 150 amino acid residues is formed?
 <!-- id: chem-7-1-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14473,7 +14718,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 149
 - D. 75
 
-**Q1753.** Glycine (C₂H₅NO₂, M = 75.0 g mol⁻¹) forms the dipeptide Gly-Gly. What is the molar mass of Gly-Gly?
+**Q1784.** Glycine (C₂H₅NO₂, M = 75.0 g mol⁻¹) forms the dipeptide Gly-Gly. What is the molar mass of Gly-Gly?
 <!-- id: chem-7-1-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14482,7 +14727,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 114.0 g mol⁻¹
 - D. 132.0 g mol⁻¹
 
-**Q1754.** Which level of protein structure is defined by the sequence of amino acids in a polypeptide chain?
+**Q1785.** Which level of protein structure is defined by the sequence of amino acids in a polypeptide chain?
 <!-- id: chem-7-1-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14491,7 +14736,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Tertiary
 - D. Quaternary
 
-**Q1755.** α-helices and β-pleated sheets in proteins are stabilised mainly by:
+**Q1786.** α-helices and β-pleated sheets in proteins are stabilised mainly by:
 <!-- id: chem-7-1-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14500,7 +14745,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ionic interactions between charged side chains
 - D. peptide bonds between side chains
 
-**Q1756.** A disulfide bridge in a protein forms between the side chains of which amino acid?
+**Q1787.** A disulfide bridge in a protein forms between the side chains of which amino acid?
 <!-- id: chem-7-1-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14509,7 +14754,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Cysteine
 - D. Lysine
 
-**Q1757.** Which statement best describes the quaternary structure of a protein?
+**Q1788.** Which statement best describes the quaternary structure of a protein?
 <!-- id: chem-7-1-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14518,7 +14763,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The sequence of amino acids in the chain
 - D. The association of two or more polypeptide chains into one functional protein
 
-**Q1758.** When egg white is fried, the protein albumin is denatured. Which bonds remain intact?
+**Q1789.** When egg white is fried, the protein albumin is denatured. Which bonds remain intact?
 <!-- id: chem-7-1-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14527,7 +14772,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Ionic interactions between side chains
 - D. Dispersion forces between non-polar side chains
 
-**Q1759.** Which of the following amino acids is not chiral?
+**Q1790.** Which of the following amino acids is not chiral?
 <!-- id: chem-7-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14536,7 +14781,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Serine
 - D. Cysteine
 
-**Q1760.** An essential amino acid is one that:
+**Q1791.** An essential amino acid is one that:
 <!-- id: chem-7-1-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14545,7 +14790,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. cannot be made by the body in sufficient amounts and must be obtained from the diet
 - D. is made in the liver from glucose
 
-**Q1761.** Lysine has the side chain –(CH₂)₄NH₂ and aspartic acid has –CH₂COOH. At physiological pH (about 7.4) these side chains are most likely to interact through:
+**Q1792.** Lysine has the side chain –(CH₂)₄NH₂ and aspartic acid has –CH₂COOH. At physiological pH (about 7.4) these side chains are most likely to interact through:
 <!-- id: chem-7-1-12 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14554,7 +14799,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. dispersion forces only
 - D. an ionic interaction between –NH₃⁺ and –COO⁻
 
-**Q1762.** In a strongly acidic solution such as pH 1, the amino group of an amino acid is present mainly as:
+**Q1793.** In a strongly acidic solution such as pH 1, the amino group of an amino acid is present mainly as:
 <!-- id: chem-7-1-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14563,7 +14808,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. –NO₂
 - D. –NH₂
 
-**Q1763.** How many different dipeptides can be formed from one glycine molecule and one alanine molecule, each used once?
+**Q1794.** How many different dipeptides can be formed from one glycine molecule and one alanine molecule, each used once?
 <!-- id: chem-7-1-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14572,7 +14817,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 4
 
-**Q1764.** How many different tripeptides can be formed using one molecule each of three different amino acids?
+**Q1795.** How many different tripeptides can be formed using one molecule each of three different amino acids?
 <!-- id: chem-7-1-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14581,7 +14826,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6
 - D. 27
 
-**Q1765.** Complete acid hydrolysis of a protein produces:
+**Q1796.** Complete acid hydrolysis of a protein produces:
 <!-- id: chem-7-1-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14590,7 +14835,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. peptides only, because peptide bonds cannot be hydrolysed
 - D. amino acids
 
-**Q1766.** Valine has the non-polar side chain –CH(CH₃)₂. In a water-soluble globular protein, valine residues are most likely to be found:
+**Q1797.** Valine has the non-polar side chain –CH(CH₃)₂. In a water-soluble globular protein, valine residues are most likely to be found:
 <!-- id: chem-7-1-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14599,7 +14844,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. forming disulfide bridges with cysteine
 - D. forming ionic bonds with water molecules
 
-**Q1767.** Which statement about a linear polypeptide chain is correct?
+**Q1798.** Which statement about a linear polypeptide chain is correct?
 <!-- id: chem-7-1-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14608,49 +14853,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It has no free functional groups at either end
 - D. It has free amino groups at both ends
 
-**Q1768.** Write the semi-structural formula of the dipeptide formed when the carboxyl group of glycine (H₂NCH₂COOH) reacts with the amino group of alanine (H₂NCH(CH₃)COOH).
+**Q1799.** Write the semi-structural formula of the dipeptide formed when the carboxyl group of glycine (H₂NCH₂COOH) reacts with the amino group of alanine (H₂NCH(CH₃)COOH).
 <!-- id: chem-7-1-19 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1769.** Explain why heating an enzyme-containing protein solution to 80 °C causes the protein to lose its biological function.
+**Q1800.** Explain why heating an enzyme-containing protein solution to 80 °C causes the protein to lose its biological function.
 <!-- id: chem-7-1-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1770.** Distinguish between the secondary and tertiary structure of a protein, referring to the bonding involved in each.
+**Q1801.** Distinguish between the secondary and tertiary structure of a protein, referring to the bonding involved in each.
 <!-- id: chem-7-1-21 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1771.** A dipeptide with molecular formula C₅H₁₀N₂O₃ is hydrolysed. One product is glycine (C₂H₅NO₂). Determine the molecular formula of the other amino acid.
+**Q1802.** A dipeptide with molecular formula C₅H₁₀N₂O₃ is hydrolysed. One product is glycine (C₂H₅NO₂). Determine the molecular formula of the other amino acid.
 <!-- id: chem-7-1-22 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1772.** Explain why people following a vegan diet are advised to eat a variety of plant protein sources, such as legumes together with grains.
+**Q1803.** Explain why people following a vegan diet are advised to eat a variety of plant protein sources, such as legumes together with grains.
 <!-- id: chem-7-1-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1773.** Explain how adding lemon juice (lowering the pH) to milk can cause milk proteins to denature and curdle.
+**Q1804.** Explain how adding lemon juice (lowering the pH) to milk can cause milk proteins to denature and curdle.
 <!-- id: chem-7-1-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1774.** Calculate the mass of water needed to completely hydrolyse 1.00 mol of a single-chain polypeptide containing 51 amino acid residues.
+**Q1805.** Calculate the mass of water needed to completely hydrolyse 1.00 mol of a single-chain polypeptide containing 51 amino acid residues.
 <!-- id: chem-7-1-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1775.** In a solution of very low pH, the amino acid glycine (H₂NCH₂COOH) exists mainly as
+**Q1806.** In a solution of very low pH, the amino acid glycine (H₂NCH₂COOH) exists mainly as
 <!-- id: chem34a3-prot-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14659,7 +14904,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. H₃N⁺CH₂COOH
 - D. H₂NCH₂COOH
 
-**Q1776.** The secondary structure of a protein, such as an α-helix or β-pleated sheet, is held together mainly by
+**Q1807.** The secondary structure of a protein, such as an α-helix or β-pleated sheet, is held together mainly by
 <!-- id: chem34a3-prot-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14668,7 +14913,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. disulfide bridges between cysteine side chains
 - D. ionic interactions between charged R groups
 
-**Q1777.** A protein is heated to 80 °C and loses its biological activity. Which level of protein structure is NOT disrupted by this denaturation?
+**Q1808.** A protein is heated to 80 °C and loses its biological activity. Which level of protein structure is NOT disrupted by this denaturation?
 <!-- id: chem34a3-prot-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14677,7 +14922,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. tertiary
 - D. quaternary
 
-**Q1778.** An enzyme increases the rate of a reaction in the body by
+**Q1809.** An enzyme increases the rate of a reaction in the body by
 <!-- id: chem34a3-prot-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14686,7 +14931,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. making the reaction more exothermic
 - D. shifting the equilibrium position towards products
 
-**Q1779.** Three different amino acids, X, Y and Z, are each used once to form a tripeptide. How many different tripeptides are possible?
+**Q1810.** Three different amino acids, X, Y and Z, are each used once to form a tripeptide. How many different tripeptides are possible?
 <!-- id: chem34a3-prot-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14695,25 +14940,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 9
 - D. 27
 
-**Q1780.** Explain, with reference to the active site, why a change in pH can reduce the activity of an enzyme. (3 marks)
+**Q1811.** Explain, with reference to the active site, why a change in pH can reduce the activity of an enzyme. (3 marks)
 <!-- id: chem34a3-prot-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1781.** Many water-soluble vitamins act as coenzymes. Explain what a coenzyme is and why a deficiency of such a vitamin could slow certain metabolic reactions. (2 marks)
+**Q1812.** Many water-soluble vitamins act as coenzymes. Explain what a coenzyme is and why a deficiency of such a vitamin could slow certain metabolic reactions. (2 marks)
 <!-- id: chem34a3-prot-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1782.** Draw or describe the structure of the dipeptide formed when the amino group of alanine (H₂NCH(CH₃)COOH) reacts with the carboxyl group of glycine (H₂NCH₂COOH). Name the type of reaction and the bond formed. (3 marks)
+**Q1813.** Draw or describe the structure of the dipeptide formed when the amino group of alanine (H₂NCH(CH₃)COOH) reacts with the carboxyl group of glycine (H₂NCH₂COOH). Name the type of reaction and the bond formed. (3 marks)
 <!-- id: chem34a3-prot-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1783.** Which interaction is NOT part of a protein's tertiary structure?
+**Q1814.** Which interaction is NOT part of a protein's tertiary structure?
 <!-- id: chem-7-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -14727,7 +14972,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Addition, substitution, oxidation, condensation, hydrolysis; IUPAC naming and functional groups*
 
-**Q1784.** Glucose and fructose both have the molecular formula C₆H₁₂O₆. They are best described as:
+**Q1815.** Glucose and fructose both have the molecular formula C₆H₁₂O₆. They are best described as:
 <!-- id: chem-7-2-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14736,7 +14981,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. structural isomers
 - D. disaccharides
 
-**Q1785.** Complete hydrolysis of sucrose produces:
+**Q1816.** Complete hydrolysis of sucrose produces:
 <!-- id: chem-7-2-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14745,7 +14990,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. fructose and galactose
 - D. glucose and fructose
 
-**Q1786.** Lactose, the sugar found in milk, is a disaccharide made from:
+**Q1817.** Lactose, the sugar found in milk, is a disaccharide made from:
 <!-- id: chem-7-2-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14754,7 +14999,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glucose and fructose
 - D. two galactose units
 
-**Q1787.** Two monosaccharide molecules of formula C₆H₁₂O₆ (M = 180.0 g mol⁻¹) join to form a disaccharide. What is the molar mass of the disaccharide?
+**Q1818.** Two monosaccharide molecules of formula C₆H₁₂O₆ (M = 180.0 g mol⁻¹) join to form a disaccharide. What is the molar mass of the disaccharide?
 <!-- id: chem-7-2-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14763,7 +15008,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 378.0 g mol⁻¹
 - D. 324.0 g mol⁻¹
 
-**Q1788.** The linkage between monosaccharide units in a disaccharide is a:
+**Q1819.** The linkage between monosaccharide units in a disaccharide is a:
 <!-- id: chem-7-2-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14772,7 +15017,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glycosidic (ether) linkage
 - D. hydrogen bond
 
-**Q1789.** Which polysaccharide is used by animals to store glucose, mainly in the liver and muscles?
+**Q1820.** Which polysaccharide is used by animals to store glucose, mainly in the liver and muscles?
 <!-- id: chem-7-2-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14781,7 +15026,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Amylopectin
 - D. Glycogen
 
-**Q1790.** Humans cannot use cellulose as an energy source because:
+**Q1821.** Humans cannot use cellulose as an energy source because:
 <!-- id: chem-7-2-7 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14790,7 +15035,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. no organism can break down cellulose
 - D. cellulose contains peptide bonds
 
-**Q1791.** Compared with amylose, amylopectin:
+**Q1822.** Compared with amylose, amylopectin:
 <!-- id: chem-7-2-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14799,7 +15044,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. contains β-glycosidic links
 - D. is a polymer of galactose
 
-**Q1792.** A food with a high glycaemic index (GI):
+**Q1823.** A food with a high glycaemic index (GI):
 <!-- id: chem-7-2-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14808,7 +15053,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. causes a rapid rise in blood glucose level after it is eaten
 - D. is always high in dietary fibre
 
-**Q1793.** A triglyceride is formed by the condensation of:
+**Q1824.** A triglyceride is formed by the condensation of:
 <!-- id: chem-7-2-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14817,7 +15062,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. three glycerol molecules
 - D. glycerol and three fatty acids
 
-**Q1794.** Which functional group links each fatty acid to glycerol in a triglyceride?
+**Q1825.** Which functional group links each fatty acid to glycerol in a triglyceride?
 <!-- id: chem-7-2-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14826,7 +15071,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Amide
 - D. Hydroxyl
 
-**Q1795.** A fatty acid has the molecular formula C₁₈H₃₂O₂. How many C=C double bonds does it contain?
+**Q1826.** A fatty acid has the molecular formula C₁₈H₃₂O₂. How many C=C double bonds does it contain?
 <!-- id: chem-7-2-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14835,7 +15080,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 0
 
-**Q1796.** Tristearin (made from saturated stearic acid) is solid at room temperature, but olive oil (rich in oleic acid) is liquid. The best explanation is that:
+**Q1827.** Tristearin (made from saturated stearic acid) is solid at room temperature, but olive oil (rich in oleic acid) is liquid. The best explanation is that:
 <!-- id: chem-7-2-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14844,7 +15089,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. straight saturated chains pack closely together, giving stronger dispersion forces between molecules
 - D. oils contain ionic bonds that break easily
 
-**Q1797.** An omega-3 fatty acid is one in which:
+**Q1828.** An omega-3 fatty acid is one in which:
 <!-- id: chem-7-2-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14853,7 +15098,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the carboxyl group is on carbon 3
 - D. the first C=C double bond is on the third carbon from the methyl (–CH₃) end of the chain
 
-**Q1798.** Oxidative rancidity of an oil occurs mainly because of:
+**Q1829.** Oxidative rancidity of an oil occurs mainly because of:
 <!-- id: chem-7-2-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14862,7 +15107,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. reaction of nitrogen with ester groups
 - D. dehydration of glycerol
 
-**Q1799.** What is the molecular formula of the triglyceride formed from glycerol (C₃H₈O₃) and three molecules of stearic acid (C₁₈H₃₆O₂)?
+**Q1830.** What is the molecular formula of the triglyceride formed from glycerol (C₃H₈O₃) and three molecules of stearic acid (C₁₈H₃₆O₂)?
 <!-- id: chem-7-2-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14871,7 +15116,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₅₇H₁₀₄O₆
 - D. C₅₄H₁₁₀O₆
 
-**Q1800.** How many moles of I₂ react by addition with one mole of a triglyceride made from glycerol and three linoleic acid (C₁₈H₃₂O₂) chains?
+**Q1831.** How many moles of I₂ react by addition with one mole of a triglyceride made from glycerol and three linoleic acid (C₁₈H₃₂O₂) chains?
 <!-- id: chem-7-2-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14880,7 +15125,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6
 - D. 9
 
-**Q1801.** How many moles of water are needed to completely hydrolyse one mole of a triglyceride?
+**Q1832.** How many moles of water are needed to completely hydrolyse one mole of a triglyceride?
 <!-- id: chem-7-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14889,49 +15134,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 6
 - D. 3
 
-**Q1802.** Explain why glucose is highly soluble in water, whereas a triglyceride is insoluble.
+**Q1833.** Explain why glucose is highly soluble in water, whereas a triglyceride is insoluble.
 <!-- id: chem-7-2-19 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1803.** Name the products of complete hydrolysis of (a) starch and (b) a triglyceride.
+**Q1834.** Name the products of complete hydrolysis of (a) starch and (b) a triglyceride.
 <!-- id: chem-7-2-20 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1804.** Explain why unsaturated vegetable oils generally have lower melting points than saturated animal fats of similar molar mass.
+**Q1835.** Explain why unsaturated vegetable oils generally have lower melting points than saturated animal fats of similar molar mass.
 <!-- id: chem-7-2-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1805.** Maltose (C₁₂H₂₂O₁₁) is a disaccharide of two glucose units. Calculate the mass of glucose (M = 180.0 g mol⁻¹) produced when 34.2 g of maltose is completely hydrolysed.
+**Q1836.** Maltose (C₁₂H₂₂O₁₁) is a disaccharide of two glucose units. Calculate the mass of glucose (M = 180.0 g mol⁻¹) produced when 34.2 g of maltose is completely hydrolysed.
 <!-- id: chem-7-2-22 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1806.** Explain how adding an antioxidant such as vitamin E to packaged nuts slows the development of oxidative rancidity.
+**Q1837.** Explain how adding an antioxidant such as vitamin E to packaged nuts slows the development of oxidative rancidity.
 <!-- id: chem-7-2-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1807.** Distinguish between amylose and amylopectin, and state which is likely to give a food a lower glycaemic index.
+**Q1838.** Distinguish between amylose and amylopectin, and state which is likely to give a food a lower glycaemic index.
 <!-- id: chem-7-2-24 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1808.** Linolenic acid has the formula C₁₈H₃₀O₂. Determine the number of C=C double bonds and classify it as saturated, monounsaturated or polyunsaturated.
+**Q1839.** Linolenic acid has the formula C₁₈H₃₀O₂. Determine the number of C=C double bonds and classify it as saturated, monounsaturated or polyunsaturated.
 <!-- id: chem-7-2-25 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1809.** Sucrose is a disaccharide formed from which two monosaccharides?
+**Q1840.** Sucrose is a disaccharide formed from which two monosaccharides?
 <!-- id: chem34a3-carb-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14940,7 +15185,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glucose and fructose
 - D. fructose and galactose
 
-**Q1810.** Which equation correctly represents the formation of maltose from glucose?
+**Q1841.** Which equation correctly represents the formation of maltose from glucose?
 <!-- id: chem34a3-carb-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14949,7 +15194,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₆H₁₂O₆ + H₂O → C₁₂H₂₂O₁₁
 - D. 2C₆H₁₂O₆ + H₂O → C₁₂H₂₄O₁₃
 
-**Q1811.** Humans can digest starch but not cellulose, even though both are polymers of glucose. The main reason is that
+**Q1842.** Humans can digest starch but not cellulose, even though both are polymers of glucose. The main reason is that
 <!-- id: chem34a3-carb-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14958,7 +15203,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. starch is a monosaccharide and needs no digestion
 - D. cellulose is too soluble to be acted on by enzymes
 
-**Q1812.** Amylose and amylopectin are both components of starch. Compared with amylose, amylopectin
+**Q1843.** Amylose and amylopectin are both components of starch. Compared with amylose, amylopectin
 <!-- id: chem34a3-carb-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14967,7 +15212,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. is branched, with α(1→6) links at branch points as well as α(1→4) links
 - D. contains β-glycosidic links
 
-**Q1813.** A polysaccharide molecule is made from 500 glucose units joined in a single unbranched chain. How many water molecules are needed to completely hydrolyse it to glucose?
+**Q1844.** A polysaccharide molecule is made from 500 glucose units joined in a single unbranched chain. How many water molecules are needed to completely hydrolyse it to glucose?
 <!-- id: chem34a3-carb-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14976,25 +15221,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 500
 - D. 501
 
-**Q1814.** Glycogen and starch are both energy-storage polysaccharides. Describe one structural difference between them and explain why glycogen is well suited to rapid release of glucose in animals. (2 marks)
+**Q1845.** Glycogen and starch are both energy-storage polysaccharides. Describe one structural difference between them and explain why glycogen is well suited to rapid release of glucose in animals. (2 marks)
 <!-- id: chem34a3-carb-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1815.** Aspartame is an artificial sweetener about 200 times sweeter than sucrose. Explain why a soft drink sweetened with aspartame has a much lower energy content than one sweetened with sucrose to the same sweetness, even though aspartame is metabolised and releases energy. (2 marks)
+**Q1846.** Aspartame is an artificial sweetener about 200 times sweeter than sucrose. Explain why a soft drink sweetened with aspartame has a much lower energy content than one sweetened with sucrose to the same sweetness, even though aspartame is metabolised and releases energy. (2 marks)
 <!-- id: chem34a3-carb-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1816.** Foods rich in amylose tend to have a lower glycaemic index (GI) than foods rich in amylopectin. Explain this observation and give one health benefit of low-GI foods. (3 marks)
+**Q1847.** Foods rich in amylose tend to have a lower glycaemic index (GI) than foods rich in amylopectin. Explain this observation and give one health benefit of low-GI foods. (3 marks)
 <!-- id: chem34a3-carb-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1817.** A triglyceride is formed when glycerol reacts with three fatty acid molecules. The products of this reaction are the triglyceride and
+**Q1848.** A triglyceride is formed when glycerol reacts with three fatty acid molecules. The products of this reaction are the triglyceride and
 <!-- id: chem34a3-fat-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15003,7 +15248,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. three hydrogen molecules
 - D. one ethanol molecule
 
-**Q1818.** Linoleic acid has the formula C₁₇H₃₁COOH. How many carbon–carbon double bonds does one molecule contain?
+**Q1849.** Linoleic acid has the formula C₁₇H₃₁COOH. How many carbon–carbon double bonds does one molecule contain?
 <!-- id: chem34a3-fat-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15012,7 +15257,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 3
 - D. 4
 
-**Q1819.** Olive oil is a liquid at room temperature, while butter is a soft solid. The best explanation is that olive oil contains a higher proportion of
+**Q1850.** Olive oil is a liquid at room temperature, while butter is a soft solid. The best explanation is that olive oil contains a higher proportion of
 <!-- id: chem34a3-fat-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15021,7 +15266,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. glycerol, which forms hydrogen bonds with water
 - D. fatty acids with longer carbon chains
 
-**Q1820.** Which vitamin is fat-soluble and therefore can be stored in body fat?
+**Q1851.** Which vitamin is fat-soluble and therefore can be stored in body fat?
 <!-- id: chem34a3-fat-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15030,7 +15275,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. vitamin D
 - D. vitamin B₃
 
-**Q1821.** How many moles of hydrogen gas are needed to completely hydrogenate 1 mol of a triglyceride made from glycerol and three linolenic acid (C₁₇H₂₉COOH) chains?
+**Q1852.** How many moles of hydrogen gas are needed to completely hydrogenate 1 mol of a triglyceride made from glycerol and three linolenic acid (C₁₇H₂₉COOH) chains?
 <!-- id: chem34a3-fat-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15039,25 +15284,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 9 mol
 - D. 12 mol
 
-**Q1822.** Explain what is meant by an omega-3 fatty acid and give one reason why omega-3 fatty acids are described as 'essential' in the diet. (2 marks)
+**Q1853.** Explain what is meant by an omega-3 fatty acid and give one reason why omega-3 fatty acids are described as 'essential' in the diet. (2 marks)
 <!-- id: chem34a3-fat-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1823.** Polyunsaturated oils become rancid more quickly than saturated fats when exposed to air. Explain why, and describe one way food manufacturers slow this process. (3 marks)
+**Q1854.** Polyunsaturated oils become rancid more quickly than saturated fats when exposed to air. Explain why, and describe one way food manufacturers slow this process. (3 marks)
 <!-- id: chem34a3-fat-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1824.** Vitamin C contains several –OH groups, whereas vitamin A consists mainly of a long hydrocarbon chain with a single –OH group. Use these structural features to explain the different solubilities of the two vitamins and one dietary consequence. (3 marks)
+**Q1855.** Vitamin C contains several –OH groups, whereas vitamin A consists mainly of a long hydrocarbon chain with a single –OH group. Use these structural features to explain the different solubilities of the two vitamins and one dietary consequence. (3 marks)
 <!-- id: chem34a3-fat-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1825.** Linoleic acid has 18 carbons and two C=C bonds. How many moles of H₂ are needed to fully saturate 1 mol of a triglyceride made from three linoleic acid units?
+**Q1856.** Linoleic acid has 18 carbons and two C=C bonds. How many moles of H₂ are needed to fully saturate 1 mol of a triglyceride made from three linoleic acid units?
 <!-- id: chem-7-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15071,7 +15316,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Proteins and amino acids*
 
-**Q1826.** Enzymes increase the rate of reactions in the body by:
+**Q1857.** Enzymes increase the rate of reactions in the body by:
 <!-- id: chem-7-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15080,7 +15325,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. making the reaction more exothermic
 - D. being used up as a reactant
 
-**Q1827.** The active site of an enzyme is:
+**Q1858.** The active site of an enzyme is:
 <!-- id: chem-7-3-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15089,7 +15334,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the C-terminal end of the polypeptide
 - D. a region that forms only at high temperatures
 
-**Q1828.** The induced-fit model of enzyme action proposes that:
+**Q1859.** The induced-fit model of enzyme action proposes that:
 <!-- id: chem-7-3-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15098,7 +15343,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the active site changes shape slightly when the substrate binds, improving the fit
 - D. the substrate changes the enzyme's primary structure
 
-**Q1829.** A typical human enzyme is heated from 37 °C to 70 °C. The rate of the reaction it catalyses will most likely:
+**Q1860.** A typical human enzyme is heated from 37 °C to 70 °C. The rate of the reaction it catalyses will most likely:
 <!-- id: chem-7-3-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15107,7 +15352,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. increase, because the enzyme is converted into more substrate
 - D. decrease, because the enzyme denatures and its active site loses its shape
 
-**Q1830.** Pepsin works best at about pH 2. If pepsin is placed in a solution at pH 8, its activity will:
+**Q1861.** Pepsin works best at about pH 2. If pepsin is placed in a solution at pH 8, its activity will:
 <!-- id: chem-7-3-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15116,7 +15361,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. remain unchanged, because pH does not affect proteins
 - D. increase, because peptide bonds in pepsin break more easily
 
-**Q1831.** The specificity of an enzyme for its substrate mainly arises from:
+**Q1862.** The specificity of an enzyme for its substrate mainly arises from:
 <!-- id: chem-7-3-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15125,7 +15370,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. carbohydrate groups attached to the enzyme
 - D. the number of peptide bonds in the enzyme
 
-**Q1832.** A coenzyme is best described as:
+**Q1863.** A coenzyme is best described as:
 <!-- id: chem-7-3-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15134,7 +15379,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a non-protein organic molecule, often derived from a vitamin, that an enzyme needs to function
 - D. the substrate of the enzyme
 
-**Q1833.** The Zn²⁺ ion required by the enzyme carbonic anhydrase is an example of:
+**Q1864.** The Zn²⁺ ion required by the enzyme carbonic anhydrase is an example of:
 <!-- id: chem-7-3-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15143,7 +15388,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. a product
 - D. an inorganic cofactor
 
-**Q1834.** A competitive inhibitor reduces the rate of an enzyme-catalysed reaction because it:
+**Q1865.** A competitive inhibitor reduces the rate of an enzyme-catalysed reaction because it:
 <!-- id: chem-7-3-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15152,7 +15397,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. raises the activation energy of every reaction in the cell
 - D. is converted into extra substrate
 
-**Q1835.** Food is stored in a refrigerator at 4 °C. The effect of this on the enzymes in the food is that they:
+**Q1866.** Food is stored in a refrigerator at 4 °C. The effect of this on the enzymes in the food is that they:
 <!-- id: chem-7-3-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15161,7 +15406,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. work faster because cold stabilises their shape
 - D. have their peptide bonds hydrolysed
 
-**Q1836.** Which group of vitamins is fat-soluble?
+**Q1867.** Which group of vitamins is fat-soluble?
 <!-- id: chem-7-3-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15170,7 +15415,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. A, D, E and K
 - D. B, C and K
 
-**Q1837.** Vitamin C (ascorbic acid) is water-soluble mainly because:
+**Q1868.** Vitamin C (ascorbic acid) is water-soluble mainly because:
 <!-- id: chem-7-3-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15179,7 +15424,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. it has a long hydrocarbon chain
 - D. it has several hydroxyl groups that form hydrogen bonds with water
 
-**Q1838.** Vitamin D is fat-soluble because:
+**Q1869.** Vitamin D is fat-soluble because:
 <!-- id: chem-7-3-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15188,7 +15433,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. it is an ionic compound
 - D. it is a protein
 
-**Q1839.** Why is it more important to consume vitamin C regularly than vitamin A?
+**Q1870.** Why is it more important to consume vitamin C regularly than vitamin A?
 <!-- id: chem-7-3-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15197,7 +15442,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Vitamin A is water-soluble and is rapidly excreted
 - D. Vitamin C is made in the body from vitamin A
 
-**Q1840.** Vitamins are described as essential in the human diet because:
+**Q1871.** Vitamins are described as essential in the human diet because:
 <!-- id: chem-7-3-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15206,7 +15451,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the body cannot synthesise them, or cannot synthesise enough, yet they are needed for normal function
 - D. they are themselves enzymes
 
-**Q1841.** Humans can synthesise vitamin D when:
+**Q1872.** Humans can synthesise vitamin D when:
 <!-- id: chem-7-3-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15215,7 +15460,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the body is exposed to cold temperatures
 - D. the skin is exposed to ultraviolet light from the sun
 
-**Q1842.** Boiling broccoli in a large volume of water reduces its vitamin C content mainly because vitamin C:
+**Q1873.** Boiling broccoli in a large volume of water reduces its vitamin C content mainly because vitamin C:
 <!-- id: chem-7-3-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15224,7 +15469,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. is converted into vitamin D on heating
 - D. evaporates as a gas at 100 °C
 
-**Q1843.** Lactose intolerance is caused by:
+**Q1874.** Lactose intolerance is caused by:
 <!-- id: chem-7-3-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15233,49 +15478,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. an inability to absorb glucose
 - D. an allergy to milk fats
 
-**Q1844.** Use the idea of enzyme specificity to explain why amylase can hydrolyse starch but not cellulose, even though both are polymers of glucose.
+**Q1875.** Use the idea of enzyme specificity to explain why amylase can hydrolyse starch but not cellulose, even though both are polymers of glucose.
 <!-- id: chem-7-3-19 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1845.** Explain why the activity of a human enzyme increases from 20 °C to 37 °C but drops sharply above about 45 °C.
+**Q1876.** Explain why the activity of a human enzyme increases from 20 °C to 37 °C but drops sharply above about 45 °C.
 <!-- id: chem-7-3-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1846.** Distinguish between a cofactor and a coenzyme, giving an example of each.
+**Q1877.** Distinguish between a cofactor and a coenzyme, giving an example of each.
 <!-- id: chem-7-3-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1847.** Explain why vitamin C toxicity is rare, whereas excessive intake of vitamin A or D can be harmful.
+**Q1878.** Explain why vitamin C toxicity is rare, whereas excessive intake of vitamin A or D can be harmful.
 <!-- id: chem-7-3-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1848.** A student states: 'An enzyme denatured by high temperature has been broken down into amino acids.' Evaluate this statement.
+**Q1879.** A student states: 'An enzyme denatured by high temperature has been broken down into amino acids.' Evaluate this statement.
 <!-- id: chem-7-3-23 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1849.** Explain, in terms of intermolecular forces, why vitamin D is stored in the body's adipose (fat) tissue.
+**Q1880.** Explain, in terms of intermolecular forces, why vitamin D is stored in the body's adipose (fat) tissue.
 <!-- id: chem-7-3-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1850.** Fresh pineapple contains bromelain, a protease. Explain why fresh pineapple stops gelatine (a protein) from setting, but canned pineapple, which has been heated, does not.
+**Q1881.** Fresh pineapple contains bromelain, a protease. Explain why fresh pineapple stops gelatine (a protein) from setting, but canned pineapple, which has been heated, does not.
 <!-- id: chem-7-3-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1851.** Vitamin C is water-soluble but vitamin D is fat-soluble because:
+**Q1882.** Vitamin C is water-soluble but vitamin D is fat-soluble because:
 <!-- id: chem-7-3-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15289,7 +15534,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Carbohydrates, fats and oils; Calorimetry and specific heat capacity*
 
-**Q1852.** Using standard food energy values, approximately how much energy is released per gram of fat in the body?
+**Q1883.** Using standard food energy values, approximately how much energy is released per gram of fat in the body?
 <!-- id: chem-7-4-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15298,7 +15543,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 37 kJ
 - D. 4 kJ
 
-**Q1853.** A muesli bar contains 20.0 g carbohydrate, 5.0 g fat and 3.0 g protein. Using 16 kJ g⁻¹, 37 kJ g⁻¹ and 17 kJ g⁻¹ respectively, what is its total energy content?
+**Q1884.** A muesli bar contains 20.0 g carbohydrate, 5.0 g fat and 3.0 g protein. Using 16 kJ g⁻¹, 37 kJ g⁻¹ and 17 kJ g⁻¹ respectively, what is its total energy content?
 <!-- id: chem-7-4-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15307,7 +15552,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1112 kJ
 - D. 556 kJ
 
-**Q1854.** A 150 g sample of water is heated by burning a food and its temperature rises by 12.0 °C. How much energy did the water absorb? (c = 4.18 J g⁻¹ °C⁻¹)
+**Q1885.** A 150 g sample of water is heated by burning a food and its temperature rises by 12.0 °C. How much energy did the water absorb? (c = 4.18 J g⁻¹ °C⁻¹)
 <!-- id: chem-7-4-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15316,7 +15561,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.80 kJ
 - D. 75.2 kJ
 
-**Q1855.** A calorimeter is calibrated by passing a current of 2.50 A at 6.00 V for 90.0 s, which raises the temperature by 1.35 °C. What is the calibration factor?
+**Q1886.** A calorimeter is calibrated by passing a current of 2.50 A at 6.00 V for 90.0 s, which raises the temperature by 1.35 °C. What is the calibration factor?
 <!-- id: chem-7-4-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15325,7 +15570,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 1.82 kJ °C⁻¹
 - D. 0.741 kJ °C⁻¹
 
-**Q1856.** A bomb calorimeter has a calibration factor of 850 J °C⁻¹. Burning 0.400 g of peanut raises its temperature by 4.80 °C. What is the energy content of the peanut?
+**Q1887.** A bomb calorimeter has a calibration factor of 850 J °C⁻¹. Burning 0.400 g of peanut raises its temperature by 4.80 °C. What is the energy content of the peanut?
 <!-- id: chem-7-4-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15334,7 +15579,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 10.2 kJ g⁻¹
 - D. 177 kJ g⁻¹
 
-**Q1857.** Fats release more energy per gram than carbohydrates when metabolised because fat molecules:
+**Q1888.** Fats release more energy per gram than carbohydrates when metabolised because fat molecules:
 <!-- id: chem-7-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15343,7 +15588,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. are digested more quickly
 - D. are less oxidised, containing proportionally more C–H bonds and fewer oxygen atoms
 
-**Q1858.** The heat of combustion of glucose (M = 180.0 g mol⁻¹) is 2805 kJ mol⁻¹. How much energy is released per gram of glucose?
+**Q1889.** The heat of combustion of glucose (M = 180.0 g mol⁻¹) is 2805 kJ mol⁻¹. How much energy is released per gram of glucose?
 <!-- id: chem-7-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15352,7 +15597,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 5.05 × 10⁵ kJ g⁻¹
 - D. 0.0642 kJ g⁻¹
 
-**Q1859.** In a simple 'can' calorimeter experiment, the measured energy content of a food is usually lower than the accepted value. The main reason is:
+**Q1890.** In a simple 'can' calorimeter experiment, the measured energy content of a food is usually lower than the accepted value. The main reason is:
 <!-- id: chem-7-4-8 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15361,7 +15606,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the food is weighed before burning
 - D. the thermometer reads to 0.1 °C
 
-**Q1860.** The purpose of electrically calibrating a calorimeter before a food is burned in it is to:
+**Q1891.** The purpose of electrically calibrating a calorimeter before a food is burned in it is to:
 <!-- id: chem-7-4-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15370,7 +15615,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. determine the energy needed to raise the temperature of the whole calorimeter by 1 °C
 - D. cool the water to a known starting temperature
 
-**Q1861.** Chemical digestion of starch begins in the:
+**Q1892.** Chemical digestion of starch begins in the:
 <!-- id: chem-7-4-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15379,7 +15624,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. large intestine, catalysed by bacteria
 - D. mouth, catalysed by salivary amylase
 
-**Q1862.** Chemical digestion of protein begins in the:
+**Q1893.** Chemical digestion of protein begins in the:
 <!-- id: chem-7-4-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15388,7 +15633,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. large intestine
 - D. oesophagus
 
-**Q1863.** The role of bile in the digestion of fats is to:
+**Q1894.** The role of bile in the digestion of fats is to:
 <!-- id: chem-7-4-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15397,7 +15642,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. convert fats into glucose
 - D. act as an enzyme that breaks peptide bonds
 
-**Q1864.** The products of fat digestion that are absorbed from the small intestine are mainly:
+**Q1895.** The products of fat digestion that are absorbed from the small intestine are mainly:
 <!-- id: chem-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15406,7 +15651,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. fatty acids and glycerol (including monoglycerides)
 - D. disaccharides
 
-**Q1865.** Chemical digestion of carbohydrates, proteins and fats in the body involves which type of reaction?
+**Q1896.** Chemical digestion of carbohydrates, proteins and fats in the body involves which type of reaction?
 <!-- id: chem-7-4-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15415,7 +15660,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Addition polymerisation
 - D. Hydrolysis
 
-**Q1866.** In aerobic cellular respiration, glucose reacts with oxygen. The products are:
+**Q1897.** In aerobic cellular respiration, glucose reacts with oxygen. The products are:
 <!-- id: chem-7-4-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15424,7 +15669,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. ethanol and carbon dioxide only
 - D. urea and water
 
-**Q1867.** A serve of a breakfast cereal provides 1500 kJ. An adult's average daily energy requirement is 8700 kJ. What percentage of daily energy needs does one serve provide?
+**Q1898.** A serve of a breakfast cereal provides 1500 kJ. An adult's average daily energy requirement is 8700 kJ. What percentage of daily energy needs does one serve provide?
 <!-- id: chem-7-4-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15433,7 +15678,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 58.0%
 - D. 1.72%
 
-**Q1868.** A serve of peanut butter provides 370 kJ of energy from fat. What mass of fat is in the serve? (fat: 37 kJ g⁻¹)
+**Q1899.** A serve of peanut butter provides 370 kJ of energy from fat. What mass of fat is in the serve? (fat: 37 kJ g⁻¹)
 <!-- id: chem-7-4-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15442,7 +15687,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 10.0 g
 - D. 0.100 g
 
-**Q1869.** A spirit burner burns 0.50 g of ethanol (M = 46.0 g mol⁻¹, heat of combustion 1360 kJ mol⁻¹), heating 100 g of water by 25.0 °C. What is the approximate efficiency of the energy transfer to the water? (c = 4.18 J g⁻¹ °C⁻¹)
+**Q1900.** A spirit burner burns 0.50 g of ethanol (M = 46.0 g mol⁻¹, heat of combustion 1360 kJ mol⁻¹), heating 100 g of water by 25.0 °C. What is the approximate efficiency of the energy transfer to the water? (c = 4.18 J g⁻¹ °C⁻¹)
 <!-- id: chem-7-4-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15451,49 +15696,49 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 59%
 - D. 71%
 
-**Q1870.** A 2.00 g cracker is burned under a can containing 250 g of water, and the water temperature rises by 18.0 °C. Assuming all the heat is absorbed by the water, calculate the energy content of the cracker in kJ g⁻¹. (c = 4.18 J g⁻¹ °C⁻¹)
+**Q1901.** A 2.00 g cracker is burned under a can containing 250 g of water, and the water temperature rises by 18.0 °C. Assuming all the heat is absorbed by the water, calculate the energy content of the cracker in kJ g⁻¹. (c = 4.18 J g⁻¹ °C⁻¹)
 <!-- id: chem-7-4-19 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1871.** A calorimeter is calibrated using 5.00 V and 3.00 A for 180 s, giving a temperature rise of 2.25 °C. A 1.20 g food sample is then burned and the temperature rises by 3.60 °C. Calculate the energy content of the food in kJ g⁻¹.
+**Q1902.** A calorimeter is calibrated using 5.00 V and 3.00 A for 180 s, giving a temperature rise of 2.25 °C. A 1.20 g food sample is then burned and the temperature rises by 3.60 °C. Calculate the energy content of the food in kJ g⁻¹.
 <!-- id: chem-7-4-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1872.** Explain why the energy content of a food measured using a simple can-and-burner apparatus is usually lower than the value on the food label, and suggest one improvement.
+**Q1903.** Explain why the energy content of a food measured using a simple can-and-burner apparatus is usually lower than the value on the food label, and suggest one improvement.
 <!-- id: chem-7-4-21 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1873.** Describe the chemical digestion of a triglyceride, naming the main enzyme, where it occurs and the products formed.
+**Q1904.** Describe the chemical digestion of a triglyceride, naming the main enzyme, where it occurs and the products formed.
 <!-- id: chem-7-4-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1874.** Explain why the body stores excess energy mainly as fat rather than as glycogen.
+**Q1905.** Explain why the body stores excess energy mainly as fat rather than as glycogen.
 <!-- id: chem-7-4-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1875.** A 30 g slice of toast contains 14.4 g carbohydrate, 1.2 g fat and 3.0 g protein. Using 16, 37 and 17 kJ g⁻¹ respectively, calculate the energy content of the slice.
+**Q1906.** A 30 g slice of toast contains 14.4 g carbohydrate, 1.2 g fat and 3.0 g protein. Using 16, 37 and 17 kJ g⁻¹ respectively, calculate the energy content of the slice.
 <!-- id: chem-7-4-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1876.** Explain why dietary fibre such as cellulose provides humans with very little energy even though it is a polymer of glucose.
+**Q1907.** Explain why dietary fibre such as cellulose provides humans with very little energy even though it is a polymer of glucose.
 <!-- id: chem-7-4-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1877.** A serving of breakfast cereal contains 6.0 g of protein, 15.0 g of carbohydrate and 5.0 g of fat. Using energy values of 17 kJ g⁻¹ (protein), 16 kJ g⁻¹ (carbohydrate) and 37 kJ g⁻¹ (fat), the energy content of the serving is approximately
+**Q1908.** A serving of breakfast cereal contains 6.0 g of protein, 15.0 g of carbohydrate and 5.0 g of fat. Using energy values of 17 kJ g⁻¹ (protein), 16 kJ g⁻¹ (carbohydrate) and 37 kJ g⁻¹ (fat), the energy content of the serving is approximately
 <!-- id: chem34a3-en-1 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15502,7 +15747,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 623 kJ
 - D. 1.6 × 10³ kJ
 
-**Q1878.** A bomb calorimeter is calibrated by passing a current of 2.00 A at 5.00 V for 120 s, causing a temperature rise of 0.480 °C. The calibration factor is
+**Q1909.** A bomb calorimeter is calibrated by passing a current of 2.00 A at 5.00 V for 120 s, causing a temperature rise of 0.480 °C. The calibration factor is
 <!-- id: chem34a3-en-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15511,7 +15756,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2.50 kJ °C⁻¹
 - D. 576 J °C⁻¹
 
-**Q1879.** In a spirit burner experiment, 200 g of water is heated from 20.0 °C to 35.0 °C by burning ethanol. Assuming all the heat is absorbed by the water (c = 4.18 J g⁻¹ °C⁻¹), the energy absorbed is
+**Q1910.** In a spirit burner experiment, 200 g of water is heated from 20.0 °C to 35.0 °C by burning ethanol. Assuming all the heat is absorbed by the water (c = 4.18 J g⁻¹ °C⁻¹), the energy absorbed is
 <!-- id: chem34a3-en-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15520,7 +15765,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 836 J
 - D. 29.3 kJ
 
-**Q1880.** The experimentally determined enthalpy of combustion of ethanol from a spirit burner is usually much less negative than the data book value. Which of the following is the most significant reason?
+**Q1911.** The experimentally determined enthalpy of combustion of ethanol from a spirit burner is usually much less negative than the data book value. Which of the following is the most significant reason?
 <!-- id: chem34a3-en-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15529,7 +15774,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The water absorbs more heat than calculated
 - D. Ethanol has a higher molar mass than assumed
 
-**Q1881.** Glucose has a molar enthalpy of combustion of −2803 kJ mol⁻¹ (M = 180.0 g mol⁻¹). The energy released per gram of glucose is closest to
+**Q1912.** Glucose has a molar enthalpy of combustion of −2803 kJ mol⁻¹ (M = 180.0 g mol⁻¹). The energy released per gram of glucose is closest to
 <!-- id: chem34a3-en-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15538,25 +15783,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 37.0 kJ g⁻¹
 - D. 504 kJ g⁻¹
 
-**Q1882.** A bomb calorimeter has a calibration factor of 2.50 kJ °C⁻¹. When 1.20 g of a dried food sample is combusted completely, the temperature rises by 6.40 °C. Calculate the energy content of the food in kJ g⁻¹. (2 marks)
+**Q1913.** A bomb calorimeter has a calibration factor of 2.50 kJ °C⁻¹. When 1.20 g of a dried food sample is combusted completely, the temperature rises by 6.40 °C. Calculate the energy content of the food in kJ g⁻¹. (2 marks)
 <!-- id: chem34a3-en-6 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1883.** 0.850 g of ethanol (M = 46.0 g mol⁻¹) is burnt in a spirit burner, raising the temperature of 200 g of water by 15.0 °C (c = 4.18 J g⁻¹ °C⁻¹). Calculate the experimental molar enthalpy of combustion of ethanol and state why it differs from the accepted value of −1364 kJ mol⁻¹. (3 marks)
+**Q1914.** 0.850 g of ethanol (M = 46.0 g mol⁻¹) is burnt in a spirit burner, raising the temperature of 200 g of water by 15.0 °C (c = 4.18 J g⁻¹ °C⁻¹). Calculate the experimental molar enthalpy of combustion of ethanol and state why it differs from the accepted value of −1364 kJ mol⁻¹. (3 marks)
 <!-- id: chem34a3-en-7 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1884.** Explain, in terms of the composition of the molecules, why fats release more than twice as much energy per gram as carbohydrates when fully oxidised. (2 marks)
+**Q1915.** Explain, in terms of the composition of the molecules, why fats release more than twice as much energy per gram as carbohydrates when fully oxidised. (2 marks)
 <!-- id: chem34a3-en-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1885.** A snack contains 10.0 g of carbohydrate, 5.0 g of fat and 3.0 g of protein. Using 16, 37 and 17 kJ/g respectively, find its energy content.
+**Q1916.** A snack contains 10.0 g of carbohydrate, 5.0 g of fat and 3.0 g of protein. Using 16, 37 and 17 kJ/g respectively, find its energy content.
 <!-- id: chem-7-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -15569,7 +15814,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1886.** Which statement best describes the green chemistry principle of 'prevention'?
+**Q1917.** Which statement best describes the green chemistry principle of 'prevention'?
 <!-- id: chem-8-1-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15578,7 +15823,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. All waste products should be diluted before release to the environment.
 - D. Pollution controls should be added at the end of a production line.
 
-**Q1887.** A manufacturer replaces dichloromethane with supercritical carbon dioxide as the extraction solvent for decaffeinating coffee. Which green chemistry principle is mainly being applied?
+**Q1918.** A manufacturer replaces dichloromethane with supercritical carbon dioxide as the extraction solvent for decaffeinating coffee. Which green chemistry principle is mainly being applied?
 <!-- id: chem-8-1-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15587,7 +15832,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Use of renewable feedstocks
 - D. Real-time analysis for pollution prevention
 
-**Q1888.** Why are catalysts considered consistent with green chemistry?
+**Q1919.** Why are catalysts considered consistent with green chemistry?
 <!-- id: chem-8-1-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15596,13 +15841,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. They lower activation energy, allowing reactions at lower temperatures and are not consumed, reducing energy use and waste.
 - D. They increase the enthalpy change of the reaction, releasing more useful heat.
 
-**Q1889.** Explain why green chemistry focuses on preventing waste rather than treating waste.
+**Q1920.** Explain why green chemistry focuses on preventing waste rather than treating waste.
 <!-- id: chem-8-1-4 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1890.** Producing ethanol by fermenting sugar cane rather than by hydrating ethene from crude oil best illustrates which principle?
+**Q1921.** Producing ethanol by fermenting sugar cane rather than by hydrating ethene from crude oil best illustrates which principle?
 <!-- id: chem-8-1-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15611,7 +15856,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Safer chemical design
 - D. Use of renewable feedstocks
 
-**Q1891.** Which practice best illustrates the principle of 'design for energy efficiency'?
+**Q1922.** Which practice best illustrates the principle of 'design for energy efficiency'?
 <!-- id: chem-8-1-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15620,7 +15865,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Distilling products several times to improve purity
 - D. Using a fossil-fuel feedstock that is cheaper to purchase
 
-**Q1892.** A detergent company redesigns a surfactant so that it is broken down by microorganisms in waterways within days. Which principle does this demonstrate?
+**Q1923.** A detergent company redesigns a surfactant so that it is broken down by microorganisms in waterways within days. Which principle does this demonstrate?
 <!-- id: chem-8-1-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15629,13 +15874,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Atom economy
 - D. Less hazardous chemical syntheses
 
-**Q1893.** State two green chemistry principles that are applied when an enzyme is used as a catalyst in a fermentation process at 35 °C, and explain each briefly.
+**Q1924.** State two green chemistry principles that are applied when an enzyme is used as a catalyst in a fermentation process at 35 °C, and explain each briefly.
 <!-- id: chem-8-1-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1894.** Real-time analysis for pollution prevention refers to:
+**Q1925.** Real-time analysis for pollution prevention refers to:
 <!-- id: chem-8-1-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15644,7 +15889,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. monitoring a process continuously during production so that formation of hazardous substances can be detected and controlled immediately.
 - D. calculating atom economy before a process is built.
 
-**Q1895.** Which of the following is the best example of 'inherently safer chemistry for accident prevention'?
+**Q1926.** Which of the following is the best example of 'inherently safer chemistry for accident prevention'?
 <!-- id: chem-8-1-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15653,7 +15898,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Using a volatile, flammable solvent because it evaporates easily
 - D. Generating a toxic reactant in small amounts as needed rather than storing large quantities of it
 
-**Q1896.** Reducing derivatives in a synthesis means:
+**Q1927.** Reducing derivatives in a synthesis means:
 <!-- id: chem-8-1-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15662,13 +15907,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. making as many different products as possible from one reactant.
 - D. converting all products into salts for easier storage.
 
-**Q1897.** Supercritical CO₂ is used as a solvent in some industrial processes. Give one advantage and one disadvantage of its use in terms of green chemistry.
+**Q1928.** Supercritical CO₂ is used as a solvent in some industrial processes. Give one advantage and one disadvantage of its use in terms of green chemistry.
 <!-- id: chem-8-1-12 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1898.** Which change to an industrial process is LEAST consistent with green chemistry principles?
+**Q1929.** Which change to an industrial process is LEAST consistent with green chemistry principles?
 <!-- id: chem-8-1-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15677,7 +15922,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Recycling unreacted gases back into the reactor
 - D. Replacing an organic solvent with water
 
-**Q1899.** A Victorian company converts waste cooking oil from restaurants into biodiesel. Which green chemistry principle is most directly applied?
+**Q1930.** A Victorian company converts waste cooking oil from restaurants into biodiesel. Which green chemistry principle is most directly applied?
 <!-- id: chem-8-1-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15686,7 +15931,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Use of renewable feedstocks
 - D. Reduce derivatives
 
-**Q1900.** Why is water often considered a 'green' solvent?
+**Q1931.** Why is water often considered a 'green' solvent?
 <!-- id: chem-8-1-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15695,13 +15940,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It evaporates readily, so it needs no energy to remove.
 - D. It is non-toxic, non-flammable, cheap and abundant.
 
-**Q1901.** Explain the difference between a renewable and a non-renewable feedstock, giving a chemical example of each.
+**Q1932.** Explain the difference between a renewable and a non-renewable feedstock, giving a chemical example of each.
 <!-- id: chem-8-1-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1902.** Which statement about green chemistry principles is correct?
+**Q1933.** Which statement about green chemistry principles is correct?
 <!-- id: chem-8-1-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15710,7 +15955,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Green chemistry requires that all reactions have 100% percentage yield.
 - D. Green chemistry means only using naturally occurring chemicals.
 
-**Q1903.** The principle 'designing safer chemicals' is best demonstrated by:
+**Q1934.** The principle 'designing safer chemicals' is best demonstrated by:
 <!-- id: chem-8-1-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15719,7 +15964,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. storing pesticides in sealed containers.
 - D. manufacturing a pesticide at a lower temperature.
 
-**Q1904.** Hydrogen produced by electrolysis of water using electricity from a Victorian wind farm is described as 'green hydrogen' mainly because:
+**Q1935.** Hydrogen produced by electrolysis of water using electricity from a Victorian wind farm is described as 'green hydrogen' mainly because:
 <!-- id: chem-8-1-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15728,13 +15973,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the energy input comes from a renewable source and no carbon dioxide is produced in the process.
 - D. the hydrogen produced is purer than any other source.
 
-**Q1905.** Explain how real-time analysis can reduce pollution in a chemical plant.
+**Q1936.** Explain how real-time analysis can reduce pollution in a chemical plant.
 <!-- id: chem-8-1-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1906.** Catalytic reagents are preferred over stoichiometric reagents because:
+**Q1937.** Catalytic reagents are preferred over stoichiometric reagents because:
 <!-- id: chem-8-1-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15743,7 +15988,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. catalysts are always cheaper than stoichiometric reagents.
 - D. catalysts are used in small amounts and regenerated, whereas stoichiometric reagents are consumed and become waste.
 
-**Q1907.** Which feature of the Haber process is most consistent with green chemistry principles?
+**Q1938.** Which feature of the Haber process is most consistent with green chemistry principles?
 <!-- id: chem-8-1-22 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15752,7 +15997,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The process operates at high pressure, around 200 atm.
 - D. The iron catalyst is replaced after each batch.
 
-**Q1908.** Which of the following best describes 'design for degradation' as applied to plastics?
+**Q1939.** Which of the following best describes 'design for degradation' as applied to plastics?
 <!-- id: chem-8-1-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15761,19 +16006,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Adding stabilisers to stop plastics breaking down in sunlight
 - D. Burning plastic waste to generate electricity
 
-**Q1909.** A chemical plant stores large quantities of a toxic, flammable solvent. Suggest two changes, based on green chemistry principles, that would reduce the risk of a serious accident.
+**Q1940.** A chemical plant stores large quantities of a toxic, flammable solvent. Suggest two changes, based on green chemistry principles, that would reduce the risk of a serious accident.
 <!-- id: chem-8-1-24 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1910.** Explain why producing hydrogen from natural gas by steam reforming (CH₄ + H₂O → CO + 3H₂) is less consistent with green chemistry than producing hydrogen by electrolysis of water powered by solar energy.
+**Q1941.** Explain why producing hydrogen from natural gas by steam reforming (CH₄ + H₂O → CO + 3H₂) is less consistent with green chemistry than producing hydrogen by electrolysis of water powered by solar energy.
 <!-- id: chem-8-1-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1911.** Which change to an industrial process best follows the green chemistry principle of designing for energy efficiency?
+**Q1942.** Which change to an industrial process best follows the green chemistry principle of designing for energy efficiency?
 <!-- id: chem-8-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -15787,7 +16032,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: The mole and molar mass (Chemistry, Units 1 & 2); Green chemistry principles*
 
-**Q1912.** Atom economy is calculated as:
+**Q1943.** Atom economy is calculated as:
 <!-- id: chem-8-2-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15796,7 +16041,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. (molar mass of desired product ÷ total molar mass of all reactants) × 100, using coefficients from the balanced equation
 - D. (moles of product ÷ moles of limiting reactant) × 100
 
-**Q1913.** Ethanol can be made by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Given M(C₆H₁₂O₆) = 180.0 g/mol and M(C₂H₅OH) = 46.0 g/mol, the atom economy for ethanol is:
+**Q1944.** Ethanol can be made by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Given M(C₆H₁₂O₆) = 180.0 g/mol and M(C₂H₅OH) = 46.0 g/mol, the atom economy for ethanol is:
 <!-- id: chem-8-2-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15805,7 +16050,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. 51.1%
 
-**Q1914.** The atom economy for ethanol made by hydration of ethene, C₂H₄ + H₂O → C₂H₅OH, is:
+**Q1945.** The atom economy for ethanol made by hydration of ethene, C₂H₄ + H₂O → C₂H₅OH, is:
 <!-- id: chem-8-2-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15814,13 +16059,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 39.1%
 - D. 50.0%
 
-**Q1915.** Chloromethane is made by CH₄ + Cl₂ → CH₃Cl + HCl. Calculate the atom economy for chloromethane. M(CH₄) = 16.0, M(Cl₂) = 71.0, M(CH₃Cl) = 50.5 g/mol.
+**Q1946.** Chloromethane is made by CH₄ + Cl₂ → CH₃Cl + HCl. Calculate the atom economy for chloromethane. M(CH₄) = 16.0, M(Cl₂) = 71.0, M(CH₃Cl) = 50.5 g/mol.
 <!-- id: chem-8-2-4 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1916.** Which type of reaction always has an atom economy of 100% for the single product formed?
+**Q1947.** Which type of reaction always has an atom economy of 100% for the single product formed?
 <!-- id: chem-8-2-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15829,7 +16074,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Condensation reaction
 - D. Elimination reaction
 
-**Q1917.** Hydrogen can be produced by steam reforming: CH₄ + H₂O → CO + 3H₂. Using M(CH₄) = 16.0, M(H₂O) = 18.0 and M(H₂) = 2.0 g/mol, the atom economy for hydrogen is:
+**Q1948.** Hydrogen can be produced by steam reforming: CH₄ + H₂O → CO + 3H₂. Using M(CH₄) = 16.0, M(H₂O) = 18.0 and M(H₂) = 2.0 g/mol, the atom economy for hydrogen is:
 <!-- id: chem-8-2-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15838,7 +16083,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 17.6%
 - D. 37.5%
 
-**Q1918.** Lime is made by heating limestone: CaCO₃ → CaO + CO₂. Given M(CaCO₃) = 100.1 g/mol and M(CaO) = 56.1 g/mol, the atom economy for CaO is:
+**Q1949.** Lime is made by heating limestone: CaCO₃ → CaO + CO₂. Given M(CaCO₃) = 100.1 g/mol and M(CaO) = 56.1 g/mol, the atom economy for CaO is:
 <!-- id: chem-8-2-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15847,13 +16092,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. 56.0%
 
-**Q1919.** Aspirin can be made from salicylic acid (M = 138.0 g/mol) using either ethanoic anhydride (M = 102.0 g/mol, by-product ethanoic acid) or ethanoic acid (M = 60.0 g/mol, by-product water). M(aspirin) = 180.0 g/mol. Calculate the atom economy for each route and state which is greener on this basis.
+**Q1950.** Aspirin can be made from salicylic acid (M = 138.0 g/mol) using either ethanoic anhydride (M = 102.0 g/mol, by-product ethanoic acid) or ethanoic acid (M = 60.0 g/mol, by-product water). M(aspirin) = 180.0 g/mol. Calculate the atom economy for each route and state which is greener on this basis.
 <!-- id: chem-8-2-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1920.** Iron is extracted in a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Given M(Fe₂O₃) = 159.6, M(CO) = 28.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:
+**Q1951.** Iron is extracted in a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Given M(Fe₂O₃) = 159.6, M(CO) = 28.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:
 <!-- id: chem-8-2-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15862,7 +16107,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 69.9%
 - D. 59.5%
 
-**Q1921.** Ethyl ethanoate is made by esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Given M(CH₃COOH) = 60.0, M(C₂H₅OH) = 46.0 and M(CH₃COOC₂H₅) = 88.0 g/mol, the atom economy for the ester is:
+**Q1952.** Ethyl ethanoate is made by esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Given M(CH₃COOH) = 60.0, M(C₂H₅OH) = 46.0 and M(CH₃COOC₂H₅) = 88.0 g/mol, the atom economy for the ester is:
 <!-- id: chem-8-2-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15871,7 +16116,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. 91.7%
 
-**Q1922.** Chloroethane can be made by two routes. Route 1: C₂H₄ + HCl → C₂H₅Cl. Route 2: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. Given M(C₂H₅Cl) = 64.5, M(C₂H₆) = 30.0 and M(Cl₂) = 71.0 g/mol, the atom economies of Routes 1 and 2 respectively are:
+**Q1953.** Chloroethane can be made by two routes. Route 1: C₂H₄ + HCl → C₂H₅Cl. Route 2: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. Given M(C₂H₅Cl) = 64.5, M(C₂H₆) = 30.0 and M(Cl₂) = 71.0 g/mol, the atom economies of Routes 1 and 2 respectively are:
 <!-- id: chem-8-2-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15880,13 +16125,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100% and 63.9%
 - D. 50.0% and 50.0%
 
-**Q1923.** Explain why atom economy is described as a 'theoretical' measure while percentage yield is an 'experimental' measure.
+**Q1954.** Explain why atom economy is described as a 'theoretical' measure while percentage yield is an 'experimental' measure.
 <!-- id: chem-8-2-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1924.** Electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. Given M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 and M(Cl₂) = 71.0 g/mol, the atom economy if both NaOH and Cl₂ are considered useful products is:
+**Q1955.** Electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. Given M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 and M(Cl₂) = 71.0 g/mol, the atom economy if both NaOH and Cl₂ are considered useful products is:
 <!-- id: chem-8-2-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15895,7 +16140,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 100%
 - D. 98.7%
 
-**Q1925.** The atom economy for hydrogen produced by electrolysis of water, 2H₂O → 2H₂ + O₂, is:
+**Q1956.** The atom economy for hydrogen produced by electrolysis of water, 2H₂O → 2H₂ + O₂, is:
 <!-- id: chem-8-2-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15904,7 +16149,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 5.6%
 - D. 66.7%
 
-**Q1926.** Which change would increase the effective atom economy of a process?
+**Q1957.** Which change would increase the effective atom economy of a process?
 <!-- id: chem-8-2-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15913,13 +16158,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Adding a catalyst
 - D. Increasing the pressure of gaseous reactants
 
-**Q1927.** Explain how selling the CO₂ produced in the fermentation of glucose (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) to the beverage industry affects the atom economy of the process.
+**Q1958.** Explain how selling the CO₂ produced in the fermentation of glucose (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) to the beverage industry affects the atom economy of the process.
 <!-- id: chem-8-2-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1928.** Aspirin (M = 180.0 g/mol) is made from salicylic acid (M = 138.0 g/mol) and ethanoic anhydride (M = 102.0 g/mol), with ethanoic acid (M = 60.0 g/mol) as by-product. The atom economy for aspirin is:
+**Q1959.** Aspirin (M = 180.0 g/mol) is made from salicylic acid (M = 138.0 g/mol) and ethanoic anhydride (M = 102.0 g/mol), with ethanoic acid (M = 60.0 g/mol) as by-product. The atom economy for aspirin is:
 <!-- id: chem-8-2-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15928,7 +16173,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 75.0%
 - D. 56.6%
 
-**Q1929.** Copper can be obtained by reducing copper(II) oxide with hydrogen: CuO + H₂ → Cu + H₂O. Given M(CuO) = 79.5, M(H₂) = 2.0 and M(Cu) = 63.5 g/mol, the atom economy for copper is:
+**Q1960.** Copper can be obtained by reducing copper(II) oxide with hydrogen: CuO + H₂ → Cu + H₂O. Given M(CuO) = 79.5, M(H₂) = 2.0 and M(Cu) = 63.5 g/mol, the atom economy for copper is:
 <!-- id: chem-8-2-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15937,7 +16182,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 63.5%
 - D. 77.9%
 
-**Q1930.** Ethene can be made by dehydrating ethanol: C₂H₅OH → C₂H₄ + H₂O. Given M(C₂H₅OH) = 46.0 g/mol and M(C₂H₄) = 28.0 g/mol, the atom economy for ethene is:
+**Q1961.** Ethene can be made by dehydrating ethanol: C₂H₅OH → C₂H₄ + H₂O. Given M(C₂H₅OH) = 46.0 g/mol and M(C₂H₄) = 28.0 g/mol, the atom economy for ethene is:
 <!-- id: chem-8-2-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15946,13 +16191,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 164%
 - D. 100%
 
-**Q1931.** Ethene can be made by dehydrating ethanol or by cracking ethane (C₂H₆ → C₂H₄ + H₂). Calculate the atom economy for ethene in the cracking reaction. M(C₂H₆) = 30.0, M(C₂H₄) = 28.0 g/mol.
+**Q1962.** Ethene can be made by dehydrating ethanol or by cracking ethane (C₂H₆ → C₂H₄ + H₂). Calculate the atom economy for ethene in the cracking reaction. M(C₂H₆) = 30.0, M(C₂H₄) = 28.0 g/mol.
 <!-- id: chem-8-2-20 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1932.** Which statement about atom economy is correct?
+**Q1963.** Which statement about atom economy is correct?
 <!-- id: chem-8-2-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15961,7 +16206,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Atom economy depends on how much reactant is used.
 - D. Atom economy is always equal to percentage yield for a single-step reaction.
 
-**Q1933.** Methanol is produced industrially by CO + 2H₂ → CH₃OH. A student claims this reaction is 'perfectly green'. Which is the best response?
+**Q1964.** Methanol is produced industrially by CO + 2H₂ → CH₃OH. A student claims this reaction is 'perfectly green'. Which is the best response?
 <!-- id: chem-8-2-22 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15970,7 +16215,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Its atom economy is 100%, but its greenness also depends on the source of feedstocks and energy, e.g. syngas from natural gas.
 - D. The student is correct because methanol is a renewable fuel no matter how it is made.
 
-**Q1934.** Thermite reaction: Fe₂O₃ + 2Al → 2Fe + Al₂O₃. Given M(Fe₂O₃) = 159.6, M(Al) = 27.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:
+**Q1965.** Thermite reaction: Fe₂O₃ + 2Al → 2Fe + Al₂O₃. Given M(Fe₂O₃) = 159.6, M(Al) = 27.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:
 <!-- id: chem-8-2-23 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15979,19 +16224,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 69.9%
 - D. 52.2%
 
-**Q1935.** Explain why addition polymerisation (e.g. making polyethene from ethene) has a higher atom economy than condensation polymerisation (e.g. making a polyester).
+**Q1966.** Explain why addition polymerisation (e.g. making polyethene from ethene) has a higher atom economy than condensation polymerisation (e.g. making a polyester).
 <!-- id: chem-8-2-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1936.** Calculate the atom economy for sodium hydroxide alone in the electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 g/mol.
+**Q1967.** Calculate the atom economy for sodium hydroxide alone in the electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 g/mol.
 <!-- id: chem-8-2-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1937.** Calculate the atom economy for making ethanol by fermentation, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, and compare it with making ethanol by hydration of ethene.
+**Q1968.** Calculate the atom economy for making ethanol by fermentation, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, and compare it with making ethanol by hydration of ethene.
 <!-- id: chem-8-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -16002,7 +16247,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Stoichiometry and limiting reactants (Chemistry, Units 1 & 2)*
 
-**Q1938.** Percentage yield is calculated as:
+**Q1969.** Percentage yield is calculated as:
 <!-- id: chem-8-3-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16011,7 +16256,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. (theoretical mass of product ÷ actual mass of product) × 100
 - D. (mass of product ÷ total mass of reactants added) × 100
 
-**Q1939.** 10.0 g of glucose is fermented: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, producing 4.20 g of ethanol. M(glucose) = 180.0, M(ethanol) = 46.0 g/mol. The percentage yield is:
+**Q1970.** 10.0 g of glucose is fermented: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, producing 4.20 g of ethanol. M(glucose) = 180.0, M(ethanol) = 46.0 g/mol. The percentage yield is:
 <!-- id: chem-8-3-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16020,7 +16265,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 91.3%
 - D. 164%
 
-**Q1940.** In the Haber process, 28.0 kg of N₂ reacts with excess H₂ (N₂ + 3H₂ → 2NH₃) and 5.10 kg of NH₃ is collected. M(N₂) = 28.0, M(NH₃) = 17.0 g/mol. The percentage yield is:
+**Q1971.** In the Haber process, 28.0 kg of N₂ reacts with excess H₂ (N₂ + 3H₂ → 2NH₃) and 5.10 kg of NH₃ is collected. M(N₂) = 28.0, M(NH₃) = 17.0 g/mol. The percentage yield is:
 <!-- id: chem-8-3-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16029,13 +16274,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 15.0%
 - D. 7.5%
 
-**Q1941.** A two-step synthesis has step yields of 85% and 60%. Calculate the overall yield and explain why reducing the number of steps in a synthesis is consistent with green chemistry.
+**Q1972.** A two-step synthesis has step yields of 85% and 60%. Calculate the overall yield and explain why reducing the number of steps in a synthesis is consistent with green chemistry.
 <!-- id: chem-8-3-4 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1942.** 6.00 g of ethanoic acid (M = 60.0 g/mol) reacts with excess ethanol, giving 5.72 g of ethyl ethanoate (M = 88.0 g/mol). The percentage yield is:
+**Q1973.** 6.00 g of ethanoic acid (M = 60.0 g/mol) reacts with excess ethanol, giving 5.72 g of ethyl ethanoate (M = 88.0 g/mol). The percentage yield is:
 <!-- id: chem-8-3-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16044,7 +16289,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 83.0%
 - D. 65.0%
 
-**Q1943.** 12.0 g of ethanoic acid (M = 60.0 g/mol) is mixed with 6.90 g of ethanol (M = 46.0 g/mol), and 9.90 g of ethyl ethanoate (M = 88.0 g/mol) is obtained. The percentage yield is:
+**Q1974.** 12.0 g of ethanoic acid (M = 60.0 g/mol) is mixed with 6.90 g of ethanol (M = 46.0 g/mol), and 9.90 g of ethyl ethanoate (M = 88.0 g/mol) is obtained. The percentage yield is:
 <!-- id: chem-8-3-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16053,7 +16298,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 52.3%
 - D. 100%
 
-**Q1944.** A synthesis has three steps with yields of 90%, 80% and 70%. The overall percentage yield is:
+**Q1975.** A synthesis has three steps with yields of 90%, 80% and 70%. The overall percentage yield is:
 <!-- id: chem-8-3-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16062,13 +16307,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 240%
 - D. 70%
 
-**Q1945.** Give two reasons why the actual yield of an industrial reaction is usually less than the theoretical yield.
+**Q1976.** Give two reasons why the actual yield of an industrial reaction is usually less than the theoretical yield.
 <!-- id: chem-8-3-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1946.** A student calculates a percentage yield of 108% for a crystallised product. The most likely reason is:
+**Q1977.** A student calculates a percentage yield of 108% for a crystallised product. The most likely reason is:
 <!-- id: chem-8-3-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16077,7 +16322,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. the product was not fully dried and still contained solvent.
 - D. a side reaction produced a by-product.
 
-**Q1947.** Which factor would NOT cause a percentage yield below 100%?
+**Q1978.** Which factor would NOT cause a percentage yield below 100%?
 <!-- id: chem-8-3-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16086,7 +16331,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Competing side reactions forming other products
 - D. Recording the mass of a product that is still damp
 
-**Q1948.** 50.0 g of CaCO₃ (M = 100.1 g/mol) is heated and 25.2 g of CaO (M = 56.1 g/mol) is collected. The percentage yield is:
+**Q1979.** 50.0 g of CaCO₃ (M = 100.1 g/mol) is heated and 25.2 g of CaO (M = 56.1 g/mol) is collected. The percentage yield is:
 <!-- id: chem-8-3-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16095,13 +16340,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 56.0%
 - D. 98.4%
 
-**Q1949.** Explain why a chemical engineer would aim to improve both the atom economy and the percentage yield of a process.
+**Q1980.** Explain why a chemical engineer would aim to improve both the atom economy and the percentage yield of a process.
 <!-- id: chem-8-3-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1950.** 2.76 g of salicylic acid (M = 138.0 g/mol) gives 2.70 g of aspirin (M = 180.0 g/mol). The 1:1 reaction ratio applies. The percentage yield is:
+**Q1981.** 2.76 g of salicylic acid (M = 138.0 g/mol) gives 2.70 g of aspirin (M = 180.0 g/mol). The 1:1 reaction ratio applies. The percentage yield is:
 <!-- id: chem-8-3-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16110,7 +16355,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 102%
 - D. 57.5%
 
-**Q1951.** Methanol is produced by CO + 2H₂ → CH₃OH. 56.0 kg of CO (M = 28.0 g/mol) reacts with excess H₂, and 48.0 kg of CH₃OH (M = 32.0 g/mol) is produced. The percentage yield is:
+**Q1982.** Methanol is produced by CO + 2H₂ → CH₃OH. 56.0 kg of CO (M = 28.0 g/mol) reacts with excess H₂, and 48.0 kg of CH₃OH (M = 32.0 g/mol) is produced. The percentage yield is:
 <!-- id: chem-8-3-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16119,7 +16364,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 75.0%
 - D. 150%
 
-**Q1952.** A company needs 23.0 g of ethanol (M = 46.0 g/mol) from C₂H₄ + H₂O → C₂H₅OH, which has an 80.0% yield. The minimum mass of ethene (M = 28.0 g/mol) required is:
+**Q1983.** A company needs 23.0 g of ethanol (M = 46.0 g/mol) from C₂H₄ + H₂O → C₂H₅OH, which has an 80.0% yield. The minimum mass of ethene (M = 28.0 g/mol) required is:
 <!-- id: chem-8-3-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16128,13 +16373,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 28.8 g
 - D. 17.5 g
 
-**Q1953.** In an esterification, 0.250 mol of propanoic acid (M = 74.0 g/mol) reacts with excess methanol to form methyl propanoate (M = 88.0 g/mol). If 15.4 g of ester is collected, calculate the percentage yield.
+**Q1984.** In an esterification, 0.250 mol of propanoic acid (M = 74.0 g/mol) reacts with excess methanol to form methyl propanoate (M = 88.0 g/mol). If 15.4 g of ester is collected, calculate the percentage yield.
 <!-- id: chem-8-3-16 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1954.** In the Contact process, 2SO₂ + O₂ → 2SO₃. 128.2 g of SO₂ (M = 64.1 g/mol) gives 155.4 g of SO₃ (M = 80.1 g/mol). The percentage yield is:
+**Q1985.** In the Contact process, 2SO₂ + O₂ → 2SO₃. 128.2 g of SO₂ (M = 64.1 g/mol) gives 155.4 g of SO₃ (M = 80.1 g/mol). The percentage yield is:
 <!-- id: chem-8-3-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16143,7 +16388,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 48.5%
 - D. 121%
 
-**Q1955.** 200 g of CaCO₃ (M = 100.1 g/mol) is decomposed with a 95.0% yield. The mass of CaO (M = 56.1 g/mol) obtained is closest to:
+**Q1986.** 200 g of CaCO₃ (M = 100.1 g/mol) is decomposed with a 95.0% yield. The mass of CaO (M = 56.1 g/mol) obtained is closest to:
 <!-- id: chem-8-3-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16152,7 +16397,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 190 g
 - D. 118 g
 
-**Q1956.** How does a catalyst affect the percentage yield of an equilibrium reaction once equilibrium is reached?
+**Q1987.** How does a catalyst affect the percentage yield of an equilibrium reaction once equilibrium is reached?
 <!-- id: chem-8-3-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16161,13 +16406,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It does not change the equilibrium yield, but the maximum yield is reached in less time.
 - D. It increases the yield only for exothermic reactions.
 
-**Q1957.** Explain why unreacted N₂ and H₂ are recycled in the Haber process, referring to percentage yield.
+**Q1988.** Explain why unreacted N₂ and H₂ are recycled in the Haber process, referring to percentage yield.
 <!-- id: chem-8-3-20 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1958.** For the exothermic reaction N₂ + 3H₂ ⇌ 2NH₃, which change increases the equilibrium yield of ammonia?
+**Q1989.** For the exothermic reaction N₂ + 3H₂ ⇌ 2NH₃, which change increases the equilibrium yield of ammonia?
 <!-- id: chem-8-3-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16176,7 +16421,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Adding argon at constant volume
 - D. Lowering the temperature
 
-**Q1959.** 16.0 g of Fe₂O₃ (M = 159.6 g/mol) reacts with excess aluminium (Fe₂O₃ + 2Al → 2Fe + Al₂O₃), forming 9.50 g of iron (M = 55.8 g/mol). The percentage yield is closest to:
+**Q1990.** 16.0 g of Fe₂O₃ (M = 159.6 g/mol) reacts with excess aluminium (Fe₂O₃ + 2Al → 2Fe + Al₂O₃), forming 9.50 g of iron (M = 55.8 g/mol). The percentage yield is closest to:
 <!-- id: chem-8-3-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16185,7 +16430,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 42.4%
 - D. 170%
 
-**Q1960.** A reaction has a 100% atom economy but only a 40% percentage yield. Which statement is correct?
+**Q1991.** A reaction has a 100% atom economy but only a 40% percentage yield. Which statement is correct?
 <!-- id: chem-8-3-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -16194,19 +16439,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. The reaction must be an elimination reaction.
 - D. The reaction is fully green because atom economy is 100%.
 
-**Q1961.** A student needs 5.00 g of aspirin (M = 180.0 g/mol). The reaction of salicylic acid (M = 138.0 g/mol) to aspirin is 1:1 and has a 70.0% yield. Calculate the mass of salicylic acid needed.
+**Q1992.** A student needs 5.00 g of aspirin (M = 180.0 g/mol). The reaction of salicylic acid (M = 138.0 g/mol) to aspirin is 1:1 and has a 70.0% yield. Calculate the mass of salicylic acid needed.
 <!-- id: chem-8-3-24 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1962.** Explain why a percentage yield greater than 100% indicates an experimental error, and give one possible cause.
+**Q1993.** Explain why a percentage yield greater than 100% indicates an experimental error, and give one possible cause.
 <!-- id: chem-8-3-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1963.** 5.00 g of magnesium is added to 0.150 mol of HCl: Mg + 2HCl → MgCl₂ + H₂. 0.0600 mol of H₂ is collected. Find the percentage yield.
+**Q1994.** 5.00 g of magnesium is added to 0.150 mol of HCl: Mg + 2HCl → MgCl₂ + H₂. 0.0600 mol of H₂ is collected. Find the percentage yield.
 <!-- id: chem-8-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -16217,7 +16462,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Green chemistry principles; Thermoplastics, thermosets and the circular economy (Chemistry, Units 1 & 2)*
 
-**Q1964.** Which statement best describes a circular economy?
+**Q1995.** Which statement best describes a circular economy?
 <!-- id: chem-8-4-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16226,7 +16471,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. An economy in which materials are kept in use for as long as possible through reuse, repair, remanufacture and recycling, with waste designed out
 - D. An economy in which all waste is burned to generate electricity
 
-**Q1965.** A linear economy is best described as:
+**Q1996.** A linear economy is best described as:
 <!-- id: chem-8-4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16235,7 +16480,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. design, use, repair, reuse
 - D. take, make, use, dispose
 
-**Q1966.** Which of the following is the best example of a circular economy approach to PET drink bottles?
+**Q1997.** Which of the following is the best example of a circular economy approach to PET drink bottles?
 <!-- id: chem-8-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16244,13 +16489,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Making bottles thinner so they weigh less
 - D. Exporting used bottles to other countries
 
-**Q1967.** Explain the difference between a linear economy and a circular economy.
+**Q1998.** Explain the difference between a linear economy and a circular economy.
 <!-- id: chem-8-4-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1968.** Why is burning a plastic waste to generate electricity considered less circular than recycling it?
+**Q1999.** Why is burning a plastic waste to generate electricity considered less circular than recycling it?
 <!-- id: chem-8-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16259,7 +16504,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Recycling releases more CO₂ than burning.
 - D. Burning plastic is not allowed anywhere in Australia.
 
-**Q1969.** Which property makes thermoplastics such as PET easier to recycle than thermosetting polymers?
+**Q2000.** Which property makes thermoplastics such as PET easier to recycle than thermosetting polymers?
 <!-- id: chem-8-4-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16268,7 +16513,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. They soften on heating and can be remoulded, because there are only weak forces between chains and no cross-links.
 - D. They do not melt at any temperature.
 
-**Q1970.** In chemical (feedstock) recycling of plastics, polymers are:
+**Q2001.** In chemical (feedstock) recycling of plastics, polymers are:
 <!-- id: chem-8-4-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16277,13 +16522,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. burned to generate electricity.
 - D. broken down into monomers or small molecules that can be used to make new polymers or chemicals.
 
-**Q1971.** Give one advantage and one disadvantage of using bioethanol produced from sugar cane as a fuel in terms of sustainability.
+**Q2002.** Give one advantage and one disadvantage of using bioethanol produced from sugar cane as a fuel in terms of sustainability.
 <!-- id: chem-8-4-8 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1972.** Which of the following is a sustainability benefit of producing biodiesel from canola oil compared with diesel from crude oil?
+**Q2003.** Which of the following is a sustainability benefit of producing biodiesel from canola oil compared with diesel from crude oil?
 <!-- id: chem-8-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16292,7 +16537,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Biodiesel has a higher energy content per kilogram than petrodiesel.
 - D. Growing canola requires no land or water.
 
-**Q1973.** A concern about producing biofuels from food crops such as wheat or sugar cane is that:
+**Q2004.** A concern about producing biofuels from food crops such as wheat or sugar cane is that:
 <!-- id: chem-8-4-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16301,7 +16546,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. they are made from non-renewable feedstocks.
 - D. their combustion releases sulfur dioxide in large amounts.
 
-**Q1974.** Which practice best represents 'industrial symbiosis' in a circular economy?
+**Q2005.** Which practice best represents 'industrial symbiosis' in a circular economy?
 <!-- id: chem-8-4-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16310,13 +16555,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Using waste heat and by-product CO₂ from one factory to warm greenhouses at a neighbouring business
 - D. Importing raw materials from overseas
 
-**Q1975.** Explain why thermosetting polymers are more difficult to recycle than thermoplastic polymers.
+**Q2006.** Explain why thermosetting polymers are more difficult to recycle than thermoplastic polymers.
 <!-- id: chem-8-4-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1976.** Which of the following ranks the waste hierarchy correctly from most preferred to least preferred?
+**Q2007.** Which of the following ranks the waste hierarchy correctly from most preferred to least preferred?
 <!-- id: chem-8-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16325,7 +16570,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Reuse, dispose, reduce, recycle, recover energy
 - D. Avoid/reduce, reuse, recycle, recover energy, dispose
 
-**Q1977.** Which term describes the assessment of the environmental impacts of a product from raw material extraction to final disposal?
+**Q2008.** Which term describes the assessment of the environmental impacts of a product from raw material extraction to final disposal?
 <!-- id: chem-8-4-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16334,7 +16579,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Percentage yield
 - D. Chromatography
 
-**Q1978.** Green hydrogen can be used to make 'green ammonia' for fertilisers. This improves the sustainability of ammonia production mainly because:
+**Q2009.** Green hydrogen can be used to make 'green ammonia' for fertilisers. This improves the sustainability of ammonia production mainly because:
 <!-- id: chem-8-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16343,13 +16588,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. it removes the need for nitrogen.
 - D. it allows ammonia to be produced without a catalyst.
 
-**Q1979.** A Victorian brewery sells the CO₂ released during fermentation to a soft drink manufacturer and sends spent grain to local farmers as cattle feed. Explain how these practices reflect circular economy principles.
+**Q2010.** A Victorian brewery sells the CO₂ released during fermentation to a soft drink manufacturer and sends spent grain to local farmers as cattle feed. Explain how these practices reflect circular economy principles.
 <!-- id: chem-8-4-16 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1980.** Which example best demonstrates 'design for disassembly' in a circular economy?
+**Q2011.** Which example best demonstrates 'design for disassembly' in a circular economy?
 <!-- id: chem-8-4-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16358,7 +16603,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. A mobile phone designed with screws instead of glue, so its battery and metals can be easily separated for recycling
 - D. A phone made with the smallest possible number of recyclable components
 
-**Q1981.** Polylactic acid (PLA) is made from corn starch. Which statement about PLA is correct?
+**Q2012.** Polylactic acid (PLA) is made from corn starch. Which statement about PLA is correct?
 <!-- id: chem-8-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16367,7 +16612,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It is a thermosetting polymer with many cross-links.
 - D. It is made from a renewable feedstock and can biodegrade under industrial composting conditions.
 
-**Q1982.** Which is a disadvantage of mechanical recycling of plastics?
+**Q2013.** Which is a disadvantage of mechanical recycling of plastics?
 <!-- id: chem-8-4-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16376,13 +16621,13 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It changes the plastic into a thermosetting polymer.
 - D. It cannot be used for any type of plastic.
 
-**Q1983.** Describe what a life cycle assessment (LCA) of a product involves and why it is useful.
+**Q2014.** Describe what a life cycle assessment (LCA) of a product involves and why it is useful.
 <!-- id: chem-8-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1984.** Recovering copper from discarded electronic waste rather than mining new ore is consistent with a circular economy because it:
+**Q2015.** Recovering copper from discarded electronic waste rather than mining new ore is consistent with a circular economy because it:
 <!-- id: chem-8-4-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16391,7 +16636,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. produces copper with a different chemical composition.
 - D. requires no energy at all.
 
-**Q1985.** Which statement best describes 'sustainable development'?
+**Q2016.** Which statement best describes 'sustainable development'?
 <!-- id: chem-8-4-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16400,7 +16645,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Development that meets the needs of the present without compromising the ability of future generations to meet their own needs
 - D. Development that only uses renewable energy
 
-**Q1986.** Which of the following is the most sustainable source of energy for running an electrolytic cell to produce aluminium in Australia?
+**Q2017.** Which of the following is the most sustainable source of energy for running an electrolytic cell to produce aluminium in Australia?
 <!-- id: chem-8-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -16409,19 +16654,19 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Electricity from natural gas power stations
 - D. Electricity from solar and wind farms
 
-**Q1987.** Explain how producing ammonia using hydrogen from renewable-powered electrolysis would improve the sustainability of fertiliser production.
+**Q2018.** Explain how producing ammonia using hydrogen from renewable-powered electrolysis would improve the sustainability of fertiliser production.
 <!-- id: chem-8-4-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1988.** Explain why 'reduce' and 'reuse' are placed above 'recycle' in the waste hierarchy.
+**Q2019.** Explain why 'reduce' and 'reuse' are placed above 'recycle' in the waste hierarchy.
 <!-- id: chem-8-4-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1989.** Which is the best example of a circular economy for PET drink bottles?
+**Q2020.** Which is the best example of a circular economy for PET drink bottles?
 <!-- id: chem-8-4-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -16431,18 +16676,546 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Burying bottles in a landfill lined to prevent leaks
 - D. Making single-use bottles thinner
 
+### Laboratory analysis & medicines
+
+#### Laboratory tests and purity
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: IUPAC naming and functional groups; HPLC and volumetric analysis*
+
+**Q2021.** A few drops of orange-brown bromine water are shaken with an unknown organic liquid, and the colour disappears quickly without any UV light. What does this suggest?
+<!-- id: chem-9-1-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The liquid contains a carboxyl functional group
+- B. The liquid contains a hydroxyl functional group
+- C. The liquid contains a carbon–carbon double bond
+- D. The liquid is an alkane with only single bonds
+
+**Q2022.** Which observation shows that an organic liquid contains a carboxyl group?
+<!-- id: chem-9-1-2 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It floats on top of a layer of water in a test tube
+- B. It produces bubbles of gas with sodium hydrogen carbonate
+- C. It burns in air with a flame that is very smoky
+- D. It rapidly decolourises a sample of orange-brown bromine water
+
+**Q2023.** Acidified potassium dichromate is warmed with three alcohols. With which one does it stay orange?
+<!-- id: chem-9-1-3 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. propan-2-ol
+- B. 2-methylpropan-2-ol
+- C. propan-1-ol
+- D. butan-2-ol
+
+**Q2024.** A sample of aspirin melts between 128 °C and 133 °C. Pure aspirin melts sharply at 136 °C. What does this show?
+<!-- id: chem-9-1-4 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The sample is pure, as only pure substances melt over a range of temperatures
+- B. The sample is not aspirin, as aspirin can only melt at exactly 136 °C
+- C. The sample is pure, as its melting point is within 10 °C of the accepted value
+- D. The sample is impure, as it melts at a lower temperature and over a wider range
+
+**Q2025.** Which mixture is best separated by fractional distillation?
+<!-- id: chem-9-1-5 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Sand and water (b.p. 100 °C)
+- B. Ethanol (b.p. 78 °C) and water (b.p. 100 °C)
+- C. Sodium chloride and water (b.p. 100 °C)
+- D. Copper(II) sulfate and water (b.p. 100 °C)
+
+**Q2026.** In fractional distillation, the main purpose of the fractionating column is to
+<!-- id: chem-9-1-6 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. react with the less volatile liquid, so that only one liquid reaches the condenser
+- B. cool the vapour back to room temperature, so that it can be collected as a liquid
+- C. allow repeated evaporation and condensation, which improves the separation
+- D. increase the boiling points of the liquids, so that they evaporate at different times
+
+**Q2027.** What does it mean if a fat reacts with a large mass of iodine per 100 g?
+<!-- id: chem-9-1-7 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Its molecules have a very high molar mass
+- B. Its molecules have a high degree of unsaturation
+- C. Its molecules contain many hydroxyl groups
+- D. Its molecules are fully saturated triglycerides
+
+**Q2028.** A 0.0100 mol sample of an unsaturated fatty acid reacts completely with 7.61 g of iodine, I₂ (M = 253.8 g mol⁻¹). How many C=C bonds are there in each molecule?
+<!-- id: chem-9-1-8 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 2
+- B. 1
+- C. 6
+- D. 3
+
+**Q2029.** Oxalic acid is titrated with permanganate: 2MnO₄⁻(aq) + 5H₂C₂O₄(aq) + 6H⁺(aq) → 2Mn²⁺(aq) + 10CO₂(g) + 8H₂O(l). A 20.00 mL aliquot needs 16.00 mL of 0.0200 M MnO₄⁻. What is the concentration of the oxalic acid?
+<!-- id: chem-9-1-9 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 0.00640 M
+- B. 0.0400 M
+- C. 0.0800 M
+- D. 0.0160 M
+
+**Q2030.** Three unlabelled bottles contain hexane, hex-1-ene and hexanoic acid. Describe two chemical tests that would identify all three, with the expected results. (4 marks)
+<!-- id: chem-9-1-10 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2031.** A student thinks a colourless liquid is an alcohol. Describe a chemical test for the hydroxyl group using a carboxylic acid, and state one limitation of the test. (3 marks)
+<!-- id: chem-9-1-11 -->
+*Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2032.** A 2.00 g sample of a fatty acid (M = 278 g mol⁻¹) reacts completely with 5.48 g of iodine (M = 253.8 g mol⁻¹). Calculate the number of C=C bonds in each molecule. (3 marks)
+<!-- id: chem-9-1-12 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2033.** Ethanol is oxidised by dichromate: 3C₂H₅OH(aq) + 2Cr₂O₇²⁻(aq) + 16H⁺(aq) → 3CH₃COOH(aq) + 4Cr³⁺(aq) + 11H₂O(l). A mixture contains 0.0100 mol of ethanol, 0.00500 mol of Cr₂O₇²⁻ and excess acid. Identify the limiting reactant and calculate the amount, in mol, of ethanoic acid formed. (3 marks)
+<!-- id: chem-9-1-13 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2034.** A perfume maker buys an ester that should be pure. Explain how melting or boiling point data and HPLC could each be used to check its purity. (3 marks)
+<!-- id: chem-9-1-14 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2035.** A mixture contains propan-1-ol (b.p. 97 °C) and ethyl ethanoate (b.p. 77 °C). Explain how fractional distillation separates them, and state which one is collected first. (3 marks)
+<!-- id: chem-9-1-15 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2036.** An unknown compound, C₃H₆O₂, produces no bubbles with sodium hydrogen carbonate and doesn’t decolourise bromine water. It has a fruity smell. Which compound could it be?
+<!-- id: chem-9-1-c1 -->
+*Challenge question*
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
+
+- A. propanoic acid
+- B. methyl ethanoate
+- C. prop-2-en-1-ol
+- D. 2-hydroxypropanoic acid
+
+#### Medicines, chirality and enzyme inhibitors
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Structural and stereoisomers; Enzymes and vitamins*
+
+**Q2037.** Crushed leaves are stirred with a solvent, and the mixture is filtered. The active compound dissolves, but most of the plant material doesn’t. What is this technique called?
+<!-- id: chem-9-2-1 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Mass spectrometry
+- B. Simple distillation
+- C. Volumetric analysis
+- D. Solvent extraction
+
+**Q2038.** An active compound in a plant has large non-polar regions and no groups that form hydrogen bonds. Which solvent would extract it best?
+<!-- id: chem-9-2-2 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. aqueous sodium chloride
+- B. ethanol mixed with water
+- C. hexane
+- D. water
+
+**Q2039.** What is a chiral centre in an organic molecule?
+<!-- id: chem-9-2-3 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A carbon atom bonded to four different atoms or groups
+- B. A carbon atom that is in the middle of the longest chain
+- C. A carbon atom bonded to another carbon by a double bond
+- D. A carbon atom that is bonded to at least two hydrogen atoms
+
+**Q2040.** How many chiral centres are there in threonine, CH₃CH(OH)CH(NH₂)COOH?
+<!-- id: chem-9-2-4 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 1
+- B. 2
+- C. 4
+- D. 3
+
+**Q2041.** One optical isomer of a medicine relieves pain, and the other has no effect. The best explanation is that
+<!-- id: chem-9-2-5 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. only one isomer has the right three-dimensional shape to fit the active site
+- B. only one isomer has the right molecular formula to react in the human body
+- C. the two isomers have different molar masses, so one is absorbed more slowly
+- D. the two isomers have different functional groups, so they react differently
+
+**Q2042.** How does a competitive inhibitor work as a medicine?
+<!-- id: chem-9-2-6 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It binds to an enzyme’s active site, so the substrate can’t bind
+- B. It raises the activation energy, so the enzyme’s shape is destroyed
+- C. It breaks the peptide bonds of an enzyme, so the enzyme is digested
+- D. It binds to the substrate, so it changes into a different product
+
+**Q2043.** In the lock-and-key model of enzyme action, the “key” is
+<!-- id: chem-9-2-7 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. the substrate, which fits into the active site
+- B. the active site, which fits around the product
+- C. the product, which locks the reaction in place
+- D. the enzyme, which fits inside the substrate
+
+**Q2044.** Which form of glycine, H₂NCH₂COOH, is most common in a neutral solution?
+<!-- id: chem-9-2-8 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. H₂NCH₂COOH
+- B. H₃N⁺CH₂COOH
+- C. H₂NCH₂COO⁻
+- D. H₃N⁺CH₂COO⁻
+
+**Q2045.** An enzyme is cooled from 37 °C to 5 °C and then warmed back to 37 °C. What happens to its activity?
+<!-- id: chem-9-2-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It falls and then recovers, as cooling doesn’t change the enzyme’s tertiary structure
+- B. It doesn’t change, as temperature affects only the substrate molecules
+- C. It rises and then falls, as enzymes always work best when they are at 5 °C
+- D. It falls and stays low, as cooling breaks the peptide bonds in the primary structure
+
+**Q2046.** Ibuprofen can be written as (CH₃)₂CHCH₂C₆H₄CH(CH₃)COOH. Identify the carbon that is a chiral centre, list the four groups bonded to it, and name the functional group that contains oxygen. (3 marks)
+<!-- id: chem-9-2-10 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2047.** Explain how a competitive inhibitor lowers the rate of an enzyme-catalysed reaction, and predict the effect of greatly increasing the substrate concentration. (3 marks)
+<!-- id: chem-9-2-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2048.** The oil of a native plant contains a compound that may be useful as a medicine. Outline how solvent extraction and distillation could be used to obtain it from the leaves. (4 marks)
+<!-- id: chem-9-2-12 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2049.** Explain, in terms of structure and bonding, why a large change in pH can stop an enzyme from working. (3 marks)
+<!-- id: chem-9-2-13 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2050.** A drug is made as a mixture of equal amounts of two optical isomers. Only one is active. Give two reasons why a company might want to sell the active isomer alone. (2 marks)
+<!-- id: chem-9-2-14 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2051.** Write the structures of the main form of alanine, H₂NCH(CH₃)COOH, in a strongly acidic solution and in a strongly basic solution. (2 marks)
+<!-- id: chem-9-2-15 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2052.** Compound X inhibits an enzyme. With X present, the reaction is slow at low substrate concentration but reaches the same maximum rate as normal at very high substrate concentration. Which statement about X is best supported?
+<!-- id: chem-9-2-c1 -->
+*Challenge question*
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
+
+- A. X denatures the enzyme, so the active site is destroyed for good
+- B. X reacts with the substrate, so less of the substrate is available
+- C. X acts as a catalyst, so it lowers the activation energy further
+- D. X binds to the active site and can be outcompeted by the substrate
+
+### Practical investigations
+
+#### Designing chemistry investigations
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: none*
+
+**Q2053.** A student investigates how current affects the mass of copper plated in 20 minutes. Which is the independent variable?
+<!-- id: chem-10-1-1 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The concentration of the copper(II) sulfate
+- B. The mass of copper that is plated
+- C. The time for which the current flows
+- D. The current in the circuit
+
+**Q2054.** Which hypothesis is best for an investigation of ester synthesis?
+<!-- id: chem-10-1-2 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. If the temperature is raised, then something about the reaction will be different by the end of the experiment
+- B. Esters are useful compounds that are found in many perfumes, foods and medicines around the world
+- C. Does raising the temperature affect the time that the synthesis of an ester takes to reach equilibrium?
+- D. If the temperature is raised, then the time to reach equilibrium will decrease, as more collisions have enough energy to react
+
+**Q2055.** In an experiment to compare the heat of combustion of four alcohols, which variable is it most important to keep the same?
+<!-- id: chem-10-1-3 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The mass of alcohol that is burnt
+- B. The final temperature of the spirit burner
+- C. The molar mass of each of the alcohols
+- D. The mass of water that is heated
+
+**Q2056.** A student must dilute concentrated sulfuric acid. Which source gives information about its hazards and first aid?
+<!-- id: chem-10-1-4 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The safety data sheet for sulfuric acid
+- B. The label showing the volume of the flask
+- C. The electrochemical series in the Data Book
+- D. The balanced equation for its ionisation
+
+**Q2057.** Which piece of equipment would measure 20.00 mL of a solution with the best precision?
+<!-- id: chem-10-1-5 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A 20 mL volumetric pipette
+- B. A 50 mL graduated beaker
+- C. A 25 mL measuring cylinder
+- D. A 100 mL conical flask
+
+**Q2058.** What does the resolution of a measuring instrument mean?
+<!-- id: chem-10-1-6 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. How often it has to be calibrated against a standard
+- B. The largest value of a quantity that it can measure
+- C. The smallest change in a quantity that it can detect
+- D. How close its reading is to the true value of the quantity
+
+**Q2059.** A student compares the vitamin C content of five brands of juice by redox titration. Which change would improve the validity of the comparison?
+<!-- id: chem-10-1-7 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Testing all of the juices on the day that they are opened
+- B. Using a different indicator for the darker-coloured juices
+- C. Recording only the largest titre obtained for each of the brands
+- D. Using a different volume of juice for each of the brands
+
+**Q2060.** What is the main advantage of using a data logger with a temperature probe instead of a thermometer in solution calorimetry?
+<!-- id: chem-10-1-8 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It records many readings, so the maximum temperature can be found more reliably
+- B. It measures the enthalpy change directly, so no calculation is needed
+- C. It prevents heat loss from the calorimeter, so no calibration is needed
+- D. It removes all of the uncertainty from each of the temperature readings
+
+**Q2061.** Which investigation is best described as modelling?
+<!-- id: chem-10-1-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Searching published articles for the energy density of several different biofuels
+- B. Collecting water from a river at five sites and testing each sample for nitrate
+- C. Using software to predict the shape of a medicine that would fit an active site
+- D. Titrating a sample of wine to find the concentration of the acid that it contains
+
+**Q2062.** A student wants to find out how the concentration of the electrolyte affects the voltage of a galvanic cell. State the independent and dependent variables and two variables to control. (4 marks)
+<!-- id: chem-10-1-10 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2063.** Outline a method to compare the rate of reaction between calcium carbonate and hydrochloric acid at three acid concentrations. Include how the rate is measured and one way of making the results more reliable. (4 marks)
+<!-- id: chem-10-1-11 -->
+*Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2064.** Methanol is toxic and highly flammable. Describe two precautions a student should take when measuring its heat of combustion in a school laboratory. (2 marks)
+<!-- id: chem-10-1-12 -->
+*Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2065.** A student has a sample of only one brand of biodiesel but plans to conclude that “biodiesel has a lower energy content than petrodiesel”. Explain the problem and suggest an improvement. (2 marks)
+<!-- id: chem-10-1-13 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2066.** Explain the difference between repeating a titration and having another school reproduce it. (2 marks)
+<!-- id: chem-10-1-14 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2067.** A company asks students to test its “biodegradable” cleaner and offers a prize if the results are positive. Identify the ethical issue and state how the students should deal with it. (2 marks)
+<!-- id: chem-10-1-15 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2068.** To find how the length of an alcohol’s carbon chain affects its heat of combustion, a student burns methanol, ethanol and propan-1-ol. The propan-1-ol burner is placed much closer to the can than the others. What is the effect on the investigation?
+<!-- id: chem-10-1-c1 -->
+*Challenge question*
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
+
+- A. More heat is lost for propan-1-ol, so all three of the results will be equally accurate
+- B. Random error increases for each alcohol, so the student should only calculate the means
+- C. The dependent variable is changed, so a new hypothesis has to be written after the test
+- D. Less heat is lost for propan-1-ol, so the trend can’t be put down to chain length alone
+
+#### Data, errors and communication
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Designing chemistry investigations*
+
+**Q2069.** Heat of combustion values measured with a spirit burner are nearly always lower than the accepted values. What kind of error is this mainly?
+<!-- id: chem-10-2-1 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Random error, caused by the use of too few repeat trials
+- B. Systematic error, caused by heat lost to the surroundings
+- C. Personal error, caused by using the wrong formula each time
+- D. Random error, caused by small changes in the student’s reading
+
+**Q2070.** A student obtains titres of 18.42, 18.46, 19.90 and 18.44 mL. Which mean titre should be used?
+<!-- id: chem-10-2-2 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 19.16 mL
+- B. 18.81 mL
+- C. 18.43 mL
+- D. 18.44 mL
+
+**Q2071.** The accepted molar heat of combustion of ethanol has a magnitude of 1367 kJ mol⁻¹. A student obtains 890 kJ mol⁻¹. What is the percentage error?
+<!-- id: chem-10-2-3 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 47.7%
+- B. 53.6%
+- C. 34.9%
+- D. 65.1%
+
+**Q2072.** Which set of repeated results for a concentration with a true value of 0.100 M is precise but not accurate?
+<!-- id: chem-10-2-4 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 0.070 M, 0.090 M, 0.125 M
+- B. 0.121 M, 0.122 M, 0.121 M
+- C. 0.085 M, 0.100 M, 0.115 M
+- D. 0.100 M, 0.099 M, 0.101 M
+
+**Q2073.** An HPLC calibration curve is made from standards between 10 and 50 mg L⁻¹. A sample has a peak area that corresponds to 95 mg L⁻¹. What is the best next step?
+<!-- id: chem-10-2-5 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Report that the sample contains no compound, as its peak lies outside the range
+- B. Remove the highest standard from the graph and then draw a new line of best fit
+- C. Dilute the sample so that its concentration falls within the range of the standards
+- D. Extend the line on the graph to 95 mg L⁻¹ and report that value for the sample
+
+**Q2074.** A graph of the volume of CO₂ against time becomes horizontal after 90 seconds. What does this show?
+<!-- id: chem-10-2-6 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The reaction has reached its highest rate and will stay at that rate
+- B. The activation energy of the reaction has fallen to zero
+- C. The gas syringe has let some of the gas escape into the air
+- D. The reaction has stopped, because a reactant has been used up
+
+**Q2075.** What is the main reason that raw data should be recorded in a logbook as they are collected?
+<!-- id: chem-10-2-7 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. They allow unusual results to be left out before anyone else can see them
+- B. They make sure that the results agree with the accepted value of the quantity
+- C. They show that the data are authentic and let others follow what was done
+- D. They replace the need to show results in a graph or table in the final report
+
+**Q2076.** Which sentence belongs in the conclusion of a report on fuel cells?
+<!-- id: chem-10-2-8 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The current was 1.0 A in the first trial, 2.0 A in the second trial and 3.0 A in the third
+- B. The data support the hypothesis that efficiency falls as current increases, over the range 1–5 A
+- C. The fuel cell was connected to a resistor, and the voltage was recorded every 30 seconds
+- D. Fuel cells convert chemical energy into electrical energy and are used in some vehicles
+
+**Q2077.** Which of these should be in the centre of a VCE Chemistry scientific poster?
+<!-- id: chem-10-2-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A detailed list of all chemicals and equipment
+- B. A one-sentence summary of the main finding
+- C. A list of references and acknowledgements
+- D. A full table of the raw data from the logbook
+
+**Q2078.** A temperature probe always reads 1.5 °C too high. Explain its effect on (a) a recorded final temperature and (b) a calculated temperature change. (2 marks)
+<!-- id: chem-10-2-10 -->
+*Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2079.** In solution calorimetry, the temperature rises to a maximum and then falls slowly. Explain why the line is extrapolated back to the time of mixing to find the temperature change. (2 marks)
+<!-- id: chem-10-2-11 -->
+*Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2080.** Two groups measured the enthalpy of the same reaction. Group A: −55, −56, −55 kJ mol⁻¹. Group B: −50, −57, −64 kJ mol⁻¹. The accepted value is −57 kJ mol⁻¹. Compare the accuracy and precision of the two groups’ results. (3 marks)
+<!-- id: chem-10-2-12 -->
+*Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2081.** A student writes: “My results prove that biofuels are better than fossil fuels.” The student measured only the energy released per gram by bioethanol and petrol. Give two reasons why this conclusion is not justified, and rewrite it using a suitable claim. (3 marks)
+<!-- id: chem-10-2-13 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2082.** Explain why a value for the concentration of vitamin C should be reported as 0.0568 M and not 0.056 813 7 M when it was calculated from data with three significant figures. (2 marks)
+<!-- id: chem-10-2-14 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2083.** A poster on electroplating is to be read by the public. Describe two changes that would help a non-technical audience without losing accuracy. (2 marks)
+<!-- id: chem-10-2-15 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q2084.** A graph of the mass of copper plated against charge is a straight line that crosses the mass axis at 0.05 g when the charge is zero. What is the most likely explanation?
+<!-- id: chem-10-2-c1 -->
+*Challenge question*
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
+
+- A. A random error, such as small variations in the reading of the ammeter
+- B. Copper continues to be plated when there is no charge flowing in the cell
+- C. The Faraday constant is larger than the value in the Data Book by 0.05
+- D. A systematic error, such as electrodes that were not fully dry when weighed
+
 ### Challenge questions
 
 #### Challenge set
 
-**Q1990.** A calorimeter is calibrated: 5.00 V and 2.00 A for 120 s raises its temperature by 1.50 °C. A reaction in the calorimeter then raises the temperature by 2.80 °C. Find the calibration factor and the energy released.
+**Q2085.** A calorimeter is calibrated: 5.00 V and 2.00 A for 120 s raises its temperature by 1.50 °C. A reaction in the calorimeter then raises the temperature by 2.80 °C. Find the calibration factor and the energy released.
 <!-- id: chem-challenge-1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Calorimetry and specific heat capacity*
 
 *Written answer*
 
-**Q1991.** For H₂(g) + I₂(g) ⇌ 2HI(g), K = 4.0 at some temperature. A mixture has [H₂] = [I₂] = 0.10 M and [HI] = 0.40 M. The mixture will:
+**Q2086.** For H₂(g) + I₂(g) ⇌ 2HI(g), K = 4.0 at some temperature. A mixture has [H₂] = [I₂] = 0.10 M and [HI] = 0.40 M. The mixture will:
 <!-- id: chem-challenge-2 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Equilibrium constants and calculations*
@@ -16452,7 +17225,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. React in the reverse direction, because Q = 16 is greater than K
 - D. React forward, because [HI] is the largest
 
-**Q1992.** For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq), water is added to the equilibrium mixture. The equilibrium:
+**Q2087.** For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq), water is added to the equilibrium mixture. The equilibrium:
 <!-- id: chem-challenge-3 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Le Chatelier's principle and yield optimisation*
@@ -16462,14 +17235,14 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Does not shift, because water is not in the expression
 - D. Shifts right, because K increases
 
-**Q1993.** Two electrolytic cells containing Ag⁺(aq) and Cu²⁺(aq) are connected in series. 1.08 g of silver is deposited. What mass of copper is deposited?
+**Q2088.** Two electrolytic cells containing Ag⁺(aq) and Cu²⁺(aq) are connected in series. 1.08 g of silver is deposited. What mass of copper is deposited?
 <!-- id: chem-challenge-4 -->
 *Challenge question*
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Faraday's laws and calculations*
 
 *Written answer*
 
-**Q1994.** Which set of reagents converts chloroethane into ethyl ethanoate in three steps (chloroethane → ethanol → ethanoic acid → ester)?
+**Q2089.** Which set of reagents converts chloroethane into ethyl ethanoate in three steps (chloroethane → ethanol → ethanoic acid → ester)?
 <!-- id: chem-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Reaction pathways, esters and yield*
@@ -16479,7 +17252,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Cl₂ with UV light; acidified KMnO₄; ethanol with concentrated H₂SO₄
 - D. NaOH(aq); H₂ with a nickel catalyst; ethanoic acid with concentrated H₂SO₄
 
-**Q1995.** A compound C₃H₆O shows a strong IR absorption at 1715 cm⁻¹ and no broad band above 3000 cm⁻¹. Its ¹H NMR spectrum shows a single peak. It is:
+**Q2090.** A compound C₃H₆O shows a strong IR absorption at 1715 cm⁻¹ and no broad band above 3000 cm⁻¹. Its ¹H NMR spectrum shows a single peak. It is:
 <!-- id: chem-challenge-6 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: ¹H and ¹³C NMR spectroscopy*
@@ -16489,7 +17262,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Prop-2-en-1-ol
 - D. Propanoic acid
 
-**Q1996.** Methane (ΔH = −890 kJ/mol, M = 16.0) and octane (ΔH = −5460 kJ/mol, M = 114) are compared. Per gram of fuel:
+**Q2091.** Methane (ΔH = −890 kJ/mol, M = 16.0) and octane (ΔH = −5460 kJ/mol, M = 114) are compared. Per gram of fuel:
 <!-- id: chem-challenge-7 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Enthalpy and fuel energy calculations*
@@ -16499,14 +17272,14 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Octane releases about 6 times more energy
 - D. Methane releases more energy (about 55.6 kJ/g versus 47.9 kJ/g)
 
-**Q1997.** A process has 100% atom economy but a percentage yield of only 40%. Explain what each value tells you, and why the process may still be wasteful.
+**Q2092.** A process has 100% atom economy but a percentage yield of only 40%. Explain what each value tells you, and why the process may still be wasteful.
 <!-- id: chem-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions · Topic: Atom economy calculations*
 
 *Written answer*
 
-**Q1998.** Molten NaCl and concentrated NaCl(aq) are each electrolysed with inert electrodes. The cathode products are:
+**Q2093.** Molten NaCl and concentrated NaCl(aq) are each electrolysed with inert electrodes. The cathode products are:
 <!-- id: chem-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Electrolytic cell design and products*
@@ -16516,7 +17289,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Chlorine gas from the molten salt; hydrogen gas from the solution
 - D. Sodium metal from the molten salt; hydrogen gas from the solution
 
-**Q1999.** An enzyme's activity falls sharply above 45 °C and does not recover when it is cooled. Explain this at the molecular level.
+**Q2094.** An enzyme's activity falls sharply above 45 °C and does not recover when it is cooled. Explain this at the molecular level.
 <!-- id: chem-challenge-10 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions · Topic: Enzymes and vitamins*
@@ -16525,7 +17298,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 ### Exam-style questions (mixed topics)
 
-**Q2000.** Ethanol as a fuel
+**Q2095.** Ethanol as a fuel
 <!-- id: chem-x1 -->
 *Info: Calculation, Conceptual, Recall · 13 marks · about 17 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Combustion and thermochemical equations, Enthalpy and fuel energy calculations, Calorimetry and specific heat capacity, Addition, substitution, oxidation, condensation, hydrolysis, Reaction pathways, esters and yield, Atom economy calculations*
 *Multi-part question · 13 marks · Original question in the style of the VCE Chemistry exam, Section B*
@@ -16550,7 +17323,7 @@ Ethanol can be oxidised to ethanoic acid, CH₃COOH. Ethanoic acid then reacts w
 
 **f.** Fermentation is represented by C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g). Calculate the percentage atom economy for making ethanol by fermentation. Use M(C₆H₁₂O₆) = 180.0 g mol⁻¹. *(2 marks)*
 
-**Q2001.** Green hydrogen: making it and using it
+**Q2096.** Green hydrogen: making it and using it
 <!-- id: chem-x2 -->
 *Info: Conceptual, Calculation, Application · 12 marks · about 15 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Electrolytic cell design and products, Faraday's laws and calculations, Fuel cells, Equilibrium constants and calculations, Le Chatelier's principle and yield optimisation*
 *Multi-part question · 12 marks · Original question in the style of the VCE Chemistry exam, Section B*
@@ -16575,7 +17348,7 @@ Hydrogen is also used to make ammonia: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = �
 
 **f.** The temperature of the vessel is increased. Explain the effect on the equilibrium yield of ammonia. *(2 marks)*
 
-**Q2002.** Identifying an acid and making an ester
+**Q2097.** Identifying an acid and making an ester
 <!-- id: chem-x3 -->
 *Info: Recall, Conceptual, Calculation, Application · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Infrared spectroscopy, IUPAC naming and functional groups, Mass spectrometry, ¹H and ¹³C NMR spectroscopy, Reaction pathways, esters and yield, Percentage yield calculations*
 *Multi-part question · 10 marks · Original question in the style of the VCE Chemistry exam, Section B*
@@ -16596,7 +17369,7 @@ X reacts with methanol, using concentrated sulfuric acid as a catalyst, to form 
 
 **f.** 7.40 g of X produced 6.16 g of the ester. Calculate the percentage yield. Use M(ester) = 88.0 g mol⁻¹. *(2 marks)*
 
-**Q2003.** A lead–acid battery and a catalyst
+**Q2098.** A lead–acid battery and a catalyst
 <!-- id: chem-x4 -->
 *Info: Conceptual, Calculation · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Rechargeable (secondary) cells, Faraday's laws and calculations, Maxwell–Boltzmann distributions and catalysts*
 *Multi-part question · 10 marks · Original question in the style of the VCE Chemistry exam, Section B*
@@ -16619,7 +17392,7 @@ Hydrogen peroxide decomposes slowly into water and oxygen. Adding a little manga
 
 **f.** Use collision theory to explain how the catalyst increases the rate of reaction. *(2 marks)*
 
-**Q2004.** Challenge: methanol as a fuel
+**Q2099.** Challenge: methanol as a fuel
 <!-- id: chem-cx1 -->
 *Challenge question*
 *Info: Calculation, Conceptual, Application · 12 marks · about 15 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Combustion and thermochemical equations, Calorimetry and specific heat capacity, Enthalpy and fuel energy calculations, Fuel cells, Green hydrogen and sustainable energy*
@@ -16641,7 +17414,7 @@ In a school experiment, burning 1.20 g of methanol heated 200.0 g of water from 
 
 **f.** Give one advantage of using methanol in a fuel cell rather than burning it. *(1 mark)*
 
-**Q2005.** Challenge: making and analysing an ester
+**Q2100.** Challenge: making and analysing an ester
 <!-- id: chem-cx2 -->
 *Challenge question*
 *Info: Conceptual, Calculation, Recall · 13 marks · about 16 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Reaction pathways, esters and yield, Equilibrium constants and calculations, Le Chatelier's principle and yield optimisation, Atom economy calculations, ¹H and ¹³C NMR spectroscopy, Infrared spectroscopy*
