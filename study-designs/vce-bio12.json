@@ -1,0 +1,291 @@
+{
+ "subject": "vce-bio12",
+ "name": "Biology",
+ "title": "VCE Biology Study Design",
+ "accredited_from": 2022,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2026-04/2022BiologySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "How do organisms regulate their functions?",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "How do cells function?",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "cells as the basic unit of life; prokaryotic and eukaryotic cells"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "surface area to volume ratio, cell size and the need for organelles"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "structure and specialisation of plant and animal organelles"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "plasma membrane: osmosis, facilitated diffusion and active transport"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "binary fission"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "the eukaryotic cell cycle, mitosis and cytokinesis"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "apoptosis"
+      },
+      {
+       "id": "U1A1-K8",
+       "text": "disruption of the cell cycle and cancer cells"
+      },
+      {
+       "id": "U1A1-K9",
+       "text": "stem cells: differentiation, pluripotency and totipotency"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "How do plant and animal systems function?",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "plant cells, tissues and the intake, movement and loss of water"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "digestive, endocrine and excretory systems in animals"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "regulation of water balance in vascular plants"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "homeostasis in animals: temperature, blood glucose and water balance"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "malfunctions: type 1 diabetes, hypoglycaemia and hyperthyroidism"
+      }
+     ]
+    },
+    {
+     "code": "U1A3",
+     "title": "How do scientific investigations develop understanding of how organisms regulate their functions?",
+     "points": [
+      {
+       "id": "U1A3-K1",
+       "text": "key biological concepts and terms of the chosen investigation"
+      },
+      {
+       "id": "U1A3-K2",
+       "text": "scientific methodologies, including controlled experiments, fieldwork, modelling and simulation"
+      },
+      {
+       "id": "U1A3-K3",
+       "text": "generating primary qualitative and quantitative data"
+      },
+      {
+       "id": "U1A3-K4",
+       "text": "accuracy, precision, repeatability, reproducibility and validity"
+      },
+      {
+       "id": "U1A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U1A3-K6",
+       "text": "aims, hypotheses, models, theories and laws"
+      },
+      {
+       "id": "U1A3-K7",
+       "text": "evidence that supports or challenges models and theories"
+      },
+      {
+       "id": "U1A3-K8",
+       "text": "characteristics of primary data"
+      },
+      {
+       "id": "U1A3-K9",
+       "text": "organising, analysing and evaluating primary data, including sources of error"
+      },
+      {
+       "id": "U1A3-K10",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U1A3-K11",
+       "text": "limitations of methods, data and analysis"
+      },
+      {
+       "id": "U1A3-K12",
+       "text": "conventions of scientific report writing"
+      },
+      {
+       "id": "U1A3-K13",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "How does inheritance impact on diversity?",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "How is inheritance explained?",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "genes, alleles and genomes"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "homologous chromosomes, autosomes and sex chromosomes"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "variation in the size and number of chromosomes"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "karyotypes and chromosome abnormalities"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "meiosis, crossing over and independent assortment"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "symbols for genotypes"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "dominant and recessive phenotypes, codominance and incomplete dominance"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "influences of genes, environment and epigenetic factors on phenotype"
+      },
+      {
+       "id": "U2A1-K9",
+       "text": "pedigree charts; autosomal and sex-linked inheritance"
+      },
+      {
+       "id": "U2A1-K10",
+       "text": "monohybrid crosses and test crosses"
+      },
+      {
+       "id": "U2A1-K11",
+       "text": "crosses for two genes, linked or assorting independently"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "How do inherited adaptations impact on diversity?",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "advantages and disadvantages of asexual reproduction"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "sexual reproduction and genetic diversity of offspring"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "reproductive cloning technologies"
+      },
+      {
+       "id": "U2A2-K4",
+       "text": "importance of genetic diversity within a population"
+      },
+      {
+       "id": "U2A2-K5",
+       "text": "structural, physiological and behavioural adaptations"
+      },
+      {
+       "id": "U2A2-K6",
+       "text": "interdependencies, keystone species and predators"
+      },
+      {
+       "id": "U2A2-K7",
+       "text": "Aboriginal and Torres Strait Islander peoples’ knowledge of adaptations and interdependencies"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "How do humans use science to explore and communicate contemporary bioethical issues?",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "primary and secondary data"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "evidence compared with opinion and anecdote; scientific and non-scientific ideas"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "quality of evidence: validity, authority, error and bias"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "organising, analysing and evaluating secondary data"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "authenticating collated data with a logbook"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "key terms, conventions and representations"
+      },
+      {
+       "id": "U2A3-K7",
+       "text": "characteristics of effective science communication"
+      },
+      {
+       "id": "U2A3-K8",
+       "text": "data representations, models and theories, and their limitations"
+      },
+      {
+       "id": "U2A3-K9",
+       "text": "social, economic, legal and political factors"
+      },
+      {
+       "id": "U2A3-K10",
+       "text": "referencing and acknowledging sources"
+      },
+      {
+       "id": "U2A3-K11",
+       "text": "identifying bioethical issues"
+      },
+      {
+       "id": "U2A3-K12",
+       "text": "effective analysis of bioethical issues"
+      },
+      {
+       "id": "U2A3-K13",
+       "text": "approaches to bioethics and ethical concepts"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

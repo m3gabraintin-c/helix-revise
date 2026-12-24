@@ -1,0 +1,375 @@
+{
+ "id": "vce-bio12",
+ "name": "Biology",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Science",
+  "discipline": "biology",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "biology",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Unit 1 AOS 1: How do cells function?",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-cell-theory-and-cell-size",
+     "name": "Cell theory and cell size",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio12-prokaryotic-and-eukaryotic-cells",
+     "name": "Prokaryotic and eukaryotic cells",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-bio12-organelles-and-their-functions",
+     "name": "Organelles and their functions",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K2",
+      "U1A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio12-plasma-membrane-structure",
+     "name": "Plasma membrane structure",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-passive-transport-across-membranes",
+     "name": "Passive transport across membranes",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-active-transport-endocytosis-and-exocytosis",
+     "name": "Active transport, endocytosis and exocytosis",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-binary-fission",
+     "name": "Binary fission",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio12-the-eukaryotic-cell-cycle-and-mitosis",
+     "name": "The eukaryotic cell cycle and mitosis",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-bio12-apoptosis-and-cancer",
+     "name": "Apoptosis and cancer",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K7",
+      "U1A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-bio12-stem-cells-and-specialisation",
+     "name": "Stem cells and specialisation",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K9"
+     ]
+    },
+    {
+     "slug": "vce-bio12-plant-transport-systems",
+     "name": "Plant transport systems",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K1",
+      "U1A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio12-digestive-system",
+     "name": "Digestive system",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio12-endocrine-and-excretory-systems",
+     "name": "Endocrine and excretory systems",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 2: Homeostasis",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-stimulus-response-model-and-negative-feedback",
+     "name": "Stimulus-response model and negative feedback",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-thermoregulation",
+     "name": "Thermoregulation",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-blood-glucose-regulation",
+     "name": "Blood glucose regulation",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-water-balance",
+     "name": "Water balance",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-malfunctions-of-homeostasis",
+     "name": "Malfunctions of homeostasis",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 1: Inheritance",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-genomes-genes-and-alleles",
+     "name": "Genomes, genes and alleles",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio12-chromosomes-and-karyotypes",
+     "name": "Chromosomes and karyotypes",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K2",
+      "U2A1-K3",
+      "U2A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-meiosis-and-variation",
+     "name": "Meiosis and variation",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio12-genotype-phenotype-and-environment",
+     "name": "Genotype, phenotype and environment",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K6",
+      "U2A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-bio12-monohybrid-crosses-and-test-crosses",
+     "name": "Monohybrid crosses and test crosses",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K6",
+      "U2A1-K7",
+      "U2A1-K10"
+     ]
+    },
+    {
+     "slug": "vce-bio12-dihybrid-crosses-and-linked-genes",
+     "name": "Dihybrid crosses and linked genes",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K11"
+     ]
+    },
+    {
+     "slug": "vce-bio12-pedigree-charts-and-modes-of-inheritance",
+     "name": "Pedigree charts and modes of inheritance",
+     "weight": 3,
+     "dot_points": [
+      "U2A1-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-asexual-reproduction",
+     "name": "Asexual reproduction",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-bio12-sexual-reproduction-and-genetic-diversity",
+     "name": "Sexual reproduction and genetic diversity",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K2",
+      "U2A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio12-reproductive-cloning",
+     "name": "Reproductive cloning",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio12-structural-physiological-and-behavioural-adaptations",
+     "name": "Structural, physiological and behavioural adaptations",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio12-adaptations-to-australian-environments",
+     "name": "Adaptations to Australian environments",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio12-interdependencies-and-keystone-species",
+     "name": "Interdependencies and keystone species",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-bio12-aboriginal-and-torres-strait-islander-ecological-knowledge",
+     "name": "Aboriginal and Torres Strait Islander ecological knowledge",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 3: Scientific investigations",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-planning-a-biological-investigation",
+     "name": "Planning a biological investigation",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K2",
+      "U1A3-K3",
+      "U1A3-K4",
+      "U1A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio12-evidence-analysis-and-reporting",
+     "name": "Evidence, analysis and reporting",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K6",
+      "U1A3-K7",
+      "U1A3-K8",
+      "U1A3-K9",
+      "U1A3-K10",
+      "U1A3-K11",
+      "U1A3-K12",
+      "U1A3-K13",
+      "U2A3-K1",
+      "U2A3-K4",
+      "U2A3-K5",
+      "U2A3-K7",
+      "U2A3-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 3: Bioethical issues",
+   "subtopics": [
+    {
+     "slug": "vce-bio12-bioethical-issues-and-secondary-sources",
+     "name": "Bioethical issues and secondary sources",
+     "weight": 2,
+     "dot_points": [
+      "U2A3-K2",
+      "U2A3-K3",
+      "U2A3-K4",
+      "U2A3-K6",
+      "U2A3-K9",
+      "U2A3-K10",
+      "U2A3-K11",
+      "U2A3-K12",
+      "U2A3-K13"
+     ]
+    }
+   ]
+  }
+ ]
+}
