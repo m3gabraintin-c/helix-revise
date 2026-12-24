@@ -17,14 +17,14 @@ python3 scripts/pending_report.py --write
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 150 | 0 | 6 of 13 |
-| `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 100 | 0 | 3 of 8 |
-| `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 27 |
-| `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 27 |
+| `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 100 | 0 | 3 of 13 |
+| `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 32 |
+| `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 32 |
 | `vce-psych12-drafts-2.json` | Psychology (Units 1 & 2) | 40 | 0 | 27 of 32 |
 | `vce-psych34-drafts-2.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 37 |
 | `vce-psych34-drafts.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 37 |
-| `vce-spec12-drafts-2.json` | Specialist Mathematics (Units 1 & 2) | 110 | 0 | 31 of 33 |
-| `vce-spec12-partial-fractions-drafts.json` | Specialist Mathematics (Units 1 & 2) | 5 | 0 | 1 of 33 |
+| `vce-spec12-drafts-2.json` | Specialist Mathematics (Units 1 & 2) | 110 | 0 | 31 of 40 |
+| `vce-spec12-partial-fractions-drafts.json` | Specialist Mathematics (Units 1 & 2) | 5 | 0 | 1 of 40 |
 | `vce12-unreviewed.json` | Biology (Units 1 & 2) | 77 | 0 | 27 of 36 |
 | `vce12-unreviewed.json` | Psychology (Units 1 & 2) | 79 | 0 | 15 of 32 |
 
@@ -37,9 +37,9 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 | Chinese Second Language (Units 3 & 4) | 113 | 887 | 150 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
-| Specialist Mathematics (Units 1 & 2) | 1000 | 0 | 115 | 115 |
-| Physics (Units 1 & 2) | 1036 | 0 | 500 | 500 |
-| English and EAL (Units 1 & 2) | 67 | 933 | 100 | 0 |
+| Specialist Mathematics (Units 1 & 2) | 1085 | 0 | 115 | 115 |
+| Physics (Units 1 & 2) | 1109 | 0 | 500 | 500 |
+| English and EAL (Units 1 & 2) | 129 | 871 | 100 | 0 |
 
 No draft uses an id that is already on the site.
 

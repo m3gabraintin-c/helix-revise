@@ -447,13 +447,111 @@ Task: write a short piece (about 300–400 words) about a place that holds a mem
 
 **b.** Write your piece. *(6 marks)*
 
+#### Writing process and language choices
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Writing with mentor texts*
+
+**Q54.** What is the main purpose of a first draft?
+<!-- id: vce-english12-writing-process-and-language-choices-1 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. To show the teacher that the work was done on time
+- B. To produce a text that has no errors of any kind
+- C. To get ideas down so that they can be shaped later
+- D. To test whether the text has the right word count
+
+**Q55.** Which feedback is most useful to a writer?
+<!-- id: vce-english12-writing-process-and-language-choices-2 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. ‘There are some parts that could be a bit better.’
+- B. ‘You should write about something more interesting.’
+- C. ‘I lost track of who was speaking in the second paragraph.’
+- D. ‘It was really good, and I liked all of it a lot.’
+
+**Q56.** What is the difference between revising and proofreading?
+<!-- id: vce-english12-writing-process-and-language-choices-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Revising changes ideas and structure; proofreading corrects surface errors
+- B. Revising is for imaginative texts; proofreading is for persuasive texts
+- C. Revising is done by the writer; proofreading must be done by a teacher
+- D. Revising corrects surface errors; proofreading changes ideas and structure
+
+**Q57.** A character in a story says, ‘Yeah, nah, she’ll be right.’ Why might a writer use this non-standard English?
+<!-- id: vce-english12-writing-process-and-language-choices-4 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. To show that the writer doesn’t know standard English
+- B. To make the story suitable for a formal audience
+- C. To create a believable voice and a sense of place
+- D. To help readers from all countries to understand it
+
+**Q58.** Which change best adapts a feature article into a podcast script for the same topic?
+<!-- id: vce-english12-writing-process-and-language-choices-5 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Shorter sentences and signposts such as ‘Here’s the strange part’
+- B. Longer paragraphs and footnotes that give each of the sources
+- C. More subheadings and a summary box for readers who skim
+- D. A formal abstract and a list of key terms before the opening
+
+**Q59.** Which statement gives the clearest purpose for a piece of writing?
+<!-- id: vce-english12-writing-process-and-language-choices-6 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. To make Year 12 students reconsider how they speak to casual staff
+- B. To use at least five language features from the mentor text in class
+- C. To write something about working in a shop that is quite interesting
+- D. To show readers a range of different ideas about jobs and people
+
+**Q60.** A writer collects an overheard remark, a photograph and a childhood memory before starting. Which stage of the writing process is this?
+<!-- id: vce-english12-writing-process-and-language-choices-7 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. revising a draft
+- B. giving feedback
+- C. proofreading
+- D. generating ideas
+
+**Q61.** The mentor text opens: ‘My mother owns eleven umbrellas and has never once been dry.’ Write an opening sentence of your own that uses the same technique, and explain the technique. (2 marks)
+<!-- id: vce-english12-writing-process-and-language-choices-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q62.** Rewrite this sentence for (a) a formal report and (b) a message to a friend: ‘The meeting did not go well.’ Then explain one difference. (3 marks)
+<!-- id: vce-english12-writing-process-and-language-choices-9 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q63.** A classmate’s draft has a strong idea, but the story spends a page on the character getting ready for school before anything happens. Write two sentences of helpful feedback. (2 marks)
+<!-- id: vce-english12-writing-process-and-language-choices-10 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q64.** Explain how changing the form from a short story to a speech would affect three choices in a text about a flood. (3 marks)
+<!-- id: vce-english12-writing-process-and-language-choices-11 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q65.** Here is a draft: ‘It was very cold and the old man was sad. He looked at his house. He remembered things.’ Revise it (about 40–60 words), then explain two of your changes. (4 marks)
+<!-- id: vce-english12-writing-process-and-language-choices-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses; harder than most exam questions*
+
+*Written answer*
+
 ### Exploring argument
 
 #### Persuasive language and point of view
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Reading opinion pieces closely*
 
-**Q54.** In an argument, what is the contention?
+**Q66.** In an argument, what is the contention?
 <!-- id: vce-english12-argument-a1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
 
@@ -462,7 +560,7 @@ Task: write a short piece (about 300–400 words) about a place that holds a mem
 - C. The evidence the writer uses, such as statistics
 - D. The background information about the issue
 
-**Q55.** ‘We all know what it is like to wait for a bus that never comes.’ Which technique does this sentence mainly use?
+**Q67.** ‘We all know what it is like to wait for a bus that never comes.’ Which technique does this sentence mainly use?
 <!-- id: vce-english12-argument-a2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
 
@@ -471,7 +569,7 @@ Task: write a short piece (about 300–400 words) about a place that holds a mem
 - C. Inclusive language
 - D. Rebuttal
 
-**Q56.** A writer includes a story about one family who cannot afford to travel to hospital appointments. What is this technique, and what is its usual effect?
+**Q68.** A writer includes a story about one family who cannot afford to travel to hospital appointments. What is this technique, and what is its usual effect?
 <!-- id: vce-english12-argument-a3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
 
@@ -480,19 +578,19 @@ Task: write a short piece (about 300–400 words) about a place that holds a mem
 - C. A rhetorical question, which forces the reader to answer
 - D. A rebuttal, which answers the opposing side
 
-**Q57.** What makes a rebuttal effective in a point of view text?
+**Q69.** What makes a rebuttal effective in a point of view text?
 <!-- id: vce-english12-argument-a4 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
 
 *Written answer*
 
-**Q58.** Explain how a writer's tone can position readers. Use an example.
+**Q70.** Explain how a writer's tone can position readers. Use an example.
 <!-- id: vce-english12-argument-a5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
 
 *Written answer*
 
-**Q59.** Opinion piece: “Free travel would put students on track”
+**Q71.** Opinion piece: “Free travel would put students on track”
 <!-- id: vce-english12-argument-a6 -->
 *Info: Text analysis, Extended writing · 5 marks · about 20 min · Exam relevance: Medium (core content for school assessments); assessment-length task*
 *Multi-part question · 5 marks · Original material in the style of a VCE English Units 1 & 2 Exploring argument task (Unit 2, Area of Study 2)*
@@ -511,7 +609,7 @@ The government has a simple choice: keep charging students for the right to get 
 
 **b.** Analyse how the writer uses language to persuade readers. Refer to at least two techniques. *(4 marks)*
 
-**Q60.** Real article: “Social media is like sex – young people need education, not unrealistic bans”
+**Q72.** Real article: “Social media is like sex – young people need education, not unrealistic bans”
 <!-- id: vce-english12-argument-a7 -->
 *Info: Text analysis, Extended writing · 8 marks · about 35 min · Exam relevance: Medium (core content for school assessments); assessment-length task*
 *Multi-part question · 8 marks · Original questions in the style of a VCE English Units 1 & 2 Exploring argument task (Unit 2, Area of Study 2), on a real published article (linked, not reproduced)*
@@ -528,7 +626,7 @@ Context: in 2024 the federal government committed to a national plan to ban chil
 
 **c.** The writer supports her claims mainly with her own experience, such as a talk she gave to around 300 university students. How convincing is this evidence? Explain. *(3 marks)*
 
-**Q61.** Real article: “Should the voting age in Australia be lowered to 16?”
+**Q73.** Real article: “Should the voting age in Australia be lowered to 16?”
 <!-- id: vce-english12-argument-a8 -->
 *Info: Text analysis, Extended writing · 8 marks · about 35 min · Exam relevance: Medium (core content for school assessments); assessment-length task*
 *Multi-part question · 8 marks · Original questions in the style of a VCE English Units 1 & 2 Exploring argument task (Unit 2, Area of Study 2), on a real published article (linked, not reproduced)*
@@ -545,7 +643,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 **c.** Write a short point of view paragraph (about 120 words) for a school assembly, for or against lowering the voting age to 16. Use one technique you noticed in the article, and name it. *(3 marks)*
 
-**Q62.** Chowdhury's article on the voting age uses questions as section headings (for example, asking what the evidence suggests). What is the main effect?
+**Q74.** Chowdhury's article on the voting age uses questions as section headings (for example, asking what the evidence suggests). What is the main effect?
 <!-- id: vce-english12-argument-a9 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
 
@@ -554,9 +652,421 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. It makes the article sound angry and urgent
 - D. It replaces the need for evidence
 
-**Q63.** Orlando begins by noting the Prime Minister's view that no government can protect every child from every threat. Why might a writer who opposes the ban begin by reporting this?
+**Q75.** Orlando begins by noting the Prime Minister's view that no government can protect every child from every threat. Why might a writer who opposes the ban begin by reporting this?
 <!-- id: vce-english12-argument-a10 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+#### Visuals and spoken argument
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Persuasive language and point of view*
+
+**Q76.** A photo of an empty playground with a locked gate appears beside an opinion piece against closing a park. What is its most likely effect?
+<!-- id: vce-english12-visuals-and-spoken-argument-1 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. It shows that the writer wants to lock the gate
+- B. It distracts readers from the written argument
+- C. It proves that children no longer use the park
+- D. It makes the loss of the park seem real and sad
+
+**Q77.** A speaker pauses for two seconds after saying, ‘Last year, we lost eleven of them.’ What does the pause do?
+<!-- id: vce-english12-visuals-and-spoken-argument-2 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. It shows that the speaker has forgotten the next line
+- B. It makes the number seem less serious than it really is
+- C. It tells the audience that the speech has now finished
+- D. It gives listeners time to feel the weight of the number
+
+**Q78.** What does intonation mean in a spoken text?
+<!-- id: vce-english12-visuals-and-spoken-argument-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. the loudness of the voice
+- B. the speed of the speech
+- C. the length of the silences
+- D. the rise and fall of the voice
+
+**Q79.** A speaker says, ‘They PROMISED us a new school’, with stress on ‘promised’. What does the stress suggest?
+<!-- id: vce-english12-visuals-and-spoken-argument-4 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. The promise has been broken, and someone is to blame
+- B. The school will be finished sooner than they expected
+- C. The audience should be grateful for the new school
+- D. The speaker isn’t sure that a promise was ever made
+
+**Q80.** In a video, sad piano music plays under an interview with a farmer. How does the music position viewers?
+<!-- id: vce-english12-visuals-and-spoken-argument-5 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. It encourages sympathy before the farmer’s claims are examined
+- B. It gives viewers information that the farmer has left out
+- C. It makes viewers doubt whether the farmer is telling the truth
+- D. It proves that the farmer’s account of the event is accurate
+
+**Q81.** A cartoon shows a politician asleep in a hammock tied between two smoking chimneys. What is its contention?
+<!-- id: vce-english12-visuals-and-spoken-argument-6 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Leaders work so hard that they need more time to rest
+- B. Hammocks should be banned near chimneys for safety
+- C. Factories are good places for people to have a holiday
+- D. Leaders are doing nothing while pollution continues
+
+**Q82.** A speech about road safety is given at a school where a student was badly hurt last month. How does this context matter?
+<!-- id: vce-english12-visuals-and-spoken-argument-7 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. The audience is likely to know nothing about the subject at all
+- B. The audience is likely to respond with strong personal feeling
+- C. The speaker can leave out evidence, as no one will notice
+- D. The speaker must avoid any mention of the subject of safety
+
+**Q83.** Which sentence analyses a visual, and doesn’t just describe it?
+<!-- id: vce-english12-visuals-and-spoken-argument-8 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. The writer has included a photo of a tower, and it is a very effective persuasive technique.
+- B. The photo is in colour, was taken from the ground and takes up about half of the whole page.
+- C. The low camera angle makes the tower loom over the houses, which suggests that it threatens them.
+- D. The photo shows a tall tower with several small houses in front of it and a grey sky behind it.
+
+**Q84.** A radio advertisement against a new highway starts with birdsong, which is suddenly cut off by a truck horn. Explain how the sounds support the argument. (2 marks)
+<!-- id: vce-english12-visuals-and-spoken-argument-9 -->
+*Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q85.** A speaker argues for a later school start. Mark up this sentence for delivery, with one pause and one stressed word, and explain your choices: ‘We ask teenagers to learn at the hour when their brains are still asleep.’ (3 marks)
+<!-- id: vce-english12-visuals-and-spoken-argument-10 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q86.** The same argument, that a town should ban plastic bags, is made in a council report and in a video by primary school students. Explain how the context and audience are likely to change the language and strategies. (4 marks)
+<!-- id: vce-english12-visuals-and-spoken-argument-11 -->
+*Info: Text analysis · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q87.** A charity’s poster shows one empty chair at a crowded dinner table, with the words ‘Someone is missing. You could find them.’ Write a paragraph that analyses how the image and words work together to position the audience. (4 marks)
+<!-- id: vce-english12-visuals-and-spoken-argument-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses; harder than most exam questions*
+
+*Written answer*
+
+#### Presenting a point of view
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Persuasive language and point of view*
+
+**Q88.** Which is a contention, and not just a topic?
+<!-- id: vce-english12-presenting-a-point-of-view-1 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. There are many opinions about how students are ranked
+- B. The ranking of students by their results in schools
+- C. Schools should stop ranking students by their results
+- D. This speech will discuss the ranking of school students
+
+**Q89.** Your audience is a group of parents who worry that a later start will affect their work. Where should you deal with this worry?
+<!-- id: vce-english12-presenting-a-point-of-view-2 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Nowhere, as it would only remind them that they disagree
+- B. Early, so that they’re more willing to listen to the rest
+- C. Only if one of the parents asks about it after the speech
+- D. At the very end, in place of a conclusion to the speech
+
+**Q90.** Which piece of evidence best supports a speech that asks your school to add shade to its oval?
+<!-- id: vce-english12-presenting-a-point-of-view-3 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Temperature readings that students took on the oval in February
+- B. A story about a day when the weather was too wet to go outside
+- C. The number of ovals that there are in all the schools in Victoria
+- D. A quotation about nature by a famous writer from another country
+
+**Q91.** Which opening is the strongest for a speech to Year 9 students about sleep?
+<!-- id: vce-english12-presenting-a-point-of-view-4 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. ‘The Oxford English Dictionary defines sleep as a condition of body and mind.’
+- B. ‘Today I’m going to be talking to you about sleep, which is a very interesting topic.’
+- C. ‘Sleep is important for a number of reasons, and I will now go through all nine.’
+- D. ‘Put your hand up if you checked your phone after midnight. Keep it up if it was worth it.’
+
+**Q92.** What is a good reason to use cue cards with key words and not a full script?
+<!-- id: vce-english12-presenting-a-point-of-view-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. You can read each of your sentences exactly as written
+- B. You can look at the audience and sound more natural
+- C. You can speak for longer than the time that is allowed
+- D. You can avoid the need to practise before the speech
+
+**Q93.** Which sentence would sound best when spoken aloud?
+<!-- id: vce-english12-presenting-a-point-of-view-6 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. ‘We were told to wait. We waited. Nothing changed.’
+- B. ‘Having been told to wait, and having then done so, we noted no change.’
+- C. ‘It was subsequently observed that waiting had not produced any changes.’
+- D. ‘The waiting, which we were told about, and did, was without any change.’
+
+**Q94.** Write a contention and two supporting arguments for a speech on whether phones should be allowed on school excursions. Put the arguments in order, and explain the order. (3 marks)
+<!-- id: vce-english12-presenting-a-point-of-view-7 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q95.** Write a rebuttal of two or three sentences to this objection: ‘If we let students choose their own seats, they’ll just talk to their friends.’ (2 marks)
+<!-- id: vce-english12-presenting-a-point-of-view-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q96.** Write the final 50–70 words of a speech that asks your local council to keep the library open on Sundays. Then name one language choice and explain its purpose. (4 marks)
+<!-- id: vce-english12-presenting-a-point-of-view-9 -->
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q97.** Explain the difference between an analytical response to an argument and a point of view text. Refer to purpose and to language. (2 marks)
+<!-- id: vce-english12-presenting-a-point-of-view-10 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q98.** You have to present the same point of view, that your town needs a youth centre, to (a) a meeting of business owners and (b) students at a school assembly. For each audience, choose one argument and one language strategy, and justify your choices. (4 marks)
+<!-- id: vce-english12-presenting-a-point-of-view-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses; harder than most exam questions*
+
+*Written answer*
+
+### Reading and discussion skills
+
+#### Reading unseen passages
+
+*Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: none*
+
+**Q99.** Read this original passage. ‘Dad kept the shop open on the Sunday, though nobody came. He wiped the counter, straightened the jars and wiped the counter again. At four, he turned the sign to Closed and stood with his hand flat on the glass, as if the door might need holding up. “Quiet today,” he said. I counted the float, twice, and told him it was fine.’ What can a reader infer about the shop?
+<!-- id: vce-english12-reading-unseen-passages-1 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. It is about to be sold to the narrator for a good price
+- B. It is so popular that it needs to open every Sunday
+- C. It has been robbed, and money is missing from the float
+- D. It is in trouble, and neither person wants to say so
+
+**Q100.** Read this original passage. ‘Dad kept the shop open on the Sunday, though nobody came. He wiped the counter, straightened the jars and wiped the counter again. At four, he turned the sign to Closed and stood with his hand flat on the glass, as if the door might need holding up. “Quiet today,” he said. I counted the float, twice, and told him it was fine.’ What does the simile ‘as if the door might need holding up’ suggest about Dad?
+<!-- id: vce-english12-reading-unseen-passages-2 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. He feels that he must keep the business from collapsing
+- B. He thinks that the door was fitted badly by the builder
+- C. He is too tired to walk home without some help
+- D. He is trying to stop a late customer from coming in
+
+**Q101.** Read this original passage. ‘Dad kept the shop open on the Sunday, though nobody came. He wiped the counter, straightened the jars and wiped the counter again. At four, he turned the sign to Closed and stood with his hand flat on the glass, as if the door might need holding up. “Quiet today,” he said. I counted the float, twice, and told him it was fine.’ What is the effect of repeating ‘wiped the counter’?
+<!-- id: vce-english12-reading-unseen-passages-3 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. It shows that he is proud of having had a busy day
+- B. It shows that the narrator doesn’t remember the day well
+- C. It shows that the counter is very hard to keep clean
+- D. It shows him filling time because he has no customers
+
+**Q102.** Read this original passage. ‘They have given my grandmother a room with a view of the car park. She has arranged her chair to face the wall instead, where my uncle hung the photograph of the orchard. The nurse says she should look outside, that it would do her good. “I am looking outside,” says Nan.’ What does Nan mean by ‘I am looking outside’?
+<!-- id: vce-english12-reading-unseen-passages-4 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. She would like the nurse to take her for a walk outdoors
+- B. She has not understood what the nurse wanted her to do
+- C. She has moved the chair so that she can see the car park better
+- D. The orchard in the photograph is the outside that matters to her
+
+**Q103.** Read this original passage. ‘They have given my grandmother a room with a view of the car park. She has arranged her chair to face the wall instead, where my uncle hung the photograph of the orchard. The nurse says she should look outside, that it would do her good. “I am looking outside,” says Nan.’ Which tension is at the centre of the passage?
+<!-- id: vce-english12-reading-unseen-passages-5 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. What others think is good for Nan, and what she wants
+- B. What the room costs, and what the family can pay
+- C. What Nan remembers, and what really took place
+- D. What the uncle did, and what the narrator wishes to do
+
+**Q104.** Read this original passage, set in a country town in 1954. ‘Miss Doyle was allowed to teach until the wedding. After that, the letter explained, the Department would thank her for her service. Everyone at the shower agreed that it was a lovely letter. Miss Doyle folded it into eighths and used it to level the leg of the cake table.’ What does the way Miss Doyle uses the letter suggest?
+<!-- id: vce-english12-reading-unseen-passages-6 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. She hasn’t yet understood what it means for her
+- B. She has little respect for what it says
+- C. She thinks the cake is more valuable than the table
+- D. She is pleased and wants everyone to see it
+
+**Q105.** Read this original passage, set in a country town in 1954. ‘Miss Doyle was allowed to teach until the wedding. After that, the letter explained, the Department would thank her for her service. Everyone at the shower agreed that it was a lovely letter. Miss Doyle folded it into eighths and used it to level the leg of the cake table.’ Which value of the time does the passage question?
+<!-- id: vce-english12-reading-unseen-passages-7 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. that a woman should give up her job when she marries
+- B. that letters should be written in formal language
+- C. that a town should celebrate a wedding together
+- D. that a teacher should be thanked for their service
+
+**Q106.** What does it mean to read inferentially?
+<!-- id: vce-english12-reading-unseen-passages-8 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); practice item: school assessments have no multiple choice*
+
+- A. To work out what a text suggests but doesn’t state
+- B. To compare the text with another by the same writer
+- C. To read a text quickly in order to find its main facts
+- D. To check the meaning of each unfamiliar word in it
+
+**Q107.** Read this original passage. ‘Dad kept the shop open on the Sunday, though nobody came. He wiped the counter, straightened the jars and wiped the counter again. At four, he turned the sign to Closed and stood with his hand flat on the glass, as if the door might need holding up. “Quiet today,” he said. I counted the float, twice, and told him it was fine.’ Explain how the ending (‘I counted the float, twice, and told him it was fine’) shows the relationship between the narrator and Dad. (2 marks)
+<!-- id: vce-english12-reading-unseen-passages-9 -->
+*Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q108.** Read this original passage. ‘They have given my grandmother a room with a view of the car park. She has arranged her chair to face the wall instead, where my uncle hung the photograph of the orchard. The nurse says she should look outside, that it would do her good. “I am looking outside,” says Nan.’ Write a short paragraph (3 or 4 sentences) that explains how the writer presents two different views of Nan’s situation. Include a short quotation. (3 marks)
+<!-- id: vce-english12-reading-unseen-passages-10 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q109.** Read this original passage, set in a country town in 1954. ‘Miss Doyle was allowed to teach until the wedding. After that, the letter explained, the Department would thank her for her service. Everyone at the shower agreed that it was a lovely letter. Miss Doyle folded it into eighths and used it to level the leg of the cake table.’ Explain how the writer uses irony in ‘Everyone at the shower agreed that it was a lovely letter’. (2 marks)
+<!-- id: vce-english12-reading-unseen-passages-11 -->
+*Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q110.** Read this original passage, set in a country town in 1954. ‘Miss Doyle was allowed to teach until the wedding. After that, the letter explained, the Department would thank her for her service. Everyone at the shower agreed that it was a lovely letter. Miss Doyle folded it into eighths and used it to level the leg of the cake table.’ What does a reader need to know about the historical context to understand this passage, and how does the context affect the meaning? Refer to the passage. (3 marks)
+<!-- id: vce-english12-reading-unseen-passages-12 -->
+*Info: Text analysis · about 3 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q111.** Compare how these two sentences present the same event. (A) ‘The river took the lower paddock in the night.’ (B) ‘In the night, the lower paddock was flooded to a depth of one metre.’ (3 marks)
+<!-- id: vce-english12-reading-unseen-passages-13 -->
+*Info: Text analysis · about 3 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q112.** Read this original passage. ‘Dad kept the shop open on the Sunday, though nobody came. He wiped the counter, straightened the jars and wiped the counter again. At four, he turned the sign to Closed and stood with his hand flat on the glass, as if the door might need holding up. “Quiet today,” he said. I counted the float, twice, and told him it was fine.’ A student writes: ‘The text is about a shop that has no customers on a Sunday.’ Rewrite this as a statement about an idea in the passage, and support it with two pieces of evidence. (4 marks)
+<!-- id: vce-english12-reading-unseen-passages-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (core content that Units 3 & 4 build on); short practice task: school assessments ask for essays and longer responses; harder than most exam questions*
+
+*Written answer*
+
+#### Discussion and sentence skills
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: none*
+
+**Q113.** In a class discussion, which reply builds on another student’s idea?
+<!-- id: vce-english12-discussion-and-sentence-skills-1 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. ‘I don’t think that’s right, but I can’t remember why I think so.’
+- B. ‘I had a different idea about the title, so can we talk about that now?’
+- C. ‘That’s a good point. Does anyone else have something to say?’
+- D. ‘I agree that Dad is hiding something, and the wiped counter shows it too.’
+
+**Q114.** What is the best way to disagree in a discussion about a text?
+<!-- id: vce-english12-discussion-and-sentence-skills-2 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. State the other view fairly, then give evidence for your own
+- B. Point out that the other person hasn’t read it carefully
+- C. Say that every reading of a text is as good as any other
+- D. Repeat your own view until the other person accepts it
+
+**Q115.** Which question is most likely to open up a discussion about a character?
+<!-- id: vce-english12-discussion-and-sentence-skills-3 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. ‘In which chapter does she find the letter?’
+- B. ‘Did she keep the letter?’
+- C. ‘Isn’t it obvious that she kept the letter out of guilt?’
+- D. ‘Why might she have kept the letter and not burned it?’
+
+**Q116.** Which behaviour is an example of active listening?
+<!-- id: vce-english12-discussion-and-sentence-skills-4 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Finishing a sentence for a speaker who is slow
+- B. Preparing your next point while someone is speaking
+- C. Summing up what a speaker said before you respond
+- D. Waiting in silence until it’s your turn to speak
+
+**Q117.** Which sentence uses the comma correctly?
+<!-- id: vce-english12-discussion-and-sentence-skills-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. Although the shop was empty, he kept it open.
+- B. Although the shop was empty he, kept it open.
+- C. Although, the shop was empty he kept it open.
+- D. Although the shop, was empty he kept it open.
+
+**Q118.** Which of these is a comma splice?
+<!-- id: vce-english12-discussion-and-sentence-skills-6 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. The nurse was kind, but she didn’t listen.
+- B. The nurse was kind, she didn’t listen.
+- C. Although the nurse was kind, she didn’t listen.
+- D. The nurse was kind; she didn’t listen.
+
+**Q119.** Which sentence embeds a quotation correctly?
+<!-- id: vce-english12-discussion-and-sentence-skills-7 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. The narrator lies to Dad. ‘told him it was fine’. This shows that they care.
+- B. The narrator is caring, ‘I counted the float, twice, and told him it was fine’.
+- C. The narrator tells Dad that the money is ‘fine’, although it was counted ‘twice’.
+- D. The quote ‘told him it was fine’ is a quote that shows the narrator is caring.
+
+**Q120.** Which verb best completes this analytical sentence? ‘The writer ___ the rule by making a guest call the letter “lovely”.’
+<!-- id: vce-english12-discussion-and-sentence-skills-8 -->
+*Info: Extended writing · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice*
+
+- A. talks about
+- B. criticises
+- C. shows
+- D. says
+
+**Q121.** Rewrite these notes as one well-punctuated sentence: ‘Nan faces the wall. The nurse thinks this is sad. Nan is looking at the orchard.’ (2 marks)
+<!-- id: vce-english12-discussion-and-sentence-skills-9 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q122.** In a discussion, a classmate says: ‘The character is just selfish.’ Write a reply that is respectful, asks for evidence and offers another view. (3 marks)
+<!-- id: vce-english12-discussion-and-sentence-skills-10 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q123.** Explain two ways in which discussing a text with others can improve your own written response to it. (2 marks)
+<!-- id: vce-english12-discussion-and-sentence-skills-11 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q124.** Correct the three errors in this sentence, and name each one: ‘The writers use of silence effect the reader, it makes them uneasy.’ (3 marks)
+<!-- id: vce-english12-discussion-and-sentence-skills-12 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses*
+
+*Written answer*
+
+**Q125.** A group is discussing whether a character should be forgiven. Two students are repeating the same points, and a third hasn’t spoken. You are leading the discussion. Write what you would say, and explain two of your choices. (4 marks)
+<!-- id: vce-english12-discussion-and-sentence-skills-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 10 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses; harder than most exam questions*
 
 *Written answer*
 
@@ -566,7 +1076,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Having read Burial Rites*
 
-**Q64.** How does a Unit 2 analytical response differ from a Unit 1 personal response to Burial Rites?
+**Q126.** How does a Unit 2 analytical response differ from a Unit 1 personal response to Burial Rites?
 <!-- id: vce-english12-challenge-1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); personal response task, as in Unit 1 (Reading and exploring texts); harder than most exam questions · Topic: Personal response*
@@ -576,14 +1086,14 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. A personal response never refers to the text
 - D. There is no difference; both are the same task
 
-**Q65.** Rewrite this weak topic sentence so that it makes an argument: ‘In Burial Rites, Agnes goes to live at Kornsá.’
+**Q127.** Rewrite this weak topic sentence so that it makes an argument: ‘In Burial Rites, Agnes goes to live at Kornsá.’
 <!-- id: vce-english12-challenge-2 -->
 *Challenge question*
 *Info: Extended writing · about 2 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); essay task, as in Unit 2 (analytical text response); harder than most exam questions · Topic: Practice essays*
 
 *Written answer*
 
-**Q66.** Which piece of evidence would best support the claim that Kent questions official versions of the truth?
+**Q128.** Which piece of evidence would best support the claim that Kent questions official versions of the truth?
 <!-- id: vce-english12-challenge-3 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); practice item: school assessments have no multiple choice; harder than most exam questions · Topic: Context, structure and style*
@@ -593,7 +1103,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. The number of chapters in the novel
 - D. The fact that Agnes works hard on the farm
 
-**Q67.** Explain the difference between analysing an argument (identifying how a writer persuades) and constructing your own point of view text.
+**Q129.** Explain the difference between analysing an argument (identifying how a writer persuades) and constructing your own point of view text.
 <!-- id: vce-english12-challenge-4 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short practice task: school assessments ask for essays and longer responses; harder than most exam questions · Topic: Persuasive language and point of view*
@@ -608,55 +1118,55 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q68.** “You have no business to take our books; you are a dependent, mama says” — Who says this, when, and what does it reveal?
+**Q130.** “You have no business to take our books; you are a dependent, mama says” — Who says this, when, and what does it reveal?
 <!-- id: vce-english34-jane-eyre-q1 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q69.** “Unjust!—unjust!” said my reason — When does Jane think this, and why is it important?
+**Q131.** “Unjust!—unjust!” said my reason — When does Jane think this, and why is it important?
 <!-- id: vce-english34-jane-eyre-q2 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q70.** “Women are supposed to be very calm generally: but women feel just as men feel” — What is Jane arguing here, and where?
+**Q132.** “Women are supposed to be very calm generally: but women feel just as men feel” — What is Jane arguing here, and where?
 <!-- id: vce-english34-jane-eyre-q3 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q71.** “Do you think, because I am poor, obscure, plain, and little, I am soulless and heartless?” — Who is speaking, to whom, and what does it show?
+**Q133.** “Do you think, because I am poor, obscure, plain, and little, I am soulless and heartless?” — Who is speaking, to whom, and what does it show?
 <!-- id: vce-english34-jane-eyre-q4 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q72.** “I am no bird; and no net ensnares me; I am a free human being with an independent will” — What does this line show about Jane?
+**Q134.** “I am no bird; and no net ensnares me; I am a free human being with an independent will” — What does this line show about Jane?
 <!-- id: vce-english34-jane-eyre-q5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q73.** “I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.” — When does Jane say this, and why is it significant?
+**Q135.** “I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.” — When does Jane say this, and why is it significant?
 <!-- id: vce-english34-jane-eyre-q6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q74.** “God and nature intended you for a missionary's wife” — Who says this, and why does Jane reject him?
+**Q136.** “God and nature intended you for a missionary's wife” — Who says this, and why does Jane reject him?
 <!-- id: vce-english34-jane-eyre-q7 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q75.** “Reader, I married him.” — Where does this appear, and what is significant about the wording?
+**Q137.** “Reader, I married him.” — Where does this appear, and what is significant about the wording?
 <!-- id: vce-english34-jane-eyre-q8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q76.** Link “I am no bird; and no net ensnares me” (Chapter 23) with “I care for myself…” (Chapter 27). How does Jane's idea of freedom change between the two scenes?
+**Q138.** Link “I am no bird; and no net ensnares me” (Chapter 23) with “I care for myself…” (Chapter 27). How does Jane's idea of freedom change between the two scenes?
 <!-- id: vce-english34-jane-eyre-qc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -667,7 +1177,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read the text*
 
-**Q77.** Why is Jane locked in the red-room at Gateshead?
+**Q139.** Why is Jane locked in the red-room at Gateshead?
 <!-- id: vce-english34-jane-eyre-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -676,7 +1186,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. She refused to go to Lowood
 - D. She fought back when John Reed attacked her
 
-**Q78.** Who at Lowood teaches Jane to endure suffering patiently through faith?
+**Q140.** Who at Lowood teaches Jane to endure suffering patiently through faith?
 <!-- id: vce-english34-jane-eyre-i2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -685,7 +1195,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. Bessie
 - D. Helen Burns
 
-**Q79.** Why does Jane leave Thornfield?
+**Q141.** Why does Jane leave Thornfield?
 <!-- id: vce-english34-jane-eyre-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -694,7 +1204,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. She inherits money and no longer needs to work
 - D. Rochester is already married to Bertha Mason, and Jane will not become his mistress
 
-**Q80.** What makes it possible for Jane and Rochester to marry as equals at the end?
+**Q142.** What makes it possible for Jane and Rochester to marry as equals at the end?
 <!-- id: vce-english34-jane-eyre-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -703,25 +1213,25 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. Jane has inherited money of her own and Rochester has been humbled by the fire
 - D. Jane has returned to work as a governess
 
-**Q81.** How does Brontë use Bertha Mason in the novel?
+**Q143.** How does Brontë use Bertha Mason in the novel?
 <!-- id: vce-english34-jane-eyre-i5 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q82.** What does Lowood School show about religion and institutions in the novel?
+**Q144.** What does Lowood School show about religion and institutions in the novel?
 <!-- id: vce-english34-jane-eyre-i6 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q83.** How do Rochester and St John Rivers offer Jane two different threats to her independence?
+**Q145.** How do Rochester and St John Rivers offer Jane two different threats to her independence?
 <!-- id: vce-english34-jane-eyre-i7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q84.** Bertha Mason is often read as Jane's ‘double’. Explain this reading, and give one limitation of it.
+**Q146.** Bertha Mason is often read as Jane's ‘double’. Explain this reading, and give one limitation of it.
 <!-- id: vce-english34-jane-eyre-ic1 -->
 *Challenge question*
 *Info: Conceptual · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -732,7 +1242,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q85.** From which perspective is Jane Eyre narrated?
+**Q147.** From which perspective is Jane Eyre narrated?
 <!-- id: vce-english34-jane-eyre-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -741,7 +1251,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. First person, by an adult Jane looking back on her life
 - D. Through letters exchanged between characters
 
-**Q86.** After Rochester's proposal, the horse-chestnut tree in the orchard is split by lightning. This is an example of:
+**Q148.** After Rochester's proposal, the horse-chestnut tree in the orchard is split by lightning. This is an example of:
 <!-- id: vce-english34-jane-eyre-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -750,7 +1260,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. Flashback
 - D. Satire
 
-**Q87.** The novel follows Jane through Gateshead, Lowood, Thornfield, Moor House and Ferndean. Which form does this structure suit?
+**Q149.** The novel follows Jane through Gateshead, Lowood, Thornfield, Moor House and Ferndean. Which form does this structure suit?
 <!-- id: vce-english34-jane-eyre-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -759,19 +1269,19 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 - C. A bildungsroman (a novel of growth)
 - D. A tragedy in five acts
 
-**Q88.** What is the effect of Jane's direct addresses to the reader, such as 'Reader, I married him'?
+**Q150.** What is the effect of Jane's direct addresses to the reader, such as 'Reader, I married him'?
 <!-- id: vce-english34-jane-eyre-c4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q89.** How does Brontë use the red-room as a symbol?
+**Q151.** How does Brontë use the red-room as a symbol?
 <!-- id: vce-english34-jane-eyre-c5 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q90.** Explain how Brontë's retrospective first-person narrator, who directly addresses the ‘Reader’, shapes our response to Jane.
+**Q152.** Explain how Brontë's retrospective first-person narrator, who directly addresses the ‘Reader’, shapes our response to Jane.
 <!-- id: vce-english34-jane-eyre-cc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -782,7 +1292,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Key quotes; Characters, themes and values; Structure, style and techniques; Essay structure: contention, topic sentences and evidence*
 
-**Q91.** Essay: Jane refuses to be owned
+**Q153.** Essay: Jane refuses to be owned
 <!-- id: vce-english34-jane-eyre-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -793,7 +1303,7 @@ This article is more cautious than a typical opinion piece. Part of the task is 
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q92.** Essay plan: settings and Jane's growth
+**Q154.** Essay plan: settings and Jane's growth
 <!-- id: vce-english34-jane-eyre-e2 -->
 *Info: Extended writing · 3 marks · about 15 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 3 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -802,7 +1312,7 @@ How does Brontë use settings to show Jane's development?
 
 **a.** Plan your essay: write a contention and three topic sentences. *(3 marks)*
 
-**Q93.** Harder topic: ‘Jane's happiness at the end of the novel depends on Rochester being diminished.’ To what extent do you agree? Write a contention and three topic sentences.
+**Q155.** Harder topic: ‘Jane's happiness at the end of the novel depends on Rochester being diminished.’ To what extent do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-jane-eyre-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -815,55 +1325,55 @@ How does Brontë use settings to show Jane's development?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q94.** “If music be the food of love, play on” — Who says this, and what does it suggest about him?
+**Q156.** “If music be the food of love, play on” — Who says this, and what does it suggest about him?
 <!-- id: vce-english34-twelfth-night-q1 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q95.** “Conceal me what I am” — Who says this, and why is it important?
+**Q157.** “Conceal me what I am” — Who says this, and why is it important?
 <!-- id: vce-english34-twelfth-night-q2 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q96.** “Make me a willow cabin at your gate” — What is happening when Viola says this, and what is ironic about it?
+**Q158.** “Make me a willow cabin at your gate” — What is happening when Viola says this, and what is ironic about it?
 <!-- id: vce-english34-twelfth-night-q3 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q97.** “O, you are sick of self-love, Malvolio” — Who says this, and how does it prepare for what happens to Malvolio?
+**Q159.** “O, you are sick of self-love, Malvolio” — Who says this, and how does it prepare for what happens to Malvolio?
 <!-- id: vce-english34-twelfth-night-q4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q98.** “O time, thou must untangle this, not I, / It is too hard a knot for me t'untie” — What situation is Viola describing?
+**Q160.** “O time, thou must untangle this, not I, / It is too hard a knot for me t'untie” — What situation is Viola describing?
 <!-- id: vce-english34-twelfth-night-q5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q99.** “Dost thou think, because thou art virtuous, there shall be no more cakes and ale?” — Who says this to whom, and what conflict does it express?
+**Q161.** “Dost thou think, because thou art virtuous, there shall be no more cakes and ale?” — Who says this to whom, and what conflict does it express?
 <!-- id: vce-english34-twelfth-night-q6 -->
 *Info: Recall · about 1 mark · about 2 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q100.** “Some are born great, some achieve greatness, and some have greatness thrust upon 'em” — Where does this come from, and what does it show?
+**Q162.** “Some are born great, some achieve greatness, and some have greatness thrust upon 'em” — Where does this come from, and what does it show?
 <!-- id: vce-english34-twelfth-night-q7 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q101.** “I'll be revenged on the whole pack of you” — Who says this, when, and why does it matter?
+**Q163.** “I'll be revenged on the whole pack of you” — Who says this, when, and why does it matter?
 <!-- id: vce-english34-twelfth-night-q8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q102.** Link “Conceal me what I am” (1.2) with “O time, thou must untangle this, not I” (2.2). What do the two lines together suggest about Viola's disguise?
+**Q164.** Link “Conceal me what I am” (1.2) with “O time, thou must untangle this, not I” (2.2). What do the two lines together suggest about Viola's disguise?
 <!-- id: vce-english34-twelfth-night-qc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -874,7 +1384,7 @@ How does Brontë use settings to show Jane's development?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read the text*
 
-**Q103.** Why does Viola disguise herself as a young man?
+**Q165.** Why does Viola disguise herself as a young man?
 <!-- id: vce-english34-twelfth-night-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -883,7 +1393,7 @@ How does Brontë use settings to show Jane's development?
 - C. Olivia asks her to
 - D. She is shipwrecked alone in Illyria and wants protection and a place in Orsino's service
 
-**Q104.** Who forges the letter that tricks Malvolio?
+**Q166.** Who forges the letter that tricks Malvolio?
 <!-- id: vce-english34-twelfth-night-i2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -892,7 +1402,7 @@ How does Brontë use settings to show Jane's development?
 - C. Feste
 - D. Olivia
 
-**Q105.** How is the confusion of identities finally resolved?
+**Q167.** How is the confusion of identities finally resolved?
 <!-- id: vce-english34-twelfth-night-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -901,7 +1411,7 @@ How does Brontë use settings to show Jane's development?
 - C. Viola and Sebastian appear together in the final scene
 - D. Olivia sees through Cesario's disguise
 
-**Q106.** Viola says Feste is 'wise enough to play the fool'. What role does Feste play in the play?
+**Q168.** Viola says Feste is 'wise enough to play the fool'. What role does Feste play in the play?
 <!-- id: vce-english34-twelfth-night-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -910,25 +1420,25 @@ How does Brontë use settings to show Jane's development?
 - C. A comic villain who plots against Viola
 - D. Orsino's messenger to Olivia
 
-**Q107.** How does the play present love as a kind of foolishness or madness?
+**Q169.** How does the play present love as a kind of foolishness or madness?
 <!-- id: vce-english34-twelfth-night-i5 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q108.** Does the audience's view of Malvolio change during the play? Explain.
+**Q170.** Does the audience's view of Malvolio change during the play? Explain.
 <!-- id: vce-english34-twelfth-night-i6 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q109.** How does the subplot with Sir Toby, Sir Andrew and Maria relate to the main plot?
+**Q171.** How does the subplot with Sir Toby, Sir Andrew and Maria relate to the main plot?
 <!-- id: vce-english34-twelfth-night-i7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q110.** Is the treatment of Malvolio comic or cruel? Explain how audience responses might shift across the play.
+**Q172.** Is the treatment of Malvolio comic or cruel? Explain how audience responses might shift across the play.
 <!-- id: vce-english34-twelfth-night-ic1 -->
 *Challenge question*
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -939,7 +1449,7 @@ How does Brontë use settings to show Jane's development?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q111.** Olivia falls in love with Cesario while the audience knows Cesario is Viola. This is:
+**Q173.** Olivia falls in love with Cesario while the audience knows Cesario is Viola. This is:
 <!-- id: vce-english34-twelfth-night-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -948,7 +1458,7 @@ How does Brontë use settings to show Jane's development?
 - C. Foreshadowing
 - D. Dramatic irony
 
-**Q112.** In general, which characters speak in verse and which in prose?
+**Q174.** In general, which characters speak in verse and which in prose?
 <!-- id: vce-english34-twelfth-night-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -957,7 +1467,7 @@ How does Brontë use settings to show Jane's development?
 - C. Only Feste speaks verse
 - D. The nobles in romantic scenes mostly speak verse; the comic characters mostly speak prose
 
-**Q113.** What does the title 'Twelfth Night' refer to?
+**Q175.** What does the title 'Twelfth Night' refer to?
 <!-- id: vce-english34-twelfth-night-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -966,19 +1476,19 @@ How does Brontë use settings to show Jane's development?
 - C. Orsino's twelve nights of courtship
 - D. The night of the shipwreck
 
-**Q114.** What is the effect of Viola's line 'I am not what I am' (Act 3, Scene 1)?
+**Q176.** What is the effect of Viola's line 'I am not what I am' (Act 3, Scene 1)?
 <!-- id: vce-english34-twelfth-night-c4 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q115.** How does Shakespeare use Feste's final song and lines to close the play?
+**Q177.** How does Shakespeare use Feste's final song and lines to close the play?
 <!-- id: vce-english34-twelfth-night-c5 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q116.** In the letter scene (2.5), the comedy depends chiefly on:
+**Q178.** In the letter scene (2.5), the comedy depends chiefly on:
 <!-- id: vce-english34-twelfth-night-cc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -992,7 +1502,7 @@ How does Brontë use settings to show Jane's development?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Key quotes; Characters, themes and values; Structure, style and techniques; Essay structure: contention, topic sentences and evidence*
 
-**Q117.** Essay: disguise reveals as much as it conceals
+**Q179.** Essay: disguise reveals as much as it conceals
 <!-- id: vce-english34-twelfth-night-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1003,7 +1513,7 @@ How does Brontë use settings to show Jane's development?
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q118.** Essay plan: Malvolio, fool or victim?
+**Q180.** Essay plan: Malvolio, fool or victim?
 <!-- id: vce-english34-twelfth-night-e2 -->
 *Info: Extended writing · 3 marks · about 15 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 3 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1012,7 +1522,7 @@ To what extent is Malvolio a victim rather than a fool?
 
 **a.** Plan your essay: write a contention and three topic sentences. *(3 marks)*
 
-**Q119.** Harder topic: ‘In Twelfth Night, no one gets exactly what they want.’ Discuss. Write a contention and three topic sentences.
+**Q181.** Harder topic: ‘In Twelfth Night, no one gets exactly what they want.’ Discuss. Write a contention and three topic sentences.
 <!-- id: vce-english34-twelfth-night-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -1025,55 +1535,55 @@ To what extent is Malvolio a victim rather than a fool?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q120.** “This is not a romance—I have too often faced the music of life to the tune of hardship to waste time in snivelling and gushing over fancies and dreams” — Where does this appear, and what does it set up?
+**Q182.** “This is not a romance—I have too often faced the music of life to the tune of hardship to waste time in snivelling and gushing over fancies and dreams” — Where does this appear, and what does it set up?
 <!-- id: vce-english34-my-brilliant-career-q1 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q121.** “This was life—my life—my career, my brilliant career!” — When does Sybylla say this, and why is it ironic?
+**Q183.** “This was life—my life—my career, my brilliant career!” — When does Sybylla say this, and why is it ironic?
 <!-- id: vce-english34-my-brilliant-career-q2 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q122.** “My grandmother is one of the good old school, who believed that a girl’s only proper sphere in life was marriage” — What does this show?
+**Q184.** “My grandmother is one of the good old school, who believed that a girl’s only proper sphere in life was marriage” — What does this show?
 <!-- id: vce-english34-my-brilliant-career-q3 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q123.** “I was not a valuable article in the marriage market, sweet thought!” — What is Sybylla's tone, and what is she criticising?
+**Q185.** “I was not a valuable article in the marriage market, sweet thought!” — What is Sybylla's tone, and what is she criticising?
 <!-- id: vce-english34-my-brilliant-career-q4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q124.** “Marriage to me appeared the most horribly tied-down and unfair-to-women existence going.” — Why is this line important to the novel's ending?
+**Q186.** “Marriage to me appeared the most horribly tied-down and unfair-to-women existence going.” — Why is this line important to the novel's ending?
 <!-- id: vce-english34-my-brilliant-career-q5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q125.** “If you want me—if I am of any use to you—I will marry you when I attain my majority.” — When does Sybylla say this to Harold, and what does it show about her?
+**Q187.** “If you want me—if I am of any use to you—I will marry you when I attain my majority.” — When does Sybylla say this to Harold, and what does it show about her?
 <!-- id: vce-english34-my-brilliant-career-q6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q126.** “I am proud that I am an Australian, a daughter of the Southern Cross, a child of the mighty bush.” — Where does this appear, and what does it express?
+**Q188.** “I am proud that I am an Australian, a daughter of the Southern Cross, a child of the mighty bush.” — Where does this appear, and what does it express?
 <!-- id: vce-english34-my-brilliant-career-q7 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q127.** “I am only one of yourselves, I am only an unnecessary, little, bush commoner, I am only a—woman!” — What is the effect of this line?
+**Q189.** “I am only one of yourselves, I am only an unnecessary, little, bush commoner, I am only a—woman!” — What is the effect of this line?
 <!-- id: vce-english34-my-brilliant-career-q8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q128.** Link “This was life—my life—my career, my brilliant career!” (Chapter 5) with “I am only one of yourselves…” (final chapter). How has the meaning of Sybylla's ‘career’ changed?
+**Q190.** Link “This was life—my life—my career, my brilliant career!” (Chapter 5) with “I am only one of yourselves…” (final chapter). How has the meaning of Sybylla's ‘career’ changed?
 <!-- id: vce-english34-my-brilliant-career-qc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1084,7 +1594,7 @@ To what extent is Malvolio a victim rather than a fool?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read the text*
 
-**Q129.** Why does Sybylla's family move from Bruggabrong to Possum Gully?
+**Q191.** Why does Sybylla's family move from Bruggabrong to Possum Gully?
 <!-- id: vce-english34-my-brilliant-career-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1093,7 +1603,7 @@ To what extent is Malvolio a victim rather than a fool?
 - C. Her grandmother orders them to move
 - D. Her father takes a job as a teacher
 
-**Q130.** Where does Sybylla have her happiest time in the novel?
+**Q192.** Where does Sybylla have her happiest time in the novel?
 <!-- id: vce-english34-my-brilliant-career-i2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1102,7 +1612,7 @@ To what extent is Malvolio a victim rather than a fool?
 - C. At school in Goulburn
 - D. At her grandmother's home, Caddagat
 
-**Q131.** Why is Sybylla sent to work for the M'Swat family?
+**Q193.** Why is Sybylla sent to work for the M'Swat family?
 <!-- id: vce-english34-my-brilliant-career-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1111,7 +1621,7 @@ To what extent is Malvolio a victim rather than a fool?
 - C. To pay off a debt her father owes
 - D. To teach at the local school
 
-**Q132.** How does the novel end?
+**Q194.** How does the novel end?
 <!-- id: vce-english34-my-brilliant-career-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1120,25 +1630,25 @@ To what extent is Malvolio a victim rather than a fool?
 - C. Sybylla refuses Harold Beecham and stays at Possum Gully, writing her story
 - D. Sybylla marries Frank Hawden
 
-**Q133.** Why does Sybylla refuse to marry Harold Beecham?
+**Q195.** Why does Sybylla refuse to marry Harold Beecham?
 <!-- id: vce-english34-my-brilliant-career-i5 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q134.** How does Franklin present the bush in My Brilliant Career?
+**Q196.** How does Franklin present the bush in My Brilliant Career?
 <!-- id: vce-english34-my-brilliant-career-i6 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q135.** How does Sybylla's plainness affect her view of herself and her prospects?
+**Q197.** How does Sybylla's plainness affect her view of herself and her prospects?
 <!-- id: vce-english34-my-brilliant-career-i7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q136.** Why does Sybylla finally refuse Harold Beecham, and is her refusal a victory or a loss?
+**Q198.** Why does Sybylla finally refuse Harold Beecham, and is her refusal a victory or a loss?
 <!-- id: vce-english34-my-brilliant-career-ic1 -->
 *Challenge question*
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1149,7 +1659,7 @@ To what extent is Malvolio a victim rather than a fool?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q137.** Who narrates My Brilliant Career?
+**Q199.** Who narrates My Brilliant Career?
 <!-- id: vce-english34-my-brilliant-career-c1 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1158,7 +1668,7 @@ To what extent is Malvolio a victim rather than a fool?
 - C. Sybylla's grandmother, through letters
 - D. Sybylla Melvyn, in the first person
 
-**Q138.** The title 'My Brilliant Career' is best described as:
+**Q200.** The title 'My Brilliant Career' is best described as:
 <!-- id: vce-english34-my-brilliant-career-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1167,7 +1677,7 @@ To what extent is Malvolio a victim rather than a fool?
 - C. A metaphor for the Australian landscape
 - D. Ironic, because Sybylla's life seems to offer no career at all
 
-**Q139.** Sybylla tells the reader 'This is not a romance'. What does this do?
+**Q201.** Sybylla tells the reader 'This is not a romance'. What does this do?
 <!-- id: vce-english34-my-brilliant-career-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1176,19 +1686,19 @@ To what extent is Malvolio a victim rather than a fool?
 - C. It challenges readers' expectations of a conventional romantic ending
 - D. It explains the setting of Possum Gully
 
-**Q140.** How does Franklin's use of sarcasm and humour shape our view of Sybylla?
+**Q202.** How does Franklin's use of sarcasm and humour shape our view of Sybylla?
 <!-- id: vce-english34-my-brilliant-career-c4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q141.** What is the effect of the novel's dashes and exclamations, as in 'my career, my brilliant career!'?
+**Q203.** What is the effect of the novel's dashes and exclamations, as in 'my career, my brilliant career!'?
 <!-- id: vce-english34-my-brilliant-career-c5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q142.** Franklin's narrator addresses readers directly and repeatedly undercuts romantic expectations. The main effect is to:
+**Q204.** Franklin's narrator addresses readers directly and repeatedly undercuts romantic expectations. The main effect is to:
 <!-- id: vce-english34-my-brilliant-career-cc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -1202,7 +1712,7 @@ To what extent is Malvolio a victim rather than a fool?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Key quotes; Characters, themes and values; Structure, style and techniques; Essay structure: contention, topic sentences and evidence*
 
-**Q143.** Essay: Sybylla's independence
+**Q205.** Essay: Sybylla's independence
 <!-- id: vce-english34-my-brilliant-career-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1213,7 +1723,7 @@ Sybylla's fierce independence is both her greatest strength and the cause of her
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q144.** Essay plan: the limits placed on women
+**Q206.** Essay plan: the limits placed on women
 <!-- id: vce-english34-my-brilliant-career-e2 -->
 *Info: Extended writing · 3 marks · about 15 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 3 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1222,7 +1732,7 @@ How does Franklin present the limits placed on women in rural Australia?
 
 **a.** Plan your essay: write a contention and three topic sentences. *(3 marks)*
 
-**Q145.** Harder topic: ‘Sybylla's greatest enemy is herself.’ Do you agree? Write a contention and three topic sentences.
+**Q207.** Harder topic: ‘Sybylla's greatest enemy is herself.’ Do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-my-brilliant-career-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -1235,43 +1745,43 @@ How does Franklin present the limits placed on women in rural Australia?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q146.** “Ribbon, bell, emerald, stamp.” — Where does this list appear, and what is its effect?
+**Q208.** “Ribbon, bell, emerald, stamp.” — Where does this list appear, and what is its effect?
 <!-- id: vce-english34-memory-police-q1 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q147.** “My favorite story was the one about “perfume,” a clear liquid in a small glass bottle.” — What does this show about the narrator's childhood?
+**Q209.** “My favorite story was the one about “perfume,” a clear liquid in a small glass bottle.” — What does this show about the narrator's childhood?
 <!-- id: vce-english34-memory-police-q2 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q148.** “Memories are a lot tougher than you might think. Just like the hearts that hold them.” — What idea about memory does this express?
+**Q210.** “Memories are a lot tougher than you might think. Just like the hearts that hold them.” — What idea about memory does this express?
 <!-- id: vce-english34-memory-police-q3 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q149.** “But as things got thinner, more full of holes, our hearts got thinner, too, diluted somehow.” — How does this line connect objects and identity?
+**Q211.** “But as things got thinner, more full of holes, our hearts got thinner, too, diluted somehow.” — How does this line connect objects and identity?
 <!-- id: vce-english34-memory-police-q4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q150.** “I have to make do with a hollow heart full of holes.” — What does this suggest about the narrator by this stage?
+**Q212.** “I have to make do with a hollow heart full of holes.” — What does this suggest about the narrator by this stage?
 <!-- id: vce-english34-memory-police-q5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q151.** “When you lost your voice, you lost the ability to make sense of yourself.” — How does this line from the novel-within-the-novel relate to the main story?
+**Q213.** “When you lost your voice, you lost the ability to make sense of yourself.” — How does this line from the novel-within-the-novel relate to the main story?
 <!-- id: vce-english34-memory-police-q6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q152.** The novel contains both “Memories are a lot tougher than you might think. Just like the hearts that hold them.” and “I have to make do with a hollow heart full of holes.” How do the two lines work against each other?
+**Q214.** The novel contains both “Memories are a lot tougher than you might think. Just like the hearts that hold them.” and “I have to make do with a hollow heart full of holes.” How do the two lines work against each other?
 <!-- id: vce-english34-memory-police-qc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1282,7 +1792,7 @@ How does Franklin present the limits placed on women in rural Australia?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read the text*
 
-**Q153.** What happens on the island when something 'disappears'?
+**Q215.** What happens on the island when something 'disappears'?
 <!-- id: vce-english34-memory-police-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1291,7 +1801,7 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. People lose their memory and feeling for it, and get rid of any remaining examples
 - D. The object is moved to another island
 
-**Q154.** Why does the narrator hide R in a secret room in her house?
+**Q216.** Why does the narrator hide R in a secret room in her house?
 <!-- id: vce-english34-memory-police-i2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1300,7 +1810,7 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. He is too ill to live alone
 - D. He wants to finish writing his own novel in secret
 
-**Q155.** What is the narrator's own profession?
+**Q217.** What is the narrator's own profession?
 <!-- id: vce-english34-memory-police-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1309,7 +1819,7 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. Teacher of typing
 - D. Novelist
 
-**Q156.** Which genre best describes The Memory Police?
+**Q218.** Which genre best describes The Memory Police?
 <!-- id: vce-english34-memory-police-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1318,25 +1828,25 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. Dystopian fiction
 - D. Comic satire
 
-**Q157.** How does Ogawa present the Memory Police as a form of power?
+**Q219.** How does Ogawa present the Memory Police as a form of power?
 <!-- id: vce-english34-memory-police-i5 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q158.** Why is the narrator's relationship with the old man important?
+**Q220.** Why is the narrator's relationship with the old man important?
 <!-- id: vce-english34-memory-police-i6 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q159.** What does the ending suggest about memory and identity?
+**Q221.** What does the ending suggest about memory and identity?
 <!-- id: vce-english34-memory-police-i7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q160.** Why does the narrator not resist the disappearances as R does? What might Ogawa suggest through this?
+**Q222.** Why does the narrator not resist the disappearances as R does? What might Ogawa suggest through this?
 <!-- id: vce-english34-memory-police-ic1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1347,7 +1857,7 @@ How does Franklin present the limits placed on women in rural Australia?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q161.** The novel is narrated by:
+**Q223.** The novel is narrated by:
 <!-- id: vce-english34-memory-police-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1356,7 +1866,7 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. The Memory Police, in reports
 - D. An all-knowing narrator who explains the regime
 
-**Q162.** The story of the typist who loses her voice is an example of:
+**Q224.** The story of the typist who loses her voice is an example of:
 <!-- id: vce-english34-memory-police-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1365,7 +1875,7 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. A story within a story (embedded narrative)
 - D. An epilogue
 
-**Q163.** Ogawa describes terrible events in a calm, understated way. What effect does this have?
+**Q225.** Ogawa describes terrible events in a calm, understated way. What effect does this have?
 <!-- id: vce-english34-memory-police-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1374,19 +1884,19 @@ How does Franklin present the limits placed on women in rural Australia?
 - C. It shows that the events are not important
 - D. It reveals the narrator is lying
 
-**Q164.** How does Ogawa use the setting of an unnamed island?
+**Q226.** How does Ogawa use the setting of an unnamed island?
 <!-- id: vce-english34-memory-police-c4 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q165.** Why might Ogawa have chosen not to explain why the disappearances happen?
+**Q227.** Why might Ogawa have chosen not to explain why the disappearances happen?
 <!-- id: vce-english34-memory-police-c5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q166.** The narrator and the island are never named, and other characters are known only by an initial or a role (R, the old man). The main effect is to:
+**Q228.** The narrator and the island are never named, and other characters are known only by an initial or a role (R, the old man). The main effect is to:
 <!-- id: vce-english34-memory-police-cc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -1400,7 +1910,7 @@ How does Franklin present the limits placed on women in rural Australia?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Key quotes; Characters, themes and values; Structure, style and techniques; Essay structure: contention, topic sentences and evidence*
 
-**Q167.** Essay: losing memories means losing oneself
+**Q229.** Essay: losing memories means losing oneself
 <!-- id: vce-english34-memory-police-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1411,7 +1921,7 @@ In The Memory Police, Ogawa suggests that losing our memories means losing ourse
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q168.** Essay plan: the novel within the novel
+**Q230.** Essay plan: the novel within the novel
 <!-- id: vce-english34-memory-police-e2 -->
 *Info: Extended writing · 3 marks · about 15 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 3 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1420,7 +1930,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 **a.** Plan your essay: write a contention and three topic sentences. *(3 marks)*
 
-**Q169.** Harder topic: ‘The Memory Police suggests that resistance is futile.’ Discuss. Write a contention and three topic sentences.
+**Q231.** Harder topic: ‘The Memory Police suggests that resistance is futile.’ Discuss. Write a contention and three topic sentences.
 <!-- id: vce-english34-memory-police-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -1433,55 +1943,55 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q170.** “But God withheld the flood.” — What is Westover describing in Chapter 9, and what is the effect of this short sentence?
+**Q232.** “But God withheld the flood.” — What is Westover describing in Chapter 9, and what is the effect of this short sentence?
 <!-- id: vce-english34-educated-q1 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q171.** “I’m not driving faster than our angels can fly.” — Who says this, when, and what does it reveal?
+**Q233.** “I’m not driving faster than our angels can fly.” — Who says this, when, and what does it reveal?
 <!-- id: vce-english34-educated-q2 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q172.** “The skill I was learning was a crucial one, the patience to read things I could not yet understand.” — What does this show about Tara's self-education?
+**Q234.** “The skill I was learning was a crucial one, the patience to read things I could not yet understand.” — What does this show about Tara's self-education?
 <!-- id: vce-english34-educated-q3 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q173.** “Curiosity is a luxury for the financially secure.” — What is Westover suggesting?
+**Q235.** “Curiosity is a luxury for the financially secure.” — What is Westover suggesting?
 <!-- id: vce-english34-educated-q4 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q174.** “I began to experience the most powerful advantage of money: the ability to think of things besides money.” — What changes for Tara here?
+**Q236.** “I began to experience the most powerful advantage of money: the ability to think of things besides money.” — What changes for Tara here?
 <!-- id: vce-english34-educated-q5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q175.** “My life was narrated for me by others. Their voices were forceful, emphatic, absolute. It had never occurred to me that my voice might be as strong as theirs.” — What realisation does this express?
+**Q237.** “My life was narrated for me by others. Their voices were forceful, emphatic, absolute. It had never occurred to me that my voice might be as strong as theirs.” — What realisation does this express?
 <!-- id: vce-english34-educated-q6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q176.** “I am not the child my father raised, but he is the father who raised her.” — What does this line suggest about Tara's identity?
+**Q238.** “I am not the child my father raised, but he is the father who raised her.” — What does this line suggest about Tara's identity?
 <!-- id: vce-english34-educated-q7 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q177.** “You could call this selfhood many things. Transformation. Metamorphosis. Falsity. Betrayal. I call it an education.” — Where does this come, and how does it sum up the memoir?
+**Q239.** “You could call this selfhood many things. Transformation. Metamorphosis. Falsity. Betrayal. I call it an education.” — Where does this come, and how does it sum up the memoir?
 <!-- id: vce-english34-educated-q8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q178.** Link “My life was narrated for me by others…” with the memoir's final words, “…I call it an education.” How does Westover's relationship with her own story change?
+**Q240.** Link “My life was narrated for me by others…” with the memoir's final words, “…I call it an education.” How does Westover's relationship with her own story change?
 <!-- id: vce-english34-educated-qc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1492,7 +2002,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read the text*
 
-**Q179.** Why did Tara not attend school as a child?
+**Q241.** Why did Tara not attend school as a child?
 <!-- id: vce-english34-educated-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1501,7 +2011,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. She was too ill to attend
 - D. Her mother taught at a private school she could not afford
 
-**Q180.** Which family member encouraged Tara to go to college?
+**Q242.** Which family member encouraged Tara to go to college?
 <!-- id: vce-english34-educated-i2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1510,7 +2020,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. Her father
 - D. Her grandmother on the farm
 
-**Q181.** Where did Tara go to university first?
+**Q243.** Where did Tara go to university first?
 <!-- id: vce-english34-educated-i3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1519,7 +2029,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. Cambridge
 - D. Yale
 
-**Q182.** What is the main source of conflict between Tara and her parents later in the memoir?
+**Q244.** What is the main source of conflict between Tara and her parents later in the memoir?
 <!-- id: vce-english34-educated-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1528,25 +2038,25 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. Her choice to sell the family scrapyard
 - D. Her refusal to accept their version of events, especially about her brother Shawn's violence
 
-**Q183.** How does Westover present the relationship between education and family loyalty?
+**Q245.** How does Westover present the relationship between education and family loyalty?
 <!-- id: vce-english34-educated-i5 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q184.** Why is memory such an important idea in Educated?
+**Q246.** Why is memory such an important idea in Educated?
 <!-- id: vce-english34-educated-i6 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q185.** How does Westover present her father?
+**Q247.** How does Westover present her father?
 <!-- id: vce-english34-educated-i7 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q186.** Westover writes about her father with both criticism and love. Why does the memoir resist presenting him simply as a villain?
+**Q248.** Westover writes about her father with both criticism and love. Why does the memoir resist presenting him simply as a villain?
 <!-- id: vce-english34-educated-ic1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -1557,7 +2067,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q187.** Educated is best described as:
+**Q249.** Educated is best described as:
 <!-- id: vce-english34-educated-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1566,7 +2076,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. A memoir
 - D. A collection of essays
 
-**Q188.** Why does Westover sometimes include footnotes noting that her siblings remember events differently?
+**Q250.** Why does Westover sometimes include footnotes noting that her siblings remember events differently?
 <!-- id: vce-english34-educated-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1575,7 +2085,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. To explain religious terms
 - D. To criticise her siblings' writing
 
-**Q189.** The memoir moves from Buck's Peak to university in America and England. What does this structure emphasise?
+**Q251.** The memoir moves from Buck's Peak to university in America and England. What does this structure emphasise?
 <!-- id: vce-english34-educated-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1584,19 +2094,19 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 - C. The religious calendar
 - D. Tara's journey of transformation away from her family's world
 
-**Q190.** How does Westover use the landscape of Buck's Peak?
+**Q252.** How does Westover use the landscape of Buck's Peak?
 <!-- id: vce-english34-educated-c4 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q191.** What is the effect of Westover's calm, reflective tone when describing violent or frightening events?
+**Q253.** What is the effect of Westover's calm, reflective tone when describing violent or frightening events?
 <!-- id: vce-english34-educated-c5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q192.** Westover includes footnotes noting where family members remember events differently. The main effect is to:
+**Q254.** Westover includes footnotes noting where family members remember events differently. The main effect is to:
 <!-- id: vce-english34-educated-cc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -1610,7 +2120,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Key quotes; Characters, themes and values; Structure, style and techniques; Essay structure: contention, topic sentences and evidence*
 
-**Q193.** Essay: education and the courage to question
+**Q255.** Essay: education and the courage to question
 <!-- id: vce-english34-educated-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1621,7 +2131,7 @@ How does the story of the typist who loses her voice deepen the ideas of The Mem
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q194.** Essay plan: a story of loss as well as discovery
+**Q256.** Essay plan: a story of loss as well as discovery
 <!-- id: vce-english34-educated-e2 -->
 *Info: Extended writing · 3 marks · about 15 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 3 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1630,7 +2140,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 **a.** Plan your essay: write a contention and three topic sentences. *(3 marks)*
 
-**Q195.** Harder topic: ‘In Educated, the cost of education is too high.’ Discuss. Write a contention and three topic sentences.
+**Q257.** Harder topic: ‘In Educated, the cost of education is too high.’ Discuss. Write a contention and three topic sentences.
 <!-- id: vce-english34-educated-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -1643,7 +2153,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q196.** Which document opens Regeneration?
+**Q258.** Which document opens Regeneration?
 <!-- id: vce-english34-regeneration-p1 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1652,7 +2162,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Siegfried Sassoon's public statement refusing to go on serving in the war
 - D. A poem by Wilfred Owen written in the trenches
 
-**Q197.** Why is Sassoon sent to Craiglockhart instead of being court-martialled?
+**Q259.** Why is Sassoon sent to Craiglockhart instead of being court-martialled?
 <!-- id: vce-english34-regeneration-p2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1661,7 +2171,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. He asks to be treated by Rivers after reading his work
 - D. A court finds him guilty of desertion and sends him there as punishment
 
-**Q198.** When Billy Prior first arrives at Craiglockhart, he:
+**Q260.** When Billy Prior first arrives at Craiglockhart, he:
 <!-- id: vce-english34-regeneration-p3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1670,7 +2180,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Cannot walk, although his legs are not injured
 - D. Refuses to see any doctor except Rivers
 
-**Q199.** In London, Rivers watches Dr Lewis Yealland treat a mute soldier, Callan. What method does Yealland use?
+**Q261.** In London, Rivers watches Dr Lewis Yealland treat a mute soldier, Callan. What method does Yealland use?
 <!-- id: vce-english34-regeneration-p4 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1679,7 +2189,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Rest, good food and isolation from other patients
 - D. Painful electric shocks to the throat until the soldier speaks
 
-**Q200.** What does Sassoon finally decide about his protest?
+**Q262.** What does Sassoon finally decide about his protest?
 <!-- id: vce-english34-regeneration-p5 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1688,32 +2198,32 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. He escapes from Craiglockhart and leaves for Ireland
 - D. He gives up writing poetry and trains as a doctor
 
-**Q201.** Sassoon tells Rivers that he threw the ribbon of his Military Cross into the Mersey. What does this gesture show about him and about the protest?
+**Q263.** Sassoon tells Rivers that he threw the ribbon of his Military Cross into the Mersey. What does this gesture show about him and about the protest?
 <!-- id: vce-english34-regeneration-p6 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q202.** Under hypnosis, Prior recovers the memory behind his mutism. What does he remember, and why is the scene important?
+**Q264.** Under hypnosis, Prior recovers the memory behind his mutism. What does he remember, and why is the scene important?
 <!-- id: vce-english34-regeneration-p7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q203.** How does the novel end for Sassoon and for Prior?
+**Q265.** How does the novel end for Sassoon and for Prior?
 <!-- id: vce-english34-regeneration-p8 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q204.** ‘Rivers' success is measured by how many men he sends back to die.’ How does the ending of the novel support this bitter reading, and what complicates it?
+**Q266.** ‘Rivers' success is measured by how many men he sends back to die.’ How does the ending of the novel support this bitter reading, and what complicates it?
 <!-- id: vce-english34-regeneration-pc1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
 
 *Written answer*
 
-**Q205.** Craiglockhart War Hospital, where most of the novel is set, is near which city?
+**Q267.** Craiglockhart War Hospital, where most of the novel is set, is near which city?
 <!-- id: vce-english34-regeneration-p9 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1722,7 +2232,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Edinburgh
 - D. Dublin
 
-**Q206.** Who is Robert Graves in the novel?
+**Q268.** Who is Robert Graves in the novel?
 <!-- id: vce-english34-regeneration-p10 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1731,7 +2241,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. The patient who shares Sassoon's room
 - D. A journalist who publishes Sassoon's declaration
 
-**Q207.** Which physical condition affects Billy Prior's fitness to serve?
+**Q269.** Which physical condition affects Billy Prior's fitness to serve?
 <!-- id: vce-english34-regeneration-p11 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1744,7 +2254,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Plot and key moments; Having read the text*
 
-**Q208.** Who is W. H. R. Rivers?
+**Q270.** Who is W. H. R. Rivers?
 <!-- id: vce-english34-regeneration-i1 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1753,7 +2263,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. The officer who decides whether Sassoon is court-martialled
 - D. A war poet who befriends Wilfred Owen at the hospital
 
-**Q209.** Which of these characters is invented by Barker rather than based on a real person?
+**Q271.** Which of these characters is invented by Barker rather than based on a real person?
 <!-- id: vce-english34-regeneration-i2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1762,7 +2272,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Robert Graves
 - D. Billy Prior
 
-**Q210.** What is Rivers' central moral dilemma?
+**Q272.** What is Rivers' central moral dilemma?
 <!-- id: vce-english34-regeneration-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1771,7 +2281,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. That curing his patients means making them fit to be sent back to the fighting
 - D. Whether to leave Craiglockhart for a better-paid post in London
 
-**Q211.** Why does Prior often clash with the officers and doctors around him?
+**Q273.** Why does Prior often clash with the officers and doctors around him?
 <!-- id: vce-english34-regeneration-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1780,38 +2290,38 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. He refuses to speak to anyone who has not served in France
 - D. He is older than the other officers and resents taking orders
 
-**Q212.** How does Barker explore masculinity through Rivers' treatment of his patients?
+**Q274.** How does Barker explore masculinity through Rivers' treatment of his patients?
 <!-- id: vce-english34-regeneration-i5 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q213.** How does Barker present class in Regeneration?
+**Q275.** How does Barker present class in Regeneration?
 <!-- id: vce-english34-regeneration-i6 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q214.** What does the friendship between Sassoon and Wilfred Owen add to the novel?
+**Q276.** What does the friendship between Sassoon and Wilfred Owen add to the novel?
 <!-- id: vce-english34-regeneration-i7 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q215.** How does Barker use Sarah Lumb and the women workers to widen the novel's view of the war?
+**Q277.** How does Barker use Sarah Lumb and the women workers to widen the novel's view of the war?
 <!-- id: vce-english34-regeneration-i8 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q216.** ‘Rivers is changed by his patients as much as they are changed by him.’ What evidence supports this?
+**Q278.** ‘Rivers is changed by his patients as much as they are changed by him.’ What evidence supports this?
 <!-- id: vce-english34-regeneration-ic1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
 
 *Written answer*
 
-**Q217.** Which best describes Rivers' approach to treating his patients?
+**Q279.** Which best describes Rivers' approach to treating his patients?
 <!-- id: vce-english34-regeneration-i9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1820,7 +2330,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. He relies mainly on drugs and physical treatments
 - D. He keeps them busy with hard physical work so they have no time to think
 
-**Q218.** How do many of Rivers' patients feel about their own breakdowns?
+**Q280.** How do many of Rivers' patients feel about their own breakdowns?
 <!-- id: vce-english34-regeneration-i10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -1829,13 +2339,13 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Ashamed, because they see breakdown as a failure to be a man
 - D. Relieved, because they believe they are cured
 
-**Q219.** Why is Sassoon's protest presented as morally complicated rather than simply right or wrong?
+**Q281.** Why is Sassoon's protest presented as morally complicated rather than simply right or wrong?
 <!-- id: vce-english34-regeneration-i11 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q220.** How does Barker present the relationship between the older generation and the young men sent to fight?
+**Q282.** How does Barker present the relationship between the older generation and the young men sent to fight?
 <!-- id: vce-english34-regeneration-i12 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
@@ -1845,7 +2355,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q221.** Regeneration is best described as:
+**Q283.** Regeneration is best described as:
 <!-- id: vce-english34-regeneration-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1854,7 +2364,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. A war diary kept by Rivers and published after his death
 - D. A fantasy novel set in an imagined country at war
 
-**Q222.** When was Regeneration published?
+**Q284.** When was Regeneration published?
 <!-- id: vce-english34-regeneration-c2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1863,7 +2373,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. 1991
 - D. 2011
 
-**Q223.** The title partly refers to Rivers' earlier experiments with Henry Head. What were these about?
+**Q285.** The title partly refers to Rivers' earlier experiments with Henry Head. What were these about?
 <!-- id: vce-english34-regeneration-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1872,7 +2382,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. How plastic surgery could rebuild wounded faces
 - D. How soldiers recover from gas poisoning
 
-**Q224.** Barker sets the whole novel in Britain. How does the violence of the Western Front mostly reach the reader?
+**Q286.** Barker sets the whole novel in Britain. How does the violence of the Western Front mostly reach the reader?
 <!-- id: vce-english34-regeneration-c4 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1881,25 +2391,25 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. Through patients' memories, dreams and conversations
 - D. Through letters from the front that open each chapter
 
-**Q225.** What is the effect of Barker's third-person narration, which moves between characters such as Rivers, Prior and Sarah?
+**Q287.** What is the effect of Barker's third-person narration, which moves between characters such as Rivers, Prior and Sarah?
 <!-- id: vce-english34-regeneration-c5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q226.** How does the time in which Barker wrote (the early 1990s) shape the novel's views and values?
+**Q288.** How does the time in which Barker wrote (the early 1990s) shape the novel's views and values?
 <!-- id: vce-english34-regeneration-c6 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q227.** Why does Barker include so many dreams and nightmares in the novel?
+**Q289.** Why does Barker include so many dreams and nightmares in the novel?
 <!-- id: vce-english34-regeneration-c7 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q228.** Barker places the scene of Yealland's treatment late in the novel, after the reader has spent a long time with Rivers. What is the main effect of this placement?
+**Q290.** Barker places the scene of Yealland's treatment late in the novel, after the reader has spent a long time with Rivers. What is the main effect of this placement?
 <!-- id: vce-english34-regeneration-cc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -1909,7 +2419,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. It gives the reader a break from the hospital setting before the ending
 - D. It explains the history of electric treatment for the reader's interest
 
-**Q229.** What is the main effect of Barker mixing real historical figures with invented characters?
+**Q291.** What is the main effect of Barker mixing real historical figures with invented characters?
 <!-- id: vce-english34-regeneration-c8 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1918,13 +2428,13 @@ To what extent is Educated a story of loss as well as self-discovery?
 - C. It allows her to change the outcome of the war
 - D. It makes the real people seem less important than the invented ones
 
-**Q230.** Describe Barker's prose style and its effect.
+**Q292.** Describe Barker's prose style and its effect.
 <!-- id: vce-english34-regeneration-c9 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q231.** How does Barker use the motif of speech and silence?
+**Q293.** How does Barker use the motif of speech and silence?
 <!-- id: vce-english34-regeneration-c10 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
@@ -1934,7 +2444,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Plot and key moments; Characters, themes and values; Context, structure and style; Practice essays (English and EAL, Units 1 & 2); Essay structure: contention, topic sentences and evidence*
 
-**Q232.** Essay: the sickness is the war
+**Q294.** Essay: the sickness is the war
 <!-- id: vce-english34-regeneration-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1945,7 +2455,7 @@ To what extent is Educated a story of loss as well as self-discovery?
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q233.** Essay plan: Rivers, duty and conscience
+**Q295.** Essay plan: Rivers, duty and conscience
 <!-- id: vce-english34-regeneration-e2 -->
 *Info: Extended writing · 8 marks · about 30 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 8 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1956,14 +2466,14 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 **b.** Write the body paragraph for topic sentence (2): how Rivers' conversations with Sassoon and his work with Prior make him doubt the war. *(5 marks)*
 
-**Q234.** Harder topic: ‘Regeneration suggests that no one can truly heal while the war continues.’ To what extent do you agree? Write a contention and three topic sentences.
+**Q296.** Harder topic: ‘Regeneration suggests that no one can truly heal while the war continues.’ To what extent do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-regeneration-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
 
 *Written answer*
 
-**Q235.** Essay plan: silence as symptom and protest
+**Q297.** Essay plan: silence as symptom and protest
 <!-- id: vce-english34-regeneration-e3 -->
 *Info: Extended writing · 8 marks · about 30 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 8 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -1974,7 +2484,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 **b.** Write the body paragraph for topic sentence (2): how silence and forced speech are used as tools of control. *(5 marks)*
 
-**Q236.** Harder topic: ‘Rivers is the real patient in Regeneration.’ To what extent do you agree? Write a contention and three topic sentences.
+**Q298.** Harder topic: ‘Rivers is the real patient in Regeneration.’ To what extent do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-regeneration-ec2 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -1987,7 +2497,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Having read the text*
 
-**Q237.** In Antigone, why does Creon forbid the burial of Polynices?
+**Q299.** In Antigone, why does Creon forbid the burial of Polynices?
 <!-- id: vce-english34-theban-plays-p1 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -1996,7 +2506,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. The gods have told Creon that Polynices must not be buried
 - D. Polynices insulted Creon's son Haemon
 
-**Q238.** How does Antigone die?
+**Q300.** How does Antigone die?
 <!-- id: vce-english34-theban-plays-p2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2005,7 +2515,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. She hangs herself in the tomb where Creon has had her shut up
 - D. She dies of hunger after Creon forgets her
 
-**Q239.** At the start of Oedipus the King, what does the oracle say must happen for the plague in Thebes to end?
+**Q301.** At the start of Oedipus the King, what does the oracle say must happen for the plague in Thebes to end?
 <!-- id: vce-english34-theban-plays-p3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2014,7 +2524,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Thebes must make peace with Corinth
 - D. The killer of the former king, Laius, must be driven out or punished
 
-**Q240.** Who first tells Oedipus that he himself is the murderer he is looking for?
+**Q302.** Who first tells Oedipus that he himself is the murderer he is looking for?
 <!-- id: vce-english34-theban-plays-p4 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2023,7 +2533,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Creon
 - D. The old shepherd
 
-**Q241.** What news does the messenger from Corinth bring to Oedipus?
+**Q303.** What news does the messenger from Corinth bring to Oedipus?
 <!-- id: vce-english34-theban-plays-p5 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2032,7 +2542,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Merope, the queen of Corinth, is searching for her lost son
 - D. Laius' killer has been captured in Corinth
 
-**Q242.** When the blind Oedipus arrives at Colonus, near Athens, where does he stop to rest?
+**Q304.** When the blind Oedipus arrives at Colonus, near Athens, where does he stop to rest?
 <!-- id: vce-english34-theban-plays-p6 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2041,26 +2551,26 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. At the tomb of his father, Laius
 - D. In the temple of Apollo
 
-**Q243.** What happens to Creon at the end of Antigone?
+**Q305.** What happens to Creon at the end of Antigone?
 <!-- id: vce-english34-theban-plays-p7 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q244.** In Oedipus at Colonus, why do both Creon and Polynices try to win Oedipus over?
+**Q306.** In Oedipus at Colonus, why do both Creon and Polynices try to win Oedipus over?
 <!-- id: vce-english34-theban-plays-p8 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q245.** Sophocles wrote Antigone first, but its events come last in the story. Read in story order, how does Polynices' request to his sisters at the end of Oedipus at Colonus gain power?
+**Q307.** Sophocles wrote Antigone first, but its events come last in the story. Read in story order, how does Polynices' request to his sisters at the end of Oedipus at Colonus gain power?
 <!-- id: vce-english34-theban-plays-pc1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
 
 *Written answer*
 
-**Q246.** How did Oedipus become king of Thebes?
+**Q308.** How did Oedipus become king of Thebes?
 <!-- id: vce-english34-theban-plays-p9 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2069,7 +2579,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. He was chosen by the oracle at Delphi
 - D. He defeated Laius in a battle for the city
 
-**Q247.** In Antigone, who first reports to Creon that someone has covered Polynices' body with dust?
+**Q309.** In Antigone, who first reports to Creon that someone has covered Polynices' body with dust?
 <!-- id: vce-english34-theban-plays-p10 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2078,7 +2588,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. A sentry from the guard on the body
 - D. Ismene
 
-**Q248.** In Oedipus the King, the old shepherd who gave the baby Oedipus away is also:
+**Q310.** In Oedipus the King, the old shepherd who gave the baby Oedipus away is also:
 <!-- id: vce-english34-theban-plays-p11 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2087,7 +2597,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Jocasta's brother
 - D. The messenger from Corinth
 
-**Q249.** How does Oedipus at Colonus end?
+**Q311.** How does Oedipus at Colonus end?
 <!-- id: vce-english34-theban-plays-p12 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
@@ -2097,7 +2607,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Plot and key moments; Having read the text*
 
-**Q250.** How does Antigone justify burying her brother against Creon's decree?
+**Q312.** How does Antigone justify burying her brother against Creon's decree?
 <!-- id: vce-english34-theban-plays-i1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2106,7 +2616,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. She says that Polynices was innocent of attacking Thebes
 - D. She says that the citizens voted to allow the burial
 
-**Q251.** Why does Ismene at first refuse to help Antigone?
+**Q313.** Why does Ismene at first refuse to help Antigone?
 <!-- id: vce-english34-theban-plays-i2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2115,7 +2625,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. She believes they are powerless women who cannot defy the ruler, and she fears death
 - D. She has been ordered by Haemon to stay in the palace
 
-**Q252.** Which best describes Oedipus at the beginning of Oedipus the King?
+**Q314.** Which best describes Oedipus at the beginning of Oedipus the King?
 <!-- id: vce-english34-theban-plays-i3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2124,7 +2634,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. A blind beggar asking the Thebans for help
 - D. A reluctant ruler who wants to hand the throne to Creon
 
-**Q253.** What is Haemon's main argument when he speaks to his father, Creon?
+**Q315.** What is Haemon's main argument when he speaks to his father, Creon?
 <!-- id: vce-english34-theban-plays-i4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2133,38 +2643,38 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. The city privately sympathises with Antigone, and a wise ruler listens and is willing to change his mind
 - D. Polynices deserved to be buried because he was the elder brother
 
-**Q254.** How does Sophocles explore fate and free will in Oedipus the King?
+**Q316.** How does Sophocles explore fate and free will in Oedipus the King?
 <!-- id: vce-english34-theban-plays-i5 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q255.** How does Creon differ across the three plays, and why might this matter for an essay?
+**Q317.** How does Creon differ across the three plays, and why might this matter for an essay?
 <!-- id: vce-english34-theban-plays-i6 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q256.** What does Antigone suggest about the position of women in the world of the play?
+**Q318.** What does Antigone suggest about the position of women in the world of the play?
 <!-- id: vce-english34-theban-plays-i7 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q257.** What is Tiresias' role in the plays?
+**Q319.** What is Tiresias' role in the plays?
 <!-- id: vce-english34-theban-plays-i8 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q258.** ‘Antigone and Creon are both destroyed by their refusal to bend.’ To what extent is this a fair reading of Antigone?
+**Q320.** ‘Antigone and Creon are both destroyed by their refusal to bend.’ To what extent is this a fair reading of Antigone?
 <!-- id: vce-english34-theban-plays-ic1 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
 
 *Written answer*
 
-**Q259.** What does Theseus represent in Oedipus at Colonus?
+**Q321.** What does Theseus represent in Oedipus at Colonus?
 <!-- id: vce-english34-theban-plays-i9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2173,7 +2683,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. A prophet who reveals Oedipus' past
 - D. A rival of Polynices for the throne of Thebes
 
-**Q260.** How do the plays treat prophecies and oracles?
+**Q322.** How do the plays treat prophecies and oracles?
 <!-- id: vce-english34-theban-plays-i10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2182,13 +2692,13 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Prophecies are never mentioned in the plays
 - D. Prophecies come true only for the characters who believe in them
 
-**Q261.** How do the plays explore the relationship between an individual and the city?
+**Q323.** How do the plays explore the relationship between an individual and the city?
 <!-- id: vce-english34-theban-plays-i11 -->
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q262.** How is Ismene presented differently in Oedipus at Colonus compared with Antigone?
+**Q324.** How is Ismene presented differently in Oedipus at Colonus compared with Antigone?
 <!-- id: vce-english34-theban-plays-i12 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
@@ -2198,7 +2708,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Characters, themes and values*
 
-**Q263.** What is the Chorus in Greek tragedy?
+**Q325.** What is the Chorus in Greek tragedy?
 <!-- id: vce-english34-theban-plays-c1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2207,7 +2717,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. The musicians who play during the scene changes
 - D. The minor characters who are killed during the play
 
-**Q264.** Many deaths in the plays, such as those of Jocasta, Antigone, Haemon and Eurydice, happen offstage. How does the audience learn of them?
+**Q326.** Many deaths in the plays, such as those of Jocasta, Antigone, Haemon and Eurydice, happen offstage. How does the audience learn of them?
 <!-- id: vce-english34-theban-plays-c2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2216,7 +2726,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Through a dream recounted by Creon
 - D. They are only implied and never described
 
-**Q265.** Which is the clearest example of dramatic irony in Oedipus the King?
+**Q327.** Which is the clearest example of dramatic irony in Oedipus the King?
 <!-- id: vce-english34-theban-plays-c3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2225,7 +2735,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Oedipus solemnly curses the unknown killer of Laius, not knowing that he is cursing himself
 - D. Creon returns from Delphi with the oracle's message
 
-**Q266.** In what order did Sophocles write the three plays?
+**Q328.** In what order did Sophocles write the three plays?
 <!-- id: vce-english34-theban-plays-c4 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2234,7 +2744,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Oedipus at Colonus, Antigone, Oedipus the King
 - D. All three were written together as a single trilogy
 
-**Q267.** When was Oedipus at Colonus first performed?
+**Q329.** When was Oedipus at Colonus first performed?
 <!-- id: vce-english34-theban-plays-c5 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2243,26 +2753,26 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. After Sophocles' death, staged by his grandson
 - D. It was never performed in ancient Athens
 
-**Q268.** How does Sophocles use imagery of sight and blindness across the plays?
+**Q330.** How does Sophocles use imagery of sight and blindness across the plays?
 <!-- id: vce-english34-theban-plays-c6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q269.** How does the context of fifth-century BC Athens shape the plays?
+**Q331.** How does the context of fifth-century BC Athens shape the plays?
 <!-- id: vce-english34-theban-plays-c7 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q270.** The philosopher Aristotle praised Oedipus the King because its reversal and recognition happen at the same moment. Explain this with reference to the play, and say why ‘tragic flaw’ can be a misleading term.
+**Q332.** The philosopher Aristotle praised Oedipus the King because its reversal and recognition happen at the same moment. Explain this with reference to the play, and say why ‘tragic flaw’ can be a misleading term.
 <!-- id: vce-english34-theban-plays-cc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
 
 *Written answer*
 
-**Q271.** In Greek tragedy, a rapid exchange of single lines between two characters, as in Creon's argument with Haemon, is called:
+**Q333.** In Greek tragedy, a rapid exchange of single lines between two characters, as in Creon's argument with Haemon, is called:
 <!-- id: vce-english34-theban-plays-c8 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2271,7 +2781,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. A choral ode
 - D. A prologue
 
-**Q272.** How were the plays performed in ancient Athens?
+**Q334.** How were the plays performed in ancient Athens?
 <!-- id: vce-english34-theban-plays-c9 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2280,7 +2790,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. By a single storyteller reading all the parts
 - D. Indoors, by candlelight, for small private audiences
 
-**Q273.** In Antigone, the Chorus sings an ode celebrating human achievements, from sailing to building cities. How does this ode contribute to the play's ideas?
+**Q335.** In Antigone, the Chorus sings an ode celebrating human achievements, from sailing to building cities. How does this ode contribute to the play's ideas?
 <!-- id: vce-english34-theban-plays-c10 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
@@ -2290,7 +2800,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Plot and key moments; Characters, themes and values; Context, structure and style; Practice essays (English and EAL, Units 1 & 2); Essay structure: contention, topic sentences and evidence*
 
-**Q274.** Essay: wisdom that comes too late
+**Q336.** Essay: wisdom that comes too late
 <!-- id: vce-english34-theban-plays-e1 -->
 *Info: Extended writing · 13 marks · about 65 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 13 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -2301,7 +2811,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 **b.** Write an analytical essay on this topic (about 800–1000 words in the exam). *(10 marks)*
 
-**Q275.** Essay plan: two kinds of right in Antigone
+**Q337.** Essay plan: two kinds of right in Antigone
 <!-- id: vce-english34-theban-plays-e2 -->
 *Info: Extended writing · 8 marks · about 30 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 8 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -2312,14 +2822,14 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 **b.** Write the body paragraph for topic sentence (1): Creon's defence of law and civic order. *(5 marks)*
 
-**Q276.** Harder topic: ‘The characters of the Theban plays are victims of the gods, not authors of their own suffering.’ To what extent do you agree? Write a contention and three topic sentences.
+**Q338.** Harder topic: ‘The characters of the Theban plays are victims of the gods, not authors of their own suffering.’ To what extent do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-theban-plays-ec1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
 
 *Written answer*
 
-**Q277.** Essay plan: Oedipus in greatness and in fall
+**Q339.** Essay plan: Oedipus in greatness and in fall
 <!-- id: vce-english34-theban-plays-e3 -->
 *Info: Extended writing · 8 marks · about 30 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response)*
 *Multi-part question · 8 marks · Original topic in the style of the VCE English and EAL exam, Section A (analytical response to a text)*
@@ -2330,7 +2840,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 **b.** Write the body paragraph for topic sentence (2): Oedipus' pursuit of the truth and his acceptance of responsibility. *(5 marks)*
 
-**Q278.** Harder topic: ‘The gods of the Theban plays are just.’ To what extent do you agree? Write a contention and three topic sentences.
+**Q340.** Harder topic: ‘The gods of the Theban plays are just.’ To what extent do you agree? Write a contention and three topic sentences.
 <!-- id: vce-english34-theban-plays-ec2 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 10 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions*
@@ -2343,7 +2853,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Reading opinion pieces closely*
 
-**Q279.** “Every one of us has a stake in this decision.” Which technique is this?
+**Q341.** “Every one of us has a stake in this decision.” Which technique is this?
 <!-- id: vce-english34-arg-t1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2352,7 +2862,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Statistics
 - D. Inclusive language
 
-**Q280.** “Would any parent accept a playground with broken glass on the ground?” Which technique is this?
+**Q342.** “Would any parent accept a playground with broken glass on the ground?” Which technique is this?
 <!-- id: vce-english34-arg-t2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2361,7 +2871,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Alliteration
 - D. Concession
 
-**Q281.** “Last winter, I watched an eight-year-old shiver at a bus stop that had no roof.” Which technique is this, and what is its usual purpose?
+**Q343.** “Last winter, I watched an eight-year-old shiver at a bus stop that had no roof.” Which technique is this, and what is its usual purpose?
 <!-- id: vce-english34-arg-t3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2370,7 +2880,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. An attack, to discredit an opponent
 - D. A pun, to add humour
 
-**Q282.** “The council's own report found that 62 per cent of residents support the plan.” Which technique is this?
+**Q344.** “The council's own report found that 62 per cent of residents support the plan.” Which technique is this?
 <!-- id: vce-english34-arg-t4 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2379,7 +2889,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Emotive language
 - D. Generalisation
 
-**Q283.** “Some will say the cost is too high. But what is the cost of doing nothing?” What is the writer doing?
+**Q345.** “Some will say the cost is too high. But what is the cost of doing nothing?” What is the writer doing?
 <!-- id: vce-english34-arg-t5 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2388,7 +2898,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Changing the topic
 - D. Acknowledging and rebutting an opposing view
 
-**Q284.** “If we let this happen, our town's heart will be ripped out.” Which techniques are used?
+**Q346.** “If we let this happen, our town's heart will be ripped out.” Which techniques are used?
 <!-- id: vce-english34-arg-t6 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2397,19 +2907,19 @@ How does Barker use the character of Rivers to explore the conflict between duty
 - C. Humour and understatement
 - D. Concession and compromise
 
-**Q285.** In an analysis, why is it not enough to name a technique?
+**Q347.** In an analysis, why is it not enough to name a technique?
 <!-- id: vce-english34-arg-t7 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q286.** What does a strong introduction to a Section C analysis include?
+**Q348.** What does a strong introduction to a Section C analysis include?
 <!-- id: vce-english34-arg-t8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q287.** “Like a tap left running, every week of delay drains another $2 million from our hospitals.” Which combination of techniques is used, and to what end?
+**Q349.** “Like a tap left running, every week of delay drains another $2 million from our hospitals.” Which combination of techniques is used, and to what end?
 <!-- id: vce-english34-arg-tc1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions*
@@ -2423,7 +2933,7 @@ How does Barker use the character of Rivers to explore the conflict between duty
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Persuasive techniques*
 
-**Q288.** Letter to the editor: “Our library is a lifeline”
+**Q350.** Letter to the editor: “Our library is a lifeline”
 <!-- id: vce-english34-arg-p1 -->
 *Info: Extended writing, Text analysis · 15 marks · about 70 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 *Multi-part question · 15 marks · Original material in the style of the VCE English and EAL exam, Section C (analysing argument)*
@@ -2448,7 +2958,7 @@ We are not powerless. The council will vote on 14 March. I urge every reader to 
 
 **d.** Write an analysis of how the writer uses argument and language to persuade readers to share her point of view. *(10 marks)*
 
-**Q289.** Speech: “Give our streets back to people”
+**Q351.** Speech: “Give our streets back to people”
 <!-- id: vce-english34-arg-p2 -->
 *Info: Extended writing, Text analysis · 6 marks · about 25 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 *Multi-part question · 6 marks · Original material in the style of the VCE English and EAL exam, Section C (analysing argument)*
@@ -2471,14 +2981,14 @@ This council has a choice. It can keep thirty parking spaces, or it can keep a g
 
 **c.** Plan an analysis of the speech: write an introduction sentence and three topic sentences that follow the speech's development. *(3 marks)*
 
-**Q290.** Explain the difference between identifying a technique and analysing it. Use the ‘tap left running’ sentence to show an analytical sentence.
+**Q352.** Explain the difference between identifying a technique and analysing it. Use the ‘tap left running’ sentence to show an analytical sentence.
 <!-- id: vce-english34-arg-pc1 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument); harder than most exam questions*
 
 *Written answer*
 
-**Q291.** Real article: “No, Education Minister, we don't have enough evidence to support banning mobile phones in schools”
+**Q353.** Real article: “No, Education Minister, we don't have enough evidence to support banning mobile phones in schools”
 <!-- id: vce-english34-arg-p3 -->
 *Info: Extended writing, Text analysis · 15 marks · about 70 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 *Multi-part question · 15 marks · Original questions in the style of the VCE English and EAL exam, Section C (analysing argument), on a real published article (linked, not reproduced)*
@@ -2497,7 +3007,7 @@ Context: the article responds to the then federal Education Minister's support f
 
 **d.** Write an analysis of how the writers use argument and language to persuade readers to share their point of view. *(8 marks)*
 
-**Q292.** Real article: “Instead of banning kids from online spaces, here's what we should offer them instead”
+**Q354.** Real article: “Instead of banning kids from online spaces, here's what we should offer them instead”
 <!-- id: vce-english34-arg-p4 -->
 *Info: Extended writing, Text analysis · 15 marks · about 70 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 *Multi-part question · 15 marks · Original questions in the style of the VCE English and EAL exam, Section C (analysing argument), on a real published article (linked, not reproduced)*
@@ -2516,19 +3026,19 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 **d.** Write an analysis of how the writer uses argument and language to persuade readers to share her point of view. *(8 marks)*
 
-**Q293.** In the 2020 article on phone bans, Campbell and Third reinterpret a reported improvement of about 6 per cent as an effect size of 0.06. Why might this be persuasive for a general audience?
+**Q355.** In the 2020 article on phone bans, Campbell and Third reinterpret a reported improvement of about 6 per cent as an effect size of 0.06. Why might this be persuasive for a general audience?
 <!-- id: vce-english34-arg-p5 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 
 *Written answer*
 
-**Q294.** Amanda Third's 2024 article on social media bans uses almost no statistics. How does she build credibility instead?
+**Q356.** Amanda Third's 2024 article on social media bans uses almost no statistics. How does she build credibility instead?
 <!-- id: vce-english34-arg-p6 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument)*
 
 *Written answer*
 
-**Q295.** Amanda Third co-wrote the 2020 article on phone bans and wrote the 2024 article on social media bans. What does comparing the two reveal about how she argues?
+**Q357.** Amanda Third co-wrote the 2020 article on phone bans and wrote the 2024 article on social media bans. What does comparing the two reveal about how she argues?
 <!-- id: vce-english34-arg-p7 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument); harder than most exam questions*
@@ -2542,7 +3052,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Persuasive techniques*
 
-**Q296.** An opinion piece opposing a new freeway is printed beside a photograph of a small child holding a parent’s hand at the edge of a busy road. The image mainly supports the argument by
+**Q358.** An opinion piece opposing a new freeway is printed beside a photograph of a small child holding a parent’s hand at the edge of a busy road. The image mainly supports the argument by
 <!-- id: vce-english34-argument-visuals-audio-and-digital-1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2551,7 +3061,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. appealing to readers’ protective feelings about children’s safety
 - D. showing that the writer has studied road design and traffic safety
 
-**Q297.** In a podcast, a speaker says: “We were told it was safe. [pause] It was not safe.” What is the likely effect of the pause?
+**Q359.** In a podcast, a speaker says: “We were told it was safe. [pause] It was not safe.” What is the likely effect of the pause?
 <!-- id: vce-english34-argument-visuals-audio-and-digital-2 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2560,7 +3070,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. It gives the listener time to look up the claim in another source
 - D. It shows that the speaker has forgotten what they planned to say
 
-**Q298.** A cartoon shows a politician pouring water into a bucket full of holes labelled “hospital funding”. What is the cartoon’s main point?
+**Q360.** A cartoon shows a politician pouring water into a bucket full of holes labelled “hospital funding”. What is the cartoon’s main point?
 <!-- id: vce-english34-argument-visuals-audio-and-digital-3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2569,7 +3079,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Money is being spent without fixing the underlying problem
 - D. The politician is personally taking money from hospitals
 
-**Q299.** An online article about housing links the words “thousands of empty homes” to a government report. How might this hyperlink position readers?
+**Q361.** An online article about housing links the words “thousands of empty homes” to a government report. How might this hyperlink position readers?
 <!-- id: vce-english34-argument-visuals-audio-and-digital-4 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2578,7 +3088,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. It proves that the claim is correct, so readers have no reason to question it
 - D. It suggests that the claim can be checked, which makes the writer seem credible
 
-**Q300.** A graph in an advertisement shows sales growing from 100 to 104, but its vertical axis starts at 99. What is the effect?
+**Q362.** A graph in an advertisement shows sales growing from 100 to 104, but its vertical axis starts at 99. What is the effect?
 <!-- id: vce-english34-argument-visuals-audio-and-digital-5 -->
 *Info: Data analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2587,7 +3097,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. The increase is shown accurately, as each axis has labels
 - D. A small increase is made to look like a very large one
 
-**Q301.** In a video, an activist speaks from a flooded kitchen instead of a studio. The setting is most likely chosen to
+**Q363.** In a video, an activist speaks from a flooded kitchen instead of a studio. The setting is most likely chosen to
 <!-- id: vce-english34-argument-visuals-audio-and-digital-6 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2596,7 +3106,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. keep viewers’ attention away from the words that the speaker is saying
 - D. give viewers a balanced view of the arguments on each side of the issue
 
-**Q302.** A writer is introduced as “a nurse of 25 years”. How is this most likely to affect the audience of an article on hospital staffing?
+**Q364.** A writer is introduced as “a nurse of 25 years”. How is this most likely to affect the audience of an article on hospital staffing?
 <!-- id: vce-english34-argument-visuals-audio-and-digital-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2605,31 +3115,31 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. They will assume her article contains no emotive language at all
 - D. They will ignore it, as only the arguments can influence an audience
 
-**Q303.** A letter calling for more street trees is printed with two photographs of the same street: one bare and grey, and the other shaded and green. Explain how the images support the argument.
+**Q365.** A letter calling for more street trees is printed with two photographs of the same street: one bare and grey, and the other shaded and green. Explain how the images support the argument.
 <!-- id: vce-english34-argument-visuals-audio-and-digital-8 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q304.** A radio speaker says quietly: “My son waited nine hours.” She then raises her voice: “Nine. Hours.” Analyse how her delivery supports her argument about hospital waiting times.
+**Q366.** A radio speaker says quietly: “My son waited nine hours.” She then raises her voice: “Nine. Hours.” Analyse how her delivery supports her argument about hospital waiting times.
 <!-- id: vce-english34-argument-visuals-audio-and-digital-9 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q305.** Explain two ways in which the argument of a printed opinion piece might need to change to work as a two-minute online video.
+**Q367.** Explain two ways in which the argument of a printed opinion piece might need to change to work as a two-minute online video.
 <!-- id: vce-english34-argument-visuals-audio-and-digital-10 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q306.** An article claims that a proposed skate park will “bring crime”. The photograph beside it shows a graffitied wall in a different town, with no caption. Evaluate this use of the image.
+**Q368.** An article claims that a proposed skate park will “bring crime”. The photograph beside it shows a graffitied wall in a different town, with no caption. Evaluate this use of the image.
 <!-- id: vce-english34-argument-visuals-audio-and-digital-11 -->
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q307.** A website against live animal export uses a dark background, one close-up of a sheep’s eye, the heading “Look at her.” and a red button that says “Act now”. Explain how these features work together to position the audience.
+**Q369.** A website against live animal export uses a dark background, one close-up of a sheep’s eye, the heading “Look at her.” and a red button that says “Act now”. Explain how these features work together to position the audience.
 <!-- id: vce-english34-argument-visuals-audio-and-digital-c1 -->
 *Challenge question*
 *Info: Text analysis · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -2640,7 +3150,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: Low (comes up less often in exams) · Prerequisites: Persuasive techniques*
 
-**Q308.** Which sentence is the clearest contention for a point of view speech?
+**Q370.** Which sentence is the clearest contention for a point of view speech?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2649,7 +3159,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. This speech will be about public transport and young people.
 - D. Victoria should make public transport free for everyone under 18.
 
-**Q309.** Which response is the best example of respectful disagreement?
+**Q371.** Which response is the best example of respectful disagreement?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2658,7 +3168,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. “You always bring up the cost, because you have never cared about the people who are affected.”
 - D. “Everyone knows that the cost isn’t a problem, so I don’t think we need to keep discussing it.”
 
-**Q310.** What is a rebuttal?
+**Q372.** What is a rebuttal?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2667,7 +3177,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. A statement that admits the opposing side is right
 - D. A summary of the main points at the end of a speech
 
-**Q311.** Which order gives a point of view speech the most logical development?
+**Q373.** Which order gives a point of view speech the most logical development?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2676,7 +3186,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. An answer to objections, problem, call to action, its effects, a solution
 - D. A solution, call to action, problem, an answer to objections, its effects
 
-**Q312.** A student says: “We can’t trust her view on recycling, as she failed Science.” Why is this a weak argument?
+**Q374.** A student says: “We can’t trust her view on recycling, as she failed Science.” Why is this a weak argument?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2685,7 +3195,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. It uses an example that is taken from the wrong school subject
 - D. It attacks the person and does not deal with what she has argued
 
-**Q313.** Which question shows active listening in a class discussion?
+**Q375.** Which question shows active listening in a class discussion?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2694,7 +3204,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. “Can we go on to my point now, as I have been waiting for quite a long time to say it?”
 - D. “What was the topic again? I was thinking about something else while you spoke.”
 
-**Q314.** A speaker finishes: “So sign the petition at the back of the hall. Tonight.” Why is “Tonight” said on its own?
+**Q376.** A speaker finishes: “So sign the petition at the back of the hall. Tonight.” Why is “Tonight” said on its own?
 <!-- id: vce-english34-argument-presenting-a-point-of-view-7 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
 
@@ -2703,31 +3213,31 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. The word corrects a mistake in the sentence before
 - D. The word tells the audience when the speech began
 
-**Q315.** Write a rebuttal of this argument: “School uniforms should go, because students should be free to express themselves.”
+**Q377.** Write a rebuttal of this argument: “School uniforms should go, because students should be free to express themselves.”
 <!-- id: vce-english34-argument-presenting-a-point-of-view-8 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q316.** Mark up this line for delivery, using / for a pause and capitals for stress, and explain one choice: “We had a chance to fix this and we did nothing.”
+**Q378.** Mark up this line for delivery, using / for a pause and capitals for stress, and explain one choice: “We had a chance to fix this and we did nothing.”
 <!-- id: vce-english34-argument-presenting-a-point-of-view-9 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q317.** Turn this written sentence into one that suits a speech: “It has been demonstrated by recent research that insufficient sleep has a detrimental effect on the academic performance of adolescents.”
+**Q379.** Turn this written sentence into one that suits a speech: “It has been demonstrated by recent research that insufficient sleep has a detrimental effect on the academic performance of adolescents.”
 <!-- id: vce-english34-argument-presenting-a-point-of-view-10 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q318.** You are presenting a point of view on whether voting should start at 16. Name two different types of evidence you could use, and explain how each would position an audience of Year 11 students.
+**Q380.** You are presenting a point of view on whether voting should start at 16. Name two different types of evidence you could use, and explain how each would position an audience of Year 11 students.
 <!-- id: vce-english34-argument-presenting-a-point-of-view-11 -->
 *Info: Application · about 4 marks · about 8 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q319.** You support banning cars from the main street. A shop owner in the audience says: “I’ll lose my business.” Write a reply of three or four sentences that shows respectful disagreement and rebuttal.
+**Q381.** You support banning cars from the main street. A shop owner in the audience says: “I’ll lose my business.” Write a reply of three or four sentences that shows respectful disagreement and rebuttal.
 <!-- id: vce-english34-argument-presenting-a-point-of-view-c1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 8 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -2740,7 +3250,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q320.** A student writes about moving house at the age of ten, and focuses on what the move taught them about friendship. What is the main purpose?
+**Q382.** A student writes about moving house at the age of ten, and focuses on what the move taught them about friendship. What is the main purpose?
 <!-- id: vce-english34-creating-purpose-audience-context-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2749,7 +3259,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. To instruct
 - D. To reflect
 
-**Q321.** Which opening best suits a piece whose purpose is to argue?
+**Q383.** Which opening best suits a piece whose purpose is to argue?
 <!-- id: vce-english34-creating-purpose-audience-context-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2758,7 +3268,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Chlorine works by breaking down the cell walls of bacteria in the water.
 - D. I didn’t know, the first time I jumped in, how much I’d miss that place.
 
-**Q322.** A writer turns their essay on river pollution into a speech for a school assembly. Which change best suits the new mode?
+**Q384.** A writer turns their essay on river pollution into a speech for a school assembly. Which change best suits the new mode?
 <!-- id: vce-english34-creating-purpose-audience-context-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2767,7 +3277,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Denser vocabulary, so that listeners will know that the topic is serious
 - D. More subheadings, so that listeners can find the section that they want
 
-**Q323.** Which audience description would help a writer most when planning a piece?
+**Q385.** Which audience description would help a writer most when planning a piece?
 <!-- id: vce-english34-creating-purpose-audience-context-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2776,7 +3286,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. People of all ages who might find the topic useful
 - D. Year 7 students who are about to start at a new school
 
-**Q324.** In the study design, “context” includes mode. What does mode mean?
+**Q386.** In the study design, “context” includes mode. What does mode mean?
 <!-- id: vce-english34-creating-purpose-audience-context-5 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2785,7 +3295,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Whether the audience will read, hear or view the text
 - D. Whether the writer agrees with the ideas in the text
 
-**Q325.** A blog post for teenagers about exam nerves begins: “It is incumbent upon the examinee to regulate physiological arousal.” What is the main problem?
+**Q387.** A blog post for teenagers about exam nerves begins: “It is incumbent upon the examinee to regulate physiological arousal.” What is the main problem?
 <!-- id: vce-english34-creating-purpose-audience-context-6 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2794,7 +3304,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. The register is too formal for the audience and the context
 - D. The topic is one that teenagers are not likely to know about
 
-**Q326.** Which piece has both a main purpose to explain and a secondary purpose to argue?
+**Q388.** Which piece has both a main purpose to explain and a secondary purpose to argue?
 <!-- id: vce-english34-creating-purpose-audience-context-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2803,31 +3313,31 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. A diary entry in which the writer thinks about a jacket that belonged to their father
 - D. A set of instructions that shows a beginner how to sew a button back onto a shirt
 
-**Q327.** Name the four purposes for writing in the VCE English study design, and match each with a suitable form.
+**Q389.** Name the four purposes for writing in the VCE English study design, and match each with a suitable form.
 <!-- id: vce-english34-creating-purpose-audience-context-8 -->
 *Info: Recall · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q328.** “Dad kept the tickets.” Rewrite this idea in two ways: as a sentence in a short story, and as a sentence in a feature article about why people keep souvenirs. Explain one difference.
+**Q390.** “Dad kept the tickets.” Rewrite this idea in two ways: as a sentence in a short story, and as a sentence in a feature article about why people keep souvenirs. Explain one difference.
 <!-- id: vce-english34-creating-purpose-audience-context-9 -->
 *Info: Extended writing · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q329.** Explain how a writer’s choice of audience could change a piece about growing up in the country.
+**Q391.** Explain how a writer’s choice of audience could change a piece about growing up in the country.
 <!-- id: vce-english34-creating-purpose-audience-context-10 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q330.** You are writing a speech for a Year 12 graduation. Its main purpose is to reflect. Describe two language choices you would make, and explain how each suits the purpose, audience or mode.
+**Q392.** You are writing a speech for a Year 12 graduation. Its main purpose is to reflect. Describe two language choices you would make, and explain how each suits the purpose, audience or mode.
 <!-- id: vce-english34-creating-purpose-audience-context-11 -->
 *Info: Extended writing · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q331.** A writer wants to argue that a local wetland should be protected, but the audience is farmers who worry about losing land. Explain how the writer could shape voice, evidence and structure for this audience.
+**Q393.** A writer wants to argue that a local wetland should be protected, but the audience is farmers who worry about losing land. Explain how the writer could shape voice, evidence and structure for this audience.
 <!-- id: vce-english34-creating-purpose-audience-context-c1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -2838,7 +3348,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Purpose, audience and context*
 
-**Q332.** “The kitchen smelled of burnt sugar and floor polish.” What is the main effect of this sentence?
+**Q394.** “The kitchen smelled of burnt sugar and floor polish.” What is the main effect of this sentence?
 <!-- id: vce-english34-creating-voice-structure-and-language-1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2847,7 +3357,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Specific sensory detail places the reader in the room
 - D. Formal vocabulary keeps the reader at a distance
 
-**Q333.** A story begins with a woman throwing a suitcase from a window, then goes back three weeks. What is this structure called?
+**Q395.** A story begins with a woman throwing a suitcase from a window, then goes back three weeks. What is this structure called?
 <!-- id: vce-english34-creating-voice-structure-and-language-2 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2856,7 +3366,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. A cyclical structure, which ends where the story began
 - D. Starting in the middle of the action, then using a flashback
 
-**Q334.** “She ran. She ran past the school. She ran until there was no more road.” What does the repetition mainly do?
+**Q396.** “She ran. She ran past the school. She ran until there was no more road.” What does the repetition mainly do?
 <!-- id: vce-english34-creating-voice-structure-and-language-3 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2865,7 +3375,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. It shows that the writer has a limited vocabulary
 - D. It slows the pace so that the reader feels calm
 
-**Q335.** Which sentence uses “show, don’t tell” most effectively to present nervousness?
+**Q397.** Which sentence uses “show, don’t tell” most effectively to present nervousness?
 <!-- id: vce-english34-creating-voice-structure-and-language-4 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2874,7 +3384,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. He felt the kind of nerves that everyone has felt before.
 - D. He was extremely nervous about what was going to happen.
 
-**Q336.** “Yeah nah, reckon we’ll be right,” said Uncle Col. Why might a writer use non-standard English here?
+**Q398.** “Yeah nah, reckon we’ll be right,” said Uncle Col. Why might a writer use non-standard English here?
 <!-- id: vce-english34-creating-voice-structure-and-language-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2883,7 +3393,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. To create a believable voice for the character
 - D. To make the ideas in the piece more formal
 
-**Q337.** Which change would make this sentence more cohesive with the one before it? “The council closed the pool. People were angry.”
+**Q399.** Which change would make this sentence more cohesive with the one before it? “The council closed the pool. People were angry.”
 <!-- id: vce-english34-creating-voice-structure-and-language-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2892,7 +3402,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. As a result, people were angry.
 - D. In the meantime, people were angry.
 
-**Q338.** A personal essay ends by returning to the broken clock in its first paragraph, but now the narrator sees it differently. This ending is effective mainly because it
+**Q400.** A personal essay ends by returning to the broken clock in its first paragraph, but now the narrator sees it differently. This ending is effective mainly because it
 <!-- id: vce-english34-creating-voice-structure-and-language-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -2901,31 +3411,31 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. proves to the reader that the story really happened
 - D. gives the reader new facts about how clocks work
 
-**Q339.** Improve this sentence for a short story, and explain one choice you made: “It was a very hot day and everyone was tired.”
+**Q401.** Improve this sentence for a short story, and explain one choice you made: “It was a very hot day and everyone was tired.”
 <!-- id: vce-english34-creating-voice-structure-and-language-8 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q340.** Explain the difference in effect between first-person and third-person narration in a piece about a family argument.
+**Q402.** Explain the difference in effect between first-person and third-person narration in a piece about a family argument.
 <!-- id: vce-english34-creating-voice-structure-and-language-9 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q341.** “We were the kids who caught the last bus. We were the kids with keys on strings around our necks.” Analyse two language features in this extract and the effect of each.
+**Q403.** “We were the kids who caught the last bus. We were the kids with keys on strings around our necks.” Analyse two language features in this extract and the effect of each.
 <!-- id: vce-english34-creating-voice-structure-and-language-10 -->
 *Info: Text analysis · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q342.** Rewrite these three sentences as one or two with more varied structure: “The market opened. The rain started. Nobody left.”
+**Q404.** Rewrite these three sentences as one or two with more varied structure: “The market opened. The rain started. Nobody left.”
 <!-- id: vce-english34-creating-voice-structure-and-language-11 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q343.** A student’s reflective piece uses five metaphors in its first paragraph: the sea, a machine, a garden, a war and a mirror. Explain the problem, and suggest how to redraft it.
+**Q405.** A student’s reflective piece uses five metaphors in its first paragraph: the sea, a machine, a garden, a war and a mirror. Explain the problem, and suggest how to redraft it.
 <!-- id: vce-english34-creating-voice-structure-and-language-c1 -->
 *Challenge question*
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -2936,7 +3446,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Voice, structure and language*
 
-**Q344.** What is the main role of a mentor text in VCE English?
+**Q406.** What is the main role of a mentor text in VCE English?
 <!-- id: vce-english34-creating-process-and-commentary-1 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2945,7 +3455,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. To give students quotations that they need to analyse in the final examination
 - D. To model how effective writing works, so that students can try its techniques
 
-**Q345.** Which feedback on a draft would be most useful to the writer?
+**Q407.** Which feedback on a draft would be most useful to the writer?
 <!-- id: vce-english34-creating-process-and-commentary-2 -->
 *Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2954,7 +3464,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. “I don’t think that this is the kind of story I would usually read.”
 - D. “This is really good, I liked all of it and I wouldn’t change anything.”
 
-**Q346.** Which change is an example of editing for ideas, and not of proofreading?
+**Q408.** Which change is an example of editing for ideas, and not of proofreading?
 <!-- id: vce-english34-creating-process-and-commentary-3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2963,7 +3473,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Correcting “their” to “there” in the second sentence of the piece
 - D. Cutting a paragraph that doesn’t add to the main idea of the piece
 
-**Q347.** Which sentence belongs in a commentary on your own writing?
+**Q409.** Which sentence belongs in a commentary on your own writing?
 <!-- id: vce-english34-creating-process-and-commentary-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2972,7 +3482,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. I used short sentences in the crash scene to make the reader feel how fast it happened.
 - D. Car accidents are a serious problem in this country, and drivers should all slow down.
 
-**Q348.** A student has the idea “protest” and nothing else. Which question is most likely to lead to an original piece?
+**Q410.** A student has the idea “protest” and nothing else. Which question is most likely to lead to an original piece?
 <!-- id: vce-english34-creating-process-and-commentary-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2981,7 +3491,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Which protest had the most people attending?
 - D. Is protesting a good thing or is it a bad thing?
 
-**Q349.** Why might a writer read a draft aloud?
+**Q411.** Why might a writer read a draft aloud?
 <!-- id: vce-english34-creating-process-and-commentary-6 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -2990,31 +3500,31 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. To make sure that the spelling of each word is right
 - D. To hear awkward rhythm, repetition and missing words
 
-**Q350.** Give two strategies for generating ideas from an unfamiliar stimulus image, and explain how each helps.
+**Q412.** Give two strategies for generating ideas from an unfamiliar stimulus image, and explain how each helps.
 <!-- id: vce-english34-creating-process-and-commentary-7 -->
 *Info: Conceptual · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q351.** Turn this weak commentary sentence into a strong one: “I used imagery to make my story more interesting.”
+**Q413.** Turn this weak commentary sentence into a strong one: “I used imagery to make my story more interesting.”
 <!-- id: vce-english34-creating-process-and-commentary-8 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q352.** A classmate suggests that you cut your favourite sentence, because it repeats an idea from earlier. Describe how you would decide whether to accept the feedback.
+**Q414.** A classmate suggests that you cut your favourite sentence, because it repeats an idea from earlier. Describe how you would decide whether to accept the feedback.
 <!-- id: vce-english34-creating-process-and-commentary-9 -->
 *Info: Evaluation · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q353.** You have borrowed a structure from a mentor text: short scenes, each headed by a time of day. Explain how to use this in your own piece without copying.
+**Q415.** You have borrowed a structure from a mentor text: short scenes, each headed by a time of day. Explain how to use this in your own piece without copying.
 <!-- id: vce-english34-creating-process-and-commentary-10 -->
 *Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q354.** Write a commentary paragraph of about 80 words on this opening from a speech for a school assembly: “Put your hand up if you’ve ever eaten lunch alone. Keep it up. Now look around.”
+**Q416.** Write a commentary paragraph of about 80 words on this opening from a speech for a school assembly: “Put your hand up if you’ve ever eaten lunch alone. Keep it up. Now look around.”
 <!-- id: vce-english34-creating-process-and-commentary-c1 -->
 *Challenge question*
 *Info: Extended writing · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -3025,7 +3535,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Purpose, audience and context; Voice, structure and language*
 
-**Q355.** Creating a text: “The way back”
+**Q417.** Creating a text: “The way back”
 <!-- id: vce-english34-creating-practice-1 -->
 *Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
 *Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
@@ -3044,7 +3554,7 @@ Stimulus 3: Description of an image: a child and an old man look out from a hill
 
 **c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
 
-**Q356.** Creating a text: “After the march”
+**Q418.** Creating a text: “After the march”
 <!-- id: vce-english34-creating-practice-2 -->
 *Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
 *Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
@@ -3063,7 +3573,7 @@ Stimulus 3: Description of an image: a street at night, empty except for a sweep
 
 **c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
 
-**Q357.** Creating a text: “The version I tell”
+**Q419.** Creating a text: “The version I tell”
 <!-- id: vce-english34-creating-practice-3 -->
 *Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
 *Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
@@ -3082,7 +3592,7 @@ Stimulus 3: Description of an image: a suitcase with three different airline tag
 
 **c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
 
-**Q358.** Creating a text: “House rules”
+**Q420.** Creating a text: “House rules”
 <!-- id: vce-english34-creating-practice-4 -->
 *Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
 *Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
@@ -3101,7 +3611,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 
 **c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
 
-**Q359.** You planned a short story for the title “The last game”, but with 20 minutes left you have written only the opening scene. Explain how you could change your plan so that the piece still works as a whole.
+**Q421.** You planned a short story for the title “The last game”, but with 20 minutes left you have written only the opening scene. Explain how you could change your plan so that the piece still works as a whole.
 <!-- id: vce-english34-creating-practice-c1 -->
 *Challenge question*
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text); harder than most exam questions*
@@ -3114,7 +3624,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q360.** “He laughed when they told him. Then he asked them to say it again.” What does the second sentence suggest?
+**Q422.** “He laughed when they told him. Then he asked them to say it again.” What does the second sentence suggest?
 <!-- id: vce-english34-reading-listening-and-discussion-1 -->
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3123,7 +3633,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. He is angry with them, as they have interrupted his work
 - D. He found the news funny and wants to enjoy it a second time
 
-**Q361.** A novel moves between a mother’s letters and her daughter’s diary, and the two describe the same dinner differently. What is the main effect?
+**Q423.** A novel moves between a mother’s letters and her daughter’s diary, and the two describe the same dinner differently. What is the main effect?
 <!-- id: vce-english34-reading-listening-and-discussion-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3132,7 +3642,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Readers can be sure that the mother’s account is the accurate one
 - D. Readers have to weigh two limited points of view against each other
 
-**Q362.** What does the function of a setting mean in the study of a text?
+**Q424.** What does the function of a setting mean in the study of a text?
 <!-- id: vce-english34-reading-listening-and-discussion-3 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3141,7 +3651,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. How the place and time shape characters, conflict and meaning
 - D. How many pages the author has used to describe the place
 
-**Q363.** Which question is most useful for exploring the values in a text?
+**Q425.** Which question is most useful for exploring the values in a text?
 <!-- id: vce-english34-reading-listening-and-discussion-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3150,7 +3660,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Which behaviour does the text reward, and which does it punish?
 - D. What is the name of the town in which the text is set?
 
-**Q364.** While listening to an interview with an author, a student hears: “But what really mattered to me was the river.” Which words signal that a key point is coming?
+**Q426.** While listening to an interview with an author, a student hears: “But what really mattered to me was the river.” Which words signal that a key point is coming?
 <!-- id: vce-english34-reading-listening-and-discussion-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3159,7 +3669,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. “But what really mattered”
 - D. “me was the”
 
-**Q365.** Before listening to a talk on life in the 1930s, a student writes down what they already know about the Great Depression. How does this help?
+**Q427.** Before listening to a talk on life in the 1930s, a student writes down what they already know about the Great Depression. How does this help?
 <!-- id: vce-english34-reading-listening-and-discussion-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3168,7 +3678,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Existing knowledge replaces the need to listen to the details of the talk itself
 - D. Existing knowledge gives a frame for predicting and understanding what is said
 
-**Q366.** In a discussion, a classmate says: “I think the narrator is lying.” Which reply best builds on the idea?
+**Q428.** In a discussion, a classmate says: “I think the narrator is lying.” Which reply best builds on the idea?
 <!-- id: vce-english34-reading-listening-and-discussion-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
 
@@ -3177,31 +3687,31 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. “Okay. I agree with that, and I think everybody else in the group agrees as well.”
 - D. “Yes, and the dates don’t match in Part Two, so maybe she is lying to herself too.”
 
-**Q367.** “The new neighbours had curtains by lunchtime. Mrs Hale had been in Fern Street for thirty years and still used newspaper.” What can a reader infer about Mrs Hale? Support your answer with evidence.
+**Q429.** “The new neighbours had curtains by lunchtime. Mrs Hale had been in Fern Street for thirty years and still used newspaper.” What can a reader infer about Mrs Hale? Support your answer with evidence.
 <!-- id: vce-english34-reading-listening-and-discussion-8 -->
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q368.** Explain how a stressed word can change the meaning of a spoken sentence, using “I didn’t say she took it” as your example.
+**Q430.** Explain how a stressed word can change the meaning of a spoken sentence, using “I didn’t say she took it” as your example.
 <!-- id: vce-english34-reading-listening-and-discussion-9 -->
 *Info: Application · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q369.** Describe two reading strategies you could use when a chapter of a set text is confusing, and explain how each would help.
+**Q431.** Describe two reading strategies you could use when a chapter of a set text is confusing, and explain how each would help.
 <!-- id: vce-english34-reading-listening-and-discussion-10 -->
 *Info: Conceptual · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q370.** Two students disagree about whether a character’s final choice is brave or selfish. Explain how they could use the text to have a productive discussion.
+**Q432.** Two students disagree about whether a character’s final choice is brave or selfish. Explain how they could use the text to have a productive discussion.
 <!-- id: vce-english34-reading-listening-and-discussion-11 -->
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q371.** “The museum guide said the settlers ‘opened up’ the valley. Aunty June, at the back of the group, said, ‘It wasn’t closed.’” Explain how this extract presents a conflict of values.
+**Q433.** “The museum guide said the settlers ‘opened up’ the valley. Aunty June, at the back of the group, said, ‘It wasn’t closed.’” Explain how this extract presents a conflict of values.
 <!-- id: vce-english34-reading-listening-and-discussion-c1 -->
 *Challenge question*
 *Info: Text analysis · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -3212,7 +3722,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Reading closely, listening and discussion*
 
-**Q372.** What is the first thing to do with the essay topic “The characters in the text are defeated by their own pride. Do you agree?”
+**Q434.** What is the first thing to do with the essay topic “The characters in the text are defeated by their own pride. Do you agree?”
 <!-- id: vce-english34-analytical-writing-skills-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3221,7 +3731,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. List as many quotations as possible from the first chapter of the text
 - D. Work out what “defeated” and “pride” could mean for different characters
 
-**Q373.** Which topic sentence is most analytical?
+**Q435.** Which topic sentence is most analytical?
 <!-- id: vce-english34-analytical-writing-skills-2 -->
 *Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3230,7 +3740,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Another important part of the text that I will discuss is the scene with the storm.
 - D. The author uses the storm to expose how fragile the family’s peace has always been.
 
-**Q374.** Which sentence embeds a quotation correctly?
+**Q436.** Which sentence embeds a quotation correctly?
 <!-- id: vce-english34-analytical-writing-skills-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3239,7 +3749,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. “A held breath” is a quote from the text that shows the family is waiting for some bad news.
 - D. The narrator calls the house, “A held breath,” this suggests the family is waiting for bad news.
 
-**Q375.** Which verb best completes this sentence? “By ending the play in silence, the playwright ___ that some losses can’t be put into words.”
+**Q437.** Which verb best completes this sentence? “By ending the play in silence, the playwright ___ that some losses can’t be put into words.”
 <!-- id: vce-english34-analytical-writing-skills-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3248,7 +3758,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. feels
 - D. proves
 
-**Q376.** Which sentence is correct Standard Australian English?
+**Q438.** Which sentence is correct Standard Australian English?
 <!-- id: vce-english34-analytical-writing-skills-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3257,7 +3767,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. The author’s choices, including the setting, shapes the reader’s response.
 - D. The author’s choices including the setting, shape the readers’ response’s.
 
-**Q377.** Which word group correctly completes this sentence? “___ the narrator is unreliable, readers must judge events for themselves.”
+**Q439.** Which word group correctly completes this sentence? “___ the narrator is unreliable, readers must judge events for themselves.”
 <!-- id: vce-english34-analytical-writing-skills-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3266,7 +3776,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. However
 - D. Because
 
-**Q378.** Which pair of sentences shows the best link between two body paragraphs?
+**Q440.** Which pair of sentences shows the best link between two body paragraphs?
 <!-- id: vce-english34-analytical-writing-skills-7 -->
 *Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
 
@@ -3275,31 +3785,31 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. “In the next paragraph, I am going to talk about power.”
 - D. “Power is also in the text, and it is very important too.”
 
-**Q379.** Write a contention for this topic, using a text you have studied: “The setting is as important as any of the characters.” To what extent do you agree?
+**Q441.** Write a contention for this topic, using a text you have studied: “The setting is as important as any of the characters.” To what extent do you agree?
 <!-- id: vce-english34-analytical-writing-skills-8 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q380.** Explain the difference between the explicit and implicit ideas in a text, using an example from a text you have studied or this line: “She set two places at the table, as she had every night since the funeral.”
+**Q442.** Explain the difference between the explicit and implicit ideas in a text, using an example from a text you have studied or this line: “She set two places at the table, as she had every night since the funeral.”
 <!-- id: vce-english34-analytical-writing-skills-9 -->
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q381.** Correct the errors in this passage: “The texts main character, refuses to forgive his brother, this effects everyone around them.”
+**Q443.** Correct the errors in this passage: “The texts main character, refuses to forgive his brother, this effects everyone around them.”
 <!-- id: vce-english34-analytical-writing-skills-10 -->
 *Info: Application · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q382.** Improve this analytical sentence, and explain what you changed: “The author uses a lot of techniques to show that the character is sad.”
+**Q444.** Improve this analytical sentence, and explain what you changed: “The author uses a lot of techniques to show that the character is sad.”
 <!-- id: vce-english34-analytical-writing-skills-11 -->
 *Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
 
 *Written answer*
 
-**Q383.** Explain how knowledge of the historical context of a text can strengthen an essay, and how it can weaken one.
+**Q445.** Explain how knowledge of the historical context of a text can strengthen an essay, and how it can weaken one.
 <!-- id: vce-english34-analytical-writing-skills-c1 -->
 *Challenge question*
 *Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
@@ -3312,7 +3822,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read at least one text*
 
-**Q384.** In text response, an author's ‘views and values’ are best described as:
+**Q446.** In text response, an author's ‘views and values’ are best described as:
 <!-- id: vce-english34-challenge-1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Text response skills (Section A)*
@@ -3322,7 +3832,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Your own opinion of whether the text is enjoyable and well written
 - D. The ideas about people and society that the text suggests the author holds, endorses or criticises
 
-**Q385.** Which is the strongest use of evidence in an analytical paragraph?
+**Q447.** Which is the strongest use of evidence in an analytical paragraph?
 <!-- id: vce-english34-challenge-2 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Text response skills (Section A)*
@@ -3332,14 +3842,14 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. A summary of the chapter where the quotation appears
 - D. A quotation placed at the end of the paragraph with no comment
 
-**Q386.** Rewrite this weak topic sentence so that it makes an argument: ‘In Chapter 23, Jane and Rochester talk in the orchard.’
+**Q448.** Rewrite this weak topic sentence so that it makes an argument: ‘In Chapter 23, Jane and Rochester talk in the orchard.’
 <!-- id: vce-english34-challenge-3 -->
 *Challenge question*
 *Info: Extended writing · about 2 marks · about 5 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions · Topic: Practice essays*
 
 *Written answer*
 
-**Q387.** A writer concedes a point before rebutting it. The main persuasive purpose is to:
+**Q449.** A writer concedes a point before rebutting it. The main persuasive purpose is to:
 <!-- id: vce-english34-challenge-4 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Persuasive techniques*
@@ -3349,7 +3859,7 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Appear fair and reasonable, which makes the rebuttal more convincing
 - D. Confuse the reader
 
-**Q388.** An opinion piece opens with a warm personal anecdote and ends with a stern call to action. A strong analysis would:
+**Q450.** An opinion piece opens with a warm personal anecdote and ends with a stern call to action. A strong analysis would:
 <!-- id: vce-english34-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument); harder than most exam questions · Topic: Practice analyses*
@@ -3359,21 +3869,21 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Summarise the anecdote in detail, then state the writer's contention
 - D. Set tone aside and identify as many persuasive techniques as possible
 
-**Q389.** Explain how an image placed beside an opinion piece can support the written argument. Give an example.
+**Q451.** Explain how an image placed beside an opinion piece can support the written argument. Give an example.
 <!-- id: vce-english34-challenge-6 -->
 *Challenge question*
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Persuasive techniques*
 
 *Written answer*
 
-**Q390.** Explain how Brontë uses Helen Burns to develop ideas in Jane Eyre.
+**Q452.** Explain how Brontë uses Helen Burns to develop ideas in Jane Eyre.
 <!-- id: vce-english34-challenge-7 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Characters, themes and values*
 
 *Written answer*
 
-**Q391.** For the topic ‘Shakespeare's Illyria is a world where love makes everyone foolish’, the best first step is to:
+**Q453.** For the topic ‘Shakespeare's Illyria is a world where love makes everyone foolish’, the best first step is to:
 <!-- id: vce-english34-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions · Topic: Practice essays*
@@ -3383,14 +3893,14 @@ Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle
 - C. Explain Shakespeare's life and the Elizabethan views of love that influenced the play
 - D. Set aside ‘love’ and write about disguise instead, as the play's real concern
 
-**Q392.** Explain how the Malvolio subplot comments on the main plot of Twelfth Night.
+**Q454.** Explain how the Malvolio subplot comments on the main plot of Twelfth Night.
 <!-- id: vce-english34-challenge-9 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Structure, style and techniques*
 
 *Written answer*
 
-**Q393.** A Section C article targets two audiences: local parents and the council. Explain how a writer might position each one differently within the same piece.
+**Q455.** A Section C article targets two audiences: local parents and the council. Explain how a writer might position each one differently within the same piece.
 <!-- id: vce-english34-challenge-10 -->
 *Challenge question*
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Persuasive techniques*
