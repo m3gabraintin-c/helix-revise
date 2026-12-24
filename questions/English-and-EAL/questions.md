@@ -2538,13 +2538,781 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. She changed her view and now supports bans
 - D. Both articles are written mainly for children
 
+#### Visuals, audio and digital texts
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Persuasive techniques*
+
+**Q296.** An opinion piece opposing a new freeway is printed beside a photograph of a small child holding a parent’s hand at the edge of a busy road. The image mainly supports the argument by
+<!-- id: vce-english34-argument-visuals-audio-and-digital-1 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. presenting the view of drivers who would use the new freeway
+- B. giving statistical evidence that the freeway will increase traffic
+- C. appealing to readers’ protective feelings about children’s safety
+- D. showing that the writer has studied road design and traffic safety
+
+**Q297.** In a podcast, a speaker says: “We were told it was safe. [pause] It was not safe.” What is the likely effect of the pause?
+<!-- id: vce-english34-argument-visuals-audio-and-digital-2 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. It makes the tone lighter, as the speaker is about to tell a joke
+- B. It builds tension and puts stress on the correction that follows
+- C. It gives the listener time to look up the claim in another source
+- D. It shows that the speaker has forgotten what they planned to say
+
+**Q298.** A cartoon shows a politician pouring water into a bucket full of holes labelled “hospital funding”. What is the cartoon’s main point?
+<!-- id: vce-english34-argument-visuals-audio-and-digital-3 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Hospitals are using far too much water during a drought
+- B. The politician has refused to give any money to hospitals
+- C. Money is being spent without fixing the underlying problem
+- D. The politician is personally taking money from hospitals
+
+**Q299.** An online article about housing links the words “thousands of empty homes” to a government report. How might this hyperlink position readers?
+<!-- id: vce-english34-argument-visuals-audio-and-digital-4 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. It distracts readers, as links always weaken the flow of a written argument
+- B. It shows that the writer is unsure of the claim and wants readers to verify it
+- C. It proves that the claim is correct, so readers have no reason to question it
+- D. It suggests that the claim can be checked, which makes the writer seem credible
+
+**Q300.** A graph in an advertisement shows sales growing from 100 to 104, but its vertical axis starts at 99. What is the effect?
+<!-- id: vce-english34-argument-visuals-audio-and-digital-5 -->
+*Info: Data analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. The increase is hidden, as the graph has no bar for zero
+- B. A large increase is made to look like a very small one
+- C. The increase is shown accurately, as each axis has labels
+- D. A small increase is made to look like a very large one
+
+**Q301.** In a video, an activist speaks from a flooded kitchen instead of a studio. The setting is most likely chosen to
+<!-- id: vce-english34-argument-visuals-audio-and-digital-6 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. make the damage visible and present the speaker as someone directly affected
+- B. show that the speaker does not have the funds to pay for a proper studio
+- C. keep viewers’ attention away from the words that the speaker is saying
+- D. give viewers a balanced view of the arguments on each side of the issue
+
+**Q302.** A writer is introduced as “a nurse of 25 years”. How is this most likely to affect the audience of an article on hospital staffing?
+<!-- id: vce-english34-argument-visuals-audio-and-digital-7 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. They may trust her less, as nurses are not allowed to have opinions
+- B. They may trust her more, as she has first-hand knowledge of the issue
+- C. They will assume her article contains no emotive language at all
+- D. They will ignore it, as only the arguments can influence an audience
+
+**Q303.** A letter calling for more street trees is printed with two photographs of the same street: one bare and grey, and the other shaded and green. Explain how the images support the argument.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-8 -->
+*Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q304.** A radio speaker says quietly: “My son waited nine hours.” She then raises her voice: “Nine. Hours.” Analyse how her delivery supports her argument about hospital waiting times.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-9 -->
+*Info: Text analysis · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q305.** Explain two ways in which the argument of a printed opinion piece might need to change to work as a two-minute online video.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-10 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q306.** An article claims that a proposed skate park will “bring crime”. The photograph beside it shows a graffitied wall in a different town, with no caption. Evaluate this use of the image.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-11 -->
+*Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q307.** A website against live animal export uses a dark background, one close-up of a sheep’s eye, the heading “Look at her.” and a red button that says “Act now”. Explain how these features work together to position the audience.
+<!-- id: vce-english34-argument-visuals-audio-and-digital-c1 -->
+*Challenge question*
+*Info: Text analysis · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+#### Presenting a point of view
+
+*Exam relevance: Low (comes up less often in exams) · Prerequisites: Persuasive techniques*
+
+**Q308.** Which sentence is the clearest contention for a point of view speech?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-1 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. Public transport in Victoria is something that many people use.
+- B. Is public transport in Victoria really as good as it could be?
+- C. This speech will be about public transport and young people.
+- D. Victoria should make public transport free for everyone under 18.
+
+**Q309.** Which response is the best example of respectful disagreement?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-2 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. “Anyone who is worried about the cost obviously hasn’t bothered to look at any of the figures.”
+- B. “I understand the concern about cost, but the figures show that it would be repaid within three years.”
+- C. “You always bring up the cost, because you have never cared about the people who are affected.”
+- D. “Everyone knows that the cost isn’t a problem, so I don’t think we need to keep discussing it.”
+
+**Q310.** What is a rebuttal?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. A story that is used to gain the audience’s attention
+- B. An answer that shows why an opposing argument is weak
+- C. A statement that admits the opposing side is right
+- D. A summary of the main points at the end of a speech
+
+**Q311.** Which order gives a point of view speech the most logical development?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. Call to action, a solution, an answer to objections, its effects, problem
+- B. Problem, its effects, a solution, an answer to objections, a call to action
+- C. An answer to objections, problem, call to action, its effects, a solution
+- D. A solution, call to action, problem, an answer to objections, its effects
+
+**Q312.** A student says: “We can’t trust her view on recycling, as she failed Science.” Why is this a weak argument?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-5 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. It uses the word “we”, so it is unclear who holds the opinion
+- B. It is too short to be used as part of a formal class discussion
+- C. It uses an example that is taken from the wrong school subject
+- D. It attacks the person and does not deal with what she has argued
+
+**Q313.** Which question shows active listening in a class discussion?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-6 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. “When you said that it was unfair, did you mean unfair to the workers or to the customers?”
+- B. “Why does everybody in this class keep on saying the same thing about the topic?”
+- C. “Can we go on to my point now, as I have been waiting for quite a long time to say it?”
+- D. “What was the topic again? I was thinking about something else while you spoke.”
+
+**Q314.** A speaker finishes: “So sign the petition at the back of the hall. Tonight.” Why is “Tonight” said on its own?
+<!-- id: vce-english34-argument-presenting-a-point-of-view-7 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); practice item: the exam has no multiple choice*
+
+- A. The pause shows that the speaker has lost their place
+- B. The pause and stress on one word create urgency
+- C. The word corrects a mistake in the sentence before
+- D. The word tells the audience when the speech began
+
+**Q315.** Write a rebuttal of this argument: “School uniforms should go, because students should be free to express themselves.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q316.** Mark up this line for delivery, using / for a pause and capitals for stress, and explain one choice: “We had a chance to fix this and we did nothing.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-9 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q317.** Turn this written sentence into one that suits a speech: “It has been demonstrated by recent research that insufficient sleep has a detrimental effect on the academic performance of adolescents.”
+<!-- id: vce-english34-argument-presenting-a-point-of-view-10 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q318.** You are presenting a point of view on whether voting should start at 16. Name two different types of evidence you could use, and explain how each would position an audience of Year 11 students.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-11 -->
+*Info: Application · about 4 marks · about 8 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q319.** You support banning cars from the main street. A shop owner in the audience says: “I’ll lose my business.” Write a reply of three or four sentences that shows respectful disagreement and rebuttal.
+<!-- id: vce-english34-argument-presenting-a-point-of-view-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 8 min · Exam relevance: Low (comes up less often in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+### Creating texts (Section B)
+
+#### Purpose, audience and context
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: none*
+
+**Q320.** A student writes about moving house at the age of ten, and focuses on what the move taught them about friendship. What is the main purpose?
+<!-- id: vce-english34-creating-purpose-audience-context-1 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. To explain
+- B. To argue
+- C. To instruct
+- D. To reflect
+
+**Q321.** Which opening best suits a piece whose purpose is to argue?
+<!-- id: vce-english34-creating-purpose-audience-context-2 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. The water was so cold that my teeth ached before I reached the ladder.
+- B. Our town needs a public pool, and it needs one before next summer.
+- C. Chlorine works by breaking down the cell walls of bacteria in the water.
+- D. I didn’t know, the first time I jumped in, how much I’d miss that place.
+
+**Q322.** A writer turns their essay on river pollution into a speech for a school assembly. Which change best suits the new mode?
+<!-- id: vce-english34-creating-purpose-audience-context-3 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Shorter sentences and repeated key phrases, so that listeners can follow
+- B. Longer paragraphs and footnotes, so that listeners can check the sources
+- C. Denser vocabulary, so that listeners will know that the topic is serious
+- D. More subheadings, so that listeners can find the section that they want
+
+**Q323.** Which audience description would help a writer most when planning a piece?
+<!-- id: vce-english34-creating-purpose-audience-context-4 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Everyone who enjoys reading well-written pieces
+- B. The general public, including children and adults
+- C. People of all ages who might find the topic useful
+- D. Year 7 students who are about to start at a new school
+
+**Q324.** In the study design, “context” includes mode. What does mode mean?
+<!-- id: vce-english34-creating-purpose-audience-context-5 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Whether the text is serious or humorous in its tone
+- B. Whether the text was written recently or long ago
+- C. Whether the audience will read, hear or view the text
+- D. Whether the writer agrees with the ideas in the text
+
+**Q325.** A blog post for teenagers about exam nerves begins: “It is incumbent upon the examinee to regulate physiological arousal.” What is the main problem?
+<!-- id: vce-english34-creating-purpose-audience-context-6 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. The purpose is unclear, as the sentence gives no opinion
+- B. The sentence is in the present tense, which is wrong for a blog
+- C. The register is too formal for the audience and the context
+- D. The topic is one that teenagers are not likely to know about
+
+**Q326.** Which piece has both a main purpose to explain and a secondary purpose to argue?
+<!-- id: vce-english34-creating-purpose-audience-context-7 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. A short story about a tailor who loses his shop and has to begin again in a new town
+- B. An article that shows how fast fashion is made and ends by urging readers to buy less
+- C. A diary entry in which the writer thinks about a jacket that belonged to their father
+- D. A set of instructions that shows a beginner how to sew a button back onto a shirt
+
+**Q327.** Name the four purposes for writing in the VCE English study design, and match each with a suitable form.
+<!-- id: vce-english34-creating-purpose-audience-context-8 -->
+*Info: Recall · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q328.** “Dad kept the tickets.” Rewrite this idea in two ways: as a sentence in a short story, and as a sentence in a feature article about why people keep souvenirs. Explain one difference.
+<!-- id: vce-english34-creating-purpose-audience-context-9 -->
+*Info: Extended writing · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q329.** Explain how a writer’s choice of audience could change a piece about growing up in the country.
+<!-- id: vce-english34-creating-purpose-audience-context-10 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q330.** You are writing a speech for a Year 12 graduation. Its main purpose is to reflect. Describe two language choices you would make, and explain how each suits the purpose, audience or mode.
+<!-- id: vce-english34-creating-purpose-audience-context-11 -->
+*Info: Extended writing · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q331.** A writer wants to argue that a local wetland should be protected, but the audience is farmers who worry about losing land. Explain how the writer could shape voice, evidence and structure for this audience.
+<!-- id: vce-english34-creating-purpose-audience-context-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+#### Voice, structure and language
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Purpose, audience and context*
+
+**Q332.** “The kitchen smelled of burnt sugar and floor polish.” What is the main effect of this sentence?
+<!-- id: vce-english34-creating-voice-structure-and-language-1 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. A metaphor suggests that the family is falling apart
+- B. A generalisation shows that all kitchens are similar
+- C. Specific sensory detail places the reader in the room
+- D. Formal vocabulary keeps the reader at a distance
+
+**Q333.** A story begins with a woman throwing a suitcase from a window, then goes back three weeks. What is this structure called?
+<!-- id: vce-english34-creating-voice-structure-and-language-2 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. A linear structure, in which events are told in time order
+- B. A framed narrative, in which a character tells another’s story
+- C. A cyclical structure, which ends where the story began
+- D. Starting in the middle of the action, then using a flashback
+
+**Q334.** “She ran. She ran past the school. She ran until there was no more road.” What does the repetition mainly do?
+<!-- id: vce-english34-creating-voice-structure-and-language-3 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. It gives the reader evidence to support a claim
+- B. It creates a steady rhythm that mimics her running
+- C. It shows that the writer has a limited vocabulary
+- D. It slows the pace so that the reader feels calm
+
+**Q335.** Which sentence uses “show, don’t tell” most effectively to present nervousness?
+<!-- id: vce-english34-creating-voice-structure-and-language-4 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. He told his sister that he was feeling nervous that day.
+- B. He folded the bus ticket into smaller and smaller squares.
+- C. He felt the kind of nerves that everyone has felt before.
+- D. He was extremely nervous about what was going to happen.
+
+**Q336.** “Yeah nah, reckon we’ll be right,” said Uncle Col. Why might a writer use non-standard English here?
+<!-- id: vce-english34-creating-voice-structure-and-language-5 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. To show readers the correct form of a phrase
+- B. To stop readers from trusting the narrator
+- C. To create a believable voice for the character
+- D. To make the ideas in the piece more formal
+
+**Q337.** Which change would make this sentence more cohesive with the one before it? “The council closed the pool. People were angry.”
+<!-- id: vce-english34-creating-voice-structure-and-language-6 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. On the other hand, people were angry.
+- B. For example, people were angry.
+- C. As a result, people were angry.
+- D. In the meantime, people were angry.
+
+**Q338.** A personal essay ends by returning to the broken clock in its first paragraph, but now the narrator sees it differently. This ending is effective mainly because it
+<!-- id: vce-english34-creating-voice-structure-and-language-7 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. avoids the need for a main idea in the whole piece
+- B. shows how the narrator’s understanding has changed
+- C. proves to the reader that the story really happened
+- D. gives the reader new facts about how clocks work
+
+**Q339.** Improve this sentence for a short story, and explain one choice you made: “It was a very hot day and everyone was tired.”
+<!-- id: vce-english34-creating-voice-structure-and-language-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q340.** Explain the difference in effect between first-person and third-person narration in a piece about a family argument.
+<!-- id: vce-english34-creating-voice-structure-and-language-9 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q341.** “We were the kids who caught the last bus. We were the kids with keys on strings around our necks.” Analyse two language features in this extract and the effect of each.
+<!-- id: vce-english34-creating-voice-structure-and-language-10 -->
+*Info: Text analysis · about 4 marks · about 8 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q342.** Rewrite these three sentences as one or two with more varied structure: “The market opened. The rain started. Nobody left.”
+<!-- id: vce-english34-creating-voice-structure-and-language-11 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q343.** A student’s reflective piece uses five metaphors in its first paragraph: the sea, a machine, a garden, a war and a mirror. Explain the problem, and suggest how to redraft it.
+<!-- id: vce-english34-creating-voice-structure-and-language-c1 -->
+*Challenge question*
+*Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+#### Mentor texts, drafting and commentary
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Voice, structure and language*
+
+**Q344.** What is the main role of a mentor text in VCE English?
+<!-- id: vce-english34-creating-process-and-commentary-1 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. To provide the topic and the characters that students must use in their writing
+- B. To show the one correct structure that every student’s piece should follow
+- C. To give students quotations that they need to analyse in the final examination
+- D. To model how effective writing works, so that students can try its techniques
+
+**Q345.** Which feedback on a draft would be most useful to the writer?
+<!-- id: vce-english34-creating-process-and-commentary-2 -->
+*Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. “You need to use more techniques so that the piece will sound better.”
+- B. “The ending explains too much; try stopping at the line about the gate.”
+- C. “I don’t think that this is the kind of story I would usually read.”
+- D. “This is really good, I liked all of it and I wouldn’t change anything.”
+
+**Q346.** Which change is an example of editing for ideas, and not of proofreading?
+<!-- id: vce-english34-creating-process-and-commentary-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. Adding a missing full stop to the end of the final paragraph
+- B. Changing the spelling of “color” to “colour” all through the piece
+- C. Correcting “their” to “there” in the second sentence of the piece
+- D. Cutting a paragraph that doesn’t add to the main idea of the piece
+
+**Q347.** Which sentence belongs in a commentary on your own writing?
+<!-- id: vce-english34-creating-process-and-commentary-4 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. The writer uses short sentences, which is a technique that is found in many good stories.
+- B. The crash happens on a wet road near the bridge, and Tom is the first one to call for help.
+- C. I used short sentences in the crash scene to make the reader feel how fast it happened.
+- D. Car accidents are a serious problem in this country, and drivers should all slow down.
+
+**Q348.** A student has the idea “protest” and nothing else. Which question is most likely to lead to an original piece?
+<!-- id: vce-english34-creating-process-and-commentary-5 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. Who washes the banners the day after the march?
+- B. What is the dictionary definition of protest?
+- C. Which protest had the most people attending?
+- D. Is protesting a good thing or is it a bad thing?
+
+**Q349.** Why might a writer read a draft aloud?
+<!-- id: vce-english34-creating-process-and-commentary-6 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. To check that the piece has the required word count
+- B. To find out if the ideas in the piece are original
+- C. To make sure that the spelling of each word is right
+- D. To hear awkward rhythm, repetition and missing words
+
+**Q350.** Give two strategies for generating ideas from an unfamiliar stimulus image, and explain how each helps.
+<!-- id: vce-english34-creating-process-and-commentary-7 -->
+*Info: Conceptual · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q351.** Turn this weak commentary sentence into a strong one: “I used imagery to make my story more interesting.”
+<!-- id: vce-english34-creating-process-and-commentary-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q352.** A classmate suggests that you cut your favourite sentence, because it repeats an idea from earlier. Describe how you would decide whether to accept the feedback.
+<!-- id: vce-english34-creating-process-and-commentary-9 -->
+*Info: Evaluation · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q353.** You have borrowed a structure from a mentor text: short scenes, each headed by a time of day. Explain how to use this in your own piece without copying.
+<!-- id: vce-english34-creating-process-and-commentary-10 -->
+*Info: Conceptual · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q354.** Write a commentary paragraph of about 80 words on this opening from a speech for a school assembly: “Put your hand up if you’ve ever eaten lunch alone. Keep it up. Now look around.”
+<!-- id: vce-english34-creating-process-and-commentary-c1 -->
+*Challenge question*
+*Info: Extended writing · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+#### Practice writing tasks
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Purpose, audience and context; Voice, structure and language*
+
+**Q355.** Creating a text: “The way back”
+<!-- id: vce-english34-creating-practice-1 -->
+*Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
+*Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
+
+Idea: Writing about country. Title: “The way back”. Use the title and at least one of the pieces of stimulus below.
+
+Stimulus 1: A hand-painted sign on a gate: “Track closed since the flood. Locals know another way.”
+
+Stimulus 2: “You don’t own a place by standing on it. You belong to it by knowing it.” (from an original interview)
+
+Stimulus 3: Description of an image: a child and an old man look out from a hill at a new housing estate where paddocks used to be.
+
+**a.** Plan your piece: state your purpose, audience, context (including mode) and the angle you will take on the idea. *(3 marks)*
+
+**b.** Write the piece. Allow about 50 minutes, then mark it against the points below. *(12 marks)*
+
+**c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
+
+**Q356.** Creating a text: “After the march”
+<!-- id: vce-english34-creating-practice-2 -->
+*Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
+*Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
+
+Idea: Writing about protest. Title: “After the march”. Use the title and at least one of the pieces of stimulus below.
+
+Stimulus 1: A text message: “We made the news. For about nine seconds.”
+
+Stimulus 2: “Nothing changed that day. We did.” (from an original interview)
+
+Stimulus 3: Description of an image: a street at night, empty except for a sweeper and a pile of cardboard signs.
+
+**a.** Plan your piece: state your purpose, audience, context (including mode) and the angle you will take on the idea. *(3 marks)*
+
+**b.** Write the piece. Allow about 50 minutes, then mark it against the points below. *(12 marks)*
+
+**c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
+
+**Q357.** Creating a text: “The version I tell”
+<!-- id: vce-english34-creating-practice-3 -->
+*Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
+*Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
+
+Idea: Writing about personal journeys. Title: “The version I tell”. Use the title and at least one of the pieces of stimulus below.
+
+Stimulus 1: “Every family has one story that changes depending on who is in the room.” (from an original interview)
+
+Stimulus 2: A note on the back of a photograph: “Not the real first day. We went back and took it again.”
+
+Stimulus 3: Description of an image: a suitcase with three different airline tags still tied to the handle.
+
+**a.** Plan your piece: state your purpose, audience, context (including mode) and the angle you will take on the idea. *(3 marks)*
+
+**b.** Write the piece. Allow about 50 minutes, then mark it against the points below. *(12 marks)*
+
+**c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
+
+**Q358.** Creating a text: “House rules”
+<!-- id: vce-english34-creating-practice-4 -->
+*Info: Extended writing, Text analysis · 20 marks · about 70 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text)*
+*Multi-part question · 20 marks · Original material in the style of the VCE English and EAL exam, Section B (creating a text)*
+
+Idea: Writing about play. Title: “House rules”. Use the title and at least one of the pieces of stimulus below.
+
+Stimulus 1: A list on a fridge: “1. No crying. 2. Youngest goes first. 3. Nana always wins.”
+
+Stimulus 2: “Children argue about the rules for longer than they play the game. That is the game.” (from an original interview)
+
+Stimulus 3: Description of an image: a chessboard on a park bench, with a bottle cap standing in for a missing queen.
+
+**a.** Plan your piece: state your purpose, audience, context (including mode) and the angle you will take on the idea. *(3 marks)*
+
+**b.** Write the piece. Allow about 50 minutes, then mark it against the points below. *(12 marks)*
+
+**c.** Write a short commentary (about 100 words) explaining two choices you made and how each suits your purpose, audience or context. *(5 marks)*
+
+**Q359.** You planned a short story for the title “The last game”, but with 20 minutes left you have written only the opening scene. Explain how you could change your plan so that the piece still works as a whole.
+<!-- id: vce-english34-creating-practice-c1 -->
+*Challenge question*
+*Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); writing task, as in Section B (creating a text); harder than most exam questions*
+
+*Written answer*
+
+### Reading and responding skills (Section A)
+
+#### Reading closely, listening and discussion
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
+
+**Q360.** “He laughed when they told him. Then he asked them to say it again.” What does the second sentence suggest?
+<!-- id: vce-english34-reading-listening-and-discussion-1 -->
+*Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. He wasn’t listening, as he was busy with something else
+- B. The laugh hid his shock, and he hasn’t taken in the news
+- C. He is angry with them, as they have interrupted his work
+- D. He found the news funny and wants to enjoy it a second time
+
+**Q361.** A novel moves between a mother’s letters and her daughter’s diary, and the two describe the same dinner differently. What is the main effect?
+<!-- id: vce-english34-reading-listening-and-discussion-2 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. Readers know that the dinner is a dream that never took place
+- B. Readers can’t learn anything about the relationship between them
+- C. Readers can be sure that the mother’s account is the accurate one
+- D. Readers have to weigh two limited points of view against each other
+
+**Q362.** What does the function of a setting mean in the study of a text?
+<!-- id: vce-english34-reading-listening-and-discussion-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. How accurately the place matches the one in the real world
+- B. How far the place is from where the author grew up or lived
+- C. How the place and time shape characters, conflict and meaning
+- D. How many pages the author has used to describe the place
+
+**Q363.** Which question is most useful for exploring the values in a text?
+<!-- id: vce-english34-reading-listening-and-discussion-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. How many characters are there in the first half of the text?
+- B. In what year was the text first published in Australia?
+- C. Which behaviour does the text reward, and which does it punish?
+- D. What is the name of the town in which the text is set?
+
+**Q364.** While listening to an interview with an author, a student hears: “But what really mattered to me was the river.” Which words signal that a key point is coming?
+<!-- id: vce-english34-reading-listening-and-discussion-5 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. “was the river”
+- B. “to me was”
+- C. “But what really mattered”
+- D. “me was the”
+
+**Q365.** Before listening to a talk on life in the 1930s, a student writes down what they already know about the Great Depression. How does this help?
+<!-- id: vce-english34-reading-listening-and-discussion-6 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. Writing before the talk makes sure that the student agrees with the speaker
+- B. Writing before the talk means that the student won’t have to take any notes
+- C. Existing knowledge replaces the need to listen to the details of the talk itself
+- D. Existing knowledge gives a frame for predicting and understanding what is said
+
+**Q366.** In a discussion, a classmate says: “I think the narrator is lying.” Which reply best builds on the idea?
+<!-- id: vce-english34-reading-listening-and-discussion-7 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); practice item: the exam has no multiple choice*
+
+- A. “That’s wrong, because the teacher said that the narrator was a very nice person.”
+- B. “I had a completely different idea, which is about the way the author uses colour.”
+- C. “Okay. I agree with that, and I think everybody else in the group agrees as well.”
+- D. “Yes, and the dates don’t match in Part Two, so maybe she is lying to herself too.”
+
+**Q367.** “The new neighbours had curtains by lunchtime. Mrs Hale had been in Fern Street for thirty years and still used newspaper.” What can a reader infer about Mrs Hale? Support your answer with evidence.
+<!-- id: vce-english34-reading-listening-and-discussion-8 -->
+*Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q368.** Explain how a stressed word can change the meaning of a spoken sentence, using “I didn’t say she took it” as your example.
+<!-- id: vce-english34-reading-listening-and-discussion-9 -->
+*Info: Application · about 2 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q369.** Describe two reading strategies you could use when a chapter of a set text is confusing, and explain how each would help.
+<!-- id: vce-english34-reading-listening-and-discussion-10 -->
+*Info: Conceptual · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q370.** Two students disagree about whether a character’s final choice is brave or selfish. Explain how they could use the text to have a productive discussion.
+<!-- id: vce-english34-reading-listening-and-discussion-11 -->
+*Info: Evaluation · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q371.** “The museum guide said the settlers ‘opened up’ the valley. Aunty June, at the back of the group, said, ‘It wasn’t closed.’” Explain how this extract presents a conflict of values.
+<!-- id: vce-english34-reading-listening-and-discussion-c1 -->
+*Challenge question*
+*Info: Text analysis · about 4 marks · about 8 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
+#### Analytical writing and Standard English
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Reading closely, listening and discussion*
+
+**Q372.** What is the first thing to do with the essay topic “The characters in the text are defeated by their own pride. Do you agree?”
+<!-- id: vce-english34-analytical-writing-skills-1 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Decide which character you like the most and write about that character
+- B. Write an introduction that names the author, the title and the setting
+- C. List as many quotations as possible from the first chapter of the text
+- D. Work out what “defeated” and “pride” could mean for different characters
+
+**Q373.** Which topic sentence is most analytical?
+<!-- id: vce-english34-analytical-writing-skills-2 -->
+*Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Storms are used in a large number of texts because they are full of exciting drama.
+- B. In the middle section of the text there is a storm, and the family goes inside.
+- C. Another important part of the text that I will discuss is the scene with the storm.
+- D. The author uses the storm to expose how fragile the family’s peace has always been.
+
+**Q374.** Which sentence embeds a quotation correctly?
+<!-- id: vce-english34-analytical-writing-skills-3 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. The narrator calls the house “a held breath”, which suggests that the family is waiting for bad news.
+- B. The narrator describes the house. “A held breath”. This suggests the family is waiting for bad news.
+- C. “A held breath” is a quote from the text that shows the family is waiting for some bad news.
+- D. The narrator calls the house, “A held breath,” this suggests the family is waiting for bad news.
+
+**Q375.** Which verb best completes this sentence? “By ending the play in silence, the playwright ___ that some losses can’t be put into words.”
+<!-- id: vce-english34-analytical-writing-skills-4 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. suggests
+- B. says
+- C. feels
+- D. proves
+
+**Q376.** Which sentence is correct Standard Australian English?
+<!-- id: vce-english34-analytical-writing-skills-5 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. The authors choices, including the setting, shape the readers response.
+- B. The author’s choices, including the setting, shape the reader’s response.
+- C. The author’s choices, including the setting, shapes the reader’s response.
+- D. The author’s choices including the setting, shape the readers’ response’s.
+
+**Q377.** Which word group correctly completes this sentence? “___ the narrator is unreliable, readers must judge events for themselves.”
+<!-- id: vce-english34-analytical-writing-skills-6 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. Therefore
+- B. Despite
+- C. However
+- D. Because
+
+**Q378.** Which pair of sentences shows the best link between two body paragraphs?
+<!-- id: vce-english34-analytical-writing-skills-7 -->
+*Info: Evaluation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice*
+
+- A. “Yet power in the text is not only held by the wealthy.”
+- B. “Moving on now, there is another point I need to make.”
+- C. “In the next paragraph, I am going to talk about power.”
+- D. “Power is also in the text, and it is very important too.”
+
+**Q379.** Write a contention for this topic, using a text you have studied: “The setting is as important as any of the characters.” To what extent do you agree?
+<!-- id: vce-english34-analytical-writing-skills-8 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q380.** Explain the difference between the explicit and implicit ideas in a text, using an example from a text you have studied or this line: “She set two places at the table, as she had every night since the funeral.”
+<!-- id: vce-english34-analytical-writing-skills-9 -->
+*Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q381.** Correct the errors in this passage: “The texts main character, refuses to forgive his brother, this effects everyone around them.”
+<!-- id: vce-english34-analytical-writing-skills-10 -->
+*Info: Application · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q382.** Improve this analytical sentence, and explain what you changed: “The author uses a lot of techniques to show that the character is sad.”
+<!-- id: vce-english34-analytical-writing-skills-11 -->
+*Info: Extended writing · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses*
+
+*Written answer*
+
+**Q383.** Explain how knowledge of the historical context of a text can strengthen an essay, and how it can weaken one.
+<!-- id: vce-english34-analytical-writing-skills-c1 -->
+*Challenge question*
+*Info: Evaluation · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions*
+
+*Written answer*
+
 ### Challenge questions
 
 #### Challenge set
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Having read at least one text*
 
-**Q296.** In text response, an author's ‘views and values’ are best described as:
+**Q384.** In text response, an author's ‘views and values’ are best described as:
 <!-- id: vce-english34-challenge-1 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Text response skills (Section A)*
@@ -2554,7 +3322,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Your own opinion of whether the text is enjoyable and well written
 - D. The ideas about people and society that the text suggests the author holds, endorses or criticises
 
-**Q297.** Which is the strongest use of evidence in an analytical paragraph?
+**Q385.** Which is the strongest use of evidence in an analytical paragraph?
 <!-- id: vce-english34-challenge-2 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Text response skills (Section A)*
@@ -2564,14 +3332,14 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. A summary of the chapter where the quotation appears
 - D. A quotation placed at the end of the paragraph with no comment
 
-**Q298.** Rewrite this weak topic sentence so that it makes an argument: ‘In Chapter 23, Jane and Rochester talk in the orchard.’
+**Q386.** Rewrite this weak topic sentence so that it makes an argument: ‘In Chapter 23, Jane and Rochester talk in the orchard.’
 <!-- id: vce-english34-challenge-3 -->
 *Challenge question*
 *Info: Extended writing · about 2 marks · about 5 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions · Topic: Practice essays*
 
 *Written answer*
 
-**Q299.** A writer concedes a point before rebutting it. The main persuasive purpose is to:
+**Q387.** A writer concedes a point before rebutting it. The main persuasive purpose is to:
 <!-- id: vce-english34-challenge-4 -->
 *Challenge question*
 *Info: Text analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); practice item: the exam has no multiple choice; harder than most exam questions · Topic: Persuasive techniques*
@@ -2581,7 +3349,7 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Appear fair and reasonable, which makes the rebuttal more convincing
 - D. Confuse the reader
 
-**Q300.** An opinion piece opens with a warm personal anecdote and ends with a stern call to action. A strong analysis would:
+**Q388.** An opinion piece opens with a warm personal anecdote and ends with a stern call to action. A strong analysis would:
 <!-- id: vce-english34-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); analysis task, as in Section C (analysing argument); harder than most exam questions · Topic: Practice analyses*
@@ -2591,21 +3359,21 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Summarise the anecdote in detail, then state the writer's contention
 - D. Set tone aside and identify as many persuasive techniques as possible
 
-**Q301.** Explain how an image placed beside an opinion piece can support the written argument. Give an example.
+**Q389.** Explain how an image placed beside an opinion piece can support the written argument. Give an example.
 <!-- id: vce-english34-challenge-6 -->
 *Challenge question*
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Persuasive techniques*
 
 *Written answer*
 
-**Q302.** Explain how Brontë uses Helen Burns to develop ideas in Jane Eyre.
+**Q390.** Explain how Brontë uses Helen Burns to develop ideas in Jane Eyre.
 <!-- id: vce-english34-challenge-7 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 6 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Characters, themes and values*
 
 *Written answer*
 
-**Q303.** For the topic ‘Shakespeare's Illyria is a world where love makes everyone foolish’, the best first step is to:
+**Q391.** For the topic ‘Shakespeare's Illyria is a world where love makes everyone foolish’, the best first step is to:
 <!-- id: vce-english34-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); essay task, as in Section A (text response); harder than most exam questions · Topic: Practice essays*
@@ -2615,14 +3383,14 @@ Context: in 2024 the Australian government proposed banning children under 16 fr
 - C. Explain Shakespeare's life and the Elizabethan views of love that influenced the play
 - D. Set aside ‘love’ and write about disguise instead, as the play's real concern
 
-**Q304.** Explain how the Malvolio subplot comments on the main plot of Twelfth Night.
+**Q392.** Explain how the Malvolio subplot comments on the main plot of Twelfth Night.
 <!-- id: vce-english34-challenge-9 -->
 *Challenge question*
 *Info: Text analysis · about 3 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Structure, style and techniques*
 
 *Written answer*
 
-**Q305.** A Section C article targets two audiences: local parents and the council. Explain how a writer might position each one differently within the same piece.
+**Q393.** A Section C article targets two audiences: local parents and the council. Explain how a writer might position each one differently within the same piece.
 <!-- id: vce-english34-challenge-10 -->
 *Challenge question*
 *Info: Text analysis · about 2 marks · about 4 min · Exam relevance: High (comes up in most exams); short practice task: the exam asks for essays and analyses; harder than most exam questions · Topic: Persuasive techniques*

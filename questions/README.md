@@ -7,7 +7,7 @@ These files are generated from the data/ files; question and answer text is verb
 - [Chemistry](Chemistry/questions.md) — 2005 questions (12 multi-part) ([answers](Chemistry/answers.md))
 - [Chinese-Second-Language](Chinese-Second-Language/questions.md) — 46 questions (14 multi-part) ([answers](Chinese-Second-Language/answers.md))
 - [Economics](Economics/questions.md) — 202 questions ([answers](Economics/answers.md))
-- [English-and-EAL](English-and-EAL/questions.md) — 305 questions (27 multi-part) ([answers](English-and-EAL/answers.md))
+- [English-and-EAL](English-and-EAL/questions.md) — 393 questions (31 multi-part) ([answers](English-and-EAL/answers.md))
 - [Foundation-Mathematics](Foundation-Mathematics/questions.md) — 106 questions ([answers](Foundation-Mathematics/answers.md))
 - [General-Mathematics](General-Mathematics/questions.md) — 937 questions (6 multi-part) ([answers](General-Mathematics/answers.md))
 - [Health-and-Human-Development](Health-and-Human-Development/questions.md) — 154 questions ([answers](Health-and-Human-Development/answers.md))

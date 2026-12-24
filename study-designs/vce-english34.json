@@ -1,0 +1,203 @@
+{
+ "subject": "vce-english34",
+ "name": "English and EAL",
+ "title": "VCE English and English as an Additional Language (EAL) Study Design",
+ "accredited_from": 2024,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2024EnglishEALSD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "English and EAL Unit 3",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "Reading and responding to texts",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "strategies for reading and viewing a text to draw out meaning"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "the dynamics of a text: motivations, relationships, settings, plot and point of view"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "ideas, concerns and conflicts in a text"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "vocabulary, text structures and language features that construct meaning"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "historical context, and social and cultural values"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "features of analytical writing, including metalanguage"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "conventions of small group and class discussion"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "listening comprehension strategies (EAL)"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "conventions of discussion and debate"
+      },
+      {
+       "id": "U3A1-K10",
+       "text": "syntax, punctuation and spelling of Standard Australian English"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Creating texts",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "mentor texts as models of effective, cohesive writing"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "vocabulary, text structures and language features in effective writing"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "how purpose, context (including mode) and audience shape writing"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "the range of ideas in mentor texts and the ways they are presented"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "language modes and their effects on structure and meaning"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "how an author’s purpose hones the use of language"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "strategies to generate and develop ideas"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "writing processes: drafting, refining and considering feedback"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "the value of collaboration and discussion"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "standard and non-standard conventions of language"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "English and EAL Unit 4",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Reading and responding to texts",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "strategies for reading and viewing a text to draw out meaning"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "the dynamics of a text: motivations, relationships, settings, plot and point of view"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "ideas, concerns and conflicts in a text"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "vocabulary, text structures and language features that construct meaning"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "historical context, and social and cultural values"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "features of analytical writing, including metalanguage"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "conventions of small group and class discussion"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "conventions of discussion and debate"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "syntax, punctuation and spelling of Standard Australian English"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Analysing argument",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "contention and supporting arguments: sequence, evidence, language, techniques and strategies"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "the role of visuals in supporting argument"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "how authors use arguments to position audiences"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "features of print, digital, audio and audio-visual texts that position audiences"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "how context and the author’s identity affect an audience"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "conventions of discussion and debate: active listening, evaluating, questioning"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "countering arguments: rebuttal, respectful disagreement and a focus on the argument"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "features of analytical responses to argument, including metalanguage"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "structures and conventions of spoken texts that present an argument"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "syntax, punctuation and spelling of Standard Australian English"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
