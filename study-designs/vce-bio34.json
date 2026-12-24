@@ -1,0 +1,281 @@
+{
+ "subject": "vce-bio34",
+ "name": "Biology",
+ "title": "VCE Biology Study Design",
+ "accredited_from": 2022,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2026-04/2022BiologySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "How do cells maintain life?",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "What is the role of nucleic acids and proteins in maintaining life?",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "nucleic acids as information molecules: DNA structure, mRNA, rRNA and tRNA, nucleotides"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "the genetic code (universal, triplet, degenerate) and gene expression: transcription, RNA processing, translation"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "structure of genes: exons, introns, promoter and operator regions"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "prokaryotic gene regulation: the trp operon"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "amino acids and the levels of protein structure"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "proteins as a diverse group; the proteome; enzymes as catalysts"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "rough endoplasmic reticulum, Golgi apparatus and vesicles in protein secretion"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "enzymes used to manipulate DNA: polymerase, ligase, endonucleases"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "CRISPR-Cas9 in bacteria and as a gene-editing tool"
+      },
+      {
+       "id": "U3A1-K10",
+       "text": "PCR, gel electrophoresis and DNA profiling"
+      },
+      {
+       "id": "U3A1-K11",
+       "text": "recombinant plasmids as vectors, including to make human insulin"
+      },
+      {
+       "id": "U3A1-K12",
+       "text": "genetically modified and transgenic organisms in agriculture"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "How are biochemical pathways regulated?",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "general structure of the biochemical pathways of photosynthesis and respiration"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "enzymes and coenzymes in pathways"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "effect of temperature, pH, concentration and inhibitors on enzymes"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "inputs, outputs and locations of the light-dependent and light-independent stages in C3 plants"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "Rubisco, and how C3, C4 and CAM plants differ"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "factors affecting the rate of photosynthesis: light, water, temperature and carbon dioxide"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "inputs, outputs, locations and ATP yield of glycolysis, the Krebs cycle and the electron transport chain"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "anaerobic fermentation in animals and yeasts"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "factors affecting the rate of cellular respiration: temperature, glucose and oxygen"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "CRISPR-Cas9 to improve photosynthetic efficiency and crop yield"
+      },
+      {
+       "id": "U3A2-K11",
+       "text": "anaerobic fermentation of biomass for biofuel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "How does life change and respond to challenges?",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "How do organisms respond to pathogens?",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "physical, chemical and microbiota barriers in animals and plants"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "the innate immune response: inflammation, cells, complement proteins and interferons"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "starting an immune response: antigen presentation, self and non-self, cellular and non-cellular pathogens, allergens"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "the lymphatic system and lymph nodes"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "the adaptive immune response: B cells and antibodies, helper and cytotoxic T cells"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "natural and artificial, active and passive immunity"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "emergence and re-emergence of pathogens, including the impact of European arrival on Aboriginal and Torres Strait Islander peoples"
+      },
+      {
+       "id": "U4A1-K8",
+       "text": "identifying pathogens and hosts, modes of transmission and measures to control spread"
+      },
+      {
+       "id": "U4A1-K9",
+       "text": "vaccination programs and herd immunity"
+      },
+      {
+       "id": "U4A1-K10",
+       "text": "immunotherapy: monoclonal antibodies for autoimmune disease and cancer"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "How are species related over time?",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "causes of changing allele frequencies: selection pressures, genetic drift, gene flow, mutation"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "biological consequences of changing allele frequencies for genetic diversity"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "selective breeding"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "consequences of rapid evolution: bacterial resistance, viral antigenic drift and shift"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "evidence from fossils: faunal succession, index and transitional fossils, relative and absolute dating"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "speciation: Galapagos finches (allopatric) and Howea palms (sympatric)"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "evidence of relatedness: homologous and vestigial structures, molecular homology"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "phylogenetic trees"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "defining features of mammals, primates, hominoids and hominins"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "trends from Australopithecus to Homo: brain size and limb structure"
+      },
+      {
+       "id": "U4A2-K11",
+       "text": "the contested human fossil record: interbreeding with Neanderthals, proposed new species"
+      },
+      {
+       "id": "U4A2-K12",
+       "text": "fossil and DNA evidence for human migration, including Aboriginal and Torres Strait Islander populations and connection to Country and Place"
+      }
+     ]
+    },
+    {
+     "code": "U4A3",
+     "title": "How is scientific inquiry used to investigate cellular processes and/or biological change?",
+     "points": [
+      {
+       "id": "U4A3-K1",
+       "text": "concepts and key terms of the chosen investigation"
+      },
+      {
+       "id": "U4A3-K2",
+       "text": "scientific methodology; independent, dependent and controlled variables"
+      },
+      {
+       "id": "U4A3-K3",
+       "text": "techniques for generating primary quantitative data"
+      },
+      {
+       "id": "U4A3-K4",
+       "text": "accuracy, precision, reproducibility, repeatability and validity"
+      },
+      {
+       "id": "U4A3-K5",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U4A3-K6",
+       "text": "evidence that supports or refutes a hypothesis, model or theory"
+      },
+      {
+       "id": "U4A3-K7",
+       "text": "organising, analysing and evaluating data; sources of error and uncertainty"
+      },
+      {
+       "id": "U4A3-K8",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U4A3-K9",
+       "text": "assumptions and limitations of methods and data"
+      },
+      {
+       "id": "U4A3-K10",
+       "text": "conventions of science communication: terms, representations, units, references"
+      },
+      {
+       "id": "U4A3-K11",
+       "text": "the scientific poster"
+      },
+      {
+       "id": "U4A3-K12",
+       "text": "key findings, their implications and links to key concepts"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

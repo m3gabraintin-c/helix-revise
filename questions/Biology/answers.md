@@ -5979,101 +5979,116 @@ Explanation: First mark: more mitochondria allow a higher rate of aerobic respir
 
 Explanation: One mark for the electron transport chain and ATP synthase sitting in the inner membrane. One for cristae increasing that surface area so more ATP is made. Placing these proteins in the outer membrane loses the first mark.
 
-**A1114.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
+**A1114.** B. Another factor, such as enzyme or oxygen availability, has become limiting
+<!-- id: bio34a2-cr-9 -->
+
+Explanation: Once enzymes are saturated or oxygen is limiting, adding more glucose can’t raise the rate any further.
+
+**A1115.** Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows; NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle; the rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation).
+<!-- id: bio34a2-cr-10 -->
+
+Explanation: Work backwards from the electron transport chain to the earlier stages.
+
+**A1116.** From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy; so there are more frequent successful collisions between enzymes and substrates; at 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate.
+<!-- id: bio34a2-cr-11 -->
+
+Explanation: Quote the data, and treat the rise and the fall separately.
+
+**A1117.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
 <!-- id: vce-bio34-cr2-c1 -->
 
 Explanation: The ETC unloads NADH and FADH₂. Without it, NAD⁺ and FAD run out and the Krebs cycle stops. Glycolysis can continue through fermentation.
 
 #### Anaerobic respiration and fermentation
 
-**A1115.** A. lactate (lactic acid) and 2 ATP
+**A1118.** A. lactate (lactic acid) and 2 ATP
 <!-- id: bio34a2-an-1 -->
 
 Explanation: Anaerobic respiration in animals converts glucose to lactate, with a net yield of 2 ATP from glycolysis. Ethanol and CO₂ are the products in yeast (alcoholic fermentation). No CO₂ is produced in lactic acid fermentation.
 
-**A1116.** C. regenerate NAD⁺ so that glycolysis can continue
+**A1119.** C. regenerate NAD⁺ so that glycolysis can continue
 <!-- id: bio34a2-an-2 -->
 
 Explanation: Glycolysis requires NAD⁺. Without oxygen the electron transport chain cannot unload NADH, so pyruvate is reduced to lactate or ethanol, unloading NADH back to NAD⁺. No extra ATP is made in this step.
 
-**A1117.** B. cytosol
+**A1120.** B. cytosol
 <!-- id: bio34a2-an-3 -->
 
 Explanation: Both glycolysis and the fermentation step that produces ethanol and CO₂ occur in the cytosol. Mitochondria are not used because the Krebs cycle and electron transport chain depend on oxygen.
 
-**A1118.** D. respiring anaerobically, producing ethanol and CO₂
+**A1121.** D. respiring anaerobically, producing ethanol and CO₂
 <!-- id: bio34a2-an-4 -->
 
 Explanation: Once O₂ is used up, yeast switches to anaerobic respiration (alcoholic fermentation), which still releases CO₂ along with ethanol. Lactate is produced by animal cells and some bacteria, not yeast.
 
-**A1119.** C. produces much less ATP because glucose is only partially broken down
+**A1122.** C. produces much less ATP because glucose is only partially broken down
 <!-- id: bio34a2-an-5 -->
 
 Explanation: Anaerobic respiration yields only 2 ATP per glucose because much of the chemical energy remains in lactate or ethanol. Aerobic respiration fully oxidises glucose to CO₂ and H₂O, producing far more ATP.
 
-**A1120.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
+**A1123.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
 <!-- id: bio34a2-an-6 -->
 
 Explanation: Award a mark for glycolysis producing pyruvate, ATP and NADH, a mark for pyruvate becoming ethanol and CO₂ to regenerate NAD⁺, and a mark for a fuel advantage. Saying yeast produces lactate confuses it with animal anaerobic respiration.
 
-**A1121.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
+**A1124.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
 <!-- id: bio34a2-an-7 -->
 
 Explanation: One mark for low ATP yield (2 per glucose) failing to meet demand. One for lactate and H⁺ build-up lowering pH and causing fatigue. Saying lactic acid is toxic waste that 'poisons' muscle is outdated and imprecise.
 
-**A1122.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
+**A1125.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
 <!-- id: bio34a2-an-8 -->
 
 Explanation: One mark for linking the rise to CO₂ from yeast respiration. One for higher temperature, nearer the enzymes' optimum, giving more collisions and a faster rate. Saying 30 °C is 'warmer so yeast grow' without the enzyme or CO₂ link earns little.
 
-**A1123.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
+**A1126.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
 <!-- id: vce-bio34-an-c1 -->
 
 Explanation: Without NAD⁺ regeneration glycolysis would stop; the lactate step itself makes no ATP.
 
 #### Biotechnology to improve yield
 
-**A1124.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
+**A1127.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
 <!-- id: bio34a2-bt-1 -->
 
 Explanation: Reducing rubisco's tendency to bind O₂ would lower photorespiration, so more carbon is fixed into glucose, increasing growth and yield. Increased O₂ binding would worsen photorespiration.
 
-**A1125.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
+**A1128.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
 <!-- id: bio34a2-bt-2 -->
 
 Explanation: The guide RNA has a sequence complementary to the target DNA, directing Cas9 to the correct site. Cas9 is the endonuclease that makes the double-stranded cut, adjacent to a PAM sequence.
 
-**A1126.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
+**A1129.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
 <!-- id: bio34a2-bt-3 -->
 
 Explanation: Research projects aim to engineer C4-like features into rice so CO₂ is concentrated around rubisco, reducing photorespiration and increasing photosynthetic efficiency. The other options would reduce photosynthesis.
 
-**A1127.** C. does not compete directly with food production for crops
+**A1130.** C. does not compete directly with food production for crops
 <!-- id: bio34a2-bt-4 -->
 
 Explanation: Using agricultural waste and non-food biomass avoids diverting food crops (and the land they need) to fuel production. All bioethanol releases CO₂ when burned, and breaking down cellulose requires enzymes (cellulases) before fermentation.
 
-**A1128.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
+**A1131.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
 <!-- id: bio34a2-bt-5 -->
 
 Explanation: Cellulose is a polymer of glucose. Yeast lacks cellulases, so enzymes (or other pretreatments) must hydrolyse cellulose into glucose that yeast can take up and ferment to ethanol and CO₂.
 
-**A1129.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
+**A1132.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
 <!-- id: bio34a2-bt-6 -->
 
 Explanation: Award a mark for designing a guide RNA and delivering it with Cas9, a mark for the double-stranded cut and error-prone repair disabling the gene, and a mark for a plausible yield benefit. Describing gene insertion rather than knockout misses the question.
 
-**A1130.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
+**A1133.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
 <!-- id: bio34a2-bt-7 -->
 
 Explanation: One mark for naming photorespiration or rubisco inefficiency, one for a specific biotechnological approach, and one for how it increases carbon fixation and yield. Suggesting more fertiliser or water isn't a biotechnological approach.
 
-**A1131.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
+**A1134.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
 <!-- id: bio34a2-bt-8 -->
 
 Explanation: One mark for an advantage such as renewability and lower net emissions. One for a disadvantage such as competing with food crops for land and water. Both points need a brief reason, not just a label.
 
-**A1132.** C. Less photorespiration, so more carbon is fixed per unit of water lost
+**A1135.** C. Less photorespiration, so more carbon is fixed per unit of water lost
 <!-- id: vce-bio34-by-c1 -->
 
 Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more often. A C4 pathway concentrates CO₂ around rubisco.
@@ -6082,721 +6097,1146 @@ Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more 
 
 #### Pathogens and physical and chemical barriers
 
-**A1133.** D. A prion
+**A1136.** D. A prion
 <!-- id: bio34a2-pb-1 -->
 
 Explanation: Prions are misfolded proteins and viruses are also non-cellular. Bacteria, fungi and protozoa are cellular pathogens.
 
-**A1134.** D. chemical barrier that breaks down bacterial cell walls
+**A1137.** D. chemical barrier that breaks down bacterial cell walls
 <!-- id: bio34a2-pb-2 -->
 
 Explanation: Lysozyme is an enzyme that hydrolyses peptidoglycan in bacterial cell walls, making it a chemical barrier in the first line of defence. Physical barriers include skin and mucus; microbiological barriers are normal flora.
 
-**A1135.** A. killed many of the normal bacterial flora that usually outcompete fungi
+**A1138.** A. killed many of the normal bacterial flora that usually outcompete fungi
 <!-- id: bio34a2-pb-3 -->
 
 Explanation: Normal flora act as a microbiological barrier by competing for space and nutrients. Antibiotics kill bacteria but not fungi, so removing the normal flora allows fungi such as Candida to overgrow.
 
-**A1136.** C. A waxy cuticle on the leaf surface
+**A1139.** C. A waxy cuticle on the leaf surface
 <!-- id: bio34a2-pb-4 -->
 
 Explanation: The waxy cuticle physically blocks pathogens and prevents water films that help fungal spores germinate. Saponins, chitinases and hydrogen peroxide are chemical defences.
 
-**A1137.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
+**A1140.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
 <!-- id: bio34a2-pb-5 -->
 
 Explanation: Mucus traps pathogens and cilia sweep the mucus up and out of the airways (the mucociliary escalator). Damaged cilia mean mucus and trapped pathogens accumulate, increasing infection risk.
 
-**A1138.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
+**A1141.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
 <!-- id: bio34a2-pb-6 -->
 
 Explanation: One mark per term with an example. A pathogen causes disease; an antigen is a molecule that triggers an immune response. Giving the virus itself as the antigen example blurs the distinction and usually loses that mark.
 
-**A1139.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
+**A1142.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
 <!-- id: bio34a2-pb-7 -->
 
 Explanation: One mark per barrier, each with how it blocks the fungus. A physical barrier such as bark or cuticle and a chemical one such as antifungal oils are both acceptable. Describing animal barriers such as skin or mucus ignores the plant context.
 
-**A1140.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
+**A1143.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
 <!-- id: bio34a2-pb-8 -->
 
 Explanation: First mark: hydrochloric acid gives a very low pH. Second mark: the acid denatures microbial proteins, killing them before they colonise the gut. Saying stomach acid 'digests' bacteria without the denaturation idea earns one mark.
 
-**A1141.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
+**A1144.** D. They compete with pathogens for space and nutrients
+<!-- id: bio34a2-pb-9 -->
+
+Explanation: These microbiota form a microbiological barrier. Some also release substances, such as acids, that make conditions poor for pathogens. Antibodies, phagocytosis and antigen presentation are jobs of host immune cells.
+
+**A1145.** A gall is a swelling of plant tissue that encloses the pathogen and limits its spread; dropping an infected leaf removes the pathogen from the rest of the plant.
+<!-- id: bio34a2-pb-10 -->
+
+Explanation: Plants have no immune cells that move around the body, so they depend on barriers and on walling off infection.
+
+**A1146.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
 <!-- id: vce-bio34-pb-c1 -->
 
 Explanation: Bacteria, fungi and protozoa are cellular; viruses contain nucleic acid; prions are protein only.
 
 #### Innate immunity
 
-**A1142.** D. It is non-specific, responds rapidly and does not produce immunological memory
+**A1147.** D. It is non-specific, responds rapidly and does not produce immunological memory
 <!-- id: bio34a2-inn-1 -->
 
 Explanation: The innate response (second line of defence) responds to general features shared by many pathogens, acts within minutes to hours and does not create memory. Specificity and memory are features of adaptive immunity carried out by lymphocytes.
 
-**A1143.** C. cause vasodilation and increased permeability of capillaries
+**A1148.** C. cause vasodilation and increased permeability of capillaries
 <!-- id: bio34a2-inn-2 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and increased capillary permeability, allowing fluid, complement proteins and phagocytes to move into the infected tissue (swelling). Natural killer cells and cytotoxic T cells release perforin.
 
-**A1144.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
+**A1149.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
 <!-- id: bio34a2-inn-3 -->
 
 Explanation: NK cells detect cells with reduced or abnormal MHC I (common in virus-infected and cancer cells) and induce apoptosis by releasing perforin and granzymes. They are part of innate immunity and do not need prior sensitisation.
 
-**A1145.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
+**A1150.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
 <!-- id: bio34a2-inn-4 -->
 
 Explanation: Interferons are cytokines released by virus-infected host cells. They signal neighbouring uninfected cells to produce antiviral proteins, slowing the spread of the virus. They are not antibodies.
 
-**A1146.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
+**A1151.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
 <!-- id: bio34a2-inn-5 -->
 
 Explanation: A moderate fever, triggered by chemicals acting on the hypothalamus, creates conditions less favourable for many pathogens to reproduce and enhances some immune responses. Very high fevers can be harmful, but 39 °C does not denature most human enzymes.
 
-**A1147.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
+**A1152.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
 <!-- id: bio34a2-inn-6 -->
 
 Explanation: Award a mark for chemotaxis and recognition, a mark for engulfing to form a phagosome, and a mark for fusion with a lysosome and enzymatic digestion. Leaving out the lysosome step is the most common gap.
 
-**A1148.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
+**A1153.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
 <!-- id: bio34a2-inn-7 -->
 
 Explanation: One mark for histamine causing vasodilation (redness, heat), one for increased permeability causing swelling and pain, and one for phagocytes and complement entering to clear pathogens. Explaining the signs without how they help clear infection caps at two.
 
-**A1149.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
+**A1154.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
 <!-- id: bio34a2-inn-8 -->
 
 Explanation: One mark per role, such as forming membrane attack complexes, opsonisation, or attracting phagocytes. Two descriptions of the same role in different words count once.
 
-**A1150.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
+**A1155.** A. parasitic worms that are too large to be engulfed
+<!-- id: bio34a2-inn-9 -->
+
+Explanation: Eosinophils release toxic chemicals from granules onto large parasites. Neutrophils and macrophages engulf bacteria, and natural killer cells kill infected cells.
+
+**A1156.** C. Dendritic cell: engulfs pathogens and presents their antigens
+<!-- id: bio34a2-inn-10 -->
+
+Explanation: Dendritic cells link the innate and adaptive responses. Mast cells release histamine, neutrophils are phagocytes and natural killer cells trigger the death of abnormal cells.
+
+**A1157.** Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication; natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death.
+<!-- id: bio34a2-inn-11 -->
+
+Explanation: One protects cells that aren’t yet infected, and the other removes cells that are.
+
+**A1158.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
 <!-- id: vce-bio34-ii-c1 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and leaky capillaries (swelling), letting phagocytes and complement reach the site.
 
 #### Antigen presentation and the lymphatic system
 
-**A1151.** C. all nucleated body cells
+**A1159.** C. all nucleated body cells
 <!-- id: bio34a2-ap-1 -->
 
 Explanation: MHC I markers are present on all nucleated cells and display fragments of proteins made inside the cell (self or, if infected, viral peptides). MHC II is restricted to antigen-presenting cells such as dendritic cells, macrophages and B cells. Mature red blood cells lack a nucleus and MHC I.
 
-**A1152.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
+**A1160.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
 <!-- id: bio34a2-ap-2 -->
 
 Explanation: Dendritic cells are antigen-presenting cells that carry antigen through lymphatic vessels to lymph nodes, where many naive T cells are concentrated. There, a T helper cell with a complementary receptor binds the MHC II–antigen complex and is activated.
 
-**A1153.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
+**A1161.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
 <!-- id: bio34a2-ap-3 -->
 
 Explanation: The lymphatic system collects excess tissue fluid (lymph) and returns it to the bloodstream, and its lymph nodes and spleen are secondary lymphoid tissues where lymphocytes are activated. It has no pump and does not make red blood cells.
 
-**A1154.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
+**A1162.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
 <!-- id: bio34a2-ap-4 -->
 
 Explanation: When lymphocytes with receptors complementary to an antigen are activated in a lymph node, they proliferate rapidly (clonal expansion), increasing the size of the node. Swollen nodes are a sign that the adaptive response is under way.
 
-**A1155.** A. B cells in the bone marrow; T cells in the thymus
+**A1163.** A. B cells in the bone marrow; T cells in the thymus
 <!-- id: bio34a2-ap-5 -->
 
 Explanation: Both B and T cells originate from stem cells in bone marrow. B cells mature in the bone marrow, while T cells migrate to and mature in the thymus. Both are primary lymphoid organs.
 
-**A1156.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
+**A1164.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
 <!-- id: bio34a2-ap-6 -->
 
 Explanation: Award a mark for which cells carry each class, a mark for MHC I presenting internal antigens to cytotoxic T cells, and a mark for MHC II presenting engulfed antigens to helper T cells. Swapping the T cell types is a frequent error.
 
-**A1157.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
+**A1165.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
 <!-- id: bio34a2-ap-7 -->
 
 Explanation: First mark: donor cells carry different MHC markers. Second mark: the recipient's T cells and antibodies recognise them as non-self and attack. Saying the organ is rejected because of different blood type alone doesn't address MHC.
 
-**A1158.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
+**A1166.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
 <!-- id: bio34a2-ap-8 -->
 
 Explanation: One mark for dendritic cells or bacteria travelling in lymph, one for antigen presentation to helper T cells and B cells in a lymph node, and one for clonal expansion and effectors leaving. Omitting the lymph node as the meeting point loses marks.
 
-**A1159.** C. Mature red blood cells have no nucleus and do not display MHC class I
+**A1167.** B. A harmless substance from outside the body that triggers an immune response in some people
+<!-- id: bio34a2-ap-9 -->
+
+Explanation: Pollen and peanut proteins are examples. They are antigens, but they don’t come from a pathogen. The other options describe a toxin, a self-antigen and a mast cell.
+
+**A1168.** On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation); on later exposure, the pollen binds to and cross-links the IgE on the mast cells; the mast cells release histamine, which increases vessel permeability and mucus production.
+<!-- id: bio34a2-ap-10 -->
+
+Explanation: The symptoms come from histamine, not from the pollen itself.
+
+**A1169.** C. Mature red blood cells have no nucleus and do not display MHC class I
 <!-- id: vce-bio34-ap-c1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I, which nucleated cells display. Mature red blood cells lack nuclei and MHC I.
 
 #### Humoral immunity
 
-**A1160.** C. pathogens and antigens in extracellular fluids such as blood and lymph
+**A1170.** C. pathogens and antigens in extracellular fluids such as blood and lymph
 <!-- id: bio34a2-hum-1 -->
 
 Explanation: The humoral response produces antibodies that circulate in body fluids and act on extracellular pathogens and toxins. Infected and cancerous cells are targeted by cell-mediated immunity (cytotoxic T cells).
 
-**A1161.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
+**A1171.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
 <!-- id: bio34a2-hum-2 -->
 
 Explanation: The B cell internalises the antigen and presents fragments on MHC II. A T helper cell with a complementary receptor binds and releases cytokines (e.g. interleukins), stimulating the B cell to undergo clonal expansion and differentiation.
 
-**A1162.** D. variable region at the tips of the heavy and light chains
+**A1172.** D. variable region at the tips of the heavy and light chains
 <!-- id: bio34a2-hum-3 -->
 
 Explanation: Each antibody has two antigen-binding sites formed by the variable regions of a heavy and a light chain. Differences in amino acid sequence here give each antibody its specificity. The constant region determines the antibody class and its interactions with other immune components.
 
-**A1163.** C. neutralisation
+**A1173.** C. neutralisation
 <!-- id: bio34a2-hum-4 -->
 
 Explanation: Neutralisation occurs when antibodies cover the parts of a pathogen or toxin needed to bind host cells. Agglutination is the clumping of pathogens by antibodies; opsonisation is coating pathogens to enhance phagocytosis.
 
-**A1164.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
+**A1174.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
 <!-- id: bio34a2-hum-5 -->
 
 Explanation: During the primary response, clonal expansion produces memory B cells as well as plasma cells. On re-exposure, the larger population of memory B cells responds quickly, differentiating into plasma cells that produce more antibody, sooner.
 
-**A1165.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
+**A1175.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
 <!-- id: bio34a2-hum-6 -->
 
 Explanation: Four marks, one per stage: clonal selection with antigen presented on MHC II, helper T cell activation and cytokines, clonal expansion, and differentiation into plasma and memory cells. Missing the helper T cell step is the usual gap.
 
-**A1166.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
+**A1176.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
 <!-- id: bio34a2-hum-7 -->
 
 Explanation: One mark for agglutination, with multiple binding sites clumping bacteria. One for opsonisation, with antibody coating making phagocytosis faster. Describing neutralisation instead answers a different mechanism.
 
-**A1167.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
+**A1177.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
 <!-- id: bio34a2-hum-8 -->
 
 Explanation: First mark: antibodies are specific, with variable regions complementary to one antigen. Second mark: chickenpox antigens have a different shape, so measles antibodies can't bind. Saying the viruses are 'different diseases' gives no mechanism.
 
-**A1168.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
+**A1178.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
 <!-- id: vce-bio34-hi-c1 -->
 
 Explanation: Helper T cells release cytokines that activate the selected B cells (clonal expansion into plasma and memory cells) and cytotoxic T cells.
 
 #### Cell-mediated immunity
 
-**A1169.** B. Cytotoxic T cell
+**A1179.** B. Cytotoxic T cell
 <!-- id: bio34a3-cmi-1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I of infected cells and induce apoptosis. Plasma cells secrete antibodies (humoral immunity) and helper T cells coordinate the response but do not kill infected cells themselves.
 
-**A1170.** C. viral antigen fragments on MHC class I markers.
+**A1180.** C. viral antigen fragments on MHC class I markers.
 <!-- id: bio34a3-cmi-2 -->
 
 Explanation: Almost all nucleated cells display endogenous (internal) antigen fragments on MHC I, which is recognised by the T cell receptor and CD8 of cytotoxic T cells. MHC II is found on professional antigen-presenting cells and is recognised by helper T cells.
 
-**A1171.** A. undergo apoptosis.
+**A1181.** A. undergo apoptosis.
 <!-- id: bio34a3-cmi-3 -->
 
 Explanation: Perforin forms pores in the target cell membrane, allowing granzymes to enter and activate caspases, which trigger apoptosis (programmed cell death). Interferon is released by infected cells, not as a result of granzyme action.
 
-**A1172.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
+**A1182.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
 <!-- id: bio34a3-cmi-4 -->
 
 Explanation: Helper T cells release cytokines (interleukins) that stimulate clonal expansion and differentiation of both selected B cells and cytotoxic T cells, so both arms of adaptive immunity are weakened (as in advanced HIV infection). Innate barriers and MHC expression are not dependent on helper T cells.
 
-**A1173.** D. memory T cells.
+**A1183.** D. memory T cells.
 <!-- id: bio34a3-cmi-5 -->
 
 Explanation: Memory T cells are produced during clonal expansion and persist long-term, enabling a faster, larger secondary response. Plasma cells are antibody-secreting B cell derivatives and naive T cells have not yet encountered their antigen.
 
-**A1174.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
+**A1184.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
 <!-- id: bio34a3-cmi-6 -->
 
 Explanation: Award marks for antigen presentation to complementary helper and cytotoxic T cells, cytokine release, clonal selection and expansion, and cytotoxic T cells binding MHC I and inducing apoptosis. Saying cytotoxic T cells make antibodies confuses the two arms.
 
-**A1175.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
+**A1185.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
 <!-- id: bio34a3-cmi-7 -->
 
 Explanation: One mark for antibodies working only outside cells. One for cytotoxic T cells recognising infected cells via MHC I and destroying them. Answers that ignore where the virus is located miss the first mark.
 
-**A1176.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
+**A1186.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
 <!-- id: bio34a3-cmi-8 -->
 
 Explanation: A mark for donor MHC being non-self, a mark for T cells attacking the organ, and a mark for a risk such as infection or cancer. Saying the drugs 'switch off immunity completely' overstates the effect.
 
-**A1177.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
+**A1187.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
 <!-- id: vce-bio34-cm-c1 -->
 
 Explanation: Mention MHC I, receptor specificity, apoptosis, and the location of the virus.
 
 #### Types of immunity and vaccination
 
-**A1178.** B. natural passive immunity.
+**A1188.** B. natural passive immunity.
 <!-- id: bio34a3-tiv-1 -->
 
 Explanation: The antibodies are received naturally (not by medical intervention) and made by another individual, so it is natural passive immunity. Active immunity requires the person's own B cells to make antibodies and memory cells.
 
-**A1179.** C. It provides immediate but short-term protection.
+**A1189.** C. It provides immediate but short-term protection.
 <!-- id: bio34a3-tiv-2 -->
 
 Explanation: Antivenom contains pre-made antibodies, giving artificial passive immunity: it acts immediately but no memory cells are formed, and the antibodies are broken down within weeks. The bushwalker's own B cells are not involved.
 
-**A1180.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
+**A1190.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
 <!-- id: bio34a3-tiv-3 -->
 
 Explanation: A booster exposes memory cells to the antigen again, producing a faster, larger secondary response with higher antibody titres and more memory cells, extending protection. Vaccines produce active, not passive, immunity.
 
-**A1181.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
+**A1191.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
 <!-- id: bio34a3-tiv-4 -->
 
 Explanation: mRNA in lipid nanoparticles enters cells and is translated into a viral protein (antigen), which is presented to lymphocytes, stimulating antibody production and memory cells. mRNA does not enter the nucleus or integrate into DNA, and it is not an attenuated or passive vaccine.
 
-**A1182.** B. the chain of transmission is broken, as most contacts cannot become infected.
+**A1192.** B. the chain of transmission is broken, as most contacts cannot become infected.
 <!-- id: bio34a3-tiv-5 -->
 
 Explanation: This is herd immunity: when a high proportion of the population is immune, the pathogen cannot spread efficiently, protecting those who cannot be vaccinated. Antibodies are not transferred by casual contact.
 
-**A1183.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
+**A1193.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
 <!-- id: bio34a3-tiv-6 -->
 
 Explanation: Award marks for active immunity involving the person's own response with memory cells, its long duration, and passive immunity's immediate but short-lived protection with no memory cells. Omitting the reason for each duration loses a mark.
 
-**A1184.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
+**A1194.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
 <!-- id: bio34a3-tiv-7 -->
 
 Explanation: One mark for the primary response's lag and small peak, one for memory cells forming during it, and one for memory cells producing a faster, larger secondary response. Saying antibodies from the first dose 'build up' misses the memory cell mechanism.
 
-**A1185.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
+**A1195.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
 <!-- id: bio34a3-tiv-8 -->
 
 Explanation: First mark: below the threshold, each case can infect more than one susceptible person. Second mark: the pathogen spreads through clusters of unvaccinated people. Saying the vaccine 'stops working' misreads the cause.
 
-**A1186.** A. About 93%
+**A1196.** A. About 93%
 <!-- id: vce-bio34-tv-c1 -->
 
 Explanation: 1 − 1/15 ≈ 0.93. Highly infectious diseases need very high vaccination coverage.
 
 #### Emerging diseases and immunotherapy
 
-**A1187.** B. Measles returning to a region after vaccination rates fall
+**A1197.** B. Measles returning to a region after vaccination rates fall
 <!-- id: bio34a3-edi-1 -->
 
 Explanation: A re-emerging disease is a known disease that had declined but is increasing again, e.g. measles after falling vaccination rates. A new coronavirus jumping species is an emerging disease; genetic and lifestyle conditions are not infectious diseases.
 
-**A1188.** A. International air travel
+**A1198.** A. International air travel
 <!-- id: bio34a3-edi-2 -->
 
 Explanation: Air travel allows infected people to move between continents within the incubation period, spreading the pathogen rapidly, as occurred with COVID-19. The other options reduce disease spread.
 
-**A1189.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
+**A1199.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
 <!-- id: bio34a3-edi-3 -->
 
 Explanation: A hybridoma combines the ability of a plasma cell to make one specific antibody with the ability of a myeloma cell to divide indefinitely; clones produce identical (monoclonal) antibodies. Pooled donor antibodies would be polyclonal.
 
-**A1190.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
+**A1200.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
 <!-- id: bio34a3-edi-4 -->
 
 Explanation: This is a checkpoint inhibitor: blocking PD-1 stops the cancer cell's PD-L1 from inactivating the T cell, so the patient's cytotoxic T cells can recognise and destroy the cancer. The antibody targets PD-1 on T cells, not PD-L1 on cancer cells, and does not itself kill cells.
 
-**A1191.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
+**A1201.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
 <!-- id: bio34a3-edi-5 -->
 
 Explanation: Ethical research respects Indigenous cultural and intellectual property, involving genuine partnership, informed consent and benefit-sharing with the communities who hold the knowledge.
 
-**A1192.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
+**A1202.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
 <!-- id: bio34a3-edi-6 -->
 
 Explanation: Two marks per factor: one for naming it and one for explaining how it increased transmission. Factors such as travel, dense populations, no prior immunity or asymptomatic spread are all valid. Naming four factors without explanation caps at two.
 
-**A1193.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
+**A1203.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
 <!-- id: bio34a3-edi-7 -->
 
 Explanation: A mark for the antibody binding only cancer cells because it's complementary to their antigen, a mark for blocking growth signals, and a mark for tagging the cell for destruction or delivering a drug. Saying the antibody 'kills' the cell directly is vague.
 
-**A1194.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
+**A1204.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
 <!-- id: bio34a3-edi-8 -->
 
 Explanation: First mark: transmission from an animal reservoir through close contact. Second mark: mutations allowing human-to-human spread, with no prior immunity. Describing any new disease without the animal origin misses the zoonotic idea.
 
-**A1195.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
+**A1205.** B. blocks a signal that drives inflammation in the joints
+<!-- id: bio34a3-edi-9 -->
+
+Explanation: Autoimmune disease is caused by a response to self-antigens, not by a pathogen. Blocking the cytokine reduces inflammation and further damage.
+
+**A1206.** Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug; risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections.
+<!-- id: bio34a3-edi-10 -->
+
+Explanation: Specificity gives the benefit, and the target’s normal role gives the risk.
+
+**A1207.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
 <!-- id: vce-bio34-ed-c1 -->
 
 Explanation: Checkpoint inhibitors release the brakes on the patient's own T cells. This is immunotherapy, a form of passive treatment, not vaccination.
+
+#### Spread and control of pathogens
+
+**A1208.** C. vehicle-borne (through contaminated water)
+<!-- id: vce-bio34-spread-and-control-of-pathogens-1 -->
+
+Explanation: A vehicle is a non-living material, such as water or food, that carries the pathogen to many people. A vector is a living organism, such as a mosquito.
+
+**A1209.** B. Draining still water where mosquitoes breed
+<!-- id: vce-bio34-spread-and-control-of-pathogens-2 -->
+
+Explanation: Ross River virus is vector-borne, so removing breeding sites reduces the number of vectors. The other measures target vehicle-borne, airborne or contact transmission.
+
+**A1210.** D. Sequencing its genetic material and comparing it with a database
+<!-- id: vce-bio34-spread-and-control-of-pathogens-3 -->
+
+Explanation: Sequencing matches the nucleotide sequence to known pathogens. Viruses are too small to see with a light microscope and don’t grow on nutrient agar, because they need host cells.
+
+**A1211.** C. find exposed people early so they can be tested or quarantined
+<!-- id: vce-bio34-spread-and-control-of-pathogens-4 -->
+
+Explanation: Finding contacts early means they can be separated from others before they pass the pathogen on, which breaks the chain of transmission.
+
+**A1212.** A. Isolation separates people known to be infected; quarantine separates people who may have been exposed
+<!-- id: vce-bio34-spread-and-control-of-pathogens-5 -->
+
+Explanation: Both limit contact with susceptible people. Isolation is for confirmed cases, and quarantine is for exposed people who may still be incubating the disease.
+
+**A1213.** C. The population had no previous exposure, so few people had immune memory of the virus
+<!-- id: vce-bio34-spread-and-control-of-pathogens-6 -->
+
+Explanation: Smallpox had not circulated in Australia, so there were no memory B and T cells against it in the population. Loss of food, land and care as communities were disrupted made the impact worse.
+
+**A1214.** B. The chicken is the likely source, as 80% of those who ate it fell ill compared with 4%
+<!-- id: vce-bio34-spread-and-control-of-pathogens-7 -->
+
+Explanation: Use percentages to compare groups of different sizes: 20/25 = 80% and 2/50 = 4%. The two other cases could have caught it from an infected student.
+
+**A1215.** A. Isolating only the people who have symptoms
+<!-- id: vce-bio34-spread-and-control-of-pathogens-8 -->
+
+Explanation: People without symptoms would keep transmitting the virus. The other measures reduce transmission from everyone, whether or not they feel ill.
+
+**A1216.** D. It brings people and livestock into closer contact with wild animals that carry the pathogen
+<!-- id: vce-bio34-spread-and-control-of-pathogens-9 -->
+
+Explanation: More contact gives a pathogen more chances to cross from its animal reservoir into people. Hendra and Nipah viruses emerged after contact with bats increased.
+
+**A1217.** Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres; airborne transmission is by very small particles that stay suspended and travel further; ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced.
+<!-- id: vce-bio34-spread-and-control-of-pathogens-10 -->
+
+Explanation: One mark for each mode, and one for linking particle size to why ventilation works.
+
+**A1218.** Sample water from the town’s cooling towers and samples from patients; compare the DNA of the bacteria, as a match between a tower and the patients identifies the source; control by shutting down and disinfecting the tower (or treating its water regularly).
+<!-- id: vce-bio34-spread-and-control-of-pathogens-11 -->
+
+Explanation: Finding the bacteria in a tower isn’t enough, because Legionella is common. The DNA match links that tower to these patients.
+
+**A1219.** Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia; Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity; the diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge.
+<!-- id: vce-bio34-spread-and-control-of-pathogens-12 -->
+
+Explanation: Link the absence of prior exposure to the lack of immunological memory. Don’t write that people had “weak immune systems”.
+
+**A1220.** Closing schools: works immediately, as it reduces contact between susceptible people; but it disrupts learning and work and does not create immunity, so cases can rise again when schools reopen. Vaccination: gives long-lasting active immunity and can build herd immunity; but it takes time to develop, deliver and take effect, and depends on enough people accepting it.
+<!-- id: vce-bio34-spread-and-control-of-pathogens-13 -->
+
+Explanation: One mark for each strength and each limitation. Tie each point to transmission or immunity.
+
+**A1221.** Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold; when a traveller brings the virus in, it can now spread between susceptible people.
+<!-- id: vce-bio34-spread-and-control-of-pathogens-14 -->
+
+Explanation: Re-emergence here comes from a change in the host population, not a new virus.
+
+**A1222.** Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease; other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity; there was no comparable town without the mask rule to act as a control.
+<!-- id: vce-bio34-spread-and-control-of-pathogens-15 -->
+
+Explanation: One mark for the calculation, one for an alternative explanation and one for the missing control.
+
+**A1223.** C. Promote handwashing and isolate cases, as contact transmission is probably continuing
+<!-- id: vce-bio34-spread-and-control-of-pathogens-c1 -->
+
+Explanation: Treating the water removed one mode of transmission. The steady number of cases that remains is best explained by the other known mode, direct contact.
 
 ### Unit 4 AOS 2: Change over time
 
 #### Mutations, gene flow and genetic drift
 
-**A1196.** A. Mutation
+**A1224.** A. Mutation
 <!-- id: bio34a3-mgd-1 -->
 
 Explanation: Mutation changes DNA sequences and creates new alleles. Gene flow can introduce alleles that are new to a particular population, but they already existed elsewhere; drift and selection only change existing allele frequencies.
 
-**A1197.** C. causes a frameshift that alters every codon downstream.
+**A1225.** C. causes a frameshift that alters every codon downstream.
 <!-- id: bio34a3-mgd-2 -->
 
 Explanation: Deleting one base shifts the reading frame, so all downstream codons are changed, often producing a non-functional protein or an early stop codon. A substitution affects at most one codon.
 
-**A1198.** C. a bottleneck effect.
+**A1226.** C. a bottleneck effect.
 <!-- id: bio34a3-mgd-3 -->
 
 Explanation: A bottleneck occurs when a population is drastically reduced, so the surviving gene pool is a small, random sample of the original, reducing diversity. The founder effect involves a small group colonising a new area.
 
-**A1199.** B. A population of 25 rock-wallabies isolated on an island
+**A1227.** B. A population of 25 rock-wallabies isolated on an island
 <!-- id: bio34a3-mgd-4 -->
 
 Explanation: Genetic drift is random change in allele frequency and has the greatest effect in small, isolated populations, where chance events strongly change the proportions of alleles passed on. Gene flow counteracts drift.
 
-**A1200.** D. gene flow, which makes the gene pools of the two populations more similar.
+**A1228.** D. gene flow, which makes the gene pools of the two populations more similar.
 <!-- id: bio34a3-mgd-5 -->
 
 Explanation: Movement of alleles between populations via gametes (pollen) is gene flow; it tends to make populations more genetically similar. No new mutation occurs in this process.
 
-**A1201.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
+**A1229.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
 <!-- id: bio34a3-mgd-6 -->
 
 Explanation: One mark for each effect defined accurately, and one for a similarity such as both being genetic drift that reduces diversity. Saying a bottleneck involves migration confuses it with the founder effect.
 
-**A1202.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
+**A1230.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
 <!-- id: bio34a3-mgd-7 -->
 
 Explanation: First mark: genetic drift, specifically a bottleneck. Second mark: random deaths meant survivors carried fewer B alleles by chance. Calling it natural selection ignores that the deaths were random.
 
-**A1203.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
+**A1231.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
 <!-- id: bio34a3-mgd-8 -->
 
 Explanation: One mark for somatic mutations not being inherited, so the gene pool doesn't change. One for germline mutations entering gametes and adding alleles to the gene pool. Saying somatic mutations have no effect on the individual is wrong.
 
-**A1204.** B. The founder effect, a form of genetic drift
+**A1232.** B. The founder effect, a form of genetic drift
 <!-- id: vce-bio34-mg-c1 -->
 
 Explanation: A small founding group carries a non-representative sample of alleles by chance. Gene flow would make the frequencies more similar.
 
 #### Natural selection and selective breeding
 
-**A1205.** C. Individuals deliberately changing their traits to suit the environment
+**A1233.** C. Individuals deliberately changing their traits to suit the environment
 <!-- id: bio34a3-nss-1 -->
 
 Explanation: Natural selection acts on existing heritable variation; individuals cannot choose to acquire inherited traits. Variation, a selection pressure and differential reproduction are all required.
 
-**A1206.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
+**A1234.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
 <!-- id: bio34a3-nss-2 -->
 
 Explanation: At the front, toads with heritable longer legs travel further and arrive first, so they breed together and pass on the alleles, increasing their frequency (spatial sorting/selection). Acquired characteristics are not inherited, and mutations do not arise in response to need.
 
-**A1207.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
+**A1235.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
 <!-- id: bio34a3-nss-3 -->
 
 Explanation: In selective breeding, humans are the selecting agent and breed individuals with desired traits, which increases desired allele frequencies but narrows the gene pool, reducing diversity.
 
-**A1208.** D. predation by birds that see contrasting moths more easily.
+**A1236.** D. predation by birds that see contrasting moths more easily.
 <!-- id: bio34a3-nss-4 -->
 
 Explanation: The selection pressure is the environmental factor that affects survival: birds preferentially eat moths that contrast with the bark. The dark colour is the advantageous phenotype, not the pressure.
 
-**A1209.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
+**A1237.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
 <!-- id: bio34a3-nss-5 -->
 
 Explanation: Selective breeding narrows genetic diversity; with uniform genotypes, a pathogen able to infect one plant can infect most of the crop, risking total crop failure.
 
-**A1210.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
+**A1238.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
 <!-- id: bio34a3-nss-6 -->
 
 Explanation: Four marks for the chain: variation in shell thickness from different alleles, crab predation as the selection pressure, thick-shelled snails surviving and reproducing more, and inheritance raising the allele's frequency. Saying snails grow thicker shells in response is Lamarckian.
 
-**A1211.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
+**A1239.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
 <!-- id: bio34a3-nss-7 -->
 
 Explanation: First mark: humans apply strong, consistent selection and choose which individuals breed. Second mark: natural selection pressures vary and less-fit individuals still reproduce. Saying selective breeding causes mutations is incorrect.
 
-**A1212.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
+**A1240.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
 <!-- id: bio34a3-nss-8 -->
 
 Explanation: One mark for reduced genetic diversity from breeding few individuals. One for a consequence such as lower adaptability or more recessive disorders. Stating diversity increases reverses the effect.
 
-**A1213.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
+**A1241.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
 <!-- id: vce-bio34-ns-c1 -->
 
 Explanation: Low diversity means one pathogen can affect most of the population, as in the Irish potato famine.
 
 #### Antibiotic and antiviral resistance
 
-**A1214.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
+**A1242.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
 <!-- id: bio34a3-aar-1 -->
 
 Explanation: Resistance alleles arise by random mutation (or are acquired by horizontal gene transfer) before exposure; the antibiotic acts as a selection pressure, killing susceptible bacteria. Bacteria, not patients, become resistant.
 
-**A1215.** B. transfer of plasmids by conjugation.
+**A1243.** B. transfer of plasmids by conjugation.
 <!-- id: bio34a3-aar-2 -->
 
 Explanation: Horizontal gene transfer via plasmids (conjugation) spreads resistance genes between bacteria. Binary fission passes genes only to daughter cells (vertical transfer), and bacteria do not undergo meiosis.
 
-**A1216.** A. It allows the more-resistant bacteria that survived early doses to multiply.
+**A1244.** A. It allows the more-resistant bacteria that survived early doses to multiply.
 <!-- id: bio34a3-aar-3 -->
 
 Explanation: Early doses kill the most susceptible bacteria; stopping early leaves those with partial resistance alive to reproduce, so resistance alleles increase in frequency.
 
-**A1217.** D. increase, as the drug selects for viruses with the mutation.
+**A1245.** D. increase, as the drug selects for viruses with the mutation.
 <!-- id: bio34a3-aar-4 -->
 
 Explanation: The drug is a selection pressure: susceptible viruses are inhibited while resistant variants replicate and spread, increasing their frequency. Viruses evolve rapidly because of high mutation rates and short replication times.
 
-**A1218.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
+**A1246.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
 <!-- id: bio34a3-aar-5 -->
 
 Explanation: Reducing unnecessary use lowers the selection pressure for resistance. Antibiotics are ineffective against viruses, and routine use in livestock and relying on one drug increase selection for resistance.
 
-**A1219.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
+**A1247.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
 <!-- id: bio34a3-aar-6 -->
 
 Explanation: Award marks for variation from mutation or plasmid transfer, methicillin as the selection pressure, resistant survivors reproducing and passing on the gene, and the resistant proportion rising over generations. Saying bacteria 'become used to' the drug is a misconception.
 
-**A1220.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
+**A1248.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
 <!-- id: bio34a3-aar-7 -->
 
 Explanation: First mark: a virus would need resistance to all three drugs at once, which is very unlikely. Second mark: this slows selection of resistant variants. Saying three drugs are simply 'stronger' misses the evolutionary logic.
 
-**A1221.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
+**A1249.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
 <!-- id: bio34a3-aar-8 -->
 
 Explanation: One mark for bacteria's short generation time and huge populations. One for humans' long generation time and fewer offspring. Mentioning only mutation rates without generation time earns one mark at most.
 
-**A1222.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
+**A1250.** B. Drift is small changes from mutation; shift is a sudden change when strains exchange gene segments
+<!-- id: bio34a3-aar-9 -->
+
+Explanation: Drift builds up through point mutations in the genes for surface antigens. Shift happens when two strains infect the same cell and their genome segments are mixed.
+
+**A1251.** D. can produce a new surface antigen that very few people have memory cells for
+<!-- id: bio34a3-aar-10 -->
+
+Explanation: If almost nobody has immunological memory of the new antigen, the virus can spread quickly through the population.
+
+**A1252.** Mutations change the shape of the virus’s surface antigens (antigenic drift); memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones; so a vaccine with antigens from the strains now circulating is needed to produce matching memory cells.
+<!-- id: bio34a3-aar-11 -->
+
+Explanation: The point to make is specificity. The old immunity still exists, but it no longer fits.
+
+**A1253.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
 <!-- id: vce-bio34-ar-c1 -->
 
 Explanation: The antibiotic does not cause the mutation; it selects for it. Horizontal gene transfer (plasmids) can spread resistance too.
 
 #### Speciation
 
-**A1223.** D. can interbreed under natural conditions to produce viable, fertile offspring.
+**A1254.** D. can interbreed under natural conditions to produce viable, fertile offspring.
 <!-- id: bio34a3-spe-1 -->
 
 Explanation: The biological species concept is based on reproductive compatibility producing viable, fertile offspring. Similar appearance and shared habitat are not sufficient, and individuals within a species have different DNA sequences.
 
-**A1224.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
+**A1255.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
 <!-- id: bio34a3-spe-2 -->
 
 Explanation: A geographical barrier prevents gene flow; each population experiences different selection pressures, mutations and drift, so gene pools diverge until the populations can no longer interbreed even if brought together.
 
-**A1225.** B. are separate species, as their hybrid offspring are not fertile.
+**A1256.** B. are separate species, as their hybrid offspring are not fertile.
 <!-- id: bio34a3-spe-3 -->
 
 Explanation: Mules are infertile, so horses and donkeys cannot produce fertile offspring and are separate species (post-zygotic isolation). Their ability to hybridise reflects a relatively recent common ancestor.
 
-**A1226.** C. temporal (seasonal) reproductive isolation.
+**A1257.** C. temporal (seasonal) reproductive isolation.
 <!-- id: bio34a3-spe-4 -->
 
 Explanation: Breeding at different times prevents interbreeding even though the populations share a habitat; this is a pre-zygotic temporal isolating mechanism, which can lead to sympatric speciation.
 
-**A1227.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
+**A1258.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
 <!-- id: bio34a3-spe-5 -->
 
 Explanation: A polyploid (e.g. tetraploid) crossed with a diploid parent produces triploid offspring that are usually sterile because chromosomes cannot pair in meiosis, so the polyploid is reproductively isolated in the same location.
 
-**A1228.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
+**A1259.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
 <!-- id: bio34a3-spe-6 -->
 
 Explanation: Four marks: the barrier stopping gene flow, different selection pressures, mutation and drift changing allele frequencies, and divergence leading to reproductive isolation. Answers that stop before reproductive isolation miss the final mark.
 
-**A1229.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
+**A1260.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
 <!-- id: bio34a3-spe-7 -->
 
 Explanation: One mark for allopatric speciation involving a geographical barrier. One for sympatric speciation occurring in the same area without one, with a mechanism such as polyploidy. Describing only allopatric speciation earns one mark.
 
-**A1230.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
+**A1261.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
 <!-- id: bio34a3-spe-8 -->
 
 Explanation: First mark: observe or allow interbreeding. Second mark: interpret it, with no mating or infertile offspring showing separate species. Comparing appearance alone doesn't test reproductive isolation.
 
-**A1231.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
+**A1262.** A. Living on different islands, with ocean limiting gene flow between them
+<!-- id: bio34a3-spe-9 -->
+
+Explanation: This is allopatric speciation. The islands had different foods, so different beak shapes were selected for on each one.
+
+**A1263.** D. Growing on different soils led to flowering at different times of year
+<!-- id: bio34a3-spe-10 -->
+
+Explanation: The palms share one small island with no geographical barrier. Flowering at different times means that pollen from one rarely reaches receptive flowers of the other.
+
+**A1264.** The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier; palms on the two soils flowered at different times, so there was little gene flow between the groups; different selection pressures on each soil favoured different alleles; genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature.
+<!-- id: bio34a3-spe-11 -->
+
+Explanation: State clearly that this happened in the same place, which is what makes it sympatric.
+
+**A1265.** Beak size varies within each population and is heritable; on the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island); alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them.
+<!-- id: bio34a3-spe-12 -->
+
+Explanation: Selection acts on variation that is already there. The birds don’t grow bigger beaks because they need them.
+
+**A1266.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
 <!-- id: vce-bio34-sp-c1 -->
 
 Explanation: The biological species concept asks whether populations interbreed in nature. Different breeding seasons are a prezygotic barrier.
 
 #### Fossil record and dating
 
-**A1232.** B. Rapid burial in fine sediment with low oxygen
+**A1267.** B. Rapid burial in fine sediment with low oxygen
 <!-- id: bio34a3-frd-1 -->
 
 Explanation: Rapid burial in fine sediment (e.g. mud, volcanic ash) in anoxic conditions protects remains from scavengers, decomposers and oxygen, allowing mineralisation. Oxygen and decomposers break remains down.
 
-**A1233.** B. Fossil X is older than fossil Y.
+**A1268.** B. Fossil X is older than fossil Y.
 <!-- id: bio34a3-frd-2 -->
 
 Explanation: The law of superposition states that, in undisturbed strata, lower layers were deposited earlier and are older. This is relative dating, which gives order but not an absolute age.
 
-**A1234.** C. 17 190 years.
+**A1269.** C. 17 190 years.
 <!-- id: bio34a3-frd-3 -->
 
 Explanation: One-eighth remaining = (1/2)³, so three half-lives have passed: 3 × 5730 = 17 190 years. Two half-lives (11 460 years) would leave one-quarter.
 
-**A1235.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
+**A1270.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
 <!-- id: bio34a3-frd-4 -->
 
 Explanation: Carbon-14 is useful up to about 50 000 years; after that too little remains to measure. Older fossils are dated by measuring isotopes with long half-lives (e.g. potassium-40 → argon-40) in volcanic layers above and below the fossil.
 
-**A1236.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
+**A1271.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
 <!-- id: bio34a3-frd-5 -->
 
 Explanation: Stromatolites are layered structures built by cyanobacterial mats trapping sediment; fossil examples from the Pilbara are about 3.5 billion years old, and living Shark Bay stromatolites help scientists interpret them.
 
-**A1237.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
+**A1272.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
 <!-- id: bio34a3-frd-6 -->
 
 Explanation: One mark per reason, such as rare fossilisation conditions, soft bodies rarely preserving, or fossils destroyed or undiscovered. Two reasons that both describe decomposition count once.
 
-**A1238.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
+**A1273.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
 <!-- id: bio34a3-frd-7 -->
 
 Explanation: Award a mark for radiometric dating of the ash, such as potassium-argon with half-life, a mark for superposition, and a mark for the fossil being 3.2–3.6 million years old. Saying the fossil itself was carbon-dated is wrong at this age.
 
-**A1239.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
+**A1274.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
 <!-- id: bio34a3-frd-8 -->
 
 Explanation: First mark: an index fossil comes from a widespread species that lived briefly. Second mark: finding it at both sites shows the layers are similar in age. Omitting the short time span loses the first mark.
 
-**A1240.** B. 17 190 years
+**A1275.** B. 17 190 years
 <!-- id: vce-bio34-fd-c1 -->
 
 Explanation: 12.5% = (1/2)³, so three half-lives: 3 × 5730 = 17 190 years. Dinosaur fossils are far too old for ¹⁴C dating.
 
 #### Evidence of relatedness and phylogenetic trees
 
-**A1241.** C. homologous structures, showing divergent evolution from a common ancestor.
+**A1276.** C. homologous structures, showing divergent evolution from a common ancestor.
 <!-- id: bio34a3-erp-1 -->
 
 Explanation: Homologous structures share the same underlying structure inherited from a common ancestor but have been modified for different functions (divergent evolution). Analogous structures have similar functions but different origins.
 
-**A1242.** B. analogous structures.
+**A1277.** B. analogous structures.
 <!-- id: bio34a3-erp-2 -->
 
 Explanation: Bird and insect wings both enable flight but have entirely different structures and evolutionary origins, so they are analogous, resulting from convergent evolution under similar selection pressures.
 
-**A1243.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
+**A1278.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
 <!-- id: bio34a3-erp-3 -->
 
 Explanation: The fewer amino acid differences, the more recent the common ancestor. Rhesus monkey has only 1 difference. The data compare each species with humans, so they do not show how kangaroos relate to dogs.
 
-**A1244.** B. a common ancestor from which two or more lineages diverged.
+**A1279.** B. a common ancestor from which two or more lineages diverged.
 <!-- id: bio34a3-erp-4 -->
 
 Explanation: Each node (branch point) represents a hypothetical common ancestor where lineages split. The tips of branches represent the taxa being compared.
 
-**A1245.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
+**A1280.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
 <!-- id: bio34a3-erp-5 -->
 
 Explanation: Because the genetic code is degenerate, some DNA changes do not change the amino acid sequence; DNA also includes non-coding regions. DNA comparisons therefore reveal more differences and give finer resolution of relatedness.
 
-**A1246.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
+**A1281.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
 <!-- id: bio34a3-erp-6 -->
 
 Explanation: One mark for defining vestigial structures, one for a valid example, and one for explaining that they show common ancestry with organisms where the structure works. Calling a structure vestigial just because it's small isn't enough.
 
-**A1247.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
+**A1282.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
 <!-- id: bio34a3-erp-7 -->
 
 Explanation: A mark for P and Q as the closest pair, a mark for R and S forming a second group, and a mark for the two groups sharing an older common ancestor. Grouping by smallest single value without checking all pairs can misplace a species.
 
-**A1248.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
+**A1283.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
 <!-- id: bio34a3-erp-8 -->
 
 Explanation: One mark for counting differences between species, one for dividing by a fossil-calibrated mutation rate to estimate time, and one for a limitation such as rates varying. Saying the clock gives exact dates overstates it.
 
-**A1249.** A. A human arm and a whale flipper
+**A1284.** A. A human arm and a whale flipper
 <!-- id: vce-bio34-er-c1 -->
 
 Explanation: Homologous structures share a bone pattern from a common ancestor but have different functions. The other pairs are analogous (convergent evolution).
 
 #### Human evolution
 
-**A1250.** B. A foramen magnum positioned centrally underneath the skull
+**A1285.** B. A foramen magnum positioned centrally underneath the skull
 <!-- id: bio34a3-hev-1 -->
 
 Explanation: A centrally placed foramen magnum allows the skull to balance on top of a vertical spine, indicating bipedalism. In quadrupedal apes it is positioned further back. The other features relate to diet or general morphology.
 
-**A1251.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
+**A1286.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
 <!-- id: bio34a3-hev-2 -->
 
 Explanation: The human pelvis is short and bowl-shaped, supporting abdominal organs during upright posture and positioning muscles for efficient bipedal walking. Chimpanzees have a long, narrow pelvis suited to quadrupedal locomotion.
 
-**A1252.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
+**A1287.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
 <!-- id: bio34a3-hev-3 -->
 
 Explanation: Shared DNA segments indicate interbreeding (gene flow) between Homo sapiens and archaic hominins in Eurasia after the out-of-Africa migration. Homo sapiens evolved in Africa, not from Neanderthals.
 
-**A1253.** C. 65 000 years.
+**A1288.** C. 65 000 years.
 <!-- id: bio34a3-hev-4 -->
 
 Explanation: Artefacts at Madjedbebe have been dated to around 65 000 years ago, supporting the long, continuous presence of Aboriginal peoples in Australia. Homo sapiens has existed for only about 300 000 years.
 
-**A1254.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
+**A1289.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
 <!-- id: bio34a3-hev-5 -->
 
 Explanation: Hominins are the group consisting of modern humans and extinct relatives on the human lineage after its split from the chimpanzee lineage (e.g. Australopithecus, Homo erectus). Hominids include all great apes.
 
-**A1255.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
+**A1290.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
 <!-- id: bio34a3-hev-6 -->
 
 Explanation: Two marks per feature: name it and explain how it supports upright walking. The valgus angle, a bowl-shaped pelvis, an S-shaped spine and an arched foot all qualify. Skull features such as foramen magnum position are excluded by the question.
 
-**A1256.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
+**A1291.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
 <!-- id: bio34a3-hev-7 -->
 
 Explanation: Award a mark for mtDNA's maternal, non-recombining inheritance, a mark for African populations showing the greatest diversity, and a mark for non-African lineages being a subset tracing to Africa. Saying mtDNA comes from both parents loses the first mark.
 
-**A1257.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
+**A1292.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
 <!-- id: bio34a3-hev-8 -->
 
 Explanation: First mark: models depend on an incomplete fossil record. Second mark: an unexpected species shows coexistence and a more branched tree. Describing Homo floresiensis without saying how understanding changed earns one mark.
 
-**A1258.** B. Walked upright (habitually bipedal)
+**A1293.** B. larger brains relative to body size and shorter arms relative to legs
+<!-- id: bio34a3-hev-9 -->
+
+Explanation: Cranial capacity increased and the arm-to-leg ratio fell, which fits a life spent walking on the ground and not climbing.
+
+**A1294.** The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth; there is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species; DNA is often too degraded to test how closely related the fossils are to known species.
+<!-- id: bio34a3-hev-10 -->
+
+Explanation: A new find or new DNA evidence can change the classification. That’s how the model improves.
+
+**A1295.** Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding; Neanderthals lived in Europe and Asia; so the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA.
+<!-- id: bio34a3-hev-11 -->
+
+Explanation: Use the location and the timing of the meeting to explain the pattern.
+
+**A1296.** B. Walked upright (habitually bipedal)
 <!-- id: vce-bio34-he-c1 -->
 
 Explanation: A central foramen magnum balances the skull on a vertical spine. In quadrupeds it is towards the back of the skull.
+
+### Unit 4 AOS 3: Scientific investigation
+
+#### Designing investigations
+
+**A1297.** B. The volume of oxygen produced each minute
+<!-- id: vce-bio34-designing-investigations-1 -->
+
+Explanation: The dependent variable is what is measured. Temperature is the independent variable, and the plant and light distance should be controlled.
+
+**A1298.** D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
+<!-- id: vce-bio34-designing-investigations-2 -->
+
+Explanation: A hypothesis is a testable statement that predicts how the independent variable affects the dependent variable. The others are an opinion, a question and an aim.
+
+**A1299.** C. Fieldwork
+<!-- id: vce-bio34-designing-investigations-3 -->
+
+Explanation: Fieldwork gathers data in the natural environment, here by observing and recording along a transect.
+
+**A1300.** C. Correlational study; it cannot show that one variable causes the other
+<!-- id: vce-bio34-designing-investigations-4 -->
+
+Explanation: No variable is manipulated, so the relationship found might be explained by another factor.
+
+**A1301.** A. show that any gas produced in the other flasks comes from living yeast
+<!-- id: vce-bio34-designing-investigations-5 -->
+
+Explanation: Boiling denatures the enzymes. If this control produces no gas, the gas in the other flasks must be due to active yeast.
+
+**A1302.** D. make sure that only the independent variable can explain any change in the results
+<!-- id: vce-bio34-designing-investigations-6 -->
+
+Explanation: Controlled variables make the test valid. They don’t remove random error, so repeats are still needed.
+
+**A1303.** B. The hazards of the chemical and how to store, handle and dispose of it
+<!-- id: vce-bio34-designing-investigations-7 -->
+
+Explanation: An SDS lists hazards, protective equipment, first aid, storage and disposal. It informs the risk assessment for the investigation.
+
+**A1304.** B. Testing several leaves at each light intensity and calculating the means
+<!-- id: vce-bio34-designing-investigations-8 -->
+
+Explanation: Several leaves at each value reduce the effect of variation between individual leaves. Changing species would add a second variable.
+
+**A1305.** D. Gas volumes that a student measured in their own fermentation experiment
+<!-- id: vce-bio34-designing-investigations-9 -->
+
+Explanation: Primary data are generated first-hand by the investigator. The other examples are secondary data, collected by someone else.
+
+**A1306.** Independent: concentration of the inhibitor; dependent: initial rate of reaction (for example, product formed per minute); controlled: substrate concentration (or temperature, pH, enzyme concentration); a change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated.
+<!-- id: vce-bio34-designing-investigations-10 -->
+
+Explanation: The best answers explain how the chosen variable would affect this particular reaction.
+
+**A1307.** If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau; because light energy drives the light-dependent reactions, until another factor becomes limiting.
+<!-- id: vce-bio34-designing-investigations-11 -->
+
+Explanation: Include both variables and a direction, then the reason.
+
+**A1308.** Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown; incubate below body temperature (about 25 °C), to discourage the growth of human pathogens.
+<!-- id: vce-bio34-designing-investigations-12 -->
+
+Explanation: Other good answers: sterilise the plates before disposal so that no living bacteria are released, or wash hands and disinfect benches to avoid contamination.
+
+**A1309.** A controlled variable is a factor kept the same in every group, such as the volume of water given; a control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison.
+<!-- id: vce-bio34-designing-investigations-13 -->
+
+Explanation: The two terms are often mixed up. One is a factor, and the other is a set of plants.
+
+**A1310.** Classification and identification (a literature review of DNA databases is also acceptable); collect data on shared features, such as homologous structures or a DNA sequence, for all three species; the species with fewer differences from the new beetle is more likely to be the closer relative.
+<!-- id: vce-bio34-designing-investigations-14 -->
+
+Explanation: Name the methodology, state the data and say how the data would answer the question.
+
+**A1311.** Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms; limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population.
+<!-- id: vce-bio34-designing-investigations-15 -->
+
+Explanation: Refer to genetic drift or populations, not just “it’s faster”.
+
+**A1312.** D. Temperature changed along with caffeine, so either could explain a change in heart rate
+<!-- id: vce-bio34-designing-investigations-c1 -->
+
+Explanation: An uncontrolled variable changed at the same time as the independent variable, so the test isn’t valid. Using the same fleas is a strength, because it removes differences between individuals.
+
+#### Data, errors and conclusions
+
+**A1313.** D. Systematic error, which reduces the accuracy of every reading
+<!-- id: vce-bio34-data-errors-and-conclusions-1 -->
+
+Explanation: Every reading is shifted by the same amount in the same direction. Repeating and averaging doesn’t help; the balance has to be zeroed.
+
+**A1314.** C. precise but not accurate
+<!-- id: vce-bio34-data-errors-and-conclusions-2 -->
+
+Explanation: The readings are close to each other, so they are precise, but they are far from the true value, so they are not accurate.
+
+**A1315.** B. reproducible
+<!-- id: vce-bio34-data-errors-and-conclusions-3 -->
+
+Explanation: Reproducibility is agreement under changed conditions, such as a different person, place or set of equipment. Repeatability is agreement when the same person repeats it under the same conditions.
+
+**A1316.** A. Check for a possible cause, repeat the trial and report how the value was treated
+<!-- id: vce-bio34-data-errors-and-conclusions-4 -->
+
+Explanation: An outlier should be investigated and accounted for, not hidden. Further trials show whether it is likely to be a mistake.
+
+**A1317.** A. Taking more readings at each temperature and calculating the mean
+<!-- id: vce-bio34-data-errors-and-conclusions-5 -->
+
+Explanation: Random errors scatter readings above and below the true value, so they partly cancel in a mean. A constant correction is used for systematic errors.
+
+**A1318.** C. 75%
+<!-- id: vce-bio34-data-errors-and-conclusions-6 -->
+
+Explanation: Percentage change = (14.0 − 8.0) ÷ 8.0 × 100 = 75%. Divide by the original height, not the final height.
+
+**A1319.** A. A line graph, with light intensity on the horizontal axis
+<!-- id: vce-bio34-data-errors-and-conclusions-7 -->
+
+Explanation: Both variables are continuous, so a line graph suits them. The independent variable goes on the horizontal axis.
+
+**A1320.** B. They authenticate the data and let others check how the results were produced
+<!-- id: vce-bio34-data-errors-and-conclusions-8 -->
+
+Explanation: A logbook is evidence that the data are the student’s own. Recording failed trials as well is part of honest reporting.
+
+**A1321.** B. The result supports the hypothesis, but a larger sample is needed to be more certain
+<!-- id: vce-bio34-data-errors-and-conclusions-9 -->
+
+Explanation: Evidence can support a hypothesis without proving it. In a small sample, chance differences between people can have a large effect.
+
+**A1322.** Random errors are unpredictable variations that scatter readings and reduce precision; reduce their effect with more readings and a mean. Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy; reduce them by calibrating the instrument (or using a different instrument or method).
+<!-- id: vce-bio34-data-errors-and-conclusions-10 -->
+
+Explanation: Mistakes such as spilling a solution are personal errors. They belong in neither group, and the trial should be repeated.
+
+**A1323.** Means: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C (2 marks for all three, 1 mark for two correct); at 60 °C most of the enzymes used in fermentation are denatured; the active sites change shape and no longer bind substrate, so little carbon dioxide is produced.
+<!-- id: vce-bio34-data-errors-and-conclusions-11 -->
+
+Explanation: Use the enzyme explanation, and quote the data.
+
+**A1324.** Only three temperatures, 20 °C apart, were tested; so the true optimum could lie anywhere between 20 °C and 60 °C; test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C.
+<!-- id: vce-bio34-data-errors-and-conclusions-12 -->
+
+Explanation: A conclusion can’t be more exact than the intervals tested.
+
+**A1325.** An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable; results are repeatable if the same person gets closely agreeing results under the same conditions.
+<!-- id: vce-bio34-data-errors-and-conclusions-13 -->
+
+Explanation: Results can be repeatable without the investigation being valid, for example when an uncontrolled variable is always present.
+
+**A1326.** It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence; it lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions.
+<!-- id: vce-bio34-data-errors-and-conclusions-14 -->
+
+Explanation: Refer to honest reporting and to the way scientific knowledge changes.
+
+**A1327.** It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds; the induced-fit model describes the active site adjusting its shape around the substrate.
+<!-- id: vce-bio34-data-errors-and-conclusions-15 -->
+
+Explanation: Models simplify. They are kept while they explain the evidence and are replaced when something else explains it better.
+
+**A1328.** B. Group 1 has the more accurate mean, and Group 2 has the more precise results
+<!-- id: vce-bio34-data-errors-and-conclusions-c1 -->
+
+Explanation: Group 1’s mean is 20, the true value, but its readings are widely spread. Group 2’s readings agree but are all 3 units too high, which suggests a systematic error.
+
+#### Bioethics and science communication
+
+**A1329.** B. Consequences-based
+<!-- id: vce-bio34-bioethics-and-science-communication-1 -->
+
+Explanation: A consequences-based approach judges an action by its outcomes, aiming for the most benefit and least harm.
+
+**A1330.** C. Duty-based, as the action itself is judged and not its results
+<!-- id: vce-bio34-bioethics-and-science-communication-2 -->
+
+Explanation: “Whatever the benefits” shows that the outcome isn’t being weighed. The scientist is following a duty or rule that applies in every case.
+
+**A1331.** A. Justice
+<!-- id: vce-bio34-bioethics-and-science-communication-3 -->
+
+Explanation: Justice is about sharing burdens and benefits fairly. Here one group carries the risks and another gets the benefits.
+
+**A1332.** C. Publishing all the results of a trial, including those that didn’t support the hypothesis
+<!-- id: vce-bio34-bioethics-and-science-communication-4 -->
+
+Explanation: Integrity is the honest reporting of all results, favourable or not. The others show non-maleficence, respect and justice.
+
+**A1333.** A. Consulting the Traditional Owners and working with them on whether and how to proceed
+<!-- id: vce-bio34-bioethics-and-science-communication-5 -->
+
+Explanation: Respect includes regard for the beliefs, customs and cultural heritage of a community and its right to decide. Consultation has to come before sampling.
+
+**A1334.** A. A one-sentence summary of the key finding of the investigation
+<!-- id: vce-bio34-bioethics-and-science-communication-6 -->
+
+Explanation: The communication statement in the centre reports the key finding in one sentence, so a reader gets the main message first.
+
+**A1335.** C. Discussion
+<!-- id: vce-bio34-bioethics-and-science-communication-7 -->
+
+Explanation: The discussion interprets the results, evaluates errors and limitations and links to theory. The results section presents the data without interpreting it.
+
+**A1336.** B. Escherichia coli (E. coli) was incubated at 25 °C for 48 h.
+<!-- id: vce-bio34-bioethics-and-science-communication-8 -->
+
+Explanation: The genus has a capital letter and the species does not, the name can be shortened after first use, and units use standard symbols such as °C and h.
+
+**A1337.** B. It extends a result from cells in a dish to a cure for disease in people
+<!-- id: vce-bio34-bioethics-and-science-communication-9 -->
+
+Explanation: Cells in a dish aren’t a whole human body, and slower growth isn’t a cure. The claim goes far beyond the evidence.
+
+**A1338.** Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used; harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse; a consequences-based approach weighs these against each other; conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk.
+<!-- id: vce-bio34-bioethics-and-science-communication-10 -->
+
+Explanation: Reach a judgement based on outcomes. Arguments about what is always right or wrong belong to a duty-based approach.
+
+**A1339.** Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug; non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe.
+<!-- id: vce-bio34-bioethics-and-science-communication-11 -->
+
+Explanation: They work together, but one is about doing good and the other is about not doing harm.
+
+**A1340.** A single-sentence key finding in the centre gives the main message first; labelled graphs or tables with units show the trend without long passages of text.
+<!-- id: vce-bio34-bioethics-and-science-communication-12 -->
+
+Explanation: Clear headings and concise sentences are also acceptable if you explain how they help.
+
+**A1341.** It gives credit to the people whose ideas or data were used, and so avoids plagiarism; it lets readers find the original source and check its quality.
+<!-- id: vce-bio34-bioethics-and-science-communication-13 -->
+
+Explanation: One mark is for honesty and one is for being able to check.
+
+**A1342.** The company benefits from a positive result, so there may be bias; 15 participants is a small sample, so chance variation has a large effect; without a control group, any improvement can’t be linked to the drink, as it could have happened anyway.
+<!-- id: vce-bio34-bioethics-and-science-communication-14 -->
+
+Explanation: Look at who paid, how many took part and what the result was compared with.
+
+**A1343.** Social: whether consumers accept food from genetically modified plants; economic: the cost of seed compared with the extra yield or lower pesticide costs; legal: whether the crop has been approved by the gene technology regulator, or must be labelled.
+<!-- id: vce-bio34-bioethics-and-science-communication-15 -->
+
+Explanation: Name a factor of each type and tie it to the farmer’s decision.
+
+**A1344.** D. Virtues-based, then consequences-based
+<!-- id: vce-bio34-bioethics-and-science-communication-c1 -->
+
+Explanation: The first person reasons from the character of a good doctor, which is virtues-based. The second compares outcomes, which is consequences-based. They reach the same decision for different reasons.
 
 ### Challenge questions
 
 #### Challenge set
 
-**A1259.** C. Near the start of the coding sequence
+**A1345.** C. Near the start of the coding sequence
 <!-- id: vce-bio34-challenge-1 -->
 
 Explanation: A deletion shifts the reading frame for every codon after it, so an early deletion changes almost every amino acid. Introns are removed before translation.
 
-**A1260.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
+**A1346.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
 <!-- id: vce-bio34-challenge-2 -->
 
 Explanation: Mention PCR of STRs, separation by size, and the inheritance of one allele from each parent.
 
-**A1261.** A. Not restore the maximum rate, because the active site's shape has changed
+**A1347.** A. Not restore the maximum rate, because the active site's shape has changed
 <!-- id: vce-bio34-challenge-3 -->
 
 Explanation: Non-competitive inhibitors change the active site from elsewhere; more substrate cannot outcompete them.
 
-**A1262.** C. Make little difference, because light is the limiting factor
+**A1348.** C. Make little difference, because light is the limiting factor
 <!-- id: vce-bio34-challenge-4 -->
 
 Explanation: The rate is limited by whichever factor is in shortest supply. With little light, few ATP and NADPH are available for the Calvin cycle.
 
-**A1263.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
+**A1349.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
 <!-- id: vce-bio34-challenge-5 -->
 
 Explanation: Mitochondria take up pyruvate, not glucose. Supplying pyruvate would allow ATP production.
 
-**A1264.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
+**A1350.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
 <!-- id: vce-bio34-challenge-6 -->
 
 Explanation: The patient's immune system did not make the antibodies, so no memory cells form.
 
-**A1265.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
+**A1351.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
 <!-- id: vce-bio34-challenge-7 -->
 
 Explanation: The mRNA is translated by ribosomes into an antigen, then degraded; it does not enter the nucleus or become DNA.
 
-**A1266.** D. A very short generation time, huge population sizes and a high mutation rate
+**A1352.** D. A very short generation time, huge population sizes and a high mutation rate
 <!-- id: vce-bio34-challenge-8 -->
 
 Explanation: Selection acts on variation each generation; many generations, many individuals and error-prone RNA replication mean resistant variants appear and spread quickly.
 
-**A1267.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
+**A1353.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
 <!-- id: vce-bio34-challenge-9 -->
 
 Explanation: Give a named mutation type and the reason for each outcome.
 
-**A1268.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
+**A1354.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
 <!-- id: vce-bio34-challenge-10 -->
 
 Explanation: A good design states measurable variables, a range of values, controls and repetition.
 
 ### Exam-style questions (mixed topics)
 
-**A1269.** Human insulin, from gene to bacteria
+**A1355.** Human insulin, from gene to bacteria
 <!-- id: vce-bio34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -6853,7 +7293,7 @@ Common mistake: Assuming every resistant colony has the recombinant plasmid. Res
 
 Topic: Recombinant plasmids and transformation (vce-bio34-recombinant-plasmids-and-transformation)
 
-**A1270.** A new virus: immunity, vaccines and resistance
+**A1356.** A new virus: immunity, vaccines and resistance
 <!-- id: vce-bio34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -6903,7 +7343,7 @@ Common mistake: Saying the virus 'became resistant because of the drug' or 'adap
 
 Topic: Antibiotic and antiviral resistance (vce-bio34-antibiotic-and-antiviral-resistance)
 
-**A1271.** Photosynthesis, Rubisco and a gene-edited crop
+**A1357.** Photosynthesis, Rubisco and a gene-edited crop
 <!-- id: vce-bio34-x3 -->
 *Multi-part question · 11 marks*
 
@@ -6960,7 +7400,7 @@ Common mistake: Giving vague answers such as 'it is unnatural'. Name a specific 
 
 Topic: Biotechnology to improve yield (vce-bio34-biotechnology-to-improve-yield)
 
-**A1272.** Birds on two islands
+**A1358.** Birds on two islands
 <!-- id: vce-bio34-x4 -->
 *Multi-part question · 9 marks*
 
@@ -7008,7 +7448,7 @@ Common mistake: Saying the fossil itself was radiometrically dated. Here its age
 
 Topic: Fossil record and dating (vce-bio34-fossil-record-and-dating)
 
-**A1273.** Challenge: insulin from bacteria
+**A1359.** Challenge: insulin from bacteria
 <!-- id: vce-bio34-cx1 -->
 *Multi-part question · 11 marks*
 
@@ -7058,7 +7498,7 @@ Common mistake: Saying bacteria have a Golgi apparatus.
 
 Topic: Protein secretory pathway (vce-bio34-protein-secretory-pathway)
 
-**A1274.** Challenge: responding to a new virus
+**A1360.** Challenge: responding to a new virus
 <!-- id: vce-bio34-cx2 -->
 *Multi-part question · 12 marks*
 

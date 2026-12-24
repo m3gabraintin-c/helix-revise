@@ -1,0 +1,374 @@
+{
+ "id": "vce-bio34",
+ "name": "Biology",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Science",
+  "discipline": "biology",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "biology",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-nucleic-acid-structure",
+     "name": "Nucleic acid structure",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-bio34-transcription-and-rna-processing",
+     "name": "Transcription and RNA processing",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K2",
+      "U3A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio34-translation-and-the-genetic-code",
+     "name": "Translation and the genetic code",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio34-gene-regulation-and-the-trp-operon",
+     "name": "Gene regulation and the trp operon",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio34-protein-structure-and-the-proteome",
+     "name": "Protein structure and the proteome",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5",
+      "U3A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-bio34-protein-secretory-pathway",
+     "name": "Protein secretory pathway",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 AOS 1: DNA manipulation",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-enzymes-for-dna-manipulation",
+     "name": "Enzymes for DNA manipulation",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K8"
+     ]
+    },
+    {
+     "slug": "vce-bio34-crispr-cas9",
+     "name": "CRISPR-Cas9",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K9"
+     ]
+    },
+    {
+     "slug": "vce-bio34-pcr-and-gel-electrophoresis",
+     "name": "PCR and gel electrophoresis",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K10"
+     ]
+    },
+    {
+     "slug": "vce-bio34-recombinant-plasmids-and-transformation",
+     "name": "Recombinant plasmids and transformation",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K11"
+     ]
+    },
+    {
+     "slug": "vce-bio34-gmos-and-transgenic-organisms-in-agriculture",
+     "name": "GMOs and transgenic organisms in agriculture",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-enzymes-and-coenzymes",
+     "name": "Enzymes and coenzymes",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio34-factors-affecting-enzymes-and-inhibition",
+     "name": "Factors affecting enzymes and inhibition",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio34-photosynthesis",
+     "name": "Photosynthesis",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K4",
+      "U3A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-bio34-c3-c4-and-cam-plants",
+     "name": "C3, C4 and CAM plants",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio34-cellular-respiration",
+     "name": "Cellular respiration",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K7",
+      "U3A2-K9"
+     ]
+    },
+    {
+     "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
+     "name": "Anaerobic respiration and fermentation",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K8",
+      "U3A2-K11"
+     ]
+    },
+    {
+     "slug": "vce-bio34-biotechnology-to-improve-yield",
+     "name": "Biotechnology to improve yield",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K10",
+      "U3A2-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
+     "name": "Pathogens and physical and chemical barriers",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio34-innate-immunity",
+     "name": "Innate immunity",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
+     "name": "Antigen presentation and the lymphatic system",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K3",
+      "U4A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio34-humoral-immunity",
+     "name": "Humoral immunity",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio34-cell-mediated-immunity",
+     "name": "Cell-mediated immunity",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio34-types-of-immunity-and-vaccination",
+     "name": "Types of immunity and vaccination",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K6",
+      "U4A1-K9"
+     ]
+    },
+    {
+     "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
+     "name": "Emerging diseases and immunotherapy",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K7",
+      "U4A1-K10"
+     ]
+    },
+    {
+     "slug": "vce-bio34-spread-and-control-of-pathogens",
+     "name": "Spread and control of pathogens",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K7",
+      "U4A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 AOS 2: Change over time",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
+     "name": "Mutations, gene flow and genetic drift",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-bio34-natural-selection-and-selective-breeding",
+     "name": "Natural selection and selective breeding",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
+     "name": "Antibiotic and antiviral resistance",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-bio34-speciation",
+     "name": "Speciation",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K6"
+     ]
+    },
+    {
+     "slug": "vce-bio34-fossil-record-and-dating",
+     "name": "Fossil record and dating",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
+     "name": "Evidence of relatedness and phylogenetic trees",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K7",
+      "U4A2-K8"
+     ]
+    },
+    {
+     "slug": "vce-bio34-human-evolution",
+     "name": "Human evolution",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K9",
+      "U4A2-K10",
+      "U4A2-K11",
+      "U4A2-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 4 AOS 3: Scientific investigation",
+   "subtopics": [
+    {
+     "slug": "vce-bio34-designing-investigations",
+     "name": "Designing investigations",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K1",
+      "U4A3-K2",
+      "U4A3-K3",
+      "U4A3-K5"
+     ]
+    },
+    {
+     "slug": "vce-bio34-data-errors-and-conclusions",
+     "name": "Data, errors and conclusions",
+     "weight": 3,
+     "dot_points": [
+      "U4A3-K4",
+      "U4A3-K6",
+      "U4A3-K7",
+      "U4A3-K8",
+      "U4A3-K9"
+     ]
+    },
+    {
+     "slug": "vce-bio34-bioethics-and-science-communication",
+     "name": "Bioethics and science communication",
+     "weight": 2,
+     "dot_points": [
+      "U4A3-K5",
+      "U4A3-K10",
+      "U4A3-K11",
+      "U4A3-K12"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -14,8 +14,8 @@ python3 scripts/pending_report.py --write
 | File | Subject | To review | Rejected | Subtopics covered |
 |---|---|---|---|---|
 | `vce-bio12-drafts-2.json` | Biology (Units 1 & 2) | 40 | 0 | 31 of 33 |
-| `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 33 |
-| `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 33 |
+| `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
+| `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 150 | 0 | 6 of 7 |
 | `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 100 | 0 | 3 of 8 |
 | `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 27 |
@@ -32,7 +32,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 
 | Subject | On the site | Room left | Drafts to review | Drafts with no room |
 |---|---|---|---|---|
-| Biology (Units 3 & 4) | 298 | 702 | 600 | 0 |
+| Biology (Units 3 & 4) | 384 | 616 | 600 | 0 |
 | Psychology (Units 3 & 4) | 307 | 693 | 600 | 0 |
 | Chinese Second Language (Units 3 & 4) | 46 | 954 | 150 | 0 |
 | Biology (Units 1 & 2) | 964 | 36 | 117 | 81 |
