@@ -110,6 +110,16 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 - UI text and docs use Australian English (practise as a verb, colour) and plain, short sentences.
 - Python scripts use the standard library (plus `jsonschema` for validation) and run from any directory.
 
+## graphify
+
+Graphify keeps a searchable map of the code in `graphify-out/`. The folder is gitignored, so each checkout builds its own. If `graphify` isn't installed, skip this section and search as normal. If it is installed but `graphify-out/graph.json` is missing, build it (about 4 seconds, offline, code only): `GRAPHIFY_BACKEND=none graphify extract . --code-only`.
+
+Rules:
+- When `graphify-out/graph.json` exists, use the graph before your first grep, search or source-file read for a codebase question, and put this rule in every subagent prompt that explores code. For a precise structural lookup, run a terse `file:line` command: `graphify def NAME`, `graphify callers NAME` / `graphify callees NAME` (add `--depth 3` for callers of callers), `graphify chain FROM TO`, `graphify importers FILE`, `graphify tests NAME`, or `graphify outline FILE`; `callers` already cross-checks with rg, so do not grep again to confirm. Use `graphify query "<question>"` for a broad question about how a feature spans files. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. Read raw files only for the lines these commands point to.
+- The graph covers code only. For questions, `content/`, docs and SQL, search the files directly.
+- After modifying code, run `graphify update .` to keep the graph current (no API cost).
+- The hooks in `.claude/settings.json` only add reminders, and do nothing when Graphify or the graph is missing. Re-running `graphify install --project` overwrites those guards and this section, so check the diff.
+
 ## Workflow
 
 - Work on a branch and open a PR against `main`. CI must be green; once it is, the PR is merged without further review, so CI is the gate. Don't weaken or skip a check to get green.
