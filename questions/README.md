@@ -4,7 +4,7 @@ These files are generated from the data/ files; question and answer text is verb
 
 - [Biology](Biology/questions.md) — 1410 questions (12 multi-part) ([answers](Biology/answers.md))
 - [Business-Management](Business-Management/questions.md) — 162 questions ([answers](Business-Management/answers.md))
-- [Chemistry](Chemistry/questions.md) — 2100 questions (12 multi-part) ([answers](Chemistry/answers.md))
+- [Chemistry](Chemistry/questions.md) — 2182 questions (12 multi-part) ([answers](Chemistry/answers.md))
 - [Chinese-Second-Language](Chinese-Second-Language/questions.md) — 113 questions (16 multi-part) ([answers](Chinese-Second-Language/answers.md))
 - [Economics](Economics/questions.md) — 202 questions ([answers](Economics/answers.md))
 - [English-and-EAL](English-and-EAL/questions.md) — 393 questions (31 multi-part) ([answers](English-and-EAL/answers.md))
@@ -14,6 +14,6 @@ These files are generated from the data/ files; question and answer text is verb
 - [Legal-Studies](Legal-Studies/questions.md) — 186 questions ([answers](Legal-Studies/answers.md))
 - [Literature](Literature/questions.md) — 98 questions ([answers](Literature/answers.md))
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 1960 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
-- [Physics](Physics/questions.md) — 1946 questions (12 multi-part) ([answers](Physics/answers.md))
+- [Physics](Physics/questions.md) — 2019 questions (12 multi-part) ([answers](Physics/answers.md))
 - [Psychology](Psychology/questions.md) — 1420 questions (12 multi-part) ([answers](Psychology/answers.md))
 - [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 1943 questions (32 multi-part) ([answers](Specialist-Mathematics/answers.md))
