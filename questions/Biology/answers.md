@@ -2691,7 +2691,22 @@ Explanation: One mark each for beta cells overworking to overcome resistance, be
 
 Explanation: One mark for the brain depending on glucose, one for less ATP so neurons fail (confusion), one for adrenaline causing shakiness. Answers that blame "low energy" without mentioning glucose or ATP lose marks.
 
-**A530.** A. The antibodies stimulate the thyroid regardless of TSH, so reducing TSH has no effect
+**A530.** A. Weight loss, fast heart rate and feeling hot
+<!-- id: bio12a2-mal-27 -->
+
+Explanation: Excess thyroid hormones raise the metabolic rate, so more energy is used and more heat is released. The second option describes hypothyroidism.
+
+**A531.** TSH will be lower than normal [1]; the thyroid hormone level is high, and this is detected by the hypothalamus and pituitary gland [1]; negative feedback then reduces the release of TSH, although the thyroid keeps making hormone [1].
+<!-- id: bio12a2-mal-28 -->
+
+Explanation: A TSH test is often used first when hyperthyroidism is suspected.
+
+**A532.** Injected insulin keeps moving glucose from the blood into cells, whatever the blood glucose level [1]; no lunch means that little glucose is being absorbed [1]; exercising muscles use extra glucose, so blood glucose falls below the normal range [1]; treat it with a fast-acting source of glucose, such as juice or glucose tablets [1].
+<!-- id: bio12a2-mal-29 -->
+
+Explanation: In a person without diabetes, insulin release would drop as blood glucose fell.
+
+**A533.** A. The antibodies stimulate the thyroid regardless of TSH, so reducing TSH has no effect
 <!-- id: vce-bio12-mh-c1 -->
 
 Explanation: High thyroxine does reduce TSH, but the antibodies keep stimulating the gland, so the feedback loop cannot correct the level.
@@ -2700,1059 +2715,1079 @@ Explanation: High thyroxine does reduce TSH, but the antibodies keep stimulating
 
 #### Genomes, genes and alleles
 
-**A531.** B. the complete set of genetic material (DNA) present in its cells.
+**A534.** B. the complete set of genetic material (DNA) present in its cells.
 <!-- id: bio12a2-gen-1 -->
 
 Explanation: The genome is all the DNA of an organism, including genes and non-coding regions (and mitochondrial DNA in eukaryotes). The full set of proteins is the proteome.
 
-**A532.** C. one of the alternative forms of a gene, found at the same locus.
+**A535.** C. one of the alternative forms of a gene, found at the same locus.
 <!-- id: bio12a2-gen-2 -->
 
 Explanation: Different alleles of a gene have slightly different base sequences but sit at the same locus on homologous chromosomes. The position itself is the locus.
 
-**A533.** A. It contains about 3 billion base pairs, and less than 2% codes for proteins.
+**A536.** A. It contains about 3 billion base pairs, and less than 2% codes for proteins.
 <!-- id: bio12a2-gen-3 -->
 
 Explanation: The human haploid nuclear genome has about 3 billion base pairs and around 20 000 protein-coding genes. These make up only a small fraction (about 1–2%) of the DNA. Apart from identical twins, individuals differ in sequence.
 
-**A534.** D. heterozygous for the wing shape gene.
+**A537.** D. heterozygous for the wing shape gene.
 <!-- id: bio12a2-gen-4 -->
 
 Explanation: Having two different alleles at a locus means the fly is heterozygous. Its phenotype depends on which allele is dominant (here normal wings is dominant), but it is heterozygous either way.
 
-**A535.** B. a difference in the sequence of nucleotide bases in the gene.
+**A538.** B. a difference in the sequence of nucleotide bases in the gene.
 <!-- id: bio12a2-gen-5 -->
 
 Explanation: Alleles differ in their base sequences. These differences may change the amino acid sequence of the protein produced. Alleles of the same gene share the same locus.
 
-**A536.** Genome: the complete set of DNA (genetic material) of an organism; gene: a section of DNA at a particular locus that carries the code for a functional product such as a protein; allele: one of the different forms (variants) of a gene, with a slightly different base sequence, found at the same locus.
+**A539.** Genome: the complete set of DNA (genetic material) of an organism; gene: a section of DNA at a particular locus that carries the code for a functional product such as a protein; allele: one of the different forms (variants) of a gene, with a slightly different base sequence, found at the same locus.
 <!-- id: bio12a2-gen-6 -->
 
 Explanation: One mark per definition. Allele must be a form of a gene at the same locus; defining it as "a gene" or "a trait" loses the mark.
 
-**A537.** Prokaryotes usually have a single circular chromosome found free in the cytosol (nucleoid region), while eukaryotes have several linear chromosomes inside a nucleus; prokaryotes often also carry small circular plasmids, whereas eukaryotes have DNA in mitochondria (and chloroplasts) and much more non-coding DNA wound around histone proteins.
+**A540.** Prokaryotes usually have a single circular chromosome found free in the cytosol (nucleoid region), while eukaryotes have several linear chromosomes inside a nucleus; prokaryotes often also carry small circular plasmids, whereas eukaryotes have DNA in mitochondria (and chloroplasts) and much more non-coding DNA wound around histone proteins.
 <!-- id: bio12a2-gen-7 -->
 
 Explanation: One mark per difference, each comparing both organisms. Plasmids, chromosome shape and location, and histones are all accepted. Saying prokaryotes have no DNA is wrong.
 
-**A538.** The alleles have different base sequences, so they may code for a different amino acid sequence; this changes the shape and function of the protein (or stops it being made or working), which changes the observable characteristic.
+**A541.** The alleles have different base sequences, so they may code for a different amino acid sequence; this changes the shape and function of the protein (or stops it being made or working), which changes the observable characteristic.
 <!-- id: bio12a2-gen-8 -->
 
 Explanation: One mark for different base sequences giving different amino acid sequences, one for the changed protein giving a different characteristic. Leaving out the protein step loses the second mark.
 
-**A539.** B. 23
+**A542.** B. 23
 <!-- id: bio12a2-gen-9 -->
 
 Explanation: Gametes are haploid, carrying one chromosome from each homologous pair, so 46 ÷ 2 = 23. The 92 comes from doubling the chromosome number, and 46 is the body cell number, not the gamete number.
 
-**A540.** A. A pair of chromosomes with the same genes at the same loci, one inherited from each parent.
+**A543.** A. A pair of chromosomes with the same genes at the same loci, one inherited from each parent.
 <!-- id: bio12a2-gen-10 -->
 
 Explanation: Homologous chromosomes carry the same genes in the same order, though they may carry different alleles. Identical copies made by replication are sister chromatids, and the X and Y are only partly homologous.
 
-**A541.** C. Genotype is the set of alleles an organism carries; phenotype is the observable characteristic that results.
+**A544.** C. Genotype is the set of alleles an organism carries; phenotype is the observable characteristic that results.
 <!-- id: bio12a2-gen-11 -->
 
 Explanation: Genotype is the allele combination an organism carries, while phenotype is the observable trait that results, which can also be affected by the environment. The option that reverses the two terms is the most common mistake.
 
-**A542.** C. pp
+**A545.** C. pp
 <!-- id: bio12a2-gen-12 -->
 
 Explanation: White flowers need two copies of the recessive allele, pp. Pp has one dominant P allele, so the plant is purple, and PP is also purple.
 
-**A543.** B. Mutation, which changes the base sequence of a gene.
+**A546.** B. Mutation, which changes the base sequence of a gene.
 <!-- id: bio12a2-gen-13 -->
 
 Explanation: Mutation changes base sequences, creating new variants of a gene at the same locus. Meiosis reshuffles existing alleles into new combinations but does not create new ones.
 
-**A544.** A. Each diploid individual can carry at most two of these alleles, but the population as a whole can carry all three.
+**A547.** A. Each diploid individual can carry at most two of these alleles, but the population as a whole can carry all three.
 <!-- id: bio12a2-gen-14 -->
 
 Explanation: A diploid individual has two homologous chromosomes, so it can carry at most two alleles at that locus, while the population gene pool can contain more. Carrying all three would need three homologous chromosomes.
 
-**A545.** D. The protein is unchanged, because more than one codon can code for the same amino acid.
+**A548.** D. The protein is unchanged, because more than one codon can code for the same amino acid.
 <!-- id: bio12a2-gen-15 -->
 
 Explanation: The genetic code is degenerate, so some base changes leave the amino acid unchanged. A single base change does not move a gene or change the chromosome number, and not every change to a protein makes it non-functional.
 
-**A546.** C. 22
+**A549.** C. 22
 <!-- id: bio12a2-gen-16 -->
 
 Explanation: A human cell has 23 pairs of chromosomes, one of which is the sex chromosome pair, leaving 22 pairs of autosomes. The 44 is the number of autosome chromosomes, not pairs.
 
-**A547.** D. the phenotype can be influenced by the environment as well as the genotype.
+**A550.** D. the phenotype can be influenced by the environment as well as the genotype.
 <!-- id: bio12a2-gen-17 -->
 
 Explanation: Phenotype results from genotype and environment together, so identical genotypes can produce different phenotypes under different conditions. The genotype itself did not change.
 
-**A548.** B. about 650 times
+**A551.** B. about 650 times
 <!-- id: bio12a2-gen-18 -->
 
 Explanation: 3 × 10⁹ ÷ 4.6 × 10⁶ ≈ 6.5 × 10², which is about 650 times. The 65 and 6 500 distractors come from errors in powers of ten.
 
-**A549.** A. nucleotide, gene, chromosome, genome
+**A552.** A. nucleotide, gene, chromosome, genome
 <!-- id: bio12a2-gen-19 -->
 
 Explanation: A nucleotide is a single unit, a gene is many nucleotides, a chromosome carries many genes, and the genome is the full set of chromosomes. Placing the genome before the chromosome reverses the order.
 
-**A550.** A. It is a single long molecule of DNA associated with histone proteins.
+**A553.** A. It is a single long molecule of DNA associated with histone proteins.
 <!-- id: bio12a2-gen-20 -->
 
 Explanation: Each eukaryotic chromosome is one linear DNA molecule wound around histones and carries many genes. Chromosomes in a haploid gamete are unpaired, so the last option is a tempting but wrong idea.
 
-**A551.** DNA (deoxyribonucleic acid) [1]
+**A554.** DNA (deoxyribonucleic acid) [1]
 <!-- id: bio12a2-gen-21 -->
 
 Explanation: One mark for DNA. RNA and "genes" are not accepted, since the question asks for the molecule that stores the information.
 
-**A552.** A variation in the DNA sequence in which a single base (nucleotide) differs at a specific position [1], and the variant is common enough to be found in a substantial proportion of a population [1].
+**A555.** A variation in the DNA sequence in which a single base (nucleotide) differs at a specific position [1], and the variant is common enough to be found in a substantial proportion of a population [1].
 <!-- id: bio12a2-gen-22 -->
 
 Explanation: One mark for a single base difference at a specific position, one for it being common in a population. A one-off mutation in one person is not a SNP, so leaving out frequency loses the second mark.
 
-**A553.** Diploid genome = 2 × haploid genome [1]; 2 × 3 × 10⁹ = 6 × 10⁹ base pairs [1].
+**A556.** Diploid genome = 2 × haploid genome [1]; 2 × 3 × 10⁹ = 6 × 10⁹ base pairs [1].
 <!-- id: bio12a2-gen-23 -->
 
 Explanation: One mark for doubling the haploid number, one for 6 × 10⁹ in correct scientific notation. Writing 6 × 10¹⁸ (multiplying the powers) is a common slip.
 
-**A554.** Comparing sequences can identify genes or alleles linked to a trait or disease [1]; this can support diagnostic tests, treatments or the study of evolutionary relationships [1].
+**A557.** Comparing sequences can identify genes or alleles linked to a trait or disease [1]; this can support diagnostic tests, treatments or the study of evolutionary relationships [1].
 <!-- id: bio12a2-gen-24 -->
 
 Explanation: One mark for a use of the sequence (identifying genes or alleles linked to a trait or disease), one for its benefit. "It helps science" is too vague for either mark.
 
-**A555.** Dominance describes how an allele's effect shows in a heterozygote, not how often the allele occurs [1]; allele frequency depends on factors such as mutation, selection and chance in a population [1].
+**A558.** Dominance describes how an allele's effect shows in a heterozygote, not how often the allele occurs [1]; allele frequency depends on factors such as mutation, selection and chance in a population [1].
 <!-- id: bio12a2-gen-25 -->
 
 Explanation: One mark for dominance describing expression in a heterozygote, not frequency, one for frequency depending on selection, mutation or chance. Naming an example of a rare dominant allele strengthens the answer.
 
-**A556.** Copies of allele A = 4 × 2 + 3 × 1 = 11 [1]; total alleles = 10 × 2 = 20 [1]; frequency of A = 11 ÷ 20 = 0.55 (55%) [1].
+**A559.** Copies of allele A = 4 × 2 + 3 × 1 = 11 [1]; total alleles = 10 × 2 = 20 [1]; frequency of A = 11 ÷ 20 = 0.55 (55%) [1].
 <!-- id: bio12a2-gen-26 -->
 
 Explanation: One mark each for counting A alleles (11), total alleles (20), and frequency 0.55. Dividing by 10 instead of 20, or counting genotypes instead of alleles, are the common errors.
 
-**A557.** Having two identical alleles of a gene at a locus (for example AA or aa) [1].
+**A560.** Having two identical alleles of a gene at a locus (for example AA or aa) [1].
 <!-- id: bio12a2-gen-27 -->
 
 Explanation: One mark for two identical alleles of a gene. Defining it as having "the same genes" is not precise enough and earns no mark.
 
-**A558.** Both cells developed by mitosis from the same fertilised egg, so each carries an identical copy of the DNA [1]; the cells express different sets of genes, producing different proteins that give each cell its structure and function [1].
+**A561.** Both cells developed by mitosis from the same fertilised egg, so each carries an identical copy of the DNA [1]; the cells express different sets of genes, producing different proteins that give each cell its structure and function [1].
 <!-- id: bio12a2-gen-28 -->
 
 Explanation: One mark for both cells coming from the same zygote by mitosis, one for different genes being expressed. Saying the cells have different DNA is wrong.
 
-**A559.** Having a single set of chromosomes, so one allele of each gene in a cell [1].
+**A562.** Having a single set of chromosomes, so one allele of each gene in a cell [1].
 <!-- id: bio12a2-gen-29 -->
 
 Explanation: One mark for one set of chromosomes. Defining haploid as "half the DNA" without mentioning sets is weaker and may not be accepted.
 
-**A560.** A. Occupy the same locus on homologous chromosomes but differ in nucleotide sequence
+**A563.** A. Occupy the same locus on homologous chromosomes but differ in nucleotide sequence
 <!-- id: vce-bio12-gg-c1 -->
 
 Explanation: Alleles are alternative versions of a gene, at the same position on a homologous pair.
 
 #### Chromosomes and karyotypes
 
-**A561.** C. 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes.
+**A564.** C. 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes.
 <!-- id: bio12a2-chr-1 -->
 
 Explanation: Human somatic cells are diploid (2n = 46), with 22 pairs of autosomes and one pair of sex chromosomes. After replication there are still 46 chromosomes, each made of two sister chromatids.
 
-**A562.** A. size, centromere position and banding pattern.
+**A565.** A. size, centromere position and banding pattern.
 <!-- id: bio12a2-chr-2 -->
 
 Explanation: Karyotypes pair and order chromosomes by length, centromere position and the pattern of light and dark bands from staining (e.g. G-banding). Dominance and alleles cannot be seen in a karyotype.
 
-**A563.** B. a male with Down syndrome.
+**A566.** B. a male with Down syndrome.
 <!-- id: bio12a2-chr-3 -->
 
 Explanation: Three copies of chromosome 21 is trisomy 21 (Down syndrome). The XY sex chromosomes indicate a male. Klinefelter syndrome is XXY, and Turner syndrome is a single X (45,X).
 
-**A564.** D. They carry the same genes at the same loci, but may have different alleles, with one inherited from each parent.
+**A567.** D. They carry the same genes at the same loci, but may have different alleles, with one inherited from each parent.
 <!-- id: bio12a2-chr-4 -->
 
 Explanation: Homologous chromosomes have the same genes in the same order, but one comes from the mother and one from the father, so alleles may differ. Identical copies joined at a centromere are sister chromatids.
 
-**A565.** C. a single base substitution in the gene linked to cystic fibrosis.
+**A568.** C. a single base substitution in the gene linked to cystic fibrosis.
 <!-- id: bio12a2-chr-5 -->
 
 Explanation: Karyotypes show chromosome number and large structural changes. A change of one nucleotide in a gene is far too small to see and needs DNA analysis instead.
 
-**A566.** At metaphase the chromosomes are fully condensed (supercoiled), so they are at their shortest and thickest and easiest to see and count; each chromosome is made of two sister chromatids joined at the centromere, so their size, shape, centromere position and banding pattern can be compared to pair them.
+**A569.** At metaphase the chromosomes are fully condensed (supercoiled), so they are at their shortest and thickest and easiest to see and count; each chromosome is made of two sister chromatids joined at the centromere, so their size, shape, centromere position and banding pattern can be compared to pair them.
 <!-- id: bio12a2-chr-6 -->
 
 Explanation: One mark for chromosomes being fully condensed and easy to see, one for being able to compare size, centromere position and banding to pair them. Saying chromosomes are "visible only at metaphase" is too strong.
 
-**A567.** Diploid number 2n = 78; haploid number n = 39; a sperm cell has 38 autosomes, because a gamete contains one chromosome from each of the 39 pairs, and one of these is a sex chromosome (X or Y), leaving 38 autosomes.
+**A570.** Diploid number 2n = 78; haploid number n = 39; a sperm cell has 38 autosomes, because a gamete contains one chromosome from each of the 39 pairs, and one of these is a sex chromosome (X or Y), leaving 38 autosomes.
 <!-- id: bio12a2-chr-7 -->
 
 Explanation: One mark each for 2n = 78 and n = 39, and one for 38 autosomes with the reason (one of the 39 is a sex chromosome). Giving 39 autosomes forgets the sex chromosome.
 
-**A568.** Nondisjunction occurred during meiosis in one parent; the sex chromosomes (homologues in meiosis I, or sister chromatids in meiosis II) failed to separate, producing a gamete with no sex chromosome; this gamete was fertilised by a normal gamete carrying one X, giving a zygote with 45 chromosomes and a single X.
+**A571.** Nondisjunction occurred during meiosis in one parent; the sex chromosomes (homologues in meiosis I, or sister chromatids in meiosis II) failed to separate, producing a gamete with no sex chromosome; this gamete was fertilised by a normal gamete carrying one X, giving a zygote with 45 chromosomes and a single X.
 <!-- id: bio12a2-chr-8 -->
 
 Explanation: One mark each for nondisjunction, a gamete with no sex chromosome, and fertilisation by a normal X gamete giving 45,X. Mitosis errors after fertilisation do not answer the question about gamete formation.
 
-**A569.** A. sister chromatids, each now an individual chromosome.
+**A572.** A. sister chromatids, each now an individual chromosome.
 <!-- id: bio12a2-chr-9 -->
 
 Explanation: In anaphase the centromeres divide and sister chromatids are pulled to opposite poles, each becoming an individual chromosome. Homologous chromosomes separate only in meiosis I, and bivalents do not form in mitosis.
 
-**A570.** B. the region where two sister chromatids are joined and where spindle fibres attach.
+**A573.** B. the region where two sister chromatids are joined and where spindle fibres attach.
 <!-- id: bio12a2-chr-10 -->
 
 Explanation: The centromere is the constricted region that holds sister chromatids together and is the attachment point for spindle fibres. The tip is a telomere, and crossing over happens along the arms between non-sister chromatids, not at the centromere.
 
-**A571.** C. a long DNA molecule wound around histone proteins and condensed for division.
+**A574.** C. a long DNA molecule wound around histone proteins and condensed for division.
 <!-- id: bio12a2-chr-11 -->
 
 Explanation: Chromosomes are long DNA molecules packaged around histone proteins, and they condense into visible structures for division. Chromosomes are not made of RNA, and genes sit on DNA rather than on a protein chain.
 
-**A572.** A. a deletion.
+**A575.** A. a deletion.
 <!-- id: bio12a2-chr-12 -->
 
 Explanation: A deletion loses the segment and the genes on it, so that chromosome carries less genetic material. A duplication adds an extra copy, an inversion reverses the segment in place, and a translocation moves it to a different chromosome.
 
-**A573.** B. an inversion.
+**A576.** B. an inversion.
 <!-- id: bio12a2-chr-13 -->
 
 Explanation: In an inversion the segment stays on the same chromosome but is reversed, so the same genes are present in reverse order. A deletion removes material, a duplication adds a copy, and a translocation moves a segment to another chromosome.
 
-**A574.** D. 4
+**A577.** D. 4
 <!-- id: bio12a2-chr-14 -->
 
 Explanation: A diploid number of 8 means four homologous pairs, because each pair has two chromosomes. 8 counts individual chromosomes rather than pairs, 2 is too few, and 16 is double the diploid number.
 
-**A575.** A. Y chromosome.
+**A578.** A. Y chromosome.
 <!-- id: bio12a2-chr-15 -->
 
 Explanation: The SRY gene on the Y chromosome directs development of male gonads, so the presence of a Y chromosome normally leads to male development. The X chromosome does not carry SRY, and autosomes such as chromosomes 1 and 21 are not involved in sex determination.
 
-**A576.** B. chromosomes with new combinations of alleles, while the chromosome number stays the same.
+**A579.** B. chromosomes with new combinations of alleles, while the chromosome number stays the same.
 <!-- id: bio12a2-chr-16 -->
 
 Explanation: Crossing over swaps segments between homologous chromosomes, creating new allele combinations without changing the chromosome number. Changes in number come from nondisjunction, and a doubling of the number would be polyploidy.
 
-**A577.** C. a photographed, ordered display of the chromosomes from one cell, arranged in homologous pairs.
+**A580.** C. a photographed, ordered display of the chromosomes from one cell, arranged in homologous pairs.
 <!-- id: bio12a2-chr-17 -->
 
 Explanation: A karyotype is an ordered image of the chromosomes from a single stained cell, usually at metaphase. A gene map shows loci along a chromosome and a genome sequence lists the bases, so neither is a karyotype.
 
-**A578.** D. white blood cells stimulated to divide in culture.
+**A581.** D. white blood cells stimulated to divide in culture.
 <!-- id: bio12a2-chr-18 -->
 
 Explanation: White blood cells can be stimulated to divide in culture and then arrested at metaphase. Mature red blood cells have no nucleus, and neurons and mature sperm cells are not dividing, so their chromosomes cannot be arranged for a karyotype.
 
-**A579.** A. trisomy 18, also known as Edwards syndrome.
+**A582.** A. trisomy 18, also known as Edwards syndrome.
 <!-- id: bio12a2-chr-19 -->
 
 Explanation: Three copies of an autosome is a trisomy, and trisomy 18 is Edwards syndrome. Monosomy means one copy is missing, while deletions and translocations change the segments of a chromosome without adding a whole extra chromosome.
 
-**A580.** B. a human sperm cell.
+**A583.** B. a human sperm cell.
 <!-- id: bio12a2-chr-20 -->
 
 Explanation: Sperm cells are gametes and contain one set of 23 chromosomes. A zygote forms when two gametes fuse, so it is diploid, and neurons and liver cells are somatic cells that are also diploid.
 
-**A581.** 47,XXX [1]
+**A584.** 47,XXX [1]
 <!-- id: bio12a2-chr-21 -->
 
 Explanation: One mark for 47,XXX written in standard notation. Leaving out the comma or the total number is a common slip.
 
-**A582.** A karyotype is an image of the chromosomes from one cell, showing their number and structure [1]; a pedigree is a family diagram that traces the inheritance of a trait across generations [1].
+**A585.** A karyotype is an image of the chromosomes from one cell, showing their number and structure [1]; a pedigree is a family diagram that traces the inheritance of a trait across generations [1].
 <!-- id: bio12a2-chr-22 -->
 
 Explanation: One mark for a karyotype showing the chromosomes of one cell, one for a pedigree tracing a trait through a family. Saying both show inheritance blurs the difference.
 
-**A583.** The X and Y differ in size and carry different genes, so most of their length does not pair [1]; they share only a small pairing region at their tips, where they can pair and cross over in meiosis I [1].
+**A586.** The X and Y differ in size and carry different genes, so most of their length does not pair [1]; they share only a small pairing region at their tips, where they can pair and cross over in meiosis I [1].
 <!-- id: bio12a2-chr-23 -->
 
 Explanation: One mark for X and Y differing in size and genes, one for pairing only at a small region at the tips. Saying they cannot pair at all is incorrect.
 
-**A584.** Crossing over: non-sister chromatids of a homologous pair exchange segments in prophase I [1], so the chromatids carry new combinations of alleles [1]; independent assortment: during metaphase I each homologous pair lines up and orients at random [1], so each gamete receives a random mix of maternal and paternal chromosomes [1].
+**A587.** Crossing over: non-sister chromatids of a homologous pair exchange segments in prophase I [1], so the chromatids carry new combinations of alleles [1]; independent assortment: during metaphase I each homologous pair lines up and orients at random [1], so each gamete receives a random mix of maternal and paternal chromosomes [1].
 <!-- id: bio12a2-chr-24 -->
 
 Explanation: Two marks per process: name and timing (crossing over in prophase I, independent assortment at metaphase I), then how it creates new combinations. Describing random fertilisation does not count, because it is not part of meiosis.
 
-**A585.** Diploid number 2n = 24 [1]; a triploid cell has 3n = 36 chromosomes [1]; triploidy adds a complete extra haploid set so every chromosome appears three times, whereas trisomy involves an extra copy of only one chromosome [1].
+**A588.** Diploid number 2n = 24 [1]; a triploid cell has 3n = 36 chromosomes [1]; triploidy adds a complete extra haploid set so every chromosome appears three times, whereas trisomy involves an extra copy of only one chromosome [1].
 <!-- id: bio12a2-chr-25 -->
 
 Explanation: One mark for 2n = 24, one for 3n = 36, one for triploidy being a whole extra set versus trisomy being one extra chromosome. Giving 25 for the triploid confuses it with trisomy.
 
-**A586.** Klinefelter (male): 47 chromosomes [1], sex chromosomes XXY [1]; Turner (female): 45 chromosomes [1], a single X chromosome with no second sex chromosome (45,X) [1].
+**A589.** Klinefelter (male): 47 chromosomes [1], sex chromosomes XXY [1]; Turner (female): 45 chromosomes [1], a single X chromosome with no second sex chromosome (45,X) [1].
 <!-- id: bio12a2-chr-26 -->
 
 Explanation: One mark for each total and each sex chromosome make-up. Writing Turner syndrome as XO is accepted, but saying it is a male condition loses the marks.
 
-**A587.** Monosomy removes one copy of every gene on the chromosome, halving the expression of those genes and usually disrupting development so the embryo does not survive [1]; trisomy 21 adds one copy of one of the smallest autosomes, which has relatively few genes, so the extra dose is tolerated and the embryo can develop to birth [1]; the extra dose still causes Down syndrome features, such as intellectual disability [1].
+**A590.** Monosomy removes one copy of every gene on the chromosome, halving the expression of those genes and usually disrupting development so the embryo does not survive [1]; trisomy 21 adds one copy of one of the smallest autosomes, which has relatively few genes, so the extra dose is tolerated and the embryo can develop to birth [1]; the extra dose still causes Down syndrome features, such as intellectual disability [1].
 <!-- id: bio12a2-chr-27 -->
 
 Explanation: One mark each for monosomy halving gene doses across a whole chromosome, chromosome 21 being small with few genes, and the extra dose still causing Down syndrome features. Leaving out the chromosome size reason is common.
 
-**A588.** Giemsa stain [1]
+**A591.** Giemsa stain [1]
 <!-- id: bio12a2-chr-28 -->
 
 Explanation: One mark for Giemsa stain, which gives the G in G-banding. Iodine and methylene blue are common wrong guesses because they are familiar from other practical work.
 
-**A589.** Female (XX) [1]; 46 chromosomes, so there is no change in the total number [1]; a translocation in which segments are exchanged between chromosomes 9 and 22 [1].
+**A592.** Female (XX) [1]; 46 chromosomes, so there is no change in the total number [1]; a translocation in which segments are exchanged between chromosomes 9 and 22 [1].
 <!-- id: bio12a2-chr-29 -->
 
 Explanation: One mark each for female, 46 chromosomes, and a translocation between chromosomes 9 and 22. Reading "t" as trisomy is a frequent mistake.
 
-**A590.** A. Non-disjunction during meiosis, giving a gamete with an extra chromosome 21
+**A593.** D. Chromosome number varies between species and doesn’t show how complex they are
+<!-- id: bio12a2-chr-30 -->
+
+Explanation: Number and size of chromosomes vary widely. Gametes have half the number: 630 and 23.
+
+**A594.** A. Non-disjunction during meiosis, giving a gamete with an extra chromosome 21
 <!-- id: vce-bio12-ck-c1 -->
 
 Explanation: Trisomy 21 (Down syndrome) usually arises when chromosome 21 fails to separate in meiosis I or II.
 
 #### Meiosis and variation
 
-**A591.** A. prophase I, between non-sister chromatids of homologous chromosomes.
+**A595.** A. prophase I, between non-sister chromatids of homologous chromosomes.
 <!-- id: bio12a2-mei-1 -->
 
 Explanation: In prophase I, homologous chromosomes pair up and non-sister chromatids exchange segments at chiasmata. This makes new combinations of alleles on each chromatid.
 
-**A592.** D. the random orientation of homologous pairs at the cell equator during metaphase I.
+**A596.** D. the random orientation of homologous pairs at the cell equator during metaphase I.
 <!-- id: bio12a2-mei-2 -->
 
 Explanation: Each homologous pair lines up at metaphase I independently of the others. Which parental chromosome goes to each pole is random, so many combinations of maternal and paternal chromosomes are possible.
 
-**A593.** C. 16
+**A597.** C. 16
 <!-- id: bio12a2-mei-3 -->
 
 Explanation: The number of combinations is 2ⁿ, where n is the haploid number. Here n = 4, so 2⁴ = 16. A common error is to use 2n instead and calculate 2⁸ = 256, or to just double 8.
 
-**A594.** B. four genetically different haploid cells.
+**A598.** B. four genetically different haploid cells.
 <!-- id: bio12a2-mei-4 -->
 
 Explanation: Meiosis has two divisions, giving four cells, each with half the chromosome number. Crossing over and independent assortment make each one genetically different. Two identical diploid cells is the result of mitosis.
 
-**A595.** C. all abnormal: two with an extra chromosome and two missing a chromosome.
+**A599.** C. all abnormal: two with an extra chromosome and two missing a chromosome.
 <!-- id: bio12a2-mei-5 -->
 
 Explanation: If a homologous pair moves to the same pole in meiosis I, one cell gets both and the other gets neither. Both cells then divide normally, so all four gametes are abnormal (two n + 1 and two n − 1). Nondisjunction in meiosis II gives two normal and two abnormal gametes.
 
-**A596.** Mitosis involves one division and produces two daughter cells, while meiosis involves two divisions and produces four; mitosis keeps the chromosome number the same (diploid to diploid), while meiosis halves it (diploid to haploid); mitosis produces genetically identical cells for growth and repair, while meiosis produces genetically different gametes because of crossing over and independent assortment (homologues pair up only in meiosis).
+**A600.** Mitosis involves one division and produces two daughter cells, while meiosis involves two divisions and produces four; mitosis keeps the chromosome number the same (diploid to diploid), while meiosis halves it (diploid to haploid); mitosis produces genetically identical cells for growth and repair, while meiosis produces genetically different gametes because of crossing over and independent assortment (homologues pair up only in meiosis).
 <!-- id: bio12a2-mei-6 -->
 
 Explanation: One mark per difference, each contrasting both processes (number of divisions or cells, chromosome number, genetic identity). Three versions of the same point only earn one mark.
 
-**A597.** During prophase I, non-sister chromatids of homologous chromosomes exchange equivalent segments of DNA at chiasmata; this creates chromatids with new combinations of maternal and paternal alleles (recombinants), so each gamete gets a unique combination of alleles.
+**A601.** During prophase I, non-sister chromatids of homologous chromosomes exchange equivalent segments of DNA at chiasmata; this creates chromatids with new combinations of maternal and paternal alleles (recombinants), so each gamete gets a unique combination of alleles.
 <!-- id: bio12a2-mei-7 -->
 
 Explanation: One mark for non-sister chromatids of homologues swapping segments in prophase I, one for new allele combinations in gametes. Saying crossing over happens between sister chromatids is wrong and loses the first mark.
 
-**A598.** Crossing over in prophase I swaps segments between non-sister chromatids, making new allele combinations on each chromosome; independent assortment of homologous pairs at metaphase I produces many different combinations of maternal and paternal chromosomes in each gamete; random fertilisation means any one of the father's genetically different sperm can fuse with any one of the mother's genetically different eggs.
+**A602.** Crossing over in prophase I swaps segments between non-sister chromatids, making new allele combinations on each chromosome; independent assortment of homologous pairs at metaphase I produces many different combinations of maternal and paternal chromosomes in each gamete; random fertilisation means any one of the father's genetically different sperm can fuse with any one of the mother's genetically different eggs.
 <!-- id: bio12a2-mei-8 -->
 
 Explanation: One mark per process: crossing over, independent assortment, random fertilisation. Each needs a short explanation. Mutation is not wrong, but the three processes named in the answer are expected.
 
-**A599.** A. A bivalent, also called a tetrad.
+**A603.** A. A bivalent, also called a tetrad.
 <!-- id: bio12a2-mei-9 -->
 
 Explanation: Synapsis brings a homologous pair together, and because each chromosome has already replicated, the pair contains four chromatids. A dyad is a single replicated chromosome with only two chromatids, as seen in meiosis II.
 
-**A600.** B. 32
+**A604.** B. 32
 <!-- id: bio12a2-mei-10 -->
 
 Explanation: An egg is a haploid gamete formed by meiosis, so it has half the diploid number: 64 ÷ 2 = 32. The answer 128 is the number of chromatids after DNA replication, and 16 wrongly halves the number twice, as if meiosis had two halving steps.
 
-**A601.** C. Mutation, which changes the base sequence of DNA.
+**A605.** C. Mutation, which changes the base sequence of DNA.
 <!-- id: bio12a2-mei-11 -->
 
 Explanation: Mutations change the DNA sequence and are the only source of entirely new alleles. The other three processes shuffle alleles that already exist into new combinations.
 
-**A602.** D. Anaphase II.
+**A606.** D. Anaphase II.
 <!-- id: bio12a2-mei-12 -->
 
 Explanation: In anaphase II the centromeres divide and the sister chromatids are pulled to opposite poles, as in mitosis. In anaphase I it is homologous chromosomes that separate, while sister chromatids remain joined.
 
-**A603.** A. One chromosome from each parent, carrying genes for the same characteristics at the same loci.
+**A607.** A. One chromosome from each parent, carrying genes for the same characteristics at the same loci.
 <!-- id: bio12a2-mei-13 -->
 
 Explanation: Homologues are a matching pair, one inherited from each parent, carrying the same genes in the same order, although the alleles may differ. Two identical copies joined at the centromere are sister chromatids, and X and Y are only partly homologous.
 
-**A604.** B. DNA replicates during interphase, before meiosis begins.
+**A608.** B. DNA replicates during interphase, before meiosis begins.
 <!-- id: bio12a2-mei-14 -->
 
 Explanation: During S phase of interphase, each chromosome replicates into two identical sister chromatids joined at the centromere. Crossing over and the separation of homologues happen later in meiosis, and fertilisation occurs after meiosis is complete.
 
-**A605.** D. The testes and ovaries.
+**A609.** D. The testes and ovaries.
 <!-- id: bio12a2-mei-15 -->
 
 Explanation: Meiosis produces gametes, which are sperm in the testes and eggs in the ovaries. Skin, liver, intestinal and bone marrow cells divide by mitosis to grow, repair and replace cells.
 
-**A606.** A. 25%
+**A610.** A. 25%
 <!-- id: bio12a2-mei-16 -->
 
 Explanation: Each pair assorts independently, so the chance of an A allele is 1/2 and of a B allele is 1/2, giving 1/2 × 1/2 = 1/4, or 25%. The answer 50% accounts for only one gene, and 12.5% comes from multiplying three halves as if a third gene were involved.
 
-**A607.** B. 3 bivalents, 12 chromatids
+**A611.** B. 3 bivalents, 12 chromatids
 <!-- id: bio12a2-mei-17 -->
 
 Explanation: Six chromosomes form three homologous pairs, so there are three bivalents, each with four chromatids, giving 12 in total. Six bivalents would count each chromosome as a pair, and 24 chromatids wrongly gives four chromatids for every chromosome.
 
-**A608.** C. trisomy 21, usually caused by nondisjunction during meiosis.
+**A612.** C. trisomy 21, usually caused by nondisjunction during meiosis.
 <!-- id: bio12a2-mei-18 -->
 
 Explanation: Having three copies of one chromosome is trisomy, usually caused when homologues or sister chromatids fail to separate (nondisjunction). Polyploidy adds whole sets of chromosomes, and monosomy has only one copy of a chromosome.
 
-**A609.** D. haploid, with each chromosome still made of two chromatids.
+**A613.** D. haploid, with each chromosome still made of two chromatids.
 <!-- id: bio12a2-mei-19 -->
 
 Explanation: Meiosis I separates homologous pairs, halving the chromosome number, but sister chromatids stay joined until anaphase II. Cells with one chromatid per chromosome describe the state after meiosis II, and diploid cells would result from mitosis.
 
-**A610.** B. It halves the chromosome number, so that fertilisation restores the diploid number.
+**A614.** B. It halves the chromosome number, so that fertilisation restores the diploid number.
 <!-- id: bio12a2-mei-20 -->
 
 Explanation: Gametes must be haploid so that fusing two of them produces a diploid zygote with the normal chromosome number. Mitosis, not meiosis, makes identical cells for growth and repair, and the zygote is diploid, not haploid.
 
-**A611.** Homologous chromosomes are separated and move into different daughter cells [1]; each daughter cell therefore has half the chromosome number of the parent cell, so it is haploid [1].
+**A615.** Homologous chromosomes are separated and move into different daughter cells [1]; each daughter cell therefore has half the chromosome number of the parent cell, so it is haploid [1].
 <!-- id: bio12a2-mei-21 -->
 
 Explanation: One mark for homologous pairs separating into different cells, one for the chromosome number halving. Saying sister chromatids separate in meiosis I is the usual error.
 
-**A612.** Crossing over occurs in prophase I and exchanges segments between non-sister chromatids, creating chromosomes with mixed alleles [1]; independent assortment occurs at metaphase I when each homologous pair is oriented at random, so each gamete receives a random mix of whole maternal and paternal chromosomes [1]; both occur in the same meiosis, so together they make each gamete genetically different from the others [1].
+**A616.** Crossing over occurs in prophase I and exchanges segments between non-sister chromatids, creating chromosomes with mixed alleles [1]; independent assortment occurs at metaphase I when each homologous pair is oriented at random, so each gamete receives a random mix of whole maternal and paternal chromosomes [1]; both occur in the same meiosis, so together they make each gamete genetically different from the others [1].
 <!-- id: bio12a2-mei-22 -->
 
 Explanation: One mark for crossing over (when, what it does), one for independent assortment (when, what it does), one for how they combine to make gametes unique. Swapping the timing of the two loses marks.
 
-**A613.** Sister chromatids are two copies of the same chromosome, made by DNA replication during S phase [1]; homologous chromosomes come from different parents, so they may carry different alleles of the same genes [1].
+**A617.** Sister chromatids are two copies of the same chromosome, made by DNA replication during S phase [1]; homologous chromosomes come from different parents, so they may carry different alleles of the same genes [1].
 <!-- id: bio12a2-mei-23 -->
 
 Explanation: One mark for sister chromatids being copies made by replication, one for homologues coming from different parents. Saying homologues are identical copies is wrong.
 
-**A614.** 46 chromosomes in the replicated cell [1]; 92 chromatids, since each chromosome has two chromatids [1]; 23 chromosomes in each gamete, because gametes are haploid [1].
+**A618.** 46 chromosomes in the replicated cell [1]; 92 chromatids, since each chromosome has two chromatids [1]; 23 chromosomes in each gamete, because gametes are haploid [1].
 <!-- id: bio12a2-mei-24 -->
 
 Explanation: One mark each for 46 chromosomes, 92 chromatids and 23 in each gamete. Counting 92 chromosomes after replication is the classic error; replication doubles chromatids, not chromosomes.
 
-**A615.** A mutation is a change in the base sequence of DNA, so it creates new alleles [1]; crossing over only rearranges existing alleles into new combinations on chromosomes [1]; mutations are rare and random, whereas crossing over occurs regularly during prophase I of meiosis [1].
+**A619.** A mutation is a change in the base sequence of DNA, so it creates new alleles [1]; crossing over only rearranges existing alleles into new combinations on chromosomes [1]; mutations are rare and random, whereas crossing over occurs regularly during prophase I of meiosis [1].
 <!-- id: bio12a2-mei-25 -->
 
 Explanation: One mark each for mutation changing the base sequence to create new alleles, crossing over only reshuffling existing alleles, and the difference in frequency or timing. Saying both create new alleles loses marks.
 
-**A616.** The centromere of each chromosome divides, so the two sister chromatids become separate chromosomes [1]; spindle fibres attached to the centromeres pull each chromosome to opposite poles of the cell [1].
+**A620.** The centromere of each chromosome divides, so the two sister chromatids become separate chromosomes [1]; spindle fibres attached to the centromeres pull each chromosome to opposite poles of the cell [1].
 <!-- id: bio12a2-mei-26 -->
 
 Explanation: One mark for centromeres dividing so chromatids become separate chromosomes, one for spindle fibres pulling them to opposite poles. Describing homologues separating describes anaphase I.
 
-**A617.** In prophase I, homologous chromosomes pair up (synapsis) to form bivalents, and crossing over may occur [1]; at metaphase I, bivalents line up at the equator with the two homologues of each pair facing opposite poles [1]; at anaphase I, homologous chromosomes are pulled to opposite poles while sister chromatids remain joined at their centromeres [1].
+**A621.** In prophase I, homologous chromosomes pair up (synapsis) to form bivalents, and crossing over may occur [1]; at metaphase I, bivalents line up at the equator with the two homologues of each pair facing opposite poles [1]; at anaphase I, homologous chromosomes are pulled to opposite poles while sister chromatids remain joined at their centromeres [1].
 <!-- id: bio12a2-mei-27 -->
 
 Explanation: One mark per stage: synapsis and crossing over in prophase I, bivalents at the equator in metaphase I, homologues pulled apart in anaphase I. Chromatids separating in anaphase I is the error to avoid.
 
-**A618.** Crossing over and independent assortment occur only in meiosis, not in mitosis [1]; in mitosis homologous chromosomes do not pair and the daughter cells are genetically identical, so no new variation is produced [1].
+**A622.** Crossing over and independent assortment occur only in meiosis, not in mitosis [1]; in mitosis homologous chromosomes do not pair and the daughter cells are genetically identical, so no new variation is produced [1].
 <!-- id: bio12a2-mei-28 -->
 
 Explanation: One mark for identifying that these processes are only in meiosis, one for explaining that mitosis gives identical cells because homologues do not pair. Agreeing with the student earns nothing.
 
-**A619.** n = 6, so independent assortment gives 2⁶ = 64 different gametes [1]; 64 different sperm types can each combine with 64 different egg types [1]; 64 × 64 = 4096 possible zygotes [1].
+**A623.** n = 6, so independent assortment gives 2⁶ = 64 different gametes [1]; 64 different sperm types can each combine with 64 different egg types [1]; 64 × 64 = 4096 possible zygotes [1].
 <!-- id: bio12a2-mei-29 -->
 
 Explanation: One mark for n = 6 and 2⁶ = 64, one for combining sperm and egg types, one for 4096. Using 2¹² for gametes uses the diploid number instead of the haploid.
 
-**A620.** D. About 8.4 million (2²³)
+**A624.** D. About 8.4 million (2²³)
 <!-- id: vce-bio12-me-c1 -->
 
 Explanation: Each of the 23 homologous pairs can line up two ways at metaphase I: 2²³ ≈ 8.4 × 10⁶. Crossing over adds even more variation.
 
 #### Genotype, phenotype and environment
 
-**A621.** B. its observable characteristics, resulting from the interaction of its genotype with the environment.
+**A625.** B. its observable characteristics, resulting from the interaction of its genotype with the environment.
 <!-- id: bio12a2-gpe-1 -->
 
 Explanation: Phenotype covers observable traits, including biochemical ones such as blood type. It depends on genotype and environment together. The alleles an organism carries are its genotype.
 
-**A622.** D. the same genotype produced different phenotypes because of differences in the environment.
+**A626.** D. the same genotype produced different phenotypes because of differences in the environment.
 <!-- id: bio12a2-gpe-2 -->
 
 Explanation: The cuttings are clones with the same genotype. Soil pH affects how much aluminium the plant can take up, which changes flower pigment colour. Genes still matter, since the plant must have the genes for the pigment.
 
-**A623.** A. dark, because the enzyme is active at the lower temperature.
+**A627.** A. dark, because the enzyme is active at the lower temperature.
 <!-- id: bio12a2-gpe-3 -->
 
 Explanation: The cat has the same genotype in all skin cells. The temperature-sensitive enzyme works only in cooler regions, so cooling the skin lets dark pigment form. This shows the environment influencing phenotype.
 
-**A624.** C. Height
+**A628.** C. Height
 <!-- id: bio12a2-gpe-4 -->
 
 Explanation: Height is controlled by many genes and is also affected by nutrition. It produces a continuous range of values, not distinct categories. ABO blood group and cystic fibrosis are each controlled by one gene and fall into distinct classes.
 
-**A625.** C. influenced by both genetic and environmental factors.
+**A629.** C. influenced by both genetic and environmental factors.
 <!-- id: bio12a2-gpe-5 -->
 
 Explanation: Identical twins share all their DNA. Their higher concordance shows a genetic influence, but if genes alone decided the trait concordance would be close to 100%. A value of 45% shows the environment also matters.
 
-**A626.** Continuous variation shows a range of values with no distinct categories, usually because the trait is polygenic and affected by environment, e.g. height or skin colour; discontinuous variation falls into a few distinct categories, usually controlled by one or a few genes, e.g. ABO blood group or attached versus free earlobes.
+**A630.** Continuous variation shows a range of values with no distinct categories, usually because the trait is polygenic and affected by environment, e.g. height or skin colour; discontinuous variation falls into a few distinct categories, usually controlled by one or a few genes, e.g. ABO blood group or attached versus free earlobes.
 <!-- id: bio12a2-gpe-6 -->
 
 Explanation: One mark per type of variation with a correct example. Continuous variation should mention a range with no clear categories; giving blood group as continuous loses the mark.
 
-**A627.** The genotype (homozygous recessive) cannot be changed, so the enzyme is still non-functional; the environment (a diet low in phenylalanine) stops phenylalanine building up to harmful levels; so the phenotype depends on the interaction of genotype and environment, and the same genotype can produce a different phenotype under different conditions.
+**A631.** The genotype (homozygous recessive) cannot be changed, so the enzyme is still non-functional; the environment (a diet low in phenylalanine) stops phenylalanine building up to harmful levels; so the phenotype depends on the interaction of genotype and environment, and the same genotype can produce a different phenotype under different conditions.
 <!-- id: bio12a2-gpe-7 -->
 
 Explanation: One mark each for the genotype staying the same, the diet preventing phenylalanine build-up, and the phenotype depending on both genotype and environment. Saying the diet cures or changes the gene is wrong.
 
-**A628.** Methyl groups can be added to DNA (or histones can be modified), which can switch genes off or reduce their expression without changing the base sequence; the twins experience different environments (diet, smoking, stress), which cause different methylation patterns, so different genes are expressed and their phenotypes diverge.
+**A632.** Methyl groups can be added to DNA (or histones can be modified), which can switch genes off or reduce their expression without changing the base sequence; the twins experience different environments (diet, smoking, stress), which cause different methylation patterns, so different genes are expressed and their phenotypes diverge.
 <!-- id: bio12a2-gpe-8 -->
 
 Explanation: One mark for methylation switching genes off without changing the sequence, one for different environments causing different methylation over time. Saying the twins' DNA sequence changes misses the point of epigenetics.
 
-**A629.** A. norm of reaction
+**A633.** A. norm of reaction
 <!-- id: bio12a2-gpe-9 -->
 
 Explanation: The norm of reaction is the range of phenotypes a genotype can produce depending on the environment. Codominance and linkage describe patterns of inheritance, and mutation rate describes how often changes occur in DNA.
 
-**A630.** D. Two copies of the allele for free earlobes
+**A634.** D. Two copies of the allele for free earlobes
 <!-- id: bio12a2-gpe-10 -->
 
 Explanation: Curly hair, blue eyes and a height of 172 cm are observable characteristics, so they are phenotypes. Two copies of an allele describe the genetic makeup of an individual.
 
-**A631.** C. Weight gain after a long period of high-energy eating
+**A635.** C. Weight gain after a long period of high-energy eating
 <!-- id: bio12a2-gpe-11 -->
 
 Explanation: Diet is an environmental factor, and eating more kilojoules than are used can increase body mass without any change in alleles. The other options are all determined by inherited alleles.
 
-**A632.** B. ABO blood group
+**A636.** B. ABO blood group
 <!-- id: bio12a2-gpe-12 -->
 
 Explanation: ABO blood group is set by the alleles inherited, and diet or exercise does not change it. Body mass, tanning and muscle size all respond to food, sunlight and training.
 
-**A633.** A. The trait is usually controlled by many genes and influenced by the environment.
+**A637.** A. The trait is usually controlled by many genes and influenced by the environment.
 <!-- id: bio12a2-gpe-13 -->
 
 Explanation: Continuous variation arises when many genes and environmental factors together produce a range of values. A single gene with two alleles usually gives distinct categories rather than a continuous range, and continuous traits can be measured on a scale.
 
-**A634.** D. Day length is an environmental factor that changes coat colour, so one genotype can produce different phenotypes at different times of year.
+**A638.** D. Day length is an environmental factor that changes coat colour, so one genotype can produce different phenotypes at different times of year.
 <!-- id: bio12a2-gpe-14 -->
 
 Explanation: Only day length was set to summer conditions, and the brown coat was kept despite winter temperatures, so day length acts as an environmental cue. The coat changes with the season each year, which rules out a mutation as the explanation.
 
-**A635.** C. The genotype gives a similar phenotype across these farms, so the environment has only a small effect on milk yield.
+**A639.** C. The genotype gives a similar phenotype across these farms, so the environment has only a small effect on milk yield.
 <!-- id: bio12a2-gpe-15 -->
 
 Explanation: A narrow norm of reaction means the phenotype changes little between environments. The environment still has some effect because the range is not zero, and milk yield here is a continuous measure, not discrete categories.
 
-**A636.** B. Genetically identical seedlings, all grown under the same conditions except for the fertiliser
+**A640.** B. Genetically identical seedlings, all grown under the same conditions except for the fertiliser
 <!-- id: bio12a2-gpe-16 -->
 
 Explanation: Genetically identical seedlings keep genotype constant, and changing only the fertiliser isolates its effect on phenotype. The other designs allow genotype or other conditions to vary, so any height difference could have another cause.
 
-**A637.** A. Several genes produce many allele combinations, and each gene adds a small effect to the phenotype.
+**A641.** A. Several genes produce many allele combinations, and each gene adds a small effect to the phenotype.
 <!-- id: bio12a2-gpe-17 -->
 
 Explanation: Polygenic traits combine many small effects, which produces many intermediate phenotypes. Sex linkage does not widen the range, and environment is only one source of variation, not the only one.
 
-**A638.** C. A gene's product affects the phenotype, and the size of that effect can depend on environmental conditions.
+**A642.** C. A gene's product affects the phenotype, and the size of that effect can depend on environmental conditions.
 <!-- id: bio12a2-gpe-18 -->
 
 Explanation: Genes code for proteins that influence traits, but environmental conditions can modify how strongly that influence is expressed. The other options wrongly claim fixed genetic control or no environmental role.
 
-**A639.** D. A mutation in a sperm or egg cell
+**A643.** D. A mutation in a sperm or egg cell
 <!-- id: bio12a2-gpe-19 -->
 
 Explanation: Only changes to the DNA in gametes can be inherited by offspring. A tan, a scar and weight gain are environmentally caused changes in phenotype that do not alter the DNA of gametes.
 
-**A640.** B. The goitre is a phenotype produced by an environmental factor acting on a normal genotype.
+**A644.** B. The goitre is a phenotype produced by an environmental factor acting on a normal genotype.
 <!-- id: bio12a2-gpe-20 -->
 
 Explanation: Iodine deficiency is an environmental factor that can produce a goitre even when the genotype is normal. A goitre does not show a mutation or a particular allele, and diet does affect phenotype.
 
-**A641.** A. Soil nitrogen availability
+**A645.** A. Soil nitrogen availability
 <!-- id: bio12a2-gpe-21 -->
 
 Explanation: Soil nitrogen is an environmental factor that affects plant growth and leaf colour without changing the DNA. The other options are genetic factors, such as chromosome number, alleles and mutations.
 
-**A642.** The plants have the same genotype, so genes do not explain the difference [1]; sunlight (the environment) acts on this genotype to produce a different phenotype [1].
+**A646.** The plants have the same genotype, so genes do not explain the difference [1]; sunlight (the environment) acts on this genotype to produce a different phenotype [1].
 <!-- id: bio12a2-gpe-22 -->
 
 Explanation: One mark for identical genotypes ruling out genetic causes, one for light causing the different phenotype. Saying the sunny plant has "better genes" contradicts the question.
 
-**A643.** Other genes and environmental factors, such as diet, lifestyle or medical care, interact with the genotype [1]; so the same genotype can produce different phenotypes [1].
+**A647.** Other genes and environmental factors, such as diet, lifestyle or medical care, interact with the genotype [1]; so the same genotype can produce different phenotypes [1].
 <!-- id: bio12a2-gpe-23 -->
 
 Explanation: One mark for other genes or environmental factors interacting with the genotype, one for the same genotype giving different phenotypes. Naming a factor (diet, treatment) helps secure the first mark.
 
-**A644.** Sunlight (UV exposure) increases melanin production, so the skin darkens [1].
+**A648.** Sunlight (UV exposure) increases melanin production, so the skin darkens [1].
 <!-- id: bio12a2-gpe-24 -->
 
 Explanation: One mark for a factor and its effect, such as UV exposure increasing melanin and darkening skin. Naming the factor without the change earns no mark.
 
-**A645.** Environmental factors such as diet, temperature or light act on the genotype during development [1]; the genotype sets a range of possible phenotypes and the environment determines where in that range the organism falls [1].
+**A649.** Environmental factors such as diet, temperature or light act on the genotype during development [1]; the genotype sets a range of possible phenotypes and the environment determines where in that range the organism falls [1].
 <!-- id: bio12a2-gpe-25 -->
 
 Explanation: One mark for the environment acting on the genotype, one for the genotype setting a possible range of phenotypes. Answers that only list environmental factors earn at most one mark.
 
-**A646.** The claim is not valid [1]; environmental differences, such as diet, illness or lifestyle, can produce different phenotypes from the same genotype [1]; epigenetic changes or mutations that arise after the twins develop can also change gene expression [1].
+**A650.** The claim is not valid [1]; environmental differences, such as diet, illness or lifestyle, can produce different phenotypes from the same genotype [1]; epigenetic changes or mutations that arise after the twins develop can also change gene expression [1].
 <!-- id: bio12a2-gpe-26 -->
 
 Explanation: One mark for rejecting the claim, one for environmental differences, one for epigenetic changes or new mutations. Rejecting the claim with only one reason earns two marks at most.
 
-**A647.** Partly incorrect: environmental factors change the phenotype without altering the DNA sequence in most cases [1]; but environmental mutagens such as UV radiation or chemicals can cause mutations that do change the genotype [1].
+**A651.** Partly incorrect: environmental factors change the phenotype without altering the DNA sequence in most cases [1]; but environmental mutagens such as UV radiation or chemicals can cause mutations that do change the genotype [1].
 <!-- id: bio12a2-gpe-27 -->
 
 Explanation: One mark for agreeing that most environmental effects change phenotype only, one for mutagens as an exception. Simply agreeing with the statement misses the mutagen point and earns one mark.
 
-**A648.** C. Their genotypes are the same, but environmental factors such as nutrition affected their phenotypes
+**A652.** A. A change in gene expression without a change in the DNA sequence
+<!-- id: bio12a2-gpe-28 -->
+
+Explanation: Adding methyl groups to DNA is one example. The gene is still there, but it may be switched off.
+
+**A653.** Diet is an environmental factor [1]; it changes epigenetic tags, such as methyl groups on DNA [1]; so different genes are expressed in the two groups of larvae, although their DNA sequences are the same [1].
+<!-- id: bio12a2-gpe-29 -->
+
+Explanation: This is an example of environment, epigenetics and genotype acting together.
+
+**A654.** C. Their genotypes are the same, but environmental factors such as nutrition affected their phenotypes
 <!-- id: vce-bio12-ge-c1 -->
 
 Explanation: Phenotype = genotype + environment. Height is polygenic and strongly affected by diet and health.
 
 #### Monohybrid crosses and test crosses
 
-**A649.** B. 3 purple : 1 white
+**A655.** B. 3 purple : 1 white
 <!-- id: bio12a3-mono-1 -->
 
 Explanation: Pp × Pp gives 1 PP : 2 Pp : 1 pp. PP and Pp are both purple, so the phenotypic ratio is 3 purple : 1 white. A 1 : 1 ratio comes from Pp × pp, not from two heterozygotes.
 
-**A650.** C. Cross the black guinea pig with a brown guinea pig
+**A656.** C. Cross the black guinea pig with a brown guinea pig
 <!-- id: bio12a3-mono-2 -->
 
 Explanation: A test cross pairs the individual of unknown genotype with a homozygous recessive individual (bb, brown). Any recessive allele carried by the unknown parent will then show up in the offspring phenotype. Crossing with BB would give all black offspring whatever the unknown genotype is.
 
-**A651.** B. Tt
+**A657.** B. Tt
 <!-- id: bio12a3-mono-3 -->
 
 Explanation: About 1 : 1 tall : short is the result expected from Tt × tt. If the tall parent were TT, all offspring would be Tt and tall. The parent cannot be tt because it shows the dominant phenotype.
 
-**A652.** B. 50%
+**A658.** B. 50%
 <!-- id: bio12a3-mono-4 -->
 
 Explanation: CᴿCᵂ × CᴿCᵂ gives 1 CᴿCᴿ (red) : 2 CᴿCᵂ (pink) : 1 CᵂCᵂ (white), so half (50%) are pink. With incomplete dominance the heterozygote has its own intermediate phenotype, so the 3 : 1 pattern does not apply.
 
-**A653.** A. Both parents must be heterozygous
+**A659.** A. Both parents must be heterozygous
 <!-- id: bio12a3-mono-5 -->
 
 Explanation: A group O child is ii, so it received an i allele from each parent. The parents must therefore be Iᴬi and Iᴮi. An IᴮIᴮ parent could not pass on i, and no mutation is needed to explain the result.
 
-**A654.** (a) Parents Bb (black) and bb (brown); Bb produces B and b gametes, bb produces only b gametes; (b) offspring genotypes 1 Bb : 1 bb; phenotypes 1 black : 1 brown (50% each).
+**A660.** (a) Parents Bb (black) and bb (brown); Bb produces B and b gametes, bb produces only b gametes; (b) offspring genotypes 1 Bb : 1 bb; phenotypes 1 black : 1 brown (50% each).
 <!-- id: bio12a3-mono-6 -->
 
 Explanation: One mark for parent genotypes and their gametes, one for the 1 Bb : 1 bb genotype ratio, one for the 1 black : 1 brown phenotype ratio. Giving a 3 : 1 ratio means the brown parent was wrongly written as Bb.
 
-**A655.** Fertilisation is random, so each offspring has an independent 3/4 probability of being round and real counts deviate by chance from the predicted ratio; a larger sample (more offspring) or repeating the cross would make the results more reliable and closer to 3 : 1.
+**A661.** Fertilisation is random, so each offspring has an independent 3/4 probability of being round and real counts deviate by chance from the predicted ratio; a larger sample (more offspring) or repeating the cross would make the results more reliable and closer to 3 : 1.
 <!-- id: bio12a3-mono-7 -->
 
 Explanation: One mark for chance in random fertilisation making real counts vary, one for a larger sample or repeats improving reliability. Saying the student made a mistake, or that the ratio is wrong, misses the role of chance.
 
-**A656.** Genotype is the combination of alleles an organism has for a gene (e.g. Tt); phenotype is the observable characteristic produced by the genotype interacting with the environment (e.g. tall); homozygous means having two identical alleles for a gene (TT or tt); for example a TT plant and a Tt plant are both tall because T is dominant, so the same phenotype can come from different genotypes.
+**A662.** Genotype is the combination of alleles an organism has for a gene (e.g. Tt); phenotype is the observable characteristic produced by the genotype interacting with the environment (e.g. tall); homozygous means having two identical alleles for a gene (TT or tt); for example a TT plant and a Tt plant are both tall because T is dominant, so the same phenotype can come from different genotypes.
 <!-- id: bio12a3-mono-8 -->
 
 Explanation: One mark for genotype and phenotype definitions, one for homozygous, one for an example such as TT and Tt both being tall. The example must name both genotypes to earn its mark.
 
-**A657.** A. Alleles
+**A663.** A. Alleles
 <!-- id: bio12a3-mono-9 -->
 
 Explanation: Alleles are the alternative forms of a gene at the same locus on homologous chromosomes. Genotype is the allele combination an individual carries, phenotype is its observable trait, and gametes are sex cells, so none of these names the alternative forms.
 
-**A658.** C. 50%
+**A664.** C. 50%
 <!-- id: bio12a3-mono-10 -->
 
 Explanation: Hh × hh gives 1 Hh : 1 hh, so half the lambs are hh and polled. A 25% result applies to a cross between two heterozygotes, and 100% would require both parents to be polled.
 
-**A659.** B. 3
+**A665.** B. 3
 <!-- id: bio12a3-mono-11 -->
 
 Explanation: The four squares of the Punnett square give RR, Rr, Rr and rr, which is three different genotypes. Four is the number of squares rather than genotypes, and 9 is the number of genotypes produced by a dihybrid cross.
 
-**A660.** D. LL
+**A666.** D. LL
 <!-- id: bio12a3-mono-12 -->
 
 Explanation: An LL parent gives only Ll offspring, all long-rooted. An Ll parent would give about half round-rooted offspring, so 20 long-rooted offspring would be extremely unlikely.
 
-**A661.** A. 25%
+**A667.** A. 25%
 <!-- id: bio12a3-mono-13 -->
 
 Explanation: Ff × Ff gives 1 FF : 2 Ff : 1 ff, so 1 in 4 children is ff and affected. The 50% figure applies to a carrier crossed with an affected parent, and 75% is the chance that a child is unaffected.
 
-**A662.** B. It produces two types, A and a, in a 1 : 1 ratio
+**A668.** B. It produces two types, A and a, in a 1 : 1 ratio
 <!-- id: bio12a3-mono-14 -->
 
 Explanation: Segregation places one allele into each gamete, so the A and a gametes form in equal numbers. An AA plant would produce only A gametes, and the 1 : 2 ratio confuses gametes with the genotypes of offspring.
 
-**A663.** C. AA × aa
+**A669.** C. AA × aa
 <!-- id: bio12a3-mono-15 -->
 
 Explanation: AA × aa gives only Aa offspring, so all (100%) show the dominant phenotype. Aa × Aa gives 75% dominant, Aa × aa gives 50%, and aa × aa gives none.
 
-**A664.** D. It has two copies of the recessive allele
+**A670.** D. It has two copies of the recessive allele
 <!-- id: bio12a3-mono-16 -->
 
 Explanation: A recessive phenotype appears only when no dominant allele is present, so the genotype must be homozygous recessive. A heterozygote carries the recessive allele but shows the dominant phenotype, and a single dominant allele would be expressed, so neither can produce the recessive trait.
 
-**A665.** C. 50%
+**A671.** C. 50%
 <!-- id: bio12a3-mono-17 -->
 
 Explanation: Aa × aa gives 1 Aa : 1 aa, so half the children inherit the dominant allele and have achondroplasia. A 25% chance applies to two carriers of a recessive disorder, and 100% would require every child to inherit the dominant allele, which this cross cannot give.
 
-**A666.** A. They separate, so each gamete receives one allele
+**A672.** A. They separate, so each gamete receives one allele
 <!-- id: bio12a3-mono-18 -->
 
 Explanation: During meiosis the two alleles separate into different gametes, so each gamete carries one allele. A gamete carrying both alleles would not be a normal haploid gamete, and the other options do not describe gamete formation.
 
-**A667.** B. Both parents must be heterozygous (Bb)
+**A673.** B. Both parents must be heterozygous (Bb)
 <!-- id: bio12a3-mono-19 -->
 
 Explanation: A brown offspring (bb) must receive a b allele from each parent, so both black parents carry b and must be Bb. Homozygous dominant parents would produce only black offspring, and no mutation is needed to explain the result.
 
-**A668.** D. It has two different alleles for the gene
+**A674.** D. It has two different alleles for the gene
 <!-- id: bio12a3-mono-20 -->
 
 Explanation: A heterozygote carries two different alleles at the locus, one dominant and one recessive, and under complete dominance it shows the dominant phenotype. It is not homozygous, and it produces two types of gamete.
 
-**A669.** C. 1
+**A675.** C. 1
 <!-- id: bio12a3-mono-21 -->
 
 Explanation: The four squares are DD, Dd, Dd and dd, so only one contains DD. Two squares contain Dd, which is the count of heterozygous squares, and three would match the count of dominant-phenotype squares rather than DD.
 
-**A670.** D. A cross between individuals that differ in one characteristic controlled by a single gene
+**A676.** D. A cross between individuals that differ in one characteristic controlled by a single gene
 <!-- id: bio12a3-mono-22 -->
 
 Explanation: A monohybrid cross follows the inheritance of one characteristic controlled by one gene. Crosses involving two characteristics are dihybrid crosses, and a monohybrid cross does not require homozygous parents or any particular dominance pattern.
 
-**A671.** The homozygous recessive partner contributes only recessive alleles, so each offspring's phenotype directly reflects the allele passed on by the unknown parent [1]; crossing with another dominant-phenotype individual can hide a recessive allele, because heterozygotes and homozygous dominant individuals look the same [1].
+**A677.** The homozygous recessive partner contributes only recessive alleles, so each offspring's phenotype directly reflects the allele passed on by the unknown parent [1]; crossing with another dominant-phenotype individual can hide a recessive allele, because heterozygotes and homozygous dominant individuals look the same [1].
 <!-- id: bio12a3-mono-23 -->
 
 Explanation: One mark for the recessive parent passing only recessive alleles so the offspring show what the unknown parent gave, one for a dominant partner hiding recessive alleles. Restating the definition of a test cross earns little.
 
-**A672.** 1 TT : 2 Tt : 1 tt [1].
+**A678.** 1 TT : 2 Tt : 1 tt [1].
 <!-- id: bio12a3-mono-24 -->
 
 Explanation: One mark for 1 TT : 2 Tt : 1 tt. Giving the 3 : 1 phenotype ratio instead of the genotype ratio is the most common way to lose this mark.
 
-**A673.** Probability that one child is aa = 1/4 [1]; both children aa = 1/4 × 1/4 = 1/16 (6.25%) [1].
+**A679.** Probability that one child is aa = 1/4 [1]; both children aa = 1/4 × 1/4 = 1/16 (6.25%) [1].
 <!-- id: bio12a3-mono-25 -->
 
 Explanation: One mark for 1/4 per child, one for multiplying independent events to get 1/16. Adding the probabilities (1/2) or giving 1/4 for both children are the usual errors.
 
-**A674.** (a) rr; produces only r gametes [1]; (b) RR gives all rough offspring (Rr) [1]; Rr gives about 1 rough : 1 smooth offspring [1]; (c) each smooth offspring must have received r from the unknown parent, since the smooth parent contributes only r [1].
+**A680.** (a) rr; produces only r gametes [1]; (b) RR gives all rough offspring (Rr) [1]; Rr gives about 1 rough : 1 smooth offspring [1]; (c) each smooth offspring must have received r from the unknown parent, since the smooth parent contributes only r [1].
 <!-- id: bio12a3-mono-26 -->
 
 Explanation: One mark each for rr with only r gametes, the RR outcome, the Rr outcome, and the reasoning that a smooth offspring needs r from the unknown parent. Writing ratios without phenotypes may lose part (b) marks.
 
-**A675.** It has one copy of the recessive allele, which it can pass on to its offspring [1]; it shows the dominant phenotype because the dominant allele masks the recessive one [1].
+**A681.** It has one copy of the recessive allele, which it can pass on to its offspring [1]; it shows the dominant phenotype because the dominant allele masks the recessive one [1].
 <!-- id: bio12a3-mono-27 -->
 
 Explanation: One mark for having one recessive allele that can be passed on, one for not showing it because the dominant allele masks it. Defining a carrier as "having the disease mildly" is wrong.
 
-**A676.** (a) 1/2 (two of four squares are Pp) [1]; (b) 3/4 (PP or Pp are unaffected) [1]; (c) each conception is an independent event, so earlier children do not change the chance for later ones [1].
+**A682.** (a) 1/2 (two of four squares are Pp) [1]; (b) 3/4 (PP or Pp are unaffected) [1]; (c) each conception is an independent event, so earlier children do not change the chance for later ones [1].
 <!-- id: bio12a3-mono-28 -->
 
 Explanation: One mark each for 1/2 carrier, 3/4 unaffected, and each conception being independent. Students often give 2/3 for part (a), which only applies when the child is already known to be unaffected.
 
-**A677.** (a) Rr [1]; (b) 3 red : 1 white [1]; (c) homozygous for the trait, so it breeds true and produces offspring with the same phenotype for that trait when self-pollinated [1]; (d) the R allele is dominant, so the heterozygous Rr plants express red [1].
+**A683.** (a) Rr [1]; (b) 3 red : 1 white [1]; (c) homozygous for the trait, so it breeds true and produces offspring with the same phenotype for that trait when self-pollinated [1]; (d) the R allele is dominant, so the heterozygous Rr plants express red [1].
 <!-- id: bio12a3-mono-29 -->
 
 Explanation: One mark per part: Rr, 3 red : 1 white, pure-breeding meaning homozygous and breeding true, and the R allele being dominant. Giving a 1 : 2 : 1 phenotype ratio confuses genotype and phenotype.
 
-**A678.** Bb [1]; the white offspring (bb) must have received a b allele from the black parent, so that parent carries b, and as it shows black it must be heterozygous [1].
+**A684.** Bb [1]; the white offspring (bb) must have received a b allele from the black parent, so that parent carries b, and as it shows black it must be heterozygous [1].
 <!-- id: bio12a3-mono-30 -->
 
 Explanation: One mark for Bb, one for reasoning that the white bb offspring needed a b from the black parent. Stating Bb without the justification earns only the first mark.
 
-**A679.** D. Tt
+**A685.** B. codominance
+<!-- id: bio12a3-mono-31 -->
+
+Explanation: In codominance, both alleles are fully expressed in the heterozygote. Pink flowers would suggest incomplete dominance.
+
+**A686.** D. Tt
 <!-- id: vce-bio12-mc-c1 -->
 
 Explanation: A test cross with the recessive homozygote reveals the unknown genotype: a 1 : 1 ratio means the tall parent was heterozygous. TT would give all tall.
 
 #### Dihybrid crosses and linked genes
 
-**A680.** A. 9 : 3 : 3 : 1
+**A687.** A. 9 : 3 : 3 : 1
 <!-- id: bio12a3-dihy-1 -->
 
 Explanation: Two unlinked genes assort independently, so each heterozygous parent produces YR, Yr, yR and yr gametes in equal proportions. The 16-box Punnett square gives 9 yellow round : 3 yellow wrinkled : 3 green round : 1 green wrinkled. 1 : 1 : 1 : 1 is the ratio from a dihybrid test cross.
 
-**A681.** C. AB, Ab, aB and ab in equal proportions
+**A688.** C. AB, Ab, aB and ab in equal proportions
 <!-- id: bio12a3-dihy-2 -->
 
 Explanation: Each gamete gets one allele of each gene. With independent assortment, any A allele can go with any B allele, giving AB, Ab, aB and ab at 25% each. 'AB and ab only' is what you would see with complete linkage and no crossing over.
 
-**A682.** B. The genes are linked, and the smaller classes are recombinants produced by crossing over
+**A689.** B. The genes are linked, and the smaller classes are recombinants produced by crossing over
 <!-- id: bio12a3-dihy-3 -->
 
 Explanation: Unlinked genes would give about 1 : 1 : 1 : 1. Here the two parental combinations (GL and gl) are much more common than the two recombinant combinations (Gl and gL), which shows the genes are on the same chromosome. The recombinant classes exist, so crossing over between the loci must have happened in some cells.
 
-**A683.** B. 17%
+**A690.** B. 17%
 <!-- id: bio12a3-dihy-4 -->
 
 Explanation: Recombination frequency = recombinant offspring ÷ total offspring × 100 = 170 ÷ 1000 × 100 = 17%. 83% is the proportion of parental types, not recombinants.
 
-**A684.** C. show a higher recombination frequency, approaching that of unlinked genes
+**A691.** C. show a higher recombination frequency, approaching that of unlinked genes
 <!-- id: bio12a3-dihy-5 -->
 
 Explanation: The further apart two loci are, the more likely a crossover will occur between them in prophase I, so more recombinant gametes are made. Genes very far apart can show close to 50% recombination, which looks like independent assortment. Close genes are the ones rarely separated.
 
-**A685.** (a) BbRr produces BR, Br, bR and br gametes in equal proportions; bbrr produces only br gametes; (b) offspring 1 black rough (BbRr) : 1 black smooth (Bbrr) : 1 white rough (bbRr) : 1 white smooth (bbrr), i.e. 1 : 1 : 1 : 1.
+**A692.** (a) BbRr produces BR, Br, bR and br gametes in equal proportions; bbrr produces only br gametes; (b) offspring 1 black rough (BbRr) : 1 black smooth (Bbrr) : 1 white rough (bbRr) : 1 white smooth (bbrr), i.e. 1 : 1 : 1 : 1.
 <!-- id: bio12a3-dihy-6 -->
 
 Explanation: One mark for the four gamete types from BbRr and the single type from bbrr, one for the four phenotypes, one for the 1 : 1 : 1 : 1 ratio. Gametes written with two copies of one gene (such as Bb) are wrong.
 
-**A686.** Genes on different (non-homologous) chromosomes assort independently because the orientation of each homologous pair at metaphase I is random; this gives all allele combinations in gametes in equal proportions; linked genes are on the same chromosome and tend to be inherited together, so parental combinations of alleles are more common in gametes and new combinations only arise when crossing over occurs between the loci.
+**A693.** Genes on different (non-homologous) chromosomes assort independently because the orientation of each homologous pair at metaphase I is random; this gives all allele combinations in gametes in equal proportions; linked genes are on the same chromosome and tend to be inherited together, so parental combinations of alleles are more common in gametes and new combinations only arise when crossing over occurs between the loci.
 <!-- id: bio12a3-dihy-7 -->
 
 Explanation: One mark for independent assortment of genes on different chromosomes, one for equal gamete combinations, one for linked genes staying together except when crossing over separates them. Leaving out crossing over loses the last mark.
 
-**A687.** The 1 : 1 : 1 : 1 ratio is consistent with independent assortment, so the genes are probably unlinked; however genes very far apart on the same chromosome can also recombine at close to 50%, so the result alone does not prove they are on different chromosomes.
+**A694.** The 1 : 1 : 1 : 1 ratio is consistent with independent assortment, so the genes are probably unlinked; however genes very far apart on the same chromosome can also recombine at close to 50%, so the result alone does not prove they are on different chromosomes.
 <!-- id: bio12a3-dihy-8 -->
 
 Explanation: One mark for the ratio supporting independent assortment, one for noting that distant genes on one chromosome can give the same result. Accepting the conclusion without the limitation earns only one mark.
 
-**A688.** C. 1/16
+**A695.** C. 1/16
 <!-- id: bio12a3-dihy-9 -->
 
 Explanation: The probability of aa from Aa × Aa is 1/4 and the probability of bb from Bb × Bb is also 1/4, so aabb = 1/4 × 1/4 = 1/16. 1/4 is the chance for only one gene, and 3/16 is the chance of a phenotype such as A_bb.
 
-**A689.** A. 3/8
+**A696.** A. 3/8
 <!-- id: bio12a3-dihy-10 -->
 
 Explanation: A_ from Aa × Aa is 3/4 and bb from Bb × bb is 1/2, so A_bb = 3/4 × 1/2 = 3/8. The answer 3/4 ignores the probability for gene B, and 1/8 wrongly multiplies 1/4 by 1/2.
 
-**A690.** B. 9
+**A697.** B. 9
 <!-- id: bio12a3-dihy-11 -->
 
 Explanation: Each gene gives three genotypes (AA, Aa, aa), so 3 × 3 = 9 distinct genotypes. The 16 is the number of boxes in the Punnett square rather than the number of distinct genotypes, and 4 is the number of gamete types from one parent.
 
-**A691.** D. 60
+**A698.** D. 60
 <!-- id: bio12a3-dihy-12 -->
 
 Explanation: Recombination frequency of 12% means 12% of 500 = 60 recombinant offspring across both recombinant classes combined. The answer 12 is the percentage rather than the count, 120 counts the recombinants twice, and 250 is the number expected for unlinked genes (50%).
 
-**A692.** C. Prophase I
+**A699.** C. Prophase I
 <!-- id: bio12a3-dihy-13 -->
 
 Explanation: Crossing over occurs in prophase I while homologous chromosomes are paired and form chiasmata. Metaphase I is when homologous pairs line up at the equator, and interphase is when DNA replicates before meiosis begins.
 
-**A693.** A. 40% AB, 40% ab, 10% Ab and 10% aB
+**A700.** A. 40% AB, 40% ab, 10% Ab and 10% aB
 <!-- id: bio12a3-dihy-14 -->
 
 Explanation: The 80% parental gametes are split equally into AB and ab, and the 20% recombinant gametes are split equally into Ab and aB. The 25% option assumes unlinked genes, and the last option swaps the parental and recombinant classes.
 
-**A694.** B. 75
+**A701.** B. 75
 <!-- id: bio12a3-dihy-15 -->
 
 Explanation: Aa from Aa × aa is 1/2 and bb from Bb × bb is 1/2, so Aabb = 1/4 × 300 = 75. The answer 150 uses only one of the two probabilities, and 300 is the total number of offspring.
 
-**A695.** D. 450
+**A702.** D. 450
 <!-- id: bio12a3-dihy-16 -->
 
 Explanation: A_ is 3/4 and B_ is 3/4, so A_B_ = 9/16, and 9/16 × 800 = 450. The answer 200 is 1/4 of the offspring (the expected proportion for one recessive gene only), 400 is half, and 600 is the proportion for one dominant trait only.
 
-**A696.** C. It exchanges segments between non-sister chromatids of homologous chromosomes, producing chromosomes with new combinations of alleles
+**A703.** C. It exchanges segments between non-sister chromatids of homologous chromosomes, producing chromosomes with new combinations of alleles
 <!-- id: bio12a3-dihy-17 -->
 
 Explanation: During prophase I, non-sister chromatids of homologous chromosomes exchange segments at chiasmata, so the chromosomes carry new allele combinations. The other options describe mitosis, the separation of homologues, and independent assortment, which are different processes.
 
-**A697.** A. It contributes only recessive alleles, so each offspring's phenotype reveals the allele passed on by the unknown parent
+**A704.** A. It contributes only recessive alleles, so each offspring's phenotype reveals the allele passed on by the unknown parent
 <!-- id: bio12a3-dihy-18 -->
 
 Explanation: The recessive parent gives only recessive alleles, so each offspring's phenotype directly shows which allele the unknown parent passed on. A test cross does not make offspring heterozygous, does not stop crossing over, and does not produce dominant phenotypes.
 
-**A698.** B. 1/2
+**A705.** B. 1/2
 <!-- id: bio12a3-dihy-19 -->
 
 Explanation: All offspring are Aa (AA × aa), and half are Bb from Bb × Bb, so AaBb = 1 × 1/2 = 1/2. The answer 1/4 comes from wrongly halving the Aa probability, and 1 ignores the probability for gene B.
 
-**A699.** D. 1/2
+**A706.** D. 1/2
 <!-- id: bio12a3-dihy-20 -->
 
 Explanation: A_ from Aa × aa is 1/2, and every offspring is B_ because the BB parent contributes a dominant allele, so A_B_ = 1/2 × 1 = 1/2. The answer 3/4 wrongly applies a 3 : 1 ratio to gene B.
 
-**A700.** C. 8
+**A707.** C. 8
 <!-- id: bio12a3-dihy-21 -->
 
 Explanation: Each heterozygous gene doubles the number of gamete types, so 2 × 2 × 2 = 8 (ABC, ABc, AbC, Abc, aBC, aBc, abC and abc). The answer 6 comes from adding rather than multiplying, 4 is the number of gamete types for only two genes, and 16 would come from four heterozygous genes.
 
-**A701.** A. AaBb × aabb
+**A708.** A. AaBb × aabb
 <!-- id: bio12a3-dihy-22 -->
 
 Explanation: A test cross of a heterozygote for two unlinked genes with a homozygous recessive gives four phenotypes in equal proportions. AaBb × AaBb gives 9 : 3 : 3 : 1, AABB × aabb gives only dominant offspring, and AaBB × AaBB gives a 3 : 1 ratio for gene A only.
 
-**A702.** (a) Recombination frequency = 150 ÷ 1000 × 100 = 15% [1]; (b) the genes are linked because recombinant phenotypes make up only 15% (less than 50%), so the parental phenotypes are far more common [1].
+**A709.** (a) Recombination frequency = 150 ÷ 1000 × 100 = 15% [1]; (b) the genes are linked because recombinant phenotypes make up only 15% (less than 50%), so the parental phenotypes are far more common [1].
 <!-- id: bio12a3-dihy-23 -->
 
 Explanation: One mark for (75 + 75) ÷ 1000 × 100 = 15%, one for concluding linkage because it is under 50%. Using only one recombinant class (7.5%) is the common slip.
 
-**A703.** Crossing over occurs in prophase I [1]; homologous chromosomes pair and non-sister chromatids exchange equal segments at chiasmata [1]; the chromatids then carry new combinations of alleles, so the gametes formed from them are recombinant [1].
+**A710.** Crossing over occurs in prophase I [1]; homologous chromosomes pair and non-sister chromatids exchange equal segments at chiasmata [1]; the chromatids then carry new combinations of alleles, so the gametes formed from them are recombinant [1].
 <!-- id: bio12a3-dihy-24 -->
 
 Explanation: One mark each for prophase I, exchange between non-sister chromatids at chiasmata, and new allele combinations in gametes. Saying sister chromatids cross over loses the middle mark.
 
-**A704.** The percentage of offspring (or gametes) that show recombinant phenotypes (or genotypes), calculated as recombinant ÷ total × 100 [1].
+**A711.** The percentage of offspring (or gametes) that show recombinant phenotypes (or genotypes), calculated as recombinant ÷ total × 100 [1].
 <!-- id: bio12a3-dihy-25 -->
 
 Explanation: One mark for the percentage of recombinant offspring out of the total. Leaving out "recombinant" or forgetting it is a percentage of the total makes the definition incomplete.
 
-**A705.** (a) TtRr produces TR, Tr, tR and tr in equal proportions [1]; ttRr produces tR and tr in equal proportions [1]; (b) tall red : tall white : dwarf red : dwarf white = 3 : 1 : 3 : 1 [1]; (c) 1/2 × 1/4 = 1/8, so 1/8 × 320 = 40 tall white offspring [1].
+**A712.** (a) TtRr produces TR, Tr, tR and tr in equal proportions [1]; ttRr produces tR and tr in equal proportions [1]; (b) tall red : tall white : dwarf red : dwarf white = 3 : 1 : 3 : 1 [1]; (c) 1/2 × 1/4 = 1/8, so 1/8 × 320 = 40 tall white offspring [1].
 <!-- id: bio12a3-dihy-26 -->
 
 Explanation: One mark for each parent's gametes, one for the 3 : 1 : 3 : 1 ratio, one for 40 offspring. Listing ttRr gametes as four types (some repeated) is fine if the proportions are right.
 
-**A706.** Independent assortment: random orientation of homologous pairs at metaphase I produces different combinations of maternal and paternal chromosomes in gametes [1]; crossing over: exchange of segments between non-sister chromatids in prophase I produces new combinations of alleles on the same chromosome [1].
+**A713.** Independent assortment: random orientation of homologous pairs at metaphase I produces different combinations of maternal and paternal chromosomes in gametes [1]; crossing over: exchange of segments between non-sister chromatids in prophase I produces new combinations of alleles on the same chromosome [1].
 <!-- id: bio12a3-dihy-27 -->
 
 Explanation: One mark for independent assortment mixing whole chromosomes at metaphase I, one for crossing over making new allele combinations within a chromosome at prophase I. The two must not be described as the same thing.
 
-**A707.** (a) 35% of gametes are AB (70% parental, split equally) [1]; (b) 30% × 500 = 150 recombinant offspring [1]; (c) ab gametes are 35%, so 35% × 500 = 175 ab/ab offspring [1].
+**A714.** (a) 35% of gametes are AB (70% parental, split equally) [1]; (b) 30% × 500 = 150 recombinant offspring [1]; (c) ab gametes are 35%, so 35% × 500 = 175 ab/ab offspring [1].
 <!-- id: bio12a3-dihy-28 -->
 
 Explanation: One mark each for 35% AB, 150 recombinants, and 175 ab/ab. Students often give 50% for part (a), forgetting the 30% recombinants reduce the parental gametes.
 
-**A708.** Probability of aa from Aa × Aa = 1/4 [1]; probability of B_ from Bb × Bb = 3/4, so aaB_ = 1/4 × 3/4 = 3/16 [1].
+**A715.** Probability of aa from Aa × Aa = 1/4 [1]; probability of B_ from Bb × Bb = 3/4, so aaB_ = 1/4 × 3/4 = 3/16 [1].
 <!-- id: bio12a3-dihy-29 -->
 
 Explanation: One mark for 1/4 aa, one for 3/4 B_ and the product 3/16. Using 1/4 for B_ (only BB) gives 1/16 and loses the second mark.
 
-**A709.** ABC, ABc, AbC and Abc, each 25% [1].
+**A716.** ABC, ABc, AbC and Abc, each 25% [1].
 <!-- id: bio12a3-dihy-30 -->
 
 Explanation: One mark for all four gametes (ABC, ABc, AbC, Abc). Including lower-case a, or listing gametes with two letters for one gene, loses the mark.
 
-**A710.** B. Genes A and B are linked, and the few recombinants come from crossing over
+**A717.** B. Genes A and B are linked, and the few recombinants come from crossing over
 <!-- id: vce-bio12-dh-c1 -->
 
 Explanation: Unlinked genes would give 1 : 1 : 1 : 1. Linked genes are usually inherited together; crossing over makes a small number of recombinants.
 
 #### Pedigree charts and modes of inheritance
 
-**A711.** B. Autosomal recessive
+**A718.** B. Autosomal recessive
 <!-- id: bio12a3-ped-1 -->
 
 Explanation: Unaffected parents having an affected child means the trait is recessive (both parents are carriers). Because the affected child is a daughter with an unaffected father, it cannot be X-linked recessive: an affected daughter would need an affected father. So the trait is autosomal recessive.
 
-**A712.** C. An affected female has an unaffected son
+**A719.** C. An affected female has an unaffected son
 <!-- id: bio12a3-ped-2 -->
 
 Explanation: An X-linked recessive female (XᵃXᵃ) passes an Xᵃ to every son, and sons have only one X, so all her sons would be affected. An unaffected son of an affected mother rules it out. An affected father never passes his X to his sons, so an unaffected son is expected.
 
-**A713.** C. 50%
+**A720.** C. 50%
 <!-- id: bio12a3-ped-3 -->
 
 Explanation: Hh × hh gives 1 Hh : 1 hh, so each child has a 50% chance of inheriting the dominant allele and being affected.
 
-**A714.** C. 1/2
+**A721.** C. 1/2
 <!-- id: bio12a3-ped-4 -->
 
 Explanation: The woman must have received Xᵇ from her colour-blind father, so she is XᴮXᵇ. A son receives his X from his mother, so he has a 1/2 chance of getting Xᵇ and being colour blind. The father's normal X goes only to daughters. 1/4 is the chance that any child (son or daughter) is colour blind.
 
-**A715.** C. X-linked dominant
+**A722.** C. X-linked dominant
 <!-- id: bio12a3-ped-5 -->
 
 Explanation: A trait seen in every generation, with affected children always having an affected parent, suggests dominance. An affected father gives his X to all daughters and his Y to all sons, so an X-linked dominant trait shows up in all his daughters and none of his sons. Y-linked traits pass from fathers to all sons instead.
 
-**A716.** (a) Both parents are Ff; (b) Ff × Ff gives 1 FF : 2 Ff : 1 ff, so the probability of a carrier (Ff) child is 1/2; (c) the daughter is unaffected so she cannot be ff; of the remaining unaffected outcomes (1 FF : 2 Ff) two out of three are carriers, so her probability is 2/3.
+**A723.** (a) Both parents are Ff; (b) Ff × Ff gives 1 FF : 2 Ff : 1 ff, so the probability of a carrier (Ff) child is 1/2; (c) the daughter is unaffected so she cannot be ff; of the remaining unaffected outcomes (1 FF : 2 Ff) two out of three are carriers, so her probability is 2/3.
 <!-- id: bio12a3-ped-6 -->
 
 Explanation: One mark for both parents Ff, one for 1/2 carrier, two for 2/3 with the reasoning that ff is excluded because she is unaffected. Giving 1/2 for part (c) is the classic error.
 
-**A717.** Autosomal dominant traits usually appear in every generation and every affected person has at least one affected parent, whereas recessive traits can skip generations; two affected parents can have an unaffected child with a dominant trait, but two affected parents with a recessive trait (both homozygous recessive) will only have affected children.
+**A724.** Autosomal dominant traits usually appear in every generation and every affected person has at least one affected parent, whereas recessive traits can skip generations; two affected parents can have an unaffected child with a dominant trait, but two affected parents with a recessive trait (both homozygous recessive) will only have affected children.
 <!-- id: bio12a3-ped-7 -->
 
 Explanation: One mark per feature, each comparing dominant and recessive patterns: generation skipping, and what two affected parents can produce. Features that apply equally to both modes earn nothing.
 
-**A718.** Males have one X chromosome (XY), so a single recessive allele (XʰY) is enough to cause haemophilia; females have two X chromosomes and need two copies of the recessive allele (XʰXʰ), which is much less likely; a father passes his Y chromosome, not his X, to his sons, so sons get their X from their mother and cannot inherit the allele from their father.
+**A725.** Males have one X chromosome (XY), so a single recessive allele (XʰY) is enough to cause haemophilia; females have two X chromosomes and need two copies of the recessive allele (XʰXʰ), which is much less likely; a father passes his Y chromosome, not his X, to his sons, so sons get their X from their mother and cannot inherit the allele from their father.
 <!-- id: bio12a3-ped-8 -->
 
 Explanation: One mark for males needing only one recessive allele, one for females needing two, one for fathers passing Y to sons. Saying the allele is on the Y chromosome is wrong.
 
-**A719.** A. An affected male
+**A726.** A. An affected male
 <!-- id: bio12a3-ped-9 -->
 
 Explanation: Squares represent males and circles represent females, and shading shows that the trait is expressed. A shaded square is therefore an affected male, whereas a shaded circle would be an affected female.
 
-**A720.** B. 1/4
+**A727.** B. 1/4
 <!-- id: bio12a3-ped-10 -->
 
 Explanation: Dd × Dd gives 1 DD : 2 Dd : 1 dd, and only dd children are unaffected, so the probability is 1/4. The 3/4 is the probability of being affected, which is easy to confuse with the answer.
 
-**A721.** C. 1/2
+**A728.** C. 1/2
 <!-- id: bio12a3-ped-11 -->
 
 Explanation: Aa × aa gives 1 Aa : 1 aa, so half the children are aa and affected. The 1/4 answer comes from the Aa × Aa cross, which does not apply because the mother is aa.
 
-**A722.** D. 1/2
+**A729.** D. 1/2
 <!-- id: bio12a3-ped-12 -->
 
 Explanation: Sons inherit their X from their mother, who passes Xᴰ with probability 1/2, so half of sons are affected. The answer 1 wrongly assumes every son receives the dominant allele, and 0 would only apply if the mother had no dominant allele.
 
-**A723.** A. Affected fathers pass the trait to all their sons and none of their daughters
+**A730.** A. Affected fathers pass the trait to all their sons and none of their daughters
 <!-- id: bio12a3-ped-13 -->
 
 Explanation: The Y chromosome passes only from father to son, so every son of an affected father is affected and no daughter is. The half-of-sons pattern describes an autosomal dominant trait with a heterozygous father, which is a common mix-up.
 
-**A724.** B. Both parents must be Dd
+**A731.** B. Both parents must be Dd
 <!-- id: bio12a3-ped-14 -->
 
 Explanation: The unaffected child is dd, so each parent must have given a d allele. Both parents are affected, so each must also carry a D, which means both are Dd. A DD parent could not give a d allele, and a dd parent would be unaffected.
 
-**A725.** C. Consanguineous mating, where the parents are related
+**A732.** C. Consanguineous mating, where the parents are related
 <!-- id: bio12a3-ped-15 -->
 
 Explanation: A double line between partners shows consanguineous mating, meaning they are related, which increases the chance of a recessive trait. Twins are drawn as lines rising from a shared point, not as a double line between partners.
 
-**A726.** A. 0
+**A733.** A. 0
 <!-- id: bio12a3-ped-16 -->
 
 Explanation: Daughters receive one X from their normal father, so they cannot receive two recessive alleles and cannot be affected. The 1/4 answer applies the autosomal Aa × Aa ratio, which does not apply to sex-linked genes.
 
-**A727.** C. XᴬXᵃ
+**A734.** C. XᴬXᵃ
 <!-- id: bio12a3-ped-17 -->
 
 Explanation: The affected son must have received Xᵃ from his mother, and an unaffected mother has a dominant Xᴬ, so she is XᴬXᵃ. XᵃXᵃ would be affected, XᴬXᴬ could not pass on Xᵃ, and XᵃY is male.
 
-**A728.** D. X-linked recessive
+**A735.** D. X-linked recessive
 <!-- id: bio12a3-ped-18 -->
 
 Explanation: An affected father passes his X to all daughters, who are unaffected carriers, and his Y to all sons, who are unaffected, which fits the male bias of X-linked recessive inheritance. X-linked dominant would show affected daughters, Y-linked would show affected sons, and autosomal dominant would give affected children of both sexes.
 
-**A729.** C. 1/16
+**A736.** C. 1/16
 <!-- id: bio12a3-ped-19 -->
 
 Explanation: Each child has a 1/4 chance of being affected and the births are independent, so the chance that both are affected is 1/4 × 1/4 = 1/16. Using 1/4 alone ignores the second child, and 1/8 has no basis in this cross.
 
-**A730.** D. 1
+**A737.** D. 1
 <!-- id: bio12a3-ped-20 -->
 
 Explanation: The daughter receives her father's Xʰ with certainty and her mother's Xᴴ, so she is a carrier. The 1/2 answer treats the daughter like a son, who inherits his X from the mother alone.
 
-**A731.** B. Heterozygous
+**A738.** B. Heterozygous
 <!-- id: bio12a3-ped-21 -->
 
 Explanation: The affected child is aa and must receive an a allele from II-3, who is unaffected and so must be Aa. A homozygous dominant parent cannot pass on a, and a homozygous recessive parent would be affected, so the pedigree does determine the genotype.
 
-**A732.** A carrier is a person who is heterozygous for the recessive allele, so is unaffected but can pass the allele to their offspring [1].
+**A739.** A carrier is a person who is heterozygous for the recessive allele, so is unaffected but can pass the allele to their offspring [1].
 <!-- id: bio12a3-ped-22 -->
 
 Explanation: One mark for being heterozygous, unaffected and able to pass on the allele. Defining a carrier as someone who has the disease is wrong.
 
-**A733.** The affected grandfather (XᵃY) passes Xᵃ to his daughter, who is an unaffected carrier (XᴬXᵃ) [1]; the dominant Xᴬ masks the recessive allele, so she does not show the trait and the generation is skipped [1]; her son receives Xᵃ with probability 1/2 and is affected, so the trait reappears in the next generation [1].
+**A740.** The affected grandfather (XᵃY) passes Xᵃ to his daughter, who is an unaffected carrier (XᴬXᵃ) [1]; the dominant Xᴬ masks the recessive allele, so she does not show the trait and the generation is skipped [1]; her son receives Xᵃ with probability 1/2 and is affected, so the trait reappears in the next generation [1].
 <!-- id: bio12a3-ped-23 -->
 
 Explanation: One mark each for the grandfather passing Xᵃ to his daughter, the daughter being an unaffected carrier, and the grandson inheriting it and being affected. Leaving out why the daughter is unaffected loses the middle mark.
 
-**A734.** Sons: probability 0, because sons receive Y from their father and Xᵈ from their unaffected mother [1]; daughters: probability 1, because every daughter receives Xᴰ from her affected father [1]; daughters are affected even though they are heterozygous (XᴰXᵈ), because the allele is dominant [1].
+**A741.** Sons: probability 0, because sons receive Y from their father and Xᵈ from their unaffected mother [1]; daughters: probability 1, because every daughter receives Xᴰ from her affected father [1]; daughters are affected even though they are heterozygous (XᴰXᵈ), because the allele is dominant [1].
 <!-- id: bio12a3-ped-24 -->
 
 Explanation: One mark for sons at 0 with the reason (they get Y from the father), one for daughters at 1 (they get his X), one for heterozygous daughters showing the dominant trait. Giving 1/2 for each ignores X-linkage.
 
-**A735.** (a) I-2 is Aa, because she must have given the recessive allele to the affected daughter II-2 [1]; II-1 is Aa, because he received a from his affected father and is unaffected [1]; (b) the probability is 1/4 (25%) [1], because Aa × Aa gives 1 AA : 2 Aa : 1 aa and only aa children are affected [1].
+**A742.** (a) I-2 is Aa, because she must have given the recessive allele to the affected daughter II-2 [1]; II-1 is Aa, because he received a from his affected father and is unaffected [1]; (b) the probability is 1/4 (25%) [1], because Aa × Aa gives 1 AA : 2 Aa : 1 aa and only aa children are affected [1].
 <!-- id: bio12a3-ped-25 -->
 
 Explanation: One mark for each genotype with its reason, one for 1/4, one for the Aa × Aa reasoning. Students often get II-1 wrong as AA, forgetting he must have received a from his affected father.
 
-**A736.** She needs two copies of the recessive allele, so she must receive Xᵃ from her father as well as from her mother [1]; a father has only one X chromosome, so he must carry Xᵃ and be affected (XᵃY) [1].
+**A743.** She needs two copies of the recessive allele, so she must receive Xᵃ from her father as well as from her mother [1]; a father has only one X chromosome, so he must carry Xᵃ and be affected (XᵃY) [1].
 <!-- id: bio12a3-ped-26 -->
 
 Explanation: One mark for her needing two recessive alleles including one from her father, one for the father's single X meaning he must be affected. Saying the allele could come from the father's Y loses the second mark.
 
-**A737.** Related parents are more likely to carry the same recessive allele, inherited from a common ancestor [1]; so the child is more likely to inherit two copies of that allele and show the condition [1].
+**A744.** Related parents are more likely to carry the same recessive allele, inherited from a common ancestor [1]; so the child is more likely to inherit two copies of that allele and show the condition [1].
 <!-- id: bio12a3-ped-27 -->
 
 Explanation: One mark for related parents being more likely to share a recessive allele from a common ancestor, one for a higher chance the child inherits two copies. Saying cousin marriage causes mutations is wrong.
 
-**A738.** Yes, it rules out X-linked dominant inheritance [1]; an affected father with X-linked dominant inheritance passes the dominant allele to all his daughters, who would all be affected [1].
+**A745.** Yes, it rules out X-linked dominant inheritance [1]; an affected father with X-linked dominant inheritance passes the dominant allele to all his daughters, who would all be affected [1].
 <!-- id: bio12a3-ped-28 -->
 
 Explanation: One mark for stating that it rules out X-linked dominant inheritance, one for the reason that an affected father gives his X to all daughters. Answering "no" loses both marks.
 
-**A739.** C. An affected mother has an unaffected son
+**A746.** C. An affected mother has an unaffected son
 <!-- id: vce-bio12-pd-c1 -->
 
 Explanation: An affected mother (XᵃXᵃ) must pass Xᵃ to every son, so all her sons would be affected.
@@ -3761,1150 +3796,1375 @@ Explanation: An affected mother (XᵃXᵃ) must pass Xᵃ to every son, so all h
 
 #### Asexual reproduction
 
-**A740.** B. Strawberry plants producing new plants from runners
+**A747.** B. Strawberry plants producing new plants from runners
 <!-- id: bio12a3-asex-1 -->
 
 Explanation: Runners (stolons) grow out from the parent strawberry plant and form new, genetically identical plants by mitosis. That is vegetative propagation. Seed production after pollination is sexual reproduction.
 
-**A741.** B. budding
+**A748.** B. budding
 <!-- id: bio12a3-asex-2 -->
 
 Explanation: Budding produces a smaller outgrowth that gets a copy of the nucleus by mitosis and then separates. In binary fission (e.g. bacteria) a cell divides into two cells of roughly equal size. Fragmentation means a body breaks into pieces that each regrow.
 
-**A742.** B. An unfertilised egg develops into a new individual
+**A749.** B. An unfertilised egg develops into a new individual
 <!-- id: bio12a3-asex-3 -->
 
 Explanation: Parthenogenesis is when an unfertilised egg develops into an embryo. It happens in some insects, reptiles, fish and others. No sperm is involved, so stored sperm is not the explanation, and there is no father.
 
-**A743.** B. A single new disease could infect and kill the whole crop because there is little genetic variation
+**A750.** B. A single new disease could infect and kill the whole crop because there is little genetic variation
 <!-- id: bio12a3-asex-4 -->
 
 Explanation: Asexually propagated plants are clones. If one is susceptible to a pathogen, they all are, so the whole population is vulnerable (as seen with Panama disease in bananas). Asexual propagation usually gets plants to maturity faster, not slower.
 
-**A744.** B. Asexual reproduction allows rapid population growth in a stable environment because every individual can produce offspring
+**A751.** B. Asexual reproduction allows rapid population growth in a stable environment because every individual can produce offspring
 <!-- id: bio12a3-asex-5 -->
 
 Explanation: Asexual reproduction needs only one parent, there is no need to find a mate, and every individual can reproduce. Populations can therefore grow quickly, which suits stable conditions. It uses mitosis (or binary fission), not meiosis and fertilisation, and gives little genetic diversity.
 
-**A745.** The circular chromosome is replicated and the two copies attach to the plasma membrane; the cell elongates, separating the copies, and the membrane and cell wall pinch in across the middle to form two daughter cells; each daughter receives an identical copy of the replicated DNA, so they are genetically identical unless a mutation occurred during replication.
+**A752.** The circular chromosome is replicated and the two copies attach to the plasma membrane; the cell elongates, separating the copies, and the membrane and cell wall pinch in across the middle to form two daughter cells; each daughter receives an identical copy of the replicated DNA, so they are genetically identical unless a mutation occurred during replication.
 <!-- id: bio12a3-asex-6 -->
 
 Explanation: One mark each for chromosome replication, elongation and division of the cell, and identical DNA in each daughter (barring mutation). Mentioning a spindle or mitosis phases confuses binary fission with eukaryotic division.
 
-**A746.** Advantages: no mate is needed so isolated individuals can reproduce; reproduction is fast and energy-efficient, allowing rapid population growth; (also accept: successful genotypes are passed on unchanged). Disadvantages: offspring have little genetic variation, so the population may not survive a change in the environment or a new disease; harmful mutations can build up in the lineage; offspring may compete closely with the parent for resources.
+**A753.** Advantages: no mate is needed so isolated individuals can reproduce; reproduction is fast and energy-efficient, allowing rapid population growth; (also accept: successful genotypes are passed on unchanged). Disadvantages: offspring have little genetic variation, so the population may not survive a change in the environment or a new disease; harmful mutations can build up in the lineage; offspring may compete closely with the parent for resources.
 <!-- id: bio12a3-asex-7 -->
 
 Explanation: One mark per advantage and per disadvantage. Each needs a reason; "it is faster" without saying why that helps the population is weaker. Repeating the low variation point twice only earns one mark.
 
-**A747.** In spring and summer food is plentiful and conditions are stable, so asexual reproduction allows rapid population growth to exploit resources; in autumn conditions change and become harsher, so sexual reproduction produces genetically diverse offspring (and overwintering eggs), increasing the chance some will survive the changed conditions.
+**A754.** In spring and summer food is plentiful and conditions are stable, so asexual reproduction allows rapid population growth to exploit resources; in autumn conditions change and become harsher, so sexual reproduction produces genetically diverse offspring (and overwintering eggs), increasing the chance some will survive the changed conditions.
 <!-- id: bio12a3-asex-8 -->
 
 Explanation: One mark for asexual reproduction allowing rapid growth while conditions are good, one for sexual reproduction giving variation to cope with harsher, changing conditions. Students often explain only one half of the switch.
 
-**A748.** C. Mitosis of stem cells (neoblasts) that replace the missing tissues
+**A755.** C. Mitosis of stem cells (neoblasts) that replace the missing tissues
 <!-- id: bio12a3-asex-9 -->
 
 Explanation: Planarians have stem cells called neoblasts that divide by mitosis to replace missing tissues, producing genetically identical cells. Meiosis makes gametes, which do not regenerate body tissue, and fertilisation needs two gametes, so neither is involved. Binary fission is a reproductive process of single-celled organisms, not a way for specialised cells in a worm to divide.
 
-**A749.** B. A rhizome
+**A756.** B. A rhizome
 <!-- id: bio12a3-asex-10 -->
 
 Explanation: A rhizome is a horizontal underground stem with nodes that produce new shoots and roots, so each piece can grow into a genetically identical plant. A taproot is a root rather than a stem and does not normally produce new plants, while seeds and fruits are products of sexual reproduction.
 
-**A750.** D. They are formed by mitosis, so they are genetically identical to the parent
+**A757.** D. They are formed by mitosis, so they are genetically identical to the parent
 <!-- id: bio12a3-asex-11 -->
 
 Explanation: Asexual spores of Rhizopus are produced by mitosis, so they are clones of the parent mycelium. Meiosis and fertilisation are sexual processes that produce variation, and binary fission is a method used by bacteria, not moulds.
 
-**A751.** A. Sunflower seed formation after cross-pollination by bees
+**A758.** A. Sunflower seed formation after cross-pollination by bees
 <!-- id: bio12a3-asex-12 -->
 
 Explanation: Sunflower seeds form when pollen fertilises an ovule, which involves the fusion of gametes from two sources, so this is sexual reproduction. Tubers, binary fission and root suckers each produce new individuals from one parent without the fusion of gametes.
 
-**A752.** C. Sugarcane
+**A759.** C. Sugarcane
 <!-- id: bio12a3-asex-13 -->
 
 Explanation: Sugarcane is propagated from stem sections (setts) that each carry buds, and these grow into genetically identical plants. Wheat, maize and rice are normally grown from seed, which comes from sexual reproduction and is genetically varied.
 
-**A753.** B. 64
+**A760.** B. 64
 <!-- id: bio12a3-asex-14 -->
 
 Explanation: Two hours is 120 minutes, which gives 120 ÷ 20 = 6 divisions. Each division doubles the cell number, so 2⁶ = 64 cells; answers of 6 or 12 wrongly treat the number of cells as increasing by a fixed amount, and 32 comes from miscounting the divisions as five.
 
-**A754.** A. The mutation was in a cell whose mitotic descendants form only that branch, so the other parts of the tree did not inherit it
+**A761.** A. The mutation was in a cell whose mitotic descendants form only that branch, so the other parts of the tree did not inherit it
 <!-- id: bio12a3-asex-15 -->
 
 Explanation: A mutation in a body cell is passed only to the cells that arise from that cell by mitosis, so only that branch shows it. Meiosis produces gametes rather than branches, and pollen cannot change the genes of the other branches, while the chromosome number is normally the same throughout the body.
 
-**A755.** D. They are haploid, with half the chromosome number of the females
+**A762.** D. They are haploid, with half the chromosome number of the females
 <!-- id: bio12a3-asex-16 -->
 
 Explanation: Drones develop from unfertilised eggs, so they have only one set of chromosomes and no father. Being diploid would require a fertilised egg, which is how workers develop, so the diploid option describes the wrong bee.
 
-**A756.** C. Its own nucleus
+**A763.** C. Its own nucleus
 <!-- id: bio12a3-asex-17 -->
 
 Explanation: The egg's own nucleus is removed so that the donor nucleus supplies all the nuclear DNA, while the egg's cytoplasm is kept to support development. The mitochondria and cell membrane are not removed in this process.
 
-**A757.** A. The scion grows from cells produced by mitosis, so it is genetically identical to the donor cultivar, while the rootstock keeps its own genotype
+**A764.** A. The scion grows from cells produced by mitosis, so it is genetically identical to the donor cultivar, while the rootstock keeps its own genotype
 <!-- id: bio12a3-asex-18 -->
 
 Explanation: Grafting is asexual: the scion is a clone of its donor because it grows by mitosis, and the rootstock keeps its own genotype. Seeds inside the apples are produced sexually and vary genetically, and no fertilisation occurs between scion and rootstock.
 
-**A758.** B. It is genetically identical, because its cells are produced by mitosis from the parent's cells
+**A765.** B. It is genetically identical, because its cells are produced by mitosis from the parent's cells
 <!-- id: bio12a3-asex-19 -->
 
 Explanation: The bud grows from repeated mitosis of the parent's body cells, so it is a clone of the parent. Meiosis and fertilisation are not involved, so the bud cannot be genetically different or contain genes from a second hydra.
 
-**A759.** D. Spirogyra, a filamentous green alga
+**A766.** D. Spirogyra, a filamentous green alga
 <!-- id: bio12a3-asex-20 -->
 
 Explanation: Spirogyra filaments break into pieces, and each piece grows into a new filament, so fragmentation is its asexual method. Escherichia coli divides by binary fission, yeast reproduces by budding, and wheat is propagated from seed.
 
-**A760.** B. 14
+**A767.** B. 14
 <!-- id: bio12a3-asex-21 -->
 
 Explanation: Mitosis produces daughter cells with the same chromosome number as the parent cell, so each offspring cell keeps 14. Seven is the haploid number produced by meiosis in gametes, and 28 would require the chromosome number to double, as when two gametes fuse.
 
-**A761.** A small piece of plant tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones [1]; its cells divide by mitosis to form a mass of undifferentiated cells, which is then induced to form shoots and roots, producing plantlets [1]; the cells are produced by mitosis with no meiosis or fertilisation, so each plantlet has the same genotype as the parent plant [1].
+**A768.** A small piece of plant tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones [1]; its cells divide by mitosis to form a mass of undifferentiated cells, which is then induced to form shoots and roots, producing plantlets [1]; the cells are produced by mitosis with no meiosis or fertilisation, so each plantlet has the same genotype as the parent plant [1].
 <!-- id: bio12a3-asex-22 -->
 
 Explanation: One mark each for the explant on sterile medium with hormones, cells dividing to form plantlets, and identical genotypes because only mitosis occurs. Leaving out sterility or hormones weakens the first mark.
 
-**A762.** A group of genetically identical individuals produced asexually from one parent, by mitosis [1].
+**A769.** A group of genetically identical individuals produced asexually from one parent, by mitosis [1].
 <!-- id: bio12a3-asex-23 -->
 
 Explanation: One mark for genetically identical individuals produced from one parent by asexual reproduction. Defining a clone as "a copy" without saying genetically identical is too vague.
 
-**A763.** Each eye contains a bud from which shoots grow, and the cells of the shoots are produced by mitosis from the parent's own cells [1]; no meiosis or fertilisation is involved, so no new combination of alleles is formed [1]; the new plants have the same genotype as the parent tuber, so they keep its desirable traits [1].
+**A770.** Each eye contains a bud from which shoots grow, and the cells of the shoots are produced by mitosis from the parent's own cells [1]; no meiosis or fertilisation is involved, so no new combination of alleles is formed [1]; the new plants have the same genotype as the parent tuber, so they keep its desirable traits [1].
 <!-- id: bio12a3-asex-24 -->
 
 Explanation: One mark each for new cells forming by mitosis, no meiosis or fertilisation, and the same genotype as the parent. Saying the tuber is a seed is wrong; tubers are stems.
 
-**A764.** Asexual reproduction involves no meiosis or fertilisation, so no new combinations of existing alleles are produced [1]; new alleles can arise only from mutations, which occur during DNA replication [1]; a beneficial mutation in one cell is passed to all of its clone offspring by mitosis [1]; if it improves survival or reproduction, natural selection causes the clone lineage carrying it to increase in frequency in the population [1].
+**A771.** Asexual reproduction involves no meiosis or fertilisation, so no new combinations of existing alleles are produced [1]; new alleles can arise only from mutations, which occur during DNA replication [1]; a beneficial mutation in one cell is passed to all of its clone offspring by mitosis [1]; if it improves survival or reproduction, natural selection causes the clone lineage carrying it to increase in frequency in the population [1].
 <!-- id: bio12a3-asex-25 -->
 
 Explanation: One mark each for no new allele combinations without meiosis or fertilisation, mutation as the only source of new alleles, the mutation passing to all clone offspring, and selection increasing that lineage. Skipping the selection step is common.
 
-**A765.** Buds form at the leaf margin, and their cells divide by mitosis to produce a small plant with roots and shoots [1]; the plantlet develops from the parent's own body cells, with no meiosis or fertilisation [1]; so it has the same genotype as the parent and is a clone [1].
+**A772.** Buds form at the leaf margin, and their cells divide by mitosis to produce a small plant with roots and shoots [1]; the plantlet develops from the parent's own body cells, with no meiosis or fertilisation [1]; so it has the same genotype as the parent and is a clone [1].
 <!-- id: bio12a3-asex-26 -->
 
 Explanation: One mark each for buds forming plantlets by mitosis, no meiosis or fertilisation, and the plantlet being a clone. Describing the plantlets as seeds loses marks.
 
-**A766.** Gemmae are formed by mitosis in the parent plant, so no meiosis or fertilisation is involved [1]; each gemma grows into a new plant that is genetically identical to the single parent [1].
+**A773.** Gemmae are formed by mitosis in the parent plant, so no meiosis or fertilisation is involved [1]; each gemma grows into a new plant that is genetically identical to the single parent [1].
 <!-- id: bio12a3-asex-27 -->
 
 Explanation: One mark for gemmae forming by mitosis with no fertilisation, one for each gemma growing into a clone of one parent. Saying gemmae are spores from meiosis is incorrect.
 
-**A767.** Advantage: many genetically identical plants can be produced quickly from a small amount of tissue, keeping the desirable traits of the variety [1]; disadvantage: the plants have little genetic variation, so the whole group is at risk from a new disease or environmental change [1].
+**A774.** Advantage: many genetically identical plants can be produced quickly from a small amount of tissue, keeping the desirable traits of the variety [1]; disadvantage: the plants have little genetic variation, so the whole group is at risk from a new disease or environmental change [1].
 <!-- id: bio12a3-asex-28 -->
 
 Explanation: One mark for an advantage (many identical plants quickly, traits kept), one for a disadvantage (low variation, disease risk, or cost). Two advantages and no disadvantage only earn one mark.
 
-**A768.** Asexual reproduction in plants in which a new plant grows from a non-reproductive part of the parent, such as a stem, root or leaf [1].
+**A775.** Asexual reproduction in plants in which a new plant grows from a non-reproductive part of the parent, such as a stem, root or leaf [1].
 <!-- id: bio12a3-asex-29 -->
 
 Explanation: One mark for asexual reproduction in plants from a non-reproductive part such as a stem, root or leaf. Defining it as growing from seeds is wrong.
 
-**A769.** Cells in the fragment divide by mitosis and reorganise to form the body structures of a complete sponge [1]; the new sponge is genetically identical to the parent because no meiosis or fertilisation occurred [1].
+**A776.** Cells in the fragment divide by mitosis and reorganise to form the body structures of a complete sponge [1]; the new sponge is genetically identical to the parent because no meiosis or fertilisation occurred [1].
 <!-- id: bio12a3-asex-30 -->
 
 Explanation: One mark for fragment cells dividing by mitosis and reorganising into a sponge, one for being genetically identical. Saying the fragment produces gametes describes sexual reproduction.
 
-**A770.** B. Runners quickly colonise a good area with clones, while seeds produce variation and spread further
+**A777.** B. Runners quickly colonise a good area with clones, while seeds produce variation and spread further
 <!-- id: vce-bio12-as-c1 -->
 
 Explanation: Asexual reproduction is fast and needs no mate; sexual reproduction gives genetic diversity, helping populations survive change.
 
 #### Sexual reproduction and genetic diversity
 
-**A771.** A. Prophase I
+**A778.** A. Prophase I
 <!-- id: bio12a3-sex-1 -->
 
 Explanation: Homologous chromosomes pair up (synapsis) in prophase I, and crossing over swaps segments between non-sister chromatids at chiasmata. Metaphase I is when independent assortment happens, as homologous pairs line up in random orientation.
 
-**A772.** C. 16
+**A779.** C. 16
 <!-- id: bio12a3-sex-2 -->
 
 Explanation: The number of combinations is 2ⁿ, where n is the haploid number. Here n = 4, so 2⁴ = 16. Using 2n = 8 as the exponent would give 2⁸ = 256, which is wrong.
 
-**A773.** B. Anaphase I of meiosis
+**A780.** B. Anaphase I of meiosis
 <!-- id: bio12a3-sex-3 -->
 
 Explanation: In anaphase I the homologous chromosomes are pulled to opposite poles, which halves the chromosome number. In anaphase II and in mitotic anaphase, it is the sister chromatids that separate.
 
-**A774.** B. 47 chromosomes (a trisomy)
+**A781.** B. 47 chromosomes (a trisomy)
 <!-- id: bio12a3-sex-4 -->
 
 Explanation: A normal human gamete has 23 chromosomes. A gamete with 24 fused with a normal gamete gives 24 + 23 = 47 chromosomes, which is a trisomy (e.g. trisomy 21). A gamete with 22 chromosomes would give a monosomy with 45.
 
-**A775.** A. Crossing over, independent assortment, random fertilisation
+**A782.** A. Crossing over, independent assortment, random fertilisation
 <!-- id: bio12a3-sex-5 -->
 
 Explanation: Crossing over (prophase I), independent assortment (metaphase I) and the random fusion of gametes at fertilisation all add genetic variation in sexual reproduction. Mitosis, binary fission and budding produce genetically identical cells.
 
-**A776.** Crossing over: during prophase I homologous chromosomes pair and non-sister chromatids exchange segments at chiasmata; this produces recombinant chromatids with new combinations of alleles on the same chromosome. Independent assortment: during metaphase I each homologous pair lines up at the equator in a random orientation independent of other pairs; so maternal and paternal chromosomes are distributed to gametes in many different combinations (2ⁿ).
+**A783.** Crossing over: during prophase I homologous chromosomes pair and non-sister chromatids exchange segments at chiasmata; this produces recombinant chromatids with new combinations of alleles on the same chromosome. Independent assortment: during metaphase I each homologous pair lines up at the equator in a random orientation independent of other pairs; so maternal and paternal chromosomes are distributed to gametes in many different combinations (2ⁿ).
 <!-- id: bio12a3-sex-6 -->
 
 Explanation: Two marks per process: what happens and when (prophase I, metaphase I), then how it creates new combinations. Crossing over between sister chromatids, or independent assortment of alleles on one chromosome, are errors that cost marks.
 
-**A777.** Genetic diversity means individuals carry different alleles, so some are more likely to have traits that let them survive a new selection pressure such as disease or climate change; these individuals survive and reproduce so the population persists; for example the Tasmanian devil has very low genetic diversity, which has made it highly vulnerable to devil facial tumour disease, which spreads between devils because their immune systems do not recognise the tumour cells as foreign.
+**A784.** Genetic diversity means individuals carry different alleles, so some are more likely to have traits that let them survive a new selection pressure such as disease or climate change; these individuals survive and reproduce so the population persists; for example the Tasmanian devil has very low genetic diversity, which has made it highly vulnerable to devil facial tumour disease, which spreads between devils because their immune systems do not recognise the tumour cells as foreign.
 <!-- id: bio12a3-sex-7 -->
 
 Explanation: One mark for diversity meaning some individuals can survive a new pressure, one for survivors reproducing so the population persists, one for an Australian example linked to the idea. An example with no link to diversity earns little.
 
-**A778.** In meiosis I homologous chromosomes separate, so the two cells produced are haploid (n) although each chromosome still has two chromatids; in meiosis II sister chromatids separate, like mitosis; this produces four haploid cells, each chromosome with a single chromatid, and the ploidy does not change in meiosis II.
+**A785.** In meiosis I homologous chromosomes separate, so the two cells produced are haploid (n) although each chromosome still has two chromatids; in meiosis II sister chromatids separate, like mitosis; this produces four haploid cells, each chromosome with a single chromatid, and the ploidy does not change in meiosis II.
 <!-- id: bio12a3-sex-8 -->
 
 Explanation: One mark for meiosis I separating homologues to give haploid cells, one for meiosis II separating sister chromatids, one for ploidy not changing in meiosis II. Saying meiosis II halves the chromosome number again is wrong.
 
-**A779.** A. 23 and 46
+**A786.** A. 23 and 46
 <!-- id: bio12a3-sex-9 -->
 
 Explanation: A human sperm is haploid with n = 23, and a body cell is diploid with 2n = 46. Reversing the two numbers is a common mix-up, and the option ending in 92 has no basis in the normal human life cycle.
 
-**A780.** B. 6
+**A787.** B. 6
 <!-- id: bio12a3-sex-10 -->
 
 Explanation: Mitosis produces daughter cells with the same chromosome number as the parent cell, so each has 6 chromosomes. The answer 3 confuses mitosis with meiosis, and 12 wrongly assumes the chromosome number doubles.
 
-**A781.** C. They are genetically identical to the parent, apart from any new mutations
+**A788.** C. They are genetically identical to the parent, apart from any new mutations
 <!-- id: bio12a3-sex-11 -->
 
 Explanation: Binary fission is asexual: one parent copies its DNA and divides, so the offspring are clones apart from rare mutations. Crossing over and fertilisation are features of sexual reproduction, so they do not apply to binary fission.
 
-**A782.** D. 64
+**A789.** D. 64
 <!-- id: bio12a3-sex-12 -->
 
 Explanation: Each parent produces 2³ = 8 different gametes, so 8 × 8 = 64 different zygotes are possible. The answer 8 counts only one parent's gametes, and 16 comes from adding the two parents' numbers instead of multiplying them.
 
-**A783.** A. One primary oocyte forms one functional ovum and polar bodies, while one primary spermatocyte forms four functional sperm
+**A790.** A. One primary oocyte forms one functional ovum and polar bodies, while one primary spermatocyte forms four functional sperm
 <!-- id: bio12a3-sex-13 -->
 
 Explanation: In oogenesis the cytoplasm divides unequally, so one large functional ovum forms and the polar bodies are small and degenerate. Spermatogenesis divides the cytoplasm equally to produce four functional sperm, so the claim that oogenesis yields four ova reverses the fact.
 
-**A784.** B. Mutation
+**A791.** B. Mutation
 <!-- id: bio12a3-sex-14 -->
 
 Explanation: Mutations change the DNA sequence of a gene and so create new alleles. Crossing over, independent assortment and random fertilisation only reshuffle alleles that already exist into new combinations.
 
-**A785.** A. A pathogen that infects one plant can spread to nearly all of them, destroying much of the crop
+**A792.** A. A pathogen that infects one plant can spread to nearly all of them, destroying much of the crop
 <!-- id: bio12a3-sex-15 -->
 
 Explanation: With almost no genetic variation, few or no plants are likely to carry resistance to a new pathogen, so one disease can spread through the whole plantation. The other options describe meiosis and fertilisation, which do not occur when a crop is propagated from suckers.
 
-**A786.** D. 24, diploid
+**A793.** D. 24, diploid
 <!-- id: bio12a3-sex-16 -->
 
 Explanation: Fusion of two haploid gametes restores the diploid condition, so the zygote has 12 + 12 = 24 chromosomes and is diploid. The other options either halve the number instead of adding the two sets, or give the wrong ploidy.
 
-**A787.** A. Two identical copies of one chromosome, joined at the centromere, formed by DNA replication
+**A794.** A. Two identical copies of one chromosome, joined at the centromere, formed by DNA replication
 <!-- id: bio12a3-sex-17 -->
 
 Explanation: DNA replication in interphase copies each chromosome, and the two copies stay joined at the centromere until anaphase. Homologous chromosomes are a different pair, one from each parent, and the two cells formed at the end of meiosis I are daughter cells, not chromatids.
 
-**A788.** B. The variety of alleles present among the individuals of the population
+**A795.** B. The variety of alleles present among the individuals of the population
 <!-- id: bio12a3-sex-18 -->
 
 Explanation: Genetic diversity is the range of alleles present across the individuals in a population, and a large population alone does not guarantee it. Every member of one species normally has the same chromosome number, so that option cannot describe diversity.
 
-**A789.** C. Non-disjunction of the sex chromosomes during meiosis in one parent, producing a gamete with two sex chromosomes
+**A796.** C. Non-disjunction of the sex chromosomes during meiosis in one parent, producing a gamete with two sex chromosomes
 <!-- id: bio12a3-sex-19 -->
 
 Explanation: Non-disjunction during meiosis in one parent produces a gamete with two sex chromosomes, which gives 47 chromosomes after fertilisation by a normal gamete. Crossing over does not occur in mitosis, and mitochondrial mutations do not change the number of nuclear chromosomes.
 
-**A790.** B. 2
+**A797.** B. 2
 <!-- id: bio12a3-sex-20 -->
 
 Explanation: Meiosis halves the chromosome number, so each of the four haploid cells contains 2 chromosomes. The answer 4 is the diploid number of the parent cell, while 8 wrongly assumes the number doubles.
 
-**A791.** C. 20
+**A798.** C. 20
 <!-- id: bio12a3-sex-21 -->
 
 Explanation: Oogenesis is a meiotic process, so polar bodies are haploid and contain 20 chromosomes. The answer 40 is the somatic number, while 10 wrongly halves the number twice.
 
-**A792.** A haploid sperm nucleus fuses with a haploid ovum nucleus to form a diploid zygote [1]; this restores the diploid chromosome number that meiosis halved, so each generation keeps the same number [1].
+**A799.** A haploid sperm nucleus fuses with a haploid ovum nucleus to form a diploid zygote [1]; this restores the diploid chromosome number that meiosis halved, so each generation keeps the same number [1].
 <!-- id: bio12a3-sex-22 -->
 
 Explanation: One mark for haploid sperm and egg nuclei fusing to form a diploid zygote, one for restoring the number halved by meiosis. Leaving out the haploid to diploid change loses the second mark.
 
-**A793.** Meiosis II non-disjunction: sister chromatids of one chromosome fail to separate in anaphase II, so two of the four gametes are normal and two are abnormal, one with an extra chromosome and one missing a chromosome [1]; meiosis I non-disjunction: a homologous pair fails to separate in anaphase I, so all four gametes are abnormal, two with an extra chromosome and two missing one [1]; so meiosis II non-disjunction produces a mix of normal and abnormal gametes, whereas meiosis I non-disjunction makes every gamete abnormal [1].
+**A800.** Meiosis II non-disjunction: sister chromatids of one chromosome fail to separate in anaphase II, so two of the four gametes are normal and two are abnormal, one with an extra chromosome and one missing a chromosome [1]; meiosis I non-disjunction: a homologous pair fails to separate in anaphase I, so all four gametes are abnormal, two with an extra chromosome and two missing one [1]; so meiosis II non-disjunction produces a mix of normal and abnormal gametes, whereas meiosis I non-disjunction makes every gamete abnormal [1].
 <!-- id: bio12a3-sex-23 -->
 
 Explanation: One mark for the meiosis II outcome (two normal, two abnormal), one for the meiosis I outcome (all four abnormal), one for the comparison. Mixing up which division separates homologues and which separates chromatids loses marks.
 
-**A794.** Gametes are the cells that fuse to form a zygote, so a mutation in a gamete's DNA can be passed on to the offspring [1]; mutations in body (somatic) cells are not inherited by offspring, so their effects are limited to that individual [1].
+**A801.** Gametes are the cells that fuse to form a zygote, so a mutation in a gamete's DNA can be passed on to the offspring [1]; mutations in body (somatic) cells are not inherited by offspring, so their effects are limited to that individual [1].
 <!-- id: bio12a3-sex-24 -->
 
 Explanation: One mark for gamete mutations being passed to offspring, one for somatic mutations staying in that individual. Saying body cell mutations are harmless is not the point and earns nothing.
 
-**A795.** Mitosis has one division whereas meiosis has two divisions [1]; mitosis produces two daughter cells and meiosis produces four daughter cells [1]; mitosis daughter cells are diploid and meiosis daughter cells are haploid [1]; mitosis daughter cells are genetically identical to the parent cell, whereas meiosis daughter cells are genetically different from each other and from the parent [1].
+**A802.** Mitosis has one division whereas meiosis has two divisions [1]; mitosis produces two daughter cells and meiosis produces four daughter cells [1]; mitosis daughter cells are diploid and meiosis daughter cells are haploid [1]; mitosis daughter cells are genetically identical to the parent cell, whereas meiosis daughter cells are genetically different from each other and from the parent [1].
 <!-- id: bio12a3-sex-25 -->
 
 Explanation: One mark per feature, each giving both processes. Saying meiosis gives two haploid cells, or mitosis gives four, are the common factual slips.
 
-**A796.** Any gamete from one parent can fuse with any gamete from the other, so each zygote combines a random gamete from each parent [1]; each gamete carries a random mix of maternal and paternal chromosomes from independent assortment, so each parent produces 2ⁿ different gametes [1]; the number of possible zygotes is therefore (2ⁿ) × (2ⁿ), a very large number of different combinations [1].
+**A803.** Any gamete from one parent can fuse with any gamete from the other, so each zygote combines a random gamete from each parent [1]; each gamete carries a random mix of maternal and paternal chromosomes from independent assortment, so each parent produces 2ⁿ different gametes [1]; the number of possible zygotes is therefore (2ⁿ) × (2ⁿ), a very large number of different combinations [1].
 <!-- id: bio12a3-sex-26 -->
 
 Explanation: One mark for any gamete fusing with any other, one for each parent making 2ⁿ gamete types, one for 2ⁿ × 2ⁿ combinations. Students often describe random fertilisation but leave out the number.
 
-**A797.** Two sister chromatids, joined at the centromere [1].
+**A804.** Two sister chromatids, joined at the centromere [1].
 <!-- id: bio12a3-sex-27 -->
 
 Explanation: One mark for two sister chromatids joined at the centromere. Answering one confuses anaphase I with anaphase II, which is when the sister chromatids finally separate.
 
-**A798.** Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY) [1]; each ovum carries an X chromosome, and the sex of the offspring depends on whether the sperm that fertilises it carries an X (female) or a Y (male) [1].
+**A805.** Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY) [1]; each ovum carries an X chromosome, and the sex of the offspring depends on whether the sperm that fertilises it carries an X (female) or a Y (male) [1].
 <!-- id: bio12a3-sex-28 -->
 
 Explanation: One mark for XX females and XY males, one for the sperm's X or Y deciding the sex. Saying the mother determines the sex is wrong, because every ovum carries an X.
 
-**A799.** A. Mitosis
+**A806.** With few different alleles, there may be no individuals with an allele that helps them survive a new disease or a change in climate [1]; so the whole population could be lost to one event [1]; closely related individuals are more likely to mate [1]; so offspring are more likely to inherit two copies of a harmful recessive allele [1].
+<!-- id: bio12a3-sex-29 -->
+
+Explanation: Genetic diversity gives natural selection something to act on.
+
+**A807.** A. Mitosis
 <!-- id: vce-bio12-sr2-c1 -->
 
 Explanation: Mitosis produces genetically identical cells. The other three occur in sexual reproduction.
 
 #### Reproductive cloning
 
-**A800.** B. an egg cell whose nucleus has been removed (enucleated)
+**A808.** B. an egg cell whose nucleus has been removed (enucleated)
 <!-- id: bio12a3-clone-1 -->
 
 Explanation: In SCNT the donor nucleus goes into an enucleated egg cell. The egg is then stimulated (e.g. by an electric pulse) to start dividing. The nucleus has to be removed first so that the clone's nuclear DNA comes only from the donor.
 
-**A801.** C. the Finn Dorset nucleus donor
+**A809.** C. the Finn Dorset nucleus donor
 <!-- id: bio12a3-clone-2 -->
 
 Explanation: The nucleus carries almost all the genes, so Dolly's nuclear DNA matched the Finn Dorset donor, and she looked like a Finn Dorset. Her mitochondrial DNA came from the egg donor's cytoplasm. The surrogate mother only provided the uterus.
 
-**A802.** B. genetically identical to each other but not identical to either parent
+**A810.** B. genetically identical to each other but not identical to either parent
 <!-- id: bio12a3-clone-3 -->
 
 Explanation: The embryo started from fertilisation, so it has a new combination of alleles from both parents. The split embryos all come from that one zygote, so they are identical to each other (like identical twins) but not to either parent.
 
-**A803.** B. Small pieces of tissue are grown on sterile nutrient media with plant hormones to form genetically identical plantlets
+**A811.** B. Small pieces of tissue are grown on sterile nutrient media with plant hormones to form genetically identical plantlets
 <!-- id: bio12a3-clone-4 -->
 
 Explanation: In tissue culture, explants (often meristem tissue) are grown on sterile media with nutrients and plant hormones such as auxins and cytokinins. The resulting plantlets come from mitosis, so they are clones of the parent plant. No pollination is involved, and meristem cells are diploid.
 
-**A804.** B. Cloning adds no new genetic diversity to a population that already has little
+**A812.** B. Cloning adds no new genetic diversity to a population that already has little
 <!-- id: bio12a3-clone-5 -->
 
 Explanation: Clones copy existing genotypes, so they do not raise the low genetic diversity that endangered populations usually suffer from. Cloned animals can generally reproduce, and not all clones have shortened lifespans.
 
-**A805.** A somatic (body) cell is taken from the cow to be cloned and its nucleus extracted; an egg cell is taken from a donor cow and its nucleus removed (enucleated); the donor nucleus is inserted into (or the somatic cell fused with) the enucleated egg and an electric pulse or chemicals stimulate it to divide; the resulting embryo is grown in culture to an early embryo and implanted into the uterus of a surrogate cow, which gives birth to a calf genetically identical (in nuclear DNA) to the somatic cell donor.
+**A813.** A somatic (body) cell is taken from the cow to be cloned and its nucleus extracted; an egg cell is taken from a donor cow and its nucleus removed (enucleated); the donor nucleus is inserted into (or the somatic cell fused with) the enucleated egg and an electric pulse or chemicals stimulate it to divide; the resulting embryo is grown in culture to an early embryo and implanted into the uterus of a surrogate cow, which gives birth to a calf genetically identical (in nuclear DNA) to the somatic cell donor.
 <!-- id: bio12a3-clone-6 -->
 
 Explanation: One mark each for taking the somatic nucleus, enucleating a donor egg, fusing and stimulating division, and implanting into a surrogate. Leaving out removing the egg's own nucleus is the most common lost mark.
 
-**A806.** Gene expression is affected by the environment and by random events in development (e.g. X-chromosome inactivation in female cats determines coat patches), so the same genotype can give a different phenotype; the clone also has mitochondrial DNA from the egg donor and develops in a different uterine environment from the donor.
+**A814.** Gene expression is affected by the environment and by random events in development (e.g. X-chromosome inactivation in female cats determines coat patches), so the same genotype can give a different phenotype; the clone also has mitochondrial DNA from the egg donor and develops in a different uterine environment from the donor.
 <!-- id: bio12a3-clone-7 -->
 
 Explanation: One mark per reason: environmental or random developmental effects on gene expression (such as X inactivation), and mitochondrial DNA or the uterine environment. Saying the clone has different nuclear DNA is wrong.
 
-**A807.** Benefit: animals or plants with desirable traits (e.g. high milk yield, disease resistance) can be copied exactly and quickly; risk: herds or crops of clones have low genetic diversity, so a single disease or environmental change could devastate them (also accept low success rates and health problems in cloned animals, or ethical concerns about animal welfare).
+**A815.** Benefit: animals or plants with desirable traits (e.g. high milk yield, disease resistance) can be copied exactly and quickly; risk: herds or crops of clones have low genetic diversity, so a single disease or environmental change could devastate them (also accept low success rates and health problems in cloned animals, or ethical concerns about animal welfare).
 <!-- id: bio12a3-clone-8 -->
 
 Explanation: One mark for a benefit such as copying desirable traits quickly, one for a risk such as low genetic diversity or poor animal health. Two benefits and no risk only earns one mark.
 
-**A808.** C. the cytoplasm of the egg donor, which is not removed when the egg nucleus is removed
+**A816.** C. the cytoplasm of the egg donor, which is not removed when the egg nucleus is removed
 <!-- id: bio12a3-clone-9 -->
 
 Explanation: Mitochondria sit in the cytoplasm, not the nucleus, so they stay in the egg when its nucleus is removed. The clone's nuclear DNA matches the body cell donor, but its mitochondrial DNA does not. The surrogate and any sperm donor contribute no genetic material in SCNT.
 
-**A809.** A. to activate the reconstructed egg so that it starts dividing as an embryo
+**A817.** A. to activate the reconstructed egg so that it starts dividing as an embryo
 <!-- id: bio12a3-clone-10 -->
 
 Explanation: The pulse or chemicals mimic fertilisation and trigger the cell to divide and form an embryo. SCNT uses no sperm, so fertilising the egg would give a mixed-parent embryo, and meiosis would halve the donor's chromosome number.
 
-**A810.** D. the egg cytoplasm switches on genes that were silenced during differentiation, so the nucleus can direct development of a whole organism
+**A818.** D. the egg cytoplasm switches on genes that were silenced during differentiation, so the nucleus can direct development of a whole organism
 <!-- id: bio12a3-clone-11 -->
 
 Explanation: A nucleus from a specialised cell has most of its genes switched off, and reprogramming switches the needed ones back on. Reprogramming changes which genes are active, not the DNA sequence itself, so the mutation option is wrong.
 
-**A811.** B. embryo splitting produces offspring that are identical to each other, whereas SCNT produces offspring with the nuclear DNA of the body cell donor
+**A819.** B. embryo splitting produces offspring that are identical to each other, whereas SCNT produces offspring with the nuclear DNA of the body cell donor
 <!-- id: bio12a3-clone-12 -->
 
 Explanation: Embryo splitting divides the cells of one early embryo, so the offspring match each other but not either parent. SCNT copies the nuclear DNA of a single adult body cell. The option saying both copy a parent is wrong, because embryo splitting begins with fertilisation.
 
-**A812.** A. meristem tissue, because its cells divide actively and are often free of viruses
+**A820.** A. meristem tissue, because its cells divide actively and are often free of viruses
 <!-- id: bio12a3-clone-13 -->
 
 Explanation: Meristem cells are actively dividing, undifferentiated cells, and the growing tip is often virus-free. Mature xylem cells are dead and cannot divide to form new plants. Plants grown from haploid pollen would not be clones of the parent.
 
-**A813.** B. shoot formation
+**A821.** B. shoot formation
 <!-- id: bio12a3-clone-14 -->
 
 Explanation: A high cytokinin to auxin ratio favours shoot growth, while a high auxin to cytokinin ratio favours root formation. Root formation is the result of the opposite ratio, which makes it a tempting mistake.
 
-**A814.** D. the donor nucleus is not fully reprogrammed, so development is abnormal or stops early
+**A822.** D. the donor nucleus is not fully reprogrammed, so development is abnormal or stops early
 <!-- id: bio12a3-clone-15 -->
 
 Explanation: Many transferred nuclei do not switch on the full set of genes needed for normal development, which is a main reason for the low success rate of SCNT. A nucleus is small enough to fit in the egg, and the enucleated egg supplies no chromosomes that could add faulty alleles.
 
-**A815.** C. the clone's sex matches the nucleus donor, because the sex chromosomes are in the nucleus
+**A823.** C. the clone's sex matches the nucleus donor, because the sex chromosomes are in the nucleus
 <!-- id: bio12a3-clone-16 -->
 
 Explanation: Sex chromosomes are part of the nuclear DNA, so the clone is male, like the bull. The egg donor contributes only cytoplasm, and in mammals the sperm, not the egg, carries the sex chromosome that determines sex.
 
-**A816.** C. 81
+**A824.** C. 81
 <!-- id: bio12a3-clone-17 -->
 
 Explanation: The number is multiplied by 3 each cycle, so 3 × 3 × 3 × 3 = 81. The answer 27 is the result after only three cycles, and 12 comes from 3 × 4, which ignores that the number multiplies each cycle.
 
-**A817.** D. repeated subculturing can cause mutations, leading to variation among the plantlets
+**A825.** D. repeated subculturing can cause mutations, leading to variation among the plantlets
 <!-- id: bio12a3-clone-18 -->
 
 Explanation: Repeated subculturing can introduce mutations, a problem known as somaclonal variation. Tissue culture needs no pollination or seeds and can produce many plantlets from a small piece of tissue, so the other options are wrong.
 
-**A818.** B. vegetative reproduction, such as by runners or tubers, which gives genetically identical plants by mitosis
+**A826.** B. vegetative reproduction, such as by runners or tubers, which gives genetically identical plants by mitosis
 <!-- id: bio12a3-clone-19 -->
 
 Explanation: Runners and tubers produce new plants by mitosis from parts of the parent, just as tissue culture does, so the offspring are clones. Pollination, seed dispersal and meiosis all involve sexual reproduction or new gene combinations.
 
-**A819.** A. 60
+**A827.** A. 60
 <!-- id: bio12a3-clone-20 -->
 
 Explanation: The donor nucleus supplies a full set of 60 chromosomes, and the enucleated egg contributes none. The answer 30 is the gamete number, and 120 wrongly adds two complete sets together.
 
-**A820.** Early embryo cells are undifferentiated and totipotent, so each can develop into any cell type [1]; each separated group of cells can therefore develop into a complete embryo [1].
+**A828.** Early embryo cells are undifferentiated and totipotent, so each can develop into any cell type [1]; each separated group of cells can therefore develop into a complete embryo [1].
 <!-- id: bio12a3-clone-21 -->
 
 Explanation: One mark for early embryo cells being undifferentiated (totipotent), one for each separated part forming a whole embryo. Saying the cells are specialised contradicts the reasoning.
 
-**A821.** Sterile conditions prevent contamination by bacteria or fungi [1]; contaminants would compete with the explant for nutrients or kill the plant tissue [1].
+**A829.** Sterile conditions prevent contamination by bacteria or fungi [1]; contaminants would compete with the explant for nutrients or kill the plant tissue [1].
 <!-- id: bio12a3-clone-22 -->
 
 Explanation: One mark for preventing contamination by microbes, one for explaining the harm (competition for nutrients or killing the tissue). Saying sterility makes plants grow faster is too vague.
 
-**A822.** Collect DNA samples (e.g. from tissue or blood) from the clone and the donor [1]; compare DNA profiles or markers, such as microsatellites or sequence data, at several loci [1]; matching results at all loci indicate identical nuclear DNA [1].
+**A830.** Collect DNA samples (e.g. from tissue or blood) from the clone and the donor [1]; compare DNA profiles or markers, such as microsatellites or sequence data, at several loci [1]; matching results at all loci indicate identical nuclear DNA [1].
 <!-- id: bio12a3-clone-23 -->
 
 Explanation: One mark for taking DNA from both animals, one for comparing profiles at several loci, one for matching results confirming identity. Comparing appearance is not a genetic test and earns nothing.
 
-**A823.** Only the cells of an early, undifferentiated embryo can each form a whole organism, and the embryo has a limited number of cells [1]; splitting it into too many pieces leaves each piece with too few cells to develop successfully [1].
+**A831.** Only the cells of an early, undifferentiated embryo can each form a whole organism, and the embryo has a limited number of cells [1]; splitting it into too many pieces leaves each piece with too few cells to develop successfully [1].
 <!-- id: bio12a3-clone-24 -->
 
 Explanation: One mark for only early, undifferentiated embryos being able to split and the limited cell number, one for too few cells per piece to develop. Saying the embryo "runs out of DNA" is wrong.
 
-**A824.** Micropropagation uses small pieces of plant tissue (explants, often meristem), whereas SCNT uses a body cell nucleus placed in an enucleated egg [1]; micropropagation grows explants on sterile nutrient media with hormones, whereas SCNT embryos are stimulated to divide and then implanted into a surrogate uterus [1]; both produce offspring genetically identical to the source of the nuclear DNA [1]; micropropagation involves no egg or sperm, whereas SCNT uses an egg but no sperm [1].
+**A832.** Micropropagation uses small pieces of plant tissue (explants, often meristem), whereas SCNT uses a body cell nucleus placed in an enucleated egg [1]; micropropagation grows explants on sterile nutrient media with hormones, whereas SCNT embryos are stimulated to divide and then implanted into a surrogate uterus [1]; both produce offspring genetically identical to the source of the nuclear DNA [1]; micropropagation involves no egg or sperm, whereas SCNT uses an egg but no sperm [1].
 <!-- id: bio12a3-clone-25 -->
 
 Explanation: One mark per comparison point: starting material, growth conditions, genetic outcome, and use of gametes. Each point needs both techniques; describing them separately with no comparison loses marks.
 
-**A825.** Many cloned embryos fail or die before or soon after birth, so many animals suffer [1]; surviving clones may have health problems such as abnormal organ development or shortened lifespan [1].
+**A833.** Many cloned embryos fail or die before or soon after birth, so many animals suffer [1]; surviving clones may have health problems such as abnormal organ development or shortened lifespan [1].
 <!-- id: bio12a3-clone-26 -->
 
 Explanation: One mark per concern, each about the animals' welfare: high embryo or newborn loss, and health problems in survivors. Low genetic diversity is a production risk, not a welfare concern.
 
-**A826.** Working: 12 ÷ 250 × 100 [1]; answer: 4.8% of transferred embryos produced a live calf [1].
+**A834.** Working: 12 ÷ 250 × 100 [1]; answer: 4.8% of transferred embryos produced a live calf [1].
 <!-- id: bio12a3-clone-27 -->
 
 Explanation: One mark for 12 ÷ 250 × 100, one for 4.8%. Dividing 250 by 12, or forgetting to multiply by 100, are the usual errors.
 
-**A827.** Clones are genetically identical in nuclear DNA, so the same mutation is copied into every clone [1]; if the mutation is harmful, all of the clones are affected, so the problem is repeated across the population [1].
+**A835.** Clones are genetically identical in nuclear DNA, so the same mutation is copied into every clone [1]; if the mutation is harmful, all of the clones are affected, so the problem is repeated across the population [1].
 <!-- id: bio12a3-clone-28 -->
 
 Explanation: One mark for clones sharing identical nuclear DNA so the mutation is in every one, one for the harmful effect being repeated across all of them. Saying cloning causes the mutation misreads the question.
 
-**A828.** B. Sheep A
+**A836.** B. Sheep A
 <!-- id: vce-bio12-rc-c1 -->
 
 Explanation: Somatic cell nuclear transfer copies the donor nucleus. Dolly's mitochondrial DNA came from sheep B's egg; sheep C was only the surrogate.
 
 #### Structural, physiological and behavioural adaptations
 
-**A829.** B. A bearded dragon basking in the sun in the morning to raise its body temperature
+**A837.** B. A bearded dragon basking in the sun in the morning to raise its body temperature
 <!-- id: bio12a3-adapt-1 -->
 
 Explanation: A behavioural adaptation is something an organism does. Basking is a behaviour that warms an ectotherm. Thick fur and sunken stomata are structural adaptations, and producing concentrated urine is a physiological one.
 
-**A830.** C. It is a structural adaptation that reduces heat gain from the environment and water loss
+**A838.** C. It is a structural adaptation that reduces heat gain from the environment and water loss
 <!-- id: bio12a3-adapt-2 -->
 
 Explanation: Body shape is a structural feature. A smaller SA:V ratio means less surface relative to volume, so less heat is absorbed from a hot environment and less water is lost across the surface. It does not increase heat loss, and it is not a behaviour or an internal process.
 
-**A831.** A. Stomata mainly on the upper surface of floating leaves - allows gas exchange with the air
+**A839.** A. Stomata mainly on the upper surface of floating leaves - allows gas exchange with the air
 <!-- id: bio12a3-adapt-3 -->
 
 Explanation: Floating leaves like water lily pads have stomata on the upper surface, which is the side in contact with air, so gas exchange can happen there. Thick cuticles, deep roots and sunken stomata are xerophyte features for dry conditions.
 
-**A832.** B. aestivation
+**A840.** B. aestivation
 <!-- id: bio12a3-adapt-4 -->
 
 Explanation: Aestivation is dormancy during hot, dry conditions. Australian water-holding frogs, for example, burrow and aestivate underground. Hibernation is long-term dormancy during cold winter conditions.
 
-**A833.** B. 2 only
+**A841.** B. 2 only
 <!-- id: bio12a3-adapt-5 -->
 
 Explanation: CAM photosynthesis is a physiological (biochemical) adaptation: stomata open at night, when it is cooler, to take up CO₂ and reduce water loss. Spines and root systems are structural adaptations.
 
-**A834.** Structural adaptations are physical features of the body, e.g. the large ears of the bilby, which lose heat; physiological adaptations are internal functions or processes, e.g. the spinifex hopping mouse producing highly concentrated urine to conserve water; behavioural adaptations are actions an organism carries out, e.g. kangaroos licking their forearms so evaporation cools the blood in surface vessels.
+**A842.** Structural adaptations are physical features of the body, e.g. the large ears of the bilby, which lose heat; physiological adaptations are internal functions or processes, e.g. the spinifex hopping mouse producing highly concentrated urine to conserve water; behavioural adaptations are actions an organism carries out, e.g. kangaroos licking their forearms so evaporation cools the blood in surface vessels.
 <!-- id: bio12a3-adapt-6 -->
 
 Explanation: One mark per adaptation type: a correct definition with an Australian example. Examples must match the type; a kangaroo licking its forearms is behavioural, not physiological, so check classifications carefully.
 
-**A835.** A thick waxy cuticle on leaves is waterproof, so less water evaporates through the leaf surface; sunken stomata or stomata in hair-lined pits trap a layer of humid air, which reduces the water vapour concentration gradient and slows transpiration (also accept: reduced leaf surface area/needle-like leaves lower the area for water loss; vertically hanging leaves, as in eucalypts, reduce heat absorbed in the midday sun; rolled leaves enclose stomata).
+**A843.** A thick waxy cuticle on leaves is waterproof, so less water evaporates through the leaf surface; sunken stomata or stomata in hair-lined pits trap a layer of humid air, which reduces the water vapour concentration gradient and slows transpiration (also accept: reduced leaf surface area/needle-like leaves lower the area for water loss; vertically hanging leaves, as in eucalypts, reduce heat absorbed in the midday sun; rolled leaves enclose stomata).
 <!-- id: bio12a3-adapt-7 -->
 
 Explanation: Two marks per adaptation: the feature, then how it reduces water loss. Naming "thick cuticle" without saying it is waterproof and cuts evaporation earns only half the credit for that point.
 
-**A836.** Longer ears have a larger surface area with many blood vessels, which increases heat loss to the environment by radiation and convection; in hot climates rabbits with longer ears are more likely to avoid overheating, survive and reproduce, so the trait becomes more common, while in cooler regions shorter ears reduce heat loss.
+**A844.** Longer ears have a larger surface area with many blood vessels, which increases heat loss to the environment by radiation and convection; in hot climates rabbits with longer ears are more likely to avoid overheating, survive and reproduce, so the trait becomes more common, while in cooler regions shorter ears reduce heat loss.
 <!-- id: bio12a3-adapt-8 -->
 
 Explanation: One mark for long ears giving more surface area and blood flow for heat loss, one for selection favouring long ears in hot regions. Saying rabbits grew longer ears because they needed them describes the wrong mechanism.
 
-**A837.** B. A camel's body temperature rising by several degrees during the day rather than being held constant
+**A845.** B. A camel's body temperature rising by several degrees during the day rather than being held constant
 <!-- id: bio12a3-adapt-9 -->
 
 Explanation: A physiological adaptation is an internal regulated process. A camel letting its body temperature rise during the day, so it does not have to sweat to stay cool, is one. Sleeping and burrowing are behaviours, and leaf hairs are a structural feature.
 
-**A838.** A. structural
+**A846.** A. structural
 <!-- id: bio12a3-adapt-10 -->
 
 Explanation: Feathers are a physical feature of the body, so the adaptation is structural. A physiological adaptation is an internal process, such as changing blood flow to the skin, while fluffing the feathers up on purpose would be a behaviour.
 
-**A839.** C. It is a behavioural adaptation that reduces the risk of predation for the group
+**A847.** C. It is a behavioural adaptation that reduces the risk of predation for the group
 <!-- id: bio12a3-adapt-11 -->
 
 Explanation: Posting a sentry is something the animals do, so it is a behavioural adaptation, and its function is to warn the group and lower each animal's risk. The structural and physiological options mislabel the category, and the chemical warning option describes a mechanism the sentry does not use.
 
-**A840.** D. The 4 cm cube has the smaller ratio, at 1.5 cm⁻¹, which is half the 3 cm⁻¹ of the 2 cm cube
+**A848.** D. The 4 cm cube has the smaller ratio, at 1.5 cm⁻¹, which is half the 3 cm⁻¹ of the 2 cm cube
 <!-- id: bio12a3-adapt-12 -->
 
 Explanation: The 2 cm cube has 24 cm² of surface and 8 cm³ of volume, a ratio of 3 cm⁻¹, while the 4 cm cube has 96 cm² and 64 cm³, a ratio of 1.5 cm⁻¹. A larger body has a smaller ratio, so the common mistake is to compare absolute surface areas instead of the ratio.
 
-**A841.** B. It insulates the living cambium beneath, protecting it from heat during bushfires
+**A849.** B. It insulates the living cambium beneath, protecting it from heat during bushfires
 <!-- id: bio12a3-adapt-13 -->
 
 Explanation: Thick bark is a structural adaptation that insulates the living tissue beneath it, so a bushfire heats the cambium more slowly. Bark does not store water or absorb carbon dioxide, since photosynthesis happens mainly in the leaves, and hormone production is a physiological process rather than a function of bark.
 
-**A842.** A. Convoluted nasal passages that cool exhaled air, so water vapour condenses and is returned to the body
+**A850.** A. Convoluted nasal passages that cool exhaled air, so water vapour condenses and is returned to the body
 <!-- id: bio12a3-adapt-14 -->
 
 Explanation: Convoluted nasal passages cool exhaled air so that water vapour condenses on them and is recovered, which is a structural feature that reduces water loss. Panting, a high breathing rate and sweating all increase water loss, so they are wrong even though they help with cooling.
 
-**A843.** C. They project above the mud and take in oxygen for the submerged roots
+**A851.** C. They project above the mud and take in oxygen for the submerged roots
 <!-- id: bio12a3-adapt-15 -->
 
 Explanation: Pneumatophores are structural adaptations that project above the mud and take in air, supplying oxygen to the buried root tissues. Anchoring is the role of other root types, and salt removal is a physiological process rather than the function of these roots.
 
-**A844.** D. behavioural
+**A852.** D. behavioural
 <!-- id: bio12a3-adapt-16 -->
 
 Explanation: Moving to follow unpredictable rain is an action taken by the animal, so it is behavioural. The structural and physiological options describe body features or internal processes, and reproductive describes a different biological function.
 
-**A845.** C. It is a structural adaptation that lets the bird crack and husk hard seeds
+**A853.** C. It is a structural adaptation that lets the bird crack and husk hard seeds
 <!-- id: bio12a3-adapt-17 -->
 
 Explanation: A short, thick beak is a physical feature, so it is structural, and its shape lets the bird crack and husk hard seeds. The digestive, diet-choice and water-storage options either mislabel the category or describe a function the beak does not have.
 
-**A846.** A. Shivering, which generates heat through rapid muscle contractions
+**A854.** A. Shivering, which generates heat through rapid muscle contractions
 <!-- id: bio12a3-adapt-18 -->
 
 Explanation: Shivering is an internal process that generates heat through muscle contraction, so it is physiological. Sheltering from the heat and migrating are behaviours, and a dense coat is a structural feature.
 
-**A847.** B. Salt glands near the eyes that secrete a concentrated salt solution
+**A855.** B. Salt glands near the eyes that secrete a concentrated salt solution
 <!-- id: bio12a3-adapt-19 -->
 
 Explanation: Salt glands are a physiological adaptation: they actively excrete concentrated salt, which lets the bird drink seawater safely. Plumage is a structural feature and diet choice is behavioural, and neither removes salt from the body; storing seawater in the stomach would add to the salt load.
 
-**A848.** D. a behavioural adaptation that reduces heat stress
+**A856.** D. a behavioural adaptation that reduces heat stress
 <!-- id: bio12a3-adapt-20 -->
 
 Explanation: Choosing when to forage is an action the animal carries out, so it is behavioural, and it reduces heat stress. The other options name the wrong category, or describe a feature that the timing of foraging does not change.
 
-**A849.** C. physiological, because it is a regulated internal process
+**A857.** C. physiological, because it is a regulated internal process
 <!-- id: bio12a3-adapt-21 -->
 
 Explanation: Closing stomata is a regulated internal response that reduces transpiration, which makes it physiological. Stomata are structures, so calling the response structural confuses the feature with the process it carries out.
 
-**A850.** A. It is a physiological adaptation, because it is an internal metabolic process that conserves water
+**A858.** A. It is a physiological adaptation, because it is an internal metabolic process that conserves water
 <!-- id: bio12a3-adapt-22 -->
 
 Explanation: Excreting uric acid is an internal process that saves water, so it is physiological. Calling it structural confuses an organ with the process it carries out, which is the common mistake in this question.
 
-**A851.** An action or behaviour carried out by an organism [1] that improves its chance of survival or reproduction, e.g. an echidna curling into a ball with its spines facing outwards when threatened [1].
+**A859.** An action or behaviour carried out by an organism [1] that improves its chance of survival or reproduction, e.g. an echidna curling into a ball with its spines facing outwards when threatened [1].
 <!-- id: bio12a3-adapt-23 -->
 
 Explanation: One mark for a definition (an action that improves survival or reproduction), one for a correct Australian example. An example of a body feature, such as spines, is structural and does not count.
 
-**A852.** Structural [1].
+**A860.** Structural [1].
 <!-- id: bio12a3-adapt-24 -->
 
 Explanation: One mark for structural, because the exoskeleton is a physical body feature. Calling it physiological confuses a body part with an internal process.
 
-**A853.** Pale colours reflect a greater proportion of incoming solar radiation [1]; less radiant energy is absorbed by the skin [1]; so less heat is gained from the environment, and less evaporative cooling and water loss is needed [1].
+**A861.** Pale colours reflect a greater proportion of incoming solar radiation [1]; less radiant energy is absorbed by the skin [1]; so less heat is gained from the environment, and less evaporative cooling and water loss is needed [1].
 <!-- id: bio12a3-adapt-25 -->
 
 Explanation: One mark each for pale coats reflecting solar radiation, less energy absorbed, and less heat gained (so less water used for cooling). Saying pale coats release heat confuses reflecting with losing heat.
 
-**A854.** Vasoconstriction: blood vessels in the skin narrow [1], reducing blood flow to the surface so less heat is lost to the air [1]; shivering: rapid, involuntary muscle contractions [1] release heat from the metabolism of the muscles [1].
+**A862.** Vasoconstriction: blood vessels in the skin narrow [1], reducing blood flow to the surface so less heat is lost to the air [1]; shivering: rapid, involuntary muscle contractions [1] release heat from the metabolism of the muscles [1].
 <!-- id: bio12a3-adapt-26 -->
 
 Explanation: Two marks per adaptation: the process and how it conserves or produces heat. Huddling or nesting are behavioural, not physiological, so they earn nothing here.
 
-**A855.** Water evaporates from the skin surface [1], and the energy needed to change it from liquid to vapour (latent heat) is taken from the skin and blood, cooling the body [1].
+**A863.** Water evaporates from the skin surface [1], and the energy needed to change it from liquid to vapour (latent heat) is taken from the skin and blood, cooling the body [1].
 <!-- id: bio12a3-adapt-27 -->
 
 Explanation: One mark for sweat evaporating from the skin, one for latent heat being taken from the body to turn liquid to vapour. Saying sweat cools because it is cold, or because it is wet, misses latent heat.
 
-**A856.** Huddling with other individuals [1], which reduces the surface area exposed to cold air per animal and so reduces heat loss [1]; sheltering in a nest or burrow lined with insulating material [1], which traps warm air and reduces exposure to wind and cold [1].
+**A864.** Huddling with other individuals [1], which reduces the surface area exposed to cold air per animal and so reduces heat loss [1]; sheltering in a nest or burrow lined with insulating material [1], which traps warm air and reduces exposure to wind and cold [1].
 <!-- id: bio12a3-adapt-28 -->
 
 Explanation: Two marks per behaviour: what the animal does, then how it reduces heat loss. Physiological responses such as shivering are not behavioural and earn nothing here.
 
-**A857.** Larger leaves provide more surface area for light capture in low light [1]; thin leaves shorten the diffusion path for CO₂ to reach the chloroplasts [1]; exposed, dry habitats favour smaller, thicker leaves, which reduce the surface area for water loss [1].
+**A865.** Larger leaves provide more surface area for light capture in low light [1]; thin leaves shorten the diffusion path for CO₂ to reach the chloroplasts [1]; exposed, dry habitats favour smaller, thicker leaves, which reduce the surface area for water loss [1].
 <!-- id: bio12a3-adapt-29 -->
 
 Explanation: One mark for large leaves catching more light in shade, one for thin leaves shortening the CO₂ diffusion path, one for dry habitats favouring small thick leaves to reduce water loss. Covering only the rainforest leaf misses the comparison.
 
-**A858.** Chloride cells in the gills actively pump excess salt out of the body [1].
+**A866.** Chloride cells in the gills actively pump excess salt out of the body [1].
 <!-- id: bio12a3-adapt-30 -->
 
 Explanation: One mark for a valid physiological process, such as gill cells actively pumping out salt or producing small amounts of concentrated urine. Structural features such as scales do not count.
 
-**A859.** D. A desert rodent producing very concentrated urine
+**A867.** D. A desert rodent producing very concentrated urine
 <!-- id: vce-bio12-sa-c1 -->
 
 Explanation: Physiological adaptations involve internal body functions. Licking and basking are behavioural; spines are structural.
 
 #### Adaptations to Australian environments
 
-**A860.** B. seeds are released after fire, when competition is reduced and nutrients from ash are available
+**A868.** B. seeds are released after fire, when competition is reduced and nutrients from ash are available
 <!-- id: bio12a3-aus-1 -->
 
 Explanation: Serotiny holds seeds in woody fruits until fire triggers their release. After a fire the ground is clear, light is plentiful, competition is low and ash adds nutrients, so seedlings have a better chance of establishing. Serotiny does not stop the parent plant from burning.
 
-**A861.** B. epicormic buds
+**A869.** B. epicormic buds
 <!-- id: bio12a3-aus-2 -->
 
 Explanation: Epicormic buds sit under the bark on trunks and branches and sprout after fire to regrow the canopy. Lignotubers are woody swellings at or below ground level that can also resprout, but they are not on the trunk.
 
-**A862.** B. It produces very concentrated urine, obtains metabolic water from food and is nocturnal, staying in humid burrows during the day
+**A870.** B. It produces very concentrated urine, obtains metabolic water from food and is nocturnal, staying in humid burrows during the day
 <!-- id: bio12a3-aus-3 -->
 
 Explanation: The hopping mouse has long loops of Henle and makes extremely concentrated urine. It gets water from seeds and from cellular respiration (metabolic water). By being nocturnal and sheltering in humid burrows it cuts evaporative water loss. Sweating would waste water.
 
-**A863.** A. cluster (proteoid) roots that increase surface area and release compounds that free phosphorus from the soil
+**A871.** A. cluster (proteoid) roots that increase surface area and release compounds that free phosphorus from the soil
 <!-- id: bio12a3-aus-4 -->
 
 Explanation: Cluster (proteoid) roots are dense mats of fine rootlets. They have a large surface area and release carboxylates that make bound phosphate soluble, so the plant can take up more phosphorus from poor soils. Pneumatophores are a mangrove adaptation to waterlogged, low-oxygen mud.
 
-**A864.** B. structural
+**A872.** B. structural
 <!-- id: bio12a3-aus-5 -->
 
 Explanation: The grooves between the scales are a physical body feature, which makes this a structural adaptation. (The lizard may also behave in ways that help, such as standing on damp sand, but the grooves themselves are structural.)
 
-**A865.** Structural: a dense network of blood vessels close to the skin of the forearms, which loses heat when licked; physiological: produces concentrated urine and can slow or pause embryo development (embryonic diapause) when conditions are poor; behavioural: rests in shade during the hottest part of the day and is mostly active at dawn, dusk and night, and licks forearms so evaporation cools the blood.
+**A873.** Structural: a dense network of blood vessels close to the skin of the forearms, which loses heat when licked; physiological: produces concentrated urine and can slow or pause embryo development (embryonic diapause) when conditions are poor; behavioural: rests in shade during the hottest part of the day and is mostly active at dawn, dusk and night, and licks forearms so evaporation cools the blood.
 <!-- id: bio12a3-aus-6 -->
 
 Explanation: One mark per type, each with how it helps with heat or water shortage. Three behavioural examples only earn one mark, because the question needs one of each type.
 
-**A866.** Elastic tendons in the hind legs (e.g. the Achilles tendon) store energy on landing and release it in the next hop, so above a certain speed the energy cost of hopping barely rises with speed; this lets kangaroos travel long distances between scattered food and water sources with relatively little energy use.
+**A874.** Elastic tendons in the hind legs (e.g. the Achilles tendon) store energy on landing and release it in the next hop, so above a certain speed the energy cost of hopping barely rises with speed; this lets kangaroos travel long distances between scattered food and water sources with relatively little energy use.
 <!-- id: bio12a3-aus-7 -->
 
 Explanation: One mark for elastic tendons storing and releasing energy so hopping costs little extra at speed, one for linking this to travelling far between scattered food. Saying hopping is "fast" without the energy idea earns nothing.
 
-**A867.** Vertically hanging leaves present their edge to the midday sun, so less light and heat are absorbed in the hottest part of the day, lowering leaf temperature and transpiration; the thick waxy cuticle is waterproof and reduces evaporation of water from the leaf surface.
+**A875.** Vertically hanging leaves present their edge to the midday sun, so less light and heat are absorbed in the hottest part of the day, lowering leaf temperature and transpiration; the thick waxy cuticle is waterproof and reduces evaporation of water from the leaf surface.
 <!-- id: bio12a3-aus-8 -->
 
 Explanation: One mark for vertical leaves absorbing less midday heat and light, one for the waxy cuticle reducing evaporation. Each feature needs its own explanation to earn its mark.
 
-**A868.** A. electroreceptors in its bill that detect the weak electric fields produced by prey
+**A876.** A. electroreceptors in its bill that detect the weak electric fields produced by prey
 <!-- id: bio12a3-aus-9 -->
 
 Explanation: The platypus bill contains thousands of electroreceptors that detect the weak electrical signals produced by prey muscles. Echolocation is not used by platypuses, and a lateral line belongs to fish; the nostrils close underwater, so smell is not the main sense used there.
 
-**A869.** C. secreting salt through salt glands on their leaves, where it crystallises and is shed
+**A877.** C. secreting salt through salt glands on their leaves, where it crystallises and is shed
 <!-- id: bio12a3-aus-10 -->
 
 Explanation: Grey mangroves have salt glands on their leaves that secrete excess salt, which then crystallises on the leaf surface and can be shed. Pneumatophores take in oxygen in waterlogged mud and do not remove salt, and the roots are not waterproof, so some salt is taken up.
 
-**A870.** D. urinary bladder
+**A878.** D. urinary bladder
 <!-- id: bio12a3-aus-11 -->
 
 Explanation: The water-holding frog stores large volumes of water in its urinary bladder, which it draws on during dry periods. The gall bladder stores bile, and the lungs and stomach do not act as water stores.
 
-**A871.** B. seedlings germinate only when there is enough water to grow, flower and set seed before the soil dries out
+**A879.** B. seedlings germinate only when there is enough water to grow, flower and set seed before the soil dries out
 <!-- id: bio12a3-aus-12 -->
 
 Explanation: Germinating after heavy rain gives seedlings enough moisture to complete their short life cycle before drought returns. Germinating in the dry season would usually lead to death, and seed coats do not store water for the adult plant.
 
-**A872.** C. warmer and less windy, which reduces heat loss and water loss
+**A880.** C. warmer and less windy, which reduces heat loss and water loss
 <!-- id: bio12a3-aus-13 -->
 
 Explanation: A dense, low cushion creates a warmer, more sheltered microclimate, reducing heat loss and drying out. Higher winds increase water loss and do not improve photosynthesis, and the cushion shape does not help disperse seeds further.
 
-**A873.** D. shed rainwater quickly, so the leaf dries and fungi and algae cannot grow on it
+**A881.** D. shed rainwater quickly, so the leaf dries and fungi and algae cannot grow on it
 <!-- id: bio12a3-aus-14 -->
 
 Explanation: Drip tips channel water off the leaf quickly, so leaves dry faster and epiphylls (fungi and algae) are less likely to grow. Leaves do not absorb water through their upper surface, and the tip does not change light absorption much.
 
-**A874.** A. gulps air at the surface and takes up oxygen through a single lung
+**A882.** A. gulps air at the surface and takes up oxygen through a single lung
 <!-- id: bio12a3-aus-15 -->
 
 Explanation: Queensland lungfish have a single lung-like organ and gulp air at the surface when dissolved oxygen falls. Burrowing into mud is a trait of African lungfish, not this species, and gills cannot extract oxygen from air.
 
-**A875.** C. a behavioural adaptation for regulating body temperature
+**A883.** C. a behavioural adaptation for regulating body temperature
 <!-- id: bio12a3-aus-16 -->
 
 Explanation: Basking is an action the lizard performs to raise its body temperature, so it is behavioural. Structural adaptations are physical body features, and basking does not conserve water.
 
-**A876.** A. modified hairs
+**A884.** A. modified hairs
 <!-- id: bio12a3-aus-17 -->
 
 Explanation: Echidna spines are modified hairs made of keratin that protect the animal from predators. Scales and feathers are different structures found in reptiles and birds, and the spines are not claws.
 
-**A877.** D. convert nitrogen gas (N₂) from the air into ammonia that the plant can use
+**A885.** D. convert nitrogen gas (N₂) from the air into ammonia that the plant can use
 <!-- id: bio12a3-aus-18 -->
 
 Explanation: Rhizobia bacteria in root nodules fix atmospheric nitrogen into ammonia, which the plant uses to make proteins and other compounds. The bacteria do not dissolve phosphate, nitrate in roots is not a water store, and nitrogen gas is not used directly to make chlorophyll.
 
-**A878.** B. avoid the high temperatures and dry conditions of the lowland plains, saving water and energy
+**A886.** B. avoid the high temperatures and dry conditions of the lowland plains, saving water and energy
 <!-- id: bio12a3-aus-19 -->
 
 Explanation: Bogong moths rest in cool caves over summer, which avoids the heat and drought of the lowlands and saves energy and water. The moths are already adults when they migrate, so the caves do not promote growth.
 
-**A879.** A. three times greater
+**A887.** A. three times greater
 <!-- id: bio12a3-aus-20 -->
 
 Explanation: For similar shapes, surface area scales with length squared and volume with length cubed, so the ratio falls as length increases; here it is 15 ÷ 5 = 3 times greater for the small rodent. Squaring the length ratio (nine times) or cubing it (27 times) gives the wrong answer.
 
-**A880.** Structural: a very long caecum (around 2 m) that houses microbes which ferment cellulose and help break down toxic compounds [1]; behavioural: sleeps for around 18 hours or more each day, which reduces energy use on a low-energy diet [1].
+**A888.** Structural: a very long caecum (around 2 m) that houses microbes which ferment cellulose and help break down toxic compounds [1]; behavioural: sleeps for around 18 hours or more each day, which reduces energy use on a low-energy diet [1].
 <!-- id: bio12a3-aus-21 -->
 
 Explanation: One mark for a structural feature such as the long caecum with fermenting microbes, one for a behaviour such as long sleep saving energy. Two structural features only earn one mark.
 
-**A881.** (i) behavioural: an action the emu performs to find food and water [1]; (ii) structural: a physical feature of the body covering [1].
+**A889.** (i) behavioural: an action the emu performs to find food and water [1]; (ii) structural: a physical feature of the body covering [1].
 <!-- id: bio12a3-aus-22 -->
 
 Explanation: One mark per correct classification with a reason. Nomadic movement is behavioural; dense fur is structural. Calling fur physiological is the usual slip.
 
-**A882.** Gliding lets it cross between widely spaced trees with much less energy than travelling along the ground [1]; this allows it to reach scattered feeding sites, such as flowering eucalypts and trees with sap or insects, more quickly [1]; it avoids ground predators during travel, so more time and energy go into finding food [1].
+**A890.** Gliding lets it cross between widely spaced trees with much less energy than travelling along the ground [1]; this allows it to reach scattered feeding sites, such as flowering eucalypts and trees with sap or insects, more quickly [1]; it avoids ground predators during travel, so more time and energy go into finding food [1].
 <!-- id: bio12a3-aus-23 -->
 
 Explanation: One mark each for gliding saving energy between trees, reaching scattered food sooner, and avoiding ground predators. Saying sugar gliders fly confuses gliding with powered flight.
 
-**A883.** The mother can bask and move between sunny and shaded sites to keep herself and her developing embryos warmer than the cold surroundings [1]; the young develop inside the mother, so they are protected from frost and cold, and are born early enough in the season to feed and grow before winter [1].
+**A891.** The mother can bask and move between sunny and shaded sites to keep herself and her developing embryos warmer than the cold surroundings [1]; the young develop inside the mother, so they are protected from frost and cold, and are born early enough in the season to feed and grow before winter [1].
 <!-- id: bio12a3-aus-24 -->
 
 Explanation: One mark for the mother keeping embryos warm by basking, one for young being protected and born in time to grow before winter. Eggs in cold soil developing slowly is the comparison that makes the point.
 
-**A884.** An animal whose body temperature depends mainly on external sources of heat, such as the sun, rather than on heat produced by its own metabolism [1].
+**A892.** An animal whose body temperature depends mainly on external sources of heat, such as the sun, rather than on heat produced by its own metabolism [1].
 <!-- id: bio12a3-aus-25 -->
 
 Explanation: One mark for body temperature depending mainly on external heat sources. Calling ectotherms "cold-blooded" is not accepted as a definition.
 
-**A885.** Structural: tough, armoured skin of bony plates (scutes) that reduces water loss and protects against injury [1]; behavioural: basks on riverbanks in the morning to warm up before hunting [1]; behavioural: builds mound nests from vegetation whose decomposition generates heat for the eggs [1].
+**A893.** Structural: tough, armoured skin of bony plates (scutes) that reduces water loss and protects against injury [1]; behavioural: basks on riverbanks in the morning to warm up before hunting [1]; behavioural: builds mound nests from vegetation whose decomposition generates heat for the eggs [1].
 <!-- id: bio12a3-aus-26 -->
 
 Explanation: One mark per adaptation that is correctly described and classified. An adaptation with the wrong classification, such as calling basking physiological, does not earn its mark.
 
-**A886.** Fleshy leaves store water and have a thick cuticle that reduces water loss [1]; a low, trailing growth habit reduces exposure to wind and heat [1]; stems root at the nodes, so the plant anchors itself in shifting sand [1]; it spreads vegetatively along the ground, allowing it to colonise and hold dune sand after disturbance [1].
+**A894.** Fleshy leaves store water and have a thick cuticle that reduces water loss [1]; a low, trailing growth habit reduces exposure to wind and heat [1]; stems root at the nodes, so the plant anchors itself in shifting sand [1]; it spreads vegetatively along the ground, allowing it to colonise and hold dune sand after disturbance [1].
 <!-- id: bio12a3-aus-27 -->
 
 Explanation: One mark per feature with how it helps (water storage, low growth, rooting in sand, spreading to hold dunes). Listing features without saying what each does earns half credit at most.
 
-**A887.** The frog sheds layers of skin that harden into a cocoon around its body while it sits in mud [1]; the cocoon reduces evaporative water loss from the skin, so the water stored in its body lasts longer [1].
+**A895.** The frog sheds layers of skin that harden into a cocoon around its body while it sits in mud [1]; the cocoon reduces evaporative water loss from the skin, so the water stored in its body lasts longer [1].
 <!-- id: bio12a3-aus-28 -->
 
 Explanation: One mark for shed skin layers forming a cocoon, one for the cocoon reducing water loss so stored water lasts. Saying the cocoon stores water itself is incorrect.
 
-**A888.** C. structural
+**A896.** C. structural
 <!-- id: bio12a3-aus-29 -->
 
 Explanation: The hairs and the silvery surface are physical features of the leaf, so they are structural. The reflected light and trapped humid air reduce heat gain and water loss. Physiological adaptations are internal processes such as producing concentrated urine, and behavioural adaptations are actions such as sheltering.
 
-**A889.** A. lose body heat from the blood vessels in the ears, helping the bilby regulate its body temperature
+**A897.** A. lose body heat from the blood vessels in the ears, helping the bilby regulate its body temperature
 <!-- id: bio12a3-aus-30 -->
 
 Explanation: Large, well-vascularised ears act as radiators, releasing heat when the bilby is hot. Hearing is a real function of the ears, but the blood vessels point to heat exchange. Blood vessels in the ears do not store water, and display is not the main role of these ears.
 
-**A890.** Torpor lowers the animal's body temperature and metabolic rate, so it uses much less energy [1]; this allows it to survive on stored body fat and limited food through the cold winter months when food is scarce [1].
+**A898.** Torpor lowers the animal's body temperature and metabolic rate, so it uses much less energy [1]; this allows it to survive on stored body fat and limited food through the cold winter months when food is scarce [1].
 <!-- id: bio12a3-aus-31 -->
 
 Explanation: One mark for lower body temperature and metabolic rate saving energy, one for surviving on fat reserves through winter. Calling torpor hibernation is acceptable only if the energy saving is explained.
 
-**A891.** B. Seeds land on cleared ground with less competition and nutrients from ash
+**A899.** B. Seeds land on cleared ground with less competition and nutrients from ash
 <!-- id: vce-bio12-au-c1 -->
 
 Explanation: This serotiny times germination for when conditions favour seedlings. Eucalypts use epicormic buds and lignotubers to regrow after fire.
 
 #### Interdependencies and keystone species
 
-**A892.** B. has a disproportionately large effect on ecosystem structure relative to its abundance
+**A900.** B. has a disproportionately large effect on ecosystem structure relative to its abundance
 <!-- id: bio12a3-inter-1 -->
 
 Explanation: A keystone species has an effect on community structure that is far larger than its numbers would suggest. Removing it causes big changes. Keystone species are often predators but do not have to be: ecosystem engineers and pollinators can also be keystone species.
 
-**A893.** C. mutualism
+**A901.** C. mutualism
 <!-- id: bio12a3-inter-2 -->
 
 Explanation: Both species benefit (+/+), so this is mutualism. In commensalism one species benefits and the other is unaffected (+/0). In parasitism one benefits at the other's expense (+/−).
 
-**A894.** A. a trophic cascade
+**A902.** A. a trophic cascade
 <!-- id: bio12a3-inter-3 -->
 
 Explanation: A trophic cascade happens when a change at one trophic level (fewer predators) spreads through the food web: urchins increase and graze down the kelp. Biomagnification is the build-up of toxins up a food chain, which is a different process.
 
-**A895.** C. parasitism
+**A903.** C. parasitism
 <!-- id: bio12a3-inter-4 -->
 
 Explanation: Mistletoe takes water and minerals through haustoria while the host gets no benefit, so it is parasitism (+/−). Mistletoe is a hemiparasite because it still photosynthesises, but its relationship with the host is still parasitic. Its berries and nectar do support many birds and insects.
 
-**A896.** B. Dingoes suppress fox and cat numbers, reducing predation pressure on small native mammals
+**A904.** B. Dingoes suppress fox and cat numbers, reducing predation pressure on small native mammals
 <!-- id: bio12a3-inter-5 -->
 
 Explanation: Dingoes kill and scare away foxes and cats (mesopredators). When dingoes are removed, mesopredators are released, they increase and they prey more heavily on small native mammals. This is mesopredator release, a form of trophic cascade.
 
-**A897.** Intraspecific competition is competition for limited resources between individuals of the same species, e.g. male red kangaroos competing for mates, or eucalypt seedlings of one species competing for light; interspecific competition is competition between individuals of different species for the same resource, e.g. introduced European honeybees and native bees competing for nectar and tree hollows, or rabbits and native herbivores competing for grasses.
+**A905.** Intraspecific competition is competition for limited resources between individuals of the same species, e.g. male red kangaroos competing for mates, or eucalypt seedlings of one species competing for light; interspecific competition is competition between individuals of different species for the same resource, e.g. introduced European honeybees and native bees competing for nectar and tree hollows, or rabbits and native herbivores competing for grasses.
 <!-- id: bio12a3-inter-6 -->
 
 Explanation: One mark for each definition, one for correct Australian examples of both. Mixing up "inter" (between species) and "intra" (within a species) is the common error and costs two marks.
 
-**A898.** Flying foxes pollinate the flowers of many native trees (e.g. eucalypts) as they feed on nectar; they disperse seeds over long distances, often tens of kilometres, which helps regenerate forests and maintain gene flow between fragmented patches; because many plant species depend on them and, in turn, many other animals depend on those plants, losing flying foxes would have a disproportionately large effect on forest structure.
+**A906.** Flying foxes pollinate the flowers of many native trees (e.g. eucalypts) as they feed on nectar; they disperse seeds over long distances, often tens of kilometres, which helps regenerate forests and maintain gene flow between fragmented patches; because many plant species depend on them and, in turn, many other animals depend on those plants, losing flying foxes would have a disproportionately large effect on forest structure.
 <!-- id: bio12a3-inter-7 -->
 
 Explanation: One mark each for pollination, long-distance seed dispersal, and the disproportionate effect of their loss on the forest. Describing flying foxes as common does not make them keystone.
 
-**A899.** The skink population would decrease; grasshoppers are the skinks' food source, so less food would lead to lower survival and reproduction of skinks (and they may face greater predation pressure as kookaburras have less alternative prey).
+**A907.** The skink population would decrease; grasshoppers are the skinks' food source, so less food would lead to lower survival and reproduction of skinks (and they may face greater predation pressure as kookaburras have less alternative prey).
 <!-- id: bio12a3-inter-8 -->
 
 Explanation: One mark for predicting a decrease, one for explaining that skinks lose their food source. Saying skinks increase because they have less competition from grasshoppers misreads the web.
 
-**A900.** B. commensalism
+**A908.** B. commensalism
 <!-- id: bio12a3-inter-9 -->
 
 Explanation: The barnacles benefit while the whale is unaffected, which is commensalism (+/0). Mutualism would require the whale to benefit too, and parasitism would require the whale to be harmed.
 
-**A901.** C. amensalism
+**A909.** C. amensalism
 <!-- id: bio12a3-inter-10 -->
 
 Explanation: One species is harmed while the other is unaffected, which is amensalism (−/0). Commensalism is the reverse pattern, where one species benefits and the other is unaffected (+/0).
 
-**A902.** D. mutualism
+**A910.** D. mutualism
 <!-- id: bio12a3-inter-11 -->
 
 Explanation: Both partners benefit (+/+), which is mutualism. Parasitism would mean one partner benefits at the other's expense, and commensalism would mean only one partner benefits.
 
-**A903.** A. parasitism
+**A911.** A. parasitism
 <!-- id: bio12a3-inter-12 -->
 
 Explanation: The cuckoo benefits at the thornbill's expense (+/−), which is brood parasitism, a form of parasitism. Competition would involve both species using the same limited resource, which is not the main pattern here.
 
-**A904.** B. predation
+**A912.** B. predation
 <!-- id: bio12a3-inter-13 -->
 
 Explanation: The owl kills and eats the possum, so the owl benefits and the possum is harmed (+/−), which is predation. Parasitism involves a parasite living on or in a host that is usually not killed quickly.
 
-**A905.** C. The presence or absence of an indicator species reflects environmental conditions, while a keystone species has a large effect on community structure relative to its abundance
+**A913.** C. The presence or absence of an indicator species reflects environmental conditions, while a keystone species has a large effect on community structure relative to its abundance
 <!-- id: bio12a3-inter-14 -->
 
 Explanation: An indicator species shows the condition of an environment, such as lichens reflecting air quality, but removing it does not usually reshape the community. The other statements wrongly link these terms to abundance, feeding role or range.
 
-**A906.** D. a wombat whose burrows provide shelter for many other species
+**A914.** D. a wombat whose burrows provide shelter for many other species
 <!-- id: bio12a3-inter-15 -->
 
 Explanation: Ecosystem engineers physically change the habitat, and the wombat's burrows create shelter used by many other species. Feeding on leaves or hunting does not change the habitat, and abundance alone does not make a species an ecosystem engineer.
 
-**A907.** A. a fungus breaking down a fallen eucalypt log
+**A915.** A. a fungus breaking down a fallen eucalypt log
 <!-- id: bio12a3-inter-16 -->
 
 Explanation: Decomposers such as fungi and bacteria break down dead organic matter and return nutrients to the soil. The turtle, koala and dingo all eat living organisms, so they are consumers.
 
-**A908.** C. cannot coexist indefinitely in the same place, and one is eventually eliminated
+**A916.** C. cannot coexist indefinitely in the same place, and one is eventually eliminated
 <!-- id: bio12a3-inter-17 -->
 
 Explanation: Two species using exactly the same resources compete directly, so the less competitive species is eventually eliminated. Niche partitioning, which evolves over time, is how species avoid exclusion, so it is not the prediction of the principle.
 
-**A909.** D. reduced competition through resource partitioning
+**A917.** D. reduced competition through resource partitioning
 <!-- id: bio12a3-inter-18 -->
 
 Explanation: Feeding in different parts of the trees reduces the overlap in the resource used, which is resource partitioning, and this lowers competition. Extinction is not described, the birds are not benefiting each other, and no predator is changing lower trophic levels.
 
-**A910.** A. 200 kJ
+**A918.** A. 200 kJ
 <!-- id: bio12a3-inter-19 -->
 
 Explanation: About 10% is passed on at each level, so 20 000 kJ becomes 2 000 kJ for the grasshoppers and then 200 kJ for the lizards. The value of 2 000 kJ is only one transfer, and 20 kJ wrongly applies a third 10% transfer.
 
-**A911.** B. primary consumer
+**A919.** B. primary consumer
 <!-- id: bio12a3-inter-20 -->
 
 Explanation: A primary consumer eats producers, so a bird that feeds on plant nectar and pollen is a primary consumer. Producers make their own food, secondary consumers eat other animals, and decomposers break down dead matter.
 
-**A912.** C. one species benefits and the other is unaffected
+**A920.** C. one species benefits and the other is unaffected
 <!-- id: bio12a3-inter-21 -->
 
 Explanation: The + shows that one species gains a benefit and the 0 shows that the other is unaffected, which is commensalism. A (+/−) pattern means one species benefits while the other is harmed, and a (+/+) pattern means both benefit.
 
-**A913.** The position an organism occupies in a food chain or food web, based on its feeding relationship and source of energy [1]
+**A921.** The position an organism occupies in a food chain or food web, based on its feeding relationship and source of energy [1]
 <!-- id: bio12a3-inter-22 -->
 
 Explanation: One mark for the feeding position of an organism in a food chain or web. Defining it as an organism's habitat or size earns nothing.
 
-**A914.** At each trophic level about 90% of the energy is lost, mainly as heat from respiration, and so is not passed on to the next level [1]; by the top level too little energy remains to support a viable population of consumers [1]
+**A922.** At each trophic level about 90% of the energy is lost, mainly as heat from respiration, and so is not passed on to the next level [1]; by the top level too little energy remains to support a viable population of consumers [1]
 <!-- id: bio12a3-inter-23 -->
 
 Explanation: One mark for energy lost (mostly as heat) at each level, one for too little energy left to support another level. Saying energy is "used up" without saying it is lost as heat is weaker.
 
-**A915.** The fungal hyphae extend the tree's root system, increasing the absorption of water and mineral nutrients such as phosphorus for the tree [1]; in return the tree supplies the fungus with sugars produced by photosynthesis [1]
+**A923.** The fungal hyphae extend the tree's root system, increasing the absorption of water and mineral nutrients such as phosphorus for the tree [1]; in return the tree supplies the fungus with sugars produced by photosynthesis [1]
 <!-- id: bio12a3-inter-24 -->
 
 Explanation: One mark for fungi increasing water and mineral uptake for the tree, one for the tree supplying sugars to the fungus. Describing only one direction of benefit loses a mark.
 
-**A916.** A keystone species has a disproportionately large effect on community structure relative to its abundance, so a common species is only a keystone if its removal causes major changes to the community [1]; many abundant species can be replaced by other species, so their loss would have only small effects on other organisms [1]
+**A924.** A keystone species has a disproportionately large effect on community structure relative to its abundance, so a common species is only a keystone if its removal causes major changes to the community [1]; many abundant species can be replaced by other species, so their loss would have only small effects on other organisms [1]
 <!-- id: bio12a3-inter-25 -->
 
 Explanation: One mark for keystone meaning an effect out of proportion to abundance, one for common species often being replaceable. Saying keystone species must be rare overstates the idea.
 
-**A917.** In predation, the predator kills and eats its prey, so the prey is harmed immediately [1]; in parasitism, the parasite lives on or in the host and gains nutrients from it while usually not killing it quickly [1]
+**A925.** In predation, the predator kills and eats its prey, so the prey is harmed immediately [1]; in parasitism, the parasite lives on or in the host and gains nutrients from it while usually not killing it quickly [1]
 <!-- id: bio12a3-inter-26 -->
 
 Explanation: One mark for predation (predator kills and eats prey), one for parasitism (lives on or in a living host, usually not killing it quickly). Saying parasites never harm the host is wrong.
 
-**A918.** Quolls that eat cane toads are poisoned and die, so the quoll population declines [1]; with fewer quolls, predation pressure on the quoll's prey, such as insects and small vertebrates, is reduced, so prey numbers are likely to increase [1]; changes in the prey population may then affect other species that depend on the prey or compete with it [1]
+**A926.** Quolls that eat cane toads are poisoned and die, so the quoll population declines [1]; with fewer quolls, predation pressure on the quoll's prey, such as insects and small vertebrates, is reduced, so prey numbers are likely to increase [1]; changes in the prey population may then affect other species that depend on the prey or compete with it [1]
 <!-- id: bio12a3-inter-27 -->
 
 Explanation: One mark for quolls dying after eating toads, one for less predation so prey increase, one for further flow-on effects. Saying cane toads eat quolls misreads the mechanism.
 
-**A919.** Termites physically change the environment by moving soil and building mounds and tunnels, which alters soil structure, drainage and the distribution of nutrients [1]; these structures create shelter and habitat for other invertebrates and small animals [1]; if termites were removed, these species would lose their shelter and could decline [1]
+**A927.** Termites physically change the environment by moving soil and building mounds and tunnels, which alters soil structure, drainage and the distribution of nutrients [1]; these structures create shelter and habitat for other invertebrates and small animals [1]; if termites were removed, these species would lose their shelter and could decline [1]
 <!-- id: bio12a3-inter-28 -->
 
 Explanation: One mark each for termites changing soil and building structures, those structures providing habitat, and an effect on other species if termites were lost. Describing termites only as decomposers misses the engineer idea.
 
-**A920.** Water fleas receive 10% of 60 000 kJ = 6000 kJ [1]; small fish receive 10% of 6000 kJ = 600 kJ [1]; kingfisher receives 10% of 600 kJ = 60 kJ [1]
+**A928.** Water fleas receive 10% of 60 000 kJ = 6000 kJ [1]; small fish receive 10% of 6000 kJ = 600 kJ [1]; kingfisher receives 10% of 600 kJ = 60 kJ [1]
 <!-- id: bio12a3-inter-29 -->
 
 Explanation: One mark for each 10% step: 6000 kJ, 600 kJ, 60 kJ. Taking 10% only once, or giving 600 kJ to the kingfisher, are the common slips.
 
-**A921.** Dugongs and green turtles lose their main food source, so their survival and reproduction decline [1]; juvenile fish and prawns lose their shelter and nursery habitat, so their numbers fall [1]; larger predators of these fish and prawns lose prey and may also decline [1]; reduced seagrass means less sediment is trapped and stabilised, increasing turbidity and harming other organisms such as filter feeders and corals [1]
+**A929.** Dugongs and green turtles lose their main food source, so their survival and reproduction decline [1]; juvenile fish and prawns lose their shelter and nursery habitat, so their numbers fall [1]; larger predators of these fish and prawns lose prey and may also decline [1]; reduced seagrass means less sediment is trapped and stabilised, increasing turbidity and harming other organisms such as filter feeders and corals [1]
 <!-- id: bio12a3-inter-30 -->
 
 Explanation: One mark each for herbivores losing food, juveniles losing nursery habitat, predators losing prey, and a wider effect such as more sediment. Listing affected species without saying why each changes earns little.
 
-**A922.** D. mutualism, because the wasp and the fig both benefit and depend on each other to reproduce
+**A930.** D. mutualism, because the wasp and the fig both benefit and depend on each other to reproduce
 <!-- id: bio12a3-inter-31 -->
 
 Explanation: The fig provides a brood site and the wasp pollinates the fig, so both partners benefit (+/+), which is mutualism. Parasitism and predation would each harm one partner, and commensalism would leave the fig unaffected.
 
-**A923.** D. Urchin numbers rise and kelp forests decline, reducing habitat for many species
+**A931.** Elk density halved (12 to 6 per km²) [1]; mean willow height tripled (0.8 m to 2.4 m) [1]; wolves killed elk and changed where elk fed, so fewer young willows were eaten [1]; so the effect of the predator passed down the food chain to the plants (a trophic cascade) [1].
+<!-- id: bio12a3-inter-32 -->
+
+Explanation: The data show a link over time. Other factors, such as rainfall, could also have played a part.
+
+**A932.** D. Urchin numbers rise and kelp forests decline, reducing habitat for many species
 <!-- id: vce-bio12-ks-c1 -->
 
 Explanation: A keystone species has an effect on its ecosystem far larger than its abundance suggests.
 
 #### Aboriginal and Torres Strait Islander ecological knowledge
 
-**A924.** B. small, cool, patchy fires lit at particular times of year, creating a mosaic of burnt and unburnt areas
+**A933.** B. small, cool, patchy fires lit at particular times of year, creating a mosaic of burnt and unburnt areas
 <!-- id: bio12a3-ik-1 -->
 
 Explanation: Cultural burning uses low-intensity, cool, patchy fires, often in the cooler months or early dry season, guided by Country, plants and animals. The resulting mosaic cuts fuel loads, protects fire-sensitive species and supports regrowth of food plants.
 
-**A925.** B. It reduces fuel loads and provides refuges and a range of habitat ages for different species
+**A934.** B. It reduces fuel loads and provides refuges and a range of habitat ages for different species
 <!-- id: bio12a3-ik-2 -->
 
 Explanation: Patches of different ages break up continuous fuel, so the risk of large, intense wildfires goes down. They also give animals unburnt refuges to shelter in and fresh regrowth to feed on, which supports biodiversity.
 
-**A926.** B. detailed observation of local indicators such as weather, flowering of plants and animal behaviour
+**A935.** B. detailed observation of local indicators such as weather, flowering of plants and animal behaviour
 <!-- id: bio12a3-ik-3 -->
 
 Explanation: These calendars come from long-term observation of local environmental cues, such as winds, rain, plants flowering and animals breeding or migrating. They often recognise more than four seasons, and the cues signal when to hunt, gather or burn.
 
-**A927.** B. used detailed knowledge of the short-finned eel's life cycle and seasonal movements to build sustainable aquaculture systems
+**A936.** B. used detailed knowledge of the short-finned eel's life cycle and seasonal movements to build sustainable aquaculture systems
 <!-- id: bio12a3-ik-4 -->
 
 Explanation: The Budj Bim system of channels, weirs and ponds was built to trap and hold short-finned eels (kooyang) during their seasonal migrations. It is among the world's oldest aquaculture systems and reflects detailed ecological knowledge. Budj Bim is World Heritage listed.
 
-**A928.** C. Working with Traditional Owners combines long-term, place-based knowledge with scientific methods, for example in ranger programs and fire management
+**A937.** C. Working with Traditional Owners combines long-term, place-based knowledge with scientific methods, for example in ranger programs and fire management
 <!-- id: bio12a3-ik-5 -->
 
 Explanation: Traditional knowledge is built from observing particular places over thousands of years. Combined with scientific monitoring in partnership with Traditional Owners (for example Indigenous ranger programs and savanna burning), it improves land and sea management. Using this knowledge needs consultation and respect for cultural and intellectual property.
 
-**A929.** Cool, low-intensity burns at the right time remove understorey fuel such as dry grass and leaf litter, so later fires have less fuel and are less intense; burning in small patches creates a mosaic of different-aged vegetation that acts as firebreaks and gives animals refuges; regrowth after burning provides fresh food for herbivores and promotes germination of fire-adapted plants, maintaining a diversity of habitats and species.
+**A938.** Cool, low-intensity burns at the right time remove understorey fuel such as dry grass and leaf litter, so later fires have less fuel and are less intense; burning in small patches creates a mosaic of different-aged vegetation that acts as firebreaks and gives animals refuges; regrowth after burning provides fresh food for herbivores and promotes germination of fire-adapted plants, maintaining a diversity of habitats and species.
 <!-- id: bio12a3-ik-6 -->
 
 Explanation: One mark each for cool burns reducing fuel, patchy burns making a mosaic of refuges and breaks, and regrowth supporting diverse species. Saying burning removes all vegetation misdescribes cultural burning.
 
-**A930.** Example: in parts of south-eastern Australia the flowering of certain wattles signals that fish such as mullet are running or that eels are moving (accept other valid examples, e.g. flowering of a plant indicating turtles or dugong are fat and ready to hunt); such indicators are reliable because both species respond to the same seasonal environmental cues (e.g. temperature, day length, rainfall), so their life cycle events happen at consistent times relative to each other.
+**A939.** Example: in parts of south-eastern Australia the flowering of certain wattles signals that fish such as mullet are running or that eels are moving (accept other valid examples, e.g. flowering of a plant indicating turtles or dugong are fat and ready to hunt); such indicators are reliable because both species respond to the same seasonal environmental cues (e.g. temperature, day length, rainfall), so their life cycle events happen at consistent times relative to each other.
 <!-- id: bio12a3-ik-7 -->
 
 Explanation: One mark for a valid example linking one species to another or to the environment, one for both responding to the same seasonal cues. An example without the biological reason earns only one mark.
 
-**A931.** Knowledge of breeding seasons, feeding grounds and population changes guides when and where hunting occurs, avoiding times when animals are breeding; community-based management plans and cultural rules limit how many animals are taken and which individuals (e.g. avoiding pregnant females or young), helping keep populations stable.
+**A940.** Knowledge of breeding seasons, feeding grounds and population changes guides when and where hunting occurs, avoiding times when animals are breeding; community-based management plans and cultural rules limit how many animals are taken and which individuals (e.g. avoiding pregnant females or young), helping keep populations stable.
 <!-- id: bio12a3-ik-8 -->
 
 Explanation: One mark per way, each linking knowledge or a rule to keeping populations stable. Answers that only say "they hunt less" without a mechanism earn half credit at most.
 
-**A932.** A. knowledge built over many generations through close observation of particular places and passed on through language, stories and practice
+**A941.** A. knowledge built over many generations through close observation of particular places and passed on through language, stories and practice
 <!-- id: bio12a3-ik-9 -->
 
 Explanation: Traditional Ecological Knowledge is cumulative and place-based, built up over many generations and transmitted through language, stories and practice. The idea that it is purely spiritual ignores its detailed, practical information about species and seasons, and it is not a fixed list recorded by early explorers.
 
-**A933.** B. reduce the fuel that would otherwise feed larger, hotter late-season wildfires and their greenhouse gas emissions
+**A942.** B. reduce the fuel that would otherwise feed larger, hotter late-season wildfires and their greenhouse gas emissions
 <!-- id: bio12a3-ik-10 -->
 
 Explanation: Early dry season fires are cooler and patchy, so they leave less fuel for the hotter, larger wildfires that tend to occur late in the season. The idea that the hottest fires clear ground best is a common mistake, because intense fire damages habitat and is not the goal of cultural burning.
 
-**A934.** C. remove water-soluble toxins before the seed was eaten
+**A943.** C. remove water-soluble toxins before the seed was eaten
 <!-- id: bio12a3-ik-11 -->
 
 Explanation: The toxins in cycad seeds dissolve in water, so leaching removes them and makes the seed safe to eat. Fermentation and softening can be part of other food preparation, but neither removes the toxins, which is why they are not the purpose here.
 
-**A935.** D. land or sea country that Traditional Owners have voluntarily dedicated for conservation, managed under their own plans and knowledge
+**A944.** D. land or sea country that Traditional Owners have voluntarily dedicated for conservation, managed under their own plans and knowledge
 <!-- id: bio12a3-ik-12 -->
 
 Explanation: Indigenous Protected Areas are voluntarily dedicated by Indigenous landowners and managed for conservation and culture, often in partnership with governments. The national park option is wrong because these areas actively include cultural land management such as cultural burning.
 
-**A936.** A. the remaining seed allows the plant population to regenerate and still feeds wildlife
+**A945.** A. the remaining seed allows the plant population to regenerate and still feeds wildlife
 <!-- id: bio12a3-ik-13 -->
 
 Explanation: Leaving seed lets plants regenerate and provides food for birds and other animals. The claims that plants cannot be harmed, or that damage boosts seed production, are not sound grounds for sustainable harvest.
 
-**A937.** B. obligations to care for those species, which can limit when and how much of them is taken
+**A946.** B. obligations to care for those species, which can limit when and how much of them is taken
 <!-- id: bio12a3-ik-14 -->
 
 Explanation: Kinship and totem relationships can carry responsibilities to care for and protect particular species, so people may limit when and how much they take. The idea that species are bought and sold describes a commercial system that is not part of traditional management.
 
-**A938.** C. replanting parts of the tuber and returning later, so the patch can supply food in future seasons
+**A947.** C. replanting parts of the tuber and returning later, so the patch can supply food in future seasons
 <!-- id: bio12a3-ik-15 -->
 
 Explanation: Tending a patch by replanting and returning to it increases future harvests and keeps the food supply sustainable. Clearing a patch completely undermines future yield, and importing non-native crops is not part of traditional management.
 
-**A939.** D. heat and smoke can trigger germination or resprouting, and reduced competition gives these species room to grow
+**A948.** D. heat and smoke can trigger germination or resprouting, and reduced competition gives these species room to grow
 <!-- id: bio12a3-ik-16 -->
 
 Explanation: Smoke and heat can break seed dormancy or stimulate resprouting in many fire-adapted species, and reduced competition helps seedlings establish. The claims that fire kills all seeds or changes soil acidity are common misconceptions and do not describe how these species respond.
 
-**A940.** B. hot fire can kill fire-sensitive rainforest plants and the animals that depend on them
+**A949.** B. hot fire can kill fire-sensitive rainforest plants and the animals that depend on them
 <!-- id: bio12a3-ik-17 -->
 
 Explanation: Rainforest edges contain many fire-sensitive species, so a hot fire can destroy them and the animals that rely on them. The idea that rainforest is fire-resistant is a common mistake, because its margins are often damaged by fire.
 
-**A941.** B. these birds must drink daily, so they fly to water in the early morning and late afternoon along predictable paths
+**A950.** B. these birds must drink daily, so they fly to water in the early morning and late afternoon along predictable paths
 <!-- id: bio12a3-ik-18 -->
 
 Explanation: Many seed-eating birds need to drink every day, so their flights to water at dawn and dusk show the direction and distance to water. The claims about storing water in crops, or nesting only near water, are not supported as reasons for this method.
 
-**A942.** C. watching the foraging bees and following their flight lines back to the hollow
+**A951.** C. watching the foraging bees and following their flight lines back to the hollow
 <!-- id: bio12a3-ik-19 -->
 
 Explanation: Foraging worker bees fly in fairly direct lines between flowers and their nest, so following their flight paths can lead to the hollow. Cutting into trees harms the colony, and the other options are guesses that do not track the bees.
 
-**A943.** A. whether the edges of the print are sharp or crumbled, and whether wind, rain or dew has altered it
+**A952.** A. whether the edges of the print are sharp or crumbled, and whether wind, rain or dew has altered it
 <!-- id: bio12a3-ik-20 -->
 
 Explanation: Sharp, unweathered edges and an undisturbed surface suggest a recent track, while wind, rain or dew soften and fill it in over time. Stride length mainly indicates the animal's size and gait, not its age, and the number of tracks says nothing about when a single track was made.
 
-**A944.** A. the knowledge belongs to the people who hold it, and some may be culturally restricted or sacred
+**A953.** A. the knowledge belongs to the people who hold it, and some may be culturally restricted or sacred
 <!-- id: bio12a3-ik-21 -->
 
 Explanation: Traditional Owners hold cultural and intellectual property rights over their knowledge, and some of it may be restricted by cultural law. The idea that knowledge is protected only when written down is a misconception, since much traditional knowledge is oral and still belongs to its holders.
 
-**A945.** D. the lowest tides expose intertidal shellfish that are otherwise underwater and hard to reach
+**A954.** D. the lowest tides expose intertidal shellfish that are otherwise underwater and hard to reach
 <!-- id: bio12a3-ik-22 -->
 
 Explanation: Low tides expose intertidal shellfish, making them accessible and reducing the effort needed to collect them. The claims about high tides pushing shellfish into shallow water, or about breeding timing, are misconceptions about how shellfish behave.
 
-**A946.** The ongoing responsibility of Traditional Owners to look after land, sea, plants, animals and cultural places, using their knowledge, law and practices [1].
+**A955.** The ongoing responsibility of Traditional Owners to look after land, sea, plants, animals and cultural places, using their knowledge, law and practices [1].
 <!-- id: bio12a3-ik-23 -->
 
 Explanation: One mark for the ongoing responsibility of Traditional Owners to look after land, sea and culture using their knowledge and law. Defining it as general environmental volunteering misses the cultural meaning.
 
-**A947.** It is based on long-term, direct observation of changes in species, seasons and water that short-term records would miss [1]; it captures local species interactions and environmental cues, so management can be tailored to that specific area [1].
+**A956.** It is based on long-term, direct observation of changes in species, seasons and water that short-term records would miss [1]; it captures local species interactions and environmental cues, so management can be tailored to that specific area [1].
 <!-- id: bio12a3-ik-24 -->
 
 Explanation: One mark for long-term observation capturing changes that short records miss, one for local detail letting management fit that place. "It is traditional" alone does not explain the value.
 
-**A948.** Consult the Traditional Owners and use their knowledge of timing, weather and seasonal indicators to choose when to burn [1]; assess fuel loads, wind and humidity, prepare firebreaks, then burn cool and in small patches [1]; monitor the results and plan a mosaic of burns of different ages over time to maintain habitat diversity [1].
+**A957.** Consult the Traditional Owners and use their knowledge of timing, weather and seasonal indicators to choose when to burn [1]; assess fuel loads, wind and humidity, prepare firebreaks, then burn cool and in small patches [1]; monitor the results and plan a mosaic of burns of different ages over time to maintain habitat diversity [1].
 <!-- id: bio12a3-ik-25 -->
 
 Explanation: One mark per step: consulting Traditional Owners on timing and indicators, preparing and burning safely in small patches, and monitoring outcomes over time. Leaving out consultation misses the point of cultural burning.
 
-**A949.** Sea Country includes the reefs, waters and animals that are part of people's culture and identity, so people hold detailed local knowledge of changes [1]; involving them gives management a basis in their rights, responsibilities and long-term care, which supports compliance and continuity [1].
+**A958.** Sea Country includes the reefs, waters and animals that are part of people's culture and identity, so people hold detailed local knowledge of changes [1]; involving them gives management a basis in their rights, responsibilities and long-term care, which supports compliance and continuity [1].
 <!-- id: bio12a3-ik-26 -->
 
 Explanation: One mark for people holding detailed local knowledge as part of their culture, one for their rights and long-term care supporting effective management. Saying scientists know nothing about the sea is not a fair reason.
 
-**A950.** Early dry season burns are cooler and patchy, so they reduce the fuel available for later fires [1]; this reduces the area burnt by late-season wildfires, which are hotter and more extensive and release more greenhouse gases in total [1]; savanna burning projects led by Traditional Owners can earn Australian Carbon Credit Units under the Emissions Reduction Fund for emissions avoided [1]; patchy burning also protects large trees and other vegetation that store carbon, so less carbon is lost [1].
+**A959.** Early dry season burns are cooler and patchy, so they reduce the fuel available for later fires [1]; this reduces the area burnt by late-season wildfires, which are hotter and more extensive and release more greenhouse gases in total [1]; savanna burning projects led by Traditional Owners can earn Australian Carbon Credit Units under the Emissions Reduction Fund for emissions avoided [1]; patchy burning also protects large trees and other vegetation that store carbon, so less carbon is lost [1].
 <!-- id: bio12a3-ik-27 -->
 
 Explanation: One mark each for cool early burns reducing fuel, fewer hot late-season fires and lower total emissions, carbon credit recognition, and protection of stored carbon in trees. Saying any burning lowers emissions misses the timing argument.
 
-**A951.** C. underground water flows beneath the dry creek bed, close enough to the surface to reach by digging
+**A960.** C. underground water flows beneath the dry creek bed, close enough to the surface to reach by digging
 <!-- id: bio12a3-ik-28 -->
 
 Explanation: Water moves through the sand and gravel beneath dry creek beds, so digging reaches it where it lies near the surface. Dew and rain stored in sand are not reliable sources, and floodwater does not stay in a hollow for long.
 
-**A952.** A fire moving into the wind spreads slowly with a low flame height, so it burns at lower intensity and is easier to control [1]; the cooler fire consumes less of the canopy and understorey, leaving unburnt patches and reducing the risk of large, hot wildfires later [1].
+**A961.** A fire moving into the wind spreads slowly with a low flame height, so it burns at lower intensity and is easier to control [1]; the cooler fire consumes less of the canopy and understorey, leaving unburnt patches and reducing the risk of large, hot wildfires later [1].
 <!-- id: bio12a3-ik-29 -->
 
 Explanation: One mark for a backing fire spreading slowly at low intensity, one for leaving unburnt patches and lowering later wildfire risk. Saying it moves against the wind "so it goes out" is not accurate.
 
-**A953.** The stone rows (weirs) funnelled fish into pools and enclosures as water levels fell, so fish could be caught when they were concentrated [1]; openings in the traps let smaller fish and many others pass upstream, which supports continued breeding and a sustainable catch [1].
+**A962.** The stone rows (weirs) funnelled fish into pools and enclosures as water levels fell, so fish could be caught when they were concentrated [1]; openings in the traps let smaller fish and many others pass upstream, which supports continued breeding and a sustainable catch [1].
 <!-- id: bio12a3-ik-30 -->
 
 Explanation: One mark for traps concentrating fish as water levels fell, one for openings letting many fish pass so breeding continues. Answers describing only the catch, without the escape route, lose the sustainability mark.
 
-**A954.** C. Cool, low-intensity, patchy burns timed by seasonal indicators, reducing fuel and promoting new growth
+**A963.** C. Cool, low-intensity, patchy burns timed by seasonal indicators, reducing fuel and promoting new growth
 <!-- id: vce-bio12-ak-c1 -->
 
 Explanation: Mosaic burning creates a patchwork of habitats and lowers the risk of intense bushfires; it is based on deep knowledge of Country.
+
+### Unit 1 AOS 3: Scientific investigations
+
+#### Planning a biological investigation
+
+**A964.** C. The light intensity that each stem is exposed to
+<!-- id: vce-bio12-planning-a-biological-investigation-1 -->
+
+Explanation: The independent variable is the one the students change on purpose. The distance moved in a set time is the dependent variable.
+
+**A965.** B. If the sucrose concentration outside the potato increases, then the potato will lose more mass, because more water will leave its cells.
+<!-- id: vce-bio12-planning-a-biological-investigation-2 -->
+
+Explanation: A hypothesis predicts how the dependent variable will respond and can be tested. The other options are a method, an aim and a definition.
+
+**A966.** D. How does temperature change the rate at which yeast cells divide?
+<!-- id: vce-bio12-planning-a-biological-investigation-3 -->
+
+Explanation: In a controlled experiment, one variable is changed while others are kept the same. The other questions suit fieldwork, classification and long-term data.
+
+**A967.** A. simulation
+<!-- id: vce-bio12-planning-a-biological-investigation-4 -->
+
+Explanation: A simulation uses a model to imitate how a system behaves, so that variables can be changed safely and quickly.
+
+**A968.** C. To reduce the effect of variation between individuals on the mean
+<!-- id: vce-bio12-planning-a-biological-investigation-5 -->
+
+Explanation: Living things vary, so a small sample may not represent the group. A larger sample doesn’t fix a faulty instrument.
+
+**A969.** B. Notes that a volunteer’s skin looked flushed and damp
+<!-- id: vce-bio12-planning-a-biological-investigation-6 -->
+
+Explanation: Qualitative data describe qualities in words. Quantitative data are counts or measurements.
+
+**A970.** A. An agar plate with yeast and a cream that has no antifungal chemical
+<!-- id: vce-bio12-planning-a-biological-investigation-7 -->
+
+Explanation: The control should differ only in the factor being tested, the antifungal chemical. Any slowing beyond the control is then due to that chemical.
+
+**A971.** A. Identify the hazards, assess the risks and plan controls such as gloves
+<!-- id: vce-bio12-planning-a-biological-investigation-8 -->
+
+Explanation: A risk assessment comes before the work. It covers sharp tools, biological material and disposal.
+
+**A972.** For example: to determine how light intensity affects the increase in height of bean seedlings over 14 days [1]; the dependent variable is the increase in height (in mm) [1].
+<!-- id: vce-bio12-planning-a-biological-investigation-9 -->
+
+Explanation: “Healthier” is too vague to measure. Any measurable response is acceptable.
+
+**A973.** Control the size of the agar cubes [1]; control the concentration of the dye [1]; if these also changed, any difference in the rate could not be put down to temperature alone (the results would not be valid) [1].
+<!-- id: vce-bio12-planning-a-biological-investigation-10 -->
+
+Explanation: Other suitable controlled variables include the type of agar and the time in the dye.
+
+**A974.** Taking part must be voluntary, with informed consent (and that of a parent or guardian for a minor) [1]; health data are private, so they must be kept confidential [1]; the testing must not cause harm, so blood must be handled safely and no one’s treatment or meals should be changed for the study [1].
+<!-- id: vce-bio12-planning-a-biological-investigation-11 -->
+
+Explanation: Many schools don’t allow blood sampling. Using published data can be a better choice.
+
+**A975.** Repeatability is how close the results are when the same person measures the shoot’s water loss again with the same method and equipment in a short time [1]; reproducibility is how close the results are when the conditions change, such as when another group measures it with their own equipment [1].
+<!-- id: vce-bio12-planning-a-biological-investigation-12 -->
+
+Explanation: The key difference is whether the conditions of measurement stay the same.
+
+**A976.** Group A is more precise, as its readings are close together (range 0.1 °C compared with 1.7 °C) [1]; Group B’s mean (0.03 °C) is closer to the true value, so it is more accurate [1]; Group A’s readings are all about 2 °C too high, which suggests a systematic error [1]; a likely cause is a thermometer that wasn’t calibrated [1].
+<!-- id: vce-bio12-planning-a-biological-investigation-13 -->
+
+Explanation: Precision is about spread. Accuracy is about closeness to the true value.
+
+**A977.** D. The result isn’t valid evidence about fertiliser, as light also differed between the groups
+<!-- id: vce-bio12-planning-a-biological-investigation-c1 -->
+
+Explanation: Light is a confounding variable: either factor could have caused the difference. The students should randomise or rotate the positions.
+
+#### Evidence, analysis and reporting
+
+**A978.** B. Cell theory, a well-tested explanation supported by much evidence
+<!-- id: vce-bio12-evidence-analysis-and-reporting-1 -->
+
+Explanation: A theory explains many observations and has survived repeated testing. The others are a hypothesis, a model and an aim.
+
+**A979.** B. A law describes a pattern, and a theory explains why it happens
+<!-- id: vce-bio12-evidence-analysis-and-reporting-2 -->
+
+Explanation: Mendel’s laws describe patterns of inheritance. The chromosome theory explains them. Both can be revised when new evidence is found.
+
+**A980.** B. Counts of stomata that the student made with a microscope
+<!-- id: vce-bio12-evidence-analysis-and-reporting-3 -->
+
+Explanation: Primary data are generated first-hand by the investigator.
+
+**A981.** B. It has dated entries that were made while the work was being done
+<!-- id: vce-bio12-evidence-analysis-and-reporting-4 -->
+
+Explanation: Entries made at the time, including mistakes and changes to the plan, show that the data are the student’s own.
+
+**A982.** A. Check for a cause, repeat the trial if possible, and report how it was treated
+<!-- id: vce-bio12-evidence-analysis-and-reporting-5 -->
+
+Explanation: An outlier shouldn’t be hidden or altered. It may be a mistake, or it may show something real.
+
+**A983.** C. A line graph with time on the horizontal axis
+<!-- id: vce-bio12-evidence-analysis-and-reporting-6 -->
+
+Explanation: Both variables are continuous, and the independent variable, time, goes on the horizontal axis.
+
+**A984.** B. Eucalyptus regnans (in italics), then E. regnans (in italics)
+<!-- id: vce-bio12-evidence-analysis-and-reporting-7 -->
+
+Explanation: The genus has a capital letter and the species name doesn’t. After the first use, the genus can be shortened to its initial.
+
+**A985.** C. The conclusion goes beyond the data, as it covers all plants and equates height with better growth
+<!-- id: vce-bio12-evidence-analysis-and-reporting-8 -->
+
+Explanation: Seedlings in the dark often grow tall but thin and pale. A conclusion should stay within what was tested.
+
+**A986.** Change = 5.28 − 4.80 = 0.48 g [1]; percentage change = 0.48 ÷ 4.80 × 100 = +10.0% [1]; the cylinders start with different masses, so a percentage allows a fair comparison [1].
+<!-- id: vce-bio12-evidence-analysis-and-reporting-9 -->
+
+Explanation: Always divide by the initial mass, not the final mass.
+
+**A987.** Limitation: a balloon is a single air space, so it doesn’t show the branching airways or the large surface area of the alveoli [1]; usefulness: it shows how a change in volume moves air in and out [1].
+<!-- id: vce-bio12-evidence-analysis-and-reporting-10 -->
+
+Explanation: Every model leaves something out. Judge it by what it is used for.
+
+**A988.** (a) Random error [1]; improve it by using a colorimeter, or by averaging repeated trials [1]; (b) systematic error [1]; improve it by setting the balance to zero (or subtracting 0.3 g from every reading) [1].
+<!-- id: vce-bio12-evidence-analysis-and-reporting-11 -->
+
+Explanation: Repeating trials reduces the effect of random errors but does nothing for systematic errors.
+
+**A989.** Mean at rest = 210 ÷ 3 = 70 [1]; mean after exercise = 384 ÷ 3 = 128 [1]; increase = (128 − 70) ÷ 70 × 100 = 83% [1]; the data can’t show how other people respond or what causes the rise, as only three readings were taken for each condition (or: they don’t show how long recovery takes) [1].
+<!-- id: vce-bio12-evidence-analysis-and-reporting-c1 -->
+
+Explanation: Any sensible limit on the conclusion earns the last mark.
+
+### Unit 2 AOS 3: Bioethical issues
+
+#### Bioethical issues and secondary sources
+
+**A990.** D. It asks what ought to be done with biology, so values are involved
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-1 -->
+
+Explanation: “Can we clone this animal?” is a scientific question. “Should we?” is a bioethical one.
+
+**A991.** D. consequences-based
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-2 -->
+
+Explanation: A consequences-based approach weighs the outcomes and aims for the most benefit overall.
+
+**A992.** D. duty- or rule-based
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-3 -->
+
+Explanation: A duty- or rule-based approach follows a principle whatever the outcome.
+
+**A993.** C. What would an honest and compassionate person do?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-4 -->
+
+Explanation: A virtues-based approach looks at the character and motives of the person who acts.
+
+**A994.** D. justice
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-5 -->
+
+Explanation: Justice is about fairness, including fair access to the benefits of research and a fair share of its burdens.
+
+**A995.** D. Beneficence is promoting good, and non-maleficence is avoiding harm
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-6 -->
+
+Explanation: The two often conflict: a treatment may do good but still carry a risk of harm that has to be kept small.
+
+**A996.** A. A recent peer-reviewed review of many studies, with its methods described
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-7 -->
+
+Explanation: Peer review, a large evidence base and described methods all add authority. A personal story is an anecdote, and a company may be biased.
+
+**A997.** D. anecdote
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-8 -->
+
+Explanation: One personal story can’t show how often problems happen. Data on many cloned animals are needed.
+
+**A998.** Social: a result could change family relationships or how the person sees themselves [1]; economic: who pays for the test and the follow-up care, and whether all families could afford it [1]; legal: whether a minor can consent, or whether an insurer or employer may use the result [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-9 -->
+
+Explanation: Each factor should be linked to the issue, not just named.
+
+**A999.** One source may contain errors or be biased, and agreement between independent sources makes a claim more trustworthy [1]; different sources also show the perspectives of different groups affected by the issue [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-10 -->
+
+Explanation: Ten websites that repeat the same press release count as one source.
+
+**A1000.** Respect: knowledge holders have the right to decide how their knowledge is used [1]; using it without free, prior and informed consent ignores this right and the knowledge’s cultural value [1]; justice: the benefits and burdens should be shared fairly [1]; here a company gains the profit while the community that developed the knowledge receives little or nothing [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-11 -->
+
+Explanation: Link each concept to what happened in the case.
+
+**A1001.** Article 1 may be biased, as the company gains if the release goes ahead [1]; Article 2 has more authority, as the writers are relevant experts who show data that can be checked [1]; Article 1 may still contain useful facts, so its claims should be checked against independent evidence [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-12 -->
+
+Explanation: A possible bias is a reason to check a source, not proof that it is wrong.
+
+**A1002.** To acknowledge the work of others and avoid plagiarism [1]; to let readers find and check the original sources [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-13 -->
+
+Explanation: A complete reference gives the author, date, title and where the source can be found.
+
+**A1003.** For example, protect the forest [1]; biological reason: this keeps whole populations and their interdependencies, and natural selection can continue [1]; ethical concept: justice, as people and other species that depend on the forest also benefit (or respect, for the living things and the people connected to that Country) [1]; argument for the other option: a seed bank can protect the genetic diversity of many more species if habitats are lost to fire or a changing climate [1].
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-14 -->
+
+Explanation: Either choice can earn full marks. The marks are for linking reasons to the choice and treating the other side fairly.
+
+**A1004.** A. Prenatal testing should be offered with counselling, as studies show that many people misread risk results and informed choice respects autonomy.
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-c1 -->
+
+Explanation: It links a clear position to both evidence and an ethical concept. The others rely on assertion, popularity or an extreme standard.
 
 ### Challenge questions
 
 #### Challenge set
 
-**A955.** 10 µm: 600 ÷ 1000 = 0.6 µm⁻¹. 20 µm: 2400 ÷ 8000 = 0.3 µm⁻¹. The larger cell has half the surface per unit of volume, so it exchanges materials (O₂, nutrients, wastes) relatively more slowly.
+**A1005.** 10 µm: 600 ÷ 1000 = 0.6 µm⁻¹. 20 µm: 2400 ÷ 8000 = 0.3 µm⁻¹. The larger cell has half the surface per unit of volume, so it exchanges materials (O₂, nutrients, wastes) relatively more slowly.
 <!-- id: vce-bio12-challenge-1 -->
 
 Explanation: Show both calculations, then link the result to diffusion.
 
-**A956.** A. The solute concentration inside the potato cells is about equal to 0.3 M sucrose
+**A1006.** A. The solute concentration inside the potato cells is about equal to 0.3 M sucrose
 <!-- id: vce-bio12-challenge-2 -->
 
 Explanation: In an isotonic solution water moves in and out at equal rates, so there is no net change in mass.
 
-**A957.** Mitosis: one division, two daughter cells, diploid, genetically identical, for growth and repair. Meiosis: two divisions, four cells, haploid, genetically different (crossing over and independent assortment), producing gametes.
+**A1007.** Mitosis: one division, two daughter cells, diploid, genetically identical, for growth and repair. Meiosis: two divisions, four cells, haploid, genetically different (crossing over and independent assortment), producing gametes.
 <!-- id: vce-bio12-challenge-3 -->
 
 Explanation: Pair each difference: number of divisions, number and ploidy of cells, genetic identity, purpose.
 
-**A958.** A. 1/16
+**A1008.** A. 1/16
 <!-- id: vce-bio12-challenge-4 -->
 
 Explanation: P(aa) × P(bb) = 1/4 × 1/4 = 1/16.
 
-**A959.** B. Dominant
+**A1009.** B. Dominant
 <!-- id: vce-bio12-challenge-5 -->
 
 Explanation: Both parents must be heterozygous for a dominant allele to have an unaffected (homozygous recessive) child. Recessive affected parents could only have affected children.
 
-**A960.** Nervous: electrical impulses along neurons and neurotransmitters at synapses; very fast, short-lived and precisely targeted. Endocrine: hormones carried in the blood to cells with receptors; slower, longer-lasting and often widespread.
+**A1010.** Nervous: electrical impulses along neurons and neurotransmitters at synapses; very fast, short-lived and precisely targeted. Endocrine: hormones carried in the blood to cells with receptors; slower, longer-lasting and often widespread.
 <!-- id: vce-bio12-challenge-6 -->
 
 Explanation: Compare mode of transmission, speed, duration and targeting.
 
-**A961.** D. Ignore cell-cycle checkpoints and avoid apoptosis
+**A1011.** D. Ignore cell-cycle checkpoints and avoid apoptosis
 <!-- id: vce-bio12-challenge-7 -->
 
 Explanation: Mutations in genes that control the cell cycle (proto-oncogenes and tumour-suppressor genes) remove normal limits on division.
 
-**A962.** B. 1/4
+**A1012.** B. 1/4
 <!-- id: vce-bio12-challenge-8 -->
 
 Explanation: XᵇY × XᴮXᵇ. Daughters receive Xᵇ from the father, so half of daughters are XᵇXᵇ. P(daughter) × P(colour-blind | daughter) = 1/2 × 1/2 = 1/4.
 
-**A963.** B. Removing it causes large changes in the ecosystem, even if it is not the most abundant
+**A1013.** B. Removing it causes large changes in the ecosystem, even if it is not the most abundant
 <!-- id: vce-bio12-challenge-9 -->
 
 Explanation: Keystone species are defined by their impact, not their number.
 
-**A964.** Negative feedback reverses a change to restore a set point (for example, insulin lowering high blood glucose). Positive feedback amplifies a change (for example, oxytocin increasing contractions in childbirth).
+**A1014.** Negative feedback reverses a change to restore a set point (for example, insulin lowering high blood glucose). Positive feedback amplifies a change (for example, oxytocin increasing contractions in childbirth).
 <!-- id: vce-bio12-challenge-10 -->
 
 Explanation: Name the direction of change and the purpose of each loop.
 
 ### Exam-style questions (mixed topics)
 
-**A965.** Glucose: membranes, insulin and diabetes
+**A1015.** Glucose: membranes, insulin and diabetes
 <!-- id: vce-bio12-x1 -->
 *Multi-part question · 10 marks*
 
@@ -4960,7 +5220,7 @@ Common mistake: Saying insulin leaves by diffusion. Proteins are too large; they
 
 Topic: Active transport, endocytosis and exocytosis (vce-bio12-active-transport-endocytosis-and-exocytosis)
 
-**A966.** Coat colour in guinea pigs
+**A1016.** Coat colour in guinea pigs
 <!-- id: vce-bio12-x2 -->
 *Multi-part question · 10 marks*
 
@@ -5016,7 +5276,7 @@ Common mistake: Saying the guinea pigs turned black in order to blend in. Indivi
 
 Topic: Structural, physiological and behavioural adaptations (vce-bio12-structural-physiological-and-behavioural-adaptations)
 
-**A967.** Cells that divide, specialise and die
+**A1017.** Cells that divide, specialise and die
 <!-- id: vce-bio12-x3 -->
 *Multi-part question · 10 marks*
 
@@ -5072,7 +5332,7 @@ Common mistake: Saying bacteria have no DNA. They have DNA, just not inside a nu
 
 Topic: Binary fission (vce-bio12-binary-fission)
 
-**A968.** Staying warm and staying hydrated
+**A1018.** Staying warm and staying hydrated
 <!-- id: vce-bio12-x4 -->
 *Multi-part question · 10 marks*
 
@@ -5121,7 +5381,7 @@ Common mistake: Describing behavioural or physiological responses. The question 
 
 Topic: Adaptations to Australian environments (vce-bio12-adaptations-to-australian-environments)
 
-**A969.** Challenge: running a marathon in the heat
+**A1019.** Challenge: running a marathon in the heat
 <!-- id: vce-bio12-cx1 -->
 *Multi-part question · 10 marks*
 
@@ -5170,7 +5430,7 @@ Common mistake: Saying 'negative' means the response is harmful.
 
 Topic: Stimulus-response model and negative feedback (vce-bio12-stimulus-response-model-and-negative-feedback)
 
-**A970.** Challenge: tracing an inherited condition
+**A1020.** Challenge: tracing an inherited condition
 <!-- id: vce-bio12-cx2 -->
 *Multi-part question · 8 marks*
 
@@ -5230,282 +5490,282 @@ Topic: Genotype, phenotype and environment (vce-bio12-genotype-phenotype-and-env
 
 #### Nucleic acid structure
 
-**A971.** B. A phosphate group, a deoxyribose sugar and a nitrogenous base
+**A1021.** B. A phosphate group, a deoxyribose sugar and a nitrogenous base
 <!-- id: bio34a1-nas-1 -->
 
 Explanation: A DNA nucleotide consists of a phosphate group, the pentose sugar deoxyribose and one of four nitrogenous bases (A, T, C or G). Ribose is the sugar in RNA nucleotides, not DNA.
 
-**A972.** B. 28%
+**A1022.** B. 28%
 <!-- id: bio34a1-nas-2 -->
 
 Explanation: By complementary base pairing, G = C = 22%, so G + C = 44%. The remaining 56% is A + T, and since A = T, thymine is 28%. 56% is the combined A + T value, not thymine alone.
 
-**A973.** C. phosphodiester bonds between the sugar of one nucleotide and the phosphate of the next.
+**A1023.** C. phosphodiester bonds between the sugar of one nucleotide and the phosphate of the next.
 <!-- id: bio34a1-nas-3 -->
 
 Explanation: The sugar-phosphate backbone is held together by covalent phosphodiester bonds linking the 3′ carbon of one sugar to the 5′ phosphate of the next nucleotide. Hydrogen bonds join the two strands to each other, not nucleotides within a strand.
 
-**A974.** A. The base uracil
+**A1024.** A. The base uracil
 <!-- id: bio34a1-nas-4 -->
 
 Explanation: RNA contains uracil in place of thymine. Both DNA and RNA have a sugar-phosphate backbone, contain cytosine and are built in the 5′ to 3′ direction.
 
-**A975.** D. Fragment X separates into single strands at a higher temperature because G–C pairs form three hydrogen bonds.
+**A1025.** D. Fragment X separates into single strands at a higher temperature because G–C pairs form three hydrogen bonds.
 <!-- id: bio34a1-nas-5 -->
 
 Explanation: G–C pairs are held by three hydrogen bonds while A–T pairs are held by two, so DNA rich in G–C needs more energy (a higher temperature) to separate. Length is equal here, so base composition decides it.
 
-**A976.** The two strands run in opposite directions; one strand runs 5′ to 3′ while its complementary strand runs 3′ to 5′ (the 5′ phosphate end of one strand lies opposite the 3′ hydroxyl end of the other).
+**A1026.** The two strands run in opposite directions; one strand runs 5′ to 3′ while its complementary strand runs 3′ to 5′ (the 5′ phosphate end of one strand lies opposite the 3′ hydroxyl end of the other).
 <!-- id: bio34a1-nas-6 -->
 
 Explanation: One mark for the strands running in opposite directions. One for using the 5′ and 3′ labels to show it, such as a 5′ phosphate end facing a 3′ hydroxyl end. Saying the strands are 'opposite' without the 5′ and 3′ orientation earns one mark.
 
-**A977.** Complementary strand: 3′-TACGGCAA-5′ (equivalently written 5′-AACGGCAT-3′); the strands are held together by hydrogen bonds between complementary bases.
+**A1027.** Complementary strand: 3′-TACGGCAA-5′ (equivalently written 5′-AACGGCAT-3′); the strands are held together by hydrogen bonds between complementary bases.
 <!-- id: bio34a1-nas-7 -->
 
 Explanation: First mark: the complementary sequence with both ends labelled correctly, 3′-TACGGCAA-5′. Second mark: hydrogen bonds between bases. Writing the sequence without labels, or naming covalent or phosphodiester bonds between the strands, loses a mark.
 
-**A978.** Both are single-stranded RNA polymers made of ribonucleotides containing ribose and A, U, C, G; mRNA is a linear molecule that carries a copy of the genetic instructions (codons) from the DNA to the ribosome; tRNA folds into a cloverleaf shape held by internal base pairing, carries an anticodon at one end and a specific amino acid at the 3′ end, delivering amino acids to the ribosome during translation.
+**A1028.** Both are single-stranded RNA polymers made of ribonucleotides containing ribose and A, U, C, G; mRNA is a linear molecule that carries a copy of the genetic instructions (codons) from the DNA to the ribosome; tRNA folds into a cloverleaf shape held by internal base pairing, carries an anticodon at one end and a specific amino acid at the 3′ end, delivering amino acids to the ribosome during translation.
 <!-- id: bio34a1-nas-8 -->
 
 Explanation: A mark for a shared feature such as being single-stranded RNA with ribose and uracil, a mark for mRNA's role carrying codons, and a mark for tRNA's cloverleaf shape, anticodon and amino acid. Describing each separately with no similarity misses the comparison.
 
-**A979.** C. Single-stranded RNA
+**A1029.** C. Single-stranded RNA
 <!-- id: vce-bio34-nas-c1 -->
 
 Explanation: Uracil means RNA. In a double strand, A would equal U and G would equal C; here they do not, so it is single-stranded.
 
 #### Transcription and RNA processing
 
-**A980.** B. binds to the promoter and synthesises RNA in the 5′ to 3′ direction using the template strand.
+**A1030.** B. binds to the promoter and synthesises RNA in the 5′ to 3′ direction using the template strand.
 <!-- id: bio34a1-trp-1 -->
 
 Explanation: RNA polymerase binds to the promoter upstream of the gene, unwinds the DNA and adds complementary ribonucleotides to the 3′ end of the growing RNA, reading the template strand 3′ to 5′. Start codons are recognised by ribosomes in translation, not by RNA polymerase.
 
-**A981.** C. 5′-AUGCCUAAG-3′
+**A1031.** C. 5′-AUGCCUAAG-3′
 <!-- id: bio34a1-trp-2 -->
 
 Explanation: mRNA is complementary and antiparallel to the template strand, with U replacing T: template 3′-TACGGATTC-5′ gives mRNA 5′-AUGCCUAAG-3′. Option A contains thymine, so it is DNA, not RNA.
 
-**A982.** A. Addition of a poly-A tail
+**A1032.** A. Addition of a poly-A tail
 <!-- id: bio34a1-trp-3 -->
 
 Explanation: A poly-A tail (a long chain of adenine nucleotides) is added to the 3′ end. The methyl-guanine cap is added to the 5′ end, not the 3′ end. Splicing removes introns, not exons.
 
-**A983.** D. It may contain different combinations of exons in different cells due to alternative splicing.
+**A1033.** D. It may contain different combinations of exons in different cells due to alternative splicing.
 <!-- id: bio34a1-trp-4 -->
 
 Explanation: Introns are removed and exons are joined. Through alternative splicing, some exons may be included or excluded, so one gene can produce several mature mRNAs and therefore several proteins. Removing introns usually makes the mature mRNA much shorter than the gene.
 
-**A984.** B. introns, which make up most of the gene, were removed from the pre-mRNA during splicing.
+**A1034.** B. introns, which make up most of the gene, were removed from the pre-mRNA during splicing.
 <!-- id: bio34a1-trp-5 -->
 
 Explanation: Eukaryotic genes often contain long introns that are transcribed into pre-mRNA and then spliced out, leaving only the exons in mature mRNA. Translation occurs in the cytoplasm, not before export, and only the template strand is ever transcribed.
 
-**A985.** A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment; a poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export; introns are removed and exons are joined together by spliceosomes (splicing).
+**A1035.** A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment; a poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export; introns are removed and exons are joined together by spliceosomes (splicing).
 <!-- id: bio34a1-trp-6 -->
 
 Explanation: One mark per step, each naming the modification and its purpose: the 5′ cap, the poly-A tail and splicing out introns. Saying exons are removed reverses splicing and loses the mark.
 
-**A986.** During splicing, different combinations of exons from the same pre-mRNA can be retained or removed; this produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes.
+**A1036.** During splicing, different combinations of exons from the same pre-mRNA can be retained or removed; this produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes.
 <!-- id: bio34a1-trp-7 -->
 
 Explanation: First mark: different combinations of exons are kept from one pre-mRNA. Second mark: each mature mRNA produces a different polypeptide, so proteins outnumber genes. Saying introns are kept as extra code misunderstands the process.
 
-**A987.** Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm); as a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export.
+**A1037.** Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm); as a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export.
 <!-- id: bio34a1-trp-8 -->
 
 Explanation: One mark for prokaryotes lacking a nucleus, so ribosomes reach mRNA immediately. One for the consequence that prokaryotic mRNA isn't capped, tailed or spliced. Stating the structural reason without any consequence for processing earns one mark.
 
-**A988.** D. 5′-AUG CCU AAG-3′
+**A1038.** D. 5′-AUG CCU AAG-3′
 <!-- id: vce-bio34-trp-c1 -->
 
 Explanation: mRNA is complementary and antiparallel to the template strand, with U replacing T. Read 5′ to 3′: AUG CCU AAG.
 
 #### Translation and the genetic code
 
-**A989.** C. most amino acids are coded for by more than one codon.
+**A1039.** C. most amino acids are coded for by more than one codon.
 <!-- id: bio34a1-tgc-1 -->
 
 Explanation: Degeneracy (redundancy) means that more than one codon can specify the same amino acid, e.g. GGU, GGC, GGA and GGG all code for glycine. Option B describes universality, and the code is non-overlapping.
 
-**A990.** A. 5′-AUG-3′
+**A1040.** A. 5′-AUG-3′
 <!-- id: bio34a1-tgc-2 -->
 
 Explanation: The anticodon pairs complementarily and antiparallel with the codon: 3′-UAC-5′ pairs with 5′-AUG-3′, the start codon for methionine. ATG contains thymine, which is not found in mRNA.
 
-**A991.** D. 299
+**A1041.** D. 299
 <!-- id: bio34a1-tgc-3 -->
 
 Explanation: 900 nucleotides = 300 codons. The final codon is a stop codon, which does not code for an amino acid, leaving 299 amino acids (the start codon AUG codes for methionine and is counted).
 
-**A992.** B. Peptide bonds form between adjacent amino acids delivered by tRNA.
+**A1042.** B. Peptide bonds form between adjacent amino acids delivered by tRNA.
 <!-- id: bio34a1-tgc-4 -->
 
 Explanation: tRNAs bring specific amino acids to the ribosome, where anticodons pair with mRNA codons and peptide bonds form between adjacent amino acids by condensation. The ribosome reads mRNA 5′ to 3′, and splicing happens in the nucleus.
 
-**A993.** D. Translation stops early, producing a shortened, likely non-functional polypeptide.
+**A1043.** D. Translation stops early, producing a shortened, likely non-functional polypeptide.
 <!-- id: bio34a1-tgc-5 -->
 
 Explanation: UAA is a stop codon, so this is a nonsense mutation that terminates translation early. A substitution does not shift the reading frame, which is what an insertion or deletion would do.
 
-**A994.** Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end; it carries this amino acid to the ribosome; its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA.
+**A1044.** Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end; it carries this amino acid to the ribosome; its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA.
 <!-- id: bio34a1-tgc-6 -->
 
 Explanation: Award a mark for each tRNA carrying a specific amino acid, a mark for delivering it to the ribosome, and a mark for its anticodon pairing with the mRNA codon to set the order. Saying tRNA reads DNA is incorrect.
 
-**A995.** Met–Ala–Trp–Lys; UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide.
+**A1045.** Met–Ala–Trp–Lys; UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide.
 <!-- id: bio34a1-tgc-7 -->
 
 Explanation: First mark: the sequence Met–Ala–Trp–Lys. Second mark: UGA is a stop codon with no matching tRNA, so a release factor ends translation. Adding a fifth amino acid for UGA loses the first mark.
 
-**A996.** The genetic code is universal; the same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence.
+**A1046.** The genetic code is universal; the same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence.
 <!-- id: bio34a1-tgc-8 -->
 
 Explanation: One mark for naming the code as universal. One for explaining that the same codons give the same amino acids, so bacterial machinery produces the same protein. Calling the code 'degenerate' names a different property.
 
-**A997.** A. 1
+**A1047.** A. 1
 <!-- id: vce-bio34-tgc-c1 -->
 
 Explanation: Each amino acid here has only one codon, so only AUG UGG AUG works. For most amino acids degeneracy would allow several sequences.
 
 #### Gene regulation and the trp operon
 
-**A998.** A. corepressor that binds to the repressor protein, allowing it to bind the operator.
+**A1048.** A. corepressor that binds to the repressor protein, allowing it to bind the operator.
 <!-- id: bio34a1-gro-1 -->
 
 Explanation: When tryptophan levels are high, tryptophan binds to the inactive repressor, changing its shape so that it binds the operator and blocks RNA polymerase. Removing a repressor in response to a molecule describes an inducible operon such as lac, not trp.
 
-**A999.** B. Regulatory genes code for proteins such as repressors that control the expression of structural genes.
+**A1049.** B. Regulatory genes code for proteins such as repressors that control the expression of structural genes.
 <!-- id: bio34a1-gro-2 -->
 
 Explanation: Regulatory genes (such as trpR) code for proteins that switch other genes on or off. Structural genes (such as trpE–trpA) code for proteins with other cell functions, such as enzymes. Regulatory genes are transcribed to produce their proteins.
 
-**A1000.** C. the structural genes continue to be transcribed even though tryptophan is abundant.
+**A1050.** C. the structural genes continue to be transcribed even though tryptophan is abundant.
 <!-- id: bio34a1-gro-3 -->
 
 Explanation: Without bound tryptophan, the repressor stays inactive and cannot bind the operator, so RNA polymerase continues to transcribe the structural genes (attenuation may reduce, but not fully stop, transcription). The repressor could only bind the operator when tryptophan is bound.
 
-**A1001.** D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
+**A1051.** D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
 <!-- id: bio34a1-gro-4 -->
 
 Explanation: With plenty of tryptophan-carrying tRNA, the ribosome passes the two trp codons rapidly and covers region 2, so regions 3 and 4 pair to form a terminator hairpin and RNA polymerase detaches. Stalling and antiterminator formation occur when tryptophan is low.
 
-**A1002.** A. the added tryptophan acted as a corepressor and also enabled attenuation, both reducing transcription of the structural genes.
+**A1052.** A. the added tryptophan acted as a corepressor and also enabled attenuation, both reducing transcription of the structural genes.
 <!-- id: bio34a1-gro-5 -->
 
 Explanation: Added tryptophan binds the repressor so it blocks the operator, and high tryptophan also causes early termination by attenuation; both reduce transcription quickly. Genes are not deleted and the repressor is a protein coded by trpR, not made from tryptophan.
 
-**A1003.** When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator; RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan.
+**A1053.** When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator; RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan.
 <!-- id: bio34a1-gro-6 -->
 
 Explanation: First mark: with low tryptophan, the repressor stays inactive and can't bind the operator. Second mark: RNA polymerase binds the promoter and transcribes the structural genes. Saying the repressor binds the promoter is a common error.
 
-**A1004.** Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides); by switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction.
+**A1054.** Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides); by switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction.
 <!-- id: bio34a1-gro-7 -->
 
 Explanation: One mark for enzyme production costing energy and resources. One for switching it off when tryptophan is available, freeing resources for growth. Answers that just say 'it saves energy' without the context of tryptophan availability earn one mark.
 
-**A1005.** Transcription and translation are coupled in bacteria, so a ribosome begins translating the leader (trpL) sequence while it is being transcribed; when tryptophan (and tRNA carrying tryptophan) is abundant, the ribosome moves quickly past the trp codons in region 1 and covers region 2; this allows regions 3 and 4 to pair, forming a terminator hairpin loop that causes RNA polymerase to detach before the structural genes are transcribed.
+**A1055.** Transcription and translation are coupled in bacteria, so a ribosome begins translating the leader (trpL) sequence while it is being transcribed; when tryptophan (and tRNA carrying tryptophan) is abundant, the ribosome moves quickly past the trp codons in region 1 and covers region 2; this allows regions 3 and 4 to pair, forming a terminator hairpin loop that causes RNA polymerase to detach before the structural genes are transcribed.
 <!-- id: bio34a1-gro-8 -->
 
 Explanation: Award marks for coupled transcription and translation, for the ribosome moving quickly past trp codons when tryptophan is plentiful, and for regions 3 and 4 forming a terminator hairpin. Confusing attenuation with repressor binding loses marks.
 
-**A1006.** B. The structural genes are still transcribed, wasting energy
+**A1056.** B. The structural genes are still transcribed, wasting energy
 <!-- id: vce-bio34-gr-c1 -->
 
 Explanation: Tryptophan activates the repressor, but the repressor cannot bind the mutated operator, so RNA polymerase still transcribes trpE–trpA.
 
 #### Protein structure and the proteome
 
-**A1007.** C. the sequence of amino acids in the polypeptide chain.
+**A1057.** C. the sequence of amino acids in the polypeptide chain.
 <!-- id: bio34a1-psp-1 -->
 
 Explanation: Primary structure is the linear sequence of amino acids joined by peptide bonds. α-helices and β-pleated sheets are secondary structure, 3D shape is tertiary structure and multiple polypeptides is quaternary structure.
 
-**A1008.** B. Hydrogen bonds between atoms of the polypeptide backbone
+**A1058.** B. Hydrogen bonds between atoms of the polypeptide backbone
 <!-- id: bio34a1-psp-2 -->
 
 Explanation: α-helices and β-pleated sheets are stabilised by hydrogen bonds between the C=O and N–H groups of the backbone. Disulfide bridges and other R-group interactions are mainly associated with tertiary structure.
 
-**A1009.** D. Quaternary
+**A1059.** D. Quaternary
 <!-- id: bio34a1-psp-3 -->
 
 Explanation: Quaternary structure is the association of two or more polypeptide chains into one functional protein. Myoglobin is a single polypeptide, so its highest level is tertiary structure.
 
-**A1010.** A. the complete set of proteins expressed by a cell, tissue or organism at a particular time.
+**A1060.** A. the complete set of proteins expressed by a cell, tissue or organism at a particular time.
 <!-- id: bio34a1-psp-4 -->
 
 Explanation: The proteome is the full set of proteins expressed by a cell, tissue or organism at a given time under given conditions. The complete set of genes is the genome. Unlike the genome, the proteome varies between cell types and over time.
 
-**A1011.** C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
+**A1061.** C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
 <!-- id: bio34a1-psp-5 -->
 
 Explanation: Heat disrupts the weaker bonds that hold tertiary structure, changing the active site (denaturation). Extra stabilising interactions help the bacterial enzyme keep its shape. Peptide bonds are not broken by denaturation, and the genetic code is universal.
 
-**A1012.** A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next; a molecule of water is released and a covalent peptide bond (C–N) forms between them.
+**A1062.** A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next; a molecule of water is released and a covalent peptide bond (C–N) forms between them.
 <!-- id: bio34a1-psp-6 -->
 
 Explanation: First mark: a condensation reaction between the carboxyl group of one amino acid and the amino group of the next. Second mark: water is released and a covalent peptide bond forms. Calling it hydrolysis reverses the reaction.
 
-**A1013.** The change alters the primary structure of the polypeptide; this changes the interactions between R groups (e.g. hydrophobic interactions, ionic bonds) and therefore the way the polypeptide folds into its tertiary structure; if the shape of the active site changes, the substrate may no longer be complementary, so enzyme activity is reduced or lost.
+**A1063.** The change alters the primary structure of the polypeptide; this changes the interactions between R groups (e.g. hydrophobic interactions, ionic bonds) and therefore the way the polypeptide folds into its tertiary structure; if the shape of the active site changes, the substrate may no longer be complementary, so enzyme activity is reduced or lost.
 <!-- id: bio34a1-psp-7 -->
 
 Explanation: One mark for the change in primary structure, one for altered R group interactions changing tertiary folding, and one for the active site losing its complementary shape. Jumping straight to 'the enzyme won't work' skips the structural chain.
 
-**A1014.** Different genes are switched on (expressed) or off in different cell types due to gene regulation; in addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins.
+**A1064.** Different genes are switched on (expressed) or off in different cell types due to gene regulation; in addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins.
 <!-- id: bio34a1-psp-8 -->
 
 Explanation: First mark: different genes are expressed in each cell type through gene regulation. Second mark: alternative splicing or post-translational modification may also differ. Saying the cells have different DNA contradicts the question.
 
-**A1015.** D. Alternative splicing of pre-mRNA and post-translational modification
+**A1065.** D. Alternative splicing of pre-mRNA and post-translational modification
 <!-- id: vce-bio34-ps-c1 -->
 
 Explanation: Different combinations of exons can be joined from one gene, and proteins can be modified after translation, so the proteome is larger than the genome.
 
 #### Protein secretory pathway
 
-**A1016.** B. Rough endoplasmic reticulum → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
+**A1066.** B. Rough endoplasmic reticulum → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
 <!-- id: bio34a1-sec-1 -->
 
 Explanation: Secreted proteins are made by ribosomes on the rough ER, enter the ER lumen, travel in transport vesicles to the Golgi apparatus for modification and packaging, and leave in secretory vesicles that fuse with the plasma membrane (exocytosis).
 
-**A1017.** C. modify, sort and package proteins into vesicles.
+**A1067.** C. modify, sort and package proteins into vesicles.
 <!-- id: bio34a1-sec-2 -->
 
 Explanation: The Golgi apparatus receives proteins from the rough ER, modifies them (for example by adding carbohydrate groups), sorts them and packages them into vesicles. Polypeptide synthesis happens at ribosomes, and ATP comes mainly from mitochondria.
 
-**A1018.** A. exocytosis.
+**A1068.** A. exocytosis.
 <!-- id: bio34a1-sec-3 -->
 
 Explanation: Exocytosis releases vesicle contents to the outside as the vesicle membrane fuses with the plasma membrane. Endocytosis and phagocytosis bring material into the cell.
 
-**A1019.** D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
+**A1069.** D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
 <!-- id: bio34a1-sec-4 -->
 
 Explanation: The labelled amino acid is built into proteins at ribosomes on the rough ER first, then moves to the Golgi, then into secretory vesicles, and finally outside the cell. Proteins are not made in the nucleus.
 
-**A1020.** A. the secreted protein accumulates in the rough ER and is not secreted.
+**A1070.** A. the secreted protein accumulates in the rough ER and is not secreted.
 <!-- id: bio34a1-sec-5 -->
 
 Explanation: Without vesicles to carry proteins from the rough ER to the Golgi, the protein builds up in the ER and does not reach the plasma membrane. Transcription in the nucleus is not affected by vesicle transport.
 
-**A1021.** Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen; within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus.
+**A1071.** Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen; within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus.
 <!-- id: bio34a1-sec-6 -->
 
 Explanation: One mark for ribosomes on the rough ER translating mRNA into the ER lumen. One for folding and packaging into vesicles bound for the Golgi. Saying the rough ER secretes insulin directly skips the Golgi stage.
 
-**A1022.** Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion; many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis.
+**A1072.** Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion; many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis.
 <!-- id: bio34a1-sec-7 -->
 
 Explanation: One mark per feature, each linked to the cell's function: rough ER for making and folding large amounts of protein, mitochondria for the ATP needed for synthesis and transport. Describing the organelles without linking to secretion loses marks.
 
-**A1023.** The gene is transcribed into mRNA in the nucleus, which is processed and exported to the cytoplasm; the mRNA is translated by ribosomes on the rough ER and the polypeptide enters the ER lumen where it folds, then travels in a transport vesicle to the Golgi apparatus; the Golgi modifies and packages the protein into a secretory vesicle, which moves to and fuses with the plasma membrane, releasing the protein by exocytosis.
+**A1073.** The gene is transcribed into mRNA in the nucleus, which is processed and exported to the cytoplasm; the mRNA is translated by ribosomes on the rough ER and the polypeptide enters the ER lumen where it folds, then travels in a transport vesicle to the Golgi apparatus; the Golgi modifies and packages the protein into a secretory vesicle, which moves to and fuses with the plasma membrane, releasing the protein by exocytosis.
 <!-- id: bio34a1-sec-8 -->
 
 Explanation: A mark for transcription and mRNA export, a mark for translation on rough ER and transport to the Golgi, and a mark for packaging, vesicle fusion and exocytosis. Missing a stage or putting the Golgi before the ER loses marks.
 
-**A1024.** A. Rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
+**A1074.** A. Rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane
 <!-- id: vce-bio34-psp-c1 -->
 
 Explanation: Secreted proteins are made by ribosomes on the rough ER, carried in vesicles to the Golgi to be modified and packaged, then exported by exocytosis.
@@ -5514,235 +5774,235 @@ Explanation: Secreted proteins are made by ribosomes on the rough ER, carried in
 
 #### Enzymes for DNA manipulation
 
-**A1025.** B. sticky ends with single-stranded 5′-AATT overhangs.
+**A1075.** B. sticky ends with single-stranded 5′-AATT overhangs.
 <!-- id: bio34a1-edm-1 -->
 
 Explanation: Cutting G^AATTC on both antiparallel strands leaves staggered cuts with complementary 5′-AATT single-stranded overhangs (sticky ends). Blunt ends occur when both strands are cut at the same position, e.g. SmaI.
 
-**A1026.** C. Reverse transcriptase
+**A1076.** C. Reverse transcriptase
 <!-- id: bio34a1-edm-2 -->
 
 Explanation: Reverse transcriptase synthesises complementary DNA (cDNA) from an mRNA template. Since mature mRNA has had its introns removed, the cDNA lacks introns, which is useful for expressing human genes in bacteria.
 
-**A1027.** D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
+**A1077.** D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
 <!-- id: bio34a1-edm-3 -->
 
 Explanation: DNA ligase catalyses formation of phosphodiester bonds between adjacent nucleotides, sealing the backbone of joined fragments. Cutting at recognition sites is done by restriction enzymes; copying is done by DNA polymerase.
 
-**A1028.** A. Linear: 4 fragments; circular: 3 fragments
+**A1078.** A. Linear: 4 fragments; circular: 3 fragments
 <!-- id: bio34a1-edm-4 -->
 
 Explanation: Cutting a linear molecule n times produces n + 1 fragments (4), whereas cutting a circular molecule n times produces n fragments (3), because there are no free ends to begin with.
 
-**A1029.** B. Using the same enzyme produces complementary sticky ends that can base pair with each other.
+**A1079.** B. Using the same enzyme produces complementary sticky ends that can base pair with each other.
 <!-- id: bio34a1-edm-5 -->
 
 Explanation: Cutting both with the same restriction enzyme produces complementary sticky ends, so the gene and plasmid ends can base pair by hydrogen bonding before ligase seals the backbone. Restriction enzymes do not join DNA.
 
-**A1030.** DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer; DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template.
+**A1080.** DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer; DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template.
 <!-- id: bio34a1-edm-6 -->
 
 Explanation: One mark per enzyme, written as a contrast: polymerase builds a new strand from free nucleotides using a template, ligase joins existing fragments with a phosphodiester bond and no template. Saying ligase 'adds nucleotides' confuses the two.
 
-**A1031.** Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites; the bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them.
+**A1081.** Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites; the bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them.
 <!-- id: bio34a1-edm-7 -->
 
 Explanation: First mark: they evolved to cut invading bacteriophage DNA. Second mark: the bacterium's own sites are methylated, so they aren't cut. Saying bacterial DNA lacks the recognition sequences is generally inaccurate.
 
-**A1032.** Probability = (1/4)⁶ = 1/4096, so on average once every 4096 bp; a four-base-pair site has a probability of (1/4)⁴ = 1/256, occurring once every 256 bp on average; it therefore occurs more often, cutting the DNA at more sites and producing more, smaller fragments.
+**A1082.** Probability = (1/4)⁶ = 1/4096, so on average once every 4096 bp; a four-base-pair site has a probability of (1/4)⁴ = 1/256, occurring once every 256 bp on average; it therefore occurs more often, cutting the DNA at more sites and producing more, smaller fragments.
 <!-- id: bio34a1-edm-8 -->
 
 Explanation: One mark for (1/4)⁶ = 1/4096, one for (1/4)⁴ = 1/256, and one for explaining that the shorter site occurs more often, giving more, smaller fragments. Calculating 6 × 4 = 24 shows the probability rule was misapplied.
 
-**A1033.** B. The gene can only insert in one orientation and the plasmid cannot rejoin itself
+**A1083.** B. The gene can only insert in one orientation and the plasmid cannot rejoin itself
 <!-- id: vce-bio34-edm-c1 -->
 
 Explanation: The two different sticky ends are not complementary to each other, which stops self-ligation and forces directional insertion. Ligase is still needed to seal the backbone.
 
 #### CRISPR-Cas9
 
-**A1034.** C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
+**A1084.** C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
 <!-- id: bio34a1-cas-1 -->
 
 Explanation: CRISPR-Cas is a bacterial immune system: fragments of phage DNA are stored as spacers in the CRISPR array, and on reinfection the transcribed crRNA guides Cas9 to cut the matching viral DNA. It is not involved in operon regulation or conjugation.
 
-**A1035.** D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
+**A1085.** D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
 <!-- id: bio34a1-cas-2 -->
 
 Explanation: The sgRNA contains a spacer sequence (about 20 nucleotides) complementary to the target DNA and binds Cas9, guiding it to the correct location. Cas9 is the endonuclease that cuts DNA; repair is done by the cell.
 
-**A1036.** A. protospacer adjacent motif (PAM).
+**A1086.** A. protospacer adjacent motif (PAM).
 <!-- id: bio34a1-cas-3 -->
 
 Explanation: Cas9 must recognise a PAM (5′-NGG-3′ for S. pyogenes Cas9) adjacent to the target before it cuts. This prevents bacteria from cutting the spacers in their own CRISPR array, which lack PAMs.
 
-**A1037.** B. small insertions or deletions that can shift the reading frame and knock out the gene.
+**A1087.** B. small insertions or deletions that can shift the reading frame and knock out the gene.
 <!-- id: bio34a1-cas-4 -->
 
 Explanation: NHEJ joins broken ends without a template and is error-prone, often adding or deleting a few nucleotides. These indels can cause a frameshift and a non-functional protein (a gene knockout). Precise insertion requires homology-directed repair with a template.
 
-**A1038.** D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
+**A1088.** D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
 <!-- id: bio34a1-cas-5 -->
 
 Explanation: Cas9 requires a PAM adjacent to the target sequence to cut. Without one, no double-stranded break is made at that site. Cas9 does not cut randomly; it is directed by sgRNA complementarity plus the PAM.
 
-**A1039.** When a bacteriophage injects its DNA, Cas proteins (Cas1 and Cas2) cut out a short segment of the viral DNA; this segment is inserted as a new spacer into the bacterium's CRISPR array between repeat sequences; on a later infection the array is transcribed into crRNA, which guides Cas9 to the matching viral DNA so it is cut and destroyed.
+**A1089.** When a bacteriophage injects its DNA, Cas proteins (Cas1 and Cas2) cut out a short segment of the viral DNA; this segment is inserted as a new spacer into the bacterium's CRISPR array between repeat sequences; on a later infection the array is transcribed into crRNA, which guides Cas9 to the matching viral DNA so it is cut and destroyed.
 <!-- id: bio34a1-cas-6 -->
 
 Explanation: Award a mark for Cas1 and Cas2 cutting out a segment of phage DNA, a mark for it being inserted as a spacer in the CRISPR array, and a mark for later transcription into crRNA guiding Cas9. Omitting the spacer step loses the 'memory' mark.
 
-**A1040.** After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break; the cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence.
+**A1090.** After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break; the cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence.
 <!-- id: bio34a1-cas-7 -->
 
 Explanation: First mark: Cas9 makes a double-stranded break at the target. Second mark: a supplied template with homologous ends is copied in by homology-directed repair. Describing only the cut describes a knockout, not an insertion.
 
-**A1041.** Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene; concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent.
+**A1091.** Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene; concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent.
 <!-- id: bio34a1-cas-8 -->
 
 Explanation: One mark for an advantage such as precision or ease of retargeting by changing the guide RNA. One for a concern such as off-target effects or heritable germline changes. Answers that just say 'it's unnatural' don't give a specific concern.
 
-**A1042.** C. There is no PAM sequence next to the target
+**A1092.** C. There is no PAM sequence next to the target
 <!-- id: vce-bio34-cr-c1 -->
 
 Explanation: Cas9 needs a short protospacer-adjacent motif (PAM, such as NGG) next to the target sequence before it will cut.
 
 #### PCR and gel electrophoresis
 
-**A1043.** C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
+**A1093.** C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
 <!-- id: bio34a1-pcr-1 -->
 
 Explanation: DNA strands separate at about 95 °C, primers anneal at about 50–65 °C (e.g. 55 °C), and Taq polymerase extends the primers at its optimum of about 72 °C.
 
-**A1044.** A. is stable at the high temperatures used to denature DNA.
+**A1094.** A. is stable at the high temperatures used to denature DNA.
 <!-- id: bio34a1-pcr-2 -->
 
 Explanation: Taq polymerase comes from the thermophilic bacterium Thermus aquaticus, so it does not denature at around 95 °C and is not destroyed in each cycle. It still requires primers.
 
-**A1045.** D. 5120
+**A1095.** D. 5120
 <!-- id: bio34a1-pcr-3 -->
 
 Explanation: Copies = initial × 2ⁿ = 5 × 2¹⁰ = 5 × 1024 = 5120. 1024 is the result from a single starting copy.
 
-**A1046.** B. the phosphate groups in the DNA backbone are negatively charged.
+**A1096.** B. the phosphate groups in the DNA backbone are negatively charged.
 <!-- id: bio34a1-pcr-4 -->
 
 Explanation: DNA carries a negative charge from its phosphate groups, so it migrates towards the positive electrode (anode). Fragment size affects speed through the gel matrix, not the direction of movement.
 
-**A1047.** C. 200 bp
+**A1097.** C. 200 bp
 <!-- id: bio34a1-pcr-5 -->
 
 Explanation: Smaller fragments travel further through the gel. A band between the 300 bp and 100 bp markers is between those sizes, so about 200 bp. 400 bp would lie between the 300 and 500 bp bands.
 
-**A1048.** Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides; two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified.
+**A1098.** Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides; two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified.
 <!-- id: bio34a1-pcr-6 -->
 
 Explanation: First mark: primers are complementary to the target ends and give polymerase a 3′ start point. Second mark: two are needed because each binds a different strand at opposite ends. Saying primers 'cut' the DNA is wrong.
 
-**A1049.** PCR with primers flanking specific STR loci is used to amplify these regions from the small amounts of DNA in each sample; because individuals have different numbers of repeats, the amplified fragments differ in length; the fragments are separated by size using gel electrophoresis and the banding patterns of the crime scene sample and suspect are compared (matching bands at all loci indicate a match).
+**A1099.** PCR with primers flanking specific STR loci is used to amplify these regions from the small amounts of DNA in each sample; because individuals have different numbers of repeats, the amplified fragments differ in length; the fragments are separated by size using gel electrophoresis and the banding patterns of the crime scene sample and suspect are compared (matching bands at all loci indicate a match).
 <!-- id: bio34a1-pcr-7 -->
 
 Explanation: Award a mark for PCR amplifying STR loci, a mark for differing repeat numbers giving different fragment lengths, and a mark for comparing band patterns on a gel. Confusing STRs with genes that code for traits loses marks.
 
-**A1050.** Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions); a negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA.
+**A1100.** Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions); a negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA.
 <!-- id: bio34a1-pcr-8 -->
 
 Explanation: One mark for the ladder being needed to determine fragment sizes. One for a negative control with no template DNA to check for contamination. Suggesting a second sample run without explaining its purpose won't earn the second mark.
 
-**A1051.** A. 3072
+**A1101.** A. 3072
 <!-- id: vce-bio34-pcr-c1 -->
 
 Explanation: Copies = starting number × 2ⁿ = 3 × 2¹⁰ = 3 × 1024 = 3072.
 
 #### Recombinant plasmids and transformation
 
-**A1052.** D. are small circular DNA molecules that replicate independently and can carry inserted genes.
+**A1102.** D. are small circular DNA molecules that replicate independently and can carry inserted genes.
 <!-- id: bio34a1-rpt-1 -->
 
 Explanation: Plasmids are small, circular, double-stranded DNA molecules with their own origin of replication, so they copy independently of the chromosome and can carry a gene of interest into a host cell.
 
-**A1053.** A. Treating cells with calcium chloride and applying a heat shock
+**A1103.** A. Treating cells with calcium chloride and applying a heat shock
 <!-- id: bio34a1-rpt-2 -->
 
 Explanation: Calcium chloride treatment followed by a brief heat shock (e.g. 42 °C) makes the bacterial membrane more permeable to plasmids. Electroporation is another method. Restriction enzymes cut DNA, not cells.
 
-**A1054.** B. have taken up a plasmid, which may or may not contain the gene of interest.
+**A1104.** B. have taken up a plasmid, which may or may not contain the gene of interest.
 <!-- id: bio34a1-rpt-3 -->
 
 Explanation: Only bacteria containing a plasmid (with its ampicillin-resistance gene) survive. Both recombinant and non-recombinant plasmids carry the resistance gene, so a second marker (e.g. lacZ) is needed to identify colonies with the insert.
 
-**A1055.** C. took up a recombinant plasmid in which the insert disrupted lacZ.
+**A1105.** C. took up a recombinant plasmid in which the insert disrupted lacZ.
 <!-- id: bio34a1-rpt-4 -->
 
 Explanation: Inserting the gene into lacZ disrupts it, so no functional β-galactosidase is made and X-gal is not broken down into a blue product, leaving white colonies. Blue colonies contain plasmids without the insert. Bacteria with no plasmid do not grow on ampicillin.
 
-**A1056.** D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
+**A1106.** D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
 <!-- id: bio34a1-rpt-5 -->
 
 Explanation: Bacteria lack the spliceosomes needed to remove introns, so a genomic eukaryotic gene would be translated incorrectly. cDNA (from mature mRNA) or synthetic DNA lacks introns. The genetic code is universal, so the codons themselves are not the problem.
 
-**A1057.** The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends; the gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding; DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid.
+**A1107.** The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends; the gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding; DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid.
 <!-- id: bio34a1-rpt-6 -->
 
 Explanation: One mark per step: cutting gene and plasmid with the same restriction enzyme, sticky ends base pairing, and ligase sealing with phosphodiester bonds. Using different enzymes, or saying ligase forms hydrogen bonds, loses marks.
 
-**A1058.** Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation; a selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic.
+**A1108.** Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation; a selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic.
 <!-- id: bio34a1-rpt-7 -->
 
 Explanation: First mark: uptake is inefficient even after heat shock or electroporation. Second mark: an antibiotic-resistance marker lets only transformed cells grow on selective agar. Describing selection without explaining low uptake earns one mark.
 
-**A1059.** Any two: the gene was inserted in the reverse orientation relative to the promoter, so it is not transcribed correctly; the plasmid lacks a bacterial promoter or ribosome binding site upstream of the gene; the gene contains introns that bacteria cannot remove; the protein is degraded by bacterial proteases or requires post-translational modification the bacteria cannot perform.
+**A1109.** Any two: the gene was inserted in the reverse orientation relative to the promoter, so it is not transcribed correctly; the plasmid lacks a bacterial promoter or ribosome binding site upstream of the gene; the gene contains introns that bacteria cannot remove; the protein is degraded by bacterial proteases or requires post-translational modification the bacteria cannot perform.
 <!-- id: bio34a1-rpt-8 -->
 
 Explanation: One mark per valid reason, such as reverse orientation, no bacterial promoter, introns the bacteria can't remove, or missing post-translational modification. Two reasons that both relate to orientation count once.
 
-**A1060.** C. White, because the inserted gene disrupts lacZ
+**A1110.** C. White, because the inserted gene disrupts lacZ
 <!-- id: vce-bio34-rp-c1 -->
 
 Explanation: Only transformed bacteria grow on ampicillin. A working lacZ breaks down X-gal to give a blue colour; an insert in lacZ disrupts it, so recombinant colonies are white.
 
 #### GMOs and transgenic organisms in agriculture
 
-**A1061.** A. A transgenic organism contains a gene that has been transferred from a different species.
+**A1111.** A. A transgenic organism contains a gene that has been transferred from a different species.
 <!-- id: bio34a1-gmo-1 -->
 
 Explanation: All transgenic organisms are GMOs, but a GMO is only transgenic if it contains DNA from another species. Switching off an organism's own gene (e.g. with CRISPR) produces a GMO that is not transgenic.
 
-**A1062.** B. produces a protein that is toxic to certain caterpillar pests, reducing the need for insecticide sprays.
+**A1112.** B. produces a protein that is toxic to certain caterpillar pests, reducing the need for insecticide sprays.
 <!-- id: bio34a1-gmo-2 -->
 
 Explanation: The Bt gene codes for a Cry protein that is toxic to particular insect larvae such as the cotton bollworm, so growers spray less insecticide. Glyphosate tolerance is a different trait found in herbicide-tolerant crops such as some canola.
 
-**A1063.** C. synthesise β-carotene, a precursor of vitamin A.
+**A1113.** C. synthesise β-carotene, a precursor of vitamin A.
 <!-- id: bio34a1-gmo-3 -->
 
 Explanation: Genes from daffodil (or maize) and a soil bacterium were inserted so that rice endosperm produces β-carotene, which the body converts to vitamin A. Herbicide resistance and salt tolerance are different traits.
 
-**A1064.** D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
+**A1114.** D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
 <!-- id: bio34a1-gmo-4 -->
 
 Explanation: Agrobacterium transfers T-DNA from its Ti plasmid into plant chromosomes. Scientists replace tumour-causing genes in the T-DNA with the gene of interest so it is integrated into the plant genome.
 
-**A1065.** A. repeated spraying selected for ryegrass plants that carried variations giving glyphosate resistance, which survived and reproduced.
+**A1115.** A. repeated spraying selected for ryegrass plants that carried variations giving glyphosate resistance, which survived and reproduced.
 <!-- id: bio34a1-gmo-5 -->
 
 Explanation: Glyphosate acts as a selection pressure: resistant ryegrass individuals survive and reproduce, so resistance increases in the population over time. Organisms do not change their genes deliberately, and gene flow to every weed plant is very unlikely.
 
-**A1066.** The gene of interest (with a marker gene) is inserted into the T-DNA region of a Ti plasmid, replacing the tumour-causing genes, using restriction enzymes and ligase; the recombinant plasmid is put into Agrobacterium, which is used to infect plant cells or tissue, transferring the T-DNA into the plant genome; transformed cells are selected (e.g. on antibiotic or herbicide media) and grown by tissue culture into whole plants that carry the gene.
+**A1116.** The gene of interest (with a marker gene) is inserted into the T-DNA region of a Ti plasmid, replacing the tumour-causing genes, using restriction enzymes and ligase; the recombinant plasmid is put into Agrobacterium, which is used to infect plant cells or tissue, transferring the T-DNA into the plant genome; transformed cells are selected (e.g. on antibiotic or herbicide media) and grown by tissue culture into whole plants that carry the gene.
 <!-- id: bio34a1-gmo-6 -->
 
 Explanation: Award a mark for inserting the gene into the Ti plasmid's T-DNA, a mark for Agrobacterium transferring it into plant cells, and a mark for selection and tissue culture into whole plants. Skipping selection or regeneration loses the third mark.
 
-**A1067.** Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield; risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination.
+**A1117.** Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield; risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination.
 <!-- id: bio34a1-gmo-7 -->
 
 Explanation: One mark for a biological benefit such as reduced insecticide spraying. One for a biological risk such as pests evolving resistance. Economic points such as seed costs don't count, since the question asks for biological effects.
 
-**A1068.** For: GM crops can increase yields, resist pests or drought, or improve nutrition (e.g. Golden Rice), helping feed growing populations; against: patented GM seed may need to be bought each season, increasing costs and dependence of farmers on a few large companies, and some consumers and export markets reject GM products.
+**A1118.** For: GM crops can increase yields, resist pests or drought, or improve nutrition (e.g. Golden Rice), helping feed growing populations; against: patented GM seed may need to be bought each season, increasing costs and dependence of farmers on a few large companies, and some consumers and export markets reject GM products.
 <!-- id: bio34a1-gmo-8 -->
 
 Explanation: One mark for a social or economic argument for GM crops, one for an argument against. Biological arguments such as gene flow don't answer the question, which asks for social or economic points.
 
-**A1069.** A. Every transgenic organism is a GMO, but not every GMO is transgenic
+**A1119.** A. Every transgenic organism is a GMO, but not every GMO is transgenic
 <!-- id: vce-bio34-gmo-c1 -->
 
 Explanation: A GMO has had its genome altered in any way (including editing its own genes); a transgenic organism contains DNA from a different species.
@@ -5751,344 +6011,344 @@ Explanation: A GMO has had its genome altered in any way (including editing its 
 
 #### Enzymes and coenzymes
 
-**A1070.** D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
+**A1120.** D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
 <!-- id: bio34a2-enz-1 -->
 
 Explanation: In the induced fit model the active site is complementary but flexible, moulding around the substrate as it binds. The rigid, exact-match idea describes the older lock-and-key model, and enzymes are not consumed or permanently changed.
 
-**A1071.** A. lowering the activation energy of the reaction
+**A1121.** A. lowering the activation energy of the reaction
 <!-- id: bio34a2-enz-2 -->
 
 Explanation: Enzymes are biological catalysts that provide an alternative pathway with a lower activation energy. They do not supply energy and do not change the final position of equilibrium; they only speed up attainment of it.
 
-**A1072.** C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
+**A1122.** C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
 <!-- id: bio34a2-enz-3 -->
 
 Explanation: NADP⁺ accepts electrons and a proton to become NADPH in the light-dependent stage, and NADPH is unloaded in the Calvin cycle. NADH is made in cellular respiration, not the light-independent stage, and the Calvin cycle uses ATP rather than producing it.
 
-**A1073.** B. a non-protein organic molecule that assists an enzyme, often by carrying electrons, protons or chemical groups between reactions
+**A1123.** B. a non-protein organic molecule that assists an enzyme, often by carrying electrons, protons or chemical groups between reactions
 <!-- id: bio34a2-enz-4 -->
 
 Explanation: Coenzymes are organic, non-protein molecules (e.g. NAD⁺, NADP⁺, FAD, ATP/ADP) that bind temporarily and shuttle electrons, protons or phosphate groups between reactions. Inorganic helpers such as Mg²⁺ are cofactors but not coenzymes.
 
-**A1074.** D. B
+**A1124.** D. B
 <!-- id: bio34a2-enz-5 -->
 
 Explanation: E2 converts B into C. Without functional E2, B cannot be converted, so B builds up while C and D are depleted. A still converts to B because E1 is functional.
 
-**A1075.** Enzymes are proteins whose tertiary structure is determined by the sequence of amino acids (primary structure); folding produces an active site with a specific three-dimensional shape and chemical properties (charge, hydrophobicity); only a substrate with a complementary shape and chemistry can bind to the active site to form an enzyme–substrate complex, so each enzyme is specific to one substrate/reaction.
+**A1125.** Enzymes are proteins whose tertiary structure is determined by the sequence of amino acids (primary structure); folding produces an active site with a specific three-dimensional shape and chemical properties (charge, hydrophobicity); only a substrate with a complementary shape and chemistry can bind to the active site to form an enzyme–substrate complex, so each enzyme is specific to one substrate/reaction.
 <!-- id: bio34a2-enz-6 -->
 
 Explanation: A mark for primary structure determining folding, a mark for the active site's specific shape and chemistry, and a mark for only a complementary substrate binding. Saying the enzyme and substrate are identical in shape is a common misconception.
 
-**A1076.** Energy released from catabolic reactions such as cellular respiration is used to add an inorganic phosphate (Pi) to ADP, forming ATP; ATP diffuses to sites where energy is needed; hydrolysis of ATP to ADP + Pi releases energy that drives anabolic or energy-requiring processes such as active transport, muscle contraction or protein synthesis; ADP + Pi are then recycled back to respiration to be reloaded.
+**A1126.** Energy released from catabolic reactions such as cellular respiration is used to add an inorganic phosphate (Pi) to ADP, forming ATP; ATP diffuses to sites where energy is needed; hydrolysis of ATP to ADP + Pi releases energy that drives anabolic or energy-requiring processes such as active transport, muscle contraction or protein synthesis; ADP + Pi are then recycled back to respiration to be reloaded.
 <!-- id: bio34a2-enz-7 -->
 
 Explanation: Award a mark for energy from catabolic reactions forming ATP from ADP and Pi, a mark for ATP hydrolysis releasing energy to drive cell processes, and a mark for ADP and Pi being recycled. Saying energy is stored 'in the phosphate' is imprecise but usually accepted.
 
-**A1077.** Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH); loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP.
+**A1127.** Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH); loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP.
 <!-- id: bio34a2-enz-8 -->
 
 Explanation: First mark: NAD⁺ accepts electrons and H⁺ in glycolysis and Krebs, becoming NADH. Second mark: NADH unloads them at the electron transport chain, releasing NAD⁺. Swapping which form is loaded loses both marks.
 
-**A1078.** B. NADP⁺ accepts electrons and H⁺ in the light-dependent stage; NADPH donates them in the Calvin cycle
+**A1128.** B. NADP⁺ accepts electrons and H⁺ in the light-dependent stage; NADPH donates them in the Calvin cycle
 <!-- id: vce-bio34-ec-c1 -->
 
 Explanation: Coenzymes cycle between loaded and unloaded forms, carrying electrons and protons from one stage to the next.
 
 #### Factors affecting enzymes and inhibition
 
-**A1079.** C. non-competitive inhibitor
+**A1129.** C. non-competitive inhibitor
 <!-- id: bio34a2-inh-1 -->
 
 Explanation: Binding at a site other than the active site (an allosteric site) and altering active site shape is non-competitive inhibition. Competitive inhibitors and substrate analogues bind the active site itself.
 
-**A1080.** A. the enzyme was denatured, permanently changing the shape of its active site
+**A1130.** A. the enzyme was denatured, permanently changing the shape of its active site
 <!-- id: bio34a2-inh-2 -->
 
 Explanation: High temperatures break the hydrogen bonds and other interactions holding the tertiary structure, denaturing the enzyme. The change is irreversible here, so cooling does not restore activity. Peptide bonds (primary structure) are not broken by denaturation.
 
-**A1081.** D. Enzyme concentration (all active sites were occupied)
+**A1131.** D. Enzyme concentration (all active sites were occupied)
 <!-- id: bio34a2-inh-3 -->
 
 Explanation: At the plateau all active sites are saturated, so adding substrate has no effect; the rate is limited by the number of enzyme molecules. Adding more enzyme provides more active sites and raises the maximum rate, confirming enzyme concentration was limiting.
 
-**A1082.** B. increasing the concentration of substrate
+**A1132.** B. increasing the concentration of substrate
 <!-- id: bio34a2-inh-4 -->
 
 Explanation: Competitive inhibitors compete with the substrate for the active site. Raising substrate concentration increases the likelihood that substrate, rather than inhibitor, occupies the active site. This does not overcome non-competitive inhibition.
 
-**A1083.** C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
+**A1133.** C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
 <!-- id: bio34a2-inh-5 -->
 
 Explanation: Changes in pH alter the ionisation of R groups, disrupting ionic and hydrogen bonds that hold the tertiary structure, so the active site loses its complementary shape. Each enzyme has an optimum pH matched to its environment.
 
-**A1084.** An irreversible inhibitor forms strong (often covalent) bonds with the enzyme, permanently inactivating it; a reversible inhibitor binds with weak bonds and can detach, so enzyme activity can be restored; because the insect's acetylcholinesterase is permanently inactivated, enzyme activity cannot recover (new enzyme must be synthesised), so nerve function fails and the insect dies.
+**A1134.** An irreversible inhibitor forms strong (often covalent) bonds with the enzyme, permanently inactivating it; a reversible inhibitor binds with weak bonds and can detach, so enzyme activity can be restored; because the insect's acetylcholinesterase is permanently inactivated, enzyme activity cannot recover (new enzyme must be synthesised), so nerve function fails and the insect dies.
 <!-- id: bio34a2-inh-6 -->
 
 Explanation: One mark for irreversible inhibitors forming strong, permanent bonds, one for reversible inhibitors binding weakly and detaching, and one for permanent inactivation killing the insect. Confusing reversible with competitive inhibition is a frequent slip.
 
-**A1085.** At 10 °C the enzyme and substrate molecules have low kinetic energy, so there are fewer successful collisions between substrate and active site and fewer enzyme–substrate complexes form per unit time, giving low activity; the enzyme is not denatured at 10 °C, so activity would increase if warmed; at 60 °C heat disrupts the hydrogen bonds maintaining tertiary structure, so the enzyme denatures, the active site loses its shape and substrate can no longer bind, so activity is near zero.
+**A1135.** At 10 °C the enzyme and substrate molecules have low kinetic energy, so there are fewer successful collisions between substrate and active site and fewer enzyme–substrate complexes form per unit time, giving low activity; the enzyme is not denatured at 10 °C, so activity would increase if warmed; at 60 °C heat disrupts the hydrogen bonds maintaining tertiary structure, so the enzyme denatures, the active site loses its shape and substrate can no longer bind, so activity is near zero.
 <!-- id: bio34a2-inh-7 -->
 
 Explanation: Award a mark for low kinetic energy and fewer collisions at 10 °C, a mark for the enzyme not being denatured at 10 °C, and a mark for denaturation at 60 °C changing the active site. Saying the enzyme is denatured by cold loses the second mark.
 
-**A1086.** The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high; this prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall.
+**A1136.** The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high; this prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall.
 <!-- id: bio34a2-inh-8 -->
 
 Explanation: First mark: the end product inhibits an enzyme early in the pathway when product levels are high. Second mark: this prevents over-production and waste. Saying the product inhibits the last enzyme misses the efficiency of early control.
 
-**A1087.** D. Competitive, binding to the active site
+**A1137.** D. Competitive, binding to the active site
 <!-- id: vce-bio34-fe-c1 -->
 
 Explanation: Extra substrate out-competes a competitive inhibitor for the active site. A non-competitive inhibitor changes the active site's shape, so more substrate cannot help.
 
 #### Photosynthesis
 
-**A1088.** A. thylakoid membranes of the chloroplast
+**A1138.** A. thylakoid membranes of the chloroplast
 <!-- id: bio34a2-ps-1 -->
 
 Explanation: Chlorophyll and the electron transport proteins of the light-dependent stage are embedded in the thylakoid membranes (stacked into grana). The stroma is the site of the light-independent stage (Calvin cycle).
 
-**A1089.** D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
+**A1139.** D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
 <!-- id: bio34a2-ps-2 -->
 
 Explanation: The Calvin cycle fixes CO₂ using energy from ATP and electrons/protons from NADPH, producing glucose and returning NADP⁺ and ADP + Pi to the light-dependent stage. The option with H₂O, NADP⁺ and ADP + Pi as inputs describes the light-dependent stage.
 
-**A1090.** D. Oxygen gas released from the leaf
+**A1140.** D. Oxygen gas released from the leaf
 <!-- id: bio34a2-ps-3 -->
 
 Explanation: In the light-dependent stage, water is split (photolysis) to provide electrons and H⁺; the oxygen atoms from water are released as O₂. The oxygen atoms in glucose come from CO₂.
 
-**A1091.** A. the supply of ATP and NADPH from the light-dependent stage stops
+**A1141.** A. the supply of ATP and NADPH from the light-dependent stage stops
 <!-- id: bio34a2-ps-4 -->
 
 Explanation: The Calvin cycle does not use light directly, but it depends on ATP and NADPH from the light-dependent stage. In darkness these are no longer produced, so the light-independent reactions slow and stop once existing supplies are used.
 
-**A1092.** C. CO₂ concentration
+**A1142.** C. CO₂ concentration
 <!-- id: bio34a2-ps-5 -->
 
 Explanation: At the plateau, increasing light has no effect, so light is not limiting. Because adding CO₂ increased the rate, CO₂ concentration was the factor limiting the Calvin cycle at that point.
 
-**A1093.** Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle; like other enzymes it has an optimum temperature; below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation.
+**A1143.** Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle; like other enzymes it has an optimum temperature; below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation.
 <!-- id: bio34a2-ps-6 -->
 
 Explanation: One mark for rubisco fixing CO₂ with RuBP in the stroma at the start of the Calvin cycle. One for the slower rate below the optimum and one for denaturation above it. Placing rubisco in the thylakoids is the usual error.
 
-**A1094.** 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of light and chlorophyll; 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ also accepted); water is split in the light-dependent stage in the thylakoid membranes (grana); carbon dioxide is fixed in the light-independent stage (Calvin cycle) in the stroma.
+**A1144.** 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of light and chlorophyll; 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ also accepted); water is split in the light-dependent stage in the thylakoid membranes (grana); carbon dioxide is fixed in the light-independent stage (Calvin cycle) in the stroma.
 <!-- id: bio34a2-ps-7 -->
 
 Explanation: One mark for a balanced equation, one for water being split in the thylakoid membranes, and one for CO₂ being fixed in the stroma. Swapping the locations of the two stages loses both location marks.
 
-**A1095.** The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage; the light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other.
+**A1145.** The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage; the light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other.
 <!-- id: bio34a2-ps-8 -->
 
 Explanation: First mark: the light-dependent stage supplies ATP and NADPH to the light-independent stage. Second mark: the light-independent stage returns ADP, Pi and NADP⁺. Describing only one direction of the exchange earns one mark.
 
-**A1096.** D. Oxygen gas released by the plant
+**A1146.** D. Oxygen gas released by the plant
 <!-- id: vce-bio34-ph-c1 -->
 
 Explanation: Water is split in the light-dependent stage, and its oxygen atoms are released as O₂. The oxygen in glucose comes from CO₂.
 
 #### C3, C4 and CAM plants
 
-**A1097.** B. rubisco binds oxygen instead of carbon dioxide, reducing the efficiency of carbon fixation
+**A1147.** B. rubisco binds oxygen instead of carbon dioxide, reducing the efficiency of carbon fixation
 <!-- id: bio34a2-c4-1 -->
 
 Explanation: Rubisco can bind O₂ as well as CO₂. When O₂ binds, energy and fixed carbon are wasted and CO₂ is released, lowering photosynthetic efficiency. PEP carboxylase does not bind O₂, which is why C4 plants use it.
 
-**A1098.** D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
+**A1148.** D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
 <!-- id: bio34a2-c4-2 -->
 
 Explanation: In C4 plants PEP carboxylase fixes CO₂ into a 4-carbon compound in mesophyll cells; this is moved to bundle sheath cells, where CO₂ is released at high concentration around rubisco. Separating stages in time (night/day) describes CAM plants.
 
-**A1099.** C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
+**A1149.** C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
 <!-- id: bio34a2-c4-3 -->
 
 Explanation: Pineapple is a CAM plant. At night, PEP carboxylase fixes CO₂ into organic acids (malate) stored in vacuoles. During the day, with stomata closed, CO₂ is released internally and enters the Calvin cycle, which needs ATP and NADPH from light.
 
-**A1100.** A. A hot, arid desert with very low water availability
+**A1150.** A. A hot, arid desert with very low water availability
 <!-- id: bio34a2-c4-4 -->
 
 Explanation: CAM plants keep stomata closed during the hot day, greatly reducing water loss while still fixing carbon. This trade-off is most beneficial in hot, dry environments. In cool, moist conditions C3 plants are generally more efficient.
 
-**A1101.** D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
+**A1151.** D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
 <!-- id: bio34a2-c4-5 -->
 
 Explanation: Concentrating CO₂ in C4 plants costs extra ATP. When it is cool, rubisco binds O₂ less often and stomata can stay open, so C3 plants lose little to photorespiration and avoid this energy cost.
 
-**A1102.** In hot, dry conditions C3 plants close their stomata to reduce water loss by transpiration; this prevents CO₂ from diffusing into the leaf while O₂ produced by the light-dependent stage builds up, so the ratio of O₂ to CO₂ around rubisco increases; rubisco therefore binds O₂ more often (and its affinity for O₂ relative to CO₂ increases at higher temperatures), increasing photorespiration and reducing glucose production.
+**A1152.** In hot, dry conditions C3 plants close their stomata to reduce water loss by transpiration; this prevents CO₂ from diffusing into the leaf while O₂ produced by the light-dependent stage builds up, so the ratio of O₂ to CO₂ around rubisco increases; rubisco therefore binds O₂ more often (and its affinity for O₂ relative to CO₂ increases at higher temperatures), increasing photorespiration and reducing glucose production.
 <!-- id: bio34a2-c4-6 -->
 
 Explanation: Award a mark for stomata closing to save water, a mark for the O₂ to CO₂ ratio rising around rubisco, and a mark for rubisco binding O₂ more often and reducing glucose output. Saying photorespiration produces energy is a misconception.
 
-**A1103.** Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle; difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell.
+**A1153.** Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle; difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell.
 <!-- id: bio34a2-c4-7 -->
 
 Explanation: One mark for the shared use of PEP carboxylase to fix CO₂ into a four-carbon compound. One for the difference: C4 separates steps spatially, CAM separates them in time. Reversing which plant uses time and which uses space loses the second mark.
 
-**A1104.** Recommend the C4 crop; in hot, sunny, dry conditions stomata may partially close, and a C3 crop would suffer high photorespiration, reducing yield; the C4 crop concentrates CO₂ around rubisco in bundle sheath cells, so photorespiration is minimised and it can photosynthesise efficiently with stomata only partly open, giving higher yield and better water use efficiency.
+**A1154.** Recommend the C4 crop; in hot, sunny, dry conditions stomata may partially close, and a C3 crop would suffer high photorespiration, reducing yield; the C4 crop concentrates CO₂ around rubisco in bundle sheath cells, so photorespiration is minimised and it can photosynthesise efficiently with stomata only partly open, giving higher yield and better water use efficiency.
 <!-- id: bio34a2-c4-8 -->
 
 Explanation: One mark for recommending the C4 crop, one for C3 suffering high photorespiration in heat and drought, and one for C4 concentrating CO₂ around rubisco with better water use. Recommending C3 for cooler seasons doesn't fit the scenario.
 
-**A1105.** A. C4 plants separate initial CO₂ fixation and the Calvin cycle in space; CAM plants separate them in time
+**A1155.** A. C4 plants separate initial CO₂ fixation and the Calvin cycle in space; CAM plants separate them in time
 <!-- id: vce-bio34-c4-c1 -->
 
 Explanation: C4: CO₂ is fixed in mesophyll cells and released to rubisco in bundle-sheath cells. CAM: CO₂ is fixed at night (stomata open) and used in the Calvin cycle by day.
 
 #### Cellular respiration
 
-**A1106.** B. cytosol
+**A1156.** B. cytosol
 <!-- id: bio34a2-cr-1 -->
 
 Explanation: Glycolysis occurs in the cytosol and does not need oxygen. The Krebs cycle occurs in the mitochondrial matrix and the electron transport chain on the inner mitochondrial membrane (cristae).
 
-**A1107.** C. 2 pyruvate, 2 ATP and 2 NADH
+**A1157.** C. 2 pyruvate, 2 ATP and 2 NADH
 <!-- id: bio34a2-cr-2 -->
 
 Explanation: Glycolysis splits glucose into 2 pyruvate, producing a net 2 ATP (4 made, 2 used) and 2 NADH. CO₂ is released in the link reaction and Krebs cycle, not glycolysis.
 
-**A1108.** A. is the final electron acceptor at the end of the electron transport chain, combining with electrons and H⁺ to form water
+**A1158.** A. is the final electron acceptor at the end of the electron transport chain, combining with electrons and H⁺ to form water
 <!-- id: bio34a2-cr-3 -->
 
 Explanation: At the end of the electron transport chain, O₂ accepts electrons and H⁺ to form H₂O. Without O₂ the chain stops, NADH cannot be unloaded and most ATP production ceases. The CO₂ released in the Krebs cycle comes from the carbon skeletons of the fuel molecules.
 
-**A1109.** D. The concentration of NADH would increase and ATP production would fall sharply
+**A1159.** D. The concentration of NADH would increase and ATP production would fall sharply
 <!-- id: bio34a2-cr-4 -->
 
 Explanation: If the chain is blocked, NADH and FADH₂ cannot be unloaded, so NADH accumulates and NAD⁺ is depleted. The electron transport chain produces most ATP, so ATP levels fall sharply. Glycolysis does not need oxygen directly.
 
-**A1110.** D. Electron transport chain, on the inner mitochondrial membrane (cristae)
+**A1160.** D. Electron transport chain, on the inner mitochondrial membrane (cristae)
 <!-- id: bio34a2-cr-5 -->
 
 Explanation: Glycolysis and the Krebs cycle each produce only 2 ATP per glucose. The electron transport chain on the cristae uses energy from loaded coenzymes to produce the large majority of ATP (approximately 26–34 ATP).
 
-**A1111.** Location: mitochondrial matrix; inputs: acetyl CoA (derived from 2 pyruvate), NAD⁺, FAD, ADP + Pi; outputs: CO₂ (released as waste), 2 ATP, loaded coenzymes NADH and FADH₂ (which carry electrons and H⁺ to the electron transport chain).
+**A1161.** Location: mitochondrial matrix; inputs: acetyl CoA (derived from 2 pyruvate), NAD⁺, FAD, ADP + Pi; outputs: CO₂ (released as waste), 2 ATP, loaded coenzymes NADH and FADH₂ (which carry electrons and H⁺ to the electron transport chain).
 <!-- id: bio34a2-cr-6 -->
 
 Explanation: One mark for the matrix, one for the inputs (acetyl CoA, NAD⁺, FAD, ADP and Pi), and one for the outputs (CO₂, 2 ATP, NADH and FADH₂). Placing the Krebs cycle on the cristae confuses it with the electron transport chain.
 
-**A1112.** More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases; more ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up.
+**A1162.** More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases; more ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up.
 <!-- id: bio34a2-cr-7 -->
 
 Explanation: First mark: more mitochondria allow a higher rate of aerobic respiration. Second mark: more ATP supports sustained contraction and less reliance on anaerobic respiration. Saying mitochondria 'make energy' without mentioning ATP is too vague.
 
-**A1113.** The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane; folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion.
+**A1163.** The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane; folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion.
 <!-- id: bio34a2-cr-8 -->
 
 Explanation: One mark for the electron transport chain and ATP synthase sitting in the inner membrane. One for cristae increasing that surface area so more ATP is made. Placing these proteins in the outer membrane loses the first mark.
 
-**A1114.** B. Another factor, such as enzyme or oxygen availability, has become limiting
+**A1164.** B. Another factor, such as enzyme or oxygen availability, has become limiting
 <!-- id: bio34a2-cr-9 -->
 
 Explanation: Once enzymes are saturated or oxygen is limiting, adding more glucose can’t raise the rate any further.
 
-**A1115.** Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows; NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle; the rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation).
+**A1165.** Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows; NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle; the rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation).
 <!-- id: bio34a2-cr-10 -->
 
 Explanation: Work backwards from the electron transport chain to the earlier stages.
 
-**A1116.** From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy; so there are more frequent successful collisions between enzymes and substrates; at 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate.
+**A1166.** From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy; so there are more frequent successful collisions between enzymes and substrates; at 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate.
 <!-- id: bio34a2-cr-11 -->
 
 Explanation: Quote the data, and treat the rise and the fall separately.
 
-**A1117.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
+**A1167.** D. The Krebs cycle, because NAD⁺ and FAD are no longer regenerated
 <!-- id: vce-bio34-cr2-c1 -->
 
 Explanation: The ETC unloads NADH and FADH₂. Without it, NAD⁺ and FAD run out and the Krebs cycle stops. Glycolysis can continue through fermentation.
 
 #### Anaerobic respiration and fermentation
 
-**A1118.** A. lactate (lactic acid) and 2 ATP
+**A1168.** A. lactate (lactic acid) and 2 ATP
 <!-- id: bio34a2-an-1 -->
 
 Explanation: Anaerobic respiration in animals converts glucose to lactate, with a net yield of 2 ATP from glycolysis. Ethanol and CO₂ are the products in yeast (alcoholic fermentation). No CO₂ is produced in lactic acid fermentation.
 
-**A1119.** C. regenerate NAD⁺ so that glycolysis can continue
+**A1169.** C. regenerate NAD⁺ so that glycolysis can continue
 <!-- id: bio34a2-an-2 -->
 
 Explanation: Glycolysis requires NAD⁺. Without oxygen the electron transport chain cannot unload NADH, so pyruvate is reduced to lactate or ethanol, unloading NADH back to NAD⁺. No extra ATP is made in this step.
 
-**A1120.** B. cytosol
+**A1170.** B. cytosol
 <!-- id: bio34a2-an-3 -->
 
 Explanation: Both glycolysis and the fermentation step that produces ethanol and CO₂ occur in the cytosol. Mitochondria are not used because the Krebs cycle and electron transport chain depend on oxygen.
 
-**A1121.** D. respiring anaerobically, producing ethanol and CO₂
+**A1171.** D. respiring anaerobically, producing ethanol and CO₂
 <!-- id: bio34a2-an-4 -->
 
 Explanation: Once O₂ is used up, yeast switches to anaerobic respiration (alcoholic fermentation), which still releases CO₂ along with ethanol. Lactate is produced by animal cells and some bacteria, not yeast.
 
-**A1122.** C. produces much less ATP because glucose is only partially broken down
+**A1172.** C. produces much less ATP because glucose is only partially broken down
 <!-- id: bio34a2-an-5 -->
 
 Explanation: Anaerobic respiration yields only 2 ATP per glucose because much of the chemical energy remains in lactate or ethanol. Aerobic respiration fully oxidises glucose to CO₂ and H₂O, producing far more ATP.
 
-**A1123.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
+**A1173.** Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.
 <!-- id: bio34a2-an-6 -->
 
 Explanation: Award a mark for glycolysis producing pyruvate, ATP and NADH, a mark for pyruvate becoming ethanol and CO₂ to regenerate NAD⁺, and a mark for a fuel advantage. Saying yeast produces lactate confuses it with animal anaerobic respiration.
 
-**A1124.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
+**A1174.** Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.
 <!-- id: bio34a2-an-7 -->
 
 Explanation: One mark for low ATP yield (2 per glucose) failing to meet demand. One for lactate and H⁺ build-up lowering pH and causing fatigue. Saying lactic acid is toxic waste that 'poisons' muscle is outdated and imprecise.
 
-**A1125.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
+**A1175.** Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.
 <!-- id: bio34a2-an-8 -->
 
 Explanation: One mark for linking the rise to CO₂ from yeast respiration. One for higher temperature, nearer the enzymes' optimum, giving more collisions and a faster rate. Saying 30 °C is 'warmer so yeast grow' without the enzyme or CO₂ link earns little.
 
-**A1126.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
+**A1176.** Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.
 <!-- id: vce-bio34-an-c1 -->
 
 Explanation: Without NAD⁺ regeneration glycolysis would stop; the lactate step itself makes no ATP.
 
 #### Biotechnology to improve yield
 
-**A1127.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
+**A1177.** A. Rubisco with a reduced tendency to bind O₂ relative to CO₂
 <!-- id: bio34a2-bt-1 -->
 
 Explanation: Reducing rubisco's tendency to bind O₂ would lower photorespiration, so more carbon is fixed into glucose, increasing growth and yield. Increased O₂ binding would worsen photorespiration.
 
-**A1128.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
+**A1178.** D. direct Cas9 to a specific target DNA sequence by complementary base pairing
 <!-- id: bio34a2-bt-2 -->
 
 Explanation: The guide RNA has a sequence complementary to the target DNA, directing Cas9 to the correct site. Cas9 is the endonuclease that makes the double-stranded cut, adjacent to a PAM sequence.
 
-**A1129.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
+**A1179.** B. Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco
 <!-- id: bio34a2-bt-3 -->
 
 Explanation: Research projects aim to engineer C4-like features into rice so CO₂ is concentrated around rubisco, reducing photorespiration and increasing photosynthetic efficiency. The other options would reduce photosynthesis.
 
-**A1130.** C. does not compete directly with food production for crops
+**A1180.** C. does not compete directly with food production for crops
 <!-- id: bio34a2-bt-4 -->
 
 Explanation: Using agricultural waste and non-food biomass avoids diverting food crops (and the land they need) to fuel production. All bioethanol releases CO₂ when burned, and breaking down cellulose requires enzymes (cellulases) before fermentation.
 
-**A1131.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
+**A1181.** A. yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide
 <!-- id: bio34a2-bt-5 -->
 
 Explanation: Cellulose is a polymer of glucose. Yeast lacks cellulases, so enzymes (or other pretreatments) must hydrolyse cellulose into glucose that yeast can take up and ferment to ethanol and CO₂.
 
-**A1132.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
+**A1182.** A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.
 <!-- id: bio34a2-bt-6 -->
 
 Explanation: Award a mark for designing a guide RNA and delivering it with Cas9, a mark for the double-stranded cut and error-prone repair disabling the gene, and a mark for a plausible yield benefit. Describing gene insertion rather than knockout misses the question.
 
-**A1133.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
+**A1183.** Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.
 <!-- id: bio34a2-bt-7 -->
 
 Explanation: One mark for naming photorespiration or rubisco inefficiency, one for a specific biotechnological approach, and one for how it increases carbon fixation and yield. Suggesting more fertiliser or water isn't a biotechnological approach.
 
-**A1134.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
+**A1184.** Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.
 <!-- id: bio34a2-bt-8 -->
 
 Explanation: One mark for an advantage such as renewability and lower net emissions. One for a disadvantage such as competing with food crops for land and water. Both points need a brief reason, not just a label.
 
-**A1135.** C. Less photorespiration, so more carbon is fixed per unit of water lost
+**A1185.** C. Less photorespiration, so more carbon is fixed per unit of water lost
 <!-- id: vce-bio34-by-c1 -->
 
 Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more often. A C4 pathway concentrates CO₂ around rubisco.
@@ -6097,456 +6357,456 @@ Explanation: In heat, C3 plants close their stomata and rubisco binds O₂ more 
 
 #### Pathogens and physical and chemical barriers
 
-**A1136.** D. A prion
+**A1186.** D. A prion
 <!-- id: bio34a2-pb-1 -->
 
 Explanation: Prions are misfolded proteins and viruses are also non-cellular. Bacteria, fungi and protozoa are cellular pathogens.
 
-**A1137.** D. chemical barrier that breaks down bacterial cell walls
+**A1187.** D. chemical barrier that breaks down bacterial cell walls
 <!-- id: bio34a2-pb-2 -->
 
 Explanation: Lysozyme is an enzyme that hydrolyses peptidoglycan in bacterial cell walls, making it a chemical barrier in the first line of defence. Physical barriers include skin and mucus; microbiological barriers are normal flora.
 
-**A1138.** A. killed many of the normal bacterial flora that usually outcompete fungi
+**A1188.** A. killed many of the normal bacterial flora that usually outcompete fungi
 <!-- id: bio34a2-pb-3 -->
 
 Explanation: Normal flora act as a microbiological barrier by competing for space and nutrients. Antibiotics kill bacteria but not fungi, so removing the normal flora allows fungi such as Candida to overgrow.
 
-**A1139.** C. A waxy cuticle on the leaf surface
+**A1189.** C. A waxy cuticle on the leaf surface
 <!-- id: bio34a2-pb-4 -->
 
 Explanation: The waxy cuticle physically blocks pathogens and prevents water films that help fungal spores germinate. Saponins, chitinases and hydrogen peroxide are chemical defences.
 
-**A1140.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
+**A1190.** B. Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection
 <!-- id: bio34a2-pb-5 -->
 
 Explanation: Mucus traps pathogens and cilia sweep the mucus up and out of the airways (the mucociliary escalator). Damaged cilia mean mucus and trapped pathogens accumulate, increasing infection risk.
 
-**A1141.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
+**A1191.** A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.
 <!-- id: bio34a2-pb-6 -->
 
 Explanation: One mark per term with an example. A pathogen causes disease; an antigen is a molecule that triggers an immune response. Giving the virus itself as the antigen example blurs the distinction and usually loses that mark.
 
-**A1142.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
+**A1192.** Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).
 <!-- id: bio34a2-pb-7 -->
 
 Explanation: One mark per barrier, each with how it blocks the fungus. A physical barrier such as bark or cuticle and a chemical one such as antifungal oils are both acceptable. Describing animal barriers such as skin or mucus ignores the plant context.
 
-**A1143.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
+**A1193.** Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.
 <!-- id: bio34a2-pb-8 -->
 
 Explanation: First mark: hydrochloric acid gives a very low pH. Second mark: the acid denatures microbial proteins, killing them before they colonise the gut. Saying stomach acid 'digests' bacteria without the denaturation idea earns one mark.
 
-**A1144.** D. They compete with pathogens for space and nutrients
+**A1194.** D. They compete with pathogens for space and nutrients
 <!-- id: bio34a2-pb-9 -->
 
 Explanation: These microbiota form a microbiological barrier. Some also release substances, such as acids, that make conditions poor for pathogens. Antibodies, phagocytosis and antigen presentation are jobs of host immune cells.
 
-**A1145.** A gall is a swelling of plant tissue that encloses the pathogen and limits its spread; dropping an infected leaf removes the pathogen from the rest of the plant.
+**A1195.** A gall is a swelling of plant tissue that encloses the pathogen and limits its spread; dropping an infected leaf removes the pathogen from the rest of the plant.
 <!-- id: bio34a2-pb-10 -->
 
 Explanation: Plants have no immune cells that move around the body, so they depend on barriers and on walling off infection.
 
-**A1146.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
+**A1196.** D. Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold
 <!-- id: vce-bio34-pb-c1 -->
 
 Explanation: Bacteria, fungi and protozoa are cellular; viruses contain nucleic acid; prions are protein only.
 
 #### Innate immunity
 
-**A1147.** D. It is non-specific, responds rapidly and does not produce immunological memory
+**A1197.** D. It is non-specific, responds rapidly and does not produce immunological memory
 <!-- id: bio34a2-inn-1 -->
 
 Explanation: The innate response (second line of defence) responds to general features shared by many pathogens, acts within minutes to hours and does not create memory. Specificity and memory are features of adaptive immunity carried out by lymphocytes.
 
-**A1148.** C. cause vasodilation and increased permeability of capillaries
+**A1198.** C. cause vasodilation and increased permeability of capillaries
 <!-- id: bio34a2-inn-2 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and increased capillary permeability, allowing fluid, complement proteins and phagocytes to move into the infected tissue (swelling). Natural killer cells and cytotoxic T cells release perforin.
 
-**A1149.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
+**A1199.** A. cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells
 <!-- id: bio34a2-inn-3 -->
 
 Explanation: NK cells detect cells with reduced or abnormal MHC I (common in virus-infected and cancer cells) and induce apoptosis by releasing perforin and granzymes. They are part of innate immunity and do not need prior sensitisation.
 
-**A1150.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
+**A1200.** D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
 <!-- id: bio34a2-inn-4 -->
 
 Explanation: Interferons are cytokines released by virus-infected host cells. They signal neighbouring uninfected cells to produce antiviral proteins, slowing the spread of the virus. They are not antibodies.
 
-**A1151.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
+**A1201.** B. Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis
 <!-- id: bio34a2-inn-5 -->
 
 Explanation: A moderate fever, triggered by chemicals acting on the hypothalamus, creates conditions less favourable for many pathogens to reproduce and enhances some immune responses. Very high fevers can be harmful, but 39 °C does not denature most human enzymes.
 
-**A1152.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
+**A1202.** The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.
 <!-- id: bio34a2-inn-6 -->
 
 Explanation: Award a mark for chemotaxis and recognition, a mark for engulfing to form a phagosome, and a mark for fusion with a lysosome and enzymatic digestion. Leaving out the lysosome step is the most common gap.
 
-**A1153.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
+**A1203.** Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.
 <!-- id: bio34a2-inn-7 -->
 
 Explanation: One mark for histamine causing vasodilation (redness, heat), one for increased permeability causing swelling and pain, and one for phagocytes and complement entering to clear pathogens. Explaining the signs without how they help clear infection caps at two.
 
-**A1154.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
+**A1204.** Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).
 <!-- id: bio34a2-inn-8 -->
 
 Explanation: One mark per role, such as forming membrane attack complexes, opsonisation, or attracting phagocytes. Two descriptions of the same role in different words count once.
 
-**A1155.** A. parasitic worms that are too large to be engulfed
+**A1205.** A. parasitic worms that are too large to be engulfed
 <!-- id: bio34a2-inn-9 -->
 
 Explanation: Eosinophils release toxic chemicals from granules onto large parasites. Neutrophils and macrophages engulf bacteria, and natural killer cells kill infected cells.
 
-**A1156.** C. Dendritic cell: engulfs pathogens and presents their antigens
+**A1206.** C. Dendritic cell: engulfs pathogens and presents their antigens
 <!-- id: bio34a2-inn-10 -->
 
 Explanation: Dendritic cells link the innate and adaptive responses. Mast cells release histamine, neutrophils are phagocytes and natural killer cells trigger the death of abnormal cells.
 
-**A1157.** Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication; natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death.
+**A1207.** Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication; natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death.
 <!-- id: bio34a2-inn-11 -->
 
 Explanation: One protects cells that aren’t yet infected, and the other removes cells that are.
 
-**A1158.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
+**A1208.** B. Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue
 <!-- id: vce-bio34-ii-c1 -->
 
 Explanation: Histamine causes vasodilation (redness, heat) and leaky capillaries (swelling), letting phagocytes and complement reach the site.
 
 #### Antigen presentation and the lymphatic system
 
-**A1159.** C. all nucleated body cells
+**A1209.** C. all nucleated body cells
 <!-- id: bio34a2-ap-1 -->
 
 Explanation: MHC I markers are present on all nucleated cells and display fragments of proteins made inside the cell (self or, if infected, viral peptides). MHC II is restricted to antigen-presenting cells such as dendritic cells, macrophages and B cells. Mature red blood cells lack a nucleus and MHC I.
 
-**A1160.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
+**A1210.** A. present antigen fragments on MHC II to T helper cells with complementary receptors
 <!-- id: bio34a2-ap-2 -->
 
 Explanation: Dendritic cells are antigen-presenting cells that carry antigen through lymphatic vessels to lymph nodes, where many naive T cells are concentrated. There, a T helper cell with a complementary receptor binds the MHC II–antigen complex and is activated.
 
-**A1161.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
+**A1211.** D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
 <!-- id: bio34a2-ap-3 -->
 
 Explanation: The lymphatic system collects excess tissue fluid (lymph) and returns it to the bloodstream, and its lymph nodes and spleen are secondary lymphoid tissues where lymphocytes are activated. It has no pump and does not make red blood cells.
 
-**A1162.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
+**A1212.** D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
 <!-- id: bio34a2-ap-4 -->
 
 Explanation: When lymphocytes with receptors complementary to an antigen are activated in a lymph node, they proliferate rapidly (clonal expansion), increasing the size of the node. Swollen nodes are a sign that the adaptive response is under way.
 
-**A1163.** A. B cells in the bone marrow; T cells in the thymus
+**A1213.** A. B cells in the bone marrow; T cells in the thymus
 <!-- id: bio34a2-ap-5 -->
 
 Explanation: Both B and T cells originate from stem cells in bone marrow. B cells mature in the bone marrow, while T cells migrate to and mature in the thymus. Both are primary lymphoid organs.
 
-**A1164.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
+**A1214.** MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.
 <!-- id: bio34a2-ap-6 -->
 
 Explanation: Award a mark for which cells carry each class, a mark for MHC I presenting internal antigens to cytotoxic T cells, and a mark for MHC II presenting engulfed antigens to helper T cells. Swapping the T cell types is a frequent error.
 
-**A1165.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
+**A1215.** Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.
 <!-- id: bio34a2-ap-7 -->
 
 Explanation: First mark: donor cells carry different MHC markers. Second mark: the recipient's T cells and antibodies recognise them as non-self and attack. Saying the organ is rejected because of different blood type alone doesn't address MHC.
 
-**A1166.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
+**A1216.** Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.
 <!-- id: bio34a2-ap-8 -->
 
 Explanation: One mark for dendritic cells or bacteria travelling in lymph, one for antigen presentation to helper T cells and B cells in a lymph node, and one for clonal expansion and effectors leaving. Omitting the lymph node as the meeting point loses marks.
 
-**A1167.** B. A harmless substance from outside the body that triggers an immune response in some people
+**A1217.** B. A harmless substance from outside the body that triggers an immune response in some people
 <!-- id: bio34a2-ap-9 -->
 
 Explanation: Pollen and peanut proteins are examples. They are antigens, but they don’t come from a pathogen. The other options describe a toxin, a self-antigen and a mast cell.
 
-**A1168.** On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation); on later exposure, the pollen binds to and cross-links the IgE on the mast cells; the mast cells release histamine, which increases vessel permeability and mucus production.
+**A1218.** On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation); on later exposure, the pollen binds to and cross-links the IgE on the mast cells; the mast cells release histamine, which increases vessel permeability and mucus production.
 <!-- id: bio34a2-ap-10 -->
 
 Explanation: The symptoms come from histamine, not from the pollen itself.
 
-**A1169.** C. Mature red blood cells have no nucleus and do not display MHC class I
+**A1219.** C. Mature red blood cells have no nucleus and do not display MHC class I
 <!-- id: vce-bio34-ap-c1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I, which nucleated cells display. Mature red blood cells lack nuclei and MHC I.
 
 #### Humoral immunity
 
-**A1170.** C. pathogens and antigens in extracellular fluids such as blood and lymph
+**A1220.** C. pathogens and antigens in extracellular fluids such as blood and lymph
 <!-- id: bio34a2-hum-1 -->
 
 Explanation: The humoral response produces antibodies that circulate in body fluids and act on extracellular pathogens and toxins. Infected and cancerous cells are targeted by cell-mediated immunity (cytotoxic T cells).
 
-**A1171.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
+**A1221.** B. a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines
 <!-- id: bio34a2-hum-2 -->
 
 Explanation: The B cell internalises the antigen and presents fragments on MHC II. A T helper cell with a complementary receptor binds and releases cytokines (e.g. interleukins), stimulating the B cell to undergo clonal expansion and differentiation.
 
-**A1172.** D. variable region at the tips of the heavy and light chains
+**A1222.** D. variable region at the tips of the heavy and light chains
 <!-- id: bio34a2-hum-3 -->
 
 Explanation: Each antibody has two antigen-binding sites formed by the variable regions of a heavy and a light chain. Differences in amino acid sequence here give each antibody its specificity. The constant region determines the antibody class and its interactions with other immune components.
 
-**A1173.** C. neutralisation
+**A1223.** C. neutralisation
 <!-- id: bio34a2-hum-4 -->
 
 Explanation: Neutralisation occurs when antibodies cover the parts of a pathogen or toxin needed to bind host cells. Agglutination is the clumping of pathogens by antibodies; opsonisation is coating pathogens to enhance phagocytosis.
 
-**A1174.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
+**A1224.** A. memory B cells produced during the first exposure rapidly differentiating into plasma cells
 <!-- id: bio34a2-hum-5 -->
 
 Explanation: During the primary response, clonal expansion produces memory B cells as well as plasma cells. On re-exposure, the larger population of memory B cells responds quickly, differentiating into plasma cells that produce more antibody, sooner.
 
-**A1175.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
+**A1225.** A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.
 <!-- id: bio34a2-hum-6 -->
 
 Explanation: Four marks, one per stage: clonal selection with antigen presented on MHC II, helper T cell activation and cytokines, clonal expansion, and differentiation into plasma and memory cells. Missing the helper T cell step is the usual gap.
 
-**A1176.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
+**A1226.** Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.
 <!-- id: bio34a2-hum-7 -->
 
 Explanation: One mark for agglutination, with multiple binding sites clumping bacteria. One for opsonisation, with antibody coating making phagocytosis faster. Describing neutralisation instead answers a different mechanism.
 
-**A1177.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
+**A1227.** Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.
 <!-- id: bio34a2-hum-8 -->
 
 Explanation: First mark: antibodies are specific, with variable regions complementary to one antigen. Second mark: chickenpox antigens have a different shape, so measles antibodies can't bind. Saying the viruses are 'different diseases' gives no mechanism.
 
-**A1178.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
+**A1228.** D. Both antibody production and cytotoxic T cell responses are greatly weakened
 <!-- id: vce-bio34-hi-c1 -->
 
 Explanation: Helper T cells release cytokines that activate the selected B cells (clonal expansion into plasma and memory cells) and cytotoxic T cells.
 
 #### Cell-mediated immunity
 
-**A1179.** B. Cytotoxic T cell
+**A1229.** B. Cytotoxic T cell
 <!-- id: bio34a3-cmi-1 -->
 
 Explanation: Cytotoxic T cells recognise antigen presented on MHC I of infected cells and induce apoptosis. Plasma cells secrete antibodies (humoral immunity) and helper T cells coordinate the response but do not kill infected cells themselves.
 
-**A1180.** C. viral antigen fragments on MHC class I markers.
+**A1230.** C. viral antigen fragments on MHC class I markers.
 <!-- id: bio34a3-cmi-2 -->
 
 Explanation: Almost all nucleated cells display endogenous (internal) antigen fragments on MHC I, which is recognised by the T cell receptor and CD8 of cytotoxic T cells. MHC II is found on professional antigen-presenting cells and is recognised by helper T cells.
 
-**A1181.** A. undergo apoptosis.
+**A1231.** A. undergo apoptosis.
 <!-- id: bio34a3-cmi-3 -->
 
 Explanation: Perforin forms pores in the target cell membrane, allowing granzymes to enter and activate caspases, which trigger apoptosis (programmed cell death). Interferon is released by infected cells, not as a result of granzyme action.
 
-**A1182.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
+**A1232.** B. Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.
 <!-- id: bio34a3-cmi-4 -->
 
 Explanation: Helper T cells release cytokines (interleukins) that stimulate clonal expansion and differentiation of both selected B cells and cytotoxic T cells, so both arms of adaptive immunity are weakened (as in advanced HIV infection). Innate barriers and MHC expression are not dependent on helper T cells.
 
-**A1183.** D. memory T cells.
+**A1233.** D. memory T cells.
 <!-- id: bio34a3-cmi-5 -->
 
 Explanation: Memory T cells are produced during clonal expansion and persist long-term, enabling a faster, larger secondary response. Plasma cells are antibody-secreting B cell derivatives and naive T cells have not yet encountered their antigen.
 
-**A1184.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
+**A1234.** Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.
 <!-- id: bio34a3-cmi-6 -->
 
 Explanation: Award marks for antigen presentation to complementary helper and cytotoxic T cells, cytokine release, clonal selection and expansion, and cytotoxic T cells binding MHC I and inducing apoptosis. Saying cytotoxic T cells make antibodies confuses the two arms.
 
-**A1185.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
+**A1235.** Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.
 <!-- id: bio34a3-cmi-7 -->
 
 Explanation: One mark for antibodies working only outside cells. One for cytotoxic T cells recognising infected cells via MHC I and destroying them. Answers that ignore where the virus is located miss the first mark.
 
-**A1186.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
+**A1236.** Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.
 <!-- id: bio34a3-cmi-8 -->
 
 Explanation: A mark for donor MHC being non-self, a mark for T cells attacking the organ, and a mark for a risk such as infection or cancer. Saying the drugs 'switch off immunity completely' overstates the effect.
 
-**A1187.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
+**A1237.** The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.
 <!-- id: vce-bio34-cm-c1 -->
 
 Explanation: Mention MHC I, receptor specificity, apoptosis, and the location of the virus.
 
 #### Types of immunity and vaccination
 
-**A1188.** B. natural passive immunity.
+**A1238.** B. natural passive immunity.
 <!-- id: bio34a3-tiv-1 -->
 
 Explanation: The antibodies are received naturally (not by medical intervention) and made by another individual, so it is natural passive immunity. Active immunity requires the person's own B cells to make antibodies and memory cells.
 
-**A1189.** C. It provides immediate but short-term protection.
+**A1239.** C. It provides immediate but short-term protection.
 <!-- id: bio34a3-tiv-2 -->
 
 Explanation: Antivenom contains pre-made antibodies, giving artificial passive immunity: it acts immediately but no memory cells are formed, and the antibodies are broken down within weeks. The bushwalker's own B cells are not involved.
 
-**A1190.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
+**A1240.** A. To trigger a secondary response that produces more memory cells and a higher antibody level.
 <!-- id: bio34a3-tiv-3 -->
 
 Explanation: A booster exposes memory cells to the antigen again, producing a faster, larger secondary response with higher antibody titres and more memory cells, extending protection. Vaccines produce active, not passive, immunity.
 
-**A1191.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
+**A1241.** D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
 <!-- id: bio34a3-tiv-4 -->
 
 Explanation: mRNA in lipid nanoparticles enters cells and is translated into a viral protein (antigen), which is presented to lymphocytes, stimulating antibody production and memory cells. mRNA does not enter the nucleus or integrate into DNA, and it is not an attenuated or passive vaccine.
 
-**A1192.** B. the chain of transmission is broken, as most contacts cannot become infected.
+**A1242.** B. the chain of transmission is broken, as most contacts cannot become infected.
 <!-- id: bio34a3-tiv-5 -->
 
 Explanation: This is herd immunity: when a high proportion of the population is immune, the pathogen cannot spread efficiently, protecting those who cannot be vaccinated. Antibodies are not transferred by casual contact.
 
-**A1193.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
+**A1243.** Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.
 <!-- id: bio34a3-tiv-6 -->
 
 Explanation: Award marks for active immunity involving the person's own response with memory cells, its long duration, and passive immunity's immediate but short-lived protection with no memory cells. Omitting the reason for each duration loses a mark.
 
-**A1194.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
+**A1244.** The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.
 <!-- id: bio34a3-tiv-7 -->
 
 Explanation: One mark for the primary response's lag and small peak, one for memory cells forming during it, and one for memory cells producing a faster, larger secondary response. Saying antibodies from the first dose 'build up' misses the memory cell mechanism.
 
-**A1195.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
+**A1245.** If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.
 <!-- id: bio34a3-tiv-8 -->
 
 Explanation: First mark: below the threshold, each case can infect more than one susceptible person. Second mark: the pathogen spreads through clusters of unvaccinated people. Saying the vaccine 'stops working' misreads the cause.
 
-**A1196.** A. About 93%
+**A1246.** A. About 93%
 <!-- id: vce-bio34-tv-c1 -->
 
 Explanation: 1 − 1/15 ≈ 0.93. Highly infectious diseases need very high vaccination coverage.
 
 #### Emerging diseases and immunotherapy
 
-**A1197.** B. Measles returning to a region after vaccination rates fall
+**A1247.** B. Measles returning to a region after vaccination rates fall
 <!-- id: bio34a3-edi-1 -->
 
 Explanation: A re-emerging disease is a known disease that had declined but is increasing again, e.g. measles after falling vaccination rates. A new coronavirus jumping species is an emerging disease; genetic and lifestyle conditions are not infectious diseases.
 
-**A1198.** A. International air travel
+**A1248.** A. International air travel
 <!-- id: bio34a3-edi-2 -->
 
 Explanation: Air travel allows infected people to move between continents within the incubation period, spreading the pathogen rapidly, as occurred with COVID-19. The other options reduce disease spread.
 
-**A1199.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
+**A1249.** C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
 <!-- id: bio34a3-edi-3 -->
 
 Explanation: A hybridoma combines the ability of a plasma cell to make one specific antibody with the ability of a myeloma cell to divide indefinitely; clones produce identical (monoclonal) antibodies. Pooled donor antibodies would be polyclonal.
 
-**A1200.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
+**A1250.** B. prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.
 <!-- id: bio34a3-edi-4 -->
 
 Explanation: This is a checkpoint inhibitor: blocking PD-1 stops the cancer cell's PD-L1 from inactivating the T cell, so the patient's cytotoxic T cells can recognise and destroy the cancer. The antibody targets PD-1 on T cells, not PD-L1 on cancer cells, and does not itself kill cells.
 
-**A1201.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
+**A1251.** C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
 <!-- id: bio34a3-edi-5 -->
 
 Explanation: Ethical research respects Indigenous cultural and intellectual property, involving genuine partnership, informed consent and benefit-sharing with the communities who hold the knowledge.
 
-**A1202.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
+**A1252.** Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)
 <!-- id: bio34a3-edi-6 -->
 
 Explanation: Two marks per factor: one for naming it and one for explaining how it increased transmission. Factors such as travel, dense populations, no prior immunity or asymptomatic spread are all valid. Naming four factors without explanation caps at two.
 
-**A1203.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
+**A1253.** The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.
 <!-- id: bio34a3-edi-7 -->
 
 Explanation: A mark for the antibody binding only cancer cells because it's complementary to their antigen, a mark for blocking growth signals, and a mark for tagging the cell for destruction or delivering a drug. Saying the antibody 'kills' the cell directly is vague.
 
-**A1204.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
+**A1254.** A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.
 <!-- id: bio34a3-edi-8 -->
 
 Explanation: First mark: transmission from an animal reservoir through close contact. Second mark: mutations allowing human-to-human spread, with no prior immunity. Describing any new disease without the animal origin misses the zoonotic idea.
 
-**A1205.** B. blocks a signal that drives inflammation in the joints
+**A1255.** B. blocks a signal that drives inflammation in the joints
 <!-- id: bio34a3-edi-9 -->
 
 Explanation: Autoimmune disease is caused by a response to self-antigens, not by a pathogen. Blocking the cytokine reduces inflammation and further damage.
 
-**A1206.** Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug; risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections.
+**A1256.** Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug; risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections.
 <!-- id: bio34a3-edi-10 -->
 
 Explanation: Specificity gives the benefit, and the target’s normal role gives the risk.
 
-**A1207.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
+**A1257.** A. Blocking PD-1 so T cells stay active and attack the cancer cells
 <!-- id: vce-bio34-ed-c1 -->
 
 Explanation: Checkpoint inhibitors release the brakes on the patient's own T cells. This is immunotherapy, a form of passive treatment, not vaccination.
 
 #### Spread and control of pathogens
 
-**A1208.** C. vehicle-borne (through contaminated water)
+**A1258.** C. vehicle-borne (through contaminated water)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-1 -->
 
 Explanation: A vehicle is a non-living material, such as water or food, that carries the pathogen to many people. A vector is a living organism, such as a mosquito.
 
-**A1209.** B. Draining still water where mosquitoes breed
+**A1259.** B. Draining still water where mosquitoes breed
 <!-- id: vce-bio34-spread-and-control-of-pathogens-2 -->
 
 Explanation: Ross River virus is vector-borne, so removing breeding sites reduces the number of vectors. The other measures target vehicle-borne, airborne or contact transmission.
 
-**A1210.** D. Sequencing its genetic material and comparing it with a database
+**A1260.** D. Sequencing its genetic material and comparing it with a database
 <!-- id: vce-bio34-spread-and-control-of-pathogens-3 -->
 
 Explanation: Sequencing matches the nucleotide sequence to known pathogens. Viruses are too small to see with a light microscope and don’t grow on nutrient agar, because they need host cells.
 
-**A1211.** C. find exposed people early so they can be tested or quarantined
+**A1261.** C. find exposed people early so they can be tested or quarantined
 <!-- id: vce-bio34-spread-and-control-of-pathogens-4 -->
 
 Explanation: Finding contacts early means they can be separated from others before they pass the pathogen on, which breaks the chain of transmission.
 
-**A1212.** A. Isolation separates people known to be infected; quarantine separates people who may have been exposed
+**A1262.** A. Isolation separates people known to be infected; quarantine separates people who may have been exposed
 <!-- id: vce-bio34-spread-and-control-of-pathogens-5 -->
 
 Explanation: Both limit contact with susceptible people. Isolation is for confirmed cases, and quarantine is for exposed people who may still be incubating the disease.
 
-**A1213.** C. The population had no previous exposure, so few people had immune memory of the virus
+**A1263.** C. The population had no previous exposure, so few people had immune memory of the virus
 <!-- id: vce-bio34-spread-and-control-of-pathogens-6 -->
 
 Explanation: Smallpox had not circulated in Australia, so there were no memory B and T cells against it in the population. Loss of food, land and care as communities were disrupted made the impact worse.
 
-**A1214.** B. The chicken is the likely source, as 80% of those who ate it fell ill compared with 4%
+**A1264.** B. The chicken is the likely source, as 80% of those who ate it fell ill compared with 4%
 <!-- id: vce-bio34-spread-and-control-of-pathogens-7 -->
 
 Explanation: Use percentages to compare groups of different sizes: 20/25 = 80% and 2/50 = 4%. The two other cases could have caught it from an infected student.
 
-**A1215.** A. Isolating only the people who have symptoms
+**A1265.** A. Isolating only the people who have symptoms
 <!-- id: vce-bio34-spread-and-control-of-pathogens-8 -->
 
 Explanation: People without symptoms would keep transmitting the virus. The other measures reduce transmission from everyone, whether or not they feel ill.
 
-**A1216.** D. It brings people and livestock into closer contact with wild animals that carry the pathogen
+**A1266.** D. It brings people and livestock into closer contact with wild animals that carry the pathogen
 <!-- id: vce-bio34-spread-and-control-of-pathogens-9 -->
 
 Explanation: More contact gives a pathogen more chances to cross from its animal reservoir into people. Hendra and Nipah viruses emerged after contact with bats increased.
 
-**A1217.** Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres; airborne transmission is by very small particles that stay suspended and travel further; ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced.
+**A1267.** Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres; airborne transmission is by very small particles that stay suspended and travel further; ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-10 -->
 
 Explanation: One mark for each mode, and one for linking particle size to why ventilation works.
 
-**A1218.** Sample water from the town’s cooling towers and samples from patients; compare the DNA of the bacteria, as a match between a tower and the patients identifies the source; control by shutting down and disinfecting the tower (or treating its water regularly).
+**A1268.** Sample water from the town’s cooling towers and samples from patients; compare the DNA of the bacteria, as a match between a tower and the patients identifies the source; control by shutting down and disinfecting the tower (or treating its water regularly).
 <!-- id: vce-bio34-spread-and-control-of-pathogens-11 -->
 
 Explanation: Finding the bacteria in a tower isn’t enough, because Legionella is common. The DNA match links that tower to these patients.
 
-**A1219.** Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia; Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity; the diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge.
+**A1269.** Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia; Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity; the diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-12 -->
 
 Explanation: Link the absence of prior exposure to the lack of immunological memory. Don’t write that people had “weak immune systems”.
 
-**A1220.** Closing schools: works immediately, as it reduces contact between susceptible people; but it disrupts learning and work and does not create immunity, so cases can rise again when schools reopen. Vaccination: gives long-lasting active immunity and can build herd immunity; but it takes time to develop, deliver and take effect, and depends on enough people accepting it.
+**A1270.** Closing schools: works immediately, as it reduces contact between susceptible people; but it disrupts learning and work and does not create immunity, so cases can rise again when schools reopen. Vaccination: gives long-lasting active immunity and can build herd immunity; but it takes time to develop, deliver and take effect, and depends on enough people accepting it.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-13 -->
 
 Explanation: One mark for each strength and each limitation. Tie each point to transmission or immunity.
 
-**A1221.** Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold; when a traveller brings the virus in, it can now spread between susceptible people.
+**A1271.** Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold; when a traveller brings the virus in, it can now spread between susceptible people.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-14 -->
 
 Explanation: Re-emergence here comes from a change in the host population, not a new virus.
 
-**A1222.** Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease; other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity; there was no comparable town without the mask rule to act as a control.
+**A1272.** Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease; other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity; there was no comparable town without the mask rule to act as a control.
 <!-- id: vce-bio34-spread-and-control-of-pathogens-15 -->
 
 Explanation: One mark for the calculation, one for an alternative explanation and one for the missing control.
 
-**A1223.** C. Promote handwashing and isolate cases, as contact transmission is probably continuing
+**A1273.** C. Promote handwashing and isolate cases, as contact transmission is probably continuing
 <!-- id: vce-bio34-spread-and-control-of-pathogens-c1 -->
 
 Explanation: Treating the water removed one mode of transmission. The steady number of cases that remains is best explained by the other known mode, direct contact.
@@ -6555,379 +6815,379 @@ Explanation: Treating the water removed one mode of transmission. The steady num
 
 #### Mutations, gene flow and genetic drift
 
-**A1224.** A. Mutation
+**A1274.** A. Mutation
 <!-- id: bio34a3-mgd-1 -->
 
 Explanation: Mutation changes DNA sequences and creates new alleles. Gene flow can introduce alleles that are new to a particular population, but they already existed elsewhere; drift and selection only change existing allele frequencies.
 
-**A1225.** C. causes a frameshift that alters every codon downstream.
+**A1275.** C. causes a frameshift that alters every codon downstream.
 <!-- id: bio34a3-mgd-2 -->
 
 Explanation: Deleting one base shifts the reading frame, so all downstream codons are changed, often producing a non-functional protein or an early stop codon. A substitution affects at most one codon.
 
-**A1226.** C. a bottleneck effect.
+**A1276.** C. a bottleneck effect.
 <!-- id: bio34a3-mgd-3 -->
 
 Explanation: A bottleneck occurs when a population is drastically reduced, so the surviving gene pool is a small, random sample of the original, reducing diversity. The founder effect involves a small group colonising a new area.
 
-**A1227.** B. A population of 25 rock-wallabies isolated on an island
+**A1277.** B. A population of 25 rock-wallabies isolated on an island
 <!-- id: bio34a3-mgd-4 -->
 
 Explanation: Genetic drift is random change in allele frequency and has the greatest effect in small, isolated populations, where chance events strongly change the proportions of alleles passed on. Gene flow counteracts drift.
 
-**A1228.** D. gene flow, which makes the gene pools of the two populations more similar.
+**A1278.** D. gene flow, which makes the gene pools of the two populations more similar.
 <!-- id: bio34a3-mgd-5 -->
 
 Explanation: Movement of alleles between populations via gametes (pollen) is gene flow; it tends to make populations more genetically similar. No new mutation occurs in this process.
 
-**A1229.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
+**A1279.** Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.
 <!-- id: bio34a3-mgd-6 -->
 
 Explanation: One mark for each effect defined accurately, and one for a similarity such as both being genetic drift that reduces diversity. Saying a bottleneck involves migration confuses it with the founder effect.
 
-**A1230.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
+**A1280.** Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.
 <!-- id: bio34a3-mgd-7 -->
 
 Explanation: First mark: genetic drift, specifically a bottleneck. Second mark: random deaths meant survivors carried fewer B alleles by chance. Calling it natural selection ignores that the deaths were random.
 
-**A1231.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
+**A1281.** A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.
 <!-- id: bio34a3-mgd-8 -->
 
 Explanation: One mark for somatic mutations not being inherited, so the gene pool doesn't change. One for germline mutations entering gametes and adding alleles to the gene pool. Saying somatic mutations have no effect on the individual is wrong.
 
-**A1232.** B. The founder effect, a form of genetic drift
+**A1282.** B. The founder effect, a form of genetic drift
 <!-- id: vce-bio34-mg-c1 -->
 
 Explanation: A small founding group carries a non-representative sample of alleles by chance. Gene flow would make the frequencies more similar.
 
 #### Natural selection and selective breeding
 
-**A1233.** C. Individuals deliberately changing their traits to suit the environment
+**A1283.** C. Individuals deliberately changing their traits to suit the environment
 <!-- id: bio34a3-nss-1 -->
 
 Explanation: Natural selection acts on existing heritable variation; individuals cannot choose to acquire inherited traits. Variation, a selection pressure and differential reproduction are all required.
 
-**A1234.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
+**A1284.** B. longer-legged toads disperse faster, reach new areas first and breed with other fast toads.
 <!-- id: bio34a3-nss-2 -->
 
 Explanation: At the front, toads with heritable longer legs travel further and arrive first, so they breed together and pass on the alleles, increasing their frequency (spatial sorting/selection). Acquired characteristics are not inherited, and mutations do not arise in response to need.
 
-**A1235.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
+**A1285.** A. involves humans choosing which individuals reproduce, often reducing genetic diversity.
 <!-- id: bio34a3-nss-3 -->
 
 Explanation: In selective breeding, humans are the selecting agent and breed individuals with desired traits, which increases desired allele frequencies but narrows the gene pool, reducing diversity.
 
-**A1236.** D. predation by birds that see contrasting moths more easily.
+**A1286.** D. predation by birds that see contrasting moths more easily.
 <!-- id: bio34a3-nss-4 -->
 
 Explanation: The selection pressure is the environmental factor that affects survival: birds preferentially eat moths that contrast with the bark. The dark colour is the advantageous phenotype, not the pressure.
 
-**A1237.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
+**A1287.** C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
 <!-- id: bio34a3-nss-5 -->
 
 Explanation: Selective breeding narrows genetic diversity; with uniform genotypes, a pathogen able to infect one plant can infect most of the crop, risking total crop failure.
 
-**A1238.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
+**A1288.** Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.
 <!-- id: bio34a3-nss-6 -->
 
 Explanation: Four marks for the chain: variation in shell thickness from different alleles, crab predation as the selection pressure, thick-shelled snails surviving and reproducing more, and inheritance raising the allele's frequency. Saying snails grow thicker shells in response is Lamarckian.
 
-**A1239.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
+**A1289.** Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.
 <!-- id: bio34a3-nss-7 -->
 
 Explanation: First mark: humans apply strong, consistent selection and choose which individuals breed. Second mark: natural selection pressures vary and less-fit individuals still reproduce. Saying selective breeding causes mutations is incorrect.
 
-**A1240.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
+**A1290.** Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.
 <!-- id: bio34a3-nss-8 -->
 
 Explanation: One mark for reduced genetic diversity from breeding few individuals. One for a consequence such as lower adaptability or more recessive disorders. Stating diversity increases reverses the effect.
 
-**A1241.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
+**A1291.** A. Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles
 <!-- id: vce-bio34-ns-c1 -->
 
 Explanation: Low diversity means one pathogen can affect most of the population, as in the Irish potato famine.
 
 #### Antibiotic and antiviral resistance
 
-**A1242.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
+**A1292.** C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
 <!-- id: bio34a3-aar-1 -->
 
 Explanation: Resistance alleles arise by random mutation (or are acquired by horizontal gene transfer) before exposure; the antibiotic acts as a selection pressure, killing susceptible bacteria. Bacteria, not patients, become resistant.
 
-**A1243.** B. transfer of plasmids by conjugation.
+**A1293.** B. transfer of plasmids by conjugation.
 <!-- id: bio34a3-aar-2 -->
 
 Explanation: Horizontal gene transfer via plasmids (conjugation) spreads resistance genes between bacteria. Binary fission passes genes only to daughter cells (vertical transfer), and bacteria do not undergo meiosis.
 
-**A1244.** A. It allows the more-resistant bacteria that survived early doses to multiply.
+**A1294.** A. It allows the more-resistant bacteria that survived early doses to multiply.
 <!-- id: bio34a3-aar-3 -->
 
 Explanation: Early doses kill the most susceptible bacteria; stopping early leaves those with partial resistance alive to reproduce, so resistance alleles increase in frequency.
 
-**A1245.** D. increase, as the drug selects for viruses with the mutation.
+**A1295.** D. increase, as the drug selects for viruses with the mutation.
 <!-- id: bio34a3-aar-4 -->
 
 Explanation: The drug is a selection pressure: susceptible viruses are inhibited while resistant variants replicate and spread, increasing their frequency. Viruses evolve rapidly because of high mutation rates and short replication times.
 
-**A1246.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
+**A1296.** C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
 <!-- id: bio34a3-aar-5 -->
 
 Explanation: Reducing unnecessary use lowers the selection pressure for resistance. Antibiotics are ineffective against viruses, and routine use in livestock and relying on one drug increase selection for resistance.
 
-**A1247.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
+**A1297.** Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.
 <!-- id: bio34a3-aar-6 -->
 
 Explanation: Award marks for variation from mutation or plasmid transfer, methicillin as the selection pressure, resistant survivors reproducing and passing on the gene, and the resistant proportion rising over generations. Saying bacteria 'become used to' the drug is a misconception.
 
-**A1248.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
+**A1298.** For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.
 <!-- id: bio34a3-aar-7 -->
 
 Explanation: First mark: a virus would need resistance to all three drugs at once, which is very unlikely. Second mark: this slows selection of resistant variants. Saying three drugs are simply 'stronger' misses the evolutionary logic.
 
-**A1249.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
+**A1299.** Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.
 <!-- id: bio34a3-aar-8 -->
 
 Explanation: One mark for bacteria's short generation time and huge populations. One for humans' long generation time and fewer offspring. Mentioning only mutation rates without generation time earns one mark at most.
 
-**A1250.** B. Drift is small changes from mutation; shift is a sudden change when strains exchange gene segments
+**A1300.** B. Drift is small changes from mutation; shift is a sudden change when strains exchange gene segments
 <!-- id: bio34a3-aar-9 -->
 
 Explanation: Drift builds up through point mutations in the genes for surface antigens. Shift happens when two strains infect the same cell and their genome segments are mixed.
 
-**A1251.** D. can produce a new surface antigen that very few people have memory cells for
+**A1301.** D. can produce a new surface antigen that very few people have memory cells for
 <!-- id: bio34a3-aar-10 -->
 
 Explanation: If almost nobody has immunological memory of the new antigen, the virus can spread quickly through the population.
 
-**A1252.** Mutations change the shape of the virus’s surface antigens (antigenic drift); memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones; so a vaccine with antigens from the strains now circulating is needed to produce matching memory cells.
+**A1302.** Mutations change the shape of the virus’s surface antigens (antigenic drift); memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones; so a vaccine with antigens from the strains now circulating is needed to produce matching memory cells.
 <!-- id: bio34a3-aar-11 -->
 
 Explanation: The point to make is specificity. The old immunity still exists, but it no longer fits.
 
-**A1253.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
+**A1303.** Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.
 <!-- id: vce-bio34-ar-c1 -->
 
 Explanation: The antibiotic does not cause the mutation; it selects for it. Horizontal gene transfer (plasmids) can spread resistance too.
 
 #### Speciation
 
-**A1254.** D. can interbreed under natural conditions to produce viable, fertile offspring.
+**A1304.** D. can interbreed under natural conditions to produce viable, fertile offspring.
 <!-- id: bio34a3-spe-1 -->
 
 Explanation: The biological species concept is based on reproductive compatibility producing viable, fertile offspring. Similar appearance and shared habitat are not sufficient, and individuals within a species have different DNA sequences.
 
-**A1255.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
+**A1305.** A. Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation
 <!-- id: bio34a3-spe-2 -->
 
 Explanation: A geographical barrier prevents gene flow; each population experiences different selection pressures, mutations and drift, so gene pools diverge until the populations can no longer interbreed even if brought together.
 
-**A1256.** B. are separate species, as their hybrid offspring are not fertile.
+**A1306.** B. are separate species, as their hybrid offspring are not fertile.
 <!-- id: bio34a3-spe-3 -->
 
 Explanation: Mules are infertile, so horses and donkeys cannot produce fertile offspring and are separate species (post-zygotic isolation). Their ability to hybridise reflects a relatively recent common ancestor.
 
-**A1257.** C. temporal (seasonal) reproductive isolation.
+**A1307.** C. temporal (seasonal) reproductive isolation.
 <!-- id: bio34a3-spe-4 -->
 
 Explanation: Breeding at different times prevents interbreeding even though the populations share a habitat; this is a pre-zygotic temporal isolating mechanism, which can lead to sympatric speciation.
 
-**A1258.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
+**A1308.** D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
 <!-- id: bio34a3-spe-5 -->
 
 Explanation: A polyploid (e.g. tetraploid) crossed with a diploid parent produces triploid offspring that are usually sterile because chromosomes cannot pair in meiosis, so the polyploid is reproductively isolated in the same location.
 
-**A1259.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
+**A1309.** Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).
 <!-- id: bio34a3-spe-6 -->
 
 Explanation: Four marks: the barrier stopping gene flow, different selection pressures, mutation and drift changing allele frequencies, and divergence leading to reproductive isolation. Answers that stop before reproductive isolation miss the final mark.
 
-**A1260.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
+**A1310.** Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).
 <!-- id: bio34a3-spe-7 -->
 
 Explanation: One mark for allopatric speciation involving a geographical barrier. One for sympatric speciation occurring in the same area without one, with a mechanism such as polyploidy. Describing only allopatric speciation earns one mark.
 
-**A1261.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
+**A1311.** Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.
 <!-- id: bio34a3-spe-8 -->
 
 Explanation: First mark: observe or allow interbreeding. Second mark: interpret it, with no mating or infertile offspring showing separate species. Comparing appearance alone doesn't test reproductive isolation.
 
-**A1262.** A. Living on different islands, with ocean limiting gene flow between them
+**A1312.** A. Living on different islands, with ocean limiting gene flow between them
 <!-- id: bio34a3-spe-9 -->
 
 Explanation: This is allopatric speciation. The islands had different foods, so different beak shapes were selected for on each one.
 
-**A1263.** D. Growing on different soils led to flowering at different times of year
+**A1313.** D. Growing on different soils led to flowering at different times of year
 <!-- id: bio34a3-spe-10 -->
 
 Explanation: The palms share one small island with no geographical barrier. Flowering at different times means that pollen from one rarely reaches receptive flowers of the other.
 
-**A1264.** The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier; palms on the two soils flowered at different times, so there was little gene flow between the groups; different selection pressures on each soil favoured different alleles; genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature.
+**A1314.** The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier; palms on the two soils flowered at different times, so there was little gene flow between the groups; different selection pressures on each soil favoured different alleles; genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature.
 <!-- id: bio34a3-spe-11 -->
 
 Explanation: State clearly that this happened in the same place, which is what makes it sympatric.
 
-**A1265.** Beak size varies within each population and is heritable; on the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island); alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them.
+**A1315.** Beak size varies within each population and is heritable; on the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island); alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them.
 <!-- id: bio34a3-spe-12 -->
 
 Explanation: Selection acts on variation that is already there. The birds don’t grow bigger beaks because they need them.
 
-**A1266.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
+**A1316.** D. Temporal (prezygotic) isolation, and they can be regarded as separate species
 <!-- id: vce-bio34-sp-c1 -->
 
 Explanation: The biological species concept asks whether populations interbreed in nature. Different breeding seasons are a prezygotic barrier.
 
 #### Fossil record and dating
 
-**A1267.** B. Rapid burial in fine sediment with low oxygen
+**A1317.** B. Rapid burial in fine sediment with low oxygen
 <!-- id: bio34a3-frd-1 -->
 
 Explanation: Rapid burial in fine sediment (e.g. mud, volcanic ash) in anoxic conditions protects remains from scavengers, decomposers and oxygen, allowing mineralisation. Oxygen and decomposers break remains down.
 
-**A1268.** B. Fossil X is older than fossil Y.
+**A1318.** B. Fossil X is older than fossil Y.
 <!-- id: bio34a3-frd-2 -->
 
 Explanation: The law of superposition states that, in undisturbed strata, lower layers were deposited earlier and are older. This is relative dating, which gives order but not an absolute age.
 
-**A1269.** C. 17 190 years.
+**A1319.** C. 17 190 years.
 <!-- id: bio34a3-frd-3 -->
 
 Explanation: One-eighth remaining = (1/2)³, so three half-lives have passed: 3 × 5730 = 17 190 years. Two half-lives (11 460 years) would leave one-quarter.
 
-**A1270.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
+**A1320.** C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
 <!-- id: bio34a3-frd-4 -->
 
 Explanation: Carbon-14 is useful up to about 50 000 years; after that too little remains to measure. Older fossils are dated by measuring isotopes with long half-lives (e.g. potassium-40 → argon-40) in volcanic layers above and below the fossil.
 
-**A1271.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
+**A1321.** A. they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).
 <!-- id: bio34a3-frd-5 -->
 
 Explanation: Stromatolites are layered structures built by cyanobacterial mats trapping sediment; fossil examples from the Pilbara are about 3.5 billion years old, and living Shark Bay stromatolites help scientists interpret them.
 
-**A1272.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
+**A1322.** Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)
 <!-- id: bio34a3-frd-6 -->
 
 Explanation: One mark per reason, such as rare fossilisation conditions, soft bodies rarely preserving, or fossils destroyed or undiscovered. Two reasons that both describe decomposition count once.
 
-**A1273.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
+**A1323.** The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.
 <!-- id: bio34a3-frd-7 -->
 
 Explanation: Award a mark for radiometric dating of the ash, such as potassium-argon with half-life, a mark for superposition, and a mark for the fossil being 3.2–3.6 million years old. Saying the fossil itself was carbon-dated is wrong at this age.
 
-**A1274.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
+**A1324.** An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).
 <!-- id: bio34a3-frd-8 -->
 
 Explanation: First mark: an index fossil comes from a widespread species that lived briefly. Second mark: finding it at both sites shows the layers are similar in age. Omitting the short time span loses the first mark.
 
-**A1275.** B. 17 190 years
+**A1325.** B. 17 190 years
 <!-- id: vce-bio34-fd-c1 -->
 
 Explanation: 12.5% = (1/2)³, so three half-lives: 3 × 5730 = 17 190 years. Dinosaur fossils are far too old for ¹⁴C dating.
 
 #### Evidence of relatedness and phylogenetic trees
 
-**A1276.** C. homologous structures, showing divergent evolution from a common ancestor.
+**A1326.** C. homologous structures, showing divergent evolution from a common ancestor.
 <!-- id: bio34a3-erp-1 -->
 
 Explanation: Homologous structures share the same underlying structure inherited from a common ancestor but have been modified for different functions (divergent evolution). Analogous structures have similar functions but different origins.
 
-**A1277.** B. analogous structures.
+**A1327.** B. analogous structures.
 <!-- id: bio34a3-erp-2 -->
 
 Explanation: Bird and insect wings both enable flight but have entirely different structures and evolutionary origins, so they are analogous, resulting from convergent evolution under similar selection pressures.
 
-**A1278.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
+**A1328.** C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
 <!-- id: bio34a3-erp-3 -->
 
 Explanation: The fewer amino acid differences, the more recent the common ancestor. Rhesus monkey has only 1 difference. The data compare each species with humans, so they do not show how kangaroos relate to dogs.
 
-**A1279.** B. a common ancestor from which two or more lineages diverged.
+**A1329.** B. a common ancestor from which two or more lineages diverged.
 <!-- id: bio34a3-erp-4 -->
 
 Explanation: Each node (branch point) represents a hypothetical common ancestor where lineages split. The tips of branches represent the taxa being compared.
 
-**A1280.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
+**A1330.** D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
 <!-- id: bio34a3-erp-5 -->
 
 Explanation: Because the genetic code is degenerate, some DNA changes do not change the amino acid sequence; DNA also includes non-coding regions. DNA comparisons therefore reveal more differences and give finer resolution of relatedness.
 
-**A1281.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
+**A1331.** Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.
 <!-- id: bio34a3-erp-6 -->
 
 Explanation: One mark for defining vestigial structures, one for a valid example, and one for explaining that they show common ancestry with organisms where the structure works. Calling a structure vestigial just because it's small isn't enough.
 
-**A1282.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
+**A1332.** P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.
 <!-- id: bio34a3-erp-7 -->
 
 Explanation: A mark for P and Q as the closest pair, a mark for R and S forming a second group, and a mark for the two groups sharing an older common ancestor. Grouping by smallest single value without checking all pairs can misplace a species.
 
-**A1283.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
+**A1333.** The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.
 <!-- id: bio34a3-erp-8 -->
 
 Explanation: One mark for counting differences between species, one for dividing by a fossil-calibrated mutation rate to estimate time, and one for a limitation such as rates varying. Saying the clock gives exact dates overstates it.
 
-**A1284.** A. A human arm and a whale flipper
+**A1334.** A. A human arm and a whale flipper
 <!-- id: vce-bio34-er-c1 -->
 
 Explanation: Homologous structures share a bone pattern from a common ancestor but have different functions. The other pairs are analogous (convergent evolution).
 
 #### Human evolution
 
-**A1285.** B. A foramen magnum positioned centrally underneath the skull
+**A1335.** B. A foramen magnum positioned centrally underneath the skull
 <!-- id: bio34a3-hev-1 -->
 
 Explanation: A centrally placed foramen magnum allows the skull to balance on top of a vertical spine, indicating bipedalism. In quadrupedal apes it is positioned further back. The other features relate to diet or general morphology.
 
-**A1286.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
+**A1336.** C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
 <!-- id: bio34a3-hev-2 -->
 
 Explanation: The human pelvis is short and bowl-shaped, supporting abdominal organs during upright posture and positioning muscles for efficient bipedal walking. Chimpanzees have a long, narrow pelvis suited to quadrupedal locomotion.
 
-**A1287.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
+**A1337.** B. Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.
 <!-- id: bio34a3-hev-3 -->
 
 Explanation: Shared DNA segments indicate interbreeding (gene flow) between Homo sapiens and archaic hominins in Eurasia after the out-of-Africa migration. Homo sapiens evolved in Africa, not from Neanderthals.
 
-**A1288.** C. 65 000 years.
+**A1338.** C. 65 000 years.
 <!-- id: bio34a3-hev-4 -->
 
 Explanation: Artefacts at Madjedbebe have been dated to around 65 000 years ago, supporting the long, continuous presence of Aboriginal peoples in Australia. Homo sapiens has existed for only about 300 000 years.
 
-**A1289.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
+**A1339.** D. modern humans and extinct species more closely related to humans than to chimpanzees.
 <!-- id: bio34a3-hev-5 -->
 
 Explanation: Hominins are the group consisting of modern humans and extinct relatives on the human lineage after its split from the chimpanzee lineage (e.g. Australopithecus, Homo erectus). Hominids include all great apes.
 
-**A1290.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
+**A1340.** Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).
 <!-- id: bio34a3-hev-6 -->
 
 Explanation: Two marks per feature: name it and explain how it supports upright walking. The valgus angle, a bowl-shaped pelvis, an S-shaped spine and an arched foot all qualify. Skull features such as foramen magnum position are excluded by the question.
 
-**A1291.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
+**A1341.** mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.
 <!-- id: bio34a3-hev-7 -->
 
 Explanation: Award a mark for mtDNA's maternal, non-recombining inheritance, a mark for African populations showing the greatest diversity, and a mark for non-African lineages being a subset tracing to Africa. Saying mtDNA comes from both parents loses the first mark.
 
-**A1292.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
+**A1342.** Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.
 <!-- id: bio34a3-hev-8 -->
 
 Explanation: First mark: models depend on an incomplete fossil record. Second mark: an unexpected species shows coexistence and a more branched tree. Describing Homo floresiensis without saying how understanding changed earns one mark.
 
-**A1293.** B. larger brains relative to body size and shorter arms relative to legs
+**A1343.** B. larger brains relative to body size and shorter arms relative to legs
 <!-- id: bio34a3-hev-9 -->
 
 Explanation: Cranial capacity increased and the arm-to-leg ratio fell, which fits a life spent walking on the ground and not climbing.
 
-**A1294.** The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth; there is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species; DNA is often too degraded to test how closely related the fossils are to known species.
+**A1344.** The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth; there is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species; DNA is often too degraded to test how closely related the fossils are to known species.
 <!-- id: bio34a3-hev-10 -->
 
 Explanation: A new find or new DNA evidence can change the classification. That’s how the model improves.
 
-**A1295.** Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding; Neanderthals lived in Europe and Asia; so the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA.
+**A1345.** Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding; Neanderthals lived in Europe and Asia; so the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA.
 <!-- id: bio34a3-hev-11 -->
 
 Explanation: Use the location and the timing of the meeting to explain the pattern.
 
-**A1296.** B. Walked upright (habitually bipedal)
+**A1346.** B. Walked upright (habitually bipedal)
 <!-- id: vce-bio34-he-c1 -->
 
 Explanation: A central foramen magnum balances the skull on a vertical spine. In quadrupeds it is towards the back of the skull.
@@ -6936,246 +7196,246 @@ Explanation: A central foramen magnum balances the skull on a vertical spine. In
 
 #### Designing investigations
 
-**A1297.** B. The volume of oxygen produced each minute
+**A1347.** B. The volume of oxygen produced each minute
 <!-- id: vce-bio34-designing-investigations-1 -->
 
 Explanation: The dependent variable is what is measured. Temperature is the independent variable, and the plant and light distance should be controlled.
 
-**A1298.** D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
+**A1348.** D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
 <!-- id: vce-bio34-designing-investigations-2 -->
 
 Explanation: A hypothesis is a testable statement that predicts how the independent variable affects the dependent variable. The others are an opinion, a question and an aim.
 
-**A1299.** C. Fieldwork
+**A1349.** C. Fieldwork
 <!-- id: vce-bio34-designing-investigations-3 -->
 
 Explanation: Fieldwork gathers data in the natural environment, here by observing and recording along a transect.
 
-**A1300.** C. Correlational study; it cannot show that one variable causes the other
+**A1350.** C. Correlational study; it cannot show that one variable causes the other
 <!-- id: vce-bio34-designing-investigations-4 -->
 
 Explanation: No variable is manipulated, so the relationship found might be explained by another factor.
 
-**A1301.** A. show that any gas produced in the other flasks comes from living yeast
+**A1351.** A. show that any gas produced in the other flasks comes from living yeast
 <!-- id: vce-bio34-designing-investigations-5 -->
 
 Explanation: Boiling denatures the enzymes. If this control produces no gas, the gas in the other flasks must be due to active yeast.
 
-**A1302.** D. make sure that only the independent variable can explain any change in the results
+**A1352.** D. make sure that only the independent variable can explain any change in the results
 <!-- id: vce-bio34-designing-investigations-6 -->
 
 Explanation: Controlled variables make the test valid. They don’t remove random error, so repeats are still needed.
 
-**A1303.** B. The hazards of the chemical and how to store, handle and dispose of it
+**A1353.** B. The hazards of the chemical and how to store, handle and dispose of it
 <!-- id: vce-bio34-designing-investigations-7 -->
 
 Explanation: An SDS lists hazards, protective equipment, first aid, storage and disposal. It informs the risk assessment for the investigation.
 
-**A1304.** B. Testing several leaves at each light intensity and calculating the means
+**A1354.** B. Testing several leaves at each light intensity and calculating the means
 <!-- id: vce-bio34-designing-investigations-8 -->
 
 Explanation: Several leaves at each value reduce the effect of variation between individual leaves. Changing species would add a second variable.
 
-**A1305.** D. Gas volumes that a student measured in their own fermentation experiment
+**A1355.** D. Gas volumes that a student measured in their own fermentation experiment
 <!-- id: vce-bio34-designing-investigations-9 -->
 
 Explanation: Primary data are generated first-hand by the investigator. The other examples are secondary data, collected by someone else.
 
-**A1306.** Independent: concentration of the inhibitor; dependent: initial rate of reaction (for example, product formed per minute); controlled: substrate concentration (or temperature, pH, enzyme concentration); a change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated.
+**A1356.** Independent: concentration of the inhibitor; dependent: initial rate of reaction (for example, product formed per minute); controlled: substrate concentration (or temperature, pH, enzyme concentration); a change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated.
 <!-- id: vce-bio34-designing-investigations-10 -->
 
 Explanation: The best answers explain how the chosen variable would affect this particular reaction.
 
-**A1307.** If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau; because light energy drives the light-dependent reactions, until another factor becomes limiting.
+**A1357.** If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau; because light energy drives the light-dependent reactions, until another factor becomes limiting.
 <!-- id: vce-bio34-designing-investigations-11 -->
 
 Explanation: Include both variables and a direction, then the reason.
 
-**A1308.** Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown; incubate below body temperature (about 25 °C), to discourage the growth of human pathogens.
+**A1358.** Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown; incubate below body temperature (about 25 °C), to discourage the growth of human pathogens.
 <!-- id: vce-bio34-designing-investigations-12 -->
 
 Explanation: Other good answers: sterilise the plates before disposal so that no living bacteria are released, or wash hands and disinfect benches to avoid contamination.
 
-**A1309.** A controlled variable is a factor kept the same in every group, such as the volume of water given; a control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison.
+**A1359.** A controlled variable is a factor kept the same in every group, such as the volume of water given; a control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison.
 <!-- id: vce-bio34-designing-investigations-13 -->
 
 Explanation: The two terms are often mixed up. One is a factor, and the other is a set of plants.
 
-**A1310.** Classification and identification (a literature review of DNA databases is also acceptable); collect data on shared features, such as homologous structures or a DNA sequence, for all three species; the species with fewer differences from the new beetle is more likely to be the closer relative.
+**A1360.** Classification and identification (a literature review of DNA databases is also acceptable); collect data on shared features, such as homologous structures or a DNA sequence, for all three species; the species with fewer differences from the new beetle is more likely to be the closer relative.
 <!-- id: vce-bio34-designing-investigations-14 -->
 
 Explanation: Name the methodology, state the data and say how the data would answer the question.
 
-**A1311.** Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms; limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population.
+**A1361.** Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms; limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population.
 <!-- id: vce-bio34-designing-investigations-15 -->
 
 Explanation: Refer to genetic drift or populations, not just “it’s faster”.
 
-**A1312.** D. Temperature changed along with caffeine, so either could explain a change in heart rate
+**A1362.** D. Temperature changed along with caffeine, so either could explain a change in heart rate
 <!-- id: vce-bio34-designing-investigations-c1 -->
 
 Explanation: An uncontrolled variable changed at the same time as the independent variable, so the test isn’t valid. Using the same fleas is a strength, because it removes differences between individuals.
 
 #### Data, errors and conclusions
 
-**A1313.** D. Systematic error, which reduces the accuracy of every reading
+**A1363.** D. Systematic error, which reduces the accuracy of every reading
 <!-- id: vce-bio34-data-errors-and-conclusions-1 -->
 
 Explanation: Every reading is shifted by the same amount in the same direction. Repeating and averaging doesn’t help; the balance has to be zeroed.
 
-**A1314.** C. precise but not accurate
+**A1364.** C. precise but not accurate
 <!-- id: vce-bio34-data-errors-and-conclusions-2 -->
 
 Explanation: The readings are close to each other, so they are precise, but they are far from the true value, so they are not accurate.
 
-**A1315.** B. reproducible
+**A1365.** B. reproducible
 <!-- id: vce-bio34-data-errors-and-conclusions-3 -->
 
 Explanation: Reproducibility is agreement under changed conditions, such as a different person, place or set of equipment. Repeatability is agreement when the same person repeats it under the same conditions.
 
-**A1316.** A. Check for a possible cause, repeat the trial and report how the value was treated
+**A1366.** A. Check for a possible cause, repeat the trial and report how the value was treated
 <!-- id: vce-bio34-data-errors-and-conclusions-4 -->
 
 Explanation: An outlier should be investigated and accounted for, not hidden. Further trials show whether it is likely to be a mistake.
 
-**A1317.** A. Taking more readings at each temperature and calculating the mean
+**A1367.** A. Taking more readings at each temperature and calculating the mean
 <!-- id: vce-bio34-data-errors-and-conclusions-5 -->
 
 Explanation: Random errors scatter readings above and below the true value, so they partly cancel in a mean. A constant correction is used for systematic errors.
 
-**A1318.** C. 75%
+**A1368.** C. 75%
 <!-- id: vce-bio34-data-errors-and-conclusions-6 -->
 
 Explanation: Percentage change = (14.0 − 8.0) ÷ 8.0 × 100 = 75%. Divide by the original height, not the final height.
 
-**A1319.** A. A line graph, with light intensity on the horizontal axis
+**A1369.** A. A line graph, with light intensity on the horizontal axis
 <!-- id: vce-bio34-data-errors-and-conclusions-7 -->
 
 Explanation: Both variables are continuous, so a line graph suits them. The independent variable goes on the horizontal axis.
 
-**A1320.** B. They authenticate the data and let others check how the results were produced
+**A1370.** B. They authenticate the data and let others check how the results were produced
 <!-- id: vce-bio34-data-errors-and-conclusions-8 -->
 
 Explanation: A logbook is evidence that the data are the student’s own. Recording failed trials as well is part of honest reporting.
 
-**A1321.** B. The result supports the hypothesis, but a larger sample is needed to be more certain
+**A1371.** B. The result supports the hypothesis, but a larger sample is needed to be more certain
 <!-- id: vce-bio34-data-errors-and-conclusions-9 -->
 
 Explanation: Evidence can support a hypothesis without proving it. In a small sample, chance differences between people can have a large effect.
 
-**A1322.** Random errors are unpredictable variations that scatter readings and reduce precision; reduce their effect with more readings and a mean. Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy; reduce them by calibrating the instrument (or using a different instrument or method).
+**A1372.** Random errors are unpredictable variations that scatter readings and reduce precision; reduce their effect with more readings and a mean. Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy; reduce them by calibrating the instrument (or using a different instrument or method).
 <!-- id: vce-bio34-data-errors-and-conclusions-10 -->
 
 Explanation: Mistakes such as spilling a solution are personal errors. They belong in neither group, and the trial should be repeated.
 
-**A1323.** Means: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C (2 marks for all three, 1 mark for two correct); at 60 °C most of the enzymes used in fermentation are denatured; the active sites change shape and no longer bind substrate, so little carbon dioxide is produced.
+**A1373.** Means: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C (2 marks for all three, 1 mark for two correct); at 60 °C most of the enzymes used in fermentation are denatured; the active sites change shape and no longer bind substrate, so little carbon dioxide is produced.
 <!-- id: vce-bio34-data-errors-and-conclusions-11 -->
 
 Explanation: Use the enzyme explanation, and quote the data.
 
-**A1324.** Only three temperatures, 20 °C apart, were tested; so the true optimum could lie anywhere between 20 °C and 60 °C; test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C.
+**A1374.** Only three temperatures, 20 °C apart, were tested; so the true optimum could lie anywhere between 20 °C and 60 °C; test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C.
 <!-- id: vce-bio34-data-errors-and-conclusions-12 -->
 
 Explanation: A conclusion can’t be more exact than the intervals tested.
 
-**A1325.** An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable; results are repeatable if the same person gets closely agreeing results under the same conditions.
+**A1375.** An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable; results are repeatable if the same person gets closely agreeing results under the same conditions.
 <!-- id: vce-bio34-data-errors-and-conclusions-13 -->
 
 Explanation: Results can be repeatable without the investigation being valid, for example when an uncontrolled variable is always present.
 
-**A1326.** It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence; it lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions.
+**A1376.** It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence; it lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions.
 <!-- id: vce-bio34-data-errors-and-conclusions-14 -->
 
 Explanation: Refer to honest reporting and to the way scientific knowledge changes.
 
-**A1327.** It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds; the induced-fit model describes the active site adjusting its shape around the substrate.
+**A1377.** It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds; the induced-fit model describes the active site adjusting its shape around the substrate.
 <!-- id: vce-bio34-data-errors-and-conclusions-15 -->
 
 Explanation: Models simplify. They are kept while they explain the evidence and are replaced when something else explains it better.
 
-**A1328.** B. Group 1 has the more accurate mean, and Group 2 has the more precise results
+**A1378.** B. Group 1 has the more accurate mean, and Group 2 has the more precise results
 <!-- id: vce-bio34-data-errors-and-conclusions-c1 -->
 
 Explanation: Group 1’s mean is 20, the true value, but its readings are widely spread. Group 2’s readings agree but are all 3 units too high, which suggests a systematic error.
 
 #### Bioethics and science communication
 
-**A1329.** B. Consequences-based
+**A1379.** B. Consequences-based
 <!-- id: vce-bio34-bioethics-and-science-communication-1 -->
 
 Explanation: A consequences-based approach judges an action by its outcomes, aiming for the most benefit and least harm.
 
-**A1330.** C. Duty-based, as the action itself is judged and not its results
+**A1380.** C. Duty-based, as the action itself is judged and not its results
 <!-- id: vce-bio34-bioethics-and-science-communication-2 -->
 
 Explanation: “Whatever the benefits” shows that the outcome isn’t being weighed. The scientist is following a duty or rule that applies in every case.
 
-**A1331.** A. Justice
+**A1381.** A. Justice
 <!-- id: vce-bio34-bioethics-and-science-communication-3 -->
 
 Explanation: Justice is about sharing burdens and benefits fairly. Here one group carries the risks and another gets the benefits.
 
-**A1332.** C. Publishing all the results of a trial, including those that didn’t support the hypothesis
+**A1382.** C. Publishing all the results of a trial, including those that didn’t support the hypothesis
 <!-- id: vce-bio34-bioethics-and-science-communication-4 -->
 
 Explanation: Integrity is the honest reporting of all results, favourable or not. The others show non-maleficence, respect and justice.
 
-**A1333.** A. Consulting the Traditional Owners and working with them on whether and how to proceed
+**A1383.** A. Consulting the Traditional Owners and working with them on whether and how to proceed
 <!-- id: vce-bio34-bioethics-and-science-communication-5 -->
 
 Explanation: Respect includes regard for the beliefs, customs and cultural heritage of a community and its right to decide. Consultation has to come before sampling.
 
-**A1334.** A. A one-sentence summary of the key finding of the investigation
+**A1384.** A. A one-sentence summary of the key finding of the investigation
 <!-- id: vce-bio34-bioethics-and-science-communication-6 -->
 
 Explanation: The communication statement in the centre reports the key finding in one sentence, so a reader gets the main message first.
 
-**A1335.** C. Discussion
+**A1385.** C. Discussion
 <!-- id: vce-bio34-bioethics-and-science-communication-7 -->
 
 Explanation: The discussion interprets the results, evaluates errors and limitations and links to theory. The results section presents the data without interpreting it.
 
-**A1336.** B. Escherichia coli (E. coli) was incubated at 25 °C for 48 h.
+**A1386.** B. Escherichia coli (E. coli) was incubated at 25 °C for 48 h.
 <!-- id: vce-bio34-bioethics-and-science-communication-8 -->
 
 Explanation: The genus has a capital letter and the species does not, the name can be shortened after first use, and units use standard symbols such as °C and h.
 
-**A1337.** B. It extends a result from cells in a dish to a cure for disease in people
+**A1387.** B. It extends a result from cells in a dish to a cure for disease in people
 <!-- id: vce-bio34-bioethics-and-science-communication-9 -->
 
 Explanation: Cells in a dish aren’t a whole human body, and slower growth isn’t a cure. The claim goes far beyond the evidence.
 
-**A1338.** Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used; harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse; a consequences-based approach weighs these against each other; conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk.
+**A1388.** Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used; harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse; a consequences-based approach weighs these against each other; conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk.
 <!-- id: vce-bio34-bioethics-and-science-communication-10 -->
 
 Explanation: Reach a judgement based on outcomes. Arguments about what is always right or wrong belong to a duty-based approach.
 
-**A1339.** Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug; non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe.
+**A1389.** Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug; non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe.
 <!-- id: vce-bio34-bioethics-and-science-communication-11 -->
 
 Explanation: They work together, but one is about doing good and the other is about not doing harm.
 
-**A1340.** A single-sentence key finding in the centre gives the main message first; labelled graphs or tables with units show the trend without long passages of text.
+**A1390.** A single-sentence key finding in the centre gives the main message first; labelled graphs or tables with units show the trend without long passages of text.
 <!-- id: vce-bio34-bioethics-and-science-communication-12 -->
 
 Explanation: Clear headings and concise sentences are also acceptable if you explain how they help.
 
-**A1341.** It gives credit to the people whose ideas or data were used, and so avoids plagiarism; it lets readers find the original source and check its quality.
+**A1391.** It gives credit to the people whose ideas or data were used, and so avoids plagiarism; it lets readers find the original source and check its quality.
 <!-- id: vce-bio34-bioethics-and-science-communication-13 -->
 
 Explanation: One mark is for honesty and one is for being able to check.
 
-**A1342.** The company benefits from a positive result, so there may be bias; 15 participants is a small sample, so chance variation has a large effect; without a control group, any improvement can’t be linked to the drink, as it could have happened anyway.
+**A1392.** The company benefits from a positive result, so there may be bias; 15 participants is a small sample, so chance variation has a large effect; without a control group, any improvement can’t be linked to the drink, as it could have happened anyway.
 <!-- id: vce-bio34-bioethics-and-science-communication-14 -->
 
 Explanation: Look at who paid, how many took part and what the result was compared with.
 
-**A1343.** Social: whether consumers accept food from genetically modified plants; economic: the cost of seed compared with the extra yield or lower pesticide costs; legal: whether the crop has been approved by the gene technology regulator, or must be labelled.
+**A1393.** Social: whether consumers accept food from genetically modified plants; economic: the cost of seed compared with the extra yield or lower pesticide costs; legal: whether the crop has been approved by the gene technology regulator, or must be labelled.
 <!-- id: vce-bio34-bioethics-and-science-communication-15 -->
 
 Explanation: Name a factor of each type and tie it to the farmer’s decision.
 
-**A1344.** D. Virtues-based, then consequences-based
+**A1394.** D. Virtues-based, then consequences-based
 <!-- id: vce-bio34-bioethics-and-science-communication-c1 -->
 
 Explanation: The first person reasons from the character of a good doctor, which is virtues-based. The second compares outcomes, which is consequences-based. They reach the same decision for different reasons.
@@ -7184,59 +7444,59 @@ Explanation: The first person reasons from the character of a good doctor, which
 
 #### Challenge set
 
-**A1345.** C. Near the start of the coding sequence
+**A1395.** C. Near the start of the coding sequence
 <!-- id: vce-bio34-challenge-1 -->
 
 Explanation: A deletion shifts the reading frame for every codon after it, so an early deletion changes almost every amino acid. Introns are removed before translation.
 
-**A1346.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
+**A1396.** STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.
 <!-- id: vce-bio34-challenge-2 -->
 
 Explanation: Mention PCR of STRs, separation by size, and the inheritance of one allele from each parent.
 
-**A1347.** A. Not restore the maximum rate, because the active site's shape has changed
+**A1397.** A. Not restore the maximum rate, because the active site's shape has changed
 <!-- id: vce-bio34-challenge-3 -->
 
 Explanation: Non-competitive inhibitors change the active site from elsewhere; more substrate cannot outcompete them.
 
-**A1348.** C. Make little difference, because light is the limiting factor
+**A1398.** C. Make little difference, because light is the limiting factor
 <!-- id: vce-bio34-challenge-4 -->
 
 Explanation: The rate is limited by whichever factor is in shortest supply. With little light, few ATP and NADPH are available for the Calvin cycle.
 
-**A1349.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
+**A1399.** C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
 <!-- id: vce-bio34-challenge-5 -->
 
 Explanation: Mitochondria take up pyruvate, not glucose. Supplying pyruvate would allow ATP production.
 
-**A1350.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
+**A1400.** B. Artificial passive immunity, which is fast but short-lived with no memory cells
 <!-- id: vce-bio34-challenge-6 -->
 
 Explanation: The patient's immune system did not make the antibodies, so no memory cells form.
 
-**A1351.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
+**A1401.** B. The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA
 <!-- id: vce-bio34-challenge-7 -->
 
 Explanation: The mRNA is translated by ribosomes into an antigen, then degraded; it does not enter the nucleus or become DNA.
 
-**A1352.** D. A very short generation time, huge population sizes and a high mutation rate
+**A1402.** D. A very short generation time, huge population sizes and a high mutation rate
 <!-- id: vce-bio34-challenge-8 -->
 
 Explanation: Selection acts on variation each generation; many generations, many individuals and error-prone RNA replication mean resistant variants appear and spread quickly.
 
-**A1353.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
+**A1403.** No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.
 <!-- id: vce-bio34-challenge-9 -->
 
 Explanation: Give a named mutation type and the reason for each outcome.
 
-**A1354.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
+**A1404.** IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.
 <!-- id: vce-bio34-challenge-10 -->
 
 Explanation: A good design states measurable variables, a range of values, controls and repetition.
 
 ### Exam-style questions (mixed topics)
 
-**A1355.** Human insulin, from gene to bacteria
+**A1405.** Human insulin, from gene to bacteria
 <!-- id: vce-bio34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -7293,7 +7553,7 @@ Common mistake: Assuming every resistant colony has the recombinant plasmid. Res
 
 Topic: Recombinant plasmids and transformation (vce-bio34-recombinant-plasmids-and-transformation)
 
-**A1356.** A new virus: immunity, vaccines and resistance
+**A1406.** A new virus: immunity, vaccines and resistance
 <!-- id: vce-bio34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -7343,7 +7603,7 @@ Common mistake: Saying the virus 'became resistant because of the drug' or 'adap
 
 Topic: Antibiotic and antiviral resistance (vce-bio34-antibiotic-and-antiviral-resistance)
 
-**A1357.** Photosynthesis, Rubisco and a gene-edited crop
+**A1407.** Photosynthesis, Rubisco and a gene-edited crop
 <!-- id: vce-bio34-x3 -->
 *Multi-part question · 11 marks*
 
@@ -7400,7 +7660,7 @@ Common mistake: Giving vague answers such as 'it is unnatural'. Name a specific 
 
 Topic: Biotechnology to improve yield (vce-bio34-biotechnology-to-improve-yield)
 
-**A1358.** Birds on two islands
+**A1408.** Birds on two islands
 <!-- id: vce-bio34-x4 -->
 *Multi-part question · 9 marks*
 
@@ -7448,7 +7708,7 @@ Common mistake: Saying the fossil itself was radiometrically dated. Here its age
 
 Topic: Fossil record and dating (vce-bio34-fossil-record-and-dating)
 
-**A1359.** Challenge: insulin from bacteria
+**A1409.** Challenge: insulin from bacteria
 <!-- id: vce-bio34-cx1 -->
 *Multi-part question · 11 marks*
 
@@ -7498,7 +7758,7 @@ Common mistake: Saying bacteria have a Golgi apparatus.
 
 Topic: Protein secretory pathway (vce-bio34-protein-secretory-pathway)
 
-**A1360.** Challenge: responding to a new virus
+**A1410.** Challenge: responding to a new virus
 <!-- id: vce-bio34-cx2 -->
 *Multi-part question · 12 marks*
 

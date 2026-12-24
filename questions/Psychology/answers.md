@@ -809,7 +809,17 @@ Explanation: The frontal lobe supports planning, judgement and self-control, so 
 
 Explanation: First mark: a stroke's sudden blockage or bleed starves neurons of oxygen, so damage happens within minutes or hours. Second mark: Alzheimer's involves progressive degeneration over years. Answers that describe both conditions without addressing the timing contrast lose marks.
 
-**A160.** A. Loss of dopamine-producing neurons in the substantia nigra
+**A160.** D. A progressive brain disease linked to repeated head impacts
+<!-- id: psych12a1-acqu-40 -->
+
+Explanation: CTE involves a build-up of tau protein and worsens over time. It is linked to repeated impacts, including ones that cause no obvious symptoms.
+
+**A161.** At present, CTE can only be confirmed by examining brain tissue after death [1]; many of the brains studied were donated by families of athletes who had symptoms, so the samples may not be representative [1]; so it isn’t yet known how common CTE is, or how much head impact leads to it [1].
+<!-- id: psych12a1-acqu-41 -->
+
+Explanation: Limits like these are a reason for more research, not a reason to ignore the risk.
+
+**A162.** A. Loss of dopamine-producing neurons in the substantia nigra
 <!-- id: vce-psych12-ab2-c1 -->
 
 Explanation: Low dopamine disrupts the circuits that control smooth voluntary movement. Bursts of abnormal electrical activity describe epilepsy.
@@ -818,4036 +828,4366 @@ Explanation: Low dopamine disrupts the circuits that control smooth voluntary mo
 
 #### Nature, nurture and the biopsychosocial approach
 
-**A161.** A. nature
+**A163.** A. nature
 <!-- id: psych12a1-natu-1 -->
 
 Explanation: Nature refers to inherited genetic and biological factors. Nurture refers to environmental influences such as parenting, culture and experience.
 
-**A162.** C. behaviour results from the interaction of biological, psychological and social factors
+**A164.** C. behaviour results from the interaction of biological, psychological and social factors
 <!-- id: psych12a1-natu-2 -->
 
 Explanation: The biopsychosocial approach treats biological, psychological and social factors as interacting influences on behaviour and mental processes.
 
-**A163.** C. Pattern of negative thinking
+**A165.** C. Pattern of negative thinking
 <!-- id: psych12a1-natu-3 -->
 
 Explanation: Psychological factors include thinking, emotion, coping and learning. Genetics and neurotransmitters are biological; peer influence is social.
 
-**A164.** C. genetics
+**A166.** C. genetics
 <!-- id: psych12a1-natu-4 -->
 
 Explanation: Identical (monozygotic) twins share 100% of their genes, so similarity despite different environments suggests genetic influence. Twin studies cannot rule out all environmental effects.
 
-**A165.** C. biological, psychological and social factors can interact
+**A167.** C. biological, psychological and social factors can interact
 <!-- id: psych12a1-natu-5 -->
 
 Explanation: Both biological predisposition and environmental stressors contributed, consistent with the biopsychosocial approach.
 
-**A166.** Nature: genetic and biological factors that influence development, e.g. inherited capacity for language/brain structures (1); Nurture: environmental influences, e.g. exposure to language, interaction with caregivers (1); both interact, as a child needs both the biological capacity and exposure to language to develop speech (1).
+**A168.** Nature: genetic and biological factors that influence development, e.g. inherited capacity for language/brain structures (1); Nurture: environmental influences, e.g. exposure to language, interaction with caregivers (1); both interact, as a child needs both the biological capacity and exposure to language to develop speech (1).
 <!-- id: psych12a1-natu-6 -->
 
 Explanation: One mark for defining nature with a language example, one for nurture with a language example, and one for explaining that the two interact. Answers that define both terms but skip the child's language context, or omit the interaction, drop a mark.
 
-**A167.** Biological: genetic predisposition, imbalance of neurotransmitters, or hormonal changes (1); Psychological: negative thought patterns, low self-esteem or poor coping skills (1); Social: bullying, family conflict, social isolation or lack of support (1).
+**A169.** Biological: genetic predisposition, imbalance of neurotransmitters, or hormonal changes (1); Psychological: negative thought patterns, low self-esteem or poor coping skills (1); Social: bullying, family conflict, social isolation or lack of support (1).
 <!-- id: psych12a1-natu-7 -->
 
 Explanation: One mark per category, and each factor must clearly belong to it. Placing low self-esteem under social, or bullying under psychological, is the usual mistake. Factors should be plausible contributors to depression, not just any feature of adolescence.
 
-**A168.** Identical twins raised together share both genes and environment, so it is hard to separate the two influences (1); twins raised apart are rare, giving small samples, and they may still share prenatal or similar environments, limiting generalisability (1). Accept another valid limitation.
+**A170.** Identical twins raised together share both genes and environment, so it is hard to separate the two influences (1); twins raised apart are rare, giving small samples, and they may still share prenatal or similar environments, limiting generalisability (1). Accept another valid limitation.
 <!-- id: psych12a1-natu-8 -->
 
 Explanation: First mark: identify the problem, such as shared genes and environment being hard to separate. Second mark: explain why it limits conclusions. A limitation of research in general, such as 'small sample' with no link to twins, earns one mark at most.
 
-**A169.** A. their biological parents and their adoptive parents
+**A171.** A. their biological parents and their adoptive parents
 <!-- id: psych12a1-natu-9 -->
 
 Explanation: Similarity to biological parents points to genetic influence, while similarity to adoptive parents points to environmental influence. Comparing only with adoptive parents ignores genes, which is the common mistake of treating the home environment as the sole cause.
 
-**A170.** B. maturation, a genetically programmed sequence of physical development
+**A172.** B. maturation, a genetically programmed sequence of physical development
 <!-- id: psych12a1-natu-10 -->
 
 Explanation: Maturation is the biologically programmed unfolding of development with age, which occurs in a similar sequence and timing across children. The other options are nurture influences, and the scenario rules them out as the main cause.
 
-**A171.** C. socialisation through cultural learning, a form of nurture
+**A173.** C. socialisation through cultural learning, a form of nurture
 <!-- id: psych12a1-natu-11 -->
 
 Explanation: Cultural norms are passed on to children through everyday routines and modelling, which makes this an environmental (nurture) influence. Genetic inheritance and maturation are nature influences, and a neurotransmitter imbalance is a biological factor rather than a learned one.
 
-**A172.** D. a genetic influence on the trait
+**A174.** D. a genetic influence on the trait
 <!-- id: psych12a1-natu-12 -->
 
 Explanation: Identical twins share virtually all their genes and non-identical twins share about half, so a higher identical concordance points to a genetic contribution. Twin data do not show that genes fully determine a trait, or that the environment plays no role.
 
-**A173.** A. family conflict: social; low self-esteem: psychological; hormone levels: biological
+**A175.** A. family conflict: social; low self-esteem: psychological; hormone levels: biological
 <!-- id: psych12a1-natu-13 -->
 
 Explanation: Family conflict is a social factor, low self-esteem is a psychological factor, and hormone levels are biological. Each distractor swaps at least one category, which is a common error when classifying influences.
 
-**A174.** B. being taught to use a knife and fork by a parent at mealtimes
+**A176.** B. being taught to use a knife and fork by a parent at mealtimes
 <!-- id: psych12a1-natu-14 -->
 
 Explanation: Being taught skills by a parent is an environmental learning experience, which is nurture. The other options describe inherited or biologically timed characteristics, which are nature influences.
 
-**A175.** C. several interacting factors, such as disrupted sleep, self-critical thinking and reduced contact with friends
+**A177.** C. several interacting factors, such as disrupted sleep, self-critical thinking and reduced contact with friends
 <!-- id: psych12a1-natu-15 -->
 
 Explanation: The biopsychosocial approach explains low mood as the interaction of biological, psychological and social influences. Each single-cause option is a reductionist explanation, which the approach rejects as incomplete.
 
-**A176.** D. explaining all anxiety disorders purely in terms of genes
+**A178.** D. explaining all anxiety disorders purely in terms of genes
 <!-- id: psych12a1-natu-16 -->
 
 Explanation: Reductionism explains a complex phenomenon using only one level of analysis, and attributing all anxiety disorders to genes does exactly that. The other options each describe a multi-level, holistic view, which is the opposite of reductionism.
 
-**A177.** A. a critical period in which language exposure is needed for normal development
+**A179.** A. a critical period in which language exposure is needed for normal development
 <!-- id: psych12a1-natu-17 -->
 
 Explanation: The lasting difficulty after missing early exposure suggests a critical period, a limited window in which environmental input is needed. Maturation alone cannot explain the outcome, because the scenario shows that the environment is required.
 
-**A178.** B. 50%
+**A180.** B. 50%
 <!-- id: psych12a1-natu-18 -->
 
 Explanation: Non-identical twins develop from two separate eggs and share, on average, about half of their genes, like ordinary siblings. Identical (monozygotic) twins share virtually all their genes, which is why 100% is a tempting but incorrect answer here.
 
-**A179.** C. Development results from the ongoing interaction of inherited and environmental factors
+**A181.** C. Development results from the ongoing interaction of inherited and environmental factors
 <!-- id: psych12a1-natu-19 -->
 
 Explanation: Genes are expressed in response to environmental conditions, and experiences shape how inherited potential develops, so the two continually interact. The last option is a common mistake that treats development as a fixed nature phase followed by a nurture phase.
 
-**A180.** D. assessing physical symptoms, stress and coping, and family and work circumstances together
+**A182.** D. assessing physical symptoms, stress and coping, and family and work circumstances together
 <!-- id: psych12a1-natu-20 -->
 
 Explanation: The biopsychosocial model assesses biological, psychological and social influences together, and the correct option does this. The first three options each address only one level, which is reductionist even when the chosen level is relevant.
 
-**A181.** A. biological factors
+**A183.** A. biological factors
 <!-- id: psych12a1-natu-21 -->
 
 Explanation: Hormone levels are a physiological (biological) influence on mood and sleep, even though stress triggers them. Stress appraisal would be psychological and a difficult family situation would be social, but the hormonal change itself is biological.
 
-**A182.** B. observational learning, a form of nurture
+**A184.** B. observational learning, a form of nurture
 <!-- id: psych12a1-natu-22 -->
 
 Explanation: The child acquired the fear by observing a model, which is observational learning from the environment (nurture). An inherited temperament might influence how readily a child fears things, but the scenario shows this specific fear was learned from watching the brother.
 
-**A183.** C. exposure to alcohol in the womb
+**A185.** C. exposure to alcohol in the womb
 <!-- id: psych12a1-natu-23 -->
 
 Explanation: Exposure to alcohol in the womb is an environmental influence acting before birth. Inherited eye colour is a genetic influence, and the other two options occur after birth.
 
-**A184.** A. a long-running question about how much inherited and environmental factors contribute to development
+**A186.** A. a long-running question about how much inherited and environmental factors contribute to development
 <!-- id: psych12a1-natu-24 -->
 
 Explanation: The nature-nurture debate asks how much inherited and environmental factors contribute to development, and most psychologists now see them as interacting rather than competing. The other options misstate the debate, for example by treating it as settled or as a question about the timing of development.
 
-**A185.** B. nature and nurture interacting, so that inherited potential develops through environmental input
+**A187.** B. nature and nurture interacting, so that inherited potential develops through environmental input
 <!-- id: psych12a1-natu-25 -->
 
 Explanation: Inherited potential is realised only through environmental experience, which shows nature and nurture interacting. The distractors each treat one influence as acting alone, and the option claiming the lessons created the ability ignores the genetic tendency given in the scenario.
 
-**A186.** C. checking vision and hearing, building reading strategies and confidence, and working with family and teachers to stop the teasing
+**A188.** C. checking vision and hearing, building reading strategies and confidence, and working with family and teachers to stop the teasing
 <!-- id: psych12a1-natu-26 -->
 
 Explanation: The biopsychosocial approach addresses biological (for example vision and hearing), psychological (confidence and reading skills) and social (teasing, family and school) influences together. The single-level options are reductionist, and the school-move option ignores social factors that can be changed.
 
-**A187.** Socialisation is the process by which people learn the behaviours, values and norms of their culture or community through interaction with others [1]; e.g. a child learning to take turns during a game with friends [1].
+**A189.** Socialisation is the process by which people learn the behaviours, values and norms of their culture or community through interaction with others [1]; e.g. a child learning to take turns during a game with friends [1].
 <!-- id: psych12a1-natu-27 -->
 
 Explanation: One mark for a definition that includes learning norms and values through interaction with others, one for a concrete example of a child's behaviour. Answers that define socialisation as just 'making friends' miss the cultural learning element.
 
-**A188.** A consistent, early-emerging pattern of emotional and behavioural reactivity to the environment [1].
+**A190.** A consistent, early-emerging pattern of emotional and behavioural reactivity to the environment [1].
 <!-- id: psych12a1-natu-28 -->
 
 Explanation: The mark needs the idea of a consistent, early-appearing pattern of emotional or behavioural reactivity. Confusing temperament with personality formed later through experience, or with a passing mood, doesn't earn the mark.
 
-**A189.** Socioeconomic status is a social factor reflecting family income, parental education and neighbourhood resources [1]; lower income can increase family stress and reduce access to enriching activities [1]; parental stress may reduce responsive parenting, affecting the child's emotional development [1].
+**A191.** Socioeconomic status is a social factor reflecting family income, parental education and neighbourhood resources [1]; lower income can increase family stress and reduce access to enriching activities [1]; parental stress may reduce responsive parenting, affecting the child's emotional development [1].
 <!-- id: psych12a1-natu-29 -->
 
 Explanation: Award a mark for describing socioeconomic status as a social factor (income, education, resources), a mark for a pathway such as family stress or limited access to activities, and a mark for the effect on the child. Answers that stop at defining SES cap at one.
 
-**A190.** Biological: disrupted sleep or raised stress hormones such as cortisol [1]; Psychological: catastrophic thinking about failing, or a fear-of-failure belief [1]; Social: high pressure from parents or school, or limited support from friends [1]; Interaction: poor sleep reduces concentration and recall, which increases self-critical thinking, which intensifies anxiety [1].
+**A192.** Biological: disrupted sleep or raised stress hormones such as cortisol [1]; Psychological: catastrophic thinking about failing, or a fear-of-failure belief [1]; Social: high pressure from parents or school, or limited support from friends [1]; Interaction: poor sleep reduces concentration and recall, which increases self-critical thinking, which intensifies anxiety [1].
 <!-- id: psych12a1-natu-30 -->
 
 Explanation: Three marks for one plausible factor in each category, and one for showing how two factors feed each other. Listing factors without a linked chain such as poor sleep worsening anxious thinking loses the interaction mark.
 
-**A191.** Depression usually results from several interacting biological, psychological and social influences [1]; a single-cause explanation ignores these factors and may lead to incomplete understanding or to treatment that addresses only one of them [1].
+**A193.** Depression usually results from several interacting biological, psychological and social influences [1]; a single-cause explanation ignores these factors and may lead to incomplete understanding or to treatment that addresses only one of them [1].
 <!-- id: psych12a1-natu-31 -->
 
 Explanation: First mark: depression usually has several interacting causes. Second mark: a single-cause account gives an incomplete picture or one-sided treatment. Stating that the approach is 'more holistic' without explaining why earns little.
 
-**A192.** Nurture: an environmental influence on development [1].
+**A194.** Nurture: an environmental influence on development [1].
 <!-- id: psych12a1-natu-32 -->
 
 Explanation: Nurture earns the mark because language exposure comes from the environment. Answers that pick nature because language ability is innate misread the question, which asks about the exposure.
 
-**A193.** A heritable trait is one whose variation is influenced by genes passed from parents to offspring [1]; a trait present at birth may instead be caused by the prenatal environment, such as infection during pregnancy, so being present at birth does not mean a trait is heritable [1].
+**A195.** A heritable trait is one whose variation is influenced by genes passed from parents to offspring [1]; a trait present at birth may instead be caused by the prenatal environment, such as infection during pregnancy, so being present at birth does not mean a trait is heritable [1].
 <!-- id: psych12a1-natu-33 -->
 
 Explanation: One mark for defining heritability as genetic transmission from parents. One for explaining that a trait present at birth can come from the prenatal environment instead. Treating 'present at birth' and 'inherited' as the same thing loses both marks.
 
-**A194.** Effective coping strategies, such as problem-solving or seeking support, reduce the impact of the stressor on mood and wellbeing [1]; poor coping may increase distress and make the person more vulnerable to a mental health problem [1].
+**A196.** Effective coping strategies, such as problem-solving or seeking support, reduce the impact of the stressor on mood and wellbeing [1]; poor coping may increase distress and make the person more vulnerable to a mental health problem [1].
 <!-- id: psych12a1-natu-34 -->
 
 Explanation: First mark: effective coping, such as problem-solving or seeking support, reduces the stressor's impact. Second mark: poor coping increases distress and vulnerability. Answers that only list coping strategies without explaining their effect on mental health earn one mark.
 
-**A195.** The biopsychosocial approach considers biological, psychological and social factors together, whereas a purely biological model considers only physical causes [1]; biological: airway inflammation or an inherited tendency to asthma [1]; psychological: stress from exam pressure [1]; social: exposure to smoke in the household [1].
+**A197.** The biopsychosocial approach considers biological, psychological and social factors together, whereas a purely biological model considers only physical causes [1]; biological: airway inflammation or an inherited tendency to asthma [1]; psychological: stress from exam pressure [1]; social: exposure to smoke in the household [1].
 <!-- id: psych12a1-natu-35 -->
 
 Explanation: One mark for contrasting the biopsychosocial approach with a purely biological model, then one each for a biological, psychological and social factor from the scenario. Factors not drawn from the case, such as generic diet, are less likely to earn marks.
 
-**A196.** Children's genes cannot be randomly assigned or manipulated [1]; deliberately creating harmful or deprived environments would be unethical [1]; researchers therefore rely on naturally occurring groups such as twins and adoptees, which contain confounding variables [1].
+**A198.** Children's genes cannot be randomly assigned or manipulated [1]; deliberately creating harmful or deprived environments would be unethical [1]; researchers therefore rely on naturally occurring groups such as twins and adoptees, which contain confounding variables [1].
 <!-- id: psych12a1-natu-36 -->
 
 Explanation: A mark each for: genes can't be assigned, harmful environments can't ethically be imposed, and researchers must use natural groups that contain confounds. Answers that mention only ethics miss the first and third marks.
 
-**A197.** Adoption agencies often place children in homes similar in socioeconomic status, which reduces the range of environments studied [1]; the early environment with the biological mother, including prenatal conditions, is not controlled, so genetic and environmental effects cannot be fully separated [1].
+**A199.** Adoption agencies often place children in homes similar in socioeconomic status, which reduces the range of environments studied [1]; the early environment with the biological mother, including prenatal conditions, is not controlled, so genetic and environmental effects cannot be fully separated [1].
 <!-- id: psych12a1-natu-37 -->
 
 Explanation: First mark: identify the limitation, such as selective placement or uncontrolled prenatal environment. Second mark: explain how it prevents separating genes from environment. Naming a limitation without that consequence earns one mark.
 
-**A198.** Nurture: reading to a child is an environmental influence [1]; correlation does not establish cause, because children who are read to may differ in other ways, such as family income [1]; another factor the study should consider is the child's inherited verbal ability [1].
+**A200.** Nurture: reading to a child is an environmental influence [1]; correlation does not establish cause, because children who are read to may differ in other ways, such as family income [1]; another factor the study should consider is the child's inherited verbal ability [1].
 <!-- id: psych12a1-natu-38 -->
 
 Explanation: One mark for nurture, one for explaining that correlation can't show causation with a named confound such as family income, and one for another relevant factor such as inherited verbal ability. Repeating the confound as the 'other factor' doesn't earn the third mark.
 
-**A199.** C. About 60 per cent of the variation in the trait among people in that population is associated with genetic differences
+**A201.** C. About 60 per cent of the variation in the trait among people in that population is associated with genetic differences
 <!-- id: psych12a1-natu-39 -->
 
 Explanation: Heritability describes the proportion of variation across a population that is associated with genetic differences, not how much of any one person's trait is genetic. It does not mean the environment has no effect, and it does not predict inheritance in individual offspring.
 
-**A200.** A. Genetic predisposition; self-esteem; peer group
+**A202.** A. Genetic predisposition; self-esteem; peer group
 <!-- id: vce-psych12-nn-c1 -->
 
 Explanation: Biological factors involve the body; psychological factors involve thoughts, feelings and beliefs; social factors involve the environment and relationships.
 
 #### Emotional development and attachment
 
-**A201.** A. insecure-avoidant
+**A203.** A. insecure-avoidant
 <!-- id: psych12a1-emot-1 -->
 
 Explanation: Insecure-avoidant infants show little distress at separation and avoid the caregiver on reunion. Insecure-resistant infants are very distressed at separation and are not comforted on return.
 
-**A202.** B. uses the caregiver as a secure base, is distressed when they leave and is easily comforted on return
+**A204.** B. uses the caregiver as a secure base, is distressed when they leave and is easily comforted on return
 <!-- id: psych12a1-emot-2 -->
 
 Explanation: Secure infants explore using the caregiver as a secure base, are upset when separated, and are quickly comforted when the caregiver returns.
 
-**A203.** D. spent more time clinging to the cloth mother, suggesting contact comfort is important for attachment
+**A205.** D. spent more time clinging to the cloth mother, suggesting contact comfort is important for attachment
 <!-- id: psych12a1-emot-3 -->
 
 Explanation: The monkeys spent most of their time with the cloth mother and went to the wire mother only to feed, showing that attachment is based on more than feeding. Note the ethical concerns raised by the study.
 
-**A204.** A. Infant monkeys experienced significant psychological harm through deprivation
+**A206.** A. Infant monkeys experienced significant psychological harm through deprivation
 <!-- id: psych12a1-emot-4 -->
 
 Explanation: The infant monkeys suffered long-term emotional harm from maternal deprivation, raising concerns about harm to animals.
 
-**A205.** B. A caregiver who responds sensitively and consistently to the infant's needs
+**A207.** B. A caregiver who responds sensitively and consistently to the infant's needs
 <!-- id: psych12a1-emot-5 -->
 
 Explanation: Sensitive, consistent caregiving builds the infant's trust that needs will be met, which underpins secure attachment.
 
-**A206.** Infant and caregiver are placed in an unfamiliar room with toys, with a series of episodes in which the caregiver and a stranger enter and leave, separating and reuniting the infant and caregiver (1+1); observers record the infant's exploration, reaction to separation, reaction to the stranger and behaviour on reunion to classify attachment type (1).
+**A208.** Infant and caregiver are placed in an unfamiliar room with toys, with a series of episodes in which the caregiver and a stranger enter and leave, separating and reuniting the infant and caregiver (1+1); observers record the infant's exploration, reaction to separation, reaction to the stranger and behaviour on reunion to classify attachment type (1).
 <!-- id: psych12a1-emot-6 -->
 
 Explanation: Two marks for the procedure: an unfamiliar room with a sequence of separations and reunions involving the caregiver and a stranger. One mark for what is recorded, such as exploration and reunion behaviour, to classify attachment. Omitting the reunion episodes is a common gap.
 
-**A207.** Insecure-avoidant: little distress when the caregiver leaves, avoids or ignores the caregiver on return (1); Insecure-resistant: highly distressed on separation, seeks contact on return but also resists or is angry and is not easily comforted (1).
+**A209.** Insecure-avoidant: little distress when the caregiver leaves, avoids or ignores the caregiver on return (1); Insecure-resistant: highly distressed on separation, seeks contact on return but also resists or is angry and is not easily comforted (1).
 <!-- id: psych12a1-emot-7 -->
 
 Explanation: One mark for each type, and the reunion behaviour is the key: avoidant infants ignore the caregiver on return, resistant infants seek contact but also resist it. Describing distress on separation alone doesn't distinguish the two.
 
-**A208.** Secure attachment (1); distress at separation, quick comfort on return and exploration using the caregiver as a secure base (1); Limitation: a single observation or behaviour in one context may not reflect attachment, and temperament or cultural differences may influence behaviour (1).
+**A210.** Secure attachment (1); distress at separation, quick comfort on return and exploration using the caregiver as a secure base (1); Limitation: a single observation or behaviour in one context may not reflect attachment, and temperament or cultural differences may influence behaviour (1).
 <!-- id: psych12a1-emot-8 -->
 
 Explanation: One mark for secure attachment, one for linking each behaviour to it (distress, quick comfort, secure-base exploration), and one for a valid limitation such as relying on one context. Calling the crying 'resistant' ignores the quick comfort on reunion.
 
-**A209.** A. Infants are biologically predisposed to form attachments with caregivers because this increases their chance of survival
+**A211.** A. Infants are biologically predisposed to form attachments with caregivers because this increases their chance of survival
 <!-- id: psych12a1-emot-9 -->
 
 Explanation: Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to a protective caregiver, improving survival. The feeding option describes learning theory, which proposes that attachment is learned through reinforcement.
 
-**A210.** B. Infants form one primary attachment that is special and qualitatively different from other attachments
+**A212.** B. Infants form one primary attachment that is special and qualitatively different from other attachments
 <!-- id: psych12a1-emot-10 -->
 
 Explanation: Monotropy refers to the idea that a primary attachment figure holds a special place in the infant's life, and this attachment is qualitatively different from others. The first option is wrong because infants go on to form multiple attachments, so monotropy does not mean a single lifelong attachment.
 
-**A211.** C. indiscriminate attachment
+**A213.** C. indiscriminate attachment
 <!-- id: psych12a1-emot-11 -->
 
 Explanation: In indiscriminate attachment, infants respond positively to many people but do not yet show a clear preference for one caregiver. Specific attachment develops later, at about 7 months, and separation anxiety describes distress when a caregiver leaves rather than a stage of attachment.
 
-**A212.** D. stranger anxiety, which typically emerges around 7 to 9 months
+**A214.** D. stranger anxiety, which typically emerges around 7 to 9 months
 <!-- id: psych12a1-emot-12 -->
 
 Explanation: Stranger anxiety shows that the infant can tell familiar from unfamiliar people, and it typically appears around 7 to 9 months once a specific attachment has formed. The disorganised pattern is a Strange Situation classification, not a typical everyday reaction to a stranger.
 
-**A213.** A. occurs during a short critical period and has a biological basis
+**A215.** A. occurs during a short critical period and has a biological basis
 <!-- id: psych12a1-emot-13 -->
 
 Explanation: Imprinting happens rapidly during a short critical period after hatching, which suggests attachment has a biological basis. The feeding option describes learning theory, but Lorenz's goslings followed whatever moving object they first saw, not necessarily one that provided food.
 
-**A214.** B. The caregiver provides food, which reduces hunger, so the infant comes to associate the caregiver with comfort
+**A216.** B. The caregiver provides food, which reduces hunger, so the infant comes to associate the caregiver with comfort
 <!-- id: psych12a1-emot-14 -->
 
 Explanation: Learning theory, sometimes called the cupboard-love explanation, proposes that attachment develops through feeding and the reduction of hunger. The genetic option describes Bowlby's evolutionary account, while the first-seen option describes imprinting, which Lorenz linked to a biological readiness rather than to learning.
 
-**A215.** C. 6 to 8 weeks
+**A217.** C. 6 to 8 weeks
 <!-- id: psych12a1-emot-15 -->
 
 Explanation: Social smiling generally emerges at 6 to 8 weeks and is a response to people, which helps build interaction with caregivers. Newborns do smile at birth, but these smiles are usually reflexive and not directed at people.
 
-**A216.** D. 18 to 24 months
+**A218.** D. 18 to 24 months
 <!-- id: psych12a1-emot-16 -->
 
 Explanation: Self-conscious emotions require a sense of self, which develops at around 18 to 24 months alongside self-recognition. Basic emotions such as happiness, sadness and anger appear much earlier, in infancy.
 
-**A217.** A. co-regulation of emotion by the caregiver
+**A219.** A. co-regulation of emotion by the caregiver
 <!-- id: psych12a1-emot-17 -->
 
 Explanation: Co-regulation is when a caregiver helps a child manage emotional arousal, and over time the child gradually takes on this skill as self-regulation. Self-regulation is not fully developed by 12 months, so the child still depends on the caregiver's help at this age.
 
-**A218.** B. variation in attachment classification within a culture was greater than the variation between cultures
+**A220.** B. variation in attachment classification within a culture was greater than the variation between cultures
 <!-- id: psych12a1-emot-18 -->
 
 Explanation: The meta-analysis found that differences among individuals within each culture were larger than differences between cultures, so attachment patterns cannot be assumed from nationality alone. The option claiming culture has no influence is wrong because the study did find some differences between cultural groups.
 
-**A219.** B. how sensitively and promptly the caregiver responded to the infant's signals
+**A221.** B. how sensitively and promptly the caregiver responded to the infant's signals
 <!-- id: psych12a1-emot-19 -->
 
 Explanation: Schaffer and Emerson found that attachment strength depended more on responsiveness to the infant's signals than on routine physical care such as feeding. This finding challenged learning theory's view that attachment is based on feeding.
 
-**A220.** D. disorganised attachment
+**A222.** D. disorganised attachment
 <!-- id: psych12a1-emot-20 -->
 
 Explanation: Disorganised attachment, identified by Main and Solomon, involves contradictory or disoriented behaviour such as approaching while looking away or freezing. Avoidant and resistant infants show more consistent strategies rather than these contradictions, so both are wrong.
 
-**A221.** A. a set of expectations about self and others, formed through early caregiving experiences, that guides later relationships
+**A223.** A. a set of expectations about self and others, formed through early caregiving experiences, that guides later relationships
 <!-- id: psych12a1-emot-21 -->
 
 Explanation: The internal working model is a mental representation built from early attachment experiences, and it shapes how a person expects others to respond in later relationships. The genetic option is wrong because the model is shaped by experience and can change over time.
 
-**A222.** B. substantial recovery, with children adopted earlier generally doing better than those adopted later
+**A224.** B. substantial recovery, with children adopted earlier generally doing better than those adopted later
 <!-- id: psych12a1-emot-22 -->
 
 Explanation: The English and Romanian Adoptees study found that many children recovered well after adoption, and earlier adoption was linked to better outcomes. This supports the idea of a sensitive period rather than a strict cut-off, because children adopted later still showed more persistent difficulties.
 
-**A223.** D. culturally learned rules about which emotions may be shown, and when and how
+**A225.** D. culturally learned rules about which emotions may be shown, and when and how
 <!-- id: psych12a1-emot-23 -->
 
 Explanation: Display rules are culturally learned norms that guide when and how people show their emotions, and children gradually learn them. The first option describes universal facial expressions, which is a different idea studied by Ekman.
 
-**A224.** A. some basic emotional facial expressions are recognised across cultures, suggesting a biological basis
+**A226.** A. some basic emotional facial expressions are recognised across cultures, suggesting a biological basis
 <!-- id: psych12a1-emot-24 -->
 
 Explanation: Ekman found that people from very different cultures could recognise several basic facial expressions, suggesting some emotional expressions are biologically based. The cultural learning option is tempting because display rules do vary across cultures, but the evidence points to some universal components.
 
-**A225.** Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to protective caregivers and so improve survival [1]; learning theory proposes that attachment is learned through association with feeding and reinforcement [1].
+**A227.** Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to protective caregivers and so improve survival [1]; learning theory proposes that attachment is learned through association with feeding and reinforcement [1].
 <!-- id: psych12a1-emot-25 -->
 
 Explanation: One mark per theory, and each needs its mechanism: Bowlby sees attachment as innate and evolved for survival; learning theory sees it as learned through feeding and reinforcement. Describing Bowlby without the survival function loses a mark.
 
-**A226.** Infants progress from indiscriminate attachment from about 6 weeks to a specific attachment, usually to a primary caregiver, by around 7 months [1]; many then form multiple attachments [1]; attachment strength was linked to the caregiver's responsiveness rather than to feeding, which challenges the view that attachment is based on feeding [1].
+**A228.** Infants progress from indiscriminate attachment from about 6 weeks to a specific attachment, usually to a primary caregiver, by around 7 months [1]; many then form multiple attachments [1]; attachment strength was linked to the caregiver's responsiveness rather than to feeding, which challenges the view that attachment is based on feeding [1].
 <!-- id: psych12a1-emot-26 -->
 
 Explanation: A mark for the progression to a specific attachment by around seven months, a mark for multiple attachments forming, and a mark for responsiveness, not feeding, predicting attachment. Answers that omit how this challenges learning theory lose the third mark.
 
-**A227.** An internal working model is a mental representation of self and others, built from early caregiving experiences, that sets expectations about how relationships will work [1]; these expectations guide how a person interprets and behaves in later relationships, such as friendships and romantic partnerships [1]; one method is the Adult Attachment Interview, which asks adults about their childhood experiences [1]; Main, Kaplan and Cassidy (1985) found that parents' Adult Attachment Interview classifications predicted the attachment type of their infants in the Strange Situation [1].
+**A229.** An internal working model is a mental representation of self and others, built from early caregiving experiences, that sets expectations about how relationships will work [1]; these expectations guide how a person interprets and behaves in later relationships, such as friendships and romantic partnerships [1]; one method is the Adult Attachment Interview, which asks adults about their childhood experiences [1]; Main, Kaplan and Cassidy (1985) found that parents' Adult Attachment Interview classifications predicted the attachment type of their infants in the Strange Situation [1].
 <!-- id: psych12a1-emot-27 -->
 
 Explanation: Award a mark for defining the internal working model, one for its effect on later relationships, one for naming a method such as the Adult Attachment Interview, and one for a supporting finding. Naming the Strange Situation as the method for adults is an error.
 
-**A228.** Stranger anxiety shows the infant can distinguish familiar from unfamiliar people [1]; distress towards strangers, especially when the familiar caregiver is not present, shows that a specific attachment to that caregiver has formed [1].
+**A230.** Stranger anxiety shows the infant can distinguish familiar from unfamiliar people [1]; distress towards strangers, especially when the familiar caregiver is not present, shows that a specific attachment to that caregiver has formed [1].
 <!-- id: psych12a1-emot-28 -->
 
 Explanation: First mark: stranger anxiety shows the infant can tell familiar from unfamiliar people. Second mark: distress towards strangers shows a bond with a particular caregiver. Answers that just say the baby is scared of strangers earn nothing for the explanation.
 
-**A229.** Primary emotions, such as happiness, sadness, fear and anger, appear in infancy [1]; self-conscious emotions, such as embarrassment, pride and guilt, emerge later, around 18 to 24 months, and depend on a sense of self [1].
+**A231.** Primary emotions, such as happiness, sadness, fear and anger, appear in infancy [1]; self-conscious emotions, such as embarrassment, pride and guilt, emerge later, around 18 to 24 months, and depend on a sense of self [1].
 <!-- id: psych12a1-emot-29 -->
 
 Explanation: One mark per type, each with an accurate example and its timing or basis: primary emotions appear in infancy, self-conscious emotions need a sense of self and emerge later. Listing fear as self-conscious is a common error.
 
-**A230.** The caregiver helps calm the infant's distress, so the infant's emotional arousal is managed through co-regulation [1]; repeated experiences teach the infant that distress is followed by comfort, building expectations that needs will be met [1]; over time the infant gradually develops self-regulation and manages emotions independently [1].
+**A232.** The caregiver helps calm the infant's distress, so the infant's emotional arousal is managed through co-regulation [1]; repeated experiences teach the infant that distress is followed by comfort, building expectations that needs will be met [1]; over time the infant gradually develops self-regulation and manages emotions independently [1].
 <!-- id: psych12a1-emot-30 -->
 
 Explanation: A mark for co-regulation (the caregiver calms the infant), a mark for the infant learning that distress leads to comfort, and a mark for the gradual move to self-regulation. Answers that describe comforting without the development of the infant's own skill cap at two.
 
-**A231.** Strength: the standardised, repeatable procedure allows researchers to compare attachment classifications across countries [1]; a large meta-analysis of studies from many countries (van IJzendoorn and Kroonenberg, 1988) was possible because the same procedure was used [1]. Limitation: the procedure takes place in an unfamiliar laboratory setting, which may not reflect how infants behave at home [1]; behaviours labelled insecure in one culture may be normal in another, so classifications may reflect cultural expectations rather than the quality of attachment [1].
+**A233.** Strength: the standardised, repeatable procedure allows researchers to compare attachment classifications across countries [1]; a large meta-analysis of studies from many countries (van IJzendoorn and Kroonenberg, 1988) was possible because the same procedure was used [1]. Limitation: the procedure takes place in an unfamiliar laboratory setting, which may not reflect how infants behave at home [1]; behaviours labelled insecure in one culture may be normal in another, so classifications may reflect cultural expectations rather than the quality of attachment [1].
 <!-- id: psych12a1-emot-31 -->
 
 Explanation: Two marks for a strength with its consequence, such as standardisation allowing cross-cultural comparison. Two marks for a limitation with its consequence, such as cultural bias in what counts as insecure. Single-word strengths or limitations without explanation earn half.
 
-**A232.** A sensitive period is a time in early childhood when an infant is most ready to form an attachment [1]; if attachment has not formed by the end of this period, forming one later may be more difficult [1].
+**A234.** A sensitive period is a time in early childhood when an infant is most ready to form an attachment [1]; if attachment has not formed by the end of this period, forming one later may be more difficult [1].
 <!-- id: psych12a1-emot-32 -->
 
 Explanation: First mark: a time in early childhood when the infant is most ready to attach. Second mark: forming an attachment later becomes harder. Describing it as an absolute deadline after which attachment can never form overstates Bowlby's later position.
 
-**A233.** The caregiver acts as a secure base, a safe point from which the toddler can explore the environment [1]; the toddler ventures away but returns for comfort or reassurance when frightened [1]; knowing the caregiver is available allows the toddler to explore with confidence, for example playing on a playground and returning to the parent for reassurance after a fall [1].
+**A235.** The caregiver acts as a secure base, a safe point from which the toddler can explore the environment [1]; the toddler ventures away but returns for comfort or reassurance when frightened [1]; knowing the caregiver is available allows the toddler to explore with confidence, for example playing on a playground and returning to the parent for reassurance after a fall [1].
 <!-- id: psych12a1-emot-33 -->
 
 Explanation: A mark for defining the secure base, a mark for describing the explore-and-return pattern, and a mark for a concrete example showing confident exploration. Examples that don't involve leaving and returning to the caregiver miss the third mark.
 
-**A234.** The social smile is directed at people and typically appears around 6 to 8 weeks, unlike the reflexive smiles of newborns [1]; it encourages caregivers to respond and interact, strengthening the bond between infant and caregiver [1].
+**A236.** The social smile is directed at people and typically appears around 6 to 8 weeks, unlike the reflexive smiles of newborns [1]; it encourages caregivers to respond and interact, strengthening the bond between infant and caregiver [1].
 <!-- id: psych12a1-emot-34 -->
 
 Explanation: One mark for describing the social smile as directed at people from about six to eight weeks, distinct from reflexive smiles. One for explaining how it draws caregiver interaction and strengthens the bond. Stating only the age earns one mark at most.
 
-**A235.** Early secure attachment builds an internal working model with positive expectations about relationships [1]; learning to regulate emotions helps children cope with friendships and social situations [1]; limitation: later experiences, such as changes in family circumstances, may explain outcomes [1]; this makes it hard to show that early emotional development caused later relationships, because the link cannot be separated from other influences [1].
+**A237.** Early secure attachment builds an internal working model with positive expectations about relationships [1]; learning to regulate emotions helps children cope with friendships and social situations [1]; limitation: later experiences, such as changes in family circumstances, may explain outcomes [1]; this makes it hard to show that early emotional development caused later relationships, because the link cannot be separated from other influences [1].
 <!-- id: psych12a1-emot-35 -->
 
 Explanation: Two marks for two distinct pathways, such as internal working models and emotion regulation. Two for a limitation of longitudinal research and why it weakens causal claims. Answers that name dropouts but don't explain the impact on conclusions earn one of the last two.
 
-**A236.** B. social referencing
+**A238.** B. social referencing
 <!-- id: psych12a1-emot-36 -->
 
 Explanation: Social referencing is the infant's use of a caregiver's emotional expression to guide its response to an ambiguous situation. Stranger anxiety is distress towards unfamiliar people, a secure base describes using the caregiver as a base for exploration, and imprinting is an innate, rapid following response seen in birds.
 
-**A237.** A. The emergence of early empathy, a response to another person's emotional state
+**A239.** A. The emergence of early empathy, a response to another person's emotional state
 <!-- id: psych12a1-emot-37 -->
 
 Explanation: Early empathy and prosocial acts appear in the second year as toddlers respond to others' distress. Pride is a self-conscious emotion about one's own achievement rather than concern for another person, a reflex is an automatic response, and object permanence is a cognitive skill about hidden objects.
 
-**A238.** A strategy such as turning away from the frustrating task, seeking comfort from a caregiver or using a toy to distract themselves [1]; adults can help by naming the feeling, modelling calm responses and offering support so the child gradually manages emotions independently [1]
+**A240.** A strategy such as turning away from the frustrating task, seeking comfort from a caregiver or using a toy to distract themselves [1]; adults can help by naming the feeling, modelling calm responses and offering support so the child gradually manages emotions independently [1]
 <!-- id: psych12a1-emot-38 -->
 
 Explanation: One mark for an age-appropriate regulation strategy. One for how an adult helps, such as naming the feeling or modelling calm. Strategies too advanced for a 3-year-old, like cognitive reappraisal, are unlikely to earn the first mark.
 
-**A239.** Naming emotions helps children label what they feel, so the emotion is understood rather than overwhelming them [1]; recognising emotions in others allows the child to predict others' responses and adjust their own behaviour [1]; this emotional understanding supports the use of regulation strategies, such as calming down or asking for help [1]
+**A241.** Naming emotions helps children label what they feel, so the emotion is understood rather than overwhelming them [1]; recognising emotions in others allows the child to predict others' responses and adjust their own behaviour [1]; this emotional understanding supports the use of regulation strategies, such as calming down or asking for help [1]
 <!-- id: psych12a1-emot-39 -->
 
 Explanation: A mark for labelling helping the child understand their feelings, a mark for recognising others' emotions guiding behaviour, and a mark for linking understanding to using regulation strategies. Answers that only repeat 'they know what they feel' cap at one.
 
-**A240.** A. Insecure-resistant (ambivalent)
+**A242.** A. Insecure-resistant (ambivalent)
 <!-- id: vce-psych12-ea-c1 -->
 
 Explanation: Secure infants are comforted quickly on reunion; avoidant infants ignore the caregiver; disorganised infants show confused, contradictory behaviour.
 
 #### Cognitive development and Piaget
 
-**A241.** A. object permanence
+**A243.** A. object permanence
 <!-- id: psych12a1-cogn-1 -->
 
 Explanation: Object permanence is understanding that objects continue to exist when out of sight, developing during the sensorimotor stage (birth to about 2 years).
 
-**A242.** B. conservation
+**A244.** B. conservation
 <!-- id: psych12a1-cogn-2 -->
 
 Explanation: Failure to conserve volume is typical of the preoperational stage, as the child centres on one feature (height) and does not understand that quantity stays the same despite changes in appearance.
 
-**A243.** D. Sensorimotor, preoperational, concrete operational, formal operational
+**A245.** D. Sensorimotor, preoperational, concrete operational, formal operational
 <!-- id: psych12a1-cogn-3 -->
 
 Explanation: The stages are sensorimotor (0-2), preoperational (2-7), concrete operational (7-11) and formal operational (11+).
 
-**A244.** C. formal operational stage
+**A246.** C. formal operational stage
 <!-- id: psych12a1-cogn-4 -->
 
 Explanation: Abstract and hypothetical reasoning marks the formal operational stage. Concrete operational thinking is logical but tied to concrete objects and events.
 
-**A245.** C. accommodation
+**A247.** C. accommodation
 <!-- id: psych12a1-cogn-5 -->
 
 Explanation: Accommodation involves changing or creating a schema to fit new information. Assimilation is fitting new information into existing schemas, as when the child first called the cat 'doggy'.
 
-**A246.** Egocentrism is the inability to see a situation from another person's perspective (1); Example: a child holding a picture up so only they can see it while describing it to a parent, or assuming others see the same view they do (1).
+**A248.** Egocentrism is the inability to see a situation from another person's perspective (1); Example: a child holding a picture up so only they can see it while describing it to a parent, or assuming others see the same view they do (1).
 <!-- id: psych12a1-cogn-6 -->
 
 Explanation: First mark: define egocentrism as being unable to take another's perspective. Second mark: a fitting example. Describing egocentrism as selfishness confuses the everyday meaning with Piaget's, and loses the first mark.
 
-**A247.** Assimilation: fitting new information into an existing schema (1); Accommodation: modifying an existing schema or creating a new one when new information doesn't fit (1); Example: a child with a 'bird' schema sees a bat, first calls it a bird (assimilation), then adjusts the schema or forms a new one for bat (accommodation) (1).
+**A249.** Assimilation: fitting new information into an existing schema (1); Accommodation: modifying an existing schema or creating a new one when new information doesn't fit (1); Example: a child with a 'bird' schema sees a bat, first calls it a bird (assimilation), then adjusts the schema or forms a new one for bat (accommodation) (1).
 <!-- id: psych12a1-cogn-7 -->
 
 Explanation: One mark for each definition and one for an example that shows both processes in sequence. Answers that reverse the definitions, or give an example illustrating only one process, lose marks.
 
-**A248.** Piaget may have underestimated children's abilities because tasks were complex or language-heavy, and later research shows younger children can succeed on simplified tasks (1+1). Accept other valid limitations such as the stages being less rigid than proposed or a lack of focus on social and cultural influences.
+**A250.** Piaget may have underestimated children's abilities because tasks were complex or language-heavy, and later research shows younger children can succeed on simplified tasks (1+1). Accept other valid limitations such as the stages being less rigid than proposed or a lack of focus on social and cultural influences.
 <!-- id: psych12a1-cogn-8 -->
 
 Explanation: Two marks: identify a limitation and explain its consequence or the evidence for it. Other valid limitations are accepted, such as stages being less fixed. Naming a limitation in one phrase without support earns one mark.
 
-**A249.** A. secondary circular reaction
+**A251.** A. secondary circular reaction
 <!-- id: psych12a1-cogn-9 -->
 
 Explanation: Kicking to make an object move involves an object and produces an effect in the environment, which is a secondary circular reaction. A primary circular reaction repeats an action on the infant's own body, such as thumb sucking, so it is a tempting but wrong answer.
 
-**A250.** B. symbolic play
+**A252.** B. symbolic play
 <!-- id: psych12a1-cogn-10 -->
 
 Explanation: Using one object to represent another is symbolic function, which emerges in the preoperational stage. Conservation of number and reversibility are concrete operational skills the child has not yet developed, so they are tempting but wrong.
 
-**A251.** C. reversibility
+**A253.** C. reversibility
 <!-- id: psych12a1-cogn-11 -->
 
 Explanation: Reversibility is the ability to mentally undo an action and return to the starting point, a key concrete operational skill. Centration, focusing on one feature only, is typical of the preoperational stage, so it is a tempting but wrong answer.
 
-**A252.** A. animism
+**A254.** A. animism
 <!-- id: psych12a1-cogn-12 -->
 
 Explanation: Attributing human feelings and intentions to inanimate objects is animism, a common belief in the preoperational stage. Centration is focusing on a single feature, which describes a different preoperational tendency, so it is tempting but wrong.
 
-**A253.** B. hypothetico-deductive reasoning
+**A255.** B. hypothetico-deductive reasoning
 <!-- id: psych12a1-cogn-13 -->
 
 Explanation: Generating a hypothesis and testing it by systematically controlling variables is hypothetico-deductive reasoning, which requires formal operational thought. Transductive reasoning links two specific events without logical principles and is typical of preoperational children, so it is tempting but wrong.
 
-**A254.** C. decentration
+**A256.** C. decentration
 <!-- id: psych12a1-cogn-14 -->
 
 Explanation: Considering several dimensions at once is decentration, which develops in the concrete operational stage. Centration, focusing on only one dimension, is the preoperational tendency that is tempting but wrong here.
 
-**A255.** D. Working out what would follow from a contrary-to-fact premise, such as 'If Earth had two moons...'
+**A257.** D. Working out what would follow from a contrary-to-fact premise, such as 'If Earth had two moons...'
 <!-- id: psych12a1-cogn-15 -->
 
 Explanation: Concrete operational children reason logically about real, observable objects and events but struggle with hypothetical, contrary-to-fact premises, which need formal operational thinking. Sorting by two features, ordering and conservation are all concrete operational skills, so they are tempting but wrong.
 
-**A256.** A. deferred imitation
+**A258.** A. deferred imitation
 <!-- id: psych12a1-cogn-16 -->
 
 Explanation: Imitating a model's action after a delay is deferred imitation, which Piaget linked to the emerging ability to form mental representations near the end of the sensorimotor stage. Symbolic play involves pretending but no copying of an earlier action, so it is tempting but wrong.
 
-**A257.** B. a mental framework used to organise and interpret experience, which changes with development
+**A259.** B. a mental framework used to organise and interpret experience, which changes with development
 <!-- id: psych12a1-cogn-17 -->
 
 Explanation: A schema is a mental framework or pattern of knowledge that organises and interprets experience, and it becomes more complex as development progresses. A fixed trait or an unchanging reflex describes something other than a schema, and balancing knowledge is equilibration, so those options are tempting but wrong.
 
-**A258.** C. the drive to resolve cognitive conflict by adjusting schemas when new information does not fit
+**A260.** C. the drive to resolve cognitive conflict by adjusting schemas when new information does not fit
 <!-- id: psych12a1-cogn-18 -->
 
 Explanation: Equilibration is the process of resolving cognitive conflict when new information does not fit existing schemas, by adjusting them. Egocentrism and classification describe other concepts, and reversibility is a single mental skill rather than the balancing process, so those options are tempting but wrong.
 
-**A259.** D. It assumed the same stage ages apply to all children, and cross-cultural research has found variation
+**A261.** D. It assumed the same stage ages apply to all children, and cross-cultural research has found variation
 <!-- id: psych12a1-cogn-19 -->
 
 Explanation: Piaget's stage ages have been challenged by cross-cultural and later research, which shows variation in when children reach each stage. Piaget's influence and his view that children think differently from adults are strengths, and he did not claim logical reasoning from birth, so those options are tempting but wrong.
 
-**A260.** A. combinatorial reasoning
+**A262.** A. combinatorial reasoning
 <!-- id: psych12a1-cogn-20 -->
 
 Explanation: Systematically listing all possible combinations is combinatorial reasoning, a formal operational skill. Transductive reasoning links specific events in a preoperational way, so it is tempting but wrong.
 
-**A261.** B. transductive reasoning
+**A263.** B. transductive reasoning
 <!-- id: psych12a1-cogn-21 -->
 
 Explanation: Linking two events because they occurred together, without a logical principle, is transductive reasoning, typical of the preoperational stage. Inductive and deductive reasoning are logical forms that involve general principles, and combinatorial reasoning is a formal operational skill, so those options are tempting but wrong.
 
-**A262.** C. egocentrism
+**A264.** C. egocentrism
 <!-- id: psych12a1-cogn-22 -->
 
 Explanation: Choosing the view from their own position shows egocentrism, the inability to take another person's perspective, which is typical of the preoperational stage. Conservation of mass and reversibility are concrete operational concepts, so they are tempting but wrong.
 
-**A263.** A. class inclusion (hierarchical classification)
+**A265.** A. class inclusion (hierarchical classification)
 <!-- id: psych12a1-cogn-23 -->
 
 Explanation: A preoperational child centres on the subclass and cannot hold the whole class and its parts in mind together, which shows class inclusion has not yet developed. Animism and egocentrism are preoperational features unrelated to this task, and reversibility is a concrete operational skill that would not explain the answer, so those options are tempting but wrong.
 
-**A264.** B. Active exploration and the resolution of cognitive conflict
+**A266.** B. Active exploration and the resolution of cognitive conflict
 <!-- id: psych12a1-cogn-24 -->
 
 Explanation: Piaget saw children as active learners who build knowledge through exploration and who are driven to resolve cognitive conflict through equilibration. Direct adult teaching and reinforcement-based language learning are views Piaget did not regard as the primary driver, and maturation alone ignores the role of experience, so those options are tempting but wrong.
 
-**A265.** C. an internalised, reversible mental action that can be organised into logical systems
+**A267.** C. an internalised, reversible mental action that can be organised into logical systems
 <!-- id: psych12a1-cogn-25 -->
 
 Explanation: An operation is an internalised mental action that is reversible and can be organised into logical systems, which underpins concrete operational thinking. A physical action on an object, a reflex and an emotional response are not operations, so those options are tempting but wrong.
 
-**A266.** A primary circular reaction repeats an action on the infant's own body, e.g. repeatedly sucking the thumb [1]; a secondary circular reaction repeats an action on an object to produce an effect in the environment, e.g. repeatedly shaking a rattle to hear the sound [1].
+**A268.** A primary circular reaction repeats an action on the infant's own body, e.g. repeatedly sucking the thumb [1]; a secondary circular reaction repeats an action on an object to produce an effect in the environment, e.g. repeatedly shaking a rattle to hear the sound [1].
 <!-- id: psych12a1-cogn-26 -->
 
 Explanation: A mark for each reaction with its focus and a matching example: primary centres on the infant's own body, secondary on objects in the environment. Giving a toy example for the primary reaction is the usual mistake.
 
-**A267.** New information that conflicts with existing schemas creates cognitive disequilibrium [1]; the child uses assimilation and accommodation to resolve the conflict [1]; this produces a new, more stable state of understanding (equilibrium) that moves development to a higher level [1].
+**A269.** New information that conflicts with existing schemas creates cognitive disequilibrium [1]; the child uses assimilation and accommodation to resolve the conflict [1]; this produces a new, more stable state of understanding (equilibrium) that moves development to a higher level [1].
 <!-- id: psych12a1-cogn-27 -->
 
 Explanation: Award a mark for disequilibrium arising from conflicting information, a mark for resolving it through assimilation and accommodation, and a mark for the new, higher equilibrium. Answers that only define balance without describing the cycle earn one mark.
 
-**A268.** Children form and test their own theories about the world, much like scientists [1]; they actively explore and revise their schemas when evidence does not fit their current understanding [1].
+**A270.** Children form and test their own theories about the world, much like scientists [1]; they actively explore and revise their schemas when evidence does not fit their current understanding [1].
 <!-- id: psych12a1-cogn-28 -->
 
 Explanation: First mark: children form and test their own theories. Second mark: they explore actively and revise schemas when evidence conflicts. Answers that say children 'like science' or 'learn from teachers' miss the active-learner idea.
 
-**A269.** Concrete operational thinking applies logic to concrete, observable objects and events [1], e.g. ordering objects by weight to work out which is heaviest [1]; formal operational thinking applies logic to abstract and hypothetical ideas and possibilities [1], e.g. reasoning about how a society would change if a rule were removed, or testing a hypothesis in a science experiment [1].
+**A271.** Concrete operational thinking applies logic to concrete, observable objects and events [1], e.g. ordering objects by weight to work out which is heaviest [1]; formal operational thinking applies logic to abstract and hypothetical ideas and possibilities [1], e.g. reasoning about how a society would change if a rule were removed, or testing a hypothesis in a science experiment [1].
 <!-- id: psych12a1-cogn-29 -->
 
 Explanation: Four marks: a description and a matching example for each stage. Concrete thinking needs observable objects, while formal thinking handles abstract or hypothetical ideas. Examples that don't clearly fit their stage, such as conservation for formal operations, lose marks.
 
-**A270.** Use hands-on, concrete materials so children can manipulate objects and test ideas [1]; include activities involving reversibility and conservation, such as pouring liquids or rearranging counters [1]; introduce abstract concepts only after concrete examples, rather than expecting hypothetical reasoning [1].
+**A272.** Use hands-on, concrete materials so children can manipulate objects and test ideas [1]; include activities involving reversibility and conservation, such as pouring liquids or rearranging counters [1]; introduce abstract concepts only after concrete examples, rather than expecting hypothetical reasoning [1].
 <!-- id: psych12a1-cogn-30 -->
 
 Explanation: One mark per strategy that fits the concrete operational stage: hands-on materials, conservation or reversibility activities, and concrete examples before abstract ones. Strategies that rely on hypothetical reasoning suit older students and won't earn marks.
 
-**A271.** Deductive reasoning [1]; it is valid because the conclusion must follow logically from the premises: if every student who passes has studied and Mia did not study, then Mia cannot have passed [1].
+**A273.** Deductive reasoning [1]; it is valid because the conclusion must follow logically from the premises: if every student who passes has studied and Mia did not study, then Mia cannot have passed [1].
 <!-- id: psych12a1-cogn-31 -->
 
 Explanation: Deductive reasoning earns the first mark. The second requires explaining that the conclusion must follow from the premises. Calling it inductive, or saying it's valid because it sounds sensible, loses marks.
 
-**A272.** Each stage involves a different kind of reasoning, not simply more information [1]; each stage builds on and reorganises the structures of the previous stage rather than adding to them [1].
+**A274.** Each stage involves a different kind of reasoning, not simply more information [1]; each stage builds on and reorganises the structures of the previous stage rather than adding to them [1].
 <!-- id: psych12a1-cogn-32 -->
 
 Explanation: First mark: each stage involves a different kind of thinking, not more facts. Second mark: each stage reorganises earlier structures. Answers that say children simply 'know more' as they age contradict the qualitative view.
 
-**A273.** The child sees a quantity transformed in appearance, and is then asked whether the amount is still the same [1]; a child who says it is the same and gives a reason such as 'nothing was added or taken away' or 'it can be changed back' shows conservation [1].
+**A275.** The child sees a quantity transformed in appearance, and is then asked whether the amount is still the same [1]; a child who says it is the same and gives a reason such as 'nothing was added or taken away' or 'it can be changed back' shows conservation [1].
 <!-- id: psych12a1-cogn-33 -->
 
 Explanation: One mark for describing the transformation and the question asked, one for the conserving response with a justification such as reversibility. Saying the child must answer correctly without giving a reason is incomplete.
 
-**A274.** The theory emphasises that children are active learners and that teaching should match their stage of thinking [1]; this helps teachers design hands-on activities suited to the child's level rather than expecting abstract reasoning too early [1].
+**A276.** The theory emphasises that children are active learners and that teaching should match their stage of thinking [1]; this helps teachers design hands-on activities suited to the child's level rather than expecting abstract reasoning too early [1].
 <!-- id: psych12a1-cogn-34 -->
 
 Explanation: First mark: a strength such as viewing children as active learners or matching teaching to the stage. Second mark: how this shapes teaching practice. A strength stated without any link to education earns one mark.
 
-**A275.** Sensorimotor thinking is based on physical actions and sensory experience, whereas preoperational thinking involves the use of symbols and mental representations [1].
+**A277.** Sensorimotor thinking is based on physical actions and sensory experience, whereas preoperational thinking involves the use of symbols and mental representations [1].
 <!-- id: psych12a1-cogn-35 -->
 
 Explanation: The mark needs a contrast: sensorimotor thinking relies on action and senses, preoperational thinking uses symbols and mental representation. Describing only one stage won't earn the mark.
 
-**A276.** Seriation, the systematic ordering of items along a dimension such as length, is not yet developed in preoperational children [1]; the child cannot yet mentally compare and organise all the sticks, so the arrangement is random [1].
+**A278.** Seriation, the systematic ordering of items along a dimension such as length, is not yet developed in preoperational children [1]; the child cannot yet mentally compare and organise all the sticks, so the arrangement is random [1].
 <!-- id: psych12a1-cogn-36 -->
 
 Explanation: One mark for naming seriation as not yet developed in the preoperational stage, one for explaining that the child can't yet compare and order the sticks mentally. Using conservation to explain this response is incorrect.
 
-**A277.** B. artificialism, because natural events are believed to be made by people
+**A279.** B. artificialism, because natural events are believed to be made by people
 <!-- id: psych12a1-cogn-37 -->
 
 Explanation: Artificialism is the preoperational belief that natural phenomena are created by humans or machines. Animism is attributing life to inanimate objects, egocentrism is difficulty seeing another person's perspective, and conservation is understanding that quantity stays the same.
 
-**A278.** D. accommodation, because she modifies her existing schema to fit the new situation
+**A280.** D. accommodation, because she modifies her existing schema to fit the new situation
 <!-- id: psych12a1-cogn-38 -->
 
 Explanation: Accommodation occurs when existing schemas must change to deal with new experiences, as with the altered grip and movement here. Assimilation would mean using the same spoon scheme unchanged, which does not fit the sticky porridge, while centration and reversibility do not describe a change in schema.
 
-**A279.** A 12-year-old is in the formal operational stage, so can reason abstractly and systematically test combinations of variables [1]; a 7-year-old is in the concrete operational stage, so reasoning is tied to concrete, observable objects and does not yet extend to systematic testing of many variables [1]
+**A281.** A 12-year-old is in the formal operational stage, so can reason abstractly and systematically test combinations of variables [1]; a 7-year-old is in the concrete operational stage, so reasoning is tied to concrete, observable objects and does not yet extend to systematic testing of many variables [1]
 <!-- id: psych12a1-cogn-39 -->
 
 Explanation: One mark per child, each linking the stage to the ability: formal operations allow abstract, systematic testing of variables, while concrete operations limit reasoning to observable objects. Naming stages without saying what each allows earns at most one mark.
 
-**A280.** C. Pre-operational stage, because she cannot yet conserve
+**A282.** C. Pre-operational stage, because she cannot yet conserve
 <!-- id: vce-psych12-pg-c1 -->
 
 Explanation: Conservation (understanding quantity stays the same when appearance changes) develops in the concrete operational stage, around 7–11 years.
 
 #### Psychosocial development and Erikson
 
-**A281.** C. identity versus role confusion
+**A283.** C. identity versus role confusion
 <!-- id: psych12a1-psyc-1 -->
 
 Explanation: In adolescence the crisis is identity versus role confusion, in which individuals explore who they are. Intimacy versus isolation follows in young adulthood.
 
-**A282.** B. Trust versus mistrust
+**A284.** B. Trust versus mistrust
 <!-- id: psych12a1-psyc-2 -->
 
 Explanation: Trust versus mistrust occurs in the first year or so of life and is resolved through reliable, responsive care.
 
-**A283.** C. autonomy versus shame and doubt
+**A285.** C. autonomy versus shame and doubt
 <!-- id: psych12a1-psyc-3 -->
 
 Explanation: Autonomy versus shame and doubt (toddlerhood) concerns developing independence. Criticism for attempts at independence leads to shame and doubt. Initiative versus guilt typically applies from about age 3-5 to planning and starting activities.
 
-**A284.** B. It recognises that development continues across the lifespan
+**A286.** B. It recognises that development continues across the lifespan
 <!-- id: psych12a1-psyc-4 -->
 
 Explanation: Erikson's eight stages cover the whole lifespan. A criticism is that it is difficult to test scientifically and the stages are less rigid than described.
 
-**A285.** C. a sense of industry
+**A287.** C. a sense of industry
 <!-- id: psych12a1-psyc-5 -->
 
 Explanation: The school-age crisis is industry versus inferiority. Encouragement and success lead to a sense of competence (industry).
 
-**A286.** A psychosocial crisis is a conflict between the individual's psychological needs and the demands of society at each stage (1); successful resolution leads to a psychological strength or virtue (e.g. hope, will) (1); unsuccessful resolution may make later crises harder to resolve, though earlier crises can be revisited (1).
+**A288.** A psychosocial crisis is a conflict between the individual's psychological needs and the demands of society at each stage (1); successful resolution leads to a psychological strength or virtue (e.g. hope, will) (1); unsuccessful resolution may make later crises harder to resolve, though earlier crises can be revisited (1).
 <!-- id: psych12a1-psyc-6 -->
 
 Explanation: A mark for defining the crisis as a conflict between personal needs and social demands, a mark for successful resolution producing a strength, and a mark for unsuccessful resolution's effect on later stages. Saying an unresolved crisis can never be revisited is incorrect.
 
-**A287.** The teenager is in the identity versus role confusion stage (1); exploring different roles, values and peer groups helps form a sense of self (1); if this goes well, a stable identity develops, otherwise they may experience role confusion and uncertainty about who they are (1).
+**A289.** The teenager is in the identity versus role confusion stage (1); exploring different roles, values and peer groups helps form a sense of self (1); if this goes well, a stable identity develops, otherwise they may experience role confusion and uncertainty about who they are (1).
 <!-- id: psych12a1-psyc-7 -->
 
 Explanation: One mark for naming the stage, one for linking role exploration to forming a sense of self, and one for the outcomes of success or role confusion. Placing the teenager in intimacy versus isolation is a common misidentification.
 
-**A288.** Piaget focuses on cognitive development (how thinking and reasoning develop through stages) (1); Erikson focuses on psychosocial development, the development of identity and social relationships through crises across the lifespan (1).
+**A290.** Piaget focuses on cognitive development (how thinking and reasoning develop through stages) (1); Erikson focuses on psychosocial development, the development of identity and social relationships through crises across the lifespan (1).
 <!-- id: psych12a1-psyc-8 -->
 
 Explanation: One mark for each theory's focus, written as a contrast: Piaget on cognitive development, Erikson on psychosocial development across the lifespan. Answers that describe stages for both without stating the focus earn nothing.
 
-**A289.** C. Intimacy versus isolation
+**A291.** C. Intimacy versus isolation
 <!-- id: psych12a1-psyc-9 -->
 
 Explanation: Intimacy versus isolation occurs in young adulthood, and successful resolution produces the strength of love. Identity versus role confusion is the adolescent crisis that comes before it.
 
-**A290.** A. Generativity versus stagnation
+**A292.** A. Generativity versus stagnation
 <!-- id: psych12a1-psyc-10 -->
 
 Explanation: Generativity versus stagnation occurs in middle adulthood, and a sense of contributing to future generations is the successful outcome. Integrity versus despair applies later in life, when people reflect on their whole life.
 
-**A291.** D. Integrity versus despair
+**A293.** D. Integrity versus despair
 <!-- id: psych12a1-psyc-11 -->
 
 Explanation: Integrity versus despair is the final stage, in late adulthood, when people review their lives, and a sense of integrity produces wisdom. Generativity versus stagnation belongs to middle adulthood and concerns contributing to the next generation.
 
-**A292.** B. Initiative versus guilt
+**A294.** B. Initiative versus guilt
 <!-- id: psych12a1-psyc-12 -->
 
 Explanation: Initiative versus guilt occurs in the preschool years, and planning and leading activities supports the strength of purpose. Autonomy versus shame and doubt is an earlier toddler crisis about independence, and industry versus inferiority concerns school-age mastery.
 
-**A293.** C. Its concepts are difficult to test scientifically
+**A295.** C. Its concepts are difficult to test scientifically
 <!-- id: psych12a1-psyc-13 -->
 
 Explanation: Concepts such as identity and intimacy are hard to define and measure, so the theory is difficult to test scientifically. Erikson's ideas came largely from clinical observation rather than controlled studies, and his stages are approximate rather than fixed to exact ages.
 
-**A294.** A. Hope
+**A296.** A. Hope
 <!-- id: psych12a1-psyc-14 -->
 
 Explanation: Hope develops in infancy when care is reliable and responsive. Will follows autonomy versus shame and doubt, and competence follows industry versus inferiority.
 
-**A295.** B. 40 to 65 years
+**A297.** B. 40 to 65 years
 <!-- id: psych12a1-psyc-15 -->
 
 Explanation: Generativity versus stagnation is the seventh stage, in middle adulthood, roughly 40 to 65 years. Intimacy versus isolation covers 18 to 40 years, and integrity versus despair begins around 65.
 
-**A296.** C. Little sense of contributing to others or future generations, with a focus on oneself
+**A298.** C. Little sense of contributing to others or future generations, with a focus on oneself
 <!-- id: psych12a1-psyc-16 -->
 
 Explanation: Stagnation involves self-absorption and a lack of contribution to others and the next generation. Regret and despair are the unsuccessful outcome of integrity versus despair, while doubt belongs to autonomy versus shame and doubt.
 
-**A297.** A. 3 to 5 years
+**A299.** A. 3 to 5 years
 <!-- id: psych12a1-psyc-17 -->
 
 Explanation: Initiative versus guilt typically occurs at about 3 to 5 years, when children plan and start activities. Autonomy versus shame and doubt occurs at about 1 to 3 years, and industry versus inferiority at about 6 to 12 years.
 
-**A298.** B. Industry versus inferiority
+**A300.** B. Industry versus inferiority
 <!-- id: psych12a1-psyc-18 -->
 
 Explanation: School-age children, about 6 to 12 years, face industry versus inferiority, and falling behind peers can lead to a sense of inferiority. Initiative versus guilt applies to preschool children, and identity is primarily an adolescent crisis.
 
-**A299.** C. Trust versus mistrust
+**A301.** C. Trust versus mistrust
 <!-- id: psych12a1-psyc-19 -->
 
 Explanation: Trust versus mistrust occurs in infancy and is the first of Erikson's eight stages. Autonomy and initiative come later in toddlerhood and early childhood, and industry in middle childhood.
 
-**A300.** A. Intimacy versus isolation
+**A302.** A. Intimacy versus isolation
 <!-- id: psych12a1-psyc-20 -->
 
 Explanation: Erikson argued that a secure identity supports the later task of forming intimate relationships in young adulthood. Trust and autonomy are earlier stages, and integrity is the final stage in late life.
 
-**A301.** D. Stages occur roughly in sequence, though the timing varies between individuals
+**A303.** D. Stages occur roughly in sequence, though the timing varies between individuals
 <!-- id: psych12a1-psyc-21 -->
 
 Explanation: Erikson described the stages as occurring roughly in sequence, but the ages are approximate and individuals differ. Crises can be revisited, and the claim that the theory applies only to Western societies is a criticism rather than a feature of the theory.
 
-**A302.** C. It involves choosing values, beliefs and occupations, which may be explored over time
+**A304.** C. It involves choosing values, beliefs and occupations, which may be explored over time
 <!-- id: psych12a1-psyc-22 -->
 
 Explanation: Erikson saw identity as formed through exploring and then committing to values, beliefs and roles, mainly in adolescence. The other options deny the exploratory and social nature of identity.
 
-**A303.** A. Each stage builds on the outcome of earlier stages, like parts of an embryo developing in sequence
+**A305.** A. Each stage builds on the outcome of earlier stages, like parts of an embryo developing in sequence
 <!-- id: psych12a1-psyc-23 -->
 
 Explanation: Erikson borrowed the epigenetic principle from embryology, meaning each stage develops on the foundation of earlier ones. The other options describe genetic determinism, development that ends in adolescence, or biological maturation alone, which Erikson did not claim.
 
-**A304.** D. Trust versus mistrust, autonomy versus shame and doubt, initiative versus guilt
+**A306.** D. Trust versus mistrust, autonomy versus shame and doubt, initiative versus guilt
 <!-- id: psych12a1-psyc-24 -->
 
 Explanation: The first three crises are trust versus mistrust in infancy, autonomy versus shame and doubt in toddlerhood, and initiative versus guilt in the preschool years. The other sequences place at least one crisis out of order.
 
-**A305.** Intimacy versus isolation is the young adult crisis of forming close, committed relationships with others [1]; an unsuccessful resolution leads to loneliness, social withdrawal and difficulty trusting others in close relationships [1].
+**A307.** Intimacy versus isolation is the young adult crisis of forming close, committed relationships with others [1]; an unsuccessful resolution leads to loneliness, social withdrawal and difficulty trusting others in close relationships [1].
 <!-- id: psych12a1-psyc-25 -->
 
 Explanation: First mark: the young adult crisis of forming close, committed relationships. Second mark: unsuccessful resolution leads to loneliness and difficulty trusting others. Confusing it with the adolescent identity crisis loses the first mark.
 
-**A306.** Fidelity, the ability to commit to shared values, beliefs and relationships [1]; this helps adults stay loyal to partners, friends and roles such as work and family [1].
+**A308.** Fidelity, the ability to commit to shared values, beliefs and relationships [1]; this helps adults stay loyal to partners, friends and roles such as work and family [1].
 <!-- id: psych12a1-psyc-26 -->
 
 Explanation: Fidelity earns the first mark. The second needs a link to adult commitments, such as loyalty in relationships or work. Naming 'identity' as the virtue confuses the crisis with its strength.
 
-**A307.** Eight stages [1]; the first crisis is trust versus mistrust and the last is integrity versus despair [1].
+**A309.** Eight stages [1]; the first crisis is trust versus mistrust and the last is integrity versus despair [1].
 <!-- id: psych12a1-psyc-27 -->
 
 Explanation: One mark for eight stages, one for naming both trust versus mistrust and integrity versus despair. Both crises must be correct for the second mark.
 
-**A308.** Initiative versus guilt occurs in the preschool years, about 3 to 5 years, and concerns planning and starting activities such as games [1]; industry versus inferiority occurs in middle childhood, about 6 to 12 years, and concerns mastering skills, especially at school [1]; successful initiative gives a sense of purpose, while successful industry gives a sense of competence [1].
+**A310.** Initiative versus guilt occurs in the preschool years, about 3 to 5 years, and concerns planning and starting activities such as games [1]; industry versus inferiority occurs in middle childhood, about 6 to 12 years, and concerns mastering skills, especially at school [1]; successful initiative gives a sense of purpose, while successful industry gives a sense of competence [1].
 <!-- id: psych12a1-psyc-28 -->
 
 Explanation: A mark for initiative versus guilt with its age and activity, a mark for industry versus inferiority with its age and activity, and a mark for contrasting purpose and competence. Mixing up the age ranges is the most common error.
 
-**A309.** The theory was developed mainly from observations of individuals in Western societies [1]; its emphasis on independence and an identity separate from family may not fit collectivist cultures, where identity is closely tied to family and community [1].
+**A311.** The theory was developed mainly from observations of individuals in Western societies [1]; its emphasis on independence and an identity separate from family may not fit collectivist cultures, where identity is closely tied to family and community [1].
 <!-- id: psych12a1-psyc-29 -->
 
 Explanation: First mark: the theory came mainly from Western observations. Second mark: its focus on independence may not fit collectivist cultures. Answers that call it 'biased' without saying how or why earn one mark.
 
-**A310.** Integrity versus despair is the final crisis, in late adulthood, when people review their lives [1]; a sense of integrity results when people accept their life as meaningful and worthwhile [1]; despair results when people regret missed opportunities and feel that life cannot be lived again [1].
+**A312.** Integrity versus despair is the final crisis, in late adulthood, when people review their lives [1]; a sense of integrity results when people accept their life as meaningful and worthwhile [1]; despair results when people regret missed opportunities and feel that life cannot be lived again [1].
 <!-- id: psych12a1-psyc-30 -->
 
 Explanation: A mark for placing the crisis in late adulthood with life review, a mark for integrity from accepting one's life, and a mark for despair from regret. Describing only the positive outcome loses a mark.
 
-**A311.** Autonomy versus shame and doubt occurs in toddlerhood, when children learn to do things for themselves and make choices [1]; successful resolution produces will, the determination to exercise free choice [1].
+**A313.** Autonomy versus shame and doubt occurs in toddlerhood, when children learn to do things for themselves and make choices [1]; successful resolution produces will, the determination to exercise free choice [1].
 <!-- id: psych12a1-psyc-31 -->
 
 Explanation: First mark: the toddler stage of doing things independently and making choices. Second mark: will as the resulting strength. Naming autonomy itself as the strength is a common mistake.
 
-**A312.** Identity development continues across the lifespan, so the adult can re-examine their values, beliefs and roles [1]; changes such as a new job, a relationship or parenthood can prompt exploration and commitment to a clearer sense of self [1]; a secure identity formed in adulthood can then strengthen commitments in relationships and career [1].
+**A314.** Identity development continues across the lifespan, so the adult can re-examine their values, beliefs and roles [1]; changes such as a new job, a relationship or parenthood can prompt exploration and commitment to a clearer sense of self [1]; a secure identity formed in adulthood can then strengthen commitments in relationships and career [1].
 <!-- id: psych12a1-psyc-32 -->
 
 Explanation: A mark for identity development continuing across the lifespan, a mark for adult life events prompting exploration and commitment, and a mark for the benefit of a secure identity. Saying identity is fixed after adolescence contradicts Erikson.
 
-**A313.** Competence and skills gained through successful industry build confidence and self-esteem [1]; this confidence allows adolescents to explore different roles and commit to a sense of who they are [1].
+**A315.** Competence and skills gained through successful industry build confidence and self-esteem [1]; this confidence allows adolescents to explore different roles and commit to a sense of who they are [1].
 <!-- id: psych12a1-psyc-33 -->
 
 Explanation: One mark for industry building competence and confidence, one for that confidence supporting role exploration in adolescence. Describing industry alone without the link to identity earns one mark.
 
-**A314.** Identity versus role confusion occurs in adolescence and intimacy versus isolation in young adulthood [1]; identity asks 'Who am I?' while intimacy asks 'Can I form close, committed relationships?' [1]; successful identity produces fidelity, while successful intimacy produces love [1]; a secure identity provides the foundation for successful intimacy [1].
+**A316.** Identity versus role confusion occurs in adolescence and intimacy versus isolation in young adulthood [1]; identity asks 'Who am I?' while intimacy asks 'Can I form close, committed relationships?' [1]; successful identity produces fidelity, while successful intimacy produces love [1]; a secure identity provides the foundation for successful intimacy [1].
 <!-- id: psych12a1-psyc-34 -->
 
 Explanation: Four marks: timing, the central question, the strength produced, and the link that identity underpins intimacy. Answers that describe each crisis separately without comparing them usually miss the final mark.
 
-**A315.** A. Care
+**A317.** A. Care
 <!-- id: psych12a1-psyc-35 -->
 
 Explanation: Successful resolution of generativity versus stagnation produces care, a commitment to guiding and nurturing the next generation. Love belongs to intimacy, wisdom to integrity and hope to trust, so each is a virtue of a different stage.
 
-**A316.** A. Competence
+**A318.** A. Competence
 <!-- id: psych12a1-psyc-36 -->
 
 Explanation: Industry versus inferiority, in middle childhood, produces competence, the sense of being capable of mastering skills and tasks. Fidelity belongs to identity, wisdom to integrity and love to intimacy.
 
-**A317.** D. Purpose
+**A319.** D. Purpose
 <!-- id: psych12a1-psyc-37 -->
 
 Explanation: Successful resolution of initiative versus guilt produces purpose, a sense of direction and the confidence to plan and pursue goals. Will is linked to autonomy, hope to trust and care to generativity.
 
-**A318.** A child who develops trust has learned that caregivers are reliable, so feels secure enough to explore and take risks [1]; a child who has developed mistrust may be wary of new situations and less willing to try new experiences [1]
+**A320.** A child who develops trust has learned that caregivers are reliable, so feels secure enough to explore and take risks [1]; a child who has developed mistrust may be wary of new situations and less willing to try new experiences [1]
 <!-- id: psych12a1-psyc-38 -->
 
 Explanation: One mark for trust leading to feeling secure enough to explore, one for mistrust leading to wariness of new situations. Answers that describe the crisis without connecting it to exploration later in childhood earn little.
 
-**A319.** The crisis is industry versus inferiority [1]; because her successes depend on help, she may not develop a sense of competence and may feel inferior to her peers [1]; a likely outcome is reduced confidence and reluctance to attempt tasks independently [1]
+**A321.** The crisis is industry versus inferiority [1]; because her successes depend on help, she may not develop a sense of competence and may feel inferior to her peers [1]; a likely outcome is reduced confidence and reluctance to attempt tasks independently [1]
 <!-- id: psych12a1-psyc-39 -->
 
 Explanation: A mark for identifying industry versus inferiority, a mark for explaining that success always relying on help blocks a sense of competence, and a mark for a predicted outcome such as reluctance to try tasks alone. Naming initiative versus guilt misplaces her age.
 
-**A320.** D. Identity versus role confusion
+**A322.** D. Identity versus role confusion
 <!-- id: vce-psych12-er-c1 -->
 
 Explanation: Adolescence is when people explore roles to form a stable sense of self. Intimacy versus isolation follows in young adulthood.
 
 #### Typical and atypical behaviour
 
-**A321.** B. Behaviour that is statistically uncommon or differs from what is expected for a person's age, culture and context
+**A323.** B. Behaviour that is statistically uncommon or differs from what is expected for a person's age, culture and context
 <!-- id: psych12a1-typi-1 -->
 
 Explanation: Atypical behaviour differs from what is typical for a given age, culture and context. It is not automatically a mental disorder; it may be harmless or even beneficial.
 
-**A322.** D. adaptive
+**A324.** D. adaptive
 <!-- id: psych12a1-typi-2 -->
 
 Explanation: Adaptive behaviours support functioning and wellbeing, whereas maladaptive behaviours interfere with functioning and wellbeing.
 
-**A323.** A. context in judging behaviour
+**A325.** A. context in judging behaviour
 <!-- id: psych12a1-typi-3 -->
 
 Explanation: Whether behaviour is typical or atypical depends on the social and cultural context in which it occurs.
 
-**A324.** D. towards the mental wellbeing (flourishing) end
+**A326.** D. towards the mental wellbeing (flourishing) end
 <!-- id: psych12a1-typi-4 -->
 
 Explanation: The continuum ranges from mentally healthy (high wellbeing, flourishing) through to mental health problems and mental disorder. Occasional mild stress is typical of good wellbeing.
 
-**A325.** B. causes the person distress or interferes with daily functioning
+**A327.** B. causes the person distress or interferes with daily functioning
 <!-- id: psych12a1-typi-5 -->
 
 Explanation: Maladaptive behaviour impairs functioning, relationships or wellbeing. Being unusual alone is only atypical, not necessarily maladaptive.
 
-**A326.** Atypical behaviour is behaviour that is uncommon or differs from the norm, but it may not harm the person or interfere with functioning (1); it can be adaptive or beneficial (1); Example: a person with exceptional musical talent or someone who lives a very different lifestyle but functions well and is content (1).
+**A328.** Atypical behaviour is behaviour that is uncommon or differs from the norm, but it may not harm the person or interfere with functioning (1); it can be adaptive or beneficial (1); Example: a person with exceptional musical talent or someone who lives a very different lifestyle but functions well and is content (1).
 <!-- id: psych12a1-typi-6 -->
 
 Explanation: A mark for defining atypical as uncommon, a mark for explaining that it may not harm or impair functioning, and a mark for a fitting example. Examples where the behaviour is clearly harmful contradict the point and lose the third mark.
 
-**A327.** Typical and atypical behaviour is judged relative to cultural norms (1); the same behaviour may be considered typical in one culture and atypical in another (1); so behaviour should be assessed in the cultural and social context, and not by one culture's standards (1).
+**A329.** Typical and atypical behaviour is judged relative to cultural norms (1); the same behaviour may be considered typical in one culture and atypical in another (1); so behaviour should be assessed in the cultural and social context, and not by one culture's standards (1).
 <!-- id: psych12a1-typi-7 -->
 
 Explanation: Award a mark for judging typicality against cultural norms, a mark for the same behaviour being typical in one culture and atypical in another, and a mark for assessing behaviour in context. Answers that call one culture's practice wrong miss the point.
 
-**A328.** Any two: the behaviour is atypical for the person's age, culture and context (1); it causes distress to the person or others (1); it is maladaptive or interferes with daily functioning (1); it persists over time or is severe in intensity (1). Maximum 2 marks.
+**A330.** Any two: the behaviour is atypical for the person's age, culture and context (1); it causes distress to the person or others (1); it is maladaptive or interferes with daily functioning (1); it persists over time or is severe in intensity (1). Maximum 2 marks.
 <!-- id: psych12a1-typi-8 -->
 
 Explanation: One mark per distinct criterion, up to two, each described rather than just named. Listing 'atypical' and 'uncommon' as two criteria counts once, since they mean the same thing.
 
-**A329.** A. A behaviour is judged atypical when only a small proportion of people in a comparable group show it
+**A331.** A. A behaviour is judged atypical when only a small proportion of people in a comparable group show it
 <!-- id: psych12a1-typi-9 -->
 
 Explanation: Statistical infrequency judges a behaviour by how rare it is among comparable people. The majority-based option reverses the idea, while distress and legality are different criteria.
 
-**A330.** B. Statistical rarity does not, on its own, mean a behaviour is harmful or maladaptive
+**A332.** B. Statistical rarity does not, on its own, mean a behaviour is harmful or maladaptive
 <!-- id: psych12a1-typi-10 -->
 
 Explanation: Rarity makes a behaviour statistically atypical but does not show that it causes harm or impairs functioning. The other options confuse rarity with disorder, overstate universality, or invent a threshold.
 
-**A331.** C. Because the behaviour is common for young children at this stage, so age helps determine what is typical
+**A333.** C. Because the behaviour is common for young children at this stage, so age helps determine what is typical
 <!-- id: psych12a1-typi-11 -->
 
 Explanation: Tantrums are common in early childhood, so age is a key influence on whether a behaviour is typical. The option claiming all tantrums are disorders ignores that many normal behaviours are tied to particular ages.
 
-**A332.** D. The person is showing a temporary, typical response that does not stop them functioning
+**A334.** D. The person is showing a temporary, typical response that does not stop them functioning
 <!-- id: psych12a1-typi-12 -->
 
 Explanation: Brief distress that does not impair functioning is a common response to ordinary stress and is not, on its own, a sign of disorder. The distractors wrongly treat all distress as disorder or as proof of impaired functioning.
 
-**A333.** A. The sadness is severe, has lasted for many months and interferes with daily functioning
+**A335.** A. The sadness is severe, has lasted for many months and interferes with daily functioning
 <!-- id: psych12a1-typi-13 -->
 
 Explanation: Severity, persistence and interference with functioning are signs that a response may be a cause for concern. The other options describe expected grief responses that are common and temporary.
 
-**A334.** B. Whether behaviour is typical depends on the cultural norms of the group in which it occurs
+**A336.** B. Whether behaviour is typical depends on the cultural norms of the group in which it occurs
 <!-- id: psych12a1-typi-14 -->
 
 Explanation: The same behaviour can be typical in one culture and atypical in another, so judgements must consider the group's norms. The options claiming universal meaning or minimal cultural effect contradict this.
 
-**A335.** C. A mental disorder is a diagnosable condition, usually with persistent and significant effects on functioning, while a mental health problem may be less severe, shorter-lived or less disabling
+**A337.** C. A mental disorder is a diagnosable condition, usually with persistent and significant effects on functioning, while a mental health problem may be less severe, shorter-lived or less disabling
 <!-- id: psych12a1-typi-15 -->
 
 Explanation: Mental disorders are defined by diagnostic criteria and usually involve persistent, significant impairment, whereas mental health problems can be milder and less enduring. The option claiming problems are more serious reverses the relationship, and trauma is not a requirement for disorder.
 
-**A336.** D. Typical behaviour can be maladaptive, and atypical behaviour can be adaptive
+**A338.** D. Typical behaviour can be maladaptive, and atypical behaviour can be adaptive
 <!-- id: psych12a1-typi-16 -->
 
 Explanation: Typical and adaptive are different ideas: common behaviours such as heavy sugar consumption can harm wellbeing, while uncommon talents or lifestyles can be beneficial. Judging behaviour requires considering its effect on functioning, not just how common it is.
 
-**A337.** A. A single atypical behaviour does not show whether the distress, impaired functioning or persistence criteria are met
+**A339.** A. A single atypical behaviour does not show whether the distress, impaired functioning or persistence criteria are met
 <!-- id: psych12a1-typi-17 -->
 
 Explanation: Judging a behaviour as a concern requires looking at several criteria over time and in context, so one behaviour is not enough. The other options are false claims about diagnosis or about who may judge behaviour.
 
-**A338.** C. A person who can memorise long strings of numbers accurately and uses this ability successfully in their work
+**A340.** C. A person who can memorise long strings of numbers accurately and uses this ability successfully in their work
 <!-- id: psych12a1-typi-18 -->
 
 Explanation: An unusual ability that the person uses to function well is atypical but adaptive. The other options describe behaviours that cause distress or impair work and relationships, so they are maladaptive.
 
-**A339.** D. Wearing a swimsuit to a formal wedding ceremony
+**A341.** D. Wearing a swimsuit to a formal wedding ceremony
 <!-- id: psych12a1-typi-19 -->
 
 Explanation: Wearing a swimsuit to a formal ceremony breaks the expectations of that setting, whereas a rare blood type, red hair and a very high IQ are judged atypical by how rare they are.
 
-**A340.** A. Social norms are shared expectations about how people should behave in a group, and they can differ between groups and change over time
+**A342.** A. Social norms are shared expectations about how people should behave in a group, and they can differ between groups and change over time
 <!-- id: psych12a1-typi-20 -->
 
 Explanation: Social norms are shared, group-based expectations that vary across cultures and over time. The distractors describe norms as universal, limited to young people, or as legal rules.
 
-**A341.** B. How the behaviour compares with the person's age, culture and context, and whether it causes distress or impairs functioning
+**A343.** B. How the behaviour compares with the person's age, culture and context, and whether it causes distress or impairs functioning
 <!-- id: psych12a1-typi-21 -->
 
 Explanation: Psychologists consider the context and the effects on the person rather than a single source of information. Relying only on the person's opinion, rarity alone or the observer's preferences ignores key criteria.
 
-**A342.** A. The behaviour is unusual, but it is not maladaptive or a cause for concern on the criteria given
+**A344.** A. The behaviour is unusual, but it is not maladaptive or a cause for concern on the criteria given
 <!-- id: psych12a1-typi-22 -->
 
 Explanation: Being uncommon and being a concern are different things, and this teenager is functioning well with no reported distress. The other options treat rarity or difference from others as enough to label behaviour a problem.
 
-**A343.** C. The child's behaviour falls within the typical range of temperament, with no clear sign of concern
+**A345.** C. The child's behaviour falls within the typical range of temperament, with no clear sign of concern
 <!-- id: psych12a1-typi-23 -->
 
 Explanation: Shyness that does not stop a child forming friendships, enjoying school or coping with routines falls within normal variation. The other options treat a single trait as evidence of disorder or harm without considering functioning.
 
-**A344.** Ethnocentrism [1]
+**A346.** Ethnocentrism [1]
 <!-- id: psych12a1-typi-24 -->
 
 Explanation: Ethnocentrism earns the mark. Related terms such as cultural bias or stereotyping don't name this specific concept, which is judging other cultures only by the standards of one's own.
 
-**A345.** 15 ÷ 500 × 100 = 3% [1]; the behaviour is statistically uncommon (infrequent) in this group [1]
+**A347.** 15 ÷ 500 × 100 = 3% [1]; the behaviour is statistically uncommon (infrequent) in this group [1]
 <!-- id: psych12a1-typi-25 -->
 
 Explanation: First mark: 15 ÷ 500 × 100 = 3%. Second mark: describing the behaviour as statistically uncommon. Calling it 'abnormal' or a disorder goes beyond what frequency alone can show.
 
-**A346.** A brief response to a stressful event is usually expected, whereas a behaviour that continues for a long time is more likely to indicate an ongoing problem [1]; persistence suggests the behaviour may be affecting functioning beyond the situation that triggered it [1]
+**A348.** A brief response to a stressful event is usually expected, whereas a behaviour that continues for a long time is more likely to indicate an ongoing problem [1]; persistence suggests the behaviour may be affecting functioning beyond the situation that triggered it [1]
 <!-- id: psych12a1-typi-26 -->
 
 Explanation: One mark for contrasting a brief, expected reaction with a long-lasting behaviour. One for explaining that persistence suggests an ongoing effect on functioning. Saying 'longer is worse' without the reason earns only one mark.
 
-**A347.** Typical behaviour is judged against age-based developmental expectations, so the same ability is expected at different ages [1]; a sixteen-year-old is expected to read fluently, so the difficulty is unusual for their age [1]
+**A349.** Typical behaviour is judged against age-based developmental expectations, so the same ability is expected at different ages [1]; a sixteen-year-old is expected to read fluently, so the difficulty is unusual for their age [1]
 <!-- id: psych12a1-typi-27 -->
 
 Explanation: First mark: typicality is judged against age-based expectations. Second mark: fluent reading is expected by sixteen, so the difficulty is unusual at that age. Answers that just call the older student 'behind' without the developmental norm earn one mark.
 
-**A348.** A single atypical behaviour does not show distress, impaired functioning or persistence, so the label may not be accurate [1]; labels can lead to stigma and discrimination from others [1]; a label may change how the person sees themselves and affect their relationships, self-esteem or opportunities [1]
+**A350.** A single atypical behaviour does not show distress, impaired functioning or persistence, so the label may not be accurate [1]; labels can lead to stigma and discrimination from others [1]; a label may change how the person sees themselves and affect their relationships, self-esteem or opportunities [1]
 <!-- id: psych12a1-typi-28 -->
 
 Explanation: A mark for a single behaviour not meeting other criteria such as distress or persistence, a mark for stigma and discrimination, and a mark for effects on self-concept or opportunities. Answers that only mention stigma cap at one or two marks.
 
-**A349.** The continuum shows a range of states rather than a simple healthy or unhealthy split [1]; a person can move along it over time, for example from flourishing to a mental health problem after a stressful event [1]; with support they can move back towards wellbeing [1]
+**A351.** The continuum shows a range of states rather than a simple healthy or unhealthy split [1]; a person can move along it over time, for example from flourishing to a mental health problem after a stressful event [1]; with support they can move back towards wellbeing [1]
 <!-- id: psych12a1-typi-29 -->
 
 Explanation: One mark for the continuum as a range of states rather than a two-way split, one for moving along it after a stressor, and one for moving back with support. Describing the continuum without showing change over time misses two marks.
 
-**A350.** Whether a behaviour is adaptive depends on the person's circumstances, goals and context [1]; e.g., working long hours may be adaptive for a person whose job requires it and who has time for rest, but maladaptive for a person who is exhausted and neglecting their health [1]; judgements should focus on the effect on the person's functioning and wellbeing [1]
+**A352.** Whether a behaviour is adaptive depends on the person's circumstances, goals and context [1]; e.g., working long hours may be adaptive for a person whose job requires it and who has time for rest, but maladaptive for a person who is exhausted and neglecting their health [1]; judgements should focus on the effect on the person's functioning and wellbeing [1]
 <!-- id: psych12a1-typi-30 -->
 
 Explanation: A mark for adaptiveness depending on circumstances, a mark for an example showing the same behaviour helping one person and harming another, and a mark for judging by effect on functioning. An example with two different behaviours loses the second mark.
 
-**A351.** Distress can be a typical response to events such as loss, illness or exam stress [1]; a behaviour is a concern when distress is combined with other criteria such as impaired functioning, persistence or severity [1]; whether it is atypical also depends on the person's age, culture and context [1]
+**A353.** Distress can be a typical response to events such as loss, illness or exam stress [1]; a behaviour is a concern when distress is combined with other criteria such as impaired functioning, persistence or severity [1]; whether it is atypical also depends on the person's age, culture and context [1]
 <!-- id: psych12a1-typi-31 -->
 
 Explanation: One mark for distress being a typical response to many events, one for needing other criteria such as impaired functioning or persistence, and one for considering age, culture and context. Treating distress as proof of a disorder loses marks.
 
-**A352.** Her behaviour is a marked change from her usual pattern and atypical for her age [1]; she reports distress, feeling sad and tired most days [1]; it interferes with her functioning at school and in sport [1]; it has persisted for three months, so it is a cause for concern and warrants support from a professional [1]
+**A354.** Her behaviour is a marked change from her usual pattern and atypical for her age [1]; she reports distress, feeling sad and tired most days [1]; it interferes with her functioning at school and in sport [1]; it has persisted for three months, so it is a cause for concern and warrants support from a professional [1]
 <!-- id: psych12a1-typi-32 -->
 
 Explanation: Four marks for applying at least three criteria to Mia's details and reaching a judgement. Each criterion must use evidence from the case, such as three months for duration. Listing criteria without the evidence, or omitting the conclusion, loses marks.
 
-**A353.** A. culture-bound syndrome
+**A355.** A. culture-bound syndrome
 <!-- id: psych12a1-typi-33 -->
 
 Explanation: A culture-bound syndrome is a condition defined within a particular cultural context, so it cannot be fully judged by the standards of other cultures. A statistical outlier is judged by rarity, an ethnocentric judgement is a biased way of evaluating other cultures, and dysfunction refers to impaired functioning.
 
-**A354.** D. A man who shouts at a referee, leading to a physical fight in which someone is injured
+**A356.** D. A man who shouts at a referee, leading to a physical fight in which someone is injured
 <!-- id: psych12a1-typi-34 -->
 
 Explanation: Behaviour that puts the person or others at risk of physical harm is a stronger cause for concern, regardless of how common it is. The other examples are harmless even though some are unusual or uncommon.
 
-**A355.** B. It does not show whether a low score causes distress or impairment in the student's daily life
+**A357.** B. It does not show whether a low score causes distress or impairment in the student's daily life
 <!-- id: psych12a1-typi-35 -->
 
 Explanation: Statistical infrequency shows how rare a score is, but not whether it is distressing or impairs everyday functioning. The other options are not the central limitation of the approach.
 
-**A356.** A criterion such as harm, dysfunction or distress [1]; it considers the impact on the person and others, rather than only how rare the behaviour is, so harmless rare behaviours are not labelled as problems [1]
+**A358.** A criterion such as harm, dysfunction or distress [1]; it considers the impact on the person and others, rather than only how rare the behaviour is, so harmless rare behaviours are not labelled as problems [1]
 <!-- id: psych12a1-typi-36 -->
 
 Explanation: First mark: name a criterion such as distress or dysfunction. Second mark: explain that it considers impact, so rare but harmless behaviours aren't labelled problems. Simply calling statistical infrequency 'unreliable' doesn't explain why the other criterion is better.
 
-**A357.** The clinician should consider whether the behaviour is typical within the client's cultural group rather than judging it by the clinician's own norms [1]; the behaviour may be adaptive and expected within her family norms, so it should not be labelled atypical without further context [1]; the clinician should still assess whether it causes distress or impairment in her daily life [1]
+**A359.** The clinician should consider whether the behaviour is typical within the client's cultural group rather than judging it by the clinician's own norms [1]; the behaviour may be adaptive and expected within her family norms, so it should not be labelled atypical without further context [1]; the clinician should still assess whether it causes distress or impairment in her daily life [1]
 <!-- id: psych12a1-typi-37 -->
 
 Explanation: A mark for judging against the client's cultural norms, a mark for recognising the behaviour may be expected and adaptive, and a mark for still checking distress or impairment. Answers that dismiss any need to assess further miss the third mark.
 
-**A358.** Duration: the behaviour has lasted five weeks, which is longer than a temporary reaction [1]; dysfunction: it prevents the child from attending school and taking part in family life [1]
+**A360.** Duration: the behaviour has lasted five weeks, which is longer than a temporary reaction [1]; dysfunction: it prevents the child from attending school and taking part in family life [1]
 <!-- id: psych12a1-typi-38 -->
 
 Explanation: One mark per criterion, and each must be applied to the case: five weeks for duration, missed school and family outings for dysfunction. Naming two criteria without case evidence earns at most one mark.
 
-**A359.** B. Being statistically rare is not the same as being maladaptive or a problem
+**A361.** B. Being statistically rare is not the same as being maladaptive or a problem
 <!-- id: vce-psych12-ta-c1 -->
 
 Explanation: Each approach (statistical, socio-cultural, functional, historical, situational) has limits; combining them gives a fuller judgement.
 
 #### Mental wellbeing and categorising mental disorders
 
-**A360.** B. A state of emotional, social and cognitive functioning in which a person can cope with normal stressors and contribute to their community
+**A362.** B. A state of emotional, social and cognitive functioning in which a person can cope with normal stressors and contribute to their community
 <!-- id: psych12a2-mw-1 -->
 
 Explanation: Mental wellbeing is a positive state of emotional, social and cognitive functioning. It is not merely the absence of disorder (A), it can change over time (C), and it does not require avoiding negative emotions (D).
 
-**A361.** C. flourishing
+**A363.** C. flourishing
 <!-- id: psych12a2-mw-2 -->
 
 Explanation: Flourishing is the high end of the continuum, with high emotional, psychological and social wellbeing. Languishing is the opposite end.
 
-**A362.** A. a categorical approach
+**A364.** A. a categorical approach
 <!-- id: psych12a2-mw-3 -->
 
 Explanation: A categorical approach classifies a person as either having or not having a disorder based on meeting criteria, as in the DSM-5-TR. A dimensional approach rates symptoms along a continuum of severity.
 
-**A363.** D. may ignore variation in symptom severity and treat people just below the threshold as having no disorder
+**A365.** D. may ignore variation in symptom severity and treat people just below the threshold as having no disorder
 <!-- id: psych12a2-mw-4 -->
 
 Explanation: Categorical systems use cut-offs, so a person with significant but sub-threshold symptoms may be classed as 'no disorder'. A dimensional approach addresses this by recording severity.
 
-**A364.** B. Symptoms are rated on a continuum of severity
+**A366.** B. Symptoms are rated on a continuum of severity
 <!-- id: psych12a2-mw-5 -->
 
 Explanation: The dimensional approach places people along a spectrum of severity rather than in discrete categories.
 
-**A365.** Categorical approach: a disorder is diagnosed as present or absent when a person meets a set of specified criteria (e.g. DSM-5-TR); dimensional approach: symptoms are rated along a continuum of severity, so people differ in degree rather than kind; one valid difference in use, e.g. categorical gives a clear diagnosis that guides treatment, while dimensional captures severity and sub-threshold cases.
+**A367.** Categorical approach: a disorder is diagnosed as present or absent when a person meets a set of specified criteria (e.g. DSM-5-TR); dimensional approach: symptoms are rated along a continuum of severity, so people differ in degree rather than kind; one valid difference in use, e.g. categorical gives a clear diagnosis that guides treatment, while dimensional captures severity and sub-threshold cases.
 <!-- id: psych12a2-mw-6 -->
 
 Explanation: One mark for describing the categorical approach as present-or-absent against criteria, one for the dimensional approach rating severity on a continuum, and one for a difference in use. Defining both without a contrast in use drops the third mark.
 
-**A366.** Mia is likely flourishing; she shows positive emotional, social and psychological functioning (social connection, coping, personal growth); Jo is likely languishing; low emotional and social wellbeing even without a diagnosed disorder shows that mental health is not just the absence of disorder.
+**A368.** Mia is likely flourishing; she shows positive emotional, social and psychological functioning (social connection, coping, personal growth); Jo is likely languishing; low emotional and social wellbeing even without a diagnosed disorder shows that mental health is not just the absence of disorder.
 <!-- id: psych12a2-mw-7 -->
 
 Explanation: Award a mark for placing Mia as flourishing with evidence, a mark for placing Jo as languishing with evidence, and a mark for noting mental health isn't just absence of disorder. Saying Jo has depression overreaches, since he has no diagnosis.
 
-**A367.** Mental health is a continuum and wellbeing varies over time and across emotional, social and cognitive domains; with effective treatment, supports and coping strategies, a person with a disorder can function well and report positive wellbeing, so disorder and wellbeing are not opposites.
+**A369.** Mental health is a continuum and wellbeing varies over time and across emotional, social and cognitive domains; with effective treatment, supports and coping strategies, a person with a disorder can function well and report positive wellbeing, so disorder and wellbeing are not opposites.
 <!-- id: psych12a2-mw-8 -->
 
 Explanation: First mark: wellbeing varies over time and across domains on a continuum. Second mark: treatment, support and coping can allow good functioning despite a diagnosis. Answers treating disorder and wellbeing as opposite ends of one scale miss the point.
 
-**A368.** A. moderately mentally healthy
+**A370.** A. moderately mentally healthy
 <!-- id: psych12a2-mw-9 -->
 
 Explanation: Keyes' continuum has three categories: flourishing, moderately mentally healthy and languishing. A diagnosed disorder is classified separately from wellbeing, so 'mentally unwell' is not a category on the continuum.
 
-**A369.** B. comorbidity
+**A371.** B. comorbidity
 <!-- id: psych12a2-mw-10 -->
 
 Explanation: Comorbidity is the co-occurrence of two or more disorders in the same person. A provisional diagnosis is used when criteria are nearly but not fully met, a dimensional rating measures severity, and a specifier adds detail to a single diagnosis.
 
-**A370.** C. a provisional diagnosis
+**A372.** C. a provisional diagnosis
 <!-- id: psych12a2-mw-11 -->
 
 Explanation: A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria. A comorbid diagnosis refers to two disorders together, and a remission specifier applies to a disorder that has already been diagnosed.
 
-**A371.** D. Clinically significant distress or impairment in important areas of functioning
+**A373.** D. Clinically significant distress or impairment in important areas of functioning
 <!-- id: psych12a2-mw-12 -->
 
 Explanation: Most DSM-5-TR criteria require clinically significant distress or impairment in social, occupational or other important areas. Brain scans are not a general requirement, durations vary by disorder, and diagnosis can be made by other trained clinicians.
 
-**A372.** A. the extent to which different clinicians reach the same diagnosis for the same person
+**A374.** A. the extent to which different clinicians reach the same diagnosis for the same person
 <!-- id: psych12a2-mw-13 -->
 
 Explanation: Inter-rater reliability is consistency between clinicians. Accuracy in describing the disorder is validity, while diagnostic stability over time and recovery rates are different concepts.
 
-**A373.** B. accurately identifies the condition it claims to describe
+**A375.** B. accurately identifies the condition it claims to describe
 <!-- id: psych12a2-mw-14 -->
 
 Explanation: Validity is the accuracy with which a system identifies the condition it describes. Consistent application across clinicians is reliability, and cost or the source of information does not determine validity.
 
-**A374.** C. The Cultural Formulation Interview
+**A376.** C. The Cultural Formulation Interview
 <!-- id: psych12a2-mw-15 -->
 
 Explanation: The Cultural Formulation Interview helps clinicians understand how culture shapes a person's experience and presentation of symptoms. The other options either remove culture from assessment or are not features of the manual.
 
-**A375.** D. A clear sense of purpose and direction in life
+**A377.** D. A clear sense of purpose and direction in life
 <!-- id: psych12a2-mw-16 -->
 
 Explanation: Psychological wellbeing includes purpose in life, self-acceptance, personal growth, autonomy and environmental mastery. Positive emotions and life satisfaction are emotional wellbeing, and belonging to a community is social wellbeing.
 
-**A376.** A. Five
+**A378.** A. Five
 <!-- id: psych12a2-mw-17 -->
 
 Explanation: At least five symptoms must be present during the same two-week period, and one of them must be depressed mood or loss of interest. Two or three symptoms are too few, and all nine are not required.
 
-**A377.** B. a manual that classifies disorders mainly by criteria, with some severity specifiers
+**A379.** B. a manual that classifies disorders mainly by criteria, with some severity specifiers
 <!-- id: psych12a2-mw-18 -->
 
 Explanation: The DSM-5-TR is largely categorical, using criteria and specifiers, although it includes some dimensional elements. It is not a biological test for brain damage, and it does not measure overall wellbeing.
 
-**A378.** C. It can lead to stigma and self-fulfilling expectations about what a person can do
+**A380.** C. It can lead to stigma and self-fulfilling expectations about what a person can do
 <!-- id: psych12a2-mw-19 -->
 
 Explanation: Labels can attract stigma from others and create self-fulfilling expectations. A diagnosis does not guarantee improved wellbeing, remove stigma or end the need for treatment.
 
-**A379.** D. Wellbeing is shaped by biological, psychological and social factors together, such as sleep, relationships and coping
+**A381.** D. Wellbeing is shaped by biological, psychological and social factors together, such as sleep, relationships and coping
 <!-- id: psych12a2-mw-20 -->
 
 Explanation: The biopsychosocial view holds that biological, psychological and social factors interact to shape wellbeing. The other options each name a single factor or claim that wellbeing cannot change, which the view rejects.
 
-**A380.** A. mental health and mental illness are related but separate continua
+**A382.** A. mental health and mental illness are related but separate continua
 <!-- id: psych12a2-mw-21 -->
 
 Explanation: The two-continuum model treats mental illness and positive mental health as related but separate dimensions, so a person can have a disorder and still have high wellbeing. The single-continuum view is the one the model rejects.
 
-**A381.** B. describe an additional feature of the diagnosed disorder
+**A383.** B. describe an additional feature of the diagnosed disorder
 <!-- id: psych12a2-mw-22 -->
 
 Explanation: Specifiers give further detail about a diagnosis, such as particular features or course. They do not confirm a cause, rule out other disorders or change the diagnostic threshold.
 
-**A382.** C. to allow clinicians to communicate, guide treatment and support research
+**A384.** C. to allow clinicians to communicate, guide treatment and support research
 <!-- id: psych12a2-mw-23 -->
 
 Explanation: Shared categories help clinicians communicate, guide treatment decisions and support research. They do not predict individual outcomes perfectly, replace assessment or establish a single cause.
 
-**A383.** D. A rating scale that scores symptom severity on a continuum
+**A385.** D. A rating scale that scores symptom severity on a continuum
 <!-- id: psych12a2-mw-24 -->
 
 Explanation: A rating scale that scores severity on a continuum is dimensional. The other options rely on yes/no judgements or cut-offs, which are categorical.
 
-**A384.** A. social contribution
+**A386.** A. social contribution
 <!-- id: psych12a2-mw-25 -->
 
 Explanation: Social wellbeing includes social contribution, social integration, social acceptance, social coherence and social actualisation. Life satisfaction is emotional wellbeing, while purpose in life and self-acceptance are psychological wellbeing.
 
-**A385.** B. ICD-11
+**A387.** B. ICD-11
 <!-- id: psych12a2-mw-26 -->
 
 Explanation: The International Classification of Diseases, 11th edition (ICD-11), is published by the WHO. The DSM-5-TR is published by the American Psychiatric Association, and the other options are not classification systems.
 
-**A386.** C. research and clinical evidence about the symptoms and course of a disorder changes
+**A388.** C. research and clinical evidence about the symptoms and course of a disorder changes
 <!-- id: psych12a2-mw-27 -->
 
 Explanation: Criteria are revised as research improves understanding of a disorder's symptoms and course. Changes in clinician numbers, treatment costs or patient requests are not the basis for revising diagnostic criteria.
 
-**A387.** The co-occurrence of two or more mental disorders in the same person at the same time [1]
+**A389.** The co-occurrence of two or more mental disorders in the same person at the same time [1]
 <!-- id: psych12a2-mw-28 -->
 
 Explanation: The mark needs two or more disorders present in the same person at the same time. A definition that omits the 'same time' element, or describes one disorder causing another, is incomplete.
 
-**A388.** A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria [1]; for example, symptoms are present but their duration cannot yet be established [1]
+**A390.** A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria [1]; for example, symptoms are present but their duration cannot yet be established [1]
 <!-- id: psych12a2-mw-29 -->
 
 Explanation: One mark for describing a provisional diagnosis as a strongly suspected disorder awaiting full confirmation. One for a fitting situation, such as unknown duration. Describing it as a guess or a misdiagnosis loses the first mark.
 
-**A389.** Self-acceptance, e.g. holding a positive view of oneself and one's past [1]; purpose in life, e.g. having goals that give one's life direction and meaning [1]
+**A391.** Self-acceptance, e.g. holding a positive view of oneself and one's past [1]; purpose in life, e.g. having goals that give one's life direction and meaning [1]
 <!-- id: psych12a2-mw-30 -->
 
 Explanation: One mark per component, and each needs a named component plus a concrete example. Examples of emotional or social wellbeing, such as feeling happy or having friends, belong to other parts of Keyes' model and don't earn marks.
 
-**A390.** Reliability means different clinicians reach the same diagnosis for the same person [1]; validity means the classification accurately describes the disorder it names [1]; without both, people may receive inconsistent or inaccurate diagnoses and inappropriate treatment [1]
+**A392.** Reliability means different clinicians reach the same diagnosis for the same person [1]; validity means the classification accurately describes the disorder it names [1]; without both, people may receive inconsistent or inaccurate diagnoses and inappropriate treatment [1]
 <!-- id: psych12a2-mw-31 -->
 
 Explanation: A mark for defining reliability as consistency across clinicians, a mark for validity as accuracy, and a mark for the consequence of lacking either. Swapping the two definitions is the most common error.
 
-**A391.** Advantage: clear criteria give a diagnosis that supports consistent communication between clinicians [1]; advantage: a clear diagnosis can guide treatment decisions and eligibility for services [1]; limitation: people just below the threshold may be excluded, so their severity is ignored [1]; limitation: labels can oversimplify a complex experience and may create stigma [1]
+**A393.** Advantage: clear criteria give a diagnosis that supports consistent communication between clinicians [1]; advantage: a clear diagnosis can guide treatment decisions and eligibility for services [1]; limitation: people just below the threshold may be excluded, so their severity is ignored [1]; limitation: labels can oversimplify a complex experience and may create stigma [1]
 <!-- id: psych12a2-mw-32 -->
 
 Explanation: One mark per point: two advantages and two limitations, each explained rather than just named. Answers that list four points without any explanation of their effect usually cap at two marks.
 
-**A392.** The degree or severity of symptoms along a continuum [1]; changes over time, such as improvement or worsening, including people below a diagnostic cut-off who still have significant difficulties [1]
+**A394.** The degree or severity of symptoms along a continuum [1]; changes over time, such as improvement or worsening, including people below a diagnostic cut-off who still have significant difficulties [1]
 <!-- id: psych12a2-mw-33 -->
 
 Explanation: First mark: severity along a continuum. Second mark: change over time, including people below a cut-off. Answers that just repeat 'it's not yes or no' without naming what is captured earn one mark.
 
-**A393.** A categorical approach would not diagnose major depressive disorder, because Jade has four symptoms and five are required [1]; a dimensional approach would rate the severity of her symptoms, for example as mild to moderate [1]; this captures her real difficulties and allows her progress to be tracked over time [1]
+**A395.** A categorical approach would not diagnose major depressive disorder, because Jade has four symptoms and five are required [1]; a dimensional approach would rate the severity of her symptoms, for example as mild to moderate [1]; this captures her real difficulties and allows her progress to be tracked over time [1]
 <!-- id: psych12a2-mw-34 -->
 
 Explanation: One mark for the categorical verdict with the reason (four symptoms, five needed), one for the dimensional severity rating, and one for the benefit of capturing her difficulties. Saying she would be diagnosed ignores the threshold.
 
-**A394.** Symptoms and distress may be expressed differently across cultures [1]; some beliefs or idioms of distress are culturally normal, so a clinician may mistake them for a disorder or miss a disorder [1]
+**A396.** Symptoms and distress may be expressed differently across cultures [1]; some beliefs or idioms of distress are culturally normal, so a clinician may mistake them for a disorder or miss a disorder [1]
 <!-- id: psych12a2-mw-35 -->
 
 Explanation: One mark per reason. Valid reasons include different expressions of distress and culturally normal beliefs being mistaken for symptoms. Two reasons that say the same thing in different words count as one.
 
-**A395.** Emotional wellbeing [1]
+**A397.** Emotional wellbeing [1]
 <!-- id: psych12a2-mw-36 -->
 
 Explanation: Emotional wellbeing earns the mark. Psychological wellbeing covers purpose and growth, and social wellbeing covers belonging, so neither fits life satisfaction and positive emotions.
 
-**A396.** Social wellbeing is most affected [1]; he lacks social integration, as he does not feel he belongs to any community [1]; his social contribution is low, as he believes he has nothing useful to offer others [1]
+**A398.** Social wellbeing is most affected [1]; he lacks social integration, as he does not feel he belongs to any community [1]; his social contribution is low, as he believes he has nothing useful to offer others [1]
 <!-- id: psych12a2-mw-37 -->
 
 Explanation: A mark for social wellbeing, then one mark each for linking a detail of Mohammed's situation to a named component such as social integration or contribution. Naming the dimension correctly but not using the case details loses two marks.
 
-**A397.** A categorical diagnosis gives a clear classification for communication, service access and treatment guidelines [1]; a dimensional rating captures the severity of symptoms and how they change over time [1]; used together, the clinician can diagnose and also track severity for the same client [1]; benefit: a fuller picture guides treatment choices and allows progress to be monitored [1]
+**A399.** A categorical diagnosis gives a clear classification for communication, service access and treatment guidelines [1]; a dimensional rating captures the severity of symptoms and how they change over time [1]; used together, the clinician can diagnose and also track severity for the same client [1]; benefit: a fuller picture guides treatment choices and allows progress to be monitored [1]
 <!-- id: psych12a2-mw-38 -->
 
 Explanation: Award a mark for what the categorical approach contributes, a mark for the dimensional contribution, a mark for how they're combined with one client, and a mark for a benefit. Describing each approach separately without combining them caps at two.
 
-**A398.** D. the proportion of a population who have a disorder at a particular point in time or period
+**A400.** D. the proportion of a population who have a disorder at a particular point in time or period
 <!-- id: psych12a2-mw-39 -->
 
 Explanation: Prevalence describes how many people in a population currently have a disorder, expressed as a proportion of the whole population. New cases are described by incidence, agreement between clinicians is reliability, and validity is about whether a test measures what it claims to measure.
 
-**A399.** A. They assume a clear boundary between 'disordered' and 'normal', and labels can lead to stigma
+**A401.** A. They assume a clear boundary between 'disordered' and 'normal', and labels can lead to stigma
 <!-- id: vce-psych12-mc-c1 -->
 
 Explanation: Categorical approaches give a yes/no diagnosis; dimensional approaches describe symptoms on a continuum.
+
+#### Neurodiversity and mental health support
+
+**A402.** B. Natural variation in how human brains develop and work
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-1 -->
+
+Explanation: Neurodiversity describes the whole range of human brains. Autism, ADHD and dyslexia are often given as examples of variations.
+
+**A403.** B. A person whose brain development and thinking match what society expects as usual
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-2 -->
+
+Explanation: Neurotypical refers to common patterns of development. It doesn’t mean healthier or better.
+
+**A404.** C. It is a variation with both strengths and challenges, and support can include changing the environment
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-3 -->
+
+Explanation: This view recognises real challenges but also looks at how surroundings can help or hinder.
+
+**A405.** D. psychiatrist
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-4 -->
+
+Explanation: In Australia, psychologists assess people and provide therapy such as CBT, but generally don’t prescribe medication.
+
+**A406.** B. Asking a client how their culture, family and community shape their wellbeing
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-5 -->
+
+Explanation: Culturally responsive practice adapts to the person’s values and experiences. Identical treatment can overlook them.
+
+**A407.** B. Clients may feel safer with workers who understand their community and history
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-6 -->
+
+Explanation: Trust and cultural safety affect whether people seek and keep using support. Community control lets services reflect local needs.
+
+**A408.** For example, provide a quiet place to work [1]; allow noise-reducing headphones or give notice of changes in routine [1]; this fits neurodiversity because the environment is adjusted to suit normal variation, instead of the student being treated as the problem [1].
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-7 -->
+
+Explanation: Ask the student what helps. Needs differ between autistic people.
+
+**A409.** A psychologist is trained in psychology and provides assessment and psychological therapy [1]; a psychiatrist is a medical doctor who can diagnose and prescribe medication [1]; the psychiatrist could manage medication that eases symptoms [1]; the psychologist could provide therapy, such as CBT, and the two could share information with the person’s consent [1].
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-8 -->
+
+Explanation: Both can be involved in diagnosis. The clearest difference is medical training and prescribing.
+
+**A410.** Behaviour is judged against social norms, which differ between cultures [1]; avoiding eye contact is respectful in this family’s culture, so it may be typical and adaptive [1]; without this knowledge, the psychologist could wrongly label the behaviour as atypical [1].
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-9 -->
+
+Explanation: This is one limitation of using social norms as a criterion.
+
+**A411.** Advantage: it can explain difficulties and give access to support, such as extra time or assistive technology [1]; disadvantage: a label may lead to stigma or to lower expectations from others [1].
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-10 -->
+
+Explanation: Both points should be about the effect on the person.
+
+**A412.** Strength: it is objective, as it uses data to show how common a behaviour is [1]; limitation: rare behaviour isn’t always harmful, for example an exceptional memory [1]; variation in brain development is normal within a population, so being uncommon doesn’t mean that something is wrong [1]; so it is more useful with other criteria, such as personal distress and maladaptive behaviour [1].
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-11 -->
+
+Explanation: An evaluation needs a strength, a limitation and a judgement.
+
+**A413.** A. It lacks validity for this job, as it measures social style and not the skill that is needed
+<!-- id: vce-psych12-neurodiversity-and-mental-health-support-c1 -->
+
+Explanation: The test doesn’t measure what it is meant to measure, and it disadvantages people for a difference that the job doesn’t involve.
 
 ### Unit 2 AOS 1: Social cognition and social influence
 
 #### Person perception and attributions
 
-**A400.** C. the process of forming impressions and making judgements about other people
+**A414.** C. the process of forming impressions and making judgements about other people
 <!-- id: psych12a2-pp-1 -->
 
 Explanation: Person perception is the process of forming impressions of others, influenced by factors such as the halo effect and physical appearance. B describes conformity, C stereotypes, D is not a standard definition.
 
-**A401.** A. the halo effect
+**A415.** A. the halo effect
 <!-- id: psych12a2-pp-2 -->
 
 Explanation: The halo effect is the tendency to let one positive trait (e.g. attractiveness) influence judgements about other, unrelated traits.
 
-**A402.** D. the fundamental attribution error
+**A416.** D. the fundamental attribution error
 <!-- id: psych12a2-pp-3 -->
 
 Explanation: The fundamental attribution error is the tendency to overemphasise dispositional (internal) factors and underestimate situational factors when explaining others' behaviour.
 
-**A403.** A. the self-serving bias
+**A417.** A. the self-serving bias
 <!-- id: psych12a2-pp-4 -->
 
 Explanation: The self-serving bias attributes successes to internal factors and failures to external factors, protecting self-esteem.
 
-**A404.** C. 'I was late because the road was closed for repairs.'
+**A418.** C. 'I was late because the road was closed for repairs.'
 <!-- id: psych12a2-pp-5 -->
 
 Explanation: Situational attributions explain behaviour by factors outside the person, such as road closures. A, B and D are dispositional.
 
-**A405.** Dispositional attribution: behaviour explained by internal characteristics such as personality, ability or attitudes; situational attribution: behaviour explained by external factors such as circumstances, other people or the environment; two appropriate examples, e.g. 'he is rude' (dispositional) vs 'he was stressed by a deadline' (situational).
+**A419.** Dispositional attribution: behaviour explained by internal characteristics such as personality, ability or attitudes; situational attribution: behaviour explained by external factors such as circumstances, other people or the environment; two appropriate examples, e.g. 'he is rude' (dispositional) vs 'he was stressed by a deadline' (situational).
 <!-- id: psych12a2-pp-6 -->
 
 Explanation: One mark for each definition (internal versus external causes) and one for two examples that clearly fit. Examples that could be read either way, or that both describe the same type, lose the third mark.
 
-**A406.** Actor-observer bias (a form of the fundamental attribution error when judging others); we explain others' behaviour dispositionally (unpleasant person); we explain our own behaviour situationally (being exhausted); we have more access to our own situational context than to others'.
+**A420.** Actor-observer bias (a form of the fundamental attribution error when judging others); we explain others' behaviour dispositionally (unpleasant person); we explain our own behaviour situationally (being exhausted); we have more access to our own situational context than to others'.
 <!-- id: psych12a2-pp-7 -->
 
 Explanation: A mark for naming actor-observer bias, a mark for the dispositional explanation of the stranger, and a mark for the situational explanation of herself. Naming the fundamental attribution error without the self-other contrast earns only partial credit.
 
-**A407.** An interviewer's unfavourable first impression of one trait (e.g. appearance, nervousness or accent) can generalise to unrelated traits; the applicant may be rated as less competent or reliable than their actual skills warrant, so they are unfairly judged.
+**A421.** An interviewer's unfavourable first impression of one trait (e.g. appearance, nervousness or accent) can generalise to unrelated traits; the applicant may be rated as less competent or reliable than their actual skills warrant, so they are unfairly judged.
 <!-- id: psych12a2-pp-8 -->
 
 Explanation: First mark: a negative first impression of one trait spreads to unrelated traits. Second mark: the applicant is rated below their actual skills. Describing the halo effect only in its positive form doesn't answer how it disadvantages someone.
 
-**A408.** A. the tendency for information presented first to carry more weight in forming an impression than later information
+**A422.** A. the tendency for information presented first to carry more weight in forming an impression than later information
 <!-- id: psych12a2-pp-9 -->
 
 Explanation: The primacy effect means early information shapes the overall impression more strongly than later information, which is then interpreted in its light. The recency effect is the reverse, where the latest information dominates, while the other options describe similarity bias and the just world belief.
 
-**A409.** B. a mental framework of organised knowledge about a type of person or situation that guides expectations
+**A423.** B. a mental framework of organised knowledge about a type of person or situation that guides expectations
 <!-- id: psych12a2-pp-10 -->
 
 Explanation: A schema is an organised body of knowledge and expectations that helps people interpret and predict what they encounter. A single memory is an episode rather than a framework, while physical traits and emotional reactions are inputs or responses, not the schema itself.
 
-**A410.** C. high consensus, high distinctiveness, high consistency
+**A424.** C. high consensus, high distinctiveness, high consistency
 <!-- id: psych12a2-pp-11 -->
 
 Explanation: A situational attribution is most likely when many others behave the same way (high consensus), the person behaves this way only in this situation (high distinctiveness) and does so reliably (high consistency). The first option points to a dispositional attribution, while the other two give mixed signals.
 
-**A411.** D. an expectation about someone that leads that person to behave in a way that confirms the expectation
+**A425.** D. an expectation about someone that leads that person to behave in a way that confirms the expectation
 <!-- id: psych12a2-pp-12 -->
 
 Explanation: In a self-fulfilling prophecy, a perceiver's expectation changes how they treat someone, which elicits the expected behaviour and so appears to confirm the belief. The other options describe fixed-trait beliefs, selective memory and accurate prediction, none of which involves the expectation causing its own confirmation.
 
-**A412.** A. generally more pronounced in individualist cultures than in many collectivist cultures
+**A426.** A. generally more pronounced in individualist cultures than in many collectivist cultures
 <!-- id: psych12a2-pp-13 -->
 
 Explanation: Individualist cultures place more emphasis on personal traits and independence, so dispositional explanations are typically more common there, while collectivist cultures attend more to context. The 'absent entirely' and 'exactly the same degree' options overstate the findings, and education is not the explanatory factor.
 
-**A413.** B. a negative impression formed from one unfavourable trait, which then colours judgements of other, unrelated traits
+**A427.** B. a negative impression formed from one unfavourable trait, which then colours judgements of other, unrelated traits
 <!-- id: psych12a2-pp-14 -->
 
 Explanation: The horns effect is the negative counterpart of the halo effect: one unfavourable trait generalises to unrelated judgements. The positive version describes the halo effect itself, while the other options describe primacy-type memory and a belief that appearance reveals character.
 
-**A414.** C. A colleague says a worker who was dismissed must have deserved it, because bad things only happen to people who do something wrong.
+**A428.** C. A colleague says a worker who was dismissed must have deserved it, because bad things only happen to people who do something wrong.
 <!-- id: psych12a2-pp-15 -->
 
 Explanation: The just world hypothesis is the belief that people get what they deserve, so misfortune must be the victim's fault. The driver example is a fundamental attribution error and the team example is the self-serving bias, while the promotion decision is simply a fair outcome rather than an attribution.
 
-**A415.** D. a concern that one's performance will confirm a negative stereotype about one's group, which can itself reduce performance
+**A429.** D. a concern that one's performance will confirm a negative stereotype about one's group, which can itself reduce performance
 <!-- id: psych12a2-pp-16 -->
 
 Explanation: Stereotype threat is the pressure felt when a person worries that their performance will confirm a negative stereotype, and this anxiety can lower performance. The other options describe fear of physical harm, conformity and ingroup bias, which are related to prejudice but are different concepts.
 
-**A416.** A. confirmation bias, the tendency to seek out and interpret information in ways that support an existing belief
+**A430.** A. confirmation bias, the tendency to seek out and interpret information in ways that support an existing belief
 <!-- id: psych12a2-pp-17 -->
 
 Explanation: Confirmation bias leads Mia to notice evidence that fits her view and discount evidence that does not. The primacy and halo effects describe different impression-forming errors, and cognitive dissonance concerns conflicting beliefs or actions rather than how information is selected.
 
-**A417.** B. explain negative behaviour of outgroup members in terms of their character, but explain the same behaviour by ingroup members as the result of circumstances
+**A431.** B. explain negative behaviour of outgroup members in terms of their character, but explain the same behaviour by ingroup members as the result of circumstances
 <!-- id: psych12a2-pp-18 -->
 
 Explanation: The ultimate attribution error extends the fundamental attribution error to groups: outgroup wrongdoing is seen as dispositional, while the same behaviour by ingroup members is excused as situational. The other options describe related but different biases, such as ingroup perceptions, the reverse of the fundamental attribution error and selective memory.
 
-**A418.** C. the tone of voice and eye contact an applicant uses during an interview
+**A432.** C. the tone of voice and eye contact an applicant uses during an interview
 <!-- id: psych12a2-pp-19 -->
 
 Explanation: Non-verbal cues such as tone of voice, eye contact and posture strongly influence first impressions, often within seconds. The other options are verbal or written information, which can be assessed separately from how a person communicates in person.
 
-**A419.** A. the availability heuristic
+**A433.** A. the availability heuristic
 <!-- id: psych12a2-pp-20 -->
 
 Explanation: The availability heuristic bases judgements on how easily examples come to mind, which can be skewed by vivid or recent cases. The representativeness heuristic judges by how closely something matches a prototype, anchoring relies on an initial reference value, and the gambler's fallacy wrongly expects reversals in random events.
 
-**A420.** B. First impressions form within seconds and can be difficult to change, even when new information contradicts them.
+**A434.** B. First impressions form within seconds and can be difficult to change, even when new information contradicts them.
 <!-- id: psych12a2-pp-21 -->
 
 Explanation: Research suggests people form impressions within seconds, and these can persist because of primacy and confirmation bias. The other statements are inaccurate, since impressions form quickly, are not always correct and draw heavily on non-verbal cues as well as words.
 
-**A421.** C. the deliberate effort to control the image that others form of us
+**A435.** C. the deliberate effort to control the image that others form of us
 <!-- id: psych12a2-pp-22 -->
 
 Explanation: Impression management involves deliberately shaping how others see us, for example through dress, behaviour or the information we choose to share. The spotlight effect is the overestimation of how much others notice us, while the other options describe impression formation and conformity.
 
-**A422.** D. A stereotype is a belief about the characteristics of a group; prejudice is a negative attitude or feeling towards members of that group.
+**A436.** D. A stereotype is a belief about the characteristics of a group; prejudice is a negative attitude or feeling towards members of that group.
 <!-- id: psych12a2-pp-23 -->
 
 Explanation: A stereotype is a cognitive belief about a group's characteristics, while prejudice is an affective, usually negative, attitude towards its members. Discrimination is the behaviour that can follow from either, so the option describing prejudice as an action confuses the two, and the others swap or merge the definitions.
 
-**A423.** A. the outgroup homogeneity effect
+**A437.** A. the outgroup homogeneity effect
 <!-- id: psych12a2-pp-24 -->
 
 Explanation: The outgroup homogeneity effect leads people to perceive outgroup members as all alike, while they see their own group as more diverse. The false consensus effect is overestimating how many others share one's views, while the other two describe favouritism towards one's group and self-focus.
 
-**A424.** B. implicit personality theory
+**A438.** B. implicit personality theory
 <!-- id: psych12a2-pp-25 -->
 
 Explanation: Implicit personality theory is a lay belief about how traits cluster together, which can produce the halo effect when one trait is used to predict others. The spotlight effect, actor-observer bias and cognitive dissonance describe different processes.
 
-**A425.** C. assuming a quiet, bookish person is more likely to be a librarian than a salesperson, because they match the librarian prototype
+**A439.** C. assuming a quiet, bookish person is more likely to be a librarian than a salesperson, because they match the librarian prototype
 <!-- id: psych12a2-pp-26 -->
 
 Explanation: The representativeness heuristic judges the likelihood of a category by how closely a person matches its prototype, while ignoring base rates. The plane crash example is the availability heuristic, the price example is anchoring, and the coin example is the gambler's fallacy.
 
-**A426.** Vivid, widely reported accidents come to mind easily, so the driver overestimates how common such accidents are among the brand's drivers [1]; the judgement ignores base rates, so it is biased and inaccurate [1].
+**A440.** Vivid, widely reported accidents come to mind easily, so the driver overestimates how common such accidents are among the brand's drivers [1]; the judgement ignores base rates, so it is biased and inaccurate [1].
 <!-- id: psych12a2-pp-27 -->
 
 Explanation: One mark for vivid, frequent reports making examples easy to recall, one for overestimating how common recklessness is while ignoring base rates. Explaining the bias without the ease-of-recall mechanism misses the first mark.
 
-**A427.** The teacher's expectation shapes how they treat the student, reducing opportunities and feedback [1]; the student responds to these cues with lower confidence and effort, so their results decline [1]; the decline appears to confirm the original expectation, creating a self-reinforcing cycle [1]; the cycle could be broken by the teacher giving the student challenging tasks and feedback, or by the student being shown evidence that contradicts the expectation [1].
+**A441.** The teacher's expectation shapes how they treat the student, reducing opportunities and feedback [1]; the student responds to these cues with lower confidence and effort, so their results decline [1]; the decline appears to confirm the original expectation, creating a self-reinforcing cycle [1]; the cycle could be broken by the teacher giving the student challenging tasks and feedback, or by the student being shown evidence that contradicts the expectation [1].
 <!-- id: psych12a2-pp-28 -->
 
 Explanation: Award marks for the teacher's expectation changing their behaviour, the student's response, the result seeming to confirm the expectation, and a realistic way to break the cycle. Answers that skip the student's change in behaviour lose the causal link.
 
-**A428.** The strong opening is early information, which is given more weight in forming the overall impression [1]; the marker interprets the later, weaker paragraphs in light of that favourable first impression, so their weaknesses are underweighted [1]; the mark therefore does not accurately reflect the whole essay [1].
+**A442.** The strong opening is early information, which is given more weight in forming the overall impression [1]; the marker interprets the later, weaker paragraphs in light of that favourable first impression, so their weaknesses are underweighted [1]; the mark therefore does not accurately reflect the whole essay [1].
 <!-- id: psych12a2-pp-29 -->
 
 Explanation: One mark for early information carrying more weight, one for later weaker paragraphs being read through that favourable impression, and one for the inaccurate final mark. Confusing primacy with recency loses marks.
 
-**A429.** The student worries that poor performance will confirm the stereotype, which creates anxiety and pressure [1]; this anxiety uses up attention and working memory, lowering performance on the test [1].
+**A443.** The student worries that poor performance will confirm the stereotype, which creates anxiety and pressure [1]; this anxiety uses up attention and working memory, lowering performance on the test [1].
 <!-- id: psych12a2-pp-30 -->
 
 Explanation: First mark: fear of confirming the stereotype creates anxiety. Second mark: anxiety takes up attention or working memory, lowering performance. Saying the student believes the stereotype misses the point, since awareness is enough.
 
-**A430.** The observer believes people get what they deserve, so the victim must have done something to bring the robbery on [1]; blaming the victim protects the observer's belief that the world is fair and that similar misfortune can be avoided [1].
+**A444.** The observer believes people get what they deserve, so the victim must have done something to bring the robbery on [1]; blaming the victim protects the observer's belief that the world is fair and that similar misfortune can be avoided [1].
 <!-- id: psych12a2-pp-31 -->
 
 Explanation: One mark for the belief that people get what they deserve, so the victim must be partly at fault. One for explaining that blaming the victim protects the observer's sense that the world is fair. Defining the hypothesis without applying it earns one mark.
 
-**A431.** A non-verbal cue such as eye contact or tone of voice [1]; steady eye contact may lead the interviewer to judge the applicant as confident and honest, making the impression more favourable [1].
+**A445.** A non-verbal cue such as eye contact or tone of voice [1]; steady eye contact may lead the interviewer to judge the applicant as confident and honest, making the impression more favourable [1].
 <!-- id: psych12a2-pp-32 -->
 
 Explanation: First mark: name a non-verbal cue such as eye contact, posture or tone. Second mark: explain how it shapes the impression. Verbal content, such as what the applicant says, is not a non-verbal cue and won't earn the first mark.
 
-**A432.** The coach notices and remembers the player's mistakes because they fit the belief [1]; the coach overlooks or discounts good plays that contradict it [1]; the belief is therefore maintained despite balanced evidence, so the evaluation is biased [1].
+**A446.** The coach notices and remembers the player's mistakes because they fit the belief [1]; the coach overlooks or discounts good plays that contradict it [1]; the belief is therefore maintained despite balanced evidence, so the evaluation is biased [1].
 <!-- id: psych12a2-pp-33 -->
 
 Explanation: Award a mark for noticing mistakes that fit the belief, a mark for discounting good plays, and a mark for the belief being maintained and the evaluation biased. Answers describing only one side of the selective attention cap at two.
 
-**A433.** Outgroup homogeneity: members of the outgroup are seen as all alike, so one negative example is generalised to the whole group [1]; ultimate attribution error: negative behaviour by outgroup members is attributed to their dispositions, while the same behaviour by ingroup members is excused as situational [1]; negative outgroup behaviour is therefore seen as typical and inherent, while ingroup failings are explained away [1]; individual counter-examples are dismissed as exceptions, so the prejudice resists contrary evidence [1].
+**A447.** Outgroup homogeneity: members of the outgroup are seen as all alike, so one negative example is generalised to the whole group [1]; ultimate attribution error: negative behaviour by outgroup members is attributed to their dispositions, while the same behaviour by ingroup members is excused as situational [1]; negative outgroup behaviour is therefore seen as typical and inherent, while ingroup failings are explained away [1]; individual counter-examples are dismissed as exceptions, so the prejudice resists contrary evidence [1].
 <!-- id: psych12a2-pp-34 -->
 
 Explanation: Four marks: explain each bias, then show how they combine to make negative behaviour seem typical and counter-examples get dismissed. Defining each bias without explaining how they reinforce each other usually earns two.
 
-**A434.** A positive mood can lead the person to interpret the stranger's ambiguous behaviour more favourably [1]; a negative mood can lead to more unfavourable judgements, so the impression reflects the perceiver's state as well as the stranger's behaviour [1].
+**A448.** A positive mood can lead the person to interpret the stranger's ambiguous behaviour more favourably [1]; a negative mood can lead to more unfavourable judgements, so the impression reflects the perceiver's state as well as the stranger's behaviour [1].
 <!-- id: psych12a2-pp-35 -->
 
 Explanation: One mark for a positive mood leading to favourable interpretations, one for a negative mood leading to unfavourable ones. Answers that only describe the stranger's behaviour miss that the impression reflects the perceiver's state.
 
-**A435.** C. illusory correlation
+**A449.** C. illusory correlation
 <!-- id: psych12a2-pp-36 -->
 
 Explanation: An illusory correlation occurs when people perceive a link between two things that is not present in the data, often because distinctive or memorable events stand out. The fundamental attribution error concerns explaining others' behaviour in terms of personality, the self-serving bias concerns explaining one's own success or failure, and the halo effect concerns generalising a positive trait.
 
-**A436.** The tendency to attribute successes to internal, dispositional factors and failures to external, situational factors, which protects self-esteem [1]; for example, a student who does well credits her ability, but blames an unfair test when she does poorly [1]
+**A450.** The tendency to attribute successes to internal, dispositional factors and failures to external, situational factors, which protects self-esteem [1]; for example, a student who does well credits her ability, but blames an unfair test when she does poorly [1]
 <!-- id: psych12a2-pp-37 -->
 
 Explanation: First mark: successes attributed internally, failures externally, to protect self-esteem. Second mark: an exam example showing both sides. An example showing only the success or only the failure is incomplete.
 
-**A437.** The representativeness heuristic, in which a person is judged by how closely they match a stereotype or prototype of a group [1]; the owner ignores the applicant's qualifications and work history, which are better evidence of ability [1]; this could lead to rejecting a capable applicant for irrelevant reasons [1]
+**A451.** The representativeness heuristic, in which a person is judged by how closely they match a stereotype or prototype of a group [1]; the owner ignores the applicant's qualifications and work history, which are better evidence of ability [1]; this could lead to rejecting a capable applicant for irrelevant reasons [1]
 <!-- id: psych12a2-pp-38 -->
 
 Explanation: A mark for the representativeness heuristic, a mark for ignoring relevant evidence such as qualifications, and a mark for the unfair outcome. Naming the availability heuristic instead is the most common error.
 
-**A438.** D. The fundamental attribution error
+**A452.** D. The fundamental attribution error
 <!-- id: vce-psych12-pp-c1 -->
 
 Explanation: We tend to overestimate personal (internal) causes and underestimate situational (external) causes of other people's behaviour.
 
 #### Attitudes and cognitive dissonance
 
-**A439.** B. a person's feelings about an object
+**A453.** B. a person's feelings about an object
 <!-- id: psych12a2-ad-1 -->
 
 Explanation: The affective component is the emotional response (e.g. 'I love dogs'). The cognitive component is beliefs and the behavioural component is actions or intentions.
 
-**A440.** D. an uncomfortable mental tension that arises when a person holds inconsistent cognitions or when behaviour conflicts with attitudes
+**A454.** D. an uncomfortable mental tension that arises when a person holds inconsistent cognitions or when behaviour conflicts with attitudes
 <!-- id: psych12a2-ad-2 -->
 
 Explanation: Festinger's cognitive dissonance is the psychological discomfort from inconsistent cognitions, which motivates the person to reduce it.
 
-**A441.** B. changing or minimising the importance of his attitude or belief
+**A455.** B. changing or minimising the importance of his attitude or belief
 <!-- id: psych12a2-ad-3 -->
 
 Explanation: He is rationalising and minimising the belief about harm rather than changing his behaviour, which reduces dissonance.
 
-**A442.** C. A person who values the environment starts cycling instead of driving
+**A456.** C. A person who values the environment starts cycling instead of driving
 <!-- id: psych12a2-ad-4 -->
 
 Explanation: Changing behaviour to match the attitude (cycling) removes the inconsistency. B and D change or protect cognition, and A trivialises the attitude.
 
-**A443.** A. greater cognitive dissonance in the small payment group, resolved by changing their attitude
+**A457.** A. greater cognitive dissonance in the small payment group, resolved by changing their attitude
 <!-- id: psych12a2-ad-5 -->
 
 Explanation: With little external justification for lying, dissonance is higher and is reduced by changing the attitude to match the behaviour (Festinger and Carlsmith).
 
-**A444.** Cognitive: beliefs or thoughts about the object (e.g. recycling reduces landfill); affective: feelings about it (e.g. feeling proud or good about recycling); behavioural: how the person acts or intends to act (e.g. sorting rubbish into the recycling bin).
+**A458.** Cognitive: beliefs or thoughts about the object (e.g. recycling reduces landfill); affective: feelings about it (e.g. feeling proud or good about recycling); behavioural: how the person acts or intends to act (e.g. sorting rubbish into the recycling bin).
 <!-- id: psych12a2-ad-6 -->
 
 Explanation: One mark per component, each with a definition and a recycling example. Examples that belong to the wrong component, such as 'liking recycling' given as cognitive, lose that mark.
 
-**A445.** She experiences dissonance (psychological discomfort) because her behaviour conflicts with her attitude about honesty; reduction by changing the attitude (e.g. 'white lies are kind'), adding a new cognition (it avoided hurting her friend) or changing behaviour (telling the friend the truth); one strategy clearly linked to the scenario.
+**A459.** She experiences dissonance (psychological discomfort) because her behaviour conflicts with her attitude about honesty; reduction by changing the attitude (e.g. 'white lies are kind'), adding a new cognition (it avoided hurting her friend) or changing behaviour (telling the friend the truth); one strategy clearly linked to the scenario.
 <!-- id: psych12a2-ad-7 -->
 
 Explanation: Award a mark for identifying the conflict between behaviour and attitude, a mark for the resulting discomfort, and a mark for a reduction strategy linked to Leila. A strategy that doesn't fit the scenario earns no credit.
 
-**A446.** Behaviour can be shaped by situational factors such as social pressure, cost or convenience; attitudes may be weak or conflicting across components, or the person may not have the opportunity or ability to act on them.
+**A460.** Behaviour can be shaped by situational factors such as social pressure, cost or convenience; attitudes may be weak or conflicting across components, or the person may not have the opportunity or ability to act on them.
 <!-- id: psych12a2-ad-8 -->
 
 Explanation: Two marks for two distinct reasons, such as situational pressure and inconsistent attitude components. Saying people are 'hypocritical' isn't an explanation and won't earn marks.
 
-**A447.** A. Signing a petition to ban single-use plastic bags
+**A461.** A. Signing a petition to ban single-use plastic bags
 <!-- id: psych12a2-ad-9 -->
 
 Explanation: Signing a petition is an observable action, so it is the behavioural component. Believing that bags harm marine life is cognitive and feeling angry is affective, so both are tempting but wrong.
 
-**A448.** B. The attitude is strong, based on direct personal experience and often thought about
+**A462.** B. The attitude is strong, based on direct personal experience and often thought about
 <!-- id: psych12a2-ad-10 -->
 
 Explanation: Strong attitudes formed through direct experience are more accessible in memory, so they guide behaviour more consistently. Weak or borrowed attitudes, and attitudes about unfamiliar topics, are less likely to predict what a person actually does.
 
-**A449.** C. observational learning from a trusted model
+**A463.** C. observational learning from a trusted model
 <!-- id: psych12a2-ad-11 -->
 
 Explanation: Mia has learned her attitude by observing and modelling a person she trusts, without any personal experience of the sport. Mere exposure would tend to produce liking rather than dislike, and operant conditioning depends on consequences of her own behaviour, which are not described.
 
-**A450.** D. A learned and relatively enduring evaluation of a person, object or issue
+**A464.** D. A learned and relatively enduring evaluation of a person, object or issue
 <!-- id: psych12a2-ad-12 -->
 
 Explanation: An attitude is a learned evaluation, positive or negative, that tends to last over time. A mood is temporary, a trait is largely inborn, and an automatic behaviour is not an evaluation at all.
 
-**A451.** A. A person who believes regular exercise is important skips every training session and then feels guilty
+**A465.** A. A person who believes regular exercise is important skips every training session and then feels guilty
 <!-- id: psych12a2-ad-13 -->
 
 Explanation: Dissonance arises when a held belief and a behaviour conflict, and the guilt signals that tension. The other options all show beliefs and behaviour that match, so no tension arises.
 
-**A452.** B. dissonance reduction, because the recruits increase the value they place on the club to justify their suffering
+**A466.** B. dissonance reduction, because the recruits increase the value they place on the club to justify their suffering
 <!-- id: psych12a2-ad-14 -->
 
 Explanation: Enduring pain for a club they do not value highly would create tension, so the recruits resolve it by valuing the club more. Conformity and the self-serving bias do not involve resolving this inconsistency, and the halo effect is a judgement bias rather than a dissonance process.
 
-**A453.** B. dissonance reduction after a decision, by changing how the options are evaluated
+**A467.** B. dissonance reduction after a decision, by changing how the options are evaluated
 <!-- id: psych12a2-ad-15 -->
 
 Explanation: Having rejected an attractive option creates tension, which Rahul reduces by making his choice look better and the alternative look worse. The foot-in-the-door technique, bystander effect and fundamental attribution error do not explain this post-decision shift.
 
-**A454.** D. Strong social pressure from peers to act against the attitude
+**A468.** D. Strong social pressure from peers to act against the attitude
 <!-- id: psych12a2-ad-16 -->
 
 Explanation: Strong social pressure to act against an attitude can override it, weakening the attitude-behaviour link. Ease of action, specificity and direct experience all tend to strengthen that link.
 
-**A455.** D. Attitudes can influence behaviour, and behaviour can also change attitudes, so the influence can run in both directions
+**A469.** D. Attitudes can influence behaviour, and behaviour can also change attitudes, so the influence can run in both directions
 <!-- id: psych12a2-ad-17 -->
 
 Explanation: Dissonance research shows that acting in a certain way can shift attitudes, while attitudes also guide behaviour. The other options are absolute claims that the evidence does not support.
 
-**A456.** A. classical conditioning, because a neutral stimulus has been repeatedly paired with an unpleasant experience
+**A470.** A. classical conditioning, because a neutral stimulus has been repeatedly paired with an unpleasant experience
 <!-- id: psych12a2-ad-18 -->
 
 Explanation: The drill sound was neutral but became associated with pain, so it now triggers the emotional response on its own. Operant conditioning depends on the consequences of her own behaviour, which are not described, and cognitive dissonance is about inconsistent cognitions.
 
-**A457.** B. operant conditioning, because positive reinforcement strengthens the expressed view
+**A471.** B. operant conditioning, because positive reinforcement strengthens the expressed view
 <!-- id: psych12a2-ad-19 -->
 
 Explanation: Praise following his statements is a reinforcer that increases the likelihood he repeats them, which can lead to holding the attitude. Classical conditioning involves an involuntary response to paired stimuli, and mere exposure involves no reward.
 
-**A458.** C. I feel frustrated every time I have to put on the uniform
+**A472.** C. I feel frustrated every time I have to put on the uniform
 <!-- id: psych12a2-ad-20 -->
 
 Explanation: Frustration is an emotional response, so it is the affective component. The cost and tradition statements are beliefs (cognitive) and the letter is an action (behavioural).
 
-**A459.** D. a valued belief conflicts with an action the person freely chose to take
+**A473.** D. a valued belief conflicts with an action the person freely chose to take
 <!-- id: psych12a2-ad-21 -->
 
 Explanation: Dissonance is greatest when a freely chosen action clashes with an important belief, because there is no outside reason for the action. Pressure from an authority gives external justification and reduces dissonance, while trivial or unnoticed inconsistencies create little discomfort.
 
-**A460.** C. Living through a flood and losing property
+**A474.** C. Living through a flood and losing property
 <!-- id: psych12a2-ad-22 -->
 
 Explanation: Losing property in a flood is first-hand experience, which tends to produce strong, lasting attitudes. The other options are second-hand information from the media or from other people.
 
-**A461.** C. Attitudes include an evaluation of something as good or bad, whereas beliefs are information a person holds about it
+**A475.** C. Attitudes include an evaluation of something as good or bad, whereas beliefs are information a person holds about it
 <!-- id: psych12a2-ad-23 -->
 
 Explanation: An attitude is an evaluation (positive or negative) of an object, while a belief is what a person thinks is true about it. Beliefs are not guaranteed to be true, and beliefs do not carry the like-or-dislike evaluation that attitudes do.
 
-**A462.** A. The cognitive and affective components of his attitude are inconsistent
+**A476.** A. The cognitive and affective components of his attitude are inconsistent
 <!-- id: psych12a2-ad-24 -->
 
 Explanation: His belief that flying is safe is cognitive, while his fear is affective, and these clash. The other options either deny the inconsistency or mislabel the components.
 
-**A463.** A. the mere exposure effect
+**A477.** A. the mere exposure effect
 <!-- id: psych12a2-ad-25 -->
 
 Explanation: Repeated exposure to a neutral stimulus alone can increase liking, which is the mere exposure effect. The other options describe processes that involve inconsistency, compliance or attribution, none of which are present here.
 
-**A464.** C. Adding consistent cognitions by seeking support for her decision
+**A478.** C. Adding consistent cognitions by seeking support for her decision
 <!-- id: psych12a2-ad-26 -->
 
 Explanation: Seeking colleagues who agree adds supporting cognitions, which reduces the conflict created by the criticism. Returning to the old job would be a behavioural change, and changing her attitude towards her friend does not address the decision itself.
 
-**A465.** A message that only presents facts engages only the cognitive component, which may be insufficient because attitudes are also driven by emotion [1]; an appeal to feelings such as guilt or fear engages the affective component and can motivate action [1]; a stronger affective response makes it more likely that the behavioural component (intention to act) will change [1].
+**A479.** A message that only presents facts engages only the cognitive component, which may be insufficient because attitudes are also driven by emotion [1]; an appeal to feelings such as guilt or fear engages the affective component and can motivate action [1]; a stronger affective response makes it more likely that the behavioural component (intention to act) will change [1].
 <!-- id: psych12a2-ad-27 -->
 
 Explanation: A mark for facts targeting only the cognitive component, a mark for emotional appeals engaging the affective component, and a mark for that strengthening behavioural intentions. Answers that don't name the components ignore the model the question specifies.
 
-**A466.** Her behaviour (helping) conflicts with her belief that hunting is cruel, creating cognitive dissonance [1]; the family request provides external justification, which may ease the tension somewhat [1]; she could change her attitude, e.g. by deciding that hunting is a tradition that is not truly cruel [1]; or she could change her behaviour or add a new cognition, e.g. by telling herself she helped only to support her family and declining future events [1].
+**A480.** Her behaviour (helping) conflicts with her belief that hunting is cruel, creating cognitive dissonance [1]; the family request provides external justification, which may ease the tension somewhat [1]; she could change her attitude, e.g. by deciding that hunting is a tradition that is not truly cruel [1]; or she could change her behaviour or add a new cognition, e.g. by telling herself she helped only to support her family and declining future events [1].
 <!-- id: psych12a2-ad-28 -->
 
 Explanation: Award a mark for the conflict between belief and behaviour, a mark for the family request as external justification, then a mark for each of two reduction strategies. Two strategies that are really the same, such as two attitude changes, count once.
 
-**A467.** A reason outside the person, such as a reward or pressure from others, that explains why they acted against their attitude, so less dissonance is felt [1].
+**A481.** A reason outside the person, such as a reward or pressure from others, that explains why they acted against their attitude, so less dissonance is felt [1].
 <!-- id: psych12a2-ad-29 -->
 
 Explanation: The mark needs a reason outside the person, such as a reward or pressure, that reduces dissonance. Answers that describe an excuse the person invents internally confuse it with adding a cognition.
 
-**A468.** She feels tension because the new information conflicts with her decision to buy the phone [1]; she could reduce it by focusing on the strengths of her phone and devaluing the competitor's model [1].
+**A482.** She feels tension because the new information conflicts with her decision to buy the phone [1]; she could reduce it by focusing on the strengths of her phone and devaluing the competitor's model [1].
 <!-- id: psych12a2-ad-30 -->
 
 Explanation: First mark: tension from new information conflicting with her purchase decision. Second mark: a reduction strategy, such as emphasising her phone's strengths. Suggesting she simply return the phone is possible but should be framed as changing behaviour.
 
-**A469.** The person may hold beliefs that public transport is cheap and efficient (cognitive) [1]; while also feeling anxious or annoyed about crowded trains (affective), so the two components do not match [1].
+**A483.** The person may hold beliefs that public transport is cheap and efficient (cognitive) [1]; while also feeling anxious or annoyed about crowded trains (affective), so the two components do not match [1].
 <!-- id: psych12a2-ad-31 -->
 
 Explanation: One mark for a cognitive belief about public transport, one for an affective response that conflicts with it. Both parts of the example must clearly belong to the named components for full marks.
 
-**A470.** Acting in a way that conflicts with a belief creates dissonance, so the person may change the belief to match the action [1]; e.g. someone who spends heavily on a brand comes to believe its products are superior to those of other brands [1].
+**A484.** Acting in a way that conflicts with a belief creates dissonance, so the person may change the belief to match the action [1]; e.g. someone who spends heavily on a brand comes to believe its products are superior to those of other brands [1].
 <!-- id: psych12a2-ad-32 -->
 
 Explanation: First mark: acting against a belief creates dissonance, prompting a change in belief. Second mark: an example of the belief shifting to match behaviour. Describing attitudes changing behaviour, the opposite direction, loses both marks.
 
-**A471.** The child watches and imitates models, such as parents or teachers, who read enthusiastically [1]; the child sees reading valued or enjoyed and so adopts the attitude (e.g. wanting to read because a parent visibly enjoys books) [1].
+**A485.** The child watches and imitates models, such as parents or teachers, who read enthusiastically [1]; the child sees reading valued or enjoyed and so adopts the attitude (e.g. wanting to read because a parent visibly enjoys books) [1].
 <!-- id: psych12a2-ad-33 -->
 
 Explanation: One mark for the child observing and imitating a model who reads, one for the child seeing reading valued and adopting the attitude. Answers about rewards alone describe operant conditioning, not observational learning.
 
-**A472.** Behavioural component [1].
+**A486.** Behavioural component [1].
 <!-- id: psych12a2-ad-34 -->
 
 Explanation: Behavioural component earns the mark. The cognitive component covers beliefs and the affective component covers feelings, so neither fits actions or intentions.
 
-**A473.** B. Reducing cognitive dissonance by changing a belief to fit the behaviour
+**A487.** B. Reducing cognitive dissonance by changing a belief to fit the behaviour
 <!-- id: vce-psych12-ac-c1 -->
 
 Explanation: Conflicting thoughts and actions cause discomfort; people reduce it by changing the behaviour, the belief, or adding justifying beliefs.
 
 #### Stereotypes, prejudice and discrimination
 
-**A474.** B. a generalised belief about the characteristics of members of a social group
+**A488.** B. a generalised belief about the characteristics of members of a social group
 <!-- id: psych12a2-sp-1 -->
 
 Explanation: Stereotypes are cognitive generalisations about a group. Negative feelings are prejudice (A) and unfair actions are discrimination (C).
 
-**A475.** A. discrimination
+**A489.** A. discrimination
 <!-- id: psych12a2-sp-2 -->
 
 Explanation: Discrimination is the unfair treatment of people based on group membership. Prejudice is the attitude and stereotype is the belief.
 
-**A476.** B. Stereotype: cognitive; prejudice: affective; discrimination: behavioural
+**A490.** B. Stereotype: cognitive; prejudice: affective; discrimination: behavioural
 <!-- id: psych12a2-sp-3 -->
 
 Explanation: Stereotypes are beliefs (cognitive), prejudice is a feeling or attitude (affective) and discrimination is action (behavioural).
 
-**A477.** B. Ignoring or discounting information that disconfirms it
+**A491.** B. Ignoring or discounting information that disconfirms it
 <!-- id: psych12a2-sp-4 -->
 
 Explanation: Stereotypes persist because people attend to information that confirms them and discount contradictory cases.
 
-**A478.** B. Cooperative contact between groups working towards shared goals on an equal footing
+**A492.** B. Cooperative contact between groups working towards shared goals on an equal footing
 <!-- id: psych12a2-sp-5 -->
 
 Explanation: Cooperative contact on equal status towards superordinate goals reduces prejudice. Competition (D) tends to increase it.
 
-**A479.** Prejudice: an unjustified, usually negative, attitude or feeling towards people because of their group membership; discrimination: unfair behaviour or treatment of people because of their group membership; examples, e.g. disliking colleagues who wear a hijab (prejudice) vs. not promoting them because of it (discrimination).
+**A493.** Prejudice: an unjustified, usually negative, attitude or feeling towards people because of their group membership; discrimination: unfair behaviour or treatment of people because of their group membership; examples, e.g. disliking colleagues who wear a hijab (prejudice) vs. not promoting them because of it (discrimination).
 <!-- id: psych12a2-sp-6 -->
 
 Explanation: One mark for defining prejudice as an attitude, one for discrimination as behaviour, and one for workplace examples that keep the two apart. Using the same example for both, or calling prejudice an action, is the most common way to lose marks.
 
-**A480.** Stereotypes and prejudice can lead to discriminatory behaviour even when applicants' qualifications are identical; the employers' beliefs affected who was selected; strategy, e.g. blind CV screening, cooperative contact, or diversity training that challenges stereotypes.
+**A494.** Stereotypes and prejudice can lead to discriminatory behaviour even when applicants' qualifications are identical; the employers' beliefs affected who was selected; strategy, e.g. blind CV screening, cooperative contact, or diversity training that challenges stereotypes.
 <!-- id: psych12a2-sp-7 -->
 
 Explanation: A mark for linking stereotypes to discriminatory selection despite identical qualifications, a mark for explaining that beliefs, not merit, drove the choice, and a mark for a workable strategy such as blind screening. Strategies with no link to hiring earn less.
 
-**A481.** People notice and remember information that supports the stereotype (confirmation of belief) while ignoring exceptions; this reinforces the belief and may shape behaviour towards the group in ways that elicit stereotype-consistent responses.
+**A495.** People notice and remember information that supports the stereotype (confirmation of belief) while ignoring exceptions; this reinforces the belief and may shape behaviour towards the group in ways that elicit stereotype-consistent responses.
 <!-- id: psych12a2-sp-8 -->
 
 Explanation: First mark: people notice and remember stereotype-consistent information while ignoring exceptions. Second mark: this reinforces the belief and can shape behaviour that draws out confirming responses. Defining a stereotype alone doesn't explain how it maintains itself.
 
-**A482.** B. an unjustified, usually negative, attitude towards members of a group because of their group membership
+**A496.** B. an unjustified, usually negative, attitude towards members of a group because of their group membership
 <!-- id: psych12a2-sp-9 -->
 
 Explanation: Prejudice is the affective component: a usually negative attitude or feeling held because of group membership. A generalised belief describes a stereotype, and unfair treatment describes discrimination.
 
-**A483.** C. in-group favouritism
+**A497.** C. in-group favouritism
 <!-- id: psych12a2-sp-10 -->
 
 Explanation: In-group favouritism is the tendency to favour one's own group over others. Out-group homogeneity is the perception that members of other groups are all alike, illusory correlation is a perceived link between two things that are not actually related, and the fundamental attribution error explains behaviour by personality rather than situation.
 
-**A484.** A. out-group homogeneity effect
+**A498.** A. out-group homogeneity effect
 <!-- id: psych12a2-sp-11 -->
 
 Explanation: The out-group homogeneity effect is the tendency to see members of other groups as more alike than members of one's own group. In-group favouritism concerns favourable evaluation of one's own group, the halo effect is a general positive impression spreading across unrelated traits, and self-serving bias is attributing success to oneself.
 
-**A485.** D. illusory correlation
+**A499.** D. illusory correlation
 <!-- id: psych12a2-sp-12 -->
 
 Explanation: An illusory correlation is the perception of a relationship between two things that the data do not support, often when rare, distinctive events happen together. A self-fulfilling prophecy changes behaviour to match expectations, the just-world hypothesis is the belief that people get what they deserve, and the fundamental attribution error explains behaviour in terms of personality rather than circumstances.
 
-**A486.** A. subtyping
+**A500.** A. subtyping
 <!-- id: psych12a2-sp-13 -->
 
 Explanation: Subtyping creates a separate sub-category for the exception so that the broader stereotype is protected. Conformity is changing behaviour to match a group norm, scapegoating blames a group for problems it did not cause, and realistic group conflict arises from competition over scarce resources.
 
-**A487.** C. self-fulfilling prophecy
+**A501.** C. self-fulfilling prophecy
 <!-- id: psych12a2-sp-14 -->
 
 Explanation: A self-fulfilling prophecy occurs when an expectation changes behaviour so that the expected outcome occurs, which then appears to confirm the expectation. The other options describe different processes: attributing behaviour to personality, favouring one's own group, and competing over scarce resources.
 
-**A488.** B. institutional discrimination
+**A502.** B. institutional discrimination
 <!-- id: psych12a2-sp-15 -->
 
 Explanation: Institutional discrimination occurs when rules or practices that appear neutral disadvantage a group, regardless of intent. Prejudice and stereotypes are attitudes and beliefs held by people, and no such attitude or belief is described here, while in-group favouritism concerns favouring one's own group.
 
-**A489.** D. Stereotypes can be positive or negative, and may be accurate, partly accurate or inaccurate
+**A503.** D. Stereotypes can be positive or negative, and may be accurate, partly accurate or inaccurate
 <!-- id: psych12a2-sp-16 -->
 
 Explanation: Stereotypes are cognitive generalisations that can be positive or negative and vary in accuracy. Feelings describe prejudice rather than stereotypes, and people often form stereotypes indirectly through the media, family and culture.
 
-**A490.** B. Simply being categorised into a group can produce in-group favouritism
+**A504.** B. Simply being categorised into a group can produce in-group favouritism
 <!-- id: psych12a2-sp-17 -->
 
 Explanation: This is the minimal group effect: categorisation alone, with no conflict or contact, is enough to produce in-group favouritism. The other options describe conditions that are not necessary for these processes to occur.
 
-**A491.** A. scapegoating
+**A505.** A. scapegoating
 <!-- id: psych12a2-sp-18 -->
 
 Explanation: Scapegoating directs hostility at a group that is blamed for problems it did not cause, often when people feel frustrated. The contact hypothesis describes ways to reduce prejudice, self-serving bias is attributing success to oneself, and out-group homogeneity is perceiving other groups as alike.
 
-**A492.** B. An automatic, often unintentional negative association with a group that a person may not consciously endorse
+**A506.** B. An automatic, often unintentional negative association with a group that a person may not consciously endorse
 <!-- id: psych12a2-sp-19 -->
 
 Explanation: Implicit prejudice operates automatically and may be unconscious, so a person can hold it without agreeing with it when they reflect. Explicit prejudice is consciously held and openly reported, while deliberately chosen beliefs and secret actions do not describe implicit prejudice.
 
-**A493.** B. Providing education that challenges inaccurate stereotypes
+**A507.** B. Providing education that challenges inaccurate stereotypes
 <!-- id: psych12a2-sp-20 -->
 
 Explanation: Education that challenges inaccurate stereotypes works on beliefs, which are the cognitive component. Anti-discrimination laws act on behaviour, separating groups reduces the contact that can weaken prejudice, and repeating typical media images reinforces stereotypes.
 
-**A494.** A. She holds prejudice, the affective component, without having discriminated
+**A508.** A. She holds prejudice, the affective component, without having discriminated
 <!-- id: psych12a2-sp-21 -->
 
 Explanation: Prejudice is an attitude and can exist without any unfair behaviour. Discrimination requires an action that treats people unfairly, and the scenario describes feelings rather than a belief about the group's characteristics.
 
-**A495.** A. social categorisation
+**A509.** A. social categorisation
 <!-- id: psych12a2-sp-22 -->
 
 Explanation: Social categorisation is the first step, sorting people into in-groups and out-groups. Social identification involves adopting the identity of a group, and social comparison involves evaluating one's own group against others, usually favourably. Conformity is changing behaviour to match group norms and is not one of the theory's processes.
 
-**A496.** C. A manager promotes a less qualified male colleague over a female colleague because of gender
+**A510.** C. A manager promotes a less qualified male colleague over a female colleague because of gender
 <!-- id: psych12a2-sp-23 -->
 
 Explanation: Discrimination is an unfair action based on group membership, here the promotion decision. The other options describe beliefs or feelings, which are the cognitive and affective components of prejudice, and do not in themselves involve an unfair action.
 
-**A497.** D. They simplify information processing about groups, but can lead to errors
+**A511.** D. They simplify information processing about groups, but can lead to errors
 <!-- id: psych12a2-sp-24 -->
 
 Explanation: Stereotypes are a cognitive shortcut that speeds up judgements about groups, but they overgeneralise and can be wrong. Stereotypes are beliefs rather than behaviours, and people without prejudice can still hold them.
 
-**A498.** D. Giving every student the same challenging tasks and the same quality of feedback
+**A512.** D. Giving every student the same challenging tasks and the same quality of feedback
 <!-- id: psych12a2-sp-25 -->
 
 Explanation: Equal challenge and feedback removes the differential treatment that drives the expected outcome. Telling teachers about expectations reinforces them, grouping by expected ability can produce the same effect, and lowering expectations for all students still limits what everyone is asked to achieve.
 
-**A499.** C. individuation
+**A513.** C. individuation
 <!-- id: psych12a2-sp-26 -->
 
 Explanation: Individuation means attending to a person's unique attributes, which reduces reliance on stereotypes. Social facilitation is improved performance in the presence of others, deindividuation is loss of self-awareness in a crowd, and reactance is a response to a threat to personal freedom.
 
-**A500.** A social group that a person does not belong to, which is often perceived as different from, and less favourably than, their own in-group. [1]
+**A514.** A social group that a person does not belong to, which is often perceived as different from, and less favourably than, their own in-group. [1]
 <!-- id: psych12a2-sp-27 -->
 
 Explanation: The mark needs a group the person doesn't belong to, usually seen as different and less favourably than the in-group. Defining it simply as a minority group is inaccurate, since out-groups can be any size.
 
-**A501.** People overestimate the link between rare, distinctive behaviours and a minority group, because such pairings stand out in memory. [1] This leads people to believe the group is associated with that behaviour, which becomes a stereotype. [1]
+**A515.** People overestimate the link between rare, distinctive behaviours and a minority group, because such pairings stand out in memory. [1] This leads people to believe the group is associated with that behaviour, which becomes a stereotype. [1]
 <!-- id: psych12a2-sp-28 -->
 
 Explanation: One mark for rare, distinctive pairings standing out in memory so the link is overestimated. One for that perceived link becoming a stereotype about the group. Describing a real correlation misses the 'illusory' part of the concept.
 
-**A502.** Members of an out-group are seen as more alike than members of the in-group, so individual differences are overlooked. [1] This makes it easier to apply one negative belief to all out-group members, supporting prejudice. [1]
+**A516.** Members of an out-group are seen as more alike than members of the in-group, so individual differences are overlooked. [1] This makes it easier to apply one negative belief to all out-group members, supporting prejudice. [1]
 <!-- id: psych12a2-sp-29 -->
 
 Explanation: First mark: out-group members are seen as more alike than in-group members. Second mark: this makes one negative belief easy to apply to the whole group. Describing in-group favouritism instead is a common mix-up.
 
-**A503.** Direct discrimination: a person or organisation deliberately treats someone less favourably because of their group membership, e.g. refusing to hire someone because of their religion. [1] Institutional discrimination: a policy or practice that appears neutral disadvantages a group regardless of intent, e.g. a roster that excludes people with caring responsibilities. [1] Both produce unfair outcomes based on group membership; the key difference is intent. [1]
+**A517.** Direct discrimination: a person or organisation deliberately treats someone less favourably because of their group membership, e.g. refusing to hire someone because of their religion. [1] Institutional discrimination: a policy or practice that appears neutral disadvantages a group regardless of intent, e.g. a roster that excludes people with caring responsibilities. [1] Both produce unfair outcomes based on group membership; the key difference is intent. [1]
 <!-- id: psych12a2-sp-30 -->
 
 Explanation: A mark for direct discrimination with an example, a mark for institutional discrimination with an example, and a mark for the key difference of intent versus a neutral-seeming policy. Examples that don't clearly show a policy for the institutional type lose marks.
 
-**A504.** Individuating information gives specific personal details that the stereotype does not describe. [1] Because a stereotype is a generalisation, this makes it less likely to be applied to the person. [1] Judgements then rely on the person's own characteristics rather than their group membership. [1]
+**A518.** Individuating information gives specific personal details that the stereotype does not describe. [1] Because a stereotype is a generalisation, this makes it less likely to be applied to the person. [1] Judgements then rely on the person's own characteristics rather than their group membership. [1]
 <!-- id: psych12a2-sp-31 -->
 
 Explanation: Award a mark for individuating information giving personal details, a mark for the stereotype being a generalisation that then fits less well, and a mark for judgements shifting to the individual's own traits. Answers that only say 'getting to know them' cap at one.
 
-**A505.** Recategorisation places members of both groups within a shared, superordinate category, so they are seen as one in-group. [1] Former out-group members are then evaluated more favourably as part of the shared group. [1] This weakens the us-versus-them boundary, reducing prejudice and in-group bias. [1]
+**A519.** Recategorisation places members of both groups within a shared, superordinate category, so they are seen as one in-group. [1] Former out-group members are then evaluated more favourably as part of the shared group. [1] This weakens the us-versus-them boundary, reducing prejudice and in-group bias. [1]
 <!-- id: psych12a2-sp-32 -->
 
 Explanation: One mark for recategorisation into a shared superordinate group, one for former out-group members being viewed more favourably, and one for weakening the us-versus-them boundary. Describing simple contact without a shared identity misses the first mark.
 
-**A506.** Categorisation: people sort themselves and others into groups, creating in-groups and out-groups. [1] Identification: people adopt their group's identity, which becomes part of their self-concept. [1] Comparison: people compare their in-group with out-groups and evaluate their own group more positively to protect self-esteem, leading to favouritism. [1]
+**A520.** Categorisation: people sort themselves and others into groups, creating in-groups and out-groups. [1] Identification: people adopt their group's identity, which becomes part of their self-concept. [1] Comparison: people compare their in-group with out-groups and evaluate their own group more positively to protect self-esteem, leading to favouritism. [1]
 <!-- id: psych12a2-sp-33 -->
 
 Explanation: One mark for each of categorisation, identification and comparison, each explained in a way that builds towards favouritism. The comparison mark needs the self-esteem motive. Defining the three terms without linking them to favouritism earns two at most.
 
-**A507.** Laws target the behavioural component by making discriminatory actions illegal. [1] Prejudice also has affective (feelings) and cognitive (stereotype) components, which laws do not directly change. [1] A person may stop discriminating while still holding negative feelings and stereotypes, so prejudice can persist. [1] Interventions that change beliefs and feelings, such as education and positive contact, are needed to address these components. [1]
+**A521.** Laws target the behavioural component by making discriminatory actions illegal. [1] Prejudice also has affective (feelings) and cognitive (stereotype) components, which laws do not directly change. [1] A person may stop discriminating while still holding negative feelings and stereotypes, so prejudice can persist. [1] Interventions that change beliefs and feelings, such as education and positive contact, are needed to address these components. [1]
 <!-- id: psych12a2-sp-34 -->
 
 Explanation: Four marks: laws target behaviour; prejudice also has cognitive and affective components; behaviour can change while beliefs and feelings remain; other interventions are needed for those components. Answers that don't use all three named terms lose marks.
 
-**A508.** Competition for scarce resources creates real conflicts of interest between the groups. [1] Groups come to see each other as rivals, increasing hostility and negative stereotypes of the out-group. [1] Realistic group conflict theory predicts that prejudice increases as competition intensifies. [1] A strategy such as introducing superordinate goals that require both groups to cooperate can reduce the conflict. [1]
+**A522.** Competition for scarce resources creates real conflicts of interest between the groups. [1] Groups come to see each other as rivals, increasing hostility and negative stereotypes of the out-group. [1] Realistic group conflict theory predicts that prejudice increases as competition intensifies. [1] A strategy such as introducing superordinate goals that require both groups to cooperate can reduce the conflict. [1]
 <!-- id: psych12a2-sp-35 -->
 
 Explanation: Award marks for scarce resources creating conflict, groups seeing each other as rivals, prejudice rising with competition, and a strategy such as superordinate goals. Strategies like education alone don't fit realistic conflict theory as well and may lose the fourth mark.
 
-**A509.** Believing that people get what they deserve leads people to see members of a disadvantaged group as responsible for their own misfortune. [1] This justifies unfair treatment or indifference towards the group, supporting prejudice and discrimination. [1]
+**A523.** Believing that people get what they deserve leads people to see members of a disadvantaged group as responsible for their own misfortune. [1] This justifies unfair treatment or indifference towards the group, supporting prejudice and discrimination. [1]
 <!-- id: psych12a2-sp-36 -->
 
 Explanation: First mark: believing people get what they deserve leads to blaming the disadvantaged group. Second mark: this justifies unfair treatment or indifference. Answers that define the hypothesis without linking it to prejudice earn one mark.
 
-**A510.** C. The groups work cooperatively, with equal status, towards a shared goal supported by authority
+**A524.** C. stigma
+<!-- id: psych12a2-sp-37 -->
+
+Explanation: Stigma is a mark of disgrace linked to a characteristic. Expecting it can stop people from seeking support.
+
+**A525.** Repeated discrimination is a source of ongoing stress, which raises the risk of anxiety and depression [1]; it can also limit access to work, housing or health care, which affects wellbeing further [1]; prejudice can be reduced by contact between groups of equal status who work towards a shared goal [1]; this lets people form accurate impressions of individuals, so stereotypes weaken [1].
+<!-- id: psych12a2-sp-38 -->
+
+Explanation: Strengths such as connection to culture and community help protect wellbeing.
+
+**A526.** C. The groups work cooperatively, with equal status, towards a shared goal supported by authority
 <!-- id: vce-psych12-sp-c1 -->
 
 Explanation: Contact alone can increase hostility; cooperation and equal status (as in the jigsaw classroom) are needed.
 
 #### Heuristics and cognitive biases
 
-**A511.** C. a mental shortcut that allows quick judgements and decisions but may lead to errors
+**A527.** C. a mental shortcut that allows quick judgements and decisions but may lead to errors
 <!-- id: psych12a2-hc-1 -->
 
 Explanation: Heuristics are rules of thumb that speed up judgement, sacrificing some accuracy.
 
-**A512.** A. Availability heuristic
+**A528.** A. Availability heuristic
 <!-- id: psych12a2-hc-2 -->
 
 Explanation: The availability heuristic judges probability by how easily examples come to mind, and vivid news stories make shark attacks seem common.
 
-**A513.** C. representativeness heuristic
+**A529.** C. representativeness heuristic
 <!-- id: psych12a2-hc-3 -->
 
 Explanation: The representativeness heuristic judges likelihood by how well something matches a prototype, ignoring base rates.
 
-**A514.** A. Seeking, interpreting and remembering information that supports existing beliefs while overlooking contradictory evidence
+**A530.** A. Seeking, interpreting and remembering information that supports existing beliefs while overlooking contradictory evidence
 <!-- id: psych12a2-hc-4 -->
 
 Explanation: Confirmation bias is a cognitive bias in which we favour information consistent with our beliefs. D describes the availability heuristic.
 
-**A515.** D. confirmation bias
+**A531.** D. confirmation bias
 <!-- id: psych12a2-hc-5 -->
 
 Explanation: She is selecting and interpreting information to fit her existing view, which is confirmation bias.
 
-**A516.** Cognitive bias: a systematic error in thinking or judgement that can affect decisions; heuristic: a mental shortcut or rule of thumb used to make quick decisions; heuristics are the strategies and biases are the systematic errors that can result, e.g. availability heuristic causing overestimation of vivid events.
+**A532.** Cognitive bias: a systematic error in thinking or judgement that can affect decisions; heuristic: a mental shortcut or rule of thumb used to make quick decisions; heuristics are the strategies and biases are the systematic errors that can result, e.g. availability heuristic causing overestimation of vivid events.
 <!-- id: psych12a2-hc-6 -->
 
 Explanation: One mark for defining a cognitive bias as a systematic error, one for a heuristic as a mental shortcut, and one for explaining that heuristics can produce biases. Treating the two terms as synonyms loses the third mark.
 
-**A517.** Availability heuristic; the vivid crash coverage makes plane crashes easy to recall, so he overestimates their probability; statistically driving is riskier per distance travelled, so the decision relies on a biased estimate rather than actual risk.
+**A533.** Availability heuristic; the vivid crash coverage makes plane crashes easy to recall, so he overestimates their probability; statistically driving is riskier per distance travelled, so the decision relies on a biased estimate rather than actual risk.
 <!-- id: psych12a2-hc-7 -->
 
 Explanation: A mark for naming the availability heuristic, a mark for vivid coverage making crashes easy to recall, and a mark for noting that driving is statistically riskier. Answers that say only 'flying is scary' miss the recall mechanism.
 
-**A518.** Advantage: fast and efficient, saving time and cognitive effort when information is limited; disadvantage: can lead to errors or biased judgements, e.g. ignoring base rates or overestimating vivid events.
+**A534.** Advantage: fast and efficient, saving time and cognitive effort when information is limited; disadvantage: can lead to errors or biased judgements, e.g. ignoring base rates or overestimating vivid events.
 <!-- id: psych12a2-hc-8 -->
 
 Explanation: One mark for an advantage such as speed and saved effort, one for a disadvantage such as systematic errors. Each needs a brief explanation, not just a label like 'quick' or 'wrong'.
 
-**A519.** B. Anchoring effect
+**A535.** B. Anchoring effect
 <!-- id: psych12a2-hc-9 -->
 
 Explanation: The original price acts as an anchor, and the shopper's judgement of value is not adjusted sufficiently away from it. The availability heuristic depends on how easily examples come to mind, and hindsight bias concerns judging past events as predictable.
 
-**A520.** B. Representativeness heuristic
+**A536.** B. Representativeness heuristic
 <!-- id: psych12a2-hc-10 -->
 
 Explanation: The mixed sequence looks more like people's idea of a random sequence, so it is judged as more representative of a fair coin. The affect heuristic relies on emotional reactions, and anchoring relies on an initial reference value, so neither explains a judgement about how a sequence looks.
 
-**A521.** A. Affect heuristic
+**A537.** A. Affect heuristic
 <!-- id: psych12a2-hc-11 -->
 
 Explanation: The affect heuristic involves judging an option by the emotional response it provokes, here dislike of the company. The availability heuristic would depend on how easily negative examples come to mind, not on feelings about the company.
 
-**A522.** C. Hindsight bias
+**A538.** C. Hindsight bias
 <!-- id: psych12a2-hc-12 -->
 
 Explanation: Hindsight bias is the tendency to believe, once an outcome is known, that it was predictable beforehand. Confirmation bias concerns seeking and interpreting information that supports existing beliefs, which is not what the fan is doing here.
 
-**A523.** D. False consensus effect
+**A539.** D. False consensus effect
 <!-- id: psych12a2-hc-13 -->
 
 Explanation: The false consensus effect is the tendency to overestimate how many others share our own views, here based on a small circle of friends. Optimism bias concerns underestimating personal risk, which is not the issue in this scenario.
 
-**A524.** A. Belief perseverance
+**A540.** A. Belief perseverance
 <!-- id: psych12a2-hc-14 -->
 
 Explanation: Belief perseverance is the tendency to keep a belief after the evidence that created it has been discredited. The halo effect involves one positive trait shaping overall impressions, which does not describe a belief that survives discredited evidence.
 
-**A525.** C. Overconfidence (illusory superiority)
+**A541.** C. Overconfidence (illusory superiority)
 <!-- id: psych12a2-hc-15 -->
 
 Explanation: Overconfidence, or illusory superiority, is the tendency to overrate one's own abilities relative to others. The gambler's fallacy involves wrongly expecting chance outcomes to balance out, which has nothing to do with self-assessment.
 
-**A526.** A. Framing effect
+**A542.** A. Framing effect
 <!-- id: psych12a2-hc-16 -->
 
 Explanation: The framing effect is the tendency for the same information, presented in different ways, to change decisions. The availability heuristic depends on how easily examples come to mind, not on how information is worded.
 
-**A527.** A. Base rate neglect
+**A543.** A. Base rate neglect
 <!-- id: psych12a2-hc-17 -->
 
 Explanation: Base rate neglect is ignoring how common a condition is in the population when judging the probability for an individual. Anchoring involves being pulled towards a starting figure, which is not the main error in Maya's reasoning.
 
-**A528.** B. Illusion of control
+**A544.** B. Illusion of control
 <!-- id: psych12a2-hc-18 -->
 
 Explanation: The illusion of control is the belief that one can influence outcomes that are actually determined by chance. The gambler's fallacy is the mistaken expectation that a random outcome is 'due' after a run of other outcomes, which is a different error.
 
-**A529.** C. Gambler's fallacy
+**A545.** C. Gambler's fallacy
 <!-- id: psych12a2-hc-19 -->
 
 Explanation: Each spin is independent, so a run of reds does not raise the chance of black, yet the gambler's fallacy expects a balancing outcome. Illusion of control would involve believing one can influence the spin, which Jin does not claim.
 
-**A530.** C. Sunk cost fallacy
+**A546.** C. Sunk cost fallacy
 <!-- id: psych12a2-hc-20 -->
 
 Explanation: The sunk cost fallacy is continuing a course of action because of resources already spent, even though those costs cannot be recovered. Confirmation bias concerns seeking information that supports existing beliefs, which does not fit this decision about how to spend time.
 
-**A531.** D. Optimism bias
+**A547.** D. Optimism bias
 <!-- id: psych12a2-hc-21 -->
 
 Explanation: Optimism bias is the tendency to believe that negative events are less likely to happen to oneself than to others. Self-serving bias concerns explaining one's own outcomes, not forecasting one's own future risk.
 
-**A532.** C. Recognition heuristic
+**A548.** C. Recognition heuristic
 <!-- id: psych12a2-hc-22 -->
 
 Explanation: The recognition heuristic chooses the recognised option when only one option is familiar. The availability heuristic judges by ease of recalling examples, which is a different process from simply recognising a name.
 
-**A533.** B. They are systematic errors in thinking that can occur without the person being aware of them
+**A549.** B. They are systematic errors in thinking that can occur without the person being aware of them
 <!-- id: psych12a2-hc-23 -->
 
 Explanation: Cognitive biases are systematic patterns of error that often operate automatically and outside awareness. The other options are wrong because biases are not deliberate, affect people across all levels of intelligence, and cannot be eliminated by a single decision.
 
-**A534.** D. Halo effect
+**A550.** D. Halo effect
 <!-- id: psych12a2-hc-24 -->
 
 Explanation: The halo effect is when one positive trait shapes judgements about unrelated qualities. Confirmation bias would involve seeking evidence for an existing belief, rather than forming a general impression from a single trait.
 
-**A535.** D. Conjunction fallacy
+**A551.** D. Conjunction fallacy
 <!-- id: psych12a2-hc-25 -->
 
 Explanation: The conjunction fallacy is judging a combination of two events as more probable than one of them alone, because the combined description seems more representative of Linda. Base rate neglect involves ignoring how common a category is, which is not the error in this pairing.
 
-**A536.** The first salary figure offered acts as an anchor or reference point [1]; later offers and the final agreement are adjusted insufficiently away from that figure, so the outcome is pulled towards it [1].
+**A552.** The first salary figure offered acts as an anchor or reference point [1]; later offers and the final agreement are adjusted insufficiently away from that figure, so the outcome is pulled towards it [1].
 <!-- id: psych12a2-hc-26 -->
 
 Explanation: First mark: the first figure acts as an anchor. Second mark: later offers adjust too little away from it, pulling the result towards that figure. Saying the first number 'sets the price' without the insufficient adjustment idea earns one mark.
 
-**A537.** Hindsight bias [1].
+**A553.** Hindsight bias [1].
 <!-- id: psych12a2-hc-27 -->
 
 Explanation: Hindsight bias earns the mark. Confirmation bias is a common wrong answer, but it concerns seeking supporting evidence, not believing an outcome was predictable.
 
-**A538.** Representativeness heuristic: the diagnosis is judged by how closely the symptoms resemble the doctor's prototype of the virus [1]; base rate (prevalence) information is ignored, so the likelihood of this rare virus is overestimated [1]; the judgement relies on resemblance rather than the statistical probability of the illness [1].
+**A554.** Representativeness heuristic: the diagnosis is judged by how closely the symptoms resemble the doctor's prototype of the virus [1]; base rate (prevalence) information is ignored, so the likelihood of this rare virus is overestimated [1]; the judgement relies on resemblance rather than the statistical probability of the illness [1].
 <!-- id: psych12a2-hc-28 -->
 
 Explanation: A mark for the representativeness heuristic, a mark for judging by resemblance to a prototype, and a mark for ignoring the base rate. Naming availability instead is the usual error, since the scenario stresses resemblance, not recall.
 
-**A539.** Sunk cost fallacy [1]; her decision is driven by past, unrecoverable costs rather than the expected future costs and benefits [1]; past investment should be irrelevant to whether further investment is worthwhile [1]; a strategy such as evaluating only future prospects or seeking an independent, objective review [1].
+**A555.** Sunk cost fallacy [1]; her decision is driven by past, unrecoverable costs rather than the expected future costs and benefits [1]; past investment should be irrelevant to whether further investment is worthwhile [1]; a strategy such as evaluating only future prospects or seeking an independent, objective review [1].
 <!-- id: psych12a2-hc-29 -->
 
 Explanation: One mark for naming the sunk cost fallacy, two for explaining why past unrecoverable costs shouldn't drive the decision, and one for a strategy. Saying she's 'stubborn' doesn't explain the error.
 
-**A540.** When only one option is recognised, that option is chosen [1]; this can be accurate because recognition often correlates with the quantity being judged, such as a city's population [1]; it fails when recognition reflects factors unrelated to the judged criterion, such as a small town being well known because of a famous sporting team [1].
+**A556.** When only one option is recognised, that option is chosen [1]; this can be accurate because recognition often correlates with the quantity being judged, such as a city's population [1]; it fails when recognition reflects factors unrelated to the judged criterion, such as a small town being well known because of a famous sporting team [1].
 <!-- id: psych12a2-hc-30 -->
 
 Explanation: A mark for choosing the recognised option, a mark for recognition often correlating with the criterion, and a mark for a failure case where recognition comes from something unrelated. Failure examples that still involve a real correlation won't earn the third mark.
 
-**A541.** The overall frequency or proportion of a condition or event in a population, which should inform judgements about an individual case [1].
+**A557.** The overall frequency or proportion of a condition or event in a population, which should inform judgements about an individual case [1].
 <!-- id: psych12a2-hc-31 -->
 
 Explanation: The mark needs the overall frequency of an event or condition in a population. Defining it as a starting point or anchor confuses base rate with anchoring.
 
-**A542.** The tendency to overestimate how many other people share one's own beliefs, attitudes or behaviours [1]; the person treats their own views as typical of the majority [1]; this can lead to misperceiving social norms, such as believing most people support a policy simply because the person does [1]; it can also lead to inaccurate predictions of others' behaviour and a reduced understanding of differing views [1].
+**A558.** The tendency to overestimate how many other people share one's own beliefs, attitudes or behaviours [1]; the person treats their own views as typical of the majority [1]; this can lead to misperceiving social norms, such as believing most people support a policy simply because the person does [1]; it can also lead to inaccurate predictions of others' behaviour and a reduced understanding of differing views [1].
 <!-- id: psych12a2-hc-32 -->
 
 Explanation: Award a mark for the definition, a mark for treating one's own view as the majority's, and two marks for effects on judgement, such as misreading norms or mispredicting others. Answers that give a definition with one vague effect cap at two.
 
-**A543.** The belief that one can influence outcomes that are actually determined by chance [1]; e.g. a player who believes that choosing 'lucky' numbers improves their chance of winning a lottery [1].
+**A559.** The belief that one can influence outcomes that are actually determined by chance [1]; e.g. a player who believes that choosing 'lucky' numbers improves their chance of winning a lottery [1].
 <!-- id: psych12a2-hc-33 -->
 
 Explanation: First mark: believing you can influence outcomes that are actually down to chance. Second mark: a fitting example. Examples where skill genuinely affects the outcome don't illustrate the illusion.
 
-**A544.** Availability heuristic: likelihood is judged by how easily examples come to mind [1]; e.g. a resident who recalls several recent local burglaries overestimates the crime rate in their suburb [1]; representativeness heuristic: likelihood is judged by how closely something matches a prototype or category [1]; e.g. judging an unfamiliar man who is neatly dressed and punctual to be an accountant because he matches that stereotype [1].
+**A560.** Availability heuristic: likelihood is judged by how easily examples come to mind [1]; e.g. a resident who recalls several recent local burglaries overestimates the crime rate in their suburb [1]; representativeness heuristic: likelihood is judged by how closely something matches a prototype or category [1]; e.g. judging an unfamiliar man who is neatly dressed and punctual to be an accountant because he matches that stereotype [1].
 <!-- id: psych12a2-hc-34 -->
 
 Explanation: One mark for each heuristic's definition and one for each matching example, with different examples for each. Examples that could fit either heuristic, or reusing the same scenario, lose marks.
 
-**A545.** D. The availability heuristic: vivid, easily recalled examples seem more common
+**A561.** D. The availability heuristic: vivid, easily recalled examples seem more common
 <!-- id: vce-psych12-hb-c1 -->
 
 Explanation: Judgements of how likely something is are distorted by how easily examples come to mind. Driving is statistically far more dangerous per trip.
 
 #### Obedience
 
-**A546.** A. following the orders or commands of an authority figure
+**A562.** A. following the orders or commands of an authority figure
 <!-- id: psych12a2-ob-1 -->
 
 Explanation: Obedience is a form of social influence where a person complies with directions from an authority figure. A describes conformity.
 
-**A547.** D. Around 65%
+**A563.** D. Around 65%
 <!-- id: psych12a2-ob-2 -->
 
 Explanation: In the baseline study 65% of participants delivered the maximum shock, a far higher proportion than psychiatrists had predicted.
 
-**A548.** A. the experimenter left the room and gave instructions by telephone
+**A564.** A. the experimenter left the room and gave instructions by telephone
 <!-- id: psych12a2-ob-3 -->
 
 Explanation: Obedience fell when the authority figure was physically absent. The Yale setting added prestige and did not reduce obedience.
 
-**A549.** D. Participants experienced psychological distress and were deceived about the true purpose
+**A565.** D. Participants experienced psychological distress and were deceived about the true purpose
 <!-- id: psych12a2-ob-4 -->
 
 Explanation: Deception and the distress caused to participants raised concerns about informed consent and protection from harm. Debriefing was provided after the study.
 
-**A550.** A. The authority figure wears a uniform and appears legitimate
+**A566.** A. The authority figure wears a uniform and appears legitimate
 <!-- id: psych12a2-ob-5 -->
 
 Explanation: Legitimacy and symbols of authority such as a uniform increase obedience. B and C reduce it, and D (taking personal responsibility) also reduces it.
 
-**A551.** Authority figure physically present/close to the participant; prestigious or legitimate setting (e.g. Yale), lab coat; learner at a distance from the participant; gradual escalation of shocks (any two, each described).
+**A567.** Authority figure physically present/close to the participant; prestigious or legitimate setting (e.g. Yale), lab coat; learner at a distance from the participant; gradual escalation of shocks (any two, each described).
 <!-- id: psych12a2-ob-6 -->
 
 Explanation: One mark per factor, each described with how it raised obedience. Two factors from the same idea, such as lab coat and Yale, may count once. Personality traits aren't situational and don't earn marks.
 
-**A552.** Perceived legitimacy and expertise of the authority figure (doctor in a hospital setting); diffusion of responsibility, believing the doctor is responsible for the outcome; a third factor such as the pressure of hierarchy or gradual escalation; at least two reasons linked to the scenario.
+**A568.** Perceived legitimacy and expertise of the authority figure (doctor in a hospital setting); diffusion of responsibility, believing the doctor is responsible for the outcome; a third factor such as the pressure of hierarchy or gradual escalation; at least two reasons linked to the scenario.
 <!-- id: psych12a2-ob-7 -->
 
 Explanation: Award marks for two reasons drawn from obedience research, each linked to the nurse scenario, with a third mark for clear development. Reasons not tied to the hospital setting, or not from obedience research, earn less.
 
-**A553.** Breach identified, e.g. informed consent (participants were deceived), or protection from harm/withdrawal rights (participants were pressed to continue); explanation of how it is breached; modern approach, e.g. full debriefing, ethics committee approval, risk assessment, stopping at lower shock levels, or allowing withdrawal without pressure.
+**A569.** Breach identified, e.g. informed consent (participants were deceived), or protection from harm/withdrawal rights (participants were pressed to continue); explanation of how it is breached; modern approach, e.g. full debriefing, ethics committee approval, risk assessment, stopping at lower shock levels, or allowing withdrawal without pressure.
 <!-- id: psych12a2-ob-8 -->
 
 Explanation: A mark for naming the guideline, a mark for explaining how Milgram breached it, and a mark for a realistic modern safeguard. Naming deception without saying how consent was affected loses the explanation mark.
 
-**A554.** A. an actor who pretended to receive the shocks and gave scripted responses
+**A570.** A. an actor who pretended to receive the shocks and gave scripted responses
 <!-- id: psych12a2-ob-9 -->
 
 Explanation: The learner was a confederate who received no real shocks and followed a script of protests, while teachers believed he was a real volunteer. A genuine fellow volunteer in that role would have meant a real person receiving shocks, which Milgram avoided.
 
-**A555.** B. The draw was rigged so the real participant always became the teacher and the confederate the learner
+**A571.** B. The draw was rigged so the real participant always became the teacher and the confederate the learner
 <!-- id: psych12a2-ob-10 -->
 
 Explanation: The draw looked random but was fixed, so the real participant was always the teacher and the confederate always the learner. Genuine random allocation would have given each person an equal chance of either role, so the computer option misses what actually happened.
 
-**A556.** C. 30
+**A572.** C. 30
 <!-- id: psych12a2-ob-11 -->
 
 Explanation: Dividing 450 by 15 gives 30 switches, one for each 15-volt step. Choosing 15 confuses the number of switches with the lowest voltage on the generator.
 
-**A557.** D. 40 men aged 20 to 50 from a range of occupations, recruited through newspaper advertisements
+**A573.** D. 40 men aged 20 to 50 from a range of occupations, recruited through newspaper advertisements
 <!-- id: psych12a2-ob-12 -->
 
 Explanation: The baseline sample was 40 men aged 20 to 50 from varied occupations, recruited through newspaper advertising. The other options describe samples that Milgram did not use.
 
-**A558.** A. 21 of the 22 nurses were prepared to give an unauthorised dose on the phone order of an unknown doctor
+**A574.** A. 21 of the 22 nurses were prepared to give an unauthorised dose on the phone order of an unknown doctor
 <!-- id: psych12a2-ob-13 -->
 
 Explanation: 21 of 22 nurses were prepared to give twice the stated maximum dose when a doctor they did not know ordered it by telephone. The refusal and pharmacist options contradict the finding, and the physical presence option is wrong because the doctor was not on the ward.
 
-**A559.** B. seeing oneself as the agent of an authority figure, so responsibility is shifted to that authority
+**A575.** B. seeing oneself as the agent of an authority figure, so responsibility is shifted to that authority
 <!-- id: psych12a2-ob-14 -->
 
 Explanation: In an agentic state a person acts as the instrument of another's wishes and feels less responsible for what follows. Feeling personally responsible for every outcome describes the autonomous state, which Milgram contrasted with the agentic state.
 
-**A560.** C. conformity, because she changed her behaviour to match the majority
+**A576.** C. conformity, because she changed her behaviour to match the majority
 <!-- id: psych12a2-ob-15 -->
 
 Explanation: Conformity is changing behaviour to match a group majority without a direct order. Obedience requires a command from an authority figure, and no one in this scenario gives one.
 
-**A561.** D. women obeyed at roughly the same rate as men
+**A577.** D. women obeyed at roughly the same rate as men
 <!-- id: psych12a2-ob-16 -->
 
 Explanation: Milgram found that women obeyed at roughly the same rate as men, which challenged the idea that gender strongly affects obedience. The other options contradict this finding.
 
-**A562.** A. a human research ethics committee (HREC), which reviews a study before it begins
+**A578.** A. a human research ethics committee (HREC), which reviews a study before it begins
 <!-- id: psych12a2-ob-17 -->
 
 Explanation: Research involving humans in Australia is normally reviewed by a human research ethics committee before it begins, to assess risks and the consent process. The other bodies do not approve research ethics, and supervisor review alone is not independent.
 
-**A563.** B. It increases obedience, because the driver may feel less responsible for the outcome
+**A579.** B. It increases obedience, because the driver may feel less responsible for the outcome
 <!-- id: psych12a2-ob-18 -->
 
 Explanation: Shifting responsibility to an authority encourages an agentic state, so people feel less personally responsible and comply more. The option that reduces obedience reverses this effect, and the no-effect option ignores the situational factors Milgram identified.
 
-**A564.** C. nervous laughter, trembling and sweating
+**A580.** C. nervous laughter, trembling and sweating
 <!-- id: psych12a2-ob-19 -->
 
 Explanation: Many teachers showed distress through nervous laughter, trembling and sweating, yet most continued. The calm acceptance and cheering options misrepresent the observations, and immediate refusal was not the typical response.
 
-**A565.** D. the highest shock level the teacher was willing to administer
+**A581.** D. the highest shock level the teacher was willing to administer
 <!-- id: psych12a2-ob-20 -->
 
 Explanation: Obedience was measured as the highest shock level a teacher was prepared to administer, with 450 volts representing full obedience. The other options are not the measure Milgram used.
 
-**A566.** A. the authoritarian personality, a set of traits linked to submission to authority
+**A582.** A. the authoritarian personality, a set of traits linked to submission to authority
 <!-- id: psych12a2-ob-21 -->
 
 Explanation: Adorno and colleagues proposed the authoritarian personality, a dispositional explanation linking submission to authority with a set of traits. The agentic state is Milgram's situational concept, not a personality type.
 
-**A567.** C. was highly standardised, which allowed it to be replicated
+**A583.** C. was highly standardised, which allowed it to be replicated
 <!-- id: psych12a2-ob-22 -->
 
 Explanation: Standardised procedures, such as scripted prods and set shock levels, allowed other researchers to replicate the study. The other options are either false or describe weaknesses rather than strengths.
 
-**A568.** Teachers experienced conflict between their own values (not harming another person) and the experimenter's instructions [1]; continuing despite this shows that the authority's demands can override personal conscience, a key finding of the study [1].
+**A584.** Teachers experienced conflict between their own values (not harming another person) and the experimenter's instructions [1]; continuing despite this shows that the authority's demands can override personal conscience, a key finding of the study [1].
 <!-- id: psych12a2-ob-23 -->
 
 Explanation: One mark for the conflict between personal values and the experimenter's orders. One for explaining that continuing shows authority can override conscience. Saying participants were cruel misreads the study.
 
-**A569.** Obedience is following a direct order or command from an authority figure [1]; conformity is changing behaviour to match a group or majority without a direct order [1]; valid examples of each, e.g. a soldier following a commander's order (obedience) and a teenager adopting the clothing style of friends (conformity) [1].
+**A585.** Obedience is following a direct order or command from an authority figure [1]; conformity is changing behaviour to match a group or majority without a direct order [1]; valid examples of each, e.g. a soldier following a commander's order (obedience) and a teenager adopting the clothing style of friends (conformity) [1].
 <!-- id: psych12a2-ob-24 -->
 
 Explanation: One mark for each definition, and one for valid examples of both. The distinction rests on a direct order from authority versus matching a group. Examples where a peer gives an order blur the line and lose the third mark.
 
-**A570.** Strength: the standardised procedure (set shock levels, scripted prods and a confederate learner) allowed the study to be replicated [1]; strength: later replications have supported the general finding that ordinary people obey strongly, adding reliability [1]; limitation: the original sample was small and all male, limiting generalisability [1]; limitation: deception and psychological distress raise serious ethical concerns [1].
+**A586.** Strength: the standardised procedure (set shock levels, scripted prods and a confederate learner) allowed the study to be replicated [1]; strength: later replications have supported the general finding that ordinary people obey strongly, adding reliability [1]; limitation: the original sample was small and all male, limiting generalisability [1]; limitation: deception and psychological distress raise serious ethical concerns [1].
 <!-- id: psych12a2-ob-25 -->
 
 Explanation: Two strengths and two limitations, a mark each, with each point explained. Evaluate means weighing, so bare labels like 'ethical issues' without saying what they were earn less.
 
-**A571.** The prods were scripted instructions to continue (e.g. 'The experiment requires that you continue') [1]; they standardised the pressure so every participant received the same instructions, allowing fair comparison [1].
+**A587.** The prods were scripted instructions to continue (e.g. 'The experiment requires that you continue') [1]; they standardised the pressure so every participant received the same instructions, allowing fair comparison [1].
 <!-- id: psych12a2-ob-26 -->
 
 Explanation: First mark: the prods were scripted instructions to continue. Second mark: they standardised pressure across participants for fair comparison. Answers that describe the prods without their purpose earn one mark.
 
-**A572.** The study was stopped for ethical reasons, to reduce the risk of psychological harm to participants [1]; 150 volts is where the learner first protests and asks to be released, so the most distressing shocks were avoided [1]; obedience up to that point was similar to Milgram's original results, supporting the replicability of the findings [1].
+**A588.** The study was stopped for ethical reasons, to reduce the risk of psychological harm to participants [1]; 150 volts is where the learner first protests and asks to be released, so the most distressing shocks were avoided [1]; obedience up to that point was similar to Milgram's original results, supporting the replicability of the findings [1].
 <!-- id: psych12a2-ob-27 -->
 
 Explanation: A mark for stopping for ethical reasons, a mark for 150 volts being the learner's first protest, and a mark for obedience rates matching Milgram's. Saying the replication disproved Milgram reverses the finding.
 
-**A573.** An authority figure whose power is seen as rightful or accepted, for example because of their position, expertise or the institution they represent [1].
+**A589.** An authority figure whose power is seen as rightful or accepted, for example because of their position, expertise or the institution they represent [1].
 <!-- id: psych12a2-ob-28 -->
 
 Explanation: The mark needs authority seen as rightful or accepted, with a source such as position or institution. Defining it as anyone giving orders misses the legitimacy element.
 
-**A574.** Each step was only slightly higher than the last, so refusing at any point felt inconsistent with having already complied [1]; once teachers had continued through earlier levels they were committed to going on, a foot-in-the-door effect [1].
+**A590.** Each step was only slightly higher than the last, so refusing at any point felt inconsistent with having already complied [1]; once teachers had continued through earlier levels they were committed to going on, a foot-in-the-door effect [1].
 <!-- id: psych12a2-ob-29 -->
 
 Explanation: First mark: each step was only slightly higher, so refusing felt inconsistent. Second mark: earlier compliance built commitment, a foot-in-the-door effect. Answers that just say 'the shocks went up' without the commitment mechanism earn nothing.
 
-**A575.** Advantage: variables such as shock levels and prods can be controlled, so cause-and-effect conclusions and replication are possible [1]; limitation: the artificial setting may reduce ecological validity, so results may not generalise to everyday situations [1].
+**A591.** Advantage: variables such as shock levels and prods can be controlled, so cause-and-effect conclusions and replication are possible [1]; limitation: the artificial setting may reduce ecological validity, so results may not generalise to everyday situations [1].
 <!-- id: psych12a2-ob-30 -->
 
 Explanation: One mark for an advantage such as control allowing cause-and-effect claims, one for a limitation such as low ecological validity. Each needs a short consequence, not just the label.
 
-**A576.** Participants were ordinary people from varied occupations, and most obeyed to the maximum, suggesting obedience is common rather than limited to unusual personalities [1]; obedience changed substantially when situational features changed, such as the authority figure's presence or the learner's proximity, which fixed traits cannot explain [1]; so the situation is a key determinant of obedience [1].
+**A592.** Participants were ordinary people from varied occupations, and most obeyed to the maximum, suggesting obedience is common rather than limited to unusual personalities [1]; obedience changed substantially when situational features changed, such as the authority figure's presence or the learner's proximity, which fixed traits cannot explain [1]; so the situation is a key determinant of obedience [1].
 <!-- id: psych12a2-ob-31 -->
 
 Explanation: Award a mark for ordinary participants obeying, a mark for obedience shifting when situational features changed, and a mark for concluding the situation is key. Answers that ignore the variations, such as proximity, miss the strongest evidence.
 
-**A577.** D. The experimenter gave instructions by telephone instead of in person
+**A593.** D. The experimenter gave instructions by telephone instead of in person
 <!-- id: vce-psych12-ob-c1 -->
 
 Explanation: Obedience fell when the authority figure was absent; the original set-up (learner in another room, at Yale) gave about 65% full obedience.
 
 #### Conformity and group influence
 
-**A578.** D. adjusting one's behaviour or beliefs to match those of a group or social norm
+**A594.** D. adjusting one's behaviour or beliefs to match those of a group or social norm
 <!-- id: psych12a2-cg-1 -->
 
 Explanation: Conformity is changing behaviour or attitudes in response to real or imagined group pressure. A is obedience.
 
-**A579.** B. all other group members, who were confederates, gave the same incorrect answer
+**A595.** B. all other group members, who were confederates, gave the same incorrect answer
 <!-- id: psych12a2-cg-2 -->
 
 Explanation: The majority's unanimous incorrect responses led about a third of responses to be incorrect; having an ally who gave the right answer reduced conformity.
 
-**A580.** D. normative influence leading to compliance
+**A596.** D. normative influence leading to compliance
 <!-- id: psych12a2-cg-3 -->
 
 Explanation: Normative influence is the desire to be liked or accepted, producing outward conformity without private acceptance.
 
-**A581.** B. Having at least one other person disagree with the majority
+**A597.** B. Having at least one other person disagree with the majority
 <!-- id: psych12a2-cg-4 -->
 
 Explanation: Dissent from even one other person breaks unanimity and reduces conformity. Ambiguity increases conformity.
 
-**A582.** B. individuals put in less effort when working in a group than when working alone
+**A598.** B. individuals put in less effort when working in a group than when working alone
 <!-- id: psych12a2-cg-5 -->
 
 Explanation: Social loafing is reduced individual effort in a group, often because contributions are not individually identifiable.
 
-**A583.** Group size (conformity increases up to a point, e.g. 3 or 4 members); unanimity (a dissenter reduces conformity); also task ambiguity, group status or whether responses are public/private (any two, each described).
+**A599.** Group size (conformity increases up to a point, e.g. 3 or 4 members); unanimity (a dissenter reduces conformity); also task ambiguity, group status or whether responses are public/private (any two, each described).
 <!-- id: psych12a2-cg-6 -->
 
 Explanation: One mark per factor, and each must say how it changes conformity, such as a dissenter lowering it. Naming 'group size' without describing the effect earns no mark.
 
-**A584.** Social loafing; make individual contributions identifiable or assess them individually; use smaller groups or give each member a defined role; (any two strategies, linked to the concept).
+**A600.** Social loafing; make individual contributions identifiable or assess them individually; use smaller groups or give each member a defined role; (any two strategies, linked to the concept).
 <!-- id: psych12a2-cg-7 -->
 
 Explanation: A mark for naming social loafing, then a mark for each of two strategies linked to reducing it. Strategies such as 'tell her to work harder' don't address the cause and won't earn marks.
 
-**A585.** Normative influence: conforming to be accepted or avoid rejection by the group (e.g. wearing a brand because friends do); informational influence: conforming because the group is seen as having correct information in an ambiguous situation (e.g. copying others' choice of exit in an unfamiliar building); clear difference in motivation (belonging vs accuracy).
+**A601.** Normative influence: conforming to be accepted or avoid rejection by the group (e.g. wearing a brand because friends do); informational influence: conforming because the group is seen as having correct information in an ambiguous situation (e.g. copying others' choice of exit in an unfamiliar building); clear difference in motivation (belonging vs accuracy).
 <!-- id: psych12a2-cg-8 -->
 
 Explanation: One mark for each type with an example, and one for the clear difference in motive: belonging versus accuracy. Informational examples need an ambiguous situation, so unambiguous examples lose a mark.
 
-**A586.** B. informational influence, where people look to others to judge an ambiguous situation
+**A602.** B. informational influence, where people look to others to judge an ambiguous situation
 <!-- id: psych12a2-cg-9 -->
 
 Explanation: The light gave no objective reference point, so the situation was ambiguous and participants used others' estimates as a guide to accuracy. Normative influence is wrong because the aim was to be right, not to be accepted by the group.
 
-**A587.** C. collectivist cultures, which emphasise group harmony and belonging
+**A603.** C. collectivist cultures, which emphasise group harmony and belonging
 <!-- id: psych12a2-cg-10 -->
 
 Explanation: Collectivist cultures value group harmony and interdependence, so their members are more inclined to align with the group. Individualist cultures tend to show lower conformity, so a similar rate in every culture is also wrong.
 
-**A588.** D. decreased, showing social loafing
+**A604.** D. decreased, showing social loafing
 <!-- id: psych12a2-cg-11 -->
 
 Explanation: Output per person fell as group size grew, which is the reduction in individual effort known as social loafing. An increase in per-person output would be the opposite of loafing, and no change would mean group size had no effect.
 
-**A589.** B. group discussion to strengthen members' initial shared views, so the group decision becomes more extreme than the average individual decision
+**A605.** B. group discussion to strengthen members' initial shared views, so the group decision becomes more extreme than the average individual decision
 <!-- id: psych12a2-cg-12 -->
 
 Explanation: Discussion pushes the group towards a more extreme version of the view its members already shared, whether that view was cautious or risky. A compromise between extremes is a different process and is not what polarisation describes.
 
-**A590.** A. an illusion of invulnerability, in which members believe the group cannot make a serious mistake
+**A606.** A. an illusion of invulnerability, in which members believe the group cannot make a serious mistake
 <!-- id: psych12a2-cg-13 -->
 
 Explanation: Groupthink includes an illusion of invulnerability, in which members believe the group cannot make a serious mistake. The other options describe open, critical decision making, which is the opposite of groupthink.
 
-**A591.** C. are anonymous in a large crowd and feel less personally accountable
+**A607.** C. are anonymous in a large crowd and feel less personally accountable
 <!-- id: psych12a2-cg-14 -->
 
 Explanation: Anonymity in a crowd reduces self-awareness and personal accountability, which can weaken normal restraint. Being identifiable or working alone with personal goals increases self-awareness, so these options describe conditions that reduce deindividuation.
 
-**A592.** B. lower than when answers were given publicly
+**A608.** B. lower than when answers were given publicly
 <!-- id: psych12a2-cg-15 -->
 
 Explanation: Responding publicly increases conformity because participants fear disapproval, and private responding removes some of that pressure. Private responding reduces conformity but does not remove it entirely, so 'eliminated entirely' is a common overstatement.
 
-**A593.** C. is consistent and confident in its position over time
+**A609.** C. is consistent and confident in its position over time
 <!-- id: psych12a2-cg-16 -->
 
 Explanation: Consistency over time makes a minority appear confident and can lead the majority to reconsider its view. Random or inconsistent answers reduce the minority's credibility, so they are a common mistake.
 
-**A594.** A. 12
+**A610.** A. 12
 <!-- id: psych12a2-cg-17 -->
 
 Explanation: Asch used 18 trials, of which 12 were critical trials with unanimous incorrect answers from confederates and 6 were neutral. Using all 18 trials, or counting only the 6 neutral ones, are the common errors.
 
-**A595.** D. 33%
+**A611.** D. 33%
 <!-- id: psych12a2-cg-18 -->
 
 Explanation: 4 ÷ 12 = 0.33, so 33%. Dividing by all 18 trials gives 22%, which wrongly includes the neutral trials where conformity could not occur.
 
-**A596.** B. informational influence, as passengers use others' inaction as evidence about the situation
+**A612.** B. informational influence, as passengers use others' inaction as evidence about the situation
 <!-- id: psych12a2-cg-19 -->
 
 Explanation: Passengers treat others' lack of response as evidence about how serious the situation is, which is informational influence in an ambiguous setting. Normative influence would apply if the main concern were being judged by others rather than finding out what is happening.
 
-**A597.** C. they knew the correct answer but gave the group's answer to avoid looking foolish
+**A613.** C. they knew the correct answer but gave the group's answer to avoid looking foolish
 <!-- id: psych12a2-cg-20 -->
 
 Explanation: Asch's interviews revealed that some participants knew the correct answer but gave the group's answer to avoid looking foolish. This shows that conformity can occur without any change in private belief.
 
-**A598.** A. a task that team members see as meaningful and important
+**A614.** A. a task that team members see as meaningful and important
 <!-- id: psych12a2-cg-21 -->
 
 Explanation: People loaf less when the task matters to them, because their own motivation rises. Measuring only the group total and sharing rewards regardless of effort encourage loafing, so they are the wrong direction.
 
-**A599.** B. compliance
+**A615.** B. compliance
 <!-- id: psych12a2-cg-22 -->
 
 Explanation: Compliance is changing behaviour to gain a reward or avoid punishment without private acceptance, and here the goggles are worn only when observed. Internalisation would mean genuinely accepting the rule, and informational influence would apply only if the worker were unsure what was safe.
 
-**A600.** D. the need to be liked and accepted by others
+**A616.** D. the need to be liked and accepted by others
 <!-- id: psych12a2-cg-23 -->
 
 Explanation: The need to be liked and accepted underlies normative influence, while the need for accurate information underlies informational influence. Independence and obedience are not the second need in this model, so they are tempting but wrong.
 
-**A601.** C. about 75%
+**A617.** C. about 75%
 <!-- id: psych12a2-cg-24 -->
 
 Explanation: Asch found that about three-quarters of participants conformed at least once, even though on average only about a third of critical responses were incorrect.
 
-**A602.** A. highly cohesive, isolated from outside opinions and under time pressure
+**A618.** A. highly cohesive, isolated from outside opinions and under time pressure
 <!-- id: psych12a2-cg-25 -->
 
 Explanation: Janis linked groupthink to high cohesion, isolation from outside views, a directive leader and time pressure, which together discourage members from voicing doubts. The other options describe conditions that promote critical thinking, so they are tempting but wrong.
 
-**A603.** A naive participant was seated among confederates who had been instructed in advance to give answers [1]; the group judged which of three comparison lines matched a standard line over 18 trials [1]; on the 12 critical trials the confederates unanimously gave the same incorrect answer, and the participant usually answered last [1].
+**A619.** A naive participant was seated among confederates who had been instructed in advance to give answers [1]; the group judged which of three comparison lines matched a standard line over 18 trials [1]; on the 12 critical trials the confederates unanimously gave the same incorrect answer, and the participant usually answered last [1].
 <!-- id: psych12a2-cg-26 -->
 
 Explanation: Award marks for a naive participant among confederates, the line-matching task over trials, and confederates giving unanimous wrong answers on critical trials. Omitting that the participant answered near the end, or the critical trials, loses detail marks.
 
-**A604.** Compliance: changing behaviour to gain a reward or avoid punishment, without private acceptance [1]; identification: adopting behaviour to maintain a satisfying relationship with a respected person or group, with private beliefs possibly unchanged [1]; internalisation: genuinely accepting the belief or behaviour, so it is maintained even when no one is watching [1]; the key difference is motivation and permanence, as compliance and identification depend on the social context while internalisation depends on the person's own values [1].
+**A620.** Compliance: changing behaviour to gain a reward or avoid punishment, without private acceptance [1]; identification: adopting behaviour to maintain a satisfying relationship with a respected person or group, with private beliefs possibly unchanged [1]; internalisation: genuinely accepting the belief or behaviour, so it is maintained even when no one is watching [1]; the key difference is motivation and permanence, as compliance and identification depend on the social context while internalisation depends on the person's own values [1].
 <!-- id: psych12a2-cg-27 -->
 
 Explanation: One mark per process, each with its motive and whether private beliefs change, plus a mark for the key difference in permanence. Treating identification and compliance as the same thing is the usual error.
 
-**A605.** Diffusion of responsibility: each bystander feels less personally responsible for acting, so responsibility is shared among those present [1]; informational influence: bystanders look to one another, see no one acting, and conclude that help is not needed [1].
+**A621.** Diffusion of responsibility: each bystander feels less personally responsible for acting, so responsibility is shared among those present [1]; informational influence: bystanders look to one another, see no one acting, and conclude that help is not needed [1].
 <!-- id: psych12a2-cg-28 -->
 
 Explanation: First mark: diffusion of responsibility. Second mark: looking to others and concluding help isn't needed. Two explanations that both describe shared responsibility count once.
 
-**A606.** Anonymity in a crowd reduces a person's sense of individual identity and accountability [1]; lower self-awareness weakens normal self-restraint and personal moral standards [1]; the crowd's emotional arousal and norms can then encourage behaviour, such as vandalism, that the person would not normally perform [1].
+**A622.** Anonymity in a crowd reduces a person's sense of individual identity and accountability [1]; lower self-awareness weakens normal self-restraint and personal moral standards [1]; the crowd's emotional arousal and norms can then encourage behaviour, such as vandalism, that the person would not normally perform [1].
 <!-- id: psych12a2-cg-29 -->
 
 Explanation: A mark for anonymity reducing individual identity, a mark for lowered self-awareness weakening restraint, and a mark for crowd norms prompting antisocial acts. Answers that only say people copy each other describe conformity, not deindividuation.
 
-**A607.** Self-censorship: the directors with doubts keep quiet [1]; pressure on dissenters: the chair labels critics as disloyal [1]; illusion of unanimity: the board treats silence as agreement [1].
+**A623.** Self-censorship: the directors with doubts keep quiet [1]; pressure on dissenters: the chair labels critics as disloyal [1]; illusion of unanimity: the board treats silence as agreement [1].
 <!-- id: psych12a2-cg-30 -->
 
 Explanation: One mark per symptom, each named and linked to a detail in the scenario. Symptoms not shown in the scenario, such as stereotyping outsiders, don't earn marks even if they're valid symptoms of groupthink.
 
-**A608.** Conformity: changing behaviour or beliefs to match a group or social norm, without a direct order [1]; obedience: following a direct order from an authority figure [1]; example of conformity: a student wears the same style of clothing as her friends to fit in [1]; example of obedience: a nurse gives a patient a medication dose because a doctor instructs it [1].
+**A624.** Conformity: changing behaviour or beliefs to match a group or social norm, without a direct order [1]; obedience: following a direct order from an authority figure [1]; example of conformity: a student wears the same style of clothing as her friends to fit in [1]; example of obedience: a nurse gives a patient a medication dose because a doctor instructs it [1].
 <!-- id: psych12a2-cg-31 -->
 
 Explanation: Two marks for definitions and two for examples, one of each type. The conformity example must lack a direct order and the obedience example must have one. Swapping the examples loses both example marks.
 
-**A609.** An estimate formed through group interaction continued to be used by participants when they were later tested alone [1]; this showed the norm had been accepted privately, not just displayed for others [1]; participants relied on the group's estimate as a guide to accuracy because the task was ambiguous [1].
+**A625.** An estimate formed through group interaction continued to be used by participants when they were later tested alone [1]; this showed the norm had been accepted privately, not just displayed for others [1]; participants relied on the group's estimate as a guide to accuracy because the task was ambiguous [1].
 <!-- id: psych12a2-cg-32 -->
 
 Explanation: A mark for the group estimate persisting when tested alone, a mark for this showing private acceptance, and a mark for the ambiguous task explaining reliance on the group. Confusing Sherif's study with Asch's lines is a common error.
 
-**A610.** An actor who secretly works with the researcher and gives pre-arranged answers [1].
+**A626.** An actor who secretly works with the researcher and gives pre-arranged answers [1].
 <!-- id: psych12a2-cg-33 -->
 
 Explanation: The mark needs someone working secretly with the researcher and giving pre-arranged answers. Calling them a participant in the study misses that they're part of the setup.
 
-**A611.** Average output = 28 ÷ 4 = 7 units per student [1]; this is less than the 10 units each student produced alone [1]; the reduction in individual effort in a group is consistent with social loafing [1].
+**A627.** Average output = 28 ÷ 4 = 7 units per student [1]; this is less than the 10 units each student produced alone [1]; the reduction in individual effort in a group is consistent with social loafing [1].
 <!-- id: psych12a2-cg-34 -->
 
 Explanation: First mark: 28 ÷ 4 = 7 units each. Second mark: comparing 7 with 10. Third mark: concluding this fits social loafing. Calculating the group total difference without the per-student average loses the first mark.
 
-**A612.** Limitation: the task was artificial and low-stakes, so it has low ecological validity [1]; limitation: the sample was an all-male group of American college students, so the findings may not generalise to women or other cultures [1]; strength: the controlled procedure and clear measure of incorrect answers allowed reliable comparison across conditions [1]; limitation: participants were deceived by confederates and may have experienced stress, raising ethical concerns [1].
+**A628.** Limitation: the task was artificial and low-stakes, so it has low ecological validity [1]; limitation: the sample was an all-male group of American college students, so the findings may not generalise to women or other cultures [1]; strength: the controlled procedure and clear measure of incorrect answers allowed reliable comparison across conditions [1]; limitation: participants were deceived by confederates and may have experienced stress, raising ethical concerns [1].
 <!-- id: psych12a2-cg-35 -->
 
 Explanation: Four points, a mark each, mixing strengths and limitations with brief explanations. The question asks about everyday life, so ecological validity should feature. Listing four limitations without any strength makes the evaluation one-sided.
 
-**A613.** Appointing a devil's advocate to challenge the proposal [1], which encourages critical discussion and reduces the pressure to agree [1]; asking members to form and record independent views before the group discusses the issue [1], so that doubts are voiced rather than suppressed [1].
+**A629.** Appointing a devil's advocate to challenge the proposal [1], which encourages critical discussion and reduces the pressure to agree [1]; asking members to form and record independent views before the group discusses the issue [1], so that doubts are voiced rather than suppressed [1].
 <!-- id: psych12a2-cg-36 -->
 
 Explanation: One mark for each strategy and one for explaining how each counters groupthink. Two strategies that both amount to 'encourage discussion' count once.
 
-**A614.** C. One other group member (a confederate) gave the correct answer
+**A630.** C. One other group member (a confederate) gave the correct answer
 <!-- id: vce-psych12-cg-c1 -->
 
 Explanation: A single dissenter breaks the group's unanimity, reducing normative pressure. Answering privately also reduces conformity.
+
+#### Media influences and independence
+
+**A631.** D. upward social comparison
+<!-- id: vce-psych12-media-influences-and-independence-1 -->
+
+Explanation: Upward comparison is comparing yourself with people who seem better off. Posts often show only the best moments.
+
+**A632.** D. People with a rare illness can find support from others who share it
+<!-- id: vce-psych12-media-influences-and-independence-2 -->
+
+Explanation: Media can connect people who would otherwise be isolated.
+
+**A633.** B. Occasional, unpredictable rewards strengthen the habit of checking
+<!-- id: vce-psych12-media-influences-and-independence-3 -->
+
+Explanation: A reward that might come at any moment encourages repeated checking. This is one reason for concern about addictive use.
+
+**A634.** D. Deliberately acting against a group’s norms
+<!-- id: vce-psych12-media-influences-and-independence-4 -->
+
+Explanation: An anti-conformist reacts against the group. An independent person decides without being controlled by it.
+
+**A635.** B. He wears blue shoes because they are the most comfortable
+<!-- id: vce-psych12-media-influences-and-independence-5 -->
+
+Explanation: Independence is based on his own reasons. In anti-conformity, the group still controls the behaviour, but in reverse.
+
+**A636.** A. Having at least one other person who openly disagrees with the group
+<!-- id: vce-psych12-media-influences-and-independence-6 -->
+
+Explanation: An ally breaks the group’s unanimity. In conformity research, even one dissenter greatly reduced conformity.
+
+**A637.** A. More hours of use tended to go with lower wellbeing scores
+<!-- id: vce-psych12-media-influences-and-independence-7 -->
+
+Explanation: Correlation doesn’t show cause. Teenagers with low wellbeing might also use social media more.
+
+**A638.** Positive: quick access to information helps people make informed decisions, such as preparing for a storm [1]; negative: repeated exposure to distressing or false stories can increase anxiety or lead to poor choices [1].
+<!-- id: vce-psych12-media-influences-and-independence-8 -->
+
+Explanation: Name the behaviour or feeling that changes, not only the feature of the media.
+
+**A639.** Users see little information that challenges their view [1]; hearing the same opinion often makes it seem more common and more certain (confirmation bias) [1]; so discussion among like-minded people can make the group’s attitudes more extreme (group polarisation) [1].
+<!-- id: vce-psych12-media-influences-and-independence-9 -->
+
+Explanation: This links media use to ideas from social cognition and group behaviour.
+
+**A640.** They could write down their own reasons before the discussion [1]; this makes it easier to notice whether later changes are due to evidence or to pressure [1]; they could ask others to explain the evidence for each point [1]; this shifts attention from how many people agree to how strong the reasons are [1].
+<!-- id: vce-psych12-media-influences-and-independence-10 -->
+
+Explanation: A strategy and an explanation are needed each time.
+
+**A641.** Independence is deciding by your own judgement, whether or not the result matches the group [1]; anti-conformity is deliberately doing the opposite of the group [1]; an anti-conformist’s behaviour still depends on what the group does, so the group is influencing it [1].
+<!-- id: vce-psych12-media-influences-and-independence-11 -->
+
+Explanation: A useful test is to ask whether the person would change if the group changed.
+
+**A642.** Randomly allocate volunteers to a two-week break or to normal use, and measure mood before and after with the same questionnaire [1]; obtain informed consent (with a parent or guardian’s consent for minors) and keep data confidential [1]; allow participants to withdraw, and give details of support services [1]; limitation: participants know which group they are in, so expectations may change their mood ratings [1].
+<!-- id: vce-psych12-media-influences-and-independence-c1 -->
+
+Explanation: Other limitations include self-report and participants who don’t keep to the break.
 
 ### Unit 2 AOS 2: Perception
 
 #### Sensation and the visual system
 
-**A615.** D. the detection and initial registration of stimulus energy by sensory receptors
+**A643.** D. the detection and initial registration of stimulus energy by sensory receptors
 <!-- id: psych12a2-sv-1 -->
 
 Explanation: Sensation involves receptors detecting stimulus energy and converting it into neural signals; perception is the interpretation of those signals.
 
-**A616.** C. Retina
+**A644.** C. Retina
 <!-- id: psych12a2-sv-2 -->
 
 Explanation: The retina contains the photoreceptors (rods and cones). The cornea and lens focus light and the optic nerve carries signals to the brain.
 
-**A617.** D. more sensitive to low light and found mainly in the periphery of the retina
+**A645.** D. more sensitive to low light and found mainly in the periphery of the retina
 <!-- id: psych12a2-sv-3 -->
 
 Explanation: Rods function in dim light and are concentrated in the periphery; cones are concentrated in the fovea and are responsible for colour and detail.
 
-**A618.** D. accommodation
+**A646.** D. accommodation
 <!-- id: psych12a2-sv-4 -->
 
 Explanation: Accommodation is the adjustment of the lens shape. Transduction is the conversion of light energy to neural signals.
 
-**A619.** B. dark adaptation as rods become more sensitive
+**A647.** B. dark adaptation as rods become more sensitive
 <!-- id: psych12a2-sv-5 -->
 
 Explanation: Dark adaptation involves increased sensitivity of rods, taking several minutes. Light adaptation is the reverse.
 
-**A620.** Light enters through the cornea and passes through the pupil and lens (focused by accommodation); falls on the retina where rods and cones detect it (transduction into neural signals); signals travel via bipolar and ganglion cells through the optic nerve; to the thalamus and then the visual cortex in the occipital lobe.
+**A648.** Light enters through the cornea and passes through the pupil and lens (focused by accommodation); falls on the retina where rods and cones detect it (transduction into neural signals); signals travel via bipolar and ganglion cells through the optic nerve; to the thalamus and then the visual cortex in the occipital lobe.
 <!-- id: psych12a2-sv-6 -->
 
 Explanation: Award marks for the path through cornea, pupil and lens, transduction by rods and cones in the retina, travel via the optic nerve, and arrival at the visual cortex via the thalamus. Getting the order wrong or omitting transduction loses marks.
 
-**A621.** The fovea contains a high density of cones, which provide sharp detail and colour vision, so reading is impaired; the periphery of the retina has mostly rods, which remain intact; rods detect motion and low-light stimuli in the periphery.
+**A649.** The fovea contains a high density of cones, which provide sharp detail and colour vision, so reading is impaired; the periphery of the retina has mostly rods, which remain intact; rods detect motion and low-light stimuli in the periphery.
 <!-- id: psych12a2-sv-7 -->
 
 Explanation: One mark for the fovea's concentration of cones giving detail, one for peripheral rods being intact, and one for rods detecting motion. Saying rods give colour vision reverses their roles.
 
-**A622.** Sensation: detection of light by photoreceptors and conversion into neural signals; perception: the brain's organisation and interpretation of these signals, e.g. recognising a face.
+**A650.** Sensation: detection of light by photoreceptors and conversion into neural signals; perception: the brain's organisation and interpretation of these signals, e.g. recognising a face.
 <!-- id: psych12a2-sv-8 -->
 
 Explanation: One mark for sensation as detecting light and converting it into neural signals, one for perception as interpreting those signals. Visual examples are expected; general definitions with no visual link may lose a mark.
 
-**A623.** A. cornea
+**A651.** A. cornea
 <!-- id: psych12a2-sv-9 -->
 
 Explanation: The cornea bends incoming light and supplies about two-thirds of the eye's focusing power. The lens makes fine adjustments, the pupil is only an opening, and the retina is where light is detected.
 
-**A624.** B. the opening in the iris through which light passes into the eye
+**A652.** B. the opening in the iris through which light passes into the eye
 <!-- id: psych12a2-sv-10 -->
 
 Explanation: The pupil is the opening in the centre of the iris, and the iris muscles change its size to regulate the light entering the eye. The coloured ring is the iris itself, and lens shape is changed by the ciliary muscles, not by the iris.
 
-**A625.** C. the optic nerve leaves the eye at a point with no photoreceptors
+**A653.** C. the optic nerve leaves the eye at a point with no photoreceptors
 <!-- id: psych12a2-sv-11 -->
 
 Explanation: The optic disc, where the optic nerve leaves the eye, has no rods or cones, so light falling there is not detected. A tempting wrong answer is the claim about the fovea, but the fovea is made up of cones rather than rods.
 
-**A626.** D. sclera
+**A654.** D. sclera
 <!-- id: psych12a2-sv-12 -->
 
 Explanation: The sclera is the tough white outer layer of the eyeball. The retina is the light-sensitive inner layer, the iris controls pupil size, and the choroid is the layer that carries blood to the retina.
 
-**A627.** A. the ciliary muscles contract, making the lens thicker and more curved
+**A655.** A. the ciliary muscles contract, making the lens thicker and more curved
 <!-- id: psych12a2-sv-13 -->
 
 Explanation: Contracting the ciliary muscles slackens the suspensory ligaments, so the lens rounds up and gains focusing power for near objects. Relaxed ciliary muscles flatten the lens for distant objects, and turning both eyes inward is convergence, not a change in the lens.
 
-**A628.** B. the central region of the retina with the highest concentration of cones and the sharpest vision
+**A656.** B. the central region of the retina with the highest concentration of cones and the sharpest vision
 <!-- id: psych12a2-sv-14 -->
 
 Explanation: The fovea is a small central region packed with cones, which gives the sharpest vision and colour detail. Rods are concentrated in the periphery rather than the fovea, which is why a faint object is often seen better when looked at slightly to one side.
 
-**A629.** C. sensory adaptation
+**A657.** C. sensory adaptation
 <!-- id: psych12a2-sv-15 -->
 
 Explanation: Sensory adaptation is a decline in responsiveness to a constant, unchanging stimulus, so the hum fades from awareness. Transduction is the conversion of energy into neural signals, accommodation is a change in lens shape, and perceptual constancy describes stable perception of objects despite changes in the sensory input.
 
-**A630.** D. the wavelengths of light each type responds to most strongly
+**A658.** D. the wavelengths of light each type responds to most strongly
 <!-- id: psych12a2-sv-16 -->
 
 Explanation: The three cone types respond most strongly to short, medium and long wavelengths (roughly blue, green and red), which underlies trichromatic colour vision. Size, location and adaptation speed do not separate the cone types.
 
-**A631.** A. fibres from the nasal half of each retina cross to the opposite side of the brain
+**A659.** A. fibres from the nasal half of each retina cross to the opposite side of the brain
 <!-- id: psych12a2-sv-17 -->
 
 Explanation: At the optic chiasm, nasal fibres from each retina cross over, so each hemisphere receives signals from the opposite visual field. A tempting wrong answer is that each eye sends all its fibres to the same side, which ignores this crossing.
 
-**A632.** B. red from green
+**A660.** B. red from green
 <!-- id: psych12a2-sv-18 -->
 
 Explanation: Medium-wavelength (green-sensitive) cones are needed to separate red from green signals, so losing them causes red-green colour deficiency. Losing short-wavelength cones affects blue-yellow discrimination, and rods detect light intensity rather than colour.
 
-**A633.** C. It occurs quickly, as photoreceptors reduce their sensitivity in bright light.
+**A661.** C. It occurs quickly, as photoreceptors reduce their sensitivity in bright light.
 <!-- id: psych12a2-sv-19 -->
 
 Explanation: Light adaptation is a reduction in photoreceptor sensitivity in bright conditions, and it happens within minutes, much faster than dark adaptation. The pupil does change size, but that reflex is separate and does not define light adaptation.
 
-**A634.** D. greater sensitivity to dim light but poorer detail in the periphery
+**A662.** D. greater sensitivity to dim light but poorer detail in the periphery
 <!-- id: psych12a2-sv-20 -->
 
 Explanation: Pooling signals from many rods makes the periphery very sensitive to dim light, but the pooled signal cannot show fine detail. The foveal cones have more direct connections, giving detailed vision that needs brighter light.
 
-**A635.** A. receive signals from photoreceptors and pass them on to ganglion cells
+**A663.** A. receive signals from photoreceptors and pass them on to ganglion cells
 <!-- id: psych12a2-sv-21 -->
 
 Explanation: Bipolar cells form the middle relay layer, passing signals from the photoreceptors forward to the ganglion cells. The photopigment is contained in the photoreceptors themselves, and the thalamus receives visual signals through the optic nerve rather than directly from bipolar cells.
 
-**A636.** B. occipital lobe
+**A664.** B. occipital lobe
 <!-- id: psych12a2-sv-22 -->
 
 Explanation: The primary visual cortex lies at the back of the brain in the occipital lobe. The temporal and parietal lobes contain other visual processing areas, while the frontal lobe is mainly involved in planning and movement.
 
-**A637.** C. lateral geniculate nucleus of the thalamus
+**A665.** C. lateral geniculate nucleus of the thalamus
 <!-- id: psych12a2-sv-23 -->
 
 Explanation: Visual signals synapse in the lateral geniculate nucleus of the thalamus before being sent on to the primary visual cortex. The hypothalamus, hippocampus and cerebellum are involved in other functions such as regulation, memory and coordination.
 
-**A638.** D. convergence
+**A666.** D. convergence
 <!-- id: psych12a2-sv-24 -->
 
 Explanation: Convergence is the inward turning of both eyes for a near object. Accommodation is the lens changing shape, transduction is the conversion of light energy into neural signals, and adaptation is a change in sensitivity.
 
-**A639.** A. Light must pass through the ganglion and bipolar cell layers before reaching the photoreceptors.
+**A667.** A. Light must pass through the ganglion and bipolar cell layers before reaching the photoreceptors.
 <!-- id: psych12a2-sv-25 -->
 
 Explanation: In the retina, light passes through the ganglion and bipolar cell layers before reaching the photoreceptors, which lie at the back next to the pigment layer and choroid. Students often assume light hits the photoreceptors first, which is not the case.
 
-**A640.** B. vitreous humour
+**A668.** B. vitreous humour
 <!-- id: psych12a2-sv-26 -->
 
 Explanation: The vitreous humour fills the main chamber behind the lens and supports the eyeball's shape. The aqueous humour fills the chamber in front of the lens, while the choroid and cornea are tissue layers rather than fluids.
 
-**A641.** C. carries neural signals from the retina to the brain
+**A669.** C. carries neural signals from the retina to the brain
 <!-- id: psych12a2-sv-27 -->
 
 Explanation: The optic nerve is a bundle of ganglion cell axons that transmits visual signals from the retina to the brain. Transduction occurs in the photoreceptors, focusing is done by the cornea and lens, and light entry is controlled by the iris.
 
-**A642.** The iris contracts or relaxes its muscles to change the size of the pupil [1]; the pupil constricts in bright light to limit the light entering, and dilates in dim light to admit more [1].
+**A670.** The iris contracts or relaxes its muscles to change the size of the pupil [1]; the pupil constricts in bright light to limit the light entering, and dilates in dim light to admit more [1].
 <!-- id: psych12a2-sv-28 -->
 
 Explanation: First mark: iris muscles change pupil size. Second mark: constriction in bright light, dilation in dim light. Reversing the direction of the change loses the second mark.
 
-**A643.** The cornea bends incoming light and provides most of the eye's focusing power [1]; the lens makes fine adjustments to the focus [1]; the ciliary muscles change the shape of the lens so that light from objects at different distances is focused on the retina [1].
+**A671.** The cornea bends incoming light and provides most of the eye's focusing power [1]; the lens makes fine adjustments to the focus [1]; the ciliary muscles change the shape of the lens so that light from objects at different distances is focused on the retina [1].
 <!-- id: psych12a2-sv-29 -->
 
 Explanation: A mark for the cornea doing most of the bending, a mark for the lens fine-tuning, and a mark for the ciliary muscles changing lens shape for near and far objects. Crediting the lens with most of the focusing power is a common error.
 
-**A644.** The blind spot in each eye falls in a different part of the visual field, so the other eye detects that region [1]; the brain also fills in the gap using information from the surrounding visual field [1].
+**A672.** The blind spot in each eye falls in a different part of the visual field, so the other eye detects that region [1]; the brain also fills in the gap using information from the surrounding visual field [1].
 <!-- id: psych12a2-sv-30 -->
 
 Explanation: One mark for each eye's blind spot covering a different part of the field, so the other eye fills it. One for the brain filling in from surrounding information. Saying the blind spot moves around is inaccurate.
 
-**A645.** Faint light is detected mainly by rods [1]; rods are concentrated in the periphery of the retina and are largely absent from the fovea [1]; looking to the side places the image of the star on the rod-rich periphery, increasing sensitivity [1].
+**A673.** Faint light is detected mainly by rods [1]; rods are concentrated in the periphery of the retina and are largely absent from the fovea [1]; looking to the side places the image of the star on the rod-rich periphery, increasing sensitivity [1].
 <!-- id: psych12a2-sv-31 -->
 
 Explanation: Award a mark for rods detecting faint light, a mark for rods being concentrated in the periphery and absent from the fovea, and a mark for looking aside landing the image on rods. Mixing up rods and cones loses all three.
 
-**A646.** The right visual cortex receives information from the left visual field of both eyes [1]; at the optic chiasm, fibres from the nasal half of each retina cross to the opposite hemisphere, sending left visual field signals to the right hemisphere [1]; damage therefore causes loss of vision in the left visual field of both eyes [1].
+**A674.** The right visual cortex receives information from the left visual field of both eyes [1]; at the optic chiasm, fibres from the nasal half of each retina cross to the opposite hemisphere, sending left visual field signals to the right hemisphere [1]; damage therefore causes loss of vision in the left visual field of both eyes [1].
 <!-- id: psych12a2-sv-32 -->
 
 Explanation: One mark for the right cortex receiving the left visual field, one for nasal fibres crossing at the optic chiasm, and one for the resulting loss in the left field of both eyes. Saying only the left eye is affected is the most common error.
 
-**A647.** Transduction is the conversion of light energy into neural signals by photoreceptors in the retina [1]; accommodation is the change in lens shape that allows light from objects at different distances to be focused on the retina [1].
+**A675.** Transduction is the conversion of light energy into neural signals by photoreceptors in the retina [1]; accommodation is the change in lens shape that allows light from objects at different distances to be focused on the retina [1].
 <!-- id: psych12a2-sv-33 -->
 
 Explanation: One mark per process. Transduction converts light to neural signals in photoreceptors; accommodation changes lens shape to focus. Describing accommodation as the pupil changing size confuses it with the iris response.
 
-**A648.** The area of the external world that can be seen at one moment when the eyes are fixed on a single point [1].
+**A676.** The area of the external world that can be seen at one moment when the eyes are fixed on a single point [1].
 <!-- id: psych12a2-sv-34 -->
 
 Explanation: The mark needs the area visible at one moment with the eyes fixed on a point. Defining it as everything a person can see by moving their eyes or head is too broad.
 
-**A649.** Loss of colour vision, because cones are required to detect colour [1]; reduced visual acuity and detail, because cones are concentrated in the fovea and are needed for sharp vision [1].
+**A677.** Loss of colour vision, because cones are required to detect colour [1]; reduced visual acuity and detail, because cones are concentrated in the fovea and are needed for sharp vision [1].
 <!-- id: psych12a2-sv-35 -->
 
 Explanation: One mark per effect, each with its reason: no colour vision because cones detect colour, and reduced acuity because cones fill the fovea. Saying night vision would be lost is wrong, since rods are normal.
 
-**A650.** The claim is incorrect [1]; rods do not detect colour, as colour vision requires cones [1]; in low light cones are much less active, so colours appear faded and the scene is seen mainly in shades of grey [1].
+**A678.** The claim is incorrect [1]; rods do not detect colour, as colour vision requires cones [1]; in low light cones are much less active, so colours appear faded and the scene is seen mainly in shades of grey [1].
 <!-- id: psych12a2-sv-36 -->
 
 Explanation: Award a mark for judging the claim incorrect, a mark for rods not detecting colour, and a mark for colours fading at night as cones become less active. Agreeing with the claim, or giving no judgement, loses the first mark.
 
-**A651.** The iris muscles dilate the pupil within seconds, letting more light reach the retina [1]; this is a fast reflex that changes the amount of light entering the eye [1]; rods and cones increase their sensitivity through regeneration of photopigment, which takes minutes to around 30 minutes [1]; so overall sensitivity adjusts much more slowly than the pupil does [1].
+**A679.** The iris muscles dilate the pupil within seconds, letting more light reach the retina [1]; this is a fast reflex that changes the amount of light entering the eye [1]; rods and cones increase their sensitivity through regeneration of photopigment, which takes minutes to around 30 minutes [1]; so overall sensitivity adjusts much more slowly than the pupil does [1].
 <!-- id: psych12a2-sv-37 -->
 
 Explanation: Four marks: the iris dilates the pupil within seconds, this is a fast reflex, photoreceptors regain sensitivity by regenerating photopigment over many minutes, and so overall adaptation lags. Answers covering only the pupil cap at two.
 
-**A652.** B. Reception, transduction, transmission, selection, organisation, interpretation
+**A680.** B. Reception, transduction, transmission, selection, organisation, interpretation
 <!-- id: vce-psych12-sv-c1 -->
 
 Explanation: Sensation: light is received, converted (transduced) by rods and cones, and transmitted along the optic nerve. Perception: the brain selects, organises and interprets.
 
 #### Top-down and bottom-up processing
 
-**A653.** A. the raw sensory input from a stimulus
+**A681.** A. the raw sensory input from a stimulus
 <!-- id: psych12a2-td-1 -->
 
 Explanation: Bottom-up (data-driven) processing builds perception from sensory input. Top-down (conceptually driven) processing begins with prior knowledge and expectations.
 
-**A654.** C. top-down processing
+**A682.** C. top-down processing
 <!-- id: psych12a2-td-2 -->
 
 Explanation: Using context and prior knowledge to interpret ambiguous input is top-down processing.
 
-**A655.** A. bottom-up processing, because there is little prior knowledge to guide interpretation
+**A683.** A. bottom-up processing, because there is little prior knowledge to guide interpretation
 <!-- id: psych12a2-td-3 -->
 
 Explanation: For unfamiliar stimuli, perception is driven mainly by the sensory features themselves (bottom-up).
 
-**A656.** D. The person's expectations, motivation and past experience
+**A684.** D. The person's expectations, motivation and past experience
 <!-- id: psych12a2-td-4 -->
 
 Explanation: Top-down processing is shaped by cognitive factors such as expectation, motivation, culture and context. Stimulus features influence bottom-up processing.
 
-**A657.** B. top-down processing influenced by expectation and emotion
+**A685.** B. top-down processing influenced by expectation and emotion
 <!-- id: psych12a2-td-5 -->
 
 Explanation: Identical sensory input was interpreted differently owing to expectations and emotional state, a top-down effect.
 
-**A658.** Bottom-up: perception built from the sensory features of the stimulus upward to recognition; example, e.g. noticing the shapes, edges and colours of an unfamiliar object; top-down: perception guided by prior knowledge, context and expectation; example, e.g. reading messy handwriting by using context.
+**A686.** Bottom-up: perception built from the sensory features of the stimulus upward to recognition; example, e.g. noticing the shapes, edges and colours of an unfamiliar object; top-down: perception guided by prior knowledge, context and expectation; example, e.g. reading messy handwriting by using context.
 <!-- id: psych12a2-td-6 -->
 
 Explanation: One mark for each definition and one for each matching example. Bottom-up examples should rely on raw features of something unfamiliar; top-down examples should use knowledge or context. Examples that fit both types equally may lose marks.
 
-**A659.** Their perception is influenced by expectations, prior experience or context (e.g. recent priming or interests) rather than only the stimulus; this leads to different interpretations of the same sensory input.
+**A687.** Their perception is influenced by expectations, prior experience or context (e.g. recent priming or interests) rather than only the stimulus; this leads to different interpretations of the same sensory input.
 <!-- id: psych12a2-td-7 -->
 
 Explanation: First mark: expectations, experience or context shape perception. Second mark: so the same input is interpreted differently by each person. Answers that say one person 'saw it wrong' miss that both interpretations are valid.
 
-**A660.** Bottom-up processing registers the visual features of the object (shape, colour, edges); top-down processing uses knowledge and context (e.g. a kitchen setting) to interpret the features and recognise it quickly; together they allow efficient, accurate perception, especially when input is incomplete.
+**A688.** Bottom-up processing registers the visual features of the object (shape, colour, edges); top-down processing uses knowledge and context (e.g. a kitchen setting) to interpret the features and recognise it quickly; together they allow efficient, accurate perception, especially when input is incomplete.
 <!-- id: psych12a2-td-8 -->
 
 Explanation: A mark for bottom-up registering features, a mark for top-down using knowledge and context, and a mark for the combination giving fast, accurate recognition when input is incomplete. Describing only one process caps at one mark.
 
-**A661.** A. top-down processing filling in missing sensory information using knowledge of the word
+**A689.** A. top-down processing filling in missing sensory information using knowledge of the word
 <!-- id: psych12a2-td-9 -->
 
 Explanation: Knowledge of the word lets the listener fill in the missing sound, which is top-down processing. Registering the cough as a sound describes bottom-up processing, and transduction and adaptation do not explain the completed word.
 
-**A662.** C. top-down processing based on stored knowledge of chess patterns
+**A690.** C. top-down processing based on stored knowledge of chess patterns
 <!-- id: psych12a2-td-10 -->
 
 Explanation: The expert's stored knowledge of patterns organises the same board into meaningful units, which is top-down processing. The idea that the novice's piece-by-piece processing is superior reverses the actual difference, since the novice lacks the expectations that group the pieces.
 
-**A663.** B. Surrounding context leads to top-down processing that resolves the ambiguous shape differently in each sequence
+**A691.** B. Surrounding context leads to top-down processing that resolves the ambiguous shape differently in each sequence
 <!-- id: psych12a2-td-11 -->
 
 Explanation: The shape is identical in both sequences, so the difference comes from expectations set by the surrounding characters rather than from the physical input. Options suggesting different physical features or different sensory processes miss the role of context.
 
-**A664.** C. bottom-up processing, because perception starts from the sensory features of the sounds
+**A692.** C. bottom-up processing, because perception starts from the sensory features of the sounds
 <!-- id: psych12a2-td-12 -->
 
 Explanation: Recognition here is built from the sound features with no stored meaning to guide it, so it is bottom-up. The top-down option is tempting because listeners often predict words, but this listener has no knowledge of the language to make predictions.
 
-**A665.** A. It draws on stored knowledge, expectations and context to interpret sensory input
+**A693.** A. It draws on stored knowledge, expectations and context to interpret sensory input
 <!-- id: psych12a2-td-13 -->
 
 Explanation: Top-down processing draws on prior knowledge, expectation and context, and it contributes to perception even when input is clear. The 'cortex down to receptors' reading misunderstands the term, and transduction is a separate process.
 
-**A666.** D. top-down processing, because the price expectation shaped how the taste was interpreted
+**A694.** D. top-down processing, because the price expectation shaped how the taste was interpreted
 <!-- id: psych12a2-td-14 -->
 
 Explanation: The wine was identical, so the difference must come from the price expectation shaping how the taste was interpreted, which is top-down processing. Options that point to the wine's chemistry or to taste receptors ignore that the input was the same.
 
-**A667.** B. Top-down expectation of a grammatical sentence makes the second word seem to belong, so the repeat goes unnoticed
+**A695.** B. Top-down expectation of a grammatical sentence makes the second word seem to belong, so the repeat goes unnoticed
 <!-- id: psych12a2-td-15 -->
 
 Explanation: Expecting a grammatical sentence makes the repeated word seem to fit, so the reader perceives the text as they expect it to be, which is top-down processing. Careful bottom-up reading of each letter would be more likely to catch the repeat.
 
-**A668.** A. Top-down processing is shaping how the same sensory input is interpreted, which can make expected features more likely to be seen
+**A696.** A. Top-down processing is shaping how the same sensory input is interpreted, which can make expected features more likely to be seen
 <!-- id: psych12a2-td-16 -->
 
 Explanation: Prior information creates an expectation that influences what is perceived from the same image, a top-down effect. The idea that bottom-up processing switches off is a misconception, because the sensory features are still registered.
 
-**A669.** C. the value of combining bottom-up feature analysis with top-down use of context
+**A697.** C. the value of combining bottom-up feature analysis with top-down use of context
 <!-- id: psych12a2-td-17 -->
 
 Explanation: Human reading combines the detail of the stimulus with context and expectation, which is why a smudged word is easy to read in a sentence. Claims that bottom-up analysis is superior, or that transduction causes the errors, do not explain the contrast.
 
-**A670.** A. The stimulus being presented clearly and for a long time
+**A698.** A. The stimulus being presented clearly and for a long time
 <!-- id: psych12a2-td-18 -->
 
 Explanation: A clear, prolonged stimulus gives strong bottom-up information, which reduces reliance on expectation. The other conditions all increase the role of prior knowledge, expectation or emotion in interpretation.
 
-**A671.** D. top-down processing, because prior exposure creates an expectation that speeds recognition
+**A699.** D. top-down processing, because prior exposure creates an expectation that speeds recognition
 <!-- id: psych12a2-td-19 -->
 
 Explanation: The earlier word creates a context that makes a related word easier to recognise, which is a top-down effect. Bottom-up options describe the stimulus itself, and sensory adaptation to letters has nothing to do with meaning.
 
-**A672.** B. Neither type is more accurate in general; each has strengths, and perception usually combines them
+**A700.** B. Neither type is more accurate in general; each has strengths, and perception usually combines them
 <!-- id: psych12a2-td-20 -->
 
 Explanation: Perception usually combines sensory features with context and expectation, and each contributes strengths. Top-down processing can mislead when expectations are wrong, but neither type is always more accurate, so the student's claim is not correct.
 
-**A673.** D. detection of edges and features, then combining them into a shape, then recognition as an object
+**A701.** D. detection of edges and features, then combining them into a shape, then recognition as an object
 <!-- id: psych12a2-td-21 -->
 
 Explanation: Bottom-up processing builds perception upwards from the features of the stimulus to the whole object. The other orders begin with recognition, memory or expectation, which are features of top-down processing.
 
-**A674.** A. Prior experience and cultural expectations shape how the same sensory input is interpreted
+**A702.** A. Prior experience and cultural expectations shape how the same sensory input is interpreted
 <!-- id: psych12a2-td-22 -->
 
 Explanation: Cultural background shapes expectations and interpretation of the same input, which is a top-down influence. Eye structure and receptor counts are largely shared across people, and all people use bottom-up processing.
 
-**A675.** B. Using the context of an intersection to expect a stop sign
+**A703.** B. Using the context of an intersection to expect a stop sign
 <!-- id: psych12a2-td-23 -->
 
 Explanation: Expecting a stop sign because of the intersection draws on context and prior knowledge, which is top-down. The colour, outline and edges are sensory features, so they are bottom-up.
 
-**A676.** C. Perception combines sensory input with prior knowledge, expectation and context
+**A704.** C. Perception combines sensory input with prior knowledge, expectation and context
 <!-- id: psych12a2-td-24 -->
 
 Explanation: Perception is an interpretation of sensory input that draws on both bottom-up and top-down processes. The 'passive recording' and 'receptors only' ideas ignore the role of knowledge and context in what is perceived.
 
-**A677.** D. Recognising a familiar song from its first few notes because the listener knows the whole tune
+**A705.** D. Recognising a familiar song from its first few notes because the listener knows the whole tune
 <!-- id: psych12a2-td-25 -->
 
 Explanation: Knowledge of the song lets the listener recognise it from very little sensory input, which is top-down processing. The other options describe the physical or neural processing of sound, which is transduction or bottom-up analysis.
 
-**A678.** Stored knowledge of the brand and its logo fills in the hidden part of the image [1]; the shopper's expectation of finding that product guides how the visible features are interpreted [1].
+**A706.** Stored knowledge of the brand and its logo fills in the hidden part of the image [1]; the shopper's expectation of finding that product guides how the visible features are interpreted [1].
 <!-- id: psych12a2-td-26 -->
 
 Explanation: One mark for stored knowledge of the logo filling in the hidden part. One for expectation guiding interpretation. Explaining it with visible features alone describes bottom-up processing.
 
-**A679.** The sensory input is ambiguous, so the bottom-up features alone do not form a recognised face [1]; being told there is a face creates an expectation that is used to organise the blotches [1]; the same input is now interpreted differently, so the perception changes [1].
+**A707.** The sensory input is ambiguous, so the bottom-up features alone do not form a recognised face [1]; being told there is a face creates an expectation that is used to organise the blotches [1]; the same input is now interpreted differently, so the perception changes [1].
 <!-- id: psych12a2-td-27 -->
 
 Explanation: Award a mark for the ambiguous input not forming a face on its own, a mark for the instruction creating an expectation, and a mark for the changed interpretation of identical input. Saying the image itself changed misreads the scenario.
 
-**A680.** An unfamiliar stimulus with no relevant prior knowledge, such as encountering a new object or species [1]; perception must then be built from the sensory features themselves [1]; relying on expectations could lead to a misperception because the wrong expectations would be applied [1].
+**A708.** An unfamiliar stimulus with no relevant prior knowledge, such as encountering a new object or species [1]; perception must then be built from the sensory features themselves [1]; relying on expectations could lead to a misperception because the wrong expectations would be applied [1].
 <!-- id: psych12a2-td-28 -->
 
 Explanation: One mark for a situation with no relevant prior knowledge, one for perception having to rely on sensory features, and one for wrong expectations causing errors. Familiar situations don't fit and lose the first mark.
 
-**A681.** Early reading relies mainly on bottom-up processing, decoding each letter and sound from its sensory features [1]; as skill develops, stored knowledge of words and spelling patterns allows top-down processing [1]; the skilled reader uses context and expectation to recognise words quickly [1]; bottom-up features are still used for unfamiliar or misspelt words [1].
+**A709.** Early reading relies mainly on bottom-up processing, decoding each letter and sound from its sensory features [1]; as skill develops, stored knowledge of words and spelling patterns allows top-down processing [1]; the skilled reader uses context and expectation to recognise words quickly [1]; bottom-up features are still used for unfamiliar or misspelt words [1].
 <!-- id: psych12a2-td-29 -->
 
 Explanation: Four marks: early decoding is bottom-up; stored word knowledge enables top-down; skilled readers use context to recognise words fast; bottom-up remains for unfamiliar words. Answers saying bottom-up stops entirely miss the last mark.
 
-**A682.** Top-down processing, because the tourist's expectation shapes the interpretation of the sign [1]; the expectation overrides the sensory detail, so the misreading occurs [1]; the error could be reduced by attending more closely to the sensory features of the sign, such as reading each word carefully [1].
+**A710.** Top-down processing, because the tourist's expectation shapes the interpretation of the sign [1]; the expectation overrides the sensory detail, so the misreading occurs [1]; the error could be reduced by attending more closely to the sensory features of the sign, such as reading each word carefully [1].
 <!-- id: psych12a2-td-30 -->
 
 Explanation: A mark for naming top-down processing, a mark for explaining that expectation overrode the sensory detail, and a mark for a fix that increases attention to features. Naming bottom-up processing misreads the cause of the error.
 
-**A683.** Perception also depends on expectations, prior experience and context, which can influence the interpretation of clear input [1]; so the brain may interpret the input in a way that does not match what is actually present, for example by seeing what is expected [1].
+**A711.** Perception also depends on expectations, prior experience and context, which can influence the interpretation of clear input [1]; so the brain may interpret the input in a way that does not match what is actually present, for example by seeing what is expected [1].
 <!-- id: psych12a2-td-31 -->
 
 Explanation: First mark: perception also depends on expectation, experience and context. Second mark: these can lead to interpreting clear input as something else. Blaming faulty eyes contradicts the premise that the input is clear.
 
-**A684.** Context provides extra information about the likely meaning of an ambiguous stimulus [1]; it narrows the range of possible interpretations, so the most likely one is perceived [1]; e.g. reading the word 'bank' as a river bank when it appears beside a picture of water [1].
+**A712.** Context provides extra information about the likely meaning of an ambiguous stimulus [1]; it narrows the range of possible interpretations, so the most likely one is perceived [1]; e.g. reading the word 'bank' as a river bank when it appears beside a picture of water [1].
 <!-- id: psych12a2-td-32 -->
 
 Explanation: A mark for context supplying extra information, a mark for narrowing possible interpretations, and a mark for an everyday example. Examples without an ambiguous stimulus don't show context at work.
 
-**A685.** Bottom-up: the faint lights and edges are registered from the sensory input [1]; top-down: the pilot's expectation of a landing strip guides the interpretation of those features [1]; both combine to form the perception [1]; an error could arise if the expectation leads the pilot to perceive a runway where the lights do not show one [1].
+**A713.** Bottom-up: the faint lights and edges are registered from the sensory input [1]; top-down: the pilot's expectation of a landing strip guides the interpretation of those features [1]; both combine to form the perception [1]; an error could arise if the expectation leads the pilot to perceive a runway where the lights do not show one [1].
 <!-- id: psych12a2-td-33 -->
 
 Explanation: One mark each: bottom-up registers lights and edges; top-down expectation guides interpretation; the two combine; an error arises if expectation produces a runway that isn't there. Answers lacking the error mechanism lose the final mark.
 
-**A686.** Perception built up from the raw sensory features of a stimulus, without relying on prior knowledge or expectation [1].
+**A714.** Perception built up from the raw sensory features of a stimulus, without relying on prior knowledge or expectation [1].
 <!-- id: psych12a2-td-34 -->
 
 Explanation: The mark needs perception built from raw sensory features without relying on prior knowledge. Describing it as 'starting from the bottom of an image' misses the meaning.
 
-**A687.** A. Top-down processing, using context and expectations
+**A715.** A. Top-down processing, using context and expectations
 <!-- id: vce-psych12-td-c1 -->
 
 Explanation: Top-down processing uses prior knowledge and context to interpret incomplete sensory information.
 
 #### Depth cues and Gestalt principles
 
-**A688.** B. linear perspective
+**A716.** B. linear perspective
 <!-- id: psych12a3-dcg-1 -->
 
 Explanation: Linear perspective is the apparent convergence of parallel lines with distance. Texture gradient refers to a change in the density of surface detail, not converging lines.
 
-**A689.** C. Retinal disparity
+**A717.** C. Retinal disparity
 <!-- id: psych12a3-dcg-2 -->
 
 Explanation: Retinal disparity depends on the slightly different images received by each eye. The other three are monocular cues that can be used with one eye.
 
-**A690.** C. relative size
+**A718.** C. relative size
 <!-- id: psych12a3-dcg-3 -->
 
 Explanation: Relative size: when objects are known or assumed to be the same size, the one casting the smaller retinal image is judged to be further away. Interposition would require one object to partially block another.
 
-**A691.** D. closure
+**A719.** D. closure
 <!-- id: psych12a3-dcg-4 -->
 
 Explanation: Closure is the tendency to fill in gaps to perceive a complete, whole object. Proximity concerns grouping by nearness.
 
-**A692.** D. Similarity
+**A720.** D. Similarity
 <!-- id: psych12a3-dcg-5 -->
 
 Explanation: Similarity: elements that look alike (here, colour) are grouped together. If the squares were grouped because they were close together, it would be proximity.
 
-**A693.** Monocular cues require input from only one eye (1); binocular cues require input from both eyes and depend on their different positions (1); example of monocular: relative size, interposition, linear perspective, texture gradient; example of binocular: retinal disparity or convergence (1 for both examples correct).
+**A721.** Monocular cues require input from only one eye (1); binocular cues require input from both eyes and depend on their different positions (1); example of monocular: relative size, interposition, linear perspective, texture gradient; example of binocular: retinal disparity or convergence (1 for both examples correct).
 <!-- id: psych12a3-dcg-6 -->
 
 Explanation: One mark for each definition, then one mark for correct examples of both. Listing accommodation as binocular, or retinal disparity as monocular, loses the example mark.
 
-**A694.** Figure-ground is the tendency to organise a visual scene into a distinct object (the figure) that stands out against its background (1); we perceive the figure as having a defined form and the ground as extending behind it (1); a logo could use contrasting colours so that the shape or lettering clearly stands out as the figure, or deliberately use ambiguity so that the negative space forms a second image (1).
+**A722.** Figure-ground is the tendency to organise a visual scene into a distinct object (the figure) that stands out against its background (1); we perceive the figure as having a defined form and the ground as extending behind it (1); a logo could use contrasting colours so that the shape or lettering clearly stands out as the figure, or deliberately use ambiguity so that the negative space forms a second image (1).
 <!-- id: psych12a3-dcg-7 -->
 
 Explanation: Award marks for defining figure-ground, describing the figure as having form against a background, and a logo application. A logo idea that doesn't use contrast or negative space doesn't show the principle.
 
-**A695.** Interposition (overlap) (1); the object that partially blocks the view of another is perceived as closer, and the partly hidden object as further away (1).
+**A723.** Interposition (overlap) (1); the object that partially blocks the view of another is perceived as closer, and the partly hidden object as further away (1).
 <!-- id: psych12a3-dcg-8 -->
 
 Explanation: First mark: interposition. Second mark: the blocking object is seen as closer. Naming relative size ignores the overlap in the scenario.
 
-**A696.** D. convergence
+**A724.** D. convergence
 <!-- id: psych12a3-dcg-9 -->
 
 Explanation: Convergence is the inward turning of both eyes to focus on a near object, and the muscle effort signals its distance. Accommodation is a change in lens shape, and retinal disparity is the difference between the two retinal images rather than the eye movement itself.
 
-**A697.** A. accommodation
+**A725.** A. accommodation
 <!-- id: psych12a3-dcg-10 -->
 
 Explanation: Accommodation is the change in lens shape for focusing, and the muscle tension signals distance; it works with one eye. Convergence needs both eyes turning inwards, and the reader is not moving, so motion parallax is not involved.
 
-**A698.** B. texture gradient
+**A726.** B. texture gradient
 <!-- id: psych12a3-dcg-11 -->
 
 Explanation: Texture gradient is the change in the size and density of surface detail with distance. Relative size judges the size of whole objects, and aerial perspective depends on haze rather than surface detail.
 
-**A699.** C. proximity
+**A727.** C. proximity
 <!-- id: psych12a3-dcg-12 -->
 
 Explanation: Proximity is the tendency to group elements that are close together. Similarity groups elements that look alike, and common fate groups elements that move together, so neither explains grouping by spacing.
 
-**A700.** A. figure-ground
+**A728.** A. figure-ground
 <!-- id: psych12a3-dcg-13 -->
 
 Explanation: Figure-ground organisation separates an image into a figure that stands out and a background, and in this image either region can be the figure. Closure concerns filling in gaps, so it does not explain the reversal.
 
-**A701.** C. interposition, because the fence is judged to be in front of the house
+**A729.** C. interposition, because the fence is judged to be in front of the house
 <!-- id: psych12a3-dcg-14 -->
 
 Explanation: Interposition (overlap) is a monocular cue in which the object that blocks another is judged to be closer. Relative size concerns the size of images, and retinal disparity needs two eyes, so it is not shown in a single drawing.
 
-**A702.** D. similarity
+**A730.** D. similarity
 <!-- id: psych12a3-dcg-15 -->
 
 Explanation: Similarity groups elements that share a feature such as colour, so the spread-out fans are seen as one team. Proximity would require the fans to be grouped by how close they are to one another.
 
-**A703.** A. interposition, linear perspective, relative size
+**A731.** A. interposition, linear perspective, relative size
 <!-- id: psych12a3-dcg-16 -->
 
 Explanation: Interposition, linear perspective and relative size can each be used with one eye. Each of the other lists contains a binocular cue, either retinal disparity or convergence.
 
-**A704.** B. relative size
+**A732.** B. relative size
 <!-- id: psych12a3-dcg-17 -->
 
 Explanation: Relative size is a monocular depth cue that judges distance from the size of images. Proximity, similarity and closure are all Gestalt grouping principles, so the answer is the depth cue.
 
-**A705.** C. retinal disparity
+**A733.** C. retinal disparity
 <!-- id: psych12a3-dcg-18 -->
 
 Explanation: Retinal disparity is the difference between the images received by the two eyes, and the 3D effect exploits this difference. Motion parallax needs movement of the observer or the objects, and the other two options are monocular cues.
 
-**A706.** D. texture gradient and linear perspective
+**A734.** D. texture gradient and linear perspective
 <!-- id: psych12a3-dcg-19 -->
 
 Explanation: Tiles that shrink and crowd together show texture gradient, and walls that converge show linear perspective. The other options either contain binocular cues or name cues, such as aerial perspective, that the photograph does not show.
 
-**A707.** A. Closer objects produce a larger difference between the two retinal images
+**A735.** A. Closer objects produce a larger difference between the two retinal images
 <!-- id: psych12a3-dcg-20 -->
 
 Explanation: Because the eyes are separated, a nearby object projects to more different positions on each retina than a distant one. Disparity is binocular, so it does not work when one eye is closed.
 
-**A708.** B. They describe how elements are grouped into organised wholes
+**A736.** B. They describe how elements are grouped into organised wholes
 <!-- id: psych12a3-dcg-21 -->
 
 Explanation: Gestalt principles describe how the brain groups separate elements into organised wholes. Monocular cues and binocular disparity are depth cues, which form a different category and are not Gestalt principles.
 
-**A709.** C. Convergence is the inward turning of the eyes, while disparity is the difference between the two retinal images
+**A737.** C. Convergence is the inward turning of the eyes, while disparity is the difference between the two retinal images
 <!-- id: psych12a3-dcg-22 -->
 
 Explanation: Convergence is the eye-movement signal for near objects, and disparity is the difference between the two retinal images; both are binocular. The other options swap these definitions, attribute them to lens shape or haze, or wrongly call them monocular.
 
-**A710.** Convergence is the inward turning of the two eyes to focus on a near object, with the muscle effort used as a distance signal [1]; it is a binocular cue because it requires both eyes [1].
+**A738.** Convergence is the inward turning of the two eyes to focus on a near object, with the muscle effort used as a distance signal [1]; it is a binocular cue because it requires both eyes [1].
 <!-- id: psych12a3-dcg-23 -->
 
 Explanation: One mark for the eyes turning inwards for near objects, with muscle strain signalling distance. One for classifying it as binocular. Confusing convergence with accommodation of the lens loses the first mark.
 
-**A711.** Accommodation [1].
+**A739.** Accommodation [1].
 <!-- id: psych12a3-dcg-24 -->
 
 Explanation: Accommodation earns the mark. Convergence is a different cue: it involves the two eyes turning inwards towards a near object, not the lens changing shape to focus.
 
-**A712.** The eyes are set apart horizontally, so each eye views the object from a slightly different position [1]; the difference is larger for nearby objects, which the brain uses as a depth cue [1].
+**A740.** The eyes are set apart horizontally, so each eye views the object from a slightly different position [1]; the difference is larger for nearby objects, which the brain uses as a depth cue [1].
 <!-- id: psych12a3-dcg-25 -->
 
 Explanation: First mark: the eyes are set apart, so each views the object from a slightly different position. Second mark: the difference is greater for near objects, which the brain uses as a depth cue. Naming retinal disparity without explaining it earns one mark.
 
-**A713.** Texture gradient is the change in the size and density of surface detail as distance increases [1]; near blades of grass are large and widely spaced, while distant ones are small and tightly packed [1]; the smooth change in detail signals a surface that extends away from the viewer, so the far end is judged to be further away [1].
+**A741.** Texture gradient is the change in the size and density of surface detail as distance increases [1]; near blades of grass are large and widely spaced, while distant ones are small and tightly packed [1]; the smooth change in detail signals a surface that extends away from the viewer, so the far end is judged to be further away [1].
 <!-- id: psych12a3-dcg-26 -->
 
 Explanation: A mark for defining texture gradient, a mark for describing near and far grass, and a mark for linking the gradual change to judged distance. Reversing the direction of change, coarse versus fine, loses marks.
 
-**A714.** Partly valid: relative size suggests the smaller bird is further away if both birds are assumed to be the same size [1]; however, the birds may differ in actual size, so relative size alone is unreliable [1]; a second cue, such as interposition if one bird partly blocks the other, or aerial perspective, would support or refute the judgement [1]; the claim is therefore reasonable only when other cues confirm it [1].
+**A742.** Partly valid: relative size suggests the smaller bird is further away if both birds are assumed to be the same size [1]; however, the birds may differ in actual size, so relative size alone is unreliable [1]; a second cue, such as interposition if one bird partly blocks the other, or aerial perspective, would support or refute the judgement [1]; the claim is therefore reasonable only when other cues confirm it [1].
 <!-- id: psych12a3-dcg-27 -->
 
 Explanation: Award marks for relative size supporting the claim, the assumption of equal actual size, a second cue that could confirm or refute it, and a conclusion. Agreeing outright without noting the size assumption loses two marks.
 
-**A715.** Similarity groups elements that share a visual feature such as colour [1]; all red lines are perceived as one type of service and all blue lines as another [1]; the commuter can therefore identify the train network quickly without reading every label [1].
+**A743.** Similarity groups elements that share a visual feature such as colour [1]; all red lines are perceived as one type of service and all blue lines as another [1]; the commuter can therefore identify the train network quickly without reading every label [1].
 <!-- id: psych12a3-dcg-28 -->
 
 Explanation: One mark for similarity grouping by a shared feature, one for red and blue lines being seen as separate services, and one for the benefit to the commuter. Describing proximity instead of similarity misreads the scenario.
 
-**A716.** The friend's outline or clothing is organised as the figure that stands out against the crowd as background [1]; because the figure is perceived as a distinct object, the person can locate it quickly [1].
+**A744.** The friend's outline or clothing is organised as the figure that stands out against the crowd as background [1]; because the figure is perceived as a distinct object, the person can locate it quickly [1].
 <!-- id: psych12a3-dcg-29 -->
 
 Explanation: First mark: the friend is organised as figure against the crowd as ground. Second mark: seeing the figure as distinct allows quick location. Answers that describe recognising the face without figure-ground earn nothing.
 
-**A717.** B. Linear perspective, interposition and accommodation
+**A745.** B. Linear perspective, interposition and accommodation
 <!-- id: vce-psych12-dc-c1 -->
 
 Explanation: Monocular cues (pictorial cues and accommodation) work with one eye. Retinal disparity and convergence are binocular cues.
 
 #### Gustatory perception
 
-**A718.** A. taste buds, which sit within papillae on the tongue
+**A746.** A. taste buds, which sit within papillae on the tongue
 <!-- id: psych12a3-gp-1 -->
 
 Explanation: Taste receptor cells are grouped in taste buds, most of which are found in papillae on the tongue. The olfactory epithelium holds smell receptors.
 
-**A719.** D. Umami
+**A747.** D. Umami
 <!-- id: psych12a3-gp-2 -->
 
 Explanation: The five basic tastes are sweet, sour, salty, bitter and umami. Spicy heat is detected as pain/temperature, not as a basic taste.
 
-**A720.** A. the close interaction between gustatory and olfactory sensation in flavour perception
+**A748.** A. the close interaction between gustatory and olfactory sensation in flavour perception
 <!-- id: psych12a3-gp-3 -->
 
 Explanation: Much of what we call flavour depends on olfaction; a blocked nose reduces smell input, so food seems bland even though taste receptors still work.
 
-**A721.** D. supertaster
+**A749.** D. supertaster
 <!-- id: psych12a3-gp-4 -->
 
 Explanation: Supertasters have a higher density of taste buds and papillae, and experience certain tastes, especially bitter, more intensely.
 
-**A722.** A. receptor cells in taste buds, then sensory neurons, then the gustatory cortex
+**A750.** A. receptor cells in taste buds, then sensory neurons, then the gustatory cortex
 <!-- id: psych12a3-gp-5 -->
 
 Explanation: Chemicals dissolved in saliva stimulate receptor cells in taste buds, which transduce the stimulus into neural impulses sent along sensory neurons to the gustatory cortex (parietal/insula region).
 
-**A723.** Chemicals from the food dissolve in saliva and contact taste receptor cells in taste buds within papillae on the tongue (1); the receptors transduce the chemical stimulus into neural impulses that travel along sensory neurons (1); the information reaches the gustatory cortex where it is interpreted as sweet taste (1).
+**A751.** Chemicals from the food dissolve in saliva and contact taste receptor cells in taste buds within papillae on the tongue (1); the receptors transduce the chemical stimulus into neural impulses that travel along sensory neurons (1); the information reaches the gustatory cortex where it is interpreted as sweet taste (1).
 <!-- id: psych12a3-gp-6 -->
 
 Explanation: Award marks for chemicals dissolving and reaching taste receptor cells in taste buds, transduction to neural impulses, and arrival in the gustatory cortex. Omitting transduction or naming the wrong cortex loses a mark.
 
-**A724.** Flavour is the combined perception of taste and smell (1); odour molecules from food travel to the olfactory receptors at the back of the nasal cavity while chewing/swallowing, and the brain integrates this with gustatory input (1).
+**A752.** Flavour is the combined perception of taste and smell (1); odour molecules from food travel to the olfactory receptors at the back of the nasal cavity while chewing/swallowing, and the brain integrates this with gustatory input (1).
 <!-- id: psych12a3-gp-7 -->
 
 Explanation: One mark for flavour combining taste and smell. One for odour molecules reaching olfactory receptors during chewing and the brain integrating the inputs. Saying the tongue detects smell is incorrect.
 
-**A725.** Supertasters have more taste buds/papillae (1); so they would rate the drink as much more intensely bitter (or find it unpleasant) than non-tasters, who would rate it as mild (1).
+**A753.** Supertasters have more taste buds/papillae (1); so they would rate the drink as much more intensely bitter (or find it unpleasant) than non-tasters, who would rate it as mild (1).
 <!-- id: psych12a3-gp-8 -->
 
 Explanation: First mark: supertasters have more taste buds or papillae. Second mark: they perceive the bitterness as more intense. Answers stating the difference without the receptor density reason earn one mark.
 
-**A726.** B. hydrogen ions (H⁺) from acidic substances enter taste receptor cells
+**A754.** B. hydrogen ions (H⁺) from acidic substances enter taste receptor cells
 <!-- id: psych12a3-gp-9 -->
 
 Explanation: Sour taste is triggered by hydrogen ions from acids entering taste receptor cells. The salt option mixes up sour with salty, which is triggered by sodium ions.
 
-**A727.** C. in a V-shaped row towards the back of the tongue
+**A755.** C. in a V-shaped row towards the back of the tongue
 <!-- id: psych12a3-gp-10 -->
 
 Explanation: Circumvallate papillae form a V-shaped row at the back of the tongue. Fungiform papillae, which are mushroom-shaped, sit on the front and sides, so the tip is not the only place with taste buds.
 
-**A728.** A. contain no taste buds and are mainly involved in texture and grip
+**A756.** A. contain no taste buds and are mainly involved in texture and grip
 <!-- id: psych12a3-gp-11 -->
 
 Explanation: Filiform papillae are the most numerous type but have no taste buds, so they do not contribute to taste. Circumvallate papillae hold the most taste buds per papilla, which is why the option claiming filiform papillae hold the most is wrong.
 
-**A729.** D. about 10 days
+**A757.** D. about 10 days
 <!-- id: psych12a3-gp-12 -->
 
 Explanation: Taste receptor cells last around 10 days before being replaced from surrounding cells. Claims of a year or a lifetime overstate how long these cells last.
 
-**A730.** B. adaptation
+**A758.** B. adaptation
 <!-- id: psych12a3-gp-13 -->
 
 Explanation: Adaptation is the gradual reduction in sensitivity to a continuing stimulus. Sensory interaction describes one sense influencing another, and conditioned taste aversion is a learned dislike of a food, so neither describes a fall in sensitivity.
 
-**A731.** C. conditioned taste aversion, a learned link between a food and illness
+**A759.** C. conditioned taste aversion, a learned link between a food and illness
 <!-- id: psych12a3-gp-14 -->
 
 Explanation: Conditioned taste aversion is a learned avoidance of a food that has been paired with illness, and it can form after a single pairing. Supertasting describes heightened sensitivity to bitterness, not a learned dislike.
 
-**A732.** A. sweet
+**A760.** A. sweet
 <!-- id: psych12a3-gp-15 -->
 
 Explanation: Newborns are born with a liking for sweet tastes and tend to reject bitter and sour ones, which suggests a biological basis. Bitter is rejected rather than preferred, so it cannot be the answer.
 
-**A733.** D. variation in a gene that codes for bitter taste receptors
+**A761.** D. variation in a gene that codes for bitter taste receptors
 <!-- id: psych12a3-gp-16 -->
 
 Explanation: Variation in genes such as TAS2R38 affects how strongly people perceive bitter compounds like PTC and PROP. Olfactory receptor density and childhood salt exposure do not explain this difference in bitterness.
 
-**A734.** B. a myth, since receptors for all basic tastes occur across the tongue, with only small differences in sensitivity
+**A762.** B. a myth, since receptors for all basic tastes occur across the tongue, with only small differences in sensitivity
 <!-- id: psych12a3-gp-17 -->
 
 Explanation: Receptors for every basic taste are found across the tongue, and the original tongue map exaggerated small differences in sensitivity. The options describing exclusive zones repeat the common misconception.
 
-**A735.** D. declines, partly because of fewer taste buds and slower replacement of receptor cells
+**A763.** D. declines, partly because of fewer taste buds and slower replacement of receptor cells
 <!-- id: psych12a3-gp-18 -->
 
 Explanation: Taste sensitivity generally declines with age, partly because the number of taste buds falls and receptor cell renewal slows. Taste receptors do regenerate, so the claim that they never do is false.
 
-**A736.** A. glutamate, as found in monosodium glutamate (MSG)
+**A764.** A. glutamate, as found in monosodium glutamate (MSG)
 <!-- id: psych12a3-gp-19 -->
 
 Explanation: Umami is triggered mainly by glutamate and similar amino acids, which are found in MSG, aged cheese and tomatoes. Sucrose is linked to sweet, citric acid to sour, and caffeine is typically perceived as bitter.
 
-**A737.** B. protective response that helps detect potentially toxic substances
+**A765.** B. protective response that helps detect potentially toxic substances
 <!-- id: psych12a3-gp-20 -->
 
 Explanation: Bitterness acts as a warning, so sensitivity to it helped people avoid many toxic plant compounds. Ripeness is signalled more by sweetness, and the other options describe functions unrelated to bitter taste.
 
-**A738.** D. temperature of a hot soup
+**A766.** D. temperature of a hot soup
 <!-- id: psych12a3-gp-21 -->
 
 Explanation: Temperature is detected by thermoreceptors in the mouth and skin, which are part of the somatosensory system, and it adds to the overall flavour experience. Sweet, salty and sour are basic tastes detected by taste receptor cells.
 
-**A739.** C. sensory interaction, where vision influences taste perception
+**A767.** C. sensory interaction, where vision influences taste perception
 <!-- id: psych12a3-gp-22 -->
 
 Explanation: Sensory interaction occurs when one sense, here vision, changes how another sense is perceived. Adaptation, aversion and supertasting do not explain a change in perceived sweetness caused by colour.
 
-**A740.** A. Sensation is the detection of chemicals by receptors, while perception is the brain's interpretation of that information
+**A768.** A. Sensation is the detection of chemicals by receptors, while perception is the brain's interpretation of that information
 <!-- id: psych12a3-gp-23 -->
 
 Explanation: Sensation is the detection of a stimulus by receptors, and perception is the interpretation of that sensory input in the brain. The options that reverse the locations or treat the two terms as identical confuse the distinction.
 
-**A741.** C. about 2000 to 8000
+**A769.** C. about 2000 to 8000
 <!-- id: psych12a3-gp-24 -->
 
 Explanation: Estimates for adults are roughly 2000 to 8000 taste buds, spread across the tongue, palate and throat. The larger figures overstate the count, and 50 is far too few.
 
-**A742.** A. specialised epithelial cells that transduce chemical stimuli and synapse with sensory nerve fibres
+**A770.** A. specialised epithelial cells that transduce chemical stimuli and synapse with sensory nerve fibres
 <!-- id: psych12a3-gp-25 -->
 
 Explanation: Taste receptor cells are specialised epithelial cells in taste buds that convert chemical stimuli into electrical signals and pass them to sensory nerve fibres. The options calling them neurons, muscle cells or glial cells confuse them with other cell types.
 
-**A743.** Soft palate, pharynx or epiglottis (1).
+**A771.** Soft palate, pharynx or epiglottis (1).
 <!-- id: psych12a3-gp-26 -->
 
 Explanation: Any one of the soft palate, pharynx or epiglottis earns the mark. Answers naming the nose or nasal cavity confuse taste receptors with olfactory receptors.
 
-**A744.** Mushroom-shaped papillae found mainly on the front and sides of the tongue (1).
+**A772.** Mushroom-shaped papillae found mainly on the front and sides of the tongue (1).
 <!-- id: psych12a3-gp-27 -->
 
 Explanation: The mark needs both the mushroom shape and the location on the front and sides of the tongue. Describing the large V-shaped papillae at the back confuses them with circumvallate papillae.
 
-**A745.** The thalamus receives taste information from the brainstem (1), and relays it onward to the primary gustatory cortex in the cerebral cortex (1).
+**A773.** The thalamus receives taste information from the brainstem (1), and relays it onward to the primary gustatory cortex in the cerebral cortex (1).
 <!-- id: psych12a3-gp-28 -->
 
 Explanation: One mark for receiving taste signals from the brainstem, one for relaying them to the gustatory cortex. Saying the thalamus interprets taste overstates its role as a relay.
 
-**A746.** Both senses respond to chemical molecules from food or the environment (1); their receptors are activated when molecules bind to them, producing neural signals (1).
+**A774.** Both senses respond to chemical molecules from food or the environment (1); their receptors are activated when molecules bind to them, producing neural signals (1).
 <!-- id: psych12a3-gp-29 -->
 
 Explanation: First mark: both respond to chemical molecules. Second mark: binding of these molecules to receptors produces neural signals. Answers that only say 'both involve food' don't explain the chemical basis.
 
-**A747.** Sourness signals acidity, which can indicate unripe or spoiled food (1); avoiding such food reduces the risk of ingesting harmful bacteria or toxins (1).
+**A775.** Sourness signals acidity, which can indicate unripe or spoiled food (1); avoiding such food reduces the risk of ingesting harmful bacteria or toxins (1).
 <!-- id: psych12a3-gp-30 -->
 
 Explanation: One mark for sourness signalling acidity in unripe or spoiled food. One for avoidance reducing the risk of harm. Answers that only say sour food tastes bad don't give the survival link.
 
-**A748.** Taste receptors are in taste buds on the tongue, soft palate, pharynx and epiglottis (1); olfactory receptors are in the olfactory epithelium at the roof of the nasal cavity (1).
+**A776.** Taste receptors are in taste buds on the tongue, soft palate, pharynx and epiglottis (1); olfactory receptors are in the olfactory epithelium at the roof of the nasal cavity (1).
 <!-- id: psych12a3-gp-31 -->
 
 Explanation: One mark for each location, written as a contrast. Taste receptors are in taste buds of the mouth and throat; olfactory receptors are in the olfactory epithelium. Placing taste receptors only on the tongue is incomplete but still usually acceptable.
 
-**A749.** Less sodium is available to stimulate the salt-sensitive receptor cells (1); fewer neural impulses are generated, so the signal reaching the gustatory cortex is weaker (1); flavour also depends on smell, texture or aroma, and reduced aroma or crunch can increase the perceived blandness (1).
+**A777.** Less sodium is available to stimulate the salt-sensitive receptor cells (1); fewer neural impulses are generated, so the signal reaching the gustatory cortex is weaker (1); flavour also depends on smell, texture or aroma, and reduced aroma or crunch can increase the perceived blandness (1).
 <!-- id: psych12a3-gp-32 -->
 
 Explanation: A mark for less sodium stimulating salt receptors, a mark for fewer impulses giving a weaker signal, and a mark for another factor such as aroma or texture. Answers that stop at 'less salt, less taste' miss the receptor process.
 
-**A750.** A chemical from food binds to or enters a receptor on the taste receptor cell (1); this changes the cell's electrical activity, producing a receptor potential (1); the cell releases a neurotransmitter onto a sensory neuron, which generates neural impulses sent to the brain (1).
+**A778.** A chemical from food binds to or enters a receptor on the taste receptor cell (1); this changes the cell's electrical activity, producing a receptor potential (1); the cell releases a neurotransmitter onto a sensory neuron, which generates neural impulses sent to the brain (1).
 <!-- id: psych12a3-gp-33 -->
 
 Explanation: One mark per step in order: the chemical binds or enters, a receptor potential forms, neurotransmitter is released onto a sensory neuron. Skipping the receptor potential or reversing steps loses marks.
 
-**A751.** A. Flavour depends heavily on smell (olfaction) as well as taste
+**A779.** D. Taste perception can change although the food has not
+<!-- id: psych12a3-gp-34 -->
+
+Explanation: In acidic conditions, miraculin activates sweet receptors. The lemon is the same, but the perception is different.
+
+**A780.** Biological: they may differ genetically in the number of taste buds or sensitivity of receptors [1]; psychological: past experience, such as having been ill after a similar meal, creates different expectations [1]; social: one may have grown up in a culture where spicy food is eaten every day [1].
+<!-- id: psych12a3-gp-35 -->
+
+Explanation: Label each factor clearly and link it to the dish.
+
+**A781.** A. Flavour depends heavily on smell (olfaction) as well as taste
 <!-- id: vce-psych12-gu-c1 -->
 
 Explanation: Taste receptors detect only basic tastes; aroma molecules reaching the nose create most of the flavour.
 
 #### Distortions of perception and illusions
 
-**A752.** B. arrowheads or fins at their ends pointing inwards or outwards
+**A782.** B. arrowheads or fins at their ends pointing inwards or outwards
 <!-- id: psych12a3-dpi-1 -->
 
 Explanation: The fins at the line ends create different depth/size cues, so the line with outward-pointing fins looks longer than the line with inward-pointing fins.
 
-**A753.** D. the viewer assumes the room is rectangular when it is actually distorted
+**A783.** D. the viewer assumes the room is rectangular when it is actually distorted
 <!-- id: psych12a3-dpi-2 -->
 
 Explanation: The room is trapezoidal, but viewed from one point it appears rectangular. The viewer wrongly uses size-distance cues, so the person in the further corner appears larger.
 
-**A754.** B. Ponzo illusion
+**A784.** B. Ponzo illusion
 <!-- id: psych12a3-dpi-3 -->
 
 Explanation: The Ponzo illusion uses converging lines to create a linear perspective cue; the object that appears further away is perceived as larger.
 
-**A755.** B. is a misperception of a real stimulus
+**A785.** B. is a misperception of a real stimulus
 <!-- id: psych12a3-dpi-4 -->
 
 Explanation: In an illusion a real external stimulus is present but misinterpreted. Hallucinations involve perceptions without a stimulus.
 
-**A756.** D. Perception is a constructive process in which the brain applies assumptions and cues to interpret sensory input
+**A786.** D. Perception is a constructive process in which the brain applies assumptions and cues to interpret sensory input
 <!-- id: psych12a3-dpi-5 -->
 
 Explanation: Illusions show that perception depends on interpretation of sensory information, often using depth cues and learned assumptions, and can be misled.
 
-**A757.** The moon’s retinal image is the same size in both positions (1); near the horizon, objects such as trees and buildings provide depth cues (e.g. relative size/texture gradient) making the moon seem further away (1); the brain therefore perceives it as larger, whereas in the empty sky there are no cues, so it appears smaller (1).
+**A787.** The moon’s retinal image is the same size in both positions (1); near the horizon, objects such as trees and buildings provide depth cues (e.g. relative size/texture gradient) making the moon seem further away (1); the brain therefore perceives it as larger, whereas in the empty sky there are no cues, so it appears smaller (1).
 <!-- id: psych12a3-dpi-6 -->
 
 Explanation: Award marks for the retinal image being the same size, horizon cues making the moon seem further away, and the brain therefore scaling it up. Saying the moon is physically closer at the horizon is a common misconception.
 
-**A758.** Two lines of equal length appear different in length (1); the line with outward-pointing fins (like an arrowhead pointing inwards) looks shorter than the line with inward-pointing fins (1); explanation: the fins are interpreted as depth cues, like the corners of a room, making one line appear further away and hence longer (1).
+**A788.** Two lines of equal length appear different in length (1); the line with outward-pointing fins (like an arrowhead pointing inwards) looks shorter than the line with inward-pointing fins (1); explanation: the fins are interpreted as depth cues, like the corners of a room, making one line appear further away and hence longer (1).
 <!-- id: psych12a3-dpi-7 -->
 
 Explanation: One mark for equal lines appearing unequal, one for identifying which looks shorter, and one for an explanation such as fins read as depth cues. Getting the direction of the fins wrong loses the second mark.
 
-**A759.** A perception in which the observer’s experience differs from the physical properties of the stimulus (1); example: Ponzo illusion, Ames room, moon illusion, Rubin’s vase (1).
+**A789.** A perception in which the observer’s experience differs from the physical properties of the stimulus (1); example: Ponzo illusion, Ames room, moon illusion, Rubin’s vase (1).
 <!-- id: psych12a3-dpi-8 -->
 
 Explanation: First mark: perception differs from the physical stimulus. Second mark: a valid example other than Müller-Lyer. Examples such as hallucinations aren't distortions of an external stimulus and won't earn the mark.
 
-**A760.** A. a background pattern can distort the perceived straightness and orientation of nearby lines
+**A790.** A. a background pattern can distort the perceived straightness and orientation of nearby lines
 <!-- id: psych12a3-dpi-9 -->
 
 Explanation: The radiating lines alter the perceived orientation of the parallel lines, so the straight lines appear to bow. The distractors wrongly treat a perceptual distortion as a physical or focusing problem.
 
-**A761.** B. each corner looks plausible on its own, but the depth cues across the whole figure cannot be combined into one consistent object
+**A791.** B. each corner looks plausible on its own, but the depth cues across the whole figure cannot be combined into one consistent object
 <!-- id: psych12a3-dpi-10 -->
 
 Explanation: Each part is read as a plausible 3D corner, but when the parts are joined the depth information contradicts itself. Printing errors and eye convergence are not the cause, since the figure is impossible in its design.
 
-**A762.** C. an ambiguous figure, which has more than one stable interpretation
+**A792.** C. an ambiguous figure, which has more than one stable interpretation
 <!-- id: psych12a3-dpi-11 -->
 
 Explanation: The drawing supports two equally consistent 3D readings, so perception alternates between them. Size constancy and linear perspective concern size and depth cues, and a hallucination involves no stimulus.
 
-**A763.** D. simultaneous brightness contrast, in which the surrounding area changes the perceived lightness of a region
+**A793.** D. simultaneous brightness contrast, in which the surrounding area changes the perceived lightness of a region
 <!-- id: psych12a3-dpi-12 -->
 
 Explanation: The square reflects the same amount of light in both cases, so the surrounding brightness is what changes its perceived lightness. Motion aftereffects and the Müller-Lyer illusion involve movement and line length, not brightness.
 
-**A764.** A. short diagonal lines crossing the long lines distort the perceived angle of the long lines
+**A794.** A. short diagonal lines crossing the long lines distort the perceived angle of the long lines
 <!-- id: psych12a3-dpi-13 -->
 
 Explanation: The short oblique lines interact with the long lines and change how their angle is judged, so parallel lines appear non-parallel. The lines are physically parallel, so curvature and print thickness are not the cause.
 
-**A765.** B. light and shadow, which the brain reads as showing the direction of light and the shape of a surface
+**A795.** B. light and shadow, which the brain reads as showing the direction of light and the shape of a surface
 <!-- id: psych12a3-dpi-14 -->
 
 Explanation: The brain assumes light comes from above, so shading at the bottom signals a bulge and shading at the top signals a hollow. The other cues depend on converging lines, overlap and haze rather than shading.
 
-**A766.** C. a tendency to overestimate vertical length relative to horizontal length
+**A796.** C. a tendency to overestimate vertical length relative to horizontal length
 <!-- id: psych12a3-dpi-15 -->
 
 Explanation: Vertical extents tend to be judged as longer than equal horizontal ones, which produces the illusion. Line thickness and hiding do not explain why identical lines differ in apparent length.
 
-**A767.** B. visual information from the lips can change the sound that is perceived, so speech perception combines the senses
+**A797.** B. visual information from the lips can change the sound that is perceived, so speech perception combines the senses
 <!-- id: psych12a3-dpi-16 -->
 
 Explanation: Speech perception integrates auditory and visual input, so the brain blends them into a third sound. The other options contradict this integration or make claims the effect does not show.
 
-**A768.** C. the brain expecting a larger object to be heavier, so the larger box feels lighter than expected
+**A798.** C. the brain expecting a larger object to be heavier, so the larger box feels lighter than expected
 <!-- id: psych12a3-dpi-17 -->
 
 Explanation: Prior expectation about how heavy objects should be shapes the weight judgment, so the mismatch makes the smaller box feel heavier. Density, lifting speed and fatigue do not explain why equal masses feel different.
 
-**A769.** D. the lack of reference points and small involuntary eye movements make a stationary light appear to move
+**A799.** D. the lack of reference points and small involuntary eye movements make a stationary light appear to move
 <!-- id: psych12a3-dpi-18 -->
 
 Explanation: Without fixed reference points the visual system cannot judge the light’s position, so small eye movements are read as movement of the light. The light does not move and no stimulus is missing, so this is not a hallucination.
 
-**A770.** A. apparent motion, in which a sequence of stationary stimuli is perceived as movement
+**A800.** A. apparent motion, in which a sequence of stationary stimuli is perceived as movement
 <!-- id: psych12a3-dpi-19 -->
 
 Explanation: The brain links the successive flashes into one moving object, even though nothing moves between them, and this principle underlies film and television. A motion aftereffect needs prior adaptation to movement, and the other options describe a physical or depth effect.
 
-**A771.** B. the Shepard tone, a paradox created by overlapping octaves with changing loudness
+**A801.** B. the Shepard tone, a paradox created by overlapping octaves with changing loudness
 <!-- id: psych12a3-dpi-20 -->
 
 Explanation: The tones are built from stacked octaves whose loudness is shaped so the highest and lowest are quiet, which makes the rise seem endless. The McGurk effect involves vision and hearing, the phi phenomenon is visual motion, and the cocktail party effect concerns attention.
 
-**A772.** C. the rectangle’s vertical edges distorting the perceived angle of the diagonal, so the two parts look misaligned
+**A802.** C. the rectangle’s vertical edges distorting the perceived angle of the diagonal, so the two parts look misaligned
 <!-- id: psych12a3-dpi-21 -->
 
 Explanation: The vertical edges change how the direction of the diagonal is judged where it meets them, so the two collinear parts look offset. The line is continuous, and eye convergence and background brightness are not the cause.
 
-**A773.** After prolonged viewing of downward motion, a stationary scene such as the rocks beside a waterfall appears to move upward [1]; motion-detecting neurons tuned to downward movement become fatigued, so neurons responding to upward movement dominate when the still scene is viewed [1].
+**A803.** After prolonged viewing of downward motion, a stationary scene such as the rocks beside a waterfall appears to move upward [1]; motion-detecting neurons tuned to downward movement become fatigued, so neurons responding to upward movement dominate when the still scene is viewed [1].
 <!-- id: psych12a3-dpi-22 -->
 
 Explanation: One mark for describing the illusion of still rocks appearing to move upward. One for fatigued downward-motion neurons letting upward detectors dominate. Describing the illusion without the neural cause earns one mark.
 
-**A774.** A hollow mask viewed from the inside is perceived as a normal convex face [1]; the viewer’s stored knowledge that faces are convex is applied to the sensory input [1]; this prior expectation (top-down processing) overrides depth cues such as shading and perspective that indicate a concave surface [1]; the percept is therefore constructed from sensory data and experience, not a direct copy of the stimulus [1].
+**A804.** A hollow mask viewed from the inside is perceived as a normal convex face [1]; the viewer’s stored knowledge that faces are convex is applied to the sensory input [1]; this prior expectation (top-down processing) overrides depth cues such as shading and perspective that indicate a concave surface [1]; the percept is therefore constructed from sensory data and experience, not a direct copy of the stimulus [1].
 <!-- id: psych12a3-dpi-23 -->
 
 Explanation: Four points, a mark each: the concave mask looks convex; stored knowledge of faces is applied; this expectation overrides real depth cues; perception is constructed, not copied. Answers that describe the illusion only cap at one.
 
-**A775.** Three black circles with wedges removed are arranged so that a triangle with clear edges appears to lie over them, although no triangle outline is drawn [1]; the brain completes the missing contours from the arrangement of the shapes, which is a form of perceptual organisation (closure) [1].
+**A805.** Three black circles with wedges removed are arranged so that a triangle with clear edges appears to lie over them, although no triangle outline is drawn [1]; the brain completes the missing contours from the arrangement of the shapes, which is a form of perceptual organisation (closure) [1].
 <!-- id: psych12a3-dpi-24 -->
 
 Explanation: First mark: describe the pac-man shapes and the triangle that seems to appear. Second mark: the brain completes the missing contours through closure. Explaining it with figure-ground alone misses the completion idea.
 
-**A776.** Two tabletops that are identical in shape and size are drawn in perspective and appear to differ [1]; the brain interprets the drawing as a three-dimensional scene and applies perspective and size-distance scaling to the tabletops [1]; the apparent depth makes one tabletop look longer and narrower than the other [1].
+**A806.** Two tabletops that are identical in shape and size are drawn in perspective and appear to differ [1]; the brain interprets the drawing as a three-dimensional scene and applies perspective and size-distance scaling to the tabletops [1]; the apparent depth makes one tabletop look longer and narrower than the other [1].
 <!-- id: psych12a3-dpi-25 -->
 
 Explanation: A mark for identical tabletops appearing different, a mark for the brain treating the drawing as three-dimensional, and a mark for size-distance scaling distorting the shapes. Answers that just say 'it's drawn at an angle' lack the mechanism.
 
-**A777.** People from environments without many right-angled, rectangular buildings (non-carpentered environments) were less susceptible to the Müller-Lyer illusion than people from carpentered urban environments [1]; this suggests that experience with the surroundings shapes the depth cues and assumptions used to perceive illusions [1].
+**A807.** People from environments without many right-angled, rectangular buildings (non-carpentered environments) were less susceptible to the Müller-Lyer illusion than people from carpentered urban environments [1]; this suggests that experience with the surroundings shapes the depth cues and assumptions used to perceive illusions [1].
 <!-- id: psych12a3-dpi-26 -->
 
 Explanation: First mark: people from non-carpentered environments were less susceptible. Second mark: experience shapes the assumptions used in perception. Reversing which group was more susceptible loses the first mark.
 
-**A778.** Figure-ground organisation is the perceptual separation of a scene into an object (the figure) and its background, which can reverse in images such as Rubin’s vase, where either the vase or two faces can be seen as the figure [1].
+**A808.** Figure-ground organisation is the perceptual separation of a scene into an object (the figure) and its background, which can reverse in images such as Rubin’s vase, where either the vase or two faces can be seen as the figure [1].
 <!-- id: psych12a3-dpi-27 -->
 
 Explanation: The mark needs separation into figure and background, with Rubin's vase showing either the vase or two faces as figure. Describing the vase without the reversal misses the illustration.
 
-**A779.** Two identical central circles look different in size when one is surrounded by larger circles and the other by smaller circles [1]; the central circle surrounded by larger circles looks smaller, and the one surrounded by smaller circles looks larger [1]; this is size contrast, in which perceived size is judged relative to the size of nearby objects [1].
+**A809.** Two identical central circles look different in size when one is surrounded by larger circles and the other by smaller circles [1]; the central circle surrounded by larger circles looks smaller, and the one surrounded by smaller circles looks larger [1]; this is size contrast, in which perceived size is judged relative to the size of nearby objects [1].
 <!-- id: psych12a3-dpi-28 -->
 
 Explanation: Award a mark for identical circles looking different, a mark for which looks larger and smaller, and a mark for size contrast explaining it. Getting the direction backwards loses the second mark.
 
-**A780.** Perceptual set is a readiness to perceive a stimulus in a particular way, based on expectations, experience or context [1]; the same ambiguous image is interpreted according to what each viewer expects, so each may see a different object [1]; for example, a viewer told the image shows an animal may see an animal, while a viewer told it shows a plant may see a plant [1]; the resulting perception is shaped by top-down processing rather than determined by the stimulus alone [1].
+**A810.** Perceptual set is a readiness to perceive a stimulus in a particular way, based on expectations, experience or context [1]; the same ambiguous image is interpreted according to what each viewer expects, so each may see a different object [1]; for example, a viewer told the image shows an animal may see an animal, while a viewer told it shows a plant may see a plant [1]; the resulting perception is shaped by top-down processing rather than determined by the stimulus alone [1].
 <!-- id: psych12a3-dpi-29 -->
 
 Explanation: Four marks: define perceptual set, explain how expectation shapes interpretation, give a two-viewer example with different expectations, and link to top-down processing. Examples with only one viewer don't meet the question.
 
-**A781.** C. The illusion comes from automatic processes, such as reading the arrowheads as depth cues, that knowledge cannot override
+**A811.** C. The illusion comes from automatic processes, such as reading the arrowheads as depth cues, that knowledge cannot override
 <!-- id: vce-psych12-di-c1 -->
 
 Explanation: One explanation (the carpentered world hypothesis) links it to experience of corners in buildings, which also explains cultural differences.
+
+#### Attention
+
+**A812.** C. selective
+<!-- id: vce-psych12-attention-1 -->
+
+Explanation: Selective attention focuses on one stimulus and filters out others.
+
+**A813.** B. sustained
+<!-- id: vce-psych12-attention-2 -->
+
+Explanation: Sustained attention is keeping focus on one stimulus or task over a long time.
+
+**A814.** C. Cooking dinner while following a podcast
+<!-- id: vce-psych12-attention-3 -->
+
+Explanation: Attention is shared between two tasks at the same time.
+
+**A815.** A. Both tasks need vision and thought, so they compete for limited attention
+<!-- id: vce-psych12-attention-4 -->
+
+Explanation: Divided attention fails when tasks are demanding and use the same resources.
+
+**A816.** D. Unattended information is still processed to some extent
+<!-- id: vce-psych12-attention-5 -->
+
+Explanation: This is often called the cocktail party effect. Personally meaningful stimuli can capture attention.
+
+**A817.** B. Without attention, a clearly visible stimulus may not be consciously perceived
+<!-- id: vce-psych12-attention-6 -->
+
+Explanation: This is inattentional blindness. The stimulus reached the eyes but was not attended to.
+
+**A818.** A. Practising one of them until it needs little conscious effort
+<!-- id: vce-psych12-attention-7 -->
+
+Explanation: Well-practised tasks need less attention, so more is left for the other task.
+
+**A819.** Sustained attention is keeping focus on a task over time, and selective attention is focusing on one stimulus while ignoring others [1]; a student uses sustained attention to keep working for the whole exam [1]; they use selective attention to focus on a question while ignoring a noise outside [1].
+<!-- id: vce-psych12-attention-8 -->
+
+Explanation: The examples should show the difference: time for one, filtering for the other.
+
+**A820.** Increase = 0.63 − 0.45 = 0.18 s [1]; 0.18 ÷ 0.45 × 100 = 40% [1]; the conversation required attention to be divided [1]; so less was available for detecting the light, and responses were slower [1].
+<!-- id: vce-psych12-attention-9 -->
+
+Explanation: Divide by the original value, 0.45 s.
+
+**A821.** People can attend to only some of the sensory information available, and selected information is processed further [1]; so a person looking for a café may notice shop signs, while a cyclist notices car doors and bike lanes [1].
+<!-- id: vce-psych12-attention-10 -->
+
+Explanation: Motives, interests and past experience all guide attention.
+
+**A822.** Randomly allocate participants to read a passage in silence or with lyrical music playing [1]; independent variable: whether or not lyrical music is played [1]; dependent variable: score on a comprehension test [1]; controlled variable: the same passage (or reading time, or volume) [1].
+<!-- id: vce-psych12-attention-11 -->
+
+Explanation: Random allocation spreads differences in reading ability between the groups.
+
+**A823.** B. A warning that uses both sound and light, with regular breaks between shifts at the controls
+<!-- id: vce-psych12-attention-c1 -->
+
+Explanation: A distinctive alert captures attention, and breaks reduce the drop in sustained attention over time.
+
+#### Synaesthesia, spatial neglect and agnosia
+
+**A824.** D. Stimulation of one sense also produces an experience in another sense
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-1 -->
+
+Explanation: For example, a person may see a colour whenever they hear a certain musical note.
+
+**A825.** C. It is consistent over time
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-2 -->
+
+Explanation: Synaesthetic links are usually involuntary and stay the same for years. Synaesthesia occurs in healthy people.
+
+**A826.** D. Spatial neglect: they don’t attend to the left side of space
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-3 -->
+
+Explanation: In spatial neglect, the eyes work, but attention to one side of space is reduced. It usually follows damage to the right parietal lobe and affects the left side.
+
+**A827.** A. visual agnosia
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-4 -->
+
+Explanation: Visual agnosia is a problem with recognising objects by sight. Touch still allows recognition, so knowledge of keys isn’t lost.
+
+**A828.** A. Difficulty recognising faces
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-5 -->
+
+Explanation: People with prosopagnosia can see a face but may need cues such as voice, hair or clothing to know whose it is.
+
+**A829.** A. Accurate sensation in the eyes doesn’t guarantee accurate perception
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-6 -->
+
+Explanation: Perception depends on processing in the brain, which can fail or be misled even when the eyes work.
+
+**A830.** B. People with synaesthesia matched 90% of letters to the same colours a year later, compared with 35% for a control group told to remember theirs for a week
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-7 -->
+
+Explanation: High consistency after a long delay, compared with a control group that was trying to remember, is hard to explain by memory alone.
+
+**A831.** The eyes and visual pathways can still detect information on the neglected side [1]; but the person doesn’t attend to that side, and may notice an object there if their attention is drawn to it [1].
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-8 -->
+
+Explanation: Neglect can also affect touch and imagined scenes, which a problem in the eyes couldn’t explain.
+
+**A832.** Similarity: both affect visual perception although the eyes work normally [1]; difference 1: in agnosia the person attends to an object but can’t recognise it, while in neglect they don’t attend to one side of space [1]; difference 2: agnosia is linked to damage in the occipital or temporal lobes, while neglect is usually linked to the right parietal lobe [1].
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-9 -->
+
+Explanation: Match each difference point for point.
+
+**A833.** Spatial neglect (of the left side) [1]; for example, turn the plate halfway through the meal, or prompt the person to look to the left with a bright marker at the plate’s edge [1].
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-10 -->
+
+Explanation: The clock-drawing task is one common way to screen for neglect.
+
+**A834.** A case study gives detailed information about a rare experience and can suggest ideas for further research [1]; but one person isn’t representative, so the findings can’t be generalised to everyone [1]; more participants, including a control group, are needed to test the idea [1].
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-11 -->
+
+Explanation: Say what the evidence can do as well as what it can’t do.
+
+**A835.** A. Information on the neglected side was processed without conscious awareness
+<!-- id: vce-psych12-synaesthesia-neglect-and-agnosia-c1 -->
+
+Explanation: They couldn’t report the flames, yet their choices were affected. Some processing took place outside awareness.
 
 ### Research methods
 
 #### Scientific methodologies and variables
 
-**A782.** D. independent variable
+**A836.** D. independent variable
 <!-- id: psych12a3-smv-1 -->
 
 Explanation: The independent variable is the variable manipulated by the researcher; reaction time is the dependent variable that is measured.
 
-**A783.** B. Participants who sleep for 8 hours will have faster reaction times than participants who sleep for 4 hours
+**A837.** B. Participants who sleep for 8 hours will have faster reaction times than participants who sleep for 4 hours
 <!-- id: psych12a3-smv-2 -->
 
 Explanation: A hypothesis is a testable, predictive statement that specifies the relationship between the IV and DV and the population. Options A and C are vague/question, and D is an aim.
 
-**A784.** D. correlational study
+**A838.** D. correlational study
 <!-- id: psych12a3-smv-3 -->
 
 Explanation: Correlational studies examine the relationship between variables as they naturally occur, without manipulation. No IV is manipulated, so this is not an experiment.
 
-**A785.** B. confounding variable
+**A839.** B. confounding variable
 <!-- id: psych12a3-smv-4 -->
 
 Explanation: A confounding variable systematically varies with the IV, making it impossible to tell whether the IV or the confound produced the change in the DV.
 
-**A786.** D. classification study
+**A840.** D. classification study
 <!-- id: psych12a3-smv-5 -->
 
 Explanation: A classification study uses a naturally occurring characteristic (here, handedness) to categorise participants; the IV is not manipulated.
 
-**A787.** IV: whether participants listen to classical music (or the type of music/no music) while studying (1); DV: number of words recalled correctly (1); extraneous variable e.g. length of word list, time of day, prior knowledge/age, noise in room, study time (1).
+**A841.** IV: whether participants listen to classical music (or the type of music/no music) while studying (1); DV: number of words recalled correctly (1); extraneous variable e.g. length of word list, time of day, prior knowledge/age, noise in room, study time (1).
 <!-- id: psych12a3-smv-6 -->
 
 Explanation: One mark each for the IV, the DV and a relevant extraneous variable. The DV must be measurable, such as words recalled, not just 'memory'. Listing the music as both IV and extraneous variable loses marks.
 
-**A788.** A case study is an in-depth investigation of a single individual, group or event (1); it typically collects detailed qualitative data without manipulating variables (1); a controlled experiment manipulates an IV and measures its effect on a DV while controlling other variables, so it can establish cause and effect (1).
+**A842.** A case study is an in-depth investigation of a single individual, group or event (1); it typically collects detailed qualitative data without manipulating variables (1); a controlled experiment manipulates an IV and measures its effect on a DV while controlling other variables, so it can establish cause and effect (1).
 <!-- id: psych12a3-smv-7 -->
 
 Explanation: A mark for describing a case study as in-depth study of one case, a mark for its qualitative data without manipulation, and a mark for the experiment's manipulation and cause-and-effect capacity. Defining only one method caps at two.
 
-**A789.** An aim states the purpose of the investigation (what is being investigated), e.g. to investigate the effect of caffeine on reaction time (1); a hypothesis is a testable prediction of the outcome, stating the relationship between the IV and DV, e.g. participants given caffeine will have faster reaction times than those given none (1).
+**A843.** An aim states the purpose of the investigation (what is being investigated), e.g. to investigate the effect of caffeine on reaction time (1); a hypothesis is a testable prediction of the outcome, stating the relationship between the IV and DV, e.g. participants given caffeine will have faster reaction times than those given none (1).
 <!-- id: psych12a3-smv-8 -->
 
 Explanation: One mark for the aim as the purpose with an example, one for the hypothesis as a testable prediction linking IV and DV with an example. A hypothesis that doesn't predict a direction or name both variables loses its mark.
 
-**A790.** B. a placebo that looks identical to the tablet
+**A844.** B. a placebo that looks identical to the tablet
 <!-- id: psych12a3-smv-9 -->
 
 Explanation: A control group receives a placebo so that any effect of simply taking a tablet can be separated from the effect of the active drug. Giving a different dose or timing is an experimental condition that tests the IV, not a baseline for comparison.
 
-**A791.** C. make the groups roughly equivalent at the start so differences can be attributed to the IV
+**A845.** C. make the groups roughly equivalent at the start so differences can be attributed to the IV
 <!-- id: psych12a3-smv-10 -->
 
 Explanation: Random allocation spreads individual differences across groups by chance, so any differences after the manipulation are more likely due to the IV. Making a sample representative is the purpose of random sampling, which is a separate process.
 
-**A792.** D. It selects participants so each member of the population has an equal chance of being chosen
+**A846.** D. It selects participants so each member of the population has an equal chance of being chosen
 <!-- id: psych12a3-smv-11 -->
 
 Explanation: Random sampling selects participants from the population in an unbiased way, which supports generalisation of the findings. Assigning participants to conditions is random allocation, a different process, and random sampling alone does not control variables or establish cause and effect.
 
-**A793.** A. naturalistic observation
+**A847.** A. naturalistic observation
 <!-- id: psych12a3-smv-12 -->
 
 Explanation: Naturalistic observation records behaviour in its normal setting without manipulating variables. A laboratory experiment would involve changing an IV in a controlled setting, which the researcher does not do here.
 
-**A794.** B. reliable
+**A848.** B. reliable
 <!-- id: psych12a3-smv-13 -->
 
 Explanation: Reliability refers to the consistency of a measure across repeated use under the same conditions, which is what the near-identical scores show. Validity concerns whether the test measures what it claims, which consistent scores alone do not establish.
 
-**A795.** C. validity
+**A849.** C. validity
 <!-- id: psych12a3-smv-14 -->
 
 Explanation: Validity is the extent to which a measure assesses what it is intended to measure, and this test measures something else. Reliability concerns consistency of results, which a test can have even while measuring the wrong thing.
 
-**A796.** A. A third variable, such as a busy lifestyle, may be responsible for both
+**A850.** A. A third variable, such as a busy lifestyle, may be responsible for both
 <!-- id: psych12a3-smv-15 -->
 
 Explanation: A correlation shows that two variables are related but not that one causes the other, because a third variable could influence both. Correlational studies always involve two or more variables, so the problem is the inference drawn rather than the number of variables measured.
 
-**A797.** B. demand characteristics
+**A851.** B. demand characteristics
 <!-- id: psych12a3-smv-16 -->
 
 Explanation: Demand characteristics are cues in a study that lead participants to change their behaviour to fit the expected outcome. Random error is unpredictable variation in measurements, not a participant response to the purpose of the study.
 
-**A798.** C. a controlled experiment
+**A852.** C. a controlled experiment
 <!-- id: psych12a3-smv-17 -->
 
 Explanation: A controlled experiment manipulates the IV (the program) and controls other variables, which allows cause and effect to be inferred. A correlational study could show that program participation and results are related, but could not establish that the program caused the change.
 
-**A799.** D. ecological validity
+**A853.** D. ecological validity
 <!-- id: psych12a3-smv-18 -->
 
 Explanation: Ecological validity is the extent to which findings apply to real-life settings and behaviour, and artificial tasks reduce it. Internal validity concerns whether the IV alone caused the change in the DV, not whether the tasks resemble real life.
 
-**A800.** A. experimental group
+**A854.** A. experimental group
 <!-- id: psych12a3-smv-19 -->
 
 Explanation: The experimental group is exposed to the level of the IV being tested, while the control group does not receive it. The other options are not standard terms for the group that receives the IV.
 
-**A801.** B. controlled variables
+**A855.** B. controlled variables
 <!-- id: psych12a3-smv-20 -->
 
 Explanation: Controlled variables are held constant across all conditions so they cannot affect the DV. Confounding variables are uncontrolled variables that vary along with the IV, which is the problem these controls prevent.
 
-**A802.** C. placebo effect
+**A856.** C. placebo effect
 <!-- id: psych12a3-smv-21 -->
 
 Explanation: The placebo effect is a real change in symptoms or behaviour caused by participants' expectations rather than an active treatment. Random error is unpredictable measurement variation, so it does not explain a consistent improvement produced by belief.
 
-**A803.** D. single-blind
+**A857.** D. single-blind
 <!-- id: psych12a3-smv-22 -->
 
 Explanation: In a single-blind study only the participants are unaware of their condition. In a double-blind study the researchers delivering the treatment are also unaware, so that option describes a stronger design than the one given.
 
-**A804.** A. observation, hypothesis, testing, conclusion
+**A858.** A. observation, hypothesis, testing, conclusion
 <!-- id: psych12a3-smv-23 -->
 
 Explanation: Scientists observe a phenomenon, form a testable hypothesis, test it by collecting data, and then conclude whether the hypothesis is supported. A hypothesis must come before testing, so the other sequences do not describe the process.
 
-**A805.** B. it helps establish whether findings are reliable
+**A859.** B. it helps establish whether findings are reliable
 <!-- id: psych12a3-smv-24 -->
 
 Explanation: Replication repeats a study to check whether its findings can be obtained again, which supports the reliability of the results. A single replication cannot guarantee that the original result was correct, and replication does not remove the need for a hypothesis or operational definitions.
 
-**A806.** C. repeated measures design
+**A860.** C. repeated measures design
 <!-- id: psych12a3-smv-25 -->
 
 Explanation: A repeated measures design tests the same participants in every condition, so each person serves as their own control. An independent groups design uses different participants in each condition, which is not the case in this study.
 
-**A807.** The consistency of a measure, so that it produces similar results when the same test is repeated under the same conditions [1].
+**A861.** The consistency of a measure, so that it produces similar results when the same test is repeated under the same conditions [1].
 <!-- id: psych12a3-smv-26 -->
 
 Explanation: The mark needs consistency of results when the measure is repeated under the same conditions. Defining reliability as accuracy confuses it with validity.
 
-**A808.** Social desirability bias: students may answer in ways that make them look favourable rather than honestly [1]; this means the questionnaire measures self-presentation rather than true anxiety, reducing validity [1]; it could be reduced by ensuring anonymity, reassuring students that responses are confidential, or supporting results with another measure such as a physiological indicator [1].
+**A862.** Social desirability bias: students may answer in ways that make them look favourable rather than honestly [1]; this means the questionnaire measures self-presentation rather than true anxiety, reducing validity [1]; it could be reduced by ensuring anonymity, reassuring students that responses are confidential, or supporting results with another measure such as a physiological indicator [1].
 <!-- id: psych12a3-smv-27 -->
 
 Explanation: Award a mark for naming a threat such as social desirability bias, a mark for explaining how it distorts what is measured, and a mark for a fitting fix such as anonymity. A fix that doesn't address the named threat loses the third mark.
 
-**A809.** Observation of a problem, such as students' low maths scores, leading to a question about whether the app helps [1]; a testable hypothesis, e.g. students who use the app will score higher than students who do not [1]; a controlled experiment with app use as the IV and test score as the DV, using a control group and collecting data [1]; analysis of the results to decide whether the hypothesis is supported, followed by a conclusion that can be reported and replicated [1].
+**A863.** Observation of a problem, such as students' low maths scores, leading to a question about whether the app helps [1]; a testable hypothesis, e.g. students who use the app will score higher than students who do not [1]; a controlled experiment with app use as the IV and test score as the DV, using a control group and collecting data [1]; analysis of the results to decide whether the hypothesis is supported, followed by a conclusion that can be reported and replicated [1].
 <!-- id: psych12a3-smv-28 -->
 
 Explanation: Four marks for the stages in order, each applied to the maths app: observation and question, hypothesis, controlled experiment with data collection, then analysis and conclusion. Listing steps without applying them to this study caps at two.
 
-**A810.** The sample is not representative of the target population, because university students differ from adolescents in general in age, independence and lifestyle [1]; so the findings may not apply to adolescents more broadly [1].
+**A864.** The sample is not representative of the target population, because university students differ from adolescents in general in age, independence and lifestyle [1]; so the findings may not apply to adolescents more broadly [1].
 <!-- id: psych12a3-smv-29 -->
 
 Explanation: First mark: the sample doesn't represent the target population, with a reason such as age or lifestyle. Second mark: so findings may not apply to adolescents generally. Saying only 'the sample is too small' misses the representativeness issue.
 
-**A811.** Keep the noise level constant across all participants and sessions, e.g. by testing everyone in a sound-proofed room [1]; this stops noise varying systematically with the IV, so differences in recall can be attributed to the IV [1].
+**A865.** Keep the noise level constant across all participants and sessions, e.g. by testing everyone in a sound-proofed room [1]; this stops noise varying systematically with the IV, so differences in recall can be attributed to the IV [1].
 <!-- id: psych12a3-smv-30 -->
 
 Explanation: One mark for keeping noise constant, such as testing in a quiet room. One for explaining that this stops noise varying with the IV, so recall differences reflect the IV. Saying 'remove the noise' with no reason earns one mark.
 
-**A812.** Advantage: fewer participants are needed, and individual differences are controlled because each person serves as their own control [1]; disadvantage: order effects, such as practice or fatigue, may influence performance in the second condition [1]; reduce by counterbalancing the order in which participants complete the conditions [1].
+**A866.** Advantage: fewer participants are needed, and individual differences are controlled because each person serves as their own control [1]; disadvantage: order effects, such as practice or fatigue, may influence performance in the second condition [1]; reduce by counterbalancing the order in which participants complete the conditions [1].
 <!-- id: psych12a3-smv-31 -->
 
 Explanation: A mark for an advantage such as controlling individual differences, a mark for order effects as the disadvantage, and a mark for counterbalancing. Suggesting random allocation as the fix confuses the two designs.
 
-**A813.** Teacher differences: volunteer teachers may be more motivated or skilled, so gains could reflect the teacher rather than the program [1]; school differences: the schools may differ in resources or student background, so outcome differences could reflect the school [1]; because these variables are not controlled, the effect of the program cannot be isolated [1]; reduce by randomly allocating students or classes from the same school to the program and control groups, which balances these variables across groups [1].
+**A867.** Teacher differences: volunteer teachers may be more motivated or skilled, so gains could reflect the teacher rather than the program [1]; school differences: the schools may differ in resources or student background, so outcome differences could reflect the school [1]; because these variables are not controlled, the effect of the program cannot be isolated [1]; reduce by randomly allocating students or classes from the same school to the program and control groups, which balances these variables across groups [1].
 <!-- id: psych12a3-smv-32 -->
 
 Explanation: One mark per confounding variable with its effect, one for explaining that the program's effect can't be isolated, and one for random allocation within one school. Naming variables that aren't in the scenario earns no marks.
 
-**A814.** To test the procedures, materials and measures so that problems can be identified and fixed before the main study [1]; to check whether the manipulation of the IV works and the study is feasible, saving time and resources [1].
+**A868.** To test the procedures, materials and measures so that problems can be identified and fixed before the main study [1]; to check whether the manipulation of the IV works and the study is feasible, saving time and resources [1].
 <!-- id: psych12a3-smv-33 -->
 
 Explanation: First mark: testing procedures and materials to find problems early. Second mark: checking feasibility and the IV manipulation, saving resources. Saying a pilot gives 'early results' misunderstands its purpose.
 
-**A815.** Method: case study [1]; strength: provides rich, detailed in-depth data about an individual, including rare cases [1]; limitation: findings cannot be generalised to other people, and cause and effect cannot be established because no variables are manipulated [1].
+**A869.** Method: case study [1]; strength: provides rich, detailed in-depth data about an individual, including rare cases [1]; limitation: findings cannot be generalised to other people, and cause and effect cannot be established because no variables are manipulated [1].
 <!-- id: psych12a3-smv-34 -->
 
 Explanation: One mark for naming a case study, one for a strength such as rich detail, and one for a limitation such as poor generalisability. Calling it a longitudinal experiment misses that no variable is manipulated.
 
-**A816.** The extent to which a measure or study measures what it is intended to measure [1].
+**A870.** The extent to which a measure or study measures what it is intended to measure [1].
 <!-- id: psych12a3-smv-35 -->
 
 Explanation: The mark needs the extent to which a study measures what it intends to measure. Defining validity as consistency confuses it with reliability.
 
-**A817.** D. It is correlational: nothing was manipulated, and other variables or reverse causation could explain the link
+**A871.** D. It is correlational: nothing was manipulated, and other variables or reverse causation could explain the link
 <!-- id: vce-psych12-sm-c1 -->
 
 Explanation: Only a controlled experiment, where the IV is manipulated and other variables controlled, supports cause-and-effect conclusions.
 
 #### Sampling and experimental designs
 
-**A818.** C. random sampling
+**A872.** C. random sampling
 <!-- id: psych12a3-sed-1 -->
 
 Explanation: In random sampling every member of the population has an equal chance of being selected. Stratified sampling would first divide the population into subgroups.
 
-**A819.** D. stratified sampling
+**A873.** D. stratified sampling
 <!-- id: psych12a3-sed-2 -->
 
 Explanation: Stratified sampling ensures key subgroups (strata) are represented in the same proportions as in the population.
 
-**A820.** C. random allocation
+**A874.** C. random allocation
 <!-- id: psych12a3-sed-3 -->
 
 Explanation: Random allocation gives each participant in the sample an equal chance of being placed in any condition, helping control participant variables.
 
-**A821.** B. Within-subjects (repeated measures)
+**A875.** B. Within-subjects (repeated measures)
 <!-- id: psych12a3-sed-4 -->
 
 Explanation: In a within-subjects design all participants are exposed to every condition, controlling for individual participant differences but risking order effects.
 
-**A822.** D. order effects such as practice or fatigue
+**A876.** D. order effects such as practice or fatigue
 <!-- id: psych12a3-sed-5 -->
 
 Explanation: Because each participant experiences all conditions, performance may be affected by the order, e.g. practice or fatigue. Counterbalancing can reduce this.
 
-**A823.** Convenience sampling (1); the sample may not be representative of the population, limiting generalisability, or may be biased (1).
+**A877.** Convenience sampling (1); the sample may not be representative of the population, limiting generalisability, or may be biased (1).
 <!-- id: psych12a3-sed-6 -->
 
 Explanation: First mark: convenience sampling. Second mark: a limitation such as an unrepresentative sample limiting generalisation. Calling it random sampling because passers-by are unplanned is a common error.
 
-**A824.** Random sampling is the selection of participants from the population so that each member has an equal chance of being chosen (1); random allocation is the assignment of the sample’s participants to experimental or control groups by chance (1); sampling aims to produce a representative sample, whereas allocation aims to distribute participant characteristics evenly across groups to control participant variables (1).
+**A878.** Random sampling is the selection of participants from the population so that each member has an equal chance of being chosen (1); random allocation is the assignment of the sample’s participants to experimental or control groups by chance (1); sampling aims to produce a representative sample, whereas allocation aims to distribute participant characteristics evenly across groups to control participant variables (1).
 <!-- id: psych12a3-sed-7 -->
 
 Explanation: One mark for random sampling as selection from the population, one for random allocation as assignment to groups, and one for their different purposes. Treating the two as the same process loses at least two marks.
 
-**A825.** Two separate groups are formed, one taught with the new method and one with the usual method, and their test scores are compared (1, with random allocation as an acceptable addition); each participant experiences only one condition (1); strength: no order effects/practice effects, since participants do not repeat the task (1).
+**A879.** Two separate groups are formed, one taught with the new method and one with the usual method, and their test scores are compared (1, with random allocation as an acceptable addition); each participant experiences only one condition (1); strength: no order effects/practice effects, since participants do not repeat the task (1).
 <!-- id: psych12a3-sed-8 -->
 
 Explanation: A mark for describing two separate groups receiving different methods, a mark for each participant experiencing one condition only, and a mark for avoiding order effects. Describing a design where the same students try both methods is within-subjects.
 
-**A826.** B. so that findings can be generalised to the wider population
+**A880.** B. so that findings can be generalised to the wider population
 <!-- id: psych12a3-sed-9 -->
 
 Explanation: A representative sample reflects the characteristics of the population, allowing findings to be generalised beyond the sample. Random allocation and within-subjects designs concern experimental control rather than generalisability.
 
-**A827.** C. counterbalancing
+**A881.** C. counterbalancing
 <!-- id: psych12a3-sed-10 -->
 
 Explanation: Counterbalancing spreads the order of conditions across participants so that order effects are distributed evenly rather than removed. Random allocation assigns participants to groups, so it does not control the order in which one person completes tasks.
 
-**A828.** B. mixed design
+**A882.** B. mixed design
 <!-- id: psych12a3-sed-11 -->
 
 Explanation: A mixed design includes a between-subjects factor (teaching method, with each class in one condition) and a within-subjects factor (testing before and after). A purely within-subjects design would have every student experience both teaching methods.
 
-**A829.** A. to control for participants' expectations of receiving a treatment
+**A883.** A. to control for participants' expectations of receiving a treatment
 <!-- id: psych12a3-sed-12 -->
 
 Explanation: A placebo group receives an inactive treatment, so any effect of expecting treatment can be separated from the effect of the treatment itself. Representativeness depends on how the sample is selected, not on the groups' experimental conditions.
 
-**A830.** D. both the participants and the people who interact with them during testing
+**A884.** D. both the participants and the people who interact with them during testing
 <!-- id: psych12a3-sed-13 -->
 
 Explanation: Double-blind procedures stop both participant and experimenter expectations from influencing results. In a single-blind design, only the participants are unaware of their group.
 
-**A831.** C. a larger sample reduces sampling error, so it is more likely to reflect the population
+**A885.** C. a larger sample reduces sampling error, so it is more likely to reflect the population
 <!-- id: psych12a3-sed-14 -->
 
 Explanation: Larger samples tend to give estimates closer to the true population values, reducing sampling error. The other options describe features of experimental design rather than of sample size.
 
-**A832.** A. all Year 12 students in Victoria
+**A886.** A. all Year 12 students in Victoria
 <!-- id: psych12a3-sed-15 -->
 
 Explanation: The population is the whole group the researcher wants to draw conclusions about, while the sample is the 400 students actually studied. The schools are a means of selecting participants, not the population.
 
-**A833.** B. requires fewer participants
+**A887.** B. requires fewer participants
 <!-- id: psych12a3-sed-16 -->
 
 Explanation: Each participant contributes data to every condition, so fewer people are needed than in a between-subjects design. Within-subjects designs still face order effects, so they do not eliminate them.
 
-**A834.** C. it may over-represent people who already exercise regularly
+**A888.** C. it may over-represent people who already exercise regularly
 <!-- id: psych12a3-sed-17 -->
 
 Explanation: Only people who use the app are invited, so the sample is biased towards active individuals and may not represent the wider population. A missing control group is a concern for experiments rather than surveys.
 
-**A835.** A. 20
+**A889.** A. 20
 <!-- id: psych12a3-sed-18 -->
 
 Explanation: Males make up 400 ÷ 1 200 = 1/3 of the population, so 1/3 × 60 = 20 males. Splitting the sample equally (30) ignores the different proportions in each subgroup.
 
-**A836.** B. the prior knowledge or motivation of each participant
+**A890.** B. the prior knowledge or motivation of each participant
 <!-- id: psych12a3-sed-19 -->
 
 Explanation: Participant variables are characteristics of individuals, such as prior knowledge or motivation, and random allocation tends to distribute them evenly across groups. Room temperature, instructions and time of testing are situational factors that should be standardised across conditions.
 
-**A837.** Systematic error in the way participants are selected, so that the sample is not representative of the population [1].
+**A891.** Systematic error in the way participants are selected, so that the sample is not representative of the population [1].
 <!-- id: psych12a3-sed-20 -->
 
 Explanation: The mark needs a systematic error in selection that makes the sample unrepresentative. Describing bias in how results are interpreted confuses it with researcher bias.
 
-**A838.** In a within-subjects design the same participants experience every condition of the independent variable [1]; in a between-subjects design different participants are allocated to each condition [1].
+**A892.** In a within-subjects design the same participants experience every condition of the independent variable [1]; in a between-subjects design different participants are allocated to each condition [1].
 <!-- id: psych12a3-sed-21 -->
 
 Explanation: One mark per design, written as a contrast: within-subjects uses the same participants in every condition, between-subjects uses different participants per condition. Defining only one design earns one mark.
 
-**A839.** To control order effects such as practice or fatigue [1], by varying the order of conditions across participants so that order effects are spread evenly between conditions [1].
+**A893.** To control order effects such as practice or fatigue [1], by varying the order of conditions across participants so that order effects are spread evenly between conditions [1].
 <!-- id: psych12a3-sed-22 -->
 
 Explanation: First mark: counterbalancing controls order effects such as practice or fatigue. Second mark: it varies the order of conditions so these effects are spread evenly. Saying it removes order effects entirely overstates it.
 
-**A840.** Between-subjects: participants are randomly allocated to a walking group or a sitting group, and each person completes the concentration task in one condition only [1]; within-subjects: the same participants complete the task after walking and after sitting [1]; advantage of within-subjects: fewer participants are needed because each person contributes data to both conditions [1]; disadvantage of between-subjects: individual differences may affect the groups unevenly, since each person completes only one condition [1].
+**A894.** Between-subjects: participants are randomly allocated to a walking group or a sitting group, and each person completes the concentration task in one condition only [1]; within-subjects: the same participants complete the task after walking and after sitting [1]; advantage of within-subjects: fewer participants are needed because each person contributes data to both conditions [1]; disadvantage of between-subjects: individual differences may affect the groups unevenly, since each person completes only one condition [1].
 <!-- id: psych12a3-sed-23 -->
 
 Explanation: Four marks: describe each design applied to the walk study, then one advantage of within-subjects and one disadvantage of between-subjects. Giving an advantage of between-subjects instead answers a different question.
 
-**A841.** B. Random sampling selects participants from a population; random allocation assigns them to conditions
+**A895.** B. Random sampling selects participants from a population; random allocation assigns them to conditions
 <!-- id: vce-psych12-se-c1 -->
 
 Explanation: Random sampling helps representativeness (generalisation); random allocation spreads participant variables evenly between groups.
 
 #### Data analysis and conclusions
 
-**A842.** C. The number of errors made on a task
+**A896.** C. The number of errors made on a task
 <!-- id: psych12a3-dac-1 -->
 
 Explanation: Quantitative data are numerical measurements. The others are qualitative data in the form of descriptions and words.
 
-**A843.** A. 6
+**A897.** A. 6
 <!-- id: psych12a3-dac-2 -->
 
 Explanation: The median is the middle value of the ordered scores: with 7 scores, the 4th value is 6. The mean is 44/7 ≈ 6.3 and the mode is 5.
 
-**A844.** D. Mean
+**A898.** D. Mean
 <!-- id: psych12a3-dac-3 -->
 
 Explanation: The mean uses every value in its calculation, so an outlier pulls it up or down. The median and mode are resistant to outliers.
 
-**A845.** A. The use of a convenience sample from one school
+**A899.** A. The use of a convenience sample from one school
 <!-- id: psych12a3-dac-4 -->
 
 Explanation: A small, non-random sample from a single setting is not representative, so conclusions can only be applied to the sample and not confidently to the wider population.
 
-**A846.** D. state whether the results support the hypothesis, relate to the aim, and acknowledge limitations
+**A900.** D. state whether the results support the hypothesis, relate to the aim, and acknowledge limitations
 <!-- id: psych12a3-dac-5 -->
 
 Explanation: A good conclusion is based on the data, indicates whether the hypothesis was supported, considers the extent to which results can be generalised, and acknowledges limitations.
 
-**A847.** Mean = (210 + 220 + 230 + 240 + 250 + 250 + 260) ÷ 7 = 1660 ÷ 7 ≈ 237.1 ms (1); mode = 250 ms (1).
+**A901.** Mean = (210 + 220 + 230 + 240 + 250 + 250 + 260) ÷ 7 = 1660 ÷ 7 ≈ 237.1 ms (1); mode = 250 ms (1).
 <!-- id: psych12a3-dac-6 -->
 
 Explanation: First mark: the mean, 1660 ÷ 7 ≈ 237.1 ms, with working shown. Second mark: the mode, 250 ms. Dividing by 6 instead of 7, or giving the median (240) as the mode, are the usual errors.
 
-**A848.** Qualitative data are descriptive, non-numerical information about qualities or experiences (1); quantitative data are numerical measurements that can be statistically analysed (1); examples: interview responses or observation notes (qualitative); scores on a questionnaire, time taken or number correct (quantitative) (1 for both examples).
+**A902.** Qualitative data are descriptive, non-numerical information about qualities or experiences (1); quantitative data are numerical measurements that can be statistically analysed (1); examples: interview responses or observation notes (qualitative); scores on a questionnaire, time taken or number correct (quantitative) (1 for both examples).
 <!-- id: psych12a3-dac-7 -->
 
 Explanation: One mark for each definition, and one for correct examples of both. Examples such as 'rating mood on a 1–10 scale' are quantitative, so classifying them as qualitative loses the example mark.
 
-**A849.** The conclusion may not be justified (1); without random allocation, participant variables (e.g. age, ability, motivation) may differ between groups and act as confounding variables (1); so the difference may not be due only to sleep deprivation and a causal conclusion cannot be confidently drawn (1).
+**A903.** The conclusion may not be justified (1); without random allocation, participant variables (e.g. age, ability, motivation) may differ between groups and act as confounding variables (1); so the difference may not be due only to sleep deprivation and a causal conclusion cannot be confidently drawn (1).
 <!-- id: psych12a3-dac-8 -->
 
 Explanation: A mark for judging the conclusion not fully justified, a mark for naming participant variables as possible confounds, and a mark for explaining that causation can't be confidently claimed. Agreeing with the conclusion loses the first mark.
 
-**A850.** D. Mode
+**A904.** D. Mode
 <!-- id: psych12a3-dac-9 -->
 
 Explanation: The mode is the most frequently occurring category, so it can be found for categorical data. The mean and median need numerical values, and the range is a measure of spread rather than central tendency.
 
-**A851.** A. Range
+**A905.** A. Range
 <!-- id: psych12a3-dac-10 -->
 
 Explanation: The range is the difference between the highest and lowest scores, so it describes how spread out the scores are. The mean, median and mode all describe a typical or central value.
 
-**A852.** B. 19
+**A906.** B. 19
 <!-- id: psych12a3-dac-11 -->
 
 Explanation: With an even number of scores, the median is the average of the two middle values: (18 + 20) ÷ 2 = 19. Choosing 18 or 20 uses only one of the two middle scores.
 
-**A853.** C. 9
+**A907.** C. 9
 <!-- id: psych12a3-dac-12 -->
 
 Explanation: The mean is the total divided by the number of scores: (6 + 8 + 10 + 12) ÷ 4 = 36 ÷ 4 = 9. The total of 36 has not been divided by the number of scores.
 
-**A854.** B. Bar graph
+**A908.** B. Bar graph
 <!-- id: psych12a3-dac-13 -->
 
 Explanation: The lunch options are categories, so each should be a separate bar, which a bar graph shows. A histogram is for continuous numerical data grouped into intervals, and a line graph implies a trend across an ordered variable.
 
-**A855.** C. Scatterplot
+**A909.** C. Scatterplot
 <!-- id: psych12a3-dac-14 -->
 
 Explanation: A scatterplot displays paired values of two numerical variables, one point per participant, so any relationship can be seen. A pie chart shows parts of a whole, and a bar graph compares categories rather than paired numerical scores.
 
-**A856.** A. 75%
+**A910.** A. 75%
 <!-- id: psych12a3-dac-15 -->
 
 Explanation: 30 ÷ 40 = 0.75, so 75% completed the task. Using 30 directly gives the count rather than the percentage, and 25% is the percentage who did not complete it.
 
-**A857.** B. 3.3
+**A911.** B. 3.3
 <!-- id: psych12a3-dac-16 -->
 
 Explanation: 14.5 − 11.2 = 3.3. Adding the two means gives 25.7, and 0.33 results from a misplaced decimal point.
 
-**A858.** D. There are two modes, 3 and 5
+**A912.** D. There are two modes, 3 and 5
 <!-- id: psych12a3-dac-17 -->
 
 Explanation: The values 3 and 5 each occur twice and no other value occurs more than once, so the data have two modes. The value 4.3 is the mean (26 ÷ 6 ≈ 4.3), not the mode.
 
-**A859.** B. The hypothesis was not supported, as the sample showed no difference between the group means
+**A913.** B. The hypothesis was not supported, as the sample showed no difference between the group means
 <!-- id: psych12a3-dac-18 -->
 
 Explanation: The predicted difference did not occur in this sample, so the hypothesis is not supported by these data. Equal means cannot show a small effect, and a single sample cannot prove anything about the whole population.
 
-**A860.** D. Social media use is associated with lower sleep quality, but this design cannot establish that one causes the other
+**A914.** D. Social media use is associated with lower sleep quality, but this design cannot establish that one causes the other
 <!-- id: psych12a3-dac-19 -->
 
 Explanation: The study shows an association between the two variables, and without manipulating either one, causation cannot be concluded. Claiming that either variable causes the other goes beyond the data, and claiming they are unrelated contradicts the findings.
 
-**A861.** C. Line graph
+**A915.** C. Line graph
 <!-- id: psych12a3-dac-20 -->
 
 Explanation: Sessions are ordered over time, and a line graph joins the averages to show the trend. A pie chart shows parts of a whole, a histogram shows the spread of individual scores, and a table does not display the trend visually.
 
-**A862.** D. 15%
+**A916.** D. 15%
 <!-- id: psych12a3-dac-21 -->
 
 Explanation: The increase is 46 − 40 = 6, and 6 ÷ 40 = 0.15, so the mean increased by 15%. Dividing by the new mean (6 ÷ 46 ≈ 13%) uses the wrong starting value.
 
-**A863.** A. 13
+**A917.** A. 13
 <!-- id: psych12a3-dac-22 -->
 
 Explanation: The range is the highest score minus the lowest score: 22 − 9 = 13. Adding the highest and lowest scores gives 31, and 22 is the highest score on its own.
 
-**A864.** C. Thematic analysis of qualitative data
+**A918.** C. Thematic analysis of qualitative data
 <!-- id: psych12a3-dac-23 -->
 
 Explanation: Identifying and grouping recurring themes in non-numerical responses is thematic analysis, which is used for qualitative data. The other options are techniques for numerical data.
 
-**A865.** D. A small sample can produce unstable results that may not replicate, so the finding should be interpreted cautiously
+**A919.** D. A small sample can produce unstable results that may not replicate, so the finding should be interpreted cautiously
 <!-- id: psych12a3-dac-24 -->
 
 Explanation: Small samples are more affected by chance and individual differences, so a result may not appear in a larger or different sample. A result from a small sample is less reliable, not more, and sample size strongly affects results.
 
-**A866.** A. 0.40 s
+**A920.** A. 0.40 s
 <!-- id: psych12a3-dac-25 -->
 
 Explanation: The total is 2.00 s, and 2.00 ÷ 5 = 0.40 s. The total of 2.00 s has not been divided by the number of scores, and 0.45 s is the highest value rather than the mean.
 
-**A867.** The extent to which the findings of a study, based on its sample, can be applied to the wider population or other settings [1].
+**A921.** The extent to which the findings of a study, based on its sample, can be applied to the wider population or other settings [1].
 <!-- id: psych12a3-dac-26 -->
 
 Explanation: The mark needs the extent to which findings from the sample apply to the wider population or other settings. Defining it as whether results can be repeated confuses it with reliability.
 
-**A868.** 45 ÷ 60 × 100 = 75% [1]; the number of participants who improved is numerical, so it is quantitative data [1].
+**A922.** 45 ÷ 60 × 100 = 75% [1]; the number of participants who improved is numerical, so it is quantitative data [1].
 <!-- id: psych12a3-dac-27 -->
 
 Explanation: First mark: 45 ÷ 60 × 100 = 75%. Second mark: the count is numerical, so quantitative. Reporting 0.75 without converting to a percentage loses the first mark.
 
-**A869.** Median = 9, the middle value of the ordered scores [1]; range = 12 − 4 = 8 [1].
+**A923.** Median = 9, the middle value of the ordered scores [1]; range = 12 − 4 = 8 [1].
 <!-- id: psych12a3-dac-28 -->
 
 Explanation: One mark for the median of 9, the middle of the ordered scores. One for the range, 12 − 4 = 8. Giving the mean (8.4) as the median is a common slip.
 
-**A870.** Limitations, such as a small or non-random sample or reliance on self-report, affect how confidently the results can be interpreted [1]; stating them shows the extent to which the findings can be generalised [1]; this avoids overstating the findings or implying causation that the design cannot support [1].
+**A924.** Limitations, such as a small or non-random sample or reliance on self-report, affect how confidently the results can be interpreted [1]; stating them shows the extent to which the findings can be generalised [1]; this avoids overstating the findings or implying causation that the design cannot support [1].
 <!-- id: psych12a3-dac-29 -->
 
 Explanation: Award marks for limitations affecting how results are interpreted, for showing how far findings generalise, and for avoiding overstated or causal claims. Answers that say only 'to be honest' without the effect on interpretation earn one mark.
 
-**A871.** The sample is small and specific (15 first-year university students), so the finding cannot be generalised to all adults [1]; with no control group, practice effects or other factors could explain the improvement, so caffeine cannot be confirmed as the cause [1]; a better conclusion would state that reaction times improved after caffeine in this sample of 15 students, and that further research is needed [1].
+**A925.** The sample is small and specific (15 first-year university students), so the finding cannot be generalised to all adults [1]; with no control group, practice effects or other factors could explain the improvement, so caffeine cannot be confirmed as the cause [1]; a better conclusion would state that reaction times improved after caffeine in this sample of 15 students, and that further research is needed [1].
 <!-- id: psych12a3-dac-30 -->
 
 Explanation: One mark per reason: the small, specific sample, and the lack of a control group. One for a reworded conclusion limited to this sample. A rewording that still says 'all adults' loses the third mark.
 
-**A872.** Difference = 18.4 − 15.1 = 3.3 [1]; the experimental group had the higher mean score [1]; suggested conclusion: the intervention was associated with higher scores in this sample of 40 students [1]; the result may not generalise beyond this one school, a limitation that should be acknowledged [1].
+**A926.** Difference = 18.4 − 15.1 = 3.3 [1]; the experimental group had the higher mean score [1]; suggested conclusion: the intervention was associated with higher scores in this sample of 40 students [1]; the result may not generalise beyond this one school, a limitation that should be acknowledged [1].
 <!-- id: psych12a3-dac-31 -->
 
 Explanation: First mark: 18.4 − 15.1 = 3.3. Second mark: the experimental group scored higher. Third and fourth marks: a conclusion limited to this sample that names the single-school limitation. Claiming the intervention 'causes' improvement for everyone loses marks.
 
-**A873.** ‘Support’ means the data are consistent with the hypothesis [1]; ‘prove’ overstates certainty, as a single study with a limited sample cannot establish a claim beyond doubt [1].
+**A927.** ‘Support’ means the data are consistent with the hypothesis [1]; ‘prove’ overstates certainty, as a single study with a limited sample cannot establish a claim beyond doubt [1].
 <!-- id: psych12a3-dac-32 -->
 
 Explanation: One mark for 'support' meaning consistent with the hypothesis, one for 'prove' overstating certainty from one limited study. Saying the two words mean the same thing earns nothing.
 
-**A874.** Mean = 1860 ÷ 6 = 310 ms [1]; median = (305 + 310) ÷ 2 = 307.5 ms [1]; range = 330 − 295 = 35 ms [1].
+**A928.** Mean = 1860 ÷ 6 = 310 ms [1]; median = (305 + 310) ÷ 2 = 307.5 ms [1]; range = 330 − 295 = 35 ms [1].
 <!-- id: psych12a3-dac-33 -->
 
 Explanation: One mark each: mean 1860 ÷ 6 = 310 ms; median (305 + 310) ÷ 2 = 307.5 ms after ordering; range 330 − 295 = 35 ms. Taking the median from the unordered list is the most common error.
 
-**A875.** Excluding participants because of their results, rather than a pre-stated criterion, biases the data and reduces validity [1]; the conclusion ignores the three excluded participants, so the findings do not reflect the whole group tested [1]; the claim that the intervention ‘works for everyone’ overgeneralises beyond the sample studied [1]; a justified conclusion would report the exclusions and limit its claims to the participants tested [1].
+**A929.** Excluding participants because of their results, rather than a pre-stated criterion, biases the data and reduces validity [1]; the conclusion ignores the three excluded participants, so the findings do not reflect the whole group tested [1]; the claim that the intervention ‘works for everyone’ overgeneralises beyond the sample studied [1]; a justified conclusion would report the exclusions and limit its claims to the participants tested [1].
 <!-- id: psych12a3-dac-34 -->
 
 Explanation: Four marks: excluding data by result biases it, the conclusion ignores excluded participants, 'works for everyone' overgeneralises, and a justified conclusion reports exclusions with limited claims. Answers that only criticise the wording cap at one or two marks.
 
-**A876.** B. Only the population the sample came from, and only if the sample represents it
+**A930.** B. Only the population the sample came from, and only if the sample represents it
 <!-- id: vce-psych12-da-c1 -->
 
 Explanation: A small, convenience sample limits generalisation. Conclusions should match the scope of the sample.
 
 #### Ethics in psychological research
 
-**A877.** C. are told about the nature of the study, procedures and risks and agree to take part voluntarily
+**A931.** C. are told about the nature of the study, procedures and risks and agree to take part voluntarily
 <!-- id: psych12a3-eth-1 -->
 
 Explanation: Informed consent requires that participants understand what the study involves, including risks, before agreeing to take part. Parental consent is needed for minors.
 
-**A878.** A. confidentiality
+**A932.** A. confidentiality
 <!-- id: psych12a3-eth-2 -->
 
 Explanation: Confidentiality means that personal information is not disclosed or made accessible to others without permission.
 
-**A879.** B. a debriefing session
+**A933.** B. a debriefing session
 <!-- id: psych12a3-eth-3 -->
 
 Explanation: Deception may only be used when justified and no alternative exists; it must be followed by a debrief explaining the true purpose and addressing any distress.
 
-**A880.** B. Participants choose to take part without pressure or coercion and may withdraw at any time without penalty
+**A934.** B. Participants choose to take part without pressure or coercion and may withdraw at any time without penalty
 <!-- id: psych12a3-eth-4 -->
 
 Explanation: Participation must be free from coercion, and participants have the right to withdraw at any time without penalty.
 
-**A881.** C. replacement, reduction and refinement
+**A935.** C. replacement, reduction and refinement
 <!-- id: psych12a3-eth-5 -->
 
 Explanation: Researchers should replace animals with alternatives where possible, reduce the number used, and refine procedures to minimise harm and distress.
 
-**A882.** Informed consent must be obtained from the students and from their parents/guardians as they are under 18 (1); confidentiality and privacy of responses must be maintained, e.g. de-identified data stored securely (1); other acceptable: right to withdraw, voluntary participation, minimising distress with support available (1 for explaining how each is addressed).
+**A936.** Informed consent must be obtained from the students and from their parents/guardians as they are under 18 (1); confidentiality and privacy of responses must be maintained, e.g. de-identified data stored securely (1); other acceptable: right to withdraw, voluntary participation, minimising distress with support available (1 for explaining how each is addressed).
 <!-- id: psych12a3-eth-6 -->
 
 Explanation: A mark for informed consent including parents because students are under 18, a mark for confidentiality, and a mark for explaining how each is addressed. Omitting parental consent is the usual way to lose the first mark.
 
-**A883.** Debriefing occurs at the end of the study to ensure participants leave in the same state in which they entered (1); it explains the true aim and any deception used and answers questions (1); it checks for distress/offers support and gives participants the opportunity to withdraw their data (1).
+**A937.** Debriefing occurs at the end of the study to ensure participants leave in the same state in which they entered (1); it explains the true aim and any deception used and answers questions (1); it checks for distress/offers support and gives participants the opportunity to withdraw their data (1).
 <!-- id: psych12a3-eth-7 -->
 
 Explanation: Award marks for timing and the aim of leaving participants unharmed, explaining the true aim and any deception, and checking wellbeing and offering withdrawal of data. Answers that describe only 'telling them the results' cap at one.
 
-**A884.** Deception may be necessary because knowing the true aim could alter participants’ behaviour and invalidate the results (1); it is acceptable only if the potential benefits outweigh the risks, there is no suitable alternative, it causes no more than minimal harm, and participants are fully debriefed (1).
+**A938.** Deception may be necessary because knowing the true aim could alter participants’ behaviour and invalidate the results (1); it is acceptable only if the potential benefits outweigh the risks, there is no suitable alternative, it causes no more than minimal harm, and participants are fully debriefed (1).
 <!-- id: psych12a3-eth-8 -->
 
 Explanation: First mark: knowing the aim could change behaviour and invalidate results. Second mark: the conditions, such as benefits outweighing risks, minimal harm and full debriefing. Saying deception is fine whenever it's needed omits the safeguards.
 
-**A885.** B. no one, including the researcher, can link any response to the person who gave it
+**A939.** B. no one, including the researcher, can link any response to the person who gave it
 <!-- id: psych12a3-eth-9 -->
 
 Explanation: Anonymity means identity cannot be linked to responses at any point, even by the researcher. Keeping names but not publishing them is confidentiality, which is a different form of protection.
 
-**A886.** D. the right to withdraw
+**A940.** D. the right to withdraw
 <!-- id: psych12a3-eth-10 -->
 
 Explanation: Participants may withdraw at any time without penalty, and pressuring them to continue breaches this right. Confidentiality concerns protecting personal information, not whether a person may stop taking part.
 
-**A887.** A. stopping the task and offering support if a participant becomes very distressed
+**A941.** A. stopping the task and offering support if a participant becomes very distressed
 <!-- id: psych12a3-eth-11 -->
 
 Explanation: A researcher has a duty of care to stop a procedure and provide support when a participant shows significant distress, even if they consented earlier. Increasing difficulty or hiding harm increases risk, and hiding harm also undermines informed consent.
 
-**A888.** C. a Human Research Ethics Committee
+**A942.** C. a Human Research Ethics Committee
 <!-- id: psych12a3-eth-12 -->
 
 Explanation: Research involving humans should be independently reviewed by an ethics committee, such as a Human Research Ethics Committee, before data collection begins. A tutor’s approval is not independent review, and journal submission does not replace this process.
 
-**A889.** D. presenting another researcher’s ideas as your own without citing them
+**A943.** D. presenting another researcher’s ideas as your own without citing them
 <!-- id: psych12a3-eth-13 -->
 
 Explanation: Plagiarism, which means presenting someone else’s work or ideas as your own without acknowledgement, is research misconduct. The other options are honest and normal parts of the research process.
 
-**A890.** D. a study should proceed only if its potential benefits outweigh the risks to participants
+**A944.** D. a study should proceed only if its potential benefits outweigh the risks to participants
 <!-- id: psych12a3-eth-14 -->
 
 Explanation: Researchers must minimise risks and ensure they are justified by the benefits to participants or society. A signed consent form does not remove the researcher’s duty to protect participants from harm.
 
-**A891.** A. adults with cognitive impairments who may be unable to give fully informed consent
+**A945.** A. adults with cognitive impairments who may be unable to give fully informed consent
 <!-- id: psych12a3-eth-15 -->
 
 Explanation: People with a reduced capacity to understand or consent, such as some adults with cognitive impairments, need extra protection, for example a substitute decision-maker. Responding to an advertisement, holding a degree or being paid does not make someone vulnerable.
 
-**A892.** C. the purpose, procedures and risks of the study, and how to contact the researcher or ethics committee
+**A946.** C. the purpose, procedures and risks of the study, and how to contact the researcher or ethics committee
 <!-- id: psych12a3-eth-16 -->
 
 Explanation: A participant information statement must describe the study’s purpose, procedures, risks and benefits, and how to ask questions or raise concerns. Predicted results could bias participants’ responses, and sharing other participants’ names breaches confidentiality.
 
-**A893.** B. students may feel pressured to take part because of the teacher’s authority, threatening voluntary participation
+**A947.** B. students may feel pressured to take part because of the teacher’s authority, threatening voluntary participation
 <!-- id: psych12a3-eth-17 -->
 
 Explanation: Voluntary participation requires that students feel free to decline without pressure, and the presence of a teacher and peers can make refusal difficult. The other options are methodological or practical concerns rather than ethical ones about consent.
 
-**A894.** D. seek ethics approval for the changes and inform participants so they can decide whether to continue
+**A948.** D. seek ethics approval for the changes and inform participants so they can decide whether to continue
 <!-- id: psych12a3-eth-18 -->
 
 Explanation: Ethics approval covers specific procedures, so substantial changes need review, and participants must be told about changes that might affect their decision to take part. Destroying existing data is not required and does not replace seeking approval.
 
-**A895.** A. provide support and a referral to appropriate services, recognising that confidentiality has limits when a person is at risk
+**A949.** A. provide support and a referral to appropriate services, recognising that confidentiality has limits when a person is at risk
 <!-- id: psych12a3-eth-19 -->
 
 Explanation: A researcher’s duty of care to a participant at risk takes priority over normal confidentiality, so support and referral are needed. Continuing as normal or publishing the disclosure ignores the participant’s welfare and privacy.
 
-**A896.** C. confidentiality and privacy
+**A950.** C. confidentiality and privacy
 <!-- id: psych12a3-eth-20 -->
 
 Explanation: Publishing identifiable details without permission breaches the participant’s privacy and the promise of confidentiality. Validity, reliability and replication describe the quality and repeatability of research rather than ethical principles that protect participants.
 
-**A897.** B. to identify problems that could harm or distress participants before the main study begins
+**A951.** B. to identify problems that could harm or distress participants before the main study begins
 <!-- id: psych12a3-eth-21 -->
 
 Explanation: A pilot study helps reveal risks and unclear procedures so they can be fixed before the main study exposes participants to them. It cannot guarantee results, remove ethics requirements or replace informed consent.
 
-**A898.** D. remove it from the dataset where practicable and exclude it from analysis
+**A952.** D. remove it from the dataset where practicable and exclude it from analysis
 <!-- id: psych12a3-eth-22 -->
 
 Explanation: Respecting the right to withdraw means removing a participant’s data where practicable and excluding it from analysis. Removing names does not undo the participant’s decision, so keeping or sharing the data is not acceptable.
 
-**A899.** A. honesty and integrity in reporting results
+**A953.** A. honesty and integrity in reporting results
 <!-- id: psych12a3-eth-23 -->
 
 Explanation: Researchers must report results accurately, including harmful effects, so others can make informed decisions and avoid harm. The 3Rs apply only to animal research, and random allocation is a design feature rather than an ethical principle.
 
-**A900.** Anonymity means that no one, including the researcher, can link a participant to their data [1]; confidentiality means the researcher knows who the participant is but does not disclose or publish identifying information [1].
+**A954.** Anonymity means that no one, including the researcher, can link a participant to their data [1]; confidentiality means the researcher knows who the participant is but does not disclose or publish identifying information [1].
 <!-- id: psych12a3-eth-24 -->
 
 Explanation: One mark per term, written as a contrast. With anonymity, no one can link a participant to their data. With confidentiality, the researcher knows identities but doesn't disclose them. Swapping the two is the common error.
 
-**A901.** Informed consent requires participants to understand what the study involves, so the statement must be clear [1]; jargon may cause misunderstanding, meaning participants could agree without fully understanding the risks and procedures [1].
+**A955.** Informed consent requires participants to understand what the study involves, so the statement must be clear [1]; jargon may cause misunderstanding, meaning participants could agree without fully understanding the risks and procedures [1].
 <!-- id: psych12a3-eth-25 -->
 
 Explanation: First mark: informed consent depends on understanding. Second mark: jargon could mean agreeing without grasping the risks. Answers that only say jargon is 'confusing' without linking to consent earn one mark.
 
-**A902.** Tell participants that they can skip any question and withdraw at any time without penalty [1]; provide a debriefing at the end of the study that checks participants’ wellbeing [1]; give participants a list of support services, such as a counselling line [1].
+**A956.** Tell participants that they can skip any question and withdraw at any time without penalty [1]; provide a debriefing at the end of the study that checks participants’ wellbeing [1]; give participants a list of support services, such as a counselling line [1].
 <!-- id: psych12a3-eth-26 -->
 
 Explanation: One mark per step, each a concrete action such as allowing questions to be skipped, a wellbeing debrief, or support service contacts. Three steps that all restate 'the right to withdraw' count once.
 
-**A903.** Concern: the children cannot give informed consent and were not told they were being observed [1]; concern: their privacy is invaded because their behaviour is recorded without permission [1]; address the first by seeking ethics approval and consent from parents or guardians and the school, with the children’s assent where possible [1]; address the second by recording behaviour without identifying individuals and storing data securely [1].
+**A957.** Concern: the children cannot give informed consent and were not told they were being observed [1]; concern: their privacy is invaded because their behaviour is recorded without permission [1]; address the first by seeking ethics approval and consent from parents or guardians and the school, with the children’s assent where possible [1]; address the second by recording behaviour without identifying individuals and storing data securely [1].
 <!-- id: psych12a3-eth-27 -->
 
 Explanation: Award a mark for each concern (consent and privacy) and a mark for a fitting fix for each. Fixes that don't address the matching concern, such as debriefing for privacy, may lose marks.
 
-**A904.** A large payment may pressure people, particularly those experiencing financial hardship, to take part even though they would otherwise decline [1]; their participation is then not free, and they may accept risks they would normally avoid [1].
+**A958.** A large payment may pressure people, particularly those experiencing financial hardship, to take part even though they would otherwise decline [1]; their participation is then not free, and they may accept risks they would normally avoid [1].
 <!-- id: psych12a3-eth-28 -->
 
 Explanation: First mark: a large payment can pressure people, especially those in financial need, to take part. Second mark: participation is then not freely chosen, and people may accept unusual risks. Saying payment is always unethical overstates it.
 
-**A905.** Replacement: use cell cultures or computer models where possible instead of live mice [1]; reduction: collect multiple measurements from each mouse where scientifically appropriate, so fewer mice are needed [1]; refinement: use humane anaesthetic and appropriate housing to reduce pain and distress [1].
+**A959.** Replacement: use cell cultures or computer models where possible instead of live mice [1]; reduction: collect multiple measurements from each mouse where scientifically appropriate, so fewer mice are needed [1]; refinement: use humane anaesthetic and appropriate housing to reduce pain and distress [1].
 <!-- id: psych12a3-eth-29 -->
 
 Explanation: One mark for each R with an example fitted to the mouse study. Replacement swaps animals for alternatives, reduction uses fewer animals, and refinement reduces suffering. Mixing up reduction and refinement is the usual error.
 
-**A906.** Reviewing research proposals to assess their risks, benefits and ethical acceptability [1]; approving a study, or requiring changes, before data collection begins [1]; monitoring approved research, including adverse events and any changes to procedures [1].
+**A960.** Reviewing research proposals to assess their risks, benefits and ethical acceptability [1]; approving a study, or requiring changes, before data collection begins [1]; monitoring approved research, including adverse events and any changes to procedures [1].
 <!-- id: psych12a3-eth-30 -->
 
 Explanation: One mark per responsibility, such as reviewing proposals, approving or requiring changes before data collection, and monitoring approved research. Saying the committee runs the research is incorrect.
 
-**A907.** Informed consent: participants must understand the study and their right to withdraw, and agree without pressure [1]; minimising harm: questions about mood may cause distress, so the researcher should monitor wellbeing and stop if needed [1]; confidentiality: sensitive health information must be stored securely and not identifiable in reports [1]; duty of care: participants at risk should be given information about support services and referral procedures [1].
+**A961.** Informed consent: participants must understand the study and their right to withdraw, and agree without pressure [1]; minimising harm: questions about mood may cause distress, so the researcher should monitor wellbeing and stop if needed [1]; confidentiality: sensitive health information must be stored securely and not identifiable in reports [1]; duty of care: participants at risk should be given information about support services and referral procedures [1].
 <!-- id: psych12a3-eth-31 -->
 
 Explanation: One mark per consideration, each applied to people with depression, not just named. Generic definitions without reference to this group, such as risk of distress about mood, usually earn half credit at most.
 
-**A908.** Other researchers, practitioners and the public rely on accurate reports to build knowledge and make decisions [1]; withholding unsupported results would distort the evidence base and waste participants’ contributions [1].
+**A962.** Other researchers, practitioners and the public rely on accurate reports to build knowledge and make decisions [1]; withholding unsupported results would distort the evidence base and waste participants’ contributions [1].
 <!-- id: psych12a3-eth-32 -->
 
 Explanation: First mark: others rely on accurate reports to build knowledge and make decisions. Second mark: hiding results distorts the evidence base and wastes participants' contributions. Answers that only say 'it's dishonest' earn one mark.
 
-**A909.** Duty of care [1]
+**A963.** Duty of care [1]
 <!-- id: psych12a3-eth-33 -->
 
 Explanation: Duty of care earns the mark. Terms such as 'beneficence' or 'confidentiality' relate to ethics but don't name this obligation.
 
-**A910.** B. Debriefing, so participants learn the true purpose and any harm is addressed
+**A964.** B. Debriefing, so participants learn the true purpose and any harm is addressed
 <!-- id: vce-psych12-et-c1 -->
 
 Explanation: Deception is allowed only if it is justified and participants are fully debriefed afterwards.
 
 #### Validity, reliability and errors
 
-**A911.** B. the study measures what it claims to measure and the conclusions drawn are justified by the data
+**A965.** B. the study measures what it claims to measure and the conclusions drawn are justified by the data
 <!-- id: psych12a3-vre-1 -->
 
 Explanation: Validity concerns whether the investigation actually investigates what it claims to and whether the conclusions are supported. Option A describes reliability/repeatability.
 
-**A912.** B. an investigator effect
+**A966.** B. an investigator effect
 <!-- id: psych12a3-vre-2 -->
 
 Explanation: The investigator effect is the unintentional influence of the researcher’s expectations on participants’ behaviour or the measurement of results. It can be reduced by a double-blind procedure.
 
-**A913.** C. placebo effect
+**A967.** C. placebo effect
 <!-- id: psych12a3-vre-3 -->
 
 Explanation: The placebo effect is a change in participants’ responses due to their expectations rather than the IV. Placebos help control it.
 
-**A914.** A. systematic error
+**A968.** A. systematic error
 <!-- id: psych12a3-vre-4 -->
 
 Explanation: A systematic error is a consistent, predictable difference from the true value in the same direction, affecting accuracy. Random errors vary unpredictably and affect precision.
 
-**A915.** B. high reliability (repeatability)
+**A969.** B. high reliability (repeatability)
 <!-- id: psych12a3-vre-5 -->
 
 Explanation: Repeatability — consistent results when an investigation is repeated under the same conditions — is an indicator of reliability. It does not guarantee validity or the absence of systematic error.
 
-**A916.** Internal validity is the extent to which the results are due to the manipulation of the IV and not other factors such as confounding variables (1); external validity is the extent to which the results can be generalised to other people, settings and times (1).
+**A970.** Internal validity is the extent to which the results are due to the manipulation of the IV and not other factors such as confounding variables (1); external validity is the extent to which the results can be generalised to other people, settings and times (1).
 <!-- id: psych12a3-vre-6 -->
 
 Explanation: One mark for internal validity as results reflecting the IV, not confounds. One for external validity as generalisation to other people, settings and times. Reversing the two definitions is the common error.
 
-**A917.** Random errors are unpredictable variations in measurement that vary in size and direction and affect precision (1); systematic errors are consistent biases in the same direction that affect accuracy (1); random errors reduced by taking repeated measurements and averaging, or using a larger sample (1); systematic errors reduced by calibrating equipment, standardising procedures, or using a control group/blinding (1).
+**A971.** Random errors are unpredictable variations in measurement that vary in size and direction and affect precision (1); systematic errors are consistent biases in the same direction that affect accuracy (1); random errors reduced by taking repeated measurements and averaging, or using a larger sample (1); systematic errors reduced by calibrating equipment, standardising procedures, or using a control group/blinding (1).
 <!-- id: psych12a3-vre-7 -->
 
 Explanation: Award a mark for defining each error type and a mark for a matching reduction method for each. Suggesting repeated measurements to fix systematic error doesn't work, because the bias is the same every time.
 
-**A918.** Threat: participant expectations/demand characteristics or placebo effect, or investigator effect (1); in a double-blind procedure neither participants nor the researcher(s) collecting data know who is in the experimental or control group (1); this reduces the influence of expectations on responses and measurement, improving validity (1).
+**A972.** Threat: participant expectations/demand characteristics or placebo effect, or investigator effect (1); in a double-blind procedure neither participants nor the researcher(s) collecting data know who is in the experimental or control group (1); this reduces the influence of expectations on responses and measurement, improving validity (1).
 <!-- id: psych12a3-vre-8 -->
 
 Explanation: A mark for naming a threat such as demand characteristics, a mark for describing a double-blind procedure, and a mark for explaining how it reduces expectation effects. A single-blind description loses the second mark.
 
-**A919.** A. reliability
+**A973.** A. reliability
 <!-- id: psych12a3-vre-9 -->
 
 Explanation: Consistent scores when the same measure is repeated under the same conditions show reliability. They do not show that the questionnaire measures anxiety, so validity has not been established.
 
-**A920.** B. inter-rater reliability
+**A974.** B. inter-rater reliability
 <!-- id: psych12a3-vre-10 -->
 
 Explanation: Inter-rater reliability is the agreement between different observers recording the same behaviour. Agreement does not prove that sharing a toy is the behaviour the researcher intended to measure, so it says nothing about validity.
 
-**A921.** C. reliable but not valid
+**A975.** C. reliable but not valid
 <!-- id: psych12a3-vre-11 -->
 
 Explanation: The consistent scores show the test is reliable, but because it measures reading speed rather than intelligence it is not valid. Consistency alone does not guarantee that a measure is valid.
 
-**A922.** A. demand characteristics
+**A976.** A. demand characteristics
 <!-- id: psych12a3-vre-12 -->
 
 Explanation: Demand characteristics are cues that lead participants to guess the aim of a study and change their behaviour. A double-blind procedure is a control designed to reduce this problem, not an example of it.
 
-**A923.** B. random error affecting precision
+**A977.** B. random error affecting precision
 <!-- id: psych12a3-vre-13 -->
 
 Explanation: Unpredictable variation in both directions is random error, which reduces precision. Systematic error would shift all the values the same way, so it would affect accuracy instead.
 
-**A924.** C. Adding more questions that assess the same unit content
+**A978.** C. Adding more questions that assess the same unit content
 <!-- id: psych12a3-vre-14 -->
 
 Explanation: More items measuring the same content give a more stable estimate of knowledge, so scores are more consistent. Making the quiz easier or increasing the sample size does not make the measure itself more consistent.
 
-**A925.** D. external validity
+**A979.** D. external validity
 <!-- id: psych12a3-vre-15 -->
 
 Explanation: External validity concerns whether results can be generalised to other settings, people and times. A quiet laboratory may differ greatly from everyday study conditions, so the claim is questionable.
 
-**A926.** A. The scales have a systematic error, so their measurements are inaccurate
+**A980.** A. The scales have a systematic error, so their measurements are inaccurate
 <!-- id: psych12a3-vre-16 -->
 
 Explanation: A constant offset in one direction is systematic error, which affects accuracy. Consistent readings show precision rather than accuracy, and averaging repeated readings cannot remove a constant bias.
 
-**A927.** B. A score that lies far from the rest of the data set
+**A981.** B. A score that lies far from the rest of the data set
 <!-- id: psych12a3-vre-17 -->
 
 Explanation: An outlier is an unusually extreme score that differs markedly from the rest of the data. A faulty instrument may cause an outlier, but that describes a possible cause rather than the definition.
 
-**A928.** C. an order effect
+**A982.** C. an order effect
 <!-- id: psych12a3-vre-18 -->
 
 Explanation: An order effect occurs when the sequence of conditions changes performance, such as through practice or fatigue. Counterbalancing the order of the tasks across participants helps control it.
 
-**A929.** D. Using an independent assessor who does not know which group each student is in to collect the ratings
+**A983.** D. Using an independent assessor who does not know which group each student is in to collect the ratings
 <!-- id: psych12a3-vre-19 -->
 
 Explanation: An assessor who is unaware of group membership cannot unintentionally influence the ratings, so the researcher's expectations are removed from data collection. The other options would increase researcher or participant expectations.
 
-**A930.** A. The group differences may reflect prior ability rather than the study method
+**A984.** A. The group differences may reflect prior ability rather than the study method
 <!-- id: psych12a3-vre-20 -->
 
 Explanation: Pre-existing differences in ability act as a confounding variable that could produce the result without the study method having any effect. The other options concern generalisation, marking or publication rather than whether the independent variable caused the change.
 
-**A931.** C. A valid measure must also be reliable, but a reliable measure may still be invalid
+**A985.** C. A valid measure must also be reliable, but a reliable measure may still be invalid
 <!-- id: psych12a3-vre-21 -->
 
 Explanation: A measure that accurately measures its construct must give consistent results, but consistency alone does not show that it measures the right thing. The other statements reverse the relationship or confuse the two terms.
 
-**A932.** B. Compare the monitor's readings with those from a criterion (gold-standard) device on the same participants
+**A986.** B. Compare the monitor's readings with those from a criterion (gold-standard) device on the same participants
 <!-- id: psych12a3-vre-22 -->
 
 Explanation: Accuracy is checked by comparing measurements with a known or criterion standard. Repeating measures on one person assesses consistency (reliability), while participant opinion or sample size cannot establish accuracy.
 
-**A933.** C. social desirability bias
+**A987.** C. social desirability bias
 <!-- id: psych12a3-vre-23 -->
 
 Explanation: Social desirability bias is the tendency to answer in ways that make the respondent look favourable to others. It reduces the validity of self-reported data.
 
-**A934.** D. To identify and fix problems in the procedure before the full study
+**A988.** D. To identify and fix problems in the procedure before the full study
 <!-- id: psych12a3-vre-24 -->
 
 Explanation: A pilot study tests the procedure, materials and timing so that problems can be corrected before the main study, which improves its reliability and validity. It does not prove a hypothesis or replace controls.
 
-**A935.** A. Standardising procedures so that all participants experience the same conditions apart from the independent variable
+**A989.** A. Standardising procedures so that all participants experience the same conditions apart from the independent variable
 <!-- id: psych12a3-vre-25 -->
 
 Explanation: Holding extraneous variables constant means they cannot vary with the independent variable, so they cannot offer an alternative explanation. Increasing trials mainly reduces random error, while vague instructions and disclosing the aim add error and bias.
 
-**A936.** B. Participants changing their behaviour because they know they are being observed
+**A990.** B. Participants changing their behaviour because they know they are being observed
 <!-- id: psych12a3-vre-26 -->
 
 Explanation: Knowing they are being watched can make children act differently, so the observations may not reflect natural behaviour, and a one-way mirror reduces this. The other options describe researcher influence, observer agreement or timing error, which this procedure does not address directly.
 
-**A937.** Reliability is the extent to which a test gives consistent results [1]; a reliable test produces similar scores when the same participants are tested again under the same conditions [1].
+**A991.** Reliability is the extent to which a test gives consistent results [1]; a reliable test produces similar scores when the same participants are tested again under the same conditions [1].
 <!-- id: psych12a3-vre-27 -->
 
 Explanation: First mark: the extent to which a test gives consistent results. Second mark: similar scores when re-tested under the same conditions. Defining reliability as measuring the right thing confuses it with validity.
 
-**A938.** A variable other than the independent variable that changes systematically with it and may affect the dependent variable, so it provides an alternative explanation for the results [1].
+**A992.** A variable other than the independent variable that changes systematically with it and may affect the dependent variable, so it provides an alternative explanation for the results [1].
 <!-- id: psych12a3-vre-28 -->
 
 Explanation: The mark needs a variable that changes systematically with the IV and offers an alternative explanation. A definition of any extraneous variable without the systematic link is incomplete.
 
-**A939.** External validity (generalisability) [1].
+**A993.** External validity (generalisability) [1].
 <!-- id: psych12a3-vre-29 -->
 
 Explanation: External validity earns the mark. Internal validity is about whether the IV caused the result, not whether it applies to other groups.
 
-**A940.** A pilot study tests the procedures, instructions and equipment with a small group before the main study [1]; problems such as unclear instructions or inconsistent timing are identified and corrected [1]; this leads to standardised procedures that produce more consistent results across all participants [1].
+**A994.** A pilot study tests the procedures, instructions and equipment with a small group before the main study [1]; problems such as unclear instructions or inconsistent timing are identified and corrected [1]; this leads to standardised procedures that produce more consistent results across all participants [1].
 <!-- id: psych12a3-vre-30 -->
 
 Explanation: A mark for a pilot testing procedures with a small group, a mark for problems being found and fixed, and a mark for standardised procedures producing consistent results. Answers that don't link to consistency miss the reliability mark.
 
-**A941.** Standardised procedures mean all participants experience the same conditions, reducing variation caused by differences in instructions or handling [1]; this produces more consistent results that can be repeated [1].
+**A995.** Standardised procedures mean all participants experience the same conditions, reducing variation caused by differences in instructions or handling [1]; this produces more consistent results that can be repeated [1].
 <!-- id: psych12a3-vre-31 -->
 
 Explanation: First mark: all participants experience the same conditions, reducing variation. Second mark: results are more consistent and repeatable. Saying standardisation makes results 'correct' confuses reliability with validity.
 
-**A942.** Mean reading = 150.6 ÷ 4 = 37.65 °C [1]; mean error = 37.65 − 37.0 = +0.65 °C, so the thermometer reads too high [1]; this consistent offset in one direction is systematic error, which affects accuracy [1]; the small spread of readings (37.5–37.8 °C) shows low random error, so the thermometer is precise [1].
+**A996.** Mean reading = 150.6 ÷ 4 = 37.65 °C [1]; mean error = 37.65 − 37.0 = +0.65 °C, so the thermometer reads too high [1]; this consistent offset in one direction is systematic error, which affects accuracy [1]; the small spread of readings (37.5–37.8 °C) shows low random error, so the thermometer is precise [1].
 <!-- id: psych12a3-vre-32 -->
 
 Explanation: One mark each: mean 150.6 ÷ 4 = 37.65 °C; mean error +0.65 °C; systematic error affecting accuracy; small spread showing precision. Calling the error random because readings vary slightly loses the third mark.
 
-**A943.** Confusing wording means participants may interpret questions differently, producing inconsistent answers [1]; this lowers the reliability of the questionnaire [1]; responses may reflect confusion about the wording rather than stress, which lowers validity [1].
+**A997.** Confusing wording means participants may interpret questions differently, producing inconsistent answers [1]; this lowers the reliability of the questionnaire [1]; responses may reflect confusion about the wording rather than stress, which lowers validity [1].
 <!-- id: psych12a3-vre-33 -->
 
 Explanation: A mark for confusing wording causing inconsistent interpretations, a mark for this lowering reliability, and a mark for responses reflecting confusion rather than stress, lowering validity. Answers covering only one of the two terms cap at two.
 
-**A944.** Accuracy is how close a measurement is to the true value [1]; precision is how close repeated measurements are to each other, showing consistency [1].
+**A998.** Accuracy is how close a measurement is to the true value [1]; precision is how close repeated measurements are to each other, showing consistency [1].
 <!-- id: psych12a3-vre-34 -->
 
 Explanation: One mark for accuracy as closeness to the true value, one for precision as closeness of repeated measurements to each other. Treating the two words as interchangeable earns nothing.
 
-**A945.** C. Reliable (consistent) but not accurate, because of a systematic error
+**A999.** C. Reliable (consistent) but not accurate, because of a systematic error
 <!-- id: vce-psych12-vr-c1 -->
 
 Explanation: Consistency means reliability; the constant offset is a systematic error that repetition cannot remove.
+
+#### Evaluating psychological research
+
+**A1000.** B. The findings may not apply to people from other populations
+<!-- id: vce-psych12-evaluating-psychological-research-1 -->
+
+Explanation: This limits external validity. Results need to be tested with more diverse samples.
+
+**A1001.** D. Memory scores reported in a published study
+<!-- id: vce-psych12-evaluating-psychological-research-2 -->
+
+Explanation: Secondary data were collected by someone else. The others are primary data for this student.
+
+**A1002.** A. An anecdote that can’t support a general claim
+<!-- id: vce-psych12-evaluating-psychological-research-3 -->
+
+Explanation: One case may be a coincidence. A representative sample and a comparison group are needed.
+
+**A1003.** B. The findings are reproducible
+<!-- id: vce-psych12-evaluating-psychological-research-4 -->
+
+Explanation: Similar results under changed conditions increase confidence, but they don’t remove all uncertainty.
+
+**A1004.** A. An invisible force that can’t be detected controls all dreams
+<!-- id: vce-psych12-evaluating-psychological-research-5 -->
+
+Explanation: A scientific claim must make predictions that evidence could show to be wrong.
+
+**A1005.** The company may be biased, as it profits from the app [1]; there was no control group, so practice or expectation could explain the improvement [1]; better scores in the games don’t show that everyday memory improved [1].
+<!-- id: vce-psych12-evaluating-psychological-research-6 -->
+
+Explanation: Independent, peer-reviewed research with a control group would be stronger evidence.
+
+**A1006.** Communities can make sure that the questions and methods respect their knowledge, values and priorities [1]; methods and tests from another culture may produce biased or invalid data [1]; shared control over data and results reduces harm and means that the community can benefit [1].
+<!-- id: vce-psych12-evaluating-psychological-research-7 -->
+
+Explanation: Ethical research is done with a community and not only about it.
+
+**A1007.** Whether the author has relevant qualifications or the article cites peer-reviewed research [1]; whether the conclusions match the data, such as the size and type of sample [1].
+<!-- id: vce-psych12-evaluating-psychological-research-8 -->
+
+Explanation: Date and possible conflicts of interest are also worth checking.
+
+**A1008.** Accuracy: the information must match the evidence, for example by not saying “causes” when the study was correlational [1]; suitability for the audience: technical terms should be explained in simple language, with clear graphs [1].
+<!-- id: vce-psych12-evaluating-psychological-research-9 -->
+
+Explanation: Clarity, conciseness and a logical order would also earn marks.
+
+**A1009.** Percentage increase = 1.5 ÷ 6.0 × 100 = 25% [1]; add a control group that spends the same time resting indoors [1]; this would show whether the walk, and not the passing of time or expectation, changed mood [1].
+<!-- id: vce-psych12-evaluating-psychological-research-10 -->
+
+Explanation: A comparison group is what allows the cause to be identified.
+
+**A1010.** It shows that the work is the student’s own and how their ideas developed [1]; it records the details of each source, so that references are complete and claims can be checked [1].
+<!-- id: vce-psych12-evaluating-psychological-research-11 -->
+
+Explanation: Notes in your own words also reduce the risk of plagiarism.
+
+**A1011.** A. B gives stronger evidence, as its sample is more representative and it uses two measures, but it is still correlational
+<!-- id: vce-psych12-evaluating-psychological-research-c1 -->
+
+Explanation: Sample size, sampling method and measures all affect the quality of evidence. Neither study manipulated exercise.
 
 ### Challenge questions
 
 #### Challenge set
 
-**A946.** Pre-operational (about 2–7): thinking is egocentric and focused on appearance, so a child thinks a tall thin glass holds more juice. Concrete operational (about 7–11): children can conserve, understanding that quantity stays the same, and can think logically about concrete situations.
+**A1012.** Pre-operational (about 2–7): thinking is egocentric and focused on appearance, so a child thinks a tall thin glass holds more juice. Concrete operational (about 7–11): children can conserve, understanding that quantity stays the same, and can think logically about concrete situations.
 <!-- id: vce-psych12-challenge-1 -->
 
 Explanation: Give an age range, a key feature and an example for each stage.
 
-**A947.** D. Withdrawal rights, because the experimenter used prods to make participants continue
+**A1013.** D. Withdrawal rights, because the experimenter used prods to make participants continue
 <!-- id: vce-psych12-challenge-2 -->
 
 Explanation: Participants were told 'you have no other choice, you must go on', which pressured them not to withdraw. They were also deceived.
 
-**A948.** A. Integrity versus despair
+**A1014.** A. Integrity versus despair
 <!-- id: vce-psych12-challenge-3 -->
 
 Explanation: The final stage involves looking back on life with acceptance (integrity) or regret (despair).
 
-**A949.** The conflict between the belief and the behaviour causes discomfort. Because the behaviour cannot be undone, the student may change the belief (for example, 'everyone cheats; it isn't a big deal') to reduce the dissonance.
+**A1015.** The conflict between the belief and the behaviour causes discomfort. Because the behaviour cannot be undone, the student may change the belief (for example, 'everyone cheats; it isn't a big deal') to reduce the dissonance.
 <!-- id: vce-psych12-challenge-4 -->
 
 Explanation: Name the conflicting cognitions and the way the dissonance is reduced.
 
-**A950.** A. Confirmation bias
+**A1016.** A. Confirmation bias
 <!-- id: vce-psych12-challenge-5 -->
 
 Explanation: Confirmation bias is seeking or remembering information that supports an existing belief.
 
-**A951.** D. Closure
+**A1017.** D. Closure
 <!-- id: vce-psych12-challenge-6 -->
 
 Explanation: Closure is the tendency to fill gaps to perceive whole objects.
 
-**A952.** A. Contact comfort was more important than food in forming attachment
+**A1018.** A. Contact comfort was more important than food in forming attachment
 <!-- id: vce-psych12-challenge-7 -->
 
 Explanation: Infants clung to the soft cloth surrogate, especially when frightened, even when the wire surrogate provided milk.
 
-**A953.** Biological: the prefrontal cortex is still developing, while reward systems are highly active. Psychological: optimism bias ('it won't happen to me') and sensation-seeking. Social: peer pressure and wanting approval from friends in the car.
+**A1019.** Biological: the prefrontal cortex is still developing, while reward systems are highly active. Psychological: optimism bias ('it won't happen to me') and sensation-seeking. Social: peer pressure and wanting approval from friends in the car.
 <!-- id: vce-psych12-challenge-8 -->
 
 Explanation: Give at least one specific factor from each domain and explain how it contributes.
 
-**A954.** C. MRI
+**A1020.** C. MRI
 <!-- id: vce-psych12-challenge-9 -->
 
 Explanation: MRI produces high-resolution structural images. PET and fMRI show function; EEG records electrical activity.
 
-**A955.** C. Counterbalancing the order of conditions
+**A1021.** C. Counterbalancing the order of conditions
 <!-- id: vce-psych12-challenge-10 -->
 
 Explanation: Counterbalancing spreads practice and fatigue effects evenly across conditions.
 
 ### Exam-style questions (mixed topics)
 
-**A956.** A skateboarding accident and the adolescent brain
+**A1022.** A skateboarding accident and the adolescent brain
 <!-- id: vce-psych12-x1 -->
 *Multi-part question · 10 marks*
 
@@ -4903,7 +5243,7 @@ Common mistake: Naming a guideline without linking it to the study. Say what the
 
 Topic: Ethics in psychological research (vce-psych12-ethics-in-psychological-research)
 
-**A957.** First day at a new school
+**A1023.** First day at a new school
 <!-- id: vce-psych12-x2 -->
 *Multi-part question · 10 marks*
 
@@ -4952,7 +5292,7 @@ Common mistake: Naming the anchoring heuristic. Anchoring relies too much on the
 
 Topic: Heuristics and cognitive biases (vce-psych12-heuristics-and-cognitive-biases)
 
-**A958.** Attachment, thinking and identity
+**A1024.** Attachment, thinking and identity
 <!-- id: vce-psych12-x3 -->
 *Multi-part question · 10 marks*
 
@@ -5008,7 +5348,7 @@ Common mistake: Saying atypical simply means abnormal or wrong. Psychology uses 
 
 Topic: Typical and atypical behaviour (vce-psych12-typical-and-atypical-behaviour)
 
-**A959.** Seeing and tasting
+**A1025.** Seeing and tasting
 <!-- id: vce-psych12-x4 -->
 *Multi-part question · 10 marks*
 
@@ -5057,7 +5397,7 @@ Common mistake: Saying the taste buds stop working. Taste receptors still work; 
 
 Topic: Gustatory perception (vce-psych12-gustatory-perception)
 
-**A960.** Challenge: a risky decision at sixteen
+**A1026.** Challenge: a risky decision at sixteen
 <!-- id: vce-psych12-cx1 -->
 *Multi-part question · 10 marks*
 
@@ -5106,7 +5446,7 @@ Common mistake: Saying new neurons are mainly formed in adolescence.
 
 Topic: Neuroplasticity and adolescent brain development (vce-psych12-neuroplasticity-and-adolescent-brain-development)
 
-**A961.** Challenge: does context change what we see?
+**A1027.** Challenge: does context change what we see?
 <!-- id: vce-psych12-cx2 -->
 *Multi-part question · 10 marks*
 
@@ -5161,396 +5501,396 @@ Topic: Data analysis and conclusions (vce-psych12-data-analysis-and-conclusions)
 
 #### Divisions of the nervous system
 
-**A962.** A. Central nervous system and peripheral nervous system
+**A1028.** A. Central nervous system and peripheral nervous system
 <!-- id: psych34a1-div-1 -->
 
 Explanation: The nervous system is divided into the central nervous system (brain and spinal cord) and the peripheral nervous system (all neural tissue outside the CNS). Somatic/autonomic are the two divisions of the PNS; sympathetic/parasympathetic are the two divisions of the autonomic nervous system.
 
-**A963.** B. carries sensory information to the CNS and motor commands from the CNS to skeletal muscles
+**A1029.** B. carries sensory information to the CNS and motor commands from the CNS to skeletal muscles
 <!-- id: psych34a1-div-2 -->
 
 Explanation: The somatic nervous system transmits sensory information to the CNS via sensory (afferent) neurons and motor commands to skeletal muscles via motor (efferent) neurons. Options A, C and D describe the autonomic nervous system and its sympathetic and parasympathetic branches.
 
-**A964.** B. Sympathetic nervous system
+**A1030.** B. Sympathetic nervous system
 <!-- id: psych34a1-div-3 -->
 
 Explanation: Increased heart rate, pupil dilation and inhibited digestion are sympathetic responses that mobilise the body's resources. The parasympathetic nervous system does the opposite, conserving energy and restoring homeostasis.
 
-**A965.** C. Slowing the heart rate and stimulating digestion
+**A1031.** C. Slowing the heart rate and stimulating digestion
 <!-- id: psych34a1-div-4 -->
 
 Explanation: The parasympathetic nervous system conserves energy, slowing heart rate and promoting digestion. A and B are sympathetic responses and D is a function of the somatic nervous system.
 
-**A966.** B. can move the arm but cannot feel touch on it
+**A1032.** B. can move the arm but cannot feel touch on it
 <!-- id: psych34a1-div-5 -->
 
 Explanation: Afferent (sensory) neurons carry information from the body to the CNS, so damage prevents sensation. Efferent (motor) neurons carry commands to muscles, which remain intact so movement is still possible.
 
-**A967.** CNS consists of the brain and spinal cord and processes information and coordinates responses; PNS consists of all the nerves outside the brain and spinal cord (e.g. spinal nerves, cranial nerves) and carries messages between the CNS and the rest of the body; any correct component of each (e.g. brain / somatic nervous system).
+**A1033.** CNS consists of the brain and spinal cord and processes information and coordinates responses; PNS consists of all the nerves outside the brain and spinal cord (e.g. spinal nerves, cranial nerves) and carries messages between the CNS and the rest of the body; any correct component of each (e.g. brain / somatic nervous system).
 <!-- id: psych34a1-div-6 -->
 
 Explanation: A mark for the CNS with its components and role, a mark for the PNS with its components and role, and a mark for correct examples of each. Placing the spinal cord in the PNS is the most common error.
 
-**A968.** The autonomic nervous system controls involuntary functions of internal organs and glands; the sympathetic nervous system arouses the body in response to a threat, e.g. increases heart rate; the parasympathetic nervous system calms the body and returns it to homeostasis, e.g. decreases heart rate back to normal.
+**A1034.** The autonomic nervous system controls involuntary functions of internal organs and glands; the sympathetic nervous system arouses the body in response to a threat, e.g. increases heart rate; the parasympathetic nervous system calms the body and returns it to homeostasis, e.g. decreases heart rate back to normal.
 <!-- id: psych34a1-div-7 -->
 
 Explanation: One mark for the autonomic system controlling involuntary organs, one for the sympathetic system raising heart rate, and one for the parasympathetic system returning it to normal. Describing the parasympathetic system as 'turning the body off' is too vague.
 
-**A969.** (a) Somatic nervous system; motor neurons carried a command to skeletal muscles in his arm to move it voluntarily/consciously (or by reflex via the spinal cord); sensory neurons carried the pain message to the CNS; (b) Autonomic nervous system, specifically the sympathetic nervous system; the involuntary increase in heart rate is an arousal response to a perceived threat.
+**A1035.** (a) Somatic nervous system; motor neurons carried a command to skeletal muscles in his arm to move it voluntarily/consciously (or by reflex via the spinal cord); sensory neurons carried the pain message to the CNS; (b) Autonomic nervous system, specifically the sympathetic nervous system; the involuntary increase in heart rate is an arousal response to a perceived threat.
 <!-- id: psych34a1-div-8 -->
 
 Explanation: Two marks per part: name the division and justify it with the scenario. Part (a) is somatic because skeletal muscles moved; part (b) is sympathetic because the heart rate rose involuntarily. Naming only 'autonomic' for (b) without the sympathetic branch loses a mark.
 
-**A970.** B. Increased digestion and saliva production
+**A1036.** B. Increased digestion and saliva production
 <!-- id: vce-psych34-dns-c1 -->
 
 Explanation: The sympathetic nervous system prepares the body for action and slows non-essential processes such as digestion. The parasympathetic nervous system restores 'rest and digest'.
 
 #### Conscious and unconscious responses
 
-**A971.** C. Blinking when dust blows into the eye
+**A1037.** C. Blinking when dust blows into the eye
 <!-- id: psych34a1-con-1 -->
 
 Explanation: Unconscious responses occur automatically without awareness or deliberate control, such as blinking and other reflexes. The other options involve awareness and voluntary control.
 
-**A972.** B. the response is processed in the spinal cord without needing to reach the brain first
+**A1038.** B. the response is processed in the spinal cord without needing to reach the brain first
 <!-- id: psych34a1-con-2 -->
 
 Explanation: In a spinal reflex the sensory neuron synapses (often via an interneuron) in the spinal cord, which sends a motor command directly back to the muscle, making the response fast. The brain is informed afterwards but is not required for the response.
 
-**A973.** A. sensory neuron, interneuron in spinal cord, motor neuron, effector
+**A1039.** A. sensory neuron, interneuron in spinal cord, motor neuron, effector
 <!-- id: psych34a1-con-3 -->
 
 Explanation: Stimulus detected by receptors, then a sensory neuron carries the signal to the spinal cord, an interneuron relays it, a motor neuron carries the command to the effector (muscle). The brain is not part of the reflex pathway itself.
 
-**A974.** D. It produces a response faster than one routed through the brain, reducing potential harm
+**A1040.** D. It produces a response faster than one routed through the brain, reducing potential harm
 <!-- id: psych34a1-con-4 -->
 
 Explanation: Bypassing the brain shortens the neural pathway, so the response is quicker and can protect the body from harm. Reflexes are not under conscious control and they do not involve fewer neurotransmitters by definition.
 
-**A975.** B. a conscious response because it involved awareness and voluntary control
+**A1041.** B. a conscious response because it involved awareness and voluntary control
 <!-- id: psych34a1-con-5 -->
 
 Explanation: Deliberately choosing to investigate involves awareness and voluntary decision making, which is a conscious response involving the brain. The initial jerk was the unconscious startle response.
 
-**A976.** A spinal reflex is an unconscious, automatic and involuntary response to a stimulus; the sensory neuron sends the message to the spinal cord where it is passed via an interneuron to a motor neuron that triggers the muscle; the brain is not required to process the message, so it occurs before awareness of the stimulus is registered.
+**A1042.** A spinal reflex is an unconscious, automatic and involuntary response to a stimulus; the sensory neuron sends the message to the spinal cord where it is passed via an interneuron to a motor neuron that triggers the muscle; the brain is not required to process the message, so it occurs before awareness of the stimulus is registered.
 <!-- id: psych34a1-con-6 -->
 
 Explanation: Award a mark for defining the reflex as automatic and involuntary, a mark for the sensory–interneuron–motor pathway through the spinal cord, and a mark for the brain not being needed. Saying the brain sends the response misses the key point.
 
-**A977.** Conscious responses involve awareness and voluntary control with the brain processing information, so are slower, e.g. deciding to catch a ball; unconscious responses occur automatically without awareness or brain-based decision making, so are usually faster, e.g. withdrawing a hand from a sharp object via spinal reflex; correct example of each given; comparison of both speed and brain involvement.
+**A1043.** Conscious responses involve awareness and voluntary control with the brain processing information, so are slower, e.g. deciding to catch a ball; unconscious responses occur automatically without awareness or brain-based decision making, so are usually faster, e.g. withdrawing a hand from a sharp object via spinal reflex; correct example of each given; comparison of both speed and brain involvement.
 <!-- id: psych34a1-con-7 -->
 
 Explanation: Four marks: speed and brain involvement for each response type, with an example of each. Answers that describe both types without comparing them on speed and brain role usually miss two marks.
 
-**A978.** Unconscious spinal reflex; sensory neuron detects the stretch and sends a message to the spinal cord, then via an interneuron to a motor neuron that causes the thigh muscle to contract; the response is processed at the spinal cord without the brain deciding; it is involuntary and occurs too quickly for conscious control to intervene.
+**A1044.** Unconscious spinal reflex; sensory neuron detects the stretch and sends a message to the spinal cord, then via an interneuron to a motor neuron that causes the thigh muscle to contract; the response is processed at the spinal cord without the brain deciding; it is involuntary and occurs too quickly for conscious control to intervene.
 <!-- id: psych34a1-con-8 -->
 
 Explanation: One mark for identifying a spinal reflex, one for the sensory–interneuron–motor pathway, one for processing at the spinal cord, and one for its speed beating conscious control. Describing the motor cortex sending the kick signal is incorrect.
 
-**A979.** C. Interneurons in the spinal cord link sensory and motor neurons, so the response starts before the pain message reaches the brain
+**A1045.** C. Interneurons in the spinal cord link sensory and motor neurons, so the response starts before the pain message reaches the brain
 <!-- id: vce-psych34-cu-c1 -->
 
 Explanation: In a spinal reflex the response is organised in the spinal cord, so movement begins before the pain signal reaches the somatosensory cortex and is perceived.
 
 #### Neurotransmitters and neuromodulators
 
-**A980.** C. It increases the likelihood that the postsynaptic neuron will fire
+**A1046.** C. It increases the likelihood that the postsynaptic neuron will fire
 <!-- id: psych34a1-ntm-1 -->
 
 Explanation: Excitatory neurotransmitters such as glutamate bind to receptors and make the postsynaptic neuron more likely to fire an action potential. Inhibitory neurotransmitters, such as GABA, do the opposite.
 
-**A981.** A. GABA
+**A1047.** A. GABA
 <!-- id: psych34a1-ntm-2 -->
 
 Explanation: GABA (gamma-aminobutyric acid) is the main inhibitory neurotransmitter and reduces the likelihood the postsynaptic neuron fires. Glutamate is the main excitatory neurotransmitter.
 
-**A982.** C. alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons
+**A1048.** C. alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons
 <!-- id: psych34a1-ntm-3 -->
 
 Explanation: Neuromodulators influence the transmission of neural information by adjusting the strength or effect of neurotransmitters, often acting on groups of neurons. Neurotransmitters directly transmit signals across a single synapse, either exciting or inhibiting the postsynaptic neuron.
 
-**A983.** A. crosses the synaptic gap and binds to receptor sites on the postsynaptic neuron
+**A1049.** A. crosses the synaptic gap and binds to receptor sites on the postsynaptic neuron
 <!-- id: psych34a1-ntm-4 -->
 
 Explanation: Neurotransmitters are released from vesicles at the axon terminal, diffuse across the synaptic gap and bind to complementary receptor sites on the postsynaptic neuron. The signal is chemical across the gap, not electrical.
 
-**A984.** C. increased likelihood that the neurons will fire
+**A1050.** C. increased likelihood that the neurons will fire
 <!-- id: psych34a1-ntm-5 -->
 
 Explanation: GABA is inhibitory, so blocking it removes inhibition and the neurons become more likely to fire. Option A is the opposite of the effect.
 
-**A985.** Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate; inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA; both bind to receptor sites on the postsynaptic neuron.
+**A1051.** Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate; inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA; both bind to receptor sites on the postsynaptic neuron.
 <!-- id: psych34a1-ntm-6 -->
 
 Explanation: One mark for excitatory neurotransmitters making firing more likely with glutamate as the example. One for inhibitory making it less likely with GABA. One for both binding to postsynaptic receptors. Swapping glutamate and GABA loses two marks.
 
-**A986.** An action potential arrives at the axon terminal of the presynaptic neuron; vesicles release neurotransmitter into the synaptic gap; neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron; this has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire.
+**A1052.** An action potential arrives at the axon terminal of the presynaptic neuron; vesicles release neurotransmitter into the synaptic gap; neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron; this has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire.
 <!-- id: psych34a1-ntm-7 -->
 
 Explanation: Four steps, a mark each: action potential reaches the terminal, vesicles release neurotransmitter, it crosses and binds receptors, and the postsynaptic neuron is excited or inhibited. Saying the electrical impulse jumps the gap is a common misconception.
 
-**A987.** Glutamate is a neurotransmitter that directly acts at the synapse to excite the postsynaptic neuron; a neuromodulator such as dopamine does not by itself simply transmit the signal but influences/regulates the effect of neurotransmitters; it can change the sensitivity or responsiveness of neurons, often over many neurons at once, thereby adjusting the strength of neural communication.
+**A1053.** Glutamate is a neurotransmitter that directly acts at the synapse to excite the postsynaptic neuron; a neuromodulator such as dopamine does not by itself simply transmit the signal but influences/regulates the effect of neurotransmitters; it can change the sensitivity or responsiveness of neurons, often over many neurons at once, thereby adjusting the strength of neural communication.
 <!-- id: psych34a1-ntm-8 -->
 
 Explanation: Award a mark for glutamate acting directly at one synapse, a mark for a neuromodulator regulating other neurotransmitters' effects, and a mark for it acting across many neurons. Describing dopamine only as a reward chemical doesn't explain the difference.
 
-**A988.** D. More neural excitation, such as anxiety or even seizures
+**A1054.** D. More neural excitation, such as anxiety or even seizures
 <!-- id: vce-psych34-nt-c1 -->
 
 Explanation: GABA is the main inhibitory neurotransmitter. Blocking its receptors removes the 'brake', so neurons fire more readily.
 
 #### Synaptic plasticity and long-term potentiation
 
-**A989.** B. the ability of synapses to change in strength in response to activity
+**A1055.** B. the ability of synapses to change in strength in response to activity
 <!-- id: psych34a1-ltp-1 -->
 
 Explanation: Synaptic plasticity is the ability of synapses to strengthen or weaken over time in response to their activity, underlying learning and memory. It is not about neuron loss or axon conduction speed.
 
-**A990.** D. a long-lasting strengthening of synaptic connections following repeated stimulation
+**A1056.** D. a long-lasting strengthening of synaptic connections following repeated stimulation
 <!-- id: psych34a1-ltp-2 -->
 
 Explanation: LTP is a long-lasting strengthening of synaptic transmission following repeated or intense stimulation, and is a mechanism for learning and memory. Long-term depression (LTD) is the long-lasting weakening.
 
-**A991.** B. Glutamate
+**A1057.** B. Glutamate
 <!-- id: psych34a1-ltp-3 -->
 
 Explanation: Glutamate released from the presynaptic neuron binds to receptors on the postsynaptic neuron and is central to LTP, which strengthens the synapse. GABA is inhibitory and cortisol and adrenaline are hormones.
 
-**A992.** C. a weaker synaptic connection due to infrequent or low-level stimulation
+**A1058.** C. a weaker synaptic connection due to infrequent or low-level stimulation
 <!-- id: psych34a1-ltp-4 -->
 
 Explanation: LTD is a long-lasting decrease in the strength of synaptic transmission, which helps remove unused connections. It is the opposite of LTP, which is a strengthening.
 
-**A993.** A. Long-term potentiation of the relevant synapses
+**A1059.** A. Long-term potentiation of the relevant synapses
 <!-- id: psych34a1-ltp-5 -->
 
 Explanation: Repeated activation of the same neural pathway strengthens its synapses through LTP, making transmission more efficient and supporting memory. LTD and increased GABA would weaken or inhibit the pathway.
 
-**A994.** LTP is a long-lasting increase in the strength of synaptic transmission between neurons following repeated stimulation; it makes it easier for the presynaptic neuron to trigger the postsynaptic neuron; it is a cellular basis of learning and memory because strengthened pathways support retention of new information.
+**A1060.** LTP is a long-lasting increase in the strength of synaptic transmission between neurons following repeated stimulation; it makes it easier for the presynaptic neuron to trigger the postsynaptic neuron; it is a cellular basis of learning and memory because strengthened pathways support retention of new information.
 <!-- id: psych34a1-ltp-6 -->
 
 Explanation: One mark for LTP as a lasting strengthening of synapses after repeated stimulation, one for easier signalling between those neurons, and one for its role in learning and memory. Defining LTP as 'remembering for a long time' confuses it with long-term memory.
 
-**A995.** Glutamate is released from the presynaptic neuron into the synapse and binds to receptors on the postsynaptic neuron; repeated stimulation leads to more/stronger receptor activity (e.g. more receptors on the postsynaptic membrane) so the postsynaptic neuron responds more strongly; this strengthens the synapse, producing LTP.
+**A1061.** Glutamate is released from the presynaptic neuron into the synapse and binds to receptors on the postsynaptic neuron; repeated stimulation leads to more/stronger receptor activity (e.g. more receptors on the postsynaptic membrane) so the postsynaptic neuron responds more strongly; this strengthens the synapse, producing LTP.
 <!-- id: psych34a1-ltp-7 -->
 
 Explanation: A mark for glutamate release and binding, a mark for repeated stimulation increasing receptor activity, and a mark for the strengthened synapse. Naming dopamine as the key neurotransmitter for LTP is incorrect.
 
-**A996.** LTP strengthens synaptic connections after high-frequency/repeated activity; LTD weakens synaptic connections after low-frequency/infrequent activity; LTP supports the formation and consolidation of memories; LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning.
+**A1062.** LTP strengthens synaptic connections after high-frequency/repeated activity; LTD weakens synaptic connections after low-frequency/infrequent activity; LTP supports the formation and consolidation of memories; LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning.
 <!-- id: psych34a1-ltp-8 -->
 
 Explanation: Two marks for the contrast: LTP strengthens with frequent activity, LTD weakens with infrequent activity. Two for why each matters, forming memories and pruning unused connections. Describing LTD as purely harmful misses its refining role.
 
-**A997.** A. Rerouting
+**A1063.** A. Rerouting
 <!-- id: psych34a1-ltp-9 -->
 
 Explanation: In rerouting, a neuron that has lost its connection links up with a different active neuron. Pruning removes connections.
 
-**A998.** B. sprouting
+**A1064.** B. sprouting
 <!-- id: psych34a1-ltp-10 -->
 
 Explanation: Sprouting adds new branches, which allows new synapses to form. Pruning takes away synapses that aren’t used.
 
-**A999.** Pruning removes synapses that are weak or rarely used; this frees up resources and makes the remaining, frequently used pathways more efficient.
+**A1065.** Pruning removes synapses that are weak or rarely used; this frees up resources and makes the remaining, frequently used pathways more efficient.
 <!-- id: psych34a1-ltp-11 -->
 
 Explanation: Pruning isn’t damage. It’s part of normal neural change.
 
-**A1000.** D. Long-term potentiation while practising, then long-term depression after stopping
+**A1066.** D. Long-term potentiation while practising, then long-term depression after stopping
 <!-- id: vce-psych34-sp-c1 -->
 
 Explanation: Repeated stimulation strengthens synaptic connections (LTP). With little use, connections weaken (LTD), which is why skills fade without practice.
 
 #### Stress responses and the GAS
 
-**A1001.** D. a state of threat or challenge that causes a physiological and psychological response
+**A1067.** D. a state of threat or challenge that causes a physiological and psychological response
 <!-- id: psych34a1-gas-1 -->
 
 Explanation: Stress is a psychological and physiological response to a perceived demand or threat, which can be positive or negative. It is not a disorder and it can involve both distress and eustress.
 
-**A1002.** C. is a positive form of stress that can motivate and enhance performance
+**A1068.** C. is a positive form of stress that can motivate and enhance performance
 <!-- id: psych34a1-gas-2 -->
 
 Explanation: Eustress is a positive form of stress, often experienced as motivation or excitement, such as before a sporting final. Distress is the negative form that causes anxiety or damages wellbeing.
 
-**A1003.** A. Adrenaline
+**A1069.** A. Adrenaline
 <!-- id: psych34a1-gas-3 -->
 
 Explanation: Adrenaline (released by the adrenal medulla, triggered by the sympathetic nervous system) raises heart rate and mobilises energy. Cortisol is released from the adrenal cortex and supports longer-term stress responses.
 
-**A1004.** B. Exhaustion
+**A1070.** B. Exhaustion
 <!-- id: psych34a1-gas-4 -->
 
 Explanation: In exhaustion, prolonged exposure depletes the body's resources, so resistance falls and illness becomes more likely. In resistance the body copes with elevated physiological arousal, and the alarm stage is the initial reaction.
 
-**A1005.** B. maintains elevated cortisol levels while attempting to cope with the stressor
+**A1071.** B. maintains elevated cortisol levels while attempting to cope with the stressor
 <!-- id: psych34a1-gas-5 -->
 
 Explanation: In resistance the body continues to cope with the ongoing stressor with elevated physiological arousal (including cortisol), though outwardly it may seem normal. The shock phase of alarm involves the initial drop in resistance.
 
-**A1006.** Alarm reaction is the initial response to a stressor; shock phase: the body's resistance temporarily drops (e.g. decreased heart rate and blood pressure) as it perceives the stressor; counter-shock phase: the sympathetic nervous system is activated, adrenaline and cortisol are released, increasing heart rate and mobilising energy for fight-flight-freeze.
+**A1072.** Alarm reaction is the initial response to a stressor; shock phase: the body's resistance temporarily drops (e.g. decreased heart rate and blood pressure) as it perceives the stressor; counter-shock phase: the sympathetic nervous system is activated, adrenaline and cortisol are released, increasing heart rate and mobilising energy for fight-flight-freeze.
 <!-- id: psych34a1-gas-6 -->
 
 Explanation: One mark for the alarm reaction as the first response, one for the shock phase's temporary drop in resistance, and one for counter-shock with sympathetic activation and hormone release. Placing cortisol only in the exhaustion stage misreads the model.
 
-**A1007.** Adrenaline is released rapidly by the adrenal medulla and produces immediate effects such as increased heart rate and blood flow; cortisol is released more slowly by the adrenal cortex via the HPA axis and acts over a longer period, releasing glucose and maintaining energy supply; prolonged high cortisol is associated with the resistance and exhaustion stages and negative health effects.
+**A1073.** Adrenaline is released rapidly by the adrenal medulla and produces immediate effects such as increased heart rate and blood flow; cortisol is released more slowly by the adrenal cortex via the HPA axis and acts over a longer period, releasing glucose and maintaining energy supply; prolonged high cortisol is associated with the resistance and exhaustion stages and negative health effects.
 <!-- id: psych34a1-gas-7 -->
 
 Explanation: Award a mark for adrenaline's fast, immediate effects from the adrenal medulla, a mark for cortisol's slower, longer action via the HPA axis, and a mark for prolonged cortisol's health effects. Mixing up the medulla and cortex costs a mark.
 
-**A1008.** Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal; over time her bodily resources were depleted so she has entered the exhaustion stage; in exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds; feeling drained reflects depleted energy resources from sustained cortisol and arousal.
+**A1074.** Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal; over time her bodily resources were depleted so she has entered the exhaustion stage; in exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds; feeling drained reflects depleted energy resources from sustained cortisol and arousal.
 <!-- id: psych34a1-gas-8 -->
 
 Explanation: Four marks: resistance during prolonged coping, exhaustion as resources deplete, weakened immunity explaining the colds, and depleted energy explaining fatigue. Placing her in the alarm stage ignores the eight-month time frame.
 
-**A1009.** D. The sympathetic nervous system is activated, and resistance to the stressor rises above normal
+**A1075.** D. The sympathetic nervous system is activated, and resistance to the stressor rises above normal
 <!-- id: psych34a1-gas-9 -->
 
 Explanation: Countershock follows shock (the second option). Exhaustion and resistance are later stages.
 
-**A1010.** B. High cortisol levels over a long period suppress the immune system
+**A1076.** B. High cortisol levels over a long period suppress the immune system
 <!-- id: vce-psych34-gas-c1 -->
 
 Explanation: Cortisol keeps resistance to the original stressor above normal, but prolonged release weakens immune function, making new illnesses more likely.
 
 #### Transactional model of stress and coping
 
-**A1011.** C. Lazarus and Folkman
+**A1077.** C. Lazarus and Folkman
 <!-- id: psych34a1-tmc-1 -->
 
 Explanation: The transactional model of stress and coping was proposed by Lazarus and Folkman. Selye developed the GAS, Bandura observational learning and Skinner operant conditioning.
 
-**A1012.** A. a transaction between the individual and the environment, depending on appraisal
+**A1078.** A. a transaction between the individual and the environment, depending on appraisal
 <!-- id: psych34a1-tmc-2 -->
 
 Explanation: In the transactional model, stress arises from the interaction between a person and their environment and depends on how the person appraises the situation and their ability to cope. Different people can appraise the same event differently.
 
-**A1013.** C. irrelevant, benign-positive or stressful
+**A1079.** C. irrelevant, benign-positive or stressful
 <!-- id: psych34a1-tmc-3 -->
 
 Explanation: Primary appraisal evaluates the event itself as irrelevant, benign-positive or stressful (harm/loss, threat or challenge). Secondary appraisal then evaluates coping resources and options.
 
-**A1014.** B. evaluating whether one has the resources and abilities to cope with the event
+**A1080.** B. evaluating whether one has the resources and abilities to cope with the event
 <!-- id: psych34a1-tmc-4 -->
 
 Explanation: Secondary appraisal is the assessment of one's coping resources and options for dealing with the stressor. Option A describes primary appraisal.
 
-**A1015.** A. different primary and secondary appraisals
+**A1081.** A. different primary and secondary appraisals
 <!-- id: psych34a1-tmc-5 -->
 
 Explanation: The model emphasises that stress depends on appraisal: Mia appraised the event as a challenge and judged she had resources to cope, while Leo appraised it as a threat with inadequate resources. The event itself was identical.
 
-**A1016.** Primary appraisal is the initial evaluation of an event as irrelevant, benign-positive or stressful; secondary appraisal is the evaluation of one's ability and resources to cope with the event; if resources are judged inadequate the situation is more likely to be experienced as stressful.
+**A1082.** Primary appraisal is the initial evaluation of an event as irrelevant, benign-positive or stressful; secondary appraisal is the evaluation of one's ability and resources to cope with the event; if resources are judged inadequate the situation is more likely to be experienced as stressful.
 <!-- id: psych34a1-tmc-6 -->
 
 Explanation: One mark for primary appraisal judging the event's relevance and stressfulness, one for secondary appraisal judging coping resources, and one for inadequate resources increasing stress. Swapping the two appraisals is the common error.
 
-**A1017.** Primary appraisal: she judges the presentation as stressful (a challenge/threat) because it is relevant to her wellbeing; secondary appraisal: she assesses her coping resources positively (past experience, time to practise); because she believes she can cope, she is likely to experience it as a challenge, leading to lower stress; coping strategies are chosen in response.
+**A1083.** Primary appraisal: she judges the presentation as stressful (a challenge/threat) because it is relevant to her wellbeing; secondary appraisal: she assesses her coping resources positively (past experience, time to practise); because she believes she can cope, she is likely to experience it as a challenge, leading to lower stress; coping strategies are chosen in response.
 <!-- id: psych34a1-tmc-7 -->
 
 Explanation: One mark for primary appraisal as a stressful challenge, one for secondary appraisal identifying her experience and practice time, one for viewing it as a challenge with lower stress, and one for linking to coping choices. Generic definitions without her details cap at two.
 
-**A1018.** Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices); limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity; appraisal is difficult to measure objectively and relies on self-report.
+**A1084.** Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices); limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity; appraisal is difficult to measure objectively and relies on self-report.
 <!-- id: psych34a1-tmc-8 -->
 
 Explanation: One mark for a strength such as recognising individual differences, two for a developed limitation such as underplaying physiology or relying on self-report. Naming a limitation without explaining its consequence earns one of those two marks.
 
-**A1019.** D. Primary appraisal: stressful (challenge); secondary appraisal: evaluating her coping resources
+**A1085.** D. Primary appraisal: stressful (challenge); secondary appraisal: evaluating her coping resources
 <!-- id: vce-psych34-tm-c1 -->
 
 Explanation: A challenge appraisal is stressful but focuses on potential gain. Secondary appraisal asks: what resources do I have to cope?
 
 #### Gut-brain axis
 
-**A1020.** A. the bidirectional communication between the gastrointestinal tract and the central nervous system
+**A1086.** A. the bidirectional communication between the gastrointestinal tract and the central nervous system
 <!-- id: psych34a1-gba-1 -->
 
 Explanation: The gut-brain axis is the bidirectional communication between the gut (including its microbiota and enteric nervous system) and the brain via neural, hormonal and immune pathways.
 
-**A1021.** B. a network of neurons embedded in the walls of the gastrointestinal tract
+**A1087.** B. a network of neurons embedded in the walls of the gastrointestinal tract
 <!-- id: psych34a1-gba-2 -->
 
 Explanation: The enteric nervous system is a network of neurons lining the gastrointestinal tract that regulates digestion and communicates with the CNS, often called the 'second brain'.
 
-**A1022.** A. carrying signals between the gut and the brain in both directions
+**A1088.** A. carrying signals between the gut and the brain in both directions
 <!-- id: psych34a1-gba-3 -->
 
 Explanation: The vagus nerve is a major pathway for bidirectional communication between the gut and brainstem. It does not produce microbiota.
 
-**A1023.** D. Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses
+**A1089.** D. Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses
 <!-- id: psych34a1-gba-4 -->
 
 Explanation: Gut microbiota influence the production and regulation of neurotransmitters (a large proportion of serotonin is produced in the gut) and can affect stress responses and mood via the gut-brain axis.
 
-**A1024.** A. signals from the brain affecting gut function via the gut-brain axis
+**A1090.** A. signals from the brain affecting gut function via the gut-brain axis
 <!-- id: psych34a1-gba-5 -->
 
 Explanation: Stress signals travel from the brain to the gut (e.g. via the sympathetic nervous system and HPA axis), altering digestion and gut function. This demonstrates the brain-to-gut direction of the axis.
 
-**A1025.** Signals travel from the brain to the gut (e.g. stress altering digestion); and signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response).
+**A1091.** Signals travel from the brain to the gut (e.g. stress altering digestion); and signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response).
 <!-- id: psych34a1-gba-6 -->
 
 Explanation: One mark for brain-to-gut signals, with an example. One for gut-to-brain signals, with an example. Describing only one direction misses half the concept.
 
-**A1026.** Gut microbiota are the community of microorganisms living in the gut; they influence the production of neurotransmitters such as serotonin and other signalling chemicals; these signals reach the brain via the vagus nerve, immune and hormonal pathways and so can influence mood, stress responses and behaviour.
+**A1092.** Gut microbiota are the community of microorganisms living in the gut; they influence the production of neurotransmitters such as serotonin and other signalling chemicals; these signals reach the brain via the vagus nerve, immune and hormonal pathways and so can influence mood, stress responses and behaviour.
 <!-- id: psych34a1-gba-7 -->
 
 Explanation: Award a mark for defining gut microbiota, a mark for their influence on neurotransmitters such as serotonin, and a mark for pathways to the brain such as the vagus nerve. Saying gut bacteria live in the brain is wrong.
 
-**A1027.** Probiotics may alter the composition of gut microbiota, changing production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety; limitation: stress and anxiety were self-reported so subject to bias (or small sample, other lifestyle variables not controlled, placebo effect); a link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly.
+**A1093.** Probiotics may alter the composition of gut microbiota, changing production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety; limitation: stress and anxiety were self-reported so subject to bias (or small sample, other lifestyle variables not controlled, placebo effect); a link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly.
 <!-- id: psych34a1-gba-8 -->
 
 Explanation: Two marks for the gut-brain explanation: altered microbiota changing neurotransmitter production and vagus nerve signalling. Two marks for a limitation and why it weakens causal claims. Naming 'placebo effect' alone isn't valid here, as a placebo group was used.
 
-**A1028.** B. Bidirectional: the brain affects the gut and the gut affects the brain
+**A1094.** B. Bidirectional: the brain affects the gut and the gut affects the brain
 <!-- id: vce-psych34-gb-c1 -->
 
 Explanation: The CNS and the enteric nervous system communicate both ways, including via the vagus nerve and chemicals produced by gut microbes.
 
 #### Coping strategies and flexibility
 
-**A1029.** C. strategies that aim to confront and deal directly with the stressor
+**A1095.** C. strategies that aim to confront and deal directly with the stressor
 <!-- id: psych34a1-cop-1 -->
 
 Explanation: Approach strategies involve confronting the stressor directly, such as problem solving or seeking support. Avoidance strategies involve evading or ignoring the stressor.
 
-**A1030.** B. Spending hours playing video games to avoid thinking about an upcoming exam
+**A1096.** B. Spending hours playing video games to avoid thinking about an upcoming exam
 <!-- id: psych34a1-cop-2 -->
 
 Explanation: Using distraction to avoid thinking about the stressor is avoidance coping. The other options are approach strategies that confront the stressor directly.
 
-**A1031.** C. the ability to adapt coping strategies to suit the demands of different stressful situations
+**A1097.** C. the ability to adapt coping strategies to suit the demands of different stressful situations
 <!-- id: psych34a1-cop-3 -->
 
 Explanation: Coping flexibility is the ability to change or adapt coping strategies depending on the context and the effectiveness of the strategy currently being used.
 
-**A1032.** B. its effectiveness depends on the nature of the stressor and the situation
+**A1098.** B. its effectiveness depends on the nature of the stressor and the situation
 <!-- id: psych34a1-cop-4 -->
 
 Explanation: Context-specific effectiveness means that a coping strategy may be useful in some situations but not others. For example, avoidance may help temporarily with an uncontrollable stressor but not with an upcoming deadline.
 
-**A1033.** D. coping flexibility
+**A1099.** D. coping flexibility
 <!-- id: psych34a1-cop-5 -->
 
 Explanation: Callum recognised the ineffective avoidance strategy and shifted to an approach strategy better suited to the situation, demonstrating coping flexibility.
 
-**A1034.** Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support; avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating; correct example of each.
+**A1100.** Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support; avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating; correct example of each.
 <!-- id: psych34a1-cop-6 -->
 
 Explanation: One mark for each definition and one for correct examples of both. Approach coping confronts the stressor; avoidance coping evades it. Listing exercise as avoidance needs justification, since it can be either depending on use.
 
-**A1035.** A coping strategy's effectiveness depends on the situation and the stressor; a strategy may be adaptive in one context and maladaptive in another; example: avoidance such as distraction may help short-term with an uncontrollable situation (e.g. waiting for medical results) but be ineffective for a controllable one (e.g. an upcoming assignment) where an approach strategy such as planning is more effective.
+**A1101.** A coping strategy's effectiveness depends on the situation and the stressor; a strategy may be adaptive in one context and maladaptive in another; example: avoidance such as distraction may help short-term with an uncontrollable situation (e.g. waiting for medical results) but be ineffective for a controllable one (e.g. an upcoming assignment) where an approach strategy such as planning is more effective.
 <!-- id: psych34a1-cop-7 -->
 
 Explanation: A mark for effectiveness depending on the situation, a mark for one strategy being adaptive in one context and not another, and a mark for an example contrasting two contexts. An example with only one situation doesn't show context-specificity.
 
-**A1036.** Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working; it is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not; this leads to more effective stress management and better psychological wellbeing.
+**A1102.** Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working; it is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not; this leads to more effective stress management and better psychological wellbeing.
 <!-- id: psych34a1-cop-8 -->
 
 Explanation: One mark for defining coping flexibility as recognising when to switch strategies. One for matching strategies to the stressor. One for the benefit to wellbeing. Describing it as using many strategies at once misses the adaptive switching idea.
 
-**A1037.** D. A student who finds re-reading notes isn't working switches to practice exams and asking a teacher
+**A1103.** D. A student who finds re-reading notes isn't working switches to practice exams and asking a teacher
 <!-- id: vce-psych34-cf-c1 -->
 
 Explanation: Coping flexibility means recognising when a strategy is ineffective and changing to one that suits the situation (context-specific effectiveness).
@@ -5559,188 +5899,188 @@ Explanation: Coping flexibility means recognising when a strategy is ineffective
 
 #### Classical conditioning
 
-**A1038.** B. Pavlov
+**A1104.** B. Pavlov
 <!-- id: psych34a1-cc-1 -->
 
 Explanation: Ivan Pavlov studied classical conditioning in dogs, showing they could be conditioned to salivate to a neutral stimulus. Skinner studied operant conditioning and Bandura observational learning.
 
-**A1039.** C. an automatic response to the unconditioned stimulus that does not need to be learned
+**A1105.** C. an automatic response to the unconditioned stimulus that does not need to be learned
 <!-- id: psych34a1-cc-2 -->
 
 Explanation: The UCR is a naturally occurring, automatic response to the unconditioned stimulus (UCS). The learned response to the conditioned stimulus is the conditioned response (CR).
 
-**A1040.** B. the smell of the chips
+**A1106.** B. the smell of the chips
 <!-- id: psych34a1-cc-3 -->
 
 Explanation: Before conditioning the chips were a neutral stimulus. After being paired with the UCS (food poisoning), the chips became a CS that elicits the CR (nausea). The food poisoning is the UCS and the nausea in response to it is the UCR.
 
-**A1041.** C. the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears
+**A1107.** C. the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears
 <!-- id: psych34a1-cc-4 -->
 
 Explanation: Extinction is the gradual weakening and disappearance of the CR when the CS is repeatedly presented without the UCS. Reappearance after a rest is spontaneous recovery; responding to similar stimuli is generalisation.
 
-**A1042.** D. stimulus generalisation
+**A1108.** D. stimulus generalisation
 <!-- id: psych34a1-cc-5 -->
 
 Explanation: Stimulus generalisation occurs when stimuli similar to the original CS also elicit the CR. Discrimination would be responding only to the specific CS and not to similar ones.
 
-**A1043.** NS (before conditioning): the school bell; UCS: the free lunch/food; UCR: salivation in response to the food; CS (after conditioning): the school bell; CR: salivation in response to the bell alone.
+**A1109.** NS (before conditioning): the school bell; UCS: the free lunch/food; UCR: salivation in response to the food; CS (after conditioning): the school bell; CR: salivation in response to the bell alone.
 <!-- id: psych34a1-cc-6 -->
 
 Explanation: One mark per term, each correctly matched to the scenario: bell as NS then CS, food as UCS, salivation to food as UCR and salivation to the bell as CR. Naming salivation without saying what it responds to loses marks.
 
-**A1044.** Acquisition is the stage during which the association between the NS and UCS is formed; the NS is repeatedly paired with the UCS; learning is most effective when the NS is presented just before/slightly before the UCS (contiguity); once the NS elicits the response alone it becomes the CS and the response becomes the CR.
+**A1110.** Acquisition is the stage during which the association between the NS and UCS is formed; the NS is repeatedly paired with the UCS; learning is most effective when the NS is presented just before/slightly before the UCS (contiguity); once the NS elicits the response alone it becomes the CS and the response becomes the CR.
 <!-- id: psych34a1-cc-7 -->
 
 Explanation: Award a mark for acquisition as forming the association, a mark for repeated NS–UCS pairing, and a mark for the NS coming just before the UCS. Presenting the NS after the UCS (backward conditioning) is ineffective and loses the timing mark.
 
-**A1045.** Spontaneous recovery; the reappearance of a previously extinguished CR after a rest period without further pairing; suggests extinction does not completely erase the learned association, it is suppressed, and the CR is usually weaker than at acquisition.
+**A1111.** Spontaneous recovery; the reappearance of a previously extinguished CR after a rest period without further pairing; suggests extinction does not completely erase the learned association, it is suppressed, and the CR is usually weaker than at acquisition.
 <!-- id: psych34a1-cc-8 -->
 
 Explanation: One mark for naming spontaneous recovery, one for describing the reappearance after rest, and one for concluding extinction suppresses rather than erases learning. Calling it stimulus generalisation is a common mix-up.
 
-**A1046.** D. The bacteria that made him ill
+**A1112.** D. The bacteria that made him ill
 <!-- id: vce-psych34-cc-c1 -->
 
 Explanation: The bacteria naturally cause illness (UCS → UCR: nausea). Sushi was a neutral stimulus that, after pairing, became the CS, producing nausea as a CR.
 
 #### Operant conditioning
 
-**A1047.** B. behaviour is shaped by its consequences
+**A1113.** B. behaviour is shaped by its consequences
 <!-- id: psych34a1-oc-1 -->
 
 Explanation: In operant conditioning, behaviour is influenced by its consequences (reinforcement and punishment). Option A describes classical conditioning and option C observational learning.
 
-**A1048.** C. antecedent, behaviour, consequence
+**A1114.** C. antecedent, behaviour, consequence
 <!-- id: psych34a1-oc-2 -->
 
 Explanation: The three-phase model consists of antecedent (the stimulus before the behaviour), behaviour (the response) and consequence (what follows the behaviour). The other options relate to classical conditioning and observational learning.
 
-**A1049.** A. negative reinforcement
+**A1115.** A. negative reinforcement
 <!-- id: psych34a1-oc-3 -->
 
 Explanation: Negative reinforcement is the removal of an unpleasant stimulus (nagging) following a behaviour, which increases the likelihood of the behaviour recurring. Positive reinforcement adds a pleasant stimulus.
 
-**A1050.** B. negative punishment
+**A1116.** B. negative punishment
 <!-- id: psych34a1-oc-4 -->
 
 Explanation: Negative punishment is the removal of a desirable stimulus (pocket money) following a behaviour to decrease it. Positive punishment would add an unpleasant stimulus.
 
-**A1051.** C. The swimming race or training session in which the swimmer attempts a personal best
+**A1117.** C. The swimming race or training session in which the swimmer attempts a personal best
 <!-- id: psych34a1-oc-5 -->
 
 Explanation: The antecedent is the stimulus or situation that occurs before the behaviour (the race/training). The behaviour is the swim and the praise is the consequence (a positive reinforcer).
 
-**A1052.** Antecedent: play time finishes (or being asked to tidy up); behaviour: she puts her toys away; consequence: she receives a sticker (positive reinforcement); effect: the behaviour is more likely to be repeated in the future.
+**A1118.** Antecedent: play time finishes (or being asked to tidy up); behaviour: she puts her toys away; consequence: she receives a sticker (positive reinforcement); effect: the behaviour is more likely to be repeated in the future.
 <!-- id: psych34a1-oc-6 -->
 
 Explanation: One mark each for the antecedent, the behaviour, the consequence identified as positive reinforcement, and the effect on future behaviour. Labelling the sticker as negative reinforcement misreads 'positive' as 'good'.
 
-**A1053.** Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour, e.g. a dog receives a treat for sitting; negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour, e.g. taking painkillers to remove a headache; both increase behaviour, differing in whether a stimulus is added or removed.
+**A1119.** Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour, e.g. a dog receives a treat for sitting; negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour, e.g. taking painkillers to remove a headache; both increase behaviour, differing in whether a stimulus is added or removed.
 <!-- id: psych34a1-oc-7 -->
 
 Explanation: Two marks for definitions and two for examples. Positive adds a pleasant stimulus; negative removes an unpleasant one; both increase behaviour. Treating negative reinforcement as punishment is the classic error.
 
-**A1054.** Reasons (any two): punishment may not be delivered consistently or immediately after the behaviour; the student may find detention not aversive or may gain attention from it (which could reinforce the behaviour); punishment shows what not to do rather than what to do; alternative: use positive reinforcement, e.g. praise or reward for arriving on time.
+**A1120.** Reasons (any two): punishment may not be delivered consistently or immediately after the behaviour; the student may find detention not aversive or may gain attention from it (which could reinforce the behaviour); punishment shows what not to do rather than what to do; alternative: use positive reinforcement, e.g. praise or reward for arriving on time.
 <!-- id: psych34a1-oc-8 -->
 
 Explanation: One mark per reason for failure, such as inconsistency or the detention not being aversive. One for a reinforcement-based alternative. Suggesting harsher punishment isn't an operant alternative that addresses the problem.
 
-**A1055.** B. Negative reinforcement
+**A1121.** B. Negative reinforcement
 <!-- id: vce-psych34-oc-c1 -->
 
 Explanation: Removing an unpleasant stimulus (the beeping) makes the behaviour more likely. Punishment always makes behaviour less likely.
 
 #### Observational learning
 
-**A1056.** A. Bandura
+**A1122.** A. Bandura
 <!-- id: psych34a1-obs-1 -->
 
 Explanation: Albert Bandura investigated observational learning, notably through the Bobo doll experiments. Pavlov studied classical conditioning and Skinner operant conditioning.
 
-**A1057.** A. Attention, retention, reproduction, motivation, reinforcement
+**A1123.** A. Attention, retention, reproduction, motivation, reinforcement
 <!-- id: psych34a1-obs-2 -->
 
 Explanation: The stages in the VCE study design are attention, retention, reproduction, motivation and reinforcement. The observer must first attend to the model and store the information before being able to reproduce the behaviour.
 
-**A1058.** C. the person who is observed and whose behaviour is imitated
+**A1124.** C. the person who is observed and whose behaviour is imitated
 <!-- id: psych34a1-obs-3 -->
 
 Explanation: A model is the person whose behaviour is observed and potentially imitated. The learner is the observer.
 
-**A1059.** D. vicarious reinforcement
+**A1125.** D. vicarious reinforcement
 <!-- id: psych34a1-obs-4 -->
 
 Explanation: Vicarious reinforcement occurs when an observer sees a model being rewarded, which increases the likelihood that the observer will imitate the behaviour. No direct reward was given to the child.
 
-**A1060.** B. A trainee remembers the chef's technique when practising later that evening
+**A1126.** B. A trainee remembers the chef's technique when practising later that evening
 <!-- id: psych34a1-obs-5 -->
 
 Explanation: Retention is storing the observed behaviour in memory so it can be recalled later. Option A is attention, option C is reproduction and option D is reinforcement.
 
-**A1061.** Attention: the observer pays attention to the model's behaviour; retention: the observer stores the behaviour in memory; reproduction: the observer is physically able to replicate the behaviour; motivation: the observer has a reason or desire to perform the behaviour; reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated.
+**A1127.** Attention: the observer pays attention to the model's behaviour; retention: the observer stores the behaviour in memory; reproduction: the observer is physically able to replicate the behaviour; motivation: the observer has a reason or desire to perform the behaviour; reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated.
 <!-- id: psych34a1-obs-6 -->
 
 Explanation: One mark per stage, in order, each with a short description. Reinforcement can be direct or vicarious. Listing the five names without describing them usually earns about half the marks.
 
-**A1062.** Children observed an adult model behaving aggressively toward an inflatable Bobo doll (or non-aggressively in a control condition); when later placed in a room with the doll, children who had seen aggression imitated the same aggressive acts; this showed behaviour can be learned by observation without direct reinforcement.
+**A1128.** Children observed an adult model behaving aggressively toward an inflatable Bobo doll (or non-aggressively in a control condition); when later placed in a room with the doll, children who had seen aggression imitated the same aggressive acts; this showed behaviour can be learned by observation without direct reinforcement.
 <!-- id: psych34a1-obs-7 -->
 
 Explanation: A mark for children watching an aggressive model, a mark for them later imitating specific aggressive acts, and a mark for concluding learning occurred without direct reinforcement. Omitting the comparison with a non-aggressive condition weakens the explanation.
 
-**A1063.** Attention: Lena watched and focused on the baker's technique; reproduction: Lena tries to physically replicate the behaviour from memory; reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete; with more practice and feedback her reproduction can improve.
+**A1129.** Attention: Lena watched and focused on the baker's technique; reproduction: Lena tries to physically replicate the behaviour from memory; reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete; with more practice and feedback her reproduction can improve.
 <!-- id: psych34a1-obs-8 -->
 
 Explanation: One mark for attention, applied to Lena. One for reproduction, applied to her attempt. Two for explaining the failure, such as lacking motor skill or incomplete retention. Blaming low motivation contradicts the scenario, since she wants to copy it.
 
-**A1064.** A. Reproduction
+**A1130.** A. Reproduction
 <!-- id: vce-psych34-ol-c1 -->
 
 Explanation: Reproduction requires the physical and mental ability to perform the behaviour. The child attended, retained and was motivated.
 
 #### Aboriginal and Torres Strait Islander approaches to learning
 
-**A1065.** D. Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge
+**A1131.** D. Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge
 <!-- id: psych34a2-atsi-1 -->
 
 Explanation: Knowledge, stories and law are linked to specific places, so landscape features act as memory cues. A is wrong because Country is central, not incidental.
 
-**A1066.** A. songlines
+**A1132.** A. songlines
 <!-- id: psych34a2-atsi-2 -->
 
 Explanation: Songlines link story, song and landscape so that knowledge is stored and recalled in sequence. The method of loci is a Western mnemonic term; here the cultural practice is songlines.
 
-**A1067.** C. Learning is community-based, often through observation, practice and storytelling with kin and Elders
+**A1133.** C. Learning is community-based, often through observation, practice and storytelling with kin and Elders
 <!-- id: psych34a2-atsi-3 -->
 
 Explanation: Community-based, relational learning through observation, imitation, practice and stories is a key feature. Option A reflects an individualistic approach, not a typical feature of these approaches.
 
-**A1068.** A. They link information to meaningful, emotional, multisensory experiences that are shared and repeated, which supports memory
+**A1134.** A. They link information to meaningful, emotional, multisensory experiences that are shared and repeated, which supports memory
 <!-- id: psych34a2-atsi-4 -->
 
 Explanation: Multisensory, shared, repeated and meaningful experiences strengthen encoding and retrieval. D is incorrect: the knowledge is communal.
 
-**A1069.** C. define relationships and responsibilities, including who teaches particular knowledge and to whom
+**A1135.** C. define relationships and responsibilities, including who teaches particular knowledge and to whom
 <!-- id: psych34a2-atsi-5 -->
 
 Explanation: Kinship specifies relationships and roles, including who holds and passes on certain knowledge. A is not a function of kinship systems in this context.
 
-**A1070.** 1 mark for a feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines); 1 mark for explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context).
+**A1136.** 1 mark for a feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines); 1 mark for explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context).
 <!-- id: psych34a2-atsi-6 -->
 
 Explanation: One mark for a feature of learning connected to Country, such as knowledge tied to landmarks or songlines. One for explaining how it supports recall, such as places acting as retrieval cues. Describing Country without the memory link earns one mark.
 
-**A1071.** Any two strategies, each with an explanation, 1 mark for strategy and 1 mark for explanation: invite a local Elder or community member to share stories (learning from Elders in a community context, knowledge held in oral stories, relevant and respectful); take learning outdoors onto Country (links knowledge to place, landmarks as retrieval cues, multisensory); use storytelling, art, song or dance to represent events (multisensory, emotional, shared and repeated); learning through observation and practice in small groups (collaborative, social learning).
+**A1137.** Any two strategies, each with an explanation, 1 mark for strategy and 1 mark for explanation: invite a local Elder or community member to share stories (learning from Elders in a community context, knowledge held in oral stories, relevant and respectful); take learning outdoors onto Country (links knowledge to place, landmarks as retrieval cues, multisensory); use storytelling, art, song or dance to represent events (multisensory, emotional, shared and repeated); learning through observation and practice in small groups (collaborative, social learning).
 <!-- id: psych34a2-atsi-7 -->
 
 Explanation: Two marks per strategy: one for the strategy, one for how it aids learning. Strategies must respect community protocols, such as inviting an Elder rather than having students retell sacred stories. Generic classroom strategies with no cultural basis won't earn marks.
 
-**A1072.** Information is encoded in song, story and rhythm, which gives structure and aids retrieval; the knowledge is linked to physical landmarks on Country, which act as cues and give a sequence; it is repeated, rehearsed and passed on through the community and Elders with shared responsibility, so it is maintained and checked across generations (also acceptable: multisensory and emotional meaning).
+**A1138.** Information is encoded in song, story and rhythm, which gives structure and aids retrieval; the knowledge is linked to physical landmarks on Country, which act as cues and give a sequence; it is repeated, rehearsed and passed on through the community and Elders with shared responsibility, so it is maintained and checked across generations (also acceptable: multisensory and emotional meaning).
 <!-- id: psych34a2-atsi-8 -->
 
 Explanation: One mark each for encoding in song and story, linking knowledge to landmarks on Country, and repetition and community checking across generations. Answers describing only repetition miss the structural cues that make the system work.
 
-**A1073.** D. Country acts as a teacher: knowledge is learned through relationships with land, kin and community
+**A1139.** D. Country acts as a teacher: knowledge is learned through relationships with land, kin and community
 <!-- id: vce-psych34-at-c1 -->
 
 Explanation: These knowledge systems are multimodal and relational; frameworks such as 8 Ways highlight story sharing, land links, and non-verbal and community links.
@@ -5749,307 +6089,307 @@ Explanation: These knowledge systems are multimodal and relational; frameworks s
 
 #### Atkinson-Shiffrin multi-store model
 
-**A1074.** D. Sensory memory, short-term memory, long-term memory
+**A1140.** D. Sensory memory, short-term memory, long-term memory
 <!-- id: psych34a2-asm-1 -->
 
 Explanation: Information passes from sensory memory (attention) to short-term memory and, through rehearsal, to long-term memory. Retrieval then returns information from LTM to STM.
 
-**A1075.** B. About 7 ± 2 items and about 12 to 30 seconds without rehearsal
+**A1141.** B. About 7 ± 2 items and about 12 to 30 seconds without rehearsal
 <!-- id: psych34a2-asm-2 -->
 
 Explanation: STM holds about 5 to 9 items for approximately 12 to 30 seconds without rehearsal. Option D confuses STM with sensory memory duration.
 
-**A1076.** D. information in sensory memory decaying because it was not attended to
+**A1142.** D. information in sensory memory decaying because it was not attended to
 <!-- id: psych34a2-asm-3 -->
 
 Explanation: Unattended sensory information decays within a very short time (iconic memory under about a second, echoic 3 to 4 seconds) and does not transfer to STM.
 
-**A1077.** A. more rehearsal, so these words are more likely to be transferred to long-term memory
+**A1143.** A. more rehearsal, so these words are more likely to be transferred to long-term memory
 <!-- id: psych34a2-asm-4 -->
 
 Explanation: The primacy effect reflects greater rehearsal of early items, increasing the chance of transfer to LTM. The recency effect reflects items still in STM.
 
-**A1078.** C. It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal
+**A1144.** C. It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal
 <!-- id: psych34a2-asm-5 -->
 
 Explanation: Critics note that STM is more than a passive store (see working memory) and that the model oversimplifies LTM and the importance of types of processing. A, B and D are features, not limitations.
 
-**A1079.** Iconic memory is the sensory memory for visual information; duration is a fraction of a second (about 0.2 to 0.4 seconds); echoic memory is the sensory memory for auditory information; duration about 3 to 4 seconds.
+**A1145.** Iconic memory is the sensory memory for visual information; duration is a fraction of a second (about 0.2 to 0.4 seconds); echoic memory is the sensory memory for auditory information; duration about 3 to 4 seconds.
 <!-- id: psych34a2-asm-6 -->
 
 Explanation: One mark for each type of sensory memory with its modality. One for the correct durations: under half a second for iconic, about 3–4 seconds for echoic. Reversing the durations is the common error.
 
-**A1080.** She must attend to the number so it moves from sensory memory to short-term memory (1); she needs to rehearse it (e.g. maintenance or elaborative rehearsal) so it is transferred to long-term memory (1 to 2 marks for explaining rehearsal and transfer to LTM); if interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM (1).
+**A1146.** She must attend to the number so it moves from sensory memory to short-term memory (1); she needs to rehearse it (e.g. maintenance or elaborative rehearsal) so it is transferred to long-term memory (1 to 2 marks for explaining rehearsal and transfer to LTM); if interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM (1).
 <!-- id: psych34a2-asm-7 -->
 
 Explanation: Award a mark for attention moving the number into STM, up to two marks for rehearsal transferring it to LTM, and a mark for loss from STM within 12–30 seconds if interrupted. Saying the number goes straight to LTM skips STM.
 
-**A1081.** Serial position effect: better recall of items at the start (primacy) and end (recency) of a list than the middle; primacy is explained by early items being rehearsed and transferred to LTM; recency is explained by the last items still being held in STM; the middle items are lost because they are displaced from STM before they are rehearsed enough to enter LTM, which supports the existence of two stores.
+**A1147.** Serial position effect: better recall of items at the start (primacy) and end (recency) of a list than the middle; primacy is explained by early items being rehearsed and transferred to LTM; recency is explained by the last items still being held in STM; the middle items are lost because they are displaced from STM before they are rehearsed enough to enter LTM, which supports the existence of two stores.
 <!-- id: psych34a2-asm-8 -->
 
 Explanation: One mark for describing primacy and recency, one for primacy reflecting rehearsal into LTM, and one for recency reflecting items still in STM. Answers that describe the curve without linking each effect to a store cap at one.
 
-**A1082.** C. Echoic sensory memory, which holds sounds for about 3–4 seconds
+**A1148.** C. Echoic sensory memory, which holds sounds for about 3–4 seconds
 <!-- id: vce-psych34-as-c1 -->
 
 Explanation: Auditory information lingers in echoic memory briefly; attending to it then transfers it to short-term memory.
 
 #### Explicit and implicit memory
 
-**A1083.** C. Riding a bike without consciously thinking about each movement
+**A1149.** C. Riding a bike without consciously thinking about each movement
 <!-- id: psych34a2-eim-1 -->
 
 Explanation: Riding a bike is procedural (implicit) memory: it is expressed through performance without conscious recall. A and D are episodic and B is semantic, all explicit.
 
-**A1084.** B. memory of general facts and knowledge about the world
+**A1150.** B. memory of general facts and knowledge about the world
 <!-- id: psych34a2-eim-2 -->
 
 Explanation: Semantic memory stores general knowledge and facts (a type of explicit memory). Option A describes episodic memory.
 
-**A1085.** A. implicit memory, because past experience influenced performance without conscious recollection
+**A1151.** A. implicit memory, because past experience influenced performance without conscious recollection
 <!-- id: psych34a2-eim-3 -->
 
 Explanation: Priming-type effects show that prior exposure influences performance without conscious recall, indicating implicit memory.
 
-**A1086.** A. Classically conditioned response: feeling anxious when you hear a dentist's drill
+**A1152.** A. Classically conditioned response: feeling anxious when you hear a dentist's drill
 <!-- id: psych34a2-eim-4 -->
 
 Explanation: An emotional response learned through classical conditioning is stored implicitly. Tying shoelaces is procedural, graduation day is episodic and breakfast yesterday is episodic.
 
-**A1087.** B. Explicit memory requires conscious recall and can be declared; implicit memory influences behaviour without conscious awareness
+**A1153.** B. Explicit memory requires conscious recall and can be declared; implicit memory influences behaviour without conscious awareness
 <!-- id: psych34a2-eim-5 -->
 
 Explanation: Explicit (declarative) memory involves conscious retrieval; implicit (non-declarative) memory is expressed through behaviour without conscious effort.
 
-**A1088.** Episodic memory (1) with a suitable example, e.g. remembering your 10th birthday party or what you did yesterday (1); semantic memory (1) with a suitable example, e.g. knowing that Canberra is the capital of Australia (1).
+**A1154.** Episodic memory (1) with a suitable example, e.g. remembering your 10th birthday party or what you did yesterday (1); semantic memory (1) with a suitable example, e.g. knowing that Canberra is the capital of Australia (1).
 <!-- id: psych34a2-eim-6 -->
 
 Explanation: One mark for each type and one for each matching example. Episodic examples need a personal event with time and place; semantic examples need general facts. Giving a skill such as riding a bike confuses explicit with procedural memory.
 
-**A1089.** Procedural (implicit) memory (1) because he can perform the skill without conscious recall of how (1); episodic (explicit) memory failure/absence (1) because he cannot consciously recall the specific time and place of the learning (1). (Also acceptable: contrast between implicit retained and explicit lost.)
+**A1155.** Procedural (implicit) memory (1) because he can perform the skill without conscious recall of how (1); episodic (explicit) memory failure/absence (1) because he cannot consciously recall the specific time and place of the learning (1). (Also acceptable: contrast between implicit retained and explicit lost.)
 <!-- id: psych34a2-eim-7 -->
 
 Explanation: Two marks for procedural memory with justification and two for the missing episodic memory with justification. Calling the piano playing semantic memory is a common error, since it's a skill, not a fact.
 
-**A1090.** Explicit and implicit memories are stored and processed separately, involving different brain regions; the person's explicit memory system (e.g. hippocampus) is damaged, preventing formation of new conscious memories; implicit procedural memory (e.g. involving the cerebellum) remains intact so the skill improves with practice even though they cannot recall the practice sessions.
+**A1156.** Explicit and implicit memories are stored and processed separately, involving different brain regions; the person's explicit memory system (e.g. hippocampus) is damaged, preventing formation of new conscious memories; implicit procedural memory (e.g. involving the cerebellum) remains intact so the skill improves with practice even though they cannot recall the practice sessions.
 <!-- id: psych34a2-eim-8 -->
 
 Explanation: A mark for explicit and implicit memory using separate systems, a mark for hippocampal damage blocking new explicit memories, and a mark for the intact cerebellum supporting skill learning. Saying the person 'remembers learning' contradicts the scenario.
 
-**A1091.** D. Implicit memory (classically conditioned)
+**A1157.** D. Implicit memory (classically conditioned)
 <!-- id: vce-psych34-ei-c1 -->
 
 Explanation: Classically conditioned responses are implicit: they are expressed without conscious recall of the learning event.
 
 #### Brain regions in memory
 
-**A1092.** C. Hippocampus
+**A1158.** C. Hippocampus
 <!-- id: psych34a2-brm-1 -->
 
 Explanation: The hippocampus is critical for consolidating explicit memories, which are then stored in the neocortex. The cerebellum is involved in implicit memories such as motor skills and classically conditioned responses.
 
-**A1093.** B. attaching emotional significance to memories, especially fear-related, and enhancing their consolidation
+**A1159.** B. attaching emotional significance to memories, especially fear-related, and enhancing their consolidation
 <!-- id: psych34a2-brm-2 -->
 
 Explanation: The amygdala is involved in the emotional components of memory and strengthens memories of emotionally charged events. Procedural memory involves the cerebellum.
 
-**A1094.** C. Explicit memory formation depends on the hippocampus, while procedural learning does not
+**A1160.** C. Explicit memory formation depends on the hippocampus, while procedural learning does not
 <!-- id: psych34a2-brm-3 -->
 
 Explanation: Improved skill without recall shows intact implicit procedural memory and impaired formation of explicit memory, which depends on the hippocampus.
 
-**A1095.** A. Neocortex: long-term storage of explicit memories
+**A1161.** A. Neocortex: long-term storage of explicit memories
 <!-- id: psych34a2-brm-4 -->
 
 Explanation: The neocortex is where explicit memories are ultimately stored, with different regions storing different aspects. The cerebellum is involved in implicit memories, not episodic consolidation.
 
-**A1096.** D. Amygdala
+**A1162.** D. Amygdala
 <!-- id: psych34a2-brm-5 -->
 
 Explanation: The amygdala processes and stores emotional (fear) responses, which can occur without explicit recall. The hippocampus is more involved in explicit details.
 
-**A1097.** Hippocampus: involved in the encoding and consolidation of new explicit (episodic and semantic) memories, which are then stored in the neocortex (1 to 2 marks); cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses (1 mark).
+**A1163.** Hippocampus: involved in the encoding and consolidation of new explicit (episodic and semantic) memories, which are then stored in the neocortex (1 to 2 marks); cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses (1 mark).
 <!-- id: psych34a2-brm-6 -->
 
 Explanation: Up to two marks for the hippocampus's role in encoding and consolidating explicit memories, and one for the cerebellum's role in implicit procedural and conditioned memories. Saying the hippocampus stores all long-term memories permanently is inaccurate.
 
-**A1098.** Childhood memories were already consolidated and are stored in the neocortex, so remain accessible (1); damaged hippocampus prevents consolidation of new explicit (episodic) memories, so recent conversations are not recalled (1 to 2); learning a sport is implicit procedural memory, involving the cerebellum, which is intact (1).
+**A1164.** Childhood memories were already consolidated and are stored in the neocortex, so remain accessible (1); damaged hippocampus prevents consolidation of new explicit (episodic) memories, so recent conversations are not recalled (1 to 2); learning a sport is implicit procedural memory, involving the cerebellum, which is intact (1).
 <!-- id: psych34a2-brm-7 -->
 
 Explanation: One mark for old memories being stored in the neocortex, up to two for hippocampal damage blocking new episodic memories, and one for the intact cerebellum allowing the sport to be learned. Missing any of the three observations loses a mark.
 
-**A1099.** The hippocampus encodes and consolidates the explicit details of the event, such as where and when it happened (1); the amygdala processes the emotional significance (fear) and enhances the strength of consolidation (1); together the memory is stronger and more vivid, with emotional response and factual details linked (1).
+**A1165.** The hippocampus encodes and consolidates the explicit details of the event, such as where and when it happened (1); the amygdala processes the emotional significance (fear) and enhances the strength of consolidation (1); together the memory is stronger and more vivid, with emotional response and factual details linked (1).
 <!-- id: psych34a2-brm-8 -->
 
 Explanation: One mark for the hippocampus encoding the factual details, one for the amygdala processing fear and strengthening consolidation, and one for the combined, more vivid memory. Describing each structure without the interaction loses the third mark.
 
-**A1100.** B. learning a new habit through repeated practice
+**A1166.** B. learning a new habit through repeated practice
 <!-- id: psych34a2-brm-9 -->
 
 Explanation: The basal ganglia help to encode and store implicit memories such as habits and procedural skills. The other tasks depend on explicit or short-term memory.
 
-**A1101.** A. The hippocampus is needed to consolidate explicit memories, while procedural skills rely on other regions
+**A1167.** A. The hippocampus is needed to consolidate explicit memories, while procedural skills rely on other regions
 <!-- id: vce-psych34-br-c1 -->
 
 Explanation: His implicit (procedural) learning was intact but he could not form new explicit memories of the sessions.
 
 #### Autobiographical memory and aphantasia
 
-**A1102.** B. memory of personal life experiences and personal knowledge about oneself
+**A1168.** B. memory of personal life experiences and personal knowledge about oneself
 <!-- id: psych34a2-ama-1 -->
 
 Explanation: Autobiographical memory is memory of one's own life, combining episodic memories of events and semantic knowledge about oneself. Option A describes semantic memory in general.
 
-**A1103.** B. a condition in which a person cannot voluntarily form mental images
+**A1169.** B. a condition in which a person cannot voluntarily form mental images
 <!-- id: psych34a2-ama-2 -->
 
 Explanation: Aphantasia is the absence or severe reduction of voluntary visual mental imagery. Face blindness is prosopagnosia.
 
-**A1104.** D. contain fewer sensory and visual details, although they may still recall facts about the events
+**A1170.** D. contain fewer sensory and visual details, although they may still recall facts about the events
 <!-- id: psych34a2-ama-3 -->
 
 Explanation: Research shows people with aphantasia often report autobiographical memories that lack vivid sensory, especially visual, detail, but they retain factual information about the events.
 
-**A1105.** A. aphantasia
+**A1171.** A. aphantasia
 <!-- id: psych34a2-ama-4 -->
 
 Explanation: Knowing the facts without being able to visualise suggests aphantasia, not a memory loss.
 
-**A1106.** C. Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened
+**A1172.** C. Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened
 <!-- id: psych34a2-ama-5 -->
 
 Explanation: Evidence suggests aphantasia affects the sensory richness of recollection but not necessarily the ability to recall events. The cause is not established as cerebellar damage.
 
-**A1107.** Autobiographical memory is memory of events and information about one's own life (1); it draws on episodic memory (personal events and experiences) (1) and semantic memory (personal facts, e.g. where you went to school) (1).
+**A1173.** Autobiographical memory is memory of events and information about one's own life (1); it draws on episodic memory (personal events and experiences) (1) and semantic memory (personal facts, e.g. where you went to school) (1).
 <!-- id: psych34a2-ama-6 -->
 
 Explanation: One mark for defining autobiographical memory as memory of one's own life. One mark for each type it draws on, episodic and semantic. Naming procedural memory as a component is incorrect.
 
-**A1108.** Imagery contributes to the vividness and sensory richness of recalled events (1); factual (semantic/episodic) information can be retrieved without imagery (1); so imagery is not necessary for the retrieval of autobiographical information, but it influences the quality or detail of recollection (1).
+**A1174.** Imagery contributes to the vividness and sensory richness of recalled events (1); factual (semantic/episodic) information can be retrieved without imagery (1); so imagery is not necessary for the retrieval of autobiographical information, but it influences the quality or detail of recollection (1).
 <!-- id: psych34a2-ama-7 -->
 
 Explanation: A mark for imagery adding sensory vividness, a mark for facts being retrieved without imagery, and a mark for concluding imagery isn't necessary but shapes the quality of recall. Concluding aphantasia impairs memory overall ignores the similar factual scores.
 
-**A1109.** Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased; address (up to 2): use objective measures in addition, such as performance on tasks requiring imagery, physiological responses or comparing with brain imaging, or use standardised scales such as a validated vividness questionnaire and compare across a large sample.
+**A1175.** Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased; address (up to 2): use objective measures in addition, such as performance on tasks requiring imagery, physiological responses or comparing with brain imaging, or use standardised scales such as a validated vividness questionnaire and compare across a large sample.
 <!-- id: psych34a2-ama-8 -->
 
 Explanation: One mark for a limitation such as the subjectivity of rating imagery. Up to two for a fix such as adding objective task measures or validated scales. A fix that doesn't address the named limitation earns no marks.
 
-**A1110.** C. episodic and semantic memory, combined to build a possible event
+**A1176.** C. episodic and semantic memory, combined to build a possible event
 <!-- id: psych34a2-ama-9 -->
 
 Explanation: Details from past episodes and general knowledge, such as what workplaces are like, are recombined to build an imagined future.
 
-**A1111.** Imagining the future draws on details from episodic memory, which depends on the hippocampus; so if those details can’t be formed or retrieved, there is less to build a future scene from, and imagined futures are vague.
+**A1177.** Imagining the future draws on details from episodic memory, which depends on the hippocampus; so if those details can’t be formed or retrieved, there is less to build a future scene from, and imagined futures are vague.
 <!-- id: psych34a2-ama-10 -->
 
 Explanation: This is evidence that remembering the past and imagining the future share brain processes.
 
-**A1112.** B. They cannot voluntarily form mental images, which help people re-experience past events
+**A1178.** B. They cannot voluntarily form mental images, which help people re-experience past events
 <!-- id: vce-psych34-am-c1 -->
 
 Explanation: Aphantasia affects mental imagery, not general memory. Semantic knowledge about their lives is usually intact.
 
 #### Alzheimer's disease
 
-**A1113.** D. a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment
+**A1179.** D. a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment
 <!-- id: psych34a2-alz-1 -->
 
 Explanation: Alzheimer's disease is a progressive neurodegenerative disease. It typically affects explicit memory early, not procedural memory.
 
-**A1114.** B. Build-up of amyloid plaques and neurofibrillary tangles, with neuron loss
+**A1180.** B. Build-up of amyloid plaques and neurofibrillary tangles, with neuron loss
 <!-- id: psych34a2-alz-2 -->
 
 Explanation: Beta-amyloid plaques and tau neurofibrillary tangles lead to neuron death and brain atrophy.
 
-**A1115.** D. Difficulty forming new episodic memories, such as forgetting recent conversations
+**A1181.** D. Difficulty forming new episodic memories, such as forgetting recent conversations
 <!-- id: psych34a2-alz-3 -->
 
 Explanation: The hippocampus is affected early, so difficulty forming new explicit memories appears first. Loss of recognition of family and mobility occurs later.
 
-**A1116.** A. Procedural memory depends on regions such as the cerebellum that are affected later than the hippocampus and neocortex
+**A1182.** A. Procedural memory depends on regions such as the cerebellum that are affected later than the hippocampus and neocortex
 <!-- id: psych34a2-alz-4 -->
 
 Explanation: Implicit procedural memories are more resistant, as they rely on regions less affected early in the disease. A is incorrect since the hippocampus is affected early.
 
-**A1117.** C. decline in language, reasoning and stored explicit memories
+**A1183.** C. decline in language, reasoning and stored explicit memories
 <!-- id: psych34a2-alz-5 -->
 
 Explanation: Neocortical neuron loss affects stored explicit memories and cognitive functions such as language, reasoning and judgement, and can lead to personality changes.
 
-**A1118.** Any two: formation of amyloid plaques between neurons (1); neurofibrillary tangles of tau protein within neurons (1); loss of neurons and synapses (1); shrinkage (atrophy) of regions such as the hippocampus and neocortex (1); reduced levels of neurotransmitters such as acetylcholine (1).
+**A1184.** Any two: formation of amyloid plaques between neurons (1); neurofibrillary tangles of tau protein within neurons (1); loss of neurons and synapses (1); shrinkage (atrophy) of regions such as the hippocampus and neocortex (1); reduced levels of neurotransmitters such as acetylcholine (1).
 <!-- id: psych34a2-alz-6 -->
 
 Explanation: One mark per accurate change, such as amyloid plaques, tau tangles, neuron loss or brain atrophy. Plaques and tangles must be placed correctly: plaques between neurons and tangles inside them.
 
-**A1119.** Damage to the hippocampus affects consolidation of new explicit memories, so recent events and repeated questions are forgotten (1 to 2); making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later (1); her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected (1).
+**A1185.** Damage to the hippocampus affects consolidation of new explicit memories, so recent events and repeated questions are forgotten (1 to 2); making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later (1); her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected (1).
 <!-- id: psych34a2-alz-7 -->
 
 Explanation: Up to two marks for hippocampal damage explaining the forgotten recent events, one for procedural memory explaining the tea-making, and one for consolidated episodic memory in the neocortex explaining the wedding. Calling the wedding memory semantic loses that mark.
 
-**A1120.** As neurons are lost, memory, language and reasoning decline, leading to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care (1 to 2); family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes (1).
+**A1186.** As neurons are lost, memory, language and reasoning decline, leading to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care (1 to 2); family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes (1).
 <!-- id: psych34a2-alz-8 -->
 
 Explanation: Up to two marks for the decline in memory, language and reasoning affecting specific daily tasks and leading to full-time care. One for the emotional, financial or physical strain on family. Answers focusing only on the person or only on the family cap at two.
 
-**A1121.** D. Plaques and tangles are microscopic and were seen by examining brain tissue
+**A1187.** D. Plaques and tangles are microscopic and were seen by examining brain tissue
 <!-- id: psych34a2-alz-9 -->
 
 Explanation: Brain imaging can show shrinkage, and some newer scans can detect plaques, but direct examination of the tissue has been the most certain way to confirm both plaques and tangles.
 
-**A1122.** Brain imaging can show shrinkage (atrophy), such as in the hippocampus, and track changes over time in a living person; a post-mortem allows brain tissue to be examined under a microscope, which shows amyloid plaques and neurofibrillary tangles directly.
+**A1188.** Brain imaging can show shrinkage (atrophy), such as in the hippocampus, and track changes over time in a living person; a post-mortem allows brain tissue to be examined under a microscope, which shows amyloid plaques and neurofibrillary tangles directly.
 <!-- id: psych34a2-alz-10 -->
 
 Explanation: One can be repeated during life. The other gives more detail but only once.
 
-**A1123.** C. Amyloid plaques form between neurons; neurofibrillary tangles of tau form inside neurons
+**A1189.** C. Amyloid plaques form between neurons; neurofibrillary tangles of tau form inside neurons
 <!-- id: vce-psych34-ad-c1 -->
 
 Explanation: Beta-amyloid builds up outside neurons and tau tangles inside them, contributing to neuron death, especially in the hippocampus early on.
 
 #### Mnemonics
 
-**A1124.** A. an acrostic
+**A1190.** A. an acrostic
 <!-- id: psych34a2-mne-1 -->
 
 Explanation: An acrostic uses the first letters of words to form a new sentence. An acronym forms a single word (e.g. ROYGBIV is an acronym-style device).
 
-**A1125.** C. Imagining placing each item on a shopping list at a distinct location along a familiar route through your house
+**A1191.** C. Imagining placing each item on a shopping list at a distinct location along a familiar route through your house
 <!-- id: psych34a2-mne-2 -->
 
 Explanation: The method of loci associates items with locations on a familiar route. A is chunking, C is an acronym and D is maintenance rehearsal.
 
-**A1126.** D. chunking
+**A1192.** D. chunking
 <!-- id: psych34a2-mne-3 -->
 
 Explanation: Chunking groups items into meaningful units, effectively increasing the amount of information held in short-term memory.
 
-**A1127.** D. They organise information and link it to existing knowledge or cues, which improves encoding and retrieval
+**A1193.** D. They organise information and link it to existing knowledge or cues, which improves encoding and retrieval
 <!-- id: psych34a2-mne-4 -->
 
 Explanation: Mnemonics provide structure and retrieval cues by linking new information to familiar patterns, images or places.
 
-**A1128.** B. an acronym
+**A1194.** B. an acronym
 <!-- id: psych34a2-mne-5 -->
 
 Explanation: An acronym uses the initial letters of items to form a new word or abbreviation.
 
-**A1129.** A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar (1); example: acronym, acrostic, method of loci or chunking, with a suitable example (1).
+**A1195.** A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar (1); example: acronym, acrostic, method of loci or chunking, with a suitable example (1).
 <!-- id: psych34a2-mne-6 -->
 
 Explanation: First mark: a mnemonic is a technique that aids encoding and retrieval. Second mark: a named device with a fitting example. Naming 'acronym' without an actual example usually loses the second mark.
 
-**A1130.** Choose a familiar route or place, e.g. walking through a house (1); create a vivid image of each item and place it in a distinct location along the route in order (1 to 2); at recall, mentally walk the route and retrieve each item from its location (1); helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration (1).
+**A1196.** Choose a familiar route or place, e.g. walking through a house (1); create a vivid image of each item and place it in a distinct location along the route in order (1 to 2); at recall, mentally walk the route and retrieve each item from its location (1); helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration (1).
 <!-- id: psych34a2-mne-7 -->
 
 Explanation: Award a mark for choosing a familiar route, up to two for placing vivid images of each item at ordered locations, and a mark for retrieving them by mentally walking the route. Omitting why it helps, through cues and sequence, loses the final mark.
 
-**A1131.** STM has a limited capacity of about 7 ± 2 items (1); chunking groups individual items into larger meaningful units (1); each chunk counts as one item, so more information can be held in STM and later transferred to LTM (1).
+**A1197.** STM has a limited capacity of about 7 ± 2 items (1); chunking groups individual items into larger meaningful units (1); each chunk counts as one item, so more information can be held in STM and later transferred to LTM (1).
 <!-- id: psych34a2-mne-8 -->
 
 Explanation: One mark for STM's limited capacity of about 7 ± 2 items, one for grouping items into meaningful units, and one for each chunk counting as one item. Describing chunking as rehearsal confuses two different strategies.
 
-**A1132.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
+**A1198.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
 <!-- id: vce-psych34-mn-c1 -->
 
 Explanation: Songlines combine the advantages of the method of loci (place-based cues) with narrative, music and repetition.
@@ -6058,359 +6398,359 @@ Explanation: Songlines combine the advantages of the method of loci (place-based
 
 #### Consciousness and measuring sleep
 
-**A1133.** B. the level of awareness a person has of their internal states and external environment
+**A1199.** B. the level of awareness a person has of their internal states and external environment
 <!-- id: psych34a2-cms-1 -->
 
 Explanation: Consciousness is the awareness of internal and external stimuli, and it exists on a continuum from normal waking consciousness to altered states such as sleep.
 
-**A1134.** D. Electroencephalograph (EEG)
+**A1200.** D. Electroencephalograph (EEG)
 <!-- id: psych34a2-cms-2 -->
 
 Explanation: An EEG records electrical brain activity via electrodes on the scalp. EMG measures muscle tension and EOG eye movement.
 
-**A1135.** B. eye movements
+**A1201.** B. eye movements
 <!-- id: psych34a2-cms-3 -->
 
 Explanation: EOG records eye movements, helping to identify rapid eye movements during REM sleep.
 
-**A1136.** D. A participant's description of their dreams or sleepiness after waking
+**A1202.** D. A participant's description of their dreams or sleepiness after waking
 <!-- id: psych34a2-cms-4 -->
 
 Explanation: Subjective measures are based on a person's own report. Physiological measures such as EEG and heart rate are objective.
 
-**A1137.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
+**A1203.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
 <!-- id: psych34a2-cms-5 -->
 
 Explanation: Video monitoring provides objective data on behaviours such as movement and sleep position, but cannot record brain activity.
 
-**A1138.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
+**A1204.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
 <!-- id: psych34a2-cms-6 -->
 
 Explanation: A mark for NWC as alert awareness of thoughts and surroundings, a mark for an ASC differing in awareness, perception or control, and a mark for a valid example. Defining an ASC as being unconscious is too narrow.
 
-**A1139.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
+**A1205.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
 <!-- id: psych34a2-cms-7 -->
 
 Explanation: One mark per device for what it records and its REM pattern: EEG fast low-amplitude waves, EOG rapid eye movements, EMG very low muscle tone. One for linking at least two to identifying REM. Confusing EOG with EMG is the usual error.
 
-**A1140.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
+**A1206.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
 <!-- id: psych34a2-cms-8 -->
 
 Explanation: One mark for an advantage such as access to subjective dream content. Up to two for a limitation and its consequence, such as forgetting dreams leading to inaccurate data. A limitation stated without its effect earns one of those two.
 
-**A1141.** B. The time a person went to bed and how rested they felt on waking
+**A1207.** B. The time a person went to bed and how rested they felt on waking
 <!-- id: psych34a2-cms-9 -->
 
 Explanation: A sleep diary is a self-report. Brain waves, muscle activity and eye movements need an EEG, EMG and EOG.
 
-**A1142.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
+**A1208.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
 <!-- id: psych34a2-cms-10 -->
 
 Explanation: Link the strength of one method to the weakness of the other.
 
-**A1143.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
+**A1209.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
 <!-- id: vce-psych34-ms-c1 -->
 
 Explanation: REM looks 'awake' on the EEG, the eyes move rapidly, and skeletal muscles are nearly paralysed (atonia).
 
 #### NREM and REM sleep
 
-**A1144.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
+**A1210.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
 <!-- id: psych34a2-nrs-1 -->
 
 Explanation: REM sleep shows brain activity similar to wakefulness with rapid eye movements and muscle atonia. Sleep spindles and K-complexes are features of NREM stage 2.
 
-**A1145.** C. Large amplitude, low frequency delta waves
+**A1211.** C. Large amplitude, low frequency delta waves
 <!-- id: psych34a2-nrs-2 -->
 
 Explanation: NREM stage 3 is dominated by delta waves, and it is the deepest stage of sleep and hardest to wake from.
 
-**A1146.** B. NREM stage 2
+**A1212.** B. NREM stage 2
 <!-- id: psych34a2-nrs-3 -->
 
 Explanation: Sleep spindles and K-complexes are characteristic of NREM stage 2.
 
-**A1147.** D. It increases, with REM periods becoming longer toward morning
+**A1213.** D. It increases, with REM periods becoming longer toward morning
 <!-- id: psych34a2-nrs-4 -->
 
 Explanation: REM periods become longer in later cycles, while NREM stage 3 is concentrated in the first half of the night.
 
-**A1148.** D. report that they have been dreaming vividly
+**A1214.** D. report that they have been dreaming vividly
 <!-- id: psych34a2-nrs-5 -->
 
 Explanation: Vivid dreaming is more commonly reported on waking from REM, although dreams can also occur in NREM. Muscle paralysis does not persist after waking.
 
-**A1149.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
+**A1215.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
 <!-- id: psych34a2-nrs-6 -->
 
 Explanation: First mark: NREM 1 is light sleep, the transition from waking. Second mark: two physiological features such as theta waves, slowed breathing or hypnic jerks. Describing delta waves belongs to stage 3 and won't earn the mark.
 
-**A1150.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
+**A1216.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
 <!-- id: psych34a2-nrs-7 -->
 
 Explanation: One mark per criterion, with REM and NREM 3 contrasted on brain waves, muscle tone and ease of waking, plus one for comparative language throughout. Saying NREM 3 has muscle paralysis reverses the stages.
 
-**A1151.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
+**A1217.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
 <!-- id: psych34a2-nrs-8 -->
 
 Explanation: A mark for the order NREM 1, 2, 3, back to 2, then REM, a mark for the 90-minute cycle repeating 4–5 times, and a mark for proportions shifting across the night. Describing sleep as a straight run from 1 to REM contradicts the question.
 
-**A1152.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
+**A1218.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
 <!-- id: vce-psych34-nr-c1 -->
 
 Explanation: Deep NREM sleep is concentrated in the first half of the night; REM periods lengthen in later cycles.
 
 #### Circadian and ultradian rhythms
 
-**A1153.** C. lasts about 24 hours
+**A1219.** C. lasts about 24 hours
 <!-- id: psych34a2-cur-1 -->
 
 Explanation: Circadian rhythms (e.g. the sleep-wake cycle) last approximately 24 hours. Ultradian rhythms are shorter than 24 hours, such as the approximately 90-minute sleep cycle.
 
-**A1154.** A. The suprachiasmatic nucleus (SCN)
+**A1220.** A. The suprachiasmatic nucleus (SCN)
 <!-- id: psych34a2-cur-2 -->
 
 Explanation: The SCN in the hypothalamus receives light information from the retina and regulates circadian rhythms, signalling the pineal gland to adjust melatonin release.
 
-**A1155.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
+**A1221.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
 <!-- id: psych34a2-cur-3 -->
 
 Explanation: The pineal gland releases melatonin in response to darkness, signalled by the SCN, which promotes sleep onset.
 
-**A1156.** A. The 90-minute cycle through stages of sleep
+**A1222.** A. The 90-minute cycle through stages of sleep
 <!-- id: psych34a2-cur-4 -->
 
 Explanation: Ultradian rhythms are cycles shorter than 24 hours that repeat within a day, such as sleep stage cycles. The sleep-wake cycle is circadian.
 
-**A1157.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
+**A1223.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
 <!-- id: psych34a2-cur-5 -->
 
 Explanation: Working against light-dark cues causes desynchronisation of the internal clock, leading to sleep problems and reduced alertness.
 
-**A1158.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
+**A1224.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
 <!-- id: psych34a2-cur-6 -->
 
 Explanation: One mark for each rhythm's definition and one for each sleep example. Circadian is about 24 hours; ultradian is shorter, such as the 90-minute sleep cycle. Calling the sleep cycle circadian is the most common slip.
 
-**A1159.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
+**A1225.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
 <!-- id: psych34a2-cur-7 -->
 
 Explanation: Award a mark for the retina signalling reduced light to the SCN, a mark for the SCN prompting the pineal gland to release more melatonin, and a mark for melatonin promoting sleepiness. Saying the SCN releases melatonin itself loses the second mark.
 
-**A1160.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
+**A1226.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
 <!-- id: psych34a2-cur-8 -->
 
 Explanation: One mark for her rhythm still being set to Melbourne time, one for London's light cues and melatonin timing being out of sync, and one for the SCN taking days to adjust. Blaming only the long flight ignores the time-zone mechanism.
 
-**A1161.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
+**A1227.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
 <!-- id: vce-psych34-cr-c1 -->
 
 Explanation: Ultradian rhythms are shorter than 24 hours. The sleep–wake cycle, regulated by the SCN and melatonin, is circadian.
 
 #### Sleep across the lifespan
 
-**A1162.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
+**A1228.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
 <!-- id: psych34a2-sal-1 -->
 
 Explanation: Newborns sleep for about 14 to 17 hours per day, with about half of it REM sleep, which is thought to be important for brain development.
 
-**A1163.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
+**A1229.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
 <!-- id: psych34a2-sal-2 -->
 
 Explanation: Older adults experience less deep slow-wave sleep, lighter sleep, and more frequent awakenings, with total sleep time reducing slightly.
 
-**A1164.** C. A delay in the release of melatonin shifts their circadian rhythm later
+**A1230.** C. A delay in the release of melatonin shifts their circadian rhythm later
 <!-- id: psych34a2-sal-3 -->
 
 Explanation: During puberty, a phase delay in melatonin release moves the circadian rhythm later, making early sleep difficult.
 
-**A1165.** B. 7 to 9 hours
+**A1231.** B. 7 to 9 hours
 <!-- id: psych34a2-sal-4 -->
 
 Explanation: Adults (and most people aged 18 to 64) typically need about 7 to 9 hours of sleep per night.
 
-**A1166.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
+**A1232.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
 <!-- id: psych34a2-sal-5 -->
 
 Explanation: REM makes up about 50% of newborn sleep, and gradually falls to roughly 20 to 25% in adults and slightly less in older age.
 
-**A1167.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
+**A1233.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
 <!-- id: psych34a2-sal-6 -->
 
 Explanation: One mark per difference, such as total sleep time, proportion of REM, or polyphasic sleep. Each needs both the newborn and adult comparison, not just a description of newborns.
 
-**A1168.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
+**A1234.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
 <!-- id: psych34a2-sal-7 -->
 
 Explanation: Four marks: the adolescent delay in melatonin, later sleep onset, the 8–10 hour need, and better alignment improving alertness. Saying teens are simply lazy or stay up on phones ignores the biological shift.
 
-**A1169.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
+**A1235.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
 <!-- id: psych34a2-sal-8 -->
 
 Explanation: One mark for each of two age-related changes, and one for a daytime effect such as sleepiness or reduced concentration. Saying older adults need much less sleep overstates the change.
 
-**A1170.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
+**A1236.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
 <!-- id: vce-psych34-sl-c1 -->
 
 Explanation: Adolescents experience a sleep–wake cycle shift of about 1–2 hours, while still needing 8–10 hours of sleep.
 
 #### Sleep deprivation
 
-**A1171.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
+**A1237.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
 <!-- id: psych34a3-sd-1 -->
 
 Explanation: Microsleeps are involuntary lapses lasting seconds, often with eyes open, and are a hallmark of sleep deprivation. A nap is deliberate; microsleeps are not.
 
-**A1172.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
+**A1238.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
 <!-- id: psych34a3-sd-2 -->
 
 Explanation: Research comparing performance after prolonged wakefulness found that about 17-19 hours awake is comparable to a BAC of about 0.05%, and about 24 hours is comparable to about 0.10%.
 
-**A1173.** B. Increased irritability and mood swings
+**A1239.** B. Increased irritability and mood swings
 <!-- id: psych34a3-sd-3 -->
 
 Explanation: Affective functioning refers to mood and emotional responses. Irritability is affective; the others are cognitive or behavioural effects.
 
-**A1174.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
+**A1240.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
 <!-- id: psych34a3-sd-4 -->
 
 Explanation: Total deprivation is going without sleep entirely for a period; partial is a reduction in total sleep time (restricted or disrupted sleep), which is the more common everyday form.
 
-**A1175.** D. cognitive functioning
+**A1241.** D. cognitive functioning
 <!-- id: psych34a3-sd-5 -->
 
 Explanation: Reduced concentration, attention and problem-solving accuracy are cognitive effects. Behavioural effects would include slowed reaction time or impaired coordination.
 
-**A1176.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
+**A1242.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
 <!-- id: psych34a3-sd-6 -->
 
 Explanation: A mark for defining total deprivation with an example, a mark for partial deprivation with an example, and a mark for the difference. Using an all-nighter as the partial example confuses the two.
 
-**A1177.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
+**A1243.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
 <!-- id: psych34a3-sd-7 -->
 
 Explanation: Award marks for a behavioural effect, a cognitive effect, the 24-hour BAC equivalence of about 0.10%, and the comparison with the 0.05% legal limit. Omitting the BAC comparison loses up to two marks.
 
-**A1178.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
+**A1244.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
 <!-- id: psych34a3-sd-8 -->
 
 Explanation: One mark for an immediate cognitive or behavioural effect, one for an affective effect, and one for a judgement that the claim ignores these costs. Agreeing with the claim without addressing next-day impairment loses the evaluation mark.
 
-**A1179.** D. 0.10
+**A1245.** D. 0.10
 <!-- id: psych34a3-sd-9 -->
 
 Explanation: About 24 hours awake is comparable to a BAC of 0.10. About 17 hours awake is comparable to 0.05.
 
-**A1180.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
+**A1246.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
 <!-- id: psych34a3-sd-10 -->
 
 Explanation: Give one effect of each type, and make sure it’s in the right category.
 
-**A1181.** A. 0.05%
+**A1247.** A. 0.05%
 <!-- id: vce-psych34-sd-c1 -->
 
 Explanation: About 17 hours awake ≈ BAC 0.05%; about 24 hours ≈ BAC 0.10%, above the legal driving limit.
 
 #### Circadian rhythm sleep disorders and treatments
 
-**A1182.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
+**A1248.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
 <!-- id: psych34a3-crsd-1 -->
 
 Explanation: In DSPD the circadian rhythm is delayed so that the person's natural sleep and wake times are later than conventional. Falling asleep and waking too early describes advanced sleep phase disorder.
 
-**A1183.** D. Bright light therapy
+**A1249.** D. Bright light therapy
 <!-- id: psych34a3-crsd-2 -->
 
 Explanation: Morning bright light exposure suppresses melatonin and advances the circadian phase, which helps move a delayed cycle earlier.
 
-**A1184.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
+**A1250.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
 <!-- id: psych34a3-crsd-3 -->
 
 Explanation: Shift work forces wakefulness and sleep at times that conflict with the endogenous circadian rhythm and the cues from the light-dark cycle, producing circadian misalignment.
 
-**A1185.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
+**A1251.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
 <!-- id: psych34a3-crsd-4 -->
 
 Explanation: Melatonin is secreted by the pineal gland in darkness; taken at an appropriate time it helps shift the timing of the circadian rhythm. The GABA option describes benzodiazepine-type action.
 
-**A1186.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
+**A1252.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
 <!-- id: psych34a3-crsd-5 -->
 
 Explanation: Jet lag is a temporary misalignment between the circadian rhythm and external cues at the new time zone. It resolves as the body clock re-entrains.
 
-**A1187.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
+**A1253.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
 <!-- id: psych34a3-crsd-6 -->
 
 Explanation: One mark for describing DSPD as a delayed sleep-wake cycle, one for an effect on daily functioning, and one for linking it to the clash between body clock and schedule. Calling DSPD insomnia misses the circadian cause.
 
-**A1188.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
+**A1254.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
 <!-- id: psych34a3-crsd-7 -->
 
 Explanation: Two marks per treatment: what it involves and how it shifts the rhythm earlier. Light goes in the morning; melatonin goes in the evening. Reversing the timing would delay the cycle further and loses marks.
 
-**A1189.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
+**A1255.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
 <!-- id: psych34a3-crsd-8 -->
 
 Explanation: A mark for light as the main zeitgeber, a mark for daylight suppressing melatonin and signalling wakefulness, and a mark for the resulting misalignment with night work. Answers that don't use the term zeitgeber ignore the question's focus.
 
-**A1190.** B. Advanced sleep phase disorder; in the early evening
+**A1256.** B. Advanced sleep phase disorder; in the early evening
 <!-- id: psych34a3-crsd-9 -->
 
 Explanation: His sleep comes too early, so the phase is advanced. Light in the evening delays melatonin and moves his sleep later.
 
-**A1191.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
+**A1257.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
 <!-- id: psych34a3-crsd-10 -->
 
 Explanation: Morning light moves sleep earlier, and evening light moves it later.
 
-**A1192.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
+**A1258.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
 <!-- id: vce-psych34-cd-c1 -->
 
 Explanation: Morning light advances the circadian rhythm. (Evening light is used for advanced sleep phase disorder.)
 
 #### Sleep hygiene and zeitgebers
 
-**A1193.** C. an external environmental cue that helps synchronise the body's circadian rhythm
+**A1259.** C. an external environmental cue that helps synchronise the body's circadian rhythm
 <!-- id: psych34a3-shz-1 -->
 
 Explanation: Zeitgebers (time-givers) such as light, meals and social cues entrain the endogenous circadian rhythm to the 24-hour day.
 
-**A1194.** A. Keeping a consistent bedtime and wake time, including on weekends
+**A1260.** A. Keeping a consistent bedtime and wake time, including on weekends
 <!-- id: psych34a3-shz-2 -->
 
 Explanation: A regular sleep-wake schedule supports the circadian rhythm. Screens, caffeine and long late naps all interfere with sleep onset.
 
-**A1195.** C. Light
+**A1261.** C. Light
 <!-- id: psych34a3-shz-3 -->
 
 Explanation: Light detected by the retina signals the suprachiasmatic nucleus and regulates melatonin release, so it is the dominant zeitgeber.
 
-**A1196.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
+**A1262.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
 <!-- id: psych34a3-shz-4 -->
 
 Explanation: Light, especially blue-enriched light from screens, suppresses melatonin from the pineal gland and delays sleepiness. Removing the device is a sleep hygiene strategy.
 
-**A1197.** C. A decrease in the mean sleep onset latency
+**A1263.** C. A decrease in the mean sleep onset latency
 <!-- id: psych34a3-shz-5 -->
 
 Explanation: Sleep onset latency is the time taken to fall asleep; a reduction after the program indicates improved sleep, though a control group would be needed to attribute this to the program.
 
-**A1198.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
+**A1264.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
 <!-- id: psych34a3-shz-6 -->
 
 Explanation: One mark for defining sleep hygiene, then one for each of two practices suited to falling asleep. Practices that don't relate to sleep onset, such as a healthy breakfast, earn less.
 
-**A1199.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
+**A1265.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
 <!-- id: psych34a3-shz-7 -->
 
 Explanation: Award a mark for the retina signalling the SCN, a mark for the SCN regulating melatonin from the pineal gland, and a mark for regular light keeping the rhythm aligned to 24 hours. Leaving out the SCN skips the body clock itself.
 
-**A1200.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
+**A1266.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
 <!-- id: psych34a3-shz-8 -->
 
 Explanation: Award marks for late weekend light delaying his rhythm, the Monday mismatch with school, a practical fix such as consistent wake times, and how the fix re-entrains the cycle. A fix without its mechanism loses the final mark.
 
-**A1201.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
+**A1267.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
 <!-- id: vce-psych34-sh-c1 -->
 
 Explanation: Light, especially blue light, tells the SCN it is daytime. Mental stimulation from the content adds to the problem.
@@ -6419,320 +6759,320 @@ Explanation: Light, especially blue light, tells the SCN it is daytime. Mental s
 
 #### Mental wellbeing and the mental health continuum
 
-**A1202.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
+**A1268.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
 <!-- id: psych34a3-mw-1 -->
 
 Explanation: Mental wellbeing is more than the absence of illness; it is a state of functioning and capacity to cope and contribute. The first option confuses wellbeing with the absence of disorder.
 
-**A1203.** B. at the mentally healthy / good mental wellbeing end
+**A1269.** B. at the mentally healthy / good mental wellbeing end
 <!-- id: psych34a3-mw-2 -->
 
 Explanation: The continuum runs from mentally healthy functioning, through mental health problems and mental disorders, to severe mental illness. Position can move over time.
 
-**A1204.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
+**A1270.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
 <!-- id: psych34a3-mw-3 -->
 
 Explanation: Problems are milder and often temporary (e.g. stress after an exam); a mental disorder is diagnosed against criteria (e.g. DSM-5-TR) and involves significant, persistent distress or impairment.
 
-**A1205.** C. a mental health problem
+**A1271.** C. a mental health problem
 <!-- id: psych34a3-mw-4 -->
 
 Explanation: Temporary difficulties that affect functioning but do not meet diagnostic criteria in severity or duration are mental health problems.
 
-**A1206.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
+**A1272.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
 <!-- id: psych34a3-mw-5 -->
 
 Explanation: A continuum recognises gradations and change over time. Fixed categories ignore the fluctuation that occurs with stress, support, treatment and life events.
 
-**A1207.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
+**A1273.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
 <!-- id: psych34a3-mw-6 -->
 
 Explanation: One mark for the range from wellbeing to severe illness, one for internal and external factors shifting position, and one for movement in either direction. Describing the continuum as two categories misses the point.
 
-**A1208.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
+**A1274.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
 <!-- id: psych34a3-mw-7 -->
 
 Explanation: One mark for wellbeing with an example, one for illness with an example, and one for wellbeing being more than the absence of illness. Examples that are just bad days don't meet the threshold for illness.
 
-**A1209.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
+**A1275.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
 <!-- id: psych34a3-mw-8 -->
 
 Explanation: A mark for movement towards a mental health problem caused by job loss and isolation, a mark for not assuming a disorder, and a mark for what could help him move back. Diagnosing him with depression overreaches.
 
-**A1210.** C. manage daily tasks and keep up positive relationships
+**A1276.** C. manage daily tasks and keep up positive relationships
 <!-- id: psych34a3-mw-9 -->
 
 Explanation: Levels of functioning describe how well someone meets the demands of everyday life. Functioning well doesn’t mean never feeling sad or stressed.
 
-**A1211.** B. Returning to usual activities and mood some months after a serious setback
+**A1277.** B. Returning to usual activities and mood some months after a serious setback
 <!-- id: psych34a3-mw-10 -->
 
 Explanation: Resilience is the ability to cope with adversity and return to a state of positive functioning. It doesn’t mean being unaffected.
 
-**A1212.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
+**A1278.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
 <!-- id: psych34a3-mw-11 -->
 
 Explanation: Mild anxiety is common and can help. A specific phobia is a disorder in which fear is out of proportion and interferes with daily life.
 
-**A1213.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
+**A1279.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
 <!-- id: psych34a3-mw-12 -->
 
 Explanation: Use severity, duration and effect on functioning to justify each position.
 
-**A1214.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
+**A1280.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
 <!-- id: vce-psych34-mw-c1 -->
 
 Explanation: The continuum (mentally healthy, mental health problems, mental disorders) is fluid. Temporary, situational stress is usually a 'problem', not a disorder.
 
 #### Social and emotional wellbeing
 
-**A1215.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
+**A1281.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
 <!-- id: psych34a3-sew-1 -->
 
 Explanation: SEWB is a multidimensional, holistic concept, with wellbeing of the individual understood as bound up with family, community, culture and Country.
 
-**A1216.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
+**A1282.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
 <!-- id: psych34a3-sew-2 -->
 
 Explanation: Connection to Country, including the land, waters and community, is one of the interrelated domains of SEWB.
 
-**A1217.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
+**A1283.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
 <!-- id: psych34a3-sew-3 -->
 
 Explanation: SEWB integrates individual, community, cultural and historical contexts, whereas a narrow biomedical approach emphasises individual biology.
 
-**A1218.** C. Racism and discrimination
+**A1284.** C. Racism and discrimination
 <!-- id: psych34a3-sew-4 -->
 
 Explanation: Racism, discrimination, and the ongoing impacts of dispossession and removal from family are risk factors, while kinship, culture and culturally safe services are protective.
 
-**A1219.** A. Spending time with extended family and fulfilling kinship obligations
+**A1285.** A. Spending time with extended family and fulfilling kinship obligations
 <!-- id: psych34a3-sew-5 -->
 
 Explanation: Kinship systems and extended family roles and responsibilities are central to identity and support, and so to SEWB.
 
-**A1220.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
+**A1286.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
 <!-- id: psych34a3-sew-6 -->
 
 Explanation: One mark for SEWB as a holistic concept linking wellbeing to connections with others, culture and land. One mark per correctly named domain. Describing SEWB as only individual mental health misses its collective basis.
 
-**A1221.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
+**A1287.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
 <!-- id: psych34a3-sew-7 -->
 
 Explanation: Award a mark for connection to Country and culture being part of identity, a mark for loss reducing belonging and support, and a mark for the interconnected effect on other domains. Answers that don't refer to SEWB's domains miss the framework.
 
-**A1222.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
+**A1288.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
 <!-- id: psych34a3-sew-8 -->
 
 Explanation: Two marks per strategy: one for a culturally appropriate strategy, one for linking it to a named SEWB domain. Strategies should be community-led. A generic counselling service with no cultural basis won't earn full marks.
 
-**A1223.** D. Passing on cultural knowledge and practices from one generation to the next
+**A1289.** D. Passing on cultural knowledge and practices from one generation to the next
 <!-- id: psych34a3-sew-9 -->
 
 Explanation: Continuity links people to their ancestors, identity and community, which supports wellbeing. It depends on culture being lived and shared.
 
-**A1224.** A. A community-controlled health service that sets its own priorities and programs
+**A1290.** A. A community-controlled health service that sets its own priorities and programs
 <!-- id: psych34a3-sew-10 -->
 
 Explanation: Self-determination is the right of people to make decisions about their own lives and communities. The other examples leave the decisions with outsiders.
 
-**A1225.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
+**A1291.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
 <!-- id: psych34a3-sew-11 -->
 
 Explanation: Define each term, then give the link to wellbeing.
 
-**A1226.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
+**A1292.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
 <!-- id: psych34a3-sew-12 -->
 
 Explanation: Quote the feature from the scenario in each justification.
 
-**A1227.** C. Connection to personal wealth
+**A1293.** C. Connection to personal wealth
 <!-- id: vce-psych34-se-c1 -->
 
 Explanation: The domains are connection to body; mind and emotions; family and kinship; community; culture; Country; and spirituality and ancestors.
 
 #### Specific phobia: contributing factors
 
-**A1228.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
+**A1294.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
 <!-- id: psych34a3-sp-1 -->
 
 Explanation: A specific phobia involves marked, irrational fear of a particular object or situation, usually lasting six months or more, with avoidance or intense distress.
 
-**A1229.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
+**A1295.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
 <!-- id: psych34a3-sp-2 -->
 
 Explanation: GABA is the main inhibitory neurotransmitter that dampens neural activity; dysfunction in its action can lead to heightened fear and anxiety responses.
 
-**A1230.** B. conditioned stimulus
+**A1296.** B. conditioned stimulus
 <!-- id: psych34a3-sp-3 -->
 
 Explanation: Before the incident the dog was a neutral stimulus; paired with the fall (UCS) it becomes a conditioned stimulus that elicits fear (CR). Fear of small dogs shows stimulus generalisation.
 
-**A1231.** B. Observing a parent react with extreme fear to spiders
+**A1297.** B. Observing a parent react with extreme fear to spiders
 <!-- id: psych34a3-sp-4 -->
 
 Explanation: Observational learning from a family member or media is part of the social/psychological learning pathway. Low GABA is biological. The conditioning option is psychological.
 
-**A1232.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
+**A1298.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
 <!-- id: psych34a3-sp-5 -->
 
 Explanation: Repeated activation of the neural pathways linking the stimulus and fear response strengthens the synapses (LTP), supporting persistence of the phobia.
 
-**A1233.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
+**A1299.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
 <!-- id: psych34a3-sp-6 -->
 
 Explanation: One mark for each factor in the three categories, applied to flying, and one for noting their interaction. Factors that don't fit their category, such as observational learning listed as biological, lose marks.
 
-**A1234.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
+**A1300.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
 <!-- id: psych34a3-sp-7 -->
 
 Explanation: One mark per term: the UCS (trapped in the lift), the UCR (fear), the CS (the lift) and the CR (fear of the lift). The lift must be identified as neutral before conditioning for full credit.
 
-**A1235.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
+**A1301.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
 <!-- id: psych34a3-sp-8 -->
 
 Explanation: A mark for avoidance reducing anxiety, a mark for this negatively reinforcing avoidance, and a mark for the fear never being extinguished. Calling the relief positive reinforcement misreads which stimulus is removed.
 
-**A1236.** C. memory bias
+**A1302.** C. memory bias
 <!-- id: psych34a3-sp-9 -->
 
 Explanation: Memory bias is the distorted recall of threatening information about the phobic stimulus. It keeps the fear going.
 
-**A1237.** C. catastrophic thinking
+**A1303.** C. catastrophic thinking
 <!-- id: psych34a3-sp-10 -->
 
 Explanation: Catastrophic thinking overestimates the danger and expects the worst possible outcome. Memory bias is about how the past is recalled.
 
-**A1238.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
+**A1304.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
 <!-- id: psych34a3-sp-11 -->
 
 Explanation: It’s a social factor that maintains the phobia. It doesn’t cause the original fear.
 
-**A1239.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
+**A1305.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
 <!-- id: vce-psych34-pf-c1 -->
 
 Explanation: Classical conditioning can precipitate a phobia; operant conditioning (negative reinforcement of avoidance) perpetuates it.
 
 #### Specific phobia: evidence-based interventions
 
-**A1240.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
+**A1306.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
 <!-- id: psych34a3-spi-1 -->
 
 Explanation: Systematic desensitisation uses counterconditioning: relaxation is paired with each step of a fear hierarchy. Immediate full exposure describes flooding.
 
-**A1241.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
+**A1307.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
 <!-- id: psych34a3-spi-2 -->
 
 Explanation: Benzodiazepines are GABA agonists: they enhance GABA's inhibitory action and reduce arousal. They provide short-term symptom relief only, and have risks such as dependence.
 
-**A1242.** D. Cognitive behavioural therapy (CBT)
+**A1308.** D. Cognitive behavioural therapy (CBT)
 <!-- id: psych34a3-spi-3 -->
 
 Explanation: CBT targets unhelpful thoughts and behaviours, and often includes exposure. Medication and diet are biological.
 
-**A1243.** D. flooding
+**A1309.** D. flooding
 <!-- id: psych34a3-spi-4 -->
 
 Explanation: Flooding involves immediate, prolonged exposure to the feared stimulus until the fear response extinguishes. It is effective but can be distressing, so informed consent matters.
 
-**A1244.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
+**A1310.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
 <!-- id: psych34a3-spi-5 -->
 
 Explanation: Social interventions involve the person's social environment, such as psychoeducation, support groups and family involvement.
 
-**A1245.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
+**A1311.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
 <!-- id: psych34a3-spi-6 -->
 
 Explanation: Four marks: relaxation training, building a fear hierarchy, graded exposure while relaxed, and relaxation replacing fear. Starting at the most feared item describes flooding, not systematic desensitisation.
 
-**A1246.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
+**A1312.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
 <!-- id: psych34a3-spi-7 -->
 
 Explanation: One mark for the quick anxiety relief through enhanced GABA, one for failing to address the learned cause, and one for risks such as dependence, concluding they're best combined with therapy. An evaluation with no judgement loses the last mark.
 
-**A1247.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
+**A1313.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
 <!-- id: psych34a3-spi-8 -->
 
 Explanation: One mark for a similarity, one for the key difference (gradual with relaxation versus immediate full exposure), one for an advantage of flooding, and one for a disadvantage. Listing flooding's features without comparing them loses marks.
 
-**A1248.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
+**A1314.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
 <!-- id: psych34a3-spi-9 -->
 
 Explanation: Slow, controlled breathing restores the balance of oxygen and carbon dioxide and lowers arousal. It can be used before or during exposure to the stimulus.
 
-**A1249.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
+**A1315.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
 <!-- id: psych34a3-spi-10 -->
 
 Explanation: Avoiding the stimulus brings relief, which strengthens the avoidance. Families can gently encourage the person to face the fear.
 
-**A1250.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
+**A1316.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
 <!-- id: psych34a3-spi-11 -->
 
 Explanation: These are the two things that families and supporters are taught to do.
 
-**A1251.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
+**A1317.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
 <!-- id: vce-psych34-pi-c1 -->
 
 Explanation: Benzodiazepines are GABA agonists that relieve symptoms short term. Systematic desensitisation and CBT target the conditioned response and thinking.
 
 #### Protective factors for mental wellbeing
 
-**A1252.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
+**A1318.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
 <!-- id: psych34a3-pf-1 -->
 
 Explanation: Protective factors promote resilience and wellbeing; risk factors increase vulnerability.
 
-**A1253.** D. Regular physical exercise and adequate sleep
+**A1319.** D. Regular physical exercise and adequate sleep
 <!-- id: psych34a3-pf-2 -->
 
 Explanation: Exercise and sleep support brain function and stress regulation. Self-efficacy is psychological; friendships and housing are social.
 
-**A1254.** B. A positive sense of self-efficacy and effective coping strategies
+**A1320.** B. A positive sense of self-efficacy and effective coping strategies
 <!-- id: psych34a3-pf-3 -->
 
 Explanation: Self-efficacy (belief in one's ability to succeed) and adaptive coping help a person manage stressors. The others are social or biological factors.
 
-**A1255.** C. Social
+**A1321.** C. Social
 <!-- id: psych34a3-pf-4 -->
 
 Explanation: Family support and community connectedness are social protective factors that buffer against stress.
 
-**A1256.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
+**A1322.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
 <!-- id: psych34a3-pf-5 -->
 
 Explanation: A correlational design shows association only. Reverse causation or a third variable could explain the relationship.
 
-**A1257.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
+**A1323.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
 <!-- id: psych34a3-pf-6 -->
 
 Explanation: A mark for defining a risk factor with an example, a mark for a protective factor with an example, and a mark for their opposite effects. Examples that could be either, such as 'family', need a direction to earn the mark.
 
-**A1258.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
+**A1324.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
 <!-- id: psych34a3-pf-7 -->
 
 Explanation: One mark per factor, each in the right category with a brief explanation of how it helps. Social support listed as psychological, or sleep as social, loses that mark.
 
-**A1259.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
+**A1325.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
 <!-- id: psych34a3-pf-8 -->
 
 Explanation: Up to three marks for at least two protective factors, each applied to Max and explained as buffering the stressor. Listing factors without linking them to his situation caps at one or two.
 
-**A1260.** D. A friend whose encouragement makes a person feel motivated to keep going
+**A1326.** D. A friend whose encouragement makes a person feel motivated to keep going
 <!-- id: psych34a3-pf-9 -->
 
 Explanation: Energising support increases motivation and a sense of being able to cope. Authentic support is genuine and free of strings, unlike the last two examples.
 
-**A1261.** A. trains a person to notice present thoughts and feelings without judging them
+**A1327.** A. trains a person to notice present thoughts and feelings without judging them
 <!-- id: psych34a3-pf-10 -->
 
 Explanation: Paying attention to the present in an accepting way can reduce worry about the past and future. It doesn’t remove negative thoughts.
 
-**A1262.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
+**A1328.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
 <!-- id: psych34a3-pf-11 -->
 
 Explanation: Say how it affects the body or brain, then link that to wellbeing.
 
-**A1263.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
+**A1329.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
 <!-- id: vce-psych34-pr-c1 -->
 
 Explanation: Biological: adequate diet and sleep. Psychological: cognitive behavioural strategies, mindfulness. Social: support from family, friends and community.
@@ -6741,387 +7081,387 @@ Explanation: Biological: adequate diet and sleep. Psychological: cognitive behav
 
 #### Experimental design and variables
 
-**A1264.** C. the variable that the researcher manipulates or that differs between conditions
+**A1330.** C. the variable that the researcher manipulates or that differs between conditions
 <!-- id: psych34a3-ed-1 -->
 
 Explanation: The IV is systematically manipulated; the DV is measured. Uncontrolled variables that affect the DV are extraneous or confounding.
 
-**A1265.** A. control group
+**A1331.** A. control group
 <!-- id: psych34a3-ed-2 -->
 
 Explanation: The control group is the baseline for comparison and receives no active treatment (here, a placebo). The experimental group receives the IV.
 
-**A1266.** C. repeated measures design
+**A1332.** C. repeated measures design
 <!-- id: psych34a3-ed-3 -->
 
 Explanation: In a repeated measures design every participant experiences all conditions, which controls individual participant differences but risks order effects.
 
-**A1267.** A. Counterbalancing the order of conditions
+**A1333.** A. Counterbalancing the order of conditions
 <!-- id: psych34a3-ed-4 -->
 
 Explanation: Counterbalancing varies the order in which participants complete conditions so that practice or fatigue effects are spread equally.
 
-**A1268.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
+**A1334.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
 <!-- id: psych34a3-ed-5 -->
 
 Explanation: A confounding variable is an uncontrolled variable that influences the DV in a way that is mixed up with the IV's effect. Random error is not systematic.
 
-**A1269.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
+**A1335.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
 <!-- id: psych34a3-ed-6 -->
 
 Explanation: One mark each for the IV and the DV, and one for each of two relevant controlled variables. Listing the music itself as a controlled variable confuses it with the IV.
 
-**A1270.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
+**A1336.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
 <!-- id: psych34a3-ed-7 -->
 
 Explanation: A mark for random allocation assigning participants by chance, a mark for evening out participant variables, and a mark for a placebo controlling expectation effects. Defining a placebo without its purpose earns half.
 
-**A1271.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
+**A1337.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
 <!-- id: psych34a3-ed-8 -->
 
 Explanation: One mark for the self-selected groups differing in other ways, one for the weakened internal validity, and one for random allocation as the fix. Suggesting a larger sample doesn't solve the self-selection problem.
 
-**A1272.** D. A confounding variable, because it differs systematically between groups and may affect the DV
+**A1338.** D. A confounding variable, because it differs systematically between groups and may affect the DV
 <!-- id: vce-psych34-ed-c1 -->
 
 Explanation: An extraneous variable becomes confounding when it varies with the IV, so the results cannot be attributed to caffeine alone. Random allocation helps prevent this.
 
 #### Data, statistics and conclusions
 
-**A1273.** C. The number of words recalled from a list
+**A1339.** C. The number of words recalled from a list
 <!-- id: psych34a3-ds-1 -->
 
 Explanation: Quantitative data are numerical measurements. Descriptions in words are qualitative.
 
-**A1274.** A. There are a few unusually high scores
+**A1340.** A. There are a few unusually high scores
 <!-- id: psych34a3-ds-2 -->
 
 Explanation: A mean greater than the median suggests that some high outliers are pulling the mean up (positive skew).
 
-**A1275.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
+**A1341.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
 <!-- id: psych34a3-ds-3 -->
 
 Explanation: p < 0.05 means the results are statistically significant. A p-value does not give the probability that the hypothesis is true or the effect's size.
 
-**A1276.** B. There is a strong negative association: more screen use is associated with less sleep
+**A1342.** B. There is a strong negative association: more screen use is associated with less sleep
 <!-- id: psych34a3-ds-4 -->
 
 Explanation: −0.85 shows a strong negative relationship. Correlation does not prove causation.
 
-**A1277.** C. the small sample size limiting the generalisability of the results
+**A1343.** C. the small sample size limiting the generalisability of the results
 <!-- id: psych34a3-ds-5 -->
 
 Explanation: Small samples may not be representative, so conclusions may not generalise to the population.
 
-**A1278.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
+**A1344.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
 <!-- id: psych34a3-ds-6 -->
 
 Explanation: One mark for the mean, 50 ÷ 6 = 8.33. One for the median, (7 + 8) ÷ 2 = 7.5. One for choosing the median because 14 is an outlier. Taking 7 as the median forgets there are six scores.
 
-**A1279.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
+**A1345.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
 <!-- id: psych34a3-ds-7 -->
 
 Explanation: A mark for significance meaning results unlikely due to chance at a set p level, a mark for it not showing effect size, and a mark for large samples making tiny effects significant. Saying significance proves the hypothesis overstates it.
 
-**A1280.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
+**A1346.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
 <!-- id: psych34a3-ds-8 -->
 
 Explanation: One mark for a conclusion stating an association in this sample, one for not claiming causation, and one for a limitation to generalising. Concluding that exercise causes lower anxiety loses the second mark.
 
-**A1281.** B. Median (3), because the outlier of 18 distorts the mean
+**A1347.** B. Median (3), because the outlier of 18 distorts the mean
 <!-- id: vce-psych34-ds-c1 -->
 
 Explanation: The mean is pulled upward by the outlier; the median is resistant to extreme values. The range measures spread, not central tendency.
 
 #### Ethics and validity
 
-**A1282.** A. Right to withdraw
+**A1348.** A. Right to withdraw
 <!-- id: psych34a3-ev-1 -->
 
 Explanation: The right to withdraw is part of voluntary participation. Participants may leave, and may withdraw their data, without penalty.
 
-**A1283.** C. Debriefing the participants and explaining the true purpose
+**A1349.** C. Debriefing the participants and explaining the true purpose
 <!-- id: psych34a3-ev-2 -->
 
 Explanation: Where deception is used, it must be justified, minimal and followed by a debrief that explains the true aim and addresses any distress.
 
-**A1284.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
+**A1350.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
 <!-- id: psych34a3-ev-3 -->
 
 Explanation: Internal validity is about whether changes in the DV are caused by the IV. Generalisability is external validity.
 
-**A1285.** C. Using a random sample from a range of schools across the state
+**A1351.** C. Using a random sample from a range of schools across the state
 <!-- id: psych34a3-ev-4 -->
 
 Explanation: A larger, randomly selected representative sample allows results to be generalised to the population.
 
-**A1286.** B. precise but not accurate
+**A1352.** B. precise but not accurate
 <!-- id: psych34a3-ev-5 -->
 
 Explanation: Precision is closeness of repeated measurements to each other; accuracy (trueness) is closeness to the true value. A systematic error can cause precise but inaccurate data.
 
-**A1287.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
+**A1353.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
 <!-- id: psych34a3-ev-6 -->
 
 Explanation: One mark per principle, each named and briefly described. Three descriptions of the same principle, such as consent, withdrawal and voluntary participation, may count as fewer than three.
 
-**A1288.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
+**A1354.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
 <!-- id: psych34a3-ev-7 -->
 
 Explanation: Up to three marks for conditions such as necessity with no alternative and ethics approval, full debriefing, and the right to withdraw data. Saying deception is fine if participants won't find out contradicts debriefing requirements.
 
-**A1289.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
+**A1355.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
 <!-- id: psych34a3-ev-8 -->
 
 Explanation: One mark for reliability as consistency, one for validity as measuring what's intended, and one for a fitting way to improve reliability. Suggesting a way to improve validity instead answers the wrong part.
 
-**A1290.** B. External validity
+**A1356.** B. External validity
 <!-- id: vce-psych34-ev-c1 -->
 
 Explanation: External validity is whether results can be generalised beyond the sample and setting. Internal validity is whether the study measured what it claimed.
 
 #### Investigation methodologies and sampling
 
-**A1291.** B. Case study
+**A1357.** B. Case study
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-1 -->
 
 Explanation: A case study is an in-depth investigation of one person, group or event. It gives rich detail, but the findings may not apply to other people.
 
-**A1292.** C. every participant completes all of the conditions
+**A1358.** C. every participant completes all of the conditions
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-2 -->
 
 Explanation: Because the same people are in every condition, participant differences don’t confound the comparison. The second option describes a between-subjects design.
 
-**A1293.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
+**A1359.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-3 -->
 
 Explanation: Each person is either sleep-deprived or rested (between-subjects), but everyone is tested at both times (within-subjects).
 
-**A1294.** D. 20
+**A1360.** D. 20
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-4 -->
 
 Explanation: Seniors make up 400/1000 = 40% of the population, so they should make up 40% of the sample: 0.40 × 50 = 20.
 
-**A1295.** B. Using a random number generator to pick 40 names from the full school roll
+**A1361.** B. Using a random number generator to pick 40 names from the full school roll
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-5 -->
 
 Explanation: In random sampling every member of the population has an equal chance of being chosen. Volunteers, whole classes and passers-by don’t give everyone that chance.
 
-**A1296.** A. Fieldwork
+**A1362.** A. Fieldwork
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-6 -->
 
 Explanation: Fieldwork gathers data in a natural setting, for example by observation or interview. Behaviour is realistic, but extraneous variables can’t be controlled.
 
-**A1297.** C. To avoid participants improving simply because they have already done the task once
+**A1363.** C. To avoid participants improving simply because they have already done the task once
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-7 -->
 
 Explanation: Order effects such as practice and fatigue can’t occur when each person is tested once. The cost is that differences between participants may affect the result.
 
-**A1298.** D. Less sleep is associated with higher stress, but the cause is not known
+**A1364.** D. Less sleep is associated with higher stress, but the cause is not known
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-8 -->
 
 Explanation: A correlational study can’t show direction or rule out a third variable, such as a heavy workload that raises stress and cuts sleep.
 
-**A1299.** C. What do studies from the past ten years show about mindfulness and anxiety?
+**A1365.** C. What do studies from the past ten years show about mindfulness and anxiety?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-9 -->
 
 Explanation: A literature review collates and analyses secondary data that others have published. The other questions need new, primary data.
 
-**A1300.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
+**A1366.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-10 -->
 
 Explanation: State an advantage of each, not an advantage of one and a problem with the same one.
 
-**A1301.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
+**A1367.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-11 -->
 
 Explanation: One mark is for the strata, one for the correct numbers and one for random selection within each stratum.
 
-**A1302.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
+**A1368.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-12 -->
 
 Explanation: Sampling is about who is in the study. Allocation is about which group they’re in.
 
-**A1303.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
+**A1369.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-13 -->
 
 Explanation: Include allocation, the two conditions, something controlled and how the dependent variable is measured.
 
-**A1304.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
+**A1370.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-14 -->
 
 Explanation: Relate both points to this case.
 
-**A1305.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
+**A1371.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-15 -->
 
 Explanation: A simulation can’t give evidence that its own model is correct.
 
-**A1306.** D. Having half of the participants complete the two sleep conditions in the opposite order
+**A1372.** D. Having half of the participants complete the two sleep conditions in the opposite order
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-c1 -->
 
 Explanation: Everyone had normal sleep first, so order or something that happened that week could explain the change. Counterbalancing the order controls for this.
 
 #### Measurement, error and describing data
 
-**A1307.** D. A systematic error, so the readings are less accurate
+**A1373.** D. A systematic error, so the readings are less accurate
 <!-- id: vce-psych34-measurement-error-and-describing-data-1 -->
 
 Explanation: Every reading is shifted by the same amount in the same direction, so the spread doesn’t change but all the values are too high.
 
-**A1308.** B. A 30% decrease
+**A1374.** B. A 30% decrease
 <!-- id: vce-psych34-measurement-error-and-describing-data-2 -->
 
 Explanation: Percentage change = (28 − 40) ÷ 40 × 100 = −30%. Divide by the starting value.
 
-**A1309.** A. Scores in Group B are more spread out around the mean than those in Group A
+**A1375.** A. Scores in Group B are more spread out around the mean than those in Group A
 <!-- id: vce-psych34-measurement-error-and-describing-data-3 -->
 
 Explanation: Standard deviation describes how far scores typically lie from the mean. The averages here are the same.
 
-**A1310.** B. The mean, as its calculation uses the value of every score
+**A1376.** B. The mean, as its calculation uses the value of every score
 <!-- id: vce-psych34-measurement-error-and-describing-data-4 -->
 
 Explanation: An extreme score pulls the mean towards it. The median and mode usually change little or not at all.
 
-**A1311.** B. 65%
+**A1377.** B. 65%
 <!-- id: vce-psych34-measurement-error-and-describing-data-5 -->
 
 Explanation: 52 ÷ 80 × 100 = 65%. The figure of 35% is the students who did not report poor sleep.
 
-**A1312.** C. A bar chart with one bar for each age group
+**A1378.** C. A bar chart with one bar for each age group
 <!-- id: vce-psych34-measurement-error-and-describing-data-6 -->
 
 Explanation: Age groups are separate categories, so a bar chart suits them. Line graphs are for a continuous independent variable.
 
-**A1313.** D. Look into its cause, such as a distraction, and report how it was treated
+**A1379.** D. Look into its cause, such as a distraction, and report how it was treated
 <!-- id: vce-psych34-measurement-error-and-describing-data-7 -->
 
 Explanation: An outlier shouldn’t be dismissed automatically. It could be a personal error or real variation, and readers need to know what was done with it.
 
-**A1314.** D. repeatable
+**A1380.** D. repeatable
 <!-- id: vce-psych34-measurement-error-and-describing-data-8 -->
 
 Explanation: Repeatability is agreement between measurements taken under the same conditions. The questionnaire could still be measuring the wrong thing, so this isn’t evidence of validity.
 
-**A1315.** C. reduce the influence that any one unusual participant has on the mean
+**A1381.** C. reduce the influence that any one unusual participant has on the mean
 <!-- id: vce-psych34-measurement-error-and-describing-data-9 -->
 
 Explanation: A larger sample gives less weight to chance differences. It doesn’t fix a biased sampling method, a faulty measure or the lack of a manipulated variable.
 
-**A1316.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
+**A1382.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
 <!-- id: vce-psych34-measurement-error-and-describing-data-10 -->
 
 Explanation: A tracker can be precise and still be wrong by the same amount every night.
 
-**A1317.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
+**A1383.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
 <!-- id: vce-psych34-measurement-error-and-describing-data-11 -->
 
 Explanation: Five of the six scores are at or below the mean of 10, which shows it isn’t typical.
 
-**A1318.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
+**A1384.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
 <!-- id: vce-psych34-measurement-error-and-describing-data-12 -->
 
 Explanation: One mark for the calculation with its direction and one for the reason.
 
-**A1319.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
+**A1385.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
 <!-- id: vce-psych34-measurement-error-and-describing-data-13 -->
 
 Explanation: Repeating a measurement doesn’t help with a systematic error, because the same error is in every reading.
 
-**A1320.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
+**A1386.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
 <!-- id: vce-psych34-measurement-error-and-describing-data-14 -->
 
 Explanation: Compare both the average and the spread, and use the figures.
 
-**A1321.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
+**A1387.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
 <!-- id: vce-psych34-measurement-error-and-describing-data-15 -->
 
 Explanation: The study design keeps personal errors separate from measurement errors.
 
-**A1322.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
+**A1388.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
 <!-- id: vce-psych34-measurement-error-and-describing-data-c1 -->
 
 Explanation: The 0.4 h difference is small next to a spread of about 2.5 h, and with six people in each group chance could easily produce it. That isn’t the same as showing there’s no effect.
 
 #### Evaluating and communicating research
 
-**A1323.** C. To record and authenticate the data as the investigation is carried out
+**A1389.** C. To record and authenticate the data as the investigation is carried out
 <!-- id: vce-psych34-evaluating-and-communicating-research-1 -->
 
 Explanation: The logbook shows that the work is the student’s own and lets others follow what was done. Naming participants beside results would breach confidentiality.
 
-**A1324.** B. A one-sentence statement of the key finding
+**A1390.** B. A one-sentence statement of the key finding
 <!-- id: vce-psych34-evaluating-and-communicating-research-2 -->
 
 Explanation: The communication statement gives the reader the main finding straight away. Raw data stays in the logbook.
 
-**A1325.** C. Discussion
+**A1391.** C. Discussion
 <!-- id: vce-psych34-evaluating-and-communicating-research-3 -->
 
 Explanation: The discussion interprets the findings and evaluates limitations. The results section only presents the processed data.
 
-**A1326.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
+**A1392.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
 <!-- id: vce-psych34-evaluating-and-communicating-research-4 -->
 
 Explanation: The scores partly reflect familiarity with European history, so the test isn’t a valid measure of memory across cultures.
 
-**A1327.** C. The results do not support the hypothesis
+**A1393.** C. The results do not support the hypothesis
 <!-- id: vce-psych34-evaluating-and-communicating-research-5 -->
 
 Explanation: One study can support or fail to support a hypothesis, but it doesn’t prove anything. Changing the hypothesis afterwards would lack integrity.
 
-**A1328.** A. The claim goes well beyond what a small self-selected sample can show
+**A1394.** A. The claim goes well beyond what a small self-selected sample can show
 <!-- id: vce-psych34-evaluating-and-communicating-research-6 -->
 
 Explanation: People who volunteer may already expect to benefit, and 14 is a small sample. “Cure” is also much stronger than any result such a study could give.
 
-**A1329.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
+**A1395.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
 <!-- id: vce-psych34-evaluating-and-communicating-research-7 -->
 
 Explanation: Scientific writing is objective, concise and backed by data. It avoids emotion, exaggeration and claims of proof.
 
-**A1330.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
+**A1396.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
 <!-- id: vce-psych34-evaluating-and-communicating-research-8 -->
 
 Explanation: One person’s experience can’t rule out other explanations, such as less stress at the time. The others report data collected systematically.
 
-**A1331.** B. A tightly controlled laboratory experiment that used only university psychology students
+**A1397.** B. A tightly controlled laboratory experiment that used only university psychology students
 <!-- id: vce-psych34-evaluating-and-communicating-research-9 -->
 
 Explanation: Tight control means the independent variable probably caused the result (internal validity), but a narrow sample and an artificial setting limit how far it generalises (external validity).
 
-**A1332.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
+**A1398.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
 <!-- id: vce-psych34-evaluating-and-communicating-research-10 -->
 
 Explanation: Example: “sleep improved recall” is a conclusion, and “schools could start later” is a possible implication.
 
-**A1333.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
+**A1399.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
 <!-- id: vce-psych34-evaluating-and-communicating-research-11 -->
 
 Explanation: One reason is about honesty and one is about being able to check.
 
-**A1334.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
+**A1400.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
 <!-- id: vce-psych34-evaluating-and-communicating-research-12 -->
 
 Explanation: Any three developed criticisms and a judgement. Use the figures.
 
-**A1335.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
+**A1401.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
 <!-- id: vce-psych34-evaluating-and-communicating-research-13 -->
 
 Explanation: Name what is biased, the effect on the results and a fix.
 
-**A1336.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
+**A1402.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
 <!-- id: vce-psych34-evaluating-and-communicating-research-14 -->
 
 Explanation: Avoid “prove”. Say “in this sample” when the sample is limited.
 
-**A1337.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
+**A1403.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
 <!-- id: vce-psych34-evaluating-and-communicating-research-15 -->
 
 Explanation: Name features of the evidence. Don’t choose the study you agree with.
 
-**A1338.** C. Anxious students may be more likely to use the room, so the cause could run the other way
+**A1404.** C. Anxious students may be more likely to use the room, so the cause could run the other way
 <!-- id: vce-psych34-evaluating-and-communicating-research-c1 -->
 
 Explanation: Students chose whether to use the room, so the groups differed from the start. The association doesn’t show that the room caused the anxiety.
@@ -7130,59 +7470,59 @@ Explanation: Students chose whether to use the room, so the groups differed from
 
 #### Challenge set
 
-**A1339.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
+**A1405.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
 <!-- id: vce-psych34-challenge-1 -->
 
 Explanation: Name each element of classical conditioning and the type of reinforcement.
 
-**A1340.** B. Both the placebo effect and the experimenter effect
+**A1406.** B. Both the placebo effect and the experimenter effect
 <!-- id: vce-psych34-challenge-2 -->
 
 Explanation: Neither participants nor the researcher who interacts with them knows the condition, so expectations cannot bias either.
 
-**A1341.** A. Control order effects such as practice and fatigue
+**A1407.** A. Control order effects such as practice and fatigue
 <!-- id: vce-psych34-challenge-3 -->
 
 Explanation: Half the participants do the conditions in one order and half in the reverse order, so order effects are spread evenly.
 
-**A1342.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
+**A1408.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
 <!-- id: vce-psych34-challenge-4 -->
 
 Explanation: Explicit and implicit aspects of the same event depend on different brain regions.
 
-**A1343.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
+**A1409.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
 <!-- id: vce-psych34-challenge-5 -->
 
 Explanation: Give one specific effect for each type and state that both are impaired.
 
-**A1344.** A. Can affect many neurons at once and alter their responsiveness over a longer period
+**A1410.** A. Can affect many neurons at once and alter their responsiveness over a longer period
 <!-- id: vce-psych34-challenge-6 -->
 
 Explanation: Neuromodulators such as dopamine and serotonin spread more widely and change how neurons respond to other neurotransmitters.
 
-**A1345.** A. It is a convenience sample that may not represent the population of interest
+**A1411.** A. It is a convenience sample that may not represent the population of interest
 <!-- id: vce-psych34-challenge-7 -->
 
 Explanation: Gym users at one university may differ from the wider population (age, fitness, attitudes), limiting generalisation.
 
-**A1346.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
+**A1412.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
 <!-- id: vce-psych34-challenge-8 -->
 
 Explanation: The model focuses on the person–environment interaction, not the stressor alone.
 
-**A1347.** A. Beneficence
+**A1413.** A. Beneficence
 <!-- id: vce-psych34-challenge-9 -->
 
 Explanation: Beneficence is commitment to maximising benefits and minimising risks and harms. Non-maleficence is avoiding harm.
 
-**A1348.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
+**A1414.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
 <!-- id: vce-psych34-challenge-10 -->
 
 Explanation: Light during the shift promotes alertness; darkness during daytime sleep allows melatonin release. A consistent schedule also helps.
 
 ### Exam-style questions (mixed topics)
 
-**A1349.** Exam stress and a breathing study
+**A1415.** Exam stress and a breathing study
 <!-- id: vce-psych34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -7246,7 +7586,7 @@ Common mistake: Confusing random allocation with random sampling. Random samplin
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1350.** Late nights, memory and a nervous bell
+**A1416.** Late nights, memory and a nervous bell
 <!-- id: vce-psych34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -7303,7 +7643,7 @@ Common mistake: Naming the exam as the conditioned stimulus. The exam is the unc
 
 Topic: Classical conditioning (vce-psych34-classical-conditioning)
 
-**A1351.** A fear of dogs
+**A1417.** A fear of dogs
 <!-- id: vce-psych34-x3 -->
 *Multi-part question · 10 marks*
 
@@ -7352,7 +7692,7 @@ Common mistake: Describing flooding, where she would be exposed to the most fear
 
 Topic: Specific phobia: evidence-based interventions (vce-psych34-specific-phobia-evidence-based-interventions)
 
-**A1352.** Night shifts and sleep
+**A1418.** Night shifts and sleep
 <!-- id: vce-psych34-x4 -->
 *Multi-part question · 10 marks*
 
@@ -7401,7 +7741,7 @@ Common mistake: Naming a between-subjects design. The same nurses are tested twi
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1353.** Challenge: exam stress and sleep
+**A1419.** Challenge: exam stress and sleep
 <!-- id: vce-psych34-cx1 -->
 *Multi-part question · 10 marks*
 
@@ -7450,7 +7790,7 @@ Common mistake: Recommending exercise without explaining how it suits her situat
 
 Topic: Coping strategies and flexibility (vce-psych34-coping-strategies-and-flexibility)
 
-**A1354.** Challenge: testing a phobia treatment
+**A1420.** Challenge: testing a phobia treatment
 <!-- id: vce-psych34-cx2 -->
 *Multi-part question · 10 marks*
 

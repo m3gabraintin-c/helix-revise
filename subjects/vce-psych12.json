@@ -1,0 +1,339 @@
+{
+ "id": "vce-psych12",
+ "name": "Psychology",
+ "label": "VCE · Units 1 & 2",
+ "group": "VCE · Units 1 & 2",
+ "settings": {
+  "area": "Science",
+  "discipline": "psychology",
+  "exam": false,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "design"
+  ],
+  "pack": "psychology",
+  "cap": "medium"
+ },
+ "topics": [
+  {
+   "name": "Unit 1 AOS 2: How does the brain function?",
+   "subtopics": [
+    {
+     "slug": "vce-psych12-approaches-to-understanding-the-brain",
+     "name": "Approaches to understanding the brain",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych12-structure-and-function-of-the-brain",
+     "name": "Structure and function of the brain",
+     "weight": 3,
+     "dot_points": [
+      "U1A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych12-neuroplasticity-and-adolescent-brain-development",
+     "name": "Neuroplasticity and adolescent brain development",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K4",
+      "U1A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-acquired-brain-injury-and-neurological-disorders",
+     "name": "Acquired brain injury and neurological disorders",
+     "weight": 2,
+     "dot_points": [
+      "U1A2-K4",
+      "U1A2-K5",
+      "U1A2-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 1 AOS 1: What influences psychological development?",
+   "subtopics": [
+    {
+     "slug": "vce-psych12-nature-nurture-and-the-biopsychosocial-approach",
+     "name": "Nature, nurture and the biopsychosocial approach",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K1",
+      "U1A1-K2",
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych12-emotional-development-and-attachment",
+     "name": "Emotional development and attachment",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3",
+      "U1A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych12-cognitive-development-and-piaget",
+     "name": "Cognitive development and Piaget",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-psychosocial-development-and-erikson",
+     "name": "Psychosocial development and Erikson",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-typical-and-atypical-behaviour",
+     "name": "Typical and atypical behaviour",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K5",
+      "U1A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych12-mental-wellbeing-and-categorising-mental-disorders",
+     "name": "Mental wellbeing and categorising mental disorders",
+     "weight": 3,
+     "dot_points": [
+      "U1A1-K2",
+      "U1A1-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych12-neurodiversity-and-mental-health-support",
+     "name": "Neurodiversity and mental health support",
+     "weight": 2,
+     "dot_points": [
+      "U1A1-K6",
+      "U1A1-K7",
+      "U1A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopics": [
+    {
+     "slug": "vce-psych12-person-perception-and-attributions",
+     "name": "Person perception and attributions",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych12-attitudes-and-cognitive-dissonance",
+     "name": "Attitudes and cognitive dissonance",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych12-stereotypes-prejudice-and-discrimination",
+     "name": "Stereotypes, prejudice and discrimination",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K1",
+      "U2A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych12-heuristics-and-cognitive-biases",
+     "name": "Heuristics and cognitive biases",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K2",
+      "U2A1-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-obedience",
+     "name": "Obedience",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych12-conformity-and-group-influence",
+     "name": "Conformity and group influence",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K5",
+      "U2A1-K6"
+     ]
+    },
+    {
+     "slug": "vce-psych12-media-influences-and-independence",
+     "name": "Media influences and independence",
+     "weight": 2,
+     "dot_points": [
+      "U2A1-K7",
+      "U2A1-K8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit 2 AOS 2: Perception",
+   "subtopics": [
+    {
+     "slug": "vce-psych12-sensation-and-the-visual-system",
+     "name": "Sensation and the visual system",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-top-down-and-bottom-up-processing",
+     "name": "Top-down and bottom-up processing",
+     "weight": 3,
+     "dot_points": [
+      "U2A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-psych12-depth-cues-and-gestalt-principles",
+     "name": "Depth cues and Gestalt principles",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-gustatory-perception",
+     "name": "Gustatory perception",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K3",
+      "U2A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-psych12-distortions-of-perception-and-illusions",
+     "name": "Distortions of perception and illusions",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K4"
+     ]
+    },
+    {
+     "slug": "vce-psych12-attention",
+     "name": "Attention",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K1"
+     ]
+    },
+    {
+     "slug": "vce-psych12-synaesthesia-neglect-and-agnosia",
+     "name": "Synaesthesia, spatial neglect and agnosia",
+     "weight": 2,
+     "dot_points": [
+      "U2A2-K4",
+      "U2A2-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Research methods",
+   "subtopics": [
+    {
+     "slug": "vce-psych12-scientific-methodologies-and-variables",
+     "name": "Scientific methodologies and variables",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K2",
+      "U2A3-K3",
+      "U2A3-K4",
+      "U2A3-K7",
+      "U2A3-K8"
+     ]
+    },
+    {
+     "slug": "vce-psych12-sampling-and-experimental-designs",
+     "name": "Sampling and experimental designs",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K3"
+     ]
+    },
+    {
+     "slug": "vce-psych12-data-analysis-and-conclusions",
+     "name": "Data analysis and conclusions",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K4",
+      "U2A3-K9",
+      "U2A3-K10",
+      "U2A3-K14"
+     ]
+    },
+    {
+     "slug": "vce-psych12-ethics-in-psychological-research",
+     "name": "Ethics in psychological research",
+     "weight": 3,
+     "dot_points": [
+      "U2A3-K6",
+      "U1A3-K9"
+     ]
+    },
+    {
+     "slug": "vce-psych12-validity-reliability-and-errors",
+     "name": "Validity, reliability and errors",
+     "weight": 3,
+     "dot_points": [
+      "U1A3-K12",
+      "U2A3-K1",
+      "U2A3-K5",
+      "U2A3-K12"
+     ]
+    },
+    {
+     "slug": "vce-psych12-evaluating-psychological-research",
+     "name": "Evaluating psychological research",
+     "weight": 2,
+     "dot_points": [
+      "U1A3-K1",
+      "U1A3-K2",
+      "U1A3-K3",
+      "U1A3-K4",
+      "U1A3-K5",
+      "U1A3-K6",
+      "U1A3-K7",
+      "U1A3-K8",
+      "U1A3-K9",
+      "U1A3-K10",
+      "U1A3-K11",
+      "U1A3-K12",
+      "U2A3-K11",
+      "U2A3-K13"
+     ]
+    }
+   ]
+  }
+ ]
+}

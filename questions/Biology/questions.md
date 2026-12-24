@@ -4293,7 +4293,28 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Written answer*
 
-**Q530.** In Graves' disease, antibodies bind to and activate TSH receptors on the thyroid. Why does negative feedback fail to lower the high thyroxine levels?
+**Q530.** Which set of signs is most likely in a person with untreated hyperthyroidism?
+<!-- id: bio12a2-mal-27 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Weight loss, fast heart rate and feeling hot
+- B. Pale skin, shivering and low blood glucose
+- C. Weight gain, slow heart rate and feeling cold
+- D. Large volumes of urine and high blood glucose
+
+**Q531.** In a healthy person, a high level of thyroid hormones lowers the release of thyroid-stimulating hormone (TSH) from the pituitary gland. Predict the level of TSH in the blood of a person whose thyroid gland is overactive, and explain your answer. (3 marks)
+<!-- id: bio12a2-mal-28 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q532.** A person with type 1 diabetes injects insulin, then misses lunch and goes for a run. Explain why they are at risk of hypoglycaemia, and state one suitable immediate treatment. (4 marks)
+<!-- id: bio12a2-mal-29 -->
+*Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q533.** In Graves' disease, antibodies bind to and activate TSH receptors on the thyroid. Why does negative feedback fail to lower the high thyroxine levels?
 <!-- id: vce-bio12-mh-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -4309,7 +4330,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: none*
 
-**Q531.** An organism's genome is best defined as
+**Q534.** An organism's genome is best defined as
 <!-- id: bio12a2-gen-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4318,7 +4339,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all the proteins expressed by one cell.
 - D. the genes found on its sex chromosomes.
 
-**Q532.** An allele is
+**Q535.** An allele is
 <!-- id: bio12a2-gen-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4327,7 +4348,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. one of the alternative forms of a gene, found at the same locus.
 - D. a pair of identical chromosomes.
 
-**Q533.** Which statement about the human nuclear genome is correct?
+**Q536.** Which statement about the human nuclear genome is correct?
 <!-- id: bio12a2-gen-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4336,7 +4357,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It contains about 200 000 protein-coding genes.
 - D. Every human has an identical genome sequence.
 
-**Q534.** In vinegar flies, the gene for wing shape has an allele for normal wings and an allele for vestigial wings. A fly has one copy of each allele. This fly is
+**Q537.** In vinegar flies, the gene for wing shape has an allele for normal wings and an allele for vestigial wings. A fly has one copy of each allele. This fly is
 <!-- id: bio12a2-gen-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4345,7 +4366,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. homozygous dominant for wing shape.
 - D. heterozygous for the wing shape gene.
 
-**Q535.** Two people have different alleles of the gene that codes for an enzyme. The difference between these alleles is most likely
+**Q538.** Two people have different alleles of the gene that codes for an enzyme. The difference between these alleles is most likely
 <!-- id: bio12a2-gen-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4354,25 +4375,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the type of sugar in the DNA backbone.
 - D. the locus of the gene on the chromosome.
 
-**Q536.** Distinguish between the terms genome, gene and allele. (3 marks)
+**Q539.** Distinguish between the terms genome, gene and allele. (3 marks)
 <!-- id: bio12a2-gen-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q537.** Describe two differences between the organisation of the genome in a prokaryote, such as Escherichia coli, and in a eukaryote, such as a human. (2 marks)
+**Q540.** Describe two differences between the organisation of the genome in a prokaryote, such as Escherichia coli, and in a eukaryote, such as a human. (2 marks)
 <!-- id: bio12a2-gen-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q538.** Explain how two different alleles of the same gene can result in different phenotypes. (2 marks)
+**Q541.** Explain how two different alleles of the same gene can result in different phenotypes. (2 marks)
 <!-- id: bio12a2-gen-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q539.** A typical human body cell contains 46 chromosomes. How many chromosomes does a human egg cell contain?
+**Q542.** A typical human body cell contains 46 chromosomes. How many chromosomes does a human egg cell contain?
 <!-- id: bio12a2-gen-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4381,7 +4402,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 92
 - D. 44
 
-**Q540.** Which statement describes a pair of homologous chromosomes?
+**Q543.** Which statement describes a pair of homologous chromosomes?
 <!-- id: bio12a2-gen-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4390,7 +4411,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The X and Y chromosomes of a male, which are homologous along their full length.
 - D. Two chromosomes that carry only non-coding DNA.
 
-**Q541.** Which statement correctly distinguishes genotype from phenotype?
+**Q544.** Which statement correctly distinguishes genotype from phenotype?
 <!-- id: bio12a2-gen-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4399,7 +4420,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Genotype is the set of alleles an organism carries; phenotype is the observable characteristic that results.
 - D. Phenotype is the DNA sequence; genotype is the protein it makes.
 
-**Q542.** In pea plants, the allele for purple flowers (P) is dominant to the allele for white flowers (p). Which genotype produces white flowers?
+**Q545.** In pea plants, the allele for purple flowers (P) is dominant to the allele for white flowers (p). Which genotype produces white flowers?
 <!-- id: bio12a2-gen-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4408,7 +4429,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. pp
 - D. PP or Pp
 
-**Q543.** What is the main source of new alleles in a population?
+**Q546.** What is the main source of new alleles in a population?
 <!-- id: bio12a2-gen-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4417,7 +4438,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The addition of a new locus to a chromosome.
 - D. The removal of all non-coding DNA from a cell.
 
-**Q544.** A gene exists as three alleles in a population. Which statement is correct?
+**Q547.** A gene exists as three alleles in a population. Which statement is correct?
 <!-- id: bio12a2-gen-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4426,7 +4447,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Each individual has three copies of the gene in every body cell.
 - D. Only one of the three alleles can exist in the population at a time.
 
-**Q545.** A single base change in the coding sequence of a gene creates a new allele. Which outcome is possible?
+**Q548.** A single base change in the coding sequence of a gene creates a new allele. Which outcome is possible?
 <!-- id: bio12a2-gen-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4435,7 +4456,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The chromosome number of the cell increases by one.
 - D. The protein is unchanged, because more than one codon can code for the same amino acid.
 
-**Q546.** How many pairs of autosomes (non-sex chromosomes) does a typical human body cell contain?
+**Q549.** How many pairs of autosomes (non-sex chromosomes) does a typical human body cell contain?
 <!-- id: bio12a2-gen-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4444,7 +4465,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 22
 - D. 44
 
-**Q547.** Two genetically identical plants grow to different heights because one receives less water. This shows that
+**Q550.** Two genetically identical plants grow to different heights because one receives less water. This shows that
 <!-- id: bio12a2-gen-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4453,7 +4474,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the alleles are not located on chromosomes.
 - D. the phenotype can be influenced by the environment as well as the genotype.
 
-**Q548.** The genome of Escherichia coli is about 4.6 × 10⁶ base pairs, and the human genome is about 3 × 10⁹ base pairs. Approximately how many times larger is the human genome?
+**Q551.** The genome of Escherichia coli is about 4.6 × 10⁶ base pairs, and the human genome is about 3 × 10⁹ base pairs. Approximately how many times larger is the human genome?
 <!-- id: bio12a2-gen-18 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4462,7 +4483,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. about 65 times
 - D. about 6 500 times
 
-**Q549.** Which list correctly orders these from smallest to largest?
+**Q552.** Which list correctly orders these from smallest to largest?
 <!-- id: bio12a2-gen-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4471,7 +4492,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. nucleotide, chromosome, gene, genome
 - D. genome, chromosome, gene, nucleotide
 
-**Q550.** Which statement about a eukaryotic chromosome is correct?
+**Q553.** Which statement about a eukaryotic chromosome is correct?
 <!-- id: bio12a2-gen-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4480,61 +4501,61 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It always carries exactly one gene.
 - D. It is always found in pairs, even in haploid gametes.
 
-**Q551.** Name the molecule that carries the genetic information in a human cell. (1 mark)
+**Q554.** Name the molecule that carries the genetic information in a human cell. (1 mark)
 <!-- id: bio12a2-gen-21 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q552.** Define the term single nucleotide polymorphism (SNP). (2 marks)
+**Q555.** Define the term single nucleotide polymorphism (SNP). (2 marks)
 <!-- id: bio12a2-gen-22 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q553.** The haploid human genome contains about 3 × 10⁹ base pairs. Calculate the number of base pairs in the diploid genome of one human body cell, and express your answer in scientific notation. (2 marks)
+**Q556.** The haploid human genome contains about 3 × 10⁹ base pairs. Calculate the number of base pairs in the diploid genome of one human body cell, and express your answer in scientific notation. (2 marks)
 <!-- id: bio12a2-gen-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q554.** Outline one way that knowing the complete DNA sequence of a species can help scientists. (2 marks)
+**Q557.** Outline one way that knowing the complete DNA sequence of a species can help scientists. (2 marks)
 <!-- id: bio12a2-gen-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q555.** Explain why a dominant allele is not necessarily more common in a population than a recessive allele. (2 marks)
+**Q558.** Explain why a dominant allele is not necessarily more common in a population than a recessive allele. (2 marks)
 <!-- id: bio12a2-gen-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q556.** In a sample of 10 pea plants, 4 are homozygous for allele A (AA), 3 are heterozygous (Aa) and 3 are homozygous for allele a (aa). Calculate the frequency of allele A in this sample. Show your working. (3 marks)
+**Q559.** In a sample of 10 pea plants, 4 are homozygous for allele A (AA), 3 are heterozygous (Aa) and 3 are homozygous for allele a (aa). Calculate the frequency of allele A in this sample. Show your working. (3 marks)
 <!-- id: bio12a2-gen-26 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q557.** Define the term homozygous. (1 mark)
+**Q560.** Define the term homozygous. (1 mark)
 <!-- id: bio12a2-gen-27 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q558.** Explain why a skin cell and a liver cell from the same person have the same genome, even though they have different structures and functions. (2 marks)
+**Q561.** Explain why a skin cell and a liver cell from the same person have the same genome, even though they have different structures and functions. (2 marks)
 <!-- id: bio12a2-gen-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q559.** Define the term haploid. (1 mark)
+**Q562.** Define the term haploid. (1 mark)
 <!-- id: bio12a2-gen-29 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q560.** Two alleles of the same gene:
+**Q563.** Two alleles of the same gene:
 <!-- id: vce-bio12-gg-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -4548,7 +4569,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Genomes, genes and alleles*
 
-**Q561.** A typical human somatic cell contains
+**Q564.** A typical human somatic cell contains
 <!-- id: bio12a2-chr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4557,7 +4578,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes.
 - D. 92 chromosomes after DNA replication.
 
-**Q562.** When a karyotype is prepared, chromosomes are arranged into homologous pairs according to their
+**Q565.** When a karyotype is prepared, chromosomes are arranged into homologous pairs according to their
 <!-- id: bio12a2-chr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4566,7 +4587,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. colour after staining with iodine.
 - D. rate of transcription.
 
-**Q563.** A karyotype shows 47 chromosomes, including three copies of chromosome 21 and one X and one Y chromosome. This person is
+**Q566.** A karyotype shows 47 chromosomes, including three copies of chromosome 21 and one X and one Y chromosome. This person is
 <!-- id: bio12a2-chr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4575,7 +4596,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a female with Down syndrome.
 - D. a male with Klinefelter syndrome.
 
-**Q564.** Which statement about a pair of homologous chromosomes is correct?
+**Q567.** Which statement about a pair of homologous chromosomes is correct?
 <!-- id: bio12a2-chr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4584,7 +4605,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They are only present in gametes.
 - D. They carry the same genes at the same loci, but may have different alleles, with one inherited from each parent.
 
-**Q565.** A karyotype would NOT be useful for detecting
+**Q568.** A karyotype would NOT be useful for detecting
 <!-- id: bio12a2-chr-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4593,25 +4614,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a single base substitution in the gene linked to cystic fibrosis.
 - D. a large section of chromosome 5 that has been deleted.
 
-**Q566.** Explain why cells used to prepare a karyotype are usually stopped at metaphase of mitosis. (2 marks)
+**Q569.** Explain why cells used to prepare a karyotype are usually stopped at metaphase of mitosis. (2 marks)
 <!-- id: bio12a2-chr-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q567.** A somatic cell of a domestic dog contains 78 chromosomes. State the diploid number, the haploid number, and the number of autosomes in a dog sperm cell. Explain your answer for the sperm cell. (3 marks)
+**Q570.** A somatic cell of a domestic dog contains 78 chromosomes. State the diploid number, the haploid number, and the number of autosomes in a dog sperm cell. Explain your answer for the sperm cell. (3 marks)
 <!-- id: bio12a2-chr-7 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q568.** A karyotype of a female shows 45 chromosomes with only one X chromosome (Turner syndrome, 45,X). Explain how this could arise during gamete formation in one of her parents. (3 marks)
+**Q571.** A karyotype of a female shows 45 chromosomes with only one X chromosome (Turner syndrome, 45,X). Explain how this could arise during gamete formation in one of her parents. (3 marks)
 <!-- id: bio12a2-chr-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q569.** During anaphase of mitosis, the chromosomes moving towards opposite poles of the cell are
+**Q572.** During anaphase of mitosis, the chromosomes moving towards opposite poles of the cell are
 <!-- id: bio12a2-chr-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4620,7 +4641,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. chromosomes still paired as bivalents.
 - D. replicated chromosomes, each with four chromatids.
 
-**Q570.** The centromere of a chromosome is best described as
+**Q573.** The centromere of a chromosome is best described as
 <!-- id: bio12a2-chr-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4629,7 +4650,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a gene that codes for a protein in the spindle apparatus.
 - D. the site where homologous chromosomes exchange segments in prophase I.
 
-**Q571.** A chromosome is best described as
+**Q574.** A chromosome is best described as
 <!-- id: bio12a2-chr-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4638,7 +4659,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a long DNA molecule wound around histone proteins and condensed for division.
 - D. a protein chain that carries the genes of an organism.
 
-**Q572.** A segment of a chromosome breaks off and is lost, and it does not reattach anywhere. This structural change is called
+**Q575.** A segment of a chromosome breaks off and is lost, and it does not reattach anywhere. This structural change is called
 <!-- id: bio12a2-chr-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4647,7 +4668,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. an inversion.
 - D. a translocation.
 
-**Q573.** A segment of a chromosome is cut out, turned end-to-end and rejoined at the same site. This structural change is called
+**Q576.** A segment of a chromosome is cut out, turned end-to-end and rejoined at the same site. This structural change is called
 <!-- id: bio12a2-chr-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4656,7 +4677,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a translocation.
 - D. a duplication.
 
-**Q574.** A fruit fly has a diploid number of 8. How many pairs of homologous chromosomes does each somatic cell contain?
+**Q577.** A fruit fly has a diploid number of 8. How many pairs of homologous chromosomes does each somatic cell contain?
 <!-- id: bio12a2-chr-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4665,7 +4686,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16
 - D. 4
 
-**Q575.** In humans, the gene that normally triggers development of testes (SRY) is located on the
+**Q578.** In humans, the gene that normally triggers development of testes (SRY) is located on the
 <!-- id: bio12a2-chr-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4674,7 +4695,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. chromosome 21.
 - D. chromosome 1.
 
-**Q576.** Crossing over between non-sister chromatids during prophase I of meiosis results in
+**Q579.** Crossing over between non-sister chromatids during prophase I of meiosis results in
 <!-- id: bio12a2-chr-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4683,7 +4704,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. chromosomes that have lost their centromere.
 - D. a doubling of the chromosome number in each gamete.
 
-**Q577.** A karyotype is best described as
+**Q580.** A karyotype is best described as
 <!-- id: bio12a2-chr-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4692,7 +4713,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a photographed, ordered display of the chromosomes from one cell, arranged in homologous pairs.
 - D. a list of the base sequence of an entire genome.
 
-**Q578.** Which cell type is most commonly used to prepare a karyotype of a living person?
+**Q581.** Which cell type is most commonly used to prepare a karyotype of a living person?
 <!-- id: bio12a2-chr-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4701,7 +4722,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mature sperm cells.
 - D. white blood cells stimulated to divide in culture.
 
-**Q579.** A person has 47 chromosomes, with three copies of chromosome 18 and all other chromosomes in pairs. This condition is called
+**Q582.** A person has 47 chromosomes, with three copies of chromosome 18 and all other chromosomes in pairs. This condition is called
 <!-- id: bio12a2-chr-19 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4710,7 +4731,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a deletion of chromosome 18.
 - D. a translocation of chromosome 18.
 
-**Q580.** Which of the following cells is haploid?
+**Q583.** Which of the following cells is haploid?
 <!-- id: bio12a2-chr-20 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4719,61 +4740,70 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a human neuron.
 - D. a human liver cell.
 
-**Q581.** State the karyotype notation for a female with 47 chromosomes and three X chromosomes. (1 mark)
+**Q584.** State the karyotype notation for a female with 47 chromosomes and three X chromosomes. (1 mark)
 <!-- id: bio12a2-chr-21 -->
 *Info: Data analysis · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q582.** Describe the difference between a karyotype and a pedigree chart. (2 marks)
+**Q585.** Describe the difference between a karyotype and a pedigree chart. (2 marks)
 <!-- id: bio12a2-chr-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q583.** Explain why the X and Y chromosomes in a human male are not a true homologous pair along their full length. (2 marks)
+**Q586.** Explain why the X and Y chromosomes in a human male are not a true homologous pair along their full length. (2 marks)
 <!-- id: bio12a2-chr-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q584.** Describe two processes in meiosis I that produce genetic variation among gametes. For each process, explain how it produces different chromosome combinations. (4 marks)
+**Q587.** Describe two processes in meiosis I that produce genetic variation among gametes. For each process, explain how it produces different chromosome combinations. (4 marks)
 <!-- id: bio12a2-chr-24 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q585.** A plant species has a haploid number of n = 12. State the diploid number and the number of chromosomes in a triploid cell of this species. Explain why a triploid cell is not described as a trisomy. (3 marks)
+**Q588.** A plant species has a haploid number of n = 12. State the diploid number and the number of chromosomes in a triploid cell of this species. Explain why a triploid cell is not described as a trisomy. (3 marks)
 <!-- id: bio12a2-chr-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q586.** Compare the karyotypes of a male with Klinefelter syndrome and a female with Turner syndrome. Include the total number of chromosomes and the sex chromosome make-up for each. (4 marks)
+**Q589.** Compare the karyotypes of a male with Klinefelter syndrome and a female with Turner syndrome. Include the total number of chromosomes and the sex chromosome make-up for each. (4 marks)
 <!-- id: bio12a2-chr-26 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q587.** Explain why trisomy 21 (Down syndrome) is compatible with survival to birth, whereas autosomal monosomies are almost always lethal in humans. (3 marks)
+**Q590.** Explain why trisomy 21 (Down syndrome) is compatible with survival to birth, whereas autosomal monosomies are almost always lethal in humans. (3 marks)
 <!-- id: bio12a2-chr-27 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q588.** Name the stain most commonly used to produce the light and dark bands in G-banded karyotypes. (1 mark)
+**Q591.** Name the stain most commonly used to produce the light and dark bands in G-banded karyotypes. (1 mark)
 <!-- id: bio12a2-chr-28 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q589.** A karyotype is written as 46,XX,t(9;22). Interpret this notation by stating the sex of the person, the total number of chromosomes, and the type of chromosome change. (3 marks)
+**Q592.** A karyotype is written as 46,XX,t(9;22). Interpret this notation by stating the sex of the person, the total number of chromosomes, and the type of chromosome change. (3 marks)
 <!-- id: bio12a2-chr-29 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q590.** A karyotype shows 47 chromosomes, with three copies of chromosome 21. The most likely cause is:
+**Q593.** A fern has 1260 chromosomes in each body cell, and a human has 46. What can be concluded?
+<!-- id: bio12a2-chr-30 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A fern’s gametes each have 1260 chromosomes, and a human’s gametes have 46
+- B. The fern’s cells must be diseased, as no healthy cell has over 46 chromosomes
+- C. The fern has more genes than a human, so it’s a more complex organism
+- D. Chromosome number varies between species and doesn’t show how complex they are
+
+**Q594.** A karyotype shows 47 chromosomes, with three copies of chromosome 21. The most likely cause is:
 <!-- id: vce-bio12-ck-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -4787,7 +4817,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Chromosomes and karyotypes; The eukaryotic cell cycle and mitosis*
 
-**Q591.** Crossing over occurs during
+**Q595.** Crossing over occurs during
 <!-- id: bio12a2-mei-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4796,7 +4826,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. anaphase I, when homologous chromosomes are pulled apart.
 - D. prophase of mitosis, between non-homologous chromosomes.
 
-**Q592.** Independent assortment during meiosis is the result of
+**Q596.** Independent assortment during meiosis is the result of
 <!-- id: bio12a2-mei-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4805,7 +4835,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. separation of sister chromatids in anaphase II.
 - D. the random orientation of homologous pairs at the cell equator during metaphase I.
 
-**Q593.** A species of plant has a diploid number of 8 (2n = 8). Ignoring crossing over, how many genetically different combinations of chromosomes can its gametes have due to independent assortment?
+**Q597.** A species of plant has a diploid number of 8 (2n = 8). Ignoring crossing over, how many genetically different combinations of chromosomes can its gametes have due to independent assortment?
 <!-- id: bio12a2-mei-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4814,7 +4844,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16
 - D. 64
 
-**Q594.** At the end of meiosis, one diploid cell has produced
+**Q598.** At the end of meiosis, one diploid cell has produced
 <!-- id: bio12a2-mei-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4823,7 +4853,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. four genetically identical haploid cells.
 - D. two genetically different diploid cells.
 
-**Q595.** If homologous chromosomes fail to separate (nondisjunction) during meiosis I, and meiosis II then proceeds normally, the gametes produced will be
+**Q599.** If homologous chromosomes fail to separate (nondisjunction) during meiosis I, and meiosis II then proceeds normally, the gametes produced will be
 <!-- id: bio12a2-mei-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4832,25 +4862,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all abnormal: two with an extra chromosome and two missing a chromosome.
 - D. all triploid.
 
-**Q596.** Compare mitosis and meiosis by giving three differences. (3 marks)
+**Q600.** Compare mitosis and meiosis by giving three differences. (3 marks)
 <!-- id: bio12a2-mei-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q597.** Explain how crossing over increases genetic variation in gametes. (2 marks)
+**Q601.** Explain how crossing over increases genetic variation in gametes. (2 marks)
 <!-- id: bio12a2-mei-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q598.** Two brothers who are not identical twins have the same parents but differ genetically. Explain three processes that account for this. (3 marks)
+**Q602.** Two brothers who are not identical twins have the same parents but differ genetically. Explain three processes that account for this. (3 marks)
 <!-- id: bio12a2-mei-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q599.** During prophase I of meiosis, homologous chromosomes pair up. What is this pair of homologous chromosomes, with four chromatids in total, called?
+**Q603.** During prophase I of meiosis, homologous chromosomes pair up. What is this pair of homologous chromosomes, with four chromatids in total, called?
 <!-- id: bio12a2-mei-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4859,7 +4889,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A single chromosome with two centromeres.
 - D. A pair of sister chromatids that separate at anaphase I.
 
-**Q600.** A horse has 64 chromosomes in each body cell. How many chromosomes does each egg cell contain?
+**Q604.** A horse has 64 chromosomes in each body cell. How many chromosomes does each egg cell contain?
 <!-- id: bio12a2-mei-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4868,7 +4898,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 128
 - D. 16
 
-**Q601.** Which process is the original source of new alleles in a population?
+**Q605.** Which process is the original source of new alleles in a population?
 <!-- id: bio12a2-mei-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4877,7 +4907,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Mutation, which changes the base sequence of DNA.
 - D. Random fertilisation, which combines gametes from two parents.
 
-**Q602.** During which stage of meiosis do sister chromatids separate and move to opposite poles?
+**Q606.** During which stage of meiosis do sister chromatids separate and move to opposite poles?
 <!-- id: bio12a2-mei-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4886,7 +4916,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Telophase I.
 - D. Anaphase II.
 
-**Q603.** Which statement best describes a pair of homologous chromosomes?
+**Q607.** Which statement best describes a pair of homologous chromosomes?
 <!-- id: bio12a2-mei-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4895,7 +4925,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The X and Y chromosomes, which determine sex in humans.
 - D. Two chromosomes of the same size, always found in the same parent.
 
-**Q604.** Sister chromatids are first formed when
+**Q608.** Sister chromatids are first formed when
 <!-- id: bio12a2-mei-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4904,7 +4934,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. crossing over occurs during prophase I.
 - D. two gametes fuse at fertilisation.
 
-**Q605.** In humans, in which tissues does meiosis take place?
+**Q609.** In humans, in which tissues does meiosis take place?
 <!-- id: bio12a2-mei-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4913,7 +4943,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The lining of the intestine.
 - D. The testes and ovaries.
 
-**Q606.** An individual has genotype AaBb, with the two genes on different pairs of homologous chromosomes. What percentage of its gametes are expected to be AB?
+**Q610.** An individual has genotype AaBb, with the two genes on different pairs of homologous chromosomes. What percentage of its gametes are expected to be AB?
 <!-- id: bio12a2-mei-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4922,7 +4952,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50%
 - D. 75%
 
-**Q607.** A cell from an organism with 2n = 6 is at metaphase I of meiosis. How many bivalents are present, and how many chromatids are there in total?
+**Q611.** A cell from an organism with 2n = 6 is at metaphase I of meiosis. How many bivalents are present, and how many chromatids are there in total?
 <!-- id: bio12a2-mei-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4931,7 +4961,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6 bivalents, 12 chromatids
 - D. 3 bivalents, 6 chromatids
 
-**Q608.** A karyotype shows 47 chromosomes, with three copies of chromosome 21 and two copies of every other chromosome. This is an example of
+**Q612.** A karyotype shows 47 chromosomes, with three copies of chromosome 21 and two copies of every other chromosome. This is an example of
 <!-- id: bio12a2-mei-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4940,7 +4970,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. trisomy 21, usually caused by nondisjunction during meiosis.
 - D. a translocation between chromosomes 21 and 22.
 
-**Q609.** At the end of meiosis I, each daughter cell is
+**Q613.** At the end of meiosis I, each daughter cell is
 <!-- id: bio12a2-mei-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4949,7 +4979,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. diploid, with each chromosome made of two chromatids.
 - D. haploid, with each chromosome still made of two chromatids.
 
-**Q610.** Why is meiosis necessary for sexual reproduction?
+**Q614.** Why is meiosis necessary for sexual reproduction?
 <!-- id: bio12a2-mei-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -4958,61 +4988,61 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It produces identical cells for growth and repair.
 - D. It makes the zygote haploid so that it can divide by mitosis.
 
-**Q611.** Explain why meiosis I is described as a reduction division. (2 marks)
+**Q615.** Explain why meiosis I is described as a reduction division. (2 marks)
 <!-- id: bio12a2-mei-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q612.** Compare crossing over and independent assortment as sources of genetic variation. (3 marks)
+**Q616.** Compare crossing over and independent assortment as sources of genetic variation. (3 marks)
 <!-- id: bio12a2-mei-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q613.** Explain why sister chromatids are usually genetically identical, but homologous chromosomes may carry different alleles. (2 marks)
+**Q617.** Explain why sister chromatids are usually genetically identical, but homologous chromosomes may carry different alleles. (2 marks)
 <!-- id: bio12a2-mei-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q614.** A human germ cell has 46 chromosomes and has just completed DNA replication. State the number of chromosomes and chromatids in this cell, and the number of chromosomes in each gamete it produces. (3 marks)
+**Q618.** A human germ cell has 46 chromosomes and has just completed DNA replication. State the number of chromosomes and chromatids in this cell, and the number of chromosomes in each gamete it produces. (3 marks)
 <!-- id: bio12a2-mei-24 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q615.** Describe how a mutation differs from crossing over as a source of genetic variation. (3 marks)
+**Q619.** Describe how a mutation differs from crossing over as a source of genetic variation. (3 marks)
 <!-- id: bio12a2-mei-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q616.** Describe the role of the centromere and spindle fibres in separating sister chromatids in anaphase II. (2 marks)
+**Q620.** Describe the role of the centromere and spindle fibres in separating sister chromatids in anaphase II. (2 marks)
 <!-- id: bio12a2-mei-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q617.** Describe the events of meiosis I that separate homologous chromosomes, from prophase I to anaphase I. (3 marks)
+**Q621.** Describe the events of meiosis I that separate homologous chromosomes, from prophase I to anaphase I. (3 marks)
 <!-- id: bio12a2-mei-27 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q618.** A student claims that mitosis also produces genetic variation because crossing over and independent assortment occur in it. Identify the error and explain your answer. (2 marks)
+**Q622.** A student claims that mitosis also produces genetic variation because crossing over and independent assortment occur in it. Identify the error and explain your answer. (2 marks)
 <!-- id: bio12a2-mei-28 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q619.** A species has a diploid number of 12 (2n = 12). Ignoring crossing over, calculate the number of genetically different gametes possible from independent assortment, and the number of genetically different zygotes possible from random fertilisation of two gametes. (3 marks)
+**Q623.** A species has a diploid number of 12 (2n = 12). Ignoring crossing over, calculate the number of genetically different gametes possible from independent assortment, and the number of genetically different zygotes possible from random fertilisation of two gametes. (3 marks)
 <!-- id: bio12a2-mei-29 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q620.** Ignoring crossing over, independent assortment alone can produce how many chromosome combinations in human gametes (n = 23)?
+**Q624.** Ignoring crossing over, independent assortment alone can produce how many chromosome combinations in human gametes (n = 23)?
 <!-- id: vce-bio12-me-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -5026,7 +5056,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Genomes, genes and alleles*
 
-**Q621.** An organism's phenotype is best described as
+**Q625.** An organism's phenotype is best described as
 <!-- id: bio12a2-gpe-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5035,7 +5065,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the complete set of its DNA.
 - D. the characteristics it will pass on to its offspring.
 
-**Q622.** Two cuttings taken from the same hydrangea plant were planted in different gardens. One produced blue flowers in acidic soil and the other produced pink flowers in alkaline soil. The best explanation is that
+**Q626.** Two cuttings taken from the same hydrangea plant were planted in different gardens. One produced blue flowers in acidic soil and the other produced pink flowers in alkaline soil. The best explanation is that
 <!-- id: bio12a2-gpe-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5044,7 +5074,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. flower colour in hydrangeas is controlled by the environment only.
 - D. the same genotype produced different phenotypes because of differences in the environment.
 
-**Q623.** Siamese cats have dark fur on their ears, paws and tail but pale fur on the body. The enzyme that makes the dark pigment is inactive above about 33 °C. If a patch of fur on a Siamese cat's back is shaved and the skin is kept cold with an ice pack while the fur grows back, the new fur will most likely be
+**Q627.** Siamese cats have dark fur on their ears, paws and tail but pale fur on the body. The enzyme that makes the dark pigment is inactive above about 33 °C. If a patch of fur on a Siamese cat's back is shaved and the skin is kept cold with an ice pack while the fur grows back, the new fur will most likely be
 <!-- id: bio12a2-gpe-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5053,7 +5083,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. pale, because shaving removes the pigment genes.
 - D. white, because cold damages the hair follicles.
 
-**Q624.** Which human characteristic is most likely to be polygenic and show continuous variation?
+**Q628.** Which human characteristic is most likely to be polygenic and show continuous variation?
 <!-- id: bio12a2-gpe-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5062,7 +5092,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Height
 - D. Cystic fibrosis
 
-**Q625.** In a study of a trait in twins, concordance (both twins having the trait) was 45% for identical twins and 20% for non-identical twins. The best conclusion is that the trait is
+**Q629.** In a study of a trait in twins, concordance (both twins having the trait) was 45% for identical twins and 20% for non-identical twins. The best conclusion is that the trait is
 <!-- id: bio12a2-gpe-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5071,25 +5101,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. influenced by both genetic and environmental factors.
 - D. caused by a chromosomal abnormality.
 
-**Q626.** Distinguish between continuous and discontinuous variation, using one example of each. (2 marks)
+**Q630.** Distinguish between continuous and discontinuous variation, using one example of each. (2 marks)
 <!-- id: bio12a2-gpe-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q627.** Phenylketonuria (PKU) is caused by inheriting two recessive alleles that result in a non-functional enzyme that normally breaks down the amino acid phenylalanine. Untreated, phenylalanine builds up and damages the brain. Babies diagnosed at birth and fed a low-phenylalanine diet develop normally. Explain what this shows about the relationship between genotype, environment and phenotype. (3 marks)
+**Q631.** Phenylketonuria (PKU) is caused by inheriting two recessive alleles that result in a non-functional enzyme that normally breaks down the amino acid phenylalanine. Untreated, phenylalanine builds up and damages the brain. Babies diagnosed at birth and fed a low-phenylalanine diet develop normally. Explain what this shows about the relationship between genotype, environment and phenotype. (3 marks)
 <!-- id: bio12a2-gpe-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q628.** Identical twins have the same DNA sequence, yet differences in gene expression between them often increase as they age. Explain how epigenetic factors such as DNA methylation could cause this. (2 marks)
+**Q632.** Identical twins have the same DNA sequence, yet differences in gene expression between them often increase as they age. Explain how epigenetic factors such as DNA methylation could cause this. (2 marks)
 <!-- id: bio12a2-gpe-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q629.** Which term describes the range of phenotypes that one genotype can produce across different environments?
+**Q633.** Which term describes the range of phenotypes that one genotype can produce across different environments?
 <!-- id: bio12a2-gpe-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5098,7 +5128,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. linkage
 - D. mutation rate
 
-**Q630.** Which of the following describes a genotype rather than a phenotype?
+**Q634.** Which of the following describes a genotype rather than a phenotype?
 <!-- id: bio12a2-gpe-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5107,7 +5137,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A height of 172 cm
 - D. Two copies of the allele for free earlobes
 
-**Q631.** Which of these is an environmental influence on a human phenotype, rather than a genetic one?
+**Q635.** Which of these is an environmental influence on a human phenotype, rather than a genetic one?
 <!-- id: bio12a2-gpe-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5116,7 +5146,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Weight gain after a long period of high-energy eating
 - D. Blood group inherited from both parents
 
-**Q632.** Which characteristic is least affected by environmental conditions?
+**Q636.** Which characteristic is least affected by environmental conditions?
 <!-- id: bio12a2-gpe-12 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5125,7 +5155,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Tanning after sun exposure
 - D. Muscle size after resistance training
 
-**Q633.** A trait in a population shows continuous variation. Which statement is most likely to be correct?
+**Q637.** A trait in a population shows continuous variation. Which statement is most likely to be correct?
 <!-- id: bio12a2-gpe-13 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5134,7 +5164,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Individuals fall into a small number of distinct classes.
 - D. The trait cannot be measured on a numerical scale.
 
-**Q634.** Snowshoe hares grow brown coats in summer and white coats in winter. In an experiment, hares kept at a winter temperature but exposed to a summer day length kept their brown coats. Which conclusion is best supported?
+**Q638.** Snowshoe hares grow brown coats in summer and white coats in winter. In an experiment, hares kept at a winter temperature but exposed to a summer day length kept their brown coats. Which conclusion is best supported?
 <!-- id: bio12a2-gpe-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5143,7 +5173,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The hares must have mutated to grow brown coats in summer.
 - D. Day length is an environmental factor that changes coat colour, so one genotype can produce different phenotypes at different times of year.
 
-**Q635.** A dairy cow genotype has a narrow norm of reaction for milk yield, with yields of 6 000 L to 6 500 L across all farms. Which interpretation is best?
+**Q639.** A dairy cow genotype has a narrow norm of reaction for milk yield, with yields of 6 000 L to 6 500 L across all farms. Which interpretation is best?
 <!-- id: bio12a2-gpe-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5152,7 +5182,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The genotype gives a similar phenotype across these farms, so the environment has only a small effect on milk yield.
 - D. The genotype has mutated on each farm.
 
-**Q636.** A student wants to test whether a fertiliser affects plant height while keeping genotype constant. Which design is best?
+**Q640.** A student wants to test whether a fertiliser affects plant height while keeping genotype constant. Which design is best?
 <!-- id: bio12a2-gpe-16 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5161,7 +5191,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Seedlings of different species, with and without fertiliser
 - D. One seedling given fertiliser, with its height compared with results from a previous year
 
-**Q637.** Why does a trait controlled by several genes usually show a wider range of phenotypes than a trait controlled by one gene?
+**Q641.** Why does a trait controlled by several genes usually show a wider range of phenotypes than a trait controlled by one gene?
 <!-- id: bio12a2-gpe-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5170,7 +5200,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The genes are always sex-linked.
 - D. The environment is the only source of variation in such traits.
 
-**Q638.** Which statement about the link between genes and phenotype is most accurate?
+**Q642.** Which statement about the link between genes and phenotype is most accurate?
 <!-- id: bio12a2-gpe-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5179,7 +5209,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A gene's product affects the phenotype, and the size of that effect can depend on environmental conditions.
 - D. The phenotype is set entirely by the alleles present, so the environment has no role.
 
-**Q639.** Which of these can be passed on to offspring?
+**Q643.** Which of these can be passed on to offspring?
 <!-- id: bio12a2-gpe-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5188,7 +5218,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A weight gain from a high-kilojoule diet
 - D. A mutation in a sperm or egg cell
 
-**Q640.** A person with a normal thyroid genotype develops a goitre (enlarged thyroid) because their diet lacks iodine. Which statement is best supported?
+**Q644.** A person with a normal thyroid genotype develops a goitre (enlarged thyroid) because their diet lacks iodine. Which statement is best supported?
 <!-- id: bio12a2-gpe-20 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5197,7 +5227,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The goitre must be controlled by a dominant allele.
 - D. Diet has no effect on phenotype when the genotype is normal.
 
-**Q641.** Which of the following is an environmental factor that can change a plant's phenotype?
+**Q645.** Which of the following is an environmental factor that can change a plant's phenotype?
 <!-- id: bio12a2-gpe-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5206,43 +5236,58 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A dominant allele for flower colour
 - D. A mutation in a stem cell
 
-**Q642.** Two genetically identical plants are grown, one in a bright, sunny position and one in shade. The sunny plant is taller with thicker stems. Explain this difference in terms of genotype and environment. (2 marks)
+**Q646.** Two genetically identical plants are grown, one in a bright, sunny position and one in shade. The sunny plant is taller with thicker stems. Explain this difference in terms of genotype and environment. (2 marks)
 <!-- id: bio12a2-gpe-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q643.** Some people carry the same disease-causing genotype for a genetic disorder but show different severity of symptoms. Explain why. (2 marks)
+**Q647.** Some people carry the same disease-causing genotype for a genetic disorder but show different severity of symptoms. Explain why. (2 marks)
 <!-- id: bio12a2-gpe-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q644.** Name one environmental factor that can change human skin colour, and state the change it causes. (1 mark)
+**Q648.** Name one environmental factor that can change human skin colour, and state the change it causes. (1 mark)
 <!-- id: bio12a2-gpe-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q645.** Explain why the phenotype of an organism can differ from what its genotype alone would predict. (2 marks)
+**Q649.** Explain why the phenotype of an organism can differ from what its genotype alone would predict. (2 marks)
 <!-- id: bio12a2-gpe-25 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q646.** A student claims that because identical twins have the same DNA, any difference between them must be genetic. Evaluate this claim. (3 marks)
+**Q650.** A student claims that because identical twins have the same DNA, any difference between them must be genetic. Evaluate this claim. (3 marks)
 <!-- id: bio12a2-gpe-26 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q647.** A student states that the environment can change an organism's phenotype but never its genotype. Evaluate this statement. (2 marks)
+**Q651.** A student states that the environment can change an organism's phenotype but never its genotype. Evaluate this statement. (2 marks)
 <!-- id: bio12a2-gpe-27 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q648.** Identical twins raised apart differ in height by 8 cm. The best explanation is that:
+**Q652.** What is an epigenetic change?
+<!-- id: bio12a2-gpe-28 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A change in gene expression without a change in the DNA sequence
+- B. A change in the DNA sequence that is caused by a chemical
+- C. A change in the order of genes on a pair of chromosomes
+- D. A change in the number of chromosomes found in a gamete
+
+**Q653.** Honey bee larvae with the same genotype can become workers or queens, depending on how long they are fed royal jelly. Explain how diet can lead to such different phenotypes. (3 marks)
+<!-- id: bio12a2-gpe-29 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q654.** Identical twins raised apart differ in height by 8 cm. The best explanation is that:
 <!-- id: vce-bio12-ge-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -5256,7 +5301,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Genotype, phenotype and environment; Meiosis and variation*
 
-**Q649.** In pea plants, purple flowers (P) are dominant to white flowers (p). Two heterozygous purple-flowered plants are crossed. What is the expected phenotypic ratio of the offspring?
+**Q655.** In pea plants, purple flowers (P) are dominant to white flowers (p). Two heterozygous purple-flowered plants are crossed. What is the expected phenotypic ratio of the offspring?
 <!-- id: bio12a3-mono-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5265,7 +5310,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 purple : 2 white
 - D. All purple
 
-**Q650.** A breeder wants to know whether a black-coated guinea pig (black, B, is dominant to brown, b) is homozygous or heterozygous. Which cross is the most appropriate test cross?
+**Q656.** A breeder wants to know whether a black-coated guinea pig (black, B, is dominant to brown, b) is homozygous or heterozygous. Which cross is the most appropriate test cross?
 <!-- id: bio12a3-mono-2 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5274,7 +5319,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Cross the black guinea pig with a brown guinea pig
 - D. Cross the black guinea pig with another black guinea pig of unknown genotype
 
-**Q651.** In a test cross between a tall plant of unknown genotype and a short (tt) plant, 52 tall and 48 short offspring are produced. What is the most likely genotype of the tall parent?
+**Q657.** In a test cross between a tall plant of unknown genotype and a short (tt) plant, 52 tall and 48 short offspring are produced. What is the most likely genotype of the tall parent?
 <!-- id: bio12a3-mono-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5283,7 +5328,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. tt
 - D. It cannot be determined from these results
 
-**Q652.** In snapdragons, flower colour shows incomplete dominance: CᴿCᴿ plants are red, CᵂCᵂ are white and CᴿCᵂ are pink. What proportion of offspring from a cross of two pink plants will be pink?
+**Q658.** In snapdragons, flower colour shows incomplete dominance: CᴿCᴿ plants are red, CᵂCᵂ are white and CᴿCᵂ are pink. What proportion of offspring from a cross of two pink plants will be pink?
 <!-- id: bio12a3-mono-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5292,7 +5337,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 75%
 - D. 100%
 
-**Q653.** Human ABO blood group is controlled by three alleles: Iᴬ, Iᴮ and i. Iᴬ and Iᴮ are codominant and both are dominant to i. A person with blood group A (IᴬIᴬ or Iᴬi) and a person with blood group B have a child with blood group O. Which statement is correct?
+**Q659.** Human ABO blood group is controlled by three alleles: Iᴬ, Iᴮ and i. Iᴬ and Iᴮ are codominant and both are dominant to i. A person with blood group A (IᴬIᴬ or Iᴬi) and a person with blood group B have a child with blood group O. Which statement is correct?
 <!-- id: bio12a3-mono-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5301,25 +5346,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The child must have inherited a mutation
 - D. The group B parent must be IᴮIᴮ
 
-**Q654.** In Labrador retrievers, a dominant allele B produces black coat and the recessive allele b produces brown coat (ignore other genes). A heterozygous black dog is mated with a brown dog. (a) Write the genotypes of the parents and the gametes each can produce. (b) Using a Punnett square or other working, state the expected genotypic and phenotypic ratios of the puppies. (3 marks)
+**Q660.** In Labrador retrievers, a dominant allele B produces black coat and the recessive allele b produces brown coat (ignore other genes). A heterozygous black dog is mated with a brown dog. (a) Write the genotypes of the parents and the gametes each can produce. (b) Using a Punnett square or other working, state the expected genotypic and phenotypic ratios of the puppies. (3 marks)
 <!-- id: bio12a3-mono-6 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q655.** A student crosses two heterozygous plants and predicts 75 offspring with round seeds and 25 with wrinkled seeds out of 100. She actually obtains 70 round and 30 wrinkled. Explain why the observed results differ from the expected ratio, and suggest how the reliability of the result could be improved. (2 marks)
+**Q661.** A student crosses two heterozygous plants and predicts 75 offspring with round seeds and 25 with wrinkled seeds out of 100. She actually obtains 70 round and 30 wrinkled. Explain why the observed results differ from the expected ratio, and suggest how the reliability of the result could be improved. (2 marks)
 <!-- id: bio12a3-mono-7 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q656.** Define the terms genotype, phenotype and homozygous, and use a single-gene example to show how two organisms with the same phenotype can have different genotypes. (3 marks)
+**Q662.** Define the terms genotype, phenotype and homozygous, and use a single-gene example to show how two organisms with the same phenotype can have different genotypes. (3 marks)
 <!-- id: bio12a3-mono-8 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q657.** Which term describes the alternative forms of a single gene, such as T and t, that occupy the same locus on homologous chromosomes?
+**Q663.** Which term describes the alternative forms of a single gene, such as T and t, that occupy the same locus on homologous chromosomes?
 <!-- id: bio12a3-mono-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5328,7 +5373,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Phenotypes
 - D. Gametes
 
-**Q658.** In sheep, horns (H) are dominant to polled, meaning no horns (h). A heterozygous horned ram is mated with a polled ewe. What proportion of their lambs is expected to be polled?
+**Q664.** In sheep, horns (H) are dominant to polled, meaning no horns (h). A heterozygous horned ram is mated with a polled ewe. What proportion of their lambs is expected to be polled?
 <!-- id: bio12a3-mono-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5337,7 +5382,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50%
 - D. 100%
 
-**Q659.** In tomatoes, red fruit (R) is dominant to yellow fruit (r). A cross is made between two heterozygous plants (Rr × Rr). How many different genotypes are possible among the offspring?
+**Q665.** In tomatoes, red fruit (R) is dominant to yellow fruit (r). A cross is made between two heterozygous plants (Rr × Rr). How many different genotypes are possible among the offspring?
 <!-- id: bio12a3-mono-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5346,7 +5391,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 9
 
-**Q660.** In radishes, long roots (L) are dominant to round roots (l). A long-rooted radish of unknown genotype is test-crossed with a round-rooted radish (ll). All 20 offspring have long roots. What is the most likely genotype of the unknown plant?
+**Q666.** In radishes, long roots (L) are dominant to round roots (l). A long-rooted radish of unknown genotype is test-crossed with a round-rooted radish (ll). All 20 offspring have long roots. What is the most likely genotype of the unknown plant?
 <!-- id: bio12a3-mono-12 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5355,7 +5400,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It cannot be determined
 - D. LL
 
-**Q661.** Cystic fibrosis is caused by a recessive allele (f); the dominant allele (F) is normal. Two unaffected carriers (Ff) have a child. What is the probability that the child has cystic fibrosis?
+**Q667.** Cystic fibrosis is caused by a recessive allele (f); the dominant allele (F) is normal. Two unaffected carriers (Ff) have a child. What is the probability that the child has cystic fibrosis?
 <!-- id: bio12a3-mono-13 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5364,7 +5409,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 75%
 - D. 100%
 
-**Q662.** A heterozygous plant with genotype Aa forms gametes by meiosis. Which statement about these gametes is correct?
+**Q668.** A heterozygous plant with genotype Aa forms gametes by meiosis. Which statement about these gametes is correct?
 <!-- id: bio12a3-mono-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5373,7 +5418,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It produces two types, A and a, in a 1 : 2 ratio
 - D. It produces four types of gamete, each carrying both alleles
 
-**Q663.** Which cross would produce the greatest proportion of offspring with the dominant phenotype?
+**Q669.** Which cross would produce the greatest proportion of offspring with the dominant phenotype?
 <!-- id: bio12a3-mono-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5382,7 +5427,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AA × aa
 - D. aa × aa
 
-**Q664.** A plant shows the recessive phenotype for a gene with complete dominance. What can be concluded about its genotype?
+**Q670.** A plant shows the recessive phenotype for a gene with complete dominance. What can be concluded about its genotype?
 <!-- id: bio12a3-mono-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5391,7 +5436,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Its genotype cannot be known from its phenotype
 - D. It has two copies of the recessive allele
 
-**Q665.** Achondroplasia, a form of dwarfism, is caused by a dominant allele (A); the recessive allele (a) gives normal stature. A person with achondroplasia who is heterozygous (Aa) has children with a person of normal stature (aa). What is the probability that each child has achondroplasia?
+**Q671.** Achondroplasia, a form of dwarfism, is caused by a dominant allele (A); the recessive allele (a) gives normal stature. A person with achondroplasia who is heterozygous (Aa) has children with a person of normal stature (aa). What is the probability that each child has achondroplasia?
 <!-- id: bio12a3-mono-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5400,7 +5445,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50%
 - D. 100%
 
-**Q666.** According to Mendel's law of segregation, what happens to the two alleles of a gene during the formation of gametes?
+**Q672.** According to Mendel's law of segregation, what happens to the two alleles of a gene during the formation of gametes?
 <!-- id: bio12a3-mono-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5409,7 +5454,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They fuse together before meiosis begins
 - D. They are always inherited from the same parent
 
-**Q667.** Two black guinea pigs (black, B, is dominant to brown, b) are mated and produce a brown offspring. What can be concluded about the parents?
+**Q673.** Two black guinea pigs (black, B, is dominant to brown, b) are mated and produce a brown offspring. What can be concluded about the parents?
 <!-- id: bio12a3-mono-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5418,7 +5463,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. One parent must be brown
 - D. The brown offspring must have a new mutation
 
-**Q668.** Which statement about a heterozygous individual for a single gene with complete dominance is correct?
+**Q674.** Which statement about a heterozygous individual for a single gene with complete dominance is correct?
 <!-- id: bio12a3-mono-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5427,7 +5472,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It produces only one type of gamete
 - D. It has two different alleles for the gene
 
-**Q669.** In a Punnett square for Dd × Dd, how many of the four squares contain the genotype DD?
+**Q675.** In a Punnett square for Dd × Dd, how many of the four squares contain the genotype DD?
 <!-- id: bio12a3-mono-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5436,7 +5481,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 3
 
-**Q670.** What is a monohybrid cross?
+**Q676.** What is a monohybrid cross?
 <!-- id: bio12a3-mono-22 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5445,55 +5490,64 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A cross in which neither parent has a dominant allele
 - D. A cross between individuals that differ in one characteristic controlled by a single gene
 
-**Q671.** Explain why an individual of unknown genotype is test-crossed with a homozygous recessive individual rather than with another individual showing the dominant phenotype. (2 marks)
+**Q677.** Explain why an individual of unknown genotype is test-crossed with a homozygous recessive individual rather than with another individual showing the dominant phenotype. (2 marks)
 <!-- id: bio12a3-mono-23 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q672.** State the genotype ratio expected from a Tt × Tt cross. (1 mark)
+**Q678.** State the genotype ratio expected from a Tt × Tt cross. (1 mark)
 <!-- id: bio12a3-mono-24 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q673.** Two children are born to a pair of heterozygous parents (Aa × Aa). Calculate the probability that both children are aa, and show your working. (2 marks)
+**Q679.** Two children are born to a pair of heterozygous parents (Aa × Aa). Calculate the probability that both children are aa, and show your working. (2 marks)
 <!-- id: bio12a3-mono-25 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q674.** In mice, a rough coat (R) is dominant to a smooth coat (r). A rough mouse of unknown genotype is test-crossed with a smooth mouse. (a) State the genotype of the smooth mouse and the gametes it can produce. (b) Predict the offspring if the rough mouse is RR, and if it is Rr. (c) Explain why smooth offspring would show that the unknown mouse carries an r allele. (4 marks)
+**Q680.** In mice, a rough coat (R) is dominant to a smooth coat (r). A rough mouse of unknown genotype is test-crossed with a smooth mouse. (a) State the genotype of the smooth mouse and the gametes it can produce. (b) Predict the offspring if the rough mouse is RR, and if it is Rr. (c) Explain why smooth offspring would show that the unknown mouse carries an r allele. (4 marks)
 <!-- id: bio12a3-mono-26 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q675.** Explain why a heterozygous individual can be described as a carrier of a recessive allele. (2 marks)
+**Q681.** Explain why a heterozygous individual can be described as a carrier of a recessive allele. (2 marks)
 <!-- id: bio12a3-mono-27 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q676.** Phenylketonuria is a recessive condition (p), with the normal allele P. Two parents who are both carriers (Pp) have a first child with the condition (pp). (a) Use a Punnett square to state the probability that their next child is a carrier (Pp). (b) State the probability that the next child is unaffected. (c) Explain why the first child's condition does not change these probabilities. (3 marks)
+**Q682.** Phenylketonuria is a recessive condition (p), with the normal allele P. Two parents who are both carriers (Pp) have a first child with the condition (pp). (a) Use a Punnett square to state the probability that their next child is a carrier (Pp). (b) State the probability that the next child is unaffected. (c) Explain why the first child's condition does not change these probabilities. (3 marks)
 <!-- id: bio12a3-mono-28 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q677.** In a monohybrid cross, pure-breeding red-flowered plants (RR) are crossed with pure-breeding white-flowered plants (rr). All F1 offspring are red. (a) Give the genotype of the F1 plants. (b) The F1 plants are self-pollinated. State the expected phenotypic ratio of the F2 generation. (c) Explain what pure-breeding means. (d) Explain why all F1 plants are red. (4 marks)
+**Q683.** In a monohybrid cross, pure-breeding red-flowered plants (RR) are crossed with pure-breeding white-flowered plants (rr). All F1 offspring are red. (a) Give the genotype of the F1 plants. (b) The F1 plants are self-pollinated. State the expected phenotypic ratio of the F2 generation. (c) Explain what pure-breeding means. (d) Explain why all F1 plants are red. (4 marks)
 <!-- id: bio12a3-mono-29 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q678.** In rabbits, black fur (B) is dominant to white fur (b). A black rabbit is mated with a white rabbit and produces a white offspring. Deduce the genotype of the black rabbit and justify your answer. (2 marks)
+**Q684.** In rabbits, black fur (B) is dominant to white fur (b). A black rabbit is mated with a white rabbit and produces a white offspring. Deduce the genotype of the black rabbit and justify your answer. (2 marks)
 <!-- id: bio12a3-mono-30 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q679.** A tall pea plant is crossed with a short plant (tt). The offspring are 48 tall and 52 short. The tall parent's genotype was:
+**Q685.** A red-flowered plant is crossed with a white-flowered plant. All offspring have both red and white patches on each flower. Which pattern of inheritance is this?
+<!-- id: bio12a3-mono-31 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. sex linkage
+- B. codominance
+- C. complete dominance
+- D. incomplete dominance
+
+**Q686.** A tall pea plant is crossed with a short plant (tt). The offspring are 48 tall and 52 short. The tall parent's genotype was:
 <!-- id: vce-bio12-mc-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -5507,7 +5561,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Monohybrid crosses and test crosses*
 
-**Q680.** In peas, yellow seed (Y) is dominant to green (y) and round seed (R) is dominant to wrinkled (r). The genes are on different chromosomes. What is the expected phenotypic ratio from the cross YyRr × YyRr?
+**Q687.** In peas, yellow seed (Y) is dominant to green (y) and round seed (R) is dominant to wrinkled (r). The genes are on different chromosomes. What is the expected phenotypic ratio from the cross YyRr × YyRr?
 <!-- id: bio12a3-dihy-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5516,7 +5570,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3 : 1
 - D. 1 : 2 : 1
 
-**Q681.** Which gametes can be produced by an individual with genotype AaBb, assuming the two genes are unlinked?
+**Q688.** Which gametes can be produced by an individual with genotype AaBb, assuming the two genes are unlinked?
 <!-- id: bio12a3-dihy-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5525,7 +5579,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AB, Ab, aB and ab in equal proportions
 - D. AA, BB, aa and bb
 
-**Q682.** A fruit fly heterozygous for two genes (genotype GgLl, with G and L inherited from the same parent) is test crossed with a ggll fly. The offspring are: 420 GgLl, 410 ggll, 85 Ggll and 85 ggLl. What best explains these results?
+**Q689.** A fruit fly heterozygous for two genes (genotype GgLl, with G and L inherited from the same parent) is test crossed with a ggll fly. The offspring are: 420 GgLl, 410 ggll, 85 Ggll and 85 ggLl. What best explains these results?
 <!-- id: bio12a3-dihy-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5534,7 +5588,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The genes are linked and no crossing over occurred
 - D. One of the alleles is lethal when homozygous
 
-**Q683.** Using the data in a test cross where 830 offspring show parental phenotypes and 170 show recombinant phenotypes, what is the recombination frequency between the two genes?
+**Q690.** Using the data in a test cross where 830 offspring show parental phenotypes and 170 show recombinant phenotypes, what is the recombination frequency between the two genes?
 <!-- id: bio12a3-dihy-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5543,7 +5597,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20.5%
 - D. 83%
 
-**Q684.** Two genes on the same chromosome are far apart from each other. Compared with two genes located very close together on that chromosome, the far-apart genes will
+**Q691.** Two genes on the same chromosome are far apart from each other. Compared with two genes located very close together on that chromosome, the far-apart genes will
 <!-- id: bio12a3-dihy-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5552,25 +5606,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. show a higher recombination frequency, approaching that of unlinked genes
 - D. always be inherited together in the same gamete
 
-**Q685.** In guinea pigs, black coat (B) is dominant to white (b) and rough coat (R) is dominant to smooth (r). The genes are unlinked. A black, rough guinea pig of genotype BbRr is crossed with a white, smooth guinea pig (bbrr). (a) List the gametes produced by each parent. (b) State the expected phenotypes of the offspring and their ratio. (3 marks)
+**Q692.** In guinea pigs, black coat (B) is dominant to white (b) and rough coat (R) is dominant to smooth (r). The genes are unlinked. A black, rough guinea pig of genotype BbRr is crossed with a white, smooth guinea pig (bbrr). (a) List the gametes produced by each parent. (b) State the expected phenotypes of the offspring and their ratio. (3 marks)
 <!-- id: bio12a3-dihy-6 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q686.** Explain the difference between independent assortment and linkage, referring to the position of genes on chromosomes and the gametes produced. (3 marks)
+**Q693.** Explain the difference between independent assortment and linkage, referring to the position of genes on chromosomes and the gametes produced. (3 marks)
 <!-- id: bio12a3-dihy-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q687.** A researcher test crosses a plant heterozygous for two genes and obtains 250 offspring of each of the four possible phenotypes. She concludes the two genes are on different chromosomes. Evaluate this conclusion. (2 marks)
+**Q694.** A researcher test crosses a plant heterozygous for two genes and obtains 250 offspring of each of the four possible phenotypes. She concludes the two genes are on different chromosomes. Evaluate this conclusion. (2 marks)
 <!-- id: bio12a3-dihy-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q688.** In a plant, both parents have genotype AaBb and the two genes are unlinked. What is the probability that an offspring has genotype aabb?
+**Q695.** In a plant, both parents have genotype AaBb and the two genes are unlinked. What is the probability that an offspring has genotype aabb?
 <!-- id: bio12a3-dihy-9 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5579,7 +5633,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/16
 - D. 3/16
 
-**Q689.** In a cross between AaBb and Aabb, with the genes unlinked, what proportion of offspring are expected to show the dominant phenotype for gene A and the recessive phenotype for gene B (A_bb)?
+**Q696.** In a cross between AaBb and Aabb, with the genes unlinked, what proportion of offspring are expected to show the dominant phenotype for gene A and the recessive phenotype for gene B (A_bb)?
 <!-- id: bio12a3-dihy-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5588,7 +5642,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/8
 - D. 1/2
 
-**Q690.** How many different genotypes can be produced from a cross of AaBb × AaBb when the two genes are on different chromosomes?
+**Q697.** How many different genotypes can be produced from a cross of AaBb × AaBb when the two genes are on different chromosomes?
 <!-- id: bio12a3-dihy-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5597,7 +5651,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16
 - D. 3
 
-**Q691.** Two genes on the same chromosome show 12% recombination. In a test cross producing 500 offspring, how many offspring are expected to show recombinant phenotypes?
+**Q698.** Two genes on the same chromosome show 12% recombination. In a test cross producing 500 offspring, how many offspring are expected to show recombinant phenotypes?
 <!-- id: bio12a3-dihy-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5606,7 +5660,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 250
 - D. 60
 
-**Q692.** At which stage of meiosis does crossing over between genes on homologous chromosomes take place?
+**Q699.** At which stage of meiosis does crossing over between genes on homologous chromosomes take place?
 <!-- id: bio12a3-dihy-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5615,7 +5669,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Prophase I
 - D. Interphase
 
-**Q693.** An individual has genotype AB/ab and genes A and B are linked, with a recombination frequency of 20%. Which gametes are produced, and in what proportions?
+**Q700.** An individual has genotype AB/ab and genes A and B are linked, with a recombination frequency of 20%. Which gametes are produced, and in what proportions?
 <!-- id: bio12a3-dihy-14 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5624,7 +5678,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 80% AB and 20% ab
 - D. 10% AB, 10% ab, 40% Ab and 40% aB
 
-**Q694.** A plant of genotype AaBb is test crossed with aabb. The genes are unlinked and the cross produces 300 offspring. How many offspring are expected to have genotype Aabb?
+**Q701.** A plant of genotype AaBb is test crossed with aabb. The genes are unlinked and the cross produces 300 offspring. How many offspring are expected to have genotype Aabb?
 <!-- id: bio12a3-dihy-15 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5633,7 +5687,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 150
 - D. 300
 
-**Q695.** Two parents, both AaBb, have 800 offspring with the genes unlinked. How many offspring are expected to show both dominant phenotypes (A_B_)?
+**Q702.** Two parents, both AaBb, have 800 offspring with the genes unlinked. How many offspring are expected to show both dominant phenotypes (A_B_)?
 <!-- id: bio12a3-dihy-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5642,7 +5696,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 600
 - D. 450
 
-**Q696.** Which statement correctly describes crossing over?
+**Q703.** Which statement correctly describes crossing over?
 <!-- id: bio12a3-dihy-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5651,7 +5705,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It exchanges segments between non-sister chromatids of homologous chromosomes, producing chromosomes with new combinations of alleles
 - D. It is the random orientation of homologous pairs at metaphase I
 
-**Q697.** Why is a homozygous recessive individual used in a test cross?
+**Q704.** Why is a homozygous recessive individual used in a test cross?
 <!-- id: bio12a3-dihy-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5660,7 +5714,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It prevents crossing over from occurring in the unknown parent
 - D. It makes every offspring show the dominant phenotype
 
-**Q698.** Individuals AABb and aaBb are crossed, with the genes unlinked. What proportion of offspring are expected to have genotype AaBb?
+**Q705.** Individuals AABb and aaBb are crossed, with the genes unlinked. What proportion of offspring are expected to have genotype AaBb?
 <!-- id: bio12a3-dihy-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5669,7 +5723,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3/4
 - D. 1
 
-**Q699.** Individuals AaBb and aaBB are crossed, with the genes unlinked. What proportion of offspring are expected to show both dominant phenotypes (A_B_)?
+**Q706.** Individuals AaBb and aaBB are crossed, with the genes unlinked. What proportion of offspring are expected to show both dominant phenotypes (A_B_)?
 <!-- id: bio12a3-dihy-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5678,7 +5732,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 1/2
 
-**Q700.** How many different gamete genotypes can an individual with genotype AaBbCc produce if the three genes are unlinked?
+**Q707.** How many different gamete genotypes can an individual with genotype AaBbCc produce if the three genes are unlinked?
 <!-- id: bio12a3-dihy-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5687,7 +5741,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8
 - D. 16
 
-**Q701.** Which cross would give a phenotypic ratio of 1 : 1 : 1 : 1 for two unlinked genes?
+**Q708.** Which cross would give a phenotypic ratio of 1 : 1 : 1 : 1 for two unlinked genes?
 <!-- id: bio12a3-dihy-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5696,55 +5750,55 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. AABB × aabb
 - D. AaBB × AaBB
 
-**Q702.** In tomatoes, round fruit (R) is dominant to elongated fruit (r), and purple stem (P) is dominant to green stem (p). The genes are on the same chromosome. A plant of genotype RP/rp is test crossed with an rp/rp plant, producing 1000 offspring: 425 round purple, 425 elongated green, 75 round green and 75 elongated purple. (a) Calculate the recombination frequency. (b) State whether the genes are linked, giving a reason. (2 marks)
+**Q709.** In tomatoes, round fruit (R) is dominant to elongated fruit (r), and purple stem (P) is dominant to green stem (p). The genes are on the same chromosome. A plant of genotype RP/rp is test crossed with an rp/rp plant, producing 1000 offspring: 425 round purple, 425 elongated green, 75 round green and 75 elongated purple. (a) Calculate the recombination frequency. (b) State whether the genes are linked, giving a reason. (2 marks)
 <!-- id: bio12a3-dihy-23 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q703.** Describe the stage of meiosis in which crossing over occurs, and explain how it produces recombinant gametes. (3 marks)
+**Q710.** Describe the stage of meiosis in which crossing over occurs, and explain how it produces recombinant gametes. (3 marks)
 <!-- id: bio12a3-dihy-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q704.** Define recombination frequency. (1 mark)
+**Q711.** Define recombination frequency. (1 mark)
 <!-- id: bio12a3-dihy-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q705.** In pea plants, tall (T) is dominant to dwarf (t) and red flowers (R) are dominant to white flowers (r). The genes are unlinked. A plant of genotype TtRr is crossed with a plant of genotype ttRr. (a) List the gametes produced by each parent. (b) State the expected phenotypic ratio of the offspring. (c) Calculate the expected number of tall white-flowered offspring from 320 offspring. (4 marks)
+**Q712.** In pea plants, tall (T) is dominant to dwarf (t) and red flowers (R) are dominant to white flowers (r). The genes are unlinked. A plant of genotype TtRr is crossed with a plant of genotype ttRr. (a) List the gametes produced by each parent. (b) State the expected phenotypic ratio of the offspring. (c) Calculate the expected number of tall white-flowered offspring from 320 offspring. (4 marks)
 <!-- id: bio12a3-dihy-26 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q706.** Explain how independent assortment and crossing over each contribute to genetic variation in gametes. (2 marks)
+**Q713.** Explain how independent assortment and crossing over each contribute to genetic variation in gametes. (2 marks)
 <!-- id: bio12a3-dihy-27 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q707.** An individual of genotype AB/ab is test crossed with an ab/ab individual. The genes are linked with a recombination frequency of 30%. (a) State the percentage of the AB/ab parent's gametes that are AB. (b) Calculate the expected number of recombinant offspring from 500 offspring. (c) Calculate the expected number of ab/ab offspring from 500 offspring. (3 marks)
+**Q714.** An individual of genotype AB/ab is test crossed with an ab/ab individual. The genes are linked with a recombination frequency of 30%. (a) State the percentage of the AB/ab parent's gametes that are AB. (b) Calculate the expected number of recombinant offspring from 500 offspring. (c) Calculate the expected number of ab/ab offspring from 500 offspring. (3 marks)
 <!-- id: bio12a3-dihy-28 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q708.** Calculate the proportion of offspring from an AaBb × AaBb cross (genes unlinked) that have the genotype aaB_ (aaBB or aaBb). Show your working. (2 marks)
+**Q715.** Calculate the proportion of offspring from an AaBb × AaBb cross (genes unlinked) that have the genotype aaB_ (aaBB or aaBb). Show your working. (2 marks)
 <!-- id: bio12a3-dihy-29 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q709.** List all the gamete genotypes produced by an individual of genotype AABbCc, assuming the genes are unlinked. (1 mark)
+**Q716.** List all the gamete genotypes produced by an individual of genotype AABbCc, assuming the genes are unlinked. (1 mark)
 <!-- id: bio12a3-dihy-30 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q710.** A test cross AaBb × aabb gives mostly AaBb and aabb offspring, with only a few Aabb and aaBb. This suggests that:
+**Q717.** A test cross AaBb × aabb gives mostly AaBb and aabb offspring, with only a few Aabb and aaBb. This suggests that:
 <!-- id: vce-bio12-dh-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -5758,7 +5812,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Monohybrid crosses and test crosses*
 
-**Q711.** In a pedigree, two unaffected parents have an affected daughter. Which mode of inheritance is most strongly supported?
+**Q718.** In a pedigree, two unaffected parents have an affected daughter. Which mode of inheritance is most strongly supported?
 <!-- id: bio12a3-ped-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5767,7 +5821,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. X-linked dominant
 - D. X-linked recessive
 
-**Q712.** Which feature of a pedigree would rule out X-linked recessive inheritance?
+**Q719.** Which feature of a pedigree would rule out X-linked recessive inheritance?
 <!-- id: bio12a3-ped-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5776,7 +5830,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. An affected female has an unaffected son
 - D. The trait skips a generation
 
-**Q713.** Huntington's disease is autosomal dominant. A man who is heterozygous for Huntington's disease has a child with a woman who does not carry the allele. What is the probability that the child will inherit the condition?
+**Q720.** Huntington's disease is autosomal dominant. A man who is heterozygous for Huntington's disease has a child with a woman who does not carry the allele. What is the probability that the child will inherit the condition?
 <!-- id: bio12a3-ped-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5785,7 +5839,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 50%
 - D. 100%
 
-**Q714.** Red-green colour blindness is X-linked recessive. A woman with normal vision whose father was colour blind has children with a man with normal vision. What is the probability that their first son will be colour blind?
+**Q721.** Red-green colour blindness is X-linked recessive. A woman with normal vision whose father was colour blind has children with a man with normal vision. What is the probability that their first son will be colour blind?
 <!-- id: bio12a3-ped-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5794,7 +5848,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/2
 - D. 1
 
-**Q715.** A pedigree shows a trait appearing in every generation. Every affected child has at least one affected parent, and affected fathers pass the trait to all of their daughters but none of their sons. The most likely mode of inheritance is
+**Q722.** A pedigree shows a trait appearing in every generation. Every affected child has at least one affected parent, and affected fathers pass the trait to all of their daughters but none of their sons. The most likely mode of inheritance is
 <!-- id: bio12a3-ped-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5803,25 +5857,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. X-linked dominant
 - D. Y-linked
 
-**Q716.** Cystic fibrosis is an autosomal recessive condition. A couple who are both unaffected have a son with cystic fibrosis. (a) State the genotypes of the parents, using F and f. (b) Calculate the probability that their next child will be an unaffected carrier. (c) Their unaffected daughter wants to know the probability that she is a carrier. State this probability and explain it. (4 marks)
+**Q723.** Cystic fibrosis is an autosomal recessive condition. A couple who are both unaffected have a son with cystic fibrosis. (a) State the genotypes of the parents, using F and f. (b) Calculate the probability that their next child will be an unaffected carrier. (c) Their unaffected daughter wants to know the probability that she is a carrier. State this probability and explain it. (4 marks)
 <!-- id: bio12a3-ped-6 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q717.** Describe two features you would look for in a pedigree to tell an autosomal dominant trait apart from an autosomal recessive trait. (2 marks)
+**Q724.** Describe two features you would look for in a pedigree to tell an autosomal dominant trait apart from an autosomal recessive trait. (2 marks)
 <!-- id: bio12a3-ped-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q718.** Haemophilia A is X-linked recessive. Explain why it is far more common in males than females, and explain why an affected male cannot pass the condition to his sons. (3 marks)
+**Q725.** Haemophilia A is X-linked recessive. Explain why it is far more common in males than females, and explain why an affected male cannot pass the condition to his sons. (3 marks)
 <!-- id: bio12a3-ped-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q719.** In a standard pedigree chart, what does a shaded square represent?
+**Q726.** In a standard pedigree chart, what does a shaded square represent?
 <!-- id: bio12a3-ped-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5830,7 +5884,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. An unaffected male
 - D. An unaffected female
 
-**Q720.** Two heterozygous parents (Dd) have children. The dominant allele D causes an autosomal dominant condition. What is the probability that a child is unaffected?
+**Q727.** Two heterozygous parents (Dd) have children. The dominant allele D causes an autosomal dominant condition. What is the probability that a child is unaffected?
 <!-- id: bio12a3-ped-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5839,7 +5893,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3/4
 - D. 1
 
-**Q721.** A woman who is homozygous recessive (aa) for an autosomal recessive condition has a child with a man who is heterozygous (Aa). What is the probability that the child is affected?
+**Q728.** A woman who is homozygous recessive (aa) for an autosomal recessive condition has a child with a man who is heterozygous (Aa). What is the probability that the child is affected?
 <!-- id: bio12a3-ped-11 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5848,7 +5902,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/2
 - D. 3/4
 
-**Q722.** A woman who is heterozygous for an X-linked dominant condition (XᴰXᵈ) has children with an unaffected man (XᵈY). What proportion of their sons will be affected?
+**Q729.** A woman who is heterozygous for an X-linked dominant condition (XᴰXᵈ) has children with an unaffected man (XᵈY). What proportion of their sons will be affected?
 <!-- id: bio12a3-ped-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5857,7 +5911,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 1/2
 
-**Q723.** Which pattern in a pedigree is characteristic of Y-linked inheritance?
+**Q730.** Which pattern in a pedigree is characteristic of Y-linked inheritance?
 <!-- id: bio12a3-ped-13 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5866,7 +5920,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Affected mothers pass the trait to all of their children
 - D. Affected individuals appear equally in both sexes
 
-**Q724.** Two affected parents have an unaffected child for an autosomal dominant trait. What must be true of both parents?
+**Q731.** Two affected parents have an unaffected child for an autosomal dominant trait. What must be true of both parents?
 <!-- id: bio12a3-ped-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5875,7 +5929,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. One parent must be DD and the other dd
 - D. Both parents must be dd
 
-**Q725.** In a pedigree, what does a horizontal double line joining two partners indicate?
+**Q732.** In a pedigree, what does a horizontal double line joining two partners indicate?
 <!-- id: bio12a3-ped-15 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5884,7 +5938,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Consanguineous mating, where the parents are related
 - D. A pregnancy that ended in miscarriage
 
-**Q726.** A woman who is a carrier of an X-linked recessive condition (XᴬXᵃ) has children with a man with normal vision (XᴬY). What is the probability that a daughter is affected?
+**Q733.** A woman who is a carrier of an X-linked recessive condition (XᴬXᵃ) has children with a man with normal vision (XᴬY). What is the probability that a daughter is affected?
 <!-- id: bio12a3-ped-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5893,7 +5947,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/2
 - D. 1
 
-**Q727.** A boy has an X-linked recessive condition. His mother does not have the condition. What is her genotype?
+**Q734.** A boy has an X-linked recessive condition. His mother does not have the condition. What is her genotype?
 <!-- id: bio12a3-ped-17 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5902,7 +5956,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. XᴬXᵃ
 - D. XᵃY
 
-**Q728.** A trait is far more common in males than in females. An affected father never has an affected son, and his daughters are unaffected but carry the allele. Which mode of inheritance fits?
+**Q735.** A trait is far more common in males than in females. An affected father never has an affected son, and his daughters are unaffected but carry the allele. Which mode of inheritance fits?
 <!-- id: bio12a3-ped-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5911,7 +5965,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Y-linked
 - D. X-linked recessive
 
-**Q729.** Phenylketonuria is autosomal recessive. Both parents are carriers. What is the probability that their first two children are both affected?
+**Q736.** Phenylketonuria is autosomal recessive. Both parents are carriers. What is the probability that their first two children are both affected?
 <!-- id: bio12a3-ped-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5920,7 +5974,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/16
 - D. 1/2
 
-**Q730.** A man with haemophilia (XʰY) and a woman with no alleles for haemophilia (XᴴXᴴ) have a daughter. What is the probability that she is a carrier?
+**Q737.** A man with haemophilia (XʰY) and a woman with no alleles for haemophilia (XᴴXᴴ) have a daughter. What is the probability that she is a carrier?
 <!-- id: bio12a3-ped-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5929,7 +5983,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/4
 - D. 1
 
-**Q731.** In a pedigree for an autosomal recessive trait, individual II-3 is unaffected but has an affected child. What can be concluded about II-3's genotype?
+**Q738.** In a pedigree for an autosomal recessive trait, individual II-3 is unaffected but has an affected child. What can be concluded about II-3's genotype?
 <!-- id: bio12a3-ped-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5938,49 +5992,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Homozygous recessive
 - D. It cannot be determined from the pedigree
 
-**Q732.** Define the term carrier as used for a recessive condition. (1 mark)
+**Q739.** Define the term carrier as used for a recessive condition. (1 mark)
 <!-- id: bio12a3-ped-22 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q733.** Explain how an X-linked recessive trait can skip a generation, using a grandfather, his daughter and his grandson in your answer. (3 marks)
+**Q740.** Explain how an X-linked recessive trait can skip a generation, using a grandfather, his daughter and his grandson in your answer. (3 marks)
 <!-- id: bio12a3-ped-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q734.** A man with an X-linked dominant condition (XᴰY) marries an unaffected woman (XᵈXᵈ). Calculate the probability that a son and a daughter of this couple are affected, and explain your reasoning. (3 marks)
+**Q741.** A man with an X-linked dominant condition (XᴰY) marries an unaffected woman (XᵈXᵈ). Calculate the probability that a son and a daughter of this couple are affected, and explain your reasoning. (3 marks)
 <!-- id: bio12a3-ped-24 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q735.** In a family pedigree for an autosomal recessive trait, an affected man (I-1) and an unaffected woman (I-2) have an unaffected son (II-1) and an affected daughter (II-2). II-1 has children with an unaffected woman who is a known carrier. (a) State the genotypes of I-2 and II-1, using A and a. (b) State the probability that their first child is affected, and explain your answer. (4 marks)
+**Q742.** In a family pedigree for an autosomal recessive trait, an affected man (I-1) and an unaffected woman (I-2) have an unaffected son (II-1) and an affected daughter (II-2). II-1 has children with an unaffected woman who is a known carrier. (a) State the genotypes of I-2 and II-1, using A and a. (b) State the probability that their first child is affected, and explain your answer. (4 marks)
 <!-- id: bio12a3-ped-25 -->
 *Info: Calculation · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q736.** Explain why an affected female with an X-linked recessive condition must have an affected father. (2 marks)
+**Q743.** Explain why an affected female with an X-linked recessive condition must have an affected father. (2 marks)
 <!-- id: bio12a3-ped-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q737.** Explain why a child of first cousins is at greater risk of an autosomal recessive condition than a child of unrelated parents. (2 marks)
+**Q744.** Explain why a child of first cousins is at greater risk of an autosomal recessive condition than a child of unrelated parents. (2 marks)
 <!-- id: bio12a3-ped-27 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q738.** An affected man has an unaffected daughter. Explain whether this pedigree rules out X-linked dominant inheritance. (2 marks)
+**Q745.** An affected man has an unaffected daughter. Explain whether this pedigree rules out X-linked dominant inheritance. (2 marks)
 <!-- id: bio12a3-ped-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q739.** Which pedigree observation rules out X-linked recessive inheritance?
+**Q746.** Which pedigree observation rules out X-linked recessive inheritance?
 <!-- id: vce-bio12-pd-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -5996,7 +6050,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: The eukaryotic cell cycle and mitosis; Binary fission*
 
-**Q740.** Which of the following is an example of vegetative propagation in plants?
+**Q747.** Which of the following is an example of vegetative propagation in plants?
 <!-- id: bio12a3-asex-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6005,7 +6059,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A fern releasing spores formed by meiosis
 - D. Pollen tubes growing down the style of a flower
 
-**Q741.** Yeast cells commonly reproduce by forming a small outgrowth that pinches off from the parent cell. This form of asexual reproduction is called
+**Q748.** Yeast cells commonly reproduce by forming a small outgrowth that pinches off from the parent cell. This form of asexual reproduction is called
 <!-- id: bio12a3-asex-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6014,7 +6068,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. fragmentation
 - D. sporogenesis
 
-**Q742.** Some female Komodo dragons in zoos have produced offspring without mating, by parthenogenesis. Which statement about parthenogenesis is correct?
+**Q749.** Some female Komodo dragons in zoos have produced offspring without mating, by parthenogenesis. Which statement about parthenogenesis is correct?
 <!-- id: bio12a3-asex-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6023,7 +6077,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It only occurs in bacteria and archaea
 - D. It always produces offspring identical to the father
 
-**Q743.** A farmer grows a field of genetically identical banana plants propagated from suckers. Which is the greatest risk of this practice?
+**Q750.** A farmer grows a field of genetically identical banana plants propagated from suckers. Which is the greatest risk of this practice?
 <!-- id: bio12a3-asex-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6032,7 +6086,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The plants will produce offspring with many new mutations
 - D. The plants will be unable to photosynthesise efficiently
 
-**Q744.** Which statement correctly compares asexual reproduction with sexual reproduction?
+**Q751.** Which statement correctly compares asexual reproduction with sexual reproduction?
 <!-- id: bio12a3-asex-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6041,25 +6095,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Asexual reproduction involves meiosis and fertilisation
 - D. Asexual reproduction produces greater genetic diversity than sexual reproduction
 
-**Q745.** Describe binary fission in a bacterium and explain why the daughter cells are usually genetically identical. (3 marks)
+**Q752.** Describe binary fission in a bacterium and explain why the daughter cells are usually genetically identical. (3 marks)
 <!-- id: bio12a3-asex-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q746.** Give two advantages and two disadvantages of asexual reproduction for a population of organisms. (4 marks)
+**Q753.** Give two advantages and two disadvantages of asexual reproduction for a population of organisms. (4 marks)
 <!-- id: bio12a3-asex-7 -->
 *Info: Recall · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q747.** Aphids can reproduce asexually in spring and summer and then switch to sexual reproduction in autumn. Suggest an explanation for why this strategy is advantageous. (2 marks)
+**Q754.** Aphids can reproduce asexually in spring and summer and then switch to sexual reproduction in autumn. Suggest an explanation for why this strategy is advantageous. (2 marks)
 <!-- id: bio12a3-asex-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q748.** A planarian flatworm is cut into several pieces, and each piece regenerates into a complete worm. Most of the new cells needed for regeneration are produced by which process?
+**Q755.** A planarian flatworm is cut into several pieces, and each piece regenerates into a complete worm. Most of the new cells needed for regeneration are produced by which process?
 <!-- id: bio12a3-asex-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6068,7 +6122,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Mitosis of stem cells (neoblasts) that replace the missing tissues
 - D. Fertilisation between cells from different pieces
 
-**Q749.** Ginger plants are propagated by planting pieces of an underground structure that grows horizontally, has nodes, and produces new shoots and roots. What is this structure?
+**Q756.** Ginger plants are propagated by planting pieces of an underground structure that grows horizontally, has nodes, and produces new shoots and roots. What is this structure?
 <!-- id: bio12a3-asex-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6077,7 +6131,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A seed
 - D. A fruit
 
-**Q750.** Bread mould (Rhizopus) produces spores inside sporangia at the tips of its aerial hyphae. These spores are produced asexually. Which statement about them is correct?
+**Q757.** Bread mould (Rhizopus) produces spores inside sporangia at the tips of its aerial hyphae. These spores are produced asexually. Which statement about them is correct?
 <!-- id: bio12a3-asex-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6086,7 +6140,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They are formed by fertilisation of two hyphae, so they are genetically varied
 - D. They are formed by mitosis, so they are genetically identical to the parent
 
-**Q751.** Which of the following is NOT an example of asexual reproduction?
+**Q758.** Which of the following is NOT an example of asexual reproduction?
 <!-- id: bio12a3-asex-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6095,7 +6149,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Binary fission in a bacterium
 - D. Root suckers forming from the roots of a poplar tree
 
-**Q752.** Which crop is most commonly propagated by planting sections of stem, rather than from seed?
+**Q759.** Which crop is most commonly propagated by planting sections of stem, rather than from seed?
 <!-- id: bio12a3-asex-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6104,7 +6158,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Sugarcane
 - D. Rice
 
-**Q753.** A bacterium divides by binary fission every 20 minutes. Starting with one cell, how many cells are present after 2 hours, assuming no cells die?
+**Q760.** A bacterium divides by binary fission every 20 minutes. Starting with one cell, how many cells are present after 2 hours, assuming no cells die?
 <!-- id: bio12a3-asex-14 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6113,7 +6167,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 32
 - D. 6
 
-**Q754.** A somatic (body cell) mutation occurs in one bud of a tree. The branch grown from that bud carries the mutation, but the rest of the tree does not. Which best explains this?
+**Q761.** A somatic (body cell) mutation occurs in one bud of a tree. The branch grown from that bud carries the mutation, but the rest of the tree does not. Which best explains this?
 <!-- id: bio12a3-asex-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6122,7 +6176,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The mutation was caused by pollen from another tree fertilising the bud
 - D. The branch has a different number of chromosomes from the rest of the tree
 
-**Q755.** In honeybees, drones (males) develop from unfertilised eggs, while workers (females) develop from fertilised eggs. Which statement about drones is correct?
+**Q762.** In honeybees, drones (males) develop from unfertilised eggs, while workers (females) develop from fertilised eggs. Which statement about drones is correct?
 <!-- id: bio12a3-asex-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6131,7 +6185,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They have two fathers, because they inherit genes from two separate eggs
 - D. They are haploid, with half the chromosome number of the females
 
-**Q756.** In somatic cell nuclear transfer, a cell from an adult animal's body is used to create a clone. Before the donor nucleus is inserted into an egg cell, what is removed from the egg?
+**Q763.** In somatic cell nuclear transfer, a cell from an adult animal's body is used to create a clone. Before the donor nucleus is inserted into an egg cell, what is removed from the egg?
 <!-- id: bio12a3-asex-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6140,7 +6194,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Its own nucleus
 - D. Its cell membrane
 
-**Q757.** A grafted apple tree is made by joining a shoot (scion) of one apple cultivar onto the root system (rootstock) of another. Which statement is correct?
+**Q764.** A grafted apple tree is made by joining a shoot (scion) of one apple cultivar onto the root system (rootstock) of another. Which statement is correct?
 <!-- id: bio12a3-asex-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6149,7 +6203,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Seeds from the grafted tree's apples will be genetically identical to the scion cultivar
 - D. Grafting is a form of sexual reproduction, because the two plants combine their gametes
 
-**Q758.** A hydra reproduces asexually by budding. A bud forms as a small outgrowth on the body wall. What is the genetic makeup of the bud compared with the parent hydra?
+**Q765.** A hydra reproduces asexually by budding. A bud forms as a small outgrowth on the body wall. What is the genetic makeup of the bud compared with the parent hydra?
 <!-- id: bio12a3-asex-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6158,7 +6212,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It has half the genes of the parent and half of a second hydra
 - D. It is identical only in its tentacles, because the rest is formed by fertilisation
 
-**Q759.** Which organism reproduces asexually by fragmentation, where a piece of its body breaks off and grows into a new individual?
+**Q766.** Which organism reproduces asexually by fragmentation, where a piece of its body breaks off and grows into a new individual?
 <!-- id: bio12a3-asex-20 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6167,7 +6221,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. A wheat plant
 - D. Spirogyra, a filamentous green alga
 
-**Q760.** A diploid plant has 14 chromosomes in each body cell. It reproduces asexually, and its offspring cells are formed by mitosis from body cells. How many chromosomes does each offspring cell have?
+**Q767.** A diploid plant has 14 chromosomes in each body cell. It reproduces asexually, and its offspring cells are formed by mitosis from body cells. How many chromosomes does each offspring cell have?
 <!-- id: bio12a3-asex-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6176,61 +6230,61 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 28
 - D. 21
 
-**Q761.** Describe the steps of micropropagation (tissue culture) of an orchid from a small piece of tissue, and explain why the plantlets produced are genetically identical. (3 marks)
+**Q768.** Describe the steps of micropropagation (tissue culture) of an orchid from a small piece of tissue, and explain why the plantlets produced are genetically identical. (3 marks)
 <!-- id: bio12a3-asex-22 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q762.** Define the term clone as it is used in asexual reproduction. (1 mark)
+**Q769.** Define the term clone as it is used in asexual reproduction. (1 mark)
 <!-- id: bio12a3-asex-23 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q763.** Potatoes are often propagated by planting pieces of tuber, each with at least one eye (bud). Explain why the resulting plants are genetically identical to the parent plant. (3 marks)
+**Q770.** Potatoes are often propagated by planting pieces of tuber, each with at least one eye (bud). Explain why the resulting plants are genetically identical to the parent plant. (3 marks)
 <!-- id: bio12a3-asex-24 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q764.** Explain why mutation is the only source of new genetic variation in a population of asexually reproducing organisms, and describe how a beneficial mutation can become common in such a population. (4 marks)
+**Q771.** Explain why mutation is the only source of new genetic variation in a population of asexually reproducing organisms, and describe how a beneficial mutation can become common in such a population. (4 marks)
 <!-- id: bio12a3-asex-25 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q765.** Kalanchoe daigremontiana produces small plantlets along the margins of its leaves. Each plantlet falls to the ground and roots. Describe how these plantlets form, and explain why they are genetically identical to the parent plant. (3 marks)
+**Q772.** Kalanchoe daigremontiana produces small plantlets along the margins of its leaves. Each plantlet falls to the ground and roots. Describe how these plantlets form, and explain why they are genetically identical to the parent plant. (3 marks)
 <!-- id: bio12a3-asex-26 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q766.** Liverworts produce small clusters of cells called gemmae in cup-shaped structures on the plant body. Explain why the production of gemmae is an example of asexual reproduction. (2 marks)
+**Q773.** Liverworts produce small clusters of cells called gemmae in cup-shaped structures on the plant body. Explain why the production of gemmae is an example of asexual reproduction. (2 marks)
 <!-- id: bio12a3-asex-27 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q767.** State one advantage and one disadvantage of using tissue culture, rather than seed, to propagate a rare plant variety with desirable traits. (2 marks)
+**Q774.** State one advantage and one disadvantage of using tissue culture, rather than seed, to propagate a rare plant variety with desirable traits. (2 marks)
 <!-- id: bio12a3-asex-28 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q768.** Define the term vegetative propagation. (1 mark)
+**Q775.** Define the term vegetative propagation. (1 mark)
 <!-- id: bio12a3-asex-29 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q769.** Sponges can reproduce asexually when a fragment breaks away from the parent. Describe how the fragment develops into a new sponge, and state its genetic relationship to the parent. (2 marks)
+**Q776.** Sponges can reproduce asexually when a fragment breaks away from the parent. Describe how the fragment develops into a new sponge, and state its genetic relationship to the parent. (2 marks)
 <!-- id: bio12a3-asex-30 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q770.** Strawberry plants reproduce both by runners (asexually) and by seeds (sexually). The main advantage of having both is that:
+**Q777.** Strawberry plants reproduce both by runners (asexually) and by seeds (sexually). The main advantage of having both is that:
 <!-- id: vce-bio12-as-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -6244,7 +6298,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Meiosis and variation*
 
-**Q771.** During which stage of meiosis does crossing over between non-sister chromatids of homologous chromosomes occur?
+**Q778.** During which stage of meiosis does crossing over between non-sister chromatids of homologous chromosomes occur?
 <!-- id: bio12a3-sex-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6253,7 +6307,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Anaphase II
 - D. Telophase II
 
-**Q772.** A species has a diploid number of 2n = 8. Ignoring crossing over, how many genetically different gametes can be produced by independent assortment alone?
+**Q779.** A species has a diploid number of 2n = 8. Ignoring crossing over, how many genetically different gametes can be produced by independent assortment alone?
 <!-- id: bio12a3-sex-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6262,7 +6316,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 16
 - D. 64
 
-**Q773.** Which event results in homologous chromosomes separating?
+**Q780.** Which event results in homologous chromosomes separating?
 <!-- id: bio12a3-sex-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6271,7 +6325,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Anaphase II of meiosis
 - D. Cytokinesis after telophase II
 
-**Q774.** Non-disjunction during meiosis I in a human produces gametes with abnormal chromosome numbers. If one of these gametes with 24 chromosomes is fertilised by a normal gamete, the zygote will have
+**Q781.** Non-disjunction during meiosis I in a human produces gametes with abnormal chromosome numbers. If one of these gametes with 24 chromosomes is fertilised by a normal gamete, the zygote will have
 <!-- id: bio12a3-sex-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6280,7 +6334,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 45 chromosomes (a monosomy)
 - D. 69 chromosomes (triploidy)
 
-**Q775.** Which list contains only sources of genetic variation produced by sexual reproduction?
+**Q782.** Which list contains only sources of genetic variation produced by sexual reproduction?
 <!-- id: bio12a3-sex-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6289,25 +6343,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Mitosis, random fertilisation, independent assortment
 - D. Cytokinesis, crossing over, DNA replication
 
-**Q776.** Explain how crossing over and independent assortment each increase genetic variation in gametes. (4 marks)
+**Q783.** Explain how crossing over and independent assortment each increase genetic variation in gametes. (4 marks)
 <!-- id: bio12a3-sex-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q777.** Explain why genetic diversity within a population is important for its long-term survival. Use an Australian example in your answer. (3 marks)
+**Q784.** Explain why genetic diversity within a population is important for its long-term survival. Use an Australian example in your answer. (3 marks)
 <!-- id: bio12a3-sex-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q778.** Compare meiosis I and meiosis II in terms of what separates and the ploidy of the cells produced. (3 marks)
+**Q785.** Compare meiosis I and meiosis II in terms of what separates and the ploidy of the cells produced. (3 marks)
 <!-- id: bio12a3-sex-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q779.** What are the chromosome numbers of a human sperm cell and a human body (somatic) cell?
+**Q786.** What are the chromosome numbers of a human sperm cell and a human body (somatic) cell?
 <!-- id: bio12a3-sex-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6316,7 +6370,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 23 and 23
 - D. 46 and 92
 
-**Q780.** A body cell of an organism with 2n = 6 divides by mitosis. How many chromosomes does each daughter cell contain?
+**Q787.** A body cell of an organism with 2n = 6 divides by mitosis. How many chromosomes does each daughter cell contain?
 <!-- id: bio12a3-sex-10 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6325,7 +6379,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 12
 
-**Q781.** Bacteria reproduce by binary fission. Which statement about the offspring is correct?
+**Q788.** Bacteria reproduce by binary fission. Which statement about the offspring is correct?
 <!-- id: bio12a3-sex-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6334,7 +6388,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They are genetically identical to the parent, apart from any new mutations
 - D. They are produced only after fertilisation between two bacteria
 
-**Q782.** Two parents each have 2n = 6. Ignoring crossing over, how many different zygotes can be formed when their gametes fuse at random?
+**Q789.** Two parents each have 2n = 6. Ignoring crossing over, how many different zygotes can be formed when their gametes fuse at random?
 <!-- id: bio12a3-sex-12 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6343,7 +6397,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 32
 - D. 64
 
-**Q783.** Which statement correctly compares oogenesis and spermatogenesis?
+**Q790.** Which statement correctly compares oogenesis and spermatogenesis?
 <!-- id: bio12a3-sex-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6352,7 +6406,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Oogenesis produces four functional ova, while spermatogenesis produces only one sperm
 - D. Polar bodies are a normal product of spermatogenesis, making each sperm smaller
 
-**Q784.** Which process is the ultimate source of new alleles in a population?
+**Q791.** Which process is the ultimate source of new alleles in a population?
 <!-- id: bio12a3-sex-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6361,7 +6415,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Independent assortment
 - D. Random fertilisation
 
-**Q785.** Cavendish bananas are propagated from suckers, so almost all plants in a plantation are genetically identical. What is the main risk to the crop?
+**Q792.** Cavendish bananas are propagated from suckers, so almost all plants in a plantation are genetically identical. What is the main risk to the crop?
 <!-- id: bio12a3-sex-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6370,7 +6424,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Each plant will produce gametes with half the normal chromosome number, reducing fruit yield
 - D. Random fertilisation will produce zygotes with too many chromosomes
 
-**Q786.** A gamete with 12 chromosomes fuses with another gamete with 12 chromosomes. What are the chromosome number and ploidy of the zygote?
+**Q793.** A gamete with 12 chromosomes fuses with another gamete with 12 chromosomes. What are the chromosome number and ploidy of the zygote?
 <!-- id: bio12a3-sex-16 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6379,7 +6433,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24, haploid
 - D. 24, diploid
 
-**Q787.** What is a pair of sister chromatids?
+**Q794.** What is a pair of sister chromatids?
 <!-- id: bio12a3-sex-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6388,7 +6442,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The two cells produced at the end of meiosis I
 - D. The two sex chromosomes in a human male
 
-**Q788.** What is genetic diversity within a population?
+**Q795.** What is genetic diversity within a population?
 <!-- id: bio12a3-sex-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6397,7 +6451,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The number of different species living in the same habitat
 - D. The number of chromosomes in each cell of the population members
 
-**Q789.** A human male has 47 chromosomes with an XXY karyotype (Klinefelter syndrome). What is the most likely cause?
+**Q796.** A human male has 47 chromosomes with an XXY karyotype (Klinefelter syndrome). What is the most likely cause?
 <!-- id: bio12a3-sex-19 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6406,7 +6460,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Non-disjunction of the sex chromosomes during meiosis in one parent, producing a gamete with two sex chromosomes
 - D. Failure of DNA replication in the egg before fertilisation
 
-**Q790.** A cell from an organism with 2n = 4 undergoes meiosis. How many chromosomes does each resulting cell contain?
+**Q797.** A cell from an organism with 2n = 4 undergoes meiosis. How many chromosomes does each resulting cell contain?
 <!-- id: bio12a3-sex-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6415,7 +6469,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 8
 
-**Q791.** A female mammal has 40 chromosomes in each somatic cell. How many chromosomes does a polar body formed during oogenesis contain?
+**Q798.** A female mammal has 40 chromosomes in each somatic cell. How many chromosomes does a polar body formed during oogenesis contain?
 <!-- id: bio12a3-sex-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6424,49 +6478,55 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 80
 
-**Q792.** Describe what happens at fertilisation and explain why it is needed to maintain the chromosome number of a species. (2 marks)
+**Q799.** Describe what happens at fertilisation and explain why it is needed to maintain the chromosome number of a species. (2 marks)
 <!-- id: bio12a3-sex-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q793.** Explain how non-disjunction in meiosis II differs from non-disjunction in meiosis I in the gametes it produces. (3 marks)
+**Q800.** Explain how non-disjunction in meiosis II differs from non-disjunction in meiosis I in the gametes it produces. (3 marks)
 <!-- id: bio12a3-sex-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q794.** Explain why a mutation in a gamete is more likely to affect future generations than a mutation in a body cell. (2 marks)
+**Q801.** Explain why a mutation in a gamete is more likely to affect future generations than a mutation in a body cell. (2 marks)
 <!-- id: bio12a3-sex-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q795.** Compare mitosis and meiosis in a diploid cell with respect to the number of divisions, the number and ploidy of the daughter cells, and the genetic identity of the daughter cells. (4 marks)
+**Q802.** Compare mitosis and meiosis in a diploid cell with respect to the number of divisions, the number and ploidy of the daughter cells, and the genetic identity of the daughter cells. (4 marks)
 <!-- id: bio12a3-sex-25 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q796.** Explain how the random union of gametes at fertilisation contributes to genetic variation in offspring. Use the number of possible gamete combinations in your answer. (3 marks)
+**Q803.** Explain how the random union of gametes at fertilisation contributes to genetic variation in offspring. Use the number of possible gamete combinations in your answer. (3 marks)
 <!-- id: bio12a3-sex-26 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q797.** State the number of chromatids that each chromosome contains at the start of anaphase I. (1 mark)
+**Q804.** State the number of chromatids that each chromosome contains at the start of anaphase I. (1 mark)
 <!-- id: bio12a3-sex-27 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q798.** Describe how the sex chromosomes determine the sex of a human offspring. (2 marks)
+**Q805.** Describe how the sex chromosomes determine the sex of a human offspring. (2 marks)
 <!-- id: bio12a3-sex-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q799.** Which process does NOT increase genetic variation among offspring?
+**Q806.** A population of 40 mountain pygmy-possums has low genetic diversity. Explain two reasons why this puts the population at risk. (4 marks)
+<!-- id: bio12a3-sex-29 -->
+*Info: Application · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q807.** Which process does NOT increase genetic variation among offspring?
 <!-- id: vce-bio12-sr2-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -6480,7 +6540,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Asexual reproduction*
 
-**Q800.** In somatic cell nuclear transfer (SCNT), the nucleus from a somatic cell of the animal to be cloned is inserted into
+**Q808.** In somatic cell nuclear transfer (SCNT), the nucleus from a somatic cell of the animal to be cloned is inserted into
 <!-- id: bio12a3-clone-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6489,7 +6549,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a fertilised zygote that still contains its own nucleus
 - D. a stem cell taken from bone marrow
 
-**Q801.** Dolly the sheep was produced by SCNT using a nucleus from a Finn Dorset ewe's udder cell, an egg from a Scottish Blackface ewe, and a Scottish Blackface surrogate mother. Dolly's nuclear DNA was identical to that of
+**Q809.** Dolly the sheep was produced by SCNT using a nucleus from a Finn Dorset ewe's udder cell, an egg from a Scottish Blackface ewe, and a Scottish Blackface surrogate mother. Dolly's nuclear DNA was identical to that of
 <!-- id: bio12a3-clone-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6498,7 +6558,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the Finn Dorset nucleus donor
 - D. a combination of all three sheep
 
-**Q802.** Embryo splitting involves separating cells from an early embryo to produce several embryos that are implanted into surrogates. The offspring produced are
+**Q810.** Embryo splitting involves separating cells from an early embryo to produce several embryos that are implanted into surrogates. The offspring produced are
 <!-- id: bio12a3-clone-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6507,7 +6567,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. genetically identical to the father only
 - D. all genetically different from each other
 
-**Q803.** Plant tissue culture (micropropagation) is used to produce large numbers of a rare orchid. Which statement is correct?
+**Q811.** Plant tissue culture (micropropagation) is used to produce large numbers of a rare orchid. Which statement is correct?
 <!-- id: bio12a3-clone-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6516,7 +6576,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The technique requires pollination and seed formation
 - D. The plantlets are haploid because they come from meristem cells
 
-**Q804.** Which is the most significant biological concern about using reproductive cloning to conserve an endangered species?
+**Q812.** Which is the most significant biological concern about using reproductive cloning to conserve an endangered species?
 <!-- id: bio12a3-clone-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6525,25 +6585,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Cloned animals always have shorter lifespans than the donor
 - D. Cloning changes the species' chromosome number
 
-**Q805.** Outline the steps of somatic cell nuclear transfer to produce a cloned cow. (4 marks)
+**Q813.** Outline the steps of somatic cell nuclear transfer to produce a cloned cow. (4 marks)
 <!-- id: bio12a3-clone-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q806.** A cloned cat was found to have a different coat pattern from the cat that donated the nucleus. Suggest two reasons why a clone may not look exactly like its nuclear donor. (2 marks)
+**Q814.** A cloned cat was found to have a different coat pattern from the cat that donated the nucleus. Suggest two reasons why a clone may not look exactly like its nuclear donor. (2 marks)
 <!-- id: bio12a3-clone-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q807.** Evaluate the use of reproductive cloning in agriculture, giving one benefit and one risk. (2 marks)
+**Q815.** Evaluate the use of reproductive cloning in agriculture, giving one benefit and one risk. (2 marks)
 <!-- id: bio12a3-clone-8 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q808.** In somatic cell nuclear transfer (SCNT), the mitochondrial DNA of the cloned embryo comes from which source?
+**Q816.** In somatic cell nuclear transfer (SCNT), the mitochondrial DNA of the cloned embryo comes from which source?
 <!-- id: bio12a3-clone-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6552,7 +6612,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the cytoplasm of the egg donor, which is not removed when the egg nucleus is removed
 - D. the sperm donor, because fertilisation takes place
 
-**Q809.** After a donor nucleus is placed in an enucleated egg, the reconstructed cell is given an electric pulse or chemicals. What is the purpose of this step?
+**Q817.** After a donor nucleus is placed in an enucleated egg, the reconstructed cell is given an electric pulse or chemicals. What is the purpose of this step?
 <!-- id: bio12a3-clone-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6561,7 +6621,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. to cause meiosis so that the chromosome number is halved
 - D. to fuse the egg with a sperm cell so that it is fertilised
 
-**Q810.** In SCNT, the donor nucleus must be reprogrammed. What does this mean?
+**Q818.** In SCNT, the donor nucleus must be reprogrammed. What does this mean?
 <!-- id: bio12a3-clone-11 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6570,7 +6630,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the donor cell's chromosomes are halved by meiosis before transfer
 - D. the egg cytoplasm switches on genes that were silenced during differentiation, so the nucleus can direct development of a whole organism
 
-**Q811.** Which statement correctly compares embryo splitting with somatic cell nuclear transfer (SCNT)?
+**Q819.** Which statement correctly compares embryo splitting with somatic cell nuclear transfer (SCNT)?
 <!-- id: bio12a3-clone-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6579,7 +6639,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. embryo splitting requires an enucleated egg, whereas SCNT does not
 - D. both produce offspring that are genetically identical to the surrogate mother
 
-**Q812.** Which plant tissue is most often used as the explant in micropropagation, and why?
+**Q820.** Which plant tissue is most often used as the explant in micropropagation, and why?
 <!-- id: bio12a3-clone-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6588,7 +6648,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. pollen grains, because they are haploid and easy to sterilise
 - D. root hairs, because they live for a long time
 
-**Q813.** In plant tissue culture, a medium with a high cytokinin to auxin ratio tends to promote which outcome?
+**Q821.** In plant tissue culture, a medium with a high cytokinin to auxin ratio tends to promote which outcome?
 <!-- id: bio12a3-clone-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6597,7 +6657,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. seed formation
 - D. leaf abscission
 
-**Q814.** Most attempts at SCNT fail or produce abnormal embryos. What is the most likely biological reason?
+**Q822.** Most attempts at SCNT fail or produce abnormal embryos. What is the most likely biological reason?
 <!-- id: bio12a3-clone-15 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6606,7 +6666,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all the donor cell's chromosomes carry faulty alleles from the egg
 - D. the donor nucleus is not fully reprogrammed, so development is abnormal or stops early
 
-**Q815.** A bull is cloned by SCNT, using a body cell from the bull and an enucleated egg from a different cow. Which statement about the sex of the clone is correct?
+**Q823.** A bull is cloned by SCNT, using a body cell from the bull and an enucleated egg from a different cow. Which statement about the sex of the clone is correct?
 <!-- id: bio12a3-clone-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6615,7 +6675,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the clone's sex matches the nucleus donor, because the sex chromosomes are in the nucleus
 - D. the clone's sex matches the egg donor, because the egg determines sex
 
-**Q816.** Each explant produces 3 new plantlets in each subculture cycle, and every plantlet is subcultured in the next cycle. Starting with 1 explant, how many plantlets are produced after 4 subculture cycles?
+**Q824.** Each explant produces 3 new plantlets in each subculture cycle, and every plantlet is subcultured in the next cycle. Starting with 1 explant, how many plantlets are produced after 4 subculture cycles?
 <!-- id: bio12a3-clone-17 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6624,7 +6684,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 81
 - D. 64
 
-**Q817.** Which is a disadvantage of plant tissue culture for producing many plants?
+**Q825.** Which is a disadvantage of plant tissue culture for producing many plants?
 <!-- id: bio12a3-clone-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6633,7 +6693,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. it cannot produce more than one plant from a single leaf
 - D. repeated subculturing can cause mutations, leading to variation among the plantlets
 
-**Q818.** Which natural process gives the most similar result to plant tissue culture?
+**Q826.** Which natural process gives the most similar result to plant tissue culture?
 <!-- id: bio12a3-clone-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6642,7 +6702,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. wind dispersal of seeds from a flower
 - D. meiosis in the anthers, which produces haploid pollen
 
-**Q819.** A cow's body cell has 60 chromosomes. How many chromosomes does the embryo produced by SCNT contain?
+**Q827.** A cow's body cell has 60 chromosomes. How many chromosomes does the embryo produced by SCNT contain?
 <!-- id: bio12a3-clone-20 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6651,55 +6711,55 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 90
 - D. 120
 
-**Q820.** Explain why cells from an early embryo can be separated to produce several complete embryos. (2 marks)
+**Q828.** Explain why cells from an early embryo can be separated to produce several complete embryos. (2 marks)
 <!-- id: bio12a3-clone-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q821.** Explain why explants are grown in sterile conditions in plant tissue culture. (2 marks)
+**Q829.** Explain why explants are grown in sterile conditions in plant tissue culture. (2 marks)
 <!-- id: bio12a3-clone-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q822.** Describe how scientists could confirm that a cloned animal is genetically identical in nuclear DNA to its nucleus donor. (3 marks)
+**Q830.** Describe how scientists could confirm that a cloned animal is genetically identical in nuclear DNA to its nucleus donor. (3 marks)
 <!-- id: bio12a3-clone-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q823.** Explain why embryo splitting can produce only a limited number of viable offspring. (2 marks)
+**Q831.** Explain why embryo splitting can produce only a limited number of viable offspring. (2 marks)
 <!-- id: bio12a3-clone-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q824.** Compare micropropagation with SCNT in terms of the cells or tissues used, the conditions for growth, and the genetic outcome. (4 marks)
+**Q832.** Compare micropropagation with SCNT in terms of the cells or tissues used, the conditions for growth, and the genetic outcome. (4 marks)
 <!-- id: bio12a3-clone-25 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q825.** Describe two welfare concerns about reproductive cloning of livestock. (2 marks)
+**Q833.** Describe two welfare concerns about reproductive cloning of livestock. (2 marks)
 <!-- id: bio12a3-clone-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q826.** In a cloning trial, 250 SCNT embryos were transferred into surrogate mothers and 12 calves were born alive. Calculate the percentage of transferred embryos that produced a live calf. Show your working. (2 marks)
+**Q834.** In a cloning trial, 250 SCNT embryos were transferred into surrogate mothers and 12 calves were born alive. Calculate the percentage of transferred embryos that produced a live calf. Show your working. (2 marks)
 <!-- id: bio12a3-clone-27 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q827.** Explain why a harmful mutation in the nuclear DNA of a donor cell could affect many individuals if that cell is cloned. (2 marks)
+**Q835.** Explain why a harmful mutation in the nuclear DNA of a donor cell could affect many individuals if that cell is cloned. (2 marks)
 <!-- id: bio12a3-clone-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q828.** Dolly the sheep was made by putting the nucleus of an udder cell from sheep A into an enucleated egg from sheep B, then implanting the embryo into sheep C. Dolly's nuclear DNA matches:
+**Q836.** Dolly the sheep was made by putting the nucleus of an udder cell from sheep A into an enucleated egg from sheep B, then implanting the embryo into sheep C. Dolly's nuclear DNA matches:
 <!-- id: vce-bio12-rc-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -6713,7 +6773,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: none*
 
-**Q829.** Which of the following is a behavioural adaptation?
+**Q837.** Which of the following is a behavioural adaptation?
 <!-- id: bio12a3-adapt-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6722,7 +6782,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Concentrated urine produced by a hopping mouse
 - D. The sunken stomata of a Banksia leaf
 
-**Q830.** A desert mammal has a small surface area to volume ratio relative to a similar species living in a cooler habitat. Which statement about this feature is correct?
+**Q838.** A desert mammal has a small surface area to volume ratio relative to a similar species living in a cooler habitat. Which statement about this feature is correct?
 <!-- id: bio12a3-adapt-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6731,7 +6791,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is a structural adaptation that reduces heat gain from the environment and water loss
 - D. It is a physiological adaptation that increases evaporative cooling
 
-**Q831.** Which pair correctly matches a hydrophyte (aquatic plant) adaptation with its function?
+**Q839.** Which pair correctly matches a hydrophyte (aquatic plant) adaptation with its function?
 <!-- id: bio12a3-adapt-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6740,7 +6800,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Extensive deep root system - reaches groundwater
 - D. Sunken stomata - traps humid air
 
-**Q832.** Many desert ectotherms enter a dormant state with lowered metabolic rate during hot, dry periods. This is called
+**Q840.** Many desert ectotherms enter a dormant state with lowered metabolic rate during hot, dry periods. This is called
 <!-- id: bio12a3-adapt-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6749,7 +6809,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. torpor in winter only
 - D. migration
 
-**Q833.** A student lists the following features of a plant: (1) leaves reduced to spines, (2) CAM photosynthesis with stomata open at night, (3) shallow, widespread roots. Which features are physiological adaptations?
+**Q841.** A student lists the following features of a plant: (1) leaves reduced to spines, (2) CAM photosynthesis with stomata open at night, (3) shallow, widespread roots. Which features are physiological adaptations?
 <!-- id: bio12a3-adapt-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6758,25 +6818,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1 and 3
 - D. 2 and 3
 
-**Q834.** Explain the difference between structural, physiological and behavioural adaptations, giving one example of each from an Australian animal. (3 marks)
+**Q842.** Explain the difference between structural, physiological and behavioural adaptations, giving one example of each from an Australian animal. (3 marks)
 <!-- id: bio12a3-adapt-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q835.** Describe two structural adaptations of xerophytic plants and explain how each reduces water loss. (4 marks)
+**Q843.** Describe two structural adaptations of xerophytic plants and explain how each reduces water loss. (4 marks)
 <!-- id: bio12a3-adapt-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q836.** In an investigation, the ear length of rabbit populations was measured at different latitudes in Australia. Rabbits in the hot, arid north had longer ears on average than rabbits in cooler southern regions. Propose an explanation for this pattern. (2 marks)
+**Q844.** In an investigation, the ear length of rabbit populations was measured at different latitudes in Australia. Rabbits in the hot, arid north had longer ears on average than rabbits in cooler southern regions. Propose an explanation for this pattern. (2 marks)
 <!-- id: bio12a3-adapt-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q837.** Which of the following is a physiological adaptation?
+**Q845.** Which of the following is a physiological adaptation?
 <!-- id: bio12a3-adapt-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6785,7 +6845,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Long, narrow leaves covered in a dense layer of hairs
 - D. A desert lizard burrowing underground during the hottest hours
 
-**Q838.** A bird living in a cold alpine environment has feathers that trap a layer of warm air close to its skin. This feature is best classified as
+**Q846.** A bird living in a cold alpine environment has feathers that trap a layer of warm air close to its skin. This feature is best classified as
 <!-- id: bio12a3-adapt-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6794,7 +6854,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. behavioural
 - D. biochemical
 
-**Q839.** A meerkat group posts a sentry that gives a warning call when a hawk approaches, while the rest of the group keeps foraging. Which statement about the sentry is correct?
+**Q847.** A meerkat group posts a sentry that gives a warning call when a hawk approaches, while the rest of the group keeps foraging. Which statement about the sentry is correct?
 <!-- id: bio12a3-adapt-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6803,7 +6863,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is a behavioural adaptation that reduces the risk of predation for the group
 - D. It is a physiological adaptation that releases a chemical warning
 
-**Q840.** Two cube-shaped models of an animal have sides of 2 cm and 4 cm. Which statement about surface area to volume ratio is correct?
+**Q848.** Two cube-shaped models of an animal have sides of 2 cm and 4 cm. Which statement about surface area to volume ratio is correct?
 <!-- id: bio12a3-adapt-12 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6812,7 +6872,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The 2 cm cube has a ratio of 1.5 cm⁻¹ and the 4 cm cube has a ratio of 3 cm⁻¹
 - D. The 4 cm cube has the smaller ratio, at 1.5 cm⁻¹, which is half the 3 cm⁻¹ of the 2 cm cube
 
-**Q841.** Which statement correctly describes the function of the thick, corky bark of a eucalypt trunk?
+**Q849.** Which statement correctly describes the function of the thick, corky bark of a eucalypt trunk?
 <!-- id: bio12a3-adapt-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6821,7 +6881,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It absorbs carbon dioxide for photosynthesis
 - D. It produces hormones that control the timing of flowering
 
-**Q842.** Desert mammals lose a large amount of water in exhaled breath. Which structural feature helps reduce this loss?
+**Q850.** Desert mammals lose a large amount of water in exhaled breath. Which structural feature helps reduce this loss?
 <!-- id: bio12a3-adapt-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6830,7 +6890,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Large lungs with a high breathing rate to take in more oxygen
 - D. Sweat glands spread over the whole body surface
 
-**Q843.** Mangroves growing in waterlogged, low-oxygen mud produce aerial roots called pneumatophores. What is their main function?
+**Q851.** Mangroves growing in waterlogged, low-oxygen mud produce aerial roots called pneumatophores. What is their main function?
 <!-- id: bio12a3-adapt-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6839,7 +6899,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. They project above the mud and take in oxygen for the submerged roots
 - D. They absorb water from the mud only at night
 
-**Q844.** Many desert birds move long distances to areas where rain has recently fallen, because rainfall in these regions is unpredictable. This movement is best classified as
+**Q852.** Many desert birds move long distances to areas where rain has recently fallen, because rainfall in these regions is unpredictable. This movement is best classified as
 <!-- id: bio12a3-adapt-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6848,7 +6908,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. reproductive
 - D. behavioural
 
-**Q845.** A seed-eating bird has a short, thick, cone-shaped beak. Which statement about this feature is correct?
+**Q853.** A seed-eating bird has a short, thick, cone-shaped beak. Which statement about this feature is correct?
 <!-- id: bio12a3-adapt-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6857,7 +6917,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is a structural adaptation that lets the bird crack and husk hard seeds
 - D. It is a structural adaptation that stores water for use during dry periods
 
-**Q846.** Which of the following is a physiological adaptation to cold?
+**Q854.** Which of the following is a physiological adaptation to cold?
 <!-- id: bio12a3-adapt-18 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6866,7 +6926,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Growing a dense, insulating coat of fur
 - D. Migrating to a warmer latitude in autumn
 
-**Q847.** Seabirds drink seawater and must remove the excess salt. Which feature achieves this?
+**Q855.** Seabirds drink seawater and must remove the excess salt. Which feature achieves this?
 <!-- id: bio12a3-adapt-19 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6875,7 +6935,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Feeding only on prey that contains no salt
 - D. A large stomach that stores seawater for later use
 
-**Q848.** A small nocturnal rodent in an arid zone restricts its foraging to the hours after sunset, when the air is cooler. This is best described as
+**Q856.** A small nocturnal rodent in an arid zone restricts its foraging to the hours after sunset, when the air is cooler. This is best described as
 <!-- id: bio12a3-adapt-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6884,7 +6944,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a physiological adaptation that increases its tolerance of heat
 - D. a behavioural adaptation that reduces heat stress
 
-**Q849.** During drought, many eucalypts close their stomata around midday to reduce water loss. This response is best classified as
+**Q857.** During drought, many eucalypts close their stomata around midday to reduce water loss. This response is best classified as
 <!-- id: bio12a3-adapt-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6893,7 +6953,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. physiological, because it is a regulated internal process
 - D. reproductive, because it limits flowering during drought
 
-**Q850.** A bird living in a dry environment excretes uric acid, a paste-like waste, instead of urea. A student calls this a structural adaptation. Which correction is best?
+**Q858.** A bird living in a dry environment excretes uric acid, a paste-like waste, instead of urea. A student calls this a structural adaptation. Which correction is best?
 <!-- id: bio12a3-adapt-22 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -6902,55 +6962,55 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is still structural, because the kidneys are body organs
 - D. It is not an adaptation, because it does not involve any physical feature
 
-**Q851.** Define a behavioural adaptation and give one example from an Australian animal. (2 marks)
+**Q859.** Define a behavioural adaptation and give one example from an Australian animal. (2 marks)
 <!-- id: bio12a3-adapt-23 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q852.** Classify the thick, hard exoskeleton of a crab as a structural or physiological adaptation. (1 mark)
+**Q860.** Classify the thick, hard exoskeleton of a crab as a structural or physiological adaptation. (1 mark)
 <!-- id: bio12a3-adapt-24 -->
 *Info: Conceptual · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q853.** Explain how a pale, reflective coat helps a desert mammal reduce heat gain from the environment. (3 marks)
+**Q861.** Explain how a pale, reflective coat helps a desert mammal reduce heat gain from the environment. (3 marks)
 <!-- id: bio12a3-adapt-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q854.** Describe two physiological adaptations that help a small mammal in an alpine environment conserve body heat, and explain how each works. (4 marks)
+**Q862.** Describe two physiological adaptations that help a small mammal in an alpine environment conserve body heat, and explain how each works. (4 marks)
 <!-- id: bio12a3-adapt-26 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q855.** Explain how sweating cools the human body, using the idea of latent heat. (2 marks)
+**Q863.** Explain how sweating cools the human body, using the idea of latent heat. (2 marks)
 <!-- id: bio12a3-adapt-27 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q856.** Describe two behavioural adaptations that help a small mammal survive a cold winter, and explain how each works. (4 marks)
+**Q864.** Describe two behavioural adaptations that help a small mammal survive a cold winter, and explain how each works. (4 marks)
 <!-- id: bio12a3-adapt-28 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q857.** Explain why a leaf from a plant in a shaded rainforest understorey is typically larger and thinner than a leaf from a plant in an exposed, dry habitat. (3 marks)
+**Q865.** Explain why a leaf from a plant in a shaded rainforest understorey is typically larger and thinner than a leaf from a plant in an exposed, dry habitat. (3 marks)
 <!-- id: bio12a3-adapt-29 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q858.** Give one example of a physiological adaptation that a marine fish uses to maintain its salt balance. (1 mark)
+**Q866.** Give one example of a physiological adaptation that a marine fish uses to maintain its salt balance. (1 mark)
 <!-- id: bio12a3-adapt-30 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q859.** Which is a physiological adaptation?
+**Q867.** Which is a physiological adaptation?
 <!-- id: vce-bio12-sa-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -6964,7 +7024,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Structural, physiological and behavioural adaptations*
 
-**Q860.** Many Australian plants, such as some Banksia species, have serotinous fruits that stay closed until exposed to heat. The main advantage of this adaptation is that
+**Q868.** Many Australian plants, such as some Banksia species, have serotinous fruits that stay closed until exposed to heat. The main advantage of this adaptation is that
 <!-- id: bio12a3-aus-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6973,7 +7033,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. seeds can only germinate in very cold conditions
 - D. the plant avoids being burnt in a fire
 
-**Q861.** After bushfire, many eucalypts produce new shoots from buds protected beneath thick bark along their trunks. These are called
+**Q869.** After bushfire, many eucalypts produce new shoots from buds protected beneath thick bark along their trunks. These are called
 <!-- id: bio12a3-aus-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6982,7 +7042,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. proteoid roots
 - D. stolons
 
-**Q862.** The spinifex hopping mouse can survive in the Australian desert without drinking water. Which combination of adaptations best explains this?
+**Q870.** The spinifex hopping mouse can survive in the Australian desert without drinking water. Which combination of adaptations best explains this?
 <!-- id: bio12a3-aus-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -6991,7 +7051,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It has a large body and thick fur to retain water
 - D. It hibernates through summer
 
-**Q863.** Many Australian soils are low in phosphorus. Plants in the family Proteaceae (e.g. Banksia, Hakea) are adapted to these soils by producing
+**Q871.** Many Australian soils are low in phosphorus. Plants in the family Proteaceae (e.g. Banksia, Hakea) are adapted to these soils by producing
 <!-- id: bio12a3-aus-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7000,7 +7060,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. pneumatophores that take in oxygen
 - D. leaves with very large surface areas
 
-**Q864.** The thorny devil (Moloch horridus) lives in arid central Australia. Grooves between its scales draw water by capillary action towards its mouth. This adaptation is best classified as
+**Q872.** The thorny devil (Moloch horridus) lives in arid central Australia. Grooves between its scales draw water by capillary action towards its mouth. This adaptation is best classified as
 <!-- id: bio12a3-aus-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7009,25 +7069,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. physiological only
 - D. an example of aestivation
 
-**Q865.** Red kangaroos live in hot, arid regions of Australia. Describe three adaptations (at least one structural, one physiological and one behavioural) that help red kangaroos survive heat and water shortage. (3 marks)
+**Q873.** Red kangaroos live in hot, arid regions of Australia. Describe three adaptations (at least one structural, one physiological and one behavioural) that help red kangaroos survive heat and water shortage. (3 marks)
 <!-- id: bio12a3-aus-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q866.** Explain how hopping is an energy-efficient form of movement for kangaroos in arid environments where food is sparse. (2 marks)
+**Q874.** Explain how hopping is an energy-efficient form of movement for kangaroos in arid environments where food is sparse. (2 marks)
 <!-- id: bio12a3-aus-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q867.** Eucalyptus leaves often hang vertically and have a thick waxy cuticle. Explain how these features help eucalypts survive in hot, dry Australian environments. (2 marks)
+**Q875.** Eucalyptus leaves often hang vertically and have a thick waxy cuticle. Explain how these features help eucalypts survive in hot, dry Australian environments. (2 marks)
 <!-- id: bio12a3-aus-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q868.** The platypus hunts for invertebrates on river beds with its eyes, ears and nostrils closed. It locates its prey mainly using
+**Q876.** The platypus hunts for invertebrates on river beds with its eyes, ears and nostrils closed. It locates its prey mainly using
 <!-- id: bio12a3-aus-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7036,7 +7096,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a lateral line of sensory organs along its body
 - D. smell through its nostrils, which stay open underwater
 
-**Q869.** Grey mangroves (Avicennia marina) grow in salty tidal mud, where salt builds up in their tissues. They get rid of excess salt mainly by
+**Q877.** Grey mangroves (Avicennia marina) grow in salty tidal mud, where salt builds up in their tissues. They get rid of excess salt mainly by
 <!-- id: bio12a3-aus-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7045,7 +7105,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. secreting salt through salt glands on their leaves, where it crystallises and is shed
 - D. opening their stomata only at night so that salt cannot enter
 
-**Q870.** The water-holding frog (Cyclorana platycephala) survives long dry periods in inland Australia. The water it needs during this time is stored in its
+**Q878.** The water-holding frog (Cyclorana platycephala) survives long dry periods in inland Australia. The water it needs during this time is stored in its
 <!-- id: bio12a3-aus-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7054,7 +7114,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. gall bladder
 - D. urinary bladder
 
-**Q871.** Many annual wildflowers in the arid interior survive dry years as dormant seeds, germinating only after heavy rain. The main advantage of this strategy is that
+**Q879.** Many annual wildflowers in the arid interior survive dry years as dormant seeds, germinating only after heavy rain. The main advantage of this strategy is that
 <!-- id: bio12a3-aus-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7063,7 +7123,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the adult plants store water in their seed coats, which then germinate when needed
 - D. seeds are dispersed by wind during drought, when the ground is bare
 
-**Q872.** Cushion plants in the alpine areas of the Australian Alps grow as low, dense mounds close to the ground. Compared with taller plants nearby, the cushion is most likely to be
+**Q880.** Cushion plants in the alpine areas of the Australian Alps grow as low, dense mounds close to the ground. Compared with taller plants nearby, the cushion is most likely to be
 <!-- id: bio12a3-aus-13 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7072,7 +7132,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. warmer and less windy, which reduces heat loss and water loss
 - D. dispersed further from the parent plant by strong winds
 
-**Q873.** Many leaves of Australian rainforest trees have a pointed tip, called a drip tip. The function of this tip is to
+**Q881.** Many leaves of Australian rainforest trees have a pointed tip, called a drip tip. The function of this tip is to
 <!-- id: bio12a3-aus-14 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7081,7 +7141,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. close the stomata at the tip, reducing transpiration
 - D. shed rainwater quickly, so the leaf dries and fungi and algae cannot grow on it
 
-**Q874.** The Queensland lungfish (Neoceratodus forsteri) lives in slow, shallow waterholes that can become low in dissolved oxygen. It can survive these conditions because it
+**Q882.** The Queensland lungfish (Neoceratodus forsteri) lives in slow, shallow waterholes that can become low in dissolved oxygen. It can survive these conditions because it
 <!-- id: bio12a3-aus-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7090,7 +7150,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. extracts oxygen from air through its gills while out of the water
 - D. stores oxygen in its swim bladder for later use
 
-**Q875.** Bearded dragons are reptiles that live in arid central Australia. Each morning they bask on rocks to warm their bodies before becoming active. Basking is best classified as
+**Q883.** Bearded dragons are reptiles that live in arid central Australia. Each morning they bask on rocks to warm their bodies before becoming active. Basking is best classified as
 <!-- id: bio12a3-aus-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7099,7 +7159,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a behavioural adaptation for regulating body temperature
 - D. a reproductive adaptation that increases mating success
 
-**Q876.** Echidnas are covered in sharp, pointed spines. These spines are best described as
+**Q884.** Echidnas are covered in sharp, pointed spines. These spines are best described as
 <!-- id: bio12a3-aus-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7108,7 +7168,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. modified feathers, like those of birds
 - D. modified claws that have grown along the back
 
-**Q877.** Many Australian native legumes, such as wattles (Acacia), grow in nitrogen-poor soils. Their roots form nodules containing bacteria that allow the plant to
+**Q885.** Many Australian native legumes, such as wattles (Acacia), grow in nitrogen-poor soils. Their roots form nodules containing bacteria that allow the plant to
 <!-- id: bio12a3-aus-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7117,7 +7177,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. produce nitrogen gas that the plant uses to make chlorophyll
 - D. convert nitrogen gas (N₂) from the air into ammonia that the plant can use
 
-**Q878.** Bogong moths migrate each spring from inland plains to cool caves in the Australian Alps, where they rest through the hot summer. The main advantage of this behaviour is that the moths
+**Q886.** Bogong moths migrate each spring from inland plains to cool caves in the Australian Alps, where they rest through the hot summer. The main advantage of this behaviour is that the moths
 <!-- id: bio12a3-aus-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7126,7 +7186,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. grow faster in the cool conditions, so they reach adult size sooner
 - D. avoid predators that are active only in winter
 
-**Q879.** A small desert rodent is 5 cm long and a larger rodent of the same body shape is 15 cm long. Compared with the larger rodent, the small rodent has a surface area to volume ratio that is
+**Q887.** A small desert rodent is 5 cm long and a larger rodent of the same body shape is 15 cm long. Compared with the larger rodent, the small rodent has a surface area to volume ratio that is
 <!-- id: bio12a3-aus-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7135,55 +7195,55 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. one-third as great
 - D. 27 times greater
 
-**Q880.** Koalas feed almost entirely on eucalyptus leaves, which are low in energy and protein and contain toxic compounds. Describe one structural and one behavioural adaptation that help koalas cope with this diet. (2 marks)
+**Q888.** Koalas feed almost entirely on eucalyptus leaves, which are low in energy and protein and contain toxic compounds. Describe one structural and one behavioural adaptation that help koalas cope with this diet. (2 marks)
 <!-- id: bio12a3-aus-21 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q881.** Classify each of the following as structural, physiological or behavioural: (i) the nomadic movement of emus to areas that have recently received rain; (ii) the dense, waterproof fur of the platypus. (2 marks)
+**Q889.** Classify each of the following as structural, physiological or behavioural: (i) the nomadic movement of emus to areas that have recently received rain; (ii) the dense, waterproof fur of the platypus. (2 marks)
 <!-- id: bio12a3-aus-22 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q882.** The sugar glider is a nocturnal marsupial of eucalypt forests with a gliding membrane (patagium) stretched between its front and back legs. Explain how gliding helps the sugar glider find food in forests where food resources are patchy. (3 marks)
+**Q890.** The sugar glider is a nocturnal marsupial of eucalypt forests with a gliding membrane (patagium) stretched between its front and back legs. Explain how gliding helps the sugar glider find food in forests where food resources are patchy. (3 marks)
 <!-- id: bio12a3-aus-23 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q883.** Some Australian skinks that live in cold alpine regions give birth to live young instead of laying eggs. Explain how this reproductive strategy helps the young survive in a cold environment. (2 marks)
+**Q891.** Some Australian skinks that live in cold alpine regions give birth to live young instead of laying eggs. Explain how this reproductive strategy helps the young survive in a cold environment. (2 marks)
 <!-- id: bio12a3-aus-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q884.** Define the term ectotherm. (1 mark)
+**Q892.** Define the term ectotherm. (1 mark)
 <!-- id: bio12a3-aus-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q885.** Describe three adaptations of the saltwater crocodile (Crocodylus porosus) that help it survive in tropical northern Australian wetlands and coasts, and classify each as structural, physiological or behavioural. (3 marks)
+**Q893.** Describe three adaptations of the saltwater crocodile (Crocodylus porosus) that help it survive in tropical northern Australian wetlands and coasts, and classify each as structural, physiological or behavioural. (3 marks)
 <!-- id: bio12a3-aus-26 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q886.** Pigface (Carpobrotus) is a succulent groundcover that grows on sand dunes along the Australian coast. Describe four features of pigface that help it survive in hot, dry, windy coastal conditions. (4 marks)
+**Q894.** Pigface (Carpobrotus) is a succulent groundcover that grows on sand dunes along the Australian coast. Describe four features of pigface that help it survive in hot, dry, windy coastal conditions. (4 marks)
 <!-- id: bio12a3-aus-27 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q887.** Describe how the water-holding frog's cocoon helps it survive a long dry period in inland Australia. (2 marks)
+**Q895.** Describe how the water-holding frog's cocoon helps it survive a long dry period in inland Australia. (2 marks)
 <!-- id: bio12a3-aus-28 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q888.** Some desert shrubs have silvery, hairy leaves. The hairs reflect sunlight and trap a layer of humid air against the leaf surface. These features are best classified as
+**Q896.** Some desert shrubs have silvery, hairy leaves. The hairs reflect sunlight and trap a layer of humid air against the leaf surface. These features are best classified as
 <!-- id: bio12a3-aus-29 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7192,7 +7252,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. structural
 - D. behavioural
 
-**Q889.** The greater bilby of arid central Australia has large ears with many blood vessels close to the skin. The main function of these ears is most likely to
+**Q897.** The greater bilby of arid central Australia has large ears with many blood vessels close to the skin. The main function of these ears is most likely to
 <!-- id: bio12a3-aus-30 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7201,13 +7261,13 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. store water in the blood vessels of the ears during dry periods
 - D. display the ears to attract mates, as in many other mammals
 
-**Q890.** Explain how torpor helps the mountain pygmy-possum survive alpine winters when food is scarce. (2 marks)
+**Q898.** Explain how torpor helps the mountain pygmy-possum survive alpine winters when food is scarce. (2 marks)
 <!-- id: bio12a3-aus-31 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q891.** Some Banksia species release their seeds mainly after a fire. This is an advantage because:
+**Q899.** Some Banksia species release their seeds mainly after a fire. This is an advantage because:
 <!-- id: vce-bio12-au-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -7221,7 +7281,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Food chains and food webs*
 
-**Q892.** A keystone species is best defined as a species that
+**Q900.** A keystone species is best defined as a species that
 <!-- id: bio12a3-inter-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7230,7 +7290,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. is always the top predator in a food web
 - D. is found only in one ecosystem
 
-**Q893.** Clownfish live among the stinging tentacles of sea anemones, gaining protection, while the anemone gains nutrients from clownfish waste and protection from some predators. This relationship is an example of
+**Q901.** Clownfish live among the stinging tentacles of sea anemones, gaining protection, while the anemone gains nutrients from clownfish waste and protection from some predators. This relationship is an example of
 <!-- id: bio12a3-inter-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7239,7 +7299,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mutualism
 - D. amensalism
 
-**Q894.** In south-eastern Australian kelp forests, removing a predator of sea urchins led to a large increase in sea urchin numbers and the loss of most kelp. This chain of effects is best described as
+**Q902.** In south-eastern Australian kelp forests, removing a predator of sea urchins led to a large increase in sea urchin numbers and the loss of most kelp. This chain of effects is best described as
 <!-- id: bio12a3-inter-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7248,7 +7308,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. primary succession
 - D. biomagnification
 
-**Q895.** Mistletoe attaches to eucalypt branches and extracts water and nutrients from the host. The relationship between mistletoe and its host is
+**Q903.** Mistletoe attaches to eucalypt branches and extracts water and nutrients from the host. The relationship between mistletoe and its host is
 <!-- id: bio12a3-inter-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7257,7 +7317,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. parasitism
 - D. predation of a herbivore
 
-**Q896.** Dingoes have been suggested as a keystone species in parts of arid Australia. In areas where dingoes are controlled, red fox and feral cat numbers increase and small native mammal numbers decline. Which explanation best fits these observations?
+**Q904.** Dingoes have been suggested as a keystone species in parts of arid Australia. In areas where dingoes are controlled, red fox and feral cat numbers increase and small native mammal numbers decline. Which explanation best fits these observations?
 <!-- id: bio12a3-inter-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7266,25 +7326,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Foxes and cats are prey of small native mammals
 - D. Dingoes spread disease to foxes and cats only when their numbers are low
 
-**Q897.** Describe the difference between interspecific and intraspecific competition, and give an example of each in an Australian ecosystem. (3 marks)
+**Q905.** Describe the difference between interspecific and intraspecific competition, and give an example of each in an Australian ecosystem. (3 marks)
 <!-- id: bio12a3-inter-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q898.** Flying foxes (fruit bats) feed on the nectar and fruit of many native trees. Explain why flying foxes could be considered a keystone species in Australian forests. (3 marks)
+**Q906.** Flying foxes (fruit bats) feed on the nectar and fruit of many native trees. Explain why flying foxes could be considered a keystone species in Australian forests. (3 marks)
 <!-- id: bio12a3-inter-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q899.** A food web contains the following feeding relationships: grass → grasshopper → magpie; grass → kangaroo → dingo; grasshopper → skink → kookaburra. Predict and explain the effect on the skink population if a disease greatly reduced the grasshopper population. (2 marks)
+**Q907.** A food web contains the following feeding relationships: grass → grasshopper → magpie; grass → kangaroo → dingo; grasshopper → skink → kookaburra. Predict and explain the effect on the skink population if a disease greatly reduced the grasshopper population. (2 marks)
 <!-- id: bio12a3-inter-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q900.** Barnacles attach to the skin of a whale and filter plankton from the water that passes the whale. The whale is neither helped nor harmed by the barnacles. This relationship is best described as
+**Q908.** Barnacles attach to the skin of a whale and filter plankton from the water that passes the whale. The whale is neither helped nor harmed by the barnacles. This relationship is best described as
 <!-- id: bio12a3-inter-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7293,7 +7353,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mutualism
 - D. competition
 
-**Q901.** A eucalypt releases chemicals from its leaves that stop seeds of other plant species from germinating in the soil beneath it. The eucalypt gains nothing and is not affected by this. The relationship is an example of
+**Q909.** A eucalypt releases chemicals from its leaves that stop seeds of other plant species from germinating in the soil beneath it. The eucalypt gains nothing and is not affected by this. The relationship is an example of
 <!-- id: bio12a3-inter-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7302,7 +7362,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. amensalism
 - D. commensalism
 
-**Q902.** Lichens are made of a fungus and an alga living closely together. The fungus supplies water and minerals, and the alga supplies sugars made by photosynthesis. Both partners gain from the relationship. This relationship is best described as
+**Q910.** Lichens are made of a fungus and an alga living closely together. The fungus supplies water and minerals, and the alga supplies sugars made by photosynthesis. Both partners gain from the relationship. This relationship is best described as
 <!-- id: bio12a3-inter-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7311,7 +7371,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. competition
 - D. mutualism
 
-**Q903.** A fan-tailed cuckoo lays its eggs in the nest of a thornbill. The cuckoo chick is raised by the thornbill parents, who feed it at the expense of their own young. This relationship is best described as
+**Q911.** A fan-tailed cuckoo lays its eggs in the nest of a thornbill. The cuckoo chick is raised by the thornbill parents, who feed it at the expense of their own young. This relationship is best described as
 <!-- id: bio12a3-inter-12 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7320,7 +7380,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. commensalism
 - D. mutualism
 
-**Q904.** A powerful owl hunts and eats ringtail possums, killing each one it catches. The relationship between the owl and the possum is best described as
+**Q912.** A powerful owl hunts and eats ringtail possums, killing each one it catches. The relationship between the owl and the possum is best described as
 <!-- id: bio12a3-inter-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7329,7 +7389,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. mutualism
 - D. parasitism
 
-**Q905.** Which statement best distinguishes an indicator species from a keystone species?
+**Q913.** Which statement best distinguishes an indicator species from a keystone species?
 <!-- id: bio12a3-inter-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7338,7 +7398,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The presence or absence of an indicator species reflects environmental conditions, while a keystone species has a large effect on community structure relative to its abundance
 - D. An indicator species can live in only one ecosystem, while a keystone species is found in many
 
-**Q906.** Which example best describes an ecosystem engineer?
+**Q914.** Which example best describes an ecosystem engineer?
 <!-- id: bio12a3-inter-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7347,7 +7407,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a fig tree that is the most abundant plant in a rainforest
 - D. a wombat whose burrows provide shelter for many other species
 
-**Q907.** Which organism is a decomposer?
+**Q915.** Which organism is a decomposer?
 <!-- id: bio12a3-inter-16 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7356,7 +7416,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a koala feeding on eucalypt leaves
 - D. a dingo hunting a kangaroo
 
-**Q908.** The competitive exclusion principle predicts that two species with identical niches
+**Q916.** The competitive exclusion principle predicts that two species with identical niches
 <!-- id: bio12a3-inter-17 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7365,7 +7425,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. cannot coexist indefinitely in the same place, and one is eventually eliminated
 - D. will coexist in equal numbers
 
-**Q909.** Two bird species feed on the same insect prey in a eucalypt woodland. Over time they are observed feeding in different parts of the trees, with one feeding on the bark and the other in the canopy. This most likely reflects
+**Q917.** Two bird species feed on the same insect prey in a eucalypt woodland. Over time they are observed feeding in different parts of the trees, with one feeding on the bark and the other in the canopy. This most likely reflects
 <!-- id: bio12a3-inter-18 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7374,7 +7434,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a trophic cascade caused by a predator
 - D. reduced competition through resource partitioning
 
-**Q910.** In a grassland, grass captures 20 000 kJ of energy. Grasshoppers eat the grass, and lizards eat the grasshoppers. Using the 10% energy transfer rule between each trophic level, how much energy is available to the lizards?
+**Q918.** In a grassland, grass captures 20 000 kJ of energy. Grasshoppers eat the grass, and lizards eat the grasshoppers. Using the 10% energy transfer rule between each trophic level, how much energy is available to the lizards?
 <!-- id: bio12a3-inter-19 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7383,7 +7443,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20 kJ
 - D. 10 000 kJ
 
-**Q911.** A rainbow lorikeet feeds on nectar and pollen from flowering eucalypts. In the food chain eucalypt → rainbow lorikeet, the lorikeet is best classified as a
+**Q919.** A rainbow lorikeet feeds on nectar and pollen from flowering eucalypts. In the food chain eucalypt → rainbow lorikeet, the lorikeet is best classified as a
 <!-- id: bio12a3-inter-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7392,7 +7452,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. secondary consumer
 - D. decomposer
 
-**Q912.** In the notation used for species interactions, a relationship shown as (+/0) means
+**Q920.** In the notation used for species interactions, a relationship shown as (+/0) means
 <!-- id: bio12a3-inter-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7401,61 +7461,61 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. one species benefits and the other is unaffected
 - D. both species benefit
 
-**Q913.** Define the term trophic level. (1 mark)
+**Q921.** Define the term trophic level. (1 mark)
 <!-- id: bio12a3-inter-22 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q914.** Explain why food chains rarely have more than four or five trophic levels. (2 marks)
+**Q922.** Explain why food chains rarely have more than four or five trophic levels. (2 marks)
 <!-- id: bio12a3-inter-23 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q915.** Describe how mycorrhizal fungi and eucalypts are interdependent. (2 marks)
+**Q923.** Describe how mycorrhizal fungi and eucalypts are interdependent. (2 marks)
 <!-- id: bio12a3-inter-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q916.** Explain why a common and widespread species is not necessarily a keystone species. (2 marks)
+**Q924.** Explain why a common and widespread species is not necessarily a keystone species. (2 marks)
 <!-- id: bio12a3-inter-25 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q917.** Explain the difference between predation and parasitism. (2 marks)
+**Q925.** Explain the difference between predation and parasitism. (2 marks)
 <!-- id: bio12a3-inter-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q918.** Cane toads have toxic skin secretions. Predict and explain the effect of cane toads on a native predator, the northern quoll, and on a prey species of the quoll. (3 marks)
+**Q926.** Cane toads have toxic skin secretions. Predict and explain the effect of cane toads on a native predator, the northern quoll, and on a prey species of the quoll. (3 marks)
 <!-- id: bio12a3-inter-27 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q919.** Termites build mounds and tunnels in the soil of many Australian ecosystems. Explain how termites can act as ecosystem engineers, and describe one effect this has on other species. (3 marks)
+**Q927.** Termites build mounds and tunnels in the soil of many Australian ecosystems. Explain how termites can act as ecosystem engineers, and describe one effect this has on other species. (3 marks)
 <!-- id: bio12a3-inter-28 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q920.** Algae in a pond capture 60 000 kJ of energy. Water fleas eat the algae, small fish eat the water fleas, and a kingfisher eats the small fish. Using the 10% energy transfer rule, calculate the energy available to the kingfisher. Show your working. (3 marks)
+**Q928.** Algae in a pond capture 60 000 kJ of energy. Water fleas eat the algae, small fish eat the water fleas, and a kingfisher eats the small fish. Using the 10% energy transfer rule, calculate the energy available to the kingfisher. Show your working. (3 marks)
 <!-- id: bio12a3-inter-29 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q921.** A disease kills most of the seagrass in a meadow that provides food and shelter for dugongs, green turtles, juvenile fish and prawns. Explain the effects of this loss on at least three populations in the meadow, and describe one flow-on effect on the wider ecosystem. (4 marks)
+**Q929.** A disease kills most of the seagrass in a meadow that provides food and shelter for dugongs, green turtles, juvenile fish and prawns. Explain the effects of this loss on at least three populations in the meadow, and describe one flow-on effect on the wider ecosystem. (4 marks)
 <!-- id: bio12a3-inter-30 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q922.** Fig trees in Australian rainforests depend on fig wasps for pollination. Each wasp species lays its eggs only inside the flowers of one fig species, and the developing wasps are housed in the fig, which also depends on the wasps to carry its pollen. This relationship is best described as
+**Q930.** Fig trees in Australian rainforests depend on fig wasps for pollination. Each wasp species lays its eggs only inside the flowers of one fig species, and the developing wasps are housed in the fig, which also depends on the wasps to carry its pollen. This relationship is best described as
 <!-- id: bio12a3-inter-31 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7464,7 +7524,13 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. predation, because the wasp eats the seeds inside the fig
 - D. mutualism, because the wasp and the fig both benefit and depend on each other to reproduce
 
-**Q923.** Sea otters eat sea urchins, which graze on kelp. If otters are removed from an area, the most likely result is:
+**Q931.** Wolves, a top predator, were returned to a national park where elk had been eating most young willow trees. The table shows elk per km²: 12 before, 6 after ten years. Mean willow height: 0.8 m before, 2.4 m after. Describe the changes and explain how a top predator can affect plants that it doesn’t eat. (4 marks)
+<!-- id: bio12a3-inter-32 -->
+*Info: Data analysis · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q932.** Sea otters eat sea urchins, which graze on kelp. If otters are removed from an area, the most likely result is:
 <!-- id: vce-bio12-ks-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -7478,7 +7544,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Interdependencies and keystone species*
 
-**Q924.** Cultural burning practised by many Aboriginal communities typically involves
+**Q933.** Cultural burning practised by many Aboriginal communities typically involves
 <!-- id: bio12a3-ik-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7487,7 +7553,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. burning only after every tree in an area has died
 - D. fires lit only to clear land permanently for agriculture
 
-**Q925.** Which is the most likely ecological benefit of a mosaic of patches burnt at different times?
+**Q934.** Which is the most likely ecological benefit of a mosaic of patches burnt at different times?
 <!-- id: bio12a3-ik-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7496,7 +7562,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It prevents any plant from flowering
 - D. It increases the likelihood of large, uncontrollable wildfires
 
-**Q926.** Seasonal calendars developed by Aboriginal and Torres Strait Islander peoples, such as those of the Gulumoerrgin (Larrakia) people around Darwin, are based on
+**Q935.** Seasonal calendars developed by Aboriginal and Torres Strait Islander peoples, such as those of the Gulumoerrgin (Larrakia) people around Darwin, are based on
 <!-- id: bio12a3-ik-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7505,7 +7571,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the phases of the moon only
 - D. randomly assigned periods of equal length
 
-**Q927.** Fish traps such as those at Budj Bim in south-west Victoria, built by the Gunditjmara people, show that Aboriginal peoples
+**Q936.** Fish traps such as those at Budj Bim in south-west Victoria, built by the Gunditjmara people, show that Aboriginal peoples
 <!-- id: bio12a3-ik-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7514,7 +7580,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. introduced eels from overseas
 - D. drained wetlands to farm crops
 
-**Q928.** Which statement best describes how Aboriginal and Torres Strait Islander knowledge can contribute to modern ecological management?
+**Q937.** Which statement best describes how Aboriginal and Torres Strait Islander knowledge can contribute to modern ecological management?
 <!-- id: bio12a3-ik-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7523,25 +7589,25 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Working with Traditional Owners combines long-term, place-based knowledge with scientific methods, for example in ranger programs and fire management
 - D. It can be used without consultation once recorded in books
 
-**Q929.** Explain how cultural burning can reduce the impact of large bushfires and support biodiversity. (3 marks)
+**Q938.** Explain how cultural burning can reduce the impact of large bushfires and support biodiversity. (3 marks)
 <!-- id: bio12a3-ik-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q930.** Give an example of how Aboriginal or Torres Strait Islander peoples use observations of one species to indicate the timing of a change in another species or in the environment, and explain why such indicators are biologically reliable. (2 marks)
+**Q939.** Give an example of how Aboriginal or Torres Strait Islander peoples use observations of one species to indicate the timing of a change in another species or in the environment, and explain why such indicators are biologically reliable. (2 marks)
 <!-- id: bio12a3-ik-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q931.** Torres Strait Islander communities manage the harvest of dugong and green turtles. Suggest two ways that traditional knowledge and practices can contribute to the sustainable use of these species. (2 marks)
+**Q940.** Torres Strait Islander communities manage the harvest of dugong and green turtles. Suggest two ways that traditional knowledge and practices can contribute to the sustainable use of these species. (2 marks)
 <!-- id: bio12a3-ik-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q932.** Traditional Ecological Knowledge held by Aboriginal and Torres Strait Islander peoples is best described as
+**Q941.** Traditional Ecological Knowledge held by Aboriginal and Torres Strait Islander peoples is best described as
 <!-- id: bio12a3-ik-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7550,7 +7616,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. knowledge limited to spiritual beliefs, with no practical ecological content
 - D. a fixed list of plant and animal names recorded by early European explorers
 
-**Q933.** Many savanna Traditional Owners burn early in the dry season rather than late in it, mainly because early, cooler burns
+**Q942.** Many savanna Traditional Owners burn early in the dry season rather than late in it, mainly because early, cooler burns
 <!-- id: bio12a3-ik-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7559,7 +7625,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. are the only type of fire that will spread through dry grass
 - D. allow fire to spread into closed forest so that new growth appears
 
-**Q934.** Some cycad seeds are toxic if eaten raw. Aboriginal peoples in northern Australia prepared them by soaking or leaching the seeds in water before eating them. The main purpose of this step was to
+**Q943.** Some cycad seeds are toxic if eaten raw. Aboriginal peoples in northern Australia prepared them by soaking or leaching the seeds in water before eating them. The main purpose of this step was to
 <!-- id: bio12a3-ik-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7568,7 +7634,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. remove water-soluble toxins before the seed was eaten
 - D. reduce the protein content so the seed would store for longer
 
-**Q935.** An Indigenous Protected Area is best described as
+**Q944.** An Indigenous Protected Area is best described as
 <!-- id: bio12a3-ik-12 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7577,7 +7643,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. a commercial fishing zone that Aboriginal people may use only for ceremonies
 - D. land or sea country that Traditional Owners have voluntarily dedicated for conservation, managed under their own plans and knowledge
 
-**Q936.** When gathering seed from a native grass or bush food, Traditional Owners often leave some of the seed on the plant. Why does this practice support sustainable use?
+**Q945.** When gathering seed from a native grass or bush food, Traditional Owners often leave some of the seed on the plant. Why does this practice support sustainable use?
 <!-- id: bio12a3-ik-13 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7586,7 +7652,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. seed left on the plant always rots, so harvesting everything prevents waste
 - D. harvested plants produce more seed each year because of the damage
 
-**Q937.** In many Aboriginal kinship systems, particular plants and animals are linked to certain people, which can lead to
+**Q946.** In many Aboriginal kinship systems, particular plants and animals are linked to certain people, which can lead to
 <!-- id: bio12a3-ik-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7595,7 +7661,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the belief that species can be bought and sold within families
 - D. the view that people should never intervene, because species always look after themselves
 
-**Q938.** Some Aboriginal groups managed food plants such as yams not only by collecting them but by tending the plots. Which practice best illustrates this?
+**Q947.** Some Aboriginal groups managed food plants such as yams not only by collecting them but by tending the plots. Which practice best illustrates this?
 <!-- id: bio12a3-ik-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7604,7 +7670,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. replanting parts of the tuber and returning later, so the patch can supply food in future seasons
 - D. importing non-native crops to replace the native yams
 
-**Q939.** Many Australian plants have seeds or buds that respond to fire. How can a patchy, cool burn increase the abundance of such species?
+**Q948.** Many Australian plants have seeds or buds that respond to fire. How can a patchy, cool burn increase the abundance of such species?
 <!-- id: bio12a3-ik-16 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7613,7 +7679,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. fire permanently removes all competing plants, so the species never face competition again
 - D. heat and smoke can trigger germination or resprouting, and reduced competition gives these species room to grow
 
-**Q940.** Why do many Traditional Owners keep fire out of rainforest margins during burning?
+**Q949.** Why do many Traditional Owners keep fire out of rainforest margins during burning?
 <!-- id: bio12a3-ik-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7622,7 +7688,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. rainforest plants produce oils that make fire spread faster into the forest
 - D. rainforest trees need fire to open their seed pods
 
-**Q941.** In arid Australia, people can locate water by observing seed-eating birds such as finches and pigeons. Why is this an effective indicator?
+**Q950.** In arid Australia, people can locate water by observing seed-eating birds such as finches and pigeons. Why is this an effective indicator?
 <!-- id: bio12a3-ik-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7631,7 +7697,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the birds only nest near water, so any nest reveals a nearby spring
 - D. the birds feed only on water plants that grow in standing water
 
-**Q942.** Traditional Owners can find the nest of a native stingless bee (sugarbag) in a hollow tree by
+**Q951.** Traditional Owners can find the nest of a native stingless bee (sugarbag) in a hollow tree by
 <!-- id: bio12a3-ik-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7640,7 +7706,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. watching the foraging bees and following their flight lines back to the hollow
 - D. assuming the nest is in the closest tree to the nearest flower
 
-**Q943.** A tracker wants to judge how recently an animal passed through sandy ground. Which evidence is most useful?
+**Q952.** A tracker wants to judge how recently an animal passed through sandy ground. Which evidence is most useful?
 <!-- id: bio12a3-ik-20 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7649,7 +7715,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the colour of the soil inside the print
 - D. the total number of tracks in the area, since more tracks always mean a more recent visit
 
-**Q944.** When scientists want to publish Aboriginal or Torres Strait Islander knowledge about a species, why is consent from the knowledge holders important?
+**Q953.** When scientists want to publish Aboriginal or Torres Strait Islander knowledge about a species, why is consent from the knowledge holders important?
 <!-- id: bio12a3-ik-21 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7658,7 +7724,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. scientific journals will not publish any knowledge that comes from oral sources
 - D. consent is needed only for knowledge about animals, not plants
 
-**Q945.** Coastal Aboriginal communities often plan shellfish gathering around the lowest tides. What is the main ecological reason for this?
+**Q954.** Coastal Aboriginal communities often plan shellfish gathering around the lowest tides. What is the main ecological reason for this?
 <!-- id: bio12a3-ik-22 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7667,37 +7733,37 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. shellfish only breed during high tides, so low tides are the safe time to harvest them
 - D. the lowest tides expose intertidal shellfish that are otherwise underwater and hard to reach
 
-**Q946.** Define the term 'Caring for Country' in the context of Aboriginal and Torres Strait Islander land management. (1 mark)
+**Q955.** Define the term 'Caring for Country' in the context of Aboriginal and Torres Strait Islander land management. (1 mark)
 <!-- id: bio12a3-ik-23 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q947.** Explain why ecological knowledge built up over many generations in one place can be valuable for managing that place. (2 marks)
+**Q956.** Explain why ecological knowledge built up over many generations in one place can be valuable for managing that place. (2 marks)
 <!-- id: bio12a3-ik-24 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q948.** A ranger team plans to reintroduce cultural burning on a property where dense shrubs have built up after decades without fire. Outline three steps the team could take to plan the burns safely and sustainably. (3 marks)
+**Q957.** A ranger team plans to reintroduce cultural burning on a property where dense shrubs have built up after decades without fire. Outline three steps the team could take to plan the burns safely and sustainably. (3 marks)
 <!-- id: bio12a3-ik-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q949.** Explain why the Sea Country approach involves Torres Strait Islander and Aboriginal people in marine management rather than relying only on scientists. (2 marks)
+**Q958.** Explain why the Sea Country approach involves Torres Strait Islander and Aboriginal people in marine management rather than relying only on scientists. (2 marks)
 <!-- id: bio12a3-ik-26 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q950.** Discuss how cultural burning can help reduce greenhouse gas emissions from northern Australian savannas. (4 marks)
+**Q959.** Discuss how cultural burning can help reduce greenhouse gas emissions from northern Australian savannas. (4 marks)
 <!-- id: bio12a3-ik-27 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q951.** In arid Australia, people dug soaks in the sand of dry creek beds to reach water. The soaks worked because
+**Q960.** In arid Australia, people dug soaks in the sand of dry creek beds to reach water. The soaks worked because
 <!-- id: bio12a3-ik-28 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -7706,19 +7772,19 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. underground water flows beneath the dry creek bed, close enough to the surface to reach by digging
 - D. seasonal floodwater filled the hollow and never drained away
 
-**Q952.** Explain why cultural burners often light fires so that they move into the wind (backing fire) rather than with it. (2 marks)
+**Q961.** Explain why cultural burners often light fires so that they move into the wind (backing fire) rather than with it. (2 marks)
 <!-- id: bio12a3-ik-29 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q953.** Explain how stone fish traps on the Barwon River at Brewarrina could catch fish while leaving many fish free to continue upstream. (2 marks)
+**Q962.** Explain how stone fish traps on the Barwon River at Brewarrina could catch fish while leaving many fish free to continue upstream. (2 marks)
 <!-- id: bio12a3-ik-30 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q954.** Which best describes Aboriginal cultural burning practices?
+**Q963.** Which best describes Aboriginal cultural burning practices?
 <!-- id: vce-bio12-ak-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
@@ -7728,18 +7794,361 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Cool, low-intensity, patchy burns timed by seasonal indicators, reducing fuel and promoting new growth
 - D. Fires lit only to clear land for growing crops, with no link to the seasons or Country
 
+### Unit 1 AOS 3: Scientific investigations
+
+#### Planning a biological investigation
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: none*
+
+**Q964.** Students ask: “Does light intensity affect how fast water moves through a celery stem?” What is the independent variable?
+<!-- id: vce-bio12-planning-a-biological-investigation-1 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The distance that water moves in each stem
+- B. The type and age of the celery that is used
+- C. The light intensity that each stem is exposed to
+- D. The temperature of the room during the trial
+
+**Q965.** Which of these is the best hypothesis for an investigation of osmosis in potato?
+<!-- id: vce-bio12-planning-a-biological-investigation-2 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Osmosis is the net movement of water across a partially permeable membrane from a less to a more concentrated solution.
+- B. If the sucrose concentration outside the potato increases, then the potato will lose more mass, because more water will leave its cells.
+- C. To find out how the concentration of sucrose outside a potato changes the mass of the potato over a period of one hour.
+- D. If potatoes are placed in different sucrose solutions, then their masses will be recorded, because osmosis takes place in cells.
+
+**Q966.** Which question is best answered by a controlled experiment?
+<!-- id: vce-bio12-planning-a-biological-investigation-3 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. How do the cell types seen in an onion root compare?
+- B. Which plant species grow along a creek near the school?
+- C. How has the number of frogs in a wetland changed since 2010?
+- D. How does temperature change the rate at which yeast cells divide?
+
+**Q967.** Students use a computer program to see how changing insulin release affects blood glucose over a day. Which methodology is this?
+<!-- id: vce-bio12-planning-a-biological-investigation-4 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. simulation
+- B. classification
+- C. fieldwork
+- D. a case study
+
+**Q968.** What is the main reason for measuring pulse rate in 20 students instead of in 2?
+<!-- id: vce-bio12-planning-a-biological-investigation-5 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. To change the investigation from an experiment into a model
+- B. To remove any systematic error in the timing equipment
+- C. To reduce the effect of variation between individuals on the mean
+- D. To make sure that the hypothesis will be supported by the data
+
+**Q969.** A group tests how exercise affects sweating. Which data are qualitative?
+<!-- id: vce-bio12-planning-a-biological-investigation-6 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The skin temperature recorded after each minute
+- B. Notes that a volunteer’s skin looked flushed and damp
+- C. The mass of a volunteer before and after exercise
+- D. The volume of water that a volunteer drank
+
+**Q970.** Which control is needed in an experiment that tests whether an antifungal cream slows the growth of yeast on agar?
+<!-- id: vce-bio12-planning-a-biological-investigation-7 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. An agar plate with yeast and a cream that has no antifungal chemical
+- B. An agar plate with a different fungus and the antifungal cream
+- C. An agar plate without yeast but with the antifungal cream
+- D. An agar plate with yeast and twice as much antifungal chemical
+
+**Q971.** Before dissecting a sheep’s kidney, what should students do about safety?
+<!-- id: vce-bio12-planning-a-biological-investigation-8 -->
+*Info: Investigation design · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Identify the hazards, assess the risks and plan controls such as gloves
+- B. Use the sharpest scalpel, as this removes all of the risk
+- C. Read the results of another class to see if anyone was hurt
+- D. Start work carefully and write down any injuries at the end
+
+**Q972.** A student writes: “I will put some plants in the light and some in the dark and see which are healthier.” Rewrite this as an aim that can be investigated, and name the dependent variable. (2 marks)
+<!-- id: vce-bio12-planning-a-biological-investigation-9 -->
+*Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q973.** Students plan to measure the effect of temperature on the rate of diffusion of dye through agar cubes. State two variables that they should control, and explain why controlling them matters. (3 marks)
+<!-- id: vce-bio12-planning-a-biological-investigation-10 -->
+*Info: Investigation design · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q974.** Explain why students need permission and extra care when they collect data on blood glucose from classmates with diabetes. (3 marks)
+<!-- id: vce-bio12-planning-a-biological-investigation-11 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q975.** Distinguish between repeatability and reproducibility, using an experiment that measures the rate of water loss from a leafy shoot. (2 marks)
+<!-- id: vce-bio12-planning-a-biological-investigation-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q976.** Two groups measure the surface temperature of the same ice pack (true value 0.0 °C). Group A records 2.1, 2.0 and 2.1 °C. Group B records −0.8, 0.9 and 0.0 °C. Compare the precision and accuracy of the two groups, and suggest a cause for Group A’s results. (4 marks)
+<!-- id: vce-bio12-planning-a-biological-investigation-13 -->
+*Info: Data analysis · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q977.** A class finds that plants given more fertiliser grew taller. The plants with more fertiliser were also closest to the window. What is the best comment?
+<!-- id: vce-bio12-planning-a-biological-investigation-c1 -->
+*Challenge question*
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
+
+- A. The result is valid, provided that the plants near the window had the most fertiliser
+- B. The result is valid, as the plants with more fertiliser did grow taller than the others
+- C. The result isn’t precise, as the height of each plant was not measured to the nearest mm
+- D. The result isn’t valid evidence about fertiliser, as light also differed between the groups
+
+#### Evidence, analysis and reporting
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Planning a biological investigation*
+
+**Q978.** Which is a scientific theory?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-1 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A plastic model that shows the position of proteins in a membrane
+- B. Cell theory, a well-tested explanation supported by much evidence
+- C. A statement of what an experiment about stomata is meant to find out
+- D. A prediction that cells in salt water will shrink in the next trial
+
+**Q979.** What is the difference between a scientific law and a scientific theory?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-2 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A law is a proven theory, and a theory is only a personal guess
+- B. A law describes a pattern, and a theory explains why it happens
+- C. A law applies to physics, and a theory applies only to biology
+- D. A law can change with new evidence, and a theory can never change
+
+**Q980.** Which are primary data for a student who is investigating stomata?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-3 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A review article that compares stomata in 40 species
+- B. Counts of stomata that the student made with a microscope
+- C. A graph of stomata numbers copied from a textbook
+- D. An average that was reported on a university’s website
+
+**Q981.** What makes a logbook useful for authenticating an investigation?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-4 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. It has the names of the students who gained the highest marks
+- B. It has dated entries that were made while the work was being done
+- C. It has a final copy of the results, typed after the report is finished
+- D. It has only the trials that gave the results the student expected
+
+**Q982.** In a set of five trials, the time for a heartbeat to return to rest was 118, 121, 119, 62 and 120 s. What should the student do about the value of 62 s?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-5 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Check for a cause, repeat the trial if possible, and report how it was treated
+- B. Delete the value and don’t mention it, as it makes the data look less reliable
+- C. Keep the value and give it more weight, as it is the most interesting one
+- D. Change the value to 120 s, as this is close to the other results in the set
+
+**Q983.** Which graph is best for showing how the blood glucose concentration of one person changes over three hours after a meal?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-6 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A line graph with time on the vertical axis
+- B. A bar chart with one bar for each person
+- C. A line graph with time on the horizontal axis
+- D. A pie chart that divides up the three hours
+
+**Q984.** Which species name is written correctly in a report?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-7 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Eucalyptus Regnans (in capitals), then E. R. (in capitals)
+- B. Eucalyptus regnans (in italics), then E. regnans (in italics)
+- C. EUCALYPTUS regnans (underlined), then regnans (underlined)
+- D. eucalyptus Regnans (in italics), then e. Regnans (in italics)
+
+**Q985.** A student finds that 8 out of 10 seedlings in the dark grew taller than the seedlings in the light. The student concludes: “All plants grow better in the dark.” What is the main problem?
+<!-- id: vce-bio12-evidence-analysis-and-reporting-8 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. The conclusion should have been written before the data were collected and then left unchanged
+- B. The conclusion can’t be true, as no seedling is ever able to grow in the dark for even one day
+- C. The conclusion goes beyond the data, as it covers all plants and equates height with better growth
+- D. The conclusion ignores the data, as more of the seedlings in the light grew taller than the others
+
+**Q986.** A potato cylinder has a mass of 4.80 g before and 5.28 g after an hour in distilled water. Calculate the percentage change in mass, and explain why percentage change is better than change in mass for comparing cylinders. (3 marks)
+<!-- id: vce-bio12-evidence-analysis-and-reporting-9 -->
+*Info: Calculation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q987.** Give one limitation of using a balloon and straw as a model of human lungs, and one way in which the model is still useful. (2 marks)
+<!-- id: vce-bio12-evidence-analysis-and-reporting-10 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q988.** State whether each is a random or a systematic error, and suggest an improvement: (a) different students judge when an indicator has “just” changed colour; (b) a balance reads 0.3 g with nothing on it. (4 marks)
+<!-- id: vce-bio12-evidence-analysis-and-reporting-11 -->
+*Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q989.** Heart rates in beats per minute: at rest 68, 72 and 70; after exercise 125, 131 and 128. Calculate the two means and the percentage increase from rest, to the nearest whole number. State what the data can’t show. (4 marks)
+<!-- id: vce-bio12-evidence-analysis-and-reporting-c1 -->
+*Challenge question*
+*Info: Data analysis · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
+
+*Written answer*
+
+### Unit 2 AOS 3: Bioethical issues
+
+#### Bioethical issues and secondary sources
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: none*
+
+**Q990.** What makes an issue bioethical, and not only a scientific question?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-1 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. It has been reported in the media, so many people know about it
+- B. It involves research that is so new that no data are available
+- C. It asks how a biological process works, so evidence is involved
+- D. It asks what ought to be done with biology, so values are involved
+
+**Q991.** A person argues that cloning cattle is acceptable because it will feed more people than it harms animals. Which approach to bioethics is this?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-2 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. virtues-based
+- B. evidence-based
+- C. duty- or rule-based
+- D. consequences-based
+
+**Q992.** A scientist refuses to edit human embryos, saying: “It is always wrong, whatever good may come of it.” Which approach is this?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-3 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. consequences-based
+- B. outcome-based
+- C. virtues-based
+- D. duty- or rule-based
+
+**Q993.** Which question is typical of a virtues-based approach?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-4 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Which choice leads to the most benefit overall?
+- B. Which choice costs the health system the least?
+- C. What would an honest and compassionate person do?
+- D. Which rule applies to every case like this one?
+
+**Q994.** A genetic test is available only to people who can afford it. Which ethical concept is most directly involved?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-5 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. non-maleficence
+- B. integrity
+- C. beneficence
+- D. justice
+
+**Q995.** What is the difference between beneficence and non-maleficence?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-6 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. Beneficence is about fairness, and non-maleficence is about honesty
+- B. Beneficence is about privacy, and non-maleficence is about consent
+- C. Beneficence is avoiding harm, and non-maleficence is promoting good
+- D. Beneficence is promoting good, and non-maleficence is avoiding harm
+
+**Q996.** Which source has the most authority for a claim about the safety of prenatal testing?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-7 -->
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A recent peer-reviewed review of many studies, with its methods described
+- B. A newspaper column that says that most readers disagree with the test
+- C. A company’s web page that advertises the test and gives no references
+- D. A popular video in which a parent describes their own experience
+
+**Q997.** “My aunt had a cloned dog, and it was healthy, so cloning is safe.” What kind of support is this?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-8 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. secondary data
+- B. scientific law
+- C. controlled evidence
+- D. anecdote
+
+**Q998.** A student is researching whether predictive genetic tests should be offered to healthy teenagers. Outline one social, one economic and one legal factor that the student should consider. (3 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-9 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q999.** Explain why a student should refer to several independent sources, and not only one, when they investigate a bioethical issue. (2 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-10 -->
+*Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1000.** Biopiracy is the use of Indigenous knowledge about plants or animals for profit without permission or fair payment. Use the concepts of respect and justice to explain why it is unethical. (4 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-11 -->
+*Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1001.** Two articles discuss releasing gene-edited mosquitoes to reduce malaria. Article 1 was written by the company that makes the mosquitoes. Article 2 was written by ecologists with public funding and gives data from field trials. Evaluate the two as sources. (3 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-12 -->
+*Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1002.** State two reasons for including references in a report that uses secondary data. (2 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-13 -->
+*Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1003.** Seed banks store the seeds of threatened native plants. A government can fund a seed bank or protect one large area of forest, but not both. Choose one, and justify your choice with one biological reason and one ethical concept, then give one argument for the other option. (4 marks)
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-14 -->
+*Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q1004.** Which statement about a position on a bioethical issue is best supported?
+<!-- id: vce-bio12-bioethical-issues-and-secondary-sources-c1 -->
+*Challenge question*
+*Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions*
+
+- A. Prenatal testing should be offered with counselling, as studies show that many people misread risk results and informed choice respects autonomy.
+- B. Prenatal testing should be offered to everyone, as it is obvious to any reasonable person that knowing more is always better than knowing less.
+- C. Prenatal testing should be banned, as a well-known actor has said that it is unnatural and many of their followers agreed with the comment.
+- D. Prenatal testing should be offered to no one, as a small number of tests give a false result and any test with an error rate can’t be useful.
+
 ### Challenge questions
 
 #### Challenge set
 
-**Q955.** Compare the surface area to volume ratios of cube-shaped cells with sides of 10 µm and 20 µm, and explain what this means for the larger cell.
+**Q1005.** Compare the surface area to volume ratios of cube-shaped cells with sides of 10 µm and 20 µm, and explain what this means for the larger cell.
 <!-- id: vce-bio12-challenge-1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions · Topic: Cell theory and cell size*
 
 *Written answer*
 
-**Q956.** Potato cylinders are placed in sucrose solutions of different concentrations. Their mass does not change in 0.3 M sucrose. This suggests that:
+**Q1006.** Potato cylinders are placed in sucrose solutions of different concentrations. Their mass does not change in 0.3 M sucrose. This suggests that:
 <!-- id: vce-bio12-challenge-2 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Passive transport across membranes*
@@ -7749,14 +8158,14 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Sucrose enters the cells in 0.3 M solution, balancing the water that leaves
 - D. Potato cells are impermeable to water, so their mass never changes
 
-**Q957.** Give three differences between mitosis and meiosis.
+**Q1007.** Give three differences between mitosis and meiosis.
 <!-- id: vce-bio12-challenge-3 -->
 *Challenge question*
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions · Topic: Meiosis and variation*
 
 *Written answer*
 
-**Q958.** Two plants with genotype AaBb (genes unlinked) are crossed. What fraction of the offspring are expected to show both recessive traits?
+**Q1008.** Two plants with genotype AaBb (genes unlinked) are crossed. What fraction of the offspring are expected to show both recessive traits?
 <!-- id: vce-bio12-challenge-4 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Dihybrid crosses and linked genes*
@@ -7766,7 +8175,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9/16
 - D. 3/16
 
-**Q959.** Two affected parents have an unaffected child. The condition is most likely:
+**Q1009.** Two affected parents have an unaffected child. The condition is most likely:
 <!-- id: vce-bio12-challenge-5 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Pedigree charts and modes of inheritance*
@@ -7776,14 +8185,14 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Y-linked
 - D. Caused only by the environment
 
-**Q960.** Compare how the nervous and endocrine systems send signals.
+**Q1010.** Compare how the nervous and endocrine systems send signals.
 <!-- id: vce-bio12-challenge-6 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions · Topic: Endocrine and excretory systems*
 
 *Written answer*
 
-**Q961.** Cancer cells typically keep dividing because they:
+**Q1011.** Cancer cells typically keep dividing because they:
 <!-- id: vce-bio12-challenge-7 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Apoptosis and cancer*
@@ -7793,7 +8202,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Have extra mitochondria that drive constant division
 - D. Ignore cell-cycle checkpoints and avoid apoptosis
 
-**Q962.** A colour-blind man (X-linked recessive) and a woman who is a carrier have a child. What is the probability that the child is a colour-blind daughter?
+**Q1012.** A colour-blind man (X-linked recessive) and a woman who is a carrier have a child. What is the probability that the child is a colour-blind daughter?
 <!-- id: vce-bio12-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Pedigree charts and modes of inheritance*
@@ -7803,7 +8212,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 1/8
 
-**Q963.** Which statement about a keystone species is correct?
+**Q1013.** Which statement about a keystone species is correct?
 <!-- id: vce-bio12-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Interdependencies and keystone species*
@@ -7813,7 +8222,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. It is always a producer, because every food web depends on its energy
 - D. Removing it has little effect, because other species quickly take its place
 
-**Q964.** Explain the difference between negative and positive feedback, with one example of each.
+**Q1014.** Explain the difference between negative and positive feedback, with one example of each.
 <!-- id: vce-bio12-challenge-10 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions · Topic: Stimulus-response model and negative feedback*
@@ -7822,7 +8231,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 ### Exam-style questions (mixed topics)
 
-**Q965.** Glucose: membranes, insulin and diabetes
+**Q1015.** Glucose: membranes, insulin and diabetes
 <!-- id: vce-bio12-x1 -->
 *Info: Conceptual · 10 marks · about 13 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Plasma membrane structure, Passive transport across membranes, Blood glucose regulation, Stimulus-response model and negative feedback, Malfunctions of homeostasis, Active transport, endocytosis and exocytosis*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -7841,7 +8250,7 @@ Glucose enters most body cells by facilitated diffusion through carrier proteins
 
 **f.** Insulin is a protein made inside beta cells and released into the blood. Name the organelles that make it, and describe how it leaves the cell. *(2 marks)*
 
-**Q966.** Coat colour in guinea pigs
+**Q1016.** Coat colour in guinea pigs
 <!-- id: vce-bio12-x2 -->
 *Info: Conceptual, Data analysis, Recall · 10 marks · about 13 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Genomes, genes and alleles, Monohybrid crosses and test crosses, Meiosis and variation, Chromosomes and karyotypes, Structural, physiological and behavioural adaptations*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -7860,7 +8269,7 @@ In guinea pigs, the allele for black coat (B) is dominant to the allele for whit
 
 **f.** A population of wild guinea pigs lives among dark volcanic rocks, and most of them are black. Explain how a black coat is a structural adaptation in this environment. *(2 marks)*
 
-**Q967.** Cells that divide, specialise and die
+**Q1017.** Cells that divide, specialise and die
 <!-- id: vce-bio12-x3 -->
 *Info: Conceptual, Calculation · 10 marks · about 13 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs · Topics: The eukaryotic cell cycle and mitosis, Apoptosis and cancer, Stem cells and specialisation, Binary fission*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -7879,7 +8288,7 @@ Body cells divide by mitosis, while bacteria divide by binary fission.
 
 **f.** Explain why binary fission is simpler than mitosis. *(1 mark)*
 
-**Q968.** Staying warm and staying hydrated
+**Q1018.** Staying warm and staying hydrated
 <!-- id: vce-bio12-x4 -->
 *Info: Conceptual · 10 marks · about 13 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs · Topics: Thermoregulation, Structural, physiological and behavioural adaptations, Water balance, Adaptations to Australian environments*
 *Multi-part question · 10 marks · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -7898,7 +8307,7 @@ Later, after hiking for hours without drinking, the hiker's urine is small in vo
 
 **e.** Describe two structural adaptations that help desert plants reduce water loss. *(2 marks)*
 
-**Q969.** Challenge: running a marathon in the heat
+**Q1019.** Challenge: running a marathon in the heat
 <!-- id: vce-bio12-cx1 -->
 *Challenge question*
 *Info: Conceptual, Recall · 10 marks · about 13 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs; harder than most exam questions · Topics: Stimulus-response model and negative feedback, Thermoregulation, Water balance, Blood glucose regulation*
@@ -7916,7 +8325,7 @@ Sam runs a marathon on a 32 °C day. His body temperature starts to rise, he swe
 
 **e.** Explain why the responses in parts b–d are examples of negative feedback. *(1 mark)*
 
-**Q970.** Challenge: tracing an inherited condition
+**Q1020.** Challenge: tracing an inherited condition
 <!-- id: vce-bio12-cx2 -->
 *Challenge question*
 *Info: Conceptual · 8 marks · about 10 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs; harder than most exam questions · Topics: Pedigree charts and modes of inheritance, Monohybrid crosses and test crosses, Meiosis and variation, Chromosomes and karyotypes, Genotype, phenotype and environment*
@@ -7944,7 +8353,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Genomes, genes and alleles (Biology, Units 1 & 2)*
 
-**Q971.** Which combination correctly describes the components of a single DNA nucleotide?
+**Q1021.** Which combination correctly describes the components of a single DNA nucleotide?
 <!-- id: bio34a1-nas-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -7953,7 +8362,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. An amino group, a deoxyribose sugar and a carboxyl group
 - D. Two phosphate groups, a deoxyribose sugar and uracil
 
-**Q972.** A sample of double-stranded DNA from a native Australian frog contains 22% guanine. What percentage of the bases in this sample are thymine?
+**Q1022.** A sample of double-stranded DNA from a native Australian frog contains 22% guanine. What percentage of the bases in this sample are thymine?
 <!-- id: bio34a1-nas-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -7962,7 +8371,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 44%
 - D. 56%
 
-**Q973.** Adjacent nucleotides within one strand of DNA are joined by
+**Q1023.** Adjacent nucleotides within one strand of DNA are joined by
 <!-- id: bio34a1-nas-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -7971,7 +8380,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. phosphodiester bonds between the sugar of one nucleotide and the phosphate of the next.
 - D. disulfide bridges between nitrogenous bases.
 
-**Q974.** Which feature is found in RNA but not in DNA?
+**Q1024.** Which feature is found in RNA but not in DNA?
 <!-- id: bio34a1-nas-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -7980,7 +8389,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The base cytosine
 - D. Nucleotides joined in a 5′ to 3′ direction
 
-**Q975.** Two DNA fragments are the same length. Fragment X has 60% G–C base pairs and fragment Y has 35% G–C base pairs. When both are heated, which outcome is most likely?
+**Q1025.** Two DNA fragments are the same length. Fragment X has 60% G–C base pairs and fragment Y has 35% G–C base pairs. When both are heated, which outcome is most likely?
 <!-- id: bio34a1-nas-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -7989,25 +8398,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fragment Y separates at a higher temperature because A–T pairs form three hydrogen bonds.
 - D. Fragment X separates into single strands at a higher temperature because G–C pairs form three hydrogen bonds.
 
-**Q976.** Explain what is meant by the statement that the two strands of a DNA molecule are 'antiparallel'. (2 marks)
+**Q1026.** Explain what is meant by the statement that the two strands of a DNA molecule are 'antiparallel'. (2 marks)
 <!-- id: bio34a1-nas-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q977.** One strand of a DNA segment reads 5′-ATGCCGTT-3′. Write the complementary DNA strand, labelling its 5′ and 3′ ends, and state the type of bond that holds the two strands together. (2 marks)
+**Q1027.** One strand of a DNA segment reads 5′-ATGCCGTT-3′. Write the complementary DNA strand, labelling its 5′ and 3′ ends, and state the type of bond that holds the two strands together. (2 marks)
 <!-- id: bio34a1-nas-7 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q978.** Compare the structure and role of mRNA and tRNA. (3 marks)
+**Q1028.** Compare the structure and role of mRNA and tRNA. (3 marks)
 <!-- id: bio34a1-nas-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q979.** A virus's genome is analysed: 24% A, 31% U, 25% G and 20% C. The genome is most likely:
+**Q1029.** A virus's genome is analysed: 24% A, 31% U, 25% G and 20% C. The genome is most likely:
 <!-- id: vce-bio34-nas-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8021,7 +8430,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q980.** During transcription in a eukaryotic cell, RNA polymerase
+**Q1030.** During transcription in a eukaryotic cell, RNA polymerase
 <!-- id: bio34a1-trp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8030,7 +8439,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. joins Okazaki fragments to form a continuous pre-mRNA strand.
 - D. requires a primer before it can add the first ribonucleotide.
 
-**Q981.** The template strand of a DNA segment reads 3′-TACGGATTC-5′. What is the sequence of the mRNA transcribed from it?
+**Q1031.** The template strand of a DNA segment reads 3′-TACGGATTC-5′. What is the sequence of the mRNA transcribed from it?
 <!-- id: bio34a1-trp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8039,7 +8448,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 5′-AUGCCUAAG-3′
 - D. 5′-UACGGAUUC-3′
 
-**Q982.** Which modification of pre-mRNA protects the mRNA from degradation at its 3′ end and helps its export from the nucleus?
+**Q1032.** Which modification of pre-mRNA protects the mRNA from degradation at its 3′ end and helps its export from the nucleus?
 <!-- id: bio34a1-trp-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8048,7 +8457,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Removal of exons by the spliceosome
 - D. Addition of a signal peptide
 
-**Q983.** A gene contains 4 exons and 3 introns. Which statement about the mature mRNA produced from this gene is correct?
+**Q1033.** A gene contains 4 exons and 3 introns. Which statement about the mature mRNA produced from this gene is correct?
 <!-- id: bio34a1-trp-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8057,7 +8466,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It can only ever contain all 4 exons in the same order.
 - D. It may contain different combinations of exons in different cells due to alternative splicing.
 
-**Q984.** Researchers compare the length of a human gene in the genome with the length of its mature mRNA in the cytoplasm. The gene is 18 000 nucleotides long but the mature mRNA is 2400 nucleotides long. The best explanation is that
+**Q1034.** Researchers compare the length of a human gene in the genome with the length of its mature mRNA in the cytoplasm. The gene is 18 000 nucleotides long but the mature mRNA is 2400 nucleotides long. The best explanation is that
 <!-- id: bio34a1-trp-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8066,25 +8475,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the mRNA was partially translated before it left the nucleus.
 - D. only the coding strand was transcribed.
 
-**Q985.** Outline the three main processing steps that convert pre-mRNA into mature mRNA in a eukaryotic cell. (3 marks)
+**Q1035.** Outline the three main processing steps that convert pre-mRNA into mature mRNA in a eukaryotic cell. (3 marks)
 <!-- id: bio34a1-trp-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q986.** Explain how alternative splicing allows the human genome of about 20 000 protein-coding genes to produce a much larger number of different proteins. (2 marks)
+**Q1036.** Explain how alternative splicing allows the human genome of about 20 000 protein-coding genes to produce a much larger number of different proteins. (2 marks)
 <!-- id: bio34a1-trp-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q987.** Transcription occurs in the nucleus of a eukaryotic cell, whereas in a prokaryote transcription and translation occur together in the cytoplasm. Give one structural reason for this difference and one consequence for RNA processing. (2 marks)
+**Q1037.** Transcription occurs in the nucleus of a eukaryotic cell, whereas in a prokaryote transcription and translation occur together in the cytoplasm. Give one structural reason for this difference and one consequence for RNA processing. (2 marks)
 <!-- id: bio34a1-trp-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q988.** The template strand of a gene reads 3′-TAC GGA TTC-5′. The mRNA transcribed from it is:
+**Q1038.** The template strand of a gene reads 3′-TAC GGA TTC-5′. The mRNA transcribed from it is:
 <!-- id: vce-bio34-trp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8098,7 +8507,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transcription and RNA processing*
 
-**Q989.** The genetic code is described as 'degenerate'. This means that
+**Q1039.** The genetic code is described as 'degenerate'. This means that
 <!-- id: bio34a1-tgc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8107,7 +8516,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. most amino acids are coded for by more than one codon.
 - D. codons overlap so that one base can belong to two codons.
 
-**Q990.** A tRNA molecule carries the anticodon 3′-UAC-5′. Which mRNA codon does it pair with?
+**Q1040.** A tRNA molecule carries the anticodon 3′-UAC-5′. Which mRNA codon does it pair with?
 <!-- id: bio34a1-tgc-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8116,7 +8525,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 5′-CAU-3′
 - D. 5′-ATG-3′
 
-**Q991.** A mature mRNA has 900 nucleotides between and including the start codon and the stop codon. What is the maximum number of amino acids in the polypeptide produced?
+**Q1041.** A mature mRNA has 900 nucleotides between and including the start codon and the stop codon. What is the maximum number of amino acids in the polypeptide produced?
 <!-- id: bio34a1-tgc-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8125,7 +8534,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 301
 - D. 299
 
-**Q992.** During translation, which event occurs at the ribosome?
+**Q1042.** During translation, which event occurs at the ribosome?
 <!-- id: bio34a1-tgc-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8134,7 +8543,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Introns are removed from mRNA as it passes through the ribosome.
 - D. The mRNA is read 3′ to 5′ until a start codon is reached.
 
-**Q993.** A point mutation changes an mRNA codon from UAU (tyrosine) to UAA. What is the most likely effect on the polypeptide?
+**Q1043.** A point mutation changes an mRNA codon from UAU (tyrosine) to UAA. What is the most likely effect on the polypeptide?
 <!-- id: bio34a1-tgc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8143,25 +8552,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. All amino acids after the mutation are changed because the reading frame shifts.
 - D. Translation stops early, producing a shortened, likely non-functional polypeptide.
 
-**Q994.** Describe the role of tRNA in translation. (3 marks)
+**Q1044.** Describe the role of tRNA in translation. (3 marks)
 <!-- id: bio34a1-tgc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q995.** A section of mRNA reads 5′-AUG GCU UGG AAA UGA-3′. Using the codons AUG = Met, GCU = Ala, UGG = Trp, AAA = Lys and UGA = stop, state the polypeptide produced and explain why UGA does not add an amino acid. (2 marks)
+**Q1045.** A section of mRNA reads 5′-AUG GCU UGG AAA UGA-3′. Using the codons AUG = Met, GCU = Ala, UGG = Trp, AAA = Lys and UGA = stop, state the polypeptide produced and explain why UGA does not add an amino acid. (2 marks)
 <!-- id: bio34a1-tgc-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q996.** Scientists insert a jellyfish gene into a bacterium and the bacterium produces the same jellyfish protein. Identify the property of the genetic code that makes this possible and explain your answer. (2 marks)
+**Q1046.** Scientists insert a jellyfish gene into a bacterium and the bacterium produces the same jellyfish protein. Identify the property of the genetic code that makes this possible and explain your answer. (2 marks)
 <!-- id: bio34a1-tgc-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q997.** Methionine has one codon (AUG) and tryptophan has one codon (UGG). How many different mRNA sequences could code for the tripeptide Met–Trp–Met?
+**Q1047.** Methionine has one codon (AUG) and tryptophan has one codon (UGG). How many different mRNA sequences could code for the tripeptide Met–Trp–Met?
 <!-- id: vce-bio34-tgc-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8175,7 +8584,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transcription and RNA processing*
 
-**Q998.** In the trp operon of Escherichia coli, the role of tryptophan when it is abundant is to act as a
+**Q1048.** In the trp operon of Escherichia coli, the role of tryptophan when it is abundant is to act as a
 <!-- id: bio34a1-gro-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8184,7 +8593,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. transcription factor that recruits RNA polymerase to the promoter.
 - D. structural gene product that is part of the enzyme pathway.
 
-**Q999.** Which statement correctly distinguishes regulatory genes from structural genes?
+**Q1049.** Which statement correctly distinguishes regulatory genes from structural genes?
 <!-- id: bio34a1-gro-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8193,7 +8602,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Regulatory genes are never transcribed, whereas structural genes are always transcribed.
 - D. Structural genes are found only in eukaryotes.
 
-**Q1000.** A mutation in E. coli alters the trp repressor so that it can no longer bind tryptophan. In a medium high in tryptophan, the most likely result is that
+**Q1050.** A mutation in E. coli alters the trp repressor so that it can no longer bind tryptophan. In a medium high in tryptophan, the most likely result is that
 <!-- id: bio34a1-gro-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8202,7 +8611,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the structural genes continue to be transcribed even though tryptophan is abundant.
 - D. attenuation stops working, so transcription of the leader region cannot begin.
 
-**Q1001.** In attenuation of the trp operon, when tryptophan levels are high,
+**Q1051.** In attenuation of the trp operon, when tryptophan levels are high,
 <!-- id: bio34a1-gro-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8211,7 +8620,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. RNA polymerase cannot bind to the promoter.
 - D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
 
-**Q1002.** Researchers measured the rate of trpE mRNA production in E. coli. Cells were grown without tryptophan for 30 minutes, then tryptophan was added. The rate was high for the first 30 minutes and then dropped to near zero within a few minutes. The best explanation is that
+**Q1052.** Researchers measured the rate of trpE mRNA production in E. coli. Cells were grown without tryptophan for 30 minutes, then tryptophan was added. The rate was high for the first 30 minutes and then dropped to near zero within a few minutes. The best explanation is that
 <!-- id: bio34a1-gro-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8220,25 +8629,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the structural genes were deleted from the chromosome.
 - D. the cells used up all of their RNA polymerase in the first 30 minutes.
 
-**Q1003.** Describe how the trp repressor controls transcription of the trp operon when tryptophan levels in the cell are low. (2 marks)
+**Q1053.** Describe how the trp repressor controls transcription of the trp operon when tryptophan levels in the cell are low. (2 marks)
 <!-- id: bio34a1-gro-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1004.** Explain the advantage to E. coli of regulating the trp operon rather than expressing the structural genes continuously. (2 marks)
+**Q1054.** Explain the advantage to E. coli of regulating the trp operon rather than expressing the structural genes continuously. (2 marks)
 <!-- id: bio34a1-gro-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1005.** Explain how attenuation reduces transcription of the trp operon when tryptophan is abundant, even if some RNA polymerase molecules have already begun transcribing. (3 marks)
+**Q1055.** Explain how attenuation reduces transcription of the trp operon when tryptophan is abundant, even if some RNA polymerase molecules have already begun transcribing. (3 marks)
 <!-- id: bio34a1-gro-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1006.** A mutation in the trp operator stops the repressor from binding. When tryptophan levels in the cell are high:
+**Q1056.** A mutation in the trp operator stops the repressor from binding. When tryptophan levels in the cell are high:
 <!-- id: vce-bio34-gr-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8252,7 +8661,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Translation and the genetic code*
 
-**Q1007.** The primary structure of a protein is
+**Q1057.** The primary structure of a protein is
 <!-- id: bio34a1-psp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8261,7 +8670,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the sequence of amino acids in the polypeptide chain.
 - D. the arrangement of two or more polypeptides together.
 
-**Q1008.** Which bonds or interactions are mainly responsible for maintaining the secondary structure of a protein?
+**Q1058.** Which bonds or interactions are mainly responsible for maintaining the secondary structure of a protein?
 <!-- id: bio34a1-psp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8270,7 +8679,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Disulfide bridges between cysteine R groups only
 - D. Phosphodiester bonds between amino acids
 
-**Q1009.** Haemoglobin is made of four polypeptide chains, each containing a haem group. Which level of protein structure does haemoglobin possess that a single-chain protein like myoglobin does not?
+**Q1059.** Haemoglobin is made of four polypeptide chains, each containing a haem group. Which level of protein structure does haemoglobin possess that a single-chain protein like myoglobin does not?
 <!-- id: bio34a1-psp-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8279,7 +8688,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Tertiary
 - D. Quaternary
 
-**Q1010.** The term 'proteome' refers to
+**Q1060.** The term 'proteome' refers to
 <!-- id: bio34a1-psp-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8288,7 +8697,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. all the amino acids available in a cell.
 - D. the region of the ribosome where proteins are made.
 
-**Q1011.** An enzyme from a hot-spring bacterium retains its activity at 85 °C, but a similar enzyme from a human loses its activity at that temperature. Which is the most likely explanation?
+**Q1061.** An enzyme from a hot-spring bacterium retains its activity at 85 °C, but a similar enzyme from a human loses its activity at that temperature. Which is the most likely explanation?
 <!-- id: bio34a1-psp-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8297,25 +8706,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
 - D. The human enzyme lacks peptide bonds at high temperature.
 
-**Q1012.** Describe how a peptide bond is formed between two amino acids. (2 marks)
+**Q1062.** Describe how a peptide bond is formed between two amino acids. (2 marks)
 <!-- id: bio34a1-psp-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1013.** A single-base substitution in a gene changes one amino acid in an enzyme from a hydrophobic amino acid to a charged amino acid. Explain how this could affect the function of the enzyme. (3 marks)
+**Q1063.** A single-base substitution in a gene changes one amino acid in an enzyme from a hydrophobic amino acid to a charged amino acid. Explain how this could affect the function of the enzyme. (3 marks)
 <!-- id: bio34a1-psp-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1014.** Liver cells and skin cells in the same person contain the same genome but have different proteomes. Explain why. (2 marks)
+**Q1064.** Liver cells and skin cells in the same person contain the same genome but have different proteomes. Explain why. (2 marks)
 <!-- id: bio34a1-psp-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1015.** Humans have about 20 000 protein-coding genes but well over 100 000 different proteins. The best explanation is:
+**Q1065.** Humans have about 20 000 protein-coding genes but well over 100 000 different proteins. The best explanation is:
 <!-- id: vce-bio34-ps-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8329,7 +8738,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Protein structure and the proteome; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1016.** Which sequence correctly shows the path taken by a protein that is secreted from a pancreatic cell?
+**Q1066.** Which sequence correctly shows the path taken by a protein that is secreted from a pancreatic cell?
 <!-- id: bio34a1-sec-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8338,7 +8747,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Nucleus → smooth endoplasmic reticulum → mitochondrion → plasma membrane
 - D. Golgi apparatus → rough endoplasmic reticulum → secretory vesicle → plasma membrane
 
-**Q1017.** The main role of the Golgi apparatus in the secretory pathway is to
+**Q1067.** The main role of the Golgi apparatus in the secretory pathway is to
 <!-- id: bio34a1-sec-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8347,7 +8756,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. modify, sort and package proteins into vesicles.
 - D. transcribe genes coding for secreted proteins.
 
-**Q1018.** The process by which a secretory vesicle fuses with the plasma membrane and releases its contents outside the cell is called
+**Q1068.** The process by which a secretory vesicle fuses with the plasma membrane and releases its contents outside the cell is called
 <!-- id: bio34a1-sec-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8356,7 +8765,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. phagocytosis.
 - D. facilitated diffusion.
 
-**Q1019.** Researchers add a radioactively labelled amino acid to cultured antibody-secreting plasma cells for 5 minutes, then track the radioactivity. Which order of appearance of the label is expected over the next hour?
+**Q1069.** Researchers add a radioactively labelled amino acid to cultured antibody-secreting plasma cells for 5 minutes, then track the radioactivity. Which order of appearance of the label is expected over the next hour?
 <!-- id: bio34a1-sec-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8365,7 +8774,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Mitochondria, then Golgi apparatus, then secretory vesicles
 - D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
 
-**Q1020.** A cell has a mutation that prevents transport vesicles from budding off the rough endoplasmic reticulum. The most likely consequence is that
+**Q1070.** A cell has a mutation that prevents transport vesicles from budding off the rough endoplasmic reticulum. The most likely consequence is that
 <!-- id: bio34a1-sec-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8374,25 +8783,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the protein is translated by free ribosomes instead.
 - D. the cell cannot transcribe the gene for the protein.
 
-**Q1021.** Describe the role of the rough endoplasmic reticulum in the production of a protein hormone such as insulin. (2 marks)
+**Q1071.** Describe the role of the rough endoplasmic reticulum in the production of a protein hormone such as insulin. (2 marks)
 <!-- id: bio34a1-sec-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1022.** Cells that secrete large amounts of digestive enzymes, such as those in the pancreas, have large amounts of rough ER and many mitochondria. Explain why each feature is useful to these cells. (2 marks)
+**Q1072.** Cells that secrete large amounts of digestive enzymes, such as those in the pancreas, have large amounts of rough ER and many mitochondria. Explain why each feature is useful to these cells. (2 marks)
 <!-- id: bio34a1-sec-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1023.** Outline the steps involved in the export of a protein from a cell, beginning with transcription of the gene. (3 marks)
+**Q1073.** Outline the steps involved in the export of a protein from a cell, beginning with transcription of the gene. (3 marks)
 <!-- id: bio34a1-sec-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1024.** Pancreatic cells are given a radioactive amino acid. In which order would radioactivity appear as an enzyme is made and exported?
+**Q1074.** Pancreatic cells are given a radioactive amino acid. In which order would radioactivity appear as an enzyme is made and exported?
 <!-- id: vce-bio34-psp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8408,7 +8817,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q1025.** The restriction enzyme EcoRI recognises the sequence 5′-GAATTC-3′ and cuts between G and A on each strand. The type of ends produced are
+**Q1075.** The restriction enzyme EcoRI recognises the sequence 5′-GAATTC-3′ and cuts between G and A on each strand. The type of ends produced are
 <!-- id: bio34a1-edm-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8417,7 +8826,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. sticky ends with single-stranded 3′-GC overhangs.
 - D. ends that cannot be joined by DNA ligase.
 
-**Q1026.** Which enzyme would a scientist use to produce DNA without introns from the mature mRNA of a human gene?
+**Q1076.** Which enzyme would a scientist use to produce DNA without introns from the mature mRNA of a human gene?
 <!-- id: bio34a1-edm-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8426,7 +8835,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Reverse transcriptase
 - D. RNA polymerase
 
-**Q1027.** The role of DNA ligase in gene cloning is to
+**Q1077.** The role of DNA ligase in gene cloning is to
 <!-- id: bio34a1-edm-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8435,7 +8844,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. copy DNA by adding nucleotides to a primer.
 - D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
 
-**Q1028.** A linear DNA molecule is cut with a restriction enzyme that has 3 recognition sites in the molecule. A circular plasmid is cut with an enzyme that also has 3 recognition sites. How many fragments are produced from each?
+**Q1078.** A linear DNA molecule is cut with a restriction enzyme that has 3 recognition sites in the molecule. A circular plasmid is cut with an enzyme that also has 3 recognition sites. How many fragments are produced from each?
 <!-- id: bio34a1-edm-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8444,7 +8853,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Linear: 3 fragments; circular: 3 fragments
 - D. Linear: 4 fragments; circular: 4 fragments
 
-**Q1029.** A scientist wants to insert a gene into a plasmid. The gene is flanked by BamHI sites, and the plasmid has one BamHI site. Why should both be cut with BamHI?
+**Q1079.** A scientist wants to insert a gene into a plasmid. The gene is flanked by BamHI sites, and the plasmid has one BamHI site. Why should both be cut with BamHI?
 <!-- id: bio34a1-edm-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8453,25 +8862,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. BamHI cuts only plasmid DNA, so the gene is not damaged.
 - D. BamHI produces blunt ends that are joined more efficiently than sticky ends.
 
-**Q1030.** Distinguish between DNA polymerase and DNA ligase in terms of their function. (2 marks)
+**Q1080.** Distinguish between DNA polymerase and DNA ligase in terms of their function. (2 marks)
 <!-- id: bio34a1-edm-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1031.** Explain why restriction enzymes evolved in bacteria and why the bacteria's own DNA is not cut by them. (2 marks)
+**Q1081.** Explain why restriction enzymes evolved in bacteria and why the bacteria's own DNA is not cut by them. (2 marks)
 <!-- id: bio34a1-edm-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1032.** A restriction enzyme recognises a specific six-base-pair sequence. Assuming bases occur randomly and equally, calculate how often, on average, this sequence would be expected to occur in DNA, and explain why an enzyme with a four-base-pair recognition site cuts DNA into smaller fragments. (3 marks)
+**Q1082.** A restriction enzyme recognises a specific six-base-pair sequence. Assuming bases occur randomly and equally, calculate how often, on average, this sequence would be expected to occur in DNA, and explain why an enzyme with a four-base-pair recognition site cuts DNA into smaller fragments. (3 marks)
 <!-- id: bio34a1-edm-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1033.** A gene and a plasmid are both cut with two different restriction enzymes (EcoRI at one end, BamHI at the other). The main advantage is that:
+**Q1083.** A gene and a plasmid are both cut with two different restriction enzymes (EcoRI at one end, BamHI at the other). The main advantage is that:
 <!-- id: vce-bio34-edm-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8485,7 +8894,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1034.** In bacteria, the natural role of the CRISPR-Cas system is to
+**Q1084.** In bacteria, the natural role of the CRISPR-Cas system is to
 <!-- id: bio34a1-cas-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8494,7 +8903,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
 - D. transfer plasmids between bacterial cells.
 
-**Q1035.** In CRISPR-Cas9 gene editing, the function of the synthetic guide RNA (sgRNA) is to
+**Q1085.** In CRISPR-Cas9 gene editing, the function of the synthetic guide RNA (sgRNA) is to
 <!-- id: bio34a1-cas-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8503,7 +8912,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as a template for homology-directed repair.
 - D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
 
-**Q1036.** Cas9 from Streptococcus pyogenes will only cut a target sequence if it is located immediately next to a short sequence such as 5′-NGG-3′. This short sequence is called the
+**Q1086.** Cas9 from Streptococcus pyogenes will only cut a target sequence if it is located immediately next to a short sequence such as 5′-NGG-3′. This short sequence is called the
 <!-- id: bio34a1-cas-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8512,7 +8921,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. operator.
 - D. recognition site of EcoRI.
 
-**Q1037.** After Cas9 creates a double-stranded break in a gene, the cell repairs it by non-homologous end joining (NHEJ). This most often results in
+**Q1087.** After Cas9 creates a double-stranded break in a gene, the cell repairs it by non-homologous end joining (NHEJ). This most often results in
 <!-- id: bio34a1-cas-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8521,7 +8930,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. removal of all introns from the gene.
 - D. duplication of the entire chromosome.
 
-**Q1038.** Researchers want to use CRISPR-Cas9 to disable a gene in a pest species of invasive cane toad. They design an sgRNA, but sequencing shows the target region has no 5′-NGG-3′ sequence nearby. What is the most likely result if they proceed with S. pyogenes Cas9?
+**Q1088.** Researchers want to use CRISPR-Cas9 to disable a gene in a pest species of invasive cane toad. They design an sgRNA, but sequencing shows the target region has no 5′-NGG-3′ sequence nearby. What is the most likely result if they proceed with S. pyogenes Cas9?
 <!-- id: bio34a1-cas-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8530,25 +8939,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The sgRNA will be converted into DNA and inserted into the genome.
 - D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
 
-**Q1039.** Describe how a bacterium acquires a 'memory' of a bacteriophage infection using the CRISPR system. (3 marks)
+**Q1089.** Describe how a bacterium acquires a 'memory' of a bacteriophage infection using the CRISPR system. (3 marks)
 <!-- id: bio34a1-cas-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1040.** Explain how CRISPR-Cas9 can be used to insert a corrected sequence into a gene rather than simply knocking it out. (2 marks)
+**Q1090.** Explain how CRISPR-Cas9 can be used to insert a corrected sequence into a gene rather than simply knocking it out. (2 marks)
 <!-- id: bio34a1-cas-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1041.** Give one advantage of CRISPR-Cas9 over earlier gene editing methods and one ethical or practical concern about using it to edit human embryos. (2 marks)
+**Q1091.** Give one advantage of CRISPR-Cas9 over earlier gene editing methods and one ethical or practical concern about using it to edit human embryos. (2 marks)
 <!-- id: bio34a1-cas-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1042.** A gRNA is designed to be perfectly complementary to a 20-nucleotide target, but Cas9 does not cut. The most likely reason is that:
+**Q1092.** A gRNA is designed to be perfectly complementary to a 20-nucleotide target, but Cas9 does not cut. The most likely reason is that:
 <!-- id: vce-bio34-cr-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8562,7 +8971,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1043.** Which option correctly matches each step of PCR with its approximate temperature?
+**Q1093.** Which option correctly matches each step of PCR with its approximate temperature?
 <!-- id: bio34a1-pcr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8571,7 +8980,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
 - D. Denaturation 37 °C; annealing 55 °C; extension 95 °C
 
-**Q1044.** Taq polymerase is used in PCR rather than human DNA polymerase because Taq polymerase
+**Q1094.** Taq polymerase is used in PCR rather than human DNA polymerase because Taq polymerase
 <!-- id: bio34a1-pcr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8580,7 +8989,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. can copy RNA as well as DNA.
 - D. joins Okazaki fragments together.
 
-**Q1045.** A forensic scientist starts PCR with 5 copies of a target DNA sequence. Assuming the amount doubles every cycle, how many copies are present after 10 cycles?
+**Q1095.** A forensic scientist starts PCR with 5 copies of a target DNA sequence. Assuming the amount doubles every cycle, how many copies are present after 10 cycles?
 <!-- id: bio34a1-pcr-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8589,7 +8998,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 2560
 - D. 5120
 
-**Q1046.** In gel electrophoresis, DNA fragments move towards the positive electrode because
+**Q1096.** In gel electrophoresis, DNA fragments move towards the positive electrode because
 <!-- id: bio34a1-pcr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8598,7 +9007,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the nitrogenous bases are positively charged.
 - D. smaller fragments are attracted more strongly by the anode.
 
-**Q1047.** A DNA ladder with bands of 100, 300, 500 and 1000 bp is run beside a sample. The sample band travels further than the 300 bp band but not as far as the 100 bp band. The size of the sample fragment is approximately
+**Q1097.** A DNA ladder with bands of 100, 300, 500 and 1000 bp is run beside a sample. The sample band travels further than the 300 bp band but not as far as the 100 bp band. The size of the sample fragment is approximately
 <!-- id: bio34a1-pcr-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8607,25 +9016,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 200 bp
 - D. 700 bp
 
-**Q1048.** Explain the role of primers in PCR and why two different primers are needed. (2 marks)
+**Q1098.** Explain the role of primers in PCR and why two different primers are needed. (2 marks)
 <!-- id: bio34a1-pcr-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1049.** DNA profiling can be used to identify a suspect from a blood sample at a crime scene. Explain how PCR and gel electrophoresis are used together to compare short tandem repeats (STRs) from the crime scene and a suspect. (3 marks)
+**Q1099.** DNA profiling can be used to identify a suspect from a blood sample at a crime scene. Explain how PCR and gel electrophoresis are used together to compare short tandem repeats (STRs) from the crime scene and a suspect. (3 marks)
 <!-- id: bio34a1-pcr-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1050.** A student runs a gel but forgets to add a DNA ladder. State why this is a problem and identify one other control that should be included when running PCR products on a gel. (2 marks)
+**Q1100.** A student runs a gel but forgets to add a DNA ladder. State why this is a problem and identify one other control that should be included when running PCR products on a gel. (2 marks)
 <!-- id: bio34a1-pcr-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1051.** PCR starts with 3 copies of a target sequence. Assuming perfect doubling, how many copies are there after 10 cycles?
+**Q1101.** PCR starts with 3 copies of a target sequence. Assuming perfect doubling, how many copies are there after 10 cycles?
 <!-- id: vce-bio34-pcr-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8639,7 +9048,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1052.** Bacterial plasmids are useful as vectors in gene cloning because they
+**Q1102.** Bacterial plasmids are useful as vectors in gene cloning because they
 <!-- id: bio34a1-rpt-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8648,7 +9057,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. are found only in eukaryotic cells.
 - D. are small circular DNA molecules that replicate independently and can carry inserted genes.
 
-**Q1053.** Which method is commonly used to make bacterial cells take up recombinant plasmids?
+**Q1103.** Which method is commonly used to make bacterial cells take up recombinant plasmids?
 <!-- id: bio34a1-rpt-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8657,7 +9066,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Exposing cells to ultraviolet light
 - D. Adding reverse transcriptase to the culture
 
-**Q1054.** After transformation, bacteria are spread onto agar containing ampicillin. The plasmid used carries an ampicillin-resistance gene. Bacterial colonies that grow are those that
+**Q1104.** After transformation, bacteria are spread onto agar containing ampicillin. The plasmid used carries an ampicillin-resistance gene. Bacterial colonies that grow are those that
 <!-- id: bio34a1-rpt-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8666,7 +9075,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. have not taken up any plasmid.
 - D. have produced the human protein.
 
-**Q1055.** A plasmid contains the lacZ gene, which contains the restriction site where the gene of interest is inserted. On agar containing X-gal and ampicillin, white colonies indicate bacteria that
+**Q1105.** A plasmid contains the lacZ gene, which contains the restriction site where the gene of interest is inserted. On agar containing X-gal and ampicillin, white colonies indicate bacteria that
 <!-- id: bio34a1-rpt-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8675,7 +9084,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. took up a recombinant plasmid in which the insert disrupted lacZ.
 - D. are resistant to X-gal.
 
-**Q1056.** Human insulin was first produced in E. coli by inserting the genes for the A and B chains separately, using cDNA or synthetic DNA rather than the human genomic gene. Why was the genomic gene unsuitable?
+**Q1106.** Human insulin was first produced in E. coli by inserting the genes for the A and B chains separately, using cDNA or synthetic DNA rather than the human genomic gene. Why was the genomic gene unsuitable?
 <!-- id: bio34a1-rpt-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8684,25 +9093,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Bacteria do not have ribosomes.
 - D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
 
-**Q1057.** Outline the steps used to make a recombinant plasmid containing a human gene. (3 marks)
+**Q1107.** Outline the steps used to make a recombinant plasmid containing a human gene. (3 marks)
 <!-- id: bio34a1-rpt-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1058.** Explain why only a small proportion of bacteria take up a plasmid during transformation, and how scientists identify those that have. (2 marks)
+**Q1108.** Explain why only a small proportion of bacteria take up a plasmid during transformation, and how scientists identify those that have. (2 marks)
 <!-- id: bio34a1-rpt-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1059.** A recombinant plasmid has a gene inserted in the correct position, but no protein is produced by the transformed bacteria. Suggest two possible reasons. (2 marks)
+**Q1109.** A recombinant plasmid has a gene inserted in the correct position, but no protein is produced by the transformed bacteria. Suggest two possible reasons. (2 marks)
 <!-- id: bio34a1-rpt-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1060.** A plasmid carries an ampicillin-resistance gene, and its insertion site lies within the lacZ gene. Bacteria are grown on agar with ampicillin and X-gal. Colonies with the recombinant plasmid are:
+**Q1110.** A plasmid carries an ampicillin-resistance gene, and its insertion site lies within the lacZ gene. Bacteria are grown on agar with ampicillin and X-gal. Colonies with the recombinant plasmid are:
 <!-- id: vce-bio34-rp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8716,7 +9125,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Recombinant plasmids and transformation*
 
-**Q1061.** Which statement best distinguishes a transgenic organism from other genetically modified organisms?
+**Q1111.** Which statement best distinguishes a transgenic organism from other genetically modified organisms?
 <!-- id: bio34a1-gmo-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8725,7 +9134,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A transgenic organism has been produced by selective breeding.
 - D. A transgenic organism is any organism grown in a laboratory.
 
-**Q1062.** Bt cotton, widely grown in Australia, has been modified to contain a gene from the bacterium Bacillus thuringiensis. The benefit of this gene is that the plant
+**Q1112.** Bt cotton, widely grown in Australia, has been modified to contain a gene from the bacterium Bacillus thuringiensis. The benefit of this gene is that the plant
 <!-- id: bio34a1-gmo-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8734,7 +9143,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. fixes its own atmospheric nitrogen.
 - D. produces β-carotene in its fibres.
 
-**Q1063.** Golden Rice was engineered to address vitamin A deficiency. The rice contains genes that allow the endosperm to
+**Q1113.** Golden Rice was engineered to address vitamin A deficiency. The rice contains genes that allow the endosperm to
 <!-- id: bio34a1-gmo-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8743,7 +9152,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. synthesise β-carotene, a precursor of vitamin A.
 - D. grow in saline soil.
 
-**Q1064.** Agrobacterium tumefaciens is used to produce transgenic plants because it
+**Q1114.** Agrobacterium tumefaciens is used to produce transgenic plants because it
 <!-- id: bio34a1-gmo-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8752,7 +9161,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. reproduces only inside plant seeds.
 - D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
 
-**Q1065.** A farmer has grown glyphosate-tolerant canola and sprayed glyphosate on the same paddock every year for ten years. Glyphosate is now much less effective at controlling ryegrass weeds in that paddock. The best explanation is that
+**Q1115.** A farmer has grown glyphosate-tolerant canola and sprayed glyphosate on the same paddock every year for ten years. Glyphosate is now much less effective at controlling ryegrass weeds in that paddock. The best explanation is that
 <!-- id: bio34a1-gmo-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8761,25 +9170,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the ryegrass deliberately changed its genes in response to the herbicide.
 - D. glyphosate breaks down faster in older soil.
 
-**Q1066.** Describe how a transgenic plant could be produced using Agrobacterium tumefaciens. (3 marks)
+**Q1116.** Describe how a transgenic plant could be produced using Agrobacterium tumefaciens. (3 marks)
 <!-- id: bio34a1-gmo-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1067.** Discuss one biological benefit and one biological risk of growing Bt crops in Australia. (2 marks)
+**Q1117.** Discuss one biological benefit and one biological risk of growing Bt crops in Australia. (2 marks)
 <!-- id: bio34a1-gmo-7 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1068.** Some people argue that genetically modified crops are essential for food security, while others oppose them. Give one social or economic argument for and one against the use of GM crops. (2 marks)
+**Q1118.** Some people argue that genetically modified crops are essential for food security, while others oppose them. Give one social or economic argument for and one against the use of GM crops. (2 marks)
 <!-- id: bio34a1-gmo-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1069.** Which statement about genetically modified and transgenic organisms is correct?
+**Q1119.** Which statement about genetically modified and transgenic organisms is correct?
 <!-- id: vce-bio34-gmo-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8795,7 +9204,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Protein structure and the proteome*
 
-**Q1070.** Which statement best describes the induced fit model of enzyme action?
+**Q1120.** Which statement best describes the induced fit model of enzyme action?
 <!-- id: bio34a2-enz-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8804,7 +9213,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The substrate changes the primary structure of the enzyme so that it can bind
 - D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
 
-**Q1071.** Enzymes increase the rate of a biochemical reaction by
+**Q1121.** Enzymes increase the rate of a biochemical reaction by
 <!-- id: bio34a2-enz-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8813,7 +9222,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. increasing the activation energy of the reaction
 - D. shifting the equilibrium so that more product forms
 
-**Q1072.** Which coenzyme is correctly matched to its loaded form and the pathway in which the loaded form is produced?
+**Q1122.** Which coenzyme is correctly matched to its loaded form and the pathway in which the loaded form is produced?
 <!-- id: bio34a2-enz-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8822,7 +9231,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
 - D. NADPH → NADP⁺, produced in glycolysis
 
-**Q1073.** A student describes a coenzyme as 'a protein that binds permanently to an enzyme's active site'. The best correction is that a coenzyme is
+**Q1123.** A student describes a coenzyme as 'a protein that binds permanently to an enzyme's active site'. The best correction is that a coenzyme is
 <!-- id: bio34a2-enz-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8831,7 +9240,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the product of an enzyme-catalysed reaction that inhibits further activity
 - D. a second enzyme that works on the same substrate
 
-**Q1074.** In a metabolic pathway A → B → C → D, each step is catalysed by a different enzyme (E1, E2, E3). A mutation results in a non-functional E2. Which molecule would be expected to accumulate in the cell?
+**Q1124.** In a metabolic pathway A → B → C → D, each step is catalysed by a different enzyme (E1, E2, E3). A mutation results in a non-functional E2. Which molecule would be expected to accumulate in the cell?
 <!-- id: bio34a2-enz-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8840,25 +9249,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. D
 - D. B
 
-**Q1075.** Explain why each enzyme usually catalyses only one specific reaction. Refer to protein structure in your answer. (3 marks)
+**Q1125.** Explain why each enzyme usually catalyses only one specific reaction. Refer to protein structure in your answer. (3 marks)
 <!-- id: bio34a2-enz-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1076.** ATP is often described as the 'energy currency' of the cell. Describe how the ATP/ADP cycle couples energy-releasing and energy-requiring reactions in a cell. (3 marks)
+**Q1126.** ATP is often described as the 'energy currency' of the cell. Describe how the ATP/ADP cycle couples energy-releasing and energy-requiring reactions in a cell. (3 marks)
 <!-- id: bio34a2-enz-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1077.** Distinguish between the roles of loaded and unloaded coenzymes, using NADH and NAD⁺ in cellular respiration as an example. (2 marks)
+**Q1127.** Distinguish between the roles of loaded and unloaded coenzymes, using NADH and NAD⁺ in cellular respiration as an example. (2 marks)
 <!-- id: bio34a2-enz-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1078.** Which statement about NADP in photosynthesis is correct?
+**Q1128.** Which statement about NADP in photosynthesis is correct?
 <!-- id: vce-bio34-ec-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8872,7 +9281,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes*
 
-**Q1079.** A drug binds to a site on an enzyme other than the active site, changing the shape of the active site so the substrate can no longer bind. This drug is acting as a
+**Q1129.** A drug binds to a site on an enzyme other than the active site, changing the shape of the active site so the substrate can no longer bind. This drug is acting as a
 <!-- id: bio34a2-inh-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8881,7 +9290,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. non-competitive inhibitor
 - D. substrate analogue
 
-**Q1080.** An enzyme from a hot-spring bacterium has an optimum temperature of 75 °C. When the enzyme is incubated at 95 °C for 30 minutes and then cooled to 75 °C, it shows almost no activity. The most likely explanation is that at 95 °C
+**Q1130.** An enzyme from a hot-spring bacterium has an optimum temperature of 75 °C. When the enzyme is incubated at 95 °C for 30 minutes and then cooled to 75 °C, it shows almost no activity. The most likely explanation is that at 95 °C
 <!-- id: bio34a2-inh-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8890,7 +9299,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the enzyme's primary structure was broken into individual amino acids
 - D. the enzyme became inactive temporarily and needs more time to recover
 
-**Q1081.** In an experiment, the rate of an enzyme-catalysed reaction increases as substrate concentration increases, then plateaus. Adding more enzyme raises the plateau. What limited the reaction rate at the plateau before extra enzyme was added?
+**Q1131.** In an experiment, the rate of an enzyme-catalysed reaction increases as substrate concentration increases, then plateaus. Adding more enzyme raises the plateau. What limited the reaction rate at the plateau before extra enzyme was added?
 <!-- id: bio34a2-inh-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8899,7 +9308,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. pH of the solution
 - D. Enzyme concentration (all active sites were occupied)
 
-**Q1082.** The effect of a competitive inhibitor on an enzyme can be reduced by
+**Q1132.** The effect of a competitive inhibitor on an enzyme can be reduced by
 <!-- id: bio34a2-inh-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8908,7 +9317,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. lowering the temperature to 4 °C
 - D. adding a non-competitive inhibitor
 
-**Q1083.** Pepsin works in the stomach at about pH 2, while trypsin works in the small intestine at about pH 8. If pepsin is moved into a solution at pH 8, its activity drops sharply because
+**Q1133.** Pepsin works in the stomach at about pH 2, while trypsin works in the small intestine at about pH 8. If pepsin is moved into a solution at pH 8, its activity drops sharply because
 <!-- id: bio34a2-inh-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8917,25 +9326,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
 - D. the substrate denatures at pH 8 but the enzyme is unaffected
 
-**Q1084.** Some pesticides act as irreversible inhibitors of acetylcholinesterase, an enzyme needed for normal nerve function in insects. Explain how an irreversible inhibitor differs from a reversible inhibitor and why irreversible inhibition is effective as a pesticide. (3 marks)
+**Q1134.** Some pesticides act as irreversible inhibitors of acetylcholinesterase, an enzyme needed for normal nerve function in insects. Explain how an irreversible inhibitor differs from a reversible inhibitor and why irreversible inhibition is effective as a pesticide. (3 marks)
 <!-- id: bio34a2-inh-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1085.** A student measured the activity of catalase (which breaks down hydrogen peroxide into water and oxygen) from potato at 10 °C, 25 °C, 37 °C and 60 °C by measuring the volume of oxygen produced in 2 minutes. Activity was highest at 37 °C and almost zero at 60 °C. Explain the results at 10 °C and at 60 °C. (3 marks)
+**Q1135.** A student measured the activity of catalase (which breaks down hydrogen peroxide into water and oxygen) from potato at 10 °C, 25 °C, 37 °C and 60 °C by measuring the volume of oxygen produced in 2 minutes. Activity was highest at 37 °C and almost zero at 60 °C. Explain the results at 10 °C and at 60 °C. (3 marks)
 <!-- id: bio34a2-inh-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1086.** Many metabolic pathways are regulated by end-product inhibition. Describe how this works and explain one benefit to the cell. (2 marks)
+**Q1136.** Many metabolic pathways are regulated by end-product inhibition. Describe how this works and explain one benefit to the cell. (2 marks)
 <!-- id: bio34a2-inh-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1087.** Adding much more substrate restores the maximum reaction rate when an inhibitor is present. The inhibitor is most likely:
+**Q1137.** Adding much more substrate restores the maximum reaction rate when an inhibitor is present. The inhibitor is most likely:
 <!-- id: vce-bio34-fe-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8949,7 +9358,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1088.** The light-dependent stage of photosynthesis occurs in the
+**Q1138.** The light-dependent stage of photosynthesis occurs in the
 <!-- id: bio34a2-ps-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8958,7 +9367,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. inner membrane of the mitochondrion
 - D. cytosol of the mesophyll cell
 
-**Q1089.** Which row correctly shows the inputs and outputs of the light-independent stage (Calvin cycle)?
+**Q1139.** Which row correctly shows the inputs and outputs of the light-independent stage (Calvin cycle)?
 <!-- id: bio34a2-ps-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8967,7 +9376,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Inputs: glucose, O₂. Outputs: CO₂, H₂O, ATP
 - D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
 
-**Q1090.** A scientist supplies a plant with water containing the oxygen isotope ¹⁸O. In which product of photosynthesis would the ¹⁸O first be detected?
+**Q1140.** A scientist supplies a plant with water containing the oxygen isotope ¹⁸O. In which product of photosynthesis would the ¹⁸O first be detected?
 <!-- id: bio34a2-ps-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8976,7 +9385,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Carbon dioxide
 - D. Oxygen gas released from the leaf
 
-**Q1091.** A plant is moved from bright light into darkness. In the first few minutes, the rate of the Calvin cycle falls mainly because
+**Q1141.** A plant is moved from bright light into darkness. In the first few minutes, the rate of the Calvin cycle falls mainly because
 <!-- id: bio34a2-ps-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8985,7 +9394,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. rubisco is denatured in the dark
 - D. glucose accumulates and inhibits rubisco
 
-**Q1092.** A graph shows the rate of photosynthesis of a wheat plant increasing with light intensity until it plateaus at a high light intensity. Raising CO₂ concentration at this high light intensity causes the rate to increase further. What was the limiting factor at the plateau?
+**Q1142.** A graph shows the rate of photosynthesis of a wheat plant increasing with light intensity until it plateaus at a high light intensity. Raising CO₂ concentration at this high light intensity causes the rate to increase further. What was the limiting factor at the plateau?
 <!-- id: bio34a2-ps-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8994,25 +9403,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂ concentration
 - D. Chlorophyll concentration
 
-**Q1093.** Describe the role of rubisco in photosynthesis and explain why its activity is affected by temperature. (3 marks)
+**Q1143.** Describe the role of rubisco in photosynthesis and explain why its activity is affected by temperature. (3 marks)
 <!-- id: bio34a2-ps-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1094.** Write a balanced overall equation for photosynthesis in plants, and name where in the chloroplast each of the reactants is used. (3 marks)
+**Q1144.** Write a balanced overall equation for photosynthesis in plants, and name where in the chloroplast each of the reactants is used. (3 marks)
 <!-- id: bio34a2-ps-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1095.** Explain why the light-dependent and light-independent stages of photosynthesis are described as interdependent. (2 marks)
+**Q1145.** Explain why the light-dependent and light-independent stages of photosynthesis are described as interdependent. (2 marks)
 <!-- id: bio34a2-ps-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1096.** A plant is given water labelled with the oxygen isotope ¹⁸O. The label first appears in:
+**Q1146.** A plant is given water labelled with the oxygen isotope ¹⁸O. The label first appears in:
 <!-- id: vce-bio34-ph-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9026,7 +9435,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Photosynthesis*
 
-**Q1097.** Photorespiration in C3 plants occurs when
+**Q1147.** Photorespiration in C3 plants occurs when
 <!-- id: bio34a2-c4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9035,7 +9444,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the plant respires faster than it photosynthesises at night
 - D. PEP carboxylase binds oxygen in the bundle sheath cells
 
-**Q1098.** C4 plants such as maize and kangaroo grass reduce photorespiration by
+**Q1148.** C4 plants such as maize and kangaroo grass reduce photorespiration by
 <!-- id: bio34a2-c4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9044,7 +9453,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. producing a form of rubisco that cannot bind oxygen
 - D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
 
-**Q1099.** A pineapple plant has its stomata open at night and closed during the day. Which statement correctly describes carbon fixation in this plant?
+**Q1149.** A pineapple plant has its stomata open at night and closed during the day. Which statement correctly describes carbon fixation in this plant?
 <!-- id: bio34a2-c4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9053,7 +9462,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
 - D. The Calvin cycle runs only at night when the stomata are open
 
-**Q1100.** In which environment would a CAM plant be expected to have the greatest advantage over a C3 plant?
+**Q1150.** In which environment would a CAM plant be expected to have the greatest advantage over a C3 plant?
 <!-- id: bio34a2-c4-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9062,7 +9471,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A temperate pasture with regular rainfall
 - D. A freshwater pond
 
-**Q1101.** Researchers grew a C3 plant and a C4 plant at 35 °C under bright light. The C4 plant had a much higher rate of photosynthesis. Under cool conditions (15 °C) the C3 plant performed slightly better. The best explanation for the result at 15 °C is that
+**Q1151.** Researchers grew a C3 plant and a C4 plant at 35 °C under bright light. The C4 plant had a much higher rate of photosynthesis. Under cool conditions (15 °C) the C3 plant performed slightly better. The best explanation for the result at 15 °C is that
 <!-- id: bio34a2-c4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9071,25 +9480,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. C3 plants have more chloroplasts at low temperatures
 - D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
 
-**Q1102.** Explain why hot, dry conditions increase the rate of photorespiration in C3 plants. (3 marks)
+**Q1152.** Explain why hot, dry conditions increase the rate of photorespiration in C3 plants. (3 marks)
 <!-- id: bio34a2-c4-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1103.** Compare C4 and CAM plants by describing one similarity and one difference in how they minimise photorespiration. (2 marks)
+**Q1153.** Compare C4 and CAM plants by describing one similarity and one difference in how they minimise photorespiration. (2 marks)
 <!-- id: bio34a2-c4-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1104.** A farmer in northern Australia is choosing between a C3 crop and a C4 crop for a hot, sunny region with limited irrigation. Recommend a crop type and justify your choice. (3 marks)
+**Q1154.** A farmer in northern Australia is choosing between a C3 crop and a C4 crop for a hot, sunny region with limited irrigation. Recommend a crop type and justify your choice. (3 marks)
 <!-- id: bio34a2-c4-8 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1105.** How do C4 and CAM plants reduce photorespiration?
+**Q1155.** How do C4 and CAM plants reduce photorespiration?
 <!-- id: vce-bio34-c4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9103,7 +9512,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1106.** Glycolysis occurs in the
+**Q1156.** Glycolysis occurs in the
 <!-- id: bio34a2-cr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9112,7 +9521,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. inner mitochondrial membrane
 - D. stroma
 
-**Q1107.** Which of the following is the net yield of glycolysis per molecule of glucose?
+**Q1157.** Which of the following is the net yield of glycolysis per molecule of glucose?
 <!-- id: bio34a2-cr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9121,7 +9530,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 2 pyruvate, 2 ATP and 2 NADH
 - D. 2 lactate, 2 ATP and 2 NAD⁺
 
-**Q1108.** Oxygen is required in aerobic cellular respiration because it
+**Q1158.** Oxygen is required in aerobic cellular respiration because it
 <!-- id: bio34a2-cr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9130,7 +9539,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. combines with carbon to form CO₂ in the Krebs cycle
 - D. is a coenzyme that carries electrons from the Krebs cycle
 
-**Q1109.** A poison blocks the electron transport chain in mitochondria. Which of the following would occur first in an affected cell?
+**Q1159.** A poison blocks the electron transport chain in mitochondria. Which of the following would occur first in an affected cell?
 <!-- id: bio34a2-cr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9139,7 +9548,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Glycolysis would stop immediately because it requires oxygen
 - D. The concentration of NADH would increase and ATP production would fall sharply
 
-**Q1110.** Which stage of aerobic cellular respiration produces the most ATP per glucose molecule, and where does it occur?
+**Q1160.** Which stage of aerobic cellular respiration produces the most ATP per glucose molecule, and where does it occur?
 <!-- id: bio34a2-cr-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9148,25 +9557,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Krebs cycle, on the outer mitochondrial membrane
 - D. Electron transport chain, on the inner mitochondrial membrane (cristae)
 
-**Q1111.** Outline the Krebs cycle by stating its location, inputs and outputs per glucose molecule. (3 marks)
+**Q1161.** Outline the Krebs cycle by stating its location, inputs and outputs per glucose molecule. (3 marks)
 <!-- id: bio34a2-cr-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1112.** Muscle cells of an athlete in training have more mitochondria than those of an untrained person. Explain how this structural difference benefits the athlete during sustained exercise. (2 marks)
+**Q1162.** Muscle cells of an athlete in training have more mitochondria than those of an untrained person. Explain how this structural difference benefits the athlete during sustained exercise. (2 marks)
 <!-- id: bio34a2-cr-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1113.** Explain why the folding of the inner mitochondrial membrane into cristae increases the cell's capacity to produce ATP. (2 marks)
+**Q1163.** Explain why the folding of the inner mitochondrial membrane into cristae increases the cell's capacity to produce ATP. (2 marks)
 <!-- id: bio34a2-cr-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1114.** Yeast cells are given increasing concentrations of glucose while oxygen and temperature stay constant. The rate of aerobic respiration rises and then levels off. Which is the best explanation for the plateau?
+**Q1164.** Yeast cells are given increasing concentrations of glucose while oxygen and temperature stay constant. The rate of aerobic respiration rises and then levels off. Which is the best explanation for the plateau?
 <!-- id: bio34a2-cr-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9175,19 +9584,19 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The yeast cells have run out of glucose and can no longer respire
 - D. The glucose has denatured the enzymes that are used in glycolysis
 
-**Q1115.** Explain how a fall in oxygen concentration affects the rate of aerobic respiration in a cell. (3 marks)
+**Q1165.** Explain how a fall in oxygen concentration affects the rate of aerobic respiration in a cell. (3 marks)
 <!-- id: bio34a2-cr-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1116.** A respirometer shows that germinating seeds use 0.8 mL of oxygen per hour at 15 °C, 1.6 mL at 25 °C and 0.2 mL at 55 °C. Explain these results. (3 marks)
+**Q1166.** A respirometer shows that germinating seeds use 0.8 mL of oxygen per hour at 15 °C, 1.6 mL at 25 °C and 0.2 mL at 55 °C. Explain these results. (3 marks)
 <!-- id: bio34a2-cr-11 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1117.** Cyanide blocks the electron transport chain. Which other stage of aerobic respiration stops soon after?
+**Q1167.** Cyanide blocks the electron transport chain. Which other stage of aerobic respiration stops soon after?
 <!-- id: vce-bio34-cr2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9201,7 +9610,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Cellular respiration*
 
-**Q1118.** During intense sprinting, human muscle cells carry out anaerobic respiration. The products of this pathway are
+**Q1168.** During intense sprinting, human muscle cells carry out anaerobic respiration. The products of this pathway are
 <!-- id: bio34a2-an-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9210,7 +9619,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂, H₂O and about 30 ATP
 - D. pyruvate, O₂ and 2 ATP
 
-**Q1119.** The main purpose of converting pyruvate to lactate or ethanol during anaerobic respiration is to
+**Q1169.** The main purpose of converting pyruvate to lactate or ethanol during anaerobic respiration is to
 <!-- id: bio34a2-an-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9219,7 +9628,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. regenerate NAD⁺ so that glycolysis can continue
 - D. remove oxygen from the cell
 
-**Q1120.** Anaerobic respiration in yeast occurs in the
+**Q1170.** Anaerobic respiration in yeast occurs in the
 <!-- id: bio34a2-an-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9228,7 +9637,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cristae
 - D. nucleus
 
-**Q1121.** Yeast is placed in a sealed flask containing glucose solution. A CO₂ sensor shows CO₂ being produced throughout the experiment, while an O₂ sensor shows O₂ falling to zero after 20 minutes. After 20 minutes, the yeast is
+**Q1171.** Yeast is placed in a sealed flask containing glucose solution. A CO₂ sensor shows CO₂ being produced throughout the experiment, while an O₂ sensor shows O₂ falling to zero after 20 minutes. After 20 minutes, the yeast is
 <!-- id: bio34a2-an-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9237,7 +9646,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. respiring anaerobically, producing lactate
 - D. respiring anaerobically, producing ethanol and CO₂
 
-**Q1122.** Compared with aerobic respiration, anaerobic respiration of one glucose molecule
+**Q1172.** Compared with aerobic respiration, anaerobic respiration of one glucose molecule
 <!-- id: bio34a2-an-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9246,25 +9655,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. produces much less ATP because glucose is only partially broken down
 - D. requires mitochondria to produce ATP
 
-**Q1123.** Bioethanol can be produced by fermenting plant material such as sugarcane. Describe the biological process by which yeast produces ethanol and identify one advantage of bioethanol as a fuel. (3 marks)
+**Q1173.** Bioethanol can be produced by fermenting plant material such as sugarcane. Describe the biological process by which yeast produces ethanol and identify one advantage of bioethanol as a fuel. (3 marks)
 <!-- id: bio34a2-an-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1124.** Explain why a sprinter cannot rely on anaerobic respiration for an extended period of time. (2 marks)
+**Q1174.** Explain why a sprinter cannot rely on anaerobic respiration for an extended period of time. (2 marks)
 <!-- id: bio34a2-an-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1125.** A baker notices bread dough rises faster at 30 °C than at 15 °C. Explain this observation. (2 marks)
+**Q1175.** A baker notices bread dough rises faster at 30 °C than at 15 °C. Explain this observation. (2 marks)
 <!-- id: bio34a2-an-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1126.** Explain why muscle cells short of oxygen convert pyruvate to lactate instead of simply stopping after glycolysis.
+**Q1176.** Explain why muscle cells short of oxygen convert pyruvate to lactate instead of simply stopping after glycolysis.
 <!-- id: vce-bio34-an-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -9275,7 +9684,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Photosynthesis; CRISPR-Cas9*
 
-**Q1127.** Scientists aim to use CRISPR-Cas9 to edit the gene for a subunit of rubisco in a C3 crop. Which outcome would most directly improve crop yield?
+**Q1177.** Scientists aim to use CRISPR-Cas9 to edit the gene for a subunit of rubisco in a C3 crop. Which outcome would most directly improve crop yield?
 <!-- id: bio34a2-bt-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9284,7 +9693,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Rubisco that is active only at night
 - D. Rubisco that can no longer bind CO₂
 
-**Q1128.** In CRISPR-Cas9 gene editing, the role of the guide RNA (sgRNA) is to
+**Q1178.** In CRISPR-Cas9 gene editing, the role of the guide RNA (sgRNA) is to
 <!-- id: bio34a2-bt-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9293,7 +9702,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as the template for DNA repair
 - D. direct Cas9 to a specific target DNA sequence by complementary base pairing
 
-**Q1129.** Which of the following describes an approach to improve the yield of a C3 crop such as rice?
+**Q1179.** Which of the following describes an approach to improve the yield of a C3 crop such as rice?
 <!-- id: bio34a2-bt-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9302,7 +9711,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Inserting genes that keep stomata permanently closed
 - D. Knocking out the gene for rubisco
 
-**Q1130.** Second-generation biofuels are made from non-food plant material such as crop stems and woodchips. A key advantage of this approach over first-generation bioethanol made from corn grain is that it
+**Q1180.** Second-generation biofuels are made from non-food plant material such as crop stems and woodchips. A key advantage of this approach over first-generation bioethanol made from corn grain is that it
 <!-- id: bio34a2-bt-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9311,7 +9720,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. does not compete directly with food production for crops
 - D. produces petrol rather than ethanol
 
-**Q1131.** Before yeast can ferment cellulose-rich plant waste into ethanol, the cellulose must first be broken down. This is necessary because
+**Q1181.** Before yeast can ferment cellulose-rich plant waste into ethanol, the cellulose must first be broken down. This is necessary because
 <!-- id: bio34a2-bt-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9320,25 +9729,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cellulose contains no carbon
 - D. yeast respires only aerobically
 
-**Q1132.** Describe how CRISPR-Cas9 could be used to knock out a gene in a crop plant, and suggest one way this could improve yield. (3 marks)
+**Q1182.** Describe how CRISPR-Cas9 could be used to knock out a gene in a crop plant, and suggest one way this could improve yield. (3 marks)
 <!-- id: bio34a2-bt-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1133.** Scientists are investigating ways to increase the efficiency of photosynthesis in crops to feed a growing population. Identify one factor that limits photosynthesis in C3 crops and explain how a biotechnological approach could address it. (3 marks)
+**Q1183.** Scientists are investigating ways to increase the efficiency of photosynthesis in crops to feed a growing population. Identify one factor that limits photosynthesis in C3 crops and explain how a biotechnological approach could address it. (3 marks)
 <!-- id: bio34a2-bt-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1134.** Evaluate the use of sugarcane-based bioethanol as an alternative to petrol in Australia, giving one advantage and one disadvantage. (2 marks)
+**Q1184.** Evaluate the use of sugarcane-based bioethanol as an alternative to petrol in Australia, giving one advantage and one disadvantage. (2 marks)
 <!-- id: bio34a2-bt-8 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1135.** Scientists are trying to engineer C4 traits into rice (a C3 plant). The main expected benefit in hot, dry conditions is:
+**Q1185.** Scientists are trying to engineer C4 traits into rice (a C3 plant). The main expected benefit in hot, dry conditions is:
 <!-- id: vce-bio34-by-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9354,7 +9763,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1136.** Which of the following is a non-cellular pathogen?
+**Q1186.** Which of the following is a non-cellular pathogen?
 <!-- id: bio34a2-pb-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9363,7 +9772,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Candida albicans (a fungus)
 - D. A prion
 
-**Q1137.** Lysozyme is found in tears and saliva. It is classified as a
+**Q1187.** Lysozyme is found in tears and saliva. It is classified as a
 <!-- id: bio34a2-pb-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9372,7 +9781,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. microbiological barrier that outcompetes pathogens
 - D. chemical barrier that breaks down bacterial cell walls
 
-**Q1138.** A patient takes a long course of broad-spectrum antibiotics and then develops a fungal infection in the mouth. The most likely explanation is that the antibiotics
+**Q1188.** A patient takes a long course of broad-spectrum antibiotics and then develops a fungal infection in the mouth. The most likely explanation is that the antibiotics
 <!-- id: bio34a2-pb-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9381,7 +9790,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. destroyed the mucous membranes of the mouth
 - D. acted as an antigen that triggered an allergic reaction
 
-**Q1139.** Which of the following is a physical barrier in plants against pathogen entry?
+**Q1189.** Which of the following is a physical barrier in plants against pathogen entry?
 <!-- id: bio34a2-pb-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9390,7 +9799,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A waxy cuticle on the leaf surface
 - D. Release of hydrogen peroxide at the infection site
 
-**Q1140.** Cells lining the human trachea have cilia and secrete mucus. Smoking damages the cilia. Which effect would be expected in a smoker?
+**Q1190.** Cells lining the human trachea have cilia and secrete mucus. Smoking damages the cilia. Which effect would be expected in a smoker?
 <!-- id: bio34a2-pb-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9399,25 +9808,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Increased production of lysozyme in tears
 - D. Fewer pathogens able to enter the respiratory tract
 
-**Q1141.** Distinguish between a pathogen and an antigen, and give an example of each. (2 marks)
+**Q1191.** Distinguish between a pathogen and an antigen, and give an example of each. (2 marks)
 <!-- id: bio34a2-pb-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1142.** Describe two physical or chemical barriers a eucalyptus tree could use to prevent infection by a fungal pathogen. (2 marks)
+**Q1192.** Describe two physical or chemical barriers a eucalyptus tree could use to prevent infection by a fungal pathogen. (2 marks)
 <!-- id: bio34a2-pb-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1143.** Explain how the acidic environment of the stomach acts as a barrier to infection. (2 marks)
+**Q1193.** Explain how the acidic environment of the stomach acts as a barrier to infection. (2 marks)
 <!-- id: bio34a2-pb-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1144.** How do the normal bacteria living on human skin help to prevent infection?
+**Q1194.** How do the normal bacteria living on human skin help to prevent infection?
 <!-- id: bio34a2-pb-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9426,13 +9835,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. They present pathogen antigens to T helper cells
 - D. They compete with pathogens for space and nutrients
 
-**Q1145.** Some plants form a gall or drop infected leaves when attacked by a pathogen. Explain how each response limits the infection. (2 marks)
+**Q1195.** Some plants form a gall or drop infected leaves when attacked by a pathogen. Explain how each response limits the infection. (2 marks)
 <!-- id: bio34a2-pb-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1146.** Prions differ from all other pathogens because they:
+**Q1196.** Prions differ from all other pathogens because they:
 <!-- id: vce-bio34-pb-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9446,7 +9855,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Pathogens and physical and chemical barriers*
 
-**Q1147.** Which statement best describes the innate immune response?
+**Q1197.** Which statement best describes the innate immune response?
 <!-- id: bio34a2-inn-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9455,7 +9864,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It is carried out only by B and T lymphocytes
 - D. It is non-specific, responds rapidly and does not produce immunological memory
 
-**Q1148.** Mast cells release histamine during an inflammatory response. The effect of histamine is to
+**Q1198.** Mast cells release histamine during an inflammatory response. The effect of histamine is to
 <!-- id: bio34a2-inn-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9464,7 +9873,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cause vasodilation and increased permeability of capillaries
 - D. kill virus-infected cells by releasing perforin
 
-**Q1149.** Natural killer (NK) cells are able to recognise and destroy
+**Q1199.** Natural killer (NK) cells are able to recognise and destroy
 <!-- id: bio34a2-inn-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9473,7 +9882,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. antibodies bound to antigens
 - D. only cells displaying MHC class II with antigen
 
-**Q1150.** Interferons are produced by
+**Q1200.** Interferons are produced by
 <!-- id: bio34a2-inn-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9482,7 +9891,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. plasma cells to bind to viruses
 - D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
 
-**Q1151.** A child's body temperature rises to 39 °C during a bacterial infection. Which statement best explains how fever helps fight infection?
+**Q1201.** A child's body temperature rises to 39 °C during a bacterial infection. Which statement best explains how fever helps fight infection?
 <!-- id: bio34a2-inn-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9491,25 +9900,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fever directly produces antibodies
 - D. Fever causes the skin to become impermeable to bacteria
 
-**Q1152.** Describe the process of phagocytosis by a neutrophil. (3 marks)
+**Q1202.** Describe the process of phagocytosis by a neutrophil. (3 marks)
 <!-- id: bio34a2-inn-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1153.** A person steps on a rusty nail and the area becomes red, hot, swollen and painful. Explain how the inflammatory response produces these signs and how it helps clear the infection. (3 marks)
+**Q1203.** A person steps on a rusty nail and the area becomes red, hot, swollen and painful. Explain how the inflammatory response produces these signs and how it helps clear the infection. (3 marks)
 <!-- id: bio34a2-inn-7 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1154.** Describe two ways the complement system helps to defend against bacterial infection. (2 marks)
+**Q1204.** Describe two ways the complement system helps to defend against bacterial infection. (2 marks)
 <!-- id: bio34a2-inn-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1155.** Eosinophils are especially important in defence against
+**Q1205.** Eosinophils are especially important in defence against
 <!-- id: bio34a2-inn-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9518,7 +9927,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. bacteria that have entered through a cut in the skin
 - D. prions that have entered cells of the nervous system
 
-**Q1156.** Which pair correctly matches a cell with its role in the innate immune response?
+**Q1206.** Which pair correctly matches a cell with its role in the innate immune response?
 <!-- id: bio34a2-inn-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9527,13 +9936,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Dendritic cell: engulfs pathogens and presents their antigens
 - D. Natural killer cell: releases antibodies into the blood
 
-**Q1157.** Compare how interferons and natural killer cells act against a virus. (2 marks)
+**Q1207.** Compare how interferons and natural killer cells act against a virus. (2 marks)
 <!-- id: bio34a2-inn-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1158.** Which sequence best describes inflammation after a splinter breaks the skin?
+**Q1208.** Which sequence best describes inflammation after a splinter breaks the skin?
 <!-- id: vce-bio34-ii-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9547,7 +9956,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Innate immunity*
 
-**Q1159.** MHC class I markers are found on
+**Q1209.** MHC class I markers are found on
 <!-- id: bio34a2-ap-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9556,7 +9965,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. all nucleated body cells
 - D. bacterial cells only
 
-**Q1160.** After engulfing a pathogen in the skin, a dendritic cell travels to the nearest lymph node. The main purpose of this migration is to
+**Q1210.** After engulfing a pathogen in the skin, a dendritic cell travels to the nearest lymph node. The main purpose of this migration is to
 <!-- id: bio34a2-ap-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9565,7 +9974,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. destroy the lymph node's B cells
 - D. release histamine into the lymph
 
-**Q1161.** Which of the following is a function of the lymphatic system?
+**Q1211.** Which of the following is a function of the lymphatic system?
 <!-- id: bio34a2-ap-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9574,7 +9983,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Producing red blood cells in the lymph nodes
 - D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
 
-**Q1162.** During an infection, a patient's lymph nodes in the neck become swollen and tender. This is most likely because
+**Q1212.** During an infection, a patient's lymph nodes in the neck become swollen and tender. This is most likely because
 <!-- id: bio34a2-ap-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9583,7 +9992,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. red blood cells are accumulating in the nodes
 - D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
 
-**Q1163.** Where do B lymphocytes and T lymphocytes respectively mature?
+**Q1213.** Where do B lymphocytes and T lymphocytes respectively mature?
 <!-- id: bio34a2-ap-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9592,25 +10001,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. B cells in the thymus; T cells in the bone marrow
 - D. Both mature in the lymph nodes
 
-**Q1164.** Compare MHC class I and MHC class II markers in terms of the cells that carry them and the source of the antigens they present. (3 marks)
+**Q1214.** Compare MHC class I and MHC class II markers in terms of the cells that carry them and the source of the antigens they present. (3 marks)
 <!-- id: bio34a2-ap-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1165.** Explain why tissues from an unrelated donor are often rejected after an organ transplant. (2 marks)
+**Q1215.** Explain why tissues from an unrelated donor are often rejected after an organ transplant. (2 marks)
 <!-- id: bio34a2-ap-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1166.** Describe the role of the lymphatic system in the initiation of an adaptive immune response to bacteria entering a cut in the hand. (3 marks)
+**Q1216.** Describe the role of the lymphatic system in the initiation of an adaptive immune response to bacteria entering a cut in the hand. (3 marks)
 <!-- id: bio34a2-ap-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1167.** What is an allergen?
+**Q1217.** What is an allergen?
 <!-- id: bio34a2-ap-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9619,13 +10028,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A cell of the immune system that releases histamine when tissue has been damaged
 - D. A protein on a person’s own cells that marks those cells as belonging to the body
 
-**Q1168.** Explain why a person with a pollen allergy may have no symptoms the first time they are exposed, but sneezes and has a runny nose on later exposures. (3 marks)
+**Q1218.** Explain why a person with a pollen allergy may have no symptoms the first time they are exposed, but sneezes and has a runny nose on later exposures. (3 marks)
 <!-- id: bio34a2-ap-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1169.** Malaria parasites inside mature red blood cells cannot be detected by cytotoxic T cells mainly because:
+**Q1219.** Malaria parasites inside mature red blood cells cannot be detected by cytotoxic T cells mainly because:
 <!-- id: vce-bio34-ap-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9639,7 +10048,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antigen presentation and the lymphatic system*
 
-**Q1170.** Humoral immunity is primarily directed against
+**Q1220.** Humoral immunity is primarily directed against
 <!-- id: bio34a2-hum-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9648,7 +10057,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. pathogens and antigens in extracellular fluids such as blood and lymph
 - D. transplanted tissue only
 
-**Q1171.** During the humoral response, a B cell that has bound its specific antigen is fully activated when
+**Q1221.** During the humoral response, a B cell that has bound its specific antigen is fully activated when
 <!-- id: bio34a2-hum-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9657,7 +10066,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. it binds to an MHC I marker on an infected cell
 - D. a mast cell releases histamine
 
-**Q1172.** The part of an antibody that binds to a specific antigen is the
+**Q1222.** The part of an antibody that binds to a specific antigen is the
 <!-- id: bio34a2-hum-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9666,7 +10075,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. disulfide bridge between the heavy chains
 - D. variable region at the tips of the heavy and light chains
 
-**Q1173.** Antibodies bind to the spike proteins of a virus, preventing the virus from attaching to receptors on host cells. This mode of action is called
+**Q1223.** Antibodies bind to the spike proteins of a virus, preventing the virus from attaching to receptors on host cells. This mode of action is called
 <!-- id: bio34a2-hum-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9675,7 +10084,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. neutralisation
 - D. lysis
 
-**Q1174.** A graph shows antibody concentration after a first and second exposure to the same antigen. Compared with the primary response, the secondary response is faster and produces a much higher antibody concentration. This is mainly due to
+**Q1224.** A graph shows antibody concentration after a first and second exposure to the same antigen. Compared with the primary response, the secondary response is faster and produces a much higher antibody concentration. This is mainly due to
 <!-- id: bio34a2-hum-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9684,25 +10093,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the antigen becoming weaker over time
 - D. antibodies from the first response remaining at high levels indefinitely
 
-**Q1175.** Outline the sequence of events in the humoral immune response, from a naive B cell encountering an antigen to the production of antibodies. (4 marks)
+**Q1225.** Outline the sequence of events in the humoral immune response, from a naive B cell encountering an antigen to the production of antibodies. (4 marks)
 <!-- id: bio34a2-hum-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1176.** Describe how antibodies can promote the destruction of bacteria by agglutination and opsonisation. (2 marks)
+**Q1226.** Describe how antibodies can promote the destruction of bacteria by agglutination and opsonisation. (2 marks)
 <!-- id: bio34a2-hum-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1177.** Explain why the antibodies produced against the measles virus do not protect against the chickenpox virus. (2 marks)
+**Q1227.** Explain why the antibodies produced against the measles virus do not protect against the chickenpox virus. (2 marks)
 <!-- id: bio34a2-hum-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1178.** A person has very few helper T cells (for example in advanced HIV infection). The most likely effect is:
+**Q1228.** A person has very few helper T cells (for example in advanced HIV infection). The most likely effect is:
 <!-- id: vce-bio34-hi-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9716,7 +10125,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antigen presentation and the lymphatic system*
 
-**Q1179.** Which cell directly destroys a virus-infected body cell during cell-mediated immunity?
+**Q1229.** Which cell directly destroys a virus-infected body cell during cell-mediated immunity?
 <!-- id: bio34a3-cmi-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9725,7 +10134,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Helper T cell
 - D. Mast cell
 
-**Q1180.** A cytotoxic T cell recognises an infected cell because the infected cell displays
+**Q1230.** A cytotoxic T cell recognises an infected cell because the infected cell displays
 <!-- id: bio34a3-cmi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9734,7 +10143,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. viral antigen fragments on MHC class I markers.
 - D. complement proteins in its cytosol.
 
-**Q1181.** Perforin and granzymes released by a cytotoxic T cell cause the target cell to
+**Q1231.** Perforin and granzymes released by a cytotoxic T cell cause the target cell to
 <!-- id: bio34a3-cmi-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9743,7 +10152,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. secrete interferon.
 - D. differentiate into a memory cell.
 
-**Q1182.** A patient has a condition in which very few helper T cells are produced. Which outcome is most likely?
+**Q1232.** A patient has a condition in which very few helper T cells are produced. Which outcome is most likely?
 <!-- id: bio34a3-cmi-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9752,7 +10161,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Innate barriers such as skin and mucus stop functioning.
 - D. The patient's cells stop expressing MHC I markers.
 
-**Q1183.** Following an infection, a small number of cytotoxic T cells persist for years and produce a faster response if the same antigen is encountered again. These cells are
+**Q1233.** Following an infection, a small number of cytotoxic T cells persist for years and produce a faster response if the same antigen is encountered again. These cells are
 <!-- id: bio34a3-cmi-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9761,25 +10170,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. plasma cells.
 - D. memory T cells.
 
-**Q1184.** Outline the sequence of events from the presentation of a viral antigen by a dendritic cell in a lymph node to the destruction of infected body cells by cytotoxic T cells. (4 marks)
+**Q1234.** Outline the sequence of events from the presentation of a viral antigen by a dendritic cell in a lymph node to the destruction of infected body cells by cytotoxic T cells. (4 marks)
 <!-- id: bio34a3-cmi-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1185.** Explain why cell-mediated immunity, rather than humoral immunity, is required to eliminate a virus once it is inside host cells. (2 marks)
+**Q1235.** Explain why cell-mediated immunity, rather than humoral immunity, is required to eliminate a virus once it is inside host cells. (2 marks)
 <!-- id: bio34a3-cmi-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1186.** Organ transplant recipients are given drugs that suppress T cell activity. Explain why these drugs are needed and identify one risk of taking them. (3 marks)
+**Q1236.** Organ transplant recipients are given drugs that suppress T cell activity. Explain why these drugs are needed and identify one risk of taking them. (3 marks)
 <!-- id: bio34a3-cmi-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1187.** Explain how a cytotoxic T cell destroys a virus-infected cell, and why antibodies alone cannot clear an established viral infection.
+**Q1237.** Explain how a cytotoxic T cell destroys a virus-infected cell, and why antibodies alone cannot clear an established viral infection.
 <!-- id: vce-bio34-cm-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -9790,7 +10199,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Humoral immunity*
 
-**Q1188.** A newborn receives antibodies from its mother through breast milk. This is an example of
+**Q1238.** A newborn receives antibodies from its mother through breast milk. This is an example of
 <!-- id: bio34a3-tiv-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9799,7 +10208,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. artificial passive immunity.
 - D. artificial active immunity.
 
-**Q1189.** A bushwalker bitten by an eastern brown snake is given antivenom. Which statement about this treatment is correct?
+**Q1239.** A bushwalker bitten by an eastern brown snake is given antivenom. Which statement about this treatment is correct?
 <!-- id: bio34a3-tiv-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9808,7 +10217,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It provides immediate but short-term protection.
 - D. It is an example of artificial active immunity.
 
-**Q1190.** Which of the following best explains why a second dose (booster) of a vaccine is often given?
+**Q1240.** Which of the following best explains why a second dose (booster) of a vaccine is often given?
 <!-- id: bio34a3-tiv-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9817,7 +10226,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. To activate the innate immune system for the first time.
 - D. To reduce the number of memory cells so that autoimmunity is avoided.
 
-**Q1191.** An mRNA vaccine against a virus works by
+**Q1241.** An mRNA vaccine against a virus works by
 <!-- id: bio34a3-tiv-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9826,7 +10235,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. supplying ready-made antibodies against the viral spike protein.
 - D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
 
-**Q1192.** In a town, 95% of people are vaccinated against measles. An unvaccinated infant in the town is unlikely to catch measles mainly because
+**Q1242.** In a town, 95% of people are vaccinated against measles. An unvaccinated infant in the town is unlikely to catch measles mainly because
 <!-- id: bio34a3-tiv-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9835,25 +10244,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the measles virus cannot infect infants.
 - D. vaccinated people pass antibodies to unvaccinated people by contact.
 
-**Q1193.** Distinguish between active and passive immunity, referring to the duration of protection in each. (3 marks)
+**Q1243.** Distinguish between active and passive immunity, referring to the duration of protection in each. (3 marks)
 <!-- id: bio34a3-tiv-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1194.** A graph shows antibody concentration in a person's blood over 60 days. A vaccine was given on day 0 and a booster on day 30. Antibody levels peaked at a low level around day 12 and then declined; after day 30 they rose more quickly to a peak about ten times higher. Explain the difference between the two responses. (3 marks)
+**Q1244.** A graph shows antibody concentration in a person's blood over 60 days. A vaccine was given on day 0 and a booster on day 30. Antibody levels peaked at a low level around day 12 and then declined; after day 30 they rose more quickly to a peak about ten times higher. Explain the difference between the two responses. (3 marks)
 <!-- id: bio34a3-tiv-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1195.** Explain why vaccination rates below the herd immunity threshold can lead to an outbreak, even though most people are vaccinated. (2 marks)
+**Q1245.** Explain why vaccination rates below the herd immunity threshold can lead to an outbreak, even though most people are vaccinated. (2 marks)
 <!-- id: bio34a3-tiv-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1196.** The herd immunity threshold is about 1 − 1/R₀. For measles, R₀ ≈ 15. Roughly what proportion of a population must be immune?
+**Q1246.** The herd immunity threshold is about 1 − 1/R₀. For measles, R₀ ≈ 15. Roughly what proportion of a population must be immune?
 <!-- id: vce-bio34-tv-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9867,7 +10276,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Humoral immunity; Cell-mediated immunity*
 
-**Q1197.** Which of the following is an example of a re-emerging disease?
+**Q1247.** Which of the following is an example of a re-emerging disease?
 <!-- id: bio34a3-edi-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9876,7 +10285,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A genetic disorder caused by a new point mutation
 - D. Type 2 diabetes increasing with age
 
-**Q1198.** Which factor most directly increases the speed at which a new infectious disease spreads between countries?
+**Q1248.** Which factor most directly increases the speed at which a new infectious disease spreads between countries?
 <!-- id: bio34a3-edi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9885,7 +10294,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Higher vaccination coverage
 - D. Antibiotic stewardship programs
 
-**Q1199.** Monoclonal antibodies are produced by
+**Q1249.** Monoclonal antibodies are produced by
 <!-- id: bio34a3-edi-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9894,7 +10303,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
 - D. inserting antibody genes into memory T cells.
 
-**Q1200.** Some cancer cells display the protein PD-L1, which binds to PD-1 on cytotoxic T cells and switches them off. A monoclonal antibody that binds PD-1 is used as a treatment. This works because the antibody
+**Q1250.** Some cancer cells display the protein PD-L1, which binds to PD-1 on cytotoxic T cells and switches them off. A monoclonal antibody that binds PD-1 is used as a treatment. This works because the antibody
 <!-- id: bio34a3-edi-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9903,7 +10312,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. binds PD-L1 and marks cancer cells for destruction by complement.
 - D. stimulates B cells to produce antibodies against PD-1.
 
-**Q1201.** Aboriginal and Torres Strait Islander peoples have long used plants such as the gumby gumby (Pittosporum angustifolium) for medicinal purposes. The most appropriate way for researchers to investigate such plants for new drugs is to
+**Q1251.** Aboriginal and Torres Strait Islander peoples have long used plants such as the gumby gumby (Pittosporum angustifolium) for medicinal purposes. The most appropriate way for researchers to investigate such plants for new drugs is to
 <!-- id: bio34a3-edi-5 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9912,25 +10321,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
 - D. rely solely on written colonial records of plant use.
 
-**Q1202.** Identify two factors that contributed to the rapid global spread of COVID-19 and explain how each increased transmission. (4 marks)
+**Q1252.** Identify two factors that contributed to the rapid global spread of COVID-19 and explain how each increased transmission. (4 marks)
 <!-- id: bio34a3-edi-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1203.** Explain how a monoclonal antibody that binds a protein found only on the surface of breast cancer cells can be used to treat the cancer. (3 marks)
+**Q1253.** Explain how a monoclonal antibody that binds a protein found only on the surface of breast cancer cells can be used to treat the cancer. (3 marks)
 <!-- id: bio34a3-edi-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1204.** Explain how a zoonotic pathogen can become an emerging human disease. (2 marks)
+**Q1254.** Explain how a zoonotic pathogen can become an emerging human disease. (2 marks)
 <!-- id: bio34a3-edi-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1205.** In rheumatoid arthritis, the immune system attacks tissue in the joints. A monoclonal antibody that binds the cytokine TNF is used as a treatment because it
+**Q1255.** In rheumatoid arthritis, the immune system attacks tissue in the joints. A monoclonal antibody that binds the cytokine TNF is used as a treatment because it
 <!-- id: bio34a3-edi-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9939,13 +10348,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. replaces the joint tissue that has been destroyed
 - D. makes memory cells that recognise the joint tissue
 
-**Q1206.** Describe one benefit and one risk of using a monoclonal antibody that suppresses part of the immune system to treat an autoimmune disease. (2 marks)
+**Q1256.** Describe one benefit and one risk of using a monoclonal antibody that suppresses part of the immune system to treat an autoimmune disease. (2 marks)
 <!-- id: bio34a3-edi-10 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1207.** Some cancer cells display PD-L1, which binds PD-1 on T cells and switches them off. A monoclonal antibody against PD-1 helps treat cancer by:
+**Q1257.** Some cancer cells display PD-L1, which binds PD-1 on T cells and switches them off. A monoclonal antibody against PD-1 helps treat cancer by:
 <!-- id: vce-bio34-ed-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9959,7 +10368,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Pathogens and physical and chemical barriers; Types of immunity and vaccination*
 
-**Q1208.** Cholera spreads mainly when people drink water contaminated with infected faeces. This mode of transmission is best described as
+**Q1258.** Cholera spreads mainly when people drink water contaminated with infected faeces. This mode of transmission is best described as
 <!-- id: vce-bio34-spread-and-control-of-pathogens-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9968,7 +10377,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. vehicle-borne (through contaminated water)
 - D. vector-borne (through an insect host)
 
-**Q1209.** Which control measure would most directly interrupt the transmission of Ross River virus, which is carried by mosquitoes?
+**Q1259.** Which control measure would most directly interrupt the transmission of Ross River virus, which is carried by mosquitoes?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9977,7 +10386,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Wearing surgical masks in crowded rooms
 - D. Boiling drinking water before it is used
 
-**Q1210.** A laboratory wants to identify an unknown virus from a patient sample as quickly as possible. Which method identifies the pathogen most specifically?
+**Q1260.** A laboratory wants to identify an unknown virus from a patient sample as quickly as possible. Which method identifies the pathogen most specifically?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9986,7 +10395,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Growing it on nutrient agar and counting the colonies
 - D. Sequencing its genetic material and comparing it with a database
 
-**Q1211.** Public health officers interview an infected person and then contact everyone they met while infectious. The main purpose of this contact tracing is to
+**Q1261.** Public health officers interview an infected person and then contact everyone they met while infectious. The main purpose of this contact tracing is to
 <!-- id: vce-bio34-spread-and-control-of-pathogens-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9995,7 +10404,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. find exposed people early so they can be tested or quarantined
 - D. prove that the infected person was the first case in the outbreak
 
-**Q1212.** What is the difference between isolation and quarantine?
+**Q1262.** What is the difference between isolation and quarantine?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10004,7 +10413,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Isolation separates people who may have been exposed; quarantine separates people known to be infected
 - D. Isolation applies to whole countries; quarantine applies to one household at a time
 
-**Q1213.** Smallpox devastated Aboriginal communities around Sydney in 1789. Which statement best explains why the death rate was so high?
+**Q1263.** Smallpox devastated Aboriginal communities around Sydney in 1789. Which statement best explains why the death rate was so high?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10013,7 +10422,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The population had no previous exposure, so few people had immune memory of the virus
 - D. The population had weaker barriers to infection, so more pathogens entered their bodies
 
-**Q1214.** An outbreak of gastroenteritis is linked to a school canteen. Twenty of the 25 students who ate the chicken became ill, and 2 of the 50 who did not eat it became ill. What do these data suggest?
+**Q1264.** An outbreak of gastroenteritis is linked to a school canteen. Twenty of the 25 students who ate the chicken became ill, and 2 of the 50 who did not eat it became ill. What do these data suggest?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10022,7 +10431,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The chicken is not the source, as 5 students who ate it did not become ill
 - D. No comparison is possible, as the two groups had different numbers of students
 
-**Q1215.** A new respiratory virus spreads before infected people show symptoms. Which measure would be least effective on its own?
+**Q1265.** A new respiratory virus spreads before infected people show symptoms. Which measure would be least effective on its own?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-8 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10031,7 +10440,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Improving ventilation in schools and offices
 - D. Limiting how many people can gather indoors
 
-**Q1216.** Which of the following best explains how clearing forest can lead to the emergence of a new human disease?
+**Q1266.** Which of the following best explains how clearing forest can lead to the emergence of a new human disease?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10040,43 +10449,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It removes the plants that normally produce antibodies against the pathogen
 - D. It brings people and livestock into closer contact with wild animals that carry the pathogen
 
-**Q1217.** Distinguish between droplet and airborne transmission, and explain why ventilation is more useful against airborne pathogens. (3 marks)
+**Q1267.** Distinguish between droplet and airborne transmission, and explain why ventilation is more useful against airborne pathogens. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1218.** A town records an outbreak of Legionnaires’ disease. Legionella bacteria grow in warm water and spread in mist from cooling towers. Describe how scientists could confirm the source of the outbreak, and suggest one control measure. (3 marks)
+**Q1268.** A town records an outbreak of Legionnaires’ disease. Legionella bacteria grow in warm water and spread in mist from cooling towers. Describe how scientists could confirm the source of the outbreak, and suggest one control measure. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-11 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1219.** Explain how the arrival of Europeans affected the health of Aboriginal and Torres Strait Islander peoples through the introduction of new pathogens. (3 marks)
+**Q1269.** Explain how the arrival of Europeans affected the health of Aboriginal and Torres Strait Islander peoples through the introduction of new pathogens. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1220.** During an epidemic, a government can either close schools or offer free vaccination. Compare one strength and one limitation of each strategy. (4 marks)
+**Q1270.** During an epidemic, a government can either close schools or offer free vaccination. Compare one strength and one limitation of each strategy. (4 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-13 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1221.** Explain why measles, which had been almost eliminated from some countries, has re-emerged there. (2 marks)
+**Q1271.** Explain why measles, which had been almost eliminated from some countries, has re-emerged there. (2 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-14 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1222.** The number of new cases of a disease in a town was 40 in week 1, 100 in week 2, 250 in week 3 and 150 in week 4. Masks became compulsory at the start of week 3. Calculate the percentage change in cases from week 3 to week 4, and explain why this does not prove that masks caused the change. (3 marks)
+**Q1272.** The number of new cases of a disease in a town was 40 in week 1, 100 in week 2, 250 in week 3 and 150 in week 4. Masks became compulsory at the start of week 3. Calculate the percentage change in cases from week 3 to week 4, and explain why this does not prove that masks caused the change. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-15 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1223.** A disease spreads by contaminated water and by direct contact. After a town’s water supply is fully treated, cases fall by 70% and then stay steady. Which next step is best supported by these data?
+**Q1273.** A disease spreads by contaminated water and by direct contact. After a town’s water supply is fully treated, cases fall by 70% and then stay steady. Which next step is best supported by these data?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10092,7 +10501,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Genomes, genes and alleles (Biology, Units 1 & 2)*
 
-**Q1224.** Which of the following is the only source of entirely new alleles in a population?
+**Q1274.** Which of the following is the only source of entirely new alleles in a population?
 <!-- id: bio34a3-mgd-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10101,7 +10510,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Genetic drift
 - D. Natural selection
 
-**Q1225.** A deletion of a single nucleotide near the start of a gene is likely to have a greater effect than a substitution because it
+**Q1275.** A deletion of a single nucleotide near the start of a gene is likely to have a greater effect than a substitution because it
 <!-- id: bio34a3-mgd-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10110,7 +10519,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. causes a frameshift that alters every codon downstream.
 - D. removes the promoter from the gene.
 
-**Q1226.** Tasmanian devil populations have extremely low genetic diversity, which is thought to have resulted from population crashes thousands of years ago. This is best described as
+**Q1276.** Tasmanian devil populations have extremely low genetic diversity, which is thought to have resulted from population crashes thousands of years ago. This is best described as
 <!-- id: bio34a3-mgd-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10119,7 +10528,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. a bottleneck effect.
 - D. artificial selection.
 
-**Q1227.** Which population is most likely to experience large changes in allele frequency due to genetic drift?
+**Q1277.** Which population is most likely to experience large changes in allele frequency due to genetic drift?
 <!-- id: bio34a3-mgd-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10128,7 +10537,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A population of 50 000 mosquitoes
 - D. A population of 5000 grasses with wind-borne pollen from other populations
 
-**Q1228.** Pollen from genetically modified canola is carried by wind into a neighbouring population of wild canola, where it fertilises some plants. The effect on the wild population is
+**Q1278.** Pollen from genetically modified canola is carried by wind into a neighbouring population of wild canola, where it fertilises some plants. The effect on the wild population is
 <!-- id: bio34a3-mgd-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10137,25 +10546,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. mutation, which creates new alleles in the GM crop.
 - D. gene flow, which makes the gene pools of the two populations more similar.
 
-**Q1229.** Distinguish between the founder effect and the bottleneck effect, and state one similarity. (3 marks)
+**Q1279.** Distinguish between the founder effect and the bottleneck effect, and state one similarity. (3 marks)
 <!-- id: bio34a3-mgd-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1230.** A population of 200 skinks has an allele frequency of 0.4 for allele B. After a flood kills 180 skinks at random, the frequency of B in the survivors is 0.15. Identify the mechanism responsible and explain why the change occurred. (2 marks)
+**Q1280.** A population of 200 skinks has an allele frequency of 0.4 for allele B. After a flood kills 180 skinks at random, the frequency of B in the survivors is 0.15. Identify the mechanism responsible and explain why the change occurred. (2 marks)
 <!-- id: bio34a3-mgd-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1231.** Explain how a mutation in a somatic cell differs from a mutation in a germline cell in its significance for the evolution of a population. (2 marks)
+**Q1281.** Explain how a mutation in a somatic cell differs from a mutation in a germline cell in its significance for the evolution of a population. (2 marks)
 <!-- id: bio34a3-mgd-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1232.** Twenty birds colonise an island. One allele has a frequency of 0.6 on the island but 0.3 on the mainland. This is best explained by:
+**Q1282.** Twenty birds colonise an island. One allele has a frequency of 0.6 on the island but 0.3 on the mainland. This is best explained by:
 <!-- id: vce-bio34-mg-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10169,7 +10578,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Mutations, gene flow and genetic drift*
 
-**Q1233.** Which of the following is NOT a requirement for evolution by natural selection?
+**Q1283.** Which of the following is NOT a requirement for evolution by natural selection?
 <!-- id: bio34a3-nss-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10178,7 +10587,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Individuals deliberately changing their traits to suit the environment
 - D. Differential survival and reproduction
 
-**Q1234.** Cane toads at the invasion front in northern Australia have longer legs than toads in long-established populations. The most likely explanation is that
+**Q1284.** Cane toads at the invasion front in northern Australia have longer legs than toads in long-established populations. The most likely explanation is that
 <!-- id: bio34a3-nss-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10187,7 +10596,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. longer legs arose by mutation because toads needed to move faster.
 - D. genetic drift always increases leg length in amphibians.
 
-**Q1235.** Compared with natural selection, selective breeding of dairy cattle
+**Q1285.** Compared with natural selection, selective breeding of dairy cattle
 <!-- id: bio34a3-nss-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10196,7 +10605,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. does not change allele frequencies in the population.
 - D. relies on random mutations being caused by the farmer.
 
-**Q1236.** A population of moths contains dark and light forms. After a fire blackens tree bark, the frequency of the dark allele increases over several generations. The selection pressure is
+**Q1286.** A population of moths contains dark and light forms. After a fire blackens tree bark, the frequency of the dark allele increases over several generations. The selection pressure is
 <!-- id: bio34a3-nss-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10205,7 +10614,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the reduced genetic diversity.
 - D. predation by birds that see contrasting moths more easily.
 
-**Q1237.** Which is a likely disadvantage of a crop variety produced by many generations of selective breeding?
+**Q1287.** Which is a likely disadvantage of a crop variety produced by many generations of selective breeding?
 <!-- id: bio34a3-nss-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10214,25 +10623,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
 - D. It contains more alleles than the wild type.
 
-**Q1238.** Using the example of a population of algae-eating snails in which some individuals have thicker shells, explain how natural selection could increase the frequency of thick shells after crabs are introduced as predators. (4 marks)
+**Q1288.** Using the example of a population of algae-eating snails in which some individuals have thicker shells, explain how natural selection could increase the frequency of thick shells after crabs are introduced as predators. (4 marks)
 <!-- id: bio34a3-nss-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1239.** Explain why selective breeding can produce large phenotypic changes in a species in far fewer generations than natural selection usually does. (2 marks)
+**Q1289.** Explain why selective breeding can produce large phenotypic changes in a species in far fewer generations than natural selection usually does. (2 marks)
 <!-- id: bio34a3-nss-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1240.** A farmer breeds sheep for fine wool for 30 generations. Describe the likely effect on the genetic diversity of the flock and explain one consequence. (2 marks)
+**Q1290.** A farmer breeds sheep for fine wool for 30 generations. Describe the likely effect on the genetic diversity of the flock and explain one consequence. (2 marks)
 <!-- id: bio34a3-nss-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1241.** Why are crops produced by intensive selective breeding often more vulnerable to new diseases?
+**Q1291.** Why are crops produced by intensive selective breeding often more vulnerable to new diseases?
 <!-- id: vce-bio34-ns-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10246,7 +10655,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Natural selection and selective breeding*
 
-**Q1242.** Which statement correctly describes the development of antibiotic resistance in a bacterial population?
+**Q1292.** Which statement correctly describes the development of antibiotic resistance in a bacterial population?
 <!-- id: bio34a3-aar-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10255,7 +10664,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
 - D. Patients become resistant to the antibiotic after repeated use.
 
-**Q1243.** Bacteria can rapidly share resistance genes with other bacteria, including other species, through
+**Q1293.** Bacteria can rapidly share resistance genes with other bacteria, including other species, through
 <!-- id: bio34a3-aar-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10264,7 +10673,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. binary fission.
 - D. antigen presentation.
 
-**Q1244.** Why does failing to complete a prescribed course of antibiotics contribute to resistance?
+**Q1294.** Why does failing to complete a prescribed course of antibiotics contribute to resistance?
 <!-- id: bio34a3-aar-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10273,7 +10682,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It converts the antibiotic into a mutagen.
 - D. It increases gene flow between the patient and other people.
 
-**Q1245.** Influenza viruses with a mutation in the neuraminidase gene are not inhibited by the antiviral drug oseltamivir (Tamiflu). In a hospital where oseltamivir is widely used, the proportion of resistant viruses would be expected to
+**Q1295.** Influenza viruses with a mutation in the neuraminidase gene are not inhibited by the antiviral drug oseltamivir (Tamiflu). In a hospital where oseltamivir is widely used, the proportion of resistant viruses would be expected to
 <!-- id: bio34a3-aar-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10282,7 +10691,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. decrease, because viruses cannot mutate.
 - D. increase, as the drug selects for viruses with the mutation.
 
-**Q1246.** Which practice would be most effective in slowing the evolution of antibiotic resistance in Australia?
+**Q1296.** Which practice would be most effective in slowing the evolution of antibiotic resistance in Australia?
 <!-- id: bio34a3-aar-5 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10291,25 +10700,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
 - D. Using a single antibiotic for all infections
 
-**Q1247.** Explain how a population of Staphylococcus aureus in a hospital could become resistant to methicillin (MRSA) over time. (4 marks)
+**Q1297.** Explain how a population of Staphylococcus aureus in a hospital could become resistant to methicillin (MRSA) over time. (4 marks)
 <!-- id: bio34a3-aar-6 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1248.** HIV is treated with a combination of three antiviral drugs that act on different targets rather than one drug. Explain why. (2 marks)
+**Q1298.** HIV is treated with a combination of three antiviral drugs that act on different targets rather than one drug. Explain why. (2 marks)
 <!-- id: bio34a3-aar-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1249.** Explain why antibiotic resistance can evolve in bacteria within months, whereas changes in human populations take thousands of years. (2 marks)
+**Q1299.** Explain why antibiotic resistance can evolve in bacteria within months, whereas changes in human populations take thousands of years. (2 marks)
 <!-- id: bio34a3-aar-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1250.** Which statement correctly compares antigenic drift and antigenic shift in influenza?
+**Q1300.** Which statement correctly compares antigenic drift and antigenic shift in influenza?
 <!-- id: bio34a3-aar-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10318,7 +10727,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Drift only happens in vaccinated people; shift only happens in people who have not been vaccinated
 - D. Drift changes the host’s antibodies over time; shift changes the antigens on the surface of the virus
 
-**Q1251.** Antigenic shift is more likely than antigenic drift to cause a pandemic because it
+**Q1301.** Antigenic shift is more likely than antigenic drift to cause a pandemic because it
 <!-- id: bio34a3-aar-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10327,13 +10736,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. happens every year, so the virus is always changing in the whole population
 - D. can produce a new surface antigen that very few people have memory cells for
 
-**Q1252.** Explain why the influenza vaccine has to be updated most years. (3 marks)
+**Q1302.** Explain why the influenza vaccine has to be updated most years. (3 marks)
 <!-- id: bio34a3-aar-11 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1253.** Explain how resistance to an antibiotic arises in a bacterial population, and why stopping a course early can make it worse.
+**Q1303.** Explain how resistance to an antibiotic arises in a bacterial population, and why stopping a course early can make it worse.
 <!-- id: vce-bio34-ar-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -10344,7 +10753,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Natural selection and selective breeding*
 
-**Q1254.** According to the biological species concept, two organisms belong to the same species if they
+**Q1304.** According to the biological species concept, two organisms belong to the same species if they
 <!-- id: bio34a3-spe-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10353,7 +10762,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. have exactly the same DNA sequence.
 - D. can interbreed under natural conditions to produce viable, fertile offspring.
 
-**Q1255.** Which sequence correctly describes allopatric speciation?
+**Q1305.** Which sequence correctly describes allopatric speciation?
 <!-- id: bio34a3-spe-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10362,7 +10771,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Mutation → gene flow → interbreeding → new species
 - D. Polyploidy → hybridisation → geographical isolation → new species
 
-**Q1256.** A horse and a donkey can mate to produce a mule, which is sterile. This shows that horses and donkeys
+**Q1306.** A horse and a donkey can mate to produce a mule, which is sterile. This shows that horses and donkeys
 <!-- id: bio34a3-spe-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10371,7 +10780,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. are undergoing sympatric speciation right now.
 - D. have no shared ancestor.
 
-**Q1257.** Two populations of frogs live in the same pond, but one breeds in early spring and the other in late summer. This is an example of
+**Q1307.** Two populations of frogs live in the same pond, but one breeds in early spring and the other in late summer. This is an example of
 <!-- id: bio34a3-spe-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10380,7 +10789,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. temporal (seasonal) reproductive isolation.
 - D. hybrid sterility.
 
-**Q1258.** Sympatric speciation in plants often occurs through polyploidy because
+**Q1308.** Sympatric speciation in plants often occurs through polyploidy because
 <!-- id: bio34a3-spe-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10389,25 +10798,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. polyploid plants always have lower fitness and die out.
 - D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
 
-**Q1259.** Around 10 000 years ago, rising sea levels separated Kangaroo Island from mainland South Australia. Explain how this could lead to the formation of a new species of wallaby on the island. (4 marks)
+**Q1309.** Around 10 000 years ago, rising sea levels separated Kangaroo Island from mainland South Australia. Explain how this could lead to the formation of a new species of wallaby on the island. (4 marks)
 <!-- id: bio34a3-spe-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1260.** Distinguish between allopatric and sympatric speciation. (2 marks)
+**Q1310.** Distinguish between allopatric and sympatric speciation. (2 marks)
 <!-- id: bio34a3-spe-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1261.** Two populations of birds separated for 50 000 years are reunited. Describe an experiment or observation that would determine whether speciation has occurred. (2 marks)
+**Q1311.** Two populations of birds separated for 50 000 years are reunited. Describe an experiment or observation that would determine whether speciation has occurred. (2 marks)
 <!-- id: bio34a3-spe-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1262.** The finches of the Galapagos Islands evolved from one ancestral species into many. What separated the populations at first?
+**Q1312.** The finches of the Galapagos Islands evolved from one ancestral species into many. What separated the populations at first?
 <!-- id: bio34a3-spe-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10416,7 +10825,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Doubling their chromosome number within a single generation of birds
 - D. Feeding at different times of day on the same part of one island
 
-**Q1263.** Two species of Howea palm on Lord Howe Island are used as an example of sympatric speciation. What was the main barrier to gene flow between them?
+**Q1313.** Two species of Howea palm on Lord Howe Island are used as an example of sympatric speciation. What was the main barrier to gene flow between them?
 <!-- id: bio34a3-spe-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10425,19 +10834,19 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. One species was carried to a different island by birds eating its seeds
 - D. Growing on different soils led to flowering at different times of year
 
-**Q1264.** Explain how two species of Howea palm could have evolved from one species on Lord Howe Island. (4 marks)
+**Q1314.** Explain how two species of Howea palm could have evolved from one species on Lord Howe Island. (4 marks)
 <!-- id: bio34a3-spe-11 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1265.** Two islands have different finches. On one island large, hard seeds are common, and on the other small, soft seeds are common. Explain how beak size could come to differ between the islands. (3 marks)
+**Q1315.** Two islands have different finches. On one island large, hard seeds are common, and on the other small, soft seeds are common. Explain how beak size could come to differ between the islands. (3 marks)
 <!-- id: bio34a3-spe-12 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1266.** Two frog populations can interbreed and produce fertile offspring in a laboratory but never do in the wild, because they breed at different times of year. This is:
+**Q1316.** Two frog populations can interbreed and produce fertile offspring in a laboratory but never do in the wild, because they breed at different times of year. This is:
 <!-- id: vce-bio34-sp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10451,7 +10860,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1267.** Which conditions most favour the formation of a fossil?
+**Q1317.** Which conditions most favour the formation of a fossil?
 <!-- id: bio34a3-frd-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10460,7 +10869,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Slow decomposition in warm, moist soil with many bacteria
 - D. Remains left in a fast-flowing river bed of coarse gravel
 
-**Q1268.** In an undisturbed sequence of sedimentary rock layers, fossil X is found in a lower layer than fossil Y. Which conclusion is valid?
+**Q1318.** In an undisturbed sequence of sedimentary rock layers, fossil X is found in a lower layer than fossil Y. Which conclusion is valid?
 <!-- id: bio34a3-frd-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10469,7 +10878,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fossil X is exactly twice the age of fossil Y.
 - D. Fossil X and fossil Y must be the same species.
 
-**Q1269.** Carbon-14 has a half-life of about 5730 years. A bone sample contains one-eighth of the carbon-14 expected in living tissue. The approximate age of the bone is
+**Q1319.** Carbon-14 has a half-life of about 5730 years. A bone sample contains one-eighth of the carbon-14 expected in living tissue. The approximate age of the bone is
 <!-- id: bio34a3-frd-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10478,7 +10887,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 17 190 years.
 - D. 45 840 years.
 
-**Q1270.** Carbon-14 dating would NOT be suitable for determining the age of a 65-million-year-old dinosaur fossil because
+**Q1320.** Carbon-14 dating would NOT be suitable for determining the age of a 65-million-year-old dinosaur fossil because
 <!-- id: bio34a3-frd-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10487,7 +10896,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
 - D. carbon-14 dating only works for plants.
 
-**Q1271.** Stromatolites at Shark Bay, Western Australia, are significant in the fossil record because
+**Q1321.** Stromatolites at Shark Bay, Western Australia, are significant in the fossil record because
 <!-- id: bio34a3-frd-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10496,25 +10905,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. they show the transition from fish to amphibians.
 - D. they are index fossils for the Jurassic period.
 
-**Q1272.** Explain why the fossil record is incomplete. Give two reasons. (2 marks)
+**Q1322.** Explain why the fossil record is incomplete. Give two reasons. (2 marks)
 <!-- id: bio34a3-frd-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1273.** A fossil is found in a sedimentary layer between two volcanic ash layers. The ash layer above is dated at 3.2 million years and the ash layer below at 3.6 million years. Explain how these dates were obtained and what they tell us about the fossil. (3 marks)
+**Q1323.** A fossil is found in a sedimentary layer between two volcanic ash layers. The ash layer above is dated at 3.2 million years and the ash layer below at 3.6 million years. Explain how these dates were obtained and what they tell us about the fossil. (3 marks)
 <!-- id: bio34a3-frd-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1274.** Define an index fossil and explain how it can be used to compare the ages of rock layers at two distant sites. (2 marks)
+**Q1324.** Define an index fossil and explain how it can be used to compare the ages of rock layers at two distant sites. (2 marks)
 <!-- id: bio34a3-frd-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1275.** Carbon-14 has a half-life of 5730 years. A bone has 12.5% of the ¹⁴C expected in living tissue. Its approximate age is:
+**Q1325.** Carbon-14 has a half-life of 5730 years. A bone has 12.5% of the ¹⁴C expected in living tissue. Its approximate age is:
 <!-- id: vce-bio34-fd-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10528,7 +10937,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q1276.** The forelimbs of a human, a bat and a whale have the same arrangement of bones but different functions. These are
+**Q1326.** The forelimbs of a human, a bat and a whale have the same arrangement of bones but different functions. These are
 <!-- id: bio34a3-erp-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10537,7 +10946,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. homologous structures, showing divergent evolution from a common ancestor.
 - D. analogous structures, showing a common ancestor.
 
-**Q1277.** The wings of a bird and the wings of an insect are best described as
+**Q1327.** The wings of a bird and the wings of an insect are best described as
 <!-- id: bio34a3-erp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10546,7 +10955,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. vestigial structures.
 - D. transitional structures.
 
-**Q1278.** The table shows the number of amino acid differences in cytochrome c between humans and four other species: rhesus monkey 1, dog 11, kangaroo 10, yeast 44. Which conclusion is best supported?
+**Q1328.** The table shows the number of amino acid differences in cytochrome c between humans and four other species: rhesus monkey 1, dog 11, kangaroo 10, yeast 44. Which conclusion is best supported?
 <!-- id: bio34a3-erp-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10555,7 +10964,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
 - D. Dogs and kangaroos are the same species.
 
-**Q1279.** On a phylogenetic tree, a node represents
+**Q1329.** On a phylogenetic tree, a node represents
 <!-- id: bio34a3-erp-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10564,7 +10973,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the present-day species being compared.
 - D. the number of mutations in a gene.
 
-**Q1280.** Why are comparisons of DNA sequences generally more reliable than comparisons of amino acid sequences for determining relatedness?
+**Q1330.** Why are comparisons of DNA sequences generally more reliable than comparisons of amino acid sequences for determining relatedness?
 <!-- id: bio34a3-erp-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10573,25 +10982,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Proteins contain more information than genes.
 - D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
 
-**Q1281.** Explain what vestigial structures are and why they provide evidence for evolution. Use an example. (3 marks)
+**Q1331.** Explain what vestigial structures are and why they provide evidence for evolution. Use an example. (3 marks)
 <!-- id: bio34a3-erp-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1282.** A segment of a gene has the following number of base differences between four species: P–Q 2, P–R 8, P–S 9, Q–R 8, Q–S 9, R–S 4. Describe the phylogenetic tree these data support. (3 marks)
+**Q1332.** A segment of a gene has the following number of base differences between four species: P–Q 2, P–R 8, P–S 9, Q–R 8, Q–S 9, R–S 4. Describe the phylogenetic tree these data support. (3 marks)
 <!-- id: bio34a3-erp-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1283.** The molecular clock assumes that mutations accumulate at a constant rate. Explain how this can be used to estimate when two species diverged, and state one limitation. (3 marks)
+**Q1333.** The molecular clock assumes that mutations accumulate at a constant rate. Explain how this can be used to estimate when two species diverged, and state one limitation. (3 marks)
 <!-- id: bio34a3-erp-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1284.** Which pair of structures is evidence of divergent evolution from a common ancestor?
+**Q1334.** Which pair of structures is evidence of divergent evolution from a common ancestor?
 <!-- id: vce-bio34-er-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10605,7 +11014,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Fossil record and dating; Evidence of relatedness and phylogenetic trees*
 
-**Q1285.** Which feature of the skull most clearly indicates that a hominin walked upright (bipedal)?
+**Q1335.** Which feature of the skull most clearly indicates that a hominin walked upright (bipedal)?
 <!-- id: bio34a3-hev-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10614,7 +11023,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A protruding jaw (prognathism)
 - D. Large canine teeth
 
-**Q1286.** Compared with the pelvis of a chimpanzee, the pelvis of a modern human is
+**Q1336.** Compared with the pelvis of a chimpanzee, the pelvis of a modern human is
 <!-- id: bio34a3-hev-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10623,7 +11032,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
 - D. fused with the femur.
 
-**Q1287.** Analysis of DNA shows that many living people outside Africa carry about 1–2% Neanderthal DNA, and some populations (e.g. in Papua New Guinea and among Aboriginal Australians) also carry Denisovan DNA. This indicates that
+**Q1337.** Analysis of DNA shows that many living people outside Africa carry about 1–2% Neanderthal DNA, and some populations (e.g. in Papua New Guinea and among Aboriginal Australians) also carry Denisovan DNA. This indicates that
 <!-- id: bio34a3-hev-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10632,7 +11041,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Neanderthals are the direct ancestors of Denisovans only.
 - D. Denisovans evolved in Australia.
 
-**Q1288.** Archaeological evidence from Madjedbebe rock shelter in Arnhem Land suggests that people have lived in Australia for at least about
+**Q1338.** Archaeological evidence from Madjedbebe rock shelter in Arnhem Land suggests that people have lived in Australia for at least about
 <!-- id: bio34a3-hev-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10641,7 +11050,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 65 000 years.
 - D. 2 million years.
 
-**Q1289.** The term 'hominin' refers to
+**Q1339.** The term 'hominin' refers to
 <!-- id: bio34a3-hev-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10650,25 +11059,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. only the species Homo sapiens.
 - D. modern humans and extinct species more closely related to humans than to chimpanzees.
 
-**Q1290.** Describe two skeletal features, other than the skull, that indicate a fossil hominin was bipedal, and explain how each is an adaptation for walking upright. (4 marks)
+**Q1340.** Describe two skeletal features, other than the skull, that indicate a fossil hominin was bipedal, and explain how each is an adaptation for walking upright. (4 marks)
 <!-- id: bio34a3-hev-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1291.** Explain how mitochondrial DNA (mtDNA) evidence has been used to support the 'Out of Africa' model of human origins. (3 marks)
+**Q1341.** Explain how mitochondrial DNA (mtDNA) evidence has been used to support the 'Out of Africa' model of human origins. (3 marks)
 <!-- id: bio34a3-hev-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1292.** Explain why new fossil discoveries, such as Homo floresiensis on the island of Flores, can change scientists' understanding of human evolution. (2 marks)
+**Q1342.** Explain why new fossil discoveries, such as Homo floresiensis on the island of Flores, can change scientists' understanding of human evolution. (2 marks)
 <!-- id: bio34a3-hev-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1293.** Compared with Australopithecus, species in the genus Homo generally show
+**Q1343.** Compared with Australopithecus, species in the genus Homo generally show
 <!-- id: bio34a3-hev-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10677,19 +11086,19 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. smaller brains relative to body size and longer arms relative to legs
 - D. smaller brains relative to body size and shorter arms relative to legs
 
-**Q1294.** Some researchers propose that a small set of fossils is a new species of Homo, but others disagree. Give three reasons why the classification of hominin fossils is often contested. (3 marks)
+**Q1344.** Some researchers propose that a small set of fossils is a new species of Homo, but others disagree. Give three reasons why the classification of hominin fossils is often contested. (3 marks)
 <!-- id: bio34a3-hev-10 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1295.** Explain how DNA evidence shows that Homo sapiens interbred with Neanderthals, and why people with only recent African ancestry usually have very little Neanderthal DNA. (3 marks)
+**Q1345.** Explain how DNA evidence shows that Homo sapiens interbred with Neanderthals, and why people with only recent African ancestry usually have very little Neanderthal DNA. (3 marks)
 <!-- id: bio34a3-hev-11 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1296.** A fossil skull has its foramen magnum positioned centrally underneath. This suggests that the species:
+**Q1346.** A fossil skull has its foramen magnum positioned centrally underneath. This suggests that the species:
 <!-- id: vce-bio34-he-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10705,7 +11114,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1297.** A student tests how temperature affects the rate of oxygen production by pondweed. Which is the dependent variable?
+**Q1347.** A student tests how temperature affects the rate of oxygen production by pondweed. Which is the dependent variable?
 <!-- id: vce-bio34-designing-investigations-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10714,7 +11123,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The species and mass of pondweed in each tube
 - D. The distance from the lamp to each of the tubes
 
-**Q1298.** Which of these is a hypothesis that could be tested in a school laboratory?
+**Q1348.** Which of these is a hypothesis that could be tested in a school laboratory?
 <!-- id: vce-bio34-designing-investigations-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10723,7 +11132,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Catalase is the most important enzyme found in living cells and should be studied by all biology students
 - D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
 
-**Q1299.** A scientist records the plant species found along a line from a creek bank to a dry ridge. Which methodology is this?
+**Q1349.** A scientist records the plant species found along a line from a creek bank to a dry ridge. Which methodology is this?
 <!-- id: vce-bio34-designing-investigations-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10732,7 +11141,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fieldwork
 - D. Simulation
 
-**Q1300.** Researchers compare the number of cigarettes people smoke each day with their rate of lung infection, without changing anyone’s behaviour. Which methodology is this, and what is its main limitation?
+**Q1350.** Researchers compare the number of cigarettes people smoke each day with their rate of lung infection, without changing anyone’s behaviour. Which methodology is this, and what is its main limitation?
 <!-- id: vce-bio34-designing-investigations-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10741,7 +11150,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Correlational study; it cannot show that one variable causes the other
 - D. Case study; it can only include one person at a time in the research
 
-**Q1301.** In an investigation of yeast fermentation, one flask contains boiled yeast and glucose. The purpose of this flask is to
+**Q1351.** In an investigation of yeast fermentation, one flask contains boiled yeast and glucose. The purpose of this flask is to
 <!-- id: vce-bio34-designing-investigations-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10750,7 +11159,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as the independent variable so that the flasks can be compared
 - D. find the temperature at which fermentation in the yeast is fastest
 
-**Q1302.** A student keeps the pH, enzyme concentration and total volume the same in every test tube. The main reason is to
+**Q1352.** A student keeps the pH, enzyme concentration and total volume the same in every test tube. The main reason is to
 <!-- id: vce-bio34-designing-investigations-6 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10759,7 +11168,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. make sure that the results agree with those published by other scientists
 - D. make sure that only the independent variable can explain any change in the results
 
-**Q1303.** Before using a chemical, a student reads its safety data sheet (SDS). Which information would the SDS provide?
+**Q1353.** Before using a chemical, a student reads its safety data sheet (SDS). Which information would the SDS provide?
 <!-- id: vce-bio34-designing-investigations-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10768,7 +11177,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The names of the other students who have used the chemical before
 - D. The results that the student should expect when they use the chemical
 
-**Q1304.** Which change would most improve an investigation that tested one leaf at each of five light intensities?
+**Q1354.** Which change would most improve an investigation that tested one leaf at each of five light intensities?
 <!-- id: vce-bio34-designing-investigations-8 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10777,7 +11186,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Testing the same five leaves at one light intensity only
 - D. Testing leaves of a different species at each light intensity
 
-**Q1305.** Which of the following is primary data?
+**Q1355.** Which of the following is primary data?
 <!-- id: vce-bio34-designing-investigations-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10786,43 +11195,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A summary of ten published studies written for a science magazine
 - D. Gas volumes that a student measured in their own fermentation experiment
 
-**Q1306.** A student wants to test how the concentration of a competitive inhibitor affects the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and one variable that must be controlled, and explain why it must be controlled. (4 marks)
+**Q1356.** A student wants to test how the concentration of a competitive inhibitor affects the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and one variable that must be controlled, and explain why it must be controlled. (4 marks)
 <!-- id: vce-bio34-designing-investigations-10 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1307.** Write a hypothesis for an investigation into how light intensity affects the rate of photosynthesis in an aquatic plant, and give the biological reason for your prediction. (2 marks)
+**Q1357.** Write a hypothesis for an investigation into how light intensity affects the rate of photosynthesis in an aquatic plant, and give the biological reason for your prediction. (2 marks)
 <!-- id: vce-bio34-designing-investigations-11 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1308.** Students plan to grow bacteria from the school’s door handles on agar plates. Describe two safety precautions they should take, and give a reason for each. (2 marks)
+**Q1358.** Students plan to grow bacteria from the school’s door handles on agar plates. Describe two safety precautions they should take, and give a reason for each. (2 marks)
 <!-- id: vce-bio34-designing-investigations-12 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1309.** Distinguish between a controlled variable and a control group, using an investigation into the effect of a fertiliser on plant height as your example. (2 marks)
+**Q1359.** Distinguish between a controlled variable and a control group, using an investigation into the effect of a fertiliser on plant height as your example. (2 marks)
 <!-- id: vce-bio34-designing-investigations-13 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1310.** A student wants to know whether a new species of beetle is more closely related to species X or species Y. Name a suitable methodology and outline what the student would do. (3 marks)
+**Q1360.** A student wants to know whether a new species of beetle is more closely related to species X or species Y. Name a suitable methodology and outline what the student would do. (3 marks)
 <!-- id: vce-bio34-designing-investigations-14 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1311.** Explain one advantage and one limitation of using a computer simulation to investigate how genetic drift affects allele frequencies. (2 marks)
+**Q1361.** Explain one advantage and one limitation of using a computer simulation to investigate how genetic drift affects allele frequencies. (2 marks)
 <!-- id: vce-bio34-designing-investigations-15 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1312.** A student investigates whether caffeine changes the heart rate of water fleas (Daphnia). They measure ten fleas in pond water on Monday, then the same ten in caffeine solution on Tuesday, when the room is 6 °C warmer. What is the most serious problem with the design?
+**Q1362.** A student investigates whether caffeine changes the heart rate of water fleas (Daphnia). They measure ten fleas in pond water on Monday, then the same ten in caffeine solution on Tuesday, when the room is 6 °C warmer. What is the most serious problem with the design?
 <!-- id: vce-bio34-designing-investigations-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10836,7 +11245,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Designing investigations*
 
-**Q1313.** A balance reads 0.5 g when nothing is on it, and a student uses it without noticing. What kind of error does this cause?
+**Q1363.** A balance reads 0.5 g when nothing is on it, and a student uses it without noticing. What kind of error does this cause?
 <!-- id: vce-bio34-data-errors-and-conclusions-1 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10845,7 +11254,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Random error, which can be removed by calculating a mean
 - D. Systematic error, which reduces the accuracy of every reading
 
-**Q1314.** Four trials gave times of 41 s, 42 s, 41 s and 42 s. The true value is 55 s. The measurements are
+**Q1364.** Four trials gave times of 41 s, 42 s, 41 s and 42 s. The true value is 55 s. The measurements are
 <!-- id: vce-bio34-data-errors-and-conclusions-2 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10854,7 +11263,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. precise but not accurate
 - D. both precise and accurate
 
-**Q1315.** Another school follows the same method with its own equipment and obtains very similar results. This shows that the results are
+**Q1365.** Another school follows the same method with its own equipment and obtains very similar results. This shows that the results are
 <!-- id: vce-bio34-data-errors-and-conclusions-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10863,7 +11272,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. uncertain
 - D. qualitative
 
-**Q1316.** Five trials of an enzyme reaction gave 12, 13, 12, 29 and 13 mL of oxygen. What should the student do about the value of 29 mL?
+**Q1366.** Five trials of an enzyme reaction gave 12, 13, 12, 29 and 13 mL of oxygen. What should the student do about the value of 29 mL?
 <!-- id: vce-bio34-data-errors-and-conclusions-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10872,7 +11281,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Delete it from the logbook, as it doesn’t fit the pattern of the other trials
 - D. Change it to 13 mL, as this is the value that appears most often in the data
 
-**Q1317.** Which change would reduce the effect of random errors when measuring the rate of respiration in yeast?
+**Q1367.** Which change would reduce the effect of random errors when measuring the rate of respiration in yeast?
 <!-- id: vce-bio34-data-errors-and-conclusions-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10881,7 +11290,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Taking one reading at each temperature with a larger gas syringe
 - D. Subtracting the same correction value from every one of the readings
 
-**Q1318.** Plants given 20 mL of water a day grew from 8.0 cm to 14.0 cm. What was the percentage change in height?
+**Q1368.** Plants given 20 mL of water a day grew from 8.0 cm to 14.0 cm. What was the percentage change in height?
 <!-- id: vce-bio34-data-errors-and-conclusions-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10890,7 +11299,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 75%
 - D. 43%
 
-**Q1319.** Which graph would best show how the mean rate of photosynthesis changes with light intensity?
+**Q1369.** Which graph would best show how the mean rate of photosynthesis changes with light intensity?
 <!-- id: vce-bio34-data-errors-and-conclusions-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10899,7 +11308,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A pie chart, with one sector for each light intensity
 - D. A line graph, with rate of photosynthesis on the horizontal axis
 
-**Q1320.** A student’s logbook has the date, the method, all raw data and a note about a trial that failed. What is the main reason for keeping these records?
+**Q1370.** A student’s logbook has the date, the method, all raw data and a note about a trial that failed. What is the main reason for keeping these records?
 <!-- id: vce-bio34-data-errors-and-conclusions-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10908,7 +11317,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. They show that no random or systematic errors were made in the experiment
 - D. They replace the need for a method section in the final scientific poster
 
-**Q1321.** A study of 12 people finds that those who took a supplement had fewer colds. Which statement is the most justified?
+**Q1371.** A study of 12 people finds that those who took a supplement had fewer colds. Which statement is the most justified?
 <!-- id: vce-bio34-data-errors-and-conclusions-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10917,43 +11326,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The result proves that the supplement prevents colds in the whole population
 - D. The result shows that the supplement contains antibodies against cold viruses
 
-**Q1322.** Distinguish between random errors and systematic errors, and state one way to reduce the effect of each. (4 marks)
+**Q1372.** Distinguish between random errors and systematic errors, and state one way to reduce the effect of each. (4 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-10 -->
 *Info: Data analysis · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1323.** The table shows the volume of carbon dioxide (mL) produced by yeast in 10 minutes. At 20 °C: 4, 5, 6. At 40 °C: 18, 19, 20. At 60 °C: 1, 0, 2. Calculate the mean at each temperature, and explain the result at 60 °C. (4 marks)
+**Q1373.** The table shows the volume of carbon dioxide (mL) produced by yeast in 10 minutes. At 20 °C: 4, 5, 6. At 40 °C: 18, 19, 20. At 60 °C: 1, 0, 2. Calculate the mean at each temperature, and explain the result at 60 °C. (4 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-11 -->
 *Info: Data analysis · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1324.** From the results 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C, a student concludes that “the optimum temperature for yeast is exactly 40 °C”. Explain why this conclusion is not justified, and describe how the investigation could be extended. (3 marks)
+**Q1374.** From the results 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C, a student concludes that “the optimum temperature for yeast is exactly 40 °C”. Explain why this conclusion is not justified, and describe how the investigation could be extended. (3 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-12 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1325.** Explain the difference between the validity of an investigation and the repeatability of its results. (2 marks)
+**Q1375.** Explain the difference between the validity of an investigation and the repeatability of its results. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-13 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1326.** Explain why it is important to report results that do not support a hypothesis. (2 marks)
+**Q1376.** Explain why it is important to report results that do not support a hypothesis. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-14 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1327.** A model of enzyme action shows the active site as a rigid lock that fits one key. State one assumption or limitation of this model, and describe a model that explains the evidence better. (2 marks)
+**Q1377.** A model of enzyme action shows the active site as a rigid lock that fits one key. State one assumption or limitation of this model, and describe a model that explains the evidence better. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-15 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1328.** Two groups measure the same reaction rate, which has a true value of 20 units. Group 1 gets 14, 20 and 26. Group 2 gets 23, 23 and 23. Which statement is correct?
+**Q1378.** Two groups measure the same reaction rate, which has a true value of 20 units. Group 1 gets 14, 20 and 26. Group 2 gets 23, 23 and 23. Which statement is correct?
 <!-- id: vce-bio34-data-errors-and-conclusions-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10967,7 +11376,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Designing investigations*
 
-**Q1329.** A person argues that a genetically modified crop should be approved because it will prevent more hunger than any harm it could cause. Which approach to bioethics is this?
+**Q1379.** A person argues that a genetically modified crop should be approved because it will prevent more hunger than any harm it could cause. Which approach to bioethics is this?
 <!-- id: vce-bio34-bioethics-and-science-communication-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10976,7 +11385,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Virtues-based
 - D. Duty-based
 
-**Q1330.** A scientist refuses to edit human embryos because “it is always wrong to alter a person who cannot consent, whatever the benefits”. Which approach is being used?
+**Q1380.** A scientist refuses to edit human embryos because “it is always wrong to alter a person who cannot consent, whatever the benefits”. Which approach is being used?
 <!-- id: vce-bio34-bioethics-and-science-communication-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10985,7 +11394,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Duty-based, as the action itself is judged and not its results
 - D. Consequences-based, as future people could be affected by it
 
-**Q1331.** A trial of a vaccine is run only in poor communities, but the vaccine will be sold only in wealthy ones. Which ethical concept is most clearly breached?
+**Q1381.** A trial of a vaccine is run only in poor communities, but the vaccine will be sold only in wealthy ones. Which ethical concept is most clearly breached?
 <!-- id: vce-bio34-bioethics-and-science-communication-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10994,7 +11403,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Beneficence
 - D. Non-maleficence
 
-**Q1332.** Which action best shows the ethical concept of integrity?
+**Q1382.** Which action best shows the ethical concept of integrity?
 <!-- id: vce-bio34-bioethics-and-science-communication-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11003,7 +11412,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Publishing all the results of a trial, including those that didn’t support the hypothesis
 - D. Stopping a trial early because some of the participants have become seriously ill
 
-**Q1333.** Researchers want to study DNA from ancient remains found on Aboriginal land. Which first step best shows respect?
+**Q1383.** Researchers want to study DNA from ancient remains found on Aboriginal land. Which first step best shows respect?
 <!-- id: vce-bio34-bioethics-and-science-communication-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11012,7 +11421,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Finishing the DNA analysis quickly so that the remains can be returned sooner
 - D. Publishing the results in a free journal so that everyone is able to read them
 
-**Q1334.** What should the centre of a VCE Biology scientific poster contain?
+**Q1384.** What should the centre of a VCE Biology scientific poster contain?
 <!-- id: vce-bio34-bioethics-and-science-communication-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11021,7 +11430,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A list of the references and acknowledgements for the poster
 - D. A detailed description of the method that was followed
 
-**Q1335.** In which section of a scientific poster should a student explain how limitations affected the results?
+**Q1385.** In which section of a scientific poster should a student explain how limitations affected the results?
 <!-- id: vce-bio34-bioethics-and-science-communication-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11030,7 +11439,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Discussion
 - D. Results
 
-**Q1336.** Which sentence uses scientific conventions correctly?
+**Q1386.** Which sentence uses scientific conventions correctly?
 <!-- id: vce-bio34-bioethics-and-science-communication-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11039,7 +11448,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The coli bacteria got incubated at 25 °C for about 48 H.
 - D. escherichia Coli (e. coli) was incubated at 25 degrees for 48 h.
 
-**Q1337.** A news headline reads “Coffee cures cancer”. The study found that cells in a dish grew more slowly in a coffee extract. What is the main problem with the headline?
+**Q1387.** A news headline reads “Coffee cures cancer”. The study found that cells in a dish grew more slowly in a coffee extract. What is the main problem with the headline?
 <!-- id: vce-bio34-bioethics-and-science-communication-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11048,43 +11457,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It describes an experiment that should have been a literature review
 - D. It uses the word “cancer”, which is not an accepted scientific term
 
-**Q1338.** A gene drive could remove a species of disease-carrying mosquito from a region. Use a consequences-based approach to discuss whether it should be released. (4 marks)
+**Q1388.** A gene drive could remove a species of disease-carrying mosquito from a region. Use a consequences-based approach to discuss whether it should be released. (4 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-10 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1339.** Distinguish between beneficence and non-maleficence, using a trial of a new cancer drug as your example. (2 marks)
+**Q1389.** Distinguish between beneficence and non-maleficence, using a trial of a new cancer drug as your example. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1340.** State two features of a scientific poster that help a reader understand an investigation quickly, and explain how each one helps. (2 marks)
+**Q1390.** State two features of a scientific poster that help a reader understand an investigation quickly, and explain how each one helps. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1341.** Explain why sources must be acknowledged in a scientific poster. (2 marks)
+**Q1391.** Explain why sources must be acknowledged in a scientific poster. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-13 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1342.** A company funds a study that finds its own probiotic drink improves immunity. The study had 15 participants and no control group. Give three reasons to be cautious about this claim. (3 marks)
+**Q1392.** A company funds a study that finds its own probiotic drink improves immunity. The study had 15 participants and no control group. Give three reasons to be cautious about this claim. (3 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-14 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1343.** Identify one social, one economic and one legal factor that could influence whether farmers grow a genetically modified crop. (3 marks)
+**Q1393.** Identify one social, one economic and one legal factor that could influence whether farmers grow a genetically modified crop. (3 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-15 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1344.** A person says: “A caring and honest doctor would tell the patient about the risk, so that is what we should do.” Another says: “We should tell the patient because more harm will come from hiding it.” Which approaches are they using, in order?
+**Q1394.** A person says: “A caring and honest doctor would tell the patient about the risk, so that is what we should do.” Another says: “We should tell the patient because more harm will come from hiding it.” Which approaches are they using, in order?
 <!-- id: vce-bio34-bioethics-and-science-communication-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11098,7 +11507,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 #### Challenge set
 
-**Q1345.** A single-base deletion occurs in a gene. Where would it most likely have the greatest effect on the protein?
+**Q1395.** A single-base deletion occurs in a gene. Where would it most likely have the greatest effect on the protein?
 <!-- id: vce-bio34-challenge-1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Translation and the genetic code*
@@ -11108,14 +11517,14 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Near the start of the coding sequence
 - D. It has the same effect anywhere
 
-**Q1346.** Explain how STR profiling and gel electrophoresis can show whether a man could be a child's biological father.
+**Q1396.** Explain how STR profiling and gel electrophoresis can show whether a man could be a child's biological father.
 <!-- id: vce-bio34-challenge-2 -->
 *Challenge question*
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: PCR and gel electrophoresis*
 
 *Written answer*
 
-**Q1347.** An inhibitor binds to an allosteric site on an enzyme. Increasing the substrate concentration will:
+**Q1397.** An inhibitor binds to an allosteric site on an enzyme. Increasing the substrate concentration will:
 <!-- id: vce-bio34-challenge-3 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Factors affecting enzymes and inhibition*
@@ -11125,7 +11534,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Cause the inhibitor to break down, freeing the allosteric site again
 - D. Lower the activation energy further, partly making up for the inhibitor
 
-**Q1348.** Light intensity is very low. Increasing the carbon dioxide concentration will most likely:
+**Q1398.** Light intensity is very low. Increasing the carbon dioxide concentration will most likely:
 <!-- id: vce-bio34-challenge-4 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Photosynthesis*
@@ -11135,7 +11544,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Make little difference, because light is the limiting factor
 - D. Speed up the light-dependent stage
 
-**Q1349.** Mitochondria are isolated from cells and placed in a solution with glucose and oxygen. Almost no ATP is produced because:
+**Q1399.** Mitochondria are isolated from cells and placed in a solution with glucose and oxygen. Almost no ATP is produced because:
 <!-- id: vce-bio34-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Cellular respiration*
@@ -11145,7 +11554,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
 - D. Mitochondria can only respire fatty acids, not carbohydrates
 
-**Q1350.** A patient receives monoclonal antibodies against a virus. This gives:
+**Q1400.** A patient receives monoclonal antibodies against a virus. This gives:
 <!-- id: vce-bio34-challenge-6 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Types of immunity and vaccination*
@@ -11155,7 +11564,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Natural passive immunity, like the antibodies passed on in breast milk
 - D. Natural active immunity, the same as recovering from the infection itself
 
-**Q1351.** An mRNA vaccine cannot change a person's DNA mainly because:
+**Q1401.** An mRNA vaccine cannot change a person's DNA mainly because:
 <!-- id: vce-bio34-challenge-7 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Types of immunity and vaccination*
@@ -11165,7 +11574,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The mRNA is made of DNA nucleotides, which cannot pair with the bases in the cell's own genes
 - D. The vaccine is destroyed in the bloodstream before it reaches any of the body's cells
 
-**Q1352.** Influenza develops resistance to antivirals much faster than mammals evolve new traits. The main reasons are:
+**Q1402.** Influenza develops resistance to antivirals much faster than mammals evolve new traits. The main reasons are:
 <!-- id: vce-bio34-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions · Topic: Antibiotic and antiviral resistance*
@@ -11175,14 +11584,14 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Viruses reproduce sexually, which mixes their genes every generation
 - D. A very short generation time, huge population sizes and a high mutation rate
 
-**Q1353.** Explain how one base substitution could have no effect, a small effect, or a large effect on a protein.
+**Q1403.** Explain how one base substitution could have no effect, a small effect, or a large effect on a protein.
 <!-- id: vce-bio34-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Translation and the genetic code*
 
 *Written answer*
 
-**Q1354.** Design a controlled experiment to test how temperature affects the activity of the enzyme catalase. Identify the independent and dependent variables and two controlled variables.
+**Q1404.** Design a controlled experiment to test how temperature affects the activity of the enzyme catalase. Identify the independent and dependent variables and two controlled variables.
 <!-- id: vce-bio34-challenge-10 -->
 *Challenge question*
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Factors affecting enzymes and inhibition*
@@ -11191,7 +11600,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 ### Exam-style questions (mixed topics)
 
-**Q1355.** Human insulin, from gene to bacteria
+**Q1405.** Human insulin, from gene to bacteria
 <!-- id: vce-bio34-x1 -->
 *Info: Conceptual, Application · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Nucleic acid structure, Translation and the genetic code, Protein secretory pathway, Transcription and RNA processing, Enzymes for DNA manipulation, Recombinant plasmids and transformation*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11212,7 +11621,7 @@ To make human insulin in bacteria, a DNA copy of the insulin gene is made from i
 
 **f.** After transformation, the bacteria are grown on agar containing ampicillin. Explain why only some bacteria form colonies, and why growing on ampicillin does not prove that a colony contains the insulin gene. *(2 marks)*
 
-**Q1356.** A new virus: immunity, vaccines and resistance
+**Q1406.** A new virus: immunity, vaccines and resistance
 <!-- id: vce-bio34-x2 -->
 *Info: Conceptual · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Humoral immunity, Cell-mediated immunity, Types of immunity and vaccination, Antibiotic and antiviral resistance*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11233,7 +11642,7 @@ An antiviral drug blocks one of the virus's enzymes. A few years after the drug 
 
 **e.** Explain how the resistant strain became common. *(3 marks)*
 
-**Q1357.** Photosynthesis, Rubisco and a gene-edited crop
+**Q1407.** Photosynthesis, Rubisco and a gene-edited crop
 <!-- id: vce-bio34-x3 -->
 *Info: Conceptual, Recall · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Photosynthesis, Factors affecting enzymes and inhibition, C3, C4 and CAM plants, CRISPR-Cas9, Biotechnology to improve yield*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11254,7 +11663,7 @@ Scientists use CRISPR-Cas9 to edit a gene in a crop plant so that it tolerates d
 
 **f.** Give one benefit and one concern of growing gene-edited drought-tolerant crops. *(2 marks)*
 
-**Q1358.** Birds on two islands
+**Q1408.** Birds on two islands
 <!-- id: vce-bio34-x4 -->
 *Info: Conceptual, Calculation · 9 marks · about 12 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Speciation, Mutations, gene flow and genetic drift, Evidence of relatedness and phylogenetic trees, Fossil record and dating*
 *Multi-part question · 9 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11277,7 +11686,7 @@ The DNA sequence of one gene was compared in three bird species. The number of d
 
 **d.** A fossil bird is found in a rock layer between two layers of volcanic ash dated at 2.4 and 2.1 million years old. Estimate the fossil's age and name the dating methods used. *(2 marks)*
 
-**Q1359.** Challenge: insulin from bacteria
+**Q1409.** Challenge: insulin from bacteria
 <!-- id: vce-bio34-cx1 -->
 *Challenge question*
 *Info: Conceptual, Calculation · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Transcription and RNA processing, Enzymes for DNA manipulation, PCR and gel electrophoresis, Recombinant plasmids and transformation, Protein secretory pathway*
@@ -11297,7 +11706,7 @@ The plasmid has an ampicillin-resistance gene and a lacZ gene containing the ins
 
 **e.** In a beta cell, insulin passes through the rough endoplasmic reticulum and the Golgi apparatus. Describe the role of each, and explain why bacteria may need extra steps to make active insulin. *(2 marks)*
 
-**Q1360.** Challenge: responding to a new virus
+**Q1410.** Challenge: responding to a new virus
 <!-- id: vce-bio34-cx2 -->
 *Challenge question*
 *Info: Conceptual, Recall, Calculation · 12 marks · about 15 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Pathogens and physical and chemical barriers, Cell-mediated immunity, Humoral immunity, Natural selection and selective breeding, Types of immunity and vaccination, Emerging diseases and immunotherapy*

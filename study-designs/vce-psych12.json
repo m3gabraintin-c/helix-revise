@@ -1,0 +1,275 @@
+{
+ "subject": "vce-psych12",
+ "name": "Psychology",
+ "title": "VCE Psychology Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023PsychologySD.docx",
+ "checked": "2026-12-24",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 1,
+   "title": "How are behaviour and mental processes shaped?",
+   "areas": [
+    {
+     "code": "U1A1",
+     "title": "What influences psychological development?",
+     "points": [
+      {
+       "id": "U1A1-K1",
+       "text": "interaction of hereditary and environmental factors"
+      },
+      {
+       "id": "U1A1-K2",
+       "text": "the biopsychosocial approach"
+      },
+      {
+       "id": "U1A1-K3",
+       "text": "emotional, cognitive and social development over the life span"
+      },
+      {
+       "id": "U1A1-K4",
+       "text": "sensitive and critical periods"
+      },
+      {
+       "id": "U1A1-K5",
+       "text": "criteria for typical and atypical behaviour, and their limitations"
+      },
+      {
+       "id": "U1A1-K6",
+       "text": "normality and neurotypicality; adaptive and maladaptive behaviour"
+      },
+      {
+       "id": "U1A1-K7",
+       "text": "neurodiversity as normal variation in brain development"
+      },
+      {
+       "id": "U1A1-K8",
+       "text": "roles of mental health workers, psychologists, psychiatrists and organisations; culturally responsive practices"
+      }
+     ]
+    },
+    {
+     "code": "U1A2",
+     "title": "How are mental processes and behaviour influenced by the brain?",
+     "points": [
+      {
+       "id": "U1A2-K1",
+       "text": "approaches over time to understanding the brain"
+      },
+      {
+       "id": "U1A2-K2",
+       "text": "roles of the hindbrain, midbrain, forebrain and cerebral cortex"
+      },
+      {
+       "id": "U1A2-K3",
+       "text": "neuroplasticity and maintaining brain functioning"
+      },
+      {
+       "id": "U1A2-K4",
+       "text": "impact of acquired brain injury on biological, psychological and social functioning"
+      },
+      {
+       "id": "U1A2-K5",
+       "text": "contemporary research into neurological disorders"
+      },
+      {
+       "id": "U1A2-K6",
+       "text": "chronic traumatic encephalopathy as emerging research"
+      }
+     ]
+    },
+    {
+     "code": "U1A3",
+     "title": "How does contemporary psychology conduct and validate psychological research?",
+     "points": [
+      {
+       "id": "U1A3-K1",
+       "text": "primary and secondary data"
+      },
+      {
+       "id": "U1A3-K2",
+       "text": "evidence compared with opinion and anecdote; scientific and non-scientific ideas"
+      },
+      {
+       "id": "U1A3-K3",
+       "text": "quality of evidence: validity, authority, error and bias"
+      },
+      {
+       "id": "U1A3-K4",
+       "text": "organising, analysing and evaluating secondary data"
+      },
+      {
+       "id": "U1A3-K5",
+       "text": "authenticating collated data with a logbook"
+      },
+      {
+       "id": "U1A3-K6",
+       "text": "key terms, conventions and representations"
+      },
+      {
+       "id": "U1A3-K7",
+       "text": "characteristics of effective science communication"
+      },
+      {
+       "id": "U1A3-K8",
+       "text": "data representations, models and theories, and their limitations"
+      },
+      {
+       "id": "U1A3-K9",
+       "text": "sociocultural, economic, legal, political and ethical influences"
+      },
+      {
+       "id": "U1A3-K10",
+       "text": "referencing and acknowledging sources"
+      },
+      {
+       "id": "U1A3-K11",
+       "text": "repeatable and reproducible research, and uncertainty"
+      },
+      {
+       "id": "U1A3-K12",
+       "text": "criteria for judging the validity of research"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "How do internal and external factors influence behaviour and mental processes?",
+   "areas": [
+    {
+     "code": "U2A1",
+     "title": "How are people influenced to behave in particular ways?",
+     "points": [
+      {
+       "id": "U2A1-K1",
+       "text": "person perception, attributions, attitudes and stereotypes"
+      },
+      {
+       "id": "U2A1-K2",
+       "text": "cognitive dissonance and cognitive biases"
+      },
+      {
+       "id": "U2A1-K3",
+       "text": "heuristics in decision-making and problem-solving"
+      },
+      {
+       "id": "U2A1-K4",
+       "text": "prejudice, discrimination and stigma, and ways to reduce them"
+      },
+      {
+       "id": "U2A1-K5",
+       "text": "influence of social groups and culture"
+      },
+      {
+       "id": "U2A1-K6",
+       "text": "obedience and conformity"
+      },
+      {
+       "id": "U2A1-K7",
+       "text": "positive and negative influences of media"
+      },
+      {
+       "id": "U2A1-K8",
+       "text": "independence and anti-conformity"
+      }
+     ]
+    },
+    {
+     "code": "U2A2",
+     "title": "What influences a person’s perception of the world?",
+     "points": [
+      {
+       "id": "U2A2-K1",
+       "text": "sustained, divided and selective attention"
+      },
+      {
+       "id": "U2A2-K2",
+       "text": "top-down and bottom-up processing"
+      },
+      {
+       "id": "U2A2-K3",
+       "text": "biological, psychological and social factors in visual and gustatory perception"
+      },
+      {
+       "id": "U2A2-K4",
+       "text": "fallibility of visual perception: illusions and agnosia"
+      },
+      {
+       "id": "U2A2-K5",
+       "text": "fallibility of gustatory perception: supertasters, miraculin and judging flavour"
+      },
+      {
+       "id": "U2A2-K6",
+       "text": "distortions in healthy individuals and others, such as synaesthesia and spatial neglect"
+      }
+     ]
+    },
+    {
+     "code": "U2A3",
+     "title": "How do scientific investigations develop understanding of influences on perception and behaviour?",
+     "points": [
+      {
+       "id": "U2A3-K1",
+       "text": "the role of investigations in reducing uncertainty"
+      },
+      {
+       "id": "U2A3-K2",
+       "text": "key biological concepts and terms of the chosen investigation"
+      },
+      {
+       "id": "U2A3-K3",
+       "text": "scientific methodologies, including controlled experiments, fieldwork, modelling and simulation"
+      },
+      {
+       "id": "U2A3-K4",
+       "text": "generating primary qualitative and quantitative data"
+      },
+      {
+       "id": "U2A3-K5",
+       "text": "accuracy, precision, repeatability, reproducibility and validity"
+      },
+      {
+       "id": "U2A3-K6",
+       "text": "health, safety and ethical guidelines"
+      },
+      {
+       "id": "U2A3-K7",
+       "text": "aims, hypotheses, models, theories and laws"
+      },
+      {
+       "id": "U2A3-K8",
+       "text": "evidence that supports or challenges models and theories"
+      },
+      {
+       "id": "U2A3-K9",
+       "text": "characteristics of primary data"
+      },
+      {
+       "id": "U2A3-K10",
+       "text": "organising, analysing and evaluating primary data, including sources of error"
+      },
+      {
+       "id": "U2A3-K11",
+       "text": "authenticating data with a logbook"
+      },
+      {
+       "id": "U2A3-K12",
+       "text": "limitations of methods, data and analysis"
+      },
+      {
+       "id": "U2A3-K13",
+       "text": "conventions of scientific report writing"
+      },
+      {
+       "id": "U2A3-K14",
+       "text": "key findings and implications"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
