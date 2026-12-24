@@ -8,6 +8,9 @@ import { DATA, fetchJson } from "./catalogue.js";
 const HIDDEN_PREFIXES = ["vce-english34-jane-eyre-", "vce-english34-twelfth-night-", "vce-english34-my-brilliant-career-",
   "vce-english34-memory-police-", "vce-english34-educated-"];
 const HIDDEN_Q = { "vce-english34-challenge": ["vce-english34-challenge-3", "vce-english34-challenge-7", "vce-english34-challenge-8", "vce-english34-challenge-9"] };
+// Subtopics whose content isn't in the current VCAA study design. They stay on the site with a "Not in the current course" label.
+const OFF_COURSE = new Set(["specialist-6-2", "specialist-6-3", "specialist-6-4", "general-6-3"]);
+const OFF_LABEL = "Not in the current course";
 const hiddenQ = new Set(Object.values(HIDDEN_Q).flat());
 const hiddenSlug = slug => HIDDEN_PREFIXES.some(p => slug.startsWith(p));
 // DATA.S: [[subjectId, name, label, group, [[number, topicName, [[slug, name]]]]]]
@@ -91,7 +94,7 @@ const examCount = Object.values(examStubs).reduce((a, l) => a + l.length, 0);
 const subCount = Object.keys(subBySlug).length;
 
 export {
-  hiddenSlug, subjects, subjById, mineIds, hasMine, mySubjects, myIds, saveMine, bank, qById, slugOfQ, exams, examById, QT,
+  OFF_COURSE, OFF_LABEL, hiddenSlug, subjects, subjById, mineIds, hasMine, mySubjects, myIds, saveMine, bank, qById, slugOfQ, exams, examById, QT,
   DIFF, ready, ensureSubjects, sidOfId, need, challenge, subBySlug, examStubs, examSid, count, slugMarks, subjSlugs,
   subjBankQs, subjQs, subjMarks, totalQs, examCount, subCount
 };

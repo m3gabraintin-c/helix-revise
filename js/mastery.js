@@ -1,5 +1,5 @@
 // Mastery for this student: feeds the engine, caches the result and keeps snapshots.
-import { subjects, subjById, qById, QT, ready, ensureSubjects, count, subjSlugs } from "./data.js";
+import { subjects, subjById, qById, QT, ready, ensureSubjects, count, subjSlugs, OFF_COURSE } from "./data.js";
 import { recordSids } from "./mistakes.js";
 import { diffOf } from "./helpers.js";
 import { QMETA } from "./question-info.js";
@@ -39,7 +39,7 @@ function masteryNow() {
     return MasteryEngine.group(t.subtopics.filter(s => count(s.slug) && isSyllabus(s.slug)).map(s => subs[s.slug]).filter(Boolean)); };
   const subject = sid => MasteryEngine.group(subjSlugs(subjById[sid]).filter(isSyllabus).map(sl => subs[sl]).filter(Boolean));
   const readiness = sid => { const sj = subjById[sid]; if (!hasExam(sj)) return null;
-    return MasteryEngine.readiness(subjSlugs(sj).filter(sl => isSyllabus(sl) && count(sl)).map(sl => ({ weight: (QMETA[sl] && QMETA[sl][0]) || 2, result: subs[sl] || null })), MASTERY_CONFIG); };
+    return MasteryEngine.readiness(subjSlugs(sj).filter(sl => isSyllabus(sl) && count(sl) && !OFF_COURSE.has(sl)).map(sl => ({ weight: (QMETA[sl] && QMETA[sl][0]) || 2, result: subs[sl] || null })), MASTERY_CONFIG); };
   mCache = { key, subs, topic, subject, readiness };
   return mCache;
 }

@@ -1,0 +1,305 @@
+{
+ "subject": "general",
+ "name": "General Mathematics",
+ "title": "VCE Mathematics Study Design (General Mathematics)",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023MathematicsSD.docx",
+ "checked": "2026-12-23",
+ "note": "Area of study content paraphrased from the study design, about one per line item. Ids are stable: append new points, never renumber. Areas of study span Units 3 and 4 together.",
+ "units": [
+  {
+   "unit": 34,
+   "title": "Units 3 and 4: General Mathematics",
+   "areas": [
+    {
+     "code": "U34A1",
+     "title": "Data analysis, probability and statistics",
+     "points": [
+      {
+       "id": "U34A1-K1",
+       "text": "types of data"
+      },
+      {
+       "id": "U34A1-K2",
+       "text": "displaying categorical data: frequency tables, two-way tables and segmented bar charts"
+      },
+      {
+       "id": "U34A1-K3",
+       "text": "displaying numerical data: dot plots, stem plots, histograms and the log (base 10) scale"
+      },
+      {
+       "id": "U34A1-K4",
+       "text": "using distributions to answer statistical questions"
+      },
+      {
+       "id": "U34A1-K5",
+       "text": "five-number summary, boxplots, fences and outliers"
+      },
+      {
+       "id": "U34A1-K6",
+       "text": "sample mean and standard deviation, and comparing distributions"
+      },
+      {
+       "id": "U34A1-K7",
+       "text": "the normal model, the 68–95–99.7% rule and z-scores"
+      },
+      {
+       "id": "U34A1-K8",
+       "text": "response and explanatory variables"
+      },
+      {
+       "id": "U34A1-K9",
+       "text": "two-way tables and percentage segmented bar charts to describe association between two categorical variables"
+      },
+      {
+       "id": "U34A1-K10",
+       "text": "back-to-back stem plots, parallel dot plots and boxplots to describe association between a numerical and a categorical variable"
+      },
+      {
+       "id": "U34A1-K11",
+       "text": "scatterplots: direction, form and strength"
+      },
+      {
+       "id": "U34A1-K12",
+       "text": "answering statistical questions about associations"
+      },
+      {
+       "id": "U34A1-K13",
+       "text": "Pearson's correlation coefficient, r"
+      },
+      {
+       "id": "U34A1-K14",
+       "text": "cause and effect; observation compared with experiment"
+      },
+      {
+       "id": "U34A1-K15",
+       "text": "the least squares line and its coefficients"
+      },
+      {
+       "id": "U34A1-K16",
+       "text": "interpreting slope and intercept; prediction and extrapolation"
+      },
+      {
+       "id": "U34A1-K17",
+       "text": "coefficient of determination"
+      },
+      {
+       "id": "U34A1-K18",
+       "text": "residual analysis"
+      },
+      {
+       "id": "U34A1-K19",
+       "text": "transforming data to linearity: square, log (base 10) and reciprocal"
+      },
+      {
+       "id": "U34A1-K20",
+       "text": "predicting from a line fitted to transformed data"
+      },
+      {
+       "id": "U34A1-K21",
+       "text": "features of time series plots: trend, seasonality, irregular fluctuations, structural change and outliers"
+      },
+      {
+       "id": "U34A1-K22",
+       "text": "smoothing with moving means, including centring"
+      },
+      {
+       "id": "U34A1-K23",
+       "text": "smoothing with moving medians"
+      },
+      {
+       "id": "U34A1-K24",
+       "text": "seasonal indices and seasonal adjustment"
+      },
+      {
+       "id": "U34A1-K25",
+       "text": "fitting a trend line and forecasting, with its limitations"
+      }
+     ]
+    },
+    {
+     "code": "U34A2",
+     "title": "Discrete mathematics",
+     "points": [
+      {
+       "id": "U34A2-K1",
+       "text": "first-order linear recurrence relations"
+      },
+      {
+       "id": "U34A2-K2",
+       "text": "modelling flat rate, unit cost and reducing balance depreciation with recurrence relations"
+      },
+      {
+       "id": "U34A2-K3",
+       "text": "rules for the future value of a depreciating asset"
+      },
+      {
+       "id": "U34A2-K4",
+       "text": "simple and compound interest"
+      },
+      {
+       "id": "U34A2-K5",
+       "text": "recurrence relations for compound interest investments and loans"
+      },
+      {
+       "id": "U34A2-K6",
+       "text": "nominal and effective interest rates"
+      },
+      {
+       "id": "U34A2-K7",
+       "text": "future value of a compound interest investment or loan"
+      },
+      {
+       "id": "U34A2-K8",
+       "text": "recurrence relations for reducing balance loans"
+      },
+      {
+       "id": "U34A2-K9",
+       "text": "amortisation tables for reducing balance loans"
+      },
+      {
+       "id": "U34A2-K10",
+       "text": "using technology for reducing balance loans, including a change of interest rate"
+      },
+      {
+       "id": "U34A2-K11",
+       "text": "recurrence relations for annuities"
+      },
+      {
+       "id": "U34A2-K12",
+       "text": "amortisation tables for annuities"
+      },
+      {
+       "id": "U34A2-K13",
+       "text": "using technology for annuities"
+      },
+      {
+       "id": "U34A2-K14",
+       "text": "perpetuities"
+      },
+      {
+       "id": "U34A2-K15",
+       "text": "recurrence relations for annuity investments"
+      },
+      {
+       "id": "U34A2-K16",
+       "text": "tables for annuity investments"
+      },
+      {
+       "id": "U34A2-K17",
+       "text": "using technology for annuity investments"
+      },
+      {
+       "id": "U34A2-K18",
+       "text": "matrix arithmetic, order, types of matrices and the transpose"
+      },
+      {
+       "id": "U34A2-K19",
+       "text": "determinants and inverses"
+      },
+      {
+       "id": "U34A2-K20",
+       "text": "matrices from tables, and from a rule for the element in row i and column j"
+      },
+      {
+       "id": "U34A2-K21",
+       "text": "binary and permutation matrices"
+      },
+      {
+       "id": "U34A2-K22",
+       "text": "communication and dominance matrices"
+      },
+      {
+       "id": "U34A2-K23",
+       "text": "matrix recurrence relations with transition and Leslie matrices"
+      },
+      {
+       "id": "U34A2-K24",
+       "text": "the equilibrium state matrix"
+      },
+      {
+       "id": "U34A2-K25",
+       "text": "transition diagrams and their matrices, including life-cycle models"
+      },
+      {
+       "id": "U34A2-K26",
+       "text": "matrix recurrence relations with culling and restocking"
+      },
+      {
+       "id": "U34A2-K27",
+       "text": "graph terminology, planar graphs, Euler's rule, digraphs and networks"
+      },
+      {
+       "id": "U34A2-K28",
+       "text": "matrices that represent graphs, digraphs and networks"
+      },
+      {
+       "id": "U34A2-K29",
+       "text": "walks, trails, paths, cycles and circuits"
+      },
+      {
+       "id": "U34A2-K30",
+       "text": "Eulerian trails and circuits"
+      },
+      {
+       "id": "U34A2-K31",
+       "text": "Hamiltonian paths and cycles"
+      },
+      {
+       "id": "U34A2-K32",
+       "text": "trees and spanning trees"
+      },
+      {
+       "id": "U34A2-K33",
+       "text": "minimum spanning trees by inspection and Prim's algorithm"
+      },
+      {
+       "id": "U34A2-K34",
+       "text": "minimum connector problems"
+      },
+      {
+       "id": "U34A2-K35",
+       "text": "flow problems: capacity, sources and sinks"
+      },
+      {
+       "id": "U34A2-K36",
+       "text": "maximum-flow minimum-cut"
+      },
+      {
+       "id": "U34A2-K37",
+       "text": "shortest paths by inspection"
+      },
+      {
+       "id": "U34A2-K38",
+       "text": "Dijkstra's algorithm"
+      },
+      {
+       "id": "U34A2-K39",
+       "text": "bipartite graphs and matching"
+      },
+      {
+       "id": "U34A2-K40",
+       "text": "optimum assignment and the Hungarian algorithm"
+      },
+      {
+       "id": "U34A2-K41",
+       "text": "activity networks and dummy activities"
+      },
+      {
+       "id": "U34A2-K42",
+       "text": "forward and backward scanning: earliest and latest starting times"
+      },
+      {
+       "id": "U34A2-K43",
+       "text": "critical path and float times"
+      },
+      {
+       "id": "U34A2-K44",
+       "text": "crashing"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

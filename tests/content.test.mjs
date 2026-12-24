@@ -28,6 +28,12 @@ test("capped at max terms", () => {
   assert.equal(find("acid pH", 1).length, 1);
 });
 
+test("terms inside a formula's TeX are left alone", () => {
+  const text = String.raw`\[\text{acid} & 1\] and \(\text{pH}\), then acid`, [hit, ...rest] = glossFind(text, glossBuild(terms), new Set(), 6);
+  assert.equal(hit.start, text.lastIndexOf("acid"));
+  assert.deepEqual(rest, []);
+});
+
 // The physics and biology glossaries were built from terms the questions use, so every term should be tappable somewhere.
 const readJson = p => JSON.parse(readFileSync(new URL("../" + p, import.meta.url), "utf8"));
 const subjectText = d => [...Object.values(d.Q).flat(), ...(d.X || [])].flatMap(q =>

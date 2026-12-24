@@ -28,6 +28,7 @@ const reportUrl = (repo, q) => {
 /* <content-helpers> */
 // Glossary matching. glossBuild makes one regex of every term and alias, longest first, whole words, case-insensitive.
 // glossFind lists the matches in text that are the first for their term (seen is shared across a question), up to max terms in all.
+// Maths not yet typeset is blanked first: a button inside a formula's TeX would stop KaTeX finding its delimiters.
 const glossBuild = terms => {
   const map = new Map();
   for (const t of terms) for (const n of [t.term, ...(t.aliases || [])]) if (n && !map.has(n.toLowerCase())) map.set(n.toLowerCase(), t);
@@ -37,7 +38,8 @@ const glossBuild = terms => {
 const glossFind = (text, g, seen, max) => {
   const out = []; if (!g.re) return out;
   g.re.lastIndex = 0;
-  for (let m; seen.size < max && (m = g.re.exec(text));) {
+  const plain = text.replace(/\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]/g, m => " ".repeat(m.length));
+  for (let m; seen.size < max && (m = g.re.exec(plain));) {
     const t = g.map.get(m[0].toLowerCase());
     if (t && !seen.has(t)) { seen.add(t); out.push({ start: m.index, end: m.index + m[0].length, def: t.def }); }
   }
