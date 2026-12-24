@@ -8416,7 +8416,64 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Written answer*
 
-**Q1029.** A virus's genome is analysed: 24% A, 31% U, 25% G and 20% C. The genome is most likely:
+**Q1029.** Which statement correctly describes the two strands of a DNA double helix?
+<!-- id: bio34a1-nas-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. They run in the same direction and are joined by hydrogen bonds between the sugar and the phosphate.
+- B. They run in the same direction and are held together by peptide bonds between the bases.
+- C. They run antiparallel to each other and are joined by phosphodiester bonds between the bases.
+- D. They run antiparallel and are held together by hydrogen bonds between complementary bases.
+
+**Q1030.** When DNA is heated close to boiling point, the two strands separate. Which bonds are broken?
+<!-- id: bio34a1-nas-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Phosphodiester bonds in the sugar-phosphate backbone
+- B. The covalent bonds between each base and its sugar
+- C. Hydrogen bonds between complementary bases
+- D. Glycosidic bonds between adjacent nucleotides
+
+**Q1031.** How many hydrogen bonds hold one cytosine-guanine base pair together?
+<!-- id: bio34a1-nas-11 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Three
+- B. One
+- C. Two
+- D. Four
+
+**Q1032.** A DNA molecule has 1000 base pairs. If adenine makes up 30% of all the bases, how many hydrogen bonds hold the two strands together?
+<!-- id: bio34a1-nas-12 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 1200
+- B. 2400
+- C. 2000
+- D. 3000
+
+**Q1033.** Which statement about the sugar-phosphate backbone of DNA is correct?
+<!-- id: bio34a1-nas-13 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It lies on the inside of the helix and its order of sugars carries the genetic code.
+- B. It is held together by hydrogen bonds between the sugars.
+- C. It lies on the outside of the helix and is joined by covalent phosphodiester bonds.
+- D. It is made of amino acids joined by peptide bonds.
+
+**Q1034.** Explain how the structure of DNA allows it to store genetic information and be copied accurately. (3 marks)
+<!-- id: bio34a1-nas-14 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1035.** Compare the structure of DNA and RNA. (3 marks)
+<!-- id: bio34a1-nas-15 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1036.** A virus's genome is analysed: 24% A, 31% U, 25% G and 20% C. The genome is most likely:
 <!-- id: vce-bio34-nas-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8430,7 +8487,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q1030.** During transcription in a eukaryotic cell, RNA polymerase
+**Q1037.** During transcription in a eukaryotic cell, RNA polymerase
 <!-- id: bio34a1-trp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8439,7 +8496,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. joins Okazaki fragments to form a continuous pre-mRNA strand.
 - D. requires a primer before it can add the first ribonucleotide.
 
-**Q1031.** The template strand of a DNA segment reads 3′-TACGGATTC-5′. What is the sequence of the mRNA transcribed from it?
+**Q1038.** The template strand of a DNA segment reads 3′-TACGGATTC-5′. What is the sequence of the mRNA transcribed from it?
 <!-- id: bio34a1-trp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8448,7 +8505,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 5′-AUGCCUAAG-3′
 - D. 5′-UACGGAUUC-3′
 
-**Q1032.** Which modification of pre-mRNA protects the mRNA from degradation at its 3′ end and helps its export from the nucleus?
+**Q1039.** Which modification of pre-mRNA protects the mRNA from degradation at its 3′ end and helps its export from the nucleus?
 <!-- id: bio34a1-trp-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8457,7 +8514,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Removal of exons by the spliceosome
 - D. Addition of a signal peptide
 
-**Q1033.** A gene contains 4 exons and 3 introns. Which statement about the mature mRNA produced from this gene is correct?
+**Q1040.** A gene contains 4 exons and 3 introns. Which statement about the mature mRNA produced from this gene is correct?
 <!-- id: bio34a1-trp-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8466,7 +8523,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It can only ever contain all 4 exons in the same order.
 - D. It may contain different combinations of exons in different cells due to alternative splicing.
 
-**Q1034.** Researchers compare the length of a human gene in the genome with the length of its mature mRNA in the cytoplasm. The gene is 18 000 nucleotides long but the mature mRNA is 2400 nucleotides long. The best explanation is that
+**Q1041.** Researchers compare the length of a human gene in the genome with the length of its mature mRNA in the cytoplasm. The gene is 18 000 nucleotides long but the mature mRNA is 2400 nucleotides long. The best explanation is that
 <!-- id: bio34a1-trp-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8475,25 +8532,85 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the mRNA was partially translated before it left the nucleus.
 - D. only the coding strand was transcribed.
 
-**Q1035.** Outline the three main processing steps that convert pre-mRNA into mature mRNA in a eukaryotic cell. (3 marks)
+**Q1042.** Outline the three main processing steps that convert pre-mRNA into mature mRNA in a eukaryotic cell. (3 marks)
 <!-- id: bio34a1-trp-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1036.** Explain how alternative splicing allows the human genome of about 20 000 protein-coding genes to produce a much larger number of different proteins. (2 marks)
+**Q1043.** Explain how alternative splicing allows the human genome of about 20 000 protein-coding genes to produce a much larger number of different proteins. (2 marks)
 <!-- id: bio34a1-trp-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1037.** Transcription occurs in the nucleus of a eukaryotic cell, whereas in a prokaryote transcription and translation occur together in the cytoplasm. Give one structural reason for this difference and one consequence for RNA processing. (2 marks)
+**Q1044.** Transcription occurs in the nucleus of a eukaryotic cell, whereas in a prokaryote transcription and translation occur together in the cytoplasm. Give one structural reason for this difference and one consequence for RNA processing. (2 marks)
 <!-- id: bio34a1-trp-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1038.** The template strand of a gene reads 3′-TAC GGA TTC-5′. The mRNA transcribed from it is:
+**Q1045.** Which enzyme is responsible for transcription of a gene?
+<!-- id: bio34a1-trp-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. DNA polymerase
+- B. DNA ligase
+- C. Restriction endonuclease
+- D. RNA polymerase
+
+**Q1046.** Within a eukaryotic gene, the non-coding sequences that are removed from pre-mRNA before translation are called
+<!-- id: bio34a1-trp-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. exons.
+- B. introns.
+- C. promoters.
+- D. codons.
+
+**Q1047.** What is the main function of the methyl-guanine cap added to the 5′ end of pre-mRNA?
+<!-- id: bio34a1-trp-11 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It signals the end of transcription and releases RNA polymerase.
+- B. It removes introns from the pre-mRNA.
+- C. It helps the mRNA bind to a ribosome and protects it from breakdown.
+- D. It adds a long chain of adenine nucleotides to the other end of the mRNA.
+
+**Q1048.** Which statement about the splicing of pre-mRNA is correct?
+<!-- id: bio34a1-trp-12 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The spliceosome removes exons and joins introns together.
+- B. Introns are translated into protein before they are removed.
+- C. Splicing takes place in the cytoplasm after the mRNA leaves the nucleus.
+- D. The spliceosome removes introns and joins exons together.
+
+**Q1049.** In which direction is mRNA synthesised during transcription, and from which end of the template strand is it read?
+<!-- id: bio34a1-trp-13 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 5′ to 3′, reading the template from 3′ to 5′
+- B. 3′ to 5′, reading the template from 3′ to 5′
+- C. 5′ to 3′, reading the template from 5′ to 3′
+- D. 3′ to 5′, reading the coding strand from 5′ to 3′
+
+**Q1050.** Which of the following is NOT part of the processing of pre-mRNA in a eukaryotic cell?
+<!-- id: bio34a1-trp-14 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Addition of a methyl-guanine cap at the 5′ end
+- B. Addition of a signal peptide to the polypeptide
+- C. Addition of a poly-A tail at the 3′ end
+- D. Removal of introns and joining of exons
+
+**Q1051.** Explain the roles of the promoter and of RNA polymerase at the start of transcription. (2 marks)
+<!-- id: bio34a1-trp-15 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1052.** The template strand of a gene reads 3′-TAC GGA TTC-5′. The mRNA transcribed from it is:
 <!-- id: vce-bio34-trp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8507,7 +8624,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transcription and RNA processing*
 
-**Q1039.** The genetic code is described as 'degenerate'. This means that
+**Q1053.** The genetic code is described as 'degenerate'. This means that
 <!-- id: bio34a1-tgc-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8516,7 +8633,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. most amino acids are coded for by more than one codon.
 - D. codons overlap so that one base can belong to two codons.
 
-**Q1040.** A tRNA molecule carries the anticodon 3′-UAC-5′. Which mRNA codon does it pair with?
+**Q1054.** A tRNA molecule carries the anticodon 3′-UAC-5′. Which mRNA codon does it pair with?
 <!-- id: bio34a1-tgc-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8525,7 +8642,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 5′-CAU-3′
 - D. 5′-ATG-3′
 
-**Q1041.** A mature mRNA has 900 nucleotides between and including the start codon and the stop codon. What is the maximum number of amino acids in the polypeptide produced?
+**Q1055.** A mature mRNA has 900 nucleotides between and including the start codon and the stop codon. What is the maximum number of amino acids in the polypeptide produced?
 <!-- id: bio34a1-tgc-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8534,7 +8651,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 301
 - D. 299
 
-**Q1042.** During translation, which event occurs at the ribosome?
+**Q1056.** During translation, which event occurs at the ribosome?
 <!-- id: bio34a1-tgc-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8543,7 +8660,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Introns are removed from mRNA as it passes through the ribosome.
 - D. The mRNA is read 3′ to 5′ until a start codon is reached.
 
-**Q1043.** A point mutation changes an mRNA codon from UAU (tyrosine) to UAA. What is the most likely effect on the polypeptide?
+**Q1057.** A point mutation changes an mRNA codon from UAU (tyrosine) to UAA. What is the most likely effect on the polypeptide?
 <!-- id: bio34a1-tgc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8552,25 +8669,88 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. All amino acids after the mutation are changed because the reading frame shifts.
 - D. Translation stops early, producing a shortened, likely non-functional polypeptide.
 
-**Q1044.** Describe the role of tRNA in translation. (3 marks)
+**Q1058.** Describe the role of tRNA in translation. (3 marks)
 <!-- id: bio34a1-tgc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1045.** A section of mRNA reads 5′-AUG GCU UGG AAA UGA-3′. Using the codons AUG = Met, GCU = Ala, UGG = Trp, AAA = Lys and UGA = stop, state the polypeptide produced and explain why UGA does not add an amino acid. (2 marks)
+**Q1059.** A section of mRNA reads 5′-AUG GCU UGG AAA UGA-3′. Using the codons AUG = Met, GCU = Ala, UGG = Trp, AAA = Lys and UGA = stop, state the polypeptide produced and explain why UGA does not add an amino acid. (2 marks)
 <!-- id: bio34a1-tgc-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1046.** Scientists insert a jellyfish gene into a bacterium and the bacterium produces the same jellyfish protein. Identify the property of the genetic code that makes this possible and explain your answer. (2 marks)
+**Q1060.** Scientists insert a jellyfish gene into a bacterium and the bacterium produces the same jellyfish protein. Identify the property of the genetic code that makes this possible and explain your answer. (2 marks)
 <!-- id: bio34a1-tgc-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1047.** Methionine has one codon (AUG) and tryptophan has one codon (UGG). How many different mRNA sequences could code for the tripeptide Met–Trp–Met?
+**Q1061.** Where does translation take place in a eukaryotic cell?
+<!-- id: bio34a1-tgc-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. On ribosomes, either free in the cytoplasm or on the rough ER
+- B. Inside the nucleus, on the DNA template strand of the gene
+- C. Inside the Golgi apparatus, before proteins are packed into vesicles
+- D. Inside the lysosomes
+
+**Q1062.** Which statement about the genetic code is correct?
+<!-- id: bio34a1-tgc-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Each codon is made up of two bases.
+- B. Each codon codes for one amino acid, but most amino acids have several codons.
+- C. Each amino acid is coded for by exactly one codon.
+- D. Codons on mRNA can be read from either direction without changing the protein that is made.
+
+**Q1063.** A polypeptide is 150 amino acids long. How many nucleotides are in the coding region of the mRNA that codes for it, including the stop codon?
+<!-- id: bio34a1-tgc-11 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 150
+- B. 450
+- C. 453
+- D. 456
+
+**Q1064.** A frameshift mutation occurs when
+<!-- id: bio34a1-tgc-12 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. one base is replaced by a different base.
+- B. three nucleotides are inserted together into the coding sequence.
+- C. a codon is read twice by the ribosome during translation.
+- D. one or two nucleotides are inserted or deleted.
+
+**Q1065.** Why is the genetic code described as universal?
+<!-- id: bio34a1-tgc-13 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Almost all organisms use the same codons to specify the same amino acids.
+- B. Every organism has exactly the same genes.
+- C. Every codon codes for more than one amino acid.
+- D. The code is read from right to left in bacteria and from left to right in humans.
+
+**Q1066.** A tRNA has the anticodon 3′-CGU-5′ and carries the amino acid alanine. State the mRNA codon it pairs with and explain what the ribosome does next. (2 marks)
+<!-- id: bio34a1-tgc-14 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1067.** Describe the role of the ribosome in translation. (2 marks)
+<!-- id: bio34a1-tgc-15 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1068.** Explain why a substitution that changes one base in a gene does not always change the protein produced. (2 marks)
+<!-- id: bio34a1-tgc-16 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1069.** Methionine has one codon (AUG) and tryptophan has one codon (UGG). How many different mRNA sequences could code for the tripeptide Met–Trp–Met?
 <!-- id: vce-bio34-tgc-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8584,7 +8764,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transcription and RNA processing*
 
-**Q1048.** In the trp operon of Escherichia coli, the role of tryptophan when it is abundant is to act as a
+**Q1070.** In the trp operon of Escherichia coli, the role of tryptophan when it is abundant is to act as a
 <!-- id: bio34a1-gro-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8593,7 +8773,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. transcription factor that recruits RNA polymerase to the promoter.
 - D. structural gene product that is part of the enzyme pathway.
 
-**Q1049.** Which statement correctly distinguishes regulatory genes from structural genes?
+**Q1071.** Which statement correctly distinguishes regulatory genes from structural genes?
 <!-- id: bio34a1-gro-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8602,7 +8782,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Regulatory genes are never transcribed, whereas structural genes are always transcribed.
 - D. Structural genes are found only in eukaryotes.
 
-**Q1050.** A mutation in E. coli alters the trp repressor so that it can no longer bind tryptophan. In a medium high in tryptophan, the most likely result is that
+**Q1072.** A mutation in E. coli alters the trp repressor so that it can no longer bind tryptophan. In a medium high in tryptophan, the most likely result is that
 <!-- id: bio34a1-gro-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8611,7 +8791,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the structural genes continue to be transcribed even though tryptophan is abundant.
 - D. attenuation stops working, so transcription of the leader region cannot begin.
 
-**Q1051.** In attenuation of the trp operon, when tryptophan levels are high,
+**Q1073.** In attenuation of the trp operon, when tryptophan levels are high,
 <!-- id: bio34a1-gro-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8620,7 +8800,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. RNA polymerase cannot bind to the promoter.
 - D. the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops.
 
-**Q1052.** Researchers measured the rate of trpE mRNA production in E. coli. Cells were grown without tryptophan for 30 minutes, then tryptophan was added. The rate was high for the first 30 minutes and then dropped to near zero within a few minutes. The best explanation is that
+**Q1074.** Researchers measured the rate of trpE mRNA production in E. coli. Cells were grown without tryptophan for 30 minutes, then tryptophan was added. The rate was high for the first 30 minutes and then dropped to near zero within a few minutes. The best explanation is that
 <!-- id: bio34a1-gro-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8629,25 +8809,58 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the structural genes were deleted from the chromosome.
 - D. the cells used up all of their RNA polymerase in the first 30 minutes.
 
-**Q1053.** Describe how the trp repressor controls transcription of the trp operon when tryptophan levels in the cell are low. (2 marks)
+**Q1075.** Describe how the trp repressor controls transcription of the trp operon when tryptophan levels in the cell are low. (2 marks)
 <!-- id: bio34a1-gro-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1054.** Explain the advantage to E. coli of regulating the trp operon rather than expressing the structural genes continuously. (2 marks)
+**Q1076.** Explain the advantage to E. coli of regulating the trp operon rather than expressing the structural genes continuously. (2 marks)
 <!-- id: bio34a1-gro-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1055.** Explain how attenuation reduces transcription of the trp operon when tryptophan is abundant, even if some RNA polymerase molecules have already begun transcribing. (3 marks)
+**Q1077.** Explain how attenuation reduces transcription of the trp operon when tryptophan is abundant, even if some RNA polymerase molecules have already begun transcribing. (3 marks)
 <!-- id: bio34a1-gro-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1056.** A mutation in the trp operator stops the repressor from binding. When tryptophan levels in the cell are high:
+**Q1078.** An operon is best described as
+<!-- id: bio34a1-gro-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. a protein that binds to DNA and blocks transcription.
+- B. a cluster of genes controlled by one promoter.
+- C. a type of ribosome found only in bacteria.
+- D. a non-coding sequence that is spliced out of pre-mRNA.
+
+**Q1079.** How does the trp repressor protein stop transcription of the structural genes?
+<!-- id: bio34a1-gro-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It binds to the mRNA and stops ribosomes from translating it into the enzymes.
+- B. It destroys the promoter sequence.
+- C. It cuts the structural genes out of the chromosome.
+- D. It binds to the operator, so RNA polymerase is blocked.
+
+**Q1080.** Which feature of the trp operon makes attenuation possible?
+<!-- id: bio34a1-gro-11 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. An enhancer sequence inside the operator
+- B. A poly-A tail added to the end of the mRNA
+- C. A leader region in the mRNA that can fold into different hairpins
+- D. A cap on the mRNA that stops the ribosome from binding
+
+**Q1081.** Describe what happens at the operator of the trp operon when the cell has plenty of tryptophan. (2 marks)
+<!-- id: bio34a1-gro-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1082.** A mutation in the trp operator stops the repressor from binding. When tryptophan levels in the cell are high:
 <!-- id: vce-bio34-gr-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8661,7 +8874,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Translation and the genetic code*
 
-**Q1057.** The primary structure of a protein is
+**Q1083.** The primary structure of a protein is
 <!-- id: bio34a1-psp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8670,7 +8883,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the sequence of amino acids in the polypeptide chain.
 - D. the arrangement of two or more polypeptides together.
 
-**Q1058.** Which bonds or interactions are mainly responsible for maintaining the secondary structure of a protein?
+**Q1084.** Which bonds or interactions are mainly responsible for maintaining the secondary structure of a protein?
 <!-- id: bio34a1-psp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8679,7 +8892,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Disulfide bridges between cysteine R groups only
 - D. Phosphodiester bonds between amino acids
 
-**Q1059.** Haemoglobin is made of four polypeptide chains, each containing a haem group. Which level of protein structure does haemoglobin possess that a single-chain protein like myoglobin does not?
+**Q1085.** Haemoglobin is made of four polypeptide chains, each containing a haem group. Which level of protein structure does haemoglobin possess that a single-chain protein like myoglobin does not?
 <!-- id: bio34a1-psp-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8688,7 +8901,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Tertiary
 - D. Quaternary
 
-**Q1060.** The term 'proteome' refers to
+**Q1086.** The term 'proteome' refers to
 <!-- id: bio34a1-psp-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8697,7 +8910,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. all the amino acids available in a cell.
 - D. the region of the ribosome where proteins are made.
 
-**Q1061.** An enzyme from a hot-spring bacterium retains its activity at 85 °C, but a similar enzyme from a human loses its activity at that temperature. Which is the most likely explanation?
+**Q1087.** An enzyme from a hot-spring bacterium retains its activity at 85 °C, but a similar enzyme from a human loses its activity at that temperature. Which is the most likely explanation?
 <!-- id: bio34a1-psp-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8706,25 +8919,73 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.
 - D. The human enzyme lacks peptide bonds at high temperature.
 
-**Q1062.** Describe how a peptide bond is formed between two amino acids. (2 marks)
+**Q1088.** Describe how a peptide bond is formed between two amino acids. (2 marks)
 <!-- id: bio34a1-psp-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1063.** A single-base substitution in a gene changes one amino acid in an enzyme from a hydrophobic amino acid to a charged amino acid. Explain how this could affect the function of the enzyme. (3 marks)
+**Q1089.** A single-base substitution in a gene changes one amino acid in an enzyme from a hydrophobic amino acid to a charged amino acid. Explain how this could affect the function of the enzyme. (3 marks)
 <!-- id: bio34a1-psp-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1064.** Liver cells and skin cells in the same person contain the same genome but have different proteomes. Explain why. (2 marks)
+**Q1090.** Liver cells and skin cells in the same person contain the same genome but have different proteomes. Explain why. (2 marks)
 <!-- id: bio34a1-psp-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1065.** Humans have about 20 000 protein-coding genes but well over 100 000 different proteins. The best explanation is:
+**Q1091.** The tertiary structure of a protein is stabilised by interactions between R groups. Which of the following is NOT one of these interactions?
+<!-- id: bio34a1-psp-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Ionic bonds between charged R groups
+- B. Phosphodiester bonds between adjacent amino acids
+- C. Hydrophobic interactions between non-polar R groups
+- D. Disulfide bridges between cysteine residues
+
+**Q1092.** Which level of protein structure describes the overall three-dimensional shape of a single polypeptide chain?
+<!-- id: bio34a1-psp-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Tertiary structure
+- B. Primary structure
+- C. Secondary structure
+- D. Quaternary structure
+
+**Q1093.** A polypeptide is made of 200 amino acids. How many peptide bonds hold this chain together?
+<!-- id: bio34a1-psp-11 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 198
+- B. 199
+- C. 200
+- D. 201
+
+**Q1094.** Which statement best describes what happens to a globular protein when it is heated to a very high temperature?
+<!-- id: bio34a1-psp-12 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The peptide bonds break and the protein is split into single amino acids.
+- B. The primary structure changes, but the tertiary structure stays the same.
+- C. Hydrogen and ionic bonds are disrupted, so the tertiary structure changes.
+- D. New disulfide bridges form, which makes the folded protein more stable than before.
+
+**Q1095.** Distinguish between the genome and the proteome of an organism. (2 marks)
+<!-- id: bio34a1-psp-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1096.** Explain how the primary structure of a protein determines its tertiary structure and its function. (3 marks)
+<!-- id: bio34a1-psp-14 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1097.** Humans have about 20 000 protein-coding genes but well over 100 000 different proteins. The best explanation is:
 <!-- id: vce-bio34-ps-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8738,7 +8999,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Protein structure and the proteome; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1066.** Which sequence correctly shows the path taken by a protein that is secreted from a pancreatic cell?
+**Q1098.** Which sequence correctly shows the path taken by a protein that is secreted from a pancreatic cell?
 <!-- id: bio34a1-sec-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8747,7 +9008,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Nucleus → smooth endoplasmic reticulum → mitochondrion → plasma membrane
 - D. Golgi apparatus → rough endoplasmic reticulum → secretory vesicle → plasma membrane
 
-**Q1067.** The main role of the Golgi apparatus in the secretory pathway is to
+**Q1099.** The main role of the Golgi apparatus in the secretory pathway is to
 <!-- id: bio34a1-sec-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8756,7 +9017,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. modify, sort and package proteins into vesicles.
 - D. transcribe genes coding for secreted proteins.
 
-**Q1068.** The process by which a secretory vesicle fuses with the plasma membrane and releases its contents outside the cell is called
+**Q1100.** The process by which a secretory vesicle fuses with the plasma membrane and releases its contents outside the cell is called
 <!-- id: bio34a1-sec-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8765,7 +9026,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. phagocytosis.
 - D. facilitated diffusion.
 
-**Q1069.** Researchers add a radioactively labelled amino acid to cultured antibody-secreting plasma cells for 5 minutes, then track the radioactivity. Which order of appearance of the label is expected over the next hour?
+**Q1101.** Researchers add a radioactively labelled amino acid to cultured antibody-secreting plasma cells for 5 minutes, then track the radioactivity. Which order of appearance of the label is expected over the next hour?
 <!-- id: bio34a1-sec-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8774,7 +9035,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Mitochondria, then Golgi apparatus, then secretory vesicles
 - D. Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell
 
-**Q1070.** A cell has a mutation that prevents transport vesicles from budding off the rough endoplasmic reticulum. The most likely consequence is that
+**Q1102.** A cell has a mutation that prevents transport vesicles from budding off the rough endoplasmic reticulum. The most likely consequence is that
 <!-- id: bio34a1-sec-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8783,25 +9044,73 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the protein is translated by free ribosomes instead.
 - D. the cell cannot transcribe the gene for the protein.
 
-**Q1071.** Describe the role of the rough endoplasmic reticulum in the production of a protein hormone such as insulin. (2 marks)
+**Q1103.** Describe the role of the rough endoplasmic reticulum in the production of a protein hormone such as insulin. (2 marks)
 <!-- id: bio34a1-sec-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1072.** Cells that secrete large amounts of digestive enzymes, such as those in the pancreas, have large amounts of rough ER and many mitochondria. Explain why each feature is useful to these cells. (2 marks)
+**Q1104.** Cells that secrete large amounts of digestive enzymes, such as those in the pancreas, have large amounts of rough ER and many mitochondria. Explain why each feature is useful to these cells. (2 marks)
 <!-- id: bio34a1-sec-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1073.** Outline the steps involved in the export of a protein from a cell, beginning with transcription of the gene. (3 marks)
+**Q1105.** Outline the steps involved in the export of a protein from a cell, beginning with transcription of the gene. (3 marks)
 <!-- id: bio34a1-sec-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1074.** Pancreatic cells are given a radioactive amino acid. In which order would radioactivity appear as an enzyme is made and exported?
+**Q1106.** Ribosomes attached to the rough endoplasmic reticulum mainly synthesise proteins that will be
+<!-- id: bio34a1-sec-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. used only inside the cytosol, such as the enzymes of glycolysis.
+- B. sent directly back into the nucleus.
+- C. broken down into amino acids straight away.
+- D. secreted from the cell, or sent to membranes or lysosomes.
+
+**Q1107.** Which statement about a transport vesicle moving from the rough ER to the Golgi apparatus is correct?
+<!-- id: bio34a1-sec-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It carries mRNA to the Golgi apparatus, where the mRNA is translated.
+- B. It leaves the cell and re-enters it before reaching the Golgi apparatus.
+- C. It is surrounded by membrane that can fuse with the membrane of the Golgi apparatus.
+- D. It is a hollow tube of protein fibres with no membrane around it.
+
+**Q1108.** A protein is synthesised by a free ribosome in the cytoplasm. Where is it most likely to function?
+<!-- id: bio34a1-sec-11 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Inside the cytosol or nucleus
+- B. Outside the cell as a secreted hormone
+- C. As a receptor embedded in the plasma membrane
+- D. Inside a lysosome
+
+**Q1109.** A drug stops the Golgi apparatus from forming secretory vesicles. What would be the most direct effect on a cell that secretes digestive enzymes?
+<!-- id: bio34a1-sec-12 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The enzymes would be made faster by free ribosomes instead.
+- B. The enzymes would leave the rough ER and pass straight out of the cell.
+- C. The cell would stop producing ATP in its mitochondria.
+- D. The enzymes would not reach the plasma membrane to be secreted.
+
+**Q1110.** Explain the role of vesicles in the secretory pathway. (2 marks)
+<!-- id: bio34a1-sec-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1111.** A mutation means a secreted protein is made without a signal peptide. Explain what would happen to this protein. (2 marks)
+<!-- id: bio34a1-sec-14 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1112.** Pancreatic cells are given a radioactive amino acid. In which order would radioactivity appear as an enzyme is made and exported?
 <!-- id: vce-bio34-psp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8817,7 +9126,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q1075.** The restriction enzyme EcoRI recognises the sequence 5′-GAATTC-3′ and cuts between G and A on each strand. The type of ends produced are
+**Q1113.** The restriction enzyme EcoRI recognises the sequence 5′-GAATTC-3′ and cuts between G and A on each strand. The type of ends produced are
 <!-- id: bio34a1-edm-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8826,7 +9135,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. sticky ends with single-stranded 3′-GC overhangs.
 - D. ends that cannot be joined by DNA ligase.
 
-**Q1076.** Which enzyme would a scientist use to produce DNA without introns from the mature mRNA of a human gene?
+**Q1114.** Which enzyme would a scientist use to produce DNA without introns from the mature mRNA of a human gene?
 <!-- id: bio34a1-edm-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8835,7 +9144,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Reverse transcriptase
 - D. RNA polymerase
 
-**Q1077.** The role of DNA ligase in gene cloning is to
+**Q1115.** The role of DNA ligase in gene cloning is to
 <!-- id: bio34a1-edm-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8844,7 +9153,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. copy DNA by adding nucleotides to a primer.
 - D. join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone.
 
-**Q1078.** A linear DNA molecule is cut with a restriction enzyme that has 3 recognition sites in the molecule. A circular plasmid is cut with an enzyme that also has 3 recognition sites. How many fragments are produced from each?
+**Q1116.** A linear DNA molecule is cut with a restriction enzyme that has 3 recognition sites in the molecule. A circular plasmid is cut with an enzyme that also has 3 recognition sites. How many fragments are produced from each?
 <!-- id: bio34a1-edm-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8853,7 +9162,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Linear: 3 fragments; circular: 3 fragments
 - D. Linear: 4 fragments; circular: 4 fragments
 
-**Q1079.** A scientist wants to insert a gene into a plasmid. The gene is flanked by BamHI sites, and the plasmid has one BamHI site. Why should both be cut with BamHI?
+**Q1117.** A scientist wants to insert a gene into a plasmid. The gene is flanked by BamHI sites, and the plasmid has one BamHI site. Why should both be cut with BamHI?
 <!-- id: bio34a1-edm-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8862,25 +9171,55 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. BamHI cuts only plasmid DNA, so the gene is not damaged.
 - D. BamHI produces blunt ends that are joined more efficiently than sticky ends.
 
-**Q1080.** Distinguish between DNA polymerase and DNA ligase in terms of their function. (2 marks)
+**Q1118.** Distinguish between DNA polymerase and DNA ligase in terms of their function. (2 marks)
 <!-- id: bio34a1-edm-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1081.** Explain why restriction enzymes evolved in bacteria and why the bacteria's own DNA is not cut by them. (2 marks)
+**Q1119.** Explain why restriction enzymes evolved in bacteria and why the bacteria's own DNA is not cut by them. (2 marks)
 <!-- id: bio34a1-edm-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1082.** A restriction enzyme recognises a specific six-base-pair sequence. Assuming bases occur randomly and equally, calculate how often, on average, this sequence would be expected to occur in DNA, and explain why an enzyme with a four-base-pair recognition site cuts DNA into smaller fragments. (3 marks)
+**Q1120.** A restriction enzyme recognises a specific six-base-pair sequence. Assuming bases occur randomly and equally, calculate how often, on average, this sequence would be expected to occur in DNA, and explain why an enzyme with a four-base-pair recognition site cuts DNA into smaller fragments. (3 marks)
 <!-- id: bio34a1-edm-8 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1083.** A gene and a plasmid are both cut with two different restriction enzymes (EcoRI at one end, BamHI at the other). The main advantage is that:
+**Q1121.** Which enzyme cuts DNA at specific recognition sequences, leaving either sticky or blunt ends?
+<!-- id: bio34a1-edm-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. DNA ligase
+- B. Reverse transcriptase
+- C. Restriction endonuclease
+- D. RNA polymerase
+
+**Q1122.** A restriction enzyme is described as producing blunt ends. What does this mean?
+<!-- id: bio34a1-edm-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It leaves a four-base single-stranded overhang at each end of the cut.
+- B. The enzyme cuts only one of the two DNA strands.
+- C. It breaks the DNA down into single nucleotides.
+- D. It cuts both strands at the same position, leaving no overhang.
+
+**Q1123.** Explain why making a gene from a mature mRNA template (cDNA) can be useful when the gene is to be expressed in a bacterium. (2 marks)
+<!-- id: bio34a1-edm-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1124.** Name the type of organism that Taq polymerase comes from, and explain why this makes the enzyme suitable for the polymerase chain reaction. (2 marks)
+<!-- id: bio34a1-edm-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1125.** A gene and a plasmid are both cut with two different restriction enzymes (EcoRI at one end, BamHI at the other). The main advantage is that:
 <!-- id: vce-bio34-edm-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8894,7 +9233,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1084.** In bacteria, the natural role of the CRISPR-Cas system is to
+**Q1126.** In bacteria, the natural role of the CRISPR-Cas system is to
 <!-- id: bio34a1-cas-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8903,7 +9242,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.
 - D. transfer plasmids between bacterial cells.
 
-**Q1085.** In CRISPR-Cas9 gene editing, the function of the synthetic guide RNA (sgRNA) is to
+**Q1127.** In CRISPR-Cas9 gene editing, the function of the synthetic guide RNA (sgRNA) is to
 <!-- id: bio34a1-cas-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8912,7 +9251,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as a template for homology-directed repair.
 - D. base pair with a complementary target DNA sequence and direct Cas9 to that site.
 
-**Q1086.** Cas9 from Streptococcus pyogenes will only cut a target sequence if it is located immediately next to a short sequence such as 5′-NGG-3′. This short sequence is called the
+**Q1128.** Cas9 from Streptococcus pyogenes will only cut a target sequence if it is located immediately next to a short sequence such as 5′-NGG-3′. This short sequence is called the
 <!-- id: bio34a1-cas-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8921,7 +9260,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. operator.
 - D. recognition site of EcoRI.
 
-**Q1087.** After Cas9 creates a double-stranded break in a gene, the cell repairs it by non-homologous end joining (NHEJ). This most often results in
+**Q1129.** After Cas9 creates a double-stranded break in a gene, the cell repairs it by non-homologous end joining (NHEJ). This most often results in
 <!-- id: bio34a1-cas-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8930,7 +9269,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. removal of all introns from the gene.
 - D. duplication of the entire chromosome.
 
-**Q1088.** Researchers want to use CRISPR-Cas9 to disable a gene in a pest species of invasive cane toad. They design an sgRNA, but sequencing shows the target region has no 5′-NGG-3′ sequence nearby. What is the most likely result if they proceed with S. pyogenes Cas9?
+**Q1130.** Researchers want to use CRISPR-Cas9 to disable a gene in a pest species of invasive cane toad. They design an sgRNA, but sequencing shows the target region has no 5′-NGG-3′ sequence nearby. What is the most likely result if they proceed with S. pyogenes Cas9?
 <!-- id: bio34a1-cas-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8939,25 +9278,61 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The sgRNA will be converted into DNA and inserted into the genome.
 - D. Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present.
 
-**Q1089.** Describe how a bacterium acquires a 'memory' of a bacteriophage infection using the CRISPR system. (3 marks)
+**Q1131.** Describe how a bacterium acquires a 'memory' of a bacteriophage infection using the CRISPR system. (3 marks)
 <!-- id: bio34a1-cas-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1090.** Explain how CRISPR-Cas9 can be used to insert a corrected sequence into a gene rather than simply knocking it out. (2 marks)
+**Q1132.** Explain how CRISPR-Cas9 can be used to insert a corrected sequence into a gene rather than simply knocking it out. (2 marks)
 <!-- id: bio34a1-cas-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1091.** Give one advantage of CRISPR-Cas9 over earlier gene editing methods and one ethical or practical concern about using it to edit human embryos. (2 marks)
+**Q1133.** Give one advantage of CRISPR-Cas9 over earlier gene editing methods and one ethical or practical concern about using it to edit human embryos. (2 marks)
 <!-- id: bio34a1-cas-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1092.** A gRNA is designed to be perfectly complementary to a 20-nucleotide target, but Cas9 does not cut. The most likely reason is that:
+**Q1134.** What does the Cas9 protein do when the guide RNA has brought it to the target site?
+<!-- id: bio34a1-cas-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It releases the guide RNA, which then cuts one strand of the DNA.
+- B. It cuts both strands of the DNA at that site.
+- C. It adds methyl groups to the DNA to silence it.
+- D. It copies the DNA into mRNA.
+
+**Q1135.** Which of the following is an important concern about using CRISPR-Cas9 in human medicine?
+<!-- id: bio34a1-cas-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The technique cannot be changed to target different genes.
+- B. The technique works only in plants and cannot be applied to animal cells.
+- C. The guide RNA always inserts itself into the person's chromosomes.
+- D. Cas9 may cut similar sequences elsewhere in the genome.
+
+**Q1136.** Describe how the CRISPR-Cas9 system can be used to knock out a specific gene in a cell. (3 marks)
+<!-- id: bio34a1-cas-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1137.** Explain why the guide RNA must be complementary to the target sequence, and why a different guide RNA allows a different gene to be edited. (2 marks)
+<!-- id: bio34a1-cas-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1138.** State one benefit and one risk of using genome editing in human medicine. (2 marks)
+<!-- id: bio34a1-cas-13 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1139.** A gRNA is designed to be perfectly complementary to a 20-nucleotide target, but Cas9 does not cut. The most likely reason is that:
 <!-- id: vce-bio34-cr-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8971,7 +9346,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1093.** Which option correctly matches each step of PCR with its approximate temperature?
+**Q1140.** Which option correctly matches each step of PCR with its approximate temperature?
 <!-- id: bio34a1-pcr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8980,7 +9355,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Denaturation 95 °C; annealing 55 °C; extension 72 °C
 - D. Denaturation 37 °C; annealing 55 °C; extension 95 °C
 
-**Q1094.** Taq polymerase is used in PCR rather than human DNA polymerase because Taq polymerase
+**Q1141.** Taq polymerase is used in PCR rather than human DNA polymerase because Taq polymerase
 <!-- id: bio34a1-pcr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8989,7 +9364,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. can copy RNA as well as DNA.
 - D. joins Okazaki fragments together.
 
-**Q1095.** A forensic scientist starts PCR with 5 copies of a target DNA sequence. Assuming the amount doubles every cycle, how many copies are present after 10 cycles?
+**Q1142.** A forensic scientist starts PCR with 5 copies of a target DNA sequence. Assuming the amount doubles every cycle, how many copies are present after 10 cycles?
 <!-- id: bio34a1-pcr-3 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8998,7 +9373,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 2560
 - D. 5120
 
-**Q1096.** In gel electrophoresis, DNA fragments move towards the positive electrode because
+**Q1143.** In gel electrophoresis, DNA fragments move towards the positive electrode because
 <!-- id: bio34a1-pcr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9007,7 +9382,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the nitrogenous bases are positively charged.
 - D. smaller fragments are attracted more strongly by the anode.
 
-**Q1097.** A DNA ladder with bands of 100, 300, 500 and 1000 bp is run beside a sample. The sample band travels further than the 300 bp band but not as far as the 100 bp band. The size of the sample fragment is approximately
+**Q1144.** A DNA ladder with bands of 100, 300, 500 and 1000 bp is run beside a sample. The sample band travels further than the 300 bp band but not as far as the 100 bp band. The size of the sample fragment is approximately
 <!-- id: bio34a1-pcr-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9016,25 +9391,52 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 200 bp
 - D. 700 bp
 
-**Q1098.** Explain the role of primers in PCR and why two different primers are needed. (2 marks)
+**Q1145.** Explain the role of primers in PCR and why two different primers are needed. (2 marks)
 <!-- id: bio34a1-pcr-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1099.** DNA profiling can be used to identify a suspect from a blood sample at a crime scene. Explain how PCR and gel electrophoresis are used together to compare short tandem repeats (STRs) from the crime scene and a suspect. (3 marks)
+**Q1146.** DNA profiling can be used to identify a suspect from a blood sample at a crime scene. Explain how PCR and gel electrophoresis are used together to compare short tandem repeats (STRs) from the crime scene and a suspect. (3 marks)
 <!-- id: bio34a1-pcr-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1100.** A student runs a gel but forgets to add a DNA ladder. State why this is a problem and identify one other control that should be included when running PCR products on a gel. (2 marks)
+**Q1147.** A student runs a gel but forgets to add a DNA ladder. State why this is a problem and identify one other control that should be included when running PCR products on a gel. (2 marks)
 <!-- id: bio34a1-pcr-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1101.** PCR starts with 3 copies of a target sequence. Assuming perfect doubling, how many copies are there after 10 cycles?
+**Q1148.** In gel electrophoresis, why does a smaller DNA fragment travel further through the gel than a larger fragment?
+<!-- id: bio34a1-pcr-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It is attracted to the negative electrode, unlike a larger fragment.
+- B. It moves more easily through the pores of the gel.
+- C. It has more bases that bind to the gel.
+- D. It carries a positive charge.
+
+**Q1149.** Describe how the polymerase chain reaction amplifies a target sequence of DNA. (3 marks)
+<!-- id: bio34a1-pcr-10 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1150.** Explain how gel electrophoresis could be used to check whether PCR has amplified a fragment of the expected size. (2 marks)
+<!-- id: bio34a1-pcr-11 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1151.** Explain how the number of DNA copies increases during PCR, and calculate the number of copies present after 5 cycles, starting from one double-stranded molecule. (2 marks)
+<!-- id: bio34a1-pcr-12 -->
+*Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1152.** PCR starts with 3 copies of a target sequence. Assuming perfect doubling, how many copies are there after 10 cycles?
 <!-- id: vce-bio34-pcr-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9048,7 +9450,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes for DNA manipulation*
 
-**Q1102.** Bacterial plasmids are useful as vectors in gene cloning because they
+**Q1153.** Bacterial plasmids are useful as vectors in gene cloning because they
 <!-- id: bio34a1-rpt-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9057,7 +9459,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. are found only in eukaryotic cells.
 - D. are small circular DNA molecules that replicate independently and can carry inserted genes.
 
-**Q1103.** Which method is commonly used to make bacterial cells take up recombinant plasmids?
+**Q1154.** Which method is commonly used to make bacterial cells take up recombinant plasmids?
 <!-- id: bio34a1-rpt-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9066,7 +9468,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Exposing cells to ultraviolet light
 - D. Adding reverse transcriptase to the culture
 
-**Q1104.** After transformation, bacteria are spread onto agar containing ampicillin. The plasmid used carries an ampicillin-resistance gene. Bacterial colonies that grow are those that
+**Q1155.** After transformation, bacteria are spread onto agar containing ampicillin. The plasmid used carries an ampicillin-resistance gene. Bacterial colonies that grow are those that
 <!-- id: bio34a1-rpt-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9075,7 +9477,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. have not taken up any plasmid.
 - D. have produced the human protein.
 
-**Q1105.** A plasmid contains the lacZ gene, which contains the restriction site where the gene of interest is inserted. On agar containing X-gal and ampicillin, white colonies indicate bacteria that
+**Q1156.** A plasmid contains the lacZ gene, which contains the restriction site where the gene of interest is inserted. On agar containing X-gal and ampicillin, white colonies indicate bacteria that
 <!-- id: bio34a1-rpt-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9084,7 +9486,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. took up a recombinant plasmid in which the insert disrupted lacZ.
 - D. are resistant to X-gal.
 
-**Q1106.** Human insulin was first produced in E. coli by inserting the genes for the A and B chains separately, using cDNA or synthetic DNA rather than the human genomic gene. Why was the genomic gene unsuitable?
+**Q1157.** Human insulin was first produced in E. coli by inserting the genes for the A and B chains separately, using cDNA or synthetic DNA rather than the human genomic gene. Why was the genomic gene unsuitable?
 <!-- id: bio34a1-rpt-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9093,25 +9495,61 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Bacteria do not have ribosomes.
 - D. The human gene contains introns, and bacteria cannot remove introns from mRNA.
 
-**Q1107.** Outline the steps used to make a recombinant plasmid containing a human gene. (3 marks)
+**Q1158.** Outline the steps used to make a recombinant plasmid containing a human gene. (3 marks)
 <!-- id: bio34a1-rpt-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1108.** Explain why only a small proportion of bacteria take up a plasmid during transformation, and how scientists identify those that have. (2 marks)
+**Q1159.** Explain why only a small proportion of bacteria take up a plasmid during transformation, and how scientists identify those that have. (2 marks)
 <!-- id: bio34a1-rpt-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1109.** A recombinant plasmid has a gene inserted in the correct position, but no protein is produced by the transformed bacteria. Suggest two possible reasons. (2 marks)
+**Q1160.** A recombinant plasmid has a gene inserted in the correct position, but no protein is produced by the transformed bacteria. Suggest two possible reasons. (2 marks)
 <!-- id: bio34a1-rpt-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1110.** A plasmid carries an ampicillin-resistance gene, and its insertion site lies within the lacZ gene. Bacteria are grown on agar with ampicillin and X-gal. Colonies with the recombinant plasmid are:
+**Q1161.** What is a recombinant DNA molecule?
+<!-- id: bio34a1-rpt-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A DNA molecule made by joining DNA from two different sources.
+- B. A DNA molecule that has been cut into two pieces by a restriction enzyme.
+- C. An RNA molecule copied from a DNA template.
+- D. A DNA molecule that has been copied many times by PCR.
+
+**Q1162.** A bacterium has taken up a recombinant plasmid carrying a human gene made as cDNA, next to a bacterial promoter. Which statement is correct?
+<!-- id: bio34a1-rpt-10 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Its own ribosomes can translate the gene into the human protein.
+- B. It can produce the human protein only if human ribosomes are added.
+- C. It copies the plasmid but can never transcribe a gene from another species.
+- D. It must splice introns out of the mRNA before making the protein.
+
+**Q1163.** Bacteria have been mixed with recombinant plasmids that carry a human insulin gene and an antibiotic-resistance gene. Describe the steps that lead from this mixture to purified human insulin. (3 marks)
+<!-- id: bio34a1-rpt-11 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1164.** Explain the role of the marker gene and of the promoter in a plasmid vector. (2 marks)
+<!-- id: bio34a1-rpt-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1165.** Explain why plasmids do not easily enter bacteria on their own, and how scientists overcome this. (2 marks)
+<!-- id: bio34a1-rpt-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1166.** A plasmid carries an ampicillin-resistance gene, and its insertion site lies within the lacZ gene. Bacteria are grown on agar with ampicillin and X-gal. Colonies with the recombinant plasmid are:
 <!-- id: vce-bio34-rp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9125,7 +9563,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Recombinant plasmids and transformation*
 
-**Q1111.** Which statement best distinguishes a transgenic organism from other genetically modified organisms?
+**Q1167.** Which statement best distinguishes a transgenic organism from other genetically modified organisms?
 <!-- id: bio34a1-gmo-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9134,7 +9572,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A transgenic organism has been produced by selective breeding.
 - D. A transgenic organism is any organism grown in a laboratory.
 
-**Q1112.** Bt cotton, widely grown in Australia, has been modified to contain a gene from the bacterium Bacillus thuringiensis. The benefit of this gene is that the plant
+**Q1168.** Bt cotton, widely grown in Australia, has been modified to contain a gene from the bacterium Bacillus thuringiensis. The benefit of this gene is that the plant
 <!-- id: bio34a1-gmo-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9143,7 +9581,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. fixes its own atmospheric nitrogen.
 - D. produces β-carotene in its fibres.
 
-**Q1113.** Golden Rice was engineered to address vitamin A deficiency. The rice contains genes that allow the endosperm to
+**Q1169.** Golden Rice was engineered to address vitamin A deficiency. The rice contains genes that allow the endosperm to
 <!-- id: bio34a1-gmo-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9152,7 +9590,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. synthesise β-carotene, a precursor of vitamin A.
 - D. grow in saline soil.
 
-**Q1114.** Agrobacterium tumefaciens is used to produce transgenic plants because it
+**Q1170.** Agrobacterium tumefaciens is used to produce transgenic plants because it
 <!-- id: bio34a1-gmo-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9161,7 +9599,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. reproduces only inside plant seeds.
 - D. naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome.
 
-**Q1115.** A farmer has grown glyphosate-tolerant canola and sprayed glyphosate on the same paddock every year for ten years. Glyphosate is now much less effective at controlling ryegrass weeds in that paddock. The best explanation is that
+**Q1171.** A farmer has grown glyphosate-tolerant canola and sprayed glyphosate on the same paddock every year for ten years. Glyphosate is now much less effective at controlling ryegrass weeds in that paddock. The best explanation is that
 <!-- id: bio34a1-gmo-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9170,25 +9608,49 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the ryegrass deliberately changed its genes in response to the herbicide.
 - D. glyphosate breaks down faster in older soil.
 
-**Q1116.** Describe how a transgenic plant could be produced using Agrobacterium tumefaciens. (3 marks)
+**Q1172.** Describe how a transgenic plant could be produced using Agrobacterium tumefaciens. (3 marks)
 <!-- id: bio34a1-gmo-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1117.** Discuss one biological benefit and one biological risk of growing Bt crops in Australia. (2 marks)
+**Q1173.** Discuss one biological benefit and one biological risk of growing Bt crops in Australia. (2 marks)
 <!-- id: bio34a1-gmo-7 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1118.** Some people argue that genetically modified crops are essential for food security, while others oppose them. Give one social or economic argument for and one against the use of GM crops. (2 marks)
+**Q1174.** Some people argue that genetically modified crops are essential for food security, while others oppose them. Give one social or economic argument for and one against the use of GM crops. (2 marks)
 <!-- id: bio34a1-gmo-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1119.** Which statement about genetically modified and transgenic organisms is correct?
+**Q1175.** Which of the following is an ecological concern about growing GM crops, rather than a social or economic one?
+<!-- id: bio34a1-gmo-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Farmers may have to buy new patented seed every year from one company.
+- B. Overseas markets may refuse to import the crop.
+- C. Pollen may carry the inserted gene to wild relatives.
+- D. Some shoppers may avoid food made from the crop.
+
+**Q1176.** A farmer wants a crop that can tolerate drought. Which approach is an example of genetic modification rather than selective breeding?
+<!-- id: bio34a1-gmo-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Crossing two varieties of the crop that each grow well with little water
+- B. Saving seed from the plants that survive best in a dry field
+- C. Growing the same crop in a greenhouse with less water
+- D. Using CRISPR-Cas9 to knock out a gene that limits drought tolerance
+
+**Q1177.** Compare selective breeding with the use of genetically modified organisms to improve crops. (3 marks)
+<!-- id: bio34a1-gmo-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1178.** Which statement about genetically modified and transgenic organisms is correct?
 <!-- id: vce-bio34-gmo-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9204,7 +9666,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Protein structure and the proteome*
 
-**Q1120.** Which statement best describes the induced fit model of enzyme action?
+**Q1179.** Which statement best describes the induced fit model of enzyme action?
 <!-- id: bio34a2-enz-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9213,7 +9675,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The substrate changes the primary structure of the enzyme so that it can bind
 - D. The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex
 
-**Q1121.** Enzymes increase the rate of a biochemical reaction by
+**Q1180.** Enzymes increase the rate of a biochemical reaction by
 <!-- id: bio34a2-enz-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9222,7 +9684,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. increasing the activation energy of the reaction
 - D. shifting the equilibrium so that more product forms
 
-**Q1122.** Which coenzyme is correctly matched to its loaded form and the pathway in which the loaded form is produced?
+**Q1181.** Which coenzyme is correctly matched to its loaded form and the pathway in which the loaded form is produced?
 <!-- id: bio34a2-enz-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9231,7 +9693,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis
 - D. NADPH → NADP⁺, produced in glycolysis
 
-**Q1123.** A student describes a coenzyme as 'a protein that binds permanently to an enzyme's active site'. The best correction is that a coenzyme is
+**Q1182.** A student describes a coenzyme as 'a protein that binds permanently to an enzyme's active site'. The best correction is that a coenzyme is
 <!-- id: bio34a2-enz-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9240,7 +9702,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the product of an enzyme-catalysed reaction that inhibits further activity
 - D. a second enzyme that works on the same substrate
 
-**Q1124.** In a metabolic pathway A → B → C → D, each step is catalysed by a different enzyme (E1, E2, E3). A mutation results in a non-functional E2. Which molecule would be expected to accumulate in the cell?
+**Q1183.** In a metabolic pathway A → B → C → D, each step is catalysed by a different enzyme (E1, E2, E3). A mutation results in a non-functional E2. Which molecule would be expected to accumulate in the cell?
 <!-- id: bio34a2-enz-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9249,25 +9711,49 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. D
 - D. B
 
-**Q1125.** Explain why each enzyme usually catalyses only one specific reaction. Refer to protein structure in your answer. (3 marks)
+**Q1184.** Explain why each enzyme usually catalyses only one specific reaction. Refer to protein structure in your answer. (3 marks)
 <!-- id: bio34a2-enz-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1126.** ATP is often described as the 'energy currency' of the cell. Describe how the ATP/ADP cycle couples energy-releasing and energy-requiring reactions in a cell. (3 marks)
+**Q1185.** ATP is often described as the 'energy currency' of the cell. Describe how the ATP/ADP cycle couples energy-releasing and energy-requiring reactions in a cell. (3 marks)
 <!-- id: bio34a2-enz-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1127.** Distinguish between the roles of loaded and unloaded coenzymes, using NADH and NAD⁺ in cellular respiration as an example. (2 marks)
+**Q1186.** Distinguish between the roles of loaded and unloaded coenzymes, using NADH and NAD⁺ in cellular respiration as an example. (2 marks)
 <!-- id: bio34a2-enz-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1128.** Which statement about NADP in photosynthesis is correct?
+**Q1187.** Which of the following is a coenzyme used in cellular respiration?
+<!-- id: bio34a2-enz-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Rubisco
+- B. NADP⁺
+- C. Pyruvate
+- D. NAD⁺
+
+**Q1188.** Why does the breakdown of a large molecule in a cell need an enzyme?
+<!-- id: bio34a2-enz-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Large molecules have too much energy to break down on their own in a cell.
+- B. Without one, too few molecules would reach the activation energy.
+- C. Breakdown reactions can only happen outside cells.
+- D. The enzyme supplies the energy that breaks the bonds.
+
+**Q1189.** Describe what happens to the substrate, the enzyme and the product during an enzyme-controlled reaction. (2 marks)
+<!-- id: bio34a2-enz-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1190.** Which statement about NADP in photosynthesis is correct?
 <!-- id: vce-bio34-ec-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9281,7 +9767,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes*
 
-**Q1129.** A drug binds to a site on an enzyme other than the active site, changing the shape of the active site so the substrate can no longer bind. This drug is acting as a
+**Q1191.** A drug binds to a site on an enzyme other than the active site, changing the shape of the active site so the substrate can no longer bind. This drug is acting as a
 <!-- id: bio34a2-inh-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9290,7 +9776,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. non-competitive inhibitor
 - D. substrate analogue
 
-**Q1130.** An enzyme from a hot-spring bacterium has an optimum temperature of 75 °C. When the enzyme is incubated at 95 °C for 30 minutes and then cooled to 75 °C, it shows almost no activity. The most likely explanation is that at 95 °C
+**Q1192.** An enzyme from a hot-spring bacterium has an optimum temperature of 75 °C. When the enzyme is incubated at 95 °C for 30 minutes and then cooled to 75 °C, it shows almost no activity. The most likely explanation is that at 95 °C
 <!-- id: bio34a2-inh-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9299,7 +9785,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the enzyme's primary structure was broken into individual amino acids
 - D. the enzyme became inactive temporarily and needs more time to recover
 
-**Q1131.** In an experiment, the rate of an enzyme-catalysed reaction increases as substrate concentration increases, then plateaus. Adding more enzyme raises the plateau. What limited the reaction rate at the plateau before extra enzyme was added?
+**Q1193.** In an experiment, the rate of an enzyme-catalysed reaction increases as substrate concentration increases, then plateaus. Adding more enzyme raises the plateau. What limited the reaction rate at the plateau before extra enzyme was added?
 <!-- id: bio34a2-inh-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9308,7 +9794,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. pH of the solution
 - D. Enzyme concentration (all active sites were occupied)
 
-**Q1132.** The effect of a competitive inhibitor on an enzyme can be reduced by
+**Q1194.** The effect of a competitive inhibitor on an enzyme can be reduced by
 <!-- id: bio34a2-inh-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9317,7 +9803,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. lowering the temperature to 4 °C
 - D. adding a non-competitive inhibitor
 
-**Q1133.** Pepsin works in the stomach at about pH 2, while trypsin works in the small intestine at about pH 8. If pepsin is moved into a solution at pH 8, its activity drops sharply because
+**Q1195.** Pepsin works in the stomach at about pH 2, while trypsin works in the small intestine at about pH 8. If pepsin is moved into a solution at pH 8, its activity drops sharply because
 <!-- id: bio34a2-inh-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9326,25 +9812,58 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape
 - D. the substrate denatures at pH 8 but the enzyme is unaffected
 
-**Q1134.** Some pesticides act as irreversible inhibitors of acetylcholinesterase, an enzyme needed for normal nerve function in insects. Explain how an irreversible inhibitor differs from a reversible inhibitor and why irreversible inhibition is effective as a pesticide. (3 marks)
+**Q1196.** Some pesticides act as irreversible inhibitors of acetylcholinesterase, an enzyme needed for normal nerve function in insects. Explain how an irreversible inhibitor differs from a reversible inhibitor and why irreversible inhibition is effective as a pesticide. (3 marks)
 <!-- id: bio34a2-inh-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1135.** A student measured the activity of catalase (which breaks down hydrogen peroxide into water and oxygen) from potato at 10 °C, 25 °C, 37 °C and 60 °C by measuring the volume of oxygen produced in 2 minutes. Activity was highest at 37 °C and almost zero at 60 °C. Explain the results at 10 °C and at 60 °C. (3 marks)
+**Q1197.** A student measured the activity of catalase (which breaks down hydrogen peroxide into water and oxygen) from potato at 10 °C, 25 °C, 37 °C and 60 °C by measuring the volume of oxygen produced in 2 minutes. Activity was highest at 37 °C and almost zero at 60 °C. Explain the results at 10 °C and at 60 °C. (3 marks)
 <!-- id: bio34a2-inh-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1136.** Many metabolic pathways are regulated by end-product inhibition. Describe how this works and explain one benefit to the cell. (2 marks)
+**Q1198.** Many metabolic pathways are regulated by end-product inhibition. Describe how this works and explain one benefit to the cell. (2 marks)
 <!-- id: bio34a2-inh-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1137.** Adding much more substrate restores the maximum reaction rate when an inhibitor is present. The inhibitor is most likely:
+**Q1199.** Explain why an enzyme that works in the stomach (pH about 2) would not work in the small intestine (pH about 8). (2 marks)
+<!-- id: bio34a2-inh-9 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1200.** An enzyme-controlled reaction is carried out with a non-competitive inhibitor present, and the substrate concentration is increased. What happens to the rate of reaction?
+<!-- id: bio34a2-inh-10 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It levels off at a lower maximum than without the inhibitor.
+- B. It increases without limit, because more substrate eventually overcomes the inhibitor.
+- C. It increases at first, then falls back to zero at high substrate concentration.
+- D. It becomes exactly equal to the uninhibited reaction at high substrate concentration.
+
+**Q1201.** Explain how a competitive inhibitor works, and why increasing the substrate concentration can reduce its effect. (2 marks)
+<!-- id: bio34a2-inh-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1202.** Compare competitive and non-competitive inhibition. (3 marks)
+<!-- id: bio34a2-inh-12 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1203.** Describe an experiment to investigate the effect of temperature on the activity of amylase. (3 marks)
+<!-- id: bio34a2-inh-13 -->
+*Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1204.** Adding much more substrate restores the maximum reaction rate when an inhibitor is present. The inhibitor is most likely:
 <!-- id: vce-bio34-fe-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9358,7 +9877,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1138.** The light-dependent stage of photosynthesis occurs in the
+**Q1205.** The light-dependent stage of photosynthesis occurs in the
 <!-- id: bio34a2-ps-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9367,7 +9886,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. inner membrane of the mitochondrion
 - D. cytosol of the mesophyll cell
 
-**Q1139.** Which row correctly shows the inputs and outputs of the light-independent stage (Calvin cycle)?
+**Q1206.** Which row correctly shows the inputs and outputs of the light-independent stage (Calvin cycle)?
 <!-- id: bio34a2-ps-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9376,7 +9895,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Inputs: glucose, O₂. Outputs: CO₂, H₂O, ATP
 - D. Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi
 
-**Q1140.** A scientist supplies a plant with water containing the oxygen isotope ¹⁸O. In which product of photosynthesis would the ¹⁸O first be detected?
+**Q1207.** A scientist supplies a plant with water containing the oxygen isotope ¹⁸O. In which product of photosynthesis would the ¹⁸O first be detected?
 <!-- id: bio34a2-ps-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9385,7 +9904,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Carbon dioxide
 - D. Oxygen gas released from the leaf
 
-**Q1141.** A plant is moved from bright light into darkness. In the first few minutes, the rate of the Calvin cycle falls mainly because
+**Q1208.** A plant is moved from bright light into darkness. In the first few minutes, the rate of the Calvin cycle falls mainly because
 <!-- id: bio34a2-ps-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9394,7 +9913,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. rubisco is denatured in the dark
 - D. glucose accumulates and inhibits rubisco
 
-**Q1142.** A graph shows the rate of photosynthesis of a wheat plant increasing with light intensity until it plateaus at a high light intensity. Raising CO₂ concentration at this high light intensity causes the rate to increase further. What was the limiting factor at the plateau?
+**Q1209.** A graph shows the rate of photosynthesis of a wheat plant increasing with light intensity until it plateaus at a high light intensity. Raising CO₂ concentration at this high light intensity causes the rate to increase further. What was the limiting factor at the plateau?
 <!-- id: bio34a2-ps-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9403,25 +9922,61 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂ concentration
 - D. Chlorophyll concentration
 
-**Q1143.** Describe the role of rubisco in photosynthesis and explain why its activity is affected by temperature. (3 marks)
+**Q1210.** Describe the role of rubisco in photosynthesis and explain why its activity is affected by temperature. (3 marks)
 <!-- id: bio34a2-ps-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1144.** Write a balanced overall equation for photosynthesis in plants, and name where in the chloroplast each of the reactants is used. (3 marks)
+**Q1211.** Write a balanced overall equation for photosynthesis in plants, and name where in the chloroplast each of the reactants is used. (3 marks)
 <!-- id: bio34a2-ps-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1145.** Explain why the light-dependent and light-independent stages of photosynthesis are described as interdependent. (2 marks)
+**Q1212.** Explain why the light-dependent and light-independent stages of photosynthesis are described as interdependent. (2 marks)
 <!-- id: bio34a2-ps-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1146.** A plant is given water labelled with the oxygen isotope ¹⁸O. The label first appears in:
+**Q1213.** In the first step of the Calvin cycle, carbon dioxide combines with which five-carbon molecule?
+<!-- id: bio34a2-ps-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. RuBP (ribulose bisphosphate)
+- B. Glucose
+- C. Pyruvate
+- D. G3P
+
+**Q1214.** What is the main pigment that absorbs light for photosynthesis, and which light does it absorb most strongly?
+<!-- id: bio34a2-ps-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Chlorophyll; green light
+- B. Chlorophyll; red and blue light
+- C. Carotene; green light
+- D. Carotene; ultraviolet light
+
+**Q1215.** Describe the light-dependent stage of photosynthesis. (3 marks)
+<!-- id: bio34a2-ps-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1216.** Explain the roles of ATP and NADPH in the light-independent stage of photosynthesis. (2 marks)
+<!-- id: bio34a2-ps-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1217.** Explain why the rate of photosynthesis stops increasing when light intensity becomes very high. (2 marks)
+<!-- id: bio34a2-ps-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1218.** A plant is given water labelled with the oxygen isotope ¹⁸O. The label first appears in:
 <!-- id: vce-bio34-ph-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9435,7 +9990,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Photosynthesis*
 
-**Q1147.** Photorespiration in C3 plants occurs when
+**Q1219.** Photorespiration in C3 plants occurs when
 <!-- id: bio34a2-c4-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9444,7 +9999,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the plant respires faster than it photosynthesises at night
 - D. PEP carboxylase binds oxygen in the bundle sheath cells
 
-**Q1148.** C4 plants such as maize and kangaroo grass reduce photorespiration by
+**Q1220.** C4 plants such as maize and kangaroo grass reduce photorespiration by
 <!-- id: bio34a2-c4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9453,7 +10008,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. producing a form of rubisco that cannot bind oxygen
 - D. spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells
 
-**Q1149.** A pineapple plant has its stomata open at night and closed during the day. Which statement correctly describes carbon fixation in this plant?
+**Q1221.** A pineapple plant has its stomata open at night and closed during the day. Which statement correctly describes carbon fixation in this plant?
 <!-- id: bio34a2-c4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9462,7 +10017,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day
 - D. The Calvin cycle runs only at night when the stomata are open
 
-**Q1150.** In which environment would a CAM plant be expected to have the greatest advantage over a C3 plant?
+**Q1222.** In which environment would a CAM plant be expected to have the greatest advantage over a C3 plant?
 <!-- id: bio34a2-c4-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9471,7 +10026,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A temperate pasture with regular rainfall
 - D. A freshwater pond
 
-**Q1151.** Researchers grew a C3 plant and a C4 plant at 35 °C under bright light. The C4 plant had a much higher rate of photosynthesis. Under cool conditions (15 °C) the C3 plant performed slightly better. The best explanation for the result at 15 °C is that
+**Q1223.** Researchers grew a C3 plant and a C4 plant at 35 °C under bright light. The C4 plant had a much higher rate of photosynthesis. Under cool conditions (15 °C) the C3 plant performed slightly better. The best explanation for the result at 15 °C is that
 <!-- id: bio34a2-c4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9480,25 +10035,61 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. C3 plants have more chloroplasts at low temperatures
 - D. at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset
 
-**Q1152.** Explain why hot, dry conditions increase the rate of photorespiration in C3 plants. (3 marks)
+**Q1224.** Explain why hot, dry conditions increase the rate of photorespiration in C3 plants. (3 marks)
 <!-- id: bio34a2-c4-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1153.** Compare C4 and CAM plants by describing one similarity and one difference in how they minimise photorespiration. (2 marks)
+**Q1225.** Compare C4 and CAM plants by describing one similarity and one difference in how they minimise photorespiration. (2 marks)
 <!-- id: bio34a2-c4-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1154.** A farmer in northern Australia is choosing between a C3 crop and a C4 crop for a hot, sunny region with limited irrigation. Recommend a crop type and justify your choice. (3 marks)
+**Q1226.** A farmer in northern Australia is choosing between a C3 crop and a C4 crop for a hot, sunny region with limited irrigation. Recommend a crop type and justify your choice. (3 marks)
 <!-- id: bio34a2-c4-8 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1155.** How do C4 and CAM plants reduce photorespiration?
+**Q1227.** What is the first stable product of carbon dioxide fixation in a C3 plant?
+<!-- id: bio34a2-c4-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Oxaloacetate (4-carbon)
+- B. RuBP (ribulose bisphosphate, 5-carbon)
+- C. 3-PGA (3-phosphoglycerate, 3-carbon)
+- D. Glucose (6-carbon)
+
+**Q1228.** What is the role of PEP carboxylase in C4 plants?
+<!-- id: bio34a2-c4-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. It fixes CO₂ into a 4-carbon compound in mesophyll cells.
+- B. It splits water in the light-dependent stage.
+- C. It fixes CO₂ onto RuBP in the bundle sheath cells of the leaf.
+- D. It breaks glucose down during glycolysis.
+
+**Q1229.** Explain how C4 plants reduce photorespiration. (3 marks)
+<!-- id: bio34a2-c4-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1230.** Explain how CAM plants can photosynthesise in dry conditions even though their stomata are closed during the day. (3 marks)
+<!-- id: bio34a2-c4-12 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1231.** Compare C3 and C4 plants in terms of carbon fixation and where they grow. (2 marks)
+<!-- id: bio34a2-c4-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1232.** How do C4 and CAM plants reduce photorespiration?
 <!-- id: vce-bio34-c4-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9512,7 +10103,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Enzymes and coenzymes; Organelles and their functions (Biology, Units 1 & 2)*
 
-**Q1156.** Glycolysis occurs in the
+**Q1233.** Glycolysis occurs in the
 <!-- id: bio34a2-cr-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9521,7 +10112,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. inner mitochondrial membrane
 - D. stroma
 
-**Q1157.** Which of the following is the net yield of glycolysis per molecule of glucose?
+**Q1234.** Which of the following is the net yield of glycolysis per molecule of glucose?
 <!-- id: bio34a2-cr-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9530,7 +10121,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 2 pyruvate, 2 ATP and 2 NADH
 - D. 2 lactate, 2 ATP and 2 NAD⁺
 
-**Q1158.** Oxygen is required in aerobic cellular respiration because it
+**Q1235.** Oxygen is required in aerobic cellular respiration because it
 <!-- id: bio34a2-cr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9539,7 +10130,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. combines with carbon to form CO₂ in the Krebs cycle
 - D. is a coenzyme that carries electrons from the Krebs cycle
 
-**Q1159.** A poison blocks the electron transport chain in mitochondria. Which of the following would occur first in an affected cell?
+**Q1236.** A poison blocks the electron transport chain in mitochondria. Which of the following would occur first in an affected cell?
 <!-- id: bio34a2-cr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9548,7 +10139,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Glycolysis would stop immediately because it requires oxygen
 - D. The concentration of NADH would increase and ATP production would fall sharply
 
-**Q1160.** Which stage of aerobic cellular respiration produces the most ATP per glucose molecule, and where does it occur?
+**Q1237.** Which stage of aerobic cellular respiration produces the most ATP per glucose molecule, and where does it occur?
 <!-- id: bio34a2-cr-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9557,25 +10148,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Krebs cycle, on the outer mitochondrial membrane
 - D. Electron transport chain, on the inner mitochondrial membrane (cristae)
 
-**Q1161.** Outline the Krebs cycle by stating its location, inputs and outputs per glucose molecule. (3 marks)
+**Q1238.** Outline the Krebs cycle by stating its location, inputs and outputs per glucose molecule. (3 marks)
 <!-- id: bio34a2-cr-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1162.** Muscle cells of an athlete in training have more mitochondria than those of an untrained person. Explain how this structural difference benefits the athlete during sustained exercise. (2 marks)
+**Q1239.** Muscle cells of an athlete in training have more mitochondria than those of an untrained person. Explain how this structural difference benefits the athlete during sustained exercise. (2 marks)
 <!-- id: bio34a2-cr-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1163.** Explain why the folding of the inner mitochondrial membrane into cristae increases the cell's capacity to produce ATP. (2 marks)
+**Q1240.** Explain why the folding of the inner mitochondrial membrane into cristae increases the cell's capacity to produce ATP. (2 marks)
 <!-- id: bio34a2-cr-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1164.** Yeast cells are given increasing concentrations of glucose while oxygen and temperature stay constant. The rate of aerobic respiration rises and then levels off. Which is the best explanation for the plateau?
+**Q1241.** Yeast cells are given increasing concentrations of glucose while oxygen and temperature stay constant. The rate of aerobic respiration rises and then levels off. Which is the best explanation for the plateau?
 <!-- id: bio34a2-cr-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9584,19 +10175,40 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The yeast cells have run out of glucose and can no longer respire
 - D. The glucose has denatured the enzymes that are used in glycolysis
 
-**Q1165.** Explain how a fall in oxygen concentration affects the rate of aerobic respiration in a cell. (3 marks)
+**Q1242.** Explain how a fall in oxygen concentration affects the rate of aerobic respiration in a cell. (3 marks)
 <!-- id: bio34a2-cr-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1166.** A respirometer shows that germinating seeds use 0.8 mL of oxygen per hour at 15 °C, 1.6 mL at 25 °C and 0.2 mL at 55 °C. Explain these results. (3 marks)
+**Q1243.** A respirometer shows that germinating seeds use 0.8 mL of oxygen per hour at 15 °C, 1.6 mL at 25 °C and 0.2 mL at 55 °C. Explain these results. (3 marks)
 <!-- id: bio34a2-cr-11 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1167.** Cyanide blocks the electron transport chain. Which other stage of aerobic respiration stops soon after?
+**Q1244.** Hydrogen ions (protons) build up in the intermembrane space during the electron transport chain. How does this lead to ATP production?
+<!-- id: bio34a2-cr-12 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The H⁺ ions react directly with glucose in the intermembrane space to make ATP.
+- B. The H⁺ ions flow back through ATP synthase, which drives ATP formation.
+- C. The H⁺ ions are pumped into the matrix by the electron transport chain, producing ATP.
+- D. The H⁺ ions join with oxygen, and this reaction makes ATP from pyruvate.
+
+**Q1245.** Outline the three main stages of aerobic cellular respiration and state where each occurs. (3 marks)
+<!-- id: bio34a2-cr-13 -->
+*Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1246.** Write the word equation for aerobic cellular respiration and explain why the process releases energy. (2 marks)
+<!-- id: bio34a2-cr-14 -->
+*Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1247.** Cyanide blocks the electron transport chain. Which other stage of aerobic respiration stops soon after?
 <!-- id: vce-bio34-cr2-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9610,7 +10222,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Cellular respiration*
 
-**Q1168.** During intense sprinting, human muscle cells carry out anaerobic respiration. The products of this pathway are
+**Q1248.** During intense sprinting, human muscle cells carry out anaerobic respiration. The products of this pathway are
 <!-- id: bio34a2-an-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9619,7 +10231,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. CO₂, H₂O and about 30 ATP
 - D. pyruvate, O₂ and 2 ATP
 
-**Q1169.** The main purpose of converting pyruvate to lactate or ethanol during anaerobic respiration is to
+**Q1249.** The main purpose of converting pyruvate to lactate or ethanol during anaerobic respiration is to
 <!-- id: bio34a2-an-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9628,7 +10240,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. regenerate NAD⁺ so that glycolysis can continue
 - D. remove oxygen from the cell
 
-**Q1170.** Anaerobic respiration in yeast occurs in the
+**Q1250.** Anaerobic respiration in yeast occurs in the
 <!-- id: bio34a2-an-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9637,7 +10249,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cristae
 - D. nucleus
 
-**Q1171.** Yeast is placed in a sealed flask containing glucose solution. A CO₂ sensor shows CO₂ being produced throughout the experiment, while an O₂ sensor shows O₂ falling to zero after 20 minutes. After 20 minutes, the yeast is
+**Q1251.** Yeast is placed in a sealed flask containing glucose solution. A CO₂ sensor shows CO₂ being produced throughout the experiment, while an O₂ sensor shows O₂ falling to zero after 20 minutes. After 20 minutes, the yeast is
 <!-- id: bio34a2-an-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9646,7 +10258,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. respiring anaerobically, producing lactate
 - D. respiring anaerobically, producing ethanol and CO₂
 
-**Q1172.** Compared with aerobic respiration, anaerobic respiration of one glucose molecule
+**Q1252.** Compared with aerobic respiration, anaerobic respiration of one glucose molecule
 <!-- id: bio34a2-an-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9655,25 +10267,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. produces much less ATP because glucose is only partially broken down
 - D. requires mitochondria to produce ATP
 
-**Q1173.** Bioethanol can be produced by fermenting plant material such as sugarcane. Describe the biological process by which yeast produces ethanol and identify one advantage of bioethanol as a fuel. (3 marks)
+**Q1253.** Bioethanol can be produced by fermenting plant material such as sugarcane. Describe the biological process by which yeast produces ethanol and identify one advantage of bioethanol as a fuel. (3 marks)
 <!-- id: bio34a2-an-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1174.** Explain why a sprinter cannot rely on anaerobic respiration for an extended period of time. (2 marks)
+**Q1254.** Explain why a sprinter cannot rely on anaerobic respiration for an extended period of time. (2 marks)
 <!-- id: bio34a2-an-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1175.** A baker notices bread dough rises faster at 30 °C than at 15 °C. Explain this observation. (2 marks)
+**Q1255.** A baker notices bread dough rises faster at 30 °C than at 15 °C. Explain this observation. (2 marks)
 <!-- id: bio34a2-an-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1176.** Explain why muscle cells short of oxygen convert pyruvate to lactate instead of simply stopping after glycolysis.
+**Q1256.** Explain why muscle cells short of oxygen convert pyruvate to lactate instead of simply stopping after glycolysis.
 <!-- id: vce-bio34-an-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -9684,7 +10296,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Photosynthesis; CRISPR-Cas9*
 
-**Q1177.** Scientists aim to use CRISPR-Cas9 to edit the gene for a subunit of rubisco in a C3 crop. Which outcome would most directly improve crop yield?
+**Q1257.** Scientists aim to use CRISPR-Cas9 to edit the gene for a subunit of rubisco in a C3 crop. Which outcome would most directly improve crop yield?
 <!-- id: bio34a2-bt-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9693,7 +10305,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Rubisco that is active only at night
 - D. Rubisco that can no longer bind CO₂
 
-**Q1178.** In CRISPR-Cas9 gene editing, the role of the guide RNA (sgRNA) is to
+**Q1258.** In CRISPR-Cas9 gene editing, the role of the guide RNA (sgRNA) is to
 <!-- id: bio34a2-bt-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9702,7 +10314,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as the template for DNA repair
 - D. direct Cas9 to a specific target DNA sequence by complementary base pairing
 
-**Q1179.** Which of the following describes an approach to improve the yield of a C3 crop such as rice?
+**Q1259.** Which of the following describes an approach to improve the yield of a C3 crop such as rice?
 <!-- id: bio34a2-bt-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9711,7 +10323,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Inserting genes that keep stomata permanently closed
 - D. Knocking out the gene for rubisco
 
-**Q1180.** Second-generation biofuels are made from non-food plant material such as crop stems and woodchips. A key advantage of this approach over first-generation bioethanol made from corn grain is that it
+**Q1260.** Second-generation biofuels are made from non-food plant material such as crop stems and woodchips. A key advantage of this approach over first-generation bioethanol made from corn grain is that it
 <!-- id: bio34a2-bt-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9720,7 +10332,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. does not compete directly with food production for crops
 - D. produces petrol rather than ethanol
 
-**Q1181.** Before yeast can ferment cellulose-rich plant waste into ethanol, the cellulose must first be broken down. This is necessary because
+**Q1261.** Before yeast can ferment cellulose-rich plant waste into ethanol, the cellulose must first be broken down. This is necessary because
 <!-- id: bio34a2-bt-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9729,25 +10341,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cellulose contains no carbon
 - D. yeast respires only aerobically
 
-**Q1182.** Describe how CRISPR-Cas9 could be used to knock out a gene in a crop plant, and suggest one way this could improve yield. (3 marks)
+**Q1262.** Describe how CRISPR-Cas9 could be used to knock out a gene in a crop plant, and suggest one way this could improve yield. (3 marks)
 <!-- id: bio34a2-bt-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1183.** Scientists are investigating ways to increase the efficiency of photosynthesis in crops to feed a growing population. Identify one factor that limits photosynthesis in C3 crops and explain how a biotechnological approach could address it. (3 marks)
+**Q1263.** Scientists are investigating ways to increase the efficiency of photosynthesis in crops to feed a growing population. Identify one factor that limits photosynthesis in C3 crops and explain how a biotechnological approach could address it. (3 marks)
 <!-- id: bio34a2-bt-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1184.** Evaluate the use of sugarcane-based bioethanol as an alternative to petrol in Australia, giving one advantage and one disadvantage. (2 marks)
+**Q1264.** Evaluate the use of sugarcane-based bioethanol as an alternative to petrol in Australia, giving one advantage and one disadvantage. (2 marks)
 <!-- id: bio34a2-bt-8 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1185.** Scientists are trying to engineer C4 traits into rice (a C3 plant). The main expected benefit in hot, dry conditions is:
+**Q1265.** Scientists are trying to engineer C4 traits into rice (a C3 plant). The main expected benefit in hot, dry conditions is:
 <!-- id: vce-bio34-by-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9763,7 +10375,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1186.** Which of the following is a non-cellular pathogen?
+**Q1266.** Which of the following is a non-cellular pathogen?
 <!-- id: bio34a2-pb-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9772,7 +10384,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Candida albicans (a fungus)
 - D. A prion
 
-**Q1187.** Lysozyme is found in tears and saliva. It is classified as a
+**Q1267.** Lysozyme is found in tears and saliva. It is classified as a
 <!-- id: bio34a2-pb-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9781,7 +10393,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. microbiological barrier that outcompetes pathogens
 - D. chemical barrier that breaks down bacterial cell walls
 
-**Q1188.** A patient takes a long course of broad-spectrum antibiotics and then develops a fungal infection in the mouth. The most likely explanation is that the antibiotics
+**Q1268.** A patient takes a long course of broad-spectrum antibiotics and then develops a fungal infection in the mouth. The most likely explanation is that the antibiotics
 <!-- id: bio34a2-pb-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9790,7 +10402,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. destroyed the mucous membranes of the mouth
 - D. acted as an antigen that triggered an allergic reaction
 
-**Q1189.** Which of the following is a physical barrier in plants against pathogen entry?
+**Q1269.** Which of the following is a physical barrier in plants against pathogen entry?
 <!-- id: bio34a2-pb-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9799,7 +10411,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A waxy cuticle on the leaf surface
 - D. Release of hydrogen peroxide at the infection site
 
-**Q1190.** Cells lining the human trachea have cilia and secrete mucus. Smoking damages the cilia. Which effect would be expected in a smoker?
+**Q1270.** Cells lining the human trachea have cilia and secrete mucus. Smoking damages the cilia. Which effect would be expected in a smoker?
 <!-- id: bio34a2-pb-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9808,25 +10420,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Increased production of lysozyme in tears
 - D. Fewer pathogens able to enter the respiratory tract
 
-**Q1191.** Distinguish between a pathogen and an antigen, and give an example of each. (2 marks)
+**Q1271.** Distinguish between a pathogen and an antigen, and give an example of each. (2 marks)
 <!-- id: bio34a2-pb-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1192.** Describe two physical or chemical barriers a eucalyptus tree could use to prevent infection by a fungal pathogen. (2 marks)
+**Q1272.** Describe two physical or chemical barriers a eucalyptus tree could use to prevent infection by a fungal pathogen. (2 marks)
 <!-- id: bio34a2-pb-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1193.** Explain how the acidic environment of the stomach acts as a barrier to infection. (2 marks)
+**Q1273.** Explain how the acidic environment of the stomach acts as a barrier to infection. (2 marks)
 <!-- id: bio34a2-pb-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1194.** How do the normal bacteria living on human skin help to prevent infection?
+**Q1274.** How do the normal bacteria living on human skin help to prevent infection?
 <!-- id: bio34a2-pb-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9835,13 +10447,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. They present pathogen antigens to T helper cells
 - D. They compete with pathogens for space and nutrients
 
-**Q1195.** Some plants form a gall or drop infected leaves when attacked by a pathogen. Explain how each response limits the infection. (2 marks)
+**Q1275.** Some plants form a gall or drop infected leaves when attacked by a pathogen. Explain how each response limits the infection. (2 marks)
 <!-- id: bio34a2-pb-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1196.** Prions differ from all other pathogens because they:
+**Q1276.** Prions differ from all other pathogens because they:
 <!-- id: vce-bio34-pb-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9855,7 +10467,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Pathogens and physical and chemical barriers*
 
-**Q1197.** Which statement best describes the innate immune response?
+**Q1277.** Which statement best describes the innate immune response?
 <!-- id: bio34a2-inn-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9864,7 +10476,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It is carried out only by B and T lymphocytes
 - D. It is non-specific, responds rapidly and does not produce immunological memory
 
-**Q1198.** Mast cells release histamine during an inflammatory response. The effect of histamine is to
+**Q1278.** Mast cells release histamine during an inflammatory response. The effect of histamine is to
 <!-- id: bio34a2-inn-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9873,7 +10485,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. cause vasodilation and increased permeability of capillaries
 - D. kill virus-infected cells by releasing perforin
 
-**Q1199.** Natural killer (NK) cells are able to recognise and destroy
+**Q1279.** Natural killer (NK) cells are able to recognise and destroy
 <!-- id: bio34a2-inn-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9882,7 +10494,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. antibodies bound to antigens
 - D. only cells displaying MHC class II with antigen
 
-**Q1200.** Interferons are produced by
+**Q1280.** Interferons are produced by
 <!-- id: bio34a2-inn-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9891,7 +10503,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. plasma cells to bind to viruses
 - D. virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication
 
-**Q1201.** A child's body temperature rises to 39 °C during a bacterial infection. Which statement best explains how fever helps fight infection?
+**Q1281.** A child's body temperature rises to 39 °C during a bacterial infection. Which statement best explains how fever helps fight infection?
 <!-- id: bio34a2-inn-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9900,25 +10512,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fever directly produces antibodies
 - D. Fever causes the skin to become impermeable to bacteria
 
-**Q1202.** Describe the process of phagocytosis by a neutrophil. (3 marks)
+**Q1282.** Describe the process of phagocytosis by a neutrophil. (3 marks)
 <!-- id: bio34a2-inn-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1203.** A person steps on a rusty nail and the area becomes red, hot, swollen and painful. Explain how the inflammatory response produces these signs and how it helps clear the infection. (3 marks)
+**Q1283.** A person steps on a rusty nail and the area becomes red, hot, swollen and painful. Explain how the inflammatory response produces these signs and how it helps clear the infection. (3 marks)
 <!-- id: bio34a2-inn-7 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1204.** Describe two ways the complement system helps to defend against bacterial infection. (2 marks)
+**Q1284.** Describe two ways the complement system helps to defend against bacterial infection. (2 marks)
 <!-- id: bio34a2-inn-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1205.** Eosinophils are especially important in defence against
+**Q1285.** Eosinophils are especially important in defence against
 <!-- id: bio34a2-inn-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9927,7 +10539,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. bacteria that have entered through a cut in the skin
 - D. prions that have entered cells of the nervous system
 
-**Q1206.** Which pair correctly matches a cell with its role in the innate immune response?
+**Q1286.** Which pair correctly matches a cell with its role in the innate immune response?
 <!-- id: bio34a2-inn-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9936,13 +10548,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Dendritic cell: engulfs pathogens and presents their antigens
 - D. Natural killer cell: releases antibodies into the blood
 
-**Q1207.** Compare how interferons and natural killer cells act against a virus. (2 marks)
+**Q1287.** Compare how interferons and natural killer cells act against a virus. (2 marks)
 <!-- id: bio34a2-inn-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1208.** Which sequence best describes inflammation after a splinter breaks the skin?
+**Q1288.** Which sequence best describes inflammation after a splinter breaks the skin?
 <!-- id: vce-bio34-ii-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9956,7 +10568,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Innate immunity*
 
-**Q1209.** MHC class I markers are found on
+**Q1289.** MHC class I markers are found on
 <!-- id: bio34a2-ap-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9965,7 +10577,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. all nucleated body cells
 - D. bacterial cells only
 
-**Q1210.** After engulfing a pathogen in the skin, a dendritic cell travels to the nearest lymph node. The main purpose of this migration is to
+**Q1290.** After engulfing a pathogen in the skin, a dendritic cell travels to the nearest lymph node. The main purpose of this migration is to
 <!-- id: bio34a2-ap-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9974,7 +10586,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. destroy the lymph node's B cells
 - D. release histamine into the lymph
 
-**Q1211.** Which of the following is a function of the lymphatic system?
+**Q1291.** Which of the following is a function of the lymphatic system?
 <!-- id: bio34a2-ap-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9983,7 +10595,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Producing red blood cells in the lymph nodes
 - D. Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens
 
-**Q1212.** During an infection, a patient's lymph nodes in the neck become swollen and tender. This is most likely because
+**Q1292.** During an infection, a patient's lymph nodes in the neck become swollen and tender. This is most likely because
 <!-- id: bio34a2-ap-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9992,7 +10604,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. red blood cells are accumulating in the nodes
 - D. lymphocytes in the nodes are undergoing clonal expansion after encountering antigen
 
-**Q1213.** Where do B lymphocytes and T lymphocytes respectively mature?
+**Q1293.** Where do B lymphocytes and T lymphocytes respectively mature?
 <!-- id: bio34a2-ap-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10001,25 +10613,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. B cells in the thymus; T cells in the bone marrow
 - D. Both mature in the lymph nodes
 
-**Q1214.** Compare MHC class I and MHC class II markers in terms of the cells that carry them and the source of the antigens they present. (3 marks)
+**Q1294.** Compare MHC class I and MHC class II markers in terms of the cells that carry them and the source of the antigens they present. (3 marks)
 <!-- id: bio34a2-ap-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1215.** Explain why tissues from an unrelated donor are often rejected after an organ transplant. (2 marks)
+**Q1295.** Explain why tissues from an unrelated donor are often rejected after an organ transplant. (2 marks)
 <!-- id: bio34a2-ap-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1216.** Describe the role of the lymphatic system in the initiation of an adaptive immune response to bacteria entering a cut in the hand. (3 marks)
+**Q1296.** Describe the role of the lymphatic system in the initiation of an adaptive immune response to bacteria entering a cut in the hand. (3 marks)
 <!-- id: bio34a2-ap-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1217.** What is an allergen?
+**Q1297.** What is an allergen?
 <!-- id: bio34a2-ap-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10028,13 +10640,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A cell of the immune system that releases histamine when tissue has been damaged
 - D. A protein on a person’s own cells that marks those cells as belonging to the body
 
-**Q1218.** Explain why a person with a pollen allergy may have no symptoms the first time they are exposed, but sneezes and has a runny nose on later exposures. (3 marks)
+**Q1298.** Explain why a person with a pollen allergy may have no symptoms the first time they are exposed, but sneezes and has a runny nose on later exposures. (3 marks)
 <!-- id: bio34a2-ap-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1219.** Malaria parasites inside mature red blood cells cannot be detected by cytotoxic T cells mainly because:
+**Q1299.** Malaria parasites inside mature red blood cells cannot be detected by cytotoxic T cells mainly because:
 <!-- id: vce-bio34-ap-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10048,7 +10660,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antigen presentation and the lymphatic system*
 
-**Q1220.** Humoral immunity is primarily directed against
+**Q1300.** Humoral immunity is primarily directed against
 <!-- id: bio34a2-hum-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10057,7 +10669,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. pathogens and antigens in extracellular fluids such as blood and lymph
 - D. transplanted tissue only
 
-**Q1221.** During the humoral response, a B cell that has bound its specific antigen is fully activated when
+**Q1301.** During the humoral response, a B cell that has bound its specific antigen is fully activated when
 <!-- id: bio34a2-hum-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10066,7 +10678,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. it binds to an MHC I marker on an infected cell
 - D. a mast cell releases histamine
 
-**Q1222.** The part of an antibody that binds to a specific antigen is the
+**Q1302.** The part of an antibody that binds to a specific antigen is the
 <!-- id: bio34a2-hum-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10075,7 +10687,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. disulfide bridge between the heavy chains
 - D. variable region at the tips of the heavy and light chains
 
-**Q1223.** Antibodies bind to the spike proteins of a virus, preventing the virus from attaching to receptors on host cells. This mode of action is called
+**Q1303.** Antibodies bind to the spike proteins of a virus, preventing the virus from attaching to receptors on host cells. This mode of action is called
 <!-- id: bio34a2-hum-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10084,7 +10696,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. neutralisation
 - D. lysis
 
-**Q1224.** A graph shows antibody concentration after a first and second exposure to the same antigen. Compared with the primary response, the secondary response is faster and produces a much higher antibody concentration. This is mainly due to
+**Q1304.** A graph shows antibody concentration after a first and second exposure to the same antigen. Compared with the primary response, the secondary response is faster and produces a much higher antibody concentration. This is mainly due to
 <!-- id: bio34a2-hum-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10093,25 +10705,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the antigen becoming weaker over time
 - D. antibodies from the first response remaining at high levels indefinitely
 
-**Q1225.** Outline the sequence of events in the humoral immune response, from a naive B cell encountering an antigen to the production of antibodies. (4 marks)
+**Q1305.** Outline the sequence of events in the humoral immune response, from a naive B cell encountering an antigen to the production of antibodies. (4 marks)
 <!-- id: bio34a2-hum-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1226.** Describe how antibodies can promote the destruction of bacteria by agglutination and opsonisation. (2 marks)
+**Q1306.** Describe how antibodies can promote the destruction of bacteria by agglutination and opsonisation. (2 marks)
 <!-- id: bio34a2-hum-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1227.** Explain why the antibodies produced against the measles virus do not protect against the chickenpox virus. (2 marks)
+**Q1307.** Explain why the antibodies produced against the measles virus do not protect against the chickenpox virus. (2 marks)
 <!-- id: bio34a2-hum-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1228.** A person has very few helper T cells (for example in advanced HIV infection). The most likely effect is:
+**Q1308.** A person has very few helper T cells (for example in advanced HIV infection). The most likely effect is:
 <!-- id: vce-bio34-hi-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10125,7 +10737,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antigen presentation and the lymphatic system*
 
-**Q1229.** Which cell directly destroys a virus-infected body cell during cell-mediated immunity?
+**Q1309.** Which cell directly destroys a virus-infected body cell during cell-mediated immunity?
 <!-- id: bio34a3-cmi-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10134,7 +10746,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Helper T cell
 - D. Mast cell
 
-**Q1230.** A cytotoxic T cell recognises an infected cell because the infected cell displays
+**Q1310.** A cytotoxic T cell recognises an infected cell because the infected cell displays
 <!-- id: bio34a3-cmi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10143,7 +10755,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. viral antigen fragments on MHC class I markers.
 - D. complement proteins in its cytosol.
 
-**Q1231.** Perforin and granzymes released by a cytotoxic T cell cause the target cell to
+**Q1311.** Perforin and granzymes released by a cytotoxic T cell cause the target cell to
 <!-- id: bio34a3-cmi-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10152,7 +10764,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. secrete interferon.
 - D. differentiate into a memory cell.
 
-**Q1232.** A patient has a condition in which very few helper T cells are produced. Which outcome is most likely?
+**Q1312.** A patient has a condition in which very few helper T cells are produced. Which outcome is most likely?
 <!-- id: bio34a3-cmi-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10161,7 +10773,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Innate barriers such as skin and mucus stop functioning.
 - D. The patient's cells stop expressing MHC I markers.
 
-**Q1233.** Following an infection, a small number of cytotoxic T cells persist for years and produce a faster response if the same antigen is encountered again. These cells are
+**Q1313.** Following an infection, a small number of cytotoxic T cells persist for years and produce a faster response if the same antigen is encountered again. These cells are
 <!-- id: bio34a3-cmi-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10170,25 +10782,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. plasma cells.
 - D. memory T cells.
 
-**Q1234.** Outline the sequence of events from the presentation of a viral antigen by a dendritic cell in a lymph node to the destruction of infected body cells by cytotoxic T cells. (4 marks)
+**Q1314.** Outline the sequence of events from the presentation of a viral antigen by a dendritic cell in a lymph node to the destruction of infected body cells by cytotoxic T cells. (4 marks)
 <!-- id: bio34a3-cmi-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1235.** Explain why cell-mediated immunity, rather than humoral immunity, is required to eliminate a virus once it is inside host cells. (2 marks)
+**Q1315.** Explain why cell-mediated immunity, rather than humoral immunity, is required to eliminate a virus once it is inside host cells. (2 marks)
 <!-- id: bio34a3-cmi-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1236.** Organ transplant recipients are given drugs that suppress T cell activity. Explain why these drugs are needed and identify one risk of taking them. (3 marks)
+**Q1316.** Organ transplant recipients are given drugs that suppress T cell activity. Explain why these drugs are needed and identify one risk of taking them. (3 marks)
 <!-- id: bio34a3-cmi-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1237.** Explain how a cytotoxic T cell destroys a virus-infected cell, and why antibodies alone cannot clear an established viral infection.
+**Q1317.** Explain how a cytotoxic T cell destroys a virus-infected cell, and why antibodies alone cannot clear an established viral infection.
 <!-- id: vce-bio34-cm-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions*
@@ -10199,7 +10811,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Humoral immunity*
 
-**Q1238.** A newborn receives antibodies from its mother through breast milk. This is an example of
+**Q1318.** A newborn receives antibodies from its mother through breast milk. This is an example of
 <!-- id: bio34a3-tiv-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10208,7 +10820,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. artificial passive immunity.
 - D. artificial active immunity.
 
-**Q1239.** A bushwalker bitten by an eastern brown snake is given antivenom. Which statement about this treatment is correct?
+**Q1319.** A bushwalker bitten by an eastern brown snake is given antivenom. Which statement about this treatment is correct?
 <!-- id: bio34a3-tiv-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10217,7 +10829,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It provides immediate but short-term protection.
 - D. It is an example of artificial active immunity.
 
-**Q1240.** Which of the following best explains why a second dose (booster) of a vaccine is often given?
+**Q1320.** Which of the following best explains why a second dose (booster) of a vaccine is often given?
 <!-- id: bio34a3-tiv-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10226,7 +10838,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. To activate the innate immune system for the first time.
 - D. To reduce the number of memory cells so that autoimmunity is avoided.
 
-**Q1241.** An mRNA vaccine against a virus works by
+**Q1321.** An mRNA vaccine against a virus works by
 <!-- id: bio34a3-tiv-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10235,7 +10847,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. supplying ready-made antibodies against the viral spike protein.
 - D. causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response.
 
-**Q1242.** In a town, 95% of people are vaccinated against measles. An unvaccinated infant in the town is unlikely to catch measles mainly because
+**Q1322.** In a town, 95% of people are vaccinated against measles. An unvaccinated infant in the town is unlikely to catch measles mainly because
 <!-- id: bio34a3-tiv-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10244,25 +10856,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the measles virus cannot infect infants.
 - D. vaccinated people pass antibodies to unvaccinated people by contact.
 
-**Q1243.** Distinguish between active and passive immunity, referring to the duration of protection in each. (3 marks)
+**Q1323.** Distinguish between active and passive immunity, referring to the duration of protection in each. (3 marks)
 <!-- id: bio34a3-tiv-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1244.** A graph shows antibody concentration in a person's blood over 60 days. A vaccine was given on day 0 and a booster on day 30. Antibody levels peaked at a low level around day 12 and then declined; after day 30 they rose more quickly to a peak about ten times higher. Explain the difference between the two responses. (3 marks)
+**Q1324.** A graph shows antibody concentration in a person's blood over 60 days. A vaccine was given on day 0 and a booster on day 30. Antibody levels peaked at a low level around day 12 and then declined; after day 30 they rose more quickly to a peak about ten times higher. Explain the difference between the two responses. (3 marks)
 <!-- id: bio34a3-tiv-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1245.** Explain why vaccination rates below the herd immunity threshold can lead to an outbreak, even though most people are vaccinated. (2 marks)
+**Q1325.** Explain why vaccination rates below the herd immunity threshold can lead to an outbreak, even though most people are vaccinated. (2 marks)
 <!-- id: bio34a3-tiv-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1246.** The herd immunity threshold is about 1 − 1/R₀. For measles, R₀ ≈ 15. Roughly what proportion of a population must be immune?
+**Q1326.** The herd immunity threshold is about 1 − 1/R₀. For measles, R₀ ≈ 15. Roughly what proportion of a population must be immune?
 <!-- id: vce-bio34-tv-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10276,7 +10888,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Humoral immunity; Cell-mediated immunity*
 
-**Q1247.** Which of the following is an example of a re-emerging disease?
+**Q1327.** Which of the following is an example of a re-emerging disease?
 <!-- id: bio34a3-edi-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10285,7 +10897,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A genetic disorder caused by a new point mutation
 - D. Type 2 diabetes increasing with age
 
-**Q1248.** Which factor most directly increases the speed at which a new infectious disease spreads between countries?
+**Q1328.** Which factor most directly increases the speed at which a new infectious disease spreads between countries?
 <!-- id: bio34a3-edi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10294,7 +10906,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Higher vaccination coverage
 - D. Antibiotic stewardship programs
 
-**Q1249.** Monoclonal antibodies are produced by
+**Q1329.** Monoclonal antibodies are produced by
 <!-- id: bio34a3-edi-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10303,7 +10915,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.
 - D. inserting antibody genes into memory T cells.
 
-**Q1250.** Some cancer cells display the protein PD-L1, which binds to PD-1 on cytotoxic T cells and switches them off. A monoclonal antibody that binds PD-1 is used as a treatment. This works because the antibody
+**Q1330.** Some cancer cells display the protein PD-L1, which binds to PD-1 on cytotoxic T cells and switches them off. A monoclonal antibody that binds PD-1 is used as a treatment. This works because the antibody
 <!-- id: bio34a3-edi-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10312,7 +10924,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. binds PD-L1 and marks cancer cells for destruction by complement.
 - D. stimulates B cells to produce antibodies against PD-1.
 
-**Q1251.** Aboriginal and Torres Strait Islander peoples have long used plants such as the gumby gumby (Pittosporum angustifolium) for medicinal purposes. The most appropriate way for researchers to investigate such plants for new drugs is to
+**Q1331.** Aboriginal and Torres Strait Islander peoples have long used plants such as the gumby gumby (Pittosporum angustifolium) for medicinal purposes. The most appropriate way for researchers to investigate such plants for new drugs is to
 <!-- id: bio34a3-edi-5 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10321,25 +10933,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. partner with Traditional Owners, gain free, prior and informed consent and share benefits.
 - D. rely solely on written colonial records of plant use.
 
-**Q1252.** Identify two factors that contributed to the rapid global spread of COVID-19 and explain how each increased transmission. (4 marks)
+**Q1332.** Identify two factors that contributed to the rapid global spread of COVID-19 and explain how each increased transmission. (4 marks)
 <!-- id: bio34a3-edi-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1253.** Explain how a monoclonal antibody that binds a protein found only on the surface of breast cancer cells can be used to treat the cancer. (3 marks)
+**Q1333.** Explain how a monoclonal antibody that binds a protein found only on the surface of breast cancer cells can be used to treat the cancer. (3 marks)
 <!-- id: bio34a3-edi-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1254.** Explain how a zoonotic pathogen can become an emerging human disease. (2 marks)
+**Q1334.** Explain how a zoonotic pathogen can become an emerging human disease. (2 marks)
 <!-- id: bio34a3-edi-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1255.** In rheumatoid arthritis, the immune system attacks tissue in the joints. A monoclonal antibody that binds the cytokine TNF is used as a treatment because it
+**Q1335.** In rheumatoid arthritis, the immune system attacks tissue in the joints. A monoclonal antibody that binds the cytokine TNF is used as a treatment because it
 <!-- id: bio34a3-edi-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10348,13 +10960,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. replaces the joint tissue that has been destroyed
 - D. makes memory cells that recognise the joint tissue
 
-**Q1256.** Describe one benefit and one risk of using a monoclonal antibody that suppresses part of the immune system to treat an autoimmune disease. (2 marks)
+**Q1336.** Describe one benefit and one risk of using a monoclonal antibody that suppresses part of the immune system to treat an autoimmune disease. (2 marks)
 <!-- id: bio34a3-edi-10 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1257.** Some cancer cells display PD-L1, which binds PD-1 on T cells and switches them off. A monoclonal antibody against PD-1 helps treat cancer by:
+**Q1337.** Some cancer cells display PD-L1, which binds PD-1 on T cells and switches them off. A monoclonal antibody against PD-1 helps treat cancer by:
 <!-- id: vce-bio34-ed-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10368,7 +10980,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Pathogens and physical and chemical barriers; Types of immunity and vaccination*
 
-**Q1258.** Cholera spreads mainly when people drink water contaminated with infected faeces. This mode of transmission is best described as
+**Q1338.** Cholera spreads mainly when people drink water contaminated with infected faeces. This mode of transmission is best described as
 <!-- id: vce-bio34-spread-and-control-of-pathogens-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10377,7 +10989,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. vehicle-borne (through contaminated water)
 - D. vector-borne (through an insect host)
 
-**Q1259.** Which control measure would most directly interrupt the transmission of Ross River virus, which is carried by mosquitoes?
+**Q1339.** Which control measure would most directly interrupt the transmission of Ross River virus, which is carried by mosquitoes?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10386,7 +10998,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Wearing surgical masks in crowded rooms
 - D. Boiling drinking water before it is used
 
-**Q1260.** A laboratory wants to identify an unknown virus from a patient sample as quickly as possible. Which method identifies the pathogen most specifically?
+**Q1340.** A laboratory wants to identify an unknown virus from a patient sample as quickly as possible. Which method identifies the pathogen most specifically?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10395,7 +11007,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Growing it on nutrient agar and counting the colonies
 - D. Sequencing its genetic material and comparing it with a database
 
-**Q1261.** Public health officers interview an infected person and then contact everyone they met while infectious. The main purpose of this contact tracing is to
+**Q1341.** Public health officers interview an infected person and then contact everyone they met while infectious. The main purpose of this contact tracing is to
 <!-- id: vce-bio34-spread-and-control-of-pathogens-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10404,7 +11016,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. find exposed people early so they can be tested or quarantined
 - D. prove that the infected person was the first case in the outbreak
 
-**Q1262.** What is the difference between isolation and quarantine?
+**Q1342.** What is the difference between isolation and quarantine?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10413,7 +11025,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Isolation separates people who may have been exposed; quarantine separates people known to be infected
 - D. Isolation applies to whole countries; quarantine applies to one household at a time
 
-**Q1263.** Smallpox devastated Aboriginal communities around Sydney in 1789. Which statement best explains why the death rate was so high?
+**Q1343.** Smallpox devastated Aboriginal communities around Sydney in 1789. Which statement best explains why the death rate was so high?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10422,7 +11034,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The population had no previous exposure, so few people had immune memory of the virus
 - D. The population had weaker barriers to infection, so more pathogens entered their bodies
 
-**Q1264.** An outbreak of gastroenteritis is linked to a school canteen. Twenty of the 25 students who ate the chicken became ill, and 2 of the 50 who did not eat it became ill. What do these data suggest?
+**Q1344.** An outbreak of gastroenteritis is linked to a school canteen. Twenty of the 25 students who ate the chicken became ill, and 2 of the 50 who did not eat it became ill. What do these data suggest?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10431,7 +11043,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The chicken is not the source, as 5 students who ate it did not become ill
 - D. No comparison is possible, as the two groups had different numbers of students
 
-**Q1265.** A new respiratory virus spreads before infected people show symptoms. Which measure would be least effective on its own?
+**Q1345.** A new respiratory virus spreads before infected people show symptoms. Which measure would be least effective on its own?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-8 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10440,7 +11052,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Improving ventilation in schools and offices
 - D. Limiting how many people can gather indoors
 
-**Q1266.** Which of the following best explains how clearing forest can lead to the emergence of a new human disease?
+**Q1346.** Which of the following best explains how clearing forest can lead to the emergence of a new human disease?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10449,43 +11061,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It removes the plants that normally produce antibodies against the pathogen
 - D. It brings people and livestock into closer contact with wild animals that carry the pathogen
 
-**Q1267.** Distinguish between droplet and airborne transmission, and explain why ventilation is more useful against airborne pathogens. (3 marks)
+**Q1347.** Distinguish between droplet and airborne transmission, and explain why ventilation is more useful against airborne pathogens. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-10 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1268.** A town records an outbreak of Legionnaires’ disease. Legionella bacteria grow in warm water and spread in mist from cooling towers. Describe how scientists could confirm the source of the outbreak, and suggest one control measure. (3 marks)
+**Q1348.** A town records an outbreak of Legionnaires’ disease. Legionella bacteria grow in warm water and spread in mist from cooling towers. Describe how scientists could confirm the source of the outbreak, and suggest one control measure. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-11 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1269.** Explain how the arrival of Europeans affected the health of Aboriginal and Torres Strait Islander peoples through the introduction of new pathogens. (3 marks)
+**Q1349.** Explain how the arrival of Europeans affected the health of Aboriginal and Torres Strait Islander peoples through the introduction of new pathogens. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-12 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1270.** During an epidemic, a government can either close schools or offer free vaccination. Compare one strength and one limitation of each strategy. (4 marks)
+**Q1350.** During an epidemic, a government can either close schools or offer free vaccination. Compare one strength and one limitation of each strategy. (4 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-13 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1271.** Explain why measles, which had been almost eliminated from some countries, has re-emerged there. (2 marks)
+**Q1351.** Explain why measles, which had been almost eliminated from some countries, has re-emerged there. (2 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-14 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1272.** The number of new cases of a disease in a town was 40 in week 1, 100 in week 2, 250 in week 3 and 150 in week 4. Masks became compulsory at the start of week 3. Calculate the percentage change in cases from week 3 to week 4, and explain why this does not prove that masks caused the change. (3 marks)
+**Q1352.** The number of new cases of a disease in a town was 40 in week 1, 100 in week 2, 250 in week 3 and 150 in week 4. Masks became compulsory at the start of week 3. Calculate the percentage change in cases from week 3 to week 4, and explain why this does not prove that masks caused the change. (3 marks)
 <!-- id: vce-bio34-spread-and-control-of-pathogens-15 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1273.** A disease spreads by contaminated water and by direct contact. After a town’s water supply is fully treated, cases fall by 70% and then stay steady. Which next step is best supported by these data?
+**Q1353.** A disease spreads by contaminated water and by direct contact. After a town’s water supply is fully treated, cases fall by 70% and then stay steady. Which next step is best supported by these data?
 <!-- id: vce-bio34-spread-and-control-of-pathogens-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10501,7 +11113,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Genomes, genes and alleles (Biology, Units 1 & 2)*
 
-**Q1274.** Which of the following is the only source of entirely new alleles in a population?
+**Q1354.** Which of the following is the only source of entirely new alleles in a population?
 <!-- id: bio34a3-mgd-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10510,7 +11122,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Genetic drift
 - D. Natural selection
 
-**Q1275.** A deletion of a single nucleotide near the start of a gene is likely to have a greater effect than a substitution because it
+**Q1355.** A deletion of a single nucleotide near the start of a gene is likely to have a greater effect than a substitution because it
 <!-- id: bio34a3-mgd-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10519,7 +11131,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. causes a frameshift that alters every codon downstream.
 - D. removes the promoter from the gene.
 
-**Q1276.** Tasmanian devil populations have extremely low genetic diversity, which is thought to have resulted from population crashes thousands of years ago. This is best described as
+**Q1356.** Tasmanian devil populations have extremely low genetic diversity, which is thought to have resulted from population crashes thousands of years ago. This is best described as
 <!-- id: bio34a3-mgd-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10528,7 +11140,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. a bottleneck effect.
 - D. artificial selection.
 
-**Q1277.** Which population is most likely to experience large changes in allele frequency due to genetic drift?
+**Q1357.** Which population is most likely to experience large changes in allele frequency due to genetic drift?
 <!-- id: bio34a3-mgd-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10537,7 +11149,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A population of 50 000 mosquitoes
 - D. A population of 5000 grasses with wind-borne pollen from other populations
 
-**Q1278.** Pollen from genetically modified canola is carried by wind into a neighbouring population of wild canola, where it fertilises some plants. The effect on the wild population is
+**Q1358.** Pollen from genetically modified canola is carried by wind into a neighbouring population of wild canola, where it fertilises some plants. The effect on the wild population is
 <!-- id: bio34a3-mgd-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10546,25 +11158,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. mutation, which creates new alleles in the GM crop.
 - D. gene flow, which makes the gene pools of the two populations more similar.
 
-**Q1279.** Distinguish between the founder effect and the bottleneck effect, and state one similarity. (3 marks)
+**Q1359.** Distinguish between the founder effect and the bottleneck effect, and state one similarity. (3 marks)
 <!-- id: bio34a3-mgd-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1280.** A population of 200 skinks has an allele frequency of 0.4 for allele B. After a flood kills 180 skinks at random, the frequency of B in the survivors is 0.15. Identify the mechanism responsible and explain why the change occurred. (2 marks)
+**Q1360.** A population of 200 skinks has an allele frequency of 0.4 for allele B. After a flood kills 180 skinks at random, the frequency of B in the survivors is 0.15. Identify the mechanism responsible and explain why the change occurred. (2 marks)
 <!-- id: bio34a3-mgd-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1281.** Explain how a mutation in a somatic cell differs from a mutation in a germline cell in its significance for the evolution of a population. (2 marks)
+**Q1361.** Explain how a mutation in a somatic cell differs from a mutation in a germline cell in its significance for the evolution of a population. (2 marks)
 <!-- id: bio34a3-mgd-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1282.** Twenty birds colonise an island. One allele has a frequency of 0.6 on the island but 0.3 on the mainland. This is best explained by:
+**Q1362.** Twenty birds colonise an island. One allele has a frequency of 0.6 on the island but 0.3 on the mainland. This is best explained by:
 <!-- id: vce-bio34-mg-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10578,7 +11190,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Mutations, gene flow and genetic drift*
 
-**Q1283.** Which of the following is NOT a requirement for evolution by natural selection?
+**Q1363.** Which of the following is NOT a requirement for evolution by natural selection?
 <!-- id: bio34a3-nss-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10587,7 +11199,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Individuals deliberately changing their traits to suit the environment
 - D. Differential survival and reproduction
 
-**Q1284.** Cane toads at the invasion front in northern Australia have longer legs than toads in long-established populations. The most likely explanation is that
+**Q1364.** Cane toads at the invasion front in northern Australia have longer legs than toads in long-established populations. The most likely explanation is that
 <!-- id: bio34a3-nss-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10596,7 +11208,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. longer legs arose by mutation because toads needed to move faster.
 - D. genetic drift always increases leg length in amphibians.
 
-**Q1285.** Compared with natural selection, selective breeding of dairy cattle
+**Q1365.** Compared with natural selection, selective breeding of dairy cattle
 <!-- id: bio34a3-nss-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10605,7 +11217,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. does not change allele frequencies in the population.
 - D. relies on random mutations being caused by the farmer.
 
-**Q1286.** A population of moths contains dark and light forms. After a fire blackens tree bark, the frequency of the dark allele increases over several generations. The selection pressure is
+**Q1366.** A population of moths contains dark and light forms. After a fire blackens tree bark, the frequency of the dark allele increases over several generations. The selection pressure is
 <!-- id: bio34a3-nss-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10614,7 +11226,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the reduced genetic diversity.
 - D. predation by birds that see contrasting moths more easily.
 
-**Q1287.** Which is a likely disadvantage of a crop variety produced by many generations of selective breeding?
+**Q1367.** Which is a likely disadvantage of a crop variety produced by many generations of selective breeding?
 <!-- id: bio34a3-nss-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10623,25 +11235,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.
 - D. It contains more alleles than the wild type.
 
-**Q1288.** Using the example of a population of algae-eating snails in which some individuals have thicker shells, explain how natural selection could increase the frequency of thick shells after crabs are introduced as predators. (4 marks)
+**Q1368.** Using the example of a population of algae-eating snails in which some individuals have thicker shells, explain how natural selection could increase the frequency of thick shells after crabs are introduced as predators. (4 marks)
 <!-- id: bio34a3-nss-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1289.** Explain why selective breeding can produce large phenotypic changes in a species in far fewer generations than natural selection usually does. (2 marks)
+**Q1369.** Explain why selective breeding can produce large phenotypic changes in a species in far fewer generations than natural selection usually does. (2 marks)
 <!-- id: bio34a3-nss-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1290.** A farmer breeds sheep for fine wool for 30 generations. Describe the likely effect on the genetic diversity of the flock and explain one consequence. (2 marks)
+**Q1370.** A farmer breeds sheep for fine wool for 30 generations. Describe the likely effect on the genetic diversity of the flock and explain one consequence. (2 marks)
 <!-- id: bio34a3-nss-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1291.** Why are crops produced by intensive selective breeding often more vulnerable to new diseases?
+**Q1371.** Why are crops produced by intensive selective breeding often more vulnerable to new diseases?
 <!-- id: vce-bio34-ns-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10655,7 +11267,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Natural selection and selective breeding*
 
-**Q1292.** Which statement correctly describes the development of antibiotic resistance in a bacterial population?
+**Q1372.** Which statement correctly describes the development of antibiotic resistance in a bacterial population?
 <!-- id: bio34a3-aar-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10664,7 +11276,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.
 - D. Patients become resistant to the antibiotic after repeated use.
 
-**Q1293.** Bacteria can rapidly share resistance genes with other bacteria, including other species, through
+**Q1373.** Bacteria can rapidly share resistance genes with other bacteria, including other species, through
 <!-- id: bio34a3-aar-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10673,7 +11285,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. binary fission.
 - D. antigen presentation.
 
-**Q1294.** Why does failing to complete a prescribed course of antibiotics contribute to resistance?
+**Q1374.** Why does failing to complete a prescribed course of antibiotics contribute to resistance?
 <!-- id: bio34a3-aar-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10682,7 +11294,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It converts the antibiotic into a mutagen.
 - D. It increases gene flow between the patient and other people.
 
-**Q1295.** Influenza viruses with a mutation in the neuraminidase gene are not inhibited by the antiviral drug oseltamivir (Tamiflu). In a hospital where oseltamivir is widely used, the proportion of resistant viruses would be expected to
+**Q1375.** Influenza viruses with a mutation in the neuraminidase gene are not inhibited by the antiviral drug oseltamivir (Tamiflu). In a hospital where oseltamivir is widely used, the proportion of resistant viruses would be expected to
 <!-- id: bio34a3-aar-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10691,7 +11303,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. decrease, because viruses cannot mutate.
 - D. increase, as the drug selects for viruses with the mutation.
 
-**Q1296.** Which practice would be most effective in slowing the evolution of antibiotic resistance in Australia?
+**Q1376.** Which practice would be most effective in slowing the evolution of antibiotic resistance in Australia?
 <!-- id: bio34a3-aar-5 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10700,25 +11312,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible
 - D. Using a single antibiotic for all infections
 
-**Q1297.** Explain how a population of Staphylococcus aureus in a hospital could become resistant to methicillin (MRSA) over time. (4 marks)
+**Q1377.** Explain how a population of Staphylococcus aureus in a hospital could become resistant to methicillin (MRSA) over time. (4 marks)
 <!-- id: bio34a3-aar-6 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1298.** HIV is treated with a combination of three antiviral drugs that act on different targets rather than one drug. Explain why. (2 marks)
+**Q1378.** HIV is treated with a combination of three antiviral drugs that act on different targets rather than one drug. Explain why. (2 marks)
 <!-- id: bio34a3-aar-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1299.** Explain why antibiotic resistance can evolve in bacteria within months, whereas changes in human populations take thousands of years. (2 marks)
+**Q1379.** Explain why antibiotic resistance can evolve in bacteria within months, whereas changes in human populations take thousands of years. (2 marks)
 <!-- id: bio34a3-aar-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1300.** Which statement correctly compares antigenic drift and antigenic shift in influenza?
+**Q1380.** Which statement correctly compares antigenic drift and antigenic shift in influenza?
 <!-- id: bio34a3-aar-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10727,7 +11339,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Drift only happens in vaccinated people; shift only happens in people who have not been vaccinated
 - D. Drift changes the host’s antibodies over time; shift changes the antigens on the surface of the virus
 
-**Q1301.** Antigenic shift is more likely than antigenic drift to cause a pandemic because it
+**Q1381.** Antigenic shift is more likely than antigenic drift to cause a pandemic because it
 <!-- id: bio34a3-aar-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10736,13 +11348,13 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. happens every year, so the virus is always changing in the whole population
 - D. can produce a new surface antigen that very few people have memory cells for
 
-**Q1302.** Explain why the influenza vaccine has to be updated most years. (3 marks)
+**Q1382.** Explain why the influenza vaccine has to be updated most years. (3 marks)
 <!-- id: bio34a3-aar-11 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1303.** Explain how resistance to an antibiotic arises in a bacterial population, and why stopping a course early can make it worse.
+**Q1383.** Explain how resistance to an antibiotic arises in a bacterial population, and why stopping a course early can make it worse.
 <!-- id: vce-bio34-ar-c1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B; harder than most exam questions*
@@ -10753,7 +11365,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Natural selection and selective breeding*
 
-**Q1304.** According to the biological species concept, two organisms belong to the same species if they
+**Q1384.** According to the biological species concept, two organisms belong to the same species if they
 <!-- id: bio34a3-spe-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10762,7 +11374,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. have exactly the same DNA sequence.
 - D. can interbreed under natural conditions to produce viable, fertile offspring.
 
-**Q1305.** Which sequence correctly describes allopatric speciation?
+**Q1385.** Which sequence correctly describes allopatric speciation?
 <!-- id: bio34a3-spe-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10771,7 +11383,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Mutation → gene flow → interbreeding → new species
 - D. Polyploidy → hybridisation → geographical isolation → new species
 
-**Q1306.** A horse and a donkey can mate to produce a mule, which is sterile. This shows that horses and donkeys
+**Q1386.** A horse and a donkey can mate to produce a mule, which is sterile. This shows that horses and donkeys
 <!-- id: bio34a3-spe-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10780,7 +11392,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. are undergoing sympatric speciation right now.
 - D. have no shared ancestor.
 
-**Q1307.** Two populations of frogs live in the same pond, but one breeds in early spring and the other in late summer. This is an example of
+**Q1387.** Two populations of frogs live in the same pond, but one breeds in early spring and the other in late summer. This is an example of
 <!-- id: bio34a3-spe-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10789,7 +11401,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. temporal (seasonal) reproductive isolation.
 - D. hybrid sterility.
 
-**Q1308.** Sympatric speciation in plants often occurs through polyploidy because
+**Q1388.** Sympatric speciation in plants often occurs through polyploidy because
 <!-- id: bio34a3-spe-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10798,25 +11410,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. polyploid plants always have lower fitness and die out.
 - D. a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated.
 
-**Q1309.** Around 10 000 years ago, rising sea levels separated Kangaroo Island from mainland South Australia. Explain how this could lead to the formation of a new species of wallaby on the island. (4 marks)
+**Q1389.** Around 10 000 years ago, rising sea levels separated Kangaroo Island from mainland South Australia. Explain how this could lead to the formation of a new species of wallaby on the island. (4 marks)
 <!-- id: bio34a3-spe-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1310.** Distinguish between allopatric and sympatric speciation. (2 marks)
+**Q1390.** Distinguish between allopatric and sympatric speciation. (2 marks)
 <!-- id: bio34a3-spe-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1311.** Two populations of birds separated for 50 000 years are reunited. Describe an experiment or observation that would determine whether speciation has occurred. (2 marks)
+**Q1391.** Two populations of birds separated for 50 000 years are reunited. Describe an experiment or observation that would determine whether speciation has occurred. (2 marks)
 <!-- id: bio34a3-spe-8 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1312.** The finches of the Galapagos Islands evolved from one ancestral species into many. What separated the populations at first?
+**Q1392.** The finches of the Galapagos Islands evolved from one ancestral species into many. What separated the populations at first?
 <!-- id: bio34a3-spe-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10825,7 +11437,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Doubling their chromosome number within a single generation of birds
 - D. Feeding at different times of day on the same part of one island
 
-**Q1313.** Two species of Howea palm on Lord Howe Island are used as an example of sympatric speciation. What was the main barrier to gene flow between them?
+**Q1393.** Two species of Howea palm on Lord Howe Island are used as an example of sympatric speciation. What was the main barrier to gene flow between them?
 <!-- id: bio34a3-spe-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10834,19 +11446,19 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. One species was carried to a different island by birds eating its seeds
 - D. Growing on different soils led to flowering at different times of year
 
-**Q1314.** Explain how two species of Howea palm could have evolved from one species on Lord Howe Island. (4 marks)
+**Q1394.** Explain how two species of Howea palm could have evolved from one species on Lord Howe Island. (4 marks)
 <!-- id: bio34a3-spe-11 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1315.** Two islands have different finches. On one island large, hard seeds are common, and on the other small, soft seeds are common. Explain how beak size could come to differ between the islands. (3 marks)
+**Q1395.** Two islands have different finches. On one island large, hard seeds are common, and on the other small, soft seeds are common. Explain how beak size could come to differ between the islands. (3 marks)
 <!-- id: bio34a3-spe-12 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1316.** Two frog populations can interbreed and produce fertile offspring in a laboratory but never do in the wild, because they breed at different times of year. This is:
+**Q1396.** Two frog populations can interbreed and produce fertile offspring in a laboratory but never do in the wild, because they breed at different times of year. This is:
 <!-- id: vce-bio34-sp-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10860,7 +11472,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: none*
 
-**Q1317.** Which conditions most favour the formation of a fossil?
+**Q1397.** Which conditions most favour the formation of a fossil?
 <!-- id: bio34a3-frd-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10869,7 +11481,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Slow decomposition in warm, moist soil with many bacteria
 - D. Remains left in a fast-flowing river bed of coarse gravel
 
-**Q1318.** In an undisturbed sequence of sedimentary rock layers, fossil X is found in a lower layer than fossil Y. Which conclusion is valid?
+**Q1398.** In an undisturbed sequence of sedimentary rock layers, fossil X is found in a lower layer than fossil Y. Which conclusion is valid?
 <!-- id: bio34a3-frd-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10878,7 +11490,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fossil X is exactly twice the age of fossil Y.
 - D. Fossil X and fossil Y must be the same species.
 
-**Q1319.** Carbon-14 has a half-life of about 5730 years. A bone sample contains one-eighth of the carbon-14 expected in living tissue. The approximate age of the bone is
+**Q1399.** Carbon-14 has a half-life of about 5730 years. A bone sample contains one-eighth of the carbon-14 expected in living tissue. The approximate age of the bone is
 <!-- id: bio34a3-frd-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10887,7 +11499,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 17 190 years.
 - D. 45 840 years.
 
-**Q1320.** Carbon-14 dating would NOT be suitable for determining the age of a 65-million-year-old dinosaur fossil because
+**Q1400.** Carbon-14 dating would NOT be suitable for determining the age of a 65-million-year-old dinosaur fossil because
 <!-- id: bio34a3-frd-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10896,7 +11508,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the half-life of carbon-14 is too short, so almost no carbon-14 would remain.
 - D. carbon-14 dating only works for plants.
 
-**Q1321.** Stromatolites at Shark Bay, Western Australia, are significant in the fossil record because
+**Q1401.** Stromatolites at Shark Bay, Western Australia, are significant in the fossil record because
 <!-- id: bio34a3-frd-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10905,25 +11517,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. they show the transition from fish to amphibians.
 - D. they are index fossils for the Jurassic period.
 
-**Q1322.** Explain why the fossil record is incomplete. Give two reasons. (2 marks)
+**Q1402.** Explain why the fossil record is incomplete. Give two reasons. (2 marks)
 <!-- id: bio34a3-frd-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1323.** A fossil is found in a sedimentary layer between two volcanic ash layers. The ash layer above is dated at 3.2 million years and the ash layer below at 3.6 million years. Explain how these dates were obtained and what they tell us about the fossil. (3 marks)
+**Q1403.** A fossil is found in a sedimentary layer between two volcanic ash layers. The ash layer above is dated at 3.2 million years and the ash layer below at 3.6 million years. Explain how these dates were obtained and what they tell us about the fossil. (3 marks)
 <!-- id: bio34a3-frd-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1324.** Define an index fossil and explain how it can be used to compare the ages of rock layers at two distant sites. (2 marks)
+**Q1404.** Define an index fossil and explain how it can be used to compare the ages of rock layers at two distant sites. (2 marks)
 <!-- id: bio34a3-frd-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1325.** Carbon-14 has a half-life of 5730 years. A bone has 12.5% of the ¹⁴C expected in living tissue. Its approximate age is:
+**Q1405.** Carbon-14 has a half-life of 5730 years. A bone has 12.5% of the ¹⁴C expected in living tissue. Its approximate age is:
 <!-- id: vce-bio34-fd-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10937,7 +11549,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Nucleic acid structure*
 
-**Q1326.** The forelimbs of a human, a bat and a whale have the same arrangement of bones but different functions. These are
+**Q1406.** The forelimbs of a human, a bat and a whale have the same arrangement of bones but different functions. These are
 <!-- id: bio34a3-erp-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10946,7 +11558,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. homologous structures, showing divergent evolution from a common ancestor.
 - D. analogous structures, showing a common ancestor.
 
-**Q1327.** The wings of a bird and the wings of an insect are best described as
+**Q1407.** The wings of a bird and the wings of an insect are best described as
 <!-- id: bio34a3-erp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10955,7 +11567,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. vestigial structures.
 - D. transitional structures.
 
-**Q1328.** The table shows the number of amino acid differences in cytochrome c between humans and four other species: rhesus monkey 1, dog 11, kangaroo 10, yeast 44. Which conclusion is best supported?
+**Q1408.** The table shows the number of amino acid differences in cytochrome c between humans and four other species: rhesus monkey 1, dog 11, kangaroo 10, yeast 44. Which conclusion is best supported?
 <!-- id: bio34a3-erp-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10964,7 +11576,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.
 - D. Dogs and kangaroos are the same species.
 
-**Q1329.** On a phylogenetic tree, a node represents
+**Q1409.** On a phylogenetic tree, a node represents
 <!-- id: bio34a3-erp-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10973,7 +11585,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. the present-day species being compared.
 - D. the number of mutations in a gene.
 
-**Q1330.** Why are comparisons of DNA sequences generally more reliable than comparisons of amino acid sequences for determining relatedness?
+**Q1410.** Why are comparisons of DNA sequences generally more reliable than comparisons of amino acid sequences for determining relatedness?
 <!-- id: bio34a3-erp-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10982,25 +11594,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Proteins contain more information than genes.
 - D. DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids.
 
-**Q1331.** Explain what vestigial structures are and why they provide evidence for evolution. Use an example. (3 marks)
+**Q1411.** Explain what vestigial structures are and why they provide evidence for evolution. Use an example. (3 marks)
 <!-- id: bio34a3-erp-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1332.** A segment of a gene has the following number of base differences between four species: P–Q 2, P–R 8, P–S 9, Q–R 8, Q–S 9, R–S 4. Describe the phylogenetic tree these data support. (3 marks)
+**Q1412.** A segment of a gene has the following number of base differences between four species: P–Q 2, P–R 8, P–S 9, Q–R 8, Q–S 9, R–S 4. Describe the phylogenetic tree these data support. (3 marks)
 <!-- id: bio34a3-erp-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1333.** The molecular clock assumes that mutations accumulate at a constant rate. Explain how this can be used to estimate when two species diverged, and state one limitation. (3 marks)
+**Q1413.** The molecular clock assumes that mutations accumulate at a constant rate. Explain how this can be used to estimate when two species diverged, and state one limitation. (3 marks)
 <!-- id: bio34a3-erp-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1334.** Which pair of structures is evidence of divergent evolution from a common ancestor?
+**Q1414.** Which pair of structures is evidence of divergent evolution from a common ancestor?
 <!-- id: vce-bio34-er-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11014,7 +11626,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Fossil record and dating; Evidence of relatedness and phylogenetic trees*
 
-**Q1335.** Which feature of the skull most clearly indicates that a hominin walked upright (bipedal)?
+**Q1415.** Which feature of the skull most clearly indicates that a hominin walked upright (bipedal)?
 <!-- id: bio34a3-hev-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11023,7 +11635,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A protruding jaw (prognathism)
 - D. Large canine teeth
 
-**Q1336.** Compared with the pelvis of a chimpanzee, the pelvis of a modern human is
+**Q1416.** Compared with the pelvis of a chimpanzee, the pelvis of a modern human is
 <!-- id: bio34a3-hev-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11032,7 +11644,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.
 - D. fused with the femur.
 
-**Q1337.** Analysis of DNA shows that many living people outside Africa carry about 1–2% Neanderthal DNA, and some populations (e.g. in Papua New Guinea and among Aboriginal Australians) also carry Denisovan DNA. This indicates that
+**Q1417.** Analysis of DNA shows that many living people outside Africa carry about 1–2% Neanderthal DNA, and some populations (e.g. in Papua New Guinea and among Aboriginal Australians) also carry Denisovan DNA. This indicates that
 <!-- id: bio34a3-hev-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11041,7 +11653,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Neanderthals are the direct ancestors of Denisovans only.
 - D. Denisovans evolved in Australia.
 
-**Q1338.** Archaeological evidence from Madjedbebe rock shelter in Arnhem Land suggests that people have lived in Australia for at least about
+**Q1418.** Archaeological evidence from Madjedbebe rock shelter in Arnhem Land suggests that people have lived in Australia for at least about
 <!-- id: bio34a3-hev-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11050,7 +11662,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 65 000 years.
 - D. 2 million years.
 
-**Q1339.** The term 'hominin' refers to
+**Q1419.** The term 'hominin' refers to
 <!-- id: bio34a3-hev-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11059,25 +11671,25 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. only the species Homo sapiens.
 - D. modern humans and extinct species more closely related to humans than to chimpanzees.
 
-**Q1340.** Describe two skeletal features, other than the skull, that indicate a fossil hominin was bipedal, and explain how each is an adaptation for walking upright. (4 marks)
+**Q1420.** Describe two skeletal features, other than the skull, that indicate a fossil hominin was bipedal, and explain how each is an adaptation for walking upright. (4 marks)
 <!-- id: bio34a3-hev-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1341.** Explain how mitochondrial DNA (mtDNA) evidence has been used to support the 'Out of Africa' model of human origins. (3 marks)
+**Q1421.** Explain how mitochondrial DNA (mtDNA) evidence has been used to support the 'Out of Africa' model of human origins. (3 marks)
 <!-- id: bio34a3-hev-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1342.** Explain why new fossil discoveries, such as Homo floresiensis on the island of Flores, can change scientists' understanding of human evolution. (2 marks)
+**Q1422.** Explain why new fossil discoveries, such as Homo floresiensis on the island of Flores, can change scientists' understanding of human evolution. (2 marks)
 <!-- id: bio34a3-hev-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1343.** Compared with Australopithecus, species in the genus Homo generally show
+**Q1423.** Compared with Australopithecus, species in the genus Homo generally show
 <!-- id: bio34a3-hev-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11086,19 +11698,19 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. smaller brains relative to body size and longer arms relative to legs
 - D. smaller brains relative to body size and shorter arms relative to legs
 
-**Q1344.** Some researchers propose that a small set of fossils is a new species of Homo, but others disagree. Give three reasons why the classification of hominin fossils is often contested. (3 marks)
+**Q1424.** Some researchers propose that a small set of fossils is a new species of Homo, but others disagree. Give three reasons why the classification of hominin fossils is often contested. (3 marks)
 <!-- id: bio34a3-hev-10 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1345.** Explain how DNA evidence shows that Homo sapiens interbred with Neanderthals, and why people with only recent African ancestry usually have very little Neanderthal DNA. (3 marks)
+**Q1425.** Explain how DNA evidence shows that Homo sapiens interbred with Neanderthals, and why people with only recent African ancestry usually have very little Neanderthal DNA. (3 marks)
 <!-- id: bio34a3-hev-11 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1346.** A fossil skull has its foramen magnum positioned centrally underneath. This suggests that the species:
+**Q1426.** A fossil skull has its foramen magnum positioned centrally underneath. This suggests that the species:
 <!-- id: vce-bio34-he-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11114,7 +11726,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1347.** A student tests how temperature affects the rate of oxygen production by pondweed. Which is the dependent variable?
+**Q1427.** A student tests how temperature affects the rate of oxygen production by pondweed. Which is the dependent variable?
 <!-- id: vce-bio34-designing-investigations-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11123,7 +11735,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The species and mass of pondweed in each tube
 - D. The distance from the lamp to each of the tubes
 
-**Q1348.** Which of these is a hypothesis that could be tested in a school laboratory?
+**Q1428.** Which of these is a hypothesis that could be tested in a school laboratory?
 <!-- id: vce-bio34-designing-investigations-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11132,7 +11744,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Catalase is the most important enzyme found in living cells and should be studied by all biology students
 - D. If substrate concentration increases, then the initial rate of catalase activity will increase until the enzyme is saturated
 
-**Q1349.** A scientist records the plant species found along a line from a creek bank to a dry ridge. Which methodology is this?
+**Q1429.** A scientist records the plant species found along a line from a creek bank to a dry ridge. Which methodology is this?
 <!-- id: vce-bio34-designing-investigations-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11141,7 +11753,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Fieldwork
 - D. Simulation
 
-**Q1350.** Researchers compare the number of cigarettes people smoke each day with their rate of lung infection, without changing anyone’s behaviour. Which methodology is this, and what is its main limitation?
+**Q1430.** Researchers compare the number of cigarettes people smoke each day with their rate of lung infection, without changing anyone’s behaviour. Which methodology is this, and what is its main limitation?
 <!-- id: vce-bio34-designing-investigations-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11150,7 +11762,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Correlational study; it cannot show that one variable causes the other
 - D. Case study; it can only include one person at a time in the research
 
-**Q1351.** In an investigation of yeast fermentation, one flask contains boiled yeast and glucose. The purpose of this flask is to
+**Q1431.** In an investigation of yeast fermentation, one flask contains boiled yeast and glucose. The purpose of this flask is to
 <!-- id: vce-bio34-designing-investigations-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11159,7 +11771,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. act as the independent variable so that the flasks can be compared
 - D. find the temperature at which fermentation in the yeast is fastest
 
-**Q1352.** A student keeps the pH, enzyme concentration and total volume the same in every test tube. The main reason is to
+**Q1432.** A student keeps the pH, enzyme concentration and total volume the same in every test tube. The main reason is to
 <!-- id: vce-bio34-designing-investigations-6 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11168,7 +11780,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. make sure that the results agree with those published by other scientists
 - D. make sure that only the independent variable can explain any change in the results
 
-**Q1353.** Before using a chemical, a student reads its safety data sheet (SDS). Which information would the SDS provide?
+**Q1433.** Before using a chemical, a student reads its safety data sheet (SDS). Which information would the SDS provide?
 <!-- id: vce-bio34-designing-investigations-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11177,7 +11789,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The names of the other students who have used the chemical before
 - D. The results that the student should expect when they use the chemical
 
-**Q1354.** Which change would most improve an investigation that tested one leaf at each of five light intensities?
+**Q1434.** Which change would most improve an investigation that tested one leaf at each of five light intensities?
 <!-- id: vce-bio34-designing-investigations-8 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11186,7 +11798,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Testing the same five leaves at one light intensity only
 - D. Testing leaves of a different species at each light intensity
 
-**Q1355.** Which of the following is primary data?
+**Q1435.** Which of the following is primary data?
 <!-- id: vce-bio34-designing-investigations-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11195,43 +11807,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A summary of ten published studies written for a science magazine
 - D. Gas volumes that a student measured in their own fermentation experiment
 
-**Q1356.** A student wants to test how the concentration of a competitive inhibitor affects the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and one variable that must be controlled, and explain why it must be controlled. (4 marks)
+**Q1436.** A student wants to test how the concentration of a competitive inhibitor affects the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and one variable that must be controlled, and explain why it must be controlled. (4 marks)
 <!-- id: vce-bio34-designing-investigations-10 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1357.** Write a hypothesis for an investigation into how light intensity affects the rate of photosynthesis in an aquatic plant, and give the biological reason for your prediction. (2 marks)
+**Q1437.** Write a hypothesis for an investigation into how light intensity affects the rate of photosynthesis in an aquatic plant, and give the biological reason for your prediction. (2 marks)
 <!-- id: vce-bio34-designing-investigations-11 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1358.** Students plan to grow bacteria from the school’s door handles on agar plates. Describe two safety precautions they should take, and give a reason for each. (2 marks)
+**Q1438.** Students plan to grow bacteria from the school’s door handles on agar plates. Describe two safety precautions they should take, and give a reason for each. (2 marks)
 <!-- id: vce-bio34-designing-investigations-12 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1359.** Distinguish between a controlled variable and a control group, using an investigation into the effect of a fertiliser on plant height as your example. (2 marks)
+**Q1439.** Distinguish between a controlled variable and a control group, using an investigation into the effect of a fertiliser on plant height as your example. (2 marks)
 <!-- id: vce-bio34-designing-investigations-13 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1360.** A student wants to know whether a new species of beetle is more closely related to species X or species Y. Name a suitable methodology and outline what the student would do. (3 marks)
+**Q1440.** A student wants to know whether a new species of beetle is more closely related to species X or species Y. Name a suitable methodology and outline what the student would do. (3 marks)
 <!-- id: vce-bio34-designing-investigations-14 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1361.** Explain one advantage and one limitation of using a computer simulation to investigate how genetic drift affects allele frequencies. (2 marks)
+**Q1441.** Explain one advantage and one limitation of using a computer simulation to investigate how genetic drift affects allele frequencies. (2 marks)
 <!-- id: vce-bio34-designing-investigations-15 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1362.** A student investigates whether caffeine changes the heart rate of water fleas (Daphnia). They measure ten fleas in pond water on Monday, then the same ten in caffeine solution on Tuesday, when the room is 6 °C warmer. What is the most serious problem with the design?
+**Q1442.** A student investigates whether caffeine changes the heart rate of water fleas (Daphnia). They measure ten fleas in pond water on Monday, then the same ten in caffeine solution on Tuesday, when the room is 6 °C warmer. What is the most serious problem with the design?
 <!-- id: vce-bio34-designing-investigations-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11245,7 +11857,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Designing investigations*
 
-**Q1363.** A balance reads 0.5 g when nothing is on it, and a student uses it without noticing. What kind of error does this cause?
+**Q1443.** A balance reads 0.5 g when nothing is on it, and a student uses it without noticing. What kind of error does this cause?
 <!-- id: vce-bio34-data-errors-and-conclusions-1 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11254,7 +11866,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Random error, which can be removed by calculating a mean
 - D. Systematic error, which reduces the accuracy of every reading
 
-**Q1364.** Four trials gave times of 41 s, 42 s, 41 s and 42 s. The true value is 55 s. The measurements are
+**Q1444.** Four trials gave times of 41 s, 42 s, 41 s and 42 s. The true value is 55 s. The measurements are
 <!-- id: vce-bio34-data-errors-and-conclusions-2 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11263,7 +11875,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. precise but not accurate
 - D. both precise and accurate
 
-**Q1365.** Another school follows the same method with its own equipment and obtains very similar results. This shows that the results are
+**Q1445.** Another school follows the same method with its own equipment and obtains very similar results. This shows that the results are
 <!-- id: vce-bio34-data-errors-and-conclusions-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11272,7 +11884,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. uncertain
 - D. qualitative
 
-**Q1366.** Five trials of an enzyme reaction gave 12, 13, 12, 29 and 13 mL of oxygen. What should the student do about the value of 29 mL?
+**Q1446.** Five trials of an enzyme reaction gave 12, 13, 12, 29 and 13 mL of oxygen. What should the student do about the value of 29 mL?
 <!-- id: vce-bio34-data-errors-and-conclusions-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11281,7 +11893,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Delete it from the logbook, as it doesn’t fit the pattern of the other trials
 - D. Change it to 13 mL, as this is the value that appears most often in the data
 
-**Q1367.** Which change would reduce the effect of random errors when measuring the rate of respiration in yeast?
+**Q1447.** Which change would reduce the effect of random errors when measuring the rate of respiration in yeast?
 <!-- id: vce-bio34-data-errors-and-conclusions-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11290,7 +11902,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Taking one reading at each temperature with a larger gas syringe
 - D. Subtracting the same correction value from every one of the readings
 
-**Q1368.** Plants given 20 mL of water a day grew from 8.0 cm to 14.0 cm. What was the percentage change in height?
+**Q1448.** Plants given 20 mL of water a day grew from 8.0 cm to 14.0 cm. What was the percentage change in height?
 <!-- id: vce-bio34-data-errors-and-conclusions-6 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11299,7 +11911,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. 75%
 - D. 43%
 
-**Q1369.** Which graph would best show how the mean rate of photosynthesis changes with light intensity?
+**Q1449.** Which graph would best show how the mean rate of photosynthesis changes with light intensity?
 <!-- id: vce-bio34-data-errors-and-conclusions-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11308,7 +11920,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A pie chart, with one sector for each light intensity
 - D. A line graph, with rate of photosynthesis on the horizontal axis
 
-**Q1370.** A student’s logbook has the date, the method, all raw data and a note about a trial that failed. What is the main reason for keeping these records?
+**Q1450.** A student’s logbook has the date, the method, all raw data and a note about a trial that failed. What is the main reason for keeping these records?
 <!-- id: vce-bio34-data-errors-and-conclusions-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11317,7 +11929,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. They show that no random or systematic errors were made in the experiment
 - D. They replace the need for a method section in the final scientific poster
 
-**Q1371.** A study of 12 people finds that those who took a supplement had fewer colds. Which statement is the most justified?
+**Q1451.** A study of 12 people finds that those who took a supplement had fewer colds. Which statement is the most justified?
 <!-- id: vce-bio34-data-errors-and-conclusions-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11326,43 +11938,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The result proves that the supplement prevents colds in the whole population
 - D. The result shows that the supplement contains antibodies against cold viruses
 
-**Q1372.** Distinguish between random errors and systematic errors, and state one way to reduce the effect of each. (4 marks)
+**Q1452.** Distinguish between random errors and systematic errors, and state one way to reduce the effect of each. (4 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-10 -->
 *Info: Data analysis · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1373.** The table shows the volume of carbon dioxide (mL) produced by yeast in 10 minutes. At 20 °C: 4, 5, 6. At 40 °C: 18, 19, 20. At 60 °C: 1, 0, 2. Calculate the mean at each temperature, and explain the result at 60 °C. (4 marks)
+**Q1453.** The table shows the volume of carbon dioxide (mL) produced by yeast in 10 minutes. At 20 °C: 4, 5, 6. At 40 °C: 18, 19, 20. At 60 °C: 1, 0, 2. Calculate the mean at each temperature, and explain the result at 60 °C. (4 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-11 -->
 *Info: Data analysis · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1374.** From the results 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C, a student concludes that “the optimum temperature for yeast is exactly 40 °C”. Explain why this conclusion is not justified, and describe how the investigation could be extended. (3 marks)
+**Q1454.** From the results 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C, a student concludes that “the optimum temperature for yeast is exactly 40 °C”. Explain why this conclusion is not justified, and describe how the investigation could be extended. (3 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-12 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1375.** Explain the difference between the validity of an investigation and the repeatability of its results. (2 marks)
+**Q1455.** Explain the difference between the validity of an investigation and the repeatability of its results. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-13 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1376.** Explain why it is important to report results that do not support a hypothesis. (2 marks)
+**Q1456.** Explain why it is important to report results that do not support a hypothesis. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-14 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1377.** A model of enzyme action shows the active site as a rigid lock that fits one key. State one assumption or limitation of this model, and describe a model that explains the evidence better. (2 marks)
+**Q1457.** A model of enzyme action shows the active site as a rigid lock that fits one key. State one assumption or limitation of this model, and describe a model that explains the evidence better. (2 marks)
 <!-- id: vce-bio34-data-errors-and-conclusions-15 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1378.** Two groups measure the same reaction rate, which has a true value of 20 units. Group 1 gets 14, 20 and 26. Group 2 gets 23, 23 and 23. Which statement is correct?
+**Q1458.** Two groups measure the same reaction rate, which has a true value of 20 units. Group 1 gets 14, 20 and 26. Group 2 gets 23, 23 and 23. Which statement is correct?
 <!-- id: vce-bio34-data-errors-and-conclusions-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11376,7 +11988,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Designing investigations*
 
-**Q1379.** A person argues that a genetically modified crop should be approved because it will prevent more hunger than any harm it could cause. Which approach to bioethics is this?
+**Q1459.** A person argues that a genetically modified crop should be approved because it will prevent more hunger than any harm it could cause. Which approach to bioethics is this?
 <!-- id: vce-bio34-bioethics-and-science-communication-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11385,7 +11997,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Virtues-based
 - D. Duty-based
 
-**Q1380.** A scientist refuses to edit human embryos because “it is always wrong to alter a person who cannot consent, whatever the benefits”. Which approach is being used?
+**Q1460.** A scientist refuses to edit human embryos because “it is always wrong to alter a person who cannot consent, whatever the benefits”. Which approach is being used?
 <!-- id: vce-bio34-bioethics-and-science-communication-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11394,7 +12006,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Duty-based, as the action itself is judged and not its results
 - D. Consequences-based, as future people could be affected by it
 
-**Q1381.** A trial of a vaccine is run only in poor communities, but the vaccine will be sold only in wealthy ones. Which ethical concept is most clearly breached?
+**Q1461.** A trial of a vaccine is run only in poor communities, but the vaccine will be sold only in wealthy ones. Which ethical concept is most clearly breached?
 <!-- id: vce-bio34-bioethics-and-science-communication-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11403,7 +12015,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Beneficence
 - D. Non-maleficence
 
-**Q1382.** Which action best shows the ethical concept of integrity?
+**Q1462.** Which action best shows the ethical concept of integrity?
 <!-- id: vce-bio34-bioethics-and-science-communication-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11412,7 +12024,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Publishing all the results of a trial, including those that didn’t support the hypothesis
 - D. Stopping a trial early because some of the participants have become seriously ill
 
-**Q1383.** Researchers want to study DNA from ancient remains found on Aboriginal land. Which first step best shows respect?
+**Q1463.** Researchers want to study DNA from ancient remains found on Aboriginal land. Which first step best shows respect?
 <!-- id: vce-bio34-bioethics-and-science-communication-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11421,7 +12033,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Finishing the DNA analysis quickly so that the remains can be returned sooner
 - D. Publishing the results in a free journal so that everyone is able to read them
 
-**Q1384.** What should the centre of a VCE Biology scientific poster contain?
+**Q1464.** What should the centre of a VCE Biology scientific poster contain?
 <!-- id: vce-bio34-bioethics-and-science-communication-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11430,7 +12042,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. A list of the references and acknowledgements for the poster
 - D. A detailed description of the method that was followed
 
-**Q1385.** In which section of a scientific poster should a student explain how limitations affected the results?
+**Q1465.** In which section of a scientific poster should a student explain how limitations affected the results?
 <!-- id: vce-bio34-bioethics-and-science-communication-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11439,7 +12051,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Discussion
 - D. Results
 
-**Q1386.** Which sentence uses scientific conventions correctly?
+**Q1466.** Which sentence uses scientific conventions correctly?
 <!-- id: vce-bio34-bioethics-and-science-communication-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11448,7 +12060,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The coli bacteria got incubated at 25 °C for about 48 H.
 - D. escherichia Coli (e. coli) was incubated at 25 degrees for 48 h.
 
-**Q1387.** A news headline reads “Coffee cures cancer”. The study found that cells in a dish grew more slowly in a coffee extract. What is the main problem with the headline?
+**Q1467.** A news headline reads “Coffee cures cancer”. The study found that cells in a dish grew more slowly in a coffee extract. What is the main problem with the headline?
 <!-- id: vce-bio34-bioethics-and-science-communication-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -11457,43 +12069,43 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. It describes an experiment that should have been a literature review
 - D. It uses the word “cancer”, which is not an accepted scientific term
 
-**Q1388.** A gene drive could remove a species of disease-carrying mosquito from a region. Use a consequences-based approach to discuss whether it should be released. (4 marks)
+**Q1468.** A gene drive could remove a species of disease-carrying mosquito from a region. Use a consequences-based approach to discuss whether it should be released. (4 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-10 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1389.** Distinguish between beneficence and non-maleficence, using a trial of a new cancer drug as your example. (2 marks)
+**Q1469.** Distinguish between beneficence and non-maleficence, using a trial of a new cancer drug as your example. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1390.** State two features of a scientific poster that help a reader understand an investigation quickly, and explain how each one helps. (2 marks)
+**Q1470.** State two features of a scientific poster that help a reader understand an investigation quickly, and explain how each one helps. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-12 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1391.** Explain why sources must be acknowledged in a scientific poster. (2 marks)
+**Q1471.** Explain why sources must be acknowledged in a scientific poster. (2 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-13 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1392.** A company funds a study that finds its own probiotic drink improves immunity. The study had 15 participants and no control group. Give three reasons to be cautious about this claim. (3 marks)
+**Q1472.** A company funds a study that finds its own probiotic drink improves immunity. The study had 15 participants and no control group. Give three reasons to be cautious about this claim. (3 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-14 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1393.** Identify one social, one economic and one legal factor that could influence whether farmers grow a genetically modified crop. (3 marks)
+**Q1473.** Identify one social, one economic and one legal factor that could influence whether farmers grow a genetically modified crop. (3 marks)
 <!-- id: vce-bio34-bioethics-and-science-communication-15 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1394.** A person says: “A caring and honest doctor would tell the patient about the risk, so that is what we should do.” Another says: “We should tell the patient because more harm will come from hiding it.” Which approaches are they using, in order?
+**Q1474.** A person says: “A caring and honest doctor would tell the patient about the risk, so that is what we should do.” Another says: “We should tell the patient because more harm will come from hiding it.” Which approaches are they using, in order?
 <!-- id: vce-bio34-bioethics-and-science-communication-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11507,7 +12119,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 #### Challenge set
 
-**Q1395.** A single-base deletion occurs in a gene. Where would it most likely have the greatest effect on the protein?
+**Q1475.** A single-base deletion occurs in a gene. Where would it most likely have the greatest effect on the protein?
 <!-- id: vce-bio34-challenge-1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Translation and the genetic code*
@@ -11517,14 +12129,14 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Near the start of the coding sequence
 - D. It has the same effect anywhere
 
-**Q1396.** Explain how STR profiling and gel electrophoresis can show whether a man could be a child's biological father.
+**Q1476.** Explain how STR profiling and gel electrophoresis can show whether a man could be a child's biological father.
 <!-- id: vce-bio34-challenge-2 -->
 *Challenge question*
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: PCR and gel electrophoresis*
 
 *Written answer*
 
-**Q1397.** An inhibitor binds to an allosteric site on an enzyme. Increasing the substrate concentration will:
+**Q1477.** An inhibitor binds to an allosteric site on an enzyme. Increasing the substrate concentration will:
 <!-- id: vce-bio34-challenge-3 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Factors affecting enzymes and inhibition*
@@ -11534,7 +12146,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Cause the inhibitor to break down, freeing the allosteric site again
 - D. Lower the activation energy further, partly making up for the inhibitor
 
-**Q1398.** Light intensity is very low. Increasing the carbon dioxide concentration will most likely:
+**Q1478.** Light intensity is very low. Increasing the carbon dioxide concentration will most likely:
 <!-- id: vce-bio34-challenge-4 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Photosynthesis*
@@ -11544,7 +12156,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Make little difference, because light is the limiting factor
 - D. Speed up the light-dependent stage
 
-**Q1399.** Mitochondria are isolated from cells and placed in a solution with glucose and oxygen. Almost no ATP is produced because:
+**Q1479.** Mitochondria are isolated from cells and placed in a solution with glucose and oxygen. Almost no ATP is produced because:
 <!-- id: vce-bio34-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Cellular respiration*
@@ -11554,7 +12166,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly
 - D. Mitochondria can only respire fatty acids, not carbohydrates
 
-**Q1400.** A patient receives monoclonal antibodies against a virus. This gives:
+**Q1480.** A patient receives monoclonal antibodies against a virus. This gives:
 <!-- id: vce-bio34-challenge-6 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Types of immunity and vaccination*
@@ -11564,7 +12176,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Natural passive immunity, like the antibodies passed on in breast milk
 - D. Natural active immunity, the same as recovering from the infection itself
 
-**Q1401.** An mRNA vaccine cannot change a person's DNA mainly because:
+**Q1481.** An mRNA vaccine cannot change a person's DNA mainly because:
 <!-- id: vce-bio34-challenge-7 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Types of immunity and vaccination*
@@ -11574,7 +12186,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. The mRNA is made of DNA nucleotides, which cannot pair with the bases in the cell's own genes
 - D. The vaccine is destroyed in the bloodstream before it reaches any of the body's cells
 
-**Q1402.** Influenza develops resistance to antivirals much faster than mammals evolve new traits. The main reasons are:
+**Q1482.** Influenza develops resistance to antivirals much faster than mammals evolve new traits. The main reasons are:
 <!-- id: vce-bio34-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions · Topic: Antibiotic and antiviral resistance*
@@ -11584,14 +12196,14 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 - C. Viruses reproduce sexually, which mixes their genes every generation
 - D. A very short generation time, huge population sizes and a high mutation rate
 
-**Q1403.** Explain how one base substitution could have no effect, a small effect, or a large effect on a protein.
+**Q1483.** Explain how one base substitution could have no effect, a small effect, or a large effect on a protein.
 <!-- id: vce-bio34-challenge-9 -->
 *Challenge question*
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Translation and the genetic code*
 
 *Written answer*
 
-**Q1404.** Design a controlled experiment to test how temperature affects the activity of the enzyme catalase. Identify the independent and dependent variables and two controlled variables.
+**Q1484.** Design a controlled experiment to test how temperature affects the activity of the enzyme catalase. Identify the independent and dependent variables and two controlled variables.
 <!-- id: vce-bio34-challenge-10 -->
 *Challenge question*
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Factors affecting enzymes and inhibition*
@@ -11600,7 +12212,7 @@ Anna and Ben are both unaffected, but their daughter Chloe has a rare inherited 
 
 ### Exam-style questions (mixed topics)
 
-**Q1405.** Human insulin, from gene to bacteria
+**Q1485.** Human insulin, from gene to bacteria
 <!-- id: vce-bio34-x1 -->
 *Info: Conceptual, Application · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Nucleic acid structure, Translation and the genetic code, Protein secretory pathway, Transcription and RNA processing, Enzymes for DNA manipulation, Recombinant plasmids and transformation*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11621,7 +12233,7 @@ To make human insulin in bacteria, a DNA copy of the insulin gene is made from i
 
 **f.** After transformation, the bacteria are grown on agar containing ampicillin. Explain why only some bacteria form colonies, and why growing on ampicillin does not prove that a colony contains the insulin gene. *(2 marks)*
 
-**Q1406.** A new virus: immunity, vaccines and resistance
+**Q1486.** A new virus: immunity, vaccines and resistance
 <!-- id: vce-bio34-x2 -->
 *Info: Conceptual · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Humoral immunity, Cell-mediated immunity, Types of immunity and vaccination, Antibiotic and antiviral resistance*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11642,7 +12254,7 @@ An antiviral drug blocks one of the virus's enzymes. A few years after the drug 
 
 **e.** Explain how the resistant strain became common. *(3 marks)*
 
-**Q1407.** Photosynthesis, Rubisco and a gene-edited crop
+**Q1487.** Photosynthesis, Rubisco and a gene-edited crop
 <!-- id: vce-bio34-x3 -->
 *Info: Conceptual, Recall · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Photosynthesis, Factors affecting enzymes and inhibition, C3, C4 and CAM plants, CRISPR-Cas9, Biotechnology to improve yield*
 *Multi-part question · 11 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11663,7 +12275,7 @@ Scientists use CRISPR-Cas9 to edit a gene in a crop plant so that it tolerates d
 
 **f.** Give one benefit and one concern of growing gene-edited drought-tolerant crops. *(2 marks)*
 
-**Q1408.** Birds on two islands
+**Q1488.** Birds on two islands
 <!-- id: vce-bio34-x4 -->
 *Info: Conceptual, Calculation · 9 marks · about 12 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Speciation, Mutations, gene flow and genetic drift, Evidence of relatedness and phylogenetic trees, Fossil record and dating*
 *Multi-part question · 9 marks · Original question in the style of the VCE Biology exam, Section B*
@@ -11686,7 +12298,7 @@ The DNA sequence of one gene was compared in three bird species. The number of d
 
 **d.** A fossil bird is found in a rock layer between two layers of volcanic ash dated at 2.4 and 2.1 million years old. Estimate the fossil's age and name the dating methods used. *(2 marks)*
 
-**Q1409.** Challenge: insulin from bacteria
+**Q1489.** Challenge: insulin from bacteria
 <!-- id: vce-bio34-cx1 -->
 *Challenge question*
 *Info: Conceptual, Calculation · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Transcription and RNA processing, Enzymes for DNA manipulation, PCR and gel electrophoresis, Recombinant plasmids and transformation, Protein secretory pathway*
@@ -11706,7 +12318,7 @@ The plasmid has an ampicillin-resistance gene and a lacZ gene containing the ins
 
 **e.** In a beta cell, insulin passes through the rough endoplasmic reticulum and the Golgi apparatus. Describe the role of each, and explain why bacteria may need extra steps to make active insulin. *(2 marks)*
 
-**Q1410.** Challenge: responding to a new virus
+**Q1490.** Challenge: responding to a new virus
 <!-- id: vce-bio34-cx2 -->
 *Challenge question*
 *Info: Conceptual, Recall, Calculation · 12 marks · about 15 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Pathogens and physical and chemical barriers, Cell-mediated immunity, Humoral immunity, Natural selection and selective breeding, Types of immunity and vaccination, Emerging diseases and immunotherapy*

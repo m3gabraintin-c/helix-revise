@@ -550,32 +550,32 @@ VCE Biology Study Design, accredited from 2022. Source: https://www.vcaa.vic.edu
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | nucleic acids as information molecules: DNA structure, mRNA, rRNA and tRNA, nucleotides | `vce-bio34-nucleic-acid-structure` | 9 |
-| U3A1-K2 | the genetic code (universal, triplet, degenerate) and gene expression: transcription, RNA processing, translation | `vce-bio34-transcription-and-rna-processing`, `vce-bio34-translation-and-the-genetic-code` | 18 |
-| U3A1-K3 | structure of genes: exons, introns, promoter and operator regions | `vce-bio34-transcription-and-rna-processing`, `vce-bio34-gene-regulation-and-the-trp-operon` | 18 |
-| U3A1-K4 | prokaryotic gene regulation: the trp operon | `vce-bio34-gene-regulation-and-the-trp-operon` | 9 |
-| U3A1-K5 | amino acids and the levels of protein structure | `vce-bio34-protein-structure-and-the-proteome` | 9 |
-| U3A1-K6 | proteins as a diverse group; the proteome; enzymes as catalysts | `vce-bio34-protein-structure-and-the-proteome` | 9 |
-| U3A1-K7 | rough endoplasmic reticulum, Golgi apparatus and vesicles in protein secretion | `vce-bio34-protein-secretory-pathway` | 9 |
-| U3A1-K8 | enzymes used to manipulate DNA: polymerase, ligase, endonucleases | `vce-bio34-enzymes-for-dna-manipulation` | 9 |
-| U3A1-K9 | CRISPR-Cas9 in bacteria and as a gene-editing tool | `vce-bio34-crispr-cas9` | 9 |
-| U3A1-K10 | PCR, gel electrophoresis and DNA profiling | `vce-bio34-pcr-and-gel-electrophoresis` | 9 |
-| U3A1-K11 | recombinant plasmids as vectors, including to make human insulin | `vce-bio34-recombinant-plasmids-and-transformation` | 9 |
-| U3A1-K12 | genetically modified and transgenic organisms in agriculture | `vce-bio34-gmos-and-transgenic-organisms-in-agriculture` | 9 |
+| U3A1-K1 | nucleic acids as information molecules: DNA structure, mRNA, rRNA and tRNA, nucleotides | `vce-bio34-nucleic-acid-structure` | 16 |
+| U3A1-K2 | the genetic code (universal, triplet, degenerate) and gene expression: transcription, RNA processing, translation | `vce-bio34-transcription-and-rna-processing`, `vce-bio34-translation-and-the-genetic-code` | 33 |
+| U3A1-K3 | structure of genes: exons, introns, promoter and operator regions | `vce-bio34-transcription-and-rna-processing`, `vce-bio34-gene-regulation-and-the-trp-operon` | 29 |
+| U3A1-K4 | prokaryotic gene regulation: the trp operon | `vce-bio34-gene-regulation-and-the-trp-operon` | 13 |
+| U3A1-K5 | amino acids and the levels of protein structure | `vce-bio34-protein-structure-and-the-proteome` | 15 |
+| U3A1-K6 | proteins as a diverse group; the proteome; enzymes as catalysts | `vce-bio34-protein-structure-and-the-proteome` | 15 |
+| U3A1-K7 | rough endoplasmic reticulum, Golgi apparatus and vesicles in protein secretion | `vce-bio34-protein-secretory-pathway` | 15 |
+| U3A1-K8 | enzymes used to manipulate DNA: polymerase, ligase, endonucleases | `vce-bio34-enzymes-for-dna-manipulation` | 13 |
+| U3A1-K9 | CRISPR-Cas9 in bacteria and as a gene-editing tool | `vce-bio34-crispr-cas9` | 14 |
+| U3A1-K10 | PCR, gel electrophoresis and DNA profiling | `vce-bio34-pcr-and-gel-electrophoresis` | 13 |
+| U3A1-K11 | recombinant plasmids as vectors, including to make human insulin | `vce-bio34-recombinant-plasmids-and-transformation` | 14 |
+| U3A1-K12 | genetically modified and transgenic organisms in agriculture | `vce-bio34-gmos-and-transgenic-organisms-in-agriculture` | 12 |
 
 ### U3A2: How are biochemical pathways regulated?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | general structure of the biochemical pathways of photosynthesis and respiration | `vce-bio34-enzymes-and-coenzymes`, `vce-bio34-photosynthesis`, `vce-bio34-cellular-respiration` | 30 |
-| U3A2-K2 | enzymes and coenzymes in pathways | `vce-bio34-enzymes-and-coenzymes` | 9 |
-| U3A2-K3 | effect of temperature, pH, concentration and inhibitors on enzymes | `vce-bio34-factors-affecting-enzymes-and-inhibition` | 9 |
-| U3A2-K4 | inputs, outputs and locations of the light-dependent and light-independent stages in C3 plants | `vce-bio34-photosynthesis` | 9 |
-| U3A2-K5 | Rubisco, and how C3, C4 and CAM plants differ | `vce-bio34-c3-c4-and-cam-plants` | 9 |
-| U3A2-K6 | factors affecting the rate of photosynthesis: light, water, temperature and carbon dioxide | `vce-bio34-photosynthesis` | 9 |
-| U3A2-K7 | inputs, outputs, locations and ATP yield of glycolysis, the Krebs cycle and the electron transport chain | `vce-bio34-cellular-respiration` | 12 |
+| U3A2-K1 | general structure of the biochemical pathways of photosynthesis and respiration | `vce-bio34-enzymes-and-coenzymes`, `vce-bio34-photosynthesis`, `vce-bio34-cellular-respiration` | 41 |
+| U3A2-K2 | enzymes and coenzymes in pathways | `vce-bio34-enzymes-and-coenzymes` | 12 |
+| U3A2-K3 | effect of temperature, pH, concentration and inhibitors on enzymes | `vce-bio34-factors-affecting-enzymes-and-inhibition` | 14 |
+| U3A2-K4 | inputs, outputs and locations of the light-dependent and light-independent stages in C3 plants | `vce-bio34-photosynthesis` | 14 |
+| U3A2-K5 | Rubisco, and how C3, C4 and CAM plants differ | `vce-bio34-c3-c4-and-cam-plants` | 14 |
+| U3A2-K6 | factors affecting the rate of photosynthesis: light, water, temperature and carbon dioxide | `vce-bio34-photosynthesis` | 14 |
+| U3A2-K7 | inputs, outputs, locations and ATP yield of glycolysis, the Krebs cycle and the electron transport chain | `vce-bio34-cellular-respiration` | 15 |
 | U3A2-K8 | anaerobic fermentation in animals and yeasts | `vce-bio34-anaerobic-respiration-and-fermentation` | 9 |
-| U3A2-K9 | factors affecting the rate of cellular respiration: temperature, glucose and oxygen | `vce-bio34-cellular-respiration` | 12 |
+| U3A2-K9 | factors affecting the rate of cellular respiration: temperature, glucose and oxygen | `vce-bio34-cellular-respiration` | 15 |
 | U3A2-K10 | CRISPR-Cas9 to improve photosynthetic efficiency and crop yield | `vce-bio34-biotechnology-to-improve-yield` | 9 |
 | U3A2-K11 | anaerobic fermentation of biomass for biofuel | `vce-bio34-anaerobic-respiration-and-fermentation`, `vce-bio34-biotechnology-to-improve-yield` | 18 |
 
