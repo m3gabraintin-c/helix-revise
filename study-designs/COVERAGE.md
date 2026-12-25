@@ -1618,25 +1618,25 @@ VCE Psychology Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | the central and peripheral nervous systems; conscious and unconscious responses, including spinal reflexes | `vce-psych34-divisions-of-the-nervous-system`, `vce-psych34-conscious-and-unconscious-responses` | 18 |
-| U3A1-K2 | neurotransmitters (glutamate, GABA) and neuromodulators (dopamine, serotonin) | `vce-psych34-neurotransmitters-and-neuromodulators` | 9 |
-| U3A1-K3 | synaptic plasticity: long-term potentiation and depression; sprouting, rerouting and pruning | `vce-psych34-synaptic-plasticity-and-long-term-potentiation` | 12 |
-| U3A1-K4 | stressors and acute and chronic stress: fight-flight-freeze and cortisol | `vce-psych34-stress-responses-and-the-gas` | 10 |
-| U3A1-K5 | the gut–brain axis | `vce-psych34-gut-brain-axis` | 9 |
-| U3A1-K6 | the general adaptation syndrome: alarm reaction (shock, countershock), resistance, exhaustion | `vce-psych34-stress-responses-and-the-gas` | 10 |
-| U3A1-K7 | the Transactional Model of Stress and Coping: primary and secondary appraisal | `vce-psych34-transactional-model-of-stress-and-coping` | 9 |
-| U3A1-K8 | approach and avoidance strategies, context-specific effectiveness and coping flexibility | `vce-psych34-coping-strategies-and-flexibility` | 9 |
+| U3A1-K1 | the central and peripheral nervous systems; conscious and unconscious responses, including spinal reflexes | `vce-psych34-divisions-of-the-nervous-system`, `vce-psych34-conscious-and-unconscious-responses` | 27 |
+| U3A1-K2 | neurotransmitters (glutamate, GABA) and neuromodulators (dopamine, serotonin) | `vce-psych34-neurotransmitters-and-neuromodulators` | 13 |
+| U3A1-K3 | synaptic plasticity: long-term potentiation and depression; sprouting, rerouting and pruning | `vce-psych34-synaptic-plasticity-and-long-term-potentiation` | 14 |
+| U3A1-K4 | stressors and acute and chronic stress: fight-flight-freeze and cortisol | `vce-psych34-stress-responses-and-the-gas` | 14 |
+| U3A1-K5 | the gut–brain axis | `vce-psych34-gut-brain-axis` | 13 |
+| U3A1-K6 | the general adaptation syndrome: alarm reaction (shock, countershock), resistance, exhaustion | `vce-psych34-stress-responses-and-the-gas` | 14 |
+| U3A1-K7 | the Transactional Model of Stress and Coping: primary and secondary appraisal | `vce-psych34-transactional-model-of-stress-and-coping` | 13 |
+| U3A1-K8 | approach and avoidance strategies, context-specific effectiveness and coping flexibility | `vce-psych34-coping-strategies-and-flexibility` | 12 |
 
 ### U3A2: How do people learn and remember?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | classical and operant conditioning as three-phase models | `vce-psych34-classical-conditioning`, `vce-psych34-operant-conditioning` | 18 |
-| U3A2-K2 | observational learning | `vce-psych34-observational-learning` | 9 |
-| U3A2-K3 | Aboriginal and Torres Strait Islander ways of knowing: learning as a multimodal system patterned on Country | `vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning` | 9 |
-| U3A2-K4 | the Atkinson-Shiffrin multi-store model | `vce-psych34-atkinson-shiffrin-multi-store-model`, `vce-psych34-explicit-and-implicit-memory` | 18 |
-| U3A2-K5 | brain regions in explicit and implicit memory: hippocampus, amygdala, neocortex, basal ganglia, cerebellum | `vce-psych34-explicit-and-implicit-memory`, `vce-psych34-brain-regions-in-memory` | 19 |
-| U3A2-K6 | episodic and semantic memory in autobiographical events and imagined futures; evidence from Alzheimer’s disease and aphantasia | `vce-psych34-autobiographical-memory-and-aphantasia`, `vce-psych34-alzheimers-disease` | 22 |
+| U3A2-K1 | classical and operant conditioning as three-phase models | `vce-psych34-classical-conditioning`, `vce-psych34-operant-conditioning` | 26 |
+| U3A2-K2 | observational learning | `vce-psych34-observational-learning` | 14 |
+| U3A2-K3 | Aboriginal and Torres Strait Islander ways of knowing: learning as a multimodal system patterned on Country | `vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning` | 13 |
+| U3A2-K4 | the Atkinson-Shiffrin multi-store model | `vce-psych34-atkinson-shiffrin-multi-store-model`, `vce-psych34-explicit-and-implicit-memory` | 29 |
+| U3A2-K5 | brain regions in explicit and implicit memory: hippocampus, amygdala, neocortex, basal ganglia, cerebellum | `vce-psych34-explicit-and-implicit-memory`, `vce-psych34-brain-regions-in-memory` | 25 |
+| U3A2-K6 | episodic and semantic memory in autobiographical events and imagined futures; evidence from Alzheimer’s disease and aphantasia | `vce-psych34-autobiographical-memory-and-aphantasia`, `vce-psych34-alzheimers-disease` | 27 |
 | U3A2-K7 | mnemonics: acronyms, acrostics, the method of loci, and sung narrative such as Songlines in oral cultures | `vce-psych34-mnemonics` | 9 |
 
 ### U4A1: How does sleep affect mental processes and behaviour?
