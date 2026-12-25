@@ -1,70 +1,6 @@
 [
  {
   "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d1",
-  "type": "mcq",
-  "prompt": "Which structure carries sensory information up to the brain and motor commands down from the brain to the rest of the body?",
-  "options": [
-   "The spinal cord",
-   "The cerebellum",
-   "The corpus callosum",
-   "The thalamus"
-  ],
-  "answer_index": 0,
-  "explanation": "The spinal cord is the main pathway linking the brain with the body: sensory (afferent) neurons bring information in and motor (efferent) neurons carry commands out. The cerebellum coordinates movement, the corpus callosum connects the two hemispheres and the thalamus relays sensory information within the brain, so none of these links the brain to the whole body.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d2",
-  "type": "mcq",
-  "prompt": "What is the main difference between the somatic nervous system and the autonomic nervous system?",
-  "options": [
-   "The somatic nervous system controls involuntary movement of internal organs, while the autonomic nervous system controls voluntary movement of skeletal muscles.",
-   "The somatic nervous system carries messages for voluntary movement of skeletal muscles, while the autonomic nervous system controls involuntary activities of smooth muscle, cardiac muscle and glands.",
-   "The somatic nervous system is part of the central nervous system, while the autonomic nervous system is part of the peripheral nervous system.",
-   "Both control voluntary movement, but the somatic nervous system only supplies the arms and legs."
-  ],
-  "answer_index": 1,
-  "explanation": "The somatic division carries sensory information to the CNS and motor commands to skeletal muscles for voluntary movement, while the autonomic division regulates involuntary functions such as heart rate, digestion and gland secretion. Both divisions belong to the peripheral nervous system, and the somatic division supplies the whole body rather than just the limbs.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d3",
-  "type": "mcq",
-  "prompt": "After finishing a stressful exam, Mei notices that her breathing slows, her heart rate drops and her mouth waters when she smells her lunch. Which part of the nervous system is most active in these changes?",
-  "options": [
-   "Sympathetic nervous system",
-   "Somatic nervous system",
-   "Parasympathetic nervous system",
-   "Central nervous system only"
-  ],
-  "answer_index": 2,
-  "explanation": "The parasympathetic nervous system calms the body after a stressor and promotes maintenance activities such as slowed heart rate, slower breathing and increased digestion. The sympathetic system does the opposite (it speeds the heart and inhibits digestion), the somatic system controls skeletal muscles, and the changes are autonomic rather than directly controlled by the CNS alone.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d4",
-  "type": "mcq",
-  "prompt": "Neurons that carry commands from the central nervous system out to muscles and glands are called",
-  "options": [
-   "interneurons",
-   "afferent neurons",
-   "glial cells",
-   "efferent neurons"
-  ],
-  "answer_index": 3,
-  "explanation": "Efferent (motor) neurons carry signals away from the CNS to effectors such as muscles and glands. Afferent neurons carry signals towards the CNS, interneurons relay information within the CNS, and glial cells support and protect neurons rather than transmitting commands.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
   "id": "vce-psych34-d5",
   "type": "mcq",
   "prompt": "Which statement about the peripheral nervous system is correct?",
@@ -77,33 +13,8 @@
   "answer_index": 0,
   "explanation": "The peripheral nervous system is all the neural tissue outside the brain and spinal cord, including sensory and motor pathways that connect the CNS with limbs, organs and glands. The brain and spinal cord form the central nervous system, and the peripheral system includes both afferent and efferent neurons rather than motor neurons alone.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d6",
-  "type": "mcq",
-  "prompt": "Which of the following is controlled by the autonomic nervous system?",
-  "options": [
-   "Kicking a football",
-   "The widening of the pupils in a dim room",
-   "Writing your name",
-   "Deciding what to wear"
-  ],
-  "answer_index": 1,
-  "explanation": "Pupil size is adjusted by the involuntary smooth muscle of the iris, which receives autonomic nerve supply. Kicking, writing and choosing clothes are voluntary actions controlled by the somatic nervous system and involving conscious decisions.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d7",
-  "type": "written",
-  "prompt": "Name the two divisions of the peripheral nervous system and state the general role of each. (2 marks)",
-  "model_answer": "The somatic nervous system carries sensory information to the CNS and motor commands to skeletal muscles for voluntary movement. The autonomic nervous system controls involuntary functions of internal organs and glands, such as heart rate, digestion and pupil size, through the sympathetic and parasympathetic branches.",
-  "explanation": "One mark for naming the somatic and autonomic divisions with a correct role each; accept the sympathetic and parasympathetic branches as part of the autonomic description.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-div-6: what the peripheral nervous system is."
  },
  {
   "slug": "vce-psych34-divisions-of-the-nervous-system",
@@ -113,17 +24,8 @@
   "model_answer": "The parasympathetic nervous system counteracts the effects of the sympathetic nervous system once the threat has passed, restoring homeostasis. For example, it slows the heart rate and breathing, and it stimulates digestion and salivation, opposite to the effects of the sympathetic branch.",
   "explanation": "One mark for the general role of restoring calm or homeostasis, and one for two correct examples such as slower heart rate, slower breathing or increased digestion.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-divisions-of-the-nervous-system",
-  "id": "vce-psych34-d9",
-  "type": "written",
-  "prompt": "A person suffers an injury that cuts the spinal cord halfway down the back. State the part of the nervous system that is damaged and explain one function that may be lost below the injury. (2 marks)",
-  "model_answer": "The central nervous system is damaged, because the spinal cord is part of it. Below the injury, nerve pathways between the brain and the body are cut, so the person may lose voluntary movement of the legs (somatic control) and may also lose sensation, because sensory information from the lower body cannot reach the brain.",
-  "explanation": "One mark for identifying the CNS/spinal cord, and one for a correct lost function such as voluntary movement or sensation below the injury.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-div-7: how the parasympathetic system reverses arousal."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -139,7 +41,8 @@
   "answer_index": 2,
   "explanation": "A conscious response involves awareness of the stimulus and a voluntary decision, which requires processing in the brain, while an unconscious response is automatic and occurs without deliberate thought. Conscious responses are generally slower, both types can produce movement, and conscious processing occurs in the brain rather than the spinal cord.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-7: conscious and unconscious responses compared."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -155,7 +58,8 @@
   "answer_index": 3,
   "explanation": "A reflex arc through the spinal cord is short, so the response (such as pulling a hand away from a hot object) is very fast and limits damage. The brain does still receive the information shortly afterwards and the person becomes aware of the pain, which rules out options that say the brain cannot process the signal or that the signal never reaches it.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-4: why a fast spinal reflex protects the body."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -171,7 +75,8 @@
   "answer_index": 0,
   "explanation": "In a spinal reflex, receptors detect the stimulus, an afferent (sensory) neuron carries the signal to the spinal cord, an interneuron relays it to an efferent (motor) neuron, and the efferent neuron stimulates an effector such as a muscle. The brain is not part of the reflex arc itself, and the sensory neuron must come before the interneuron and motor neuron.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-3: the order of neurons in a spinal reflex."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -187,23 +92,8 @@
   "answer_index": 1,
   "explanation": "The withdrawal happened automatically through a reflex arc in the spinal cord before the brain processed the pain, so it is an unconscious response. It was not decided or planned by Jess, and learning is not needed for this reflex because it is innate.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-conscious-and-unconscious-responses",
-  "id": "vce-psych34-d14",
-  "type": "mcq",
-  "prompt": "Which of the following is the best example of a conscious response?",
-  "options": [
-   "The pupil of the eye constricting in bright sunlight",
-   "The knee jerking when tapped with a reflex hammer",
-   "Choosing to take an umbrella after looking at dark clouds",
-   "Salivating when food is placed in the mouth"
-  ],
-  "answer_index": 2,
-  "explanation": "Deciding to take an umbrella involves awareness, thought about the weather and a voluntary choice, so it is a conscious response processed by the brain. Pupil constriction, the knee-jerk reflex and salivation to food in the mouth all happen automatically without deliberate thought, so they are unconscious responses.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-cu-c1: the same hot pan scenario."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -219,7 +109,8 @@
   "answer_index": 3,
   "explanation": "Automatic means the response happens without conscious awareness or a voluntary decision, which is the defining feature of an unconscious response. Many unconscious responses such as reflexes are innate rather than learned, they often involve the spinal cord, and they are faster than conscious responses.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-6: why reflexes happen without awareness."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -229,7 +120,8 @@
   "model_answer": "In a reflex, the sensory neuron passes the signal to an interneuron in the spinal cord, which activates the motor neuron directly, so the pathway is short and there are few synapses to cross. A conscious response needs the signal to travel up to the brain, be processed with awareness and a decision made, then travel back down, which takes more time.",
   "explanation": "One mark for the short reflex pathway through the spinal cord, and one for the longer pathway and processing time required for a conscious response in the brain.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-7: why unconscious responses are faster."
  },
  {
   "slug": "vce-psych34-conscious-and-unconscious-responses",
@@ -239,17 +131,8 @@
   "model_answer": "Conscious response example: deciding to answer a question in class, which involves the brain because the information is processed with awareness and a voluntary decision is made. Unconscious response example: blinking when an insect flies towards the eye, which is an automatic reflex; the reflex arc is completed in the spinal cord or brainstem without conscious thought, and the brain only becomes aware of the stimulus afterwards.",
   "explanation": "One mark for a valid example of each type, and one for explaining that the conscious response involves brain processing with awareness while the reflex occurs automatically with awareness coming later.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-conscious-and-unconscious-responses",
-  "id": "vce-psych34-d18",
-  "type": "written",
-  "prompt": "Describe the role of the interneuron in a spinal reflex. (2 marks)",
-  "model_answer": "The interneuron is a small neuron inside the spinal cord that receives the signal from the afferent (sensory) neuron and passes it to the efferent (motor) neuron. It allows the sensory signal to be relayed quickly to the motor pathway without going to the brain, and it can also send a signal up to the brain so the person becomes aware of the stimulus.",
-  "explanation": "One mark for the interneuron relaying the signal from the sensory to the motor neuron inside the spinal cord, and one for linking this to the rapid reflex response or the later message to the brain.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-con-7: one example of each response and the role of the brain."
  },
  {
   "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
@@ -265,7 +148,8 @@
   "answer_index": 0,
   "explanation": "Neurotransmitters are the chemical messengers of the nervous system that relay signals across a synapse. Hormones travel in the blood to distant targets, enzymes are biological catalysts and antibodies are part of the immune system, so none of these is released across a synapse for neural signalling.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ntm-4: neurotransmitters cross the synaptic gap and bind to receptors."
  },
  {
   "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
@@ -281,7 +165,8 @@
   "answer_index": 1,
   "explanation": "GABA (gamma-aminobutyric acid) reduces the likelihood that the postsynaptic neuron will fire, so it is the main inhibitory neurotransmitter in the brain. Glutamate is the main excitatory neurotransmitter, dopamine acts as a neuromodulator, and adrenaline is mainly a hormone of the sympathetic stress response.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ntm-2: GABA is the main inhibitory neurotransmitter."
  },
  {
   "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
@@ -297,23 +182,8 @@
   "answer_index": 2,
   "explanation": "Removing the neurotransmitter from the synaptic gap ends the signal, so the postsynaptic neuron is not kept stimulated and can respond to the next signal accurately. It does not reverse the action potential, turn neurotransmitters into hormones, or permanently stop the postsynaptic neuron from firing.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
-  "id": "vce-psych34-d22",
-  "type": "mcq",
-  "prompt": "What happens during reuptake at a synapse?",
-  "options": [
-   "The neurotransmitter is absorbed by the myelin sheath.",
-   "Enzymes in the synaptic gap build new neurotransmitters from water.",
-   "The postsynaptic neuron sends the neurotransmitter back across the gap using a pump.",
-   "The neurotransmitter is taken back up into the presynaptic neuron to be recycled or broken down."
-  ],
-  "answer_index": 3,
-  "explanation": "In reuptake, transporter proteins in the presynaptic membrane carry the neurotransmitter back into the terminal, where it is recycled into vesicles or broken down by enzymes such as monoamine oxidase. The myelin sheath insulates axons rather than absorbing neurotransmitters, and reuptake happens at the presynaptic side, not by the postsynaptic neuron.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats draft vce-psych34-d26, a written question on the same point that was added."
  },
  {
   "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
@@ -329,23 +199,8 @@
   "answer_index": 0,
   "explanation": "Neuromodulators (such as dopamine and serotonin) adjust how strongly neurotransmitters act on neurons, often across many synapses and over longer time spans, rather than simply switching the neuron on or off. They are not blood-borne hormones, they are released by neurons such as those in the brainstem, and they can either increase or decrease neural activity.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
-  "id": "vce-psych34-d24",
-  "type": "mcq",
-  "prompt": "A drug increases the amount of dopamine released into synapses in a reward pathway of the brain. What is the most likely effect on the postsynaptic neurons?",
-  "options": [
-   "They are less likely to be stimulated by dopamine.",
-   "They will be more strongly stimulated by dopamine, increasing activity in the reward pathway.",
-   "Dopamine will be converted into GABA inside the postsynaptic neuron.",
-   "The presynaptic neuron will stop releasing all neurotransmitters."
-  ],
-  "answer_index": 1,
-  "explanation": "More dopamine in the synaptic gap means more dopamine molecules bind to postsynaptic receptors, so the reward pathway is stimulated more strongly. The drug does not reduce dopamine's effect, convert it into GABA, or halt release of other neurotransmitters.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ntm-3: how neuromodulators differ from neurotransmitters."
  },
  {
   "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
@@ -355,27 +210,8 @@
   "model_answer": "An excitatory neurotransmitter such as glutamate binds to receptors on the postsynaptic neuron and makes it more likely to fire an action potential (it excites the neuron). An inhibitory neurotransmitter such as GABA makes the postsynaptic neuron less likely to fire, reducing neural activity.",
   "explanation": "One mark for the effect of an excitatory neurotransmitter (increases likelihood of firing) with or without an example, and one for the opposite effect of an inhibitory neurotransmitter.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
-  "id": "vce-psych34-d26",
-  "type": "written",
-  "prompt": "Describe two ways a neurotransmitter is removed from the synaptic gap after it has acted, and explain why removal is needed. (3 marks)",
-  "model_answer": "The neurotransmitter may be broken down by enzymes in the synaptic gap (for example, acetylcholine broken down by acetylcholinesterase), or taken back into the presynaptic neuron by reuptake, and it may also diffuse away. Removal is needed so that the postsynaptic neuron is not continuously stimulated, which keeps signalling precise and allows the neuron to respond to new signals.",
-  "explanation": "One mark for each of two removal methods, and one for explaining that removal prevents continuous stimulation and keeps the signal controlled.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-neurotransmitters-and-neuromodulators",
-  "id": "vce-psych34-d27",
-  "type": "written",
-  "prompt": "Explain why a drug that has a similar shape to a neurotransmitter can affect how neurons communicate. (2 marks)",
-  "model_answer": "A drug with a shape similar to a neurotransmitter can bind to the complementary receptor sites on the postsynaptic neuron, mimicking the neurotransmitter and either activating the receptor (acting as an agonist) or blocking the real neurotransmitter from binding (acting as an antagonist). This changes the likelihood that the postsynaptic neuron will fire, altering neural transmission.",
-  "explanation": "One mark for the drug binding to receptor sites because of its complementary shape, and one for explaining the resulting effect (mimicking or blocking the neurotransmitter and changing the postsynaptic response).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ntm-6: excitatory and inhibitory neurotransmitters compared."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -391,23 +227,8 @@
   "answer_index": 2,
   "explanation": "LTP is a long-lasting increase in synaptic strength that follows repeated high-frequency stimulation of a pathway, and it is considered a key cellular basis of learning and memory. It strengthens connections rather than destroying neurons, removing myelin or blocking release.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
-  "id": "vce-psych34-d29",
-  "type": "mcq",
-  "prompt": "Which change at a synapse would be expected after long-term potentiation?",
-  "options": [
-   "Fewer receptor sites on the postsynaptic neuron",
-   "A reduced amount of glutamate released by the presynaptic neuron",
-   "Complete breakdown of the synaptic gap",
-   "More receptor sites on the postsynaptic neuron and greater release of neurotransmitter from the presynaptic neuron"
-  ],
-  "answer_index": 3,
-  "explanation": "After LTP, the synapse becomes more sensitive and transmits signals more strongly: more glutamate receptors are inserted into the postsynaptic membrane and the presynaptic neuron releases more neurotransmitter. Fewer receptors or less release would weaken the synapse (long-term depression), and the gap does not break down.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-2: the definition of long-term potentiation."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -423,7 +244,8 @@
   "answer_index": 0,
   "explanation": "Repeated activation of the same pathway by practice strengthens its synapses through LTP, so later activation is easier and recall improves. Memories are not stored in muscles, neurons are not routinely replaced each night, and weakening the synapses would make recall harder, not easier.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-5: LTP explains why practised vocabulary is easier to recall."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -439,7 +261,8 @@
   "answer_index": 1,
   "explanation": "LTD is the opposite of LTP: repeated low-frequency stimulation leads to a long-lasting decrease in synaptic strength, with fewer receptors on the postsynaptic neuron, which helps refine circuits by weakening unused connections. Increased release, increased receptors and new myelin would all strengthen transmission, so they do not describe LTD.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-4: what long-term depression does to a synapse."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -455,7 +278,8 @@
   "answer_index": 2,
   "explanation": "Plasticity means the ability to change; LTP is the activity-dependent, long-lasting strengthening of a synapse, so it is an example of synaptic plasticity. LTP is not a brief millisecond effect, has nothing to do with the skull and does not simply remove synapses.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-1: plasticity is a change in synaptic strength with activity."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -471,7 +295,8 @@
   "answer_index": 3,
   "explanation": "Repeated stimulation causes glutamate to bind to postsynaptic receptors (including NMDA receptors), which leads to the insertion of more receptors into the postsynaptic membrane and a stronger response afterwards. The other orders reverse cause and effect, and glutamate acts in the synapse, not the bloodstream.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-7: how glutamate leads to LTP."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -481,7 +306,8 @@
   "model_answer": "Repeated practice activates the same neural pathways again and again, and this repeated stimulation produces long-term potentiation, which strengthens the synapses along those pathways. Because transmission is stronger and more efficient, the neurons are more easily activated together, so the skill becomes easier and more automatic to perform.",
   "explanation": "One mark for repeated activation of the same pathway producing LTP, and one for the strengthening making transmission more efficient so the skill is easier.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-6: how LTP makes learned behaviour easier."
  },
  {
   "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
@@ -491,49 +317,8 @@
   "model_answer": "Both are forms of synaptic plasticity that change the strength of a synapse in response to activity over a long period. LTP results from repeated strong stimulation and makes a synapse stronger (more receptors, stronger transmission), while LTD results from low-frequency stimulation and makes a synapse weaker, reducing transmission, which can help the brain discard unused pathways.",
   "explanation": "One mark for the opposite direction of change in strength (LTP strengthens, LTD weakens), and one for correct examples or consequences of each.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-synaptic-plasticity-and-long-term-potentiation",
-  "id": "vce-psych34-d36",
-  "type": "written",
-  "prompt": "A student revises a topic only once, in one long session, and does not return to it. Explain why the same learning is likely to be weaker than when the student revises it repeatedly over several days. (2 marks)",
-  "model_answer": "Repeatedly reactivating the memory over several days provides repeated stimulation of the same neural pathway, which leads to long-term potentiation and strengthens the synaptic connections. A single session gives only brief activation, so the synapses are not strengthened to the same extent and the connections weaken when they are not used (long-term depression or forgetting).",
-  "explanation": "One mark for repeated activation strengthening the pathway through LTP, and one for a single session not providing sufficient or continued strengthening.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-stress-responses-and-the-gas",
-  "id": "vce-psych34-d37",
-  "type": "mcq",
-  "prompt": "What is a stressor?",
-  "options": [
-   "An internal or external event or situation that is perceived as demanding or threatening and triggers a stress response",
-   "A physiological reaction such as a raised heart rate",
-   "A craving for a particular food",
-   "A neurotransmitter released during exercise"
-  ],
-  "answer_index": 0,
-  "explanation": "A stressor is the internal or external stimulus (such as an exam, a noise or a worrying thought) that is perceived as a threat or challenge. A raised heart rate is part of the stress response itself, not the stressor, and the other options do not describe a stimulus.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-stress-responses-and-the-gas",
-  "id": "vce-psych34-d38",
-  "type": "mcq",
-  "prompt": "Which sequence correctly describes the three stages of Selye's general adaptation syndrome?",
-  "options": [
-   "Resistance, alarm reaction, exhaustion",
-   "Alarm reaction, resistance, exhaustion",
-   "Exhaustion, alarm reaction, resistance",
-   "Alarm reaction, exhaustion, resistance"
-  ],
-  "answer_index": 1,
-  "explanation": "When a stressor is first met, the body enters the alarm reaction (the fight-flight-freeze response and initial shock), then copes while the stressor continues in the resistance stage, and finally enters exhaustion if the stressor persists and resources are depleted. The other orders misplace the stages, for example putting exhaustion before resistance.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-ltp-8: LTP and LTD compared."
  },
  {
   "slug": "vce-psych34-stress-responses-and-the-gas",
@@ -549,7 +334,8 @@
   "answer_index": 2,
   "explanation": "The alarm reaction involves the sympathetic adrenal-medullary pathway, which releases adrenaline and noradrenaline from the adrenal medulla, and the HPA axis, which leads to cortisol being released from the adrenal cortex. Options that swap the cortex and medulla, or name insulin, melatonin or sex hormones, are incorrect.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gas-7: which hormones the adrenal medulla and cortex release."
  },
  {
   "slug": "vce-psych34-stress-responses-and-the-gas",
@@ -565,7 +351,8 @@
   "answer_index": 3,
   "explanation": "If the stressor persists for a long time, the body's energy and hormonal resources become depleted, leaving the person tired and more susceptible to illness (Selye's diseases of adaptation). The body does not simply return to normal with no effects, the stressor is still present, and the fight-flight-freeze response belongs to the alarm stage.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gas-4: the exhaustion stage."
  },
  {
   "slug": "vce-psych34-stress-responses-and-the-gas",
@@ -581,7 +368,8 @@
   "answer_index": 0,
   "explanation": "The immediate fight-flight-freeze response is driven by the sympathetic nervous system, which stimulates the adrenal medulla to release adrenaline and noradrenaline, raising heart rate, blood flow to muscles and breathing rate within seconds. The HPA axis and cortisol act more slowly, the parasympathetic system calms the body, and the somatic system controls skeletal muscle movement.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gas-7: adrenaline acts quickly and cortisol slowly."
  },
  {
   "slug": "vce-psych34-stress-responses-and-the-gas",
@@ -591,27 +379,8 @@
   "model_answer": "The inner part of the adrenal gland, the adrenal medulla, is stimulated by the sympathetic nervous system to release adrenaline and noradrenaline, which produce the rapid fight-flight-freeze response such as increased heart rate and blood flow. The outer part, the adrenal cortex, releases cortisol via the hypothalamus-pituitary-adrenal (HPA) axis; cortisol acts more slowly, helping to maintain energy supplies such as glucose for a longer period during ongoing stress.",
   "explanation": "One mark for the adrenal medulla and adrenaline/noradrenaline, one mark for the adrenal cortex and cortisol via the HPA axis, and one for contrasting their speed of action or roles.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-stress-responses-and-the-gas",
-  "id": "vce-psych34-d43",
-  "type": "written",
-  "prompt": "Describe two physiological changes that occur during the fight-flight-freeze response and explain how each helps the person deal with a threat. (2 marks)",
-  "model_answer": "Heart rate and blood flow to skeletal muscles increase so that more oxygen and glucose reach the muscles, preparing the body for action. Breathing rate increases to take in more oxygen, and blood flow is redirected away from the digestive system and skin towards the muscles and brain; the pupils may dilate to let in more light and improve vision.",
-  "explanation": "One mark per correct change with its benefit; accept increased heart rate improving muscle blood supply, faster breathing increasing oxygen, dilated pupils improving vision, or blood diverted from digestion to muscles.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-stress-responses-and-the-gas",
-  "id": "vce-psych34-d44",
-  "type": "written",
-  "prompt": "Explain why a long-lasting stressor can damage health even after the person appears to have 'got used to it' during the resistance stage. (3 marks)",
-  "model_answer": "In the resistance stage the body keeps working hard to cope, with cortisol remaining elevated even though outwardly the person seems calm. Cortisol suppresses the immune system, raises blood sugar and blood pressure and suppresses digestion and reproduction, which is useful for a short-term threat but harmful if it continues. Over time this uses up resources, so the person enters exhaustion and becomes more vulnerable to infection and other illnesses.",
-  "explanation": "One mark for the body continuing to use resources or cortisol staying high during resistance, one for a harmful effect of sustained stress hormones (e.g. suppressed immunity), and one for finally entering exhaustion and becoming more vulnerable to illness.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gas-7: the roles of adrenaline and cortisol for 3 marks."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -627,7 +396,8 @@
   "answer_index": 1,
   "explanation": "The transactional model (Lazarus and Folkman) sees stress as a transaction between the person and the environment: an event is stressful only if it is appraised as relevant and harmful/threatening/challenging and the person judges their resources as insufficient. The event itself does not automatically cause stress, and adrenaline is part of the response rather than the appraisal.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-tmc-2: stress depends on appraisal."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -643,55 +413,8 @@
   "answer_index": 2,
   "explanation": "Secondary appraisal is about the ability to cope: the person judges whether they have the resources, strategies and support needed to manage the stressor. Deciding whether the event is irrelevant, benign-positive or stressful is primary appraisal, and heart rate is part of the physiological response rather than an appraisal.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-transactional-model-of-stress-and-coping",
-  "id": "vce-psych34-d47",
-  "type": "mcq",
-  "prompt": "According to the transactional model, which two types of stress appraisal can be made when an event is judged to be stressful?",
-  "options": [
-   "Alarm and exhaustion",
-   "Approach and avoidance",
-   "Primary and secondary resource expansion",
-   "Threat and challenge"
-  ],
-  "answer_index": 3,
-  "explanation": "When an event is appraised as stressful it may be seen as a threat (potential harm or loss) or a challenge (an opportunity to grow that the person feels able to cope with). Alarm and exhaustion are stages of the GAS, approach and avoidance are types of coping, and the other option does not name real stress appraisals.",
-  "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-transactional-model-of-stress-and-coping",
-  "id": "vce-psych34-d48",
-  "type": "mcq",
-  "prompt": "After reappraisal, a person who first saw a new job as a threat now sees it as a challenge. What does this show about the transactional model?",
-  "options": [
-   "Stress can change when appraisals change, for example as the person gains confidence or information about their ability to cope.",
-   "Appraisals are fixed and cannot change after the first judgment.",
-   "Stress is caused only by the environment and not by the person.",
-   "Secondary appraisal happens before primary appraisal."
-  ],
-  "answer_index": 0,
-  "explanation": "The transactional model is dynamic and includes reappraisal: if the person re-evaluates the job and judges that they have the resources to handle it, the same event can be experienced as a challenge rather than a threat, reducing the stress response. Appraisals are not fixed, the model emphasises the person's evaluation rather than the environment alone, and primary appraisal comes before secondary appraisal.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-transactional-model-of-stress-and-coping",
-  "id": "vce-psych34-d49",
-  "type": "mcq",
-  "prompt": "Which best describes the role of coping in the transactional model?",
-  "options": [
-   "Coping only happens after stress has completely ended.",
-   "Coping is the cognitive and behavioural effort used to manage a stressor that has been appraised as stressful.",
-   "Coping is the same as primary appraisal.",
-   "Coping is the physiological alarm reaction."
-  ],
-  "answer_index": 1,
-  "explanation": "In the transactional model, coping is the person's cognitive (thinking) and behavioural (action) efforts to manage the demands of a stressor appraised as stressful. It happens during the stressful event rather than only afterwards, and it is distinct from the appraisal process and the physiological stress response.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-tmc-4: what secondary appraisal is."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -701,7 +424,8 @@
   "model_answer": "Primary appraisal is the first judgment of the event: is it irrelevant, benign-positive or stressful (harm/loss, threat or challenge)? For example, a student appraises an upcoming test as a threat to their goal of passing. Secondary appraisal is the judgment of whether the person has the resources to cope with that stress, for example checking how much time, knowledge and help they have available to study.",
   "explanation": "One mark for describing primary appraisal with an example, one for secondary appraisal with an example, and one for making the distinction between appraising the event and appraising the ability to cope.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-tmc-6: primary and secondary appraisal compared for 3 marks."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -711,17 +435,8 @@
   "model_answer": "The exam is the same objective event, but each student appraised it differently in primary appraisal (for example one as a challenge and the other as a threat) and judged their coping resources differently in secondary appraisal. The student who believed the task was manageable and changeable chose problem-focused coping such as planning study, while the other student, seeing the stress as less controllable or feeling overwhelmed, used emotion-focused coping such as trying to relax or seek reassurance.",
   "explanation": "One mark for noting that appraisals differ between people, one for linking the appraisal to the choice of coping strategy, and one for a valid description of the two coping strategies.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-transactional-model-of-stress-and-coping",
-  "id": "vce-psych34-d52",
-  "type": "written",
-  "prompt": "Explain why the transactional model is described as 'transactional' rather than simply a stimulus or a response model. (2 marks)",
-  "model_answer": "The term transactional means the stress experience is a two-way interaction between the person and the environment: the environment presents a stressor, and the person's appraisal and coping determine whether and how stress is experienced, which in turn can change the situation. Stress is therefore not simply a stimulus (the event) or a response (the body's reaction), but a result of the transaction between them.",
-  "explanation": "One mark for stress involving interaction between person and environment, and one for explaining that appraisal and coping by the person shape the stress experience rather than the event alone.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: it depends on problem-focused and emotion-focused coping, and the design names approach and avoidance strategies."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -731,7 +446,8 @@
   "model_answer": "The person considers their resources: for example, they may have relevant experience and have practised interview questions, or have a friend who can help them prepare. Because they believe they have enough resources (time, skills, support) to meet the demands of the interview, the secondary appraisal is favourable and the stress is reduced.",
   "explanation": "One mark for naming a relevant coping resource such as experience, preparation or social support, and one for linking that resource to a favourable secondary appraisal.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-tmc-7: favourable secondary appraisal before a presentation."
  },
  {
   "slug": "vce-psych34-transactional-model-of-stress-and-coping",
@@ -741,7 +457,8 @@
   "model_answer": "Strength: it explains why the same event causes stress in some people but not others, because it takes into account individual differences in appraisal and coping. Limitation: because appraisal and coping happen inside the person, they are difficult to observe and measure directly, so the model relies on self-report and is hard to test objectively.",
   "explanation": "One mark for a valid strength such as explaining individual differences, and one for a valid limitation such as the difficulty of measuring appraisal objectively.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-tmc-8: one strength and one limitation of the model."
  },
  {
   "slug": "vce-psych34-gut-brain-axis",
@@ -757,7 +474,8 @@
   "answer_index": 2,
   "explanation": "The vagus nerve is a major nerve of the parasympathetic nervous system that runs between the brainstem and the gut, carrying signals in both directions as part of the gut-brain axis. The optic nerve carries visual information, the spinal cord links the brain to the body generally rather than the gut specifically, and the corpus callosum connects the two brain hemispheres.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gba-3: the vagus nerve carries signals both ways."
  },
  {
   "slug": "vce-psych34-gut-brain-axis",
@@ -773,7 +491,8 @@
   "answer_index": 3,
   "explanation": "The enteric nervous system is the large network of neurons in the walls of the digestive tract that regulates gut activity and can work with the vagus nerve to communicate with the brain. It is not a brain region, a hormone group or a blood vessel network.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gba-2: what the enteric nervous system is."
  },
  {
   "slug": "vce-psych34-gut-brain-axis",
@@ -789,7 +508,8 @@
   "answer_index": 0,
   "explanation": "Gut microbiota are the trillions of microorganisms, mainly bacteria, that live in the intestines and influence digestion, immune function and signalling to the brain. They are not tissue layers, hormones or nerve cells.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gba-7: what gut microbiota are."
  },
  {
   "slug": "vce-psych34-gut-brain-axis",
@@ -805,49 +525,8 @@
   "answer_index": 1,
   "explanation": "The gut-brain axis works in both directions: the brain can signal the gut via the vagus nerve, the sympathetic nervous system and the HPA axis, altering gut movement and sensitivity during stress. The stomach does not make adrenaline on its own, the gut is connected to the brain, and the enteric system is not switched off in stress.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-gut-brain-axis",
-  "id": "vce-psych34-d59",
-  "type": "mcq",
-  "prompt": "A researcher finds that mice with no gut bacteria show different anxiety-like behaviour compared with mice with normal gut bacteria. This finding suggests that",
-  "options": [
-   "anxiety is caused only by genes and has nothing to do with the body",
-   "the gut bacteria live in the brain",
-   "the gut microbiota can influence brain function and behaviour via the gut-brain axis",
-   "behaviour cannot be studied in animals"
-  ],
-  "answer_index": 2,
-  "explanation": "The difference between germ-free and normal mice supports the idea that gut microbiota send signals (through the vagus nerve, immune molecules and microbial products) that influence brain function and behaviour. The finding does not support the other options: it shows a body-brain link, the bacteria are in the gut, and animal studies are a standard method.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-gut-brain-axis",
-  "id": "vce-psych34-d60",
-  "type": "mcq",
-  "prompt": "Most of the body's serotonin is produced in the digestive tract. How does this relate to the gut-brain axis?",
-  "options": [
-   "Serotonin produced in the gut enters the bloodstream and crosses the synapse unchanged.",
-   "Gut serotonin has no function at all.",
-   "Serotonin from the gut replaces all neurotransmitters in the brain.",
-   "Gut serotonin acts mainly within the gut and on the enteric nervous system, and signals linked to it can influence brain function through the vagus nerve and immune pathways."
-  ],
-  "answer_index": 3,
-  "explanation": "Around 90% of the body's serotonin is made by cells in the gut, where it regulates gut movement and is used by the enteric nervous system; gut-derived signals can affect the brain indirectly via the vagus nerve, the immune system and the HPA axis. Serotonin in the blood does not cross the blood-brain barrier, gut serotonin is not functionless, and it does not replace brain neurotransmitters.",
-  "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-gut-brain-axis",
-  "id": "vce-psych34-d61",
-  "type": "written",
-  "prompt": "Describe two ways signals travel from the gut to the brain. (2 marks)",
-  "model_answer": "One route is the vagus nerve, which carries signals directly from the enteric nervous system and gut to the brainstem. Another route is through the bloodstream: gut microbes and gut cells produce chemicals such as serotonin, short-chain fatty acids and immune signalling molecules that can influence the brain indirectly (for example via the immune system and HPA axis).",
-  "explanation": "One mark per correct route, such as the vagus nerve, the bloodstream or immune signalling; accept two valid routes.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gba-5: stress signals from the brain change the gut."
  },
  {
   "slug": "vce-psych34-gut-brain-axis",
@@ -857,17 +536,8 @@
   "model_answer": "Bidirectional means signals travel in both directions along the axis. The brain sends signals to the gut (for example, stress hormones and autonomic nerves changing digestion and gut movement), and the gut sends signals back to the brain (for example, via the vagus nerve, immune signals and chemicals produced by gut microbiota), so each can influence the other.",
   "explanation": "One mark for brain-to-gut signalling with an example, and one for gut-to-brain signalling with an example.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-gut-brain-axis",
-  "id": "vce-psych34-d63",
-  "type": "written",
-  "prompt": "Describe one effect of chronic stress on the gut and explain how this effect might occur. (2 marks)",
-  "model_answer": "Chronic stress can alter the balance of gut microbiota and increase gut motility or inflammation, leading to digestive problems such as abdominal pain or diarrhoea. This may occur because the brain's stress response sends signals via the autonomic nervous system and cortisol, which can change the gut's environment and the balance of microorganisms living there.",
-  "explanation": "One mark for a valid effect on the gut, and one for linking it to brain-to-gut signalling via the stress response.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gba-6: what bidirectional means."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -883,7 +553,8 @@
   "answer_index": 0,
   "explanation": "Avoidance strategies try to evade or ignore the stressor, such as distraction or denial, so scrolling on the phone after deciding the exam does not matter is avoidance. Making a timetable, asking for help and breaking the task down are all approach strategies that deal directly with the stressor.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cop-2: an example of an avoidance strategy. The options also didn't answer the question that was asked."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -899,23 +570,8 @@
   "answer_index": 1,
   "explanation": "Approach strategies confront the stressor or its emotional impact; talking to a friend to manage feelings about an unchangeable problem is an emotional approach strategy. Problem-solving is also approach but focuses on changing the problem rather than the feelings. Refusing to think and drinking alcohol are avoidance strategies.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-coping-strategies-and-flexibility",
-  "id": "vce-psych34-d66",
-  "type": "mcq",
-  "prompt": "Which situation best shows coping inflexibility?",
-  "options": [
-   "A student changes from distraction to studying when distraction stops working.",
-   "A worker asks for help when a task is beyond their skill.",
-   "A person keeps avoiding a problem that keeps getting worse, and refuses to try a different strategy.",
-   "A patient uses relaxation while waiting for surgery and makes a plan for recovery afterwards."
-  ],
-  "answer_index": 2,
-  "explanation": "Coping inflexibility is the failure to adjust a coping strategy when it is not working: the person persists with the same ineffective strategy despite the stressor getting worse. The other examples all show flexibility, matching the strategy to the situation or changing it when needed.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: the answer depends on sorting strategies as emotion-focused, and two of the options were approach strategies."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -931,7 +587,8 @@
   "answer_index": 3,
   "explanation": "Different stressors call for different strategies: when a problem can be changed, approach problem-solving works well, whereas when it cannot (for example, waiting for a medical test) emotion-focused coping may be more effective. This is why flexibility helps; no single strategy is always best, and changing strategy does not remove the stressor.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cop-7: the best strategy depends on the situation."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -947,7 +604,8 @@
   "answer_index": 0,
   "explanation": "These strategies help the person manage the feelings and bodily arousal that come with stress, rather than changing the external situation itself. They do not remove the stressor, are not avoidance when used to manage emotions in a healthy way, and are not appraisals, which are thoughts about the stressor.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: it tests general stress management, not approach and avoidance strategies or coping flexibility."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -957,27 +615,8 @@
   "model_answer": "Approach coping strategies confront the stressor or its emotional impact directly, for example making a study plan or seeking help. Avoidance coping strategies try to move away from or ignore the stressor, for example distracting yourself or pretending the problem does not exist.",
   "explanation": "One mark for the difference in direction (confronting vs avoiding), and one for a valid example of each.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-coping-strategies-and-flexibility",
-  "id": "vce-psych34-d70",
-  "type": "written",
-  "prompt": "Explain why an avoidance strategy such as distracting yourself might help in the short term but be harmful in the long term. (2 marks)",
-  "model_answer": "In the short term, distraction gives the body a break from stress and lets strong emotions settle, which can be helpful for a stressor you cannot control immediately. In the long term, however, avoiding the problem means it is not dealt with (for example, study is not done or a bill is not paid), so the stressor usually grows and the stress returns even stronger.",
-  "explanation": "One mark for the short-term benefit (temporary relief), and one for the long-term harm (the problem remains or worsens).",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-coping-strategies-and-flexibility",
-  "id": "vce-psych34-d71",
-  "type": "written",
-  "prompt": "Describe a situation where emotion-focused coping would be more effective than problem-focused coping. (2 marks)",
-  "model_answer": "When the stressor cannot be changed or controlled by the person, such as waiting for the result of a medical test or grieving the loss of a family member, problem-solving is not possible. In such situations, emotion-focused coping such as seeking support, accepting the situation or using relaxation and exercise helps the person manage their feelings and adjust to what cannot be changed.",
-  "explanation": "One mark for describing an uncontrollable stressor, and one for explaining why emotion-focused coping (managing the feelings) is more suitable there.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cop-6: approach and avoidance strategies compared with examples."
  },
  {
   "slug": "vce-psych34-coping-strategies-and-flexibility",
@@ -987,7 +626,8 @@
   "model_answer": "Coping flexibility is the ability to adapt or change coping strategies to suit the demands of different stressful situations, rather than always using the same strategy. It helps because the person can look at whether their current strategy is working and switch to one better suited to the stressor, for example using problem-solving for a task that can be changed and emotion-focused coping for one that cannot.",
   "explanation": "One mark for defining coping flexibility as adapting strategies to the situation, and one for explaining how this matches strategy to stressor demands.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cop-8: what coping flexibility is and why it helps."
  },
  {
   "slug": "vce-psych34-classical-conditioning",
@@ -1003,7 +643,8 @@
   "answer_index": 1,
   "explanation": "The tone started as a neutral stimulus, but after being paired repeatedly with food it became a conditioned stimulus that could trigger salivation on its own. The food is the unconditioned stimulus, salivation to food is the unconditioned response, and salivation to the tone is the conditioned response, so the tone is not a response.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cc-6: label a sound paired with food as the conditioned stimulus."
  },
  {
   "slug": "vce-psych34-classical-conditioning",
@@ -1019,7 +660,8 @@
   "answer_index": 2,
   "explanation": "Extinction occurs when the conditioned stimulus is repeatedly presented alone, so the conditioned response gradually weakens and disappears. Acquisition is the initial learning of the association, generalisation is responding to similar stimuli, and spontaneous recovery is the reappearance of the response after a rest period (which shows the association is not completely forgotten).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cc-4: the definition of extinction."
  },
  {
   "slug": "vce-psych34-classical-conditioning",
@@ -1035,7 +677,8 @@
   "answer_index": 3,
   "explanation": "The child responds with fear not only to the original dog but also to other dogs that differ from it, which is stimulus generalisation. Stimulus discrimination would mean the child reacts only to the black dog, and extinction would mean the fear fades, neither of which happened; this is classical conditioning of fear, not operant conditioning.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cc-5: a child who fears other dogs after one frightening dog."
  },
  {
   "slug": "vce-psych34-classical-conditioning",
@@ -1051,63 +694,8 @@
   "answer_index": 0,
   "explanation": "Spontaneous recovery is the reappearance of the conditioned response after extinction and a rest period, showing the conditioned response has not been completely unlearned. Reconditioning is relearning the association quickly afterwards, acquisition is the original learning and blocking is not a term for recovery.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-classical-conditioning",
-  "id": "vce-psych34-d77",
-  "type": "mcq",
-  "prompt": "Which of the following is the best example of classical conditioning in everyday life?",
-  "options": [
-   "A dog sitting on command because it receives a treat when it obeys",
-   "Feeling hungry at the smell of freshly baked bread because the smell has often been followed by eating",
-   "A child copying a parent's table manners after watching them",
-   "A rat pressing a lever to receive food"
-  ],
-  "answer_index": 1,
-  "explanation": "Feeling hungry at the smell of bread happens because the smell (a neutral stimulus) has been paired repeatedly with food and has become a conditioned stimulus that triggers a learned response, which is classical conditioning. A dog sitting for a treat and a rat pressing a lever for food are operant conditioning (behaviour controlled by its consequences), and copying manners is observational learning.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-classical-conditioning",
-  "id": "vce-psych34-d78",
-  "type": "written",
-  "prompt": "Describe the process of acquisition, extinction and spontaneous recovery in classical conditioning, using a fear of dogs as an example. (3 marks)",
-  "model_answer": "Acquisition: the neutral stimulus (a dog) is presented repeatedly followed by an unconditioned stimulus (being bitten, which causes fear), so the dog alone comes to cause fear as a conditioned stimulus. Extinction: if the person meets friendly dogs many times without being bitten, the fear response gradually weakens and disappears. Spontaneous recovery: after a rest period the fear may briefly reappear even without further pairings, showing the old association still exists and has not been completely unlearned.",
-  "explanation": "One mark each for acquisition, extinction and spontaneous recovery correctly applied to the example.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-classical-conditioning",
-  "id": "vce-psych34-d79",
-  "type": "written",
-  "prompt": "Explain why classical conditioning can lead to a conditioned aversion to a food, giving one example. (2 marks)",
-  "model_answer": "If a particular food is eaten shortly before the person becomes ill (for example from food poisoning), the food becomes a conditioned stimulus paired with the illness (unconditioned stimulus), and the person learns to associate the look or smell of the food with nausea. Afterwards, just seeing or smelling the food (like garlic sauce) triggers the learned feeling of nausea or aversion even though the food itself is harmless.",
-  "explanation": "One mark for pairing the food (neutral stimulus) with illness (unconditioned stimulus) to make the food a conditioned stimulus, and one for the learned response of nausea or aversion to the food alone.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-classical-conditioning",
-  "id": "vce-psych34-d80",
-  "type": "written",
-  "prompt": "Explain why it is useful to know the terms unconditioned stimulus and conditioned stimulus when describing an experiment in classical conditioning. (2 marks)",
-  "model_answer": "The terms make clear which stimulus naturally triggers the response and which one has to be learned. The unconditioned stimulus (for example food or a puff of air) naturally and automatically causes the unconditioned response, while the conditioned stimulus (for example a tone or a light) was initially neutral and causes the response only after being paired with the unconditioned stimulus; using them shows how the association was formed.",
-  "explanation": "One mark for defining the unconditioned stimulus as naturally producing the response, and one for defining the conditioned stimulus as initially neutral and producing the learned response after pairing.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-classical-conditioning",
-  "id": "vce-psych34-d81",
-  "type": "written",
-  "prompt": "A researcher plays a tone and then gives a laboratory rat a mild electric shock, making the rat freeze. After ten pairings the rat freezes to the tone alone. Identify each component of this experiment. (4 marks)",
-  "model_answer": "Tone before pairing: neutral stimulus. Tone after pairing: conditioned stimulus. Mild shock: unconditioned stimulus. Freezing to the shock: unconditioned response. Freezing to the tone alone: conditioned response.",
-  "explanation": "One mark for each correctly identified component: neutral stimulus/conditioned stimulus (tone), unconditioned stimulus (shock), unconditioned response (freezing to shock), conditioned response (freezing to tone).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-cc-8: spontaneous recovery."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1123,7 +711,8 @@
   "answer_index": 2,
   "explanation": "Operant conditioning is described as a three-phase model: the antecedent (the situation or cue before the behaviour), the behaviour itself, and the consequence that follows and influences whether the behaviour happens again. The other orders mix up the sequence or leave out parts of the model.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-oc-2: antecedent, behaviour, consequence."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1139,7 +728,8 @@
   "answer_index": 3,
   "explanation": "A pleasant stimulus (the sticker) is added after the behaviour (finishing a page), and the behaviour increases, which is positive reinforcement. Negative reinforcement would involve removing something unpleasant, and both types of punishment decrease behaviour, which is not happening here.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-oc-6: a sticker as positive reinforcement."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1155,23 +745,8 @@
   "answer_index": 0,
   "explanation": "Time-out removes the child from an enjoyable activity (the pleasant situation is taken away) after the behaviour, and the behaviour decreases, so it is negative punishment. It is not positive punishment because nothing aversive is added, it is not reinforcement because the behaviour decreases, and the attention is not the aim of the consequence.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-operant-conditioning",
-  "id": "vce-psych34-d85",
-  "type": "mcq",
-  "prompt": "Which statement about punishment in operant conditioning is correct?",
-  "options": [
-   "Punishment increases the likelihood that a behaviour will be repeated.",
-   "Punishment decreases the likelihood that a behaviour will be repeated, and it can have negative side effects such as fear or aggression.",
-   "Punishment is the same as negative reinforcement.",
-   "Punishment works by removing all antecedents of the behaviour."
-  ],
-  "answer_index": 1,
-  "explanation": "Punishment is a consequence that reduces the likelihood of the behaviour recurring, and while it can be effective it may also cause fear, anxiety or resentment, especially if it is harsh or inconsistent. It does not increase behaviour, is not the same as negative reinforcement (which increases behaviour by removing something unpleasant), and does not remove antecedents.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-oc-4: negative punishment for hitting a sibling."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1187,17 +762,8 @@
   "answer_index": 2,
   "explanation": "When a reward is given after a set number of correct responses (here, one correct response each time the exact money is inserted), the schedule is fixed ratio. Interval schedules are based on time rather than the number of responses, and variable schedules change unpredictably rather than being fixed.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-operant-conditioning",
-  "id": "vce-psych34-d87",
-  "type": "written",
-  "prompt": "Distinguish between positive punishment and negative punishment, giving an example of each. (3 marks)",
-  "model_answer": "Positive punishment adds an unpleasant stimulus after a behaviour to decrease it, for example giving a driver a speeding fine. Negative punishment removes a pleasant stimulus after a behaviour to decrease it, for example taking away a teenager's phone after they break a family rule. In both cases the consequence makes the behaviour less likely to happen again.",
-  "explanation": "One mark for positive punishment with an example, one for negative punishment with an example, and one for noting that both decrease the likelihood of the behaviour.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: schedules of reinforcement aren't in it. The question also describes continuous reinforcement, which was offered as a wrong option."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1207,17 +773,8 @@
   "model_answer": "Shaping means reinforcing successive approximations of the target behaviour. At first the teacher gives positive reinforcement (for example praise or a smile) when the student makes eye contact or nods, then when they whisper an answer to a partner, then when they speak in a small group, and finally when they share an answer with the whole class, praising each step so the behaviour moves gradually towards the goal.",
   "explanation": "One mark for defining shaping as reinforcing successive steps, one for a realistic sequence of small steps, and one for identifying the reinforcement as positive reinforcement.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-operant-conditioning",
-  "id": "vce-psych34-d89",
-  "type": "written",
-  "prompt": "A dog is rewarded with food each time it sits on command during training, but after several weeks the owner stops rewarding it and the dog gradually stops sitting on command. Explain what has happened using operant conditioning terms. (2 marks)",
-  "model_answer": "The food was a positive reinforcer that increased the sitting behaviour. When the reinforcement stops, the behaviour is no longer strengthened and gradually disappears, which is extinction in operant conditioning; the dog may occasionally still sit briefly (spontaneous recovery) if prompted later.",
-  "explanation": "One mark for identifying the food as positive reinforcement that was removed, and one for naming the result as extinction (the behaviour decreases when reinforcement stops).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: shaping isn't in it."
  },
  {
   "slug": "vce-psych34-operant-conditioning",
@@ -1227,7 +784,8 @@
   "model_answer": "In a fixed-interval schedule, reinforcement is given for the first correct response after a set time has passed, so responding tends to drop just after reinforcement and increase as the time approaches. In a variable-interval schedule, the time between reinforcements changes unpredictably, so the learner cannot predict when the reward will come and responds steadily. Variable-interval schedules produce more persistent behaviour that is resistant to extinction, because the learner keeps responding in case the next reward is due.",
   "explanation": "One mark for describing fixed interval, one for variable interval, and one for stating that the variable (unpredictable) schedule gives more consistent and persistent responding.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: schedules of reinforcement aren't in it."
  },
  {
   "slug": "vce-psych34-observational-learning",
@@ -1243,7 +801,8 @@
   "answer_index": 3,
   "explanation": "The observer must first pay attention to the model, retain the behaviour in memory, be able to reproduce (perform) it, and finally be motivated to do so through reinforcement or vicarious consequences. The other orders put motivation or reproduction before the stages that must come first.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-obs-2: the order of the stages. It also lists four stages, while the live questions use five, ending with reinforcement."
  },
  {
   "slug": "vce-psych34-observational-learning",
@@ -1259,23 +818,8 @@
   "answer_index": 0,
   "explanation": "The boy sees someone else (the model) being reinforced for a behaviour, and this indirect experience increases his own tendency to copy it, which is vicarious reinforcement. It is not direct reinforcement because the boy was not the one praised, not punishment because the sister's behaviour increased, and not extinction.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-observational-learning",
-  "id": "vce-psych34-d93",
-  "type": "mcq",
-  "prompt": "Which factor is most likely to increase the attention stage of observational learning?",
-  "options": [
-   "The observer being distracted by a phone",
-   "The model being similar to the observer and the behaviour being distinctive and relevant",
-   "The model's behaviour being performed only once, very quickly",
-   "The model being of a different age and having no status"
-  ],
-  "answer_index": 1,
-  "explanation": "Attention is more likely when the model is likeable, similar to the observer, of high status or competent, and when the behaviour stands out and seems useful. Distraction, a very brief performance or an unrelated, low-status model all reduce the observer's attention.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-obs-4: vicarious reinforcement from seeing a relative praised."
  },
  {
   "slug": "vce-psych34-observational-learning",
@@ -1291,7 +835,8 @@
   "answer_index": 2,
   "explanation": "The children who observed the aggressive model reproduced much of that behaviour, showing that behaviour can be learned through observation and imitation even when the model receives no reward. The study does not show aggression is purely innate, concerns observational (not operant or classical) learning, and does not involve punishment.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-obs-7: what the Bobo doll study showed."
  },
  {
   "slug": "vce-psych34-observational-learning",
@@ -1307,47 +852,8 @@
   "answer_index": 3,
   "explanation": "The student attended to the video and may have retained it, but reproduction (actually performing the observed behaviour) cannot happen without the equipment, so that stage is not reached. Attention and retention have already occurred, and motivation concerns the encouragement to perform rather than the lack of physical means.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-observational-learning",
-  "id": "vce-psych34-d96",
-  "type": "written",
-  "prompt": "Describe two differences between observational learning and operant conditioning. (2 marks)",
-  "model_answer": "In operant conditioning the person learns directly through the consequences of their own behaviour, whereas in observational learning they learn by watching a model and may never perform the behaviour themselves. In operant conditioning reinforcement or punishment is personally experienced, while in observational learning learning can occur through vicarious reinforcement (seeing the model rewarded or punished).",
-  "explanation": "One mark for direct experience vs observation/imitation, and one for personal vs vicarious reinforcement as a difference.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-observational-learning",
-  "id": "vce-psych34-d97",
-  "type": "written",
-  "prompt": "Explain why a person might learn a behaviour by observation but not perform it until later. (2 marks)",
-  "model_answer": "Observational learning does not require the behaviour to be performed at the time of observation; the person attends to and retains the behaviour, so it is stored in memory. It is only reproduced later when the person has the motivation and the opportunity, for example when a suitable situation arises or when they expect a reward for doing it.",
-  "explanation": "One mark for the behaviour being learned and retained without being performed, and one for later performance depending on motivation and opportunity.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-observational-learning",
-  "id": "vce-psych34-d98",
-  "type": "written",
-  "prompt": "Describe how a coach could use observational learning to help a young athlete improve a gymnastics routine. (3 marks)",
-  "model_answer": "The coach could have the athlete watch a skilled peer or expert model perform the routine, choosing a model the athlete respects and can relate to, so the athlete pays attention to the key movements. The coach could break the routine into parts and give the athlete time and practice to retain the movements and reproduce them physically, and then provide encouragement and praise (motivation) so the athlete is willing to attempt the routine.",
-  "explanation": "One mark for attention to a suitable model, one for retention and practice to reproduce, and one for motivation or reinforcement to perform.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-observational-learning",
-  "id": "vce-psych34-d99",
-  "type": "written",
-  "prompt": "Explain one ethical issue that researchers must consider when studying observational learning in children. (2 marks)",
-  "model_answer": "Children in observational learning studies may imitate aggressive or harmful behaviour they are shown, so researchers must avoid exposing them to models that could teach dangerous behaviour, or debrief and explain afterwards. They must also ensure voluntary informed consent from a parent or guardian, keep the child's wellbeing and privacy safe, and avoid deception where possible.",
-  "explanation": "One mark for a relevant ethical issue (e.g. risk of harm from modelling aggression), and one for how it is addressed such as informed consent from a parent, debriefing or protecting the child's wellbeing.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-ol-c1: reproduction isn't met when the observer can't perform the behaviour."
  },
  {
   "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
@@ -1363,23 +869,8 @@
   "answer_index": 0,
   "explanation": "Knowledge has traditionally been shared orally through stories, songs, dance and ceremony, and through observing and practising skills with kin and Elders, with a strong link to Country. It is not based on written exams or online courses alone, and it involves teachers of all ages rather than children only.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
-  "id": "vce-psych34-d101",
-  "type": "mcq",
-  "prompt": "In many Aboriginal and Torres Strait Islander communities, why is learning described as 'relational'?",
-  "options": [
-   "Because learning happens only in one-to-one lessons.",
-   "Because learning is connected to relationships with people, Country, and ancestors, and responsibilities are shared within the community.",
-   "Because learners compete for the highest marks.",
-   "Because knowledge is kept private from everyone else in the community."
-  ],
-  "answer_index": 1,
-  "explanation": "Relational learning means knowledge is understood in terms of connections: with kin, Elders, Country, story and ancestors, and with the responsibilities that come with that knowledge. It is not individual competition, private hoarding of knowledge, or limited to one-to-one classes.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-atsi-3: learning through story, observation and practice with Elders."
  },
  {
   "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
@@ -1395,39 +886,8 @@
   "answer_index": 2,
   "explanation": "On-Country, experiential and intergenerational learning guided by Elders and community is a key feature of these approaches. Textbook-only, ranked individual testing and excluding children from community activities are inconsistent with them.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
-  "id": "vce-psych34-d103",
-  "type": "mcq",
-  "prompt": "What does 'Country' refer to in Aboriginal and Torres Strait Islander perspectives?",
-  "options": [
-   "Only the capital city in which a person lives",
-   "A nation-state with fixed borders",
-   "A term for the school curriculum",
-   "The lands, waters, skies and all living things to which a person has ancestral, cultural and spiritual connections and responsibilities"
-  ],
-  "answer_index": 3,
-  "explanation": "Country is a holistic concept including land, water, sea, sky, plants, animals and people, linked to identity and responsibility through kinship and ancestral connection. It is not a bordered nation-state, a capital city or a curriculum term.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
-  "id": "vce-psych34-d104",
-  "type": "mcq",
-  "prompt": "A teacher wants to acknowledge local Aboriginal knowledge in a science unit about seasonal changes. Which approach is most appropriate?",
-  "options": [
-   "Building a partnership with local Traditional Owners and Elders, seeking their guidance and consent, and including local seasonal knowledge respectfully.",
-   "Ignoring local knowledge because it is not written down.",
-   "Copying information from the internet without permission.",
-   "Presenting local knowledge as myths rather than a valid knowledge system."
-  ],
-  "answer_index": 0,
-  "explanation": "Ethical inclusion requires genuine partnership with local Traditional Owners and Elders, free, prior and informed consent, and respectful sharing of their knowledge with proper acknowledgement. Ignoring oral knowledge, taking it without permission or dismissing it as myth are inappropriate.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-atsi-3: community-based learning with Elders."
  },
  {
   "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
@@ -1437,7 +897,8 @@
   "model_answer": "Learning through stories and songs uses meaningful, vivid and repeated material and links new knowledge to what is already known, which supports attention and memory (for example, storytelling aids retention). Learning on Country involves hands-on practice and real-world context, which corresponds to concrete experience and practice that strengthen memory and skill, much like the role of practice in long-term potentiation.",
   "explanation": "One mark per feature with a clear link to a psychological principle such as attention/memory support or practice strengthening learning.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-atsi-8: how story and song support memory."
  },
  {
   "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
@@ -1447,7 +908,8 @@
   "model_answer": "Stories are memorable because they use narrative, vivid imagery and emotion and are often repeated, which helps listeners pay attention and retain the content. They are told by trusted Elders and linked to places on Country, so the knowledge is stored with meaningful cues that make it easier to recall and repeat to the next generation.",
   "explanation": "One mark for features of stories that aid attention and memory (narrative, repetition, emotion), and one for social or place-based cues that support recall and transmission.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-atsi-8: why oral traditions preserve knowledge."
  },
  {
   "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
@@ -1457,17 +919,8 @@
   "model_answer": "Country is the source of identity, law, language and knowledge for Aboriginal and Torres Strait Islander peoples, so local history cannot be understood without it. Teachers should include the local Traditional Owners' perspectives about Country, including connection to land and water and the impacts of colonisation, and plan with their guidance and consent so the unit is accurate and respectful.",
   "explanation": "One mark for explaining what Country means to Aboriginal and Torres Strait Islander peoples, and one for applying this to respectful, local, community-informed planning.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-aboriginal-and-torres-strait-islander-approaches-to-learning",
-  "id": "vce-psych34-d108",
-  "type": "written",
-  "prompt": "Explain one way in which Aboriginal and Torres Strait Islander approaches to learning differ from the typical classroom approach in Australian schools. (2 marks)",
-  "model_answer": "In typical classrooms, learning is often formal, teacher-led and assessed by written tests, with knowledge set out in a syllabus. Aboriginal and Torres Strait Islander approaches are often informal and place-based, with learning occurring through observation, participation and storytelling on Country with Elders and community, guided by kinship responsibilities and assessed by the demonstration of skills and knowledge in community.",
-  "explanation": "One mark for a clear difference such as formal teacher-led written learning versus place-based, observational or community learning, and one for a supporting detail.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-atsi-7: planning a local history unit with community guidance."
  },
  {
   "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
@@ -1483,23 +936,8 @@
   "answer_index": 1,
   "explanation": "Short-term memory holds information for roughly 18 to 30 seconds without rehearsal, and it has a limited capacity of about 7 plus or minus 2 items. Less than a second describes sensory memory (iconic and echoic storage), while 5 minutes and a lifetime are far longer than STM storage lasts.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d110",
-  "type": "mcq",
-  "prompt": "Lisa looks up a phone number, repeats it to herself while she dials, and forgets it straight afterwards. In the multi-store model, the repeating is",
-  "options": [
-   "elaborative rehearsal, which transfers the number to long-term memory",
-   "encoding into sensory memory",
-   "maintenance rehearsal, which keeps the number in short-term memory",
-   "retrieval from long-term memory"
-  ],
-  "answer_index": 2,
-  "explanation": "Repeating the digits to keep them active in STM without linking them to meaning is maintenance rehearsal, and because she forgets it afterwards it did not transfer to long-term memory. Elaborative rehearsal links new information to existing knowledge to move it into LTM, sensory memory is the brief initial store and the number was never in LTM to be retrieved.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-asm-2: the duration of short-term memory."
  },
  {
   "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
@@ -1515,7 +953,8 @@
   "answer_index": 3,
   "explanation": "STM is generally said to hold about 7 plus or minus 2 chunks or items of information at once, and chunking can increase the amount of information this represents. Long-term memory has essentially unlimited capacity, while 2 items or 100 items do not match research on STM span.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-asm-2: the capacity of short-term memory."
  },
  {
   "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
@@ -1531,111 +970,8 @@
   "answer_index": 0,
   "explanation": "Information passes from STM to LTM through rehearsal; elaborative rehearsal, which connects new material with what is already known, is more effective than rote repetition. Attention moves information from sensory to short-term memory, and forgetting loses it rather than storing it.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d113",
-  "type": "mcq",
-  "prompt": "A person can still remember how to swim even after a head injury that leaves them unable to recall their last birthday. This finding is a challenge to the multi-store model mainly because it",
-  "options": [
-   "proves that short-term memory does not exist",
-   "suggests long-term memory is not a single store and contains different types of memory (for example implicit and explicit)",
-   "shows that sensory memory lasts a lifetime",
-   "shows that attention is not needed for any memory"
-  ],
-  "answer_index": 1,
-  "explanation": "The model treats long-term memory as one store, but the separate loss of explicit memories (the birthday) with intact implicit memory (swimming) suggests LTM has different types or systems. It does not show STM is absent, that sensory memory is permanent, or that attention is unnecessary.",
-  "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d114",
-  "type": "mcq",
-  "prompt": "Which statement about the retrieval of information in the multi-store model is correct?",
-  "options": [
-   "Information is retrieved from sensory memory directly into long-term memory.",
-   "Retrieval destroys the memory in long-term memory.",
-   "Information moves from long-term memory back into short-term memory when it is recalled, and it may be encoded into sensory memory.",
-   "Information is retrieved only during sleep."
-  ],
-  "answer_index": 2,
-  "explanation": "In the model, recalling information involves retrieving it from LTM back into STM so that it can be used, and it can also be encoded back into sensory memory. Sensory memory does not connect directly to LTM, retrieval does not destroy the memory, and it occurs whenever we recall, not only during sleep.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d115",
-  "type": "written",
-  "prompt": "Describe the three stores of the Atkinson-Shiffrin multi-store model of memory, giving the duration and capacity of each. (3 marks)",
-  "model_answer": "Sensory memory holds incoming information very briefly (iconic memory less than a second, echoic memory about 3 to 4 seconds) with large capacity. Short-term memory holds about 7 plus or minus 2 items for 18 to 30 seconds without rehearsal. Long-term memory has essentially unlimited capacity and duration, holding memories for days to a lifetime.",
-  "explanation": "One mark for each store with its correct duration and capacity: sensory, short-term, long-term.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d116",
-  "type": "written",
-  "prompt": "Explain the difference between maintenance rehearsal and elaborative rehearsal, and explain which is more effective for long-term memory. (3 marks)",
-  "model_answer": "Maintenance rehearsal is simple rote repetition of information to keep it in short-term memory, for example repeating a phone number over and over. Elaborative rehearsal is more active, linking new information to existing knowledge in long-term memory and giving it meaning, for example relating a new term to an example in your life. Elaborative rehearsal is more effective for long-term memory because the connections to existing knowledge give more cues for retrieval and help the information stay stored.",
-  "explanation": "One mark for defining maintenance rehearsal, one for defining elaborative rehearsal, and one for concluding that elaborative rehearsal is more effective and why.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d117",
-  "type": "written",
-  "prompt": "Explain why a student can remember only about seven digits of a listed phone number but can remember a ten-digit mobile number written as a four-digit prefix, a three-digit block and a three-digit block. (2 marks)",
-  "model_answer": "Short-term memory can hold only about 7 plus or minus 2 items, so a string of ten single digits exceeds its capacity. By grouping (chunking) the digits into three meaningful blocks, the student reduces the number of items to three chunks, which fits easily within STM capacity and can be rehearsed.",
-  "explanation": "One mark for the limited capacity of STM (about 7 items), and one for chunking reducing the number of items.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-atkinson-shiffrin-multi-store-model",
-  "id": "vce-psych34-d118",
-  "type": "written",
-  "prompt": "Describe one strength and one weakness of the Atkinson-Shiffrin multi-store model of memory. (2 marks)",
-  "model_answer": "Strength: it was the first model to propose distinct memory stores (sensory, short-term and long-term), which is supported by evidence such as patient K who lost the ability to form new long-term memories while retaining sensory and short-term memory. Weakness: it oversimplifies memory by treating short-term memory as a single store (working memory is now thought to have several parts) and long-term memory as one store, and it understates the role of deeper processing rather than rehearsal alone.",
-  "explanation": "One mark for a valid strength supported with an example, and one for a valid weakness such as oversimplification of the stores or overemphasis on rehearsal.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-explicit-and-implicit-memory",
-  "id": "vce-psych34-d119",
-  "type": "mcq",
-  "prompt": "Which of the following is an example of explicit (declarative) memory?",
-  "options": [
-   "Knowing how to ride a bicycle",
-   "Tying your shoelaces automatically",
-   "Being faster at recognising a word you saw earlier",
-   "Remembering the name of your first teacher"
-  ],
-  "answer_index": 3,
-  "explanation": "Explicit memory involves conscious recall of facts and events, so remembering the name of your first teacher (semantic or episodic) is explicit. Riding a bike, tying shoelaces and priming from earlier viewing are expressed through performance without conscious recollection, so they are implicit memories.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-explicit-and-implicit-memory",
-  "id": "vce-psych34-d120",
-  "type": "mcq",
-  "prompt": "Which type of memory is your memory of what you ate for breakfast yesterday?",
-  "options": [
-   "Episodic explicit memory",
-   "Implicit procedural memory",
-   "Semantic explicit memory",
-   "Sensory memory"
-  ],
-  "answer_index": 0,
-  "explanation": "Remembering a specific event in your own life, including where and when it happened, is episodic memory, which is a type of explicit memory. Semantic memory is for general facts, procedural memory is for skills (implicit), and sensory memory lasts only moments.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-asm-7: rehearsal moves information into long-term memory."
  },
  {
   "slug": "vce-psych34-explicit-and-implicit-memory",
@@ -1651,23 +987,8 @@
   "answer_index": 1,
   "explanation": "Priming is an implicit memory effect in which past exposure to a stimulus changes how you respond later without conscious awareness, such as feeling familiarity with someone you cannot place. Recalling the capital is semantic explicit memory, rehearsing a number is short-term memory, and describing a film is explicit episodic recall.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-explicit-and-implicit-memory",
-  "id": "vce-psych34-d122",
-  "type": "mcq",
-  "prompt": "Procedural memory refers to",
-  "options": [
-   "memory of general facts about the world",
-   "memory of events in your own life",
-   "memory of how to carry out skills and actions, such as riding a bike or typing",
-   "the brief storage of sensory information"
-  ],
-  "answer_index": 2,
-  "explanation": "Procedural memory is the implicit memory for skills and motor actions, which are performed without conscious recall of how they are done. Facts and personal events are explicit (semantic and episodic) memories, and sensory storage is a separate store that holds incoming stimuli for moments.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-eim-3: priming as implicit memory."
  },
  {
   "slug": "vce-psych34-explicit-and-implicit-memory",
@@ -1683,17 +1004,8 @@
   "answer_index": 3,
   "explanation": "The ability to learn the skill without remembering practising it shows that implicit procedural memory is still working while explicit memory for facts and events is impaired, so the two systems are separate. Implicit memory is real memory, amnesia does not erase all memory, and the person clearly did learn the game.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-explicit-and-implicit-memory",
-  "id": "vce-psych34-d124",
-  "type": "written",
-  "prompt": "Distinguish between explicit and implicit memory, giving one example of each. (2 marks)",
-  "model_answer": "Explicit memory is memory that involves conscious recall and can be put into words, for example remembering the date of a historical event or what you did on the weekend. Implicit memory influences behaviour without conscious awareness and is shown through performance, for example riding a bike or being faster at a task after practice.",
-  "explanation": "One mark for the difference in conscious awareness and expression, and one for a valid example of each.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-eim-8: new skills can be learned without new explicit memories."
  },
  {
   "slug": "vce-psych34-explicit-and-implicit-memory",
@@ -1703,7 +1015,8 @@
   "model_answer": "Priming is a memory effect in which earlier exposure to a stimulus (such as a word or picture) makes a person respond faster or more accurately to it later, without realising that they have seen it before. Because the effect occurs without conscious recollection, priming is a type of implicit memory.",
   "explanation": "One mark for describing priming as an earlier exposure influencing later responding, and one for identifying it as implicit memory without conscious recall.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-eim-3: priming as implicit memory."
  },
  {
   "slug": "vce-psych34-explicit-and-implicit-memory",
@@ -1713,7 +1026,8 @@
   "model_answer": "Riding a bike is stored as procedural implicit memory, which is a skill the person learned through practice and which does not need conscious recall to be used. When the person gets on the bike, the stored procedure is automatically triggered and carried out, even though they may not be able to explain in words the steps involved.",
   "explanation": "One mark for identifying riding as procedural/implicit memory, and one for it being performed automatically without conscious recall.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-eim-7: a skill learned long ago is performed without conscious recall."
  },
  {
   "slug": "vce-psych34-explicit-and-implicit-memory",
@@ -1723,7 +1037,8 @@
   "model_answer": "Episodic memory is explicit memory for specific personal events including the time and place they happened, for example remembering your first day of secondary school. Semantic memory is explicit memory for general knowledge and facts that are not tied to a particular personal event, for example knowing that Canberra is the capital of Australia.",
   "explanation": "One mark for the difference between personal events with context and general facts, and one for a valid example of each.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-eim-6: episodic and semantic memory with examples."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1739,7 +1054,8 @@
   "answer_index": 0,
   "explanation": "The hippocampus is critical for consolidating new explicit memories (facts and events) into long-term memory. The cerebellum is involved in implicit procedural memory and motor coordination, the amygdala in emotional memories such as fear, and the medulla in vital functions like breathing.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-1: the hippocampus consolidates explicit memories."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1755,7 +1071,8 @@
   "answer_index": 1,
   "explanation": "The cerebellum, at the back of the brain, coordinates movement and is involved in implicit procedural memories such as playing an instrument or riding a bike. The hippocampus is for explicit memory, the prefrontal cortex for complex thinking and planning, and the thalamus relays sensory information.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-6: the role of the cerebellum."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1771,7 +1088,8 @@
   "answer_index": 2,
   "explanation": "The amygdala links stimuli with emotional responses, particularly fear, and can produce a fear reaction (flinching at a loud bang) without conscious recollection of the original event. The cerebellum stores motor skills, the hippocampus stores explicit facts and events, and the hypothalamus regulates body functions rather than emotional memory.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-5: a fear response without recall of the event."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1787,7 +1105,8 @@
   "answer_index": 3,
   "explanation": "The hippocampus consolidates new explicit memories, but the long-term storage is distributed across the neocortex in the relevant sensory and association areas. The hippocampus is needed for forming new memories rather than as the permanent store, and the amygdala and brainstem have different roles.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-4: the neocortex stores explicit memories long term."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1797,17 +1116,8 @@
   "model_answer": "The hippocampus, located in the medial temporal lobe, is important for consolidating new explicit (declarative) memories of facts and events, transferring them into long-term memory in the neocortex. It is also important for spatial navigation, but it is not the permanent storage site and is not required for implicit procedural learning.",
   "explanation": "One mark for forming/consolidating new explicit memories, and one for noting that long-term storage is elsewhere (neocortex) or that it is not needed for procedural memory.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-brain-regions-in-memory",
-  "id": "vce-psych34-d133",
-  "type": "written",
-  "prompt": "Explain how damage to the amygdala could affect a person's memory even if their hippocampus is working normally. (2 marks)",
-  "model_answer": "The amygdala attaches emotional significance, especially fear, to memories and helps consolidate emotional memories. Without a working amygdala, the person might remember the facts of an event but not show the normal emotional response to it, such as not learning to fear a stimulus that was paired with something frightening.",
-  "explanation": "One mark for the amygdala's role in emotional/fear memory, and one for the resulting effect such as intact factual memory but reduced emotional response or fear learning.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-6: the role of the hippocampus."
  },
  {
   "slug": "vce-psych34-brain-regions-in-memory",
@@ -1817,17 +1127,8 @@
   "model_answer": "The patient's ability to improve at the puzzle shows that procedural (implicit) memory, which depends on other brain regions such as the cerebellum and basal ganglia, was intact. The inability to remember doing the puzzle shows that the hippocampus is needed to form new explicit memories, so without it the person cannot recall events from the previous day. This provides evidence that explicit and implicit memory involve different brain systems.",
   "explanation": "One mark for intact implicit/procedural learning, one for impaired explicit memory formation due to hippocampal damage, and one for concluding that memory involves separate systems.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-brain-regions-in-memory",
-  "id": "vce-psych34-d135",
-  "type": "written",
-  "prompt": "Describe one brain region involved in memory other than the hippocampus and state the type of memory it is associated with. (2 marks)",
-  "model_answer": "The cerebellum is associated with implicit procedural memory, especially motor skills such as riding a bike or playing the piano, and with the coordination of movement. (Alternatively, the amygdala is associated with emotional memories, particularly fear responses, and the neocortex with the long-term storage of explicit memories.)",
-  "explanation": "One mark for naming a relevant region, and one for the correct type of memory associated with it.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-brm-3: a patient without hippocampi improves at a task but can't recall doing it."
  },
  {
   "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
@@ -1843,23 +1144,8 @@
   "answer_index": 0,
   "explanation": "People with aphantasia report that they cannot picture things in their mind's eye, such as the face of a friend, yet they can still recall facts and events and think about them in non-visual ways. It is not a general loss of autobiographical memory, the opposite of vivid imagery, nor is it the face-recognition difficulty of prosopagnosia.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
-  "id": "vce-psych34-d137",
-  "type": "mcq",
-  "prompt": "Which of the following is the best example of an autobiographical memory?",
-  "options": [
-   "Knowing that the Pacific Ocean is the largest ocean",
-   "Remembering your first day at kindergarten, including how you felt",
-   "Riding a scooter smoothly without thinking about balance",
-   "Repeating a shopping list to yourself in the supermarket"
-  ],
-  "answer_index": 1,
-  "explanation": "Autobiographical memory is memory of your own life experiences and personal knowledge, so recalling your first day at kindergarten with the events and feelings is autobiographical (episodic). The ocean fact is semantic knowledge, scooter riding is procedural implicit memory, and repeating a list is short-term memory.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-ama-2: the definition of aphantasia."
  },
  {
   "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
@@ -1875,7 +1161,8 @@
   "answer_index": 2,
   "explanation": "Autobiographical memory includes both episodic memories of particular events in your life and semantic facts about yourself, so it is a mix of the two types of explicit memory. It is not limited to dramatic events, is distinct from procedural memory and is long-lasting rather than momentary.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-ama-6: autobiographical memory combines episodic and semantic memory."
  },
  {
   "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
@@ -1891,7 +1178,8 @@
   "answer_index": 3,
   "explanation": "Very early memories are limited because the hippocampus and the language needed to shape them into explicit memories are still maturing, and most early memories are not retained, a pattern known as infantile amnesia. No brain region is removed, young children do remember things (just briefly), and they do experience meaningful events.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: infantile amnesia isn't in it."
  },
  {
   "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
@@ -1907,17 +1195,8 @@
   "answer_index": 0,
   "explanation": "Research suggests people with aphantasia can remember what happened (facts about the event) but report fewer or no visual images when recalling it. They are not unable to remember the event, do not have more vivid imagery than most people, and do not lose the facts.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
-  "id": "vce-psych34-d141",
-  "type": "written",
-  "prompt": "Distinguish between autobiographical memory and semantic memory, giving an example of each. (2 marks)",
-  "model_answer": "Autobiographical memory is memory of one's own life, including episodic memories of personal events (such as the day you got a pet) together with personal semantic knowledge (such as your own name and address). Semantic memory is general knowledge about the world that is not tied to a personal experience, for example knowing that water boils at 100 degrees Celsius.",
-  "explanation": "One mark for autobiographical memory as personal life events/knowledge about oneself with an example, and one for semantic memory as general world knowledge with an example.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-ama-3: what people with aphantasia recall."
  },
  {
   "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
@@ -1927,27 +1206,8 @@
   "model_answer": "Studies ask people with aphantasia and people with typical imagery to describe past events. People with aphantasia report that their memories contain fewer sensory details, especially visual images, but they still remember facts about the events and their own lives. This suggests that mental imagery adds vividness and sensory richness to autobiographical memories but is not required for remembering what happened, so memory is not the same as 'replaying a video' in the mind.",
   "explanation": "One mark for the method or comparison used, one for the main finding (fewer sensory details but intact factual recall), and one for the conclusion about the role of imagery in memory.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
-  "id": "vce-psych34-d143",
-  "type": "written",
-  "prompt": "Explain why autobiographical memories of emotionally significant events are often recalled more vividly than memories of ordinary days. (2 marks)",
-  "model_answer": "Emotionally significant events involve the amygdala, which strengthens the consolidation of memories that carry emotional meaning and links the event to emotional responses. The event is also rehearsed and retold more often, and its personal relevance makes it easier to retrieve, so it is recalled with more detail and vividness than routine days.",
-  "explanation": "One mark for the role of emotion or the amygdala in strengthening memory, and one for rehearsal/retelling or personal relevance increasing recall (accept both ideas).",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-autobiographical-memory-and-aphantasia",
-  "id": "vce-psych34-d144",
-  "type": "written",
-  "prompt": "Explain why making mental images can help memory for some people and why people with aphantasia may need to use other strategies. (2 marks)",
-  "model_answer": "Visual imagery gives memories vivid detail and extra cues, and images can be linked together (as in the method of loci) so that recalling one image triggers the next, which helps people with typical imagery. People with aphantasia do not form such images, so they may rely more on verbal rehearsal, facts, stories or other non-visual mnemonics to organise and remember information.",
-  "explanation": "One mark for imagery as an additional memory cue for people who can form images, and one for people with aphantasia relying on non-visual strategies such as verbal ones.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-ama-7: what a comparison of people with and without aphantasia shows."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -1963,7 +1223,8 @@
   "answer_index": 1,
   "explanation": "Alzheimer's disease is a progressive neurodegenerative disorder characterised by amyloid plaques and tau tangles, which damage neurons and lead to brain atrophy, particularly in the hippocampus and cortex. A blocked blood vessel causes a stroke (sudden, not progressive), myelin loss across the body describes conditions such as multiple sclerosis, and excess dopamine relates to Parkinson's disease.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-2: the brain changes in Alzheimer's disease."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -1979,7 +1240,8 @@
   "answer_index": 2,
   "explanation": "Alzheimer's disease affects the hippocampus early, so new explicit memories such as recent conversations are forgotten first, while well-learned procedural skills like mowing the lawn are often preserved in the early stages. The cerebellum is not the first area damaged, the amygdala alone cannot explain memory loss for facts, and long-term memories fade gradually rather than all at once.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-7: recent events are forgotten while skills are kept."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -1995,7 +1257,8 @@
   "answer_index": 3,
   "explanation": "As neurons are lost from more of the cortex, people in the later stages experience severe memory loss, problems with language and reasoning, confusion, difficulty with self-care and personality changes, and need increasing support. Memory and language do not improve, sudden one-sided paralysis suggests a stroke, and care needs increase.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-8: the effects as the disease progresses."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -2011,7 +1274,8 @@
   "answer_index": 0,
   "explanation": "Currently a definite diagnosis of Alzheimer's disease requires examining brain tissue for plaques and tangles after death, while during life it is diagnosed by assessing memory and thinking, medical history, ruling out other causes and using brain scans (which show shrinkage or lowered activity). It is not diagnosed by a single blood test or by finding a tumour, and diagnosis can be made before memory loss is severe.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-9: why diagnosis was traditionally confirmed after death. It also presented this as the only way to be certain today, although biomarker tests are now used in living people."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -2027,17 +1291,8 @@
   "answer_index": 1,
   "explanation": "The risk of Alzheimer's disease increases with age, and carrying the APOE e4 allele raises genetic risk; family history, head injury and cardiovascular risk factors also matter. Eye colour and handedness are not risk factors, and drinking water is not one.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-alzheimers-disease",
-  "id": "vce-psych34-d150",
-  "type": "written",
-  "prompt": "Describe two ways in which Alzheimer's disease affects memory and thinking in its early stages. (2 marks)",
-  "model_answer": "In the early stages, damage to the hippocampus makes it difficult to form new explicit memories, so the person forgets recent events and repeats questions. The person may also have trouble finding the right words, misplace items, and become confused about dates or familiar routes.",
-  "explanation": "One mark per correct early sign with explanation, e.g. poor short-term/new memory, repeating questions, word-finding difficulty or getting lost in familiar places.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: risk factors such as APOE e4 aren't in it, and the wrong options were too weak to use."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",

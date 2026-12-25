@@ -8450,7 +8450,64 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Written answer*
 
-**Q1036.** Which of these is NOT an effect of sympathetic nervous system activation?
+**Q1036.** Which structure carries sensory information up to the brain and motor commands down from the brain to the rest of the body?
+<!-- id: psych34a1-div-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The spinal cord
+- B. The cerebellum
+- C. The corpus callosum
+- D. The thalamus
+
+**Q1037.** How do the somatic and autonomic nervous systems differ?
+<!-- id: psych34a1-div-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The somatic system controls internal organs, while the autonomic system controls skeletal muscles.
+- B. The somatic system is part of the central nervous system, while the autonomic system is part of the peripheral.
+- C. Both control voluntary movement, but the somatic system only supplies the arms and legs.
+- D. The somatic system controls voluntary skeletal muscles, while the autonomic system controls organs and glands.
+
+**Q1038.** After finishing a stressful exam, Mei notices that her breathing slows, her heart rate drops and her mouth waters when she smells her lunch. Which part of the nervous system is most active in these changes?
+<!-- id: psych34a1-div-11 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Sympathetic nervous system
+- B. Somatic nervous system
+- C. Parasympathetic nervous system
+- D. Central nervous system
+
+**Q1039.** Neurons that carry commands from the central nervous system out to muscles and glands are called
+<!-- id: psych34a1-div-12 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. interneurons
+- B. afferent neurons
+- C. glial cells
+- D. efferent neurons
+
+**Q1040.** Which of the following is controlled by the autonomic nervous system?
+<!-- id: psych34a1-div-13 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Kicking a football
+- B. Deciding what to wear
+- C. Writing your name
+- D. The widening of the pupils in a dim room
+
+**Q1041.** Name the two divisions of the peripheral nervous system and state the general role of each. (2 marks)
+<!-- id: psych34a1-div-14 -->
+*Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1042.** A person suffers an injury that cuts the spinal cord halfway down the back. State the part of the nervous system that is damaged and explain one function that may be lost below the injury. (2 marks)
+<!-- id: psych34a1-div-15 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1043.** Which of these is NOT an effect of sympathetic nervous system activation?
 <!-- id: vce-psych34-dns-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8464,7 +8521,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Divisions of the nervous system*
 
-**Q1037.** Which of the following is an example of an unconscious response?
+**Q1044.** Which of the following is an example of an unconscious response?
 <!-- id: psych34a1-con-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8473,7 +8530,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Blinking when dust blows into the eye
 - D. Planning a route to a friend's house
 
-**Q1038.** A spinal reflex differs from a conscious response because in a spinal reflex
+**Q1045.** A spinal reflex differs from a conscious response because in a spinal reflex
 <!-- id: psych34a1-con-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8482,7 +8539,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the brain makes a deliberate decision before the muscle moves
 - D. only sensory neurons are involved
 
-**Q1039.** The correct order of neural transmission in a spinal reflex is
+**Q1046.** The correct order of neural transmission in a spinal reflex is
 <!-- id: psych34a1-con-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8491,7 +8548,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. sensory neuron, brain, motor neuron, effector
 - D. motor neuron, interneuron, sensory neuron, effector
 
-**Q1040.** Which of the following is the best reason a spinal reflex is adaptive?
+**Q1047.** Which of the following is the best reason a spinal reflex is adaptive?
 <!-- id: psych34a1-con-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8500,7 +8557,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It allows greater conscious control over movement
 - D. It produces a response faster than one routed through the brain, reducing potential harm
 
-**Q1041.** Ayesha is reading a book when she hears a loud bang. She jerks her head up before she realises what the noise was. She then looks around, deliberately deciding to investigate. The deliberate decision to investigate is best described as
+**Q1048.** Ayesha is reading a book when she hears a loud bang. She jerks her head up before she realises what the noise was. She then looks around, deliberately deciding to investigate. The deliberate decision to investigate is best described as
 <!-- id: psych34a1-con-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8509,25 +8566,40 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a spinal reflex because it was fast
 - D. an autonomic response because it followed a startle
 
-**Q1042.** Define a spinal reflex and explain why it can occur without conscious awareness. (3 marks)
+**Q1049.** Define a spinal reflex and explain why it can occur without conscious awareness. (3 marks)
 <!-- id: psych34a1-con-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1043.** Compare conscious and unconscious responses in terms of speed and the role of the brain, using one example of each. (4 marks)
+**Q1050.** Compare conscious and unconscious responses in terms of speed and the role of the brain, using one example of each. (4 marks)
 <!-- id: psych34a1-con-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1044.** A nurse taps just below Jamal's kneecap and his lower leg kicks out. Identify the type of response, describe the pathway of the neural message, and explain why Jamal cannot stop the kick by deciding not to. (4 marks)
+**Q1051.** A nurse taps just below Jamal's kneecap and his lower leg kicks out. Identify the type of response, describe the pathway of the neural message, and explain why Jamal cannot stop the kick by deciding not to. (4 marks)
 <!-- id: psych34a1-con-8 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1045.** Someone touches a hot pan and pulls their hand away before they feel pain. The best explanation is that:
+**Q1052.** Which of the following is the best example of a conscious response?
+<!-- id: psych34a1-con-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Your pupils narrowing as you walk into bright sunlight
+- B. Your knee jerking when it is tapped with a small hammer
+- C. Taking an umbrella because the clouds look dark
+- D. Your mouth watering when food is placed on your tongue
+
+**Q1053.** Describe the role of the interneuron in a spinal reflex. (2 marks)
+<!-- id: psych34a1-con-10 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1054.** Someone touches a hot pan and pulls their hand away before they feel pain. The best explanation is that:
 <!-- id: vce-psych34-cu-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8541,7 +8613,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Divisions of the nervous system*
 
-**Q1046.** Which of the following best describes the role of an excitatory neurotransmitter?
+**Q1055.** Which of the following best describes the role of an excitatory neurotransmitter?
 <!-- id: psych34a1-ntm-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8550,7 +8622,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It increases the likelihood that the postsynaptic neuron will fire
 - D. It destroys the postsynaptic receptor sites
 
-**Q1047.** Which neurotransmitter is the main inhibitory neurotransmitter in the central nervous system?
+**Q1056.** Which neurotransmitter is the main inhibitory neurotransmitter in the central nervous system?
 <!-- id: psych34a1-ntm-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8559,7 +8631,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Acetylcholine
 - D. Glutamate
 
-**Q1048.** Neuromodulators differ from neurotransmitters because neuromodulators
+**Q1057.** Neuromodulators differ from neurotransmitters because neuromodulators
 <!-- id: psych34a1-ntm-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8568,7 +8640,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons
 - D. always directly cause the postsynaptic neuron to fire
 
-**Q1049.** In the synapse, after a neurotransmitter is released from the presynaptic neuron it
+**Q1058.** In the synapse, after a neurotransmitter is released from the presynaptic neuron it
 <!-- id: psych34a1-ntm-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8577,7 +8649,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. is converted to an electrical impulse in the synaptic gap
 - D. binds to receptors on the presynaptic vesicles
 
-**Q1050.** A drug blocks GABA from binding to its receptors on postsynaptic neurons in a region of the brain. The most likely effect is
+**Q1059.** A drug blocks GABA from binding to its receptors on postsynaptic neurons in a region of the brain. The most likely effect is
 <!-- id: psych34a1-ntm-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8586,25 +8658,55 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. increased likelihood that the neurons will fire
 - D. no change in neural activity
 
-**Q1051.** Describe the difference between an excitatory neurotransmitter and an inhibitory neurotransmitter, naming one example of each. (3 marks)
+**Q1060.** Describe the difference between an excitatory neurotransmitter and an inhibitory neurotransmitter, naming one example of each. (3 marks)
 <!-- id: psych34a1-ntm-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1052.** Outline the process of neurotransmission at a chemical synapse. (4 marks)
+**Q1061.** Outline the process of neurotransmission at a chemical synapse. (4 marks)
 <!-- id: psych34a1-ntm-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1053.** Dopamine is described as a neuromodulator. Explain how a neuromodulator differs in its effect from a neurotransmitter such as glutamate. (3 marks)
+**Q1062.** Dopamine is described as a neuromodulator. Explain how a neuromodulator differs in its effect from a neurotransmitter such as glutamate. (3 marks)
 <!-- id: psych34a1-ntm-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1054.** A drug blocks GABA receptors on post-synaptic neurons. The most likely effect is:
+**Q1063.** What happens to a neurotransmitter during reuptake at a synapse?
+<!-- id: psych34a1-ntm-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It is taken back into the presynaptic neuron.
+- B. It is absorbed by the myelin sheath around the axon.
+- C. It is built from other chemicals by enzymes in the synaptic gap.
+- D. It passes into the postsynaptic neuron and travels down its axon.
+
+**Q1064.** A drug blocks the reuptake of dopamine at synapses in a reward pathway of the brain. What is the most likely effect?
+<!-- id: psych34a1-ntm-10 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Less dopamine binds to receptors, so activity in the pathway falls.
+- B. Dopamine is converted into GABA inside the postsynaptic neuron.
+- C. More dopamine stays in the synaptic gap, so its effect is stronger.
+- D. The presynaptic neuron stops releasing all of its neurotransmitters.
+
+**Q1065.** Describe two ways a neurotransmitter is removed from the synaptic gap after it has acted, and explain why removal is needed. (3 marks)
+<!-- id: psych34a1-ntm-11 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1066.** Explain why a drug that has a similar shape to a neurotransmitter can affect how neurons communicate. (2 marks)
+<!-- id: psych34a1-ntm-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1067.** A drug blocks GABA receptors on post-synaptic neurons. The most likely effect is:
 <!-- id: vce-psych34-nt-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8618,7 +8720,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Neurotransmitters and neuromodulators; Neuroplasticity and adolescent brain development (Psychology, Units 1 & 2)*
 
-**Q1055.** Synaptic plasticity refers to
+**Q1068.** Synaptic plasticity refers to
 <!-- id: psych34a1-ltp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8627,7 +8729,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the speed at which an action potential travels along an axon
 - D. the production of new neurons in the gut
 
-**Q1056.** Long-term potentiation (LTP) is best described as
+**Q1069.** Long-term potentiation (LTP) is best described as
 <!-- id: psych34a1-ltp-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8636,7 +8738,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a long-lasting weakening of synaptic connections
 - D. a long-lasting strengthening of synaptic connections following repeated stimulation
 
-**Q1057.** Which neurotransmitter plays a key role in LTP?
+**Q1070.** Which neurotransmitter plays a key role in LTP?
 <!-- id: psych34a1-ltp-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8645,7 +8747,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Cortisol
 - D. Adrenaline
 
-**Q1058.** Long-term depression (LTD) results in
+**Q1071.** Long-term depression (LTD) results in
 <!-- id: psych34a1-ltp-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8654,7 +8756,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a weaker synaptic connection due to infrequent or low-level stimulation
 - D. the formation of new neurotransmitters
 
-**Q1059.** A student practises vocabulary using spaced repetition, and over several weeks recalls the words more easily. Which neural change is the most likely contributor?
+**Q1072.** A student practises vocabulary using spaced repetition, and over several weeks recalls the words more easily. Which neural change is the most likely contributor?
 <!-- id: psych34a1-ltp-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8663,25 +8765,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Increased GABA activity at the relevant synapses
 - D. Long-term depression of the relevant synapses
 
-**Q1060.** Define long-term potentiation and state its relevance to learning. (3 marks)
+**Q1073.** Define long-term potentiation and state its relevance to learning. (3 marks)
 <!-- id: psych34a1-ltp-6 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1061.** Explain how the neurotransmitter glutamate contributes to long-term potentiation. (3 marks)
+**Q1074.** Explain how the neurotransmitter glutamate contributes to long-term potentiation. (3 marks)
 <!-- id: psych34a1-ltp-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1062.** Contrast long-term potentiation and long-term depression, and explain why both are important for the functioning of neural circuits. (4 marks)
+**Q1075.** Contrast long-term potentiation and long-term depression, and explain why both are important for the functioning of neural circuits. (4 marks)
 <!-- id: psych34a1-ltp-8 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1063.** Which process forms a new connection between an undamaged neuron and another active neuron after an existing connection is lost?
+**Q1076.** Which process forms a new connection between an undamaged neuron and another active neuron after an existing connection is lost?
 <!-- id: psych34a1-ltp-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8690,7 +8792,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Pruning
 - D. Potentiation
 
-**Q1064.** During learning, neurons grow extra dendrites and axon terminals, which creates more synapses. This process is called
+**Q1077.** During learning, neurons grow extra dendrites and axon terminals, which creates more synapses. This process is called
 <!-- id: psych34a1-ltp-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8699,13 +8801,28 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. pruning
 - D. rerouting
 
-**Q1065.** Explain why synaptic pruning can improve the functioning of the brain even though it removes connections. (2 marks)
+**Q1078.** Explain why synaptic pruning can improve the functioning of the brain even though it removes connections. (2 marks)
 <!-- id: psych34a1-ltp-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1066.** A student practises violin every day for a year, then stops for several months. Which best describes the changes at the synapses involved?
+**Q1079.** Which change at a synapse would be expected after long-term potentiation?
+<!-- id: psych34a1-ltp-12 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Fewer receptor sites on the postsynaptic neuron
+- B. Less glutamate released by the presynaptic neuron
+- C. A wider synaptic gap between the two neurons
+- D. More receptor sites on the postsynaptic neuron
+
+**Q1080.** A student revises a topic only once, in one long session, and does not return to it. Explain why the same learning is likely to be weaker than when the student revises it repeatedly over several days. (2 marks)
+<!-- id: psych34a1-ltp-13 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1081.** A student practises violin every day for a year, then stops for several months. Which best describes the changes at the synapses involved?
 <!-- id: vce-psych34-sp-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8719,7 +8836,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Divisions of the nervous system*
 
-**Q1067.** Stress is best defined as
+**Q1082.** Stress is best defined as
 <!-- id: psych34a1-gas-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8728,7 +8845,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. an event that always leads to illness
 - D. a state of threat or challenge that causes a physiological and psychological response
 
-**Q1068.** Eustress differs from distress in that eustress
+**Q1083.** Eustress differs from distress in that eustress
 <!-- id: psych34a1-gas-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8737,7 +8854,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. is a positive form of stress that can motivate and enhance performance
 - D. occurs only in the exhaustion stage of the GAS
 
-**Q1069.** In the fight-flight-freeze response, which hormone released by the adrenal medulla increases heart rate and blood flow to muscles?
+**Q1084.** In the fight-flight-freeze response, which hormone released by the adrenal medulla increases heart rate and blood flow to muscles?
 <!-- id: psych34a1-gas-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8746,7 +8863,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Melatonin
 - D. Cortisol
 
-**Q1070.** According to Selye's general adaptation syndrome (GAS), in which stage does the body's resistance to the stressor fall below normal and the person becomes susceptible to illness?
+**Q1085.** According to Selye's general adaptation syndrome (GAS), in which stage does the body's resistance to the stressor fall below normal and the person becomes susceptible to illness?
 <!-- id: psych34a1-gas-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8755,7 +8872,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Alarm reaction: shock phase
 - D. Alarm reaction: counter-shock phase
 
-**Q1071.** During the resistance stage of the GAS, the body typically
+**Q1086.** During the resistance stage of the GAS, the body typically
 <!-- id: psych34a1-gas-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8764,25 +8881,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. returns fully to homeostasis because the stressor has been removed
 - D. activates the freeze response only
 
-**Q1072.** Describe the alarm reaction stage of the general adaptation syndrome, including its two phases. (3 marks)
+**Q1087.** Describe the alarm reaction stage of the general adaptation syndrome, including its two phases. (3 marks)
 <!-- id: psych34a1-gas-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1073.** Explain how the role of cortisol differs from the role of adrenaline in the stress response. (3 marks)
+**Q1088.** Explain how the role of cortisol differs from the role of adrenaline in the stress response. (3 marks)
 <!-- id: psych34a1-gas-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1074.** Dana has spent eight months caring for a sick relative, working full time and sleeping poorly. She has recently developed frequent colds and feels constantly drained. Use the GAS to explain her symptoms. (4 marks)
+**Q1089.** Dana has spent eight months caring for a sick relative, working full time and sleeping poorly. She has recently developed frequent colds and feels constantly drained. Use the GAS to explain her symptoms. (4 marks)
 <!-- id: psych34a1-gas-8 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1075.** What happens during the countershock phase of the alarm reaction stage in the general adaptation syndrome?
+**Q1090.** What happens during the countershock phase of the alarm reaction stage in the general adaptation syndrome?
 <!-- id: psych34a1-gas-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8791,7 +8908,37 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The body acts as if it is injured, and resistance to the stressor falls below normal
 - D. The sympathetic nervous system is activated, and resistance to the stressor rises above normal
 
-**Q1076.** In Selye's General Adaptation Syndrome, why is a person in the resistance stage more likely to catch a cold?
+**Q1091.** What is a stressor?
+<!-- id: psych34a1-gas-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. An event or situation that is seen as a challenge or threat
+- B. A bodily reaction to a threat, such as a raised heart rate
+- C. A hormone released by the adrenal glands during an exam
+- D. A way of coping with a demanding situation, such as planning
+
+**Q1092.** Which sequence correctly describes the three stages of Selye's general adaptation syndrome?
+<!-- id: psych34a1-gas-11 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Resistance, alarm reaction, exhaustion
+- B. Alarm reaction, resistance, exhaustion
+- C. Exhaustion, alarm reaction, resistance
+- D. Alarm reaction, exhaustion, resistance
+
+**Q1093.** Describe two physiological changes that occur during the fight-flight-freeze response and explain how each helps the person deal with a threat. (2 marks)
+<!-- id: psych34a1-gas-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1094.** Explain why a long-lasting stressor can damage health even after the person appears to have 'got used to it' during the resistance stage. (3 marks)
+<!-- id: psych34a1-gas-13 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1095.** In Selye's General Adaptation Syndrome, why is a person in the resistance stage more likely to catch a cold?
 <!-- id: vce-psych34-gas-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8805,7 +8952,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Stress responses and the GAS*
 
-**Q1077.** The transactional model of stress and coping was developed by
+**Q1096.** The transactional model of stress and coping was developed by
 <!-- id: psych34a1-tmc-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8814,7 +8961,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Lazarus and Folkman
 - D. Bandura
 
-**Q1078.** According to the transactional model, stress is best seen as
+**Q1097.** According to the transactional model, stress is best seen as
 <!-- id: psych34a1-tmc-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8823,7 +8970,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. an unavoidable outcome of any demand
 - D. an objective property of an event that affects everyone equally
 
-**Q1079.** In primary appraisal, a person decides whether an event is
+**Q1098.** In primary appraisal, a person decides whether an event is
 <!-- id: psych34a1-tmc-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8832,7 +8979,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. irrelevant, benign-positive or stressful
 - D. approach or avoidance coping
 
-**Q1080.** Secondary appraisal involves
+**Q1099.** Secondary appraisal involves
 <!-- id: psych34a1-tmc-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8841,7 +8988,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the body's physiological reaction in the alarm stage
 - D. stopping to think about the event after it has passed
 
-**Q1081.** Two students receive identical news that their exam will be moved forward by a week. Mia views it as a challenge she can prepare for; Leo views it as a threat he cannot handle. According to the transactional model, the difference is best explained by their
+**Q1100.** Two students receive identical news that their exam will be moved forward by a week. Mia views it as a challenge she can prepare for; Leo views it as a threat he cannot handle. According to the transactional model, the difference is best explained by their
 <!-- id: psych34a1-tmc-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8850,25 +8997,58 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. levels of cortisol before the news
 - D. differences in the event itself
 
-**Q1082.** Distinguish between primary appraisal and secondary appraisal in the transactional model of stress and coping. (3 marks)
+**Q1101.** Distinguish between primary appraisal and secondary appraisal in the transactional model of stress and coping. (3 marks)
 <!-- id: psych34a1-tmc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1083.** Hannah has just been told she must give a presentation to her whole year level next week. She feels nervous, but thinks she has presented well before and has time to practise. Using the transactional model, describe her primary and secondary appraisal. (4 marks)
+**Q1102.** Hannah has just been told she must give a presentation to her whole year level next week. She feels nervous, but thinks she has presented well before and has time to practise. Using the transactional model, describe her primary and secondary appraisal. (4 marks)
 <!-- id: psych34a1-tmc-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1084.** Explain one strength and one limitation of the transactional model of stress and coping. (3 marks)
+**Q1103.** Explain one strength and one limitation of the transactional model of stress and coping. (3 marks)
 <!-- id: psych34a1-tmc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1085.** Mia sees a new job as a chance to grow, although she knows it will be demanding. She then decides her friends and her mentor can help her manage it. Her two appraisals are:
+**Q1104.** In the transactional model, an event appraised as stressful is then judged in one of three ways. What are they?
+<!-- id: psych34a1-tmc-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Alarm, resistance or exhaustion
+- B. Irrelevant, benign-positive or neutral
+- C. Harm/loss, threat or challenge
+- D. Approach, avoidance or flexibility
+
+**Q1105.** A person first sees a new job as a threat. After learning more about it, they see it as a challenge. What does this show about the transactional model?
+<!-- id: psych34a1-tmc-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Appraisals cannot change after the first judgement.
+- B. The same event can be reappraised as new information arrives.
+- C. Stress is caused by the environment and not by the person.
+- D. Secondary appraisal always happens before primary appraisal.
+
+**Q1106.** What does 'coping' mean in the transactional model?
+<!-- id: psych34a1-tmc-11 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. The first judgement of whether an event matters to the person
+- B. The body's automatic alarm reaction to an event
+- C. The recovery that begins once the stress has ended
+- D. The thoughts and actions used to manage a stressor
+
+**Q1107.** Explain why the transactional model is described as 'transactional' rather than simply a stimulus or a response model. (2 marks)
+<!-- id: psych34a1-tmc-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1108.** Mia sees a new job as a chance to grow, although she knows it will be demanding. She then decides her friends and her mentor can help her manage it. Her two appraisals are:
 <!-- id: vce-psych34-tm-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8882,7 +9062,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Divisions of the nervous system; Stress responses and the GAS*
 
-**Q1086.** The gut-brain axis refers to
+**Q1109.** The gut-brain axis refers to
 <!-- id: psych34a1-gba-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8891,7 +9071,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the transfer of food from the stomach to the brain
 - D. a neural pathway connecting the brain and the gut only through the spinal cord
 
-**Q1087.** The enteric nervous system is
+**Q1110.** The enteric nervous system is
 <!-- id: psych34a1-gba-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8900,7 +9080,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the part of the brain that regulates hunger only
 - D. a division of the somatic nervous system
 
-**Q1088.** The vagus nerve contributes to the gut-brain axis by
+**Q1111.** The vagus nerve contributes to the gut-brain axis by
 <!-- id: psych34a1-gba-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8909,7 +9089,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. controlling skeletal muscle movement
 - D. producing the gut microbiota
 
-**Q1089.** Which statement about gut microbiota and mental health is best supported by the gut-brain axis?
+**Q1112.** Which statement about gut microbiota and mental health is best supported by the gut-brain axis?
 <!-- id: psych34a1-gba-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8918,7 +9098,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Gut microbiota are unrelated to the nervous system
 - D. Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses
 
-**Q1090.** A researcher finds that stressed participants experience more digestive discomfort than non-stressed participants. This finding is most consistent with
+**Q1113.** A researcher finds that stressed participants experience more digestive discomfort than non-stressed participants. This finding is most consistent with
 <!-- id: psych34a1-gba-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -8927,25 +9107,55 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the enteric nervous system being unrelated to stress
 - D. the parasympathetic nervous system being fully activated
 
-**Q1091.** Explain what is meant by the statement that communication in the gut-brain axis is 'bidirectional'. (2 marks)
+**Q1114.** Explain what is meant by the statement that communication in the gut-brain axis is 'bidirectional'. (2 marks)
 <!-- id: psych34a1-gba-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1092.** Describe the role of gut microbiota in the gut-brain axis. (3 marks)
+**Q1115.** Describe the role of gut microbiota in the gut-brain axis. (3 marks)
 <!-- id: psych34a1-gba-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1093.** A study gives one group of volunteers a probiotic and another group a placebo for four weeks. The probiotic group reports lower stress and anxiety scores. Use the gut-brain axis to explain this result and identify one limitation in concluding causation. (4 marks)
+**Q1116.** A study gives one group of volunteers a probiotic and another group a placebo for four weeks. The probiotic group reports lower stress and anxiety scores. Use the gut-brain axis to explain this result and identify one limitation in concluding causation. (4 marks)
 <!-- id: psych34a1-gba-8 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1094.** Chronic stress changes a person's gut microbiota, and the changed microbiota then worsens their mood. This best illustrates that the gut–brain axis is:
+**Q1117.** A researcher finds that mice with no gut bacteria show different anxiety-like behaviour compared with mice with normal gut bacteria. This finding suggests that
+<!-- id: psych34a1-gba-9 -->
+*Info: Data analysis · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. anxiety is caused only by genes, not by the body
+- B. gut bacteria can influence the brain and behaviour
+- C. gut bacteria live in the brain as well as in the gut
+- D. the brain can affect the gut, but not the reverse
+
+**Q1118.** Most of the body's serotonin is made in the gut. How can this serotonin influence the brain?
+<!-- id: psych34a1-gba-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. It travels in the blood and crosses straight into the brain.
+- B. It replaces the neurotransmitters made in the brain.
+- C. It has no effect outside the digestive system.
+- D. It affects signals sent to the brain along the vagus nerve.
+
+**Q1119.** Describe two ways signals travel from the gut to the brain. (2 marks)
+<!-- id: psych34a1-gba-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1120.** Describe one effect of chronic stress on the gut and explain how this effect might occur. (2 marks)
+<!-- id: psych34a1-gba-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1121.** Chronic stress changes a person's gut microbiota, and the changed microbiota then worsens their mood. This best illustrates that the gut–brain axis is:
 <!-- id: vce-psych34-gb-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -8959,7 +9169,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transactional model of stress and coping*
 
-**Q1095.** Approach coping strategies are
+**Q1122.** Approach coping strategies are
 <!-- id: psych34a1-cop-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8968,7 +9178,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. strategies that aim to confront and deal directly with the stressor
 - D. strategies that always reduce stress in every context
 
-**Q1096.** Which of the following is an example of an avoidance coping strategy?
+**Q1123.** Which of the following is an example of an avoidance coping strategy?
 <!-- id: psych34a1-cop-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8977,7 +9187,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Breaking a large assignment into smaller tasks
 - D. Making a study timetable for an upcoming exam
 
-**Q1097.** Coping flexibility is best defined as
+**Q1124.** Coping flexibility is best defined as
 <!-- id: psych34a1-cop-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8986,7 +9196,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the ability to adapt coping strategies to suit the demands of different stressful situations
 - D. avoiding all stressful situations
 
-**Q1098.** A strategy is considered 'context-specific' in its effectiveness when
+**Q1125.** A strategy is considered 'context-specific' in its effectiveness when
 <!-- id: psych34a1-cop-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -8995,7 +9205,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. it is always an avoidance strategy
 - D. it is only effective for people with high stress levels
 
-**Q1099.** Callum is anxious about a looming deadline and tries distraction by watching movies, but his anxiety increases as the deadline nears. He then makes a plan, breaks the task into steps and starts working. This change in approach is best described as
+**Q1126.** Callum is anxious about a looming deadline and tries distraction by watching movies, but his anxiety increases as the deadline nears. He then makes a plan, breaks the task into steps and starts working. This change in approach is best described as
 <!-- id: psych34a1-cop-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9004,25 +9214,46 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. coping inflexibility
 - D. coping flexibility
 
-**Q1100.** Distinguish between approach and avoidance coping strategies, giving one example of each. (3 marks)
+**Q1127.** Distinguish between approach and avoidance coping strategies, giving one example of each. (3 marks)
 <!-- id: psych34a1-cop-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1101.** Explain why the effectiveness of a coping strategy is described as context-specific. Use an example. (3 marks)
+**Q1128.** Explain why the effectiveness of a coping strategy is described as context-specific. Use an example. (3 marks)
 <!-- id: psych34a1-cop-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1102.** Describe coping flexibility and explain why it may be beneficial for a person's wellbeing. (3 marks)
+**Q1129.** Describe coping flexibility and explain why it may be beneficial for a person's wellbeing. (3 marks)
 <!-- id: psych34a1-cop-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1103.** Which example best shows coping flexibility?
+**Q1130.** Which situation best shows coping inflexibility?
+<!-- id: psych34a1-cop-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A person keeps ignoring a growing debt and will not try anything else.
+- B. A student swaps distraction for study when distraction stops working.
+- C. A worker asks for help when a task turns out to be beyond their skill.
+- D. A patient relaxes while waiting for surgery, then plans their recovery.
+
+**Q1131.** Explain why an avoidance strategy such as distracting yourself might help in the short term but be harmful in the long term. (2 marks)
+<!-- id: psych34a1-cop-10 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1132.** Describe a situation where an avoidance strategy would be more effective than an approach strategy, and explain why. (2 marks)
+<!-- id: psych34a1-cop-11 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1133.** Which example best shows coping flexibility?
 <!-- id: vce-psych34-cf-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9038,7 +9269,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1104.** Classical conditioning was first systematically investigated by
+**Q1134.** Classical conditioning was first systematically investigated by
 <!-- id: psych34a1-cc-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9047,7 +9278,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Lazarus
 - D. Skinner
 
-**Q1105.** In classical conditioning, the unconditioned response (UCR) is
+**Q1135.** In classical conditioning, the unconditioned response (UCR) is
 <!-- id: psych34a1-cc-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9056,7 +9287,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. an automatic response to the unconditioned stimulus that does not need to be learned
 - D. the neutral stimulus before conditioning
 
-**Q1106.** Marcus eats a particular brand of chips and later gets food poisoning from a different meal. Now, the smell of the chips makes him feel nauseous. In this scenario the conditioned stimulus is
+**Q1136.** Marcus eats a particular brand of chips and later gets food poisoning from a different meal. Now, the smell of the chips makes him feel nauseous. In this scenario the conditioned stimulus is
 <!-- id: psych34a1-cc-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9065,7 +9296,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the other meal
 - D. the food poisoning
 
-**Q1107.** Extinction in classical conditioning occurs when
+**Q1137.** Extinction in classical conditioning occurs when
 <!-- id: psych34a1-cc-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9074,7 +9305,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears
 - D. the CR suddenly reappears after a rest period
 
-**Q1108.** A child who was frightened by a large brown dog now becomes fearful when they see any large dog. This is an example of
+**Q1138.** A child who was frightened by a large brown dog now becomes fearful when they see any large dog. This is an example of
 <!-- id: psych34a1-cc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9083,25 +9314,58 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. spontaneous recovery
 - D. stimulus generalisation
 
-**Q1109.** Identify the NS, UCS, UCR, CS and CR in the following scenario: A student always hears the school bell just before being given a free lunch tray, which makes her salivate. After many weeks, the bell alone makes her salivate. (5 marks)
+**Q1139.** Identify the NS, UCS, UCR, CS and CR in the following scenario: A student always hears the school bell just before being given a free lunch tray, which makes her salivate. After many weeks, the bell alone makes her salivate. (5 marks)
 <!-- id: psych34a1-cc-6 -->
 *Info: Application · about 5 marks · about 6.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1110.** Describe the process of acquisition in classical conditioning, including the role of timing between the stimuli. (3 marks)
+**Q1140.** Describe the process of acquisition in classical conditioning, including the role of timing between the stimuli. (3 marks)
 <!-- id: psych34a1-cc-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1111.** A dog has been conditioned to salivate to a tone. After extinction, the tone is presented again following a rest period and the dog salivates slightly. Name this phenomenon and explain what it suggests about extinction. (3 marks)
+**Q1141.** A dog has been conditioned to salivate to a tone. After extinction, the tone is presented again following a rest period and the dog salivates slightly. Name this phenomenon and explain what it suggests about extinction. (3 marks)
 <!-- id: psych34a1-cc-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1112.** Leo eats sushi that contains bacteria and is violently ill. Afterwards the smell of sushi makes him nauseous. In this example the unconditioned stimulus (UCS) is:
+**Q1142.** Which of the following is the best example of classical conditioning in everyday life?
+<!-- id: psych34a1-cc-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. A dog sits on command because it gets a treat when it obeys
+- B. A child copies a parent's table manners after watching them
+- C. A rat presses a lever more often because food then appears
+- D. Your mouth waters at the beep of the microwave that heats your lunch
+
+**Q1143.** Describe the process of acquisition, extinction and spontaneous recovery in classical conditioning, using a fear of dogs as an example. (3 marks)
+<!-- id: psych34a1-cc-10 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1144.** Explain how classical conditioning can lead to a learned aversion to a food, giving one example. (2 marks)
+<!-- id: psych34a1-cc-11 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1145.** Distinguish between an unconditioned stimulus and a conditioned stimulus, using Pavlov's dogs as an example. (2 marks)
+<!-- id: psych34a1-cc-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1146.** A researcher plays a tone and then gives a laboratory rat a mild electric shock, making the rat freeze. After ten pairings the rat freezes to the tone alone. Identify the unconditioned stimulus, unconditioned response, conditioned stimulus and conditioned response. (4 marks)
+<!-- id: psych34a1-cc-13 -->
+*Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1147.** Leo eats sushi that contains bacteria and is violently ill. Afterwards the smell of sushi makes him nauseous. In this example the unconditioned stimulus (UCS) is:
 <!-- id: vce-psych34-cc-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9115,7 +9379,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Classical conditioning*
 
-**Q1113.** Operant conditioning is best described as learning in which
+**Q1148.** Operant conditioning is best described as learning in which
 <!-- id: psych34a1-oc-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9124,7 +9388,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. behaviour is acquired by observing others
 - D. reflexes are changed by repeated stimulus
 
-**Q1114.** In the three-phase model of operant conditioning, the three phases are
+**Q1149.** In the three-phase model of operant conditioning, the three phases are
 <!-- id: psych34a1-oc-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9133,7 +9397,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. antecedent, behaviour, consequence
 - D. acquisition, extinction, spontaneous recovery
 
-**Q1115.** A parent stops nagging a teenager once they have finished their homework. The teenager is now more likely to complete their homework in the future. This is an example of
+**Q1150.** A parent stops nagging a teenager once they have finished their homework. The teenager is now more likely to complete their homework in the future. This is an example of
 <!-- id: psych34a1-oc-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9142,7 +9406,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. negative punishment
 - D. positive reinforcement
 
-**Q1116.** A child's pocket money is taken away after they hit their sibling. The aim is to decrease hitting. This is best classified as
+**Q1151.** A child's pocket money is taken away after they hit their sibling. The aim is to decrease hitting. This is best classified as
 <!-- id: psych34a1-oc-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9151,7 +9415,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. positive reinforcement
 - D. negative reinforcement
 
-**Q1117.** A coach praises a swimmer every time she achieves a personal best. Which of the following is the antecedent in the three-phase model?
+**Q1152.** A coach praises a swimmer every time she achieves a personal best. Which of the following is the antecedent in the three-phase model?
 <!-- id: psych34a1-oc-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9160,25 +9424,46 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The swimming race or training session in which the swimmer attempts a personal best
 - D. The swimmer's increased motivation
 
-**Q1118.** Using the three-phase model of operant conditioning, analyse the following: A toddler is given a sticker each time she puts her toys away after play time. Identify the antecedent, behaviour and consequence and state the effect on behaviour. (4 marks)
+**Q1153.** Using the three-phase model of operant conditioning, analyse the following: A toddler is given a sticker each time she puts her toys away after play time. Identify the antecedent, behaviour and consequence and state the effect on behaviour. (4 marks)
 <!-- id: psych34a1-oc-6 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1119.** Distinguish between positive reinforcement and negative reinforcement, giving an example of each. (4 marks)
+**Q1154.** Distinguish between positive reinforcement and negative reinforcement, giving an example of each. (4 marks)
 <!-- id: psych34a1-oc-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1120.** A teacher gives detention (positive punishment) to a student who keeps arriving late, but the lateness continues. Suggest two reasons why the punishment may not be effective and one alternative using operant conditioning. (3 marks)
+**Q1155.** A teacher gives detention (positive punishment) to a student who keeps arriving late, but the lateness continues. Suggest two reasons why the punishment may not be effective and one alternative using operant conditioning. (3 marks)
 <!-- id: psych34a1-oc-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1121.** A car beeps until the driver fastens their seatbelt, and the driver now buckles up straight away. The behaviour has been strengthened by:
+**Q1156.** Which statement about punishment in operant conditioning is correct?
+<!-- id: psych34a1-oc-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It makes a behaviour more likely to be repeated.
+- B. It is another name for negative reinforcement.
+- C. It makes a behaviour less likely to be repeated.
+- D. It works by removing the antecedent of a behaviour.
+
+**Q1157.** Distinguish between positive punishment and negative punishment, giving an example of each. (3 marks)
+<!-- id: psych34a1-oc-10 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1158.** A dog is given food each time it sits on command. After several weeks the owner stops giving food, and the dog gradually stops sitting. Use the three-phase model of operant conditioning to explain the change in behaviour. (3 marks)
+<!-- id: psych34a1-oc-11 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1159.** A car beeps until the driver fastens their seatbelt, and the driver now buckles up straight away. The behaviour has been strengthened by:
 <!-- id: vce-psych34-oc-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9192,7 +9477,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Operant conditioning*
 
-**Q1122.** Observational learning was extensively studied by
+**Q1160.** Observational learning was extensively studied by
 <!-- id: psych34a1-obs-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9201,7 +9486,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Pavlov
 - D. Skinner
 
-**Q1123.** According to Bandura, which of the following is the correct order of the stages of observational learning?
+**Q1161.** According to Bandura, which of the following is the correct order of the stages of observational learning?
 <!-- id: psych34a1-obs-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9210,7 +9495,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Retention, attention, motivation, reproduction, reinforcement
 - D. Reproduction, retention, attention, reinforcement, motivation
 
-**Q1124.** In observational learning, a model is
+**Q1162.** In observational learning, a model is
 <!-- id: psych34a1-obs-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9219,7 +9504,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the person who is observed and whose behaviour is imitated
 - D. the observer who copies behaviour
 
-**Q1125.** A child sees an older cousin being praised for sharing toys. Later, the child shares their own toys. The child's behaviour is best explained by
+**Q1163.** A child sees an older cousin being praised for sharing toys. Later, the child shares their own toys. The child's behaviour is best explained by
 <!-- id: psych34a1-obs-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9228,7 +9513,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. spontaneous recovery
 - D. vicarious reinforcement
 
-**Q1126.** Which of the following demonstrates the 'retention' stage of observational learning?
+**Q1164.** Which of the following demonstrates the 'retention' stage of observational learning?
 <!-- id: psych34a1-obs-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9237,25 +9522,58 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A trainee attempts to chop vegetables in the same way as the chef
 - D. A trainee is praised by the chef for improving
 
-**Q1127.** Outline the five stages of observational learning as proposed by Bandura. (5 marks)
+**Q1165.** Outline the five stages of observational learning as proposed by Bandura. (5 marks)
 <!-- id: psych34a1-obs-6 -->
 *Info: Conceptual · about 5 marks · about 6.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1128.** Describe how Bandura's Bobo doll experiment demonstrated observational learning. (3 marks)
+**Q1166.** Describe how Bandura's Bobo doll experiment demonstrated observational learning. (3 marks)
 <!-- id: psych34a1-obs-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1129.** Lena watches an online tutorial in which a baker is applauded for decorating a cake with a new piping technique. Lena wants to copy the technique, but her first attempt is messy. Explain how the stages of attention and reproduction apply, and why reproduction may have failed. (4 marks)
+**Q1167.** Lena watches an online tutorial in which a baker is applauded for decorating a cake with a new piping technique. Lena wants to copy the technique, but her first attempt is messy. Explain how the stages of attention and reproduction apply, and why reproduction may have failed. (4 marks)
 <!-- id: psych34a1-obs-8 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1130.** A child watches a cooking show closely, remembers every step and wants to cook, but cannot reach the bench or use the knife safely. Which stage of observational learning is not met?
+**Q1168.** Which change would most help an observer in the attention stage of observational learning?
+<!-- id: psych34a1-obs-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Choosing a model the observer admires and sees as similar
+- B. Giving the observer time to rehearse the steps in their mind
+- C. Letting the observer practise the movement with equipment
+- D. Offering the observer a prize for performing the behaviour
+
+**Q1169.** Describe two differences between observational learning and operant conditioning. (2 marks)
+<!-- id: psych34a1-obs-10 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1170.** Explain why a person might learn a behaviour by observation but not perform it until later. (2 marks)
+<!-- id: psych34a1-obs-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1171.** Describe how a coach could use observational learning to help a young athlete improve a gymnastics routine. (3 marks)
+<!-- id: psych34a1-obs-12 -->
+*Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1172.** Explain one ethical issue that researchers must consider when studying observational learning in children. (2 marks)
+<!-- id: psych34a1-obs-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1173.** A child watches a cooking show closely, remembers every step and wants to cook, but cannot reach the bench or use the knife safely. Which stage of observational learning is not met?
 <!-- id: vce-psych34-ol-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9269,7 +9587,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Observational learning*
 
-**Q1131.** Which statement best describes the role of Country in Aboriginal and Torres Strait Islander approaches to learning and memory?
+**Q1174.** Which statement best describes the role of Country in Aboriginal and Torres Strait Islander approaches to learning and memory?
 <!-- id: psych34a2-atsi-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9278,7 +9596,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Country is a backdrop that has little influence on what is learnt
 - D. Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge
 
-**Q1132.** An Elder guides a group of young people along a route, telling a story and singing at each landmark. Later the young people can recount the route and the associated knowledge. This is best described as a use of
+**Q1175.** An Elder guides a group of young people along a route, telling a story and singing at each landmark. Later the young people can recount the route and the associated knowledge. This is best described as a use of
 <!-- id: psych34a2-atsi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9287,7 +9605,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. rote rehearsal of unrelated lists
 - D. a Western standardised test
 
-**Q1133.** Which of the following is a common feature of Aboriginal and Torres Strait Islander approaches to learning?
+**Q1176.** Which of the following is a common feature of Aboriginal and Torres Strait Islander approaches to learning?
 <!-- id: psych34a2-atsi-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9296,7 +9614,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Learning is community-based, often through observation, practice and storytelling with kin and Elders
 - D. Learning is limited to young children
 
-**Q1134.** Why are stories, art, dance and song particularly effective for passing on cultural knowledge across generations?
+**Q1177.** Why are stories, art, dance and song particularly effective for passing on cultural knowledge across generations?
 <!-- id: psych34a2-atsi-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9305,7 +9623,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. They make knowledge more private to each individual
 - D. They remove the need for any social interaction
 
-**Q1135.** Kinship systems in many Aboriginal and Torres Strait Islander communities are relevant to learning because they
+**Q1178.** Kinship systems in many Aboriginal and Torres Strait Islander communities are relevant to learning because they
 <!-- id: psych34a2-atsi-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9314,25 +9632,58 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. define relationships and responsibilities, including who teaches particular knowledge and to whom
 - D. replace the need for oral traditions
 
-**Q1136.** Describe one way in which connection to Country supports learning and memory in Aboriginal and Torres Strait Islander cultures. (2 marks)
+**Q1179.** Describe one way in which connection to Country supports learning and memory in Aboriginal and Torres Strait Islander cultures. (2 marks)
 <!-- id: psych34a2-atsi-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1137.** A teacher in a Victorian school wants to include learning approaches used by local Aboriginal communities in a unit on the history of the local area. Suggest two strategies consistent with Aboriginal and Torres Strait Islander approaches to learning and explain how each could aid students' learning. (4 marks)
+**Q1180.** A teacher in a Victorian school wants to include learning approaches used by local Aboriginal communities in a unit on the history of the local area. Suggest two strategies consistent with Aboriginal and Torres Strait Islander approaches to learning and explain how each could aid students' learning. (4 marks)
 <!-- id: psych34a2-atsi-7 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1138.** Explain, with reference to memory, why oral traditions and songlines have been able to preserve detailed knowledge over thousands of years. (3 marks)
+**Q1181.** Explain, with reference to memory, why oral traditions and songlines have been able to preserve detailed knowledge over thousands of years. (3 marks)
 <!-- id: psych34a2-atsi-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1139.** Which statement best describes the role of Country in many Aboriginal and Torres Strait Islander approaches to learning?
+**Q1182.** Learning in many Aboriginal and Torres Strait Islander communities is described as 'relational'. What does this mean?
+<!-- id: psych34a2-atsi-9 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. It takes place in one-to-one lessons with a single teacher.
+- B. It is connected to people, Country and ancestors.
+- C. It ranks learners by comparing them with each other.
+- D. It relates each new fact to a written source.
+
+**Q1183.** What does 'Country' refer to in Aboriginal and Torres Strait Islander perspectives?
+<!-- id: psych34a2-atsi-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. The state or territory in which a person was born
+- B. The land that a person or family legally owns
+- C. A nation with fixed borders and a government
+- D. The lands, waters, skies and living things a person is connected to
+
+**Q1184.** A teacher wants to acknowledge local Aboriginal knowledge in a science unit about seasonal changes. Which approach is most appropriate?
+<!-- id: psych34a2-atsi-11 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Working with Traditional Owners and Elders, with their guidance and consent
+- B. Leaving local knowledge out because it has not been written down
+- C. Copying local stories from a website without asking who owns them
+- D. Presenting local knowledge as myth to compare with real science
+
+**Q1185.** Explain one way in which Aboriginal and Torres Strait Islander approaches to learning can differ from typical classroom learning in Australian schools. (2 marks)
+<!-- id: psych34a2-atsi-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1186.** Which statement best describes the role of Country in many Aboriginal and Torres Strait Islander approaches to learning?
 <!-- id: vce-psych34-at-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9348,7 +9699,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1140.** In the Atkinson-Shiffrin multi-store model of memory, which of the following is the correct order in which information flows when it is successfully retained for a long time?
+**Q1187.** In the Atkinson-Shiffrin multi-store model of memory, which of the following is the correct order in which information flows when it is successfully retained for a long time?
 <!-- id: psych34a2-asm-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9357,7 +9708,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Short-term memory, sensory memory, long-term memory
 - D. Sensory memory, short-term memory, long-term memory
 
-**Q1141.** Which of the following best describes the capacity and duration of short-term memory according to the Atkinson-Shiffrin model?
+**Q1188.** Which of the following best describes the capacity and duration of short-term memory according to the Atkinson-Shiffrin model?
 <!-- id: psych34a2-asm-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9366,7 +9717,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. About 7 ± 2 items and several minutes without rehearsal
 - D. A few hundred items and about 3 to 4 seconds
 
-**Q1142.** Brian looks at a street scene as he walks past. He can recall almost nothing about it a minute later, because he did not pay attention to most of it. This is best explained by
+**Q1189.** Brian looks at a street scene as he walks past. He can recall almost nothing about it a minute later, because he did not pay attention to most of it. This is best explained by
 <!-- id: psych34a2-asm-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9375,7 +9726,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. information being displaced from long-term memory
 - D. information in sensory memory decaying because it was not attended to
 
-**Q1143.** A researcher presents participants with a list of 20 words and then tests recall. People commonly recall the first few and last few words best. The better recall of the first words is typically explained by the Atkinson-Shiffrin model as
+**Q1190.** A researcher presents participants with a list of 20 words and then tests recall. People commonly recall the first few and last few words best. The better recall of the first words is typically explained by the Atkinson-Shiffrin model as
 <!-- id: psych34a2-asm-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9384,7 +9735,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the last words displacing the first words from long-term memory
 - D. the words still being held in sensory memory
 
-**Q1144.** Which of the following is a limitation of the Atkinson-Shiffrin multi-store model?
+**Q1191.** Which of the following is a limitation of the Atkinson-Shiffrin multi-store model?
 <!-- id: psych34a2-asm-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9393,25 +9744,76 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal
 - D. It proposes that information can be rehearsed
 
-**Q1145.** Distinguish between iconic memory and echoic memory, including the typical duration of each. (3 marks)
+**Q1192.** Distinguish between iconic memory and echoic memory, including the typical duration of each. (3 marks)
 <!-- id: psych34a2-asm-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1146.** Maya is trying to remember a phone number she has just been told. Using the Atkinson-Shiffrin multi-store model, explain how she could ensure the number is stored for a long period of time, and what will most likely happen if she is interrupted straight after hearing it. (4 marks)
+**Q1193.** Maya is trying to remember a phone number she has just been told. Using the Atkinson-Shiffrin multi-store model, explain how she could ensure the number is stored for a long period of time, and what will most likely happen if she is interrupted straight after hearing it. (4 marks)
 <!-- id: psych34a2-asm-7 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1147.** Describe how the serial position effect provides evidence for separate short-term and long-term memory stores. (3 marks)
+**Q1194.** Describe how the serial position effect provides evidence for separate short-term and long-term memory stores. (3 marks)
 <!-- id: psych34a2-asm-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1148.** You were not listening, but a second after a friend asks a question you can 'replay' it and answer. Which memory store made this possible?
+**Q1195.** Lisa looks up a phone number, repeats it to herself while she dials, and forgets it straight afterwards. In the multi-store model, the repeating is
+<!-- id: psych34a2-asm-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. elaborative rehearsal, which links the number to meaning
+- B. retrieval, which brings the number from long-term memory
+- C. encoding, which stores the number in sensory memory
+- D. maintenance rehearsal, which holds it in short-term memory
+
+**Q1196.** A person can still remember how to swim even after a head injury that leaves them unable to recall their last birthday. This finding is a challenge to the multi-store model mainly because it
+<!-- id: psych34a2-asm-10 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. proves that short-term memory does not exist
+- B. suggests that long-term memory is not a single store
+- C. shows that sensory memory can last a lifetime
+- D. shows that attention is not needed to form memories
+
+**Q1197.** What happens to information when it is retrieved in the multi-store model?
+<!-- id: psych34a2-asm-11 -->
+*Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. It moves from sensory memory straight into long-term memory.
+- B. It moves from long-term memory into short-term memory.
+- C. It is removed from long-term memory once it is recalled.
+- D. It moves from long-term memory into sensory memory.
+
+**Q1198.** Describe the three stores of the Atkinson-Shiffrin multi-store model of memory, giving the duration and capacity of each. (3 marks)
+<!-- id: psych34a2-asm-12 -->
+*Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1199.** Explain the difference between maintenance rehearsal and elaborative rehearsal, and explain which is more effective for long-term memory. (3 marks)
+<!-- id: psych34a2-asm-13 -->
+*Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1200.** A student struggles to remember a ten-digit mobile number as single digits, but can remember it when it is written as 0491 570 156. Explain why, referring to short-term memory. (2 marks)
+<!-- id: psych34a2-asm-14 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1201.** Describe one strength and one limitation of the Atkinson-Shiffrin multi-store model of memory. (2 marks)
+<!-- id: psych34a2-asm-15 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1202.** You were not listening, but a second after a friend asks a question you can 'replay' it and answer. Which memory store made this possible?
 <!-- id: vce-psych34-as-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9425,7 +9827,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Atkinson-Shiffrin multi-store model*
 
-**Q1149.** Which of the following is an example of implicit memory?
+**Q1203.** Which of the following is an example of implicit memory?
 <!-- id: psych34a2-eim-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9434,7 +9836,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Riding a bike without consciously thinking about each movement
 - D. Describing the plot of a film you saw last week
 
-**Q1150.** Semantic memory is best described as
+**Q1204.** Semantic memory is best described as
 <!-- id: psych34a2-eim-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9443,7 +9845,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. memory of skills and habits
 - D. memory of conditioned emotional responses
 
-**Q1151.** A participant is shown a series of words and later asked to complete word fragments such as 'ch_ir'. They are more likely to complete fragments with previously seen words, but do not remember seeing the list. This is evidence of
+**Q1205.** A participant is shown a series of words and later asked to complete word fragments such as 'ch_ir'. They are more likely to complete fragments with previously seen words, but do not remember seeing the list. This is evidence of
 <!-- id: psych34a2-eim-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9452,7 +9854,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the serial position effect
 - D. explicit memory, because they recalled the words
 
-**Q1152.** Which of the following correctly matches a type of memory with an example?
+**Q1206.** Which of the following correctly matches a type of memory with an example?
 <!-- id: psych34a2-eim-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9461,7 +9863,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Episodic memory: knowing how to tie shoelaces
 - D. Procedural memory: remembering your graduation day
 
-**Q1153.** Which statement correctly distinguishes explicit memory from implicit memory?
+**Q1207.** Which statement correctly distinguishes explicit memory from implicit memory?
 <!-- id: psych34a2-eim-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9470,25 +9872,58 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Explicit memory is stored only in the cerebellum
 - D. Implicit memory includes only episodic memory
 
-**Q1154.** Name the two types of explicit memory and give one example of each. (4 marks)
+**Q1208.** Name the two types of explicit memory and give one example of each. (4 marks)
 <!-- id: psych34a2-eim-6 -->
 *Info: Recall · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1155.** Jamal learnt to play the piano as a child and has not played for 20 years. He sits at a piano and finds his fingers move through a familiar piece, but he cannot recall where or when he learnt it. Identify the types of memory shown in this scenario, and justify each choice. (4 marks)
+**Q1209.** Jamal learnt to play the piano as a child and has not played for 20 years. He sits at a piano and finds his fingers move through a familiar piece, but he cannot recall where or when he learnt it. Identify the types of memory shown in this scenario, and justify each choice. (4 marks)
 <!-- id: psych34a2-eim-7 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1156.** Explain why a person who has lost the ability to form new explicit memories may still be able to learn a new motor skill. (3 marks)
+**Q1210.** Explain why a person who has lost the ability to form new explicit memories may still be able to learn a new motor skill. (3 marks)
 <!-- id: psych34a2-eim-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1157.** Sara feels anxious every time she sits in a dentist's waiting room, though she cannot recall any bad experience there. This anxiety is an example of:
+**Q1211.** Which of the following is an example of explicit (declarative) memory?
+<!-- id: psych34a2-eim-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Riding a bicycle without thinking about it
+- B. Telling a friend the name of your first teacher
+- C. Tying your shoelaces while watching television
+- D. Feeling tense at the sound of a dentist's drill
+
+**Q1212.** Which type of memory is your memory of what you ate for breakfast yesterday?
+<!-- id: psych34a2-eim-10 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Episodic explicit memory
+- B. Implicit procedural memory
+- C. Semantic explicit memory
+- D. Sensory memory
+
+**Q1213.** Procedural memory is memory of
+<!-- id: psych34a2-eim-11 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. how to carry out a skill, such as typing
+- B. general facts, such as the capital of Italy
+- C. events in your own life, such as a birthday
+- D. sounds you heard a second or two ago
+
+**Q1214.** Distinguish between explicit and implicit memory, giving one example of each. (2 marks)
+<!-- id: psych34a2-eim-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1215.** Sara feels anxious every time she sits in a dentist's waiting room, though she cannot recall any bad experience there. This anxiety is an example of:
 <!-- id: vce-psych34-ei-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9502,7 +9937,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Explicit and implicit memory; Structure and function of the brain (Psychology, Units 1 & 2)*
 
-**Q1158.** Which brain region is primarily involved in the consolidation of new explicit memories?
+**Q1216.** Which brain region is primarily involved in the consolidation of new explicit memories?
 <!-- id: psych34a2-brm-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9511,7 +9946,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Hippocampus
 - D. Amygdala
 
-**Q1159.** The amygdala's role in memory is best described as
+**Q1217.** The amygdala's role in memory is best described as
 <!-- id: psych34a2-brm-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9520,7 +9955,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. short-term storage of visual information
 - D. storing semantic memories permanently
 
-**Q1160.** After surgery to remove both hippocampi, a patient can still learn to trace shapes in a mirror, with improved performance over days, but cannot remember doing the task. Which conclusion is best supported?
+**Q1218.** After surgery to remove both hippocampi, a patient can still learn to trace shapes in a mirror, with improved performance over days, but cannot remember doing the task. Which conclusion is best supported?
 <!-- id: psych34a2-brm-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9529,7 +9964,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Explicit memory formation depends on the hippocampus, while procedural learning does not
 - D. The amygdala is responsible for mirror tracing
 
-**Q1161.** Which of the following correctly matches a brain region with its role in memory?
+**Q1219.** Which of the following correctly matches a brain region with its role in memory?
 <!-- id: psych34a2-brm-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9538,7 +9973,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Hippocampus: storage of classically conditioned responses
 - D. Amygdala: formation of procedural memories
 
-**Q1162.** A person is attacked by a dog and later feels intense fear and an elevated heart rate whenever they hear barking, even though they cannot recall details of the attack. Which brain region is most likely involved in this emotional response?
+**Q1220.** A person is attacked by a dog and later feels intense fear and an elevated heart rate whenever they hear barking, even though they cannot recall details of the attack. Which brain region is most likely involved in this emotional response?
 <!-- id: psych34a2-brm-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9547,25 +9982,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Hippocampus
 - D. Amygdala
 
-**Q1163.** Describe the roles of the hippocampus and the cerebellum in memory. (3 marks)
+**Q1221.** Describe the roles of the hippocampus and the cerebellum in memory. (3 marks)
 <!-- id: psych34a2-brm-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1164.** A man known as patient K has damage to his hippocampus following an accident. He can remember events from his childhood but cannot recall conversations from earlier the same day. He can learn a new sport with practice. Using your knowledge of brain regions in memory, explain these observations. (4 marks)
+**Q1222.** A man known as patient K has damage to his hippocampus following an accident. He can remember events from his childhood but cannot recall conversations from earlier the same day. He can learn a new sport with practice. Using your knowledge of brain regions in memory, explain these observations. (4 marks)
 <!-- id: psych34a2-brm-7 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1165.** Explain how the amygdala and the hippocampus work together when a person forms a memory of a frightening event. (3 marks)
+**Q1223.** Explain how the amygdala and the hippocampus work together when a person forms a memory of a frightening event. (3 marks)
 <!-- id: psych34a2-brm-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1166.** A person with damage to the basal ganglia is most likely to have trouble
+**Q1224.** A person with damage to the basal ganglia is most likely to have trouble
 <!-- id: psych34a2-brm-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9574,7 +10009,19 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. recalling what happened at a birthday last year
 - D. naming the capital cities of European countries
 
-**Q1167.** After surgery removing much of his hippocampi, a patient improved at a mirror-drawing task over several days but never remembered practising it. This suggests that:
+**Q1225.** Explain how damage to the amygdala could affect a person's memory even if their hippocampus is working normally. (2 marks)
+<!-- id: psych34a2-brm-10 -->
+*Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1226.** Describe the role of the neocortex in explicit memory and how it depends on the hippocampus. (2 marks)
+<!-- id: psych34a2-brm-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1227.** After surgery removing much of his hippocampi, a patient improved at a mirror-drawing task over several days but never remembered practising it. This suggests that:
 <!-- id: vce-psych34-br-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9588,7 +10035,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Explicit and implicit memory*
 
-**Q1168.** Autobiographical memory is best described as
+**Q1228.** Autobiographical memory is best described as
 <!-- id: psych34a2-ama-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9597,7 +10044,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. memory for skills and habits
 - D. memory that is only formed in childhood
 
-**Q1169.** Aphantasia is best described as
+**Q1229.** Aphantasia is best described as
 <!-- id: psych34a2-ama-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9606,7 +10053,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a complete loss of long-term memory
 - D. a form of amnesia caused by damage to the amygdala
 
-**Q1170.** Compared with people who experience typical mental imagery, people with aphantasia are most likely to report that their autobiographical memories
+**Q1230.** Compared with people who experience typical mental imagery, people with aphantasia are most likely to report that their autobiographical memories
 <!-- id: psych34a2-ama-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9615,7 +10062,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. are not available at all
 - D. contain fewer sensory and visual details, although they may still recall facts about the events
 
-**Q1171.** A researcher asks a person to 'picture your breakfast table this morning' and then describe it. The person says they know what was there (cereal, a glass of juice) but 'see nothing at all in my mind'. This is most consistent with
+**Q1231.** A researcher asks a person to 'picture your breakfast table this morning' and then describe it. The person says they know what was there (cereal, a glass of juice) but 'see nothing at all in my mind'. This is most consistent with
 <!-- id: psych34a2-ama-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9624,7 +10071,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. prosopagnosia
 - D. amnesia
 
-**Q1172.** Which of the following is an appropriate conclusion about aphantasia and memory from this type of evidence?
+**Q1232.** Which of the following is an appropriate conclusion about aphantasia and memory from this type of evidence?
 <!-- id: psych34a2-ama-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9633,25 +10080,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened
 - D. Aphantasia is caused by damage to the cerebellum
 
-**Q1173.** Outline what is meant by autobiographical memory and name the two types of explicit memory it draws on. (3 marks)
+**Q1233.** Outline what is meant by autobiographical memory and name the two types of explicit memory it draws on. (3 marks)
 <!-- id: psych34a2-ama-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1174.** A study compares two groups on a task that asks participants to describe a past event, such as their last holiday, in as much detail as possible. Group A reports vivid mental imagery. Group B reports aphantasia. Group B gives fewer sensory details, but the number of factual details is similar across groups. Explain what these results suggest about the role of imagery in autobiographical memory. (3 marks)
+**Q1234.** A study compares two groups on a task that asks participants to describe a past event, such as their last holiday, in as much detail as possible. Group A reports vivid mental imagery. Group B reports aphantasia. Group B gives fewer sensory details, but the number of factual details is similar across groups. Explain what these results suggest about the role of imagery in autobiographical memory. (3 marks)
 <!-- id: psych34a2-ama-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1175.** Identify one limitation of using self-report to investigate aphantasia, and suggest how a researcher could address it. (3 marks)
+**Q1235.** Identify one limitation of using self-report to investigate aphantasia, and suggest how a researcher could address it. (3 marks)
 <!-- id: psych34a2-ama-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1176.** Imagining what your first day at a new job will be like uses
+**Q1236.** Imagining what your first day at a new job will be like uses
 <!-- id: psych34a2-ama-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9660,13 +10107,40 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. episodic and semantic memory, combined to build a possible event
 - D. procedural memory only, as the event has not yet been experienced
 
-**Q1177.** People with damage to the hippocampus often have difficulty imagining future events in detail. Explain what this suggests about memory. (2 marks)
+**Q1237.** People with damage to the hippocampus often have difficulty imagining future events in detail. Explain what this suggests about memory. (2 marks)
 <!-- id: psych34a2-ama-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1178.** People with aphantasia often report less vivid autobiographical memories. The best explanation is that:
+**Q1238.** Which of the following is the best example of an autobiographical memory?
+<!-- id: psych34a2-ama-11 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. Knowing that the Pacific is the largest ocean
+- B. Riding a scooter without thinking about balance
+- C. Remembering how you felt on your first day at school
+- D. Repeating a shopping list to yourself in the supermarket
+
+**Q1239.** Distinguish between autobiographical memory and semantic memory, giving an example of each. (2 marks)
+<!-- id: psych34a2-ama-12 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1240.** Explain why autobiographical memories of emotionally significant events are often recalled more vividly than memories of ordinary days. (2 marks)
+<!-- id: psych34a2-ama-13 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1241.** Explain why making mental images can help memory for some people and why people with aphantasia may need to use other strategies. (2 marks)
+<!-- id: psych34a2-ama-14 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1242.** People with aphantasia often report less vivid autobiographical memories. The best explanation is that:
 <!-- id: vce-psych34-am-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9680,7 +10154,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Brain regions in memory*
 
-**Q1179.** Alzheimer's disease is best described as
+**Q1243.** Alzheimer's disease is best described as
 <!-- id: psych34a2-alz-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9689,7 +10163,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a temporary memory loss caused by sleep deprivation
 - D. a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment
 
-**Q1180.** Which of the following brain changes is characteristic of Alzheimer's disease?
+**Q1244.** Which of the following brain changes is characteristic of Alzheimer's disease?
 <!-- id: psych34a2-alz-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9698,7 +10172,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Complete destruction of the cerebellum
 - D. Enlargement of the amygdala
 
-**Q1181.** Which of the following is most likely to be one of the earliest symptoms of Alzheimer's disease?
+**Q1245.** Which of the following is most likely to be one of the earliest symptoms of Alzheimer's disease?
 <!-- id: psych34a2-alz-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9707,7 +10181,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Loss of the ability to walk
 - D. Difficulty forming new episodic memories, such as forgetting recent conversations
 
-**Q1182.** Why might a person with advanced Alzheimer's disease still be able to play a piece on the piano they learnt many years ago?
+**Q1246.** Why might a person with advanced Alzheimer's disease still be able to play a piece on the piano they learnt many years ago?
 <!-- id: psych34a2-alz-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9716,7 +10190,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Alzheimer's disease does not affect long-term memories
 - D. The hippocampus is spared until the final stage
 
-**Q1183.** As Alzheimer's disease progresses, the loss of neurons in the neocortex is most likely to result in
+**Q1247.** As Alzheimer's disease progresses, the loss of neurons in the neocortex is most likely to result in
 <!-- id: psych34a2-alz-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9725,25 +10199,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. decline in language, reasoning and stored explicit memories
 - D. improved attention
 
-**Q1184.** Describe two physical changes in the brain associated with Alzheimer's disease. (2 marks)
+**Q1248.** Describe two physical changes in the brain associated with Alzheimer's disease. (2 marks)
 <!-- id: psych34a2-alz-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1185.** Margaret, aged 72, has been diagnosed with Alzheimer's disease. Her family notes that she often repeats questions and forgets recent events but can still make a cup of tea and recall her wedding day in detail. Using knowledge of memory, explain these observations. (4 marks)
+**Q1249.** Margaret, aged 72, has been diagnosed with Alzheimer's disease. Her family notes that she often repeats questions and forgets recent events but can still make a cup of tea and recall her wedding day in detail. Using knowledge of memory, explain these observations. (4 marks)
 <!-- id: psych34a2-alz-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1186.** Explain how the progression of Alzheimer's disease can have implications for a person's daily functioning and for their family. (3 marks)
+**Q1250.** Explain how the progression of Alzheimer's disease can have implications for a person's daily functioning and for their family. (3 marks)
 <!-- id: psych34a2-alz-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1187.** Why was a post-mortem examination traditionally needed to confirm a diagnosis of Alzheimer’s disease?
+**Q1251.** Why was a post-mortem examination traditionally needed to confirm a diagnosis of Alzheimer’s disease?
 <!-- id: psych34a2-alz-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9752,13 +10226,19 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Memory loss only starts once the disease has reached its very last stage
 - D. Plaques and tangles are microscopic and were seen by examining brain tissue
 
-**Q1188.** Compare what brain imaging of a living person and a post-mortem examination can each show about Alzheimer’s disease. (2 marks)
+**Q1252.** Compare what brain imaging of a living person and a post-mortem examination can each show about Alzheimer’s disease. (2 marks)
 <!-- id: psych34a2-alz-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1189.** Which pairing about Alzheimer's disease is correct?
+**Q1253.** Describe two ways in which Alzheimer's disease affects memory and thinking in its early stages. (2 marks)
+<!-- id: psych34a2-alz-11 -->
+*Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
+
+*Written answer*
+
+**Q1254.** Which pairing about Alzheimer's disease is correct?
 <!-- id: vce-psych34-ad-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9772,7 +10252,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Atkinson-Shiffrin multi-store model*
 
-**Q1190.** A student remembers the order of the planets by using the sentence 'My Very Educated Mother Just Served Us Noodles'. This mnemonic is an example of
+**Q1255.** A student remembers the order of the planets by using the sentence 'My Very Educated Mother Just Served Us Noodles'. This mnemonic is an example of
 <!-- id: psych34a2-mne-1 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9781,7 +10261,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. chunking
 - D. an acronym
 
-**Q1191.** Which of the following is an example of the method of loci?
+**Q1256.** Which of the following is an example of the method of loci?
 <!-- id: psych34a2-mne-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9790,7 +10270,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Imagining placing each item on a shopping list at a distinct location along a familiar route through your house
 - D. Using the word HOMES to remember the Great Lakes
 
-**Q1192.** A person remembers the 10-digit number 0412345678 as 0412 345 678. This strategy is best described as
+**Q1257.** A person remembers the 10-digit number 0412345678 as 0412 345 678. This strategy is best described as
 <!-- id: psych34a2-mne-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9799,7 +10279,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a classically conditioned response
 - D. chunking
 
-**Q1193.** Why are mnemonics effective in improving memory?
+**Q1258.** Why are mnemonics effective in improving memory?
 <!-- id: psych34a2-mne-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9808,7 +10288,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. They erase irrelevant information from long-term memory
 - D. They organise information and link it to existing knowledge or cues, which improves encoding and retrieval
 
-**Q1194.** A student is asked to remember the following rainbow colours in order: red, orange, yellow, green, blue, indigo, violet. She uses ROY G. BIV. This is an example of
+**Q1259.** A student is asked to remember the following rainbow colours in order: red, orange, yellow, green, blue, indigo, violet. She uses ROY G. BIV. This is an example of
 <!-- id: psych34a2-mne-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -9817,25 +10297,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the method of loci
 - D. the serial position effect
 
-**Q1195.** Define a mnemonic and give one example of a mnemonic device. (2 marks)
+**Q1260.** Define a mnemonic and give one example of a mnemonic device. (2 marks)
 <!-- id: psych34a2-mne-6 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1196.** Sam needs to memorise a list of 12 items for a presentation. Describe how Sam could use the method of loci to do this and explain why it may help recall. (4 marks)
+**Q1261.** Sam needs to memorise a list of 12 items for a presentation. Describe how Sam could use the method of loci to do this and explain why it may help recall. (4 marks)
 <!-- id: psych34a2-mne-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1197.** Explain how chunking can overcome the limited capacity of short-term memory. (3 marks)
+**Q1262.** Explain how chunking can overcome the limited capacity of short-term memory. (3 marks)
 <!-- id: psych34a2-mne-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1198.** Why are Songlines an effective mnemonic for storing large amounts of knowledge in oral cultures?
+**Q1263.** Why are Songlines an effective mnemonic for storing large amounts of knowledge in oral cultures?
 <!-- id: vce-psych34-mn-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9851,7 +10331,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: none*
 
-**Q1199.** Consciousness is best defined as
+**Q1264.** Consciousness is best defined as
 <!-- id: psych34a2-cms-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9860,7 +10340,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the same as being awake
 - D. a state that can only be measured by observation
 
-**Q1200.** Which of the following correctly identifies a measure used to record brain activity during sleep?
+**Q1265.** Which of the following correctly identifies a measure used to record brain activity during sleep?
 <!-- id: psych34a2-cms-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9869,7 +10349,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Electromyograph (EMG)
 - D. Electroencephalograph (EEG)
 
-**Q1201.** In a sleep laboratory, an electrooculograph (EOG) is used to measure
+**Q1266.** In a sleep laboratory, an electrooculograph (EOG) is used to measure
 <!-- id: psych34a2-cms-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9878,7 +10358,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. brain waves
 - D. heart rate only
 
-**Q1202.** Which of the following is an example of a subjective measure of a person's state of consciousness?
+**Q1267.** Which of the following is an example of a subjective measure of a person's state of consciousness?
 <!-- id: psych34a2-cms-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9887,7 +10367,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Brain wave patterns on an EEG
 - D. A participant's description of their dreams or sleepiness after waking
 
-**Q1203.** Researchers use video monitoring of participants while they sleep. What is an advantage of this method?
+**Q1268.** Researchers use video monitoring of participants while they sleep. What is an advantage of this method?
 <!-- id: psych34a2-cms-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9896,25 +10376,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It replaces the need for an EEG in sleep studies
 - D. It records brain wave frequency directly
 
-**Q1204.** Describe what is meant by normal waking consciousness (NWC) and an altered state of consciousness (ASC), and give one example of an ASC. (3 marks)
+**Q1269.** Describe what is meant by normal waking consciousness (NWC) and an altered state of consciousness (ASC), and give one example of an ASC. (3 marks)
 <!-- id: psych34a2-cms-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1205.** A sleep researcher monitors a participant overnight using an EEG, an EOG and an EMG. Describe what each of these three measures records and how each could be used to identify REM sleep. (4 marks)
+**Q1270.** A sleep researcher monitors a participant overnight using an EEG, an EOG and an EMG. Describe what each of these three measures records and how each could be used to identify REM sleep. (4 marks)
 <!-- id: psych34a2-cms-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1206.** Explain one advantage and one limitation of using self-reports to study sleep and dreams. (3 marks)
+**Q1271.** Explain one advantage and one limitation of using self-reports to study sleep and dreams. (3 marks)
 <!-- id: psych34a2-cms-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1207.** Which information would you expect to find in a sleep diary?
+**Q1272.** Which information would you expect to find in a sleep diary?
 <!-- id: psych34a2-cms-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9923,13 +10403,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The level of electrical activity in the muscles of a person’s jaw
 - D. The number of rapid eye movements that a person made each hour
 
-**Q1208.** A clinic asks a patient to keep a sleep diary for two weeks and then spend one night being filmed while asleep. Explain why using both methods gives better evidence than using one. (3 marks)
+**Q1273.** A clinic asks a patient to keep a sleep diary for two weeks and then spend one night being filmed while asleep. Explain why using both methods gives better evidence than using one. (3 marks)
 <!-- id: psych34a2-cms-10 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1209.** During REM sleep, the expected EEG, EOG and EMG recordings are:
+**Q1274.** During REM sleep, the expected EEG, EOG and EMG recordings are:
 <!-- id: vce-psych34-ms-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -9943,7 +10423,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Consciousness and measuring sleep*
 
-**Q1210.** Which of the following correctly describes REM sleep?
+**Q1275.** Which of the following correctly describes REM sleep?
 <!-- id: psych34a2-nrs-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9952,7 +10432,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Sleep spindles and K-complexes
 - D. Alpha waves and drowsiness
 
-**Q1211.** Which feature is most characteristic of NREM stage 3 (slow-wave) sleep?
+**Q1276.** Which feature is most characteristic of NREM stage 3 (slow-wave) sleep?
 <!-- id: psych34a2-nrs-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9961,7 +10441,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Large amplitude, low frequency delta waves
 - D. Rapid eye movements
 
-**Q1212.** A participant's EEG shows theta waves interrupted by short bursts of high-frequency activity (sleep spindles) and large sharp waves (K-complexes). The participant is most likely in
+**Q1277.** A participant's EEG shows theta waves interrupted by short bursts of high-frequency activity (sleep spindles) and large sharp waves (K-complexes). The participant is most likely in
 <!-- id: psych34a2-nrs-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9970,7 +10450,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. NREM stage 3
 - D. REM sleep
 
-**Q1213.** During a typical night's sleep in a healthy young adult, what happens to the proportion of time spent in REM sleep across successive sleep cycles?
+**Q1278.** During a typical night's sleep in a healthy young adult, what happens to the proportion of time spent in REM sleep across successive sleep cycles?
 <!-- id: psych34a2-nrs-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9979,7 +10459,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It stays exactly the same
 - D. It increases, with REM periods becoming longer toward morning
 
-**Q1214.** A person who is woken during REM sleep is most likely to
+**Q1279.** A person who is woken during REM sleep is most likely to
 <!-- id: psych34a2-nrs-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -9988,25 +10468,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. show delta waves on EEG
 - D. report that they have been dreaming vividly
 
-**Q1215.** Outline the typical physiological characteristics of NREM stage 1 sleep. (2 marks)
+**Q1280.** Outline the typical physiological characteristics of NREM stage 1 sleep. (2 marks)
 <!-- id: psych34a2-nrs-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1216.** Compare REM sleep and NREM stage 3 sleep in terms of brain wave activity, muscle tone and ease of waking. (4 marks)
+**Q1281.** Compare REM sleep and NREM stage 3 sleep in terms of brain wave activity, muscle tone and ease of waking. (4 marks)
 <!-- id: psych34a2-nrs-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1217.** Explain why a person's sleep cycle is often described as a cycle rather than a linear progression through the stages, using one cycle as an example. (3 marks)
+**Q1282.** Explain why a person's sleep cycle is often described as a cycle rather than a linear progression through the stages, using one cycle as an example. (3 marks)
 <!-- id: psych34a2-nrs-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1218.** Across a typical night of adult sleep:
+**Q1283.** Across a typical night of adult sleep:
 <!-- id: vce-psych34-nr-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10020,7 +10500,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: NREM and REM sleep*
 
-**Q1219.** A circadian rhythm is a biological cycle that
+**Q1284.** A circadian rhythm is a biological cycle that
 <!-- id: psych34a2-cur-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10029,7 +10509,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. lasts about 24 hours
 - D. occurs several times within a 24-hour period
 
-**Q1220.** Which structure acts as the body's main biological clock, coordinating the sleep-wake cycle in response to light?
+**Q1285.** Which structure acts as the body's main biological clock, coordinating the sleep-wake cycle in response to light?
 <!-- id: psych34a2-cur-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10038,7 +10518,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The amygdala
 - D. The pineal gland
 
-**Q1221.** Melatonin is best described as
+**Q1286.** Melatonin is best described as
 <!-- id: psych34a2-cur-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10047,7 +10527,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a neurotransmitter that keeps the brain awake
 - D. a hormone secreted by the SCN that is highest during daylight
 
-**Q1222.** Which of the following is an example of an ultradian rhythm?
+**Q1287.** Which of the following is an example of an ultradian rhythm?
 <!-- id: psych34a2-cur-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10056,7 +10536,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The sleep-wake cycle across one day
 - D. A monthly hormonal cycle
 
-**Q1223.** A shift worker keeps awake during the night and sleeps in the day. Which of the following is the most likely effect on their circadian rhythm?
+**Q1288.** A shift worker keeps awake during the night and sleeps in the day. Which of the following is the most likely effect on their circadian rhythm?
 <!-- id: psych34a2-cur-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10065,25 +10545,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Their circadian rhythm will not be affected at all
 - D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
 
-**Q1224.** Distinguish between circadian and ultradian rhythms, giving one example of each in relation to sleep. (4 marks)
+**Q1289.** Distinguish between circadian and ultradian rhythms, giving one example of each in relation to sleep. (4 marks)
 <!-- id: psych34a2-cur-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1225.** Explain how the suprachiasmatic nucleus and the pineal gland work together to regulate the sleep-wake cycle when light levels fall in the evening. (3 marks)
+**Q1290.** Explain how the suprachiasmatic nucleus and the pineal gland work together to regulate the sleep-wake cycle when light levels fall in the evening. (3 marks)
 <!-- id: psych34a2-cur-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1226.** Hana travels from Melbourne to London and has trouble sleeping at night for several days after arrival. Using your knowledge of circadian rhythms, explain why. (3 marks)
+**Q1291.** Hana travels from Melbourne to London and has trouble sleeping at night for several days after arrival. Using your knowledge of circadian rhythms, explain why. (3 marks)
 <!-- id: psych34a2-cur-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1227.** Which statement about rhythms during an 8-hour sleep is correct?
+**Q1292.** Which statement about rhythms during an 8-hour sleep is correct?
 <!-- id: vce-psych34-cr-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10097,7 +10577,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: NREM and REM sleep*
 
-**Q1228.** Compared with adults, newborn babies typically
+**Q1293.** Compared with adults, newborn babies typically
 <!-- id: psych34a2-sal-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10106,7 +10586,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. sleep for more hours and spend a greater proportion of sleep in REM sleep
 - D. sleep for the same number of hours
 
-**Q1229.** Which of the following changes is typical in sleep as a person ages from adulthood into older age?
+**Q1294.** Which of the following changes is typical in sleep as a person ages from adulthood into older age?
 <!-- id: psych34a2-sal-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10115,7 +10595,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A shift to 50% REM sleep
 - D. An increase in NREM stage 3 sleep
 
-**Q1230.** Adolescents often prefer going to bed late and waking late. Which of the following best explains this?
+**Q1295.** Adolescents often prefer going to bed late and waking late. Which of the following best explains this?
 <!-- id: psych34a2-sal-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10124,7 +10604,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A delay in the release of melatonin shifts their circadian rhythm later
 - D. Adolescents have no circadian rhythm
 
-**Q1231.** Approximately how many hours of sleep do adults typically need per night?
+**Q1296.** Approximately how many hours of sleep do adults typically need per night?
 <!-- id: psych34a2-sal-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10133,7 +10613,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. 10 to 12 hours
 - D. 14 to 17 hours
 
-**Q1232.** Which statement about REM sleep across the lifespan is correct?
+**Q1297.** Which statement about REM sleep across the lifespan is correct?
 <!-- id: psych34a2-sal-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10142,25 +10622,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The percentage of sleep in REM remains constant from birth to old age
 - D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
 
-**Q1233.** Describe two ways in which the sleep patterns of newborns differ from those of adults. (2 marks)
+**Q1298.** Describe two ways in which the sleep patterns of newborns differ from those of adults. (2 marks)
 <!-- id: psych34a2-sal-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1234.** A school considers starting classes later in the morning for Year 10 students. Using your knowledge of sleep across the lifespan, explain the reasoning behind this suggestion. (4 marks)
+**Q1299.** A school considers starting classes later in the morning for Year 10 students. Using your knowledge of sleep across the lifespan, explain the reasoning behind this suggestion. (4 marks)
 <!-- id: psych34a2-sal-7 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1235.** Explain two changes in sleep that typically occur in older adults and how these may affect their daytime functioning. (3 marks)
+**Q1300.** Explain two changes in sleep that typically occur in older adults and how these may affect their daytime functioning. (3 marks)
 <!-- id: psych34a2-sal-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1236.** Why do many adolescents struggle to fall asleep before about 11 pm?
+**Q1301.** Why do many adolescents struggle to fall asleep before about 11 pm?
 <!-- id: vce-psych34-sl-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10174,7 +10654,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Circadian and ultradian rhythms*
 
-**Q1237.** Which of the following best describes a microsleep?
+**Q1302.** Which of the following best describes a microsleep?
 <!-- id: psych34a3-sd-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10183,7 +10663,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A period of REM sleep that occurs during the first hour of the night
 - D. A deliberate short nap taken to reduce sleep debt
 
-**Q1238.** Tamsin has been awake for 24 hours straight. Compared with a person who has had normal sleep, her reaction time on a driving simulator is most likely to be
+**Q1303.** Tamsin has been awake for 24 hours straight. Compared with a person who has had normal sleep, her reaction time on a driving simulator is most likely to be
 <!-- id: psych34a3-sd-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10192,7 +10672,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. faster, because arousal is elevated
 - D. unchanged, because motor skills are unaffected by sleep loss
 
-**Q1239.** Which of the following is an example of an effect of sleep deprivation on affective functioning?
+**Q1304.** Which of the following is an example of an effect of sleep deprivation on affective functioning?
 <!-- id: psych34a3-sd-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10201,7 +10681,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Slowed reaction time
 - D. More frequent microsleeps
 
-**Q1240.** A researcher compares 'total sleep deprivation' with 'partial sleep deprivation'. Which statement is correct?
+**Q1305.** A researcher compares 'total sleep deprivation' with 'partial sleep deprivation'. Which statement is correct?
 <!-- id: psych34a3-sd-4 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10210,7 +10690,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
 - D. Both involve no sleep, but partial deprivation lasts less than 12 hours
 
-**Q1241.** After a week in which Jarrah slept only five hours a night, he finds it hard to concentrate in class and makes more errors in maths problems. This is best classified as an effect on his
+**Q1306.** After a week in which Jarrah slept only five hours a night, he finds it hard to concentrate in class and makes more errors in maths problems. This is best classified as an effect on his
 <!-- id: psych34a3-sd-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10219,25 +10699,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. autonomic functioning
 - D. cognitive functioning
 
-**Q1242.** Define total sleep deprivation and distinguish it from partial sleep deprivation, giving one example of a situation for each. (3 marks)
+**Q1307.** Define total sleep deprivation and distinguish it from partial sleep deprivation, giving one example of a situation for each. (3 marks)
 <!-- id: psych34a3-sd-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1243.** Explain how 24 hours of total sleep deprivation could affect a truck driver's behavioural and cognitive functioning, referring to blood alcohol concentration in your answer. (4 marks)
+**Q1308.** Explain how 24 hours of total sleep deprivation could affect a truck driver's behavioural and cognitive functioning, referring to blood alcohol concentration in your answer. (4 marks)
 <!-- id: psych34a3-sd-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1244.** A student claims, 'Staying up all night is fine because I can fully make up for it the next day.' Using two effects of sleep deprivation, evaluate this claim. (3 marks)
+**Q1309.** A student claims, 'Staying up all night is fine because I can fully make up for it the next day.' Using two effects of sleep deprivation, evaluate this claim. (3 marks)
 <!-- id: psych34a3-sd-8 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1245.** One night of full sleep deprivation affects cognition and concentration in a way that is similar to a blood alcohol concentration of about
+**Q1310.** One night of full sleep deprivation affects cognition and concentration in a way that is similar to a blood alcohol concentration of about
 <!-- id: psych34a3-sd-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10246,13 +10726,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. 0.02
 - D. 0.10
 
-**Q1246.** Describe one affective, one behavioural and one cognitive effect that a week of partial sleep deprivation could have on a Year 12 student. (3 marks)
+**Q1311.** Describe one affective, one behavioural and one cognitive effect that a week of partial sleep deprivation could have on a Year 12 student. (3 marks)
 <!-- id: psych34a3-sd-10 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1247.** Research comparing sleep deprivation with alcohol suggests that being awake for about 17 hours affects performance roughly as much as a blood alcohol concentration of:
+**Q1312.** Research comparing sleep deprivation with alcohol suggests that being awake for about 17 hours affects performance roughly as much as a blood alcohol concentration of:
 <!-- id: vce-psych34-sd-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10266,7 +10746,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Circadian and ultradian rhythms*
 
-**Q1248.** Delayed sleep phase disorder (DSPD) is characterised by
+**Q1313.** Delayed sleep phase disorder (DSPD) is characterised by
 <!-- id: psych34a3-crsd-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10275,7 +10755,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. sleep that is normal in length but frequently interrupted by awakenings
 - D. excessive daytime sleepiness caused by narcotic drugs
 
-**Q1249.** Which treatment for DSPD aims to shift the sleep-wake cycle earlier by exposing the person to bright light shortly after waking?
+**Q1314.** Which treatment for DSPD aims to shift the sleep-wake cycle earlier by exposing the person to bright light shortly after waking?
 <!-- id: psych34a3-crsd-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10284,7 +10764,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Benzodiazepine therapy
 - D. Bright light therapy
 
-**Q1250.** A nurse works rotating night shifts and reports fatigue, poor sleep during the day and difficulty concentrating. Which description best explains this?
+**Q1315.** A nurse works rotating night shifts and reports fatigue, poor sleep during the day and difficulty concentrating. Which description best explains this?
 <!-- id: psych34a3-crsd-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10293,7 +10773,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. She has developed advanced sleep phase disorder from taking melatonin
 - D. Night shift always causes insomnia as a result of anxiety
 
-**Q1251.** Melatonin is sometimes used as a treatment for circadian rhythm sleep disorders. The best explanation of how it works is that
+**Q1316.** Melatonin is sometimes used as a treatment for circadian rhythm sleep disorders. The best explanation of how it works is that
 <!-- id: psych34a3-crsd-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10302,7 +10782,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
 - D. it blocks the release of cortisol at night
 
-**Q1252.** Eleni flies from Melbourne to London and experiences fatigue and disrupted sleep for several days. Which statement about this is most accurate?
+**Q1317.** Eleni flies from Melbourne to London and experiences fatigue and disrupted sleep for several days. Which statement about this is most accurate?
 <!-- id: psych34a3-crsd-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10311,25 +10791,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It is best treated by flooding
 - D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
 
-**Q1253.** Describe delayed sleep phase disorder and explain one possible effect on a teenager's daily functioning. (3 marks)
+**Q1318.** Describe delayed sleep phase disorder and explain one possible effect on a teenager's daily functioning. (3 marks)
 <!-- id: psych34a3-crsd-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1254.** Outline how bright light therapy and melatonin could each be used to treat delayed sleep phase disorder. (4 marks)
+**Q1319.** Outline how bright light therapy and melatonin could each be used to treat delayed sleep phase disorder. (4 marks)
 <!-- id: psych34a3-crsd-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1255.** A factory worker moves from day shift to a permanent night shift. Explain, with reference to zeitgebers, why she may struggle to sleep during the day. (3 marks)
+**Q1320.** A factory worker moves from day shift to a permanent night shift. Explain, with reference to zeitgebers, why she may struggle to sleep during the day. (3 marks)
 <!-- id: psych34a3-crsd-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1256.** Harold, aged 74, can’t stay awake past 7 pm and wakes at 3 am every day. Which disorder is most likely, and when should he use bright light therapy?
+**Q1321.** Harold, aged 74, can’t stay awake past 7 pm and wakes at 3 am every day. Which disorder is most likely, and when should he use bright light therapy?
 <!-- id: psych34a3-crsd-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10338,13 +10818,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Delayed sleep phase syndrome; in the early evening
 - D. Delayed sleep phase syndrome; soon after waking
 
-**Q1257.** Compare advanced sleep phase disorder with delayed sleep phase syndrome in terms of sleep onset and the timing of bright light therapy. (4 marks)
+**Q1322.** Compare advanced sleep phase disorder with delayed sleep phase syndrome in terms of sleep onset and the timing of bright light therapy. (4 marks)
 <!-- id: psych34a3-crsd-10 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1258.** For delayed sleep phase syndrome, bright light therapy is usually scheduled:
+**Q1323.** For delayed sleep phase syndrome, bright light therapy is usually scheduled:
 <!-- id: vce-psych34-cd-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10358,7 +10838,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Circadian and ultradian rhythms*
 
-**Q1259.** A zeitgeber is best defined as
+**Q1324.** A zeitgeber is best defined as
 <!-- id: psych34a3-shz-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10367,7 +10847,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. an external environmental cue that helps synchronise the body's circadian rhythm
 - D. a hormone released during NREM stage 3 sleep
 
-**Q1260.** Which of the following is an example of good sleep hygiene?
+**Q1325.** Which of the following is an example of good sleep hygiene?
 <!-- id: psych34a3-shz-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10376,7 +10856,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Taking a long nap late in the afternoon every day
 - D. Using a bright tablet in bed until falling asleep
 
-**Q1261.** Which zeitgeber is considered the most powerful for entraining the circadian rhythm in humans?
+**Q1326.** Which zeitgeber is considered the most powerful for entraining the circadian rhythm in humans?
 <!-- id: psych34a3-shz-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10385,7 +10865,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Light
 - D. Exercise timing
 
-**Q1262.** Mina uses her phone in bed for an hour each night and then has trouble falling asleep. The most appropriate explanation is that the
+**Q1327.** Mina uses her phone in bed for an hour each night and then has trouble falling asleep. The most appropriate explanation is that the
 <!-- id: psych34a3-shz-4 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10394,7 +10874,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. screen light increases the amount of REM sleep
 - D. phone produces melatonin
 
-**Q1263.** A study of sleep hygiene programs for students measured sleep onset latency before and after the program. Which result would best support the effectiveness of the program?
+**Q1328.** A study of sleep hygiene programs for students measured sleep onset latency before and after the program. Which result would best support the effectiveness of the program?
 <!-- id: psych34a3-shz-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10403,25 +10883,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A decrease in the mean sleep onset latency
 - D. An increase in mean caffeine intake
 
-**Q1264.** Define sleep hygiene and identify two sleep hygiene practices that could be used by an adolescent with difficulty falling asleep. (3 marks)
+**Q1329.** Define sleep hygiene and identify two sleep hygiene practices that could be used by an adolescent with difficulty falling asleep. (3 marks)
 <!-- id: psych34a3-shz-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1265.** Explain how light acts as a zeitgeber to regulate the circadian rhythm. (3 marks)
+**Q1330.** Explain how light acts as a zeitgeber to regulate the circadian rhythm. (3 marks)
 <!-- id: psych34a3-shz-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1266.** Malik often stays up until 2 am on weekends and sleeps until noon, then struggles to get up for school on Monday. Using the concept of zeitgebers, explain why, and suggest one way he could address this. (4 marks)
+**Q1331.** Malik often stays up until 2 am on weekends and sleeps until noon, then struggles to get up for school on Monday. Using the concept of zeitgebers, explain why, and suggest one way he could address this. (4 marks)
 <!-- id: psych34a3-shz-8 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1267.** Using a bright phone screen in bed can delay sleep mainly because:
+**Q1332.** Using a bright phone screen in bed can delay sleep mainly because:
 <!-- id: vce-psych34-sh-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10437,7 +10917,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Mental wellbeing and categorising mental disorders (Psychology, Units 1 & 2)*
 
-**Q1268.** Which of the following best describes mental wellbeing?
+**Q1333.** Which of the following best describes mental wellbeing?
 <!-- id: psych34a3-mw-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10446,7 +10926,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The same thing as happiness
 - D. The absence of any mental disorder
 
-**Q1269.** On the mental health continuum, a person who is functioning well, has good coping and feels able to take part in life is placed
+**Q1334.** On the mental health continuum, a person who is functioning well, has good coping and feels able to take part in life is placed
 <!-- id: psych34a3-mw-2 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10455,7 +10935,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. at the mental illness end
 - D. outside the continuum
 
-**Q1270.** Which statement about the difference between a mental health problem and a mental disorder is most accurate?
+**Q1335.** Which statement about the difference between a mental health problem and a mental disorder is most accurate?
 <!-- id: psych34a3-mw-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10464,7 +10944,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A mental disorder never involves a change in functioning
 - D. A mental health problem is a diagnosable condition and a mental disorder is not
 
-**Q1271.** Anh has felt sad and has found it hard to complete her work for two weeks following a relationship break-up, but she still attends classes and her symptoms are easing. This is best described as
+**Q1336.** Anh has felt sad and has found it hard to complete her work for two weeks following a relationship break-up, but she still attends classes and her symptoms are easing. This is best described as
 <!-- id: psych34a3-mw-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10473,7 +10953,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a mental health problem
 - D. a mental disorder
 
-**Q1272.** Which of the following is the best reason for describing mental health as a continuum rather than a dichotomy of 'healthy' versus 'ill'?
+**Q1337.** Which of the following is the best reason for describing mental health as a continuum rather than a dichotomy of 'healthy' versus 'ill'?
 <!-- id: psych34a3-mw-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10482,25 +10962,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Mental health is fixed throughout life
 - D. All people are equally mentally healthy
 
-**Q1273.** Describe the mental health continuum and explain why a person's position on it can change. (3 marks)
+**Q1338.** Describe the mental health continuum and explain why a person's position on it can change. (3 marks)
 <!-- id: psych34a3-mw-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1274.** Distinguish between mental wellbeing and mental illness using an example of each. (3 marks)
+**Q1339.** Distinguish between mental wellbeing and mental illness using an example of each. (3 marks)
 <!-- id: psych34a3-mw-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1275.** Rohan's wellbeing was good, but after losing his job and having less contact with friends he often feels anxious and isolated. Use the mental health continuum to explain how his position may have changed, and suggest what it would take for him to move back. (3 marks)
+**Q1340.** Rohan's wellbeing was good, but after losing his job and having less contact with friends he often feels anxious and isolated. Use the mental health continuum to explain how his position may have changed, and suggest what it would take for him to move back. (3 marks)
 <!-- id: psych34a3-mw-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1276.** A person with a high level of functioning is most likely to
+**Q1341.** A person with a high level of functioning is most likely to
 <!-- id: psych34a3-mw-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10509,7 +10989,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. manage daily tasks and keep up positive relationships
 - D. need other people to carry out most of their daily tasks
 
-**Q1277.** Which example best shows resilience?
+**Q1342.** Which example best shows resilience?
 <!-- id: psych34a3-mw-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10518,7 +10998,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Staying away from anything that could possibly lead to a setback
 - D. Feeling no emotion of any kind during and after a serious setback
 
-**Q1278.** How does anxiety differ from a specific phobia?
+**Q1343.** How does anxiety differ from a specific phobia?
 <!-- id: psych34a3-mw-11 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10527,13 +11007,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Anxiety is always a sign of a mental disorder; a phobia is a normal response that everyone has at times
 - D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
 
-**Q1279.** Jo is worried about a job interview tomorrow. Sam cancels every flight for work because of an extreme fear of flying. Place stress or anxiety and specific phobia on the mental health continuum, using these examples. (3 marks)
+**Q1344.** Jo is worried about a job interview tomorrow. Sam cancels every flight for work because of an extreme fear of flying. Place stress or anxiety and specific phobia on the mental health continuum, using these examples. (3 marks)
 <!-- id: psych34a3-mw-12 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1280.** Which statement about the mental health continuum is correct?
+**Q1345.** Which statement about the mental health continuum is correct?
 <!-- id: vce-psych34-mw-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10547,7 +11027,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Mental wellbeing and the mental health continuum*
 
-**Q1281.** Which of the following best describes the Aboriginal and Torres Strait Islander concept of social and emotional wellbeing (SEWB)?
+**Q1346.** Which of the following best describes the Aboriginal and Torres Strait Islander concept of social and emotional wellbeing (SEWB)?
 <!-- id: psych34a3-sew-1 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10556,7 +11036,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A measure of a person's income and employment
 - D. A concept focused only on the absence of mental illness in the individual
 
-**Q1282.** Which of the following is an example of an Aboriginal and Torres Strait Islander person's connection to Country supporting their SEWB?
+**Q1347.** Which of the following is an example of an Aboriginal and Torres Strait Islander person's connection to Country supporting their SEWB?
 <!-- id: psych34a3-sew-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10565,7 +11045,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
 - D. Receiving a diagnosis of a mental disorder
 
-**Q1283.** A key difference between a SEWB approach and a purely biomedical approach to mental health is that SEWB
+**Q1348.** A key difference between a SEWB approach and a purely biomedical approach to mental health is that SEWB
 <!-- id: psych34a3-sew-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10574,7 +11054,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. ignores historical and social factors
 - D. treats the individual in isolation
 
-**Q1284.** Which of the following social determinants can negatively influence the SEWB of Aboriginal and Torres Strait Islander peoples?
+**Q1349.** Which of the following social determinants can negatively influence the SEWB of Aboriginal and Torres Strait Islander peoples?
 <!-- id: psych34a3-sew-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10583,7 +11063,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Racism and discrimination
 - D. Strong family and kinship networks
 
-**Q1285.** Which of the following is an example of the 'family and kinship' dimension of SEWB?
+**Q1350.** Which of the following is an example of the 'family and kinship' dimension of SEWB?
 <!-- id: psych34a3-sew-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10592,25 +11072,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Learning a new language at school
 - D. Earning a high income
 
-**Q1286.** Describe what is meant by social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples and name two of its interrelated domains. (3 marks)
+**Q1351.** Describe what is meant by social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples and name two of its interrelated domains. (3 marks)
 <!-- id: psych34a3-sew-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1287.** Explain how a loss of connection to Country or culture could affect the SEWB of an Aboriginal or Torres Strait Islander young person. (3 marks)
+**Q1352.** Explain how a loss of connection to Country or culture could affect the SEWB of an Aboriginal or Torres Strait Islander young person. (3 marks)
 <!-- id: psych34a3-sew-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1288.** A community health service wants to support SEWB in a remote Aboriginal community. Suggest two culturally appropriate strategies and justify each using a domain of SEWB. (4 marks)
+**Q1353.** A community health service wants to support SEWB in a remote Aboriginal community. Suggest two culturally appropriate strategies and justify each using a domain of SEWB. (4 marks)
 <!-- id: psych34a3-sew-8 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1289.** What is meant by cultural continuity as a cultural determinant of wellbeing?
+**Q1354.** What is meant by cultural continuity as a cultural determinant of wellbeing?
 <!-- id: psych34a3-sew-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10619,7 +11099,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Changing cultural practices so that they match those of the wider society
 - D. Passing on cultural knowledge and practices from one generation to the next
 
-**Q1290.** Which example best shows self-determination?
+**Q1355.** Which example best shows self-determination?
 <!-- id: psych34a3-sew-10 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10628,19 +11108,19 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A government program that is designed in Canberra and delivered in the community
 - D. A visiting researcher who chooses which health issues in a community to study
 
-**Q1291.** Explain how cultural continuity and self-determination can each support the wellbeing of Aboriginal and Torres Strait Islander peoples. (4 marks)
+**Q1356.** Explain how cultural continuity and self-determination can each support the wellbeing of Aboriginal and Torres Strait Islander peoples. (4 marks)
 <!-- id: psych34a3-sew-11 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1292.** A youth program for Aboriginal teenagers has Elders teaching language on Country, and its board is elected by the local community. Identify the cultural determinant shown by each feature, and justify your answers. (4 marks)
+**Q1357.** A youth program for Aboriginal teenagers has Elders teaching language on Country, and its board is elected by the local community. Identify the cultural determinant shown by each feature, and justify your answers. (4 marks)
 <!-- id: psych34a3-sew-12 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1293.** Which is NOT one of the seven domains of social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples?
+**Q1358.** Which is NOT one of the seven domains of social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples?
 <!-- id: vce-psych34-se-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10654,7 +11134,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Classical conditioning; Operant conditioning; Neurotransmitters and neuromodulators*
 
-**Q1294.** Which of the following is a defining feature of a specific phobia?
+**Q1359.** Which of the following is a defining feature of a specific phobia?
 <!-- id: psych34a3-sp-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10663,7 +11143,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A brief and rational fear of a genuinely dangerous situation
 - D. Fear of being in social situations only
 
-**Q1295.** Which of the following best describes the role of GABA in the development of a specific phobia?
+**Q1360.** Which of the following best describes the role of GABA in the development of a specific phobia?
 <!-- id: psych34a3-sp-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10672,7 +11152,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
 - D. GABA increases the activity of the amygdala and causes fear
 
-**Q1296.** At age four, Ben was knocked over by a large dog and was terrified. He now feels intense fear when he sees any dog, even small ones. In terms of classical conditioning, the dog in this scenario after conditioning is the
+**Q1361.** At age four, Ben was knocked over by a large dog and was terrified. He now feels intense fear when he sees any dog, even small ones. In terms of classical conditioning, the dog in this scenario after conditioning is the
 <!-- id: psych34a3-sp-3 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10681,7 +11161,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. unconditioned response
 - D. neutral stimulus
 
-**Q1297.** Which of the following is an example of a social contributing factor to a specific phobia?
+**Q1362.** Which of the following is an example of a social contributing factor to a specific phobia?
 <!-- id: psych34a3-sp-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10690,7 +11170,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Low levels of GABA
 - D. Hyperactivity of the amygdala caused by genetic variation
 
-**Q1298.** Which statement best describes the role of long-term potentiation (LTP) in specific phobia?
+**Q1363.** Which statement best describes the role of long-term potentiation (LTP) in specific phobia?
 <!-- id: psych34a3-sp-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10699,25 +11179,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It is a type of operant conditioning
 - D. It weakens the synapses involved in the fear memory
 
-**Q1299.** Using the biopsychosocial approach, explain how a specific phobia of flying could develop. Include one biological, one psychological and one social contributing factor. (4 marks)
+**Q1364.** Using the biopsychosocial approach, explain how a specific phobia of flying could develop. Include one biological, one psychological and one social contributing factor. (4 marks)
 <!-- id: psych34a3-sp-6 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1300.** Explain how the process of classical conditioning could lead to a phobia of lifts, identifying the UCS, UCR, CS and CR. (4 marks)
+**Q1365.** Explain how the process of classical conditioning could lead to a phobia of lifts, identifying the UCS, UCR, CS and CR. (4 marks)
 <!-- id: psych34a3-sp-7 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1301.** Explain why the avoidance of a feared object can maintain a specific phobia. (3 marks)
+**Q1366.** Explain why the avoidance of a feared object can maintain a specific phobia. (3 marks)
 <!-- id: psych34a3-sp-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1302.** Ravi has a phobia of dogs. He remembers a dog that once barked at him as much bigger and more vicious than it was. This is an example of
+**Q1367.** Ravi has a phobia of dogs. He remembers a dog that once barked at him as much bigger and more vicious than it was. This is an example of
 <!-- id: psych34a3-sp-9 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10726,7 +11206,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. memory bias
 - D. stimulus discrimination
 
-**Q1303.** Lena thinks, “If I get in the lift, the cable will snap and I will die.” This thought is an example of
+**Q1368.** Lena thinks, “If I get in the lift, the cable will snap and I will die.” This thought is an example of
 <!-- id: psych34a3-sp-10 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10735,13 +11215,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. catastrophic thinking
 - D. a specific environmental trigger
 
-**Q1304.** Explain how stigma around seeking treatment can contribute to a specific phobia continuing. (2 marks)
+**Q1369.** Explain how stigma around seeking treatment can contribute to a specific phobia continuing. (2 marks)
 <!-- id: psych34a3-sp-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1305.** Jake avoids every dog he sees, and his relief each time keeps his fear going. This perpetuation of the phobia is best explained by:
+**Q1370.** Jake avoids every dog he sees, and his relief each time keeps his fear going. This perpetuation of the phobia is best explained by:
 <!-- id: vce-psych34-pf-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10755,7 +11235,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Specific phobia: contributing factors*
 
-**Q1306.** Systematic desensitisation is best described as
+**Q1371.** Systematic desensitisation is best described as
 <!-- id: psych34a3-spi-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10764,7 +11244,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. an intervention in which the person is immediately exposed to the most feared stimulus until fear subsides
 - D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
 
-**Q1307.** A GABA agonist such as a benzodiazepine is used as a short-term treatment for specific phobia because it
+**Q1372.** A GABA agonist such as a benzodiazepine is used as a short-term treatment for specific phobia because it
 <!-- id: psych34a3-spi-2 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10773,7 +11253,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. removes the fear memory permanently
 - D. blocks the reuptake of serotonin
 
-**Q1308.** Which of the following is a psychological intervention for specific phobia?
+**Q1373.** Which of the following is a psychological intervention for specific phobia?
 <!-- id: psych34a3-spi-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10782,7 +11262,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Benzodiazepine medication
 - D. Cognitive behavioural therapy (CBT)
 
-**Q1309.** A therapist works with a client who fears needles by repeatedly exposing her to the needle at full intensity in a safe setting until the fear subsides, without relaxation training. This is
+**Q1374.** A therapist works with a client who fears needles by repeatedly exposing her to the needle at full intensity in a safe setting until the fear subsides, without relaxation training. This is
 <!-- id: psych34a3-spi-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10791,7 +11271,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a GABA agonist
 - D. flooding
 
-**Q1310.** Which of the following is a social intervention for specific phobia?
+**Q1375.** Which of the following is a social intervention for specific phobia?
 <!-- id: psych34a3-spi-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10800,25 +11280,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Prescription of a benzodiazepine
 - D. Systematic desensitisation
 
-**Q1311.** Outline the steps involved in systematic desensitisation for a person with a specific phobia of spiders. (4 marks)
+**Q1376.** Outline the steps involved in systematic desensitisation for a person with a specific phobia of spiders. (4 marks)
 <!-- id: psych34a3-spi-6 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1312.** Evaluate the use of benzodiazepines as the only treatment for a specific phobia. (3 marks)
+**Q1377.** Evaluate the use of benzodiazepines as the only treatment for a specific phobia. (3 marks)
 <!-- id: psych34a3-spi-7 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1313.** Compare flooding and systematic desensitisation, giving one advantage and one disadvantage of flooding. (4 marks)
+**Q1378.** Compare flooding and systematic desensitisation, giving one advantage and one disadvantage of flooding. (4 marks)
 <!-- id: psych34a3-spi-8 -->
 *Info: Conceptual · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1314.** How does breathing retraining help a person with a specific phobia?
+**Q1379.** How does breathing retraining help a person with a specific phobia?
 <!-- id: psych34a3-spi-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10827,7 +11307,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
 - D. It increases the breathing rate so that the body has more oxygen to run away
 
-**Q1315.** Psychoeducation teaches a family not to encourage avoidance. Why is this important?
+**Q1380.** Psychoeducation teaches a family not to encourage avoidance. Why is this important?
 <!-- id: psych34a3-spi-10 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10836,13 +11316,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Avoidance is positively punished, so allowing it makes the person feel guilty
 - D. Avoidance extinguishes the fear, so allowing it ends the treatment too early
 
-**Q1316.** Alex’s father drives a long way around so that Alex never has to cross a bridge, and tells Alex that bridges “really are dangerous”. Describe two changes that psychoeducation would encourage him to make. (2 marks)
+**Q1381.** Alex’s father drives a long way around so that Alex never has to cross a bridge, and tells Alex that bridges “really are dangerous”. Describe two changes that psychoeducation would encourage him to make. (2 marks)
 <!-- id: psych34a3-spi-11 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1317.** Why are benzodiazepines not usually a long-term treatment for specific phobia?
+**Q1382.** Why are benzodiazepines not usually a long-term treatment for specific phobia?
 <!-- id: vce-psych34-pi-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10856,7 +11336,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Mental wellbeing and the mental health continuum*
 
-**Q1318.** A protective factor in relation to mental wellbeing is best described as
+**Q1383.** A protective factor in relation to mental wellbeing is best described as
 <!-- id: psych34a3-pf-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10865,7 +11345,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. a diagnostic criterion for a mental disorder
 - D. a genetic condition that causes mental illness
 
-**Q1319.** Which of the following is a biological protective factor?
+**Q1384.** Which of the following is a biological protective factor?
 <!-- id: psych34a3-pf-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10874,7 +11354,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Self-efficacy
 - D. Regular physical exercise and adequate sleep
 
-**Q1320.** Which of the following is a psychological protective factor?
+**Q1385.** Which of the following is a psychological protective factor?
 <!-- id: psych34a3-pf-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10883,7 +11363,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Genetic resilience
 - D. Economic security
 
-**Q1321.** Ayla has recently moved to a new city, but she keeps in regular contact with her family and has joined a local sports club. Which type of protective factor is most clearly shown?
+**Q1386.** Ayla has recently moved to a new city, but she keeps in regular contact with her family and has joined a local sports club. Which type of protective factor is most clearly shown?
 <!-- id: psych34a3-pf-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10892,7 +11372,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Social
 - D. Cognitive only
 
-**Q1322.** A study found that adolescents who reported higher levels of social support had lower rates of depressive symptoms. Which conclusion is best supported by this correlation?
+**Q1387.** A study found that adolescents who reported higher levels of social support had lower rates of depressive symptoms. Which conclusion is best supported by this correlation?
 <!-- id: psych34a3-pf-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10901,25 +11381,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Social support has no relationship with depressive symptoms
 - D. Social support causes a reduction in depressive symptoms
 
-**Q1323.** Distinguish between a risk factor and a protective factor for mental wellbeing, using an example of each. (3 marks)
+**Q1388.** Distinguish between a risk factor and a protective factor for mental wellbeing, using an example of each. (3 marks)
 <!-- id: psych34a3-pf-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1324.** Identify one biological, one psychological and one social protective factor for mental wellbeing and briefly explain how each helps. (3 marks)
+**Q1389.** Identify one biological, one psychological and one social protective factor for mental wellbeing and briefly explain how each helps. (3 marks)
 <!-- id: psych34a3-pf-7 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1325.** Max lost his job but his mental wellbeing has stayed relatively stable. Using at least two protective factors, suggest how this could be explained. (3 marks)
+**Q1390.** Max lost his job but his mental wellbeing has stayed relatively stable. Using at least two protective factors, suggest how this could be explained. (3 marks)
 <!-- id: psych34a3-pf-8 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1326.** Which support is best described as energising?
+**Q1391.** Which support is best described as energising?
 <!-- id: psych34a3-pf-9 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10928,7 +11408,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A friend who takes over a person’s jobs so they no longer have to try
 - D. A friend whose encouragement makes a person feel motivated to keep going
 
-**Q1327.** Mindfulness meditation can protect mental wellbeing because it
+**Q1392.** Mindfulness meditation can protect mental wellbeing because it
 <!-- id: psych34a3-pf-10 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -10937,13 +11417,13 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. helps a person to stop having any negative thoughts or feelings at all
 - D. replaces the need for sleep, as the body is at rest during the meditation
 
-**Q1328.** Explain how adequate nutrition and hydration act as a biological protective factor for mental wellbeing. (2 marks)
+**Q1393.** Explain how adequate nutrition and hydration act as a biological protective factor for mental wellbeing. (2 marks)
 <!-- id: psych34a3-pf-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1329.** Which set correctly matches a biological, a psychological and a social protective factor?
+**Q1394.** Which set correctly matches a biological, a psychological and a social protective factor?
 <!-- id: vce-psych34-pr-c1 -->
 *Challenge question*
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A; harder than most exam questions*
@@ -10959,7 +11439,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Scientific methodologies and variables (Psychology, Units 1 & 2); Sampling and experimental designs (Psychology, Units 1 & 2)*
 
-**Q1330.** In an experiment, the independent variable is
+**Q1395.** In an experiment, the independent variable is
 <!-- id: psych34a3-ed-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10968,7 +11448,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the variable that the researcher manipulates or that differs between conditions
 - D. any variable that is not controlled
 
-**Q1331.** A researcher tests whether caffeine improves reaction time. Participants in Group A are given a caffeinated drink and those in Group B are given a decaffeinated drink that looks identical. Group B is the
+**Q1396.** A researcher tests whether caffeine improves reaction time. Participants in Group A are given a caffeinated drink and those in Group B are given a decaffeinated drink that looks identical. Group B is the
 <!-- id: psych34a3-ed-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10977,7 +11457,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. placebo-free group
 - D. experimental group
 
-**Q1332.** A study uses the same participants in both the experimental and control conditions. This is a
+**Q1397.** A study uses the same participants in both the experimental and control conditions. This is a
 <!-- id: psych34a3-ed-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10986,7 +11466,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. repeated measures design
 - D. matched participants design
 
-**Q1333.** A researcher wants to reduce the effect of order in a repeated measures design. Which strategy is most appropriate?
+**Q1398.** A researcher wants to reduce the effect of order in a repeated measures design. Which strategy is most appropriate?
 <!-- id: psych34a3-ed-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -10995,7 +11475,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Using a single-blind procedure
 - D. Removing the control group
 
-**Q1334.** Which of the following describes a confounding variable?
+**Q1399.** Which of the following describes a confounding variable?
 <!-- id: psych34a3-ed-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11004,25 +11484,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A variable that the researcher intentionally manipulates
 - D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
 
-**Q1335.** A researcher investigates whether listening to music during study improves exam scores. Identify the independent variable, the dependent variable and two variables that should be controlled. (4 marks)
+**Q1400.** A researcher investigates whether listening to music during study improves exam scores. Identify the independent variable, the dependent variable and two variables that should be controlled. (4 marks)
 <!-- id: psych34a3-ed-6 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1336.** Explain the purpose of random allocation and a placebo in an experiment. (3 marks)
+**Q1401.** Explain the purpose of random allocation and a placebo in an experiment. (3 marks)
 <!-- id: psych34a3-ed-7 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1337.** A researcher compares sleep-deprived participants with participants who slept normally on a memory task. Group allocation is based on whether the participant stayed up the night before by choice. Explain why this is a limitation and how it could be improved. (3 marks)
+**Q1402.** A researcher compares sleep-deprived participants with participants who slept normally on a memory task. Group allocation is based on whether the participant stayed up the night before by choice. Explain why this is a limitation and how it could be improved. (3 marks)
 <!-- id: psych34a3-ed-8 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1338.** In a study of caffeine and reaction time, the caffeine group happened to include mostly experienced gamers. Gaming experience is best described as:
+**Q1403.** In a study of caffeine and reaction time, the caffeine group happened to include mostly experienced gamers. Gaming experience is best described as:
 <!-- id: vce-psych34-ed-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11036,7 +11516,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Experimental design and variables; Data analysis and conclusions (Psychology, Units 1 & 2)*
 
-**Q1339.** Which of the following is quantitative data?
+**Q1404.** Which of the following is quantitative data?
 <!-- id: psych34a3-ds-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11045,7 +11525,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The number of words recalled from a list
 - D. A researcher's observation notes about a participant's mood
 
-**Q1340.** The mean of a set of scores is 12, and the median is 8. Which of the following is the most likely explanation?
+**Q1405.** The mean of a set of scores is 12, and the median is 8. Which of the following is the most likely explanation?
 <!-- id: psych34a3-ds-2 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11054,7 +11534,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The data are symmetrical
 - D. The data are negatively skewed
 
-**Q1341.** A p-value of 0.03 was obtained in an experiment with a significance level of 0.05. The correct interpretation is that
+**Q1406.** A p-value of 0.03 was obtained in an experiment with a significance level of 0.05. The correct interpretation is that
 <!-- id: psych34a3-ds-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11063,7 +11543,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the hypothesis has a 97% chance of being true
 - D. the effect is large and important
 
-**Q1342.** A study finds a correlation coefficient of −0.85 between hours of screen use before bed and hours of sleep. Which of the following is a valid statement?
+**Q1407.** A study finds a correlation coefficient of −0.85 between hours of screen use before bed and hours of sleep. Which of the following is a valid statement?
 <!-- id: psych34a3-ds-4 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11072,7 +11552,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. There is a weak positive association
 - D. There is no association
 
-**Q1343.** A researcher concludes that a new therapy 'works' based on a significant difference between two groups in a study with only eight participants. The strongest criticism of this conclusion relates to
+**Q1408.** A researcher concludes that a new therapy 'works' based on a significant difference between two groups in a study with only eight participants. The strongest criticism of this conclusion relates to
 <!-- id: psych34a3-ds-5 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11081,25 +11561,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. the small sample size limiting the generalisability of the results
 - D. the use of a control group
 
-**Q1344.** The scores for six participants on a memory test are 5, 7, 7, 8, 9, 14. Calculate the mean and the median, and state which is the better measure of central tendency and why. (3 marks)
+**Q1409.** The scores for six participants on a memory test are 5, 7, 7, 8, 9, 14. Calculate the mean and the median, and state which is the better measure of central tendency and why. (3 marks)
 <!-- id: psych34a3-ds-6 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1345.** Explain what is meant by statistical significance and why it does not guarantee that a result is practically important. (3 marks)
+**Q1410.** Explain what is meant by statistical significance and why it does not guarantee that a result is practically important. (3 marks)
 <!-- id: psych34a3-ds-7 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1346.** A study reports that participants who exercised more had lower anxiety scores. Write a conclusion consistent with the results and identify one limitation in generalising it. (3 marks)
+**Q1411.** A study reports that participants who exercised more had lower anxiety scores. Write a conclusion consistent with the results and identify one limitation in generalising it. (3 marks)
 <!-- id: psych34a3-ds-8 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1347.** Hours of sleep lost by five participants were 2, 3, 3, 4 and 18. The best measure of central tendency to report is the:
+**Q1412.** Hours of sleep lost by five participants were 2, 3, 3, 4 and 18. The best measure of central tendency to report is the:
 <!-- id: vce-psych34-ds-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11113,7 +11593,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Experimental design and variables; Ethics in psychological research (Psychology, Units 1 & 2)*
 
-**Q1348.** Which ethical principle requires that participants are told they can leave a study at any time without penalty?
+**Q1413.** Which ethical principle requires that participants are told they can leave a study at any time without penalty?
 <!-- id: psych34a3-ev-1 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11122,7 +11602,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Beneficence
 - D. Confidentiality
 
-**Q1349.** A researcher uses deception in a study about conformity. Which action is essential after the study finishes?
+**Q1414.** A researcher uses deception in a study about conformity. Which action is essential after the study finishes?
 <!-- id: psych34a3-ev-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11131,7 +11611,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Debriefing the participants and explaining the true purpose
 - D. Offering payment only to those who complete the study
 
-**Q1350.** Which of the following best describes internal validity?
+**Q1415.** Which of the following best describes internal validity?
 <!-- id: psych34a3-ev-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11140,7 +11620,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The extent to which the sample is large
 - D. The extent to which the results can be generalised to the population
 
-**Q1351.** Which of the following would most improve the external validity of a study of sleep and mood in adolescents?
+**Q1416.** Which of the following would most improve the external validity of a study of sleep and mood in adolescents?
 <!-- id: psych34a3-ev-4 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11149,7 +11629,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Using a random sample from a range of schools across the state
 - D. Using only volunteers from one school
 
-**Q1352.** A set of measurements is closely grouped, but all are far from the true value. These measurements are best described as
+**Q1417.** A set of measurements is closely grouped, but all are far from the true value. These measurements are best described as
 <!-- id: psych34a3-ev-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11158,25 +11638,25 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. accurate but not precise
 - D. neither precise nor accurate
 
-**Q1353.** Identify and describe three ethical principles that must be followed when conducting research with human participants. (3 marks)
+**Q1418.** Identify and describe three ethical principles that must be followed when conducting research with human participants. (3 marks)
 <!-- id: psych34a3-ev-6 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1354.** A researcher plans a study on sleep deprivation in students and wants to mislead participants about the study's purpose. Explain two conditions that must be met for this to be ethically acceptable. (3 marks)
+**Q1419.** A researcher plans a study on sleep deprivation in students and wants to mislead participants about the study's purpose. Explain two conditions that must be met for this to be ethically acceptable. (3 marks)
 <!-- id: psych34a3-ev-7 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1355.** Distinguish between reliability and validity in research, and suggest one way to improve the reliability of a questionnaire measuring stress. (3 marks)
+**Q1420.** Distinguish between reliability and validity in research, and suggest one way to improve the reliability of a questionnaire measuring stress. (3 marks)
 <!-- id: psych34a3-ev-8 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1356.** A study uses only first-year university students, but its conclusions are applied to all adults. This mainly threatens the study's:
+**Q1421.** A study uses only first-year university students, but its conclusions are applied to all adults. This mainly threatens the study's:
 <!-- id: vce-psych34-ev-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11190,7 +11670,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Experimental design and variables*
 
-**Q1357.** A psychologist spends two years studying one woman who has a rare form of memory loss, using interviews, brain scans and memory tests. Which methodology is this?
+**Q1422.** A psychologist spends two years studying one woman who has a rare form of memory loss, using interviews, brain scans and memory tests. Which methodology is this?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11199,7 +11679,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Controlled experiment
 - D. Fieldwork
 
-**Q1358.** In a within-subjects design,
+**Q1423.** In a within-subjects design,
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-2 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11208,7 +11688,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. every participant completes all of the conditions
 - D. each participant chooses which condition to complete
 
-**Q1359.** Researchers test the memory of a sleep-deprived group and a rested group, and test everyone both in the morning and at night. This is a mixed design because
+**Q1424.** Researchers test the memory of a sleep-deprived group and a rested group, and test everyone both in the morning and at night. This is a mixed design because
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-3 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11217,7 +11697,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. it combines a controlled experiment with a correlational study
 - D. sleep is a within-subjects variable and time of day is a between-subjects variable
 
-**Q1360.** A school has 600 junior and 400 senior students. For a stratified sample of 50 students, how many seniors should be chosen?
+**Q1425.** A school has 600 junior and 400 senior students. For a stratified sample of 50 students, how many seniors should be chosen?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-4 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11226,7 +11706,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. 40
 - D. 20
 
-**Q1361.** Which method gives a random sample of 40 students from a school of 900?
+**Q1426.** Which method gives a random sample of 40 students from a school of 900?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-5 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11235,7 +11715,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Asking for volunteers at assembly and taking the first 40 who reply
 - D. Standing at the school gate and asking the first 40 students who walk past
 
-**Q1362.** Researchers watch how children share toys in their usual playground, without changing anything. Which methodology is this?
+**Q1427.** Researchers watch how children share toys in their usual playground, without changing anything. Which methodology is this?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-6 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11244,7 +11724,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Modelling
 - D. Controlled experiment
 
-**Q1363.** What is the main reason a researcher would use a between-subjects design instead of a within-subjects design to compare two versions of a memory test?
+**Q1428.** What is the main reason a researcher would use a between-subjects design instead of a within-subjects design to compare two versions of a memory test?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-7 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11253,7 +11733,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. To avoid participants improving simply because they have already done the task once
 - D. To reduce the number of participants needed for the whole investigation
 
-**Q1364.** A study finds that people who sleep less report more stress. No variable was manipulated. Which conclusion is justified?
+**Q1429.** A study finds that people who sleep less report more stress. No variable was manipulated. Which conclusion is justified?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-8 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11262,7 +11742,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Sleep and stress are unrelated, as no variable was manipulated by the researcher
 - D. Less sleep is associated with higher stress, but the cause is not known
 
-**Q1365.** Which question would be best answered by a literature review?
+**Q1430.** Which question would be best answered by a literature review?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-9 -->
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11271,43 +11751,43 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. What do studies from the past ten years show about mindfulness and anxiety?
 - D. Does this new app help the participants in our trial to fall asleep faster?
 
-**Q1366.** Compare within-subjects and between-subjects designs by giving one advantage of each. (2 marks)
+**Q1431.** Compare within-subjects and between-subjects designs by giving one advantage of each. (2 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-10 -->
 *Info: Investigation design · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1367.** A researcher wants a sample that represents a workplace of 120 women and 80 men. Describe how to select a stratified random sample of 40 people. (3 marks)
+**Q1432.** A researcher wants a sample that represents a workplace of 120 women and 80 men. Describe how to select a stratified random sample of 40 people. (3 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-11 -->
 *Info: Investigation design · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1368.** Explain why random allocation is different from random sampling, and state what each one improves. (4 marks)
+**Q1433.** Explain why random allocation is different from random sampling, and state what each one improves. (4 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-12 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1369.** A team wants to know whether a breathing exercise lowers heart rate during a stressful maths test. Outline a controlled experiment that uses a between-subjects design. (4 marks)
+**Q1434.** A team wants to know whether a breathing exercise lowers heart rate during a stressful maths test. Outline a controlled experiment that uses a between-subjects design. (4 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-13 -->
 *Info: Investigation design · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1370.** A psychologist finds that a man with damage to one brain area can’t recognise faces. Explain one strength and one limitation of basing a conclusion about that brain area on this case study. (2 marks)
+**Q1435.** A psychologist finds that a man with damage to one brain area can’t recognise faces. Explain one strength and one limitation of basing a conclusion about that brain area on this case study. (2 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-14 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1371.** A class uses a computer program that simulates how information moves through memory stores. State one advantage and one limitation of using a simulation instead of testing real people. (2 marks)
+**Q1436.** A class uses a computer program that simulates how information moves through memory stores. State one advantage and one limitation of using a simulation instead of testing real people. (2 marks)
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-15 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1372.** Thirty volunteers rate their mood after a night of normal sleep, and then again a week later after a night with only four hours of sleep. Mood is lower the second time. Which change would most improve the design?
+**Q1437.** Thirty volunteers rate their mood after a night of normal sleep, and then again a week later after a night with only four hours of sleep. Mood is lower the second time. Which change would most improve the design?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-c1 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11321,7 +11801,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Data, statistics and conclusions*
 
-**Q1373.** A stopwatch app adds 0.2 s to every reaction time. What is the effect on the data?
+**Q1438.** A stopwatch app adds 0.2 s to every reaction time. What is the effect on the data?
 <!-- id: vce-psych34-measurement-error-and-describing-data-1 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11330,7 +11810,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A random error, so the readings are less accurate
 - D. A systematic error, so the readings are less accurate
 
-**Q1374.** Before therapy, a client’s anxiety score was 40. After therapy it was 28. What was the percentage change?
+**Q1439.** Before therapy, a client’s anxiety score was 40. After therapy it was 28. What was the percentage change?
 <!-- id: vce-psych34-measurement-error-and-describing-data-2 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11339,7 +11819,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A 70% decrease
 - D. A 12% decrease
 
-**Q1375.** Group A and Group B both have a mean memory score of 15. Group A’s standard deviation is 1.2 and Group B’s is 5.8. What does this show?
+**Q1440.** Group A and Group B both have a mean memory score of 15. Group A’s standard deviation is 1.2 and Group B’s is 5.8. What does this show?
 <!-- id: vce-psych34-measurement-error-and-describing-data-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11348,7 +11828,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Scores in Group B are higher on average than the scores in Group A
 - D. Group A’s scores have more errors than Group B’s scores, so they are less valid
 
-**Q1376.** Which measure of central tendency is most affected by one extremely high score?
+**Q1441.** Which measure of central tendency is most affected by one extremely high score?
 <!-- id: vce-psych34-measurement-error-and-describing-data-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11357,7 +11837,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The mode, as it is the score that occurs most often
 - D. The median, as it is the middle score of an ordered list
 
-**Q1377.** In a sample of 80 students, 52 reported poor sleep. What percentage is this?
+**Q1442.** In a sample of 80 students, 52 reported poor sleep. What percentage is this?
 <!-- id: vce-psych34-measurement-error-and-describing-data-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11366,7 +11846,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. 61%
 - D. 52%
 
-**Q1378.** Which display best compares the mean number of words recalled by three separate age groups?
+**Q1443.** Which display best compares the mean number of words recalled by three separate age groups?
 <!-- id: vce-psych34-measurement-error-and-describing-data-6 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11375,7 +11855,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A bar chart with one bar for each age group
 - D. A line graph with words recalled on the horizontal axis
 
-**Q1379.** A participant’s reaction times were 0.31, 0.29, 0.30, 1.90 and 0.30 seconds. What is the best way to treat the 1.90 s reading?
+**Q1444.** A participant’s reaction times were 0.31, 0.29, 0.30, 1.90 and 0.30 seconds. What is the best way to treat the 1.90 s reading?
 <!-- id: vce-psych34-measurement-error-and-describing-data-7 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11384,7 +11864,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Remove it and say nothing, as it is different from all of the other readings
 - D. Look into its cause, such as a distraction, and report how it was treated
 
-**Q1380.** A new questionnaire gives almost the same scores when the same people complete it a week later under the same conditions. This is evidence that it is
+**Q1445.** A new questionnaire gives almost the same scores when the same people complete it a week later under the same conditions. This is evidence that it is
 <!-- id: vce-psych34-measurement-error-and-describing-data-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11393,7 +11873,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. reproducible
 - D. repeatable
 
-**Q1381.** Increasing the sample size in a study of sleep and memory is most likely to
+**Q1446.** Increasing the sample size in a study of sleep and memory is most likely to
 <!-- id: vce-psych34-measurement-error-and-describing-data-9 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11402,43 +11882,43 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. reduce the influence that any one unusual participant has on the mean
 - D. turn a correlational study into one that can show cause and effect
 
-**Q1382.** Distinguish between accuracy and precision, using a wrist tracker that measures hours of sleep as your example. (2 marks)
+**Q1447.** Distinguish between accuracy and precision, using a wrist tracker that measures hours of sleep as your example. (2 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-10 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1383.** Six people recalled 6, 7, 7, 9, 10 and 21 words. Calculate the mean and the median, and state which better represents the group and why. (3 marks)
+**Q1448.** Six people recalled 6, 7, 7, 9, 10 and 21 words. Calculate the mean and the median, and state which better represents the group and why. (3 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-11 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1384.** The mean stress rating of a group fell from 7.5 to 6.0 after a four-week program. Calculate the percentage change, and give one reason that this result alone does not show that the program worked. (2 marks)
+**Q1449.** The mean stress rating of a group fell from 7.5 to 6.0 after a four-week program. Calculate the percentage change, and give one reason that this result alone does not show that the program worked. (2 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-12 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1385.** Distinguish between random errors and systematic errors, and state how a researcher could reduce the effect of each. (4 marks)
+**Q1450.** Distinguish between random errors and systematic errors, and state how a researcher could reduce the effect of each. (4 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-13 -->
 *Info: Data analysis · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1386.** Class 1 scored a mean of 70% on a test with a standard deviation of 3%. Class 2 scored a mean of 72% with a standard deviation of 14%. Compare the two classes’ results. (2 marks)
+**Q1451.** Class 1 scored a mean of 70% on a test with a standard deviation of 3%. Class 2 scored a mean of 72% with a standard deviation of 14%. Compare the two classes’ results. (2 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-14 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1387.** A researcher times each participant by hand with a stopwatch. Name one personal error that could occur and one source of random error, and explain why only one of them should lead to the trial being repeated. (3 marks)
+**Q1452.** A researcher times each participant by hand with a stopwatch. Name one personal error that could occur and one source of random error, and explain why only one of them should lead to the trial being repeated. (3 marks)
 <!-- id: vce-psych34-measurement-error-and-describing-data-15 -->
 *Info: Data analysis · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1388.** A sleep study reports: caffeine group, mean 5.9 h, standard deviation 2.4 h; no-caffeine group, mean 6.3 h, standard deviation 2.5 h; six people in each group. Which conclusion is best supported?
+**Q1453.** A sleep study reports: caffeine group, mean 5.9 h, standard deviation 2.4 h; no-caffeine group, mean 6.3 h, standard deviation 2.5 h; six people in each group. Which conclusion is best supported?
 <!-- id: vce-psych34-measurement-error-and-describing-data-c1 -->
 *Challenge question*
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11452,7 +11932,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Ethics and validity*
 
-**Q1389.** What is the main purpose of a logbook in a psychological investigation?
+**Q1454.** What is the main purpose of a logbook in a psychological investigation?
 <!-- id: vce-psych34-evaluating-and-communicating-research-1 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11461,7 +11941,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. To record and authenticate the data as the investigation is carried out
 - D. To store the names of participants beside their individual results
 
-**Q1390.** What belongs in the centre of a VCE scientific poster?
+**Q1455.** What belongs in the centre of a VCE scientific poster?
 <!-- id: vce-psych34-evaluating-and-communicating-research-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11470,7 +11950,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A summary of the ethical guidelines followed
 - D. A full list of the raw data that was collected
 
-**Q1391.** In which section of a poster would a student write “The small sample limits how far these findings can be generalised”?
+**Q1456.** In which section of a poster would a student write “The small sample limits how far these findings can be generalised”?
 <!-- id: vce-psych34-evaluating-and-communicating-research-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11479,7 +11959,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Discussion
 - D. Methodology and methods
 
-**Q1392.** A test of memory asks people to recall a list of European kings. It is given to people from many countries and used to compare their memory ability. What is the main problem?
+**Q1457.** A test of memory asks people to recall a list of European kings. It is given to people from many countries and used to compare their memory ability. What is the main problem?
 <!-- id: vce-psych34-evaluating-and-communicating-research-4 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11488,7 +11968,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. A lack of precision, as each participant only recalls a small number of the names
 - D. A breach of debriefing, as participants already know what the test is measuring
 
-**Q1393.** A hypothesis predicted that background music would lower test scores. The music group’s mean was slightly higher than the quiet group’s. What should the student write?
+**Q1458.** A hypothesis predicted that background music would lower test scores. The music group’s mean was slightly higher than the quiet group’s. What should the student write?
 <!-- id: vce-psych34-evaluating-and-communicating-research-5 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11497,7 +11977,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The results do not support the hypothesis
 - D. The results prove the hypothesis is false
 
-**Q1394.** A magazine writes “Gratitude journals cure anxiety”, based on a study of 14 people who all chose to take part. Which is the strongest criticism?
+**Q1459.** A magazine writes “Gratitude journals cure anxiety”, based on a study of 14 people who all chose to take part. Which is the strongest criticism?
 <!-- id: vce-psych34-evaluating-and-communicating-research-6 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11506,7 +11986,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The claim is based on primary data and not on data from a review
 - D. The claim must be false, as anxiety can only be treated with medication
 
-**Q1395.** Which of these sentences is written in the most suitable style for a scientific report?
+**Q1460.** Which of these sentences is written in the most suitable style for a scientific report?
 <!-- id: vce-psych34-evaluating-and-communicating-research-7 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11515,7 +11995,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The sleepy group was hopeless at the word list, which proves that my hypothesis was right all along.
 - D. It’s obvious to everyone that you can’t remember anything at all when you haven’t had enough sleep.
 
-**Q1396.** Which statement is an anecdote and not scientific evidence?
+**Q1461.** Which statement is an anecdote and not scientific evidence?
 <!-- id: vce-psych34-evaluating-and-communicating-research-8 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11524,7 +12004,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
 - D. “A review of 30 studies found that evening caffeine delays sleep.”
 
-**Q1397.** A study has high internal validity but low external validity. Which study fits this description best?
+**Q1462.** A study has high internal validity but low external validity. Which study fits this description best?
 <!-- id: vce-psych34-evaluating-and-communicating-research-9 -->
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11533,43 +12013,43 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. An observation of families in their homes, with a different observer for each family
 - D. A large survey of adults from every state that didn’t control any extraneous variables
 
-**Q1398.** Explain the difference between a conclusion and an implication of a psychological investigation. (2 marks)
+**Q1463.** Explain the difference between a conclusion and an implication of a psychological investigation. (2 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-10 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1399.** A student’s poster on stress and coping has no reference list. Give two reasons why sources should be acknowledged. (2 marks)
+**Q1464.** A student’s poster on stress and coping has no reference list. Give two reasons why sources should be acknowledged. (2 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-11 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1400.** An app company reports that 90% of its users feel less stressed after a month. The figure comes from a survey answered by 50 of its 4000 users. Evaluate this claim. (4 marks)
+**Q1465.** An app company reports that 90% of its users feel less stressed after a month. The figure comes from a survey answered by 50 of its 4000 users. Evaluate this claim. (4 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-12 -->
 *Info: Evaluation · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1401.** Explain how cultural bias could affect a study that uses a wellbeing questionnaire written in Australia with participants from a range of cultures, and suggest one way to reduce it. (3 marks)
+**Q1466.** Explain how cultural bias could affect a study that uses a wellbeing questionnaire written in Australia with participants from a range of cultures, and suggest one way to reduce it. (3 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-13 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1402.** A student tests 12 friends and finds that those who studied with music recalled fewer words. Write a suitable conclusion, and identify one limitation and its effect on the conclusion. (3 marks)
+**Q1467.** A student tests 12 friends and finds that those who studied with music recalled fewer words. Write a suitable conclusion, and identify one limitation and its effect on the conclusion. (3 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-14 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1403.** Two studies of the same therapy reach opposite conclusions. Describe three things you would compare to decide which study gives stronger evidence. (3 marks)
+**Q1468.** Two studies of the same therapy reach opposite conclusions. Describe three things you would compare to decide which study gives stronger evidence. (3 marks)
 <!-- id: vce-psych34-evaluating-and-communicating-research-15 -->
 *Info: Evaluation · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1404.** A report says: “Students who used the wellbeing room had higher anxiety scores than those who didn’t, so the room increases anxiety and should be closed.” What is the most important flaw?
+**Q1469.** A report says: “Students who used the wellbeing room had higher anxiety scores than those who didn’t, so the room increases anxiety and should be closed.” What is the most important flaw?
 <!-- id: vce-psych34-evaluating-and-communicating-research-c1 -->
 *Challenge question*
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions*
@@ -11583,14 +12063,14 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 #### Challenge set
 
-**Q1405.** Explain how a specific phobia of dogs could be precipitated by classical conditioning and perpetuated by operant conditioning.
+**Q1470.** Explain how a specific phobia of dogs could be precipitated by classical conditioning and perpetuated by operant conditioning.
 <!-- id: vce-psych34-challenge-1 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Specific phobia: contributing factors*
 
 *Written answer*
 
-**Q1406.** A double-blind procedure is used mainly to control:
+**Q1471.** A double-blind procedure is used mainly to control:
 <!-- id: vce-psych34-challenge-2 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Experimental design and variables*
@@ -11600,7 +12080,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Order effects
 - D. Participants' individual differences
 
-**Q1407.** In a within-subjects study, participants complete a memory test after a full night's sleep and again after partial sleep deprivation. Counterbalancing is used to:
+**Q1472.** In a within-subjects study, participants complete a memory test after a full night's sleep and again after partial sleep deprivation. Counterbalancing is used to:
 <!-- id: vce-psych34-challenge-3 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Experimental design and variables*
@@ -11610,7 +12090,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Make the sample more representative
 - D. Ensure informed consent
 
-**Q1408.** A patient with amygdala damage (but intact hippocampi) hears a tone paired with a loud horn. Afterwards the patient can say the tone predicts the horn, but shows no fear response to the tone. This suggests:
+**Q1473.** A patient with amygdala damage (but intact hippocampi) hears a tone paired with a loud horn. Afterwards the patient can say the tone predicts the horn, but shows no fear response to the tone. This suggests:
 <!-- id: vce-psych34-challenge-4 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Brain regions in memory*
@@ -11620,14 +12100,14 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
 - D. Fear conditioning is a form of explicit memory, so it depends on the hippocampus alone
 
-**Q1409.** Compare the effects of one night of partial sleep deprivation on affective functioning and on cognitive functioning.
+**Q1474.** Compare the effects of one night of partial sleep deprivation on affective functioning and on cognitive functioning.
 <!-- id: vce-psych34-challenge-5 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Sleep deprivation*
 
 *Written answer*
 
-**Q1410.** Dopamine is described as a neuromodulator rather than only a neurotransmitter because it:
+**Q1475.** Dopamine is described as a neuromodulator rather than only a neurotransmitter because it:
 <!-- id: vce-psych34-challenge-6 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Neurotransmitters and neuromodulators*
@@ -11637,7 +12117,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Only acts on one post-synaptic neuron, so its effects are very precise
 - D. Is produced only in the gut, so it reaches the brain through the blood
 
-**Q1411.** Researchers recruit 40 volunteers from their own university's gym to study exercise and stress. The main limitation of this sample is that:
+**Q1476.** Researchers recruit 40 volunteers from their own university's gym to study exercise and stress. The main limitation of this sample is that:
 <!-- id: vce-psych34-challenge-7 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Experimental design and variables*
@@ -11647,14 +12127,14 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. It removes all extraneous variables, so the results cannot be generalised
 - D. It is a stratified sample, so every subgroup of the population is over-represented
 
-**Q1412.** Explain the difference between stress (a response) and a stressor, and how the transactional model explains why two people respond differently to the same stressor.
+**Q1477.** Explain the difference between stress (a response) and a stressor, and how the transactional model explains why two people respond differently to the same stressor.
 <!-- id: vce-psych34-challenge-8 -->
 *Challenge question*
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B; harder than most exam questions · Topic: Transactional model of stress and coping*
 
 *Written answer*
 
-**Q1413.** Which ethical concept is best shown when a researcher designs a study so that the benefits outweigh the risks and harm is minimised?
+**Q1478.** Which ethical concept is best shown when a researcher designs a study so that the benefits outweigh the risks and harm is minimised?
 <!-- id: vce-psych34-challenge-9 -->
 *Challenge question*
 *Info: Investigation design · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Ethics and validity*
@@ -11664,7 +12144,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 - C. Integrity
 - D. Respect
 
-**Q1414.** Shift workers often have poorer sleep. Which recommendation best uses zeitgebers to help?
+**Q1479.** Shift workers often have poorer sleep. Which recommendation best uses zeitgebers to help?
 <!-- id: vce-psych34-challenge-10 -->
 *Challenge question*
 *Info: Evaluation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A; harder than most exam questions · Topic: Sleep hygiene and zeitgebers*
@@ -11676,7 +12156,7 @@ Forty Year 11 students were randomly allocated to two groups. Group 1 saw an amb
 
 ### Exam-style questions (mixed topics)
 
-**Q1415.** Exam stress and a breathing study
+**Q1480.** Exam stress and a breathing study
 <!-- id: vce-psych34-x1 -->
 *Info: Conceptual, Investigation design, Application, Recall · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Divisions of the nervous system, Transactional model of stress and coping, Stress responses and the GAS, Coping strategies and flexibility, Experimental design and variables*
 *Multi-part question · 11 marks · Original question in the style of the VCE Psychology exam, Section B*
@@ -11699,7 +12179,7 @@ A researcher tested whether 10 minutes of slow breathing before a test reduces a
 
 **g.** Identify one extraneous variable, and explain how random allocation helps to control it. *(2 marks)*
 
-**Q1416.** Late nights, memory and a nervous bell
+**Q1481.** Late nights, memory and a nervous bell
 <!-- id: vce-psych34-x2 -->
 *Info: Conceptual, Application, Recall · 11 marks · about 14 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Atkinson-Shiffrin multi-store model, Brain regions in memory, Sleep deprivation, Sleep hygiene and zeitgebers, Classical conditioning*
 *Multi-part question · 11 marks · Original question in the style of the VCE Psychology exam, Section B*
@@ -11720,7 +12200,7 @@ At school, a bell rings at the start of every exam. The bell used to mean nothin
 
 **f.** Using the three-phase model of classical conditioning, identify the neutral stimulus and the conditioned response in this example. *(2 marks)*
 
-**Q1417.** A fear of dogs
+**Q1482.** A fear of dogs
 <!-- id: vce-psych34-x3 -->
 *Info: Conceptual, Application · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Specific phobia: contributing factors, Classical conditioning, Operant conditioning, Neurotransmitters and neuromodulators, Specific phobia: evidence-based interventions*
 *Multi-part question · 10 marks · Original question in the style of the VCE Psychology exam, Section B*
@@ -11737,7 +12217,7 @@ Priya, 17, has been intensely afraid of dogs since she was bitten at age 6. She 
 
 **e.** Describe how systematic desensitisation could be used to treat Priya's phobia. *(2 marks)*
 
-**Q1418.** Night shifts and sleep
+**Q1483.** Night shifts and sleep
 <!-- id: vce-psych34-x4 -->
 *Info: Conceptual, Recall, Investigation design · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B · Topics: Circadian rhythm sleep disorders and treatments, Sleep deprivation, NREM and REM sleep, Experimental design and variables*
 *Multi-part question · 10 marks · Original question in the style of the VCE Psychology exam, Section B*
@@ -11756,7 +12236,7 @@ A researcher measured the reaction times of 12 nurses after a night shift and ag
 
 **e.** Name the experimental design and give one advantage of using it in this study. *(2 marks)*
 
-**Q1419.** Challenge: exam stress and sleep
+**Q1484.** Challenge: exam stress and sleep
 <!-- id: vce-psych34-cx1 -->
 *Challenge question*
 *Info: Conceptual, Recall, Application · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Transactional model of stress and coping, Stress responses and the GAS, Sleep hygiene and zeitgebers, Sleep deprivation, Coping strategies and flexibility*
@@ -11774,7 +12254,7 @@ Ava is a Year 12 student. In the month before her exams she thinks, 'If I fail, 
 
 **e.** Recommend one approach coping strategy for Ava and explain why it would suit her situation better than avoidance. *(2 marks)*
 
-**Q1420.** Challenge: testing a phobia treatment
+**Q1485.** Challenge: testing a phobia treatment
 <!-- id: vce-psych34-cx2 -->
 *Challenge question*
 *Info: Investigation design, Calculation, Conceptual · 10 marks · about 13 min · Exam relevance: High (comes up in most exams); multi-part question, as in Section B; harder than most exam questions · Topics: Experimental design and variables, Data, statistics and conclusions, Specific phobia: evidence-based interventions, Ethics and validity*

@@ -5541,356 +5541,506 @@ Explanation: One mark for the autonomic system controlling involuntary organs, o
 
 Explanation: Two marks per part: name the division and justify it with the scenario. Part (a) is somatic because skeletal muscles moved; part (b) is sympathetic because the heart rate rose involuntarily. Naming only 'autonomic' for (b) without the sympathetic branch loses a mark.
 
-**A1036.** B. Increased digestion and saliva production
+**A1036.** A. The spinal cord
+<!-- id: psych34a1-div-9 -->
+
+Explanation: The spinal cord is the main pathway linking the brain with the body: sensory (afferent) neurons bring information in and motor (efferent) neurons carry commands out. The cerebellum coordinates movement, the corpus callosum connects the two hemispheres and the thalamus relays sensory information within the brain, so none of these links the brain to the whole body.
+
+**A1037.** D. The somatic system controls voluntary skeletal muscles, while the autonomic system controls organs and glands.
+<!-- id: psych34a1-div-10 -->
+
+Explanation: The somatic division carries sensory information to the CNS and motor commands to skeletal muscles. The autonomic division regulates organs and glands without conscious control, such as heart rate and digestion. Both belong to the peripheral nervous system, and the somatic division supplies the whole body.
+
+**A1038.** C. Parasympathetic nervous system
+<!-- id: psych34a1-div-11 -->
+
+Explanation: The parasympathetic nervous system calms the body after a stressor and promotes maintenance activities such as slowed heart rate, slower breathing and increased digestion. The sympathetic system does the opposite (it speeds the heart and inhibits digestion), the somatic system controls skeletal muscles, and the changes are autonomic rather than directly controlled by the CNS alone.
+
+**A1039.** D. efferent neurons
+<!-- id: psych34a1-div-12 -->
+
+Explanation: Efferent (motor) neurons carry signals away from the CNS to effectors such as muscles and glands. Afferent neurons carry signals towards the CNS, interneurons relay information within the CNS, and glial cells support and protect neurons rather than transmitting commands.
+
+**A1040.** D. The widening of the pupils in a dim room
+<!-- id: psych34a1-div-13 -->
+
+Explanation: Pupil size is adjusted by the involuntary smooth muscle of the iris, which receives autonomic nerve supply. Kicking, writing and choosing clothes are voluntary actions controlled by the somatic nervous system and involving conscious decisions.
+
+**A1041.** The somatic nervous system carries sensory information to the CNS and motor commands to skeletal muscles for voluntary movement. The autonomic nervous system controls involuntary functions of internal organs and glands, such as heart rate, digestion and pupil size, through the sympathetic and parasympathetic branches.
+<!-- id: psych34a1-div-14 -->
+
+Explanation: One mark for naming the somatic and autonomic divisions with a correct role each; accept the sympathetic and parasympathetic branches as part of the autonomic description.
+
+**A1042.** The central nervous system is damaged, because the spinal cord is part of it. Below the injury, nerve pathways between the brain and the body are cut, so the person may lose voluntary movement of the legs (somatic control) and may also lose sensation, because sensory information from the lower body cannot reach the brain.
+<!-- id: psych34a1-div-15 -->
+
+Explanation: One mark for identifying the CNS/spinal cord, and one for a correct lost function such as voluntary movement or sensation below the injury.
+
+**A1043.** B. Increased digestion and saliva production
 <!-- id: vce-psych34-dns-c1 -->
 
 Explanation: The sympathetic nervous system prepares the body for action and slows non-essential processes such as digestion. The parasympathetic nervous system restores 'rest and digest'.
 
 #### Conscious and unconscious responses
 
-**A1037.** C. Blinking when dust blows into the eye
+**A1044.** C. Blinking when dust blows into the eye
 <!-- id: psych34a1-con-1 -->
 
 Explanation: Unconscious responses occur automatically without awareness or deliberate control, such as blinking and other reflexes. The other options involve awareness and voluntary control.
 
-**A1038.** B. the response is processed in the spinal cord without needing to reach the brain first
+**A1045.** B. the response is processed in the spinal cord without needing to reach the brain first
 <!-- id: psych34a1-con-2 -->
 
 Explanation: In a spinal reflex the sensory neuron synapses (often via an interneuron) in the spinal cord, which sends a motor command directly back to the muscle, making the response fast. The brain is informed afterwards but is not required for the response.
 
-**A1039.** A. sensory neuron, interneuron in spinal cord, motor neuron, effector
+**A1046.** A. sensory neuron, interneuron in spinal cord, motor neuron, effector
 <!-- id: psych34a1-con-3 -->
 
 Explanation: Stimulus detected by receptors, then a sensory neuron carries the signal to the spinal cord, an interneuron relays it, a motor neuron carries the command to the effector (muscle). The brain is not part of the reflex pathway itself.
 
-**A1040.** D. It produces a response faster than one routed through the brain, reducing potential harm
+**A1047.** D. It produces a response faster than one routed through the brain, reducing potential harm
 <!-- id: psych34a1-con-4 -->
 
 Explanation: Bypassing the brain shortens the neural pathway, so the response is quicker and can protect the body from harm. Reflexes are not under conscious control and they do not involve fewer neurotransmitters by definition.
 
-**A1041.** B. a conscious response because it involved awareness and voluntary control
+**A1048.** B. a conscious response because it involved awareness and voluntary control
 <!-- id: psych34a1-con-5 -->
 
 Explanation: Deliberately choosing to investigate involves awareness and voluntary decision making, which is a conscious response involving the brain. The initial jerk was the unconscious startle response.
 
-**A1042.** A spinal reflex is an unconscious, automatic and involuntary response to a stimulus; the sensory neuron sends the message to the spinal cord where it is passed via an interneuron to a motor neuron that triggers the muscle; the brain is not required to process the message, so it occurs before awareness of the stimulus is registered.
+**A1049.** A spinal reflex is an unconscious, automatic and involuntary response to a stimulus; the sensory neuron sends the message to the spinal cord where it is passed via an interneuron to a motor neuron that triggers the muscle; the brain is not required to process the message, so it occurs before awareness of the stimulus is registered.
 <!-- id: psych34a1-con-6 -->
 
 Explanation: Award a mark for defining the reflex as automatic and involuntary, a mark for the sensory–interneuron–motor pathway through the spinal cord, and a mark for the brain not being needed. Saying the brain sends the response misses the key point.
 
-**A1043.** Conscious responses involve awareness and voluntary control with the brain processing information, so are slower, e.g. deciding to catch a ball; unconscious responses occur automatically without awareness or brain-based decision making, so are usually faster, e.g. withdrawing a hand from a sharp object via spinal reflex; correct example of each given; comparison of both speed and brain involvement.
+**A1050.** Conscious responses involve awareness and voluntary control with the brain processing information, so are slower, e.g. deciding to catch a ball; unconscious responses occur automatically without awareness or brain-based decision making, so are usually faster, e.g. withdrawing a hand from a sharp object via spinal reflex; correct example of each given; comparison of both speed and brain involvement.
 <!-- id: psych34a1-con-7 -->
 
 Explanation: Four marks: speed and brain involvement for each response type, with an example of each. Answers that describe both types without comparing them on speed and brain role usually miss two marks.
 
-**A1044.** Unconscious spinal reflex; sensory neuron detects the stretch and sends a message to the spinal cord, then via an interneuron to a motor neuron that causes the thigh muscle to contract; the response is processed at the spinal cord without the brain deciding; it is involuntary and occurs too quickly for conscious control to intervene.
+**A1051.** Unconscious spinal reflex; sensory neuron detects the stretch and sends a message to the spinal cord, then via an interneuron to a motor neuron that causes the thigh muscle to contract; the response is processed at the spinal cord without the brain deciding; it is involuntary and occurs too quickly for conscious control to intervene.
 <!-- id: psych34a1-con-8 -->
 
 Explanation: One mark for identifying a spinal reflex, one for the sensory–interneuron–motor pathway, one for processing at the spinal cord, and one for its speed beating conscious control. Describing the motor cortex sending the kick signal is incorrect.
 
-**A1045.** C. Interneurons in the spinal cord link sensory and motor neurons, so the response starts before the pain message reaches the brain
+**A1052.** C. Taking an umbrella because the clouds look dark
+<!-- id: psych34a1-con-9 -->
+
+Explanation: Deciding to take an umbrella involves awareness, thought about the weather and a voluntary choice, so it is a conscious response processed by the brain. Pupil constriction, the knee-jerk reflex and salivation to food in the mouth all happen automatically without deliberate thought, so they are unconscious responses.
+
+**A1053.** The interneuron is a small neuron inside the spinal cord that receives the signal from the afferent (sensory) neuron and passes it to the efferent (motor) neuron. It allows the sensory signal to be relayed quickly to the motor pathway without going to the brain, and it can also send a signal up to the brain so the person becomes aware of the stimulus.
+<!-- id: psych34a1-con-10 -->
+
+Explanation: One mark for the interneuron relaying the signal from the sensory to the motor neuron inside the spinal cord, and one for linking this to the rapid reflex response or the later message to the brain.
+
+**A1054.** C. Interneurons in the spinal cord link sensory and motor neurons, so the response starts before the pain message reaches the brain
 <!-- id: vce-psych34-cu-c1 -->
 
 Explanation: In a spinal reflex the response is organised in the spinal cord, so movement begins before the pain signal reaches the somatosensory cortex and is perceived.
 
 #### Neurotransmitters and neuromodulators
 
-**A1046.** C. It increases the likelihood that the postsynaptic neuron will fire
+**A1055.** C. It increases the likelihood that the postsynaptic neuron will fire
 <!-- id: psych34a1-ntm-1 -->
 
 Explanation: Excitatory neurotransmitters such as glutamate bind to receptors and make the postsynaptic neuron more likely to fire an action potential. Inhibitory neurotransmitters, such as GABA, do the opposite.
 
-**A1047.** A. GABA
+**A1056.** A. GABA
 <!-- id: psych34a1-ntm-2 -->
 
 Explanation: GABA (gamma-aminobutyric acid) is the main inhibitory neurotransmitter and reduces the likelihood the postsynaptic neuron fires. Glutamate is the main excitatory neurotransmitter.
 
-**A1048.** C. alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons
+**A1057.** C. alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons
 <!-- id: psych34a1-ntm-3 -->
 
 Explanation: Neuromodulators influence the transmission of neural information by adjusting the strength or effect of neurotransmitters, often acting on groups of neurons. Neurotransmitters directly transmit signals across a single synapse, either exciting or inhibiting the postsynaptic neuron.
 
-**A1049.** A. crosses the synaptic gap and binds to receptor sites on the postsynaptic neuron
+**A1058.** A. crosses the synaptic gap and binds to receptor sites on the postsynaptic neuron
 <!-- id: psych34a1-ntm-4 -->
 
 Explanation: Neurotransmitters are released from vesicles at the axon terminal, diffuse across the synaptic gap and bind to complementary receptor sites on the postsynaptic neuron. The signal is chemical across the gap, not electrical.
 
-**A1050.** C. increased likelihood that the neurons will fire
+**A1059.** C. increased likelihood that the neurons will fire
 <!-- id: psych34a1-ntm-5 -->
 
 Explanation: GABA is inhibitory, so blocking it removes inhibition and the neurons become more likely to fire. Option A is the opposite of the effect.
 
-**A1051.** Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate; inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA; both bind to receptor sites on the postsynaptic neuron.
+**A1060.** Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate; inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA; both bind to receptor sites on the postsynaptic neuron.
 <!-- id: psych34a1-ntm-6 -->
 
 Explanation: One mark for excitatory neurotransmitters making firing more likely with glutamate as the example. One for inhibitory making it less likely with GABA. One for both binding to postsynaptic receptors. Swapping glutamate and GABA loses two marks.
 
-**A1052.** An action potential arrives at the axon terminal of the presynaptic neuron; vesicles release neurotransmitter into the synaptic gap; neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron; this has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire.
+**A1061.** An action potential arrives at the axon terminal of the presynaptic neuron; vesicles release neurotransmitter into the synaptic gap; neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron; this has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire.
 <!-- id: psych34a1-ntm-7 -->
 
 Explanation: Four steps, a mark each: action potential reaches the terminal, vesicles release neurotransmitter, it crosses and binds receptors, and the postsynaptic neuron is excited or inhibited. Saying the electrical impulse jumps the gap is a common misconception.
 
-**A1053.** Glutamate is a neurotransmitter that directly acts at the synapse to excite the postsynaptic neuron; a neuromodulator such as dopamine does not by itself simply transmit the signal but influences/regulates the effect of neurotransmitters; it can change the sensitivity or responsiveness of neurons, often over many neurons at once, thereby adjusting the strength of neural communication.
+**A1062.** Glutamate is a neurotransmitter that directly acts at the synapse to excite the postsynaptic neuron; a neuromodulator such as dopamine does not by itself simply transmit the signal but influences/regulates the effect of neurotransmitters; it can change the sensitivity or responsiveness of neurons, often over many neurons at once, thereby adjusting the strength of neural communication.
 <!-- id: psych34a1-ntm-8 -->
 
 Explanation: Award a mark for glutamate acting directly at one synapse, a mark for a neuromodulator regulating other neurotransmitters' effects, and a mark for it acting across many neurons. Describing dopamine only as a reward chemical doesn't explain the difference.
 
-**A1054.** D. More neural excitation, such as anxiety or even seizures
+**A1063.** A. It is taken back into the presynaptic neuron.
+<!-- id: psych34a1-ntm-9 -->
+
+Explanation: In reuptake, transporter proteins in the presynaptic membrane carry the neurotransmitter back into the axon terminal, where it is recycled or broken down. The myelin sheath insulates axons and does not absorb neurotransmitter. The neurotransmitter binds to receptors on the postsynaptic neuron but does not travel along it.
+
+**A1064.** C. More dopamine stays in the synaptic gap, so its effect is stronger.
+<!-- id: psych34a1-ntm-10 -->
+
+Explanation: Reuptake normally clears dopamine from the synaptic gap. When it is blocked, dopamine stays longer and binds to more postsynaptic receptors, so its effect on the reward pathway is stronger. It is not converted into GABA, and other neurotransmitters are still released.
+
+**A1065.** The neurotransmitter may be broken down by enzymes in the synaptic gap (for example, acetylcholine broken down by acetylcholinesterase), or taken back into the presynaptic neuron by reuptake, and it may also diffuse away. Removal is needed so that the postsynaptic neuron is not continuously stimulated, which keeps signalling precise and allows the neuron to respond to new signals.
+<!-- id: psych34a1-ntm-11 -->
+
+Explanation: One mark for each of two removal methods, and one for explaining that removal prevents continuous stimulation and keeps the signal controlled.
+
+**A1066.** A drug with a shape similar to a neurotransmitter can bind to the complementary receptor sites on the postsynaptic neuron, mimicking the neurotransmitter and either activating the receptor (acting as an agonist) or blocking the real neurotransmitter from binding (acting as an antagonist). This changes the likelihood that the postsynaptic neuron will fire, altering neural transmission.
+<!-- id: psych34a1-ntm-12 -->
+
+Explanation: One mark for the drug binding to receptor sites because of its complementary shape, and one for explaining the resulting effect (mimicking or blocking the neurotransmitter and changing the postsynaptic response).
+
+**A1067.** D. More neural excitation, such as anxiety or even seizures
 <!-- id: vce-psych34-nt-c1 -->
 
 Explanation: GABA is the main inhibitory neurotransmitter. Blocking its receptors removes the 'brake', so neurons fire more readily.
 
 #### Synaptic plasticity and long-term potentiation
 
-**A1055.** B. the ability of synapses to change in strength in response to activity
+**A1068.** B. the ability of synapses to change in strength in response to activity
 <!-- id: psych34a1-ltp-1 -->
 
 Explanation: Synaptic plasticity is the ability of synapses to strengthen or weaken over time in response to their activity, underlying learning and memory. It is not about neuron loss or axon conduction speed.
 
-**A1056.** D. a long-lasting strengthening of synaptic connections following repeated stimulation
+**A1069.** D. a long-lasting strengthening of synaptic connections following repeated stimulation
 <!-- id: psych34a1-ltp-2 -->
 
 Explanation: LTP is a long-lasting strengthening of synaptic transmission following repeated or intense stimulation, and is a mechanism for learning and memory. Long-term depression (LTD) is the long-lasting weakening.
 
-**A1057.** B. Glutamate
+**A1070.** B. Glutamate
 <!-- id: psych34a1-ltp-3 -->
 
 Explanation: Glutamate released from the presynaptic neuron binds to receptors on the postsynaptic neuron and is central to LTP, which strengthens the synapse. GABA is inhibitory and cortisol and adrenaline are hormones.
 
-**A1058.** C. a weaker synaptic connection due to infrequent or low-level stimulation
+**A1071.** C. a weaker synaptic connection due to infrequent or low-level stimulation
 <!-- id: psych34a1-ltp-4 -->
 
 Explanation: LTD is a long-lasting decrease in the strength of synaptic transmission, which helps remove unused connections. It is the opposite of LTP, which is a strengthening.
 
-**A1059.** A. Long-term potentiation of the relevant synapses
+**A1072.** A. Long-term potentiation of the relevant synapses
 <!-- id: psych34a1-ltp-5 -->
 
 Explanation: Repeated activation of the same neural pathway strengthens its synapses through LTP, making transmission more efficient and supporting memory. LTD and increased GABA would weaken or inhibit the pathway.
 
-**A1060.** LTP is a long-lasting increase in the strength of synaptic transmission between neurons following repeated stimulation; it makes it easier for the presynaptic neuron to trigger the postsynaptic neuron; it is a cellular basis of learning and memory because strengthened pathways support retention of new information.
+**A1073.** LTP is a long-lasting increase in the strength of synaptic transmission between neurons following repeated stimulation; it makes it easier for the presynaptic neuron to trigger the postsynaptic neuron; it is a cellular basis of learning and memory because strengthened pathways support retention of new information.
 <!-- id: psych34a1-ltp-6 -->
 
 Explanation: One mark for LTP as a lasting strengthening of synapses after repeated stimulation, one for easier signalling between those neurons, and one for its role in learning and memory. Defining LTP as 'remembering for a long time' confuses it with long-term memory.
 
-**A1061.** Glutamate is released from the presynaptic neuron into the synapse and binds to receptors on the postsynaptic neuron; repeated stimulation leads to more/stronger receptor activity (e.g. more receptors on the postsynaptic membrane) so the postsynaptic neuron responds more strongly; this strengthens the synapse, producing LTP.
+**A1074.** Glutamate is released from the presynaptic neuron into the synapse and binds to receptors on the postsynaptic neuron; repeated stimulation leads to more/stronger receptor activity (e.g. more receptors on the postsynaptic membrane) so the postsynaptic neuron responds more strongly; this strengthens the synapse, producing LTP.
 <!-- id: psych34a1-ltp-7 -->
 
 Explanation: A mark for glutamate release and binding, a mark for repeated stimulation increasing receptor activity, and a mark for the strengthened synapse. Naming dopamine as the key neurotransmitter for LTP is incorrect.
 
-**A1062.** LTP strengthens synaptic connections after high-frequency/repeated activity; LTD weakens synaptic connections after low-frequency/infrequent activity; LTP supports the formation and consolidation of memories; LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning.
+**A1075.** LTP strengthens synaptic connections after high-frequency/repeated activity; LTD weakens synaptic connections after low-frequency/infrequent activity; LTP supports the formation and consolidation of memories; LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning.
 <!-- id: psych34a1-ltp-8 -->
 
 Explanation: Two marks for the contrast: LTP strengthens with frequent activity, LTD weakens with infrequent activity. Two for why each matters, forming memories and pruning unused connections. Describing LTD as purely harmful misses its refining role.
 
-**A1063.** A. Rerouting
+**A1076.** A. Rerouting
 <!-- id: psych34a1-ltp-9 -->
 
 Explanation: In rerouting, a neuron that has lost its connection links up with a different active neuron. Pruning removes connections.
 
-**A1064.** B. sprouting
+**A1077.** B. sprouting
 <!-- id: psych34a1-ltp-10 -->
 
 Explanation: Sprouting adds new branches, which allows new synapses to form. Pruning takes away synapses that aren’t used.
 
-**A1065.** Pruning removes synapses that are weak or rarely used; this frees up resources and makes the remaining, frequently used pathways more efficient.
+**A1078.** Pruning removes synapses that are weak or rarely used; this frees up resources and makes the remaining, frequently used pathways more efficient.
 <!-- id: psych34a1-ltp-11 -->
 
 Explanation: Pruning isn’t damage. It’s part of normal neural change.
 
-**A1066.** D. Long-term potentiation while practising, then long-term depression after stopping
+**A1079.** D. More receptor sites on the postsynaptic neuron
+<!-- id: psych34a1-ltp-12 -->
+
+Explanation: After LTP the synapse transmits signals more strongly, partly because more glutamate receptors are added to the postsynaptic membrane. Fewer receptors or less glutamate would weaken the synapse, as in long-term depression. LTP does not widen the gap.
+
+**A1080.** Repeatedly reactivating the memory over several days gives repeated stimulation of the same neural pathway, which leads to long-term potentiation and strengthens the synaptic connections. A single session gives stimulation on one occasion only, so the synapses are strengthened less, and the connections may weaken when they are not used again (long-term depression).
+<!-- id: psych34a1-ltp-13 -->
+
+Explanation: One mark for repeated activation strengthening the pathway through LTP, and one for a single session not providing sufficient or continued strengthening.
+
+**A1081.** D. Long-term potentiation while practising, then long-term depression after stopping
 <!-- id: vce-psych34-sp-c1 -->
 
 Explanation: Repeated stimulation strengthens synaptic connections (LTP). With little use, connections weaken (LTD), which is why skills fade without practice.
 
 #### Stress responses and the GAS
 
-**A1067.** D. a state of threat or challenge that causes a physiological and psychological response
+**A1082.** D. a state of threat or challenge that causes a physiological and psychological response
 <!-- id: psych34a1-gas-1 -->
 
 Explanation: Stress is a psychological and physiological response to a perceived demand or threat, which can be positive or negative. It is not a disorder and it can involve both distress and eustress.
 
-**A1068.** C. is a positive form of stress that can motivate and enhance performance
+**A1083.** C. is a positive form of stress that can motivate and enhance performance
 <!-- id: psych34a1-gas-2 -->
 
 Explanation: Eustress is a positive form of stress, often experienced as motivation or excitement, such as before a sporting final. Distress is the negative form that causes anxiety or damages wellbeing.
 
-**A1069.** A. Adrenaline
+**A1084.** A. Adrenaline
 <!-- id: psych34a1-gas-3 -->
 
 Explanation: Adrenaline (released by the adrenal medulla, triggered by the sympathetic nervous system) raises heart rate and mobilises energy. Cortisol is released from the adrenal cortex and supports longer-term stress responses.
 
-**A1070.** B. Exhaustion
+**A1085.** B. Exhaustion
 <!-- id: psych34a1-gas-4 -->
 
 Explanation: In exhaustion, prolonged exposure depletes the body's resources, so resistance falls and illness becomes more likely. In resistance the body copes with elevated physiological arousal, and the alarm stage is the initial reaction.
 
-**A1071.** B. maintains elevated cortisol levels while attempting to cope with the stressor
+**A1086.** B. maintains elevated cortisol levels while attempting to cope with the stressor
 <!-- id: psych34a1-gas-5 -->
 
 Explanation: In resistance the body continues to cope with the ongoing stressor with elevated physiological arousal (including cortisol), though outwardly it may seem normal. The shock phase of alarm involves the initial drop in resistance.
 
-**A1072.** Alarm reaction is the initial response to a stressor; shock phase: the body's resistance temporarily drops (e.g. decreased heart rate and blood pressure) as it perceives the stressor; counter-shock phase: the sympathetic nervous system is activated, adrenaline and cortisol are released, increasing heart rate and mobilising energy for fight-flight-freeze.
+**A1087.** Alarm reaction is the initial response to a stressor; shock phase: the body's resistance temporarily drops (e.g. decreased heart rate and blood pressure) as it perceives the stressor; counter-shock phase: the sympathetic nervous system is activated, adrenaline and cortisol are released, increasing heart rate and mobilising energy for fight-flight-freeze.
 <!-- id: psych34a1-gas-6 -->
 
 Explanation: One mark for the alarm reaction as the first response, one for the shock phase's temporary drop in resistance, and one for counter-shock with sympathetic activation and hormone release. Placing cortisol only in the exhaustion stage misreads the model.
 
-**A1073.** Adrenaline is released rapidly by the adrenal medulla and produces immediate effects such as increased heart rate and blood flow; cortisol is released more slowly by the adrenal cortex via the HPA axis and acts over a longer period, releasing glucose and maintaining energy supply; prolonged high cortisol is associated with the resistance and exhaustion stages and negative health effects.
+**A1088.** Adrenaline is released rapidly by the adrenal medulla and produces immediate effects such as increased heart rate and blood flow; cortisol is released more slowly by the adrenal cortex via the HPA axis and acts over a longer period, releasing glucose and maintaining energy supply; prolonged high cortisol is associated with the resistance and exhaustion stages and negative health effects.
 <!-- id: psych34a1-gas-7 -->
 
 Explanation: Award a mark for adrenaline's fast, immediate effects from the adrenal medulla, a mark for cortisol's slower, longer action via the HPA axis, and a mark for prolonged cortisol's health effects. Mixing up the medulla and cortex costs a mark.
 
-**A1074.** Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal; over time her bodily resources were depleted so she has entered the exhaustion stage; in exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds; feeling drained reflects depleted energy resources from sustained cortisol and arousal.
+**A1089.** Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal; over time her bodily resources were depleted so she has entered the exhaustion stage; in exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds; feeling drained reflects depleted energy resources from sustained cortisol and arousal.
 <!-- id: psych34a1-gas-8 -->
 
 Explanation: Four marks: resistance during prolonged coping, exhaustion as resources deplete, weakened immunity explaining the colds, and depleted energy explaining fatigue. Placing her in the alarm stage ignores the eight-month time frame.
 
-**A1075.** D. The sympathetic nervous system is activated, and resistance to the stressor rises above normal
+**A1090.** D. The sympathetic nervous system is activated, and resistance to the stressor rises above normal
 <!-- id: psych34a1-gas-9 -->
 
 Explanation: Countershock follows shock (the second option). Exhaustion and resistance are later stages.
 
-**A1076.** B. High cortisol levels over a long period suppress the immune system
+**A1091.** A. An event or situation that is seen as a challenge or threat
+<!-- id: psych34a1-gas-10 -->
+
+Explanation: A stressor is the stimulus that causes stress. It can be external, such as an exam, or internal, such as a worrying thought. A raised heart rate and the release of hormones are parts of the stress response, and planning is a coping strategy.
+
+**A1092.** B. Alarm reaction, resistance, exhaustion
+<!-- id: psych34a1-gas-11 -->
+
+Explanation: When a stressor is first met, the body enters the alarm reaction (the fight-flight-freeze response and initial shock), then copes while the stressor continues in the resistance stage, and finally enters exhaustion if the stressor persists and resources are depleted. The other orders misplace the stages, for example putting exhaustion before resistance.
+
+**A1093.** Heart rate and blood flow to skeletal muscles increase so that more oxygen and glucose reach the muscles, preparing the body for action. Breathing rate increases to take in more oxygen, and blood flow is redirected away from the digestive system and skin towards the muscles and brain; the pupils may dilate to let in more light and improve vision.
+<!-- id: psych34a1-gas-12 -->
+
+Explanation: One mark per correct change with its benefit; accept increased heart rate improving muscle blood supply, faster breathing increasing oxygen, dilated pupils improving vision, or blood diverted from digestion to muscles.
+
+**A1094.** In the resistance stage the body keeps working hard to cope, with cortisol remaining elevated even though outwardly the person seems calm. Cortisol suppresses the immune system, raises blood sugar and blood pressure and suppresses digestion and reproduction, which is useful for a short-term threat but harmful if it continues. Over time this uses up resources, so the person enters exhaustion and becomes more vulnerable to infection and other illnesses.
+<!-- id: psych34a1-gas-13 -->
+
+Explanation: One mark for the body continuing to use resources or cortisol staying high during resistance, one for a harmful effect of sustained stress hormones (e.g. suppressed immunity), and one for finally entering exhaustion and becoming more vulnerable to illness.
+
+**A1095.** B. High cortisol levels over a long period suppress the immune system
 <!-- id: vce-psych34-gas-c1 -->
 
 Explanation: Cortisol keeps resistance to the original stressor above normal, but prolonged release weakens immune function, making new illnesses more likely.
 
 #### Transactional model of stress and coping
 
-**A1077.** C. Lazarus and Folkman
+**A1096.** C. Lazarus and Folkman
 <!-- id: psych34a1-tmc-1 -->
 
 Explanation: The transactional model of stress and coping was proposed by Lazarus and Folkman. Selye developed the GAS, Bandura observational learning and Skinner operant conditioning.
 
-**A1078.** A. a transaction between the individual and the environment, depending on appraisal
+**A1097.** A. a transaction between the individual and the environment, depending on appraisal
 <!-- id: psych34a1-tmc-2 -->
 
 Explanation: In the transactional model, stress arises from the interaction between a person and their environment and depends on how the person appraises the situation and their ability to cope. Different people can appraise the same event differently.
 
-**A1079.** C. irrelevant, benign-positive or stressful
+**A1098.** C. irrelevant, benign-positive or stressful
 <!-- id: psych34a1-tmc-3 -->
 
 Explanation: Primary appraisal evaluates the event itself as irrelevant, benign-positive or stressful (harm/loss, threat or challenge). Secondary appraisal then evaluates coping resources and options.
 
-**A1080.** B. evaluating whether one has the resources and abilities to cope with the event
+**A1099.** B. evaluating whether one has the resources and abilities to cope with the event
 <!-- id: psych34a1-tmc-4 -->
 
 Explanation: Secondary appraisal is the assessment of one's coping resources and options for dealing with the stressor. Option A describes primary appraisal.
 
-**A1081.** A. different primary and secondary appraisals
+**A1100.** A. different primary and secondary appraisals
 <!-- id: psych34a1-tmc-5 -->
 
 Explanation: The model emphasises that stress depends on appraisal: Mia appraised the event as a challenge and judged she had resources to cope, while Leo appraised it as a threat with inadequate resources. The event itself was identical.
 
-**A1082.** Primary appraisal is the initial evaluation of an event as irrelevant, benign-positive or stressful; secondary appraisal is the evaluation of one's ability and resources to cope with the event; if resources are judged inadequate the situation is more likely to be experienced as stressful.
+**A1101.** Primary appraisal is the initial evaluation of an event as irrelevant, benign-positive or stressful; secondary appraisal is the evaluation of one's ability and resources to cope with the event; if resources are judged inadequate the situation is more likely to be experienced as stressful.
 <!-- id: psych34a1-tmc-6 -->
 
 Explanation: One mark for primary appraisal judging the event's relevance and stressfulness, one for secondary appraisal judging coping resources, and one for inadequate resources increasing stress. Swapping the two appraisals is the common error.
 
-**A1083.** Primary appraisal: she judges the presentation as stressful (a challenge/threat) because it is relevant to her wellbeing; secondary appraisal: she assesses her coping resources positively (past experience, time to practise); because she believes she can cope, she is likely to experience it as a challenge, leading to lower stress; coping strategies are chosen in response.
+**A1102.** Primary appraisal: she judges the presentation as stressful (a challenge/threat) because it is relevant to her wellbeing; secondary appraisal: she assesses her coping resources positively (past experience, time to practise); because she believes she can cope, she is likely to experience it as a challenge, leading to lower stress; coping strategies are chosen in response.
 <!-- id: psych34a1-tmc-7 -->
 
 Explanation: One mark for primary appraisal as a stressful challenge, one for secondary appraisal identifying her experience and practice time, one for viewing it as a challenge with lower stress, and one for linking to coping choices. Generic definitions without her details cap at two.
 
-**A1084.** Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices); limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity; appraisal is difficult to measure objectively and relies on self-report.
+**A1103.** Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices); limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity; appraisal is difficult to measure objectively and relies on self-report.
 <!-- id: psych34a1-tmc-8 -->
 
 Explanation: One mark for a strength such as recognising individual differences, two for a developed limitation such as underplaying physiology or relying on self-report. Naming a limitation without explaining its consequence earns one of those two marks.
 
-**A1085.** D. Primary appraisal: stressful (challenge); secondary appraisal: evaluating her coping resources
+**A1104.** C. Harm/loss, threat or challenge
+<!-- id: psych34a1-tmc-9 -->
+
+Explanation: A stressful event can be seen as harm/loss (damage already done), a threat (damage that may come) or a challenge (a chance to grow). Alarm, resistance and exhaustion are stages of the general adaptation syndrome. Irrelevant and benign-positive are other results of primary appraisal, not kinds of stress.
+
+**A1105.** B. The same event can be reappraised as new information arrives.
+<!-- id: psych34a1-tmc-10 -->
+
+Explanation: The transactional model is dynamic and includes reappraisal: if the person re-evaluates the job and judges that they have the resources to handle it, the same event can be experienced as a challenge rather than a threat, reducing the stress response. Appraisals are not fixed, the model emphasises the person's evaluation rather than the environment alone, and primary appraisal comes before secondary appraisal.
+
+**A1106.** D. The thoughts and actions used to manage a stressor
+<!-- id: psych34a1-tmc-11 -->
+
+Explanation: In the transactional model, coping is what a person thinks and does to manage the demands of a stressor. It happens while the event is stressful, not only afterwards. Judging whether an event matters is primary appraisal, and the alarm reaction belongs to the general adaptation syndrome.
+
+**A1107.** The term transactional means the stress experience is a two-way interaction between the person and the environment: the environment presents a stressor, and the person's appraisal and coping determine whether and how stress is experienced, which in turn can change the situation. Stress is therefore not simply a stimulus (the event) or a response (the body's reaction), but a result of the transaction between them.
+<!-- id: psych34a1-tmc-12 -->
+
+Explanation: One mark for stress involving interaction between person and environment, and one for explaining that appraisal and coping by the person shape the stress experience rather than the event alone.
+
+**A1108.** D. Primary appraisal: stressful (challenge); secondary appraisal: evaluating her coping resources
 <!-- id: vce-psych34-tm-c1 -->
 
 Explanation: A challenge appraisal is stressful but focuses on potential gain. Secondary appraisal asks: what resources do I have to cope?
 
 #### Gut-brain axis
 
-**A1086.** A. the bidirectional communication between the gastrointestinal tract and the central nervous system
+**A1109.** A. the bidirectional communication between the gastrointestinal tract and the central nervous system
 <!-- id: psych34a1-gba-1 -->
 
 Explanation: The gut-brain axis is the bidirectional communication between the gut (including its microbiota and enteric nervous system) and the brain via neural, hormonal and immune pathways.
 
-**A1087.** B. a network of neurons embedded in the walls of the gastrointestinal tract
+**A1110.** B. a network of neurons embedded in the walls of the gastrointestinal tract
 <!-- id: psych34a1-gba-2 -->
 
 Explanation: The enteric nervous system is a network of neurons lining the gastrointestinal tract that regulates digestion and communicates with the CNS, often called the 'second brain'.
 
-**A1088.** A. carrying signals between the gut and the brain in both directions
+**A1111.** A. carrying signals between the gut and the brain in both directions
 <!-- id: psych34a1-gba-3 -->
 
 Explanation: The vagus nerve is a major pathway for bidirectional communication between the gut and brainstem. It does not produce microbiota.
 
-**A1089.** D. Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses
+**A1112.** D. Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses
 <!-- id: psych34a1-gba-4 -->
 
 Explanation: Gut microbiota influence the production and regulation of neurotransmitters (a large proportion of serotonin is produced in the gut) and can affect stress responses and mood via the gut-brain axis.
 
-**A1090.** A. signals from the brain affecting gut function via the gut-brain axis
+**A1113.** A. signals from the brain affecting gut function via the gut-brain axis
 <!-- id: psych34a1-gba-5 -->
 
 Explanation: Stress signals travel from the brain to the gut (e.g. via the sympathetic nervous system and HPA axis), altering digestion and gut function. This demonstrates the brain-to-gut direction of the axis.
 
-**A1091.** Signals travel from the brain to the gut (e.g. stress altering digestion); and signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response).
+**A1114.** Signals travel from the brain to the gut (e.g. stress altering digestion); and signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response).
 <!-- id: psych34a1-gba-6 -->
 
 Explanation: One mark for brain-to-gut signals, with an example. One for gut-to-brain signals, with an example. Describing only one direction misses half the concept.
 
-**A1092.** Gut microbiota are the community of microorganisms living in the gut; they influence the production of neurotransmitters such as serotonin and other signalling chemicals; these signals reach the brain via the vagus nerve, immune and hormonal pathways and so can influence mood, stress responses and behaviour.
+**A1115.** Gut microbiota are the community of microorganisms living in the gut; they influence the production of neurotransmitters such as serotonin and other signalling chemicals; these signals reach the brain via the vagus nerve, immune and hormonal pathways and so can influence mood, stress responses and behaviour.
 <!-- id: psych34a1-gba-7 -->
 
 Explanation: Award a mark for defining gut microbiota, a mark for their influence on neurotransmitters such as serotonin, and a mark for pathways to the brain such as the vagus nerve. Saying gut bacteria live in the brain is wrong.
 
-**A1093.** Probiotics may alter the composition of gut microbiota, changing production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety; limitation: stress and anxiety were self-reported so subject to bias (or small sample, other lifestyle variables not controlled, placebo effect); a link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly.
+**A1116.** Probiotics may alter the composition of gut microbiota, changing production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety; limitation: stress and anxiety were self-reported so subject to bias (or small sample, other lifestyle variables not controlled, placebo effect); a link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly.
 <!-- id: psych34a1-gba-8 -->
 
 Explanation: Two marks for the gut-brain explanation: altered microbiota changing neurotransmitter production and vagus nerve signalling. Two marks for a limitation and why it weakens causal claims. Naming 'placebo effect' alone isn't valid here, as a placebo group was used.
 
-**A1094.** B. Bidirectional: the brain affects the gut and the gut affects the brain
+**A1117.** B. gut bacteria can influence the brain and behaviour
+<!-- id: psych34a1-gba-9 -->
+
+Explanation: The two groups differ in their gut bacteria, so the difference in behaviour suggests that signals from the microbiota reach the brain along the gut–brain axis. This is communication from gut to brain, so it does not fit a one-way path from brain to gut. The bacteria live in the gut, not the brain.
+
+**A1118.** D. It affects signals sent to the brain along the vagus nerve.
+<!-- id: psych34a1-gba-10 -->
+
+Explanation: Around 90% of the body's serotonin is made in the gut. It does not readily cross the blood–brain barrier, so its effect on the brain is indirect: it acts on nerve endings in the gut, which send signals along the vagus nerve. The brain makes its own serotonin.
+
+**A1119.** One route is the vagus nerve, which carries signals directly from the enteric nervous system and gut to the brainstem. Another route is through the bloodstream: gut microbes and gut cells produce chemicals such as serotonin, short-chain fatty acids and immune signalling molecules that can influence the brain indirectly (for example via the immune system and HPA axis).
+<!-- id: psych34a1-gba-11 -->
+
+Explanation: One mark per correct route, such as the vagus nerve, the bloodstream or immune signalling; accept two valid routes.
+
+**A1120.** Chronic stress can alter the balance of gut microbiota and increase gut motility or inflammation, leading to digestive problems such as abdominal pain or diarrhoea. This may occur because the brain's stress response sends signals via the autonomic nervous system and cortisol, which can change the gut's environment and the balance of microorganisms living there.
+<!-- id: psych34a1-gba-12 -->
+
+Explanation: One mark for a valid effect on the gut, and one for linking it to brain-to-gut signalling via the stress response.
+
+**A1121.** B. Bidirectional: the brain affects the gut and the gut affects the brain
 <!-- id: vce-psych34-gb-c1 -->
 
 Explanation: The CNS and the enteric nervous system communicate both ways, including via the vagus nerve and chemicals produced by gut microbes.
 
 #### Coping strategies and flexibility
 
-**A1095.** C. strategies that aim to confront and deal directly with the stressor
+**A1122.** C. strategies that aim to confront and deal directly with the stressor
 <!-- id: psych34a1-cop-1 -->
 
 Explanation: Approach strategies involve confronting the stressor directly, such as problem solving or seeking support. Avoidance strategies involve evading or ignoring the stressor.
 
-**A1096.** B. Spending hours playing video games to avoid thinking about an upcoming exam
+**A1123.** B. Spending hours playing video games to avoid thinking about an upcoming exam
 <!-- id: psych34a1-cop-2 -->
 
 Explanation: Using distraction to avoid thinking about the stressor is avoidance coping. The other options are approach strategies that confront the stressor directly.
 
-**A1097.** C. the ability to adapt coping strategies to suit the demands of different stressful situations
+**A1124.** C. the ability to adapt coping strategies to suit the demands of different stressful situations
 <!-- id: psych34a1-cop-3 -->
 
 Explanation: Coping flexibility is the ability to change or adapt coping strategies depending on the context and the effectiveness of the strategy currently being used.
 
-**A1098.** B. its effectiveness depends on the nature of the stressor and the situation
+**A1125.** B. its effectiveness depends on the nature of the stressor and the situation
 <!-- id: psych34a1-cop-4 -->
 
 Explanation: Context-specific effectiveness means that a coping strategy may be useful in some situations but not others. For example, avoidance may help temporarily with an uncontrollable stressor but not with an upcoming deadline.
 
-**A1099.** D. coping flexibility
+**A1126.** D. coping flexibility
 <!-- id: psych34a1-cop-5 -->
 
 Explanation: Callum recognised the ineffective avoidance strategy and shifted to an approach strategy better suited to the situation, demonstrating coping flexibility.
 
-**A1100.** Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support; avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating; correct example of each.
+**A1127.** Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support; avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating; correct example of each.
 <!-- id: psych34a1-cop-6 -->
 
 Explanation: One mark for each definition and one for correct examples of both. Approach coping confronts the stressor; avoidance coping evades it. Listing exercise as avoidance needs justification, since it can be either depending on use.
 
-**A1101.** A coping strategy's effectiveness depends on the situation and the stressor; a strategy may be adaptive in one context and maladaptive in another; example: avoidance such as distraction may help short-term with an uncontrollable situation (e.g. waiting for medical results) but be ineffective for a controllable one (e.g. an upcoming assignment) where an approach strategy such as planning is more effective.
+**A1128.** A coping strategy's effectiveness depends on the situation and the stressor; a strategy may be adaptive in one context and maladaptive in another; example: avoidance such as distraction may help short-term with an uncontrollable situation (e.g. waiting for medical results) but be ineffective for a controllable one (e.g. an upcoming assignment) where an approach strategy such as planning is more effective.
 <!-- id: psych34a1-cop-7 -->
 
 Explanation: A mark for effectiveness depending on the situation, a mark for one strategy being adaptive in one context and not another, and a mark for an example contrasting two contexts. An example with only one situation doesn't show context-specificity.
 
-**A1102.** Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working; it is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not; this leads to more effective stress management and better psychological wellbeing.
+**A1129.** Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working; it is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not; this leads to more effective stress management and better psychological wellbeing.
 <!-- id: psych34a1-cop-8 -->
 
 Explanation: One mark for defining coping flexibility as recognising when to switch strategies. One for matching strategies to the stressor. One for the benefit to wellbeing. Describing it as using many strategies at once misses the adaptive switching idea.
 
-**A1103.** D. A student who finds re-reading notes isn't working switches to practice exams and asking a teacher
+**A1130.** A. A person keeps ignoring a growing debt and will not try anything else.
+<!-- id: psych34a1-cop-9 -->
+
+Explanation: Coping inflexibility is the failure to adjust a coping strategy when it is not working: the person persists with the same ineffective strategy despite the stressor getting worse. The other examples all show flexibility, matching the strategy to the situation or changing it when needed.
+
+**A1131.** In the short term, distraction gives the person a break from stress and lets strong emotions settle, which can help when nothing can be done straight away. In the long term, avoiding the problem means it is not dealt with (for example, study is not done or a bill is not paid), so the stressor remains and may get worse.
+<!-- id: psych34a1-cop-10 -->
+
+Explanation: One mark for the short-term benefit (temporary relief), and one for the long-term harm (the problem remains or worsens).
+
+**A1132.** While waiting several days for the result of a medical test, a person could distract themselves by seeing friends or watching films. The result cannot be changed or brought forward, so confronting the stressor would achieve nothing and could increase worry, while distraction reduces stress until the result arrives.
+<!-- id: psych34a1-cop-11 -->
+
+Explanation: One mark for a stressor the person cannot control at that time, with a matching avoidance strategy, and one for explaining why approaching it would not help. An exam or an assignment is a weak example, because approach strategies can change the outcome.
+
+**A1133.** D. A student who finds re-reading notes isn't working switches to practice exams and asking a teacher
 <!-- id: vce-psych34-cf-c1 -->
 
 Explanation: Coping flexibility means recognising when a strategy is ineffective and changing to one that suits the situation (context-specific effectiveness).
@@ -5899,188 +6049,273 @@ Explanation: Coping flexibility means recognising when a strategy is ineffective
 
 #### Classical conditioning
 
-**A1104.** B. Pavlov
+**A1134.** B. Pavlov
 <!-- id: psych34a1-cc-1 -->
 
 Explanation: Ivan Pavlov studied classical conditioning in dogs, showing they could be conditioned to salivate to a neutral stimulus. Skinner studied operant conditioning and Bandura observational learning.
 
-**A1105.** C. an automatic response to the unconditioned stimulus that does not need to be learned
+**A1135.** C. an automatic response to the unconditioned stimulus that does not need to be learned
 <!-- id: psych34a1-cc-2 -->
 
 Explanation: The UCR is a naturally occurring, automatic response to the unconditioned stimulus (UCS). The learned response to the conditioned stimulus is the conditioned response (CR).
 
-**A1106.** B. the smell of the chips
+**A1136.** B. the smell of the chips
 <!-- id: psych34a1-cc-3 -->
 
 Explanation: Before conditioning the chips were a neutral stimulus. After being paired with the UCS (food poisoning), the chips became a CS that elicits the CR (nausea). The food poisoning is the UCS and the nausea in response to it is the UCR.
 
-**A1107.** C. the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears
+**A1137.** C. the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears
 <!-- id: psych34a1-cc-4 -->
 
 Explanation: Extinction is the gradual weakening and disappearance of the CR when the CS is repeatedly presented without the UCS. Reappearance after a rest is spontaneous recovery; responding to similar stimuli is generalisation.
 
-**A1108.** D. stimulus generalisation
+**A1138.** D. stimulus generalisation
 <!-- id: psych34a1-cc-5 -->
 
 Explanation: Stimulus generalisation occurs when stimuli similar to the original CS also elicit the CR. Discrimination would be responding only to the specific CS and not to similar ones.
 
-**A1109.** NS (before conditioning): the school bell; UCS: the free lunch/food; UCR: salivation in response to the food; CS (after conditioning): the school bell; CR: salivation in response to the bell alone.
+**A1139.** NS (before conditioning): the school bell; UCS: the free lunch/food; UCR: salivation in response to the food; CS (after conditioning): the school bell; CR: salivation in response to the bell alone.
 <!-- id: psych34a1-cc-6 -->
 
 Explanation: One mark per term, each correctly matched to the scenario: bell as NS then CS, food as UCS, salivation to food as UCR and salivation to the bell as CR. Naming salivation without saying what it responds to loses marks.
 
-**A1110.** Acquisition is the stage during which the association between the NS and UCS is formed; the NS is repeatedly paired with the UCS; learning is most effective when the NS is presented just before/slightly before the UCS (contiguity); once the NS elicits the response alone it becomes the CS and the response becomes the CR.
+**A1140.** Acquisition is the stage during which the association between the NS and UCS is formed; the NS is repeatedly paired with the UCS; learning is most effective when the NS is presented just before/slightly before the UCS (contiguity); once the NS elicits the response alone it becomes the CS and the response becomes the CR.
 <!-- id: psych34a1-cc-7 -->
 
 Explanation: Award a mark for acquisition as forming the association, a mark for repeated NS–UCS pairing, and a mark for the NS coming just before the UCS. Presenting the NS after the UCS (backward conditioning) is ineffective and loses the timing mark.
 
-**A1111.** Spontaneous recovery; the reappearance of a previously extinguished CR after a rest period without further pairing; suggests extinction does not completely erase the learned association, it is suppressed, and the CR is usually weaker than at acquisition.
+**A1141.** Spontaneous recovery; the reappearance of a previously extinguished CR after a rest period without further pairing; suggests extinction does not completely erase the learned association, it is suppressed, and the CR is usually weaker than at acquisition.
 <!-- id: psych34a1-cc-8 -->
 
 Explanation: One mark for naming spontaneous recovery, one for describing the reappearance after rest, and one for concluding extinction suppresses rather than erases learning. Calling it stimulus generalisation is a common mix-up.
 
-**A1112.** D. The bacteria that made him ill
+**A1142.** D. Your mouth waters at the beep of the microwave that heats your lunch
+<!-- id: psych34a1-cc-9 -->
+
+Explanation: The beep starts as a neutral stimulus. After being paired many times with food, it triggers salivation on its own, which is a conditioned response. The dog and the rat learn from consequences (operant conditioning), and the child learns by watching a model (observational learning).
+
+**A1143.** Acquisition: the neutral stimulus (a dog) is followed by an unconditioned stimulus (a painful bite) that naturally causes fear, so the dog becomes a conditioned stimulus that causes fear on its own. Extinction: if the person meets dogs many times without being bitten, the fear response gradually weakens and disappears. Spontaneous recovery: after a rest period the fear reappears, usually in a weaker form, without any further bites, which shows that the association was not completely lost.
+<!-- id: psych34a1-cc-10 -->
+
+Explanation: One mark each for acquisition, extinction and spontaneous recovery correctly applied to the example.
+
+**A1144.** For example, a person eats prawns that contain harmful bacteria and becomes ill. The prawns are a neutral stimulus paired with the bacteria (the unconditioned stimulus), which naturally cause nausea. The prawns become a conditioned stimulus, so their sight or smell alone now triggers nausea (the conditioned response), even when they are safe to eat.
+<!-- id: psych34a1-cc-11 -->
+
+Explanation: One mark for the food being paired with a cause of illness (the unconditioned stimulus), and one for the food alone then producing nausea as a conditioned response. Calling the food the unconditioned stimulus is a common error.
+
+**A1145.** An unconditioned stimulus causes a response naturally, without learning, such as the food that made the dogs salivate. A conditioned stimulus was neutral at first and causes a response only after being paired with the unconditioned stimulus, such as the sound that made the dogs salivate after it had been followed by food many times.
+<!-- id: psych34a1-cc-12 -->
+
+Explanation: One mark for defining the unconditioned stimulus as naturally producing the response, and one for defining the conditioned stimulus as initially neutral and producing the learned response after pairing.
+
+**A1146.** Unconditioned stimulus: the mild shock. Unconditioned response: freezing in response to the shock. Conditioned stimulus: the tone, after the pairings. Conditioned response: freezing in response to the tone alone.
+<!-- id: psych34a1-cc-13 -->
+
+Explanation: One mark for each component. The two responses look the same, so each must be linked to its stimulus: "freezing" on its own does not separate them. Before conditioning, the tone was the neutral stimulus.
+
+**A1147.** D. The bacteria that made him ill
 <!-- id: vce-psych34-cc-c1 -->
 
 Explanation: The bacteria naturally cause illness (UCS → UCR: nausea). Sushi was a neutral stimulus that, after pairing, became the CS, producing nausea as a CR.
 
 #### Operant conditioning
 
-**A1113.** B. behaviour is shaped by its consequences
+**A1148.** B. behaviour is shaped by its consequences
 <!-- id: psych34a1-oc-1 -->
 
 Explanation: In operant conditioning, behaviour is influenced by its consequences (reinforcement and punishment). Option A describes classical conditioning and option C observational learning.
 
-**A1114.** C. antecedent, behaviour, consequence
+**A1149.** C. antecedent, behaviour, consequence
 <!-- id: psych34a1-oc-2 -->
 
 Explanation: The three-phase model consists of antecedent (the stimulus before the behaviour), behaviour (the response) and consequence (what follows the behaviour). The other options relate to classical conditioning and observational learning.
 
-**A1115.** A. negative reinforcement
+**A1150.** A. negative reinforcement
 <!-- id: psych34a1-oc-3 -->
 
 Explanation: Negative reinforcement is the removal of an unpleasant stimulus (nagging) following a behaviour, which increases the likelihood of the behaviour recurring. Positive reinforcement adds a pleasant stimulus.
 
-**A1116.** B. negative punishment
+**A1151.** B. negative punishment
 <!-- id: psych34a1-oc-4 -->
 
 Explanation: Negative punishment is the removal of a desirable stimulus (pocket money) following a behaviour to decrease it. Positive punishment would add an unpleasant stimulus.
 
-**A1117.** C. The swimming race or training session in which the swimmer attempts a personal best
+**A1152.** C. The swimming race or training session in which the swimmer attempts a personal best
 <!-- id: psych34a1-oc-5 -->
 
 Explanation: The antecedent is the stimulus or situation that occurs before the behaviour (the race/training). The behaviour is the swim and the praise is the consequence (a positive reinforcer).
 
-**A1118.** Antecedent: play time finishes (or being asked to tidy up); behaviour: she puts her toys away; consequence: she receives a sticker (positive reinforcement); effect: the behaviour is more likely to be repeated in the future.
+**A1153.** Antecedent: play time finishes (or being asked to tidy up); behaviour: she puts her toys away; consequence: she receives a sticker (positive reinforcement); effect: the behaviour is more likely to be repeated in the future.
 <!-- id: psych34a1-oc-6 -->
 
 Explanation: One mark each for the antecedent, the behaviour, the consequence identified as positive reinforcement, and the effect on future behaviour. Labelling the sticker as negative reinforcement misreads 'positive' as 'good'.
 
-**A1119.** Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour, e.g. a dog receives a treat for sitting; negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour, e.g. taking painkillers to remove a headache; both increase behaviour, differing in whether a stimulus is added or removed.
+**A1154.** Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour, e.g. a dog receives a treat for sitting; negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour, e.g. taking painkillers to remove a headache; both increase behaviour, differing in whether a stimulus is added or removed.
 <!-- id: psych34a1-oc-7 -->
 
 Explanation: Two marks for definitions and two for examples. Positive adds a pleasant stimulus; negative removes an unpleasant one; both increase behaviour. Treating negative reinforcement as punishment is the classic error.
 
-**A1120.** Reasons (any two): punishment may not be delivered consistently or immediately after the behaviour; the student may find detention not aversive or may gain attention from it (which could reinforce the behaviour); punishment shows what not to do rather than what to do; alternative: use positive reinforcement, e.g. praise or reward for arriving on time.
+**A1155.** Reasons (any two): punishment may not be delivered consistently or immediately after the behaviour; the student may find detention not aversive or may gain attention from it (which could reinforce the behaviour); punishment shows what not to do rather than what to do; alternative: use positive reinforcement, e.g. praise or reward for arriving on time.
 <!-- id: psych34a1-oc-8 -->
 
 Explanation: One mark per reason for failure, such as inconsistency or the detention not being aversive. One for a reinforcement-based alternative. Suggesting harsher punishment isn't an operant alternative that addresses the problem.
 
-**A1121.** B. Negative reinforcement
+**A1156.** C. It makes a behaviour less likely to be repeated.
+<!-- id: psych34a1-oc-9 -->
+
+Explanation: Punishment is a consequence that makes a behaviour less likely to happen again. It can have side effects such as fear or resentment, especially if it is harsh or inconsistent. Negative reinforcement is different: it makes a behaviour more likely by removing something unpleasant.
+
+**A1157.** Positive punishment adds an unpleasant stimulus after a behaviour, for example giving a teenager extra chores after they break a family rule. Negative punishment removes a pleasant stimulus after a behaviour, for example taking away the teenager's phone. In both cases the consequence makes the behaviour less likely to happen again.
+<!-- id: psych34a1-oc-10 -->
+
+Explanation: One mark for positive punishment with an example, one for negative punishment with an example, and one for stating that both make the behaviour less likely. A fine is negative punishment, because money is taken away.
+
+**A1158.** The antecedent is the owner's command and the behaviour is sitting. At first the consequence was food, a positive reinforcer that made sitting more likely. When the owner stopped giving food, sitting was no longer followed by a reinforcing consequence, so the dog became less likely to sit when given the command.
+<!-- id: psych34a1-oc-11 -->
+
+Explanation: One mark for naming the antecedent and behaviour, one for food as positive reinforcement that strengthened sitting, and one for linking the loss of that consequence to the drop in behaviour. Calling this punishment is an error, because nothing was added or taken away in response to sitting.
+
+**A1159.** B. Negative reinforcement
 <!-- id: vce-psych34-oc-c1 -->
 
 Explanation: Removing an unpleasant stimulus (the beeping) makes the behaviour more likely. Punishment always makes behaviour less likely.
 
 #### Observational learning
 
-**A1122.** A. Bandura
+**A1160.** A. Bandura
 <!-- id: psych34a1-obs-1 -->
 
 Explanation: Albert Bandura investigated observational learning, notably through the Bobo doll experiments. Pavlov studied classical conditioning and Skinner operant conditioning.
 
-**A1123.** A. Attention, retention, reproduction, motivation, reinforcement
+**A1161.** A. Attention, retention, reproduction, motivation, reinforcement
 <!-- id: psych34a1-obs-2 -->
 
 Explanation: The stages in the VCE study design are attention, retention, reproduction, motivation and reinforcement. The observer must first attend to the model and store the information before being able to reproduce the behaviour.
 
-**A1124.** C. the person who is observed and whose behaviour is imitated
+**A1162.** C. the person who is observed and whose behaviour is imitated
 <!-- id: psych34a1-obs-3 -->
 
 Explanation: A model is the person whose behaviour is observed and potentially imitated. The learner is the observer.
 
-**A1125.** D. vicarious reinforcement
+**A1163.** D. vicarious reinforcement
 <!-- id: psych34a1-obs-4 -->
 
 Explanation: Vicarious reinforcement occurs when an observer sees a model being rewarded, which increases the likelihood that the observer will imitate the behaviour. No direct reward was given to the child.
 
-**A1126.** B. A trainee remembers the chef's technique when practising later that evening
+**A1164.** B. A trainee remembers the chef's technique when practising later that evening
 <!-- id: psych34a1-obs-5 -->
 
 Explanation: Retention is storing the observed behaviour in memory so it can be recalled later. Option A is attention, option C is reproduction and option D is reinforcement.
 
-**A1127.** Attention: the observer pays attention to the model's behaviour; retention: the observer stores the behaviour in memory; reproduction: the observer is physically able to replicate the behaviour; motivation: the observer has a reason or desire to perform the behaviour; reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated.
+**A1165.** Attention: the observer pays attention to the model's behaviour; retention: the observer stores the behaviour in memory; reproduction: the observer is physically able to replicate the behaviour; motivation: the observer has a reason or desire to perform the behaviour; reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated.
 <!-- id: psych34a1-obs-6 -->
 
 Explanation: One mark per stage, in order, each with a short description. Reinforcement can be direct or vicarious. Listing the five names without describing them usually earns about half the marks.
 
-**A1128.** Children observed an adult model behaving aggressively toward an inflatable Bobo doll (or non-aggressively in a control condition); when later placed in a room with the doll, children who had seen aggression imitated the same aggressive acts; this showed behaviour can be learned by observation without direct reinforcement.
+**A1166.** Children observed an adult model behaving aggressively toward an inflatable Bobo doll (or non-aggressively in a control condition); when later placed in a room with the doll, children who had seen aggression imitated the same aggressive acts; this showed behaviour can be learned by observation without direct reinforcement.
 <!-- id: psych34a1-obs-7 -->
 
 Explanation: A mark for children watching an aggressive model, a mark for them later imitating specific aggressive acts, and a mark for concluding learning occurred without direct reinforcement. Omitting the comparison with a non-aggressive condition weakens the explanation.
 
-**A1129.** Attention: Lena watched and focused on the baker's technique; reproduction: Lena tries to physically replicate the behaviour from memory; reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete; with more practice and feedback her reproduction can improve.
+**A1167.** Attention: Lena watched and focused on the baker's technique; reproduction: Lena tries to physically replicate the behaviour from memory; reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete; with more practice and feedback her reproduction can improve.
 <!-- id: psych34a1-obs-8 -->
 
 Explanation: One mark for attention, applied to Lena. One for reproduction, applied to her attempt. Two for explaining the failure, such as lacking motor skill or incomplete retention. Blaming low motivation contradicts the scenario, since she wants to copy it.
 
-**A1130.** A. Reproduction
+**A1168.** A. Choosing a model the observer admires and sees as similar
+<!-- id: psych34a1-obs-9 -->
+
+Explanation: People attend more closely to models who are similar to them, liked or of high status. Rehearsing the steps helps retention, practising the movement helps reproduction, and offering a prize affects motivation.
+
+**A1169.** In operant conditioning a person learns through the consequences of their own behaviour, whereas in observational learning they learn by watching a model. In operant conditioning the learner must perform the behaviour in order to learn, whereas in observational learning a behaviour can be learned and stored without being performed at the time.
+<!-- id: psych34a1-obs-10 -->
+
+Explanation: One mark for each difference, with both types of learning described. Learning from one's own consequences compared with seeing a model's consequences (vicarious reinforcement) is also accepted.
+
+**A1170.** Observational learning does not require the behaviour to be performed at the time of observation; the person attends to and retains the behaviour, so it is stored in memory. It is only reproduced later when the person has the motivation and the opportunity, for example when a suitable situation arises or when they expect a reward for doing it.
+<!-- id: psych34a1-obs-11 -->
+
+Explanation: One mark for the behaviour being learned and retained without being performed, and one for later performance depending on motivation and opportunity.
+
+**A1171.** The coach could have the athlete watch a skilled gymnast they admire perform the routine, so they pay attention to the key movements. The coach could break the routine into parts and have the athlete describe or picture each step, which helps retention, then let them practise the movements so they can reproduce them. Praise for progress would then motivate the athlete and reinforce the behaviour.
+<!-- id: psych34a1-obs-12 -->
+
+Explanation: One mark for attention to a suitable model, one for supporting retention or reproduction, and one for motivation or reinforcement. Each mark needs a coaching action linked to a stage, not just the name of the stage.
+
+**A1172.** Children may imitate aggressive or dangerous behaviour that they are shown, so taking part could cause them or others harm. Researchers should show only behaviour that carries little risk, stop if a child becomes distressed, and debrief the child and their parent or guardian afterwards so that any effects are dealt with.
+<!-- id: psych34a1-obs-13 -->
+
+Explanation: One mark for a relevant issue and one for explaining how researchers would manage it. Informed consent from a parent or guardian, because children cannot give it themselves, is also accepted.
+
+**A1173.** A. Reproduction
 <!-- id: vce-psych34-ol-c1 -->
 
 Explanation: Reproduction requires the physical and mental ability to perform the behaviour. The child attended, retained and was motivated.
 
 #### Aboriginal and Torres Strait Islander approaches to learning
 
-**A1131.** D. Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge
+**A1174.** D. Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge
 <!-- id: psych34a2-atsi-1 -->
 
 Explanation: Knowledge, stories and law are linked to specific places, so landscape features act as memory cues. A is wrong because Country is central, not incidental.
 
-**A1132.** A. songlines
+**A1175.** A. songlines
 <!-- id: psych34a2-atsi-2 -->
 
 Explanation: Songlines link story, song and landscape so that knowledge is stored and recalled in sequence. The method of loci is a Western mnemonic term; here the cultural practice is songlines.
 
-**A1133.** C. Learning is community-based, often through observation, practice and storytelling with kin and Elders
+**A1176.** C. Learning is community-based, often through observation, practice and storytelling with kin and Elders
 <!-- id: psych34a2-atsi-3 -->
 
 Explanation: Community-based, relational learning through observation, imitation, practice and stories is a key feature. Option A reflects an individualistic approach, not a typical feature of these approaches.
 
-**A1134.** A. They link information to meaningful, emotional, multisensory experiences that are shared and repeated, which supports memory
+**A1177.** A. They link information to meaningful, emotional, multisensory experiences that are shared and repeated, which supports memory
 <!-- id: psych34a2-atsi-4 -->
 
 Explanation: Multisensory, shared, repeated and meaningful experiences strengthen encoding and retrieval. D is incorrect: the knowledge is communal.
 
-**A1135.** C. define relationships and responsibilities, including who teaches particular knowledge and to whom
+**A1178.** C. define relationships and responsibilities, including who teaches particular knowledge and to whom
 <!-- id: psych34a2-atsi-5 -->
 
 Explanation: Kinship specifies relationships and roles, including who holds and passes on certain knowledge. A is not a function of kinship systems in this context.
 
-**A1136.** 1 mark for a feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines); 1 mark for explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context).
+**A1179.** 1 mark for a feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines); 1 mark for explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context).
 <!-- id: psych34a2-atsi-6 -->
 
 Explanation: One mark for a feature of learning connected to Country, such as knowledge tied to landmarks or songlines. One for explaining how it supports recall, such as places acting as retrieval cues. Describing Country without the memory link earns one mark.
 
-**A1137.** Any two strategies, each with an explanation, 1 mark for strategy and 1 mark for explanation: invite a local Elder or community member to share stories (learning from Elders in a community context, knowledge held in oral stories, relevant and respectful); take learning outdoors onto Country (links knowledge to place, landmarks as retrieval cues, multisensory); use storytelling, art, song or dance to represent events (multisensory, emotional, shared and repeated); learning through observation and practice in small groups (collaborative, social learning).
+**A1180.** Any two strategies, each with an explanation, 1 mark for strategy and 1 mark for explanation: invite a local Elder or community member to share stories (learning from Elders in a community context, knowledge held in oral stories, relevant and respectful); take learning outdoors onto Country (links knowledge to place, landmarks as retrieval cues, multisensory); use storytelling, art, song or dance to represent events (multisensory, emotional, shared and repeated); learning through observation and practice in small groups (collaborative, social learning).
 <!-- id: psych34a2-atsi-7 -->
 
 Explanation: Two marks per strategy: one for the strategy, one for how it aids learning. Strategies must respect community protocols, such as inviting an Elder rather than having students retell sacred stories. Generic classroom strategies with no cultural basis won't earn marks.
 
-**A1138.** Information is encoded in song, story and rhythm, which gives structure and aids retrieval; the knowledge is linked to physical landmarks on Country, which act as cues and give a sequence; it is repeated, rehearsed and passed on through the community and Elders with shared responsibility, so it is maintained and checked across generations (also acceptable: multisensory and emotional meaning).
+**A1181.** Information is encoded in song, story and rhythm, which gives structure and aids retrieval; the knowledge is linked to physical landmarks on Country, which act as cues and give a sequence; it is repeated, rehearsed and passed on through the community and Elders with shared responsibility, so it is maintained and checked across generations (also acceptable: multisensory and emotional meaning).
 <!-- id: psych34a2-atsi-8 -->
 
 Explanation: One mark each for encoding in song and story, linking knowledge to landmarks on Country, and repetition and community checking across generations. Answers describing only repetition miss the structural cues that make the system work.
 
-**A1139.** D. Country acts as a teacher: knowledge is learned through relationships with land, kin and community
+**A1182.** B. It is connected to people, Country and ancestors.
+<!-- id: psych34a2-atsi-9 -->
+
+Explanation: Relational learning means knowledge is understood through connections with kin, Elders, Country and ancestors, and it comes with responsibilities to them. It is shared across the community rather than kept to one-to-one lessons or competition between learners, and much of it is passed on through story, song and practice rather than writing.
+
+**A1183.** D. The lands, waters, skies and living things a person is connected to
+<!-- id: psych34a2-atsi-10 -->
+
+Explanation: Country includes land, water, sky, plants, animals and people. It is linked to identity, law and responsibility through kinship and ancestral connection. It is not defined by state borders, legal ownership or government.
+
+**A1184.** A. Working with Traditional Owners and Elders, with their guidance and consent
+<!-- id: psych34a2-atsi-11 -->
+
+Explanation: Ethical inclusion requires genuine partnership with local Traditional Owners and Elders, free, prior and informed consent, and respectful sharing of their knowledge with proper acknowledgement. Ignoring oral knowledge, taking it without permission or dismissing it as myth are inappropriate.
+
+**A1185.** Typical classroom learning is often separated from the place being studied and relies on written material and tests. In many Aboriginal and Torres Strait Islander approaches, learning is patterned on Country: knowledge is gained by observing, taking part and listening to stories in the places it belongs to, guided by Elders and kin.
+<!-- id: psych34a2-atsi-12 -->
+
+Explanation: One mark for a clear difference and one for detail about both approaches. Avoid claims about all communities, because approaches differ between them.
+
+**A1186.** D. Country acts as a teacher: knowledge is learned through relationships with land, kin and community
 <!-- id: vce-psych34-at-c1 -->
 
 Explanation: These knowledge systems are multimodal and relational; frameworks such as 8 Ways highlight story sharing, land links, and non-verbal and community links.
@@ -6089,307 +6324,397 @@ Explanation: These knowledge systems are multimodal and relational; frameworks s
 
 #### Atkinson-Shiffrin multi-store model
 
-**A1140.** D. Sensory memory, short-term memory, long-term memory
+**A1187.** D. Sensory memory, short-term memory, long-term memory
 <!-- id: psych34a2-asm-1 -->
 
 Explanation: Information passes from sensory memory (attention) to short-term memory and, through rehearsal, to long-term memory. Retrieval then returns information from LTM to STM.
 
-**A1141.** B. About 7 ± 2 items and about 12 to 30 seconds without rehearsal
+**A1188.** B. About 7 ± 2 items and about 12 to 30 seconds without rehearsal
 <!-- id: psych34a2-asm-2 -->
 
 Explanation: STM holds about 5 to 9 items for approximately 12 to 30 seconds without rehearsal. Option D confuses STM with sensory memory duration.
 
-**A1142.** D. information in sensory memory decaying because it was not attended to
+**A1189.** D. information in sensory memory decaying because it was not attended to
 <!-- id: psych34a2-asm-3 -->
 
 Explanation: Unattended sensory information decays within a very short time (iconic memory under about a second, echoic 3 to 4 seconds) and does not transfer to STM.
 
-**A1143.** A. more rehearsal, so these words are more likely to be transferred to long-term memory
+**A1190.** A. more rehearsal, so these words are more likely to be transferred to long-term memory
 <!-- id: psych34a2-asm-4 -->
 
 Explanation: The primacy effect reflects greater rehearsal of early items, increasing the chance of transfer to LTM. The recency effect reflects items still in STM.
 
-**A1144.** C. It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal
+**A1191.** C. It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal
 <!-- id: psych34a2-asm-5 -->
 
 Explanation: Critics note that STM is more than a passive store (see working memory) and that the model oversimplifies LTM and the importance of types of processing. A, B and D are features, not limitations.
 
-**A1145.** Iconic memory is the sensory memory for visual information; duration is a fraction of a second (about 0.2 to 0.4 seconds); echoic memory is the sensory memory for auditory information; duration about 3 to 4 seconds.
+**A1192.** Iconic memory is the sensory memory for visual information; duration is a fraction of a second (about 0.2 to 0.4 seconds); echoic memory is the sensory memory for auditory information; duration about 3 to 4 seconds.
 <!-- id: psych34a2-asm-6 -->
 
 Explanation: One mark for each type of sensory memory with its modality. One for the correct durations: under half a second for iconic, about 3–4 seconds for echoic. Reversing the durations is the common error.
 
-**A1146.** She must attend to the number so it moves from sensory memory to short-term memory (1); she needs to rehearse it (e.g. maintenance or elaborative rehearsal) so it is transferred to long-term memory (1 to 2 marks for explaining rehearsal and transfer to LTM); if interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM (1).
+**A1193.** She must attend to the number so it moves from sensory memory to short-term memory (1); she needs to rehearse it (e.g. maintenance or elaborative rehearsal) so it is transferred to long-term memory (1 to 2 marks for explaining rehearsal and transfer to LTM); if interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM (1).
 <!-- id: psych34a2-asm-7 -->
 
 Explanation: Award a mark for attention moving the number into STM, up to two marks for rehearsal transferring it to LTM, and a mark for loss from STM within 12–30 seconds if interrupted. Saying the number goes straight to LTM skips STM.
 
-**A1147.** Serial position effect: better recall of items at the start (primacy) and end (recency) of a list than the middle; primacy is explained by early items being rehearsed and transferred to LTM; recency is explained by the last items still being held in STM; the middle items are lost because they are displaced from STM before they are rehearsed enough to enter LTM, which supports the existence of two stores.
+**A1194.** Serial position effect: better recall of items at the start (primacy) and end (recency) of a list than the middle; primacy is explained by early items being rehearsed and transferred to LTM; recency is explained by the last items still being held in STM; the middle items are lost because they are displaced from STM before they are rehearsed enough to enter LTM, which supports the existence of two stores.
 <!-- id: psych34a2-asm-8 -->
 
 Explanation: One mark for describing primacy and recency, one for primacy reflecting rehearsal into LTM, and one for recency reflecting items still in STM. Answers that describe the curve without linking each effect to a store cap at one.
 
-**A1148.** C. Echoic sensory memory, which holds sounds for about 3–4 seconds
+**A1195.** D. maintenance rehearsal, which holds it in short-term memory
+<!-- id: psych34a2-asm-9 -->
+
+Explanation: Repeating the digits to keep them active in STM without linking them to meaning is maintenance rehearsal, and because she forgets it afterwards it did not transfer to long-term memory. Elaborative rehearsal links new information to existing knowledge to move it into LTM, sensory memory is the brief initial store and the number was never in LTM to be retrieved.
+
+**A1196.** B. suggests that long-term memory is not a single store
+<!-- id: psych34a2-asm-10 -->
+
+Explanation: The model treats long-term memory as one store, but the separate loss of explicit memories (the birthday) with intact implicit memory (swimming) suggests LTM has different types or systems. It does not show STM is absent, that sensory memory is permanent, or that attention is unnecessary.
+
+**A1197.** B. It moves from long-term memory into short-term memory.
+<!-- id: psych34a2-asm-11 -->
+
+Explanation: In the model, retrieval brings information from long-term memory back into short-term memory, where it can be used. The original memory is not removed. Sensory memory receives information only from the senses.
+
+**A1198.** Sensory memory holds incoming sensory information very briefly (iconic memory for less than a second, echoic memory for about 3 to 4 seconds) and has a very large capacity. Short-term memory holds about 7 ± 2 items for about 12 to 30 seconds without rehearsal. Long-term memory has a potentially unlimited capacity and can hold information for a lifetime.
+<!-- id: psych34a2-asm-12 -->
+
+Explanation: One mark for each store with its correct duration and capacity: sensory, short-term, long-term.
+
+**A1199.** Maintenance rehearsal is simple rote repetition of information to keep it in short-term memory, for example repeating a phone number over and over. Elaborative rehearsal is more active, linking new information to existing knowledge in long-term memory and giving it meaning, for example relating a new term to an example in your life. Elaborative rehearsal is more effective for long-term memory because the connections to existing knowledge give more cues for retrieval and help the information stay stored.
+<!-- id: psych34a2-asm-13 -->
+
+Explanation: One mark for defining maintenance rehearsal, one for defining elaborative rehearsal, and one for concluding that elaborative rehearsal is more effective and why.
+
+**A1200.** Short-term memory holds only about 7 ± 2 items, so ten single digits exceed its capacity. Writing the number in three groups lets the student treat each group as one item (chunking), so there are only three items to hold, which is within the capacity of short-term memory.
+<!-- id: psych34a2-asm-14 -->
+
+Explanation: One mark for the limited capacity of STM (about 7 items), and one for chunking reducing the number of items.
+
+**A1201.** Strength: it separates memory into stores with different capacities and durations, which is supported by evidence such as patients with hippocampal damage who keep their short-term memory but cannot form new long-term memories. Limitation: it treats long-term memory as one store, so it does not explain how explicit and implicit memory can be affected separately.
+<!-- id: psych34a2-asm-15 -->
+
+Explanation: One mark for a valid strength supported by evidence, and one for a valid limitation. Treating short-term memory as a single store, or relying too heavily on rehearsal, is also an accepted limitation.
+
+**A1202.** C. Echoic sensory memory, which holds sounds for about 3–4 seconds
 <!-- id: vce-psych34-as-c1 -->
 
 Explanation: Auditory information lingers in echoic memory briefly; attending to it then transfers it to short-term memory.
 
 #### Explicit and implicit memory
 
-**A1149.** C. Riding a bike without consciously thinking about each movement
+**A1203.** C. Riding a bike without consciously thinking about each movement
 <!-- id: psych34a2-eim-1 -->
 
 Explanation: Riding a bike is procedural (implicit) memory: it is expressed through performance without conscious recall. A and D are episodic and B is semantic, all explicit.
 
-**A1150.** B. memory of general facts and knowledge about the world
+**A1204.** B. memory of general facts and knowledge about the world
 <!-- id: psych34a2-eim-2 -->
 
 Explanation: Semantic memory stores general knowledge and facts (a type of explicit memory). Option A describes episodic memory.
 
-**A1151.** A. implicit memory, because past experience influenced performance without conscious recollection
+**A1205.** A. implicit memory, because past experience influenced performance without conscious recollection
 <!-- id: psych34a2-eim-3 -->
 
 Explanation: Priming-type effects show that prior exposure influences performance without conscious recall, indicating implicit memory.
 
-**A1152.** A. Classically conditioned response: feeling anxious when you hear a dentist's drill
+**A1206.** A. Classically conditioned response: feeling anxious when you hear a dentist's drill
 <!-- id: psych34a2-eim-4 -->
 
 Explanation: An emotional response learned through classical conditioning is stored implicitly. Tying shoelaces is procedural, graduation day is episodic and breakfast yesterday is episodic.
 
-**A1153.** B. Explicit memory requires conscious recall and can be declared; implicit memory influences behaviour without conscious awareness
+**A1207.** B. Explicit memory requires conscious recall and can be declared; implicit memory influences behaviour without conscious awareness
 <!-- id: psych34a2-eim-5 -->
 
 Explanation: Explicit (declarative) memory involves conscious retrieval; implicit (non-declarative) memory is expressed through behaviour without conscious effort.
 
-**A1154.** Episodic memory (1) with a suitable example, e.g. remembering your 10th birthday party or what you did yesterday (1); semantic memory (1) with a suitable example, e.g. knowing that Canberra is the capital of Australia (1).
+**A1208.** Episodic memory (1) with a suitable example, e.g. remembering your 10th birthday party or what you did yesterday (1); semantic memory (1) with a suitable example, e.g. knowing that Canberra is the capital of Australia (1).
 <!-- id: psych34a2-eim-6 -->
 
 Explanation: One mark for each type and one for each matching example. Episodic examples need a personal event with time and place; semantic examples need general facts. Giving a skill such as riding a bike confuses explicit with procedural memory.
 
-**A1155.** Procedural (implicit) memory (1) because he can perform the skill without conscious recall of how (1); episodic (explicit) memory failure/absence (1) because he cannot consciously recall the specific time and place of the learning (1). (Also acceptable: contrast between implicit retained and explicit lost.)
+**A1209.** Procedural (implicit) memory (1) because he can perform the skill without conscious recall of how (1); episodic (explicit) memory failure/absence (1) because he cannot consciously recall the specific time and place of the learning (1). (Also acceptable: contrast between implicit retained and explicit lost.)
 <!-- id: psych34a2-eim-7 -->
 
 Explanation: Two marks for procedural memory with justification and two for the missing episodic memory with justification. Calling the piano playing semantic memory is a common error, since it's a skill, not a fact.
 
-**A1156.** Explicit and implicit memories are stored and processed separately, involving different brain regions; the person's explicit memory system (e.g. hippocampus) is damaged, preventing formation of new conscious memories; implicit procedural memory (e.g. involving the cerebellum) remains intact so the skill improves with practice even though they cannot recall the practice sessions.
+**A1210.** Explicit and implicit memories are stored and processed separately, involving different brain regions; the person's explicit memory system (e.g. hippocampus) is damaged, preventing formation of new conscious memories; implicit procedural memory (e.g. involving the cerebellum) remains intact so the skill improves with practice even though they cannot recall the practice sessions.
 <!-- id: psych34a2-eim-8 -->
 
 Explanation: A mark for explicit and implicit memory using separate systems, a mark for hippocampal damage blocking new explicit memories, and a mark for the intact cerebellum supporting skill learning. Saying the person 'remembers learning' contradicts the scenario.
 
-**A1157.** D. Implicit memory (classically conditioned)
+**A1211.** B. Telling a friend the name of your first teacher
+<!-- id: psych34a2-eim-9 -->
+
+Explanation: Explicit memory is recalled consciously and can be put into words, such as the name of your first teacher. Riding a bicycle and tying shoelaces are procedural memories, and tension at the sound of a drill is a classically conditioned response, so all three are implicit.
+
+**A1212.** A. Episodic explicit memory
+<!-- id: psych34a2-eim-10 -->
+
+Explanation: Remembering a specific event in your own life, including where and when it happened, is episodic memory, which is a type of explicit memory. Semantic memory is for general facts, procedural memory is for skills (implicit), and sensory memory lasts only moments.
+
+**A1213.** A. how to carry out a skill, such as typing
+<!-- id: psych34a2-eim-11 -->
+
+Explanation: Procedural memory is implicit memory for skills and actions, which are performed without consciously recalling the steps. Facts are held in semantic memory and personal events in episodic memory, which are both explicit. Sounds are held briefly in echoic memory.
+
+**A1214.** Explicit memory is memory that involves conscious recall and can be put into words, for example remembering the date of a historical event or what you did on the weekend. Implicit memory influences behaviour without conscious awareness and is shown through performance, for example riding a bike or being faster at a task after practice.
+<!-- id: psych34a2-eim-12 -->
+
+Explanation: One mark for the difference in conscious awareness, and one for a valid example of each. A skill and a classically conditioned response are both valid examples of implicit memory.
+
+**A1215.** D. Implicit memory (classically conditioned)
 <!-- id: vce-psych34-ei-c1 -->
 
 Explanation: Classically conditioned responses are implicit: they are expressed without conscious recall of the learning event.
 
 #### Brain regions in memory
 
-**A1158.** C. Hippocampus
+**A1216.** C. Hippocampus
 <!-- id: psych34a2-brm-1 -->
 
 Explanation: The hippocampus is critical for consolidating explicit memories, which are then stored in the neocortex. The cerebellum is involved in implicit memories such as motor skills and classically conditioned responses.
 
-**A1159.** B. attaching emotional significance to memories, especially fear-related, and enhancing their consolidation
+**A1217.** B. attaching emotional significance to memories, especially fear-related, and enhancing their consolidation
 <!-- id: psych34a2-brm-2 -->
 
 Explanation: The amygdala is involved in the emotional components of memory and strengthens memories of emotionally charged events. Procedural memory involves the cerebellum.
 
-**A1160.** C. Explicit memory formation depends on the hippocampus, while procedural learning does not
+**A1218.** C. Explicit memory formation depends on the hippocampus, while procedural learning does not
 <!-- id: psych34a2-brm-3 -->
 
 Explanation: Improved skill without recall shows intact implicit procedural memory and impaired formation of explicit memory, which depends on the hippocampus.
 
-**A1161.** A. Neocortex: long-term storage of explicit memories
+**A1219.** A. Neocortex: long-term storage of explicit memories
 <!-- id: psych34a2-brm-4 -->
 
 Explanation: The neocortex is where explicit memories are ultimately stored, with different regions storing different aspects. The cerebellum is involved in implicit memories, not episodic consolidation.
 
-**A1162.** D. Amygdala
+**A1220.** D. Amygdala
 <!-- id: psych34a2-brm-5 -->
 
 Explanation: The amygdala processes and stores emotional (fear) responses, which can occur without explicit recall. The hippocampus is more involved in explicit details.
 
-**A1163.** Hippocampus: involved in the encoding and consolidation of new explicit (episodic and semantic) memories, which are then stored in the neocortex (1 to 2 marks); cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses (1 mark).
+**A1221.** Hippocampus: involved in the encoding and consolidation of new explicit (episodic and semantic) memories, which are then stored in the neocortex (1 to 2 marks); cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses (1 mark).
 <!-- id: psych34a2-brm-6 -->
 
 Explanation: Up to two marks for the hippocampus's role in encoding and consolidating explicit memories, and one for the cerebellum's role in implicit procedural and conditioned memories. Saying the hippocampus stores all long-term memories permanently is inaccurate.
 
-**A1164.** Childhood memories were already consolidated and are stored in the neocortex, so remain accessible (1); damaged hippocampus prevents consolidation of new explicit (episodic) memories, so recent conversations are not recalled (1 to 2); learning a sport is implicit procedural memory, involving the cerebellum, which is intact (1).
+**A1222.** Childhood memories were already consolidated and are stored in the neocortex, so remain accessible (1); damaged hippocampus prevents consolidation of new explicit (episodic) memories, so recent conversations are not recalled (1 to 2); learning a sport is implicit procedural memory, involving the cerebellum, which is intact (1).
 <!-- id: psych34a2-brm-7 -->
 
 Explanation: One mark for old memories being stored in the neocortex, up to two for hippocampal damage blocking new episodic memories, and one for the intact cerebellum allowing the sport to be learned. Missing any of the three observations loses a mark.
 
-**A1165.** The hippocampus encodes and consolidates the explicit details of the event, such as where and when it happened (1); the amygdala processes the emotional significance (fear) and enhances the strength of consolidation (1); together the memory is stronger and more vivid, with emotional response and factual details linked (1).
+**A1223.** The hippocampus encodes and consolidates the explicit details of the event, such as where and when it happened (1); the amygdala processes the emotional significance (fear) and enhances the strength of consolidation (1); together the memory is stronger and more vivid, with emotional response and factual details linked (1).
 <!-- id: psych34a2-brm-8 -->
 
 Explanation: One mark for the hippocampus encoding the factual details, one for the amygdala processing fear and strengthening consolidation, and one for the combined, more vivid memory. Describing each structure without the interaction loses the third mark.
 
-**A1166.** B. learning a new habit through repeated practice
+**A1224.** B. learning a new habit through repeated practice
 <!-- id: psych34a2-brm-9 -->
 
 Explanation: The basal ganglia help to encode and store implicit memories such as habits and procedural skills. The other tasks depend on explicit or short-term memory.
 
-**A1167.** A. The hippocampus is needed to consolidate explicit memories, while procedural skills rely on other regions
+**A1225.** The amygdala attaches emotional significance, especially fear, to memories and helps consolidate emotional memories. Without a working amygdala, the person might remember the facts of an event but not show the normal emotional response to it, such as not learning to fear a stimulus that was paired with something frightening.
+<!-- id: psych34a2-brm-10 -->
+
+Explanation: One mark for the amygdala's role in emotional/fear memory, and one for the resulting effect such as intact factual memory but reduced emotional response or fear learning.
+
+**A1226.** The neocortex is where explicit memories are stored long term, with different parts of a memory held in different areas. New explicit memories are first encoded and consolidated by the hippocampus before being stored in the neocortex, so damage to the hippocampus prevents new ones from being stored there.
+<!-- id: psych34a2-brm-11 -->
+
+Explanation: One mark for long-term storage of explicit memories in the neocortex, and one for the hippocampus consolidating them first. Saying that memories are stored permanently in the hippocampus is a common error.
+
+**A1227.** A. The hippocampus is needed to consolidate explicit memories, while procedural skills rely on other regions
 <!-- id: vce-psych34-br-c1 -->
 
 Explanation: His implicit (procedural) learning was intact but he could not form new explicit memories of the sessions.
 
 #### Autobiographical memory and aphantasia
 
-**A1168.** B. memory of personal life experiences and personal knowledge about oneself
+**A1228.** B. memory of personal life experiences and personal knowledge about oneself
 <!-- id: psych34a2-ama-1 -->
 
 Explanation: Autobiographical memory is memory of one's own life, combining episodic memories of events and semantic knowledge about oneself. Option A describes semantic memory in general.
 
-**A1169.** B. a condition in which a person cannot voluntarily form mental images
+**A1229.** B. a condition in which a person cannot voluntarily form mental images
 <!-- id: psych34a2-ama-2 -->
 
 Explanation: Aphantasia is the absence or severe reduction of voluntary visual mental imagery. Face blindness is prosopagnosia.
 
-**A1170.** D. contain fewer sensory and visual details, although they may still recall facts about the events
+**A1230.** D. contain fewer sensory and visual details, although they may still recall facts about the events
 <!-- id: psych34a2-ama-3 -->
 
 Explanation: Research shows people with aphantasia often report autobiographical memories that lack vivid sensory, especially visual, detail, but they retain factual information about the events.
 
-**A1171.** A. aphantasia
+**A1231.** A. aphantasia
 <!-- id: psych34a2-ama-4 -->
 
 Explanation: Knowing the facts without being able to visualise suggests aphantasia, not a memory loss.
 
-**A1172.** C. Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened
+**A1232.** C. Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened
 <!-- id: psych34a2-ama-5 -->
 
 Explanation: Evidence suggests aphantasia affects the sensory richness of recollection but not necessarily the ability to recall events. The cause is not established as cerebellar damage.
 
-**A1173.** Autobiographical memory is memory of events and information about one's own life (1); it draws on episodic memory (personal events and experiences) (1) and semantic memory (personal facts, e.g. where you went to school) (1).
+**A1233.** Autobiographical memory is memory of events and information about one's own life (1); it draws on episodic memory (personal events and experiences) (1) and semantic memory (personal facts, e.g. where you went to school) (1).
 <!-- id: psych34a2-ama-6 -->
 
 Explanation: One mark for defining autobiographical memory as memory of one's own life. One mark for each type it draws on, episodic and semantic. Naming procedural memory as a component is incorrect.
 
-**A1174.** Imagery contributes to the vividness and sensory richness of recalled events (1); factual (semantic/episodic) information can be retrieved without imagery (1); so imagery is not necessary for the retrieval of autobiographical information, but it influences the quality or detail of recollection (1).
+**A1234.** Imagery contributes to the vividness and sensory richness of recalled events (1); factual (semantic/episodic) information can be retrieved without imagery (1); so imagery is not necessary for the retrieval of autobiographical information, but it influences the quality or detail of recollection (1).
 <!-- id: psych34a2-ama-7 -->
 
 Explanation: A mark for imagery adding sensory vividness, a mark for facts being retrieved without imagery, and a mark for concluding imagery isn't necessary but shapes the quality of recall. Concluding aphantasia impairs memory overall ignores the similar factual scores.
 
-**A1175.** Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased; address (up to 2): use objective measures in addition, such as performance on tasks requiring imagery, physiological responses or comparing with brain imaging, or use standardised scales such as a validated vividness questionnaire and compare across a large sample.
+**A1235.** Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased; address (up to 2): use objective measures in addition, such as performance on tasks requiring imagery, physiological responses or comparing with brain imaging, or use standardised scales such as a validated vividness questionnaire and compare across a large sample.
 <!-- id: psych34a2-ama-8 -->
 
 Explanation: One mark for a limitation such as the subjectivity of rating imagery. Up to two for a fix such as adding objective task measures or validated scales. A fix that doesn't address the named limitation earns no marks.
 
-**A1176.** C. episodic and semantic memory, combined to build a possible event
+**A1236.** C. episodic and semantic memory, combined to build a possible event
 <!-- id: psych34a2-ama-9 -->
 
 Explanation: Details from past episodes and general knowledge, such as what workplaces are like, are recombined to build an imagined future.
 
-**A1177.** Imagining the future draws on details from episodic memory, which depends on the hippocampus; so if those details can’t be formed or retrieved, there is less to build a future scene from, and imagined futures are vague.
+**A1237.** Imagining the future draws on details from episodic memory, which depends on the hippocampus; so if those details can’t be formed or retrieved, there is less to build a future scene from, and imagined futures are vague.
 <!-- id: psych34a2-ama-10 -->
 
 Explanation: This is evidence that remembering the past and imagining the future share brain processes.
 
-**A1178.** B. They cannot voluntarily form mental images, which help people re-experience past events
+**A1238.** C. Remembering how you felt on your first day at school
+<!-- id: psych34a2-ama-11 -->
+
+Explanation: Autobiographical memory is memory of your own life, so recalling your first day at school and how you felt is an example. The ocean fact is general semantic knowledge, riding a scooter is procedural memory, and repeating a list keeps it in short-term memory.
+
+**A1239.** Autobiographical memory is memory of one's own life, including episodic memories of personal events (such as the day you got a pet) together with personal semantic knowledge (such as your own name and address). Semantic memory is general knowledge about the world that is not tied to a personal experience, for example knowing that water boils at 100 °C.
+<!-- id: psych34a2-ama-12 -->
+
+Explanation: One mark for autobiographical memory as personal life events/knowledge about oneself with an example, and one for semantic memory as general world knowledge with an example.
+
+**A1240.** Emotionally significant events involve the amygdala, which strengthens the consolidation of memories that carry emotional meaning and links the event to emotional responses. The event is also rehearsed and retold more often, and its personal relevance makes it easier to retrieve, so it is recalled with more detail and vividness than routine days.
+<!-- id: psych34a2-ama-13 -->
+
+Explanation: One mark for the role of emotion or the amygdala in strengthening memory, and one for rehearsal/retelling or personal relevance increasing recall (accept both ideas).
+
+**A1241.** Visual imagery gives memories vivid detail and extra cues, and images can be linked together (as in the method of loci) so that recalling one image triggers the next, which helps people with typical imagery. People with aphantasia do not form such images, so they may rely more on verbal rehearsal, facts, stories or other non-visual mnemonics to organise and remember information.
+<!-- id: psych34a2-ama-14 -->
+
+Explanation: One mark for imagery as an additional memory cue for people who can form images, and one for people with aphantasia relying on non-visual strategies such as verbal ones.
+
+**A1242.** B. They cannot voluntarily form mental images, which help people re-experience past events
 <!-- id: vce-psych34-am-c1 -->
 
 Explanation: Aphantasia affects mental imagery, not general memory. Semantic knowledge about their lives is usually intact.
 
 #### Alzheimer's disease
 
-**A1179.** D. a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment
+**A1243.** D. a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment
 <!-- id: psych34a2-alz-1 -->
 
 Explanation: Alzheimer's disease is a progressive neurodegenerative disease. It typically affects explicit memory early, not procedural memory.
 
-**A1180.** B. Build-up of amyloid plaques and neurofibrillary tangles, with neuron loss
+**A1244.** B. Build-up of amyloid plaques and neurofibrillary tangles, with neuron loss
 <!-- id: psych34a2-alz-2 -->
 
 Explanation: Beta-amyloid plaques and tau neurofibrillary tangles lead to neuron death and brain atrophy.
 
-**A1181.** D. Difficulty forming new episodic memories, such as forgetting recent conversations
+**A1245.** D. Difficulty forming new episodic memories, such as forgetting recent conversations
 <!-- id: psych34a2-alz-3 -->
 
 Explanation: The hippocampus is affected early, so difficulty forming new explicit memories appears first. Loss of recognition of family and mobility occurs later.
 
-**A1182.** A. Procedural memory depends on regions such as the cerebellum that are affected later than the hippocampus and neocortex
+**A1246.** A. Procedural memory depends on regions such as the cerebellum that are affected later than the hippocampus and neocortex
 <!-- id: psych34a2-alz-4 -->
 
 Explanation: Implicit procedural memories are more resistant, as they rely on regions less affected early in the disease. A is incorrect since the hippocampus is affected early.
 
-**A1183.** C. decline in language, reasoning and stored explicit memories
+**A1247.** C. decline in language, reasoning and stored explicit memories
 <!-- id: psych34a2-alz-5 -->
 
 Explanation: Neocortical neuron loss affects stored explicit memories and cognitive functions such as language, reasoning and judgement, and can lead to personality changes.
 
-**A1184.** Any two: formation of amyloid plaques between neurons (1); neurofibrillary tangles of tau protein within neurons (1); loss of neurons and synapses (1); shrinkage (atrophy) of regions such as the hippocampus and neocortex (1); reduced levels of neurotransmitters such as acetylcholine (1).
+**A1248.** Any two: formation of amyloid plaques between neurons (1); neurofibrillary tangles of tau protein within neurons (1); loss of neurons and synapses (1); shrinkage (atrophy) of regions such as the hippocampus and neocortex (1); reduced levels of neurotransmitters such as acetylcholine (1).
 <!-- id: psych34a2-alz-6 -->
 
 Explanation: One mark per accurate change, such as amyloid plaques, tau tangles, neuron loss or brain atrophy. Plaques and tangles must be placed correctly: plaques between neurons and tangles inside them.
 
-**A1185.** Damage to the hippocampus affects consolidation of new explicit memories, so recent events and repeated questions are forgotten (1 to 2); making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later (1); her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected (1).
+**A1249.** Damage to the hippocampus affects consolidation of new explicit memories, so recent events and repeated questions are forgotten (1 to 2); making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later (1); her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected (1).
 <!-- id: psych34a2-alz-7 -->
 
 Explanation: Up to two marks for hippocampal damage explaining the forgotten recent events, one for procedural memory explaining the tea-making, and one for consolidated episodic memory in the neocortex explaining the wedding. Calling the wedding memory semantic loses that mark.
 
-**A1186.** As neurons are lost, memory, language and reasoning decline, leading to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care (1 to 2); family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes (1).
+**A1250.** As neurons are lost, memory, language and reasoning decline, leading to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care (1 to 2); family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes (1).
 <!-- id: psych34a2-alz-8 -->
 
 Explanation: Up to two marks for the decline in memory, language and reasoning affecting specific daily tasks and leading to full-time care. One for the emotional, financial or physical strain on family. Answers focusing only on the person or only on the family cap at two.
 
-**A1187.** D. Plaques and tangles are microscopic and were seen by examining brain tissue
+**A1251.** D. Plaques and tangles are microscopic and were seen by examining brain tissue
 <!-- id: psych34a2-alz-9 -->
 
 Explanation: Brain imaging can show shrinkage, and some newer scans can detect plaques, but direct examination of the tissue has been the most certain way to confirm both plaques and tangles.
 
-**A1188.** Brain imaging can show shrinkage (atrophy), such as in the hippocampus, and track changes over time in a living person; a post-mortem allows brain tissue to be examined under a microscope, which shows amyloid plaques and neurofibrillary tangles directly.
+**A1252.** Brain imaging can show shrinkage (atrophy), such as in the hippocampus, and track changes over time in a living person; a post-mortem allows brain tissue to be examined under a microscope, which shows amyloid plaques and neurofibrillary tangles directly.
 <!-- id: psych34a2-alz-10 -->
 
 Explanation: One can be repeated during life. The other gives more detail but only once.
 
-**A1189.** C. Amyloid plaques form between neurons; neurofibrillary tangles of tau form inside neurons
+**A1253.** Damage to the hippocampus makes it difficult to form new explicit memories, so the person forgets recent events or repeats questions. The person may also have trouble with thinking and language, such as finding the right word, planning a task or keeping track of dates.
+<!-- id: psych34a2-alz-11 -->
+
+Explanation: One mark for difficulty forming new explicit memories, with an example, and one for another early change in thinking or language. Forgetting childhood events is not an early sign, because older memories are usually kept for longer.
+
+**A1254.** C. Amyloid plaques form between neurons; neurofibrillary tangles of tau form inside neurons
 <!-- id: vce-psych34-ad-c1 -->
 
 Explanation: Beta-amyloid builds up outside neurons and tau tangles inside them, contributing to neuron death, especially in the hippocampus early on.
 
 #### Mnemonics
 
-**A1190.** A. an acrostic
+**A1255.** A. an acrostic
 <!-- id: psych34a2-mne-1 -->
 
 Explanation: An acrostic uses the first letters of words to form a new sentence. An acronym forms a single word (e.g. ROYGBIV is an acronym-style device).
 
-**A1191.** C. Imagining placing each item on a shopping list at a distinct location along a familiar route through your house
+**A1256.** C. Imagining placing each item on a shopping list at a distinct location along a familiar route through your house
 <!-- id: psych34a2-mne-2 -->
 
 Explanation: The method of loci associates items with locations on a familiar route. A is chunking, C is an acronym and D is maintenance rehearsal.
 
-**A1192.** D. chunking
+**A1257.** D. chunking
 <!-- id: psych34a2-mne-3 -->
 
 Explanation: Chunking groups items into meaningful units, effectively increasing the amount of information held in short-term memory.
 
-**A1193.** D. They organise information and link it to existing knowledge or cues, which improves encoding and retrieval
+**A1258.** D. They organise information and link it to existing knowledge or cues, which improves encoding and retrieval
 <!-- id: psych34a2-mne-4 -->
 
 Explanation: Mnemonics provide structure and retrieval cues by linking new information to familiar patterns, images or places.
 
-**A1194.** B. an acronym
+**A1259.** B. an acronym
 <!-- id: psych34a2-mne-5 -->
 
 Explanation: An acronym uses the initial letters of items to form a new word or abbreviation.
 
-**A1195.** A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar (1); example: acronym, acrostic, method of loci or chunking, with a suitable example (1).
+**A1260.** A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar (1); example: acronym, acrostic, method of loci or chunking, with a suitable example (1).
 <!-- id: psych34a2-mne-6 -->
 
 Explanation: First mark: a mnemonic is a technique that aids encoding and retrieval. Second mark: a named device with a fitting example. Naming 'acronym' without an actual example usually loses the second mark.
 
-**A1196.** Choose a familiar route or place, e.g. walking through a house (1); create a vivid image of each item and place it in a distinct location along the route in order (1 to 2); at recall, mentally walk the route and retrieve each item from its location (1); helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration (1).
+**A1261.** Choose a familiar route or place, e.g. walking through a house (1); create a vivid image of each item and place it in a distinct location along the route in order (1 to 2); at recall, mentally walk the route and retrieve each item from its location (1); helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration (1).
 <!-- id: psych34a2-mne-7 -->
 
 Explanation: Award a mark for choosing a familiar route, up to two for placing vivid images of each item at ordered locations, and a mark for retrieving them by mentally walking the route. Omitting why it helps, through cues and sequence, loses the final mark.
 
-**A1197.** STM has a limited capacity of about 7 ± 2 items (1); chunking groups individual items into larger meaningful units (1); each chunk counts as one item, so more information can be held in STM and later transferred to LTM (1).
+**A1262.** STM has a limited capacity of about 7 ± 2 items (1); chunking groups individual items into larger meaningful units (1); each chunk counts as one item, so more information can be held in STM and later transferred to LTM (1).
 <!-- id: psych34a2-mne-8 -->
 
 Explanation: One mark for STM's limited capacity of about 7 ± 2 items, one for grouping items into meaningful units, and one for each chunk counting as one item. Describing chunking as rehearsal confuses two different strategies.
 
-**A1198.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
+**A1263.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
 <!-- id: vce-psych34-mn-c1 -->
 
 Explanation: Songlines combine the advantages of the method of loci (place-based cues) with narrative, music and repetition.
@@ -6398,359 +6723,359 @@ Explanation: Songlines combine the advantages of the method of loci (place-based
 
 #### Consciousness and measuring sleep
 
-**A1199.** B. the level of awareness a person has of their internal states and external environment
+**A1264.** B. the level of awareness a person has of their internal states and external environment
 <!-- id: psych34a2-cms-1 -->
 
 Explanation: Consciousness is the awareness of internal and external stimuli, and it exists on a continuum from normal waking consciousness to altered states such as sleep.
 
-**A1200.** D. Electroencephalograph (EEG)
+**A1265.** D. Electroencephalograph (EEG)
 <!-- id: psych34a2-cms-2 -->
 
 Explanation: An EEG records electrical brain activity via electrodes on the scalp. EMG measures muscle tension and EOG eye movement.
 
-**A1201.** B. eye movements
+**A1266.** B. eye movements
 <!-- id: psych34a2-cms-3 -->
 
 Explanation: EOG records eye movements, helping to identify rapid eye movements during REM sleep.
 
-**A1202.** D. A participant's description of their dreams or sleepiness after waking
+**A1267.** D. A participant's description of their dreams or sleepiness after waking
 <!-- id: psych34a2-cms-4 -->
 
 Explanation: Subjective measures are based on a person's own report. Physiological measures such as EEG and heart rate are objective.
 
-**A1203.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
+**A1268.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
 <!-- id: psych34a2-cms-5 -->
 
 Explanation: Video monitoring provides objective data on behaviours such as movement and sleep position, but cannot record brain activity.
 
-**A1204.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
+**A1269.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
 <!-- id: psych34a2-cms-6 -->
 
 Explanation: A mark for NWC as alert awareness of thoughts and surroundings, a mark for an ASC differing in awareness, perception or control, and a mark for a valid example. Defining an ASC as being unconscious is too narrow.
 
-**A1205.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
+**A1270.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
 <!-- id: psych34a2-cms-7 -->
 
 Explanation: One mark per device for what it records and its REM pattern: EEG fast low-amplitude waves, EOG rapid eye movements, EMG very low muscle tone. One for linking at least two to identifying REM. Confusing EOG with EMG is the usual error.
 
-**A1206.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
+**A1271.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
 <!-- id: psych34a2-cms-8 -->
 
 Explanation: One mark for an advantage such as access to subjective dream content. Up to two for a limitation and its consequence, such as forgetting dreams leading to inaccurate data. A limitation stated without its effect earns one of those two.
 
-**A1207.** B. The time a person went to bed and how rested they felt on waking
+**A1272.** B. The time a person went to bed and how rested they felt on waking
 <!-- id: psych34a2-cms-9 -->
 
 Explanation: A sleep diary is a self-report. Brain waves, muscle activity and eye movements need an EEG, EMG and EOG.
 
-**A1208.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
+**A1273.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
 <!-- id: psych34a2-cms-10 -->
 
 Explanation: Link the strength of one method to the weakness of the other.
 
-**A1209.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
+**A1274.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
 <!-- id: vce-psych34-ms-c1 -->
 
 Explanation: REM looks 'awake' on the EEG, the eyes move rapidly, and skeletal muscles are nearly paralysed (atonia).
 
 #### NREM and REM sleep
 
-**A1210.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
+**A1275.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
 <!-- id: psych34a2-nrs-1 -->
 
 Explanation: REM sleep shows brain activity similar to wakefulness with rapid eye movements and muscle atonia. Sleep spindles and K-complexes are features of NREM stage 2.
 
-**A1211.** C. Large amplitude, low frequency delta waves
+**A1276.** C. Large amplitude, low frequency delta waves
 <!-- id: psych34a2-nrs-2 -->
 
 Explanation: NREM stage 3 is dominated by delta waves, and it is the deepest stage of sleep and hardest to wake from.
 
-**A1212.** B. NREM stage 2
+**A1277.** B. NREM stage 2
 <!-- id: psych34a2-nrs-3 -->
 
 Explanation: Sleep spindles and K-complexes are characteristic of NREM stage 2.
 
-**A1213.** D. It increases, with REM periods becoming longer toward morning
+**A1278.** D. It increases, with REM periods becoming longer toward morning
 <!-- id: psych34a2-nrs-4 -->
 
 Explanation: REM periods become longer in later cycles, while NREM stage 3 is concentrated in the first half of the night.
 
-**A1214.** D. report that they have been dreaming vividly
+**A1279.** D. report that they have been dreaming vividly
 <!-- id: psych34a2-nrs-5 -->
 
 Explanation: Vivid dreaming is more commonly reported on waking from REM, although dreams can also occur in NREM. Muscle paralysis does not persist after waking.
 
-**A1215.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
+**A1280.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
 <!-- id: psych34a2-nrs-6 -->
 
 Explanation: First mark: NREM 1 is light sleep, the transition from waking. Second mark: two physiological features such as theta waves, slowed breathing or hypnic jerks. Describing delta waves belongs to stage 3 and won't earn the mark.
 
-**A1216.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
+**A1281.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
 <!-- id: psych34a2-nrs-7 -->
 
 Explanation: One mark per criterion, with REM and NREM 3 contrasted on brain waves, muscle tone and ease of waking, plus one for comparative language throughout. Saying NREM 3 has muscle paralysis reverses the stages.
 
-**A1217.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
+**A1282.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
 <!-- id: psych34a2-nrs-8 -->
 
 Explanation: A mark for the order NREM 1, 2, 3, back to 2, then REM, a mark for the 90-minute cycle repeating 4–5 times, and a mark for proportions shifting across the night. Describing sleep as a straight run from 1 to REM contradicts the question.
 
-**A1218.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
+**A1283.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
 <!-- id: vce-psych34-nr-c1 -->
 
 Explanation: Deep NREM sleep is concentrated in the first half of the night; REM periods lengthen in later cycles.
 
 #### Circadian and ultradian rhythms
 
-**A1219.** C. lasts about 24 hours
+**A1284.** C. lasts about 24 hours
 <!-- id: psych34a2-cur-1 -->
 
 Explanation: Circadian rhythms (e.g. the sleep-wake cycle) last approximately 24 hours. Ultradian rhythms are shorter than 24 hours, such as the approximately 90-minute sleep cycle.
 
-**A1220.** A. The suprachiasmatic nucleus (SCN)
+**A1285.** A. The suprachiasmatic nucleus (SCN)
 <!-- id: psych34a2-cur-2 -->
 
 Explanation: The SCN in the hypothalamus receives light information from the retina and regulates circadian rhythms, signalling the pineal gland to adjust melatonin release.
 
-**A1221.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
+**A1286.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
 <!-- id: psych34a2-cur-3 -->
 
 Explanation: The pineal gland releases melatonin in response to darkness, signalled by the SCN, which promotes sleep onset.
 
-**A1222.** A. The 90-minute cycle through stages of sleep
+**A1287.** A. The 90-minute cycle through stages of sleep
 <!-- id: psych34a2-cur-4 -->
 
 Explanation: Ultradian rhythms are cycles shorter than 24 hours that repeat within a day, such as sleep stage cycles. The sleep-wake cycle is circadian.
 
-**A1223.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
+**A1288.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
 <!-- id: psych34a2-cur-5 -->
 
 Explanation: Working against light-dark cues causes desynchronisation of the internal clock, leading to sleep problems and reduced alertness.
 
-**A1224.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
+**A1289.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
 <!-- id: psych34a2-cur-6 -->
 
 Explanation: One mark for each rhythm's definition and one for each sleep example. Circadian is about 24 hours; ultradian is shorter, such as the 90-minute sleep cycle. Calling the sleep cycle circadian is the most common slip.
 
-**A1225.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
+**A1290.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
 <!-- id: psych34a2-cur-7 -->
 
 Explanation: Award a mark for the retina signalling reduced light to the SCN, a mark for the SCN prompting the pineal gland to release more melatonin, and a mark for melatonin promoting sleepiness. Saying the SCN releases melatonin itself loses the second mark.
 
-**A1226.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
+**A1291.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
 <!-- id: psych34a2-cur-8 -->
 
 Explanation: One mark for her rhythm still being set to Melbourne time, one for London's light cues and melatonin timing being out of sync, and one for the SCN taking days to adjust. Blaming only the long flight ignores the time-zone mechanism.
 
-**A1227.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
+**A1292.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
 <!-- id: vce-psych34-cr-c1 -->
 
 Explanation: Ultradian rhythms are shorter than 24 hours. The sleep–wake cycle, regulated by the SCN and melatonin, is circadian.
 
 #### Sleep across the lifespan
 
-**A1228.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
+**A1293.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
 <!-- id: psych34a2-sal-1 -->
 
 Explanation: Newborns sleep for about 14 to 17 hours per day, with about half of it REM sleep, which is thought to be important for brain development.
 
-**A1229.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
+**A1294.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
 <!-- id: psych34a2-sal-2 -->
 
 Explanation: Older adults experience less deep slow-wave sleep, lighter sleep, and more frequent awakenings, with total sleep time reducing slightly.
 
-**A1230.** C. A delay in the release of melatonin shifts their circadian rhythm later
+**A1295.** C. A delay in the release of melatonin shifts their circadian rhythm later
 <!-- id: psych34a2-sal-3 -->
 
 Explanation: During puberty, a phase delay in melatonin release moves the circadian rhythm later, making early sleep difficult.
 
-**A1231.** B. 7 to 9 hours
+**A1296.** B. 7 to 9 hours
 <!-- id: psych34a2-sal-4 -->
 
 Explanation: Adults (and most people aged 18 to 64) typically need about 7 to 9 hours of sleep per night.
 
-**A1232.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
+**A1297.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
 <!-- id: psych34a2-sal-5 -->
 
 Explanation: REM makes up about 50% of newborn sleep, and gradually falls to roughly 20 to 25% in adults and slightly less in older age.
 
-**A1233.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
+**A1298.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
 <!-- id: psych34a2-sal-6 -->
 
 Explanation: One mark per difference, such as total sleep time, proportion of REM, or polyphasic sleep. Each needs both the newborn and adult comparison, not just a description of newborns.
 
-**A1234.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
+**A1299.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
 <!-- id: psych34a2-sal-7 -->
 
 Explanation: Four marks: the adolescent delay in melatonin, later sleep onset, the 8–10 hour need, and better alignment improving alertness. Saying teens are simply lazy or stay up on phones ignores the biological shift.
 
-**A1235.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
+**A1300.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
 <!-- id: psych34a2-sal-8 -->
 
 Explanation: One mark for each of two age-related changes, and one for a daytime effect such as sleepiness or reduced concentration. Saying older adults need much less sleep overstates the change.
 
-**A1236.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
+**A1301.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
 <!-- id: vce-psych34-sl-c1 -->
 
 Explanation: Adolescents experience a sleep–wake cycle shift of about 1–2 hours, while still needing 8–10 hours of sleep.
 
 #### Sleep deprivation
 
-**A1237.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
+**A1302.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
 <!-- id: psych34a3-sd-1 -->
 
 Explanation: Microsleeps are involuntary lapses lasting seconds, often with eyes open, and are a hallmark of sleep deprivation. A nap is deliberate; microsleeps are not.
 
-**A1238.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
+**A1303.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
 <!-- id: psych34a3-sd-2 -->
 
 Explanation: Research comparing performance after prolonged wakefulness found that about 17-19 hours awake is comparable to a BAC of about 0.05%, and about 24 hours is comparable to about 0.10%.
 
-**A1239.** B. Increased irritability and mood swings
+**A1304.** B. Increased irritability and mood swings
 <!-- id: psych34a3-sd-3 -->
 
 Explanation: Affective functioning refers to mood and emotional responses. Irritability is affective; the others are cognitive or behavioural effects.
 
-**A1240.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
+**A1305.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
 <!-- id: psych34a3-sd-4 -->
 
 Explanation: Total deprivation is going without sleep entirely for a period; partial is a reduction in total sleep time (restricted or disrupted sleep), which is the more common everyday form.
 
-**A1241.** D. cognitive functioning
+**A1306.** D. cognitive functioning
 <!-- id: psych34a3-sd-5 -->
 
 Explanation: Reduced concentration, attention and problem-solving accuracy are cognitive effects. Behavioural effects would include slowed reaction time or impaired coordination.
 
-**A1242.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
+**A1307.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
 <!-- id: psych34a3-sd-6 -->
 
 Explanation: A mark for defining total deprivation with an example, a mark for partial deprivation with an example, and a mark for the difference. Using an all-nighter as the partial example confuses the two.
 
-**A1243.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
+**A1308.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
 <!-- id: psych34a3-sd-7 -->
 
 Explanation: Award marks for a behavioural effect, a cognitive effect, the 24-hour BAC equivalence of about 0.10%, and the comparison with the 0.05% legal limit. Omitting the BAC comparison loses up to two marks.
 
-**A1244.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
+**A1309.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
 <!-- id: psych34a3-sd-8 -->
 
 Explanation: One mark for an immediate cognitive or behavioural effect, one for an affective effect, and one for a judgement that the claim ignores these costs. Agreeing with the claim without addressing next-day impairment loses the evaluation mark.
 
-**A1245.** D. 0.10
+**A1310.** D. 0.10
 <!-- id: psych34a3-sd-9 -->
 
 Explanation: About 24 hours awake is comparable to a BAC of 0.10. About 17 hours awake is comparable to 0.05.
 
-**A1246.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
+**A1311.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
 <!-- id: psych34a3-sd-10 -->
 
 Explanation: Give one effect of each type, and make sure it’s in the right category.
 
-**A1247.** A. 0.05%
+**A1312.** A. 0.05%
 <!-- id: vce-psych34-sd-c1 -->
 
 Explanation: About 17 hours awake ≈ BAC 0.05%; about 24 hours ≈ BAC 0.10%, above the legal driving limit.
 
 #### Circadian rhythm sleep disorders and treatments
 
-**A1248.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
+**A1313.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
 <!-- id: psych34a3-crsd-1 -->
 
 Explanation: In DSPD the circadian rhythm is delayed so that the person's natural sleep and wake times are later than conventional. Falling asleep and waking too early describes advanced sleep phase disorder.
 
-**A1249.** D. Bright light therapy
+**A1314.** D. Bright light therapy
 <!-- id: psych34a3-crsd-2 -->
 
 Explanation: Morning bright light exposure suppresses melatonin and advances the circadian phase, which helps move a delayed cycle earlier.
 
-**A1250.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
+**A1315.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
 <!-- id: psych34a3-crsd-3 -->
 
 Explanation: Shift work forces wakefulness and sleep at times that conflict with the endogenous circadian rhythm and the cues from the light-dark cycle, producing circadian misalignment.
 
-**A1251.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
+**A1316.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
 <!-- id: psych34a3-crsd-4 -->
 
 Explanation: Melatonin is secreted by the pineal gland in darkness; taken at an appropriate time it helps shift the timing of the circadian rhythm. The GABA option describes benzodiazepine-type action.
 
-**A1252.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
+**A1317.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
 <!-- id: psych34a3-crsd-5 -->
 
 Explanation: Jet lag is a temporary misalignment between the circadian rhythm and external cues at the new time zone. It resolves as the body clock re-entrains.
 
-**A1253.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
+**A1318.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
 <!-- id: psych34a3-crsd-6 -->
 
 Explanation: One mark for describing DSPD as a delayed sleep-wake cycle, one for an effect on daily functioning, and one for linking it to the clash between body clock and schedule. Calling DSPD insomnia misses the circadian cause.
 
-**A1254.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
+**A1319.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
 <!-- id: psych34a3-crsd-7 -->
 
 Explanation: Two marks per treatment: what it involves and how it shifts the rhythm earlier. Light goes in the morning; melatonin goes in the evening. Reversing the timing would delay the cycle further and loses marks.
 
-**A1255.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
+**A1320.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
 <!-- id: psych34a3-crsd-8 -->
 
 Explanation: A mark for light as the main zeitgeber, a mark for daylight suppressing melatonin and signalling wakefulness, and a mark for the resulting misalignment with night work. Answers that don't use the term zeitgeber ignore the question's focus.
 
-**A1256.** B. Advanced sleep phase disorder; in the early evening
+**A1321.** B. Advanced sleep phase disorder; in the early evening
 <!-- id: psych34a3-crsd-9 -->
 
 Explanation: His sleep comes too early, so the phase is advanced. Light in the evening delays melatonin and moves his sleep later.
 
-**A1257.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
+**A1322.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
 <!-- id: psych34a3-crsd-10 -->
 
 Explanation: Morning light moves sleep earlier, and evening light moves it later.
 
-**A1258.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
+**A1323.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
 <!-- id: vce-psych34-cd-c1 -->
 
 Explanation: Morning light advances the circadian rhythm. (Evening light is used for advanced sleep phase disorder.)
 
 #### Sleep hygiene and zeitgebers
 
-**A1259.** C. an external environmental cue that helps synchronise the body's circadian rhythm
+**A1324.** C. an external environmental cue that helps synchronise the body's circadian rhythm
 <!-- id: psych34a3-shz-1 -->
 
 Explanation: Zeitgebers (time-givers) such as light, meals and social cues entrain the endogenous circadian rhythm to the 24-hour day.
 
-**A1260.** A. Keeping a consistent bedtime and wake time, including on weekends
+**A1325.** A. Keeping a consistent bedtime and wake time, including on weekends
 <!-- id: psych34a3-shz-2 -->
 
 Explanation: A regular sleep-wake schedule supports the circadian rhythm. Screens, caffeine and long late naps all interfere with sleep onset.
 
-**A1261.** C. Light
+**A1326.** C. Light
 <!-- id: psych34a3-shz-3 -->
 
 Explanation: Light detected by the retina signals the suprachiasmatic nucleus and regulates melatonin release, so it is the dominant zeitgeber.
 
-**A1262.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
+**A1327.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
 <!-- id: psych34a3-shz-4 -->
 
 Explanation: Light, especially blue-enriched light from screens, suppresses melatonin from the pineal gland and delays sleepiness. Removing the device is a sleep hygiene strategy.
 
-**A1263.** C. A decrease in the mean sleep onset latency
+**A1328.** C. A decrease in the mean sleep onset latency
 <!-- id: psych34a3-shz-5 -->
 
 Explanation: Sleep onset latency is the time taken to fall asleep; a reduction after the program indicates improved sleep, though a control group would be needed to attribute this to the program.
 
-**A1264.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
+**A1329.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
 <!-- id: psych34a3-shz-6 -->
 
 Explanation: One mark for defining sleep hygiene, then one for each of two practices suited to falling asleep. Practices that don't relate to sleep onset, such as a healthy breakfast, earn less.
 
-**A1265.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
+**A1330.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
 <!-- id: psych34a3-shz-7 -->
 
 Explanation: Award a mark for the retina signalling the SCN, a mark for the SCN regulating melatonin from the pineal gland, and a mark for regular light keeping the rhythm aligned to 24 hours. Leaving out the SCN skips the body clock itself.
 
-**A1266.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
+**A1331.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
 <!-- id: psych34a3-shz-8 -->
 
 Explanation: Award marks for late weekend light delaying his rhythm, the Monday mismatch with school, a practical fix such as consistent wake times, and how the fix re-entrains the cycle. A fix without its mechanism loses the final mark.
 
-**A1267.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
+**A1332.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
 <!-- id: vce-psych34-sh-c1 -->
 
 Explanation: Light, especially blue light, tells the SCN it is daytime. Mental stimulation from the content adds to the problem.
@@ -6759,320 +7084,320 @@ Explanation: Light, especially blue light, tells the SCN it is daytime. Mental s
 
 #### Mental wellbeing and the mental health continuum
 
-**A1268.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
+**A1333.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
 <!-- id: psych34a3-mw-1 -->
 
 Explanation: Mental wellbeing is more than the absence of illness; it is a state of functioning and capacity to cope and contribute. The first option confuses wellbeing with the absence of disorder.
 
-**A1269.** B. at the mentally healthy / good mental wellbeing end
+**A1334.** B. at the mentally healthy / good mental wellbeing end
 <!-- id: psych34a3-mw-2 -->
 
 Explanation: The continuum runs from mentally healthy functioning, through mental health problems and mental disorders, to severe mental illness. Position can move over time.
 
-**A1270.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
+**A1335.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
 <!-- id: psych34a3-mw-3 -->
 
 Explanation: Problems are milder and often temporary (e.g. stress after an exam); a mental disorder is diagnosed against criteria (e.g. DSM-5-TR) and involves significant, persistent distress or impairment.
 
-**A1271.** C. a mental health problem
+**A1336.** C. a mental health problem
 <!-- id: psych34a3-mw-4 -->
 
 Explanation: Temporary difficulties that affect functioning but do not meet diagnostic criteria in severity or duration are mental health problems.
 
-**A1272.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
+**A1337.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
 <!-- id: psych34a3-mw-5 -->
 
 Explanation: A continuum recognises gradations and change over time. Fixed categories ignore the fluctuation that occurs with stress, support, treatment and life events.
 
-**A1273.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
+**A1338.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
 <!-- id: psych34a3-mw-6 -->
 
 Explanation: One mark for the range from wellbeing to severe illness, one for internal and external factors shifting position, and one for movement in either direction. Describing the continuum as two categories misses the point.
 
-**A1274.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
+**A1339.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
 <!-- id: psych34a3-mw-7 -->
 
 Explanation: One mark for wellbeing with an example, one for illness with an example, and one for wellbeing being more than the absence of illness. Examples that are just bad days don't meet the threshold for illness.
 
-**A1275.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
+**A1340.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
 <!-- id: psych34a3-mw-8 -->
 
 Explanation: A mark for movement towards a mental health problem caused by job loss and isolation, a mark for not assuming a disorder, and a mark for what could help him move back. Diagnosing him with depression overreaches.
 
-**A1276.** C. manage daily tasks and keep up positive relationships
+**A1341.** C. manage daily tasks and keep up positive relationships
 <!-- id: psych34a3-mw-9 -->
 
 Explanation: Levels of functioning describe how well someone meets the demands of everyday life. Functioning well doesn’t mean never feeling sad or stressed.
 
-**A1277.** B. Returning to usual activities and mood some months after a serious setback
+**A1342.** B. Returning to usual activities and mood some months after a serious setback
 <!-- id: psych34a3-mw-10 -->
 
 Explanation: Resilience is the ability to cope with adversity and return to a state of positive functioning. It doesn’t mean being unaffected.
 
-**A1278.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
+**A1343.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
 <!-- id: psych34a3-mw-11 -->
 
 Explanation: Mild anxiety is common and can help. A specific phobia is a disorder in which fear is out of proportion and interferes with daily life.
 
-**A1279.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
+**A1344.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
 <!-- id: psych34a3-mw-12 -->
 
 Explanation: Use severity, duration and effect on functioning to justify each position.
 
-**A1280.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
+**A1345.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
 <!-- id: vce-psych34-mw-c1 -->
 
 Explanation: The continuum (mentally healthy, mental health problems, mental disorders) is fluid. Temporary, situational stress is usually a 'problem', not a disorder.
 
 #### Social and emotional wellbeing
 
-**A1281.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
+**A1346.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
 <!-- id: psych34a3-sew-1 -->
 
 Explanation: SEWB is a multidimensional, holistic concept, with wellbeing of the individual understood as bound up with family, community, culture and Country.
 
-**A1282.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
+**A1347.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
 <!-- id: psych34a3-sew-2 -->
 
 Explanation: Connection to Country, including the land, waters and community, is one of the interrelated domains of SEWB.
 
-**A1283.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
+**A1348.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
 <!-- id: psych34a3-sew-3 -->
 
 Explanation: SEWB integrates individual, community, cultural and historical contexts, whereas a narrow biomedical approach emphasises individual biology.
 
-**A1284.** C. Racism and discrimination
+**A1349.** C. Racism and discrimination
 <!-- id: psych34a3-sew-4 -->
 
 Explanation: Racism, discrimination, and the ongoing impacts of dispossession and removal from family are risk factors, while kinship, culture and culturally safe services are protective.
 
-**A1285.** A. Spending time with extended family and fulfilling kinship obligations
+**A1350.** A. Spending time with extended family and fulfilling kinship obligations
 <!-- id: psych34a3-sew-5 -->
 
 Explanation: Kinship systems and extended family roles and responsibilities are central to identity and support, and so to SEWB.
 
-**A1286.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
+**A1351.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
 <!-- id: psych34a3-sew-6 -->
 
 Explanation: One mark for SEWB as a holistic concept linking wellbeing to connections with others, culture and land. One mark per correctly named domain. Describing SEWB as only individual mental health misses its collective basis.
 
-**A1287.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
+**A1352.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
 <!-- id: psych34a3-sew-7 -->
 
 Explanation: Award a mark for connection to Country and culture being part of identity, a mark for loss reducing belonging and support, and a mark for the interconnected effect on other domains. Answers that don't refer to SEWB's domains miss the framework.
 
-**A1288.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
+**A1353.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
 <!-- id: psych34a3-sew-8 -->
 
 Explanation: Two marks per strategy: one for a culturally appropriate strategy, one for linking it to a named SEWB domain. Strategies should be community-led. A generic counselling service with no cultural basis won't earn full marks.
 
-**A1289.** D. Passing on cultural knowledge and practices from one generation to the next
+**A1354.** D. Passing on cultural knowledge and practices from one generation to the next
 <!-- id: psych34a3-sew-9 -->
 
 Explanation: Continuity links people to their ancestors, identity and community, which supports wellbeing. It depends on culture being lived and shared.
 
-**A1290.** A. A community-controlled health service that sets its own priorities and programs
+**A1355.** A. A community-controlled health service that sets its own priorities and programs
 <!-- id: psych34a3-sew-10 -->
 
 Explanation: Self-determination is the right of people to make decisions about their own lives and communities. The other examples leave the decisions with outsiders.
 
-**A1291.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
+**A1356.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
 <!-- id: psych34a3-sew-11 -->
 
 Explanation: Define each term, then give the link to wellbeing.
 
-**A1292.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
+**A1357.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
 <!-- id: psych34a3-sew-12 -->
 
 Explanation: Quote the feature from the scenario in each justification.
 
-**A1293.** C. Connection to personal wealth
+**A1358.** C. Connection to personal wealth
 <!-- id: vce-psych34-se-c1 -->
 
 Explanation: The domains are connection to body; mind and emotions; family and kinship; community; culture; Country; and spirituality and ancestors.
 
 #### Specific phobia: contributing factors
 
-**A1294.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
+**A1359.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
 <!-- id: psych34a3-sp-1 -->
 
 Explanation: A specific phobia involves marked, irrational fear of a particular object or situation, usually lasting six months or more, with avoidance or intense distress.
 
-**A1295.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
+**A1360.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
 <!-- id: psych34a3-sp-2 -->
 
 Explanation: GABA is the main inhibitory neurotransmitter that dampens neural activity; dysfunction in its action can lead to heightened fear and anxiety responses.
 
-**A1296.** B. conditioned stimulus
+**A1361.** B. conditioned stimulus
 <!-- id: psych34a3-sp-3 -->
 
 Explanation: Before the incident the dog was a neutral stimulus; paired with the fall (UCS) it becomes a conditioned stimulus that elicits fear (CR). Fear of small dogs shows stimulus generalisation.
 
-**A1297.** B. Observing a parent react with extreme fear to spiders
+**A1362.** B. Observing a parent react with extreme fear to spiders
 <!-- id: psych34a3-sp-4 -->
 
 Explanation: Observational learning from a family member or media is part of the social/psychological learning pathway. Low GABA is biological. The conditioning option is psychological.
 
-**A1298.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
+**A1363.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
 <!-- id: psych34a3-sp-5 -->
 
 Explanation: Repeated activation of the neural pathways linking the stimulus and fear response strengthens the synapses (LTP), supporting persistence of the phobia.
 
-**A1299.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
+**A1364.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
 <!-- id: psych34a3-sp-6 -->
 
 Explanation: One mark for each factor in the three categories, applied to flying, and one for noting their interaction. Factors that don't fit their category, such as observational learning listed as biological, lose marks.
 
-**A1300.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
+**A1365.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
 <!-- id: psych34a3-sp-7 -->
 
 Explanation: One mark per term: the UCS (trapped in the lift), the UCR (fear), the CS (the lift) and the CR (fear of the lift). The lift must be identified as neutral before conditioning for full credit.
 
-**A1301.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
+**A1366.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
 <!-- id: psych34a3-sp-8 -->
 
 Explanation: A mark for avoidance reducing anxiety, a mark for this negatively reinforcing avoidance, and a mark for the fear never being extinguished. Calling the relief positive reinforcement misreads which stimulus is removed.
 
-**A1302.** C. memory bias
+**A1367.** C. memory bias
 <!-- id: psych34a3-sp-9 -->
 
 Explanation: Memory bias is the distorted recall of threatening information about the phobic stimulus. It keeps the fear going.
 
-**A1303.** C. catastrophic thinking
+**A1368.** C. catastrophic thinking
 <!-- id: psych34a3-sp-10 -->
 
 Explanation: Catastrophic thinking overestimates the danger and expects the worst possible outcome. Memory bias is about how the past is recalled.
 
-**A1304.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
+**A1369.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
 <!-- id: psych34a3-sp-11 -->
 
 Explanation: It’s a social factor that maintains the phobia. It doesn’t cause the original fear.
 
-**A1305.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
+**A1370.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
 <!-- id: vce-psych34-pf-c1 -->
 
 Explanation: Classical conditioning can precipitate a phobia; operant conditioning (negative reinforcement of avoidance) perpetuates it.
 
 #### Specific phobia: evidence-based interventions
 
-**A1306.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
+**A1371.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
 <!-- id: psych34a3-spi-1 -->
 
 Explanation: Systematic desensitisation uses counterconditioning: relaxation is paired with each step of a fear hierarchy. Immediate full exposure describes flooding.
 
-**A1307.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
+**A1372.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
 <!-- id: psych34a3-spi-2 -->
 
 Explanation: Benzodiazepines are GABA agonists: they enhance GABA's inhibitory action and reduce arousal. They provide short-term symptom relief only, and have risks such as dependence.
 
-**A1308.** D. Cognitive behavioural therapy (CBT)
+**A1373.** D. Cognitive behavioural therapy (CBT)
 <!-- id: psych34a3-spi-3 -->
 
 Explanation: CBT targets unhelpful thoughts and behaviours, and often includes exposure. Medication and diet are biological.
 
-**A1309.** D. flooding
+**A1374.** D. flooding
 <!-- id: psych34a3-spi-4 -->
 
 Explanation: Flooding involves immediate, prolonged exposure to the feared stimulus until the fear response extinguishes. It is effective but can be distressing, so informed consent matters.
 
-**A1310.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
+**A1375.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
 <!-- id: psych34a3-spi-5 -->
 
 Explanation: Social interventions involve the person's social environment, such as psychoeducation, support groups and family involvement.
 
-**A1311.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
+**A1376.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
 <!-- id: psych34a3-spi-6 -->
 
 Explanation: Four marks: relaxation training, building a fear hierarchy, graded exposure while relaxed, and relaxation replacing fear. Starting at the most feared item describes flooding, not systematic desensitisation.
 
-**A1312.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
+**A1377.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
 <!-- id: psych34a3-spi-7 -->
 
 Explanation: One mark for the quick anxiety relief through enhanced GABA, one for failing to address the learned cause, and one for risks such as dependence, concluding they're best combined with therapy. An evaluation with no judgement loses the last mark.
 
-**A1313.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
+**A1378.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
 <!-- id: psych34a3-spi-8 -->
 
 Explanation: One mark for a similarity, one for the key difference (gradual with relaxation versus immediate full exposure), one for an advantage of flooding, and one for a disadvantage. Listing flooding's features without comparing them loses marks.
 
-**A1314.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
+**A1379.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
 <!-- id: psych34a3-spi-9 -->
 
 Explanation: Slow, controlled breathing restores the balance of oxygen and carbon dioxide and lowers arousal. It can be used before or during exposure to the stimulus.
 
-**A1315.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
+**A1380.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
 <!-- id: psych34a3-spi-10 -->
 
 Explanation: Avoiding the stimulus brings relief, which strengthens the avoidance. Families can gently encourage the person to face the fear.
 
-**A1316.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
+**A1381.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
 <!-- id: psych34a3-spi-11 -->
 
 Explanation: These are the two things that families and supporters are taught to do.
 
-**A1317.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
+**A1382.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
 <!-- id: vce-psych34-pi-c1 -->
 
 Explanation: Benzodiazepines are GABA agonists that relieve symptoms short term. Systematic desensitisation and CBT target the conditioned response and thinking.
 
 #### Protective factors for mental wellbeing
 
-**A1318.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
+**A1383.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
 <!-- id: psych34a3-pf-1 -->
 
 Explanation: Protective factors promote resilience and wellbeing; risk factors increase vulnerability.
 
-**A1319.** D. Regular physical exercise and adequate sleep
+**A1384.** D. Regular physical exercise and adequate sleep
 <!-- id: psych34a3-pf-2 -->
 
 Explanation: Exercise and sleep support brain function and stress regulation. Self-efficacy is psychological; friendships and housing are social.
 
-**A1320.** B. A positive sense of self-efficacy and effective coping strategies
+**A1385.** B. A positive sense of self-efficacy and effective coping strategies
 <!-- id: psych34a3-pf-3 -->
 
 Explanation: Self-efficacy (belief in one's ability to succeed) and adaptive coping help a person manage stressors. The others are social or biological factors.
 
-**A1321.** C. Social
+**A1386.** C. Social
 <!-- id: psych34a3-pf-4 -->
 
 Explanation: Family support and community connectedness are social protective factors that buffer against stress.
 
-**A1322.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
+**A1387.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
 <!-- id: psych34a3-pf-5 -->
 
 Explanation: A correlational design shows association only. Reverse causation or a third variable could explain the relationship.
 
-**A1323.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
+**A1388.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
 <!-- id: psych34a3-pf-6 -->
 
 Explanation: A mark for defining a risk factor with an example, a mark for a protective factor with an example, and a mark for their opposite effects. Examples that could be either, such as 'family', need a direction to earn the mark.
 
-**A1324.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
+**A1389.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
 <!-- id: psych34a3-pf-7 -->
 
 Explanation: One mark per factor, each in the right category with a brief explanation of how it helps. Social support listed as psychological, or sleep as social, loses that mark.
 
-**A1325.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
+**A1390.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
 <!-- id: psych34a3-pf-8 -->
 
 Explanation: Up to three marks for at least two protective factors, each applied to Max and explained as buffering the stressor. Listing factors without linking them to his situation caps at one or two.
 
-**A1326.** D. A friend whose encouragement makes a person feel motivated to keep going
+**A1391.** D. A friend whose encouragement makes a person feel motivated to keep going
 <!-- id: psych34a3-pf-9 -->
 
 Explanation: Energising support increases motivation and a sense of being able to cope. Authentic support is genuine and free of strings, unlike the last two examples.
 
-**A1327.** A. trains a person to notice present thoughts and feelings without judging them
+**A1392.** A. trains a person to notice present thoughts and feelings without judging them
 <!-- id: psych34a3-pf-10 -->
 
 Explanation: Paying attention to the present in an accepting way can reduce worry about the past and future. It doesn’t remove negative thoughts.
 
-**A1328.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
+**A1393.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
 <!-- id: psych34a3-pf-11 -->
 
 Explanation: Say how it affects the body or brain, then link that to wellbeing.
 
-**A1329.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
+**A1394.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
 <!-- id: vce-psych34-pr-c1 -->
 
 Explanation: Biological: adequate diet and sleep. Psychological: cognitive behavioural strategies, mindfulness. Social: support from family, friends and community.
@@ -7081,387 +7406,387 @@ Explanation: Biological: adequate diet and sleep. Psychological: cognitive behav
 
 #### Experimental design and variables
 
-**A1330.** C. the variable that the researcher manipulates or that differs between conditions
+**A1395.** C. the variable that the researcher manipulates or that differs between conditions
 <!-- id: psych34a3-ed-1 -->
 
 Explanation: The IV is systematically manipulated; the DV is measured. Uncontrolled variables that affect the DV are extraneous or confounding.
 
-**A1331.** A. control group
+**A1396.** A. control group
 <!-- id: psych34a3-ed-2 -->
 
 Explanation: The control group is the baseline for comparison and receives no active treatment (here, a placebo). The experimental group receives the IV.
 
-**A1332.** C. repeated measures design
+**A1397.** C. repeated measures design
 <!-- id: psych34a3-ed-3 -->
 
 Explanation: In a repeated measures design every participant experiences all conditions, which controls individual participant differences but risks order effects.
 
-**A1333.** A. Counterbalancing the order of conditions
+**A1398.** A. Counterbalancing the order of conditions
 <!-- id: psych34a3-ed-4 -->
 
 Explanation: Counterbalancing varies the order in which participants complete conditions so that practice or fatigue effects are spread equally.
 
-**A1334.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
+**A1399.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
 <!-- id: psych34a3-ed-5 -->
 
 Explanation: A confounding variable is an uncontrolled variable that influences the DV in a way that is mixed up with the IV's effect. Random error is not systematic.
 
-**A1335.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
+**A1400.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
 <!-- id: psych34a3-ed-6 -->
 
 Explanation: One mark each for the IV and the DV, and one for each of two relevant controlled variables. Listing the music itself as a controlled variable confuses it with the IV.
 
-**A1336.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
+**A1401.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
 <!-- id: psych34a3-ed-7 -->
 
 Explanation: A mark for random allocation assigning participants by chance, a mark for evening out participant variables, and a mark for a placebo controlling expectation effects. Defining a placebo without its purpose earns half.
 
-**A1337.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
+**A1402.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
 <!-- id: psych34a3-ed-8 -->
 
 Explanation: One mark for the self-selected groups differing in other ways, one for the weakened internal validity, and one for random allocation as the fix. Suggesting a larger sample doesn't solve the self-selection problem.
 
-**A1338.** D. A confounding variable, because it differs systematically between groups and may affect the DV
+**A1403.** D. A confounding variable, because it differs systematically between groups and may affect the DV
 <!-- id: vce-psych34-ed-c1 -->
 
 Explanation: An extraneous variable becomes confounding when it varies with the IV, so the results cannot be attributed to caffeine alone. Random allocation helps prevent this.
 
 #### Data, statistics and conclusions
 
-**A1339.** C. The number of words recalled from a list
+**A1404.** C. The number of words recalled from a list
 <!-- id: psych34a3-ds-1 -->
 
 Explanation: Quantitative data are numerical measurements. Descriptions in words are qualitative.
 
-**A1340.** A. There are a few unusually high scores
+**A1405.** A. There are a few unusually high scores
 <!-- id: psych34a3-ds-2 -->
 
 Explanation: A mean greater than the median suggests that some high outliers are pulling the mean up (positive skew).
 
-**A1341.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
+**A1406.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
 <!-- id: psych34a3-ds-3 -->
 
 Explanation: p < 0.05 means the results are statistically significant. A p-value does not give the probability that the hypothesis is true or the effect's size.
 
-**A1342.** B. There is a strong negative association: more screen use is associated with less sleep
+**A1407.** B. There is a strong negative association: more screen use is associated with less sleep
 <!-- id: psych34a3-ds-4 -->
 
 Explanation: −0.85 shows a strong negative relationship. Correlation does not prove causation.
 
-**A1343.** C. the small sample size limiting the generalisability of the results
+**A1408.** C. the small sample size limiting the generalisability of the results
 <!-- id: psych34a3-ds-5 -->
 
 Explanation: Small samples may not be representative, so conclusions may not generalise to the population.
 
-**A1344.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
+**A1409.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
 <!-- id: psych34a3-ds-6 -->
 
 Explanation: One mark for the mean, 50 ÷ 6 = 8.33. One for the median, (7 + 8) ÷ 2 = 7.5. One for choosing the median because 14 is an outlier. Taking 7 as the median forgets there are six scores.
 
-**A1345.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
+**A1410.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
 <!-- id: psych34a3-ds-7 -->
 
 Explanation: A mark for significance meaning results unlikely due to chance at a set p level, a mark for it not showing effect size, and a mark for large samples making tiny effects significant. Saying significance proves the hypothesis overstates it.
 
-**A1346.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
+**A1411.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
 <!-- id: psych34a3-ds-8 -->
 
 Explanation: One mark for a conclusion stating an association in this sample, one for not claiming causation, and one for a limitation to generalising. Concluding that exercise causes lower anxiety loses the second mark.
 
-**A1347.** B. Median (3), because the outlier of 18 distorts the mean
+**A1412.** B. Median (3), because the outlier of 18 distorts the mean
 <!-- id: vce-psych34-ds-c1 -->
 
 Explanation: The mean is pulled upward by the outlier; the median is resistant to extreme values. The range measures spread, not central tendency.
 
 #### Ethics and validity
 
-**A1348.** A. Right to withdraw
+**A1413.** A. Right to withdraw
 <!-- id: psych34a3-ev-1 -->
 
 Explanation: The right to withdraw is part of voluntary participation. Participants may leave, and may withdraw their data, without penalty.
 
-**A1349.** C. Debriefing the participants and explaining the true purpose
+**A1414.** C. Debriefing the participants and explaining the true purpose
 <!-- id: psych34a3-ev-2 -->
 
 Explanation: Where deception is used, it must be justified, minimal and followed by a debrief that explains the true aim and addresses any distress.
 
-**A1350.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
+**A1415.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
 <!-- id: psych34a3-ev-3 -->
 
 Explanation: Internal validity is about whether changes in the DV are caused by the IV. Generalisability is external validity.
 
-**A1351.** C. Using a random sample from a range of schools across the state
+**A1416.** C. Using a random sample from a range of schools across the state
 <!-- id: psych34a3-ev-4 -->
 
 Explanation: A larger, randomly selected representative sample allows results to be generalised to the population.
 
-**A1352.** B. precise but not accurate
+**A1417.** B. precise but not accurate
 <!-- id: psych34a3-ev-5 -->
 
 Explanation: Precision is closeness of repeated measurements to each other; accuracy (trueness) is closeness to the true value. A systematic error can cause precise but inaccurate data.
 
-**A1353.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
+**A1418.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
 <!-- id: psych34a3-ev-6 -->
 
 Explanation: One mark per principle, each named and briefly described. Three descriptions of the same principle, such as consent, withdrawal and voluntary participation, may count as fewer than three.
 
-**A1354.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
+**A1419.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
 <!-- id: psych34a3-ev-7 -->
 
 Explanation: Up to three marks for conditions such as necessity with no alternative and ethics approval, full debriefing, and the right to withdraw data. Saying deception is fine if participants won't find out contradicts debriefing requirements.
 
-**A1355.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
+**A1420.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
 <!-- id: psych34a3-ev-8 -->
 
 Explanation: One mark for reliability as consistency, one for validity as measuring what's intended, and one for a fitting way to improve reliability. Suggesting a way to improve validity instead answers the wrong part.
 
-**A1356.** B. External validity
+**A1421.** B. External validity
 <!-- id: vce-psych34-ev-c1 -->
 
 Explanation: External validity is whether results can be generalised beyond the sample and setting. Internal validity is whether the study measured what it claimed.
 
 #### Investigation methodologies and sampling
 
-**A1357.** B. Case study
+**A1422.** B. Case study
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-1 -->
 
 Explanation: A case study is an in-depth investigation of one person, group or event. It gives rich detail, but the findings may not apply to other people.
 
-**A1358.** C. every participant completes all of the conditions
+**A1423.** C. every participant completes all of the conditions
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-2 -->
 
 Explanation: Because the same people are in every condition, participant differences don’t confound the comparison. The second option describes a between-subjects design.
 
-**A1359.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
+**A1424.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-3 -->
 
 Explanation: Each person is either sleep-deprived or rested (between-subjects), but everyone is tested at both times (within-subjects).
 
-**A1360.** D. 20
+**A1425.** D. 20
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-4 -->
 
 Explanation: Seniors make up 400/1000 = 40% of the population, so they should make up 40% of the sample: 0.40 × 50 = 20.
 
-**A1361.** B. Using a random number generator to pick 40 names from the full school roll
+**A1426.** B. Using a random number generator to pick 40 names from the full school roll
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-5 -->
 
 Explanation: In random sampling every member of the population has an equal chance of being chosen. Volunteers, whole classes and passers-by don’t give everyone that chance.
 
-**A1362.** A. Fieldwork
+**A1427.** A. Fieldwork
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-6 -->
 
 Explanation: Fieldwork gathers data in a natural setting, for example by observation or interview. Behaviour is realistic, but extraneous variables can’t be controlled.
 
-**A1363.** C. To avoid participants improving simply because they have already done the task once
+**A1428.** C. To avoid participants improving simply because they have already done the task once
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-7 -->
 
 Explanation: Order effects such as practice and fatigue can’t occur when each person is tested once. The cost is that differences between participants may affect the result.
 
-**A1364.** D. Less sleep is associated with higher stress, but the cause is not known
+**A1429.** D. Less sleep is associated with higher stress, but the cause is not known
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-8 -->
 
 Explanation: A correlational study can’t show direction or rule out a third variable, such as a heavy workload that raises stress and cuts sleep.
 
-**A1365.** C. What do studies from the past ten years show about mindfulness and anxiety?
+**A1430.** C. What do studies from the past ten years show about mindfulness and anxiety?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-9 -->
 
 Explanation: A literature review collates and analyses secondary data that others have published. The other questions need new, primary data.
 
-**A1366.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
+**A1431.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-10 -->
 
 Explanation: State an advantage of each, not an advantage of one and a problem with the same one.
 
-**A1367.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
+**A1432.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-11 -->
 
 Explanation: One mark is for the strata, one for the correct numbers and one for random selection within each stratum.
 
-**A1368.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
+**A1433.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-12 -->
 
 Explanation: Sampling is about who is in the study. Allocation is about which group they’re in.
 
-**A1369.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
+**A1434.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-13 -->
 
 Explanation: Include allocation, the two conditions, something controlled and how the dependent variable is measured.
 
-**A1370.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
+**A1435.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-14 -->
 
 Explanation: Relate both points to this case.
 
-**A1371.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
+**A1436.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-15 -->
 
 Explanation: A simulation can’t give evidence that its own model is correct.
 
-**A1372.** D. Having half of the participants complete the two sleep conditions in the opposite order
+**A1437.** D. Having half of the participants complete the two sleep conditions in the opposite order
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-c1 -->
 
 Explanation: Everyone had normal sleep first, so order or something that happened that week could explain the change. Counterbalancing the order controls for this.
 
 #### Measurement, error and describing data
 
-**A1373.** D. A systematic error, so the readings are less accurate
+**A1438.** D. A systematic error, so the readings are less accurate
 <!-- id: vce-psych34-measurement-error-and-describing-data-1 -->
 
 Explanation: Every reading is shifted by the same amount in the same direction, so the spread doesn’t change but all the values are too high.
 
-**A1374.** B. A 30% decrease
+**A1439.** B. A 30% decrease
 <!-- id: vce-psych34-measurement-error-and-describing-data-2 -->
 
 Explanation: Percentage change = (28 − 40) ÷ 40 × 100 = −30%. Divide by the starting value.
 
-**A1375.** A. Scores in Group B are more spread out around the mean than those in Group A
+**A1440.** A. Scores in Group B are more spread out around the mean than those in Group A
 <!-- id: vce-psych34-measurement-error-and-describing-data-3 -->
 
 Explanation: Standard deviation describes how far scores typically lie from the mean. The averages here are the same.
 
-**A1376.** B. The mean, as its calculation uses the value of every score
+**A1441.** B. The mean, as its calculation uses the value of every score
 <!-- id: vce-psych34-measurement-error-and-describing-data-4 -->
 
 Explanation: An extreme score pulls the mean towards it. The median and mode usually change little or not at all.
 
-**A1377.** B. 65%
+**A1442.** B. 65%
 <!-- id: vce-psych34-measurement-error-and-describing-data-5 -->
 
 Explanation: 52 ÷ 80 × 100 = 65%. The figure of 35% is the students who did not report poor sleep.
 
-**A1378.** C. A bar chart with one bar for each age group
+**A1443.** C. A bar chart with one bar for each age group
 <!-- id: vce-psych34-measurement-error-and-describing-data-6 -->
 
 Explanation: Age groups are separate categories, so a bar chart suits them. Line graphs are for a continuous independent variable.
 
-**A1379.** D. Look into its cause, such as a distraction, and report how it was treated
+**A1444.** D. Look into its cause, such as a distraction, and report how it was treated
 <!-- id: vce-psych34-measurement-error-and-describing-data-7 -->
 
 Explanation: An outlier shouldn’t be dismissed automatically. It could be a personal error or real variation, and readers need to know what was done with it.
 
-**A1380.** D. repeatable
+**A1445.** D. repeatable
 <!-- id: vce-psych34-measurement-error-and-describing-data-8 -->
 
 Explanation: Repeatability is agreement between measurements taken under the same conditions. The questionnaire could still be measuring the wrong thing, so this isn’t evidence of validity.
 
-**A1381.** C. reduce the influence that any one unusual participant has on the mean
+**A1446.** C. reduce the influence that any one unusual participant has on the mean
 <!-- id: vce-psych34-measurement-error-and-describing-data-9 -->
 
 Explanation: A larger sample gives less weight to chance differences. It doesn’t fix a biased sampling method, a faulty measure or the lack of a manipulated variable.
 
-**A1382.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
+**A1447.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
 <!-- id: vce-psych34-measurement-error-and-describing-data-10 -->
 
 Explanation: A tracker can be precise and still be wrong by the same amount every night.
 
-**A1383.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
+**A1448.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
 <!-- id: vce-psych34-measurement-error-and-describing-data-11 -->
 
 Explanation: Five of the six scores are at or below the mean of 10, which shows it isn’t typical.
 
-**A1384.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
+**A1449.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
 <!-- id: vce-psych34-measurement-error-and-describing-data-12 -->
 
 Explanation: One mark for the calculation with its direction and one for the reason.
 
-**A1385.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
+**A1450.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
 <!-- id: vce-psych34-measurement-error-and-describing-data-13 -->
 
 Explanation: Repeating a measurement doesn’t help with a systematic error, because the same error is in every reading.
 
-**A1386.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
+**A1451.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
 <!-- id: vce-psych34-measurement-error-and-describing-data-14 -->
 
 Explanation: Compare both the average and the spread, and use the figures.
 
-**A1387.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
+**A1452.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
 <!-- id: vce-psych34-measurement-error-and-describing-data-15 -->
 
 Explanation: The study design keeps personal errors separate from measurement errors.
 
-**A1388.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
+**A1453.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
 <!-- id: vce-psych34-measurement-error-and-describing-data-c1 -->
 
 Explanation: The 0.4 h difference is small next to a spread of about 2.5 h, and with six people in each group chance could easily produce it. That isn’t the same as showing there’s no effect.
 
 #### Evaluating and communicating research
 
-**A1389.** C. To record and authenticate the data as the investigation is carried out
+**A1454.** C. To record and authenticate the data as the investigation is carried out
 <!-- id: vce-psych34-evaluating-and-communicating-research-1 -->
 
 Explanation: The logbook shows that the work is the student’s own and lets others follow what was done. Naming participants beside results would breach confidentiality.
 
-**A1390.** B. A one-sentence statement of the key finding
+**A1455.** B. A one-sentence statement of the key finding
 <!-- id: vce-psych34-evaluating-and-communicating-research-2 -->
 
 Explanation: The communication statement gives the reader the main finding straight away. Raw data stays in the logbook.
 
-**A1391.** C. Discussion
+**A1456.** C. Discussion
 <!-- id: vce-psych34-evaluating-and-communicating-research-3 -->
 
 Explanation: The discussion interprets the findings and evaluates limitations. The results section only presents the processed data.
 
-**A1392.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
+**A1457.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
 <!-- id: vce-psych34-evaluating-and-communicating-research-4 -->
 
 Explanation: The scores partly reflect familiarity with European history, so the test isn’t a valid measure of memory across cultures.
 
-**A1393.** C. The results do not support the hypothesis
+**A1458.** C. The results do not support the hypothesis
 <!-- id: vce-psych34-evaluating-and-communicating-research-5 -->
 
 Explanation: One study can support or fail to support a hypothesis, but it doesn’t prove anything. Changing the hypothesis afterwards would lack integrity.
 
-**A1394.** A. The claim goes well beyond what a small self-selected sample can show
+**A1459.** A. The claim goes well beyond what a small self-selected sample can show
 <!-- id: vce-psych34-evaluating-and-communicating-research-6 -->
 
 Explanation: People who volunteer may already expect to benefit, and 14 is a small sample. “Cure” is also much stronger than any result such a study could give.
 
-**A1395.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
+**A1460.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
 <!-- id: vce-psych34-evaluating-and-communicating-research-7 -->
 
 Explanation: Scientific writing is objective, concise and backed by data. It avoids emotion, exaggeration and claims of proof.
 
-**A1396.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
+**A1461.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
 <!-- id: vce-psych34-evaluating-and-communicating-research-8 -->
 
 Explanation: One person’s experience can’t rule out other explanations, such as less stress at the time. The others report data collected systematically.
 
-**A1397.** B. A tightly controlled laboratory experiment that used only university psychology students
+**A1462.** B. A tightly controlled laboratory experiment that used only university psychology students
 <!-- id: vce-psych34-evaluating-and-communicating-research-9 -->
 
 Explanation: Tight control means the independent variable probably caused the result (internal validity), but a narrow sample and an artificial setting limit how far it generalises (external validity).
 
-**A1398.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
+**A1463.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
 <!-- id: vce-psych34-evaluating-and-communicating-research-10 -->
 
 Explanation: Example: “sleep improved recall” is a conclusion, and “schools could start later” is a possible implication.
 
-**A1399.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
+**A1464.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
 <!-- id: vce-psych34-evaluating-and-communicating-research-11 -->
 
 Explanation: One reason is about honesty and one is about being able to check.
 
-**A1400.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
+**A1465.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
 <!-- id: vce-psych34-evaluating-and-communicating-research-12 -->
 
 Explanation: Any three developed criticisms and a judgement. Use the figures.
 
-**A1401.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
+**A1466.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
 <!-- id: vce-psych34-evaluating-and-communicating-research-13 -->
 
 Explanation: Name what is biased, the effect on the results and a fix.
 
-**A1402.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
+**A1467.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
 <!-- id: vce-psych34-evaluating-and-communicating-research-14 -->
 
 Explanation: Avoid “prove”. Say “in this sample” when the sample is limited.
 
-**A1403.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
+**A1468.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
 <!-- id: vce-psych34-evaluating-and-communicating-research-15 -->
 
 Explanation: Name features of the evidence. Don’t choose the study you agree with.
 
-**A1404.** C. Anxious students may be more likely to use the room, so the cause could run the other way
+**A1469.** C. Anxious students may be more likely to use the room, so the cause could run the other way
 <!-- id: vce-psych34-evaluating-and-communicating-research-c1 -->
 
 Explanation: Students chose whether to use the room, so the groups differed from the start. The association doesn’t show that the room caused the anxiety.
@@ -7470,59 +7795,59 @@ Explanation: Students chose whether to use the room, so the groups differed from
 
 #### Challenge set
 
-**A1405.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
+**A1470.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
 <!-- id: vce-psych34-challenge-1 -->
 
 Explanation: Name each element of classical conditioning and the type of reinforcement.
 
-**A1406.** B. Both the placebo effect and the experimenter effect
+**A1471.** B. Both the placebo effect and the experimenter effect
 <!-- id: vce-psych34-challenge-2 -->
 
 Explanation: Neither participants nor the researcher who interacts with them knows the condition, so expectations cannot bias either.
 
-**A1407.** A. Control order effects such as practice and fatigue
+**A1472.** A. Control order effects such as practice and fatigue
 <!-- id: vce-psych34-challenge-3 -->
 
 Explanation: Half the participants do the conditions in one order and half in the reverse order, so order effects are spread evenly.
 
-**A1408.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
+**A1473.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
 <!-- id: vce-psych34-challenge-4 -->
 
 Explanation: Explicit and implicit aspects of the same event depend on different brain regions.
 
-**A1409.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
+**A1474.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
 <!-- id: vce-psych34-challenge-5 -->
 
 Explanation: Give one specific effect for each type and state that both are impaired.
 
-**A1410.** A. Can affect many neurons at once and alter their responsiveness over a longer period
+**A1475.** A. Can affect many neurons at once and alter their responsiveness over a longer period
 <!-- id: vce-psych34-challenge-6 -->
 
 Explanation: Neuromodulators such as dopamine and serotonin spread more widely and change how neurons respond to other neurotransmitters.
 
-**A1411.** A. It is a convenience sample that may not represent the population of interest
+**A1476.** A. It is a convenience sample that may not represent the population of interest
 <!-- id: vce-psych34-challenge-7 -->
 
 Explanation: Gym users at one university may differ from the wider population (age, fitness, attitudes), limiting generalisation.
 
-**A1412.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
+**A1477.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
 <!-- id: vce-psych34-challenge-8 -->
 
 Explanation: The model focuses on the person–environment interaction, not the stressor alone.
 
-**A1413.** A. Beneficence
+**A1478.** A. Beneficence
 <!-- id: vce-psych34-challenge-9 -->
 
 Explanation: Beneficence is commitment to maximising benefits and minimising risks and harms. Non-maleficence is avoiding harm.
 
-**A1414.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
+**A1479.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
 <!-- id: vce-psych34-challenge-10 -->
 
 Explanation: Light during the shift promotes alertness; darkness during daytime sleep allows melatonin release. A consistent schedule also helps.
 
 ### Exam-style questions (mixed topics)
 
-**A1415.** Exam stress and a breathing study
+**A1480.** Exam stress and a breathing study
 <!-- id: vce-psych34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -7586,7 +7911,7 @@ Common mistake: Confusing random allocation with random sampling. Random samplin
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1416.** Late nights, memory and a nervous bell
+**A1481.** Late nights, memory and a nervous bell
 <!-- id: vce-psych34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -7643,7 +7968,7 @@ Common mistake: Naming the exam as the conditioned stimulus. The exam is the unc
 
 Topic: Classical conditioning (vce-psych34-classical-conditioning)
 
-**A1417.** A fear of dogs
+**A1482.** A fear of dogs
 <!-- id: vce-psych34-x3 -->
 *Multi-part question · 10 marks*
 
@@ -7692,7 +8017,7 @@ Common mistake: Describing flooding, where she would be exposed to the most fear
 
 Topic: Specific phobia: evidence-based interventions (vce-psych34-specific-phobia-evidence-based-interventions)
 
-**A1418.** Night shifts and sleep
+**A1483.** Night shifts and sleep
 <!-- id: vce-psych34-x4 -->
 *Multi-part question · 10 marks*
 
@@ -7741,7 +8066,7 @@ Common mistake: Naming a between-subjects design. The same nurses are tested twi
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1419.** Challenge: exam stress and sleep
+**A1484.** Challenge: exam stress and sleep
 <!-- id: vce-psych34-cx1 -->
 *Multi-part question · 10 marks*
 
@@ -7790,7 +8115,7 @@ Common mistake: Recommending exercise without explaining how it suits her situat
 
 Topic: Coping strategies and flexibility (vce-psych34-coping-strategies-and-flexibility)
 
-**A1420.** Challenge: testing a phobia treatment
+**A1485.** Challenge: testing a phobia treatment
 <!-- id: vce-psych34-cx2 -->
 *Multi-part question · 10 marks*
 
