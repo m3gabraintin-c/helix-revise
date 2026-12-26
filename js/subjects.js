@@ -3,7 +3,7 @@ import {
   subjects, subjById, hasMine, mySubjects, myIds, bank, subBySlug, examStubs, count, slugMarks, subjSlugs, subjBankQs, subjQs,
   subjMarks, OFF_COURSE, OFF_LABEL
 } from "./data.js";
-import { noteBody, getNote } from "./content.js";
+import { noteBody, getNote, GLOSSARY_SIDS } from "./content.js";
 import { esc, app, ratio, bar } from "./helpers.js";
 import { typeset } from "./maths.js";
 import { progress, elog, elFilter } from "./progress.js";
@@ -75,6 +75,7 @@ function subjectView(id) {
         <p class="muted" style="max-width:42rem">${tot.toLocaleString("en-AU")} self-marking questions across ${topics.length} topics. Your best score for each subtopic is saved on this device.</p>
         <a class="link" href="#custom">Build your own mixed quiz →</a>
         <a class="link" href="#stats-${sj.id}">Your stats for the last 7 and 30 days →</a>
+        ${GLOSSARY_SIDS.has(sj.id) ? `<a class="link" href="#cards-${sj.id}">Flashcards for the key terms →</a>` : ""}
         ${xs.length ? `<button class="link" id="toXs" style="align-self:flex-start">Exam-style questions and test (${xs.length} long questions) ↓</button>` : ""}
         ${nLog ? `<a class="link" href="#errors" id="toLog">${nLog} ${nLog === 1 ? "item" : "items"} to review in your error log →</a>` : ""}
       </div>

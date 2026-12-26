@@ -299,6 +299,13 @@ textarea.ans:focus { border-color: var(--ink); box-shadow: 0 0 0 3px color-mix(i
 .model b { display: block; margin-bottom: 4px; }
 .verdict { font-size: 0.875rem; font-weight: 600; }
 .verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+.fcard { min-height: 17rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; }
+.fcard .eyebrow { margin: 0; }
+.fterm { font-family: var(--font-display); font-size: clamp(1.6rem, 6vw, 2.25rem); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; overflow-wrap: anywhere; }
+.fdef { max-width: 34rem; padding-top: 16px; border-top: 1px solid var(--line-soft); animation: fdef .25s var(--ease); }
+.fbtns { justify-content: center; margin-top: 4px; scroll-margin-bottom: 100px; } /* clear of the phone tab bar */
+@media (max-width: 640px) { .fcard { min-height: 13rem; } }
+@keyframes fdef { from { opacity: 0; transform: translateY(6px); } }
 .result { text-align: center; padding: 24px; border-radius: var(--r-lg); display: flex; flex-direction: column; gap: 20px; align-items: center; }
 .result .big { color: var(--ink); font-family: var(--font-display); font-size: 3.75rem; font-weight: 800; font-variation-settings: "SOFT" 100, "opsz" 96; font-variant-numeric: tabular-nums; line-height: 1; }
 .eyebrow { font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }

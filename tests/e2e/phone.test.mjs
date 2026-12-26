@@ -131,7 +131,7 @@ for (const [label, engine, device] of PHONES) {
       await go("search?q=probability", "search"); 
       await go(`print=${IDS.join(".")}`, "print view"); await go("settings", "settings");
       await page.locator("#tabmorebtn").tap(); await check("More menu"); await page.keyboard.press("Escape");
-      for (const h of ["topics", "custom", "exam", "exam-mode", "dashboard", "errors", "mistakes", "mastery", "stats-methods", "about", "privacy", "test-methods", `share=${IDS.slice(0, 5).join(".")}`]) await go(h, "#" + h);
+      for (const h of ["topics", "custom", "exam", "exam-mode", "dashboard", "errors", "mistakes", "mastery", "stats-methods", "cards-chem", "about", "privacy", "test-methods", `share=${IDS.slice(0, 5).join(".")}`]) await go(h, "#" + h);
       for (const [sid] of CAT.S) await go("s-" + sid, "#s-" + sid);
     } catch (e) { bad.push(`${at}: ${e.message.split("\n").slice(0, 3).join(" ")}`); }
     await browser.close();

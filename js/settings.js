@@ -4,6 +4,7 @@ import { flushMis } from "./mistakes.js";
 import { esc, app } from "./helpers.js";
 import { setRestoring, today } from "./progress.js";
 import { flushAct } from "./activity.js";
+import { GLOSSARY_SIDS } from "./content.js";
 import { GOAL_KEY, getGoal } from "./home.js";
 import { groups, byArea, areaSplit } from "./subjects.js";
 import { subjShort } from "./format.js";
@@ -57,7 +58,9 @@ function settingsView() {
     if (!navigator.serviceWorker.controller) { msg.textContent = "Offline use is not ready yet. Reload the page once, then try again."; return; }
     offBtn.disabled = true; msg.textContent = `Saved 0 of ${n} subjects`;
     for (const sj of subjects) {
-      try { const r = await fetch(`data/${sj.id}.json`); if (!r.ok) throw 0; await r.arrayBuffer(); saved++; } catch { failed++; }
+      try { const r = await fetch(`data/${sj.id}.json`); if (!r.ok) throw 0; await r.arrayBuffer();
+        if (GLOSSARY_SIDS.has(sj.id)) await fetch(`content/glossary/${sj.id}.json`).then(x => x.arrayBuffer()); // for the flashcards
+        saved++; } catch { failed++; }
       if (!msg.isConnected) return;
       msg.textContent = `Saved ${saved} of ${n} subjects`;
     }
@@ -124,6 +127,14 @@ const BK_MERGE = {
   "helix-mastery-v1": (c, i) => Array.isArray(c.snaps) && Array.isArray(i.snaps)
     ? { ...c, snaps: bkUnion(c.snaps, i.snaps, x => x[0]).sort((x, y) => (x[0] < y[0] ? -1 : 1)).slice(-180) } : null,
   "helix-exams-v1": (c, i) => ({ ...i, ...c }),
+  "helix-cards-v1": (c, i) => { // { subject: { term: [[time, knew], …] } }: join each card's answers, then keep those since its latest miss
+    const out = {}, list = x => (Array.isArray(x) ? x : []);
+    for (const s of new Set([...Object.keys(i), ...Object.keys(c)])) { out[s] = {};
+      for (const t of new Set([...Object.keys(i[s] || {}), ...Object.keys(c[s] || {})])) {
+        const h = bkUnion(list((c[s] || {})[t]), list((i[s] || {})[t]), JSON.stringify).sort((x, y) => x[0] - y[0]), miss = h.map(x => x[1]).lastIndexOf(0);
+        out[s][t] = miss > 0 ? h.slice(miss) : h; } }
+    return out;
+  },
   "helix-subjects-v1": (c, i) => Array.isArray(c) && Array.isArray(i) ? [...new Set([...c, ...i])] : null,
 };
 const backupMerge = (cur, inc) => {

@@ -13,6 +13,8 @@ const loadContent = (kind, sid) => contentCache[kind + "/" + sid] || (contentCac
 const sidOf = q => q.subject || (slugOfQ[q.id] && subBySlug[slugOfQ[q.id]].subject);
 const issueLink = what => `<a class="link" href="${REPO}/issues/new?title=${encodeURIComponent("Mistake in " + what)}">report a mistake</a>`;
 const aiNote = what => `AI-written. Check it against your notes; ${issueLink(what)}.`;
+// Subjects with a glossary, so the subject page can link to its flashcards without a fetch. tests/flashcards.test.mjs checks it.
+const GLOSSARY_SIDS = new Set(["chem", "general", "methods", "physics", "specialist", "vce-bio12", "vce-bio34", "vce-chem12", "vce-methods12", "vce-physics12", "vce-psych12", "vce-psych34", "vce-spec12"]);
 const hintMap = {}; // "<question id>#<part>" -> hint text, filled as each subject's hints load
 
 /* <report-link> */
@@ -92,4 +94,4 @@ const noteBody = (n, slug) => { const ex = n.example;
       <p class="xs muted">AI-written summary. Check it against your notes; ${issueLink("60-second refresher: " + subBySlug[slug].name)}.</p>`; };
 const getNote = async slug => { const d = await loadContent("notes", subBySlug[slug].subject); return d && d[slug] && d[slug].points ? d[slug] : null; };
 
-export { REPO, reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote };
+export { REPO, GLOSSARY_SIDS, reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote };

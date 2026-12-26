@@ -180,6 +180,10 @@ const SHORTCUTS = [
   ["Multi-part questions", [
     [["N"], "Show the next step of a worked solution"],
     [["R"], "Show the full worked solution"]]],
+  ["Flashcards", [
+    [["Space"], "Show the definition (Enter and R work too)"],
+    [["G"], "Mark it as known"],
+    [["M"], "Mark it as not known"]]],
   ["Any quiz", [
     [["Enter"], "Go to the next question, or see your results after the last one"]]],
 ];
