@@ -1,0 +1,902 @@
+[
+ {
+  "slug": "physics-1-4",
+  "q": {
+   "id": "physics-1-4-m1",
+   "type": "multi",
+   "title": "A probe falling towards Mars",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph shows the gravitational field strength \\(g\\) of Mars against distance \\(r\\) from the centre of Mars. The surface is at \\(r = 3.4 \\times 10^6\\) m. Ignore the atmosphere.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 245\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M55.6 209 L55.6 26\"/><path class=\"gr\" d=\"M81.2 209 L81.2 26\"/><path class=\"gr\" d=\"M106.8 209 L106.8 26\"/><path class=\"gr\" d=\"M132.4 209 L132.4 26\"/><path class=\"gr\" d=\"M158 209 L158 26\"/><path class=\"gr\" d=\"M183.6 209 L183.6 26\"/><path class=\"gr\" d=\"M209.2 209 L209.2 26\"/><path class=\"gr\" d=\"M234.8 209 L234.8 26\"/><path class=\"gr\" d=\"M260.4 209 L260.4 26\"/><path class=\"gr\" d=\"M286 209 L286 26\"/><path class=\"gr\" d=\"M30 186.1 L286 186.1\"/><path class=\"gr\" d=\"M30 163.2 L286 163.2\"/><path class=\"gr\" d=\"M30 140.4 L286 140.4\"/><path class=\"gr\" d=\"M30 117.5 L286 117.5\"/><path class=\"gr\" d=\"M30 94.6 L286 94.6\"/><path class=\"gr\" d=\"M30 71.8 L286 71.8\"/><path class=\"gr\" d=\"M30 48.9 L286 48.9\"/><path class=\"gr\" d=\"M30 26 L286 26\"/><path class=\"ax\" d=\"M30 209 L286 209\"/><path class=\"ax\" d=\"M30 209 L30 26\"/><path class=\"ax\" d=\"M30 209 L30 213\"/><text x=\"30\" y=\"226\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M81.2 209 L81.2 213\"/><text x=\"81.2\" y=\"226\" text-anchor=\"middle\">4</text><path class=\"ax\" d=\"M132.4 209 L132.4 213\"/><text x=\"132.4\" y=\"226\" text-anchor=\"middle\">5</text><path class=\"ax\" d=\"M183.6 209 L183.6 213\"/><text x=\"183.6\" y=\"226\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M234.8 209 L234.8 213\"/><text x=\"234.8\" y=\"226\" text-anchor=\"middle\">7</text><path class=\"ax\" d=\"M286 209 L286 213\"/><text x=\"286\" y=\"226\" text-anchor=\"middle\">8</text><path class=\"ax\" d=\"M26 209 L30 209\"/><text x=\"23\" y=\"214\" text-anchor=\"end\">0</text><path class=\"ax\" d=\"M26 163.2 L30 163.2\"/><text x=\"23\" y=\"168.2\" text-anchor=\"end\">1</text><path class=\"ax\" d=\"M26 117.5 L30 117.5\"/><text x=\"23\" y=\"122.5\" text-anchor=\"end\">2</text><path class=\"ax\" d=\"M26 71.8 L30 71.8\"/><text x=\"23\" y=\"76.8\" text-anchor=\"end\">3</text><path class=\"ax\" d=\"M26 26 L30 26\"/><text x=\"23\" y=\"31\" text-anchor=\"end\">4</text><text x=\"158\" y=\"241\" text-anchor=\"middle\">r (× 10⁶ m)</text><text x=\"2\" y=\"12\">g (N kg⁻¹)</text><path class=\"cv\" d=\"M50.5 39.6 L53.1 44.6 L55.7 49.4 L58.3 53.9 L60.9 58.3 L63.6 62.5 L66.2 66.5 L68.8 70.3 L71.4 74 L74 77.6 L76.6 81 L79.3 84.3 L81.9 87.4 L84.5 90.5 L87.1 93.4 L89.7 96.2 L92.4 98.9 L95 101.6 L97.6 104.1 L100.2 106.5 L102.8 108.9 L105.4 111.1 L108.1 113.3 L110.7 115.5 L113.3 117.5 L115.9 119.5 L118.5 121.4 L121.1 123.3 L123.8 125.1 L126.4 126.9 L129 128.5 L131.6 130.2 L134.2 131.8 L136.8 133.3 L139.5 134.8 L142.1 136.3 L144.7 137.7 L147.3 139.1 L149.9 140.4 L152.5 141.7 L155.2 142.9 L157.8 144.2 L160.4 145.4 L163 146.5 L165.6 147.6 L168.2 148.7 L170.9 149.8 L173.5 150.8 L176.1 151.8 L178.7 152.8 L181.3 153.8 L183.9 154.7 L186.6 155.6 L189.2 156.5 L191.8 157.4 L194.4 158.2 L197 159.1 L199.6 159.9 L202.3 160.7 L204.9 161.4 L207.5 162.2 L210.1 162.9 L212.7 163.6 L215.3 164.3 L218 165 L220.6 165.7 L223.2 166.3 L225.8 167 L228.4 167.6 L231 168.2 L233.7 168.8 L236.3 169.4 L238.9 169.9 L241.5 170.5 L244.1 171 L246.7 171.6 L249.4 172.1 L252 172.6 L254.6 173.1 L257.2 173.6 L259.8 174.1 L262.4 174.6 L265.1 175 L267.7 175.5 L270.3 175.9 L272.9 176.4 L275.5 176.8 L278.1 177.2 L280.8 177.6 L283.4 178 L286 178.4\"/><path class=\"ds\" d=\"M50.5 209 L50.5 39.6\"/><circle class=\"pt\" cx=\"50.5\" cy=\"39.6\" r=\"3.5\"/><text class=\"hl\" x=\"58.5\" y=\"38.6\">surface</text></svg>",
+      "alt": "Graph of gravitational field strength g, from 0 to 4 newtons per kilogram, against distance r from the centre of Mars, from 3 to 8 million metres. The curve starts at about (3.4, 3.7) at the surface and falls through (4, 2.7), (5, 1.7), (6, 1.2), (7, 0.9) and (8, 0.7). Grid squares are 0.5 million metres wide and 0.5 newtons per kilogram high."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "What physical quantity does the area under the graph between two distances represent?",
+     "marks": 1,
+     "answer": "The change in gravitational potential energy per kilogram (J kg⁻¹) between those distances.",
+     "steps": [
+      {
+       "working": "The area is field strength × distance, \\(\\text{N kg}^{-1} \\times \\text{m} = \\text{J kg}^{-1}\\), which is the change in gravitational potential energy for each kilogram.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out 'per kilogram'. The area under a force–distance graph is an energy; the area under a field–distance graph is an energy per kilogram.",
+     "topic": "physics-1-4"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Use the graph to estimate the size of this area between \\(r = 3.4 \\times 10^6\\) m and \\(r = 6.8 \\times 10^6\\) m.",
+     "marks": 2,
+     "answer": "About \\(6.3 \\times 10^6\\) J kg⁻¹ (accept 5.8 to \\(6.8 \\times 10^6\\))",
+     "steps": [
+      {
+       "working": "One grid square represents \\(0.5 \\times 0.5 \\times 10^6 = 2.5 \\times 10^5\\) J kg⁻¹.",
+       "marks": 1
+      },
+      {
+       "working": "There are about 25 squares under the curve between these distances, so the area is about \\(25 \\times 2.5 \\times 10^5 = 6.3 \\times 10^6\\) J kg⁻¹.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Forgetting that the distance axis is in \\(10^6\\) m, which gives an answer a million times too small.",
+     "topic": "physics-1-4"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "A 900 kg probe falls from rest at \\(r = 6.8 \\times 10^6\\) m to the surface. Use your answer to part b to find the kinetic energy it gains.",
+     "marks": 1,
+     "answer": "\\(5.7 \\times 10^9\\) J",
+     "steps": [
+      {
+       "working": "\\(\\Delta E_k = m \\times \\text{area} = 900 \\times 6.3 \\times 10^6 = 5.7 \\times 10^9\\) J",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(mg\\Delta h\\) with \\(g = 3.7\\). The field strength changes a lot over this distance, so the area is needed.",
+     "topic": "physics-1-4"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the speed of the probe when it reaches the surface.",
+     "marks": 2,
+     "answer": "\\(3.5 \\times 10^3\\) m s⁻¹",
+     "steps": [
+      {
+       "working": "\\(\\frac{1}{2}mv^2 = 5.7 \\times 10^9\\), so \\(v = \\sqrt{\\frac{2 \\times 5.7 \\times 10^9}{900}}\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(v = 3.5 \\times 10^3\\) m s⁻¹ (\\(3.6 \\times 10^3\\) is also accepted, as the area is an estimate).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(v^2 = 2gh\\) with the surface value of \\(g\\), which overestimates the speed because the field is weaker higher up.",
+     "topic": "physics-1-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "data"
+   ],
+   6,
+   8.0
+  ],
+  "verify": [
+   {
+    "expr": "Heaviside(1e5-Abs(4.28e13*(1/3.4e6-1/6.8e6)-25*2.5e5))",
+    "equals": "1"
+   },
+   {
+    "expr": "Heaviside(5e7-Abs(900*6.3e6-5.7e9))",
+    "equals": "1"
+   },
+   {
+    "expr": "Heaviside(20-Abs(sqrt(2*5.7e9/900)-3.55e3))",
+    "equals": "1"
+   }
+  ]
+ },
+ {
+  "slug": "physics-2-1",
+  "q": {
+   "id": "physics-2-1-m1",
+   "type": "multi",
+   "title": "An electron between charged plates",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "An electron travels to the right at \\(v = 2.0 \\times 10^7\\) m s⁻¹ and enters the region midway between two parallel charged plates, as shown. The field between the plates is uniform. Ignore gravity. Take \\(e = 1.6 \\times 10^{-19}\\) C and \\(m_e = 9.1 \\times 10^{-31}\\) kg.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 205\" aria-hidden=\"true\" focusable=\"false\"><rect class=\"pf\" x=\"40\" y=\"42\" width=\"210\" height=\"8\"/><rect class=\"pf\" x=\"40\" y=\"134\" width=\"210\" height=\"8\"/><text x=\"145\" y=\"36\" text-anchor=\"middle\">+ 200 V</text><text x=\"145\" y=\"160\" text-anchor=\"middle\">0 V</text><circle class=\"pt\" cx=\"20\" cy=\"92\" r=\"5\"/><path class=\"ln\" d=\"M27 92 L76.4 92\"/><path class=\"pt\" d=\"M82 92 L74.7 88.7 L74.7 95.3z\"/><text x=\"20\" y=\"79\" text-anchor=\"middle\">e⁻</text><text class=\"v\" x=\"88\" y=\"97\">v</text><path class=\"ln\" d=\"M274 80 L274 56.6\"/><path class=\"pt\" d=\"M274 51 L270.7 58.3 L277.3 58.3z\"/><path class=\"ln\" d=\"M274 102 L274 127.4\"/><path class=\"pt\" d=\"M274 133 L277.3 125.7 L270.7 125.7z\"/><text x=\"274\" y=\"97\" text-anchor=\"middle\">2.0 cm</text><path class=\"ln\" d=\"M113 181 L46.6 181\"/><path class=\"pt\" d=\"M41 181 L48.3 184.3 L48.3 177.7z\"/><path class=\"ln\" d=\"M177 181 L243.4 181\"/><path class=\"pt\" d=\"M249 181 L241.7 177.7 L241.7 184.3z\"/><text x=\"145\" y=\"186\" text-anchor=\"middle\">5.0 cm</text></svg>",
+      "alt": "Two horizontal parallel plates, 5.0 cm long and 2.0 cm apart. The top plate is at +200 V and the bottom plate is at 0 V. An electron on the left moves horizontally to the right, midway between the plates."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the magnitude and direction of the electric field between the plates.",
+     "marks": 2,
+     "answer": "\\(1.0 \\times 10^4\\) V m⁻¹, down the page",
+     "steps": [
+      {
+       "working": "\\(E = \\frac{V}{d} = \\frac{200}{0.020} = 1.0 \\times 10^4\\) V m⁻¹",
+       "marks": 1
+      },
+      {
+       "working": "The field points from the positive plate to the 0 V plate, which is down the page.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the plate length, 5.0 cm, for \\(d\\). The separation of the plates is 2.0 cm.",
+     "topic": "physics-2-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the magnitude and direction of the electric force on the electron.",
+     "marks": 2,
+     "answer": "\\(1.6 \\times 10^{-15}\\) N, up the page",
+     "steps": [
+      {
+       "working": "\\(F = qE = 1.6 \\times 10^{-19} \\times 1.0 \\times 10^4 = 1.6 \\times 10^{-15}\\) N",
+       "marks": 1
+      },
+      {
+       "working": "The electron is negative, so the force is opposite to the field: up the page.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving the direction of the field. The force on a negative charge is opposite to the field.",
+     "topic": "physics-2-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Show that the electron is between the plates for \\(2.5 \\times 10^{-9}\\) s.",
+     "marks": 1,
+     "answer": "\\(t = \\frac{0.050}{2.0 \\times 10^7} = 2.5 \\times 10^{-9}\\) s",
+     "steps": [
+      {
+       "working": "There's no horizontal force, so the horizontal speed is constant and \\(t = \\frac{0.050}{2.0 \\times 10^7} = 2.5 \\times 10^{-9}\\) s.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the acceleration to find the time along the plates. The acceleration is vertical only.",
+     "topic": "physics-3-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Does the electron leave the plates without hitting one? Support your answer with a calculation.",
+     "marks": 3,
+     "answer": "Yes. It moves 5.5 mm towards the top plate, which is less than the 10 mm available.",
+     "steps": [
+      {
+       "working": "\\(a = \\frac{F}{m} = \\frac{1.6 \\times 10^{-15}}{9.1 \\times 10^{-31}} = 1.76 \\times 10^{15}\\) m s⁻²",
+       "marks": 1
+      },
+      {
+       "working": "\\(s = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 1.76 \\times 10^{15} \\times (2.5 \\times 10^{-9})^2 = 5.5 \\times 10^{-3}\\) m",
+       "marks": 1
+      },
+      {
+       "working": "It starts midway, 10 mm from each plate, and moves only 5.5 mm, so it leaves without hitting a plate.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Comparing 5.5 mm with 20 mm. The electron starts midway, so it only has 10 mm to the nearest plate.",
+     "topic": "physics-2-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   8,
+   11.0
+  ],
+  "verify": [
+   {
+    "expr": "200/Rational(2,100)",
+    "equals": "10000"
+   },
+   {
+    "expr": "Rational(5,100)/20000000",
+    "equals": "Rational(25,10**10)"
+   },
+   {
+    "expr": "Heaviside(1e-5-Abs(1.6e-15/9.1e-31*(2.5e-9)**2/2-5.5e-3))",
+    "equals": "1"
+   }
+  ]
+ },
+ {
+  "slug": "physics-2-3",
+  "q": {
+   "id": "physics-2-3-m1",
+   "type": "multi",
+   "title": "The coil of a simple motor",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The diagram shows the coil of a simple DC motor from above. The coil has 50 turns and lies flat in a uniform magnetic field of 0.25 T, shown by the dashed arrows. Sides JK and LM are 6.0 cm long, and side KL is 4.0 cm long. The solid arrowheads show the direction of the 2.0 A current.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 190\" aria-hidden=\"true\" focusable=\"false\"><rect class=\"nd\" x=\"8\" y=\"30\" width=\"48\" height=\"110\"/><rect class=\"nd\" x=\"244\" y=\"30\" width=\"48\" height=\"110\"/><text x=\"32\" y=\"91\" text-anchor=\"middle\">N</text><text x=\"268\" y=\"91\" text-anchor=\"middle\">S</text><path class=\"ds\" d=\"M62 20 L232.4 20\"/><path class=\"pt\" d=\"M238 20 L230.7 16.7 L230.7 23.3z\"/><path class=\"ds\" d=\"M62 85 L232.4 85\"/><path class=\"pt\" d=\"M238 85 L230.7 81.7 L230.7 88.3z\"/><path class=\"ds\" d=\"M62 150 L232.4 150\"/><path class=\"pt\" d=\"M238 150 L230.7 146.7 L230.7 153.3z\"/><path class=\"cv\" d=\"M105 130 L105 40 L195 40 L195 130 L158 130\"/><path class=\"cv\" d=\"M105 130 L142 130\"/><path class=\"cv\" d=\"M142 130 L142 164\"/><path class=\"cv\" d=\"M158 130 L158 164\"/><path class=\"pt\" d=\"M105 72 L100.1 83 L109.9 83z\"/><path class=\"pt\" d=\"M195 108 L199.9 97 L190.1 97z\"/><path class=\"pt\" d=\"M158 40 L147 35.1 L147 44.9z\"/><text class=\"hl\" x=\"95\" y=\"144\" text-anchor=\"middle\">J</text><text class=\"hl\" x=\"95\" y=\"37\" text-anchor=\"middle\">K</text><text class=\"hl\" x=\"205\" y=\"37\" text-anchor=\"middle\">L</text><text class=\"hl\" x=\"205\" y=\"144\" text-anchor=\"middle\">M</text><text x=\"150\" y=\"182\" text-anchor=\"middle\">I = 2.0 A</text><text class=\"v hl\" x=\"82\" y=\"79\" text-anchor=\"middle\">B</text></svg>",
+      "alt": "A rectangular coil seen from above, lying flat between a north pole on the left and a south pole on the right. Dashed field arrows run left to right. Current goes up the page along the left side from J to K, left to right along the top side from K to L, and down the page along the right side from L to M."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the magnitude of the magnetic force on side JK.",
+     "marks": 2,
+     "answer": "1.5 N",
+     "steps": [
+      {
+       "working": "JK is perpendicular to the field, so \\(F = nBIl\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(F = 50 \\times 0.25 \\times 2.0 \\times 0.060 = 1.5\\) N",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out the 50 turns, which gives 0.030 N. Each turn carries the current and feels a force.",
+     "topic": "physics-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "State the direction of the force on side JK.",
+     "marks": 1,
+     "answer": "Into the page",
+     "steps": [
+      {
+       "working": "The current is up the page and the field is to the right. By the right-hand rule the force is into the page.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the field to point from S to N. Outside a magnet the field points from north to south, so it is to the right here.",
+     "topic": "physics-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Explain why there is no magnetic force on side KL in this position.",
+     "marks": 1,
+     "answer": "The current in KL is parallel to the magnetic field, so the force is zero.",
+     "steps": [
+      {
+       "working": "The current in KL runs to the right, along the field. There is a force only when the current has a component perpendicular to the field.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying that the forces on KL cancel. There is no force on it at all in this position.",
+     "topic": "physics-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Explain the role of a split-ring commutator in keeping this coil turning in the same direction.",
+     "marks": 2,
+     "answer": "It reverses the current in the coil every half turn, so the turning effect stays in the same direction.",
+     "steps": [
+      {
+       "working": "The commutator reverses the direction of the current in the coil every half turn, as the plane of the coil passes the position perpendicular to the field.",
+       "marks": 1
+      },
+      {
+       "working": "This means that the side nearest the north pole is always pushed the same way, so the torque keeps the same direction of rotation.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying it keeps the current constant. The current in the coil must reverse, or the coil would swing back and forth.",
+     "topic": "physics-2-3"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "concept"
+   ],
+   6,
+   8.0
+  ],
+  "verify": [
+   {
+    "expr": "50*Rational(1,4)*2*Rational(6,100)",
+    "equals": "Rational(3,2)"
+   }
+  ]
+ },
+ {
+  "slug": "physics-3-1",
+  "q": {
+   "id": "physics-3-1-m1",
+   "type": "multi",
+   "title": "Two blocks joined over a pulley",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "A 4.0 kg block on a smooth ramp is joined by a light string to a 3.0 kg block that hangs freely, as shown. The pulley is light and has no friction. The blocks are released from rest. Take \\(g = 9.8\\) m s⁻².",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 205\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M10 180 L200 70.3 L200 180z\"/><path class=\"nd\" d=\"M79.3 140 L119.1 117 L103.1 89.3 L63.3 112.3z\"/><text x=\"91.2\" y=\"119.6\" text-anchor=\"middle\">4.0 kg</text><circle class=\"nd\" cx=\"223.7\" cy=\"47.4\" r=\"8\"/><circle class=\"pt\" cx=\"223.7\" cy=\"47.4\" r=\"1.5\"/><path class=\"ln\" d=\"M200 70.3 L223.7 47.4\"/><path class=\"ln\" d=\"M111.1 103.1 L219.7 40.4\"/><path class=\"ln\" d=\"M231.7 47.4 L231.7 109.4\"/><rect class=\"nd\" x=\"209.7\" y=\"109.4\" width=\"44\" height=\"32\"/><text x=\"231.7\" y=\"130.4\" text-anchor=\"middle\">3.0 kg</text><path class=\"ln\" d=\"M44 180 L44 178.5 L43.9 177 L43.7 175.6 L43.5 174.1 L43.2 172.6 L42.8 171.2 L42.4 169.8 L41.9 168.4 L41.4 167 L40.8 165.6 L40.2 164.3 L39.4 163\"/><text x=\"52\" y=\"173\">30°</text></svg>",
+      "alt": "A ramp rising to the right at 30 degrees to the horizontal. A 4.0 kg block rests on the ramp. A string runs from it, parallel to the ramp, over a pulley at the top, and down to a 3.0 kg block that hangs freely on the other side."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Show that the component of the 4.0 kg block's weight along the ramp is 19.6 N.",
+     "marks": 1,
+     "answer": "\\(mg\\sin 30^\\circ = 4.0 \\times 9.8 \\times 0.5 = 19.6\\) N",
+     "steps": [
+      {
+       "working": "\\(mg\\sin\\theta = 4.0 \\times 9.8 \\times \\sin 30^\\circ = 19.6\\) N",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(\\cos 30^\\circ\\), which gives the component perpendicular to the ramp.",
+     "topic": "physics-3-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the size of the blocks' acceleration, and state which way the 4.0 kg block moves.",
+     "marks": 2,
+     "answer": "1.4 m s⁻², up the ramp",
+     "steps": [
+      {
+       "working": "The hanging block's weight is \\(3.0 \\times 9.8 = 29.4\\) N, which is greater than 19.6 N, so the 4.0 kg block moves up the ramp. The net force on the system is \\(29.4 - 19.6 = 9.8\\) N.",
+       "marks": 1
+      },
+      {
+       "working": "\\(a = \\frac{9.8}{4.0 + 3.0} = 1.4\\) m s⁻²",
+       "marks": 1
+      }
+     ],
+     "mistake": "Dividing by only one mass. The net force accelerates both blocks, so use 7.0 kg.",
+     "topic": "physics-3-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the tension in the string while the blocks accelerate.",
+     "marks": 2,
+     "answer": "25.2 N",
+     "steps": [
+      {
+       "working": "For the hanging block, \\(mg - T = ma\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(T = 3.0(9.8 - 1.4) = 25.2\\) N",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the tension to equal the hanging block's weight, 29.4 N. That would only be true with no acceleration.",
+     "topic": "physics-3-1"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The hanging block is replaced so that the 4.0 kg block, once moving, travels along the ramp at constant velocity. Find the mass of the new block.",
+     "marks": 1,
+     "answer": "2.0 kg",
+     "steps": [
+      {
+       "working": "At constant velocity the net force is zero, so \\(m \\times 9.8 = 19.6\\) and \\(m = 2.0\\) kg.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using 4.0 kg. Only the component of the weight along the ramp has to be balanced.",
+     "topic": "physics-3-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   6,
+   8.0
+  ],
+  "verify": [
+   {
+    "expr": "4*9.8*sin(pi/6)",
+    "equals": "19.6"
+   },
+   {
+    "expr": "Heaviside(1e-9-Abs((3*9.8-19.6)/7-1.4))",
+    "equals": "1"
+   },
+   {
+    "expr": "Heaviside(1e-9-Abs(3*(9.8-1.4)-25.2))",
+    "equals": "1"
+   },
+   {
+    "expr": "Heaviside(1e-9-Abs(19.6/9.8-2))",
+    "equals": "1"
+   }
+  ]
+ },
+ {
+  "slug": "physics-3-4",
+  "q": {
+   "id": "physics-3-4-m1",
+   "type": "multi",
+   "title": "The force on a tennis ball",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "A 0.060 kg tennis ball travels at 15 m s⁻¹ towards a racquet and is hit straight back the way it came. The graph shows the size of the force on the ball while it touches the racquet.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 225\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M75.1 189 L75.1 26\"/><path class=\"gr\" d=\"M110.3 189 L110.3 26\"/><path class=\"gr\" d=\"M145.4 189 L145.4 26\"/><path class=\"gr\" d=\"M180.6 189 L180.6 26\"/><path class=\"gr\" d=\"M215.7 189 L215.7 26\"/><path class=\"gr\" d=\"M250.9 189 L250.9 26\"/><path class=\"gr\" d=\"M286 189 L286 26\"/><path class=\"gr\" d=\"M40 165.7 L286 165.7\"/><path class=\"gr\" d=\"M40 142.4 L286 142.4\"/><path class=\"gr\" d=\"M40 119.1 L286 119.1\"/><path class=\"gr\" d=\"M40 95.9 L286 95.9\"/><path class=\"gr\" d=\"M40 72.6 L286 72.6\"/><path class=\"gr\" d=\"M40 49.3 L286 49.3\"/><path class=\"gr\" d=\"M40 26 L286 26\"/><path class=\"ax\" d=\"M40 189 L286 189\"/><path class=\"ax\" d=\"M40 189 L40 26\"/><path class=\"ax\" d=\"M40 189 L40 193\"/><text x=\"40\" y=\"206\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M75.1 189 L75.1 193\"/><text x=\"75.1\" y=\"206\" text-anchor=\"middle\">1</text><path class=\"ax\" d=\"M110.3 189 L110.3 193\"/><text x=\"110.3\" y=\"206\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M145.4 189 L145.4 193\"/><text x=\"145.4\" y=\"206\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M180.6 189 L180.6 193\"/><text x=\"180.6\" y=\"206\" text-anchor=\"middle\">4</text><path class=\"ax\" d=\"M215.7 189 L215.7 193\"/><text x=\"215.7\" y=\"206\" text-anchor=\"middle\">5</text><path class=\"ax\" d=\"M250.9 189 L250.9 193\"/><text x=\"250.9\" y=\"206\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M286 189 L286 193\"/><text x=\"286\" y=\"206\" text-anchor=\"middle\">7</text><path class=\"ax\" d=\"M36 189 L40 189\"/><text x=\"33\" y=\"194\" text-anchor=\"end\">0</text><path class=\"ax\" d=\"M36 142.4 L40 142.4\"/><text x=\"33\" y=\"147.4\" text-anchor=\"end\">200</text><path class=\"ax\" d=\"M36 95.9 L40 95.9\"/><text x=\"33\" y=\"100.9\" text-anchor=\"end\">400</text><path class=\"ax\" d=\"M36 49.3 L40 49.3\"/><text x=\"33\" y=\"54.3\" text-anchor=\"end\">600</text><text x=\"163\" y=\"221\" text-anchor=\"middle\">t (ms)</text><text x=\"2\" y=\"12\">F (N)</text><path class=\"cv\" d=\"M40 189 L110.3 49.3 L180.6 49.3 L250.9 189\"/></svg>",
+      "alt": "Graph of force F in newtons against time t in milliseconds, made of three straight segments: from (0, 0) up to (2, 600), level to (4, 600), then down to (6, 0)."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Use the graph to find the impulse on the ball.",
+     "marks": 2,
+     "answer": "2.4 N s",
+     "steps": [
+      {
+       "working": "The impulse is the area under the graph, a trapezium: \\(\\frac{1}{2}(6 + 2) \\times 10^{-3} \\times 600\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(= 2.4\\) N s",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving the time in milliseconds, which gives 2400.",
+     "topic": "physics-3-4"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the speed of the ball as it leaves the racquet.",
+     "marks": 2,
+     "answer": "25 m s⁻¹",
+     "steps": [
+      {
+       "working": "\\(\\Delta v = \\frac{I}{m} = \\frac{2.4}{0.060} = 40\\) m s⁻¹, in the direction of the force.",
+       "marks": 1
+      },
+      {
+       "working": "The ball starts at 15 m s⁻¹ in the opposite direction, so it leaves at \\(40 - 15 = 25\\) m s⁻¹.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding 15 to 40 to get 55 m s⁻¹. The ball reverses, so 15 m s⁻¹ of the change is used to stop it.",
+     "topic": "physics-3-4"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the average force on the ball during the contact.",
+     "marks": 1,
+     "answer": "400 N",
+     "steps": [
+      {
+       "working": "\\(F_{av} = \\frac{I}{\\Delta t} = \\frac{2.4}{6.0 \\times 10^{-3}} = 400\\) N",
+       "marks": 1
+      }
+     ],
+     "mistake": "Averaging 0 and 600 to get 300 N. The force stays at 600 N for a third of the time, so the average is higher.",
+     "topic": "physics-3-4"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the work done on the ball by the racquet.",
+     "marks": 2,
+     "answer": "12 J",
+     "steps": [
+      {
+       "working": "\\(W = \\Delta E_k = \\frac{1}{2}m(v^2 - u^2)\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= \\frac{1}{2} \\times 0.060 \\times (25^2 - 15^2) = 12\\) J",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(\\frac{1}{2}m(\\Delta v)^2\\) with \\(\\Delta v = 40\\), which gives 48 J. Find each kinetic energy first, then subtract.",
+     "topic": "physics-3-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "data"
+   ],
+   7,
+   9.5
+  ],
+  "verify": [
+   {
+    "expr": "Rational(1,2)*(6+2)*Rational(1,1000)*600",
+    "equals": "Rational(12,5)"
+   },
+   {
+    "expr": "Rational(12,5)/Rational(6,100)-15",
+    "equals": "25"
+   },
+   {
+    "expr": "Rational(12,5)/Rational(6,1000)",
+    "equals": "400"
+   },
+   {
+    "expr": "Rational(1,2)*Rational(6,100)*(25**2-15**2)",
+    "equals": "12"
+   }
+  ]
+ },
+ {
+  "slug": "physics-5-1",
+  "q": {
+   "id": "physics-5-1-m1",
+   "type": "multi",
+   "title": "Changing flux through a coil",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "A coil of 200 turns is connected to a resistor. The total resistance of the circuit is 8.0 Ω. The graph shows how the magnetic flux \\(\\Phi\\) through each turn of the coil changes with time.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 225\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M68.3 189 L68.3 26\"/><path class=\"gr\" d=\"M104.6 189 L104.6 26\"/><path class=\"gr\" d=\"M140.9 189 L140.9 26\"/><path class=\"gr\" d=\"M177.1 189 L177.1 26\"/><path class=\"gr\" d=\"M213.4 189 L213.4 26\"/><path class=\"gr\" d=\"M249.7 189 L249.7 26\"/><path class=\"gr\" d=\"M286 189 L286 26\"/><path class=\"gr\" d=\"M32 168.6 L286 168.6\"/><path class=\"gr\" d=\"M32 148.2 L286 148.2\"/><path class=\"gr\" d=\"M32 127.9 L286 127.9\"/><path class=\"gr\" d=\"M32 107.5 L286 107.5\"/><path class=\"gr\" d=\"M32 87.1 L286 87.1\"/><path class=\"gr\" d=\"M32 66.8 L286 66.8\"/><path class=\"gr\" d=\"M32 46.4 L286 46.4\"/><path class=\"gr\" d=\"M32 26 L286 26\"/><path class=\"ax\" d=\"M32 189 L286 189\"/><path class=\"ax\" d=\"M32 189 L32 26\"/><path class=\"ax\" d=\"M32 189 L32 193\"/><text x=\"32\" y=\"206\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M68.3 189 L68.3 193\"/><text x=\"68.3\" y=\"206\" text-anchor=\"middle\">10</text><path class=\"ax\" d=\"M104.6 189 L104.6 193\"/><text x=\"104.6\" y=\"206\" text-anchor=\"middle\">20</text><path class=\"ax\" d=\"M140.9 189 L140.9 193\"/><text x=\"140.9\" y=\"206\" text-anchor=\"middle\">30</text><path class=\"ax\" d=\"M177.1 189 L177.1 193\"/><text x=\"177.1\" y=\"206\" text-anchor=\"middle\">40</text><path class=\"ax\" d=\"M213.4 189 L213.4 193\"/><text x=\"213.4\" y=\"206\" text-anchor=\"middle\">50</text><path class=\"ax\" d=\"M249.7 189 L249.7 193\"/><text x=\"249.7\" y=\"206\" text-anchor=\"middle\">60</text><path class=\"ax\" d=\"M286 189 L286 193\"/><text x=\"286\" y=\"206\" text-anchor=\"middle\">70</text><path class=\"ax\" d=\"M28 189 L32 189\"/><text x=\"25\" y=\"194\" text-anchor=\"end\">0</text><path class=\"ax\" d=\"M28 148.2 L32 148.2\"/><text x=\"25\" y=\"153.2\" text-anchor=\"end\">2</text><path class=\"ax\" d=\"M28 107.5 L32 107.5\"/><text x=\"25\" y=\"112.5\" text-anchor=\"end\">4</text><path class=\"ax\" d=\"M28 66.8 L32 66.8\"/><text x=\"25\" y=\"71.8\" text-anchor=\"end\">6</text><path class=\"ax\" d=\"M28 26 L32 26\"/><text x=\"25\" y=\"31\" text-anchor=\"end\">8</text><text x=\"159\" y=\"221\" text-anchor=\"middle\">t (ms)</text><text x=\"2\" y=\"12\">Φ (mWb)</text><path class=\"cv\" d=\"M32 189 L140.9 66.8 L213.4 66.8 L249.7 189 L286 189\"/></svg>",
+      "alt": "Graph of magnetic flux in milliwebers against time in milliseconds, made of straight segments: from (0, 0) up to (30, 6), level to (50, 6), down to (60, 0), then level along the time axis to (70, 0)."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the magnitude of the EMF induced between \\(t = 0\\) and \\(t = 30\\) ms.",
+     "marks": 2,
+     "answer": "40 V",
+     "steps": [
+      {
+       "working": "\\(|\\varepsilon| = N\\frac{\\Delta\\Phi}{\\Delta t} = 200 \\times \\frac{6.0 \\times 10^{-3}}{30 \\times 10^{-3}}\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= 40\\) V",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out the 200 turns, which gives 0.20 V.",
+     "topic": "physics-5-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Explain why there is no induced EMF between \\(t = 30\\) ms and \\(t = 50\\) ms.",
+     "marks": 1,
+     "answer": "The flux is constant, so its rate of change is zero.",
+     "steps": [
+      {
+       "working": "An EMF is induced only while the flux is changing. Here it stays at 6 mWb, so the gradient of the graph, and the EMF, are zero.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying there is no EMF because there is no flux. The flux is at its greatest here; what matters is that it isn't changing.",
+     "topic": "physics-5-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Compare the EMF between \\(t = 50\\) ms and \\(t = 60\\) ms with the EMF in part a. Refer to its size and direction.",
+     "marks": 2,
+     "answer": "It is 120 V, three times as large, and in the opposite direction.",
+     "steps": [
+      {
+       "working": "\\(|\\varepsilon| = 200 \\times \\frac{6.0 \\times 10^{-3}}{10 \\times 10^{-3}} = 120\\) V, three times as large.",
+       "marks": 1
+      },
+      {
+       "working": "The flux is now decreasing instead of increasing, so by Lenz's law the EMF is in the opposite direction.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying the EMFs are equal in size because the flux changes by 6 mWb both times. The second change takes a third of the time.",
+     "topic": "physics-5-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the energy dissipated in the circuit between \\(t = 0\\) and \\(t = 30\\) ms.",
+     "marks": 2,
+     "answer": "6.0 J",
+     "steps": [
+      {
+       "working": "\\(P = \\frac{V^2}{R} = \\frac{40^2}{8.0} = 200\\) W",
+       "marks": 1
+      },
+      {
+       "working": "\\(E = Pt = 200 \\times 30 \\times 10^{-3} = 6.0\\) J",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using 60 ms, the time for the whole graph. The EMF is 40 V only for the first 30 ms.",
+     "topic": "physics-5-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "data"
+   ],
+   7,
+   9.5
+  ],
+  "verify": [
+   {
+    "expr": "200*Rational(6,1000)/Rational(30,1000)",
+    "equals": "40"
+   },
+   {
+    "expr": "200*Rational(6,1000)/Rational(10,1000)",
+    "equals": "120"
+   },
+   {
+    "expr": "40**2/8*Rational(30,1000)",
+    "equals": "6"
+   }
+  ]
+ },
+ {
+  "slug": "physics-5-3",
+  "q": {
+   "id": "physics-5-3-m1",
+   "type": "multi",
+   "title": "The output of an alternator",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph shows the output voltage of a small alternator turning at a constant rate. It is connected to a 6.0 Ω resistor. The coil has no resistance.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 232\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M69 196 L69 26\"/><path class=\"gr\" d=\"M100 196 L100 26\"/><path class=\"gr\" d=\"M131 196 L131 26\"/><path class=\"gr\" d=\"M162 196 L162 26\"/><path class=\"gr\" d=\"M193 196 L193 26\"/><path class=\"gr\" d=\"M224 196 L224 26\"/><path class=\"gr\" d=\"M255 196 L255 26\"/><path class=\"gr\" d=\"M286 196 L286 26\"/><path class=\"gr\" d=\"M38 196 L286 196\"/><path class=\"gr\" d=\"M38 174.8 L286 174.8\"/><path class=\"gr\" d=\"M38 153.5 L286 153.5\"/><path class=\"gr\" d=\"M38 132.2 L286 132.2\"/><path class=\"gr\" d=\"M38 111 L286 111\"/><path class=\"gr\" d=\"M38 89.8 L286 89.8\"/><path class=\"gr\" d=\"M38 68.5 L286 68.5\"/><path class=\"gr\" d=\"M38 47.2 L286 47.2\"/><path class=\"gr\" d=\"M38 26 L286 26\"/><path class=\"ax\" d=\"M38 196 L286 196\"/><path class=\"ax\" d=\"M38 196 L38 26\"/><path class=\"ax\" d=\"M38 196 L38 200\"/><text x=\"38\" y=\"213\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M100 196 L100 200\"/><text x=\"100\" y=\"213\" text-anchor=\"middle\">10</text><path class=\"ax\" d=\"M162 196 L162 200\"/><text x=\"162\" y=\"213\" text-anchor=\"middle\">20</text><path class=\"ax\" d=\"M224 196 L224 200\"/><text x=\"224\" y=\"213\" text-anchor=\"middle\">30</text><path class=\"ax\" d=\"M286 196 L286 200\"/><text x=\"286\" y=\"213\" text-anchor=\"middle\">40</text><path class=\"ax\" d=\"M34 196 L38 196\"/><text x=\"31\" y=\"201\" text-anchor=\"end\">−20</text><path class=\"ax\" d=\"M34 153.5 L38 153.5\"/><text x=\"31\" y=\"158.5\" text-anchor=\"end\">−10</text><path class=\"ax\" d=\"M34 111 L38 111\"/><text x=\"31\" y=\"116\" text-anchor=\"end\">0</text><path class=\"ax\" d=\"M34 68.5 L38 68.5\"/><text x=\"31\" y=\"73.5\" text-anchor=\"end\">10</text><path class=\"ax\" d=\"M34 26 L38 26\"/><text x=\"31\" y=\"31\" text-anchor=\"end\">20</text><text x=\"162\" y=\"228\" text-anchor=\"middle\">t (ms)</text><text x=\"2\" y=\"12\">V (V)</text><path class=\"ax\" d=\"M38 111 L286 111\"/><path class=\"cv\" d=\"M38 111 L39.8 105.3 L41.5 99.6 L43.3 94 L45.1 88.6 L46.9 83.3 L48.6 78.3 L50.4 73.5 L52.2 69.1 L53.9 64.9 L55.7 61.2 L57.5 57.8 L59.3 54.9 L61 52.4 L62.8 50.4 L64.6 48.8 L66.3 47.8 L68.1 47.3 L69.9 47.3 L71.7 47.8 L73.4 48.8 L75.2 50.4 L77 52.4 L78.7 54.9 L80.5 57.8 L82.3 61.2 L84.1 64.9 L85.8 69.1 L87.6 73.5 L89.4 78.3 L91.1 83.3 L92.9 88.6 L94.7 94 L96.5 99.6 L98.2 105.3 L100 111 L101.8 116.7 L103.5 122.4 L105.3 128 L107.1 133.4 L108.9 138.7 L110.6 143.7 L112.4 148.5 L114.2 152.9 L115.9 157.1 L117.7 160.8 L119.5 164.2 L121.3 167.1 L123 169.6 L124.8 171.6 L126.6 173.2 L128.3 174.2 L130.1 174.7 L131.9 174.7 L133.7 174.2 L135.4 173.2 L137.2 171.6 L139 169.6 L140.7 167.1 L142.5 164.2 L144.3 160.8 L146.1 157.1 L147.8 152.9 L149.6 148.5 L151.4 143.7 L153.1 138.7 L154.9 133.4 L156.7 128 L158.5 122.4 L160.2 116.7 L162 111 L163.8 105.3 L165.5 99.6 L167.3 94 L169.1 88.6 L170.9 83.3 L172.6 78.3 L174.4 73.5 L176.2 69.1 L177.9 64.9 L179.7 61.2 L181.5 57.8 L183.3 54.9 L185 52.4 L186.8 50.4 L188.6 48.8 L190.3 47.8 L192.1 47.3 L193.9 47.3 L195.7 47.8 L197.4 48.8 L199.2 50.4 L201 52.4 L202.7 54.9 L204.5 57.8 L206.3 61.2 L208.1 64.9 L209.8 69.1 L211.6 73.5 L213.4 78.3 L215.1 83.3 L216.9 88.6 L218.7 94 L220.5 99.6 L222.2 105.3 L224 111 L225.8 116.7 L227.5 122.4 L229.3 128 L231.1 133.4 L232.9 138.7 L234.6 143.7 L236.4 148.5 L238.2 152.9 L239.9 157.1 L241.7 160.8 L243.5 164.2 L245.3 167.1 L247 169.6 L248.8 171.6 L250.6 173.2 L252.3 174.2 L254.1 174.7 L255.9 174.7 L257.7 174.2 L259.4 173.2 L261.2 171.6 L263 169.6 L264.7 167.1 L266.5 164.2 L268.3 160.8 L270.1 157.1 L271.8 152.9 L273.6 148.5 L275.4 143.7 L277.1 138.7 L278.9 133.4 L280.7 128 L282.5 122.4 L284.2 116.7 L286 111\"/></svg>",
+      "alt": "Graph of voltage in volts against time in milliseconds from 0 to 40. A sine wave starts at zero, rises to 15 volts at 5 ms, returns to zero at 10 ms, falls to −15 volts at 15 ms and is back at zero at 20 ms. The same cycle then repeats."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the frequency of the output.",
+     "marks": 2,
+     "answer": "50 Hz",
+     "steps": [
+      {
+       "working": "One full cycle takes 20 ms, so \\(T = 0.020\\) s.",
+       "marks": 1
+      },
+      {
+       "working": "\\(f = \\frac{1}{T} = \\frac{1}{0.020} = 50\\) Hz",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using 10 ms, the time between neighbouring zeros. That is only half a cycle.",
+     "topic": "physics-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the RMS voltage.",
+     "marks": 1,
+     "answer": "10.6 V",
+     "steps": [
+      {
+       "working": "The peak voltage is 15 V, so \\(V_{RMS} = \\frac{15}{\\sqrt{2}} = 10.6\\) V.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the peak-to-peak voltage, 30 V, in place of the peak.",
+     "topic": "physics-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the average power delivered to the resistor.",
+     "marks": 2,
+     "answer": "19 W",
+     "steps": [
+      {
+       "working": "\\(P = \\frac{V_{RMS}^2}{R} = \\frac{10.6^2}{6.0}\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= 19\\) W",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the peak voltage, which gives the peak power, 37.5 W.",
+     "topic": "physics-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The alternator now turns twice as fast, with nothing else changed. State the new peak voltage and the new period.",
+     "marks": 2,
+     "answer": "30 V and 10 ms",
+     "steps": [
+      {
+       "working": "The flux changes twice as fast, so the peak voltage doubles to 30 V.",
+       "marks": 1
+      },
+      {
+       "working": "Each cycle takes half the time, so the period is 10 ms.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Changing the period but leaving the peak at 15 V. By Faraday's law a faster change in flux gives a larger EMF.",
+     "topic": "physics-5-3"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "data"
+   ],
+   7,
+   9.5
+  ],
+  "verify": [
+   {
+    "expr": "1/Rational(20,1000)",
+    "equals": "50"
+   },
+   {
+    "expr": "round(15/sqrt(2),1)",
+    "equals": "round(10.6,1)"
+   },
+   {
+    "expr": "(15/sqrt(2))**2/6",
+    "equals": "Rational(75,4)"
+   }
+  ]
+ },
+ {
+  "slug": "physics-5-4",
+  "q": {
+   "id": "physics-5-4-m1",
+   "type": "multi",
+   "title": "Supplying a farm shed",
+   "source": "Original SAC-style question",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "A farm shed is supplied by two long wires, each with a resistance of 0.50 Ω, as shown. The supply voltage and the current in the wires are RMS values.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 200\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M52 83 L52 45 L118 45\"/><path class=\"ln\" d=\"M182 45 L248 45 L248 70\"/><path class=\"ln\" d=\"M52 113 L52 150 L118 150\"/><path class=\"ln\" d=\"M182 150 L248 150 L248 126\"/><rect class=\"nd\" x=\"118\" y=\"36\" width=\"64\" height=\"18\"/><rect class=\"nd\" x=\"118\" y=\"141\" width=\"64\" height=\"18\"/><rect class=\"nd\" x=\"224\" y=\"70\" width=\"48\" height=\"56\"/><circle class=\"nd\" cx=\"52\" cy=\"98\" r=\"15\"/><path class=\"ln\" d=\"M43 98 L43.9 96.1 L44.8 94.5 L45.7 93.1 L46.6 92.3 L47.5 92 L48.4 92.3 L49.3 93.1 L50.2 94.5 L51.1 96.1 L52 98 L52.9 99.9 L53.8 101.5 L54.7 102.9 L55.6 103.7 L56.5 104 L57.4 103.7 L58.3 102.9 L59.2 101.5 L60.1 99.9 L61 98\"/><text x=\"150\" y=\"29\" text-anchor=\"middle\">0.50 Ω</text><text x=\"150\" y=\"175\" text-anchor=\"middle\">0.50 Ω</text><text x=\"248\" y=\"103\" text-anchor=\"middle\">Shed</text><text x=\"72\" y=\"103\">240 V</text><path class=\"ln\" d=\"M66 45 L90.4 45\"/><path class=\"pt\" d=\"M96 45 L88.7 41.7 L88.7 48.3z\"/><text x=\"82\" y=\"33\" text-anchor=\"middle\">20 A</text></svg>",
+      "alt": "A circuit loop. A 240 V AC supply on the left is joined to a shed on the right by a top wire and a bottom wire. Each wire has a resistance of 0.50 ohms. The current in the top wire is 20 A."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the voltage at the shed.",
+     "marks": 2,
+     "answer": "220 V",
+     "steps": [
+      {
+       "working": "The current flows through both wires, so the voltage drop is \\(IR = 20 \\times (0.50 + 0.50) = 20\\) V.",
+       "marks": 1
+      },
+      {
+       "working": "The voltage at the shed is \\(240 - 20 = 220\\) V.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Counting only one wire, which gives 230 V. The current goes out along one wire and back along the other.",
+     "topic": "physics-5-4"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the power lost in the wires.",
+     "marks": 1,
+     "answer": "400 W",
+     "steps": [
+      {
+       "working": "\\(P_{loss} = I^2R = 20^2 \\times 1.0 = 400\\) W",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(\\frac{V^2}{R}\\) with 240 V. That is the supply voltage, not the voltage across the wires.",
+     "topic": "physics-5-4"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "What percentage of the power from the supply reaches the shed?",
+     "marks": 1,
+     "answer": "92%",
+     "steps": [
+      {
+       "working": "\\(\\frac{220 \\times 20}{240 \\times 20} = \\frac{4400}{4800} = 0.92\\), so 92%.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Dividing the loss by the power at the shed instead of the power from the supply.",
+     "topic": "physics-5-4"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The farmer adds an ideal 1:10 step-up transformer at the supply and an ideal 10:1 step-down transformer at the shed. The supply still provides 4800 W at 240 V. Find the new power loss in the wires, and explain why it is lower.",
+     "marks": 3,
+     "answer": "4.0 W. The same power is sent at ten times the voltage, so the current is ten times smaller and the loss, \\(I^2R\\), is 100 times smaller.",
+     "steps": [
+      {
+       "working": "The voltage at the start of the wires is \\(240 \\times 10 = 2400\\) V, so the current is \\(\\frac{4800}{2400} = 2.0\\) A.",
+       "marks": 1
+      },
+      {
+       "working": "\\(P_{loss} = 2.0^2 \\times 1.0 = 4.0\\) W",
+       "marks": 1
+      },
+      {
+       "working": "Sending the same power at a higher voltage needs a smaller current, and the loss depends on the square of the current.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying the loss is 10 times smaller. The current is 10 times smaller, but the loss depends on \\(I^2\\), so it falls by a factor of 100.",
+     "topic": "physics-5-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   7,
+   9.5
+  ],
+  "verify": [
+   {
+    "expr": "240-20*(Rational(1,2)+Rational(1,2))",
+    "equals": "220"
+   },
+   {
+    "expr": "20**2*1",
+    "equals": "400"
+   },
+   {
+    "expr": "round(220/Rational(240)*100,0)",
+    "equals": "round(92,0)"
+   },
+   {
+    "expr": "(4800/Rational(2400))**2*1",
+    "equals": "4"
+   }
+  ]
+ }
+]

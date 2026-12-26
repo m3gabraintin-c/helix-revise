@@ -13,6 +13,9 @@ python3 scripts/pending_report.py --write
 <!-- pending-report:start (python3 scripts/pending_report.py --write) -->
 | File | Subject | To review | Rejected | Subtopics covered |
 |---|---|---|---|---|
+| `general-diagram-drafts.json` | General Mathematics (Units 3 & 4) | 8 | 0 | 8 of 38 |
+| `methods-diagram-drafts.json` | Mathematical Methods (Units 3 & 4) | 8 | 0 | 8 of 38 |
+| `physics-diagram-drafts.json` | Physics (Units 3 & 4) | 8 | 0 | 8 of 36 |
 | `vce-bio12-drafts-2.json` | Biology (Units 1 & 2) | 40 | 0 | 31 of 36 |
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 150 | 70 | 33 of 37 |
@@ -32,6 +35,9 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 
 | Subject | On the site | Room left | Drafts to review | Drafts with no room |
 |---|---|---|---|---|
+| Mathematical Methods (Units 3 & 4) | 923 | 77 | 8 | 0 |
+| General Mathematics (Units 3 & 4) | 931 | 69 | 8 | 0 |
+| Physics (Units 3 & 4) | 898 | 102 | 8 | 0 |
 | Biology (Units 3 & 4) | 464 | 536 | 450 | 0 |
 | Psychology (Units 3 & 4) | 452 | 548 | 450 | 0 |
 | Chinese Second Language (Units 3 & 4) | 319 | 681 | 0 | 0 |
@@ -100,3 +106,9 @@ File: `vce-spec12-partial-fractions-drafts.json`, 5 drafts for `vce-spec12-polyn
 - `vce12-unreviewed.json` holds the Biology and Psychology 1&2 drafts left from the first big batch. They have no ids.
 
 Ids in the other files end `-dN` and don't follow the live id scheme, so give each question a live id when it goes on the site. Some drafts still have a `batch` field: leave it out of `data/`.
+
+## Questions with diagrams (Methods, Physics and General 3 & 4)
+
+Files: `methods-diagram-drafts.json`, `physics-diagram-drafts.json` and `general-diagram-drafts.json`, with 8 multi-part questions each. Every question needs its picture: the numbers a student must read are in the diagram, and in its alt text. The curves, points and columns were drawn from the same values that were used to work out the answers, and each draft's `verify` list repeats its calculations in SymPy. All 24 pictures were checked against their answers at 360 px wide, in light and dark mode.
+
+When you add one, put it before the subtopic's `-cN` item and drop `verify`. `write_data()` adds the new `-mN` id stem.

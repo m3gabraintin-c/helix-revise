@@ -1,0 +1,944 @@
+[
+ {
+  "slug": "methods-1-1",
+  "q": {
+   "id": "methods-1-1-m1",
+   "type": "multi",
+   "title": "Finding a cubic from its graph",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph of the cubic function \\(f: \\mathbb{R} \\to \\mathbb{R}\\) is shown below. The axis intercepts are labelled.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 240\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ax\" d=\"M12 152.3 L286 152.3\"/><path class=\"ax\" d=\"M163.2 210 L163.2 20\"/><path class=\"ah\" d=\"M290 152.3 L282.7 149.1 L282.7 155.6z\"/><path class=\"ah\" d=\"M163.2 16 L159.9 23.3 L166.4 23.3z\"/><text class=\"v\" x=\"286\" y=\"170.3\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"172.2\" y=\"24\">y</text><text x=\"158.2\" y=\"168.3\" text-anchor=\"end\">O</text><path class=\"cv\" d=\"M39.2 204.7 L41.9 192 L44.6 180 L47.3 168.7 L50 158 L52.7 148 L55.4 138.6 L58.1 129.9 L60.8 121.7 L63.4 114.2 L66.1 107.2 L68.8 100.7 L71.5 94.9 L74.2 89.5 L76.9 84.6 L79.6 80.3 L82.3 76.4 L85 73 L87.7 70 L90.4 67.5 L93.1 65.3 L95.8 63.6 L98.4 62.3 L101.1 61.3 L103.8 60.7 L106.5 60.5 L109.2 60.5 L111.9 60.9 L114.6 61.6 L117.3 62.5 L120 63.7 L122.7 65.2 L125.4 66.9 L128.1 68.8 L130.8 70.9 L133.5 73.2 L136.1 75.6 L138.8 78.3 L141.5 81 L144.2 83.9 L146.9 86.9 L149.6 90 L152.3 93.1 L155 96.4 L157.7 99.6 L160.4 102.9 L163.1 106.3 L165.8 109.6 L168.5 112.9 L171.1 116.2 L173.8 119.4 L176.5 122.6 L179.2 125.7 L181.9 128.7 L184.6 131.5 L187.3 134.3 L190 136.9 L192.7 139.4 L195.4 141.7 L198.1 143.8 L200.8 145.8 L203.5 147.5 L206.1 149 L208.8 150.2 L211.5 151.1 L214.2 151.8 L216.9 152.2 L219.6 152.3 L222.3 152.1 L225 151.5 L227.7 150.6 L230.4 149.3 L233.1 147.6 L235.8 145.5 L238.5 143 L241.1 140 L243.8 136.7 L246.5 132.8 L249.2 128.5 L251.9 123.7 L254.6 118.3 L257.3 112.5 L260 106.1 L262.7 99.1 L265.4 91.6 L268.1 83.5 L270.8 74.8 L273.5 65.5 L276.1 55.5 L278.8 44.9 L281.5 33.6\"/><path class=\"ax\" d=\"M51.5 149.3 L51.5 155.3\"/><text x=\"62.5\" y=\"169.3\" text-anchor=\"middle\">−2</text><path class=\"ax\" d=\"M219 149.3 L219 155.3\"/><text x=\"219\" y=\"169.3\" text-anchor=\"middle\">1</text><path class=\"ax\" d=\"M160.2 106.4 L166.2 106.4\"/><text x=\"156.2\" y=\"111.4\" text-anchor=\"end\">4</text><text class=\"hl\" x=\"254.9\" y=\"65\" text-anchor=\"end\">y = f(x)</text></svg>",
+      "alt": "Graph of a cubic y = f(x). It crosses the x-axis at x = −2, rises to a peak left of the y-axis, falls through the y-axis at y = 4, touches the x-axis at x = 1 without crossing it, then rises."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Explain why the rule for \\(f\\) can be written as \\(f(x) = a(x + 2)(x - 1)^2\\), where \\(a\\) is a real constant.",
+     "marks": 1,
+     "answer": "The graph crosses the \\(x\\)-axis at \\(x = -2\\), so \\((x + 2)\\) is a factor. It touches the axis and turns at \\(x = 1\\), so \\((x - 1)\\) is a repeated factor.",
+     "steps": [
+      {
+       "working": "Crossing at \\(x = -2\\) gives the factor \\((x + 2)\\), and touching at \\(x = 1\\) gives the repeated factor \\((x - 1)^2\\). These make a cubic, so only a constant multiple \\(a\\) is left to find.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Squaring the wrong factor. The graph turns on the axis at the repeated root, which is \\(x = 1\\) here.",
+     "topic": "methods-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Show that \\(a = 2\\).",
+     "marks": 1,
+     "answer": "\\(f(0) = 4\\) gives \\(a \\times 2 \\times (-1)^2 = 4\\), so \\(a = 2\\).",
+     "steps": [
+      {
+       "working": "The \\(y\\)-intercept is 4, so \\(f(0) = a(0 + 2)(0 - 1)^2 = 2a = 4\\), which gives \\(a = 2\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Writing \\((0 - 1)^2 = -1\\), which gives \\(a = -2\\). The square is positive.",
+     "topic": "methods-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the coordinates of the local maximum.",
+     "marks": 2,
+     "answer": "\\((-1, 8)\\)",
+     "steps": [
+      {
+       "working": "\\(f'(x) = 2(x - 1)^2 + 4(x + 2)(x - 1) = 6(x - 1)(x + 1)\\), so \\(f'(x) = 0\\) at \\(x = 1\\) and \\(x = -1\\).",
+       "marks": 1
+      },
+      {
+       "working": "The graph shows the peak to the left of the \\(y\\)-axis, so \\(x = -1\\) and \\(f(-1) = 2 \\times 1 \\times 4 = 8\\). The local maximum is \\((-1, 8)\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the peak to be on the \\(y\\)-axis at \\((0, 4)\\). The graph is still falling there.",
+     "topic": "methods-5-1"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the values of \\(k\\) for which \\(f(x) = k\\) has exactly three solutions.",
+     "marks": 1,
+     "answer": "\\(0 < k < 8\\)",
+     "steps": [
+      {
+       "working": "The line \\(y = k\\) must cut the graph three times, so it lies between the local minimum value 0 and the local maximum value 8. At \\(k = 0\\) and \\(k = 8\\) there are only two solutions, so \\(0 < k < 8\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Including the endpoints. At \\(k = 0\\) or \\(k = 8\\) the line touches the curve at a turning point, which gives two solutions, not three.",
+     "topic": "methods-1-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "proof"
+   ],
+   5,
+   7.5
+  ],
+  "verify": [
+   {
+    "expr": "2*(0+2)*(0-1)**2",
+    "equals": "4"
+   },
+   {
+    "expr": "diff(2*(x+2)*(x-1)**2,x)",
+    "equals": "6*(x-1)*(x+1)"
+   },
+   {
+    "expr": "2*(-1+2)*(-1-1)**2",
+    "equals": "8"
+   }
+  ]
+ },
+ {
+  "slug": "methods-2-3",
+  "q": {
+   "id": "methods-2-3-m1",
+   "type": "multi",
+   "title": "A mass on a spring",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "A mass hanging from a spring is held at its highest point and let go. The graph shows its height, \\(y\\) cm above a bench, \\(t\\) seconds after it is released.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 215\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ax\" d=\"M30 179 L286 179\"/><path class=\"ax\" d=\"M36 185 L36 20\"/><path class=\"ah\" d=\"M290 179 L282.7 175.7 L282.7 182.3z\"/><path class=\"ah\" d=\"M36 16 L32.7 23.3 L39.3 23.3z\"/><text class=\"v\" x=\"286\" y=\"197\" text-anchor=\"middle\">t</text><text class=\"v\" x=\"45\" y=\"24\">y</text><path class=\"cv\" d=\"M36 49 L38 49.2 L39.9 50 L41.9 51.2 L43.8 52.9 L45.8 55.1 L47.7 57.7 L49.7 60.7 L51.6 64.1 L53.6 67.9 L55.5 71.9 L57.5 76.2 L59.4 80.7 L61.4 85.3 L63.3 90.1 L65.3 94.8 L67.2 99.6 L69.2 104.4 L71.2 109 L73.1 113.5 L75.1 117.8 L77 121.8 L79 125.6 L80.9 129 L82.9 132 L84.8 134.6 L86.8 136.8 L88.7 138.5 L90.7 139.7 L92.6 140.5 L94.6 140.8 L96.5 140.5 L98.5 139.7 L100.5 138.5 L102.4 136.8 L104.4 134.6 L106.3 132 L108.3 129 L110.2 125.6 L112.2 121.8 L114.1 117.8 L116.1 113.5 L118 109 L120 104.4 L121.9 99.6 L123.9 94.9 L125.8 90.1 L127.8 85.3 L129.8 80.7 L131.7 76.2 L133.7 71.9 L135.6 67.9 L137.6 64.1 L139.5 60.7 L141.5 57.7 L143.4 55.1 L145.4 52.9 L147.3 51.2 L149.3 50 L151.2 49.2 L153.2 49 L155.1 49.2 L157.1 50 L159 51.2 L161 52.9 L163 55.1 L164.9 57.7 L166.9 60.7 L168.8 64.1 L170.8 67.9 L172.7 71.9 L174.7 76.2 L176.6 80.7 L178.6 85.3 L180.5 90.1 L182.5 94.8 L184.4 99.6 L186.4 104.4 L188.3 109 L190.3 113.5 L192.2 117.8 L194.2 121.8 L196.2 125.6 L198.1 129 L200.1 132 L202 134.6 L204 136.8 L205.9 138.5 L207.9 139.7 L209.8 140.5 L211.8 140.8 L213.7 140.5 L215.7 139.7 L217.6 138.5 L219.6 136.8 L221.5 134.6 L223.5 132 L225.5 129 L227.4 125.6 L229.4 121.8 L231.3 117.8 L233.3 113.5 L235.2 109 L237.2 104.4 L239.1 99.6 L241.1 94.9 L243 90.1 L245 85.3 L246.9 80.7 L248.9 76.2 L250.8 71.9 L252.8 67.9 L254.7 64.1 L256.7 60.7 L258.7 57.7 L260.6 55.1 L262.6 52.9 L264.5 51.2 L266.5 50 L268.4 49.2 L270.4 49\"/><path class=\"ax\" d=\"M94.6 176 L94.6 182\"/><text x=\"94.6\" y=\"196\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M153.2 176 L153.2 182\"/><text x=\"153.2\" y=\"196\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M211.8 176 L211.8 182\"/><text x=\"211.8\" y=\"196\" text-anchor=\"middle\">9</text><path class=\"ax\" d=\"M270.4 176 L270.4 182\"/><text x=\"270.4\" y=\"196\" text-anchor=\"middle\">12</text><text x=\"31\" y=\"193\" text-anchor=\"end\">O</text><path class=\"ax\" d=\"M33 140.8 L39 140.8\"/><text x=\"29\" y=\"145.8\" text-anchor=\"end\">5</text><path class=\"ax\" d=\"M33 49 L39 49\"/><text x=\"29\" y=\"54\" text-anchor=\"end\">17</text><path class=\"ds\" d=\"M36 140.8 L94.6 140.8\"/><circle class=\"pt\" cx=\"36\" cy=\"49\" r=\"3.5\"/><circle class=\"pt\" cx=\"94.6\" cy=\"140.8\" r=\"3.5\"/><circle class=\"pt\" cx=\"153.2\" cy=\"49\" r=\"3.5\"/><text x=\"94.6\" y=\"159.8\" text-anchor=\"middle\">(3, 5)</text><text x=\"153.2\" y=\"40\" text-anchor=\"middle\">(6, 17)</text></svg>",
+      "alt": "Graph of height y in centimetres against time t in seconds for t from 0 to 12. A smooth wave starts at its highest point (0, 17), falls to a lowest point at (3, 5), returns to a highest point at (6, 17), and then repeats once more."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "State the period and the amplitude of the motion.",
+     "marks": 2,
+     "answer": "Period 6 seconds, amplitude 6 cm",
+     "steps": [
+      {
+       "working": "The mass goes from one highest point, at \\(t = 0\\), to the next, at \\(t = 6\\), so the period is 6 seconds.",
+       "marks": 1
+      },
+      {
+       "working": "The amplitude is half the distance from lowest to highest: \\(\\frac{17 - 5}{2} = 6\\) cm.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving 12 cm for the amplitude. That is the full distance between the lowest and highest points.",
+     "topic": "methods-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "The height is modelled by \\(y = p + q\\cos(nt)\\), where \\(p\\), \\(q\\) and \\(n\\) are positive constants. Find \\(p\\) and \\(n\\).",
+     "marks": 2,
+     "answer": "\\(p = 11\\), \\(n = \\frac{\\pi}{3}\\)",
+     "steps": [
+      {
+       "working": "\\(p\\) is the height halfway between the lowest and highest points: \\(\\frac{17 + 5}{2} = 11\\).",
+       "marks": 1
+      },
+      {
+       "working": "The period is \\(\\frac{2\\pi}{n} = 6\\), so \\(n = \\frac{\\pi}{3}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\(p = 17\\), the starting height. The wave is centred halfway between its highest and lowest points.",
+     "topic": "methods-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the first two times when the mass is 14 cm above the bench.",
+     "marks": 2,
+     "answer": "\\(t = 1\\) and \\(t = 5\\) seconds",
+     "steps": [
+      {
+       "working": "\\(11 + 6\\cos\\left(\\frac{\\pi t}{3}\\right) = 14\\) gives \\(\\cos\\left(\\frac{\\pi t}{3}\\right) = \\frac{1}{2}\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(\\frac{\\pi t}{3} = \\frac{\\pi}{3}\\) or \\(\\frac{5\\pi}{3}\\), so \\(t = 1\\) or \\(t = 5\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the second angle as \\(\\frac{2\\pi}{3}\\), where cosine is \\(-\\frac{1}{2}\\). The graph is below 14 cm between the two times.",
+     "topic": "methods-2-4"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "For how many seconds in each cycle is the mass more than 14 cm above the bench?",
+     "marks": 1,
+     "answer": "2 seconds",
+     "steps": [
+      {
+       "working": "In the first cycle the graph is above 14 cm for \\(0 \\le t < 1\\) and \\(5 < t \\le 6\\), a total of 2 seconds.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving \\(5 - 1 = 4\\) seconds, which is the time spent below 14 cm.",
+     "topic": "methods-2-3"
+    }
+   ]
+  },
+  "t": [
+   [
+    "apply",
+    "calc"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "11+6*cos(pi*1/3)",
+    "equals": "14"
+   },
+   {
+    "expr": "11+6*cos(pi*5/3)",
+    "equals": "14"
+   },
+   {
+    "expr": "11+6*cos(pi*3/3)",
+    "equals": "5"
+   },
+   {
+    "expr": "6-(5-1)",
+    "equals": "2"
+   }
+  ]
+ },
+ {
+  "slug": "methods-3-2",
+  "q": {
+   "id": "methods-3-2-m1",
+   "type": "multi",
+   "title": "Half a parabola and its inverse",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph of \\(f: (-\\infty, 1] \\to \\mathbb{R}\\) is shown below. It is the left half of a parabola, ending at the turning point of that parabola.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 250\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ax\" d=\"M12 135.7 L286 135.7\"/><path class=\"ax\" d=\"M152 220 L152 20\"/><path class=\"ah\" d=\"M290 135.7 L282.7 132.4 L282.7 138.9z\"/><path class=\"ah\" d=\"M152 16 L148.7 23.3 L155.3 23.3z\"/><text class=\"v\" x=\"286\" y=\"153.7\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"161\" y=\"24\">y</text><text x=\"147\" y=\"151.7\" text-anchor=\"end\">O</text><path class=\"cv\" d=\"M57.8 32.9 L59.3 36.5 L60.8 40.1 L62.3 43.7 L63.8 47.2 L65.3 50.7 L66.9 54.2 L68.4 57.6 L69.9 61 L71.4 64.3 L72.9 67.6 L74.4 70.8 L75.9 74 L77.4 77.2 L79 80.3 L80.5 83.4 L82 86.5 L83.5 89.5 L85 92.4 L86.5 95.3 L88 98.2 L89.5 101.1 L91 103.9 L92.6 106.6 L94.1 109.3 L95.6 112 L97.1 114.7 L98.6 117.2 L100.1 119.8 L101.6 122.3 L103.1 124.8 L104.7 127.2 L106.2 129.6 L107.7 132 L109.2 134.3 L110.7 136.5 L112.2 138.8 L113.7 140.9 L115.2 143.1 L116.8 145.2 L118.3 147.3 L119.8 149.3 L121.3 151.3 L122.8 153.2 L124.3 155.1 L125.8 157 L127.3 158.8 L128.9 160.6 L130.4 162.3 L131.9 164 L133.4 165.6 L134.9 167.3 L136.4 168.8 L137.9 170.4 L139.4 171.9 L140.9 173.3 L142.5 174.7 L144 176.1 L145.5 177.4 L147 178.7 L148.5 179.9 L150 181.2 L151.5 182.3 L153 183.4 L154.6 184.5 L156.1 185.6 L157.6 186.6 L159.1 187.5 L160.6 188.4 L162.1 189.3 L163.6 190.2 L165.1 191 L166.7 191.7 L168.2 192.4 L169.7 193.1 L171.2 193.7 L172.7 194.3 L174.2 194.9 L175.7 195.4 L177.2 195.9 L178.8 196.3 L180.3 196.7 L181.8 197 L183.3 197.3 L184.8 197.6 L186.3 197.8 L187.8 198 L189.3 198.1 L190.9 198.3 L192.4 198.3 L193.9 198.3\"/><circle class=\"pt\" cx=\"193.9\" cy=\"198.3\" r=\"3.5\"/><path class=\"ax\" d=\"M110.1 132.7 L110.1 138.7\"/><text x=\"121.1\" y=\"127.7\" text-anchor=\"middle\">−1</text><path class=\"ax\" d=\"M149 182.7 L155 182.7\"/><text x=\"145\" y=\"197.7\" text-anchor=\"end\">−3</text><text x=\"201.9\" y=\"203.3\">(1, −4)</text><text class=\"hl\" x=\"78.2\" y=\"57.3\">y = f(x)</text></svg>",
+      "alt": "Graph of y = f(x) for x up to 1. The curve falls from the upper left, crosses the x-axis at x = −1, crosses the y-axis at y = −3 and ends at a closed point labelled (1, −4), the turning point."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Show that \\(f(x) = (x - 1)^2 - 4\\).",
+     "marks": 2,
+     "answer": "The turning point gives \\(f(x) = a(x - 1)^2 - 4\\), and \\(f(0) = -3\\) gives \\(a = 1\\).",
+     "steps": [
+      {
+       "working": "The turning point is \\((1, -4)\\), so \\(f(x) = a(x - 1)^2 - 4\\).",
+       "marks": 1
+      },
+      {
+       "working": "The \\(y\\)-intercept gives \\(f(0) = a - 4 = -3\\), so \\(a = 1\\) and \\(f(x) = (x - 1)^2 - 4\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Assuming \\(a = 1\\) without using a second point. Use the \\(y\\)-intercept or the \\(x\\)-intercept to show it.",
+     "topic": "methods-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "State the domain of \\(f^{-1}\\).",
+     "marks": 1,
+     "answer": "\\([-4, \\infty)\\)",
+     "steps": [
+      {
+       "working": "The domain of \\(f^{-1}\\) is the range of \\(f\\). The lowest point on the graph is \\((1, -4)\\), so this is \\([-4, \\infty)\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving \\((-\\infty, 1]\\), which is the domain of \\(f\\) and so the range of \\(f^{-1}\\).",
+     "topic": "methods-3-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the rule for \\(f^{-1}\\).",
+     "marks": 2,
+     "answer": "\\(f^{-1}(x) = 1 - \\sqrt{x + 4}\\)",
+     "steps": [
+      {
+       "working": "Swap \\(x\\) and \\(y\\): \\(x = (y - 1)^2 - 4\\), so \\(y - 1 = \\pm\\sqrt{x + 4}\\).",
+       "marks": 1
+      },
+      {
+       "working": "The range of \\(f^{-1}\\) is \\((-\\infty, 1]\\), so \\(y \\le 1\\) and the negative root is needed: \\(f^{-1}(x) = 1 - \\sqrt{x + 4}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Choosing the positive root. That gives values above 1, outside the domain of \\(f\\).",
+     "topic": "methods-3-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The graphs of \\(f\\) and \\(f^{-1}\\) meet at one point, which lies on the line \\(y = x\\). Find its \\(x\\)-coordinate.",
+     "marks": 2,
+     "answer": "\\(x = \\frac{3 - \\sqrt{21}}{2}\\)",
+     "steps": [
+      {
+       "working": "Solve \\(f(x) = x\\): \\((x - 1)^2 - 4 = x\\) gives \\(x^2 - 3x - 3 = 0\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(x = \\frac{3 \\pm \\sqrt{21}}{2}\\). The domain of \\(f\\) needs \\(x \\le 1\\), so \\(x = \\frac{3 - \\sqrt{21}}{2}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Keeping both solutions. \\(\\frac{3 + \\sqrt{21}}{2} \\approx 3.8\\) isn't in the domain of \\(f\\).",
+     "topic": "methods-3-2"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "concept"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "(0-1)**2-4",
+    "equals": "-3"
+   },
+   {
+    "expr": "(-1-1)**2-4",
+    "equals": "0"
+   },
+   {
+    "expr": "((1-sqrt(x+4))-1)**2-4",
+    "equals": "x"
+   },
+   {
+    "expr": "(((3-sqrt(21))/2)-1)**2-4",
+    "equals": "(3-sqrt(21))/2"
+   }
+  ]
+ },
+ {
+  "slug": "methods-5-3",
+  "q": {
+   "id": "methods-5-3-m1",
+   "type": "multi",
+   "title": "Reading a derivative graph",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph below shows \\(y = f'(x)\\), the derivative of a function \\(f: \\mathbb{R} \\to \\mathbb{R}\\). The graph of \\(f'\\) is a parabola.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 235\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ax\" d=\"M12 115.8 L286 115.8\"/><path class=\"ax\" d=\"M111.4 205 L111.4 20\"/><path class=\"ah\" d=\"M290 115.8 L282.7 112.6 L282.7 119.1z\"/><path class=\"ah\" d=\"M111.4 16 L108.1 23.3 L114.7 23.3z\"/><text class=\"v\" x=\"286\" y=\"133.8\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"120.4\" y=\"24\">y</text><text x=\"106.4\" y=\"131.8\" text-anchor=\"end\">O</text><path class=\"cv\" d=\"M32.2 194.1 L34.9 187.7 L37.5 181.5 L40.2 175.4 L42.9 169.5 L45.5 163.7 L48.2 158 L50.8 152.5 L53.5 147.2 L56.2 141.9 L58.8 136.9 L61.5 131.9 L64.2 127.1 L66.8 122.5 L69.5 118 L72.1 113.6 L74.8 109.4 L77.5 105.3 L80.1 101.4 L82.8 97.6 L85.5 94 L88.1 90.5 L90.8 87.1 L93.4 83.9 L96.1 80.8 L98.8 77.9 L101.4 75.1 L104.1 72.5 L106.7 69.9 L109.4 67.6 L112.1 65.4 L114.7 63.3 L117.4 61.4 L120.1 59.6 L122.7 57.9 L125.4 56.4 L128 55.1 L130.7 53.9 L133.4 52.8 L136 51.9 L138.7 51.1 L141.4 50.4 L144 49.9 L146.7 49.6 L149.3 49.4 L152 49.3 L154.7 49.4 L157.3 49.6 L160 49.9 L162.6 50.4 L165.3 51.1 L168 51.9 L170.6 52.8 L173.3 53.9 L176 55.1 L178.6 56.4 L181.3 57.9 L183.9 59.6 L186.6 61.4 L189.3 63.3 L191.9 65.4 L194.6 67.6 L197.3 69.9 L199.9 72.5 L202.6 75.1 L205.2 77.9 L207.9 80.8 L210.6 83.9 L213.2 87.1 L215.9 90.5 L218.5 94 L221.2 97.6 L223.9 101.4 L226.5 105.3 L229.2 109.4 L231.9 113.6 L234.5 118 L237.2 122.5 L239.8 127.1 L242.5 131.9 L245.2 136.9 L247.8 141.9 L250.5 147.2 L253.2 152.5 L255.8 158 L258.5 163.7 L261.1 169.5 L263.8 175.4 L266.5 181.5 L269.1 187.7 L271.8 194.1\"/><path class=\"ax\" d=\"M70.8 112.8 L70.8 118.8\"/><text x=\"58.8\" y=\"107.8\" text-anchor=\"middle\">−1</text><path class=\"ax\" d=\"M233.2 112.8 L233.2 118.8\"/><text x=\"244.2\" y=\"107.8\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M108.4 65.9 L114.4 65.9\"/><text x=\"104.4\" y=\"70.9\" text-anchor=\"end\">3</text><text class=\"hl\" x=\"198.6\" y=\"49.9\">y = f ′(x)</text></svg>",
+      "alt": "Graph of the derivative y = f′(x), a downward-opening parabola. It crosses the x-axis at x = −1 and x = 3 and the y-axis at y = 3. It is above the x-axis between x = −1 and x = 3 and below it elsewhere."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "State the \\(x\\)-coordinate of each stationary point of \\(f\\), and the nature of each.",
+     "marks": 2,
+     "answer": "Local minimum at \\(x = -1\\), local maximum at \\(x = 3\\)",
+     "steps": [
+      {
+       "working": "\\(f'\\) changes from negative to positive at \\(x = -1\\), so \\(f\\) has a local minimum there.",
+       "marks": 1
+      },
+      {
+       "working": "\\(f'\\) changes from positive to negative at \\(x = 3\\), so \\(f\\) has a local maximum there.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving the turning point of the parabola at \\(x = 1\\). That is where \\(f'\\) is greatest, not where \\(f' = 0\\).",
+     "topic": "methods-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "State the largest interval on which \\(f\\) is strictly increasing.",
+     "marks": 1,
+     "answer": "\\([-1, 3]\\)",
+     "steps": [
+      {
+       "working": "\\(f'(x) > 0\\) for \\(-1 < x < 3\\), and \\(f\\) is still strictly increasing when the endpoints are included, so the interval is \\([-1, 3]\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving the interval where the graph of \\(f'\\) rises, \\(x \\le 1\\). \\(f\\) increases where \\(f'\\) is positive.",
+     "topic": "methods-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the greatest gradient of the graph of \\(f\\).",
+     "marks": 2,
+     "answer": "4",
+     "steps": [
+      {
+       "working": "\\(f'(x) = a(x + 1)(x - 3)\\) and \\(f'(0) = -3a = 3\\), so \\(a = -1\\).",
+       "marks": 1
+      },
+      {
+       "working": "By symmetry the greatest value is at \\(x = 1\\): \\(f'(1) = -(2)(-2) = 4\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Reading the \\(y\\)-intercept, 3, as the greatest value. The parabola is still rising at \\(x = 0\\).",
+     "topic": "methods-5-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Given that \\(f(0) = 1\\), find the rule for \\(f\\).",
+     "marks": 2,
+     "answer": "\\(f(x) = -\\frac{x^3}{3} + x^2 + 3x + 1\\)",
+     "steps": [
+      {
+       "working": "\\(f'(x) = -(x + 1)(x - 3) = -x^2 + 2x + 3\\), so \\(f(x) = -\\frac{x^3}{3} + x^2 + 3x + c\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(f(0) = 1\\) gives \\(c = 1\\), so \\(f(x) = -\\frac{x^3}{3} + x^2 + 3x + 1\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out the constant. Without \\(c\\), the graph would pass through the origin instead of \\((0, 1)\\).",
+     "topic": "methods-6-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "concept"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "diff(-x**3/3+x**2+3*x+1,x)",
+    "equals": "-(x+1)*(x-3)"
+   },
+   {
+    "expr": "-(0+1)*(0-3)",
+    "equals": "3"
+   },
+   {
+    "expr": "-(1+1)*(1-3)",
+    "equals": "4"
+   }
+  ]
+ },
+ {
+  "slug": "methods-6-3",
+  "q": {
+   "id": "methods-6-3-m2",
+   "type": "multi",
+   "title": "The region between a root curve and a line",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The shaded region below is enclosed by the two graphs shown.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 220\" aria-hidden=\"true\" focusable=\"false\"><path class=\"sh\" d=\"M32.4 167.5 L35.6 155.3 L38.7 150.3 L41.8 146.4 L45 143.1 L48.1 140.3 L51.2 137.7 L54.3 135.3 L57.5 133 L60.6 131 L63.7 129 L66.9 127.1 L70 125.3 L73.1 123.6 L76.3 121.9 L79.4 120.3 L82.5 118.8 L85.7 117.3 L88.8 115.8 L91.9 114.4 L95 113 L98.2 111.7 L101.3 110.4 L104.4 109.1 L107.6 107.8 L110.7 106.6 L113.8 105.4 L117 104.2 L120.1 103.1 L123.2 101.9 L126.3 100.8 L129.5 99.7 L132.6 98.6 L135.7 97.5 L138.9 96.5 L142 95.4 L145.1 94.4 L148.3 93.4 L151.4 92.4 L154.5 91.4 L157.7 90.5 L160.8 89.5 L163.9 88.6 L167 87.6 L170.2 86.7 L173.3 85.8 L176.4 84.9 L179.6 84 L182.7 83.1 L185.8 82.2 L189 81.4 L192.1 80.5 L195.2 79.7 L198.3 78.8 L201.5 78 L204.6 77.2 L207.7 76.4 L210.9 75.6 L214 74.7 L217.1 74 L220.3 73.2 L220.3 73.2 L217.1 74.7 L214 76.3 L210.9 77.9 L207.7 79.5 L204.6 81 L201.5 82.6 L198.3 84.2 L195.2 85.7 L192.1 87.3 L189 88.9 L185.8 90.5 L182.7 92 L179.6 93.6 L176.4 95.2 L173.3 96.7 L170.2 98.3 L167 99.9 L163.9 101.5 L160.8 103 L157.7 104.6 L154.5 106.2 L151.4 107.8 L148.3 109.3 L145.1 110.9 L142 112.5 L138.9 114 L135.7 115.6 L132.6 117.2 L129.5 118.8 L126.3 120.3 L123.2 121.9 L120.1 123.5 L117 125 L113.8 126.6 L110.7 128.2 L107.6 129.8 L104.4 131.3 L101.3 132.9 L98.2 134.5 L95 136 L91.9 137.6 L88.8 139.2 L85.7 140.8 L82.5 142.3 L79.4 143.9 L76.3 145.5 L73.1 147.1 L70 148.6 L66.9 150.2 L63.7 151.8 L60.6 153.3 L57.5 154.9 L54.3 156.5 L51.2 158.1 L48.1 159.6 L45 161.2 L41.8 162.8 L38.7 164.3 L35.6 165.9 L32.4 167.5z\"/><path class=\"ax\" d=\"M10 167.5 L286 167.5\"/><path class=\"ax\" d=\"M32.4 190 L32.4 20\"/><path class=\"ah\" d=\"M290 167.5 L282.7 164.2 L282.7 170.8z\"/><path class=\"ah\" d=\"M32.4 16 L29.2 23.3 L35.7 23.3z\"/><text class=\"v\" x=\"286\" y=\"185.5\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"41.4\" y=\"24\">y</text><text x=\"27.4\" y=\"183.5\" text-anchor=\"end\">O</text><path class=\"cv\" d=\"M32.4 167.5 L34.1 158.5 L35.9 154.8 L37.6 151.9 L39.3 149.5 L41 147.4 L42.7 145.4 L44.4 143.7 L46.1 142 L47.8 140.5 L49.5 139 L51.3 137.6 L53 136.3 L54.7 135 L56.4 133.8 L58.1 132.6 L59.8 131.5 L61.5 130.4 L63.2 129.3 L64.9 128.3 L66.6 127.2 L68.4 126.2 L70.1 125.3 L71.8 124.3 L73.5 123.4 L75.2 122.5 L76.9 121.6 L78.6 120.7 L80.3 119.9 L82 119 L83.8 118.2 L85.5 117.4 L87.2 116.6 L88.9 115.8 L90.6 115 L92.3 114.2 L94 113.5 L95.7 112.7 L97.4 112 L99.1 111.3 L100.9 110.6 L102.6 109.9 L104.3 109.2 L106 108.5 L107.7 107.8 L109.4 107.1 L111.1 106.4 L112.8 105.8 L114.5 105.1 L116.3 104.5 L118 103.8 L119.7 103.2 L121.4 102.6 L123.1 102 L124.8 101.3 L126.5 100.7 L128.2 100.1 L129.9 99.5 L131.6 98.9 L133.4 98.3 L135.1 97.8 L136.8 97.2 L138.5 96.6 L140.2 96 L141.9 95.5 L143.6 94.9 L145.3 94.4 L147 93.8 L148.8 93.3 L150.5 92.7 L152.2 92.2 L153.9 91.6 L155.6 91.1 L157.3 90.6 L159 90.1 L160.7 89.5 L162.4 89 L164.1 88.5 L165.9 88 L167.6 87.5 L169.3 87 L171 86.5 L172.7 86 L174.4 85.5 L176.1 85 L177.8 84.5 L179.5 84 L181.3 83.5 L183 83 L184.7 82.6 L186.4 82.1 L188.1 81.6 L189.8 81.1 L191.5 80.7 L193.2 80.2 L194.9 79.8 L196.6 79.3 L198.4 78.8 L200.1 78.4 L201.8 77.9 L203.5 77.5 L205.2 77 L206.9 76.6 L208.6 76.1 L210.3 75.7 L212 75.3 L213.8 74.8 L215.5 74.4 L217.2 73.9 L218.9 73.5 L220.6 73.1 L222.3 72.7 L224 72.2 L225.7 71.8 L227.4 71.4 L229.1 71 L230.9 70.5 L232.6 70.1 L234.3 69.7 L236 69.3 L237.7 68.9 L239.4 68.5 L241.1 68.1 L242.8 67.7 L244.5 67.3 L246.3 66.8 L248 66.4 L249.7 66 L251.4 65.6 L253.1 65.3 L254.8 64.9 L256.5 64.5 L258.2 64.1 L259.9 63.7 L261.6 63.3 L263.4 62.9 L265.1 62.5 L266.8 62.1 L268.5 61.7 L270.2 61.4 L271.9 61\"/><path class=\"c2\" d=\"M32.4 167.5 L271.9 47.2\"/><path class=\"ax\" d=\"M220.3 164.5 L220.3 170.5\"/><text x=\"220.3\" y=\"184.5\" text-anchor=\"middle\">4</text><path class=\"ds\" d=\"M220.3 167.5 L220.3 73.2\"/><text class=\"hl\" x=\"125\" y=\"89.1\" text-anchor=\"end\">y = √x</text><text class=\"hl\" x=\"139.7\" y=\"133.6\">y = x/2</text></svg>",
+      "alt": "Two graphs that start at the origin: the curve y = √x and the dashed line y = x/2. The curve is above the line until they meet again at x = 4. The region between them from x = 0 to x = 4 is shaded."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Show that the two graphs meet at \\(x = 0\\) and \\(x = 4\\).",
+     "marks": 1,
+     "answer": "\\(\\sqrt{x} = \\frac{x}{2}\\) gives \\(x(x - 4) = 0\\), so \\(x = 0\\) or \\(x = 4\\).",
+     "steps": [
+      {
+       "working": "\\(\\sqrt{x} = \\frac{x}{2}\\) gives \\(x = \\frac{x^2}{4}\\), so \\(x^2 - 4x = x(x - 4) = 0\\). Both \\(x = 0\\) and \\(x = 4\\) satisfy the original equation.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Dividing both sides by \\(x\\) and losing \\(x = 0\\).",
+     "topic": "methods-6-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the area of the shaded region.",
+     "marks": 2,
+     "answer": "\\(\\frac{4}{3}\\) square units",
+     "steps": [
+      {
+       "working": "The curve is above the line, so the area is \\(\\displaystyle\\int_0^4 \\left(x^{1/2} - \\frac{x}{2}\\right)dx = \\left[\\frac{2}{3}x^{3/2} - \\frac{x^2}{4}\\right]_0^4\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(= \\frac{2}{3} \\times 8 - 4 = \\frac{4}{3}\\) square units.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Integrating the line minus the curve, which gives \\(-\\frac{4}{3}\\). Subtract the lower graph from the upper one.",
+     "topic": "methods-6-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the greatest vertical distance between the two graphs for \\(0 \\le x \\le 4\\).",
+     "marks": 2,
+     "answer": "\\(\\frac{1}{2}\\)",
+     "steps": [
+      {
+       "working": "The distance is \\(d(x) = \\sqrt{x} - \\frac{x}{2}\\), and \\(d'(x) = \\frac{1}{2\\sqrt{x}} - \\frac{1}{2} = 0\\) gives \\(x = 1\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(d(1) = 1 - \\frac{1}{2} = \\frac{1}{2}\\), and \\(d(0) = d(4) = 0\\), so this is the greatest distance.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Assuming the greatest distance is halfway along, at \\(x = 2\\). There the distance is \\(\\sqrt{2} - 1 \\approx 0.41\\), which is less than \\(\\frac{1}{2}\\).",
+     "topic": "methods-5-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "What fraction of the shaded region lies to the left of the line \\(x = 1\\)?",
+     "marks": 2,
+     "answer": "\\(\\frac{5}{16}\\)",
+     "steps": [
+      {
+       "working": "The area from 0 to 1 is \\(\\left[\\frac{2}{3}x^{3/2} - \\frac{x^2}{4}\\right]_0^1 = \\frac{2}{3} - \\frac{1}{4} = \\frac{5}{12}\\).",
+       "marks": 1
+      },
+      {
+       "working": "The fraction is \\(\\frac{5}{12} \\div \\frac{4}{3} = \\frac{5}{16}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Answering \\(\\frac{5}{12}\\). That is the area to the left of the line; divide it by the whole area.",
+     "topic": "methods-6-3"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "proof"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "sqrt(4)-Rational(4,2)",
+    "equals": "0"
+   },
+   {
+    "expr": "integrate(sqrt(x)-x/2,(x,0,4))",
+    "equals": "Rational(4,3)"
+   },
+   {
+    "expr": "sqrt(1)-Rational(1,2)",
+    "equals": "Rational(1,2)"
+   },
+   {
+    "expr": "integrate(sqrt(x)-x/2,(x,0,1))/integrate(sqrt(x)-x/2,(x,0,4))",
+    "equals": "Rational(5,16)"
+   }
+  ]
+ },
+ {
+  "slug": "methods-6-4",
+  "q": {
+   "id": "methods-6-4-m1",
+   "type": "multi",
+   "title": "Estimating an area with trapeziums",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph shows \\(y = f(x)\\) for \\(0 \\le x \\le 4\\), where \\(f(x) = ax(4 - x)\\) and \\(a\\) is a constant. Four trapeziums of equal width are used to estimate the area under the curve. The first and last are triangles, since \\(f(0) = f(4) = 0\\).",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 235\" aria-hidden=\"true\" focusable=\"false\"><path class=\"sh\" d=\"M37.8 186.2 L90.6 90.1 L143.4 58 L196.2 90.1 L249 186.2z\"/><path class=\"ax\" d=\"M16 186.2 L286 186.2\"/><path class=\"ax\" d=\"M37.8 205 L37.8 20\"/><path class=\"ah\" d=\"M290 186.2 L282.7 182.9 L282.7 189.4z\"/><path class=\"ah\" d=\"M37.8 16 L34.6 23.3 L41.1 23.3z\"/><text class=\"v\" x=\"286\" y=\"204.2\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"46.8\" y=\"24\">y</text><text x=\"32.8\" y=\"202.2\" text-anchor=\"end\">O</text><path class=\"ln\" d=\"M37.8 186.2 L90.6 90.1 L143.4 58 L196.2 90.1 L249 186.2\"/><path class=\"ln\" d=\"M90.6 186.2 L90.6 90.1\"/><path class=\"ln\" d=\"M143.4 186.2 L143.4 58\"/><path class=\"ln\" d=\"M196.2 186.2 L196.2 90.1\"/><path class=\"cv\" d=\"M37.8 186.2 L40.2 180.6 L42.5 175 L44.9 169.7 L47.2 164.4 L49.6 159.3 L51.9 154.3 L54.3 149.4 L56.6 144.7 L59 140.1 L61.3 135.6 L63.7 131.2 L66 127 L68.3 122.8 L70.7 118.9 L73 115 L75.4 111.3 L77.7 107.7 L80.1 104.2 L82.4 100.8 L84.8 97.6 L87.1 94.5 L89.5 91.5 L91.8 88.7 L94.2 85.9 L96.5 83.4 L98.9 80.9 L101.2 78.5 L103.5 76.3 L105.9 74.2 L108.2 72.3 L110.6 70.4 L112.9 68.7 L115.3 67.1 L117.6 65.7 L120 64.4 L122.3 63.2 L124.7 62.1 L127 61.1 L129.4 60.3 L131.7 59.6 L134.1 59 L136.4 58.6 L138.7 58.3 L141.1 58.1 L143.4 58 L145.8 58.1 L148.1 58.3 L150.5 58.6 L152.8 59 L155.2 59.6 L157.5 60.3 L159.9 61.1 L162.2 62.1 L164.6 63.2 L166.9 64.4 L169.3 65.7 L171.6 67.1 L173.9 68.7 L176.3 70.4 L178.6 72.3 L181 74.2 L183.3 76.3 L185.7 78.5 L188 80.9 L190.4 83.4 L192.7 85.9 L195.1 88.7 L197.4 91.5 L199.8 94.5 L202.1 97.6 L204.5 100.8 L206.8 104.2 L209.1 107.7 L211.5 111.3 L213.8 115 L216.2 118.9 L218.5 122.8 L220.9 127 L223.2 131.2 L225.6 135.6 L227.9 140.1 L230.3 144.7 L232.6 149.4 L235 154.3 L237.3 159.3 L239.7 164.4 L242 169.7 L244.3 175 L246.7 180.6 L249 186.2\"/><path class=\"ax\" d=\"M90.6 183.2 L90.6 189.2\"/><text x=\"90.6\" y=\"203.2\" text-anchor=\"middle\">1</text><path class=\"ax\" d=\"M143.4 183.2 L143.4 189.2\"/><text x=\"143.4\" y=\"203.2\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M196.2 183.2 L196.2 189.2\"/><text x=\"196.2\" y=\"203.2\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M249 183.2 L249 189.2\"/><text x=\"249\" y=\"203.2\" text-anchor=\"middle\">4</text><circle class=\"pt\" cx=\"90.6\" cy=\"90.1\" r=\"3.5\"/><text x=\"82.6\" y=\"81.1\" text-anchor=\"end\">(1, 3)</text><circle class=\"pt\" cx=\"143.4\" cy=\"58\" r=\"3.5\"/><text x=\"143.4\" y=\"49\" text-anchor=\"middle\">(2, 4)</text><circle class=\"pt\" cx=\"196.2\" cy=\"90.1\" r=\"3.5\"/><text x=\"204.2\" y=\"81.1\">(3, 3)</text></svg>",
+      "alt": "A dome-shaped curve from (0, 0) to (4, 0) passing through the labelled points (1, 3), (2, 4) and (3, 3). Straight lines join neighbouring points, and the four strips of width 1 under these lines are shaded. The curve lies above each straight line."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Use the four trapeziums to estimate the area under the curve.",
+     "marks": 2,
+     "answer": "10 square units",
+     "steps": [
+      {
+       "working": "\\(A \\approx \\frac{1}{2}\\left[f(0) + 2f(1) + 2f(2) + 2f(3) + f(4)\\right]\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= \\frac{1}{2}(0 + 6 + 8 + 6 + 0) = 10\\) square units.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Doubling only one of the middle heights. Each of 3, 4 and 3 is shared by two trapeziums.",
+     "topic": "methods-6-4"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Show that \\(a = 1\\).",
+     "marks": 1,
+     "answer": "\\(f(2) = 4a = 4\\), so \\(a = 1\\).",
+     "steps": [
+      {
+       "working": "The graph passes through \\((2, 4)\\), so \\(f(2) = a \\times 2 \\times 2 = 4a = 4\\) and \\(a = 1\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using \\((0, 0)\\) or \\((4, 0)\\). Every value of \\(a\\) fits those points, so they can't show that \\(a = 1\\).",
+     "topic": "methods-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the exact area under the curve.",
+     "marks": 2,
+     "answer": "\\(\\frac{32}{3}\\) square units",
+     "steps": [
+      {
+       "working": "\\(\\displaystyle\\int_0^4 (4x - x^2)\\,dx = \\left[2x^2 - \\frac{x^3}{3}\\right]_0^4\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= 32 - \\frac{64}{3} = \\frac{32}{3}\\) square units.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Antidifferentiating \\(x(4 - x)\\) one factor at a time. Expand first.",
+     "topic": "methods-6-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Use the graph to explain why the estimate in part a is less than the exact area.",
+     "marks": 1,
+     "answer": "The curve is above the top edge of every trapezium, so the trapeziums leave out some of the area.",
+     "steps": [
+      {
+       "working": "The curve bends downwards, so each straight top edge lies below the curve and the thin region between them is not counted.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying only that trapeziums are not accurate. Say which side of the curve the straight edges are on.",
+     "topic": "methods-6-4"
+    },
+    {
+     "kind": "part",
+     "label": "e",
+     "question": "Find the average value of \\(f\\) over the interval \\([0, 4]\\).",
+     "marks": 1,
+     "answer": "\\(\\frac{8}{3}\\)",
+     "steps": [
+      {
+       "working": "\\(\\frac{1}{4 - 0} \\times \\frac{32}{3} = \\frac{8}{3}\\)",
+       "marks": 1
+      }
+     ],
+     "mistake": "Averaging the five labelled heights. The average value is the exact area divided by the width of the interval.",
+     "topic": "methods-6-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "concept"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "Rational(1,2)*(0+2*3+2*4+2*3+0)",
+    "equals": "10"
+   },
+   {
+    "expr": "integrate(x*(4-x),(x,0,4))",
+    "equals": "Rational(32,3)"
+   },
+   {
+    "expr": "integrate(x*(4-x),(x,0,4))/4",
+    "equals": "Rational(8,3)"
+   }
+  ]
+ },
+ {
+  "slug": "methods-8-2",
+  "q": {
+   "id": "methods-8-2-m1",
+   "type": "multi",
+   "title": "The mass of a mandarin",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The masses of mandarins from an orchard, \\(X\\) grams, are normally distributed. The graph of the probability density function of \\(X\\) is shown, with the area of each shaded tail labelled.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 200\" aria-hidden=\"true\" focusable=\"false\"><path class=\"sh\" d=\"M23.3 159.2 L24.6 159.1 L25.9 159 L27.2 158.9 L28.4 158.8 L29.7 158.7 L31 158.6 L32.3 158.4 L33.6 158.3 L34.8 158.1 L36.1 157.9 L37.4 157.7 L38.7 157.5 L39.9 157.3 L41.2 157 L42.5 156.8 L43.8 156.5 L45.1 156.2 L46.3 155.8 L47.6 155.5 L48.9 155.1 L50.2 154.7 L51.4 154.3 L52.7 153.8 L54 153.3 L55.3 152.8 L56.6 152.2 L57.8 151.6 L59.1 150.9 L60.4 150.3 L61.7 149.6 L62.9 148.8 L64.2 148 L65.5 147.2 L66.8 146.3 L68.1 145.3 L69.3 144.3 L70.6 143.3 L71.9 142.2 L73.2 141.1 L74.4 139.9 L75.7 138.7 L77 137.4 L78.3 136 L79.6 134.6 L80.8 133.2 L82.1 131.7 L83.4 130.1 L84.7 128.5 L85.9 126.8 L87.2 125.1 L88.5 123.3 L89.8 121.5 L91.1 119.6 L92.3 117.7 L93.6 115.7 L94.9 113.7 L96.2 111.6 L97.4 109.5 L98.7 107.4 L100 105.2 L100 160 L98.7 160 L97.4 160 L96.2 160 L94.9 160 L93.6 160 L92.3 160 L91.1 160 L89.8 160 L88.5 160 L87.2 160 L85.9 160 L84.7 160 L83.4 160 L82.1 160 L80.8 160 L79.6 160 L78.3 160 L77 160 L75.7 160 L74.4 160 L73.2 160 L71.9 160 L70.6 160 L69.3 160 L68.1 160 L66.8 160 L65.5 160 L64.2 160 L62.9 160 L61.7 160 L60.4 160 L59.1 160 L57.8 160 L56.6 160 L55.3 160 L54 160 L52.7 160 L51.4 160 L50.2 160 L48.9 160 L47.6 160 L46.3 160 L45.1 160 L43.8 160 L42.5 160 L41.2 160 L39.9 160 L38.7 160 L37.4 160 L36.1 160 L34.8 160 L33.6 160 L32.3 160 L31 160 L29.7 160 L28.4 160 L27.2 160 L25.9 160 L24.6 160 L23.3 160z\"/><path class=\"sh\" d=\"M200 105.2 L201.3 107.4 L202.6 109.5 L203.8 111.6 L205.1 113.7 L206.4 115.7 L207.7 117.7 L208.9 119.6 L210.2 121.5 L211.5 123.3 L212.8 125.1 L214.1 126.8 L215.3 128.5 L216.6 130.1 L217.9 131.7 L219.2 133.2 L220.4 134.6 L221.7 136 L223 137.4 L224.3 138.7 L225.6 139.9 L226.8 141.1 L228.1 142.2 L229.4 143.3 L230.7 144.3 L231.9 145.3 L233.2 146.3 L234.5 147.2 L235.8 148 L237.1 148.8 L238.3 149.6 L239.6 150.3 L240.9 150.9 L242.2 151.6 L243.4 152.2 L244.7 152.8 L246 153.3 L247.3 153.8 L248.6 154.3 L249.8 154.7 L251.1 155.1 L252.4 155.5 L253.7 155.8 L254.9 156.2 L256.2 156.5 L257.5 156.8 L258.8 157 L260.1 157.3 L261.3 157.5 L262.6 157.7 L263.9 157.9 L265.2 158.1 L266.4 158.3 L267.7 158.4 L269 158.6 L270.3 158.7 L271.6 158.8 L272.8 158.9 L274.1 159 L275.4 159.1 L276.7 159.2 L276.7 160 L275.4 160 L274.1 160 L272.8 160 L271.6 160 L270.3 160 L269 160 L267.7 160 L266.4 160 L265.2 160 L263.9 160 L262.6 160 L261.3 160 L260.1 160 L258.8 160 L257.5 160 L256.2 160 L254.9 160 L253.7 160 L252.4 160 L251.1 160 L249.8 160 L248.6 160 L247.3 160 L246 160 L244.7 160 L243.4 160 L242.2 160 L240.9 160 L239.6 160 L238.3 160 L237.1 160 L235.8 160 L234.5 160 L233.2 160 L231.9 160 L230.7 160 L229.4 160 L228.1 160 L226.8 160 L225.6 160 L224.3 160 L223 160 L221.7 160 L220.4 160 L219.2 160 L217.9 160 L216.6 160 L215.3 160 L214.1 160 L212.8 160 L211.5 160 L210.2 160 L208.9 160 L207.7 160 L206.4 160 L205.1 160 L203.8 160 L202.6 160 L201.3 160 L200 160z\"/><path class=\"ax\" d=\"M16.7 160 L283.3 160\"/><path class=\"cv\" d=\"M23.3 159.2 L26.1 159 L29 158.8 L31.8 158.5 L34.6 158.1 L37.4 157.7 L40.2 157.2 L43 156.6 L45.9 156 L48.7 155.2 L51.5 154.2 L54.3 153.2 L57.1 151.9 L59.9 150.5 L62.7 148.9 L65.6 147.1 L68.4 145.1 L71.2 142.8 L74 140.3 L76.8 137.6 L79.6 134.5 L82.4 131.3 L85.3 127.7 L88.1 123.9 L90.9 119.9 L93.7 115.6 L96.5 111.1 L99.3 106.4 L102.1 101.5 L105 96.5 L107.8 91.5 L110.6 86.4 L113.4 81.3 L116.2 76.2 L119 71.3 L121.9 66.6 L124.7 62.1 L127.5 57.9 L130.3 54 L133.1 50.6 L135.9 47.5 L138.7 45 L141.6 43 L144.4 41.5 L147.2 40.7 L150 40.4 L152.8 40.7 L155.6 41.5 L158.4 43 L161.3 45 L164.1 47.5 L166.9 50.6 L169.7 54 L172.5 57.9 L175.3 62.1 L178.1 66.6 L181 71.3 L183.8 76.2 L186.6 81.3 L189.4 86.4 L192.2 91.5 L195 96.5 L197.9 101.5 L200.7 106.4 L203.5 111.1 L206.3 115.6 L209.1 119.9 L211.9 123.9 L214.7 127.7 L217.6 131.3 L220.4 134.5 L223.2 137.6 L226 140.3 L228.8 142.8 L231.6 145.1 L234.4 147.1 L237.3 148.9 L240.1 150.5 L242.9 151.9 L245.7 153.2 L248.5 154.2 L251.3 155.2 L254.1 156 L257 156.6 L259.8 157.2 L262.6 157.7 L265.4 158.1 L268.2 158.5 L271 158.8 L273.9 159 L276.7 159.2\"/><path class=\"ln\" d=\"M100 160 L100 105.2\"/><text x=\"100\" y=\"177\" text-anchor=\"middle\">105</text><path class=\"ln\" d=\"M200 160 L200 105.2\"/><text x=\"200\" y=\"177\" text-anchor=\"middle\">135</text><text x=\"150\" y=\"196\" text-anchor=\"middle\">Mass (g)</text><text x=\"73.3\" y=\"116.9\" text-anchor=\"end\">0.1056</text><path class=\"ds\" d=\"M59.3 120.5 L86.7 148\"/><text x=\"226.7\" y=\"116.9\">0.1056</text><path class=\"ds\" d=\"M240.7 120.5 L213.3 148\"/></svg>",
+      "alt": "A bell-shaped normal curve over an axis of mass in grams. The tail to the left of 105 is shaded and labelled 0.1056. The tail to the right of 135 is shaded and also labelled 0.1056."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Explain why the mean mass is 120 g.",
+     "marks": 1,
+     "answer": "The two tails have equal area, so 105 and 135 are the same distance from the mean. The mean is \\(\\frac{105 + 135}{2} = 120\\).",
+     "steps": [
+      {
+       "working": "A normal curve is symmetrical about its mean. Equal tail areas mean 105 and 135 are the same distance from the mean, so the mean is \\(\\frac{105 + 135}{2} = 120\\) g.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying only that 120 is in the middle. Give the reason: the two tail areas are equal and the curve is symmetrical.",
+     "topic": "methods-8-2"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find \\(\\Pr(105 < X < 135)\\).",
+     "marks": 1,
+     "answer": "0.7888",
+     "steps": [
+      {
+       "working": "\\(1 - 2 \\times 0.1056 = 0.7888\\)",
+       "marks": 1
+      }
+     ],
+     "mistake": "Subtracting only one tail, which gives \\(\\Pr(X < 135) = 0.8944\\).",
+     "topic": "methods-8-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the standard deviation of \\(X\\), correct to the nearest gram.",
+     "marks": 2,
+     "answer": "12 g",
+     "steps": [
+      {
+       "working": "\\(\\Pr(X < 135) = 1 - 0.1056 = 0.8944\\), and the inverse normal gives \\(z = 1.250\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(\\frac{135 - 120}{\\sigma} = 1.250\\), so \\(\\sigma = \\frac{15}{1.250} = 12\\) g.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the inverse normal of 0.1056 with \\(135 - 120\\). That gives \\(z = -1.25\\) and a negative standard deviation.",
+     "topic": "methods-8-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Mandarins with a mass of more than 135 g are sold as 'large'. Taking \\(\\sigma = 12\\), find the probability that a large mandarin has a mass of more than 140 g. Give your answer correct to two decimal places.",
+     "marks": 2,
+     "answer": "0.45",
+     "steps": [
+      {
+       "working": "\\(\\Pr(X > 140 \\mid X > 135) = \\frac{\\Pr(X > 140)}{\\Pr(X > 135)}\\)",
+       "marks": 1
+      },
+      {
+       "working": "\\(= \\frac{0.0478}{0.1056} = 0.45\\)",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving \\(\\Pr(X > 140) = 0.05\\). The mandarin is known to be large, so divide by \\(\\Pr(X > 135)\\).",
+     "topic": "methods-7-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "apply",
+    "calc"
+   ],
+   6,
+   9.0
+  ],
+  "verify": [
+   {
+    "expr": "Rational(105+135,2)",
+    "equals": "120"
+   },
+   {
+    "expr": "1-2*Rational(1056,10000)",
+    "equals": "Rational(7888,10000)"
+   },
+   {
+    "expr": "round((1-erf(1.25/sqrt(2)))/2,4)",
+    "equals": "round(0.10565,4)"
+   },
+   {
+    "expr": "round((1-erf(Rational(5,3)/sqrt(2)))/(1-erf(1.25/sqrt(2))),2)",
+    "equals": "round(0.45,2)"
+   }
+  ]
+ },
+ {
+  "slug": "methods-8-1",
+  "q": {
+   "id": "methods-8-1-m1",
+   "type": "multi",
+   "title": "A triangular probability density function",
+   "source": "Original SAC-style question",
+   "tech": "free",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The continuous random variable \\(X\\) has probability density function \\(f\\). Its graph is made of two line segments, as shown, and \\(f(x) = 0\\) for \\(x < 0\\) and \\(x > 6\\).",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 205\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ax\" d=\"M16 159.5 L286 159.5\"/><path class=\"ax\" d=\"M36.3 175 L36.3 20\"/><path class=\"ah\" d=\"M290 159.5 L282.7 156.2 L282.7 162.7z\"/><path class=\"ah\" d=\"M36.3 16 L33 23.3 L39.5 23.3z\"/><text class=\"v\" x=\"286\" y=\"177.5\" text-anchor=\"middle\">x</text><text class=\"v\" x=\"45.3\" y=\"24\">y</text><text x=\"31.3\" y=\"175.5\" text-anchor=\"end\">O</text><path class=\"cv\" d=\"M36.3 159.5 L107.6 53.5 L250.3 159.5\"/><path class=\"ds\" d=\"M107.6 159.5 L107.6 53.5\"/><path class=\"ds\" d=\"M36.3 53.5 L107.6 53.5\"/><path class=\"ax\" d=\"M107.6 156.5 L107.6 162.5\"/><text x=\"107.6\" y=\"176.5\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M250.3 156.5 L250.3 162.5\"/><text x=\"250.3\" y=\"176.5\" text-anchor=\"middle\">6</text><text class=\"v\" x=\"29.3\" y=\"58.5\" text-anchor=\"end\">h</text><text x=\"189\" y=\"100.5\">y = f(x)</text></svg>",
+      "alt": "Graph of y = f(x) made of two line segments. The first rises from (0, 0) to a peak at x = 2, where the height is labelled h. The second falls from the peak to (6, 0)."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Show that \\(h = \\frac{1}{3}\\).",
+     "marks": 1,
+     "answer": "The area under the graph is 1, so \\(\\frac{1}{2} \\times 6 \\times h = 1\\) and \\(h = \\frac{1}{3}\\).",
+     "steps": [
+      {
+       "working": "The region is a triangle with base 6 and height \\(h\\), and its area must be 1: \\(\\frac{1}{2} \\times 6 \\times h = 3h = 1\\), so \\(h = \\frac{1}{3}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Setting \\(h = 1\\). The total area is 1, not the greatest height.",
+     "topic": "methods-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find \\(\\Pr(X < 2)\\).",
+     "marks": 1,
+     "answer": "\\(\\frac{1}{3}\\)",
+     "steps": [
+      {
+       "working": "The area of the left triangle is \\(\\frac{1}{2} \\times 2 \\times \\frac{1}{3} = \\frac{1}{3}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving \\(\\frac{1}{2}\\) because \\(x = 2\\) is the peak. The triangle isn't symmetrical, so the peak isn't the median.",
+     "topic": "methods-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the rule for \\(f(x)\\) when \\(2 \\le x \\le 6\\).",
+     "marks": 1,
+     "answer": "\\(f(x) = \\frac{6 - x}{12}\\)",
+     "steps": [
+      {
+       "working": "The gradient is \\(\\frac{0 - \\frac{1}{3}}{6 - 2} = -\\frac{1}{12}\\) and the line passes through \\((6, 0)\\), so \\(f(x) = -\\frac{1}{12}(x - 6) = \\frac{6 - x}{12}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Dividing by 6 instead of 4. The second line segment runs from \\(x = 2\\) to \\(x = 6\\).",
+     "topic": "methods-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the median of \\(X\\).",
+     "marks": 2,
+     "answer": "\\(6 - 2\\sqrt{3}\\)",
+     "steps": [
+      {
+       "working": "\\(\\Pr(X < 2) = \\frac{1}{3}\\), so the median \\(m\\) is greater than 2. The triangle to the right of \\(m\\) has area \\(\\frac{1}{2}(6 - m) \\times \\frac{6 - m}{12} = \\frac{(6 - m)^2}{24} = \\frac{1}{2}\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\((6 - m)^2 = 12\\) and \\(m < 6\\), so \\(m = 6 - 2\\sqrt{3}\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the midpoint of the interval, 3. The median splits the area in half, not the interval.",
+     "topic": "methods-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "e",
+     "question": "Find \\(\\Pr(X > 4 \\mid X > 2)\\).",
+     "marks": 2,
+     "answer": "\\(\\frac{1}{4}\\)",
+     "steps": [
+      {
+       "working": "\\(\\Pr(X > 4) = \\frac{(6 - 4)^2}{24} = \\frac{1}{6}\\) and \\(\\Pr(X > 2) = \\frac{2}{3}\\).",
+       "marks": 1
+      },
+      {
+       "working": "\\(\\Pr(X > 4 \\mid X > 2) = \\frac{1}{6} \\div \\frac{2}{3} = \\frac{1}{4}\\)",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving \\(\\frac{1}{2}\\) because 4 is halfway from 2 to 6. The graph is lower on the right, so there's less area there.",
+     "topic": "methods-7-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "proof"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "6*Rational(1,3)/2",
+    "equals": "1"
+   },
+   {
+    "expr": "integrate((6-x)/12,(x,6-2*sqrt(3),6))",
+    "equals": "Rational(1,2)"
+   },
+   {
+    "expr": "integrate((6-x)/12,(x,4,6))/integrate((6-x)/12,(x,2,6))",
+    "equals": "Rational(1,4)"
+   },
+   {
+    "expr": "integrate(x/6,(x,0,2))",
+    "equals": "Rational(1,3)"
+   }
+  ]
+ }
+]
