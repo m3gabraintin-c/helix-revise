@@ -37,3 +37,5 @@ Inequalities and absolute value was added later: 1 refresher and 13 hints for it
 ## Added 26 December 2026
 
 Seven more refreshers, written against the dot points and live questions of their subtopics. Checked with Python and SymPy: the Boolean function on all eight inputs, the recurrence rule for six terms, the pyramid angle (67.4°), sin 75° + sin 15°, the boat’s speed (6.5 km/h) and the sum-to-product rule for cosines. The parabola and the sum of nine variables were worked through by hand. No teacher has read them.
+
+32 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

@@ -37,3 +37,5 @@ Python (math, cmath, fractions) checks run in a compute job; Simpson's rule with
 ## Added 26 December 2026
 
 Five more refreshers, written against the dot points and live questions of their subtopics. The worked examples were checked with Python and SymPy: specialist-4-5 (answer differentiated), specialist-7-5 (determinant is 0 when m = 7), specialist-9-1, specialist-9-2 and specialist-9-3 (derivatives). No teacher has read them.
+
+25 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

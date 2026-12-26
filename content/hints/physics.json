@@ -37,5 +37,13 @@
  "physics-cx2#2": "For an ideal transformer the voltage ratio equals the turns ratio: \\(\\dfrac{N_p}{N_s} = \\dfrac{V_p}{V_s}\\).",
  "physics-cx2#3": "Use RMS values: current is power divided by transmission voltage. Then \\(P = I^2R\\) for the loss and \\(V = IR\\) for the voltage drop.",
  "physics-cx2#4": "At 690 V the current is power divided by voltage. Find the loss with \\(I^2R\\) and the drop with \\(IR\\), then compare with the generated power and supply voltage.",
- "physics-cx2#5": "Explain that steady direct current gives a constant magnetic flux in the core, so there is no rate of change of flux and no induced EMF."
+ "physics-cx2#5": "Explain that steady direct current gives a constant magnetic flux in the core, so there is no rate of change of flux and no induced EMF.",
+ "physics-5-5-6": "Find the useful output power first. Power in kilowatts multiplied by time in hours gives the unit you need.",
+ "physics-5-5-8": "Think about what kind of current the panels make and what a transformer needs. Then link high voltage to the loss in the lines.",
+ "physics-6-5-10": "Two identical waves travel in opposite directions. What happens where they are always in phase, and where they are always out of phase?",
+ "physics-6-5-11": "How much of a wavelength fits on the string in the fundamental? Harmonics are whole-number multiples.",
+ "physics-6-5-13": "What is the gap between neighbouring harmonics on a string fixed at both ends? Divide each frequency by it.",
+ "physics-6-5-14": "Find the wavelength first. Then ask how far apart neighbouring antinodes are, and what the metal walls do to the microwaves.",
+ "physics-8-5-9": "Picture the ball in the air and then on the floor. Give each hazard its own control.",
+ "physics-8-5-14": "What does the 45° model leave out? Compare how much that matters for a heavy ball and a light one."
 }

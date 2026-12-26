@@ -46,3 +46,5 @@ Looked up after they went live, on 26 December 2026:
 - Outliers, accuracy, precision and repeatability: VCAA's page on measurement terms for VCE Biology. It says that outliers should be reported, not ignored, so one point was corrected.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: the difference between a law and a theory, choosing graphs, species naming, and consent and privacy rules. A teacher should read these first.
+
+10 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

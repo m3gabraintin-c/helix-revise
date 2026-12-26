@@ -14,3 +14,5 @@ Looked up after they went live, on 26 December 2026:
 - Accuracy, precision, repeatability, reproducibility, errors and outliers: VCAA's page on measurement terms for VCE Biology.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: the full list of methodologies, methods for identifying pathogens, laboratory safety rules and what a VCE poster must include. A teacher should read these first.
+
+13 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

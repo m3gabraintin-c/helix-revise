@@ -48,3 +48,5 @@ Looked up after they went live, on 26 December 2026:
 - Error, uncertainty, accuracy and precision: VCAA's page on measurement terms for VCE Biology, and AQA's vocabulary list.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: that a photovoltaic cell needs no changing flux, transformers with a steady DC input, and what a VCE poster and logbook must include. A teacher should read these first.
+
+8 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

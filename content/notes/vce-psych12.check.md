@@ -44,3 +44,5 @@ Looked up after they went live, on 26 December 2026:
 - Spatial neglect: Wikipedia. Visual agnosia and prosopagnosia: StatPearls. Synaesthesia as automatic and consistent: a review in PubMed Central (PMC6834010).
 
 Not confirmed against a source, and resting on the live questions and general knowledge: the definition of anti-conformity, how social media feeds affect views, and how Aboriginal Community Controlled Health Organisations work. A teacher should read these first.
+
+16 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

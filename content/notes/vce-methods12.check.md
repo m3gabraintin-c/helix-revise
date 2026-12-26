@@ -33,3 +33,5 @@ Every numerical result in the worked examples was recomputed (arithmetic, roots,
 ## Added 26 December 2026
 
 Four more refreshers, written against the dot points and live questions of their subtopics. Checked with Python and SymPy: the common point and member of the family of lines, the bus probability (0.6), the distribution of red balls, and one step of Newton’s method (1.75). No teacher has read them.
+
+18 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.
