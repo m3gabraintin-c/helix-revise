@@ -1,0 +1,221 @@
+{
+ "vce-foundation34-number-notation-and-estimation": {
+  "points": [
+   "Follow the order of operations: brackets, powers and roots, then × and ÷ from left to right, then + and − from left to right.",
+   "Significant figures are counted from the first digit that isn’t zero. So 0.0307 has three.",
+   "In real problems, think about which way to round. Round up for buses or paint tins, and down for full boxes you can pack.",
+   "Scientific notation writes a number from 1 to less than 10, times a power of 10, such as 4.2 × 10⁵ for 420 000.",
+   "Percentage error = (difference between the estimate and the actual value) ÷ actual value × 100."
+  ],
+  "example": {
+   "question": "A job was estimated at 180 hours and took 200 hours. What was the percentage error of the estimate?",
+   "steps": [
+    "Difference: 200 − 180 = 20 hours.",
+    "20 ÷ 200 × 100 = 10%."
+   ],
+   "answer": "10%."
+  },
+  "watch": "Rounding part-way through a calculation. Keep the full number in your calculator and round only the final answer."
+ },
+ "vce-foundation34-ratios-rates-and-variation": {
+  "points": [
+   "To share in a ratio, add the parts, find the value of one part, then multiply.",
+   "A rate compares two different quantities, such as dollars per kilogram. To compare deals, find the price of one unit of each.",
+   "In direct variation, both quantities change by the same factor. Double the litres and you double the cost.",
+   "In indirect (inverse) variation, one goes up as the other goes down, and their product stays the same. More workers means less time.",
+   "To increase by 15%, multiply by 1.15. To decrease by 15%, multiply by 0.85. To find the original, divide by that number."
+  ],
+  "example": {
+   "question": "Share $420 in the ratio 1 : 2 : 4.",
+   "steps": [
+    "Parts: 1 + 2 + 4 = 7.",
+    "One part: 420 ÷ 7 = $60.",
+    "Shares: 1 × 60, 2 × 60 and 4 × 60."
+   ],
+   "answer": "$60, $120 and $240."
+  },
+  "watch": "Taking the percentage off the new price to get back to the old one. If a price after 20% off is $60, divide by 0.8; don’t add 20%."
+ },
+ "vce-foundation34-formulas-and-simultaneous-equations": {
+  "points": [
+   "To use a formula, write it out, put in the values with matching units, then calculate.",
+   "To make another letter the subject, do the same thing to both sides until that letter is alone.",
+   "Two plans cost the same where their equations are equal. Set one equal to the other and solve.",
+   "Break-even is where revenue equals total costs. Number to break even = fixed costs ÷ (selling price − cost to make each).",
+   "On a graph, the solution of two equations is the point where the lines cross."
+  ],
+  "example": {
+   "question": "A stall costs $150 to set up. Each candle costs $4 to make and sells for $10. How many must be sold to break even?",
+   "steps": [
+    "Each candle earns 10 − 4 = $6 towards the set-up cost.",
+    "150 ÷ 6 = 25."
+   ],
+   "answer": "25 candles."
+  },
+  "watch": "Forgetting the fixed cost when working out profit. Profit is all the revenue minus the fixed cost and the cost of every item."
+ },
+ "vce-foundation34-collecting-and-representing-data": {
+  "points": [
+   "Categorical data names groups. It is nominal if there is no order (eye colour) and ordinal if there is one (agree to disagree).",
+   "Numerical data is discrete if it is counted (pets) and continuous if it is measured (height).",
+   "A census asks everyone. A sample asks some people, so it should be random and large enough to represent the group.",
+   "Choose a display to suit the data: line graph for change over time, histogram for measured data, column graph for categories.",
+   "Check graphs for tricks, such as an axis that doesn’t start at zero or pictures that grow in both directions."
+  ],
+  "example": {
+   "question": "In a survey of 80 people, 28 chose tea. What angle would tea have in a pie chart?",
+   "steps": [
+    "Fraction: 28 ÷ 80 = 0.35.",
+    "0.35 × 360° = 126°."
+   ],
+   "answer": "126°."
+  },
+  "watch": "Using a histogram for categories. Histograms are for numerical data and have no gaps; column graphs are for categories and do."
+ },
+ "vce-foundation34-summary-statistics": {
+  "points": [
+   "Mean = total ÷ number of values. The median is the middle value when they are in order. The mode is the most common value.",
+   "The median is better than the mean when there are outliers, because one very large value pulls the mean up.",
+   "The range uses only two values. The interquartile range (upper quartile minus lower quartile) covers the middle half.",
+   "Standard deviation shows how spread out the values are around the mean. A smaller one means more consistent data.",
+   "A percentile shows position. If you are at the 80th percentile, about 80% of values are at or below yours."
+  ],
+  "example": {
+   "question": "Find the mean and median of 6, 12, 7, 10 and 40.",
+   "steps": [
+    "Mean: 6 + 12 + 7 + 10 + 40 = 75, and 75 ÷ 5 = 15.",
+    "In order: 6, 7, 10, 12, 40. The middle value is 10."
+   ],
+   "answer": "Mean 15, median 10. The 40 pulls the mean up."
+  },
+  "watch": "Finding the median without putting the values in order first."
+ },
+ "vce-foundation34-long-term-data-and-inference": {
+  "points": [
+   "Relative frequency = number of times something happened ÷ number of trials or years. It gives an estimate of the probability.",
+   "Expected number = relative frequency × number of future trials or years.",
+   "Interpolation estimates inside the range of the data and is usually reliable. Extrapolation goes outside it and is riskier.",
+   "A moving average smooths out short ups and downs so that the trend is easier to see.",
+   "Two things can rise together without one causing the other. A third factor may explain both."
+  ],
+  "example": {
+   "question": "A river flooded in 9 of the last 60 years. How many floods are expected in the next 20 years?",
+   "steps": [
+    "Relative frequency: 9 ÷ 60 = 0.15.",
+    "0.15 × 20 = 3."
+   ],
+   "answer": "About 3."
+  },
+  "watch": "Reading a ‘1-in-100-year flood’ as one that happens every 100 years. It means about a 1% chance in any year."
+ },
+ "vce-foundation34-loans-investments-and-mortgages": {
+  "points": [
+   "Simple interest = principal × rate × time, with the rate as a decimal and the time in years.",
+   "For compound interest, multiply by (1 + rate per period) once for each period. Final value = principal × (1 + rate)ⁿ.",
+   "If interest compounds monthly, divide the yearly rate by 12 and multiply the years by 12.",
+   "A longer loan has smaller repayments but usually costs more interest in total.",
+   "Compare renting and buying over the same period, and include rates, repairs and insurance as well as repayments."
+  ],
+  "example": {
+   "question": "$4000 is invested at 5% per annum, compounding yearly. How much interest is earned in 2 years?",
+   "steps": [
+    "Value: 4000 × 1.05² = 4000 × 1.1025 = $4410.",
+    "Interest: 4410 − 4000 = $410."
+   ],
+   "answer": "$410."
+  },
+  "watch": "Giving the final value when the question asks for interest. Interest = final value − amount invested."
+ },
+ "vce-foundation34-tax-super-and-business-transactions": {
+  "points": [
+   "GST is 10%. To add it, multiply by 1.1. To find the GST in a price that includes it, divide by 11.",
+   "Income tax is worked out in steps. Find the right row of the table, then apply the rate only to the part of the income in that row.",
+   "Taxable income = income − allowable deductions. The Medicare levy is extra, and is 2% for most people.",
+   "Employers must pay super on top of ordinary earnings. The rate is 12% from 1 July 2025.",
+   "A business pays the tax office the GST it collected minus the GST it paid on purchases, and reports this on its business activity statement (BAS)."
+  ],
+  "example": {
+   "question": "A business has sales of $16 500 and purchases of $5500 in a quarter, both including GST. How much GST does it pay?",
+   "steps": [
+    "GST collected: 16 500 ÷ 11 = $1500.",
+    "GST paid: 5500 ÷ 11 = $500.",
+    "1500 − 500 = $1000."
+   ],
+   "answer": "$1000."
+  },
+  "watch": "Finding GST by taking 10% of the total price. If GST is already included, divide by 11."
+ },
+ "vce-foundation34-comparing-products-risk-and-indicators": {
+  "points": [
+   "Work out the total cost of each option over the same time, including set-up fees and extra charges.",
+   "In insurance, the premium is what you pay for cover and the excess is what you pay towards a claim. A higher excess usually means a lower premium.",
+   "Higher possible returns usually come with higher risk. Spreading money across investments reduces risk.",
+   "Inflation is the percentage change in the Consumer Price Index (CPI): change ÷ old CPI × 100.",
+   "If wages rise more slowly than prices, a person can buy less than before."
+  ],
+  "example": {
+   "question": "The CPI rises from 140.0 to 144.2 in a year. What is the inflation rate?",
+   "steps": [
+    "Change: 144.2 − 140.0 = 4.2.",
+    "4.2 ÷ 140.0 × 100 = 3%."
+   ],
+   "answer": "3%."
+  },
+  "watch": "Comparing monthly prices only. A cheap plan with a large upfront cost can be dearer over the whole contract."
+ },
+ "vce-foundation34-shapes-transformations-and-scale": {
+  "points": [
+   "The angles in a triangle add to 180°. For a shape with n sides, they add to (n − 2) × 180°.",
+   "Similar shapes have the same angles, and their matching sides are in the same ratio. Congruent shapes are also the same size.",
+   "On a 1 : 50 plan, multiply plan lengths by 50 to get real lengths, and divide real lengths by 50 to get plan lengths.",
+   "If lengths are multiplied by k, areas are multiplied by k² and volumes by k³.",
+   "A plan view is seen from above. An elevation is seen from the front or the side."
+  ],
+  "example": {
+   "question": "A pool is 7 cm long on a 1 : 200 plan, with an area of 21 cm². Find its real length and area.",
+   "steps": [
+    "Length: 7 × 200 = 1400 cm = 14 m.",
+    "Area: 21 × 200² = 840 000 cm².",
+    "840 000 ÷ 10 000 = 84 m²."
+   ],
+   "answer": "14 m and 84 m²."
+  },
+  "watch": "Using the length scale for area or volume. Square it for area and cube it for volume."
+ },
+ "vce-foundation34-units-area-and-volume": {
+  "points": [
+   "1 m = 100 cm, so 1 m² = 10 000 cm² and 1 m³ = 1 000 000 cm³.",
+   "1 cm³ holds 1 mL and 1 m³ holds 1000 L.",
+   "Circle: area = πr², circumference = 2πr. Volume of a prism or cylinder = area of the base × height.",
+   "For a compound shape, split it into simple shapes, then add them or subtract the holes.",
+   "Density = mass ÷ volume. Change all lengths to the same unit before you start."
+  ],
+  "example": {
+   "question": "A fish tank is 60 cm by 35 cm by 40 cm. How many litres does it hold?",
+   "steps": [
+    "60 × 35 × 40 = 84 000 cm³.",
+    "84 000 cm³ = 84 000 mL = 84 L."
+   ],
+   "answer": "84 L."
+  },
+  "watch": "Using the diameter in place of the radius. Check which one is given, and halve the diameter before you square."
+ },
+ "vce-foundation34-measurement-error": {
+  "points": [
+   "Accuracy is how close a measurement is to the true value. Precision is how close repeated measurements are to each other.",
+   "The greatest possible error is half of the smallest unit used. A length given to the nearest centimetre could be out by up to 0.5 cm.",
+   "Tolerance is the amount a measurement may vary. For 50 mm ± 0.2 mm, anything from 49.8 mm to 50.2 mm is acceptable.",
+   "Percentage error = error ÷ true value × 100.",
+   "Errors grow when measurements are multiplied or added many times. Use the smallest and largest values to find the limits."
+  ],
+  "example": {
+   "question": "A scale shows 2.06 kg for a true mass of 2.00 kg. What is the percentage error?",
+   "steps": [
+    "Error: 2.06 − 2.00 = 0.06 kg.",
+    "0.06 ÷ 2.00 × 100 = 3%."
+   ],
+   "answer": "3%."
+  },
+  "watch": "Dividing by the measured value when the true value is known. Percentage error compares the error with the true value."
+ }
+}
