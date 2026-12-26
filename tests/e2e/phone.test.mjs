@@ -90,6 +90,8 @@ for (const [label, engine, device] of PHONES) {
       }
       return r.abort();
     });
+    // The same questions every run. SEED=n tries another set.
+    await ctx.addInitScript(seed => { let a = seed; Math.random = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }, +(process.env.SEED || 7));
     const page = await ctx.newPage(), found = new Map(); // problem -> the first page it was on
     const bad = { push: line => { const [where, ...rest] = line.split(": "), what = rest.join(": "); if (!found.has(what)) found.set(what, where); } };
     page.setDefaultTimeout(15000);
