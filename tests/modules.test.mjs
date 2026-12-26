@@ -1,5 +1,5 @@
 // The page's modules in js/. There is no bundler, so nothing else checks that every import matches an export, or that the two
-// lists of files (the preloads in index.html and the offline list in sw.js) are complete. Run: node --test tests/*.test.mjs
+// lists of files (the preloads in index.html and the offline list in sw.js) are right. Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
@@ -36,9 +36,13 @@ test("every module is reached from main.js", () => {
   assert.deepEqual([...seen].sort(), files);
 });
 
-test("index.html preloads every module, and sw.js keeps every module for offline use", () => {
+// main.js imports app.js once the catalogue has loaded; every other import() is a page that loads when it is opened.
+test("index.html preloads exactly the modules of the first load, and sw.js keeps every module for offline use", () => {
+  const first = new Set(), visit = f => { if (first.has(f)) return; first.add(f); mods[f].imports.forEach(i => visit(i.from)); };
+  visit("main.js"); visit("app.js");
   const preloads = [...read("index.html").matchAll(/<link rel="modulepreload" href="js\/([^"]+)">/g)].map(m => m[1]).sort();
-  assert.deepEqual(preloads, files, "the modulepreload links in index.html");
+  assert.deepEqual(preloads, [...first].sort(), "the modulepreload links in index.html");
+  for (const f of ["stats.js", "mistakes-page.js", "print.js", "share.js", "settings.js", "exams.js", "dashboard.js"]) assert.ok(!first.has(f), `${f} should load only when its page is opened`);
   const block = /const MODULES = \[([^\]]*)\]/.exec(read("sw.js"))[1];
   assert.deepEqual([...block.matchAll(/"js\/([^"]+)"/g)].map(m => m[1]).sort(), files, "MODULES in sw.js");
 });

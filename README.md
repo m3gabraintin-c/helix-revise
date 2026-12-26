@@ -277,7 +277,9 @@ Then visit http://localhost:8000. (Opened as a file, the page says so and shows 
 
 The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes (`KATEX` and `KATEX_FILES` in `js/maths.js`, and `KATEX` in `sw.js`); to upgrade, change the version and the three `integrity` values together. It loads on demand: `typeset` adds the stylesheet and both scripts the first time a page shows `\(` or `\[`, so pages without maths never download it (about 80 KB compressed). Without a connection the quizzes still work, but maths shows as raw LaTeX.
 
-**First load.** A first visit to the home page downloads `index.html` and the modules in `js/` (about 145 KB compressed in all) and `data/index.json` (about 35 KB), plus web fonts. The catalogue is preloaded from the `<head>` and every module has a `modulepreload` link, so they all download alongside the page, and the font stylesheet doesn't block the first paint. Lighthouse mobile, local server with compression, median of 3: first contentful paint 1.8 s → 1.2 s, largest contentful paint 2.2 s → 2.1 s (Dec 2026, PR for tracker prompt H29). Splitting the script into modules (H30) added about 27 KB and, on the same kind of test over HTTP/1.1, moved first contentful paint from 1.3 s to 1.6 s and left largest contentful paint about the same (1.5 s to 1.6 s).
+**First load.** A first visit to the home page downloads `index.html` and 29 of the modules in `js/` (about 95 KB compressed in all) and `data/index.json` (about 35 KB), plus web fonts. The catalogue is preloaded from the `<head>` and every module of the first load has a `modulepreload` link, so they all download alongside the page, and the font stylesheet doesn't block the first paint. Lighthouse mobile, local server with compression, median of 3: first contentful paint 1.8 s → 1.2 s, largest contentful paint 2.2 s → 2.1 s (Dec 2026, PR for tracker prompt H29). Splitting the script into modules (H30) added about 27 KB and, on the same kind of test over HTTP/1.1, moved first contentful paint from 1.3 s to 1.6 s and left largest contentful paint about the same (1.5 s to 1.6 s). Loading the other pages on demand (H44) took about 50 KB off again. With real slow-4G and CPU throttling (median of 7 runs each), first contentful paint, which is the "Loading" shell, stayed at 0.73 s, Speed Index went from 2.4 s to 2.0 s and time to interactive from 5.0 s to 4.0 s. Lighthouse's simulated first paint varied from 1.1 s to 2.4 s for the same page, so compare with `--throttling-method=devtools`.
+
+**Pages that load on demand.** Home, subject pages and quizzes are in the first load. The dashboard, stats, mistakes, mastery, error log, exam, search, custom quiz, print, share, settings and about pages are fetched the first time a student opens one (`LAZY` in `js/router.js`). `sw.js` stores all of them on the first visit, so they work offline without ever having been opened. If one can't load, the page says so with a **Try again** button that reloads the site.
 
 ## Links that open a practice set
 
@@ -324,13 +326,13 @@ While the browser reports no connection, a small **Offline** tab shows at the to
 `index.html` holds the page shell and the CSS. The code is in `js/`, as plain ES modules that the browser loads directly. `js/main.js` fetches the catalogue, then imports `js/app.js`, which draws the first page. Each file starts with a line saying what it does:
 
 - Data: `catalogue`, `data`, `content`.
-- Saved progress: `progress` (scores and error log), `activity`, `attempts`, `mistakes`.
+- Saved progress: `progress` (scores and error log), `activity`, `attempts`, `mistakes`, `mistakes-import`.
 - Marking and mastery: `marking`, `mastery-engine`, `mastery`, `plan`.
-- Questions: `quiz`, `multi-part`, `exams`, `question-info`, `maths`, `shortcuts`.
-- Pages: `home`, `subjects`, `custom`, `dashboard`, `stats`, `mistakes-page`, `mastery-page`, `error-log`, `search`, `share`, `print`, `settings`, `about`.
+- Questions: `quiz`, `multi-part`, `mistake-panel`, `exams`, `exam-list`, `question-info`, `maths`, `shortcuts`.
+- Pages: `home`, `subjects`, `custom`, `dashboard`, `dash-data`, `stats`, `mistakes-page`, `mastery-page`, `error-log`, `search`, `share`, `print`, `settings`, `about`.
 - Everything around them: `router`, `launch`, `header-search`, `offline`, `helpers`, `format`.
 
-A module can read a value it imports but can't assign to it. To change one, call a function from the module that owns it (for example `setProgress` in `js/progress.js`). When you add a module, add it to the `modulepreload` links in `index.html` and to `MODULES` in `sw.js`; `tests/modules.test.mjs` fails until both lists are complete.
+A module can read a value it imports but can't assign to it. To change one, call a function from the module that owns it (for example `setProgress` in `js/progress.js`). When you add a module, add it to `MODULES` in `sw.js`, and to the `modulepreload` links in `index.html` if the first load uses it; `tests/modules.test.mjs` fails until both lists are right. Don't import a page listed in `LAZY` from a module of the first load, or it joins the first load again: put the shared part in a small module of its own, as `exam-list` and `mistake-panel` do.
 
 ## Data layout
 

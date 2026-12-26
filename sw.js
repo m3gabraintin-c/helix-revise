@@ -5,7 +5,7 @@
    (old caches are deleted on activate). data/ and content/ refresh themselves in the background without a bump (stale-while-revalidate). */
 const CACHE = "helix-v2";
 const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/";
-// Every file in js/ (tests/modules.test.mjs checks this list): the page needs all of them.
+// Every file in js/ (tests/modules.test.mjs checks this list): the page loads most of them straight away and the rest when a student opens that page, so all are stored up front.
 const MODULES = [
   "js/main.js", "js/offline.js", "js/catalogue.js", "js/data.js", "js/mistakes.js", "js/content.js", "js/helpers.js",
   "js/question-info.js", "js/maths.js", "js/print.js", "js/search.js", "js/progress.js", "js/activity.js",
@@ -13,6 +13,7 @@ const MODULES = [
   "js/exams.js", "js/error-log.js", "js/format.js", "js/mastery.js", "js/plan.js", "js/dashboard.js", "js/stats.js",
   "js/mistakes-page.js", "js/mastery-page.js", "js/share.js", "js/custom.js", "js/about.js", "js/settings.js", "js/router.js",
   "js/header-search.js", "js/shortcuts.js", "js/launch.js", "js/app.js",
+  "js/dash-data.js", "js/exam-list.js", "js/mistake-panel.js", "js/mistakes-import.js",
 ];
 const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", ...MODULES];
 const PRECACHE_CORS = [KATEX + "katex.min.css", KATEX + "katex.min.js", KATEX + "contrib/auto-render.min.js"];

@@ -7,37 +7,23 @@ import { glossify } from "./content.js";
 import { esc, txt, app, marksTxt, TECH } from "./helpers.js";
 import { qinfoHtml } from "./question-info.js";
 import { typeset } from "./maths.js";
-import { progress, saveScore, elog, inLog, logResult } from "./progress.js";
+import { saveScore, elog, inLog, logResult } from "./progress.js";
 import { clock, estSecs, capSecs } from "./activity.js";
 import { newSession, addAttempt, addMulti, endSession } from "./attempts.js";
 import { fmtUnit, checkAnswer, ANS, loadAnswers, autoOf } from "./marking.js";
 import { multiState, tally, mountMulti } from "./multi-part.js";
 import { isSyllabus, subjShort, fmtDur } from "./format.js";
 import { masteryNow } from "./mastery.js";
-import { L } from "./mistakes-page.js";
+import { examCard } from "./exam-list.js";
+import { L } from "./mistake-panel.js";
 
 // ---- exam-style questions (DATA.X): listed under each subject, one per page or all together as a test ----
-const topicsOf = x => [...new Set(x[5].map(sl => subBySlug[sl].topicName))];
 const examStates = {}; // page key -> unfinished states, so leaving a page and coming back keeps your place this session
-let timedTick = null; // the timed-mode interval; only ever one, cleared on every route change
+let timedTick = null; // the timed-mode interval; only ever one, cleared on every route change (leaveExam)
 // Timed-mode rules. These are an assumption the owner can change. Writing time is the sum of estSecs rounded up to the minute.
 // Reading time is 15 minutes on a full test, as in VCE exams; a single question gets min(15, max(2, ceil(writing minutes / 6))).
 const timedMins = (secs, test) => { const w = Math.ceil(secs / 60); return [test ? 15 : Math.min(15, Math.max(2, Math.ceil(w / 6))), w]; };
 const examClocks = {}; // page key -> { acc, run }: time spent on the page, paused while you are on another page (see route)
-// The lists use the catalogue's stubs [id, title, tech, marks, parts, topic slugs], so they need no subject file.
-const examCard = x => { const [id, title, tech, marks, nparts] = x, q = { id, title, tech, marks, parts: { length: nparts } }, b = progress["x:" + id];
-  return `<li><a class="card subj" href="#x-${esc(q.id)}"><span class="call">${challenge.has(q.id) ? "Challenge · " : ""}${esc(TECH[q.tech] || "Extended response")}</span><b>${txt(q.title)}</b>
-      <span class="xs muted">${q.parts.length} parts · ${marksTxt(q.marks)} · ${esc(topicsOf(x).join(", "))}</span>
-      <span class="xs muted">${b ? `Best: ${b.best} of ${marksTxt(b.total)}` : "Not attempted yet"}</span></a></li>`; };
-// The section at the bottom of every subject page.
-function examSection(sj) {
-  const xs = examStubs[sj.id] || [], marks = xs.reduce((a, x) => a + x[3], 0), tb = progress["t:" + sj.id];
-  if (!xs.length) return ""; // a subject with no exam-style questions gets no section
-  return `<section class="stack" style="gap:12px" aria-labelledby="xs-h"><h2 class="section-h" id="xs-h">Exam-style questions</h2>
-      <p class="small muted" style="max-width:42rem">Long questions where one context runs through several topics, like the extended-response section of the exam. Every part has a worked solution showing the marks each step earns. When you finish, you see which subtopics cost you marks.</p>
-      <div class="card pad xtest"><div class="stack" style="gap:2px"><b>Full exam-style test</b><span class="xs muted">All ${xs.length} questions on one page · ${marksTxt(marks)}${tb ? ` · Best: ${tb.best} of ${tb.total}` : ""}</span></div><a class="btn btn-primary" href="#test-${esc(sj.id)}">Start the test</a></div>
-      <ul class="xlist">${xs.map(examCard).join("")}</ul></section>`;
-}
 function examListView() {
   const list = subjects.filter(sj => (examStubs[sj.id] || []).length);
   app.innerHTML = `<div class="wrap w3 view stack-lg">
@@ -277,5 +263,10 @@ function examPage(key, qs, title) {
     const r = end.querySelector("[data-focus]"); r.tabIndex = -1; r.focus();
   };
 }
+// Leaving a page ends its timers and pauses its clock. route() calls this once this module has loaded.
+function leaveExam() {
+  clearInterval(timedTick); clearInterval(examTick);
+  Object.values(examClocks).forEach(c => { if (c.run) { c.acc += c.run(); c.run = null; } });
+}
 
-export { timedTick, examClocks, examSection, examListView, examTick, examModeView, examPage };
+export { leaveExam, examListView, examModeView, examPage };

@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <!-- The catalogue is the only data the first page needs: start it while the page itself is still downloading (js/catalogue.js reuses it). -->
 <link rel="preload" href="data/index.json" as="fetch" type="application/json" crossorigin>
-<!-- Every module in js/, so the browser fetches them together instead of finding them one import at a time. tests/modules.test.mjs checks the list. -->
+<!-- Every module of the first load, so the browser fetches them together instead of finding them one import at a time. tests/modules.test.mjs checks the list. -->
 <link rel="modulepreload" href="js/main.js">
 <link rel="modulepreload" href="js/offline.js">
 <link rel="modulepreload" href="js/catalogue.js">
@@ -22,8 +22,6 @@
 <link rel="modulepreload" href="js/helpers.js">
 <link rel="modulepreload" href="js/question-info.js">
 <link rel="modulepreload" href="js/maths.js">
-<link rel="modulepreload" href="js/print.js">
-<link rel="modulepreload" href="js/search.js">
 <link rel="modulepreload" href="js/progress.js">
 <link rel="modulepreload" href="js/activity.js">
 <link rel="modulepreload" href="js/mastery-engine.js">
@@ -33,24 +31,17 @@
 <link rel="modulepreload" href="js/marking.js">
 <link rel="modulepreload" href="js/multi-part.js">
 <link rel="modulepreload" href="js/quiz.js">
-<link rel="modulepreload" href="js/exams.js">
-<link rel="modulepreload" href="js/error-log.js">
 <link rel="modulepreload" href="js/format.js">
 <link rel="modulepreload" href="js/mastery.js">
 <link rel="modulepreload" href="js/plan.js">
-<link rel="modulepreload" href="js/dashboard.js">
-<link rel="modulepreload" href="js/stats.js">
-<link rel="modulepreload" href="js/mistakes-page.js">
-<link rel="modulepreload" href="js/mastery-page.js">
-<link rel="modulepreload" href="js/share.js">
-<link rel="modulepreload" href="js/custom.js">
-<link rel="modulepreload" href="js/about.js">
-<link rel="modulepreload" href="js/settings.js">
 <link rel="modulepreload" href="js/router.js">
 <link rel="modulepreload" href="js/header-search.js">
 <link rel="modulepreload" href="js/shortcuts.js">
 <link rel="modulepreload" href="js/launch.js">
 <link rel="modulepreload" href="js/app.js">
+<link rel="modulepreload" href="js/mistake-panel.js">
+<link rel="modulepreload" href="js/exam-list.js">
+<link rel="modulepreload" href="js/dash-data.js">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("helix-theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="dark"?"#1b1c19":"#e3ddd0"}else if(matchMedia("(prefers-color-scheme: dark)").matches)document.querySelector('meta[name=theme-color]').content="#1b1c19"}catch(e){}try{var rd=JSON.parse(localStorage.getItem("helix-reading-v1"))||{},ds=document.documentElement.dataset;if(rd.size)ds.text=rd.size;if(rd.spacing)ds.spacing=rd.spacing;if(rd.font)ds.font=rd.font;if(rd.width)ds.width=rd.width;if(rd.font==="easy")document.head.appendChild(Object.assign(document.createElement("link"),{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"}))}catch(e){}</script>
 <meta name="claude:viewport-fit-sides" content="cover">

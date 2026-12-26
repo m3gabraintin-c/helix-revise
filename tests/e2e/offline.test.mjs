@@ -40,6 +40,7 @@ test("a subject opened on the first visit still practises offline, with the Offl
   const page = await ctx.newPage(), errors = [];
   page.on("pageerror", e => errors.push(e.message));
   const slug = "methods-1-1";
+  const firstId = JSON.parse(await readFile(join(ROOT, "data/methods.json"), "utf8")).Q[slug].find(Array.isArray)[0];
 
   // First visit: the subject loads before sw.js controls the page, then js/app.js refetches it through the worker.
   await page.goto(base + "#" + slug);
@@ -58,6 +59,16 @@ test("a subject opened on the first visit still practises offline, with the Offl
   await page.check('input[name="sp-len"][value="5"]');
   await page.waitForSelector(".qcard");
   assert.ok(await page.locator('.qcard input[name^="conf-"]').count(), "a question from the cached subject is on screen");
+
+  // Pages that load on demand (js/router.js, LAZY) were never opened online, so these come from the worker's own copy.
+  for (const [hash, title] of [["stats-methods", /./], ["errors", /Error log/], ["mistakes", /Mistake/], ["mastery", /[Mm]astery/], ["dashboard", /dashboard/],
+    ["settings", /Settings/], ["search", /Search/], ["custom", /quiz/i], ["exam", /Exam-style/], ["exam-mode", /Exam mode/], ["about", /About/], ["privacy", /Privacy/],
+    ["nothing-here", /Page not found/], [`print=${firstId}`, /worksheet/], [`share=${firstId}`, /./]]) {
+    await page.evaluate(h => { location.hash = h; }, hash);
+    await page.waitForFunction(() => document.querySelector("#app h1"), null, { timeout: 10000 });
+    const h1 = await page.locator("#app h1").first().innerText();
+    assert.match(h1, title, `#${hash} offline`); assert.doesNotMatch(h1, /Could not load/, `#${hash} offline`);
+  }
 
   // A subject never opened isn't cached, so it shows the load error rather than a broken page.
   await page.goto(base + "#s-vce-bio34");

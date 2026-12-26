@@ -124,5 +124,9 @@ const marksTxt = n => `${n} mark${n === 1 ? "" : "s"}`;
 const TECH = { free: "Technology-free", active: "Technology-active (CAS)" };
 const ratio = slug => { const s = progress[slug]; return s && s.total ? s.best / s.total : 0; };
 const bar = (v, label, unit = "%") => { const p = Math.round(Math.min(1, Math.max(0, v)) * 100); return `<div class="bar-row"><div class="bar" role="progressbar" aria-label="${esc(label)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><div style="width:${p}%"></div></div><span class="bar-pct">${p}${unit}</span></div>`; };
+// Printable worksheet links: #print=<id>.<id>…&n=<title>, the share-link format with its own, larger limit.
+const PRINT_ID = /^[A-Za-z0-9_-]{1,60}$/;
+const PRINT_MAX = 50;
+const printHash = (ids, name) => "print=" + [...new Set(ids)].filter(id => PRINT_ID.test(id)).slice(0, PRINT_MAX).join(".") + (name ? "&n=" + encodeURIComponent(String(name).slice(0, 60)) : "");
 
-export { diffOf, diffChip, esc, txt, listenBtn, stopSpeech, shuffle, app, marksTxt, TECH, ratio, bar };
+export { diffOf, diffChip, esc, txt, listenBtn, stopSpeech, shuffle, app, marksTxt, TECH, ratio, bar, PRINT_ID, PRINT_MAX, printHash };

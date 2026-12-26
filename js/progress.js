@@ -76,8 +76,10 @@ function logResult(q, p, got, of, extra, force) {
   elog.items[k] = got >= of && !force ? n : Object.assign(n, extra || {});
   saveLog();
 }
+// What the error log page shows. A subject page sets it before linking there.
+const elFilter = { subject: "", slug: "", show: "open" };
 
 export {
   restoring, setRestoring, progress, setProgress, saveScore, elog, saveLog, ymdLocal, today, ekey, inLog, CLEAR_AFTER,
-  elSelect, logResult
+  elSelect, logResult, elFilter
 };

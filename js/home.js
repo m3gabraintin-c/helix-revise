@@ -10,7 +10,7 @@ import { nowS, act } from "./activity.js";
 import { groupedGrids } from "./subjects.js";
 import { DAY, dayStart, isSyllabus, subjShort } from "./format.js";
 import { planSummaryHtml } from "./plan.js";
-import { dashData, dashQuiz } from "./dashboard.js";
+import { dashData, dashQuiz } from "./dash-data.js";
 
 // ---- views ----
 // Dune grass on a misty shoreline. Stems: [baseX, tipX, tipY, bend, headLength, opacity]

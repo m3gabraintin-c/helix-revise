@@ -1,8 +1,8 @@
 // Study content: refreshers, hints and the glossary, plus the "Report a problem" link.
 import { subjects, slugOfQ, subBySlug } from "./data.js";
 import { esc, txt } from "./helpers.js";
-import { REPO } from "./about.js";
 
+const REPO = "https://github.com/m3gabraintin-c/helix-revise";
 // Subject and subtopic names for the report link. A question opened from an exam or a share link may have no subtopic.
 const reportInfo = q => { const sb = subBySlug[slugOfQ[q.id]], sid = sidOf(q), sj = subjects.find(x => x.id === sid);
   return { id: q.id, subject: sj ? `${sj.name} (${sj.label})` : sid || "", subtopic: sb ? sb.name : "" }; };
@@ -92,4 +92,4 @@ const noteBody = (n, slug) => { const ex = n.example;
       <p class="xs muted">AI-written summary. Check it against your notes; ${issueLink("60-second refresher: " + subBySlug[slug].name)}.</p>`; };
 const getNote = async slug => { const d = await loadContent("notes", subBySlug[slug].subject); return d && d[slug] && d[slug].points ? d[slug] : null; };
 
-export { reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote };
+export { REPO, reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote };

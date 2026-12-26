@@ -1,101 +1,20 @@
-// Mistake analysis page (#mistakes), the "what went wrong" panel and the one-time import of old records.
-import { subjects, subjById, qById, slugOfQ, QT, subBySlug } from "./data.js";
-import {
-  MCATS, MCAT, NO_CALC, OLD_REASON, TXT_MAX, DRAFT_MAX, clip, mis, misErr, misWarn, misIdx, setMis, restartMis, misDirty,
-  flushMis, editMistake
-} from "./mistakes.js";
-import { esc, txt, app, marksTxt } from "./helpers.js";
+// Mistake analysis page (#mistakes).
+import { subjects, subjById, qById, subBySlug } from "./data.js";
+import { MCAT, mis, misErr, misWarn, misIdx, restartMis, misDirty, flushMis } from "./mistakes.js";
+import { esc, txt, app } from "./helpers.js";
 import { typeset } from "./maths.js";
 import { elog, ekey } from "./progress.js";
 import { nowS, act } from "./activity.js";
 import { runQuiz } from "./quiz.js";
 import { DAY, dayStart, dateNum, subjShort, whenTxt, qHref } from "./format.js";
-import { dsec, tile } from "./dashboard.js";
-import { REPO } from "./about.js";
+import { REPO } from "./content.js";
+import { tile, dsec } from "./dash-data.js";
+import { misSub, L, mpanelHtml, ltabs, misSubj } from "./mistake-panel.js";
+import { importMistakes } from "./mistakes-import.js";
 
 // ---- mistake analysis (#mistakes) ----
-// First run: bring in the mistakes already on this device. Incorrect answers from the activity history come first, with
-// their exact times. Then error log entries (with their reason, chosen option and working) are added where the history
-// does not already have that question's latest mistake. Nothing is classified for the student beyond the reason they
-// already gave in the error log.
-function importMistakes() {
-  if (mis.imported || misErr) return;
-  const recs = [], latest = new Map(), key = (id, part) => id + "#" + part;
-  for (const r of act.a) if (r[4] < r[5] && qById[r[1]]) {
-    const x = { k: "h" + r[0].toString(36) + "-" + recs.length.toString(36), t: r[0], id: r[1], part: r[2], slug: r[3], got: r[4], of: r[5],
-      pick: null, cats: [], note: "", why: "", stuck: "", src: "history", ed: r[0] };
-    recs.push(x); latest.set(key(x.id, x.part), x);
-  }
-  for (const e of Object.values(elog.items)) {
-    const q = qById[e.id]; if (!q || !e.last || !(e.got < e.of)) continue;
-    const part = Number.isInteger(e.part) ? e.part : -1, k = key(e.id, part);
-    let x = latest.get(k);
-    if (!x || dayStart(x.t) < dateNum(e.last)) { // the history does not have it: date it at midday on the day it was last logged
-      x = { k: "l" + recs.length.toString(36) + "-" + nowS().toString(36), t: dateNum(e.last) + 12 * 3600, id: e.id, part, slug: e.slug || "",
-        got: e.got, of: e.of, pick: null, cats: [], note: "", why: "", stuck: "", src: "log", ed: nowS() };
-      recs.push(x); latest.set(k, x);
-    }
-    if (OLD_REASON[e.reason] && !x.cats.length) x.cats = [OLD_REASON[e.reason]];
-    if (Number.isInteger(e.pick) && x.pick === null) x.pick = e.pick;
-    if (e.draft && !x.draft) x.draft = clip(e.draft, DRAFT_MAX);
-  }
-  recs.sort((a, b) => a.t - b.t);
-  setMis({ imported: true, m: recs });
-  recs.forEach(r => misDirty.add(r.k)); misDirty.add(""); // "" makes sure the imported flag is written even with nothing to import
-  flushMis();
-}
-
-// The answer points of a written question's model answer: its sentences, split where one ends and the next begins.
-const answerPoints = s => String(s || "").replace(/([.;!?])\s+(?=[A-Z0-9(\\])/g, "$1\u0001").split("\u0001").map(x => x.trim()).filter(Boolean).slice(0, 10);
-const misSub = r => subBySlug[r.slug] || (slugOfQ[r.id] && subBySlug[slugOfQ[r.id]]) || null;
-const misSubj = r => { const s = misSub(r); return s ? s.subject : (qById[r.id] && qById[r.id].subject) || ""; };
-const L = n => String.fromCharCode(65 + n);
-const catChips = (sid, cats) => `<div class="mchips">${MCATS.filter(c => !(c[0] === "calc" && NO_CALC.has(sid))).map(([v, t, d]) =>
-  `<label class="mchip" title="${esc(d)}"><input type="checkbox" data-mc="${v}" ${cats.includes(v) ? "checked" : ""}><span>${esc(t)}</span></label>`).join("")}</div>`;
-const stuckHtml = (name, steps, cur, label) => {
-  const opt = (v, html) => `<label><input type="radio" name="${esc(name)}" value="${v}" data-mf="stuck" ${cur === v ? "checked" : ""}><span>${html}</span></label>`;
-  return `<fieldset class="mfs"><legend>Where did you get stuck? <span class="muted">(optional)</span></legend><div class="mstuck">
-      ${opt("", "Not saying")}${opt("start", "I could not get started")}${steps.map((s, i) => opt(String(i), `<b>${label} ${i + 1}:</b> ${txt(s)}`)).join("")}${opt("none", "I did not get stuck: it was a slip, or I left something out")}</div></fieldset>`;
-};
-const compareHtml = (q, r) => { const pts = answerPoints(q.answer), mk = QT[q.id] && QT[q.id][1];
-  return `<details class="mcmp"><summary>Compare your answer with the model answer</summary><div class="mcmpg">
-      <div><b class="small">Your answer</b>${r.draft ? `<p class="small eldraft">${txt(r.draft)}</p>` : `<p class="small muted">You did not write an answer.</p>`}</div>
-      <div><b class="small">Points a full answer makes</b><ol class="small">${pts.map(x => `<li>${txt(x)}</li>`).join("")}</ol>
-        <p class="xs muted">${mk ? `Worth about ${marksTxt(mk)} in an exam. ` : ""}These points come from the model answer. They are a guide, not an official marking scheme.</p></div></div></details>`; };
-// The panel for one mistake: categories (any number, or none), then optional detail. With opts.part the panel belongs
-// to a part of a multi-part question that is not saved yet (it is saved when the student moves on).
-function mpanelHtml(r, opts) {
-  const o = opts || {}, q = qById[r.id], p = q.type === "multi" && r.part >= 0 ? q.parts[r.part] : null;
-  const steps = p ? p.steps.map(x => x.working) : q.type === "short" ? answerPoints(q.answer) : [];
-  const lead = p ? `What went wrong in part ${esc(p.label)}?` : "What went wrong?";
-  const has = r.note || r.why || r.stuck;
-  return `<div class="mpanel" ${o.part ? `data-mp="${r.part}"` : `data-mk="${esc(r.k)}"`}>
-      <fieldset class="mfs"><legend>${lead} <span class="muted">Pick any that apply, or skip this.</span></legend>${catChips(misSubj(r), r.cats)}</fieldset>
-      <details class="mmore"${o.open ? " open" : ""}><summary>${has ? "More detail" : "Add more detail"}</summary><div class="stack" style="gap:14px">
-        ${q.type === "mcq" && Number.isInteger(r.pick) ? `<label class="mfield"><span>Why did you choose ${L(r.pick)}? <span class="muted">(optional)</span></span><textarea class="ans" data-mf="why" maxlength="${TXT_MAX}">${esc(r.why || "")}</textarea></label>` : ""}
-        ${steps.length ? stuckHtml(`ms-${r.id}-${r.part}-${r.k}`, steps, r.stuck || "", p ? (p.sample ? "Marking point" : "Step") : "Point") : ""}
-        ${q.type === "short" && o.compare !== false ? compareHtml(q, r) : ""}
-        <label class="mfield"><span>What confused you? <span class="muted">(optional)</span></span><textarea class="ans" data-mf="note" maxlength="${TXT_MAX}">${esc(r.note || "")}</textarea></label>
-      </div></details>
-      ${o.status === false ? "" : `<p class="xs muted" data-mstatus role="status">${o.status || `Saved to your <a class="link" href="#mistakes">mistake analysis</a>.`}</p>`}</div>`;
-}
-// A multi-part question's part, before it is saved: the panel edits the part's state, and the record once it exists.
-const mpartHtml = (q, p, s) => mpanelHtml({ k: s.mis.k, id: q.id, part: p.n, slug: p.topic, cats: s.mis.cats, note: s.mis.note, why: "", stuck: s.mis.stuck },
-  { part: true, status: s.mis.k ? "" : "Saved to your mistake analysis when you continue." });
-// Saved mistake panels anywhere on the page save as they change.
-function onPanel(e) {
-  const t = e.target, pnl = t.closest && t.closest("[data-mk]"); if (!pnl || !pnl.dataset.mk) return;
-  if (t.matches("[data-mc]")) editMistake(pnl.dataset.mk, { cats: [...pnl.querySelectorAll("[data-mc]:checked")].map(x => x.dataset.mc) });
-  else if (t.matches("[data-mf]")) editMistake(pnl.dataset.mk, { [t.dataset.mf]: t.dataset.mf === "stuck" ? t.value : clip(t.value) });
-  else return;
-  const st = pnl.querySelector("[data-mstatus]"); if (st && e.type === "change") st.textContent = "Saved.";
-}
-app.addEventListener("change", onPanel);
-app.addEventListener("input", e => { if (e.target.matches && e.target.matches("textarea[data-mf]")) onPanel(e); });
-
 // The page. Filters apply to every section.
 let mfil = { range: "all", from: "", to: "", subject: "", topic: "", only: false, limit: 20 };
-const ltabs = cur => `<nav class="ltabs" aria-label="Mistakes"><a href="#errors"${cur === "errors" ? ' aria-current="page"' : ""}>Error log</a><a href="#mistakes"${cur === "mistakes" ? ' aria-current="page"' : ""}>Mistake analysis</a></nav>`;
 const qLabel = (q, part) => q.type === "multi" ? (part >= 0 && q.parts[part] ? `${q.title}, part ${q.parts[part].label}` : q.title) : q.prompt;
 const RANGES = [["all", "All time"], ["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["custom", "Choose dates"]];
 function misFiltered() {
@@ -255,4 +174,4 @@ function mistakesView(focusSel) {
   if (focusSel) { const f = app.querySelector(focusSel); if (f) { if (f.matches("h1")) f.tabIndex = -1; f.focus(); } }
 }
 
-export { importMistakes, L, mpanelHtml, mpartHtml, ltabs, mistakesView };
+export { mistakesView };

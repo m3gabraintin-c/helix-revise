@@ -3,13 +3,12 @@ import { subjects, subjById, qById, subBySlug } from "./data.js";
 import { MCAT, misLatest } from "./mistakes.js";
 import { esc, txt, app, marksTxt } from "./helpers.js";
 import { typeset } from "./maths.js";
-import { elog, saveLog, CLEAR_AFTER, elSelect } from "./progress.js";
+import { elog, saveLog, CLEAR_AFTER, elSelect, elFilter } from "./progress.js";
 import { infoHtml, solBody } from "./multi-part.js";
 import { runQuiz } from "./quiz.js";
-import { mpanelHtml, ltabs } from "./mistakes-page.js";
+import { mpanelHtml, ltabs } from "./mistake-panel.js";
 
 // ---- error log page ----
-let elFilter = { subject: "", slug: "", show: "open" };
 let elRemoved = null; // the last removed entry, for Undo
 const elRows = () => Object.entries(elog.items).map(([k, e]) => {
   const q = qById[e.id], p = q && q.type === "multi" && e.part !== null ? q.parts[e.part] : null, sub = subBySlug[e.slug];
@@ -102,4 +101,4 @@ function errorsView(focusSel) {
   if (focusSel) { const f = app.querySelector(focusSel); if (f) { if (f.matches("h1")) f.tabIndex = -1; f.focus(); } }
 }
 
-export { elFilter, errorsView };
+export { errorsView };
