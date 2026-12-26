@@ -33,3 +33,7 @@ Python (math, fractions; sympy/numpy not installed), numerical checks unless sta
 - methods-8-3: sd=0.03240, z=1.543, tail=0.0614 via erf.
 - methods-8-4: M=0.05294, interval (0.187,0.293).
 - methods-challenge: tangent condition -ln a=-1 gives a=e (by hand; ln e=1 checked).
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The worked examples were checked with Python and SymPy: methods-1-5 (intercepts), methods-2-5 (equal values and gradients), methods-3-5 (discriminant), methods-6-5 (derivative and values of F), methods-8-5 (mean and standard deviation). No teacher has read them.

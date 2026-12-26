@@ -33,3 +33,7 @@ Python (math, statistics) checks run in a compute job; probabilities from the no
 - general-8-3: flow 4 + 3 + 1 = 8 equals the cut 5 + 3 = 8, so maximum flow is 8.
 - general-8-4: ESTs 0, 3, 3, 8; finish 10; longest path A–C–D = 10; float of B = 8 − 7 = 1.
 - general-challenge: 1.005²⁴ = 1.1271598; 500 × (1.005²⁴ − 1)/0.005 = 12,715.98.
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The worked examples were checked with Python and SymPy: general-2-5 (35% and 60%), general-2-6 (upper fence 21.5), general-5-5 (balance $19 158.32), general-7-5 (70 and 30 bikes), general-8-5 (shortest path 9, minimum spanning tree 10, by listing every path and tree). No teacher has read them.

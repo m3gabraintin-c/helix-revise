@@ -627,5 +627,99 @@
    "answer": "\\(7^{2n}-1 = 48(49m+1)\\) in the inductive step, so \\(7^{2n}-1\\) is divisible by 48 for all \\(n \\ge 1\\)."
   },
   "watch": "In induction for divisibility, writing \\(7^{2k+2}-1 = 49(7^{2k}-1)\\) and forgetting the \\(49 - 1 = 48\\) you still have to subtract."
+ },
+ "specialist-4-5": {
+  "points": [
+   "Integration by parts reverses the product rule: \\(\\displaystyle\\int u\\frac{dv}{dx}\\,dx=uv-\\int v\\frac{du}{dx}\\,dx\\).",
+   "Choose \\(u\\) so that it gets simpler when you differentiate it. For \\(x^ne^{x}\\), \\(x^n\\sin(x)\\) and \\(x^n\\cos(x)\\), let \\(u=x^n\\).",
+   "With \\(\\log_e(x)\\) or an inverse circular function, let that be \\(u\\). If it stands alone, use \\(\\dfrac{dv}{dx}=1\\).",
+   "A factor of \\(x^n\\) needs the rule \\(n\\) times.",
+   "For \\(e^x\\sin(x)\\) or \\(e^x\\cos(x)\\), use the rule twice. The original integral appears again, so solve for it."
+  ],
+  "example": {
+   "question": "Find \\(\\displaystyle\\int xe^{-2x}\\,dx\\).",
+   "steps": [
+    "Let \\(u=x\\) and \\(\\dfrac{dv}{dx}=e^{-2x}\\), so \\(\\dfrac{du}{dx}=1\\) and \\(v=-\\dfrac12e^{-2x}\\).",
+    "\\(\\displaystyle\\int xe^{-2x}\\,dx=-\\dfrac{x}{2}e^{-2x}+\\dfrac12\\int e^{-2x}\\,dx\\)"
+   ],
+   "answer": "\\(-\\dfrac{x}{2}e^{-2x}-\\dfrac14e^{-2x}+c\\)"
+  },
+  "watch": "Losing the minus sign in front of the second integral, especially when \\(v\\) is already negative. Differentiate your answer to check it."
+ },
+ "specialist-9-1": {
+  "points": [
+   "\\(\\dfrac{d}{dx}\\sin^{-1}\\left(\\dfrac{x}{a}\\right)=\\dfrac{1}{\\sqrt{a^2-x^2}}\\) and \\(\\dfrac{d}{dx}\\cos^{-1}\\left(\\dfrac{x}{a}\\right)=\\dfrac{-1}{\\sqrt{a^2-x^2}}\\), for \\(a>0\\) and \\(-a<x<a\\).",
+   "\\(\\dfrac{d}{dx}\\tan^{-1}\\left(\\dfrac{x}{a}\\right)=\\dfrac{a}{a^2+x^2}\\) for all real \\(x\\).",
+   "For anything else inside, use the chain rule. For example, \\(\\dfrac{d}{dx}\\tan^{-1}(u)=\\dfrac{1}{1+u^2}\\times\\dfrac{du}{dx}\\).",
+   "The derivatives of \\(\\sin^{-1}\\) and \\(\\cos^{-1}\\) don’t exist at the end points of the domain, where the tangent is vertical.",
+   "To prove one of these rules, write \\(x=\\sin(y)\\), find \\(\\dfrac{dx}{dy}\\), take the reciprocal, and use the range of \\(y\\) to choose the sign."
+  ],
+  "example": {
+   "question": "Find the gradient of \\(y=\\sin^{-1}\\left(\\dfrac{x}{2}\\right)\\) at \\(x=1\\).",
+   "steps": [
+    "Here \\(a=2\\), so \\(\\dfrac{dy}{dx}=\\dfrac{1}{\\sqrt{4-x^2}}\\).",
+    "At \\(x=1\\): \\(\\dfrac{1}{\\sqrt{4-1}}\\)"
+   ],
+   "answer": "\\(\\dfrac{1}{\\sqrt3}\\)"
+  },
+  "watch": "Leaving out the chain rule. The derivative of \\(\\tan^{-1}(5x)\\) has a 5 on top as well as \\(25x^2\\) underneath."
+ },
+ "specialist-9-2": {
+  "points": [
+   "The graph is concave up where \\(f''(x)>0\\) and concave down where \\(f''(x)<0\\).",
+   "A point of inflection is where the concavity changes, so \\(f''\\) must change sign there.",
+   "At a stationary point, \\(f''(a)>0\\) gives a local minimum and \\(f''(a)<0\\) gives a local maximum. If \\(f''(a)=0\\), the test tells you nothing, so check the sign of \\(f'\\) on each side.",
+   "At a point of inflection, the gradient has a local maximum or minimum.",
+   "To find \\(y\\) from \\(\\dfrac{d^2y}{dx^2}\\), integrate twice. You need two conditions to find the two constants."
+  ],
+  "example": {
+   "question": "Find the points of inflection of \\(y=x^4-4x^3\\).",
+   "steps": [
+    "\\(\\dfrac{dy}{dx}=4x^3-12x^2\\) and \\(\\dfrac{d^2y}{dx^2}=12x^2-24x=12x(x-2)\\).",
+    "This is zero at \\(x=0\\) and \\(x=2\\).",
+    "It is positive for \\(x<0\\), negative for \\(0<x<2\\) and positive for \\(x>2\\), so it changes sign at both.",
+    "\\(y(0)=0\\) and \\(y(2)=16-32=-16\\)."
+   ],
+   "answer": "\\((0,0)\\) and \\((2,-16)\\)"
+  },
+  "watch": "Writing ‘\\(f''(a)=0\\), so there is a point of inflection’. For \\(y=x^4\\), \\(f''(0)=0\\) but the graph has a minimum. Show the sign change."
+ },
+ "specialist-9-3": {
+  "points": [
+   "When you differentiate a term in \\(y\\) with respect to \\(x\\), use the chain rule and multiply by \\(\\dfrac{dy}{dx}\\): \\(\\dfrac{d}{dx}(y^3)=3y^2\\dfrac{dy}{dx}\\).",
+   "A term such as \\(xy\\) needs the product rule: \\(\\dfrac{d}{dx}(xy)=y+x\\dfrac{dy}{dx}\\).",
+   "Collect the \\(\\dfrac{dy}{dx}\\) terms and solve. The tangent is horizontal where the numerator is 0 and vertical where the denominator is 0, as long as they aren’t both 0.",
+   "For related rates, write an equation that links the quantities, then use the chain rule, such as \\(\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\times\\dfrac{dr}{dt}\\).",
+   "If there are too many variables, use a fixed relationship to remove one, such as similar triangles in a cone."
+  ],
+  "example": {
+   "question": "Find the gradient of the curve \\(x^2+2y^2=9\\) at the point \\((1,2)\\).",
+   "steps": [
+    "Differentiate both sides: \\(2x+4y\\dfrac{dy}{dx}=0\\).",
+    "So \\(\\dfrac{dy}{dx}=-\\dfrac{x}{2y}\\).",
+    "At \\((1,2)\\): \\(-\\dfrac{1}{4}\\)"
+   ],
+   "answer": "\\(-\\dfrac14\\)"
+  },
+  "watch": "Substituting the numbers before differentiating. A quantity that is changing must stay a variable until after you differentiate."
+ },
+ "specialist-7-5": {
+  "points": [
+   "Vectors are linearly dependent if one of them can be written as a combination of the others. Otherwise they are linearly independent.",
+   "Two non-zero vectors are dependent only if they are parallel. Three vectors in three dimensions are dependent if they are all parallel to one plane.",
+   "To test three vectors, try to solve \\(\\mathbf{c}=p\\mathbf{a}+q\\mathbf{b}\\). Use two components to find \\(p\\) and \\(q\\), then check the third.",
+   "If \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are independent and \\(p\\mathbf{a}+q\\mathbf{b}=r\\mathbf{a}+s\\mathbf{b}\\), then \\(p=r\\) and \\(q=s\\). This is how you find where two lines cross.",
+   "In geometric proofs, write every side using a few base vectors. Use \\(\\mathbf{u}\\cdot\\mathbf{v}=0\\) for perpendicular, \\(\\mathbf{u}=k\\mathbf{v}\\) for parallel and \\(|\\mathbf{u}|^2=\\mathbf{u}\\cdot\\mathbf{u}\\) for length."
+  ],
+  "example": {
+   "question": "Find \\(m\\) if \\(\\mathbf{a}=\\mathbf{i}+2\\mathbf{j}\\), \\(\\mathbf{b}=\\mathbf{j}+\\mathbf{k}\\) and \\(\\mathbf{c}=2\\mathbf{i}+m\\mathbf{j}+3\\mathbf{k}\\) are linearly dependent.",
+   "steps": [
+    "\\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) aren’t parallel, so let \\(\\mathbf{c}=p\\mathbf{a}+q\\mathbf{b}\\).",
+    "\\(\\mathbf{i}\\): \\(p=2\\). \\(\\mathbf{k}\\): \\(q=3\\).",
+    "\\(\\mathbf{j}\\): \\(m=2p+q=4+3\\)"
+   ],
+   "answer": "\\(m=7\\)"
+  },
+  "watch": "Checking only two components. \\(p\\) and \\(q\\) must also satisfy the third equation, or the vectors are independent."
  }
 }
