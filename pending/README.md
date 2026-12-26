@@ -18,7 +18,7 @@ python3 scripts/pending_report.py --write
 | `physics-diagram-drafts.json` | Physics (Units 3 & 4) | 8 | 0 | 8 of 36 |
 | `vce-bio12-drafts-2.json` | Biology (Units 1 & 2) | 40 | 0 | 31 of 36 |
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
-| `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 150 | 70 | 33 of 37 |
+| `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 0 | 182 | 33 of 37 |
 | `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 0 | 13 | 4 of 13 |
 | `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 0 | 6 | 2 of 13 |
 | `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 32 |
@@ -38,7 +38,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 | Mathematical Methods (Units 3 & 4) | 923 | 77 | 8 | 0 |
 | General Mathematics (Units 3 & 4) | 931 | 69 | 8 | 0 |
 | Physics (Units 3 & 4) | 898 | 102 | 8 | 0 |
-| Biology (Units 3 & 4) | 464 | 536 | 450 | 0 |
+| Biology (Units 3 & 4) | 502 | 498 | 300 | 0 |
 | Psychology (Units 3 & 4) | 452 | 548 | 450 | 0 |
 | Chinese Second Language (Units 3 & 4) | 319 | 681 | 0 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |

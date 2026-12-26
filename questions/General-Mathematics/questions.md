@@ -817,12 +817,12 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. approximately symmetric and bell-shaped
 - D. categorical
 
-**Q96.** Battery life is normally distributed with mean 500 hours and standard deviation 40 hours. The percentage of batteries lasting between 460 and 620 hours is approximately:
+**Q96.** Battery life is normally distributed with mean 500 hours and standard deviation 40 hours. Using the 68–95–99.7% rule, the percentage of batteries lasting between 460 and 620 hours is approximately:
 <!-- id: general-1-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 1*
 
 - A. 81.5%
-- B. 84%
+- B. 68%
 - C. 97.35%
 - D. 83.85%
 

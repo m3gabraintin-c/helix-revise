@@ -567,49 +567,49 @@ VCE Biology Study Design, accredited from 2022. Source: https://www.vcaa.vic.edu
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | general structure of the biochemical pathways of photosynthesis and respiration | `vce-bio34-enzymes-and-coenzymes`, `vce-bio34-photosynthesis`, `vce-bio34-cellular-respiration` | 41 |
+| U3A2-K1 | general structure of the biochemical pathways of photosynthesis and respiration | `vce-bio34-enzymes-and-coenzymes`, `vce-bio34-photosynthesis`, `vce-bio34-cellular-respiration` | 42 |
 | U3A2-K2 | enzymes and coenzymes in pathways | `vce-bio34-enzymes-and-coenzymes` | 12 |
 | U3A2-K3 | effect of temperature, pH, concentration and inhibitors on enzymes | `vce-bio34-factors-affecting-enzymes-and-inhibition` | 14 |
 | U3A2-K4 | inputs, outputs and locations of the light-dependent and light-independent stages in C3 plants | `vce-bio34-photosynthesis` | 14 |
 | U3A2-K5 | Rubisco, and how C3, C4 and CAM plants differ | `vce-bio34-c3-c4-and-cam-plants` | 14 |
 | U3A2-K6 | factors affecting the rate of photosynthesis: light, water, temperature and carbon dioxide | `vce-bio34-photosynthesis` | 14 |
-| U3A2-K7 | inputs, outputs, locations and ATP yield of glycolysis, the Krebs cycle and the electron transport chain | `vce-bio34-cellular-respiration` | 15 |
-| U3A2-K8 | anaerobic fermentation in animals and yeasts | `vce-bio34-anaerobic-respiration-and-fermentation` | 9 |
-| U3A2-K9 | factors affecting the rate of cellular respiration: temperature, glucose and oxygen | `vce-bio34-cellular-respiration` | 15 |
-| U3A2-K10 | CRISPR-Cas9 to improve photosynthetic efficiency and crop yield | `vce-bio34-biotechnology-to-improve-yield` | 9 |
-| U3A2-K11 | anaerobic fermentation of biomass for biofuel | `vce-bio34-anaerobic-respiration-and-fermentation`, `vce-bio34-biotechnology-to-improve-yield` | 18 |
+| U3A2-K7 | inputs, outputs, locations and ATP yield of glycolysis, the Krebs cycle and the electron transport chain | `vce-bio34-cellular-respiration` | 16 |
+| U3A2-K8 | anaerobic fermentation in animals and yeasts | `vce-bio34-anaerobic-respiration-and-fermentation` | 10 |
+| U3A2-K9 | factors affecting the rate of cellular respiration: temperature, glucose and oxygen | `vce-bio34-cellular-respiration` | 16 |
+| U3A2-K10 | CRISPR-Cas9 to improve photosynthetic efficiency and crop yield | `vce-bio34-biotechnology-to-improve-yield` | 10 |
+| U3A2-K11 | anaerobic fermentation of biomass for biofuel | `vce-bio34-anaerobic-respiration-and-fermentation`, `vce-bio34-biotechnology-to-improve-yield` | 20 |
 
 ### U4A1: How do organisms respond to pathogens?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | physical, chemical and microbiota barriers in animals and plants | `vce-bio34-pathogens-and-physical-and-chemical-barriers` | 11 |
-| U4A1-K2 | the innate immune response: inflammation, cells, complement proteins and interferons | `vce-bio34-innate-immunity` | 12 |
-| U4A1-K3 | starting an immune response: antigen presentation, self and non-self, cellular and non-cellular pathogens, allergens | `vce-bio34-pathogens-and-physical-and-chemical-barriers`, `vce-bio34-antigen-presentation-and-the-lymphatic-system` | 22 |
-| U4A1-K4 | the lymphatic system and lymph nodes | `vce-bio34-antigen-presentation-and-the-lymphatic-system` | 11 |
-| U4A1-K5 | the adaptive immune response: B cells and antibodies, helper and cytotoxic T cells | `vce-bio34-humoral-immunity`, `vce-bio34-cell-mediated-immunity` | 18 |
-| U4A1-K6 | natural and artificial, active and passive immunity | `vce-bio34-types-of-immunity-and-vaccination` | 9 |
-| U4A1-K7 | emergence and re-emergence of pathogens, including the impact of European arrival on Aboriginal and Torres Strait Islander peoples | `vce-bio34-emerging-diseases-and-immunotherapy`, `vce-bio34-spread-and-control-of-pathogens` | 27 |
+| U4A1-K1 | physical, chemical and microbiota barriers in animals and plants | `vce-bio34-pathogens-and-physical-and-chemical-barriers` | 15 |
+| U4A1-K2 | the innate immune response: inflammation, cells, complement proteins and interferons | `vce-bio34-innate-immunity` | 15 |
+| U4A1-K3 | starting an immune response: antigen presentation, self and non-self, cellular and non-cellular pathogens, allergens | `vce-bio34-pathogens-and-physical-and-chemical-barriers`, `vce-bio34-antigen-presentation-and-the-lymphatic-system` | 28 |
+| U4A1-K4 | the lymphatic system and lymph nodes | `vce-bio34-antigen-presentation-and-the-lymphatic-system` | 13 |
+| U4A1-K5 | the adaptive immune response: B cells and antibodies, helper and cytotoxic T cells | `vce-bio34-humoral-immunity`, `vce-bio34-cell-mediated-immunity` | 21 |
+| U4A1-K6 | natural and artificial, active and passive immunity | `vce-bio34-types-of-immunity-and-vaccination` | 11 |
+| U4A1-K7 | emergence and re-emergence of pathogens, including the impact of European arrival on Aboriginal and Torres Strait Islander peoples | `vce-bio34-emerging-diseases-and-immunotherapy`, `vce-bio34-spread-and-control-of-pathogens` | 28 |
 | U4A1-K8 | identifying pathogens and hosts, modes of transmission and measures to control spread | `vce-bio34-spread-and-control-of-pathogens` | 16 |
-| U4A1-K9 | vaccination programs and herd immunity | `vce-bio34-types-of-immunity-and-vaccination` | 9 |
-| U4A1-K10 | immunotherapy: monoclonal antibodies for autoimmune disease and cancer | `vce-bio34-emerging-diseases-and-immunotherapy` | 11 |
+| U4A1-K9 | vaccination programs and herd immunity | `vce-bio34-types-of-immunity-and-vaccination` | 11 |
+| U4A1-K10 | immunotherapy: monoclonal antibodies for autoimmune disease and cancer | `vce-bio34-emerging-diseases-and-immunotherapy` | 12 |
 
 ### U4A2: How are species related over time?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | causes of changing allele frequencies: selection pressures, genetic drift, gene flow, mutation | `vce-bio34-mutations-gene-flow-and-genetic-drift`, `vce-bio34-natural-selection-and-selective-breeding` | 18 |
-| U4A2-K2 | biological consequences of changing allele frequencies for genetic diversity | `vce-bio34-mutations-gene-flow-and-genetic-drift` | 9 |
-| U4A2-K3 | selective breeding | `vce-bio34-natural-selection-and-selective-breeding` | 9 |
-| U4A2-K4 | consequences of rapid evolution: bacterial resistance, viral antigenic drift and shift | `vce-bio34-antibiotic-and-antiviral-resistance` | 12 |
-| U4A2-K5 | evidence from fossils: faunal succession, index and transitional fossils, relative and absolute dating | `vce-bio34-fossil-record-and-dating` | 9 |
-| U4A2-K6 | speciation: Galapagos finches (allopatric) and Howea palms (sympatric) | `vce-bio34-speciation` | 13 |
-| U4A2-K7 | evidence of relatedness: homologous and vestigial structures, molecular homology | `vce-bio34-evidence-of-relatedness-and-phylogenetic-trees` | 9 |
-| U4A2-K8 | phylogenetic trees | `vce-bio34-evidence-of-relatedness-and-phylogenetic-trees` | 9 |
-| U4A2-K9 | defining features of mammals, primates, hominoids and hominins | `vce-bio34-human-evolution` | 12 |
-| U4A2-K10 | trends from Australopithecus to Homo: brain size and limb structure | `vce-bio34-human-evolution` | 12 |
-| U4A2-K11 | the contested human fossil record: interbreeding with Neanderthals, proposed new species | `vce-bio34-human-evolution` | 12 |
-| U4A2-K12 | fossil and DNA evidence for human migration, including Aboriginal and Torres Strait Islander populations and connection to Country and Place | `vce-bio34-human-evolution` | 12 |
+| U4A2-K1 | causes of changing allele frequencies: selection pressures, genetic drift, gene flow, mutation | `vce-bio34-mutations-gene-flow-and-genetic-drift`, `vce-bio34-natural-selection-and-selective-breeding` | 24 |
+| U4A2-K2 | biological consequences of changing allele frequencies for genetic diversity | `vce-bio34-mutations-gene-flow-and-genetic-drift` | 10 |
+| U4A2-K3 | selective breeding | `vce-bio34-natural-selection-and-selective-breeding` | 14 |
+| U4A2-K4 | consequences of rapid evolution: bacterial resistance, viral antigenic drift and shift | `vce-bio34-antibiotic-and-antiviral-resistance` | 17 |
+| U4A2-K5 | evidence from fossils: faunal succession, index and transitional fossils, relative and absolute dating | `vce-bio34-fossil-record-and-dating` | 11 |
+| U4A2-K6 | speciation: Galapagos finches (allopatric) and Howea palms (sympatric) | `vce-bio34-speciation` | 15 |
+| U4A2-K7 | evidence of relatedness: homologous and vestigial structures, molecular homology | `vce-bio34-evidence-of-relatedness-and-phylogenetic-trees` | 13 |
+| U4A2-K8 | phylogenetic trees | `vce-bio34-evidence-of-relatedness-and-phylogenetic-trees` | 13 |
+| U4A2-K9 | defining features of mammals, primates, hominoids and hominins | `vce-bio34-human-evolution` | 13 |
+| U4A2-K10 | trends from Australopithecus to Homo: brain size and limb structure | `vce-bio34-human-evolution` | 13 |
+| U4A2-K11 | the contested human fossil record: interbreeding with Neanderthals, proposed new species | `vce-bio34-human-evolution` | 13 |
+| U4A2-K12 | fossil and DNA evidence for human migration, including Aboriginal and Torres Strait Islander populations and connection to Country and Place | `vce-bio34-human-evolution` | 13 |
 
 ### U4A3: How is scientific inquiry used to investigate cellular processes and/or biological change?
 

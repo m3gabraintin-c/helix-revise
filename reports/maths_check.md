@@ -25,7 +25,6 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 |---|---|---|---|
 | `methods-7-4-16` | 9/16 | 0.6 | Fine: 0.6 is Pr(B \| A), and 9/16 = 0.5625 only rounds to it. |
 | `methods12a3-an-1` | 2x³ − 2x² + x + c | 2x³ − 2x² + x | Fine: the option leaves out + c on purpose. |
-| `general-1-4-18` | 83.85% | 84% | **Needs a fix.** The 68–95–99.7% rule gives 83.85%, but the exact probability is 83.9995%, so a student with a calculator picks 84% and is marked wrong. Proposed fix: start the question "Using the 68–95–99.7% rule," and change the 84% option to 68%. |
 
 ## Matches by kind
 
@@ -81,38 +80,37 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - partial fractions: 8
 - binomial: 7
 - parse: 5
+- unknown name 'of': 5
 - not an expression: 5
 - derivative: 4
 - density: 4
 - unknown name 'z': 4
 - differential equation: 3
 - not a number: 3
-- unknown name 'n': 2
 - unknown name 'exactly': 2
-- unknown name 'of': 2
-- unknown name 'and': 2
-- unknown name 'the': 2
+- unknown name 'x': 2
 - unknown name 'P': 2
 - unknown name 'a': 1
 - unknown name 'k': 1
 - unknown name 'b': 1
-- unknown name 'x': 1
+- unknown name 'n': 1
 - unknown name 'ka': 1
-- unknown name 'it': 1
 - unknown name 'zc': 1
+- unknown name 'and': 1
 - unknown name 'city': 1
-- unknown name 'The': 1
 - unknown name 'Arg': 1
 - can't read '|z + 1 + (ii)|)': 1
 - can't read 'The set (z : 1
-- unknown name 'B': 1
+- unknown name 'A': 1
 - can't read '2y and y(0) = 5': 1
 - can't read 'y cos(x) and y(0) = 2': 1
 - can't read 'y - 3 and y(0) = 5': 1
 - unknown name 'acceleration': 1
-- unknown name 'decision': 1
-- unknown name 'could': 1
+- unknown name 'the': 1
+- unknown name 'inside': 1
+- unknown name 'model': 1
 - error: 1
+- unknown name 'months': 1
 - perpetuity: 1
 
 <details><summary>Unchecked ids</summary>
@@ -410,7 +408,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `vce-spec12-vo-6`: vector: none read
 - `vce-spec12-vo-11`: unknown name 'ka'
 - `vce-spec12-vo-14`: vector: none read
-- `vce-spec12-vo-16`: unknown name 'it'
+- `vce-spec12-vo-16`: unknown name 'x'
 - `vce-spec12-vo-17`: complex: wording
 - `vce-spec12-vo-18`: vector: wording
 - `vce-spec12-vo-24`: vector: wording
@@ -439,7 +437,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `vce-spec12-pf-18`: complex: wording
 - `vce-spec12-pf-19`: vector: none read
 - `vce-spec12-pf-20`: complex: wording
-- `vce-spec12-pf-21`: unknown name 'the'
+- `vce-spec12-pf-21`: unknown name 'of'
 - `vce-spec12-pf-22`: complex: wording
 - `vce-spec12-pf-23`: complex: wording
 - `vce-spec12-pf-c1`: complex: wording
@@ -525,7 +523,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `vce-spec12-recurrence-relations-and-finance-11`: recurrence: rule
 - `vce-spec12-recurrence-relations-and-finance-12`: finance: compounding
 - `vce-spec12-recurrence-relations-and-finance-c1`: recurrence: rule
-- `vce-spec12-inverse-circular-functions-and-sum-formulas-10`: unknown name 'and'
+- `vce-spec12-inverse-circular-functions-and-sum-formulas-10`: unknown name 'of'
 - `vce-spec12-relative-velocity-and-statics-1`: vector: wording
 - `vce-spec12-relative-velocity-and-statics-2`: vector: wording
 - `vce-spec12-relative-velocity-and-statics-3`: vector: none read
@@ -548,7 +546,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `specialist-2-1-16`: unknown name 'of'
 - `specialist-2-1-17`: complex: wording
 - `specialist-2-1-18`: complex: wording
-- `specialist-2-1-19`: unknown name 'The'
+- `specialist-2-1-19`: unknown name 'of'
 - `specialist-2-1-22`: unknown name 'z'
 - `specialist-2-1-23`: unknown name 'z'
 - `specialist-2-1-c1`: unknown name 'Arg'
@@ -603,7 +601,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `specialist-3-2-8`: trig: wording
 - `specialist-3-2-20`: trig: wording
 - `specialist-3-2-c1`: parse: TypeError
-- `specialist-3-4-16`: unknown name 'B'
+- `specialist-3-4-16`: unknown name 'A'
 - `specialist-3-4-17`: trig: wording
 - `specialist-4-1-7`: integral: applied or abstract
 - `specialist-4-1-13`: integral: applied or abstract
@@ -718,7 +716,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `specialist-8-3-25`: interval: wording
 - `specialist-8-3-26`: interval: wording
 - `specialist-8-3-27`: interval: wording
-- `specialist-8-4-5`: unknown name 'decision'
+- `specialist-8-4-5`: unknown name 'the'
 - `specialist-8-4-7`: sample mean: parameters
 - `specialist-8-4-8`: complex: wording
 - `specialist-8-4-9`: complex: wording
@@ -727,7 +725,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `specialist-8-4-24`: interval: wording
 - `specialist-challenge-1`: complex: wording
 - `specialist-challenge-2`: parse: TypeError
-- `specialist-challenge-5`: unknown name 'the'
+- `specialist-challenge-5`: unknown name 'inside'
 - `specialist-challenge-6`: words in expression
 - `specialist-challenge-7`: complex: wording
 - `specialist-challenge-8`: parse: TypeError
@@ -760,7 +758,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `general-3-4-22`: vector: wording
 - `general-4-1-6`: recurrence: rule
 - `general-4-1-8`: recurrence: rule
-- `general-4-1-10`: unknown name 'could'
+- `general-4-1-10`: unknown name 'model'
 - `general-4-1-15`: recurrence: rule
 - `general-4-1-16`: recurrence: rule
 - `general-4-1-17`: recurrence: rule
@@ -829,7 +827,7 @@ Every wrong option of a matched multiple-choice question is checked too. These f
 - `general-5-2-25`: finance: wording
 - `general-5-3-3`: finance: wording
 - `general-5-3-12`: finance: principal
-- `general-5-3-20`: unknown name 'n'
+- `general-5-3-20`: unknown name 'months'
 - `general-5-3-24`: perpetuity: wording
 - `general-5-4-1`: finance: wording
 - `general-5-4-9`: recurrence: question
