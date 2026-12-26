@@ -636,72 +636,72 @@ VCE Business Management Study Design, accredited from 2023. Source: https://www.
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | types of business: sole traders, partnerships, private and public companies, social enterprises, government business enterprises | `vce-business34-types-of-businesses-and-objectives` | 8 |
-| U3A1-K2 | business objectives: profit, market share, efficiency, effectiveness, market need, social need, shareholder expectations | `vce-business34-types-of-businesses-and-objectives` | 8 |
-| U3A1-K3 | stakeholders: owners, managers, employees, customers, suppliers, community | `vce-business34-stakeholders` | 8 |
-| U3A1-K4 | stakeholder interests and conflicts between stakeholders | `vce-business34-stakeholders` | 8 |
-| U3A1-K5 | management styles: autocratic, persuasive, consultative, participative, laissez-faire | `vce-business34-management-styles-and-skills` | 8 |
-| U3A1-K6 | choosing a management style: task, time, employee experience, manager preference | `vce-business34-management-styles-and-skills` | 8 |
-| U3A1-K7 | management skills: communication, delegation, planning, leadership, decision-making, interpersonal | `vce-business34-management-styles-and-skills` | 8 |
-| U3A1-K8 | how management styles relate to management skills | `vce-business34-management-styles-and-skills` | 8 |
-| U3A1-K9 | official and real corporate culture | `vce-business34-corporate-culture` | 8 |
+| U3A1-K1 | types of business: sole traders, partnerships, private and public companies, social enterprises, government business enterprises | `vce-business34-types-of-businesses-and-objectives` | 14 |
+| U3A1-K2 | business objectives: profit, market share, efficiency, effectiveness, market need, social need, shareholder expectations | `vce-business34-types-of-businesses-and-objectives` | 14 |
+| U3A1-K3 | stakeholders: owners, managers, employees, customers, suppliers, community | `vce-business34-stakeholders` | 14 |
+| U3A1-K4 | stakeholder interests and conflicts between stakeholders | `vce-business34-stakeholders` | 14 |
+| U3A1-K5 | management styles: autocratic, persuasive, consultative, participative, laissez-faire | `vce-business34-management-styles-and-skills` | 15 |
+| U3A1-K6 | choosing a management style: task, time, employee experience, manager preference | `vce-business34-management-styles-and-skills` | 15 |
+| U3A1-K7 | management skills: communication, delegation, planning, leadership, decision-making, interpersonal | `vce-business34-management-styles-and-skills` | 15 |
+| U3A1-K8 | how management styles relate to management skills | `vce-business34-management-styles-and-skills` | 15 |
+| U3A1-K9 | official and real corporate culture | `vce-business34-corporate-culture` | 14 |
 
 ### U3A2: Human resource management
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | how human resource management relates to business objectives | `vce-business34-motivation-theories` | 8 |
-| U3A2-K2 | motivation theories: Maslow, Locke and Latham, Lawrence and Nohria | `vce-business34-motivation-theories` | 8 |
-| U3A2-K3 | motivation strategies: performance-related pay, career advancement, training, support, sanctions | `vce-business34-motivation-strategies` | 8 |
-| U3A2-K4 | advantages, disadvantages and short- and long-term effects of motivation strategies | `vce-business34-motivation-strategies` | 8 |
-| U3A2-K5 | on-the-job and off-the-job training and their advantages and disadvantages | `vce-business34-training-and-performance-management` | 8 |
-| U3A2-K6 | performance management: management by objectives, appraisals, self-evaluation, observation | `vce-business34-training-and-performance-management` | 8 |
-| U3A2-K7 | termination: retirement, redundancy, resignation, dismissal; entitlements and transition | `vce-business34-termination-and-workplace-relations` | 8 |
-| U3A2-K8 | workplace participants: HR managers, employees, employer associations, unions, Fair Work Commission | `vce-business34-termination-and-workplace-relations` | 8 |
-| U3A2-K9 | awards and agreements for setting wages and conditions | `vce-business34-termination-and-workplace-relations` | 8 |
-| U3A2-K10 | dispute resolution: mediation and arbitration | `vce-business34-termination-and-workplace-relations` | 8 |
+| U3A2-K1 | how human resource management relates to business objectives | `vce-business34-motivation-theories` | 14 |
+| U3A2-K2 | motivation theories: Maslow, Locke and Latham, Lawrence and Nohria | `vce-business34-motivation-theories` | 14 |
+| U3A2-K3 | motivation strategies: performance-related pay, career advancement, training, support, sanctions | `vce-business34-motivation-strategies` | 14 |
+| U3A2-K4 | advantages, disadvantages and short- and long-term effects of motivation strategies | `vce-business34-motivation-strategies` | 14 |
+| U3A2-K5 | on-the-job and off-the-job training and their advantages and disadvantages | `vce-business34-training-and-performance-management` | 14 |
+| U3A2-K6 | performance management: management by objectives, appraisals, self-evaluation, observation | `vce-business34-training-and-performance-management` | 14 |
+| U3A2-K7 | termination: retirement, redundancy, resignation, dismissal; entitlements and transition | `vce-business34-termination-and-workplace-relations` | 14 |
+| U3A2-K8 | workplace participants: HR managers, employees, employer associations, unions, Fair Work Commission | `vce-business34-termination-and-workplace-relations` | 14 |
+| U3A2-K9 | awards and agreements for setting wages and conditions | `vce-business34-termination-and-workplace-relations` | 14 |
+| U3A2-K10 | dispute resolution: mediation and arbitration | `vce-business34-termination-and-workplace-relations` | 14 |
 
 ### U3A3: Operations management
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A3-K1 | how operations management relates to business objectives | `vce-business34-operations-systems` | 8 |
-| U3A3-K2 | operations systems: inputs, processes, outputs | `vce-business34-operations-systems` | 8 |
-| U3A3-K3 | operations in manufacturing and service businesses | `vce-business34-operations-systems` | 8 |
-| U3A3-K4 | technology strategies: automation, robotics, CAD, CAM, artificial intelligence, online services | `vce-business34-technology-materials-and-quality-strategies` | 8 |
-| U3A3-K5 | materials strategies: forecasting, master production schedule, MRP, Just in Time | `vce-business34-technology-materials-and-quality-strategies` | 8 |
-| U3A3-K6 | quality strategies: quality control, quality assurance, Total Quality Management | `vce-business34-technology-materials-and-quality-strategies` | 8 |
-| U3A3-K7 | waste minimisation: reduce, reuse, recycle | `vce-business34-waste-minimisation-and-lean-management` | 8 |
-| U3A3-K8 | lean management: pull, one-piece flow, takt, zero defects | `vce-business34-waste-minimisation-and-lean-management` | 8 |
-| U3A3-K9 | corporate social responsibility in operations: sustainable inputs and waste | `vce-business34-csr-and-global-operations` | 8 |
-| U3A3-K10 | global operations: global sourcing, overseas manufacture, global outsourcing | `vce-business34-csr-and-global-operations` | 8 |
+| U3A3-K1 | how operations management relates to business objectives | `vce-business34-operations-systems` | 14 |
+| U3A3-K2 | operations systems: inputs, processes, outputs | `vce-business34-operations-systems` | 14 |
+| U3A3-K3 | operations in manufacturing and service businesses | `vce-business34-operations-systems` | 14 |
+| U3A3-K4 | technology strategies: automation, robotics, CAD, CAM, artificial intelligence, online services | `vce-business34-technology-materials-and-quality-strategies` | 14 |
+| U3A3-K5 | materials strategies: forecasting, master production schedule, MRP, Just in Time | `vce-business34-technology-materials-and-quality-strategies` | 14 |
+| U3A3-K6 | quality strategies: quality control, quality assurance, Total Quality Management | `vce-business34-technology-materials-and-quality-strategies` | 14 |
+| U3A3-K7 | waste minimisation: reduce, reuse, recycle | `vce-business34-waste-minimisation-and-lean-management` | 14 |
+| U3A3-K8 | lean management: pull, one-piece flow, takt, zero defects | `vce-business34-waste-minimisation-and-lean-management` | 14 |
+| U3A3-K9 | corporate social responsibility in operations: sustainable inputs and waste | `vce-business34-csr-and-global-operations` | 14 |
+| U3A3-K10 | global operations: global sourcing, overseas manufacture, global outsourcing | `vce-business34-csr-and-global-operations` | 14 |
 
 ### U4A1: Reviewing performance - the need for change
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | the concept of business change | `vce-business34-business-change-and-kpis` | 8 |
-| U4A1-K2 | proactive and reactive approaches to change | `vce-business34-business-change-and-kpis` | 8 |
-| U4A1-K3 | key performance indicators for analysing business performance | `vce-business34-business-change-and-kpis` | 8 |
-| U4A1-K4 | Lewin's Force Field Analysis: weighting, ranking, implementing and evaluating a response | `vce-business34-driving-and-restraining-forces` | 8 |
-| U4A1-K5 | driving forces for change | `vce-business34-driving-and-restraining-forces` | 8 |
-| U4A1-K6 | restraining forces against change | `vce-business34-driving-and-restraining-forces` | 8 |
-| U4A1-K7 | Porter's Generic Strategies: lower cost and differentiation | `vce-business34-porter-s-generic-strategies` | 8 |
+| U4A1-K1 | the concept of business change | `vce-business34-business-change-and-kpis` | 14 |
+| U4A1-K2 | proactive and reactive approaches to change | `vce-business34-business-change-and-kpis` | 14 |
+| U4A1-K3 | key performance indicators for analysing business performance | `vce-business34-business-change-and-kpis` | 14 |
+| U4A1-K4 | Lewin's Force Field Analysis: weighting, ranking, implementing and evaluating a response | `vce-business34-driving-and-restraining-forces` | 14 |
+| U4A1-K5 | driving forces for change | `vce-business34-driving-and-restraining-forces` | 14 |
+| U4A1-K6 | restraining forces against change | `vce-business34-driving-and-restraining-forces` | 14 |
+| U4A1-K7 | Porter's Generic Strategies: lower cost and differentiation | `vce-business34-porter-s-generic-strategies` | 14 |
 
 ### U4A2: Implementing change
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | leadership in change management | `vce-business34-leadership-and-management-strategies-for-change` | 8 |
-| U4A2-K2 | management strategies responding to KPIs or new opportunities | `vce-business34-leadership-and-management-strategies-for-change` | 8 |
-| U4A2-K3 | corporate culture and strategies to develop it | `vce-business34-culture-and-the-learning-organisation` | 8 |
-| U4A2-K4 | Senge's Learning Organisation and a positive culture for change | `vce-business34-culture-and-the-learning-organisation` | 8 |
-| U4A2-K5 | low-risk strategies against resistance: communication, empowerment, support, incentives | `vce-business34-overcoming-resistance-and-lewin-s-model` | 8 |
-| U4A2-K6 | high-risk strategies against resistance: manipulation, threat | `vce-business34-overcoming-resistance-and-lewin-s-model` | 8 |
-| U4A2-K7 | Lewin's Three-step Change Model | `vce-business34-overcoming-resistance-and-lewin-s-model` | 8 |
-| U4A2-K8 | effects of change on stakeholders | `vce-business34-effects-of-change-and-evaluating-it` | 8 |
-| U4A2-K9 | corporate social responsibility when implementing change | `vce-business34-effects-of-change-and-evaluating-it` | 8 |
-| U4A2-K10 | reviewing KPIs to evaluate business transformation | `vce-business34-effects-of-change-and-evaluating-it` | 8 |
+| U4A2-K1 | leadership in change management | `vce-business34-leadership-and-management-strategies-for-change` | 14 |
+| U4A2-K2 | management strategies responding to KPIs or new opportunities | `vce-business34-leadership-and-management-strategies-for-change` | 14 |
+| U4A2-K3 | corporate culture and strategies to develop it | `vce-business34-culture-and-the-learning-organisation` | 14 |
+| U4A2-K4 | Senge's Learning Organisation and a positive culture for change | `vce-business34-culture-and-the-learning-organisation` | 14 |
+| U4A2-K5 | low-risk strategies against resistance: communication, empowerment, support, incentives | `vce-business34-overcoming-resistance-and-lewin-s-model` | 14 |
+| U4A2-K6 | high-risk strategies against resistance: manipulation, threat | `vce-business34-overcoming-resistance-and-lewin-s-model` | 14 |
+| U4A2-K7 | Lewin's Three-step Change Model | `vce-business34-overcoming-resistance-and-lewin-s-model` | 14 |
+| U4A2-K8 | effects of change on stakeholders | `vce-business34-effects-of-change-and-evaluating-it` | 14 |
+| U4A2-K9 | corporate social responsibility when implementing change | `vce-business34-effects-of-change-and-evaluating-it` | 14 |
+| U4A2-K10 | reviewing KPIs to evaluate business transformation | `vce-business34-effects-of-change-and-evaluating-it` | 14 |
 
 ## Chemistry
 
@@ -1154,54 +1154,54 @@ VCE Health and Human Development Study Design, accredited from 2025. Source: htt
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | concepts of health, wellbeing and illness; dynamic and subjective nature | `vce-hhd34-concepts-of-health-and-wellbeing` | 8 |
-| U3A1-K2 | benefits of optimal health and wellbeing as a resource | `vce-hhd34-concepts-of-health-and-wellbeing` | 8 |
-| U3A1-K3 | health status indicators: incidence, prevalence, morbidity, burden of disease, DALY, YLL, YLD | `vce-hhd34-measuring-health-status` | 8 |
-| U3A1-K4 | health status indicators: life expectancy, HALE, mortality rates, self-assessed health | `vce-hhd34-measuring-health-status` | 8 |
-| U3A1-K5 | biological, sociocultural and environmental factors in health variations between groups | `vce-hhd34-factors-in-health-variations` | 8 |
-| U3A1-K6 | contribution of smoking and vaping to Australia's health status | `vce-hhd34-smoking-vaping-and-alcohol` | 8 |
-| U3A1-K7 | contribution of alcohol to Australia's health status | `vce-hhd34-smoking-vaping-and-alcohol` | 8 |
-| U3A1-K8 | contribution of overweight and obesity to Australia's health status | `vce-hhd34-overweight-obesity-and-nutrition` | 8 |
-| U3A1-K9 | contribution of nutritional imbalance to Australia's health status | `vce-hhd34-overweight-obesity-and-nutrition` | 8 |
+| U3A1-K1 | concepts of health, wellbeing and illness; dynamic and subjective nature | `vce-hhd34-concepts-of-health-and-wellbeing` | 14 |
+| U3A1-K2 | benefits of optimal health and wellbeing as a resource | `vce-hhd34-concepts-of-health-and-wellbeing` | 14 |
+| U3A1-K3 | health status indicators: incidence, prevalence, morbidity, burden of disease, DALY, YLL, YLD | `vce-hhd34-measuring-health-status` | 15 |
+| U3A1-K4 | health status indicators: life expectancy, HALE, mortality rates, self-assessed health | `vce-hhd34-measuring-health-status` | 15 |
+| U3A1-K5 | biological, sociocultural and environmental factors in health variations between groups | `vce-hhd34-factors-in-health-variations` | 14 |
+| U3A1-K6 | contribution of smoking and vaping to Australia's health status | `vce-hhd34-smoking-vaping-and-alcohol` | 14 |
+| U3A1-K7 | contribution of alcohol to Australia's health status | `vce-hhd34-smoking-vaping-and-alcohol` | 14 |
+| U3A1-K8 | contribution of overweight and obesity to Australia's health status | `vce-hhd34-overweight-obesity-and-nutrition` | 14 |
+| U3A1-K9 | contribution of nutritional imbalance to Australia's health status | `vce-hhd34-overweight-obesity-and-nutrition` | 14 |
 
 ### U3A2: Promoting health in Australia
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | improvements in health since 1900: old public health | `vce-hhd34-improvements-since-1900` | 8 |
-| U3A2-K2 | improvements in health since 1900: the biomedical approach and medical technology | `vce-hhd34-improvements-since-1900` | 8 |
-| U3A2-K3 | the social model of health and the Ottawa Charter | `vce-hhd34-the-social-model-and-the-ottawa-charter` | 8 |
-| U3A2-K4 | the role of health promotion | `vce-hhd34-the-social-model-and-the-ottawa-charter` | 8 |
-| U3A2-K5 | programs improving Aboriginal and Torres Strait Islander health and social justice | `vce-hhd34-aboriginal-and-torres-strait-islander-health-programs` | 8 |
-| U3A2-K6 | healthy eating initiatives: Dietary Guidelines and Guides to Healthy Eating | `vce-hhd34-healthy-eating-initiatives-and-challenges` | 8 |
-| U3A2-K7 | challenges to nutritional change: sociocultural, environmental, commercial | `vce-hhd34-healthy-eating-initiatives-and-challenges` | 8 |
-| U3A2-K8 | Australia's health system: Medicare, private insurance, PBS, NDIS; funding, sustainability, access, equity | `vce-hhd34-australia-s-health-system` | 8 |
+| U3A2-K1 | improvements in health since 1900: old public health | `vce-hhd34-improvements-since-1900` | 14 |
+| U3A2-K2 | improvements in health since 1900: the biomedical approach and medical technology | `vce-hhd34-improvements-since-1900` | 14 |
+| U3A2-K3 | the social model of health and the Ottawa Charter | `vce-hhd34-the-social-model-and-the-ottawa-charter` | 14 |
+| U3A2-K4 | the role of health promotion | `vce-hhd34-the-social-model-and-the-ottawa-charter` | 14 |
+| U3A2-K5 | programs improving Aboriginal and Torres Strait Islander health and social justice | `vce-hhd34-aboriginal-and-torres-strait-islander-health-programs` | 14 |
+| U3A2-K6 | healthy eating initiatives: Dietary Guidelines and Guides to Healthy Eating | `vce-hhd34-healthy-eating-initiatives-and-challenges` | 14 |
+| U3A2-K7 | challenges to nutritional change: sociocultural, environmental, commercial | `vce-hhd34-healthy-eating-initiatives-and-challenges` | 14 |
+| U3A2-K8 | Australia's health system: Medicare, private insurance, PBS, NDIS; funding, sustainability, access, equity | `vce-hhd34-australia-s-health-system` | 14 |
 
 ### U4A1: Global health and human development
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | the concept of human development | `vce-hhd34-human-development-and-the-hdi` | 8 |
-| U4A1-K2 | advantages and limitations of the Human Development Index | `vce-hhd34-human-development-and-the-hdi` | 8 |
-| U4A1-K3 | characteristics of low-, middle- and high-income countries | `vce-hhd34-differences-between-countries` | 8 |
-| U4A1-K4 | health and human development differences between countries | `vce-hhd34-differences-between-countries` | 8 |
-| U4A1-K5 | factors in health differences: safe water, sanitation, poverty, discrimination | `vce-hhd34-differences-between-countries` | 8 |
-| U4A1-K6 | sustainability and its dimensions in promoting health and human development | `vce-hhd34-sustainability` | 8 |
-| U4A1-K7 | global trends: climate change, conflict, mass migration | `vce-hhd34-global-trends` | 8 |
-| U4A1-K8 | global trends: world trade, tourism, digital technologies | `vce-hhd34-global-trends` | 8 |
+| U4A1-K1 | the concept of human development | `vce-hhd34-human-development-and-the-hdi` | 14 |
+| U4A1-K2 | advantages and limitations of the Human Development Index | `vce-hhd34-human-development-and-the-hdi` | 14 |
+| U4A1-K3 | characteristics of low-, middle- and high-income countries | `vce-hhd34-differences-between-countries` | 14 |
+| U4A1-K4 | health and human development differences between countries | `vce-hhd34-differences-between-countries` | 14 |
+| U4A1-K5 | factors in health differences: safe water, sanitation, poverty, discrimination | `vce-hhd34-differences-between-countries` | 14 |
+| U4A1-K6 | sustainability and its dimensions in promoting health and human development | `vce-hhd34-sustainability` | 14 |
+| U4A1-K7 | global trends: climate change, conflict, mass migration | `vce-hhd34-global-trends` | 14 |
+| U4A1-K8 | global trends: world trade, tourism, digital technologies | `vce-hhd34-global-trends` | 14 |
 
 ### U4A2: Health and the Sustainable Development Goals
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | importance of the SDGs for health and human development | `vce-hhd34-the-sdgs-and-sdg-3` | 8 |
-| U4A2-K2 | key features of SDG 3 | `vce-hhd34-the-sdgs-and-sdg-3` | 8 |
-| U4A2-K3 | relationships between SDG 3 and SDGs 1, 2, 4, 5, 6 and 12 | `vce-hhd34-the-sdgs-and-sdg-3` | 8 |
-| U4A2-K4 | goal and objectives of the WHO | `vce-hhd34-the-who` | 8 |
-| U4A2-K5 | types of aid: bilateral, multilateral, NGO | `vce-hhd34-aid-and-australia-s-aid-program` | 8 |
-| U4A2-K6 | Australia's aid program and the SDGs | `vce-hhd34-aid-and-australia-s-aid-program` | 8 |
-| U4A2-K7 | features of effective aid programs | `vce-hhd34-aid-and-australia-s-aid-program` | 8 |
-| U4A2-K8 | individual and social action that promotes health and human development | `vce-hhd34-individual-and-social-action` | 8 |
+| U4A2-K1 | importance of the SDGs for health and human development | `vce-hhd34-the-sdgs-and-sdg-3` | 14 |
+| U4A2-K2 | key features of SDG 3 | `vce-hhd34-the-sdgs-and-sdg-3` | 14 |
+| U4A2-K3 | relationships between SDG 3 and SDGs 1, 2, 4, 5, 6 and 12 | `vce-hhd34-the-sdgs-and-sdg-3` | 14 |
+| U4A2-K4 | goal and objectives of the WHO | `vce-hhd34-the-who` | 14 |
+| U4A2-K5 | types of aid: bilateral, multilateral, NGO | `vce-hhd34-aid-and-australia-s-aid-program` | 15 |
+| U4A2-K6 | Australia's aid program and the SDGs | `vce-hhd34-aid-and-australia-s-aid-program` | 15 |
+| U4A2-K7 | features of effective aid programs | `vce-hhd34-aid-and-australia-s-aid-program` | 15 |
+| U4A2-K8 | individual and social action that promotes health and human development | `vce-hhd34-individual-and-social-action` | 14 |
 
 ## Legal Studies
 
