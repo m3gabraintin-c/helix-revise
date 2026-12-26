@@ -58,7 +58,7 @@ The pure logic in `js/` sits in marked blocks such as `/* <mastery-engine> */ â€
 | `content-helpers` | `content.test.mjs` |
 | `mastery-engine` | `mastery.test.mjs` |
 | `streak` | `streak.test.mjs` |
-| `automark` (numeric answer parsing and tolerance) | `automark.test.mjs` |
+| `automark` (numeric answers, expressions, exact values) | `automark.test.mjs`, `automark-expr.test.mjs`, `automark-exact.test.mjs` |
 | `exam-plan`, `ics` | `plan.test.mjs`, `ics.test.mjs` |
 | `share-codec` | `share.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
@@ -83,7 +83,7 @@ A smoke failure with "uncaught errors" usually means a view threw while renderin
 1. Edit through the admin page (`python3 admin/server.py`, then **Publish to files**), or edit `data/<subjectId>.json` directly.
 2. After editing `data/` directly, run `python3 scripts/db.py sync` and commit `db/data.sql` with the data. Skipping this is how the database drifted before.
 3. Regenerate and check: `python3 scripts/build_questions.py && python3 scripts/verify.py && python3 scripts/validate_data.py`.
-4. If a written answer is a single number, `python3 scripts/extract_answers.py` refreshes `content/answers.json`.
+4. If a written answer is a single number, exact value or expression, `python3 scripts/extract_answers.py` refreshes `content/answers.json`.
 
 Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
 

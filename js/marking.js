@@ -6,9 +6,11 @@ import { esc } from "./helpers.js";
 const SUPD = { "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹", "-": "⁻" };
 const fmtUnit = u => String(u).replace(/\^(-?\d+)/g, (_, n) => [...n].map(c => SUPD[c]).join(""));
 const unitKey = u => String(u).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, m => "^" + [...m].map(c => "0123456789-"["⁰¹²³⁴⁵⁶⁷⁸⁹⁻".indexOf(c)]).join("")).replace(/[\s·.]/g, "");
+// Drops a leading "x =", "f(x) =", "f⁻¹(x) =", "dy/dx =" or "BC =", so an answer may be typed with its label.
+const noLabel = s => String(s).replace(/^\s*(?:d[a-zA-Z]\/d[a-z]|[a-zA-Z]{1,2}(?:[′'₀-₉]|⁻¹|\^-1)*(?:\([a-z]\))?)\s*=\s*(?=\S)/, "");
 // Reads one number: 2.4, -3, 2/3, 3.2e-4, 3.2×10^-4 (also x or *), $9,751.89, 93.3%. Text after it is returned as `unit`. Null if it is not one number.
 function parseAnswer(str) {
-  const t = String(str).replace(/[−–﹣]/g, "-").replace(/\\times/g, "×").replace(/(?<=\d),(?=\d{3}(?!\d))/g, "").trim().replace(/\.$/, "");
+  const t = noLabel(str).replace(/[−–﹣]/g, "-").replace(/\\times/g, "×").replace(/(?<=\d),(?=\d{3}(?!\d))/g, "").trim().replace(/\.$/, "");
   const m = t.match(/^([+-]?)\s*\$?\s*(?:(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)|(\d+\.?\d*|\.\d+)(?:\s*(?:[eE]\s*([+-]?\d+)|[×xX*]\s*10\s*\^?\s*\(?\s*([+-]?\d+)\s*\)?))?)\s*%?\s*(.*)$/);
   if (!m) return null;
   const unit = m[7].trim();
@@ -24,10 +26,11 @@ const EFN = { sqrt: Math.sqrt, sin: Math.sin, cos: Math.cos, tan: Math.tan, ln: 
   sec: v => 1 / Math.cos(v), csc: v => 1 / Math.sin(v), cot: v => 1 / Math.tan(v), arcsin: Math.asin, arccos: Math.acos, arctan: Math.atan };
 const ENAMES = ["arcsin", "arccos", "arctan", "sqrt", "sin", "cos", "tan", "sec", "csc", "cot", "exp", "abs", "log", "ln", "pi"];
 function parseExpr(str, vars = ["x"]) {
-  let s = String(str).replace(/[−–﹣]/g, "-").replace(/[×·∙]/g, "*").replace(/÷/g, "/").replace(/π/g, "pi").replace(/[\[{]/g, "(").replace(/[\]}]/g, ")")
+  let s = noLabel(str).replace(/[−–﹣]/g, "-").replace(/[×·∙]/g, "*").replace(/÷/g, "/").replace(/π/g, "pi").replace(/[\[{]/g, "(").replace(/[\]}]/g, ")")
     .replace(/log_?\(?e\)?(?=\s*\(|\s*[a-z0-9])|logₑ/g, "ln").replace(/\s*\+\s*[cC]\s*$/, "").trim();
   s = s.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, m => "^(" + [...m].map(c => "0123456789-"["⁰¹²³⁴⁵⁶⁷⁸⁹⁻".indexOf(c)]).join("") + ")");
   s = s.replace(/[½⅓¼⅔¾]/g, c => "(" + { "½": "1/2", "⅓": "1/3", "¼": "1/4", "⅔": "2/3", "¾": "3/4" }[c] + ")");
+  s = s.replace(/(sin|cos|tan)\s*\^\s*(?:-1(?!\d)|\(\s*-1\s*\))/g, "arc$1"); // sin⁻¹x is the inverse, not 1/sin x
   const T = [];
   for (let i = 0; i < s.length;) {
     const c = s[i];
@@ -93,9 +96,25 @@ function checkExpr(str, e) {
   }
   return n >= 4 ? { ok: true, note: e.anti && !/\+\s*[cC]\s*$/.test(String(str).trim()) ? "Remember the + c" : "" } : null;
 }
+// An exact value: e = { expr, vars: [], exact? | tol?, unit?, units? }, such as 3√2, 5π/6 or (1/3)log_e(7).
+// exact: only the exact value counts, and a decimal gets a note. Otherwise a decimal within tol is fine too.
+// The typed text can't use a function, or a root written as a power, that the model answer doesn't: retyping
+// the question, such as sin(π/3) or 8^(2/3), isn't an answer. √ is always allowed.
+function checkConst(str, e) {
+  let s = noLabel(str).replace(/[.\s]+$/, "");
+  for (const u of [...(e.units || []), "units", "unit"].sort((a, b) => b.length - a.length)) {
+    if (s.length > u.length && s.endsWith(u) && /[\d)π²³\s]$/.test(s.slice(0, -u.length))) { s = s.slice(0, -u.length).trim(); break; }
+  }
+  const want = parseExpr(e.expr, []), got = parseExpr(s, []), logs = /log|ln/;
+  if (!want || !got || /sin|cos|tan|sec|csc|cot|abs/.test(s) || logs.test(s) && !logs.test(e.expr) || /\^\s*\(\s*[-−]?\d+\s*\//.test(s)) return null;
+  const a = want({}), b = got({}), d = Math.abs(a - b);
+  if (!isFinite(b)) return null;
+  if (d <= 1e-7 * Math.max(1, Math.abs(a)) || !e.exact && d <= (e.tol || 0) * (1 + 1e-9)) return { ok: true, note: "" };
+  return { ok: false, note: e.exact && d <= 0.005 * Math.abs(a) ? "That's close, but the question asks for the exact value" : "" };
+}
 // e = { v, tol, unit?, units? } or an algebraic e (above). Returns null (can't read it) or { ok, note }; the note never changes ok.
 function checkAnswer(str, e) {
-  if (e.expr) return checkExpr(str, e);
+  if (e.expr) return e.vars && !e.vars.length ? checkConst(str, e) : checkExpr(str, e);
   const r = parseAnswer(str); if (!r) return null;
   const ok = Math.abs(r.x - e.v) <= e.tol * (1 + 1e-9) + 1e-12 * Math.abs(e.v);
   const known = [e.unit, ...(e.units || [])].map(unitKey);
@@ -108,12 +127,16 @@ let ANS, ansP;
 const loadAnswers = () => ansP || (ansP = fetch("content/answers.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (ANS = j)));
 const autoOf = (id) => ANS && ANS[id];
 const isTouch = () => !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
-// Number answers with π or surds are excluded from auto-marking, so their keys need no √ or π. Algebraic answers get their own keys.
+// A plain number needs no √ or π. Algebraic answers and exact values (vars: []) get their own keys.
 const AKEYS = [["−", "minus"], [".", "decimal point"], ["/", "fraction bar"], ["×10^", "times ten to the power"], ["^", "power"], ["%", "percent"]];
 const XKEYS = [["x", "x"], ["^", "power"], ["(", "open bracket"], [")", "close bracket"], ["/", "fraction bar"], ["√(", "square root"], ["π", "pi"], ["e^(", "e to the power"]];
+const isConst = e => !!e.expr && !!e.vars && !e.vars.length;
+const CKEYS = [["√(", "square root"], ["π", "pi"], ["/", "fraction bar"], ["(", "open bracket"], [")", "close bracket"], ["−", "minus"], ["^", "power"], ["log_e(", "log base e"]];
+// The first key is x; an answer in another letter gets that letter instead.
+const xkeys = e => [[(e.vars || ["x"])[0], (e.vars || ["x"])[0]], ...XKEYS.slice(1)];
 // Single-line answer box with Check. id is unique on the page; what names the box for screen readers.
 const autoHtml = (id, e, what) => `<div class="autoin"><label class="sr" for="ai-${id}">${what}</label>
-    ${isTouch() ? `<div class="akeys">${(e.expr ? XKEYS : e.unit === "$" ? [...AKEYS, ["$", "dollar sign"]] : AKEYS).map(([c, n]) => `<button type="button" data-ins="${c}" aria-label="${n}">${c}</button>`).join("")}</div>` : ""}
+    ${isTouch() ? `<div class="akeys">${(isConst(e) ? CKEYS : e.expr ? xkeys(e) : e.unit === "$" ? [...AKEYS, ["$", "dollar sign"]] : AKEYS).map(([c, n]) => `<button type="button" data-ins="${c}" aria-label="${n}">${c}</button>`).join("")}</div>` : ""}
     <div class="arow"><input class="aval" id="ai-${id}" data-ain type="text" inputmode="${e.expr ? "text" : "decimal"}" autocomplete="off" autocapitalize="off" spellcheck="false">${e.unit ? `<span aria-hidden="true">${esc(fmtUnit(e.unit))}</span>` : ""}<button type="button" class="btn btn-primary" data-chk>Check</button></div>
     <p class="small" role="status" data-amsg></p></div>`;
 // Shared by the quiz and the multi-part view: Check button, Enter, and the phone keys (which must not take focus from the box).
@@ -128,8 +151,8 @@ const autoWire = (root, check) => {
   root.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("[data-ain]")) { e.preventDefault(); check(e.target.closest(".autoin")); } });
 };
 const BADNUM = "Enter a single number, e.g. 2.4 or 3/4";
-const badMsg = e => e.expr ? `Enter an expression in ${(e.vars || ["x"]).join(" and ")}, e.g. 3x^2 - 2x or (1/2)e^(2x)` : BADNUM;
+const badMsg = e => isConst(e) ? `Enter ${e.exact ? "an exact value" : "a single value"}, e.g. 3√2, 5π/6${/log/.test(e.expr) ? ", 2log_e(3)" : ""} or 7/4` : e.expr ? `Enter an expression in ${(e.vars || ["x"]).join(" and ")}, e.g. ${(v => `3${v}^2 - 2${v} or (1/2)e^(2${v})`)((e.vars || ["x"])[0])}` : BADNUM;
 // The answer as shown after a wrong attempt.
-const ansShown = e => e.expr ? (e.show || e.expr) + (e.anti ? " + c" : "") : `${e.unit === "$" ? "$" : ""}${e.v}${e.unit && e.unit !== "$" ? " " + fmtUnit(e.unit) : ""}`;
+const ansShown = e => e.expr ? (e.show || e.expr) + (e.anti ? " + c" : "") + (e.unit ? " " + fmtUnit(e.unit) : "") : `${e.unit === "$" ? "$" : ""}${e.v}${e.unit && e.unit !== "$" ? " " + fmtUnit(e.unit) : ""}`;
 
 export { fmtUnit, checkAnswer, ANS, loadAnswers, autoOf, autoHtml, autoWire, badMsg, ansShown };
