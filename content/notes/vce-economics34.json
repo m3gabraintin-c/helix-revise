@@ -1,0 +1,355 @@
+{
+ "vce-economics34-scarcity-opportunity-cost-and-the-ppf": {
+  "points": [
+   "Relative scarcity means that wants are unlimited but resources aren’t, so every economy must choose what to produce, how to produce it and for whom.",
+   "Opportunity cost is the value of the next best alternative given up. It is one alternative, not all of them added together.",
+   "A production possibility frontier (PPF) shows the most an economy can make with its current resources and technology. Points inside it waste resources, and points outside it can’t be reached yet.",
+   "The PPF usually curves outwards because resources aren’t equally good at making everything, so the opportunity cost of making more of one good rises.",
+   "More or better resources, or better technology, shift the PPF outwards."
+  ],
+  "example": {
+   "question": "An economy can make 80 trucks and 30 boats, or 65 trucks and 40 boats. What is the opportunity cost of one extra boat between these points?",
+   "steps": [
+    "Extra boats: 40 − 30 = 10.",
+    "Trucks given up: 80 − 65 = 15.",
+    "Cost for each boat: 15 ÷ 10 = 1.5 trucks."
+   ],
+   "answer": "1.5 trucks for each boat."
+  },
+  "watch": "Saying that a recession shifts the PPF inwards. The economy moves to a point inside the curve, because the resources still exist but aren’t being used."
+ },
+ "vce-economics34-types-of-efficiency": {
+  "points": [
+   "Allocative efficiency means that resources make the goods and services society values most.",
+   "Productive (technical) efficiency means making goods and services at the lowest possible cost.",
+   "Dynamic efficiency means adapting to change, for example with new products or better technology. Intertemporal efficiency means balancing today’s needs against those of the future.",
+   "A perfectly competitive market has many buyers and sellers, identical products, good information, and easy entry and exit. No single firm can set the price.",
+   "Competition pushes firms to cut costs, respond to consumers and innovate."
+  ],
+  "watch": "Assuming that a low-cost producer is always allocatively efficient. If few people want the product, resources are still in the wrong place."
+ },
+ "vce-economics34-demand": {
+  "points": [
+   "The law of demand says that when price rises, the quantity demanded falls, if nothing else changes.",
+   "The income effect: a higher price means that people’s incomes buy less. The substitution effect: they switch to alternatives that are now relatively cheaper.",
+   "A change in the good’s own price causes a movement along the curve. A non-price factor shifts the whole curve.",
+   "Non-price factors include disposable income, tastes, population, confidence, interest rates and the prices of substitutes and complements.",
+   "A rise in a substitute’s price increases demand for this good. A rise in a complement’s price reduces it."
+  ],
+  "watch": "Writing ‘demand falls’ when the good’s own price rises. Write that the quantity demanded contracts, because the curve hasn’t moved."
+ },
+ "vce-economics34-supply": {
+  "points": [
+   "The law of supply says that when price rises, the quantity supplied rises, if nothing else changes. Higher prices make production more profitable.",
+   "A change in the good’s own price causes a movement along the curve: an extension or a contraction.",
+   "A shift comes from non-price factors, such as production costs, technology, productivity, climate or the number of sellers.",
+   "Anything that makes production cheaper or easier shifts supply to the right. Higher costs or a drought shift it to the left.",
+   "Expected future prices matter too. If sellers expect a higher price later, some hold back stock now."
+  ],
+  "example": {
+   "question": "A bakery sells a pie for $7 and it costs $5 to make. Costs rise by 20%. What is the new profit per pie, and what happens to supply?",
+   "steps": [
+    "Rise in cost: 20% of $5 = $1.",
+    "New cost: $5 + $1 = $6.",
+    "New profit: $7 − $6 = $1, down from $2.",
+    "Pies are less profitable at every price, so supply shifts left."
+   ],
+   "answer": "$1 per pie; supply decreases."
+  },
+  "watch": "Letting a demand factor move the supply curve. A change in consumers’ incomes shifts demand; supply then responds with a movement along its curve."
+ },
+ "vce-economics34-equilibrium-and-relative-prices": {
+  "points": [
+   "Equilibrium is where quantity demanded equals quantity supplied, so there is no pressure on the price to change.",
+   "A price above equilibrium causes a surplus and is pushed down. A price below equilibrium causes a shortage and is pushed up.",
+   "When a curve shifts, work out the shortage or surplus at the old price first, then the change in price, then the new quantity.",
+   "If both curves shift, one of price or quantity is certain, and the other depends on which shift is larger.",
+   "Relative prices act as signals. When one good’s price rises compared with others, producers move resources towards it."
+  ],
+  "watch": "Jumping from ‘demand increases’ to ‘price rises’. Mention the shortage at the original price, because that is what pushes the price up."
+ },
+ "vce-economics34-price-elasticity": {
+  "points": [
+   "Price elasticity of demand compares the percentage change in quantity demanded with the percentage change in price.",
+   "Demand is elastic if quantity changes by a larger percentage than price (more than 1), and inelastic if by a smaller one (less than 1).",
+   "Demand is usually more elastic when there are close substitutes, the good is a luxury, it takes up a large share of income, or people have time to adjust.",
+   "Supply is more elastic when firms have spare capacity, goods can be stored, or production is quick.",
+   "If demand is inelastic, a price rise increases total revenue. If it is elastic, a price rise reduces it."
+  ],
+  "example": {
+   "question": "The price of a game rises from $50 to $55, and sales fall from 400 to 320 a week. Is demand elastic?",
+   "steps": [
+    "Change in price: 5 ÷ 50 × 100 = 10%.",
+    "Change in quantity: 80 ÷ 400 × 100 = 20% fall.",
+    "Elasticity: 20 ÷ 10 = 2, which is more than 1.",
+    "Check with revenue: 50 × 400 = $20 000 falls to 55 × 320 = $17 600."
+   ],
+   "answer": "Yes, demand is price elastic (2)."
+  },
+  "watch": "Dividing price by quantity. Elasticity is the percentage change in quantity divided by the percentage change in price."
+ },
+ "vce-economics34-types-of-market-failure": {
+  "points": [
+   "Market failure happens when a free market doesn’t allocate resources in the way that gives society the most benefit.",
+   "Public goods are non-excludable and non-rival. People can use them without paying, so private firms supply too few or none.",
+   "Externalities are effects on third parties. Negative ones, such as pollution, lead to too much production; positive ones, such as vaccination, lead to too little.",
+   "Asymmetric information means that one side of a deal knows more than the other, so people make choices they wouldn’t make with full information.",
+   "Common access resources, such as fish in the open ocean, are rival but hard to protect from overuse."
+  ],
+  "watch": "Calling anything the government provides a public good. The test is whether it is non-excludable and non-rival, not who supplies it."
+ },
+ "vce-economics34-government-intervention-in-markets": {
+  "points": [
+   "Governments can use indirect taxes, subsidies, regulation, advertising and direct provision to deal with market failure.",
+   "An indirect tax raises the cost of supplying a good with negative externalities, so its price rises and less is consumed.",
+   "A subsidy lowers the cost of a good with positive externalities, so more is consumed.",
+   "Regulation sets legal limits. Advertising gives people information or tries to change their behaviour. Direct provision suits public goods.",
+   "Intervention can also reduce efficiency. A price held below equilibrium, for example, causes a shortage."
+  ],
+  "watch": "Saying that a tax ‘stops’ consumption. It reduces it, and only slightly if demand is price inelastic."
+ },
+ "vce-economics34-living-standards-and-the-circular-flow": {
+  "points": [
+   "Material living standards are about the goods and services people can consume. Real GDP per person is a common measure.",
+   "Non-material living standards cover quality of life, such as health, leisure, safety and the environment.",
+   "The circular flow model has five sectors: households, businesses, financial institutions, government and overseas.",
+   "Leakages take money out of the flow: savings, taxation and imports. Injections add to it: investment, government spending and exports.",
+   "If injections are larger than leakages, economic activity rises. If leakages are larger, it falls."
+  ],
+  "example": {
+   "question": "In a year, savings are $80 billion, taxes $150 billion and imports $110 billion. Investment is $90 billion, government spending $155 billion and exports $85 billion. What happens to economic activity?",
+   "steps": [
+    "Leakages: 80 + 150 + 110 = $340 billion.",
+    "Injections: 90 + 155 + 85 = $330 billion.",
+    "Leakages are 340 − 330 = $10 billion larger."
+   ],
+   "answer": "Economic activity falls."
+  },
+  "watch": "Assuming that higher GDP means better living standards for everyone. Check population growth, how income is shared, and the non-material side."
+ },
+ "vce-economics34-the-business-cycle-ad-and-as": {
+  "points": [
+   "The business cycle is the rise and fall of economic activity over time: expansion, peak, contraction and trough.",
+   "Aggregate demand (AD) is total spending: consumption, investment, government spending and net exports (exports minus imports).",
+   "AD is affected by disposable income, interest rates, confidence, the exchange rate and growth overseas.",
+   "Aggregate supply (AS) is the total output that producers are willing and able to make. It depends on the quantity and quality of resources, costs, productivity and events such as floods.",
+   "If AD grows faster than AS, prices tend to rise. If AD is weak, output and jobs suffer."
+  ],
+  "example": {
+   "question": "Consumption is $900 billion, investment $300 billion, government spending $400 billion, exports $250 billion and imports $230 billion. What is AD?",
+   "steps": [
+    "Net exports: 250 − 230 = $20 billion.",
+    "AD: 900 + 300 + 400 + 20 = $1620 billion."
+   ],
+   "answer": "$1620 billion."
+  },
+  "watch": "Adding imports to aggregate demand. They are spending on other countries’ output, so subtract them."
+ },
+ "vce-economics34-strong-and-sustainable-economic-growth": {
+  "points": [
+   "Economic growth is the percentage change in real GDP over time. ‘Real’ means that price changes have been removed.",
+   "The goal is the highest growth rate that can be kept up without causing problems such as high inflation or serious damage to the environment.",
+   "If growth is too slow, unemployment rises, incomes suffer and the government collects less tax.",
+   "If growth is too fast, demand outruns capacity and inflation rises.",
+   "Growth rate = (new real GDP − old real GDP) ÷ old real GDP × 100."
+  ],
+  "example": {
+   "question": "Real GDP rises from $1500 billion to $1545 billion. What is the growth rate?",
+   "steps": [
+    "Change: 1545 − 1500 = $45 billion.",
+    "45 ÷ 1500 × 100 = 3%."
+   ],
+   "answer": "3%."
+  },
+  "watch": "Dividing by the new figure. Always divide the change by the earlier year’s GDP."
+ },
+ "vce-economics34-full-employment": {
+  "points": [
+   "The labour force is everyone who is employed plus everyone who is unemployed and actively looking for work.",
+   "Unemployment rate = unemployed ÷ labour force × 100. Participation rate = labour force ÷ working-age population × 100.",
+   "Full employment is the lowest unemployment rate that doesn’t cause inflation to accelerate (the NAIRU). It isn’t zero.",
+   "Cyclical unemployment comes from weak aggregate demand. Structural unemployment comes from a mismatch between workers’ skills or location and the jobs. Frictional unemployment is the gap between jobs.",
+   "People who want more hours are underemployed. People who have given up looking are hidden unemployed, and they aren’t in the labour force."
+  ],
+  "example": {
+   "question": "A country has 7.6 million employed and 0.4 million unemployed people. Its working-age population is 12.5 million. Find both rates.",
+   "steps": [
+    "Labour force: 7.6 + 0.4 = 8.0 million.",
+    "Unemployment rate: 0.4 ÷ 8.0 × 100 = 5%.",
+    "Participation rate: 8.0 ÷ 12.5 × 100 = 64%."
+   ],
+   "answer": "Unemployment 5%; participation 64%."
+  },
+  "watch": "Dividing the unemployed by the whole population. Use the labour force for the unemployment rate."
+ },
+ "vce-economics34-low-and-stable-inflation": {
+  "points": [
+   "Inflation is a sustained rise in the general level of prices. It is usually measured by the percentage change in the Consumer Price Index (CPI).",
+   "The Reserve Bank’s target is consumer price inflation of 2–3%.",
+   "Demand inflation comes from AD growing faster than AS. Cost inflation comes from higher production costs passed on to buyers.",
+   "Disinflation means that prices are still rising, but more slowly. Deflation means that prices are falling.",
+   "High inflation reduces the purchasing power of incomes and savings, and hurts people on fixed incomes most."
+  ],
+  "example": {
+   "question": "The CPI rises from 125.0 to 130.0. What is the inflation rate, and is it in the target range?",
+   "steps": [
+    "Change: 130.0 − 125.0 = 5.0.",
+    "5.0 ÷ 125.0 × 100 = 4%.",
+    "The target is 2–3%, and 4% is above it."
+   ],
+   "answer": "4%, above the target."
+  },
+  "watch": "Reading a fall in the inflation rate as a fall in prices. If inflation drops from 6% to 3%, prices are still going up."
+ },
+ "vce-economics34-recent-performance-against-the-goals": {
+  "points": [
+   "Judge each goal with its own indicator: real GDP growth, the unemployment rate, and CPI inflation.",
+   "Compare each figure with a benchmark: potential growth of around 2–3%, an estimate of the NAIRU, and the 2–3% inflation target.",
+   "Explain the result with at least one AD factor, such as interest rates or confidence, and one AS factor, such as productivity or supply problems.",
+   "Use several quarters, because one result may reflect a temporary event.",
+   "Learn current figures from the Australian Bureau of Statistics and the Reserve Bank before the exam. They change every few months."
+  ],
+  "watch": "Listing figures without a judgement. Say whether the goal was achieved, partly achieved or not achieved, and compare with the benchmark."
+ },
+ "vce-economics34-trade-and-the-balance-of-payments": {
+  "points": [
+   "Trade gives consumers more choice and lower prices, and gives producers larger markets and economies of scale.",
+   "The current account records exports and imports of goods and services, primary income such as interest and dividends, and secondary income such as foreign aid.",
+   "The capital and financial account records flows of investment, such as buying shares or property overseas.",
+   "Cyclical influences on the current account change with the business cycle and commodity prices. Structural influences last longer, such as Australia’s use of foreign investment.",
+   "Net foreign debt is what Australians owe overseas minus what they are owed. Net foreign equity compares foreign ownership of assets here with Australian ownership overseas."
+  ],
+  "example": {
+   "question": "Exports are $60 billion, imports $52 billion, net primary income −$14 billion and net secondary income −$1 billion. What is the current account balance?",
+   "steps": [
+    "Balance on goods and services: 60 − 52 = $8 billion.",
+    "Add the income balances: 8 − 14 − 1 = −$7 billion."
+   ],
+   "answer": "A deficit of $7 billion."
+  },
+  "watch": "Putting an investment and its income in the same account. Buying foreign shares goes in the financial account; the dividends go in primary income."
+ },
+ "vce-economics34-exchange-rate-and-terms-of-trade": {
+  "points": [
+   "The exchange rate is the price of the Australian dollar in another currency. It appreciates when it rises and depreciates when it falls.",
+   "Demand for the dollar rises when foreigners buy more exports or invest more here, for example because Australian interest rates are relatively high.",
+   "The trade-weighted index compares the dollar with a group of trading partners’ currencies.",
+   "The terms of trade compare export prices with import prices: export price index ÷ import price index × 100.",
+   "Higher commodity prices usually improve the terms of trade and push the dollar up."
+  ],
+  "example": {
+   "question": "The export price index is 126 and the import price index is 105. What is the terms of trade index?",
+   "steps": [
+    "126 ÷ 105 = 1.2.",
+    "1.2 × 100 = 120."
+   ],
+   "answer": "120."
+  },
+  "watch": "Mixing up terms of trade and the balance of trade. The first is about prices, and the second is about the value of exports and imports."
+ },
+ "vce-economics34-international-competitiveness": {
+  "points": [
+   "International competitiveness is how well a country’s producers can sell against overseas rivals, at home and abroad.",
+   "Higher productivity lowers the cost of each unit, so it helps. Wages that rise faster than productivity hurt.",
+   "Relative inflation matters. If prices here rise faster than overseas, Australian goods lose ground.",
+   "A lower dollar makes exports cheaper for foreign buyers. A higher dollar does the opposite.",
+   "Competitiveness isn’t only about price. Quality, design, natural resources and infrastructure count too."
+  ],
+  "example": {
+   "question": "Workers earn $36 an hour and make 12 units. Pay rises to $39 and output to 15 units an hour. What happens to labour cost per unit?",
+   "steps": [
+    "Before: 36 ÷ 12 = $3.00.",
+    "After: 39 ÷ 15 = $2.60.",
+    "Fall: $3.00 − $2.60 = $0.40."
+   ],
+   "answer": "It falls by $0.40 a unit, so competitiveness improves."
+  },
+  "watch": "Looking only at wages. What matters is labour cost per unit, which depends on wages and productivity together."
+ },
+ "vce-economics34-aggregate-demand-policies-and-the-rba": {
+  "points": [
+   "Aggregate demand policies are monetary policy (the Reserve Bank) and budgetary policy (the Australian Government). They try to smooth the business cycle.",
+   "The Reserve Bank’s aims for monetary policy are price stability and full employment.",
+   "The cash rate is the interest rate on overnight loans between banks. The Reserve Bank sets a target for it.",
+   "When the cash rate changes, banks’ funding costs change, and mortgage, business and deposit rates usually follow.",
+   "Unconventional tools include quantitative easing (buying bonds to lower longer-term rates) and forward guidance. Central banks use them when the cash rate is already very low."
+  ],
+  "watch": "Saying that the government sets the cash rate. The Reserve Bank decides, independently of the government."
+ },
+ "vce-economics34-transmission-and-stance-of-monetary-policy": {
+  "points": [
+   "Savings and investment channel: higher rates reward saving and make borrowing dearer, so consumption and investment fall.",
+   "Cash-flow channel: higher rates raise repayments on variable loans, leaving less to spend. People with savings earn more interest.",
+   "Exchange rate channel: higher rates attract foreign investors, the dollar rises, and net exports fall.",
+   "Asset prices and wealth channel: higher rates slow growth in house and share prices, so owners feel less wealthy and spend less.",
+   "The stance is expansionary if the cash rate is below the neutral rate, and contractionary if it is above. Strengths are flexibility and independence; weaknesses are time lags and uneven effects."
+  ],
+  "watch": "Calling a cut in the cash rate ‘expansionary’ automatically. If the rate is still above neutral, the stance is still restrictive, only less so."
+ },
+ "vce-economics34-revenue-expenses-and-the-budget-outcome": {
+  "points": [
+   "Direct taxes are paid on income, such as personal and company income tax. Indirect taxes, such as the GST, are paid on spending.",
+   "A progressive tax takes a larger share of income as income rises. A regressive tax takes a smaller share. The GST is generally regressive.",
+   "Current spending covers day-to-day costs. Capital spending builds assets, such as roads. Transfer payments, such as pensions, move income to people.",
+   "A deficit means that spending is higher than revenue. A surplus is the reverse.",
+   "A deficit is usually financed by selling government bonds, which adds to government debt."
+  ],
+  "example": {
+   "question": "Government receipts are $600 billion and payments are $630 billion. GDP is $2400 billion. What is the outcome as a share of GDP?",
+   "steps": [
+    "Outcome: 600 − 630 = −$30 billion.",
+    "−30 ÷ 2400 × 100 = −1.25%."
+   ],
+   "answer": "A deficit of 1.25% of GDP."
+  },
+  "watch": "Confusing the deficit with debt. The deficit is one year’s shortfall; debt is the total still owed from past borrowing."
+ },
+ "vce-economics34-automatic-and-discretionary-stabilisers": {
+  "points": [
+   "Automatic stabilisers are changes in tax revenue and welfare payments that happen with the business cycle, without any new decision.",
+   "In a downturn, tax revenue falls and welfare payments rise, which supports spending. In a boom, the opposite happens.",
+   "Discretionary stabilisers are deliberate decisions, such as a tax cut or a new spending program.",
+   "The stance is expansionary when deliberate changes increase the deficit or shrink the surplus, and contractionary when they do the reverse.",
+   "Strengths: policy can target groups or regions. Weaknesses: it is slow to pass and carry out, and politics can get in the way."
+  ],
+  "watch": "Judging the stance from the size of the deficit alone. Part of the change may be automatic, so look for deliberate decisions."
+ },
+ "vce-economics34-how-aggregate-supply-policies-work": {
+  "points": [
+   "Aggregate supply policies increase what the economy can produce, by improving the quantity, quality or efficiency of resources.",
+   "Budgetary examples are spending on education, training and infrastructure, support for research and development, and tax reform.",
+   "Higher productivity lowers the cost of each unit, which eases inflation and improves competitiveness.",
+   "They work with demand policies. More capacity lets demand grow with less pressure on prices.",
+   "Their main weaknesses are cost and time. Training a workforce or building a rail line can take years."
+  ],
+  "watch": "Explaining only the spending effect. Building a road raises AD now, but the supply effect comes later from lower costs and higher productivity."
+ },
+ "vce-economics34-immigration-and-trade-liberalisation": {
+  "points": [
+   "Skilled immigration adds workers with skills in demand, which can ease labour shortages and raise productivity.",
+   "Migrants are often of working age, so participation can rise. They also spend, so AD rises as well as AS.",
+   "Its limits include pressure on housing and services, and skills that aren’t recognised or used.",
+   "Trade liberalisation means cutting barriers such as tariffs, quotas and subsidies.",
+   "In the short term, protected industries may lose jobs. In the long term, resources move to industries where Australia has an advantage, and consumers pay lower prices."
+  ],
+  "watch": "Giving only the long-term gains from freer trade. Workers in protected industries can lose out in the short term, and most questions expect both."
+ },
+ "vce-economics34-market-based-environmental-policy": {
+  "points": [
+   "Market-based environmental policies use prices and incentives to change behaviour. A ban or a fixed rule isn’t market-based.",
+   "A carbon price makes firms pay for each tonne they emit. An emissions trading scheme caps emissions and lets firms trade permits.",
+   "Trading means that cuts are made where they are cheapest. A firm with low costs cuts more and sells its spare permits.",
+   "In the short term, costs rise for high emitters, so aggregate supply may fall.",
+   "In the long term, cleaner technology can raise productivity, and intertemporal efficiency improves because resources are protected for the future."
+  ],
+  "example": {
+   "question": "Firm X can cut a tonne of emissions for $25, and Firm Y for $70. Permits trade at $45. What does each gain on one tonne if X cuts and sells a permit to Y?",
+   "steps": [
+    "X earns $45 and spends $25: 45 − 25 = $20.",
+    "Y pays $45 and avoids spending $70: 70 − 45 = $25."
+   ],
+   "answer": "X gains $20 and Y gains $25."
+  },
+  "watch": "Forgetting the time frame. The short-term effect on aggregate supply can be negative while the long-term one is positive."
+ }
+}
