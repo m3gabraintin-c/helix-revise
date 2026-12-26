@@ -539,5 +539,63 @@
   "answer": "Error rates: sleep-deprived 12/16 = 75%; control 4/16 = 25%. Relative risk = 75% ÷ 25% = 3 (three times as likely). Ethical issue: possible distress from sleep deprivation, so informed consent, withdrawal, monitoring and debriefing are needed. Improvement: random allocation to groups, standardised testing conditions and a larger sample."
  },
  "watch": "Computing a relative risk the wrong way round (divide the sleep-deprived rate by the control rate, not the reverse), and offering a vague ethical answer. Name the ethical principle, say what could go wrong and how to fix it."
+},
+"vce-psych12-neurodiversity-and-mental-health-support": {
+ "points": [
+  "Neurodiversity is the natural variation in how people’s brains develop and work. Autism, ADHD and dyslexia are examples of this variation.",
+  "Neurotypical describes a person whose brain works in the way that society expects.",
+  "Support can include changing the environment, such as a quiet space or extra time, and building on the person’s strengths.",
+  "A psychologist gives assessment and psychological therapy. A psychiatrist is a medical doctor who can prescribe medication.",
+  "Culturally responsive practice asks how culture, family and community shape a person’s wellbeing. Aboriginal Community Controlled Health Organisations are an example."
+ ],
+ "watch": "Judging behaviour as atypical without its context. A behaviour that is unusual in one culture may be polite in another."
+},
+"vce-psych12-media-influences-and-independence": {
+ "points": [
+  "Social media can connect people and give support. It can also lead to upward social comparison, which can lower self-esteem.",
+  "Likes that arrive at unpredictable times can strengthen the habit of checking an app.",
+  "A feed that shows only views you agree with can make those views seem more common and more certain.",
+  "Independence means deciding by your own judgement. Anti-conformity means deliberately going against the group.",
+  "It is easier to resist a group if at least one other person disagrees with it, or if you write down your view first."
+ ],
+ "watch": "Treating anti-conformity as independence. A person who always does the opposite is still being guided by the group."
+},
+"vce-psych12-attention": {
+ "points": [
+  "Sustained attention is keeping your focus on one thing over time.",
+  "Selective attention is focusing on one stimulus and ignoring others. Some ignored information, such as your own name, can still get through.",
+  "Divided attention is sharing your focus between two or more tasks at once.",
+  "Attention is limited. Two tasks interfere more if they are hard or use the same sense, and less if one is well practised.",
+  "Without attention, you may not notice something that is in plain view."
+ ],
+ "example": {
+  "question": "Reaction time rises from 0.50 s to 0.65 s when a driver talks on the phone. Find the percentage increase.",
+  "steps": [
+   "Increase: \\(0.65 - 0.50 = 0.15\\) s",
+   "\\(\\dfrac{0.15}{0.50} \\times 100\\)"
+  ],
+  "answer": "30%"
+ },
+ "watch": "Calling every distraction divided attention. If the person is trying to ignore the other stimulus, they are using selective attention."
+},
+"vce-psych12-synaesthesia-neglect-and-agnosia": {
+ "points": [
+  "In synaesthesia, stimulation of one sense also produces an experience in another, such as seeing a colour for each letter. It is automatic and stays consistent over time.",
+  "In spatial neglect, a person doesn’t attend to one side of space. It often follows damage to the right parietal lobe and affects the left side.",
+  "In visual agnosia, a person can see an object but can’t recognise it by sight. They may recognise it by touch.",
+  "Prosopagnosia is difficulty in recognising faces.",
+  "In all of these, the eyes can work normally. They show that perception depends on the brain as well as the senses."
+ ],
+ "watch": "Describing neglect as blindness on one side. The person can see, but their attention isn’t drawn to that side."
+},
+"vce-psych12-evaluating-psychological-research": {
+ "points": [
+  "Ask who took part. A small or narrow sample limits how far you can generalise the findings.",
+  "Look for a control group and random allocation before you accept a claim about cause. A correlation doesn’t show cause.",
+  "Check for bias, such as a company testing its own product, and for tests that favour one culture.",
+  "An anecdote is one person’s story, not scientific evidence. A scientific idea must be testable.",
+  "Findings are reproducible if another team gets similar results. Primary data are your own; secondary data come from other people."
+ ],
+ "watch": "Writing ‘the sample was too small’ and stopping. Say how that affects the conclusion."
 }
 }

@@ -254,5 +254,53 @@
    "Out of Africa: modern humans arose in Africa and migrated; mtDNA diversity is highest in Africa."
   ],
   "watch": "Neanderthal and Denisovan DNA in modern humans shows interbreeding."
+ },
+ "vce-bio34-spread-and-control-of-pathogens": {
+  "points": [
+   "Pathogens spread by direct or indirect contact, droplets, airborne particles, vehicles such as food and water, and vectors such as mosquitoes.",
+   "Match the control to the route: clean water for cholera, removing breeding sites for mosquitoes, and ventilation for airborne diseases.",
+   "Isolation separates people who are infected. Quarantine separates people who may have been exposed.",
+   "Scientists identify a pathogen with methods such as DNA or RNA sequencing. Contact tracing finds people who were exposed.",
+   "Diseases emerge or re-emerge when people meet new pathogens or vaccination rates fall. European arrival brought diseases such as smallpox to Aboriginal and Torres Strait Islander peoples, who had no previous exposure."
+  ],
+  "watch": "Suggesting a control that doesn’t block the route. Masks do little for a disease that spreads through drinking water."
+ },
+ "vce-bio34-designing-investigations": {
+  "points": [
+   "State the independent, dependent and controlled variables, and include the units you will measure in.",
+   "A hypothesis is a testable statement about how one variable affects another. Base it on biology.",
+   "Choose the methodology: controlled experiment, fieldwork, correlational study, classification, modelling, simulation, case study or literature review.",
+   "A control group is treated in the same way but isn’t exposed to the independent variable. Boiled yeast, for example, shows that living cells make the gas.",
+   "Use several samples at each level and find the means. Read the safety data sheet, and never open plates that have been incubated."
+  ],
+  "watch": "Claiming a cause from a correlational study. No variable was changed, so something else may explain the link."
+ },
+ "vce-bio34-data-errors-and-conclusions": {
+  "points": [
+   "Accuracy is closeness to the true value. Precision is how close repeated readings are to each other.",
+   "Random errors reduce precision; take more readings and use a mean. Systematic errors reduce accuracy; fix the method or the instrument.",
+   "Results are repeatable if the same person gets close results with the same method and equipment. They are reproducible if other people do.",
+   "An investigation is valid if it measures what it set out to, with other variables controlled.",
+   "Say that data support or don’t support a hypothesis. Look into an outlier and report how you treated it."
+  ],
+  "example": {
+   "question": "A plant grows from 12.0 cm to 15.0 cm. Find the percentage change in height.",
+   "steps": [
+    "Change: \\(15.0 - 12.0 = 3.0\\) cm",
+    "\\(\\dfrac{3.0}{12.0} \\times 100\\)"
+   ],
+   "answer": "25% increase"
+  },
+  "watch": "Saying that repeating an experiment removes a systematic error. Every repeat has the same shift, so the mean is still wrong."
+ },
+ "vce-bio34-bioethics-and-science-communication": {
+  "points": [
+   "Consequences-based: judge by the outcomes. Duty- or rule-based: judge the action itself. Virtues-based: act as a person of good character would.",
+   "The concepts are integrity, justice, beneficence, non-maleficence and respect. Use the one that fits, and link it to people in the case.",
+   "On a scientific poster, put a one-sentence key finding in the centre. Limitations go in the discussion.",
+   "Follow the conventions: italics for species names, SI units, labelled graphs and a reference list.",
+   "Judge a claim by its sample size, control group, funding and whether it goes beyond the evidence."
+  ],
+  "watch": "Mixing up beneficence and non-maleficence. The first is doing good, and the second is avoiding harm."
  }
 }

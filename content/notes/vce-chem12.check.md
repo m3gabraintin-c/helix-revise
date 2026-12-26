@@ -32,3 +32,7 @@ Python checks run in a compute job. Every example with a number, formula or equa
 - vce-chem12-colorimetry-and-uv-visible-spectroscopy: V₁ = 20×100.0/100 = 20.0 mL and c = 0.450/2.00 = 0.225 mol L⁻¹.
 - vce-chem12-greenhouse-gases-and-ocean-acidification: 10^−8.1 = 7.9×10⁻⁹, 10^−7.7 = 2.0×10⁻⁸, ratio 10^0.4 = 2.51.
 - vce-chem12-challenge: excess H⁺ = 0.00500−0.00400 = 1.00×10⁻³ mol in 0.0900 L = 0.0111 mol L⁻¹, pH = 1.954 → 1.95.
+
+## Added 26 December 2026
+
+Six more refreshers, written against the dot points and live questions of their subtopics. The 5 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.

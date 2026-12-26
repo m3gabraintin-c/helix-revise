@@ -555,5 +555,79 @@
   "answer": "(a) Local maximum \\((-1, 4)\\) and local minimum \\((1, 0)\\). (b) Maximum value 4, minimum value 0 on \\([-2, 2]\\). (c) \\(x = -2\\) and \\(x = 1\\)."
  },
  "watch": "Reporting only the stationary values as the maximum and minimum without checking the endpoints, and discarding the repeated root \\(x = 1\\) from part (c): a double root is still a solution of the equation."
+},
+"vce-methods12-families-of-functions-and-real-world-graphs": {
+ "points": [
+  "A family of functions shares a rule with a parameter, such as \\(y=a(x-h)^2+k\\). Substitute known points to find the parameters.",
+  "To find a point that every member passes through, choose the \\(x\\) value that makes the parameter disappear.",
+  "A line touches a curve where their equations give a quadratic with \\(\\Delta=0\\).",
+  "For two linear equations in \\(x\\) and \\(y\\), different gradients give one solution. Equal gradients give no solution, or infinitely many if the lines are the same.",
+  "On a graph of depth against time for water poured at a constant rate, the line is steep where the container is narrow and flatter where it is wide."
+ ],
+ "example": {
+  "question": "Every line in the family \\(y=mx+5-2m\\) passes through one point. Find it, and find the member that also passes through \\((4,11)\\).",
+  "steps": [
+   "\\(y=m(x-2)+5\\), so when \\(x=2\\), \\(y=5\\) for every \\(m\\).",
+   "At \\((4,11)\\): \\(11=2m+5\\), so \\(m=3\\)."
+  ],
+  "answer": "The point is \\((2,5)\\), and the member is \\(y=3x-1\\)."
+ },
+ "watch": "Stopping when you find where two gradients are equal. Substitute the value back to see whether the lines are parallel or identical."
+},
+"vce-methods12-tree-diagrams-and-total-probability": {
+ "points": [
+  "On a tree diagram, multiply along the branches of a path, then add the paths that fit the event.",
+  "The branches from each point add to 1. Branches after the first show conditional probabilities.",
+  "Law of total probability: \\(\\Pr(A)=\\Pr(A\\mid B)\\Pr(B)+\\Pr(A\\mid B')\\Pr(B')\\).",
+  "To go backwards, divide: \\(\\Pr(B\\mid A)=\\dfrac{\\Pr(A\\cap B)}{\\Pr(A)}\\).",
+  "Without replacement, the second set of branches changes, because there is one fewer item."
+ ],
+ "example": {
+  "question": "A bus is late on 30% of wet days and 5% of dry days. 20% of days are wet. The bus is late today. What is the probability that it is a wet day?",
+  "steps": [
+   "Wet and late: \\(0.2\\times0.3=0.06\\)",
+   "Dry and late: \\(0.8\\times0.05=0.04\\)",
+   "Late: \\(0.06+0.04=0.10\\)"
+  ],
+  "answer": "\\(\\dfrac{0.06}{0.10}=0.6\\)"
+ },
+ "watch": "Mixing up \\(\\Pr(A\\mid B)\\) and \\(\\Pr(B\\mid A)\\). The event after the line is the one you know has happened."
+},
+"vce-methods12-random-variables-and-simulation": {
+ "points": [
+  "A random variable gives a number to each outcome. List the outcomes to find its distribution, and check that the probabilities add to 1.",
+  "To simulate an event of probability \\(p\\), generate a random number \\(r\\) with \\(0\\le r<1\\). The event happens if \\(r<p\\).",
+  "Repeat the simulation many times. The proportion of successes estimates the probability.",
+  "Sample proportions vary from sample to sample. Larger samples give proportions that are closer together, around the true value.",
+  "To model selection without replacement, remove each item once it is chosen."
+ ],
+ "example": {
+  "question": "A bag has 2 red and 3 blue balls. Two are taken without replacement, and \\(X\\) is the number of red balls. Find the distribution of \\(X\\).",
+  "steps": [
+   "\\(\\Pr(X=0)=\\dfrac35\\times\\dfrac24=\\dfrac{3}{10}\\)",
+   "\\(\\Pr(X=2)=\\dfrac25\\times\\dfrac14=\\dfrac{1}{10}\\)",
+   "\\(\\Pr(X=1)=1-\\dfrac{3}{10}-\\dfrac{1}{10}=\\dfrac{6}{10}\\)"
+  ],
+  "answer": "\\(\\Pr(X=0)=0.3\\), \\(\\Pr(X=1)=0.6\\), \\(\\Pr(X=2)=0.1\\)"
+ },
+ "watch": "Mixing up the number of repeats with the sample size. More repeats show the pattern more clearly; larger samples reduce the spread."
+},
+"vce-methods12-numerical-methods-and-algorithms": {
+ "points": [
+  "If \\(f\\) is continuous and \\(f(a)\\) and \\(f(b)\\) have opposite signs, there is a root between \\(a\\) and \\(b\\).",
+  "Bisection: find the sign of \\(f\\) at the midpoint, and keep the half where the sign changes. Each step halves the interval.",
+  "Newton’s method: \\(x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}\\). It is usually fast, but it fails if \\(f'(x_n)=0\\).",
+  "The central difference estimate is \\(f'(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\).",
+  "To follow an algorithm, make a table with one column for each variable and one row for each pass through the loop."
+ ],
+ "example": {
+  "question": "Use one step of Newton’s method with \\(x_0=2\\) to estimate a root of \\(f(x)=x^2-3\\).",
+  "steps": [
+   "\\(f'(x)=2x\\), so \\(f(2)=1\\) and \\(f'(2)=4\\).",
+   "\\(x_1=2-\\dfrac14\\)"
+  ],
+  "answer": "\\(x_1=1.75\\) (the root is \\(\\sqrt3\\approx1.732\\))."
+ },
+ "watch": "Rounding too early in Newton’s method. Keep the full value of each \\(x_n\\) in your calculator until the final answer."
 }
 }

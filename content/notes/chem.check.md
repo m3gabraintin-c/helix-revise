@@ -36,3 +36,7 @@ Method: every equation was run through a script that counts atoms and charge on 
 - chem-8-3: 10.0/28.0 × 46.0 = 16.4 g; 12.6/16.43 = 76.7% recomputed; equation balanced.
 - chem-8-4: conceptual; matches site definitions.
 - chem-challenge: Q = 0.060²/(0.020 × 0.020) = 9.0 < K = 50.0, so shifts forward; recomputed.
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.

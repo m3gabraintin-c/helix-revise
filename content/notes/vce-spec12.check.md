@@ -33,3 +33,7 @@ SymPy and Python checks, exact unless stated. Proof examples (contrapositive and
 Hints (content/hints/vce-spec12.json): 58 hints covering every part of the 14 multi-part questions (8 in subtopics, 6 exam-style). Each was written against the part's worked solution and names a method without giving a result. Longest is 29 words. All LaTeX in both files renders with KaTeX 0.19.1 in strict mode (680 expressions).
 
 Inequalities and absolute value was added later: 1 refresher and 13 hints for its 4 multi-part questions, checked the same way. Longest hint is 28 words.
+
+## Added 26 December 2026
+
+Seven more refreshers, written against the dot points and live questions of their subtopics. Checked with Python and SymPy: the Boolean function on all eight inputs, the recurrence rule for six terms, the pyramid angle (67.4°), sin 75° + sin 15°, the boat’s speed (6.5 km/h) and the sum-to-product rule for cosines. The parabola and the sum of nine variables were worked through by hand. No teacher has read them.

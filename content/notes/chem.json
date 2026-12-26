@@ -617,5 +617,81 @@
    "answer": "It shifts forward (right), making more HI, until \\(Q = 50.0\\)."
   },
   "watch": "Using K instead of Q for a mixture that is not at equilibrium. Compute Q from the given concentrations."
+ },
+ "chem-4-5": {
+  "points": [
+   "In a PEM electrolyser, electrical energy splits water: \\(2\\text{H}_2\\text{O(l)} \\rightarrow 2\\text{H}_2\\text{(g)} + \\text{O}_2\\text{(g)}\\).",
+   "Anode (oxidation): \\(2\\text{H}_2\\text{O(l)} \\rightarrow \\text{O}_2\\text{(g)} + 4\\text{H}^+\\text{(aq)} + 4\\text{e}^-\\). Cathode (reduction): \\(2\\text{H}^+\\text{(aq)} + 2\\text{e}^- \\rightarrow \\text{H}_2\\text{(g)}\\).",
+   "The polymer membrane lets H⁺ ions move from the anode to the cathode. It also keeps the two gases apart.",
+   "The hydrogen is ‘green’ only if the electricity comes from a renewable source.",
+   "In artificial photosynthesis, the system absorbs sunlight and uses that energy to split water directly. A catalyst helps to oxidise the water."
+  ],
+  "example": {
+   "question": "An electrolyser runs at 200 A for 2.00 hours. What is the greatest mass of hydrogen that it can make?",
+   "steps": [
+    "\\(Q = It = 200 \\times 2.00 \\times 3600 = 1.44 \\times 10^6\\) C",
+    "\\(n(\\text{e}^-) = \\dfrac{1.44 \\times 10^6}{96\\,500} = 14.9\\) mol",
+    "\\(n(\\text{H}_2) = \\dfrac{14.92}{2} = 7.46\\) mol"
+   ],
+   "answer": "\\(7.46 \\times 2.0 = 14.9\\) g"
+  },
+  "watch": "Forgetting that each H₂ molecule needs 2 electrons. Halve the amount of electrons to find the amount of hydrogen."
+ },
+ "chem-9-1": {
+  "points": [
+   "Bromine water loses its orange-brown colour quickly with a C=C bond, without UV light.",
+   "Sodium hydrogen carbonate produces bubbles of CO₂ with a carboxyl group.",
+   "Acidified dichromate changes from orange to green with primary and secondary alcohols, but not with tertiary alcohols. An alcohol warmed with a carboxylic acid and concentrated H₂SO₄ forms an ester with a fruity smell.",
+   "A pure solid melts sharply at the accepted temperature. An impure one melts at a lower temperature and over a range.",
+   "Fractional distillation separates liquids with different boiling points. The one with the lower boiling point is collected first."
+  ],
+  "example": {
+   "question": "0.0200 mol of a fatty acid reacts completely with 10.2 g of iodine, I₂ (\\(M = 253.8\\) g mol⁻¹). How many C=C bonds are in each molecule?",
+   "steps": [
+    "\\(n(\\text{I}_2) = \\dfrac{10.2}{253.8} = 0.0402\\) mol",
+    "Each C=C bond reacts with one I₂ molecule.",
+    "\\(\\dfrac{0.0402}{0.0200} = 2.01\\)"
+   ],
+   "answer": "2 C=C bonds"
+  },
+  "watch": "Naming a test without its result. For the marks, give the reagent, what you see, and what it shows."
+ },
+ "chem-9-2": {
+  "points": [
+   "Solvent extraction separates a compound from plant material. Choose a solvent with a polarity like that of the compound. Distillation can then remove the solvent or separate volatile compounds.",
+   "A chiral centre is a carbon atom bonded to four different groups. A molecule with one chiral centre has two optical isomers, which are mirror images that can’t be placed on top of each other.",
+   "An enzyme’s active site has a particular three-dimensional shape, so often only one optical isomer of a medicine fits it.",
+   "A competitive inhibitor binds to the active site and blocks the substrate. A large amount of substrate can outcompete it.",
+   "High temperatures and large pH changes disrupt an enzyme’s tertiary structure. Cooling only slows the enzyme, so its activity can return."
+  ],
+  "watch": "Counting a carbon with two identical groups as chiral. A CH₂ or CH₃ carbon, or a carbon with a double bond, can’t be a chiral centre."
+ },
+ "chem-10-1": {
+  "points": [
+   "The independent variable is what you change, the dependent variable is what you measure, and controlled variables stay the same.",
+   "A hypothesis predicts how the independent variable will affect the dependent variable. It should be testable, and a reason makes it stronger.",
+   "An investigation is valid if it tests what it set out to test, with only the independent variable able to explain the change.",
+   "Repeatability: the same person, method and equipment give close results. Reproducibility: different people or equipment give close results.",
+   "Use a safety data sheet to find a chemical’s hazards, then match each risk to a control. When diluting an acid, add the acid to the water."
+  ],
+  "watch": "Writing ‘to make it fair’. Name the variable that you control, and say how it could have affected the results."
+ },
+ "chem-10-2": {
+  "points": [
+   "Random errors scatter the readings and affect precision. Repeat the measurements and use a mean to reduce their effect.",
+   "Systematic errors shift every reading the same way and affect accuracy. Repeating doesn’t fix them, so change the method or the equipment.",
+   "Percentage error \\(= \\dfrac{|\\text{measured} - \\text{accepted}|}{\\text{accepted}} \\times 100\\).",
+   "Use only concordant titres in the mean. Give an answer to the same number of significant figures as the least precise data.",
+   "A conclusion should answer the question, use the data and stay within the range that was tested. Don’t write ‘prove’."
+  ],
+  "example": {
+   "question": "A student finds that the concentration of an acid is 0.092 M. The accepted value is 0.100 M. Find the percentage error.",
+   "steps": [
+    "Difference: \\(0.100 - 0.092 = 0.008\\) M",
+    "\\(\\dfrac{0.008}{0.100} \\times 100\\)"
+   ],
+   "answer": "8%"
+  },
+  "watch": "Calling a mistake, such as a spill, a random error. Mistakes should be found and the trial repeated."
  }
 }

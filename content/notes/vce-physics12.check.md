@@ -12,3 +12,7 @@ Python arithmetic, one line per note with an example. Notes without an example a
 Hints (content/hints/vce-physics12.json): 101 in all. 36 cover every part of the six multi-part questions (keys `<id>#<n>`).
 65 cover single questions (keys are plain question ids): the hardest question in each of the 27 subtopics (including the challenge set) by DIFF predicted % correct, plus the next 38 hardest, at most 3 per subtopic.
 Each hint was read against the model answer to check it points at the method without giving the result away.
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The 4 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.

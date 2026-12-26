@@ -668,5 +668,60 @@
       "answer": "\\(\\gamma = 1.67\\); total energy ≈ \\(1.4 × 10^{-13}\\) J; kinetic energy ≈ \\(5.5 × 10^{-14}\\) J, while \\(\\tfrac{1}{2}mv^2\\) gives only \\(2.6 × 10^{-14}\\) J."
     },
     "watch": "Using \\(\\tfrac{1}{2}mv^2\\) at 0.80c (it gives less than half the correct kinetic energy), and treating \\((\\gamma - 1)mc^2\\) as the total energy instead of the kinetic energy."
+  },
+  "physics-5-5": {
+    "points": [
+      "A photovoltaic cell transforms light directly into electrical energy. It has no moving parts and doesn’t need a changing magnetic flux.",
+      "Solar panels produce DC: a constant voltage of one polarity. Homes and the grid use AC, so an inverter converts DC to AC.",
+      "Efficiency \\(= \\dfrac{\\text{power out}}{\\text{power in}} \\times 100\\%\\). For a panel, power in = light power per square metre × area.",
+      "For AC, use RMS values in \\(P = VI\\). The peak voltage is \\(\\sqrt{2}\\,V_{\\text{RMS}}\\).",
+      "A transformer needs a changing flux, so a solar farm uses an inverter before it steps up the voltage. A higher voltage means a smaller current and less power lost in the lines (\\(P = I^2R\\))."
+    ],
+    "example": {
+      "question": "Panels supply 5.00 kW of DC power to an inverter that is 95.0% efficient. The output is at 230 V RMS. Find the RMS current.",
+      "steps": [
+        "\\(P_{\\text{AC}} = 0.950 \\times 5000 = 4750\\) W",
+        "\\(I = \\dfrac{P}{V} = \\dfrac{4750}{230}\\)"
+      ],
+      "answer": "20.7 A"
+    },
+    "watch": "Connecting DC to a transformer. A steady current gives a constant flux, so the output is 0 V."
+  },
+  "physics-6-5": {
+    "points": [
+      "A standing wave forms when a wave meets its reflection. The two waves have the same frequency and travel in opposite directions.",
+      "At a node, the waves always cancel. At an antinode, the amplitude is greatest.",
+      "Neighbouring nodes are \\(\\dfrac{\\lambda}{2}\\) apart. A node and the next antinode are \\(\\dfrac{\\lambda}{4}\\) apart.",
+      "On a string fixed at both ends, a whole number of half-wavelengths must fit: \\(\\lambda_n = \\dfrac{2L}{n}\\) and \\(f_n = \\dfrac{nv}{2L} = nf_1\\).",
+      "A standing wave doesn’t carry energy along the string."
+    ],
+    "example": {
+      "question": "A string 0.75 m long is fixed at both ends. Waves travel along it at 120 m s⁻¹. Find the frequencies of the first and third harmonics.",
+      "steps": [
+        "\\(\\lambda_1 = 2 \\times 0.75 = 1.5\\) m",
+        "\\(f_1 = \\dfrac{v}{\\lambda_1} = \\dfrac{120}{1.5} = 80\\) Hz",
+        "\\(f_3 = 3 \\times 80\\)"
+      ],
+      "answer": "80 Hz and 240 Hz"
+    },
+    "watch": "Taking the length of the string as the wavelength in the fundamental mode. It is half a wavelength, so \\(\\lambda = 2L\\)."
+  },
+  "physics-8-5": {
+    "points": [
+      "For each hazard, name the risk and a control that fits it, such as a low voltage to stop a wire from getting hot.",
+      "Record data in a logbook as you collect them, with dates. This shows that the work is yours.",
+      "Error is the difference between a measured value and the true value. Uncertainty is the range in which the true value is expected to lie.",
+      "A result agrees with an accepted value if that value is inside the uncertainty range. If precise results miss it, look for a systematic error.",
+      "A poster has a one-sentence answer to the question in the centre. Use units, significant figures and scientific notation correctly."
+    ],
+    "example": {
+      "question": "A student measures \\(g\\) as \\(9.5 \\pm 0.2\\) m s⁻². Does this agree with 9.8 m s⁻²?",
+      "steps": [
+        "The range is from \\(9.5 - 0.2 = 9.3\\) to \\(9.5 + 0.2 = 9.7\\).",
+        "9.8 is outside this range."
+      ],
+      "answer": "No. A systematic error, such as friction, may have lowered the result."
+    },
+    "watch": "Going beyond the range that was tested. Data for 2 cm to 6 cm don’t tell you what happens at 10 cm."
   }
 }

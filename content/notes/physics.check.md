@@ -35,3 +35,7 @@ Python checks run in a compute job, independent of the notes text; descriptive e
 - physics-8-3: 2.58 − 0.03 gave 2.55 mm.
 - physics-8-4: k = 4π²/4.05 gave 9.75 N m⁻¹.
 - physics-challenge: γ = 1.667, 0.667 × 8.19e-14 gave 5.46e-14 J, 1.667 × 8.19e-14 gave 1.37e-13 J and ½mv² gave 2.62e-14 J.
+
+## Added 26 December 2026
+
+Three more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.

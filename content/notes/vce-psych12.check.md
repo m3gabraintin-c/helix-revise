@@ -29,3 +29,7 @@ Arithmetic examples recomputed; descriptive examples checked by reading.
 - vce-psych12-ethics-in-psychological-research: checked by reading (ethical problems and fixes).
 - vce-psych12-validity-reliability-and-errors: checked by reading (bias sources and design).
 - vce-psych12-challenge: 12/16 = 0.75 (75%), 4/16 = 0.25 (25%), difference 50 percentage points, relative risk 0.75/0.25 = 3.
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
