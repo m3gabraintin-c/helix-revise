@@ -828,7 +828,7 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | ideas and vocabulary related to the chosen subtopic | `vce-chinese-sl34-gc-personal`, `vce-chinese-sl34-gc-school-future`, `vce-chinese-sl34-role-play-solving-a-problem` | 32 |
+| U3A1-K1 | ideas and vocabulary related to the chosen subtopic | `vce-chinese-sl34-gc-personal`, `vce-chinese-sl34-gc-school-future`, `vce-chinese-sl34-role-play-solving-a-problem` | 131 |
 | U3A1-K2 | negotiating, persuading and expressing a point of view or preference | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
 | U3A1-K3 | starting, keeping up and closing a spoken exchange; returning to unresolved issues and confirming outcomes | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
 | U3A1-K4 | suitable forms of address, turn-taking and other culturally appropriate behaviour | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
@@ -837,8 +837,8 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | vocabulary and grammar for understanding and conveying information | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 39 |
-| U3A2-K2 | finding key ideas and details in texts in Chinese | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 11 |
+| U3A2-K1 | vocabulary and grammar for understanding and conveying information | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 58 |
+| U3A2-K2 | finding key ideas and details in texts in Chinese | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 30 |
 | U3A2-K3 | linking and comparing information from several texts in a written response | `vce-chinese-sl34-using-several-texts` | 3 |
 | U3A2-K4 | terms and concepts without a direct English equivalent | `vce-chinese-sl34-interview-culture` | 10 |
 
@@ -846,10 +846,10 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A3-K1 | features of personal, informative and imaginative writing and text types | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-persuasive-informative` | 6 |
-| U3A3-K2 | vocabulary and grammar for expressing personal ideas, retelling information or telling a story | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 34 |
+| U3A3-K1 | features of personal, informative and imaginative writing and text types | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-persuasive-informative` | 25 |
+| U3A3-K2 | vocabulary and grammar for expressing personal ideas, retelling information or telling a story | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 43 |
 | U3A3-K3 | direct and reported speech | `vce-chinese-sl34-writing-register-and-reporting` | 13 |
-| U3A3-K4 | tense, time words, register, characters and punctuation | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-register-and-reporting` | 16 |
+| U3A3-K4 | tense, time words, register, characters and punctuation | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-register-and-reporting` | 25 |
 
 ### U4A1: Interpersonal communication
 
@@ -864,7 +864,7 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | analysing ideas and points of view in several texts | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 11 |
+| U4A2-K1 | analysing ideas and points of view in several texts | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 30 |
 | U4A2-K2 | using information from texts in a different text type | `vce-chinese-sl34-using-several-texts` | 3 |
 | U4A2-K3 | features of text types; characters, layout and punctuation | `vce-chinese-sl34-using-several-texts`, `vce-chinese-sl34-writing-register-and-reporting` | 16 |
 
@@ -872,10 +872,10 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A3-K1 | issues related to the chosen subtopic | `vce-chinese-sl34-writing-persuasive-informative` | 3 |
+| U4A3-K1 | issues related to the chosen subtopic | `vce-chinese-sl34-writing-persuasive-informative` | 13 |
 | U4A3-K2 | evaluative writing: comparing positions and justifying conclusions | `vce-chinese-sl34-writing-register-and-reporting` | 13 |
-| U4A3-K3 | persuasive writing: justifying opinions and describing hypothetical outcomes | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 16 |
-| U4A3-K4 | register and language that suit the audience, purpose and text type | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 16 |
+| U4A3-K3 | persuasive writing: justifying opinions and describing hypothetical outcomes | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 26 |
+| U4A3-K4 | register and language that suit the audience, purpose and text type | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 26 |
 
 ## Economics
 

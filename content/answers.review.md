@@ -1,19 +1,19 @@
-# answers.json review sample (40 of 335)
+# answers.json review sample (40 of 336)
 
-## vce-methods12-ee-c1
-- Question: A town's population is P = 1200 × 1.05ᵗ, where t is in years. After how many whole years does the population first double?
-- Model answer: 15 years
-- Extracted: `{"v": 15.0, "tol": 0.0, "unit": "years", "units": ["years"]}`
+## vce-methods12-cx2#4
+- Question: Find the probability that at least one friend gets a VIP cabin, correct to three decimal places.
+- Model answer: 0.745
+- Extracted: `{"v": 0.745, "tol": 0.0005}`
 
 ## physics-x3#4
 - Question: Calculate the power lost in the transmission lines.
 - Model answer: 10 kW
 - Extracted: `{"v": 10.0, "tol": 0.5, "unit": "kW", "units": ["kW"]}`
 
-## vce-foundation34-challenge-9
-- Question: Pipes must be 150 cm long with a tolerance of ±0.4%. Calculate the shortest acceptable length. (2 marks)
-- Model answer: 0.4% of 150 = 0.6 cm, so shortest = 150 − 0.6 = 149.4 cm
-- Extracted: `{"v": 149.4, "tol": 0.05, "unit": "cm", "units": ["cm"]}`
+## vce-foundation34-challenge-5
+- Question: A closed box is 40 cm long, 30 cm wide and 20 cm high. Calculate its total surface area. (2 marks)
+- Model answer: 2 × (40 × 30 + 40 × 20 + 30 × 20) = 2 × 2600 = 5200 cm²
+- Extracted: `{"v": 5200.0, "tol": 0.5, "unit": "cm^2", "units": ["cm^2", "cm²"]}`
 
 ## vce-chem12-gl-c1
 - Question: How many moles of gas are in a 2.00 L container at 150 kPa and 27 °C?
@@ -30,20 +30,20 @@
 - Model answer: y² = 10 + 2.5 × 6 = 25, so y = √25 = 5.
 - Extracted: `{"v": 5.0, "tol": 0.5}`
 
-## vce-physics12-x4#1
-- Question: Calculate the speed of light in the glass.
-- Model answer: 2.0 × 10⁸ m s⁻¹
-- Extracted: `{"v": 200000000.0, "tol": 5000000.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+## vce-physics12-x4#0
+- Question: Calculate the angle of refraction.
+- Model answer: 25°
+- Extracted: `{"v": 25.0, "tol": 0.5, "unit": "°", "units": ["°"]}`
 
 ## methods-6-4-25
 - Question: Find the average value of f(x) = √x over [0, 9].
 - Model answer: 2
 - Extracted: `{"v": 2.0, "tol": 0.5}`
 
-## vce-methods12-x2#5
-- Question: Find the probability that exactly one of the dishes is contaminated.
-- Model answer: \(\frac{7}{15}\)
-- Extracted: `{"v": 0.466666666667, "tol": 0.0005}`
+## vce-methods12-x2#1
+- Question: Find the number of bacteria after 6 hours.
+- Model answer: 2000
+- Extracted: `{"v": 2000.0, "tol": 0.0}`
 
 ## methods-6-1-20
 - Question: Find an antiderivative of 3cos(2x) − e^(−x).
@@ -75,25 +75,25 @@
 - Model answer: c = (4200 ÷ 3000) × 20.0 = 28.0 mg/L
 - Extracted: `{"v": 28.0, "tol": 0.05, "unit": "mg L^-1", "units": ["mg L^-1", "mg L⁻¹", "mg/L"]}`
 
-## vce-physics12-x1#2
-- Question: Calculate the minimum time the kettle takes to do this, assuming all the electrical energy heats the water.
-- Model answer: 252 s
-- Extracted: `{"v": 252.0, "tol": 0.5, "unit": "s", "units": ["s"]}`
+## vce-physics12-x1#1
+- Question: The kettle heats 1.50 kg of water from 20.0 °C to 100.0 °C. Calculate the energy absorbed by the water. The specific heat capacity of water is 4200 J kg⁻¹ K⁻¹.
+- Model answer: 5.04 × 10⁵ J
+- Extracted: `{"v": 504000.0, "tol": 500.0, "unit": "J", "units": ["J"]}`
 
-## vce-spec12-x4#3
-- Question: How many committees contain at least one woman?
-- Model answer: \(315\)
-- Extracted: `{"v": 315.0, "tol": 0.0}`
+## vce-spec12-x2#1
+- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
+- Model answer: \(\cos\theta = \dfrac{4}{5}\)
+- Extracted: `{"v": 0.8, "tol": 1e-09}`
 
 ## physics-x4#4
 - Question: Calculate the maximum kinetic energy of the emitted photoelectrons.
 - Model answer: 0.23 eV
 - Extracted: `{"v": 0.23, "tol": 0.005, "unit": "eV", "units": ["eV"]}`
 
-## vce-physics12-x2#1
-- Question: Calculate the distance travelled in the 5.0 s.
-- Model answer: 25 m
-- Extracted: `{"v": 25.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
+## vce-physics12-x2#0
+- Question: Calculate the acceleration of the cyclist.
+- Model answer: 2.0 m s⁻²
+- Extracted: `{"v": 2.0, "tol": 0.05, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
 
 ## specialist-x3#4
 - Question: Find the cosine of the angle between \(\mathbf{a}\) and \(\mathbf{b}\).
@@ -115,10 +115,10 @@
 - Model answer: 45 mg/L
 - Extracted: `{"v": 45.0, "tol": 0.5, "unit": "mg L^-1", "units": ["mg L^-1", "mg L⁻¹", "mg/L"]}`
 
-## vce-methods12-cx1#5
-- Question: Find the average rate of change of f between x = −1 and x = 3.
-- Model answer: −8
-- Extracted: `{"v": -8.0, "tol": 0.5}`
+## vce-methods12-an-c1
+- Question: Given f′(x) = 3x² − 4x + 1 and f(1) = 5, find f(x).
+- Model answer: f(x) = x³ − 2x² + x + 5
+- Extracted: `{"expr": "x³ − 2x² + x + 5"}`
 
 ## methods-3-2-25
 - Question: Let f: [2, ∞) → R, f(x) = √(2x − 4). Find f⁻¹(3) without finding the rule for f⁻¹.
@@ -160,10 +160,10 @@
 - Model answer: \(0.2362\)
 - Extracted: `{"v": 0.2362, "tol": 5e-05}`
 
-## vce-spec12-pf-13
-- Question: Find |−5 + 12i|. (1 mark)
-- Model answer: |z| = √(25 + 144) = 13 [1]
-- Extracted: `{"v": 13.0, "tol": 0.5}`
+## vce-spec12-gt-m4#3
+- Question: How many cables would connect every pair of computers directly?
+- Model answer: 15
+- Extracted: `{"v": 15.0, "tol": 0.0}`
 
 ## methods-x2#6
 - Question: Find the proportion of seedlings that are taller than 20 cm ten weeks after planting, correct to four decimal places.
