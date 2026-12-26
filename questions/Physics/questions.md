@@ -2902,20 +2902,20 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Written answer*
 
-**Q358.** The refractive index of diamond is 2.42. The speed of light in diamond is closest to (c = 3.00 × 10⁸ m s⁻¹)
-<!-- id: physics12a1-ref-38 -->
-*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
-
-- A. 7.26 × 10⁸ m s⁻¹
-- B. 2.42 × 10⁸ m s⁻¹
-- C. 1.50 × 10⁸ m s⁻¹
-- D. 1.24 × 10⁸ m s⁻¹
-
-**Q359.** A ray of light in air strikes the surface of an oil (n = 1.47) and refracts at an angle of 25.0° to the normal. (a) Calculate the angle of incidence. (b) Calculate the speed of light in the oil. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)
+**Q358.** A ray of light in air strikes the surface of an oil (n = 1.47) and refracts at an angle of 25.0° to the normal. (a) Calculate the angle of incidence. (b) Calculate the speed of light in the oil. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)
 <!-- id: physics12a1-ref-39 -->
 *Info: Calculation · about 3 marks · about 4 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
+
+**Q359.** Light takes 2.0 ns to travel through 0.40 m of a clear liquid. The refractive index of the liquid is closest to (c = 3.00 × 10⁸ m s⁻¹)
+<!-- id: physics12a1-ref-40 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
+
+- A. 1.20
+- B. 1.33
+- C. 1.50
+- D. 2.00
 
 **Q360.** Light in air strikes glass (n = 1.50) at an angle of incidence of 40°. Find the angle of refraction.
 <!-- id: vce-physics12-rs-c1 -->
@@ -15312,16 +15312,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Interference and Young's double slit; Photoelectric effect and photons; De Broglie wavelength and diffraction*
 
-**Q1859.** Young's double-slit experiment provided strong evidence that light:
-<!-- id: physics-7-4-1 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
-
-- A. is made of photons
-- B. has mass
-- C. behaves as a wave
-- D. travels instantly
-
-**Q1860.** Which experiment provides the clearest evidence for the particle nature of light?
+**Q1859.** Which experiment provides the clearest evidence for the particle nature of light?
 <!-- id: physics-7-4-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15330,7 +15321,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Polarisation of light by a filter
 - D. The photoelectric effect
 
-**Q1861.** Which statement best describes the current understanding of the nature of light?
+**Q1860.** Which statement best describes the current understanding of the nature of light?
 <!-- id: physics-7-4-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15339,13 +15330,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light is purely a stream of particles, and interference is caused by photons colliding.
 - D. Light behaves as a wave in a vacuum and as a particle in matter.
 
-**Q1862.** Describe what is meant by the wave-particle duality of light, referring to one piece of evidence for each model.
+**Q1861.** Describe what is meant by the wave-particle duality of light, referring to one piece of evidence for each model.
 <!-- id: physics-7-4-4 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1863.** A double-slit experiment is performed with light so dim that only one photon is in the apparatus at a time. Over a long time the screen shows:
+**Q1862.** A double-slit experiment is performed with light so dim that only one photon is in the apparatus at a time. Over a long time the screen shows:
 <!-- id: physics-7-4-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15354,7 +15345,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. a uniform glow with no pattern
 - D. no detection, because single photons cannot interfere
 
-**Q1864.** Newton's particle model and Huygens' wave model made different predictions about light entering water. Experiment showed that light:
+**Q1863.** Newton's particle model and Huygens' wave model made different predictions about light entering water. Experiment showed that light:
 <!-- id: physics-7-4-6 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15363,7 +15354,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. slows down in water, supporting the wave model
 - D. speeds up in water, supporting the wave model
 
-**Q1865.** In a double-slit experiment, light of wavelength 600 nm passes through slits 0.30 mm apart onto a screen 2.0 m away. What is the fringe spacing?
+**Q1864.** In a double-slit experiment, light of wavelength 600 nm passes through slits 0.30 mm apart onto a screen 2.0 m away. What is the fringe spacing?
 <!-- id: physics-7-4-7 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15372,13 +15363,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 9.0 × 10^-11 m
 - D. 4.0 mm
 
-**Q1866.** Explain how a double-slit experiment performed one photon at a time supports the idea of wave-particle duality.
+**Q1865.** Explain how a double-slit experiment performed one photon at a time supports the idea of wave-particle duality.
 <!-- id: physics-7-4-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1867.** In a double-slit pattern, what is the path difference from the two slits to the second dark band from the centre?
+**Q1866.** In a double-slit pattern, what is the path difference from the two slits to the second dark band from the centre?
 <!-- id: physics-7-4-9 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15387,16 +15378,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. λ
 - D. 0.5λ
 
-**Q1868.** Diffraction of a wave through a gap is most noticeable when:
-<!-- id: physics-7-4-10 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
-
-- A. the gap is much larger than the wavelength
-- B. the wavelength is similar to or larger than the gap width
-- C. the wave has a very high frequency
-- D. the wave has a very large amplitude
-
-**Q1869.** Solar sails can propel a spacecraft using sunlight. This works because photons:
+**Q1867.** Solar sails can propel a spacecraft using sunlight. This works because photons:
 <!-- id: physics-7-4-11 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15405,13 +15387,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. carry momentum, which is transferred to the sail when they reflect
 - D. create a magnetic field around the sail
 
-**Q1870.** A green laser (532 nm) shines on two slits 0.25 mm apart, and the pattern forms on a wall 1.5 m away. Calculate the fringe spacing.
+**Q1868.** A green laser (532 nm) shines on two slits 0.25 mm apart, and the pattern forms on a wall 1.5 m away. Calculate the fringe spacing.
 <!-- id: physics-7-4-12 -->
 *Info: Calculation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1871.** A single slit produces a diffraction pattern on a screen. The slit is made narrower. The central bright band:
+**Q1869.** A single slit produces a diffraction pattern on a screen. The slit is made narrower. The central bright band:
 <!-- id: physics-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15420,7 +15402,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. disappears
 - D. becomes wider
 
-**Q1872.** In the equation E = hf, which quantities describe a particle property and a wave property of light respectively?
+**Q1870.** In the equation E = hf, which quantities describe a particle property and a wave property of light respectively?
 <!-- id: physics-7-4-14 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15429,7 +15411,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. h and E
 - D. h and f
 
-**Q1873.** In a double-slit experiment, the distance from the slits to the screen is doubled. The fringe spacing:
+**Q1871.** In a double-slit experiment, the distance from the slits to the screen is doubled. The fringe spacing:
 <!-- id: physics-7-4-15 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15438,13 +15420,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. quadruples
 - D. is unchanged
 
-**Q1874.** Explain why the results of Young's double-slit experiment could not be explained by Newton's particle model of light.
+**Q1872.** Explain why the results of Young's double-slit experiment could not be explained by Newton's particle model of light.
 <!-- id: physics-7-4-16 -->
 *Info: Data analysis · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1875.** Red laser light is replaced with blue laser light in a double-slit experiment, with everything else unchanged. The fringes:
+**Q1873.** Red laser light is replaced with blue laser light in a double-slit experiment, with everything else unchanged. The fringes:
 <!-- id: physics-7-4-17 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15453,7 +15435,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. move closer together
 - D. change only in brightness
 
-**Q1876.** Which observation from Young's double-slit experiment cannot be explained by a simple particle model of light?
+**Q1874.** Which observation from Young's double-slit experiment cannot be explained by a simple particle model of light?
 <!-- id: physics-7-4-18 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15462,7 +15444,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Light carries energy to the screen
 - D. Dark bands appear where light from both slits arrives
 
-**Q1877.** Using the wave model of light, which result would be predicted for the photoelectric effect?
+**Q1875.** Using the wave model of light, which result would be predicted for the photoelectric effect?
 <!-- id: physics-7-4-19 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15471,13 +15453,13 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. Electrons should be emitted instantly even in dim light.
 - D. Maximum kinetic energy should depend only on frequency.
 
-**Q1878.** Using the photon model, explain why a more intense beam of light of the same colour delivers more energy each second.
+**Q1876.** Using the photon model, explain why a more intense beam of light of the same colour delivers more energy each second.
 <!-- id: physics-7-4-20 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1879.** What is the momentum of a photon with energy 2.0 eV? (e = 1.60 × 10^-19 C, c = 3.00 × 10^8 m s^-1)
+**Q1877.** What is the momentum of a photon with energy 2.0 eV? (e = 1.60 × 10^-19 C, c = 3.00 × 10^8 m s^-1)
 <!-- id: physics-7-4-21 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15486,7 +15468,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 3.2 × 10^-19 kg m s^-1
 - D. 9.6 × 10^-11 kg m s^-1
 
-**Q1880.** A double-slit pattern has a fringe spacing of 3.0 mm with slits 0.40 mm apart and a screen 2.0 m away. What is the wavelength of the light?
+**Q1878.** A double-slit pattern has a fringe spacing of 3.0 mm with slits 0.40 mm apart and a screen 2.0 m away. What is the wavelength of the light?
 <!-- id: physics-7-4-22 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15495,7 +15477,7 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. 600 nm
 - D. 267 nm
 
-**Q1881.** Electrons fired one at a time through a double slit produce an interference pattern on a detector. This shows that:
+**Q1879.** Electrons fired one at a time through a double slit produce an interference pattern on a detector. This shows that:
 <!-- id: physics-7-4-23 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
 
@@ -15504,17 +15486,35 @@ In a second test, the car moves at 10 m/s and hits a stationary 800 kg car. The 
 - C. the slits emit their own light
 - D. matter, as well as light, displays wave-particle duality
 
-**Q1882.** At a point P on a screen, the path difference from two slits is 1.2 μm. The light has a wavelength of 480 nm. Is P on a bright or dark band? Justify your answer.
+**Q1880.** At a point P on a screen, the path difference from two slits is 1.2 μm. The light has a wavelength of 480 nm. Is P on a bright or dark band? Justify your answer.
 <!-- id: physics-7-4-24 -->
 *Info: Evaluation · about 2 marks · about 2.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1883.** Explain how electron diffraction and the photoelectric effect together show that wave-particle duality applies to both light and matter.
+**Q1881.** Explain how electron diffraction and the photoelectric effect together show that wave-particle duality applies to both light and matter.
 <!-- id: physics-7-4-25 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1882.** Photons are sent through a double slit one at a time. The wave model gives a high intensity at point P on the screen and a low intensity at point Q. For a single photon, this means that it
+<!-- id: physics-7-4-26 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. will arrive at P and never at Q
+- B. is more likely to be detected at P than at Q
+- C. has more energy if it arrives at P than at Q
+- D. splits, with most of it arriving at P and a little at Q
+
+**Q1883.** Light passes through a single slit. Which combination of wavelength and slit width makes the light spread out the most?
+<!-- id: physics-7-4-27 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Section A*
+
+- A. 400 nm and 20 μm
+- B. 600 nm and 40 μm
+- C. 600 nm and 20 μm
+- D. 400 nm and 40 μm
 
 **Q1884.** Which observation supports a particle model of light and cannot be explained by a wave model?
 <!-- id: physics-7-4-c1 -->

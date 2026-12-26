@@ -3158,120 +3158,120 @@ Explanation: Set x + π/3 = π/2 + kπ, giving x = π/6 + kπ. The translation m
 
 Explanation: A factor of 3 in front dilates the graph from the x-axis only, so the period and asymptotes are unchanged while the branches become steeper. Only a change inside the argument alters the period.
 
-**A623.** D. −3/4
-<!-- id: methods12a2-tan-16 -->
-
-Explanation: In the second quadrant cos x = −4/5, so tan x = (3/5) ÷ (−4/5) = −3/4. The value 3/4 ignores the negative cosine.
-
-**A624.** B. 1
+**A623.** B. 1
 <!-- id: methods12a2-tan-17 -->
 
 Explanation: The period of tan(nx) is π/n, so with n = π it is π/π = 1. Stating π ignores the coefficient of x.
 
-**A625.** A. decreasing and passes through the origin
+**A624.** A. decreasing and passes through the origin
 <!-- id: methods12a2-tan-18 -->
 
 Explanation: The negative sign reflects y = tan x in the x-axis, so the increasing branch becomes decreasing, still through (0, 0). The asymptotes remain at x = ±π/2.
 
-**A626.** D. 3
+**A625.** D. 3
 <!-- id: methods12a2-tan-19 -->
 
 Explanation: tan(2x) = 0 when 2x = 0, π, 2π, so x = 0, π/2, π, which is three intercepts. Counting only the interior points gives 1, and forgetting the endpoint x = π gives 2.
 
-**A627.** C. π/3
+**A626.** C. π/3
 <!-- id: methods12a2-tan-20 -->
 
 Explanation: Only the coefficient of x changes the period: π/3. The factor 2 and the shift +1 affect the dilation from the x-axis and the vertical position, not the period.
 
-**A628.** B. y = tan(3x)
+**A627.** B. y = tan(3x)
 <!-- id: methods12a2-tan-21 -->
 
 Explanation: The asymptotes are π/3 apart, so the period is π/3 and n = π ÷ (π/3) = 3. Check: 3x = π/2 gives x = π/6. The equation y = tan(6x) would have period π/6.
 
-**A629.** D. undefined
+**A628.** D. undefined
 <!-- id: methods12a2-tan-22 -->
 
 Explanation: At x = 3π/2, cos x = 0, so tan x = sin x / cos x is undefined; this is a vertical asymptote. The value 0 would need sin x = 0, but sin(3π/2) = −1.
 
-**A630.** A. all real x except x = π/2 + kπ, k ∈ Z
+**A629.** A. all real x except x = π/2 + kπ, k ∈ Z
 <!-- id: methods12a2-tan-23 -->
 
 Explanation: tan x is undefined wherever cos x = 0, which is at every odd multiple of π/2. Excluding only x = kπ confuses the asymptotes with the x-intercepts.
 
-**A631.** C. π/6 and −5π/6
+**A630.** C. π/6 and −5π/6
 <!-- id: methods12a2-tan-24 -->
 
 Explanation: The principal solution is π/6, and subtracting the period π gives π/6 − π = −5π/6. The value 5π/6 has tan = −1/√3, so it is not a solution.
 
-**A632.** B. 2
+**A631.** B. 2
 <!-- id: methods12a2-tan-25 -->
 
 Explanation: At x = 0, y = tan(π/4) + 1 = 1 + 1 = 2. Giving 1 forgets the vertical translation.
 
-**A633.** Period = π/4 [1]. Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4 [1]. In the interval these are x = π/8 and x = 3π/8 [1].
+**A632.** Period = π/4 [1]. Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4 [1]. In the interval these are x = π/8 and x = 3π/8 [1].
 <!-- id: methods12a2-tan-26 -->
 
 Explanation: One mark for the period π/4, one for the general asymptote, one for the two asymptotes in the interval. Using π/2 as the period confuses tan with sin and cos.
 
-**A634.** Reference angle is π/3, and tan is negative in quadrants 2 and 4 [1]. x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3 [1].
+**A633.** Reference angle is π/3, and tan is negative in quadrants 2 and 4 [1]. x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3 [1].
 <!-- id: methods12a2-tan-27 -->
 
 Explanation: One mark for the reference angle and quadrants 2 and 4, one for both solutions. Giving π/3 and 4π/3 uses the quadrants where tan is positive.
 
-**A635.** Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6 [1]. tan u = 1 gives u = π/4 or u = 5π/4 [1]. x = u + π/6, so x = 5π/12 or x = 17π/12 [1].
+**A634.** Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6 [1]. tan u = 1 gives u = π/4 or u = 5π/4 [1]. x = u + π/6, so x = 5π/12 or x = 17π/12 [1].
 <!-- id: methods12a2-tan-28 -->
 
 Explanation: One mark for the adjusted interval, one for both u-values, one for both x-values. Subtracting π/6 instead of adding it when converting back is the common slip.
 
-**A636.** tan(−x) = sin(−x) / cos(−x) [1] = −sin x / cos x = −tan x, so tan is an odd function [1].
+**A635.** tan(−x) = sin(−x) / cos(−x) [1] = −sin x / cos x = −tan x, so tan is an odd function [1].
 <!-- id: methods12a2-tan-29 -->
 
 Explanation: One mark for writing tan(−x) as a quotient, one for substituting and simplifying. Testing one value does not prove the identity.
 
-**A637.** Period π [1]. Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4 [1]. x-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4 [1]. y-intercept f(0) = tan(π/4) = 1 [1].
+**A636.** Period π [1]. Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4 [1]. x-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4 [1]. y-intercept f(0) = tan(π/4) = 1 [1].
 <!-- id: methods12a2-tan-30 -->
 
 Explanation: One mark each for the period, asymptotes, x-intercepts and y-intercept. Shifting the asymptotes right instead of left is the usual sign error.
 
-**A638.** Period π/b = π/2, so b = 2 [1]. Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a [1]. So a = 3 and b = 2 [1].
+**A637.** Period π/b = π/2, so b = 2 [1]. Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a [1]. So a = 3 and b = 2 [1].
 <!-- id: methods12a2-tan-31 -->
 
 Explanation: One mark for b = 2, one for substituting to get a, one for a = 3. Using 2π/b for the period of tan gives b = 4.
 
-**A639.** In the third quadrant cos x is negative, so cos x = −√(1 − 25/169) = −12/13 [1]. tan x = sin x / cos x = (−5/13) ÷ (−12/13) = 5/12 [1].
+**A638.** In the third quadrant cos x is negative, so cos x = −√(1 − 25/169) = −12/13 [1]. tan x = sin x / cos x = (−5/13) ÷ (−12/13) = 5/12 [1].
 <!-- id: methods12a2-tan-32 -->
 
 Explanation: One mark for cos x = −12/13 in quadrant 3, one for tan x = 5/12. Giving a negative tan forgets that both sine and cosine are negative in quadrant 3.
 
-**A640.** tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x [1]. Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign [1]. The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift [1].
+**A639.** tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x [1]. Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign [1]. The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift [1].
 <!-- id: methods12a2-tan-33 -->
 
 Explanation: One mark for tan as sin/cos on the unit circle, one for adding π giving the opposite point, one for the ratio being unchanged. Saying "the graph repeats every π" restates the claim without explaining.
 
-**A641.** Let u = 3x, so 0 ≤ u ≤ 3π [1]. tan u = −1 gives u = 3π/4, 7π/4, 11π/4 [1]. x = u/3, so x = π/4, 7π/12, 11π/12 [1].
+**A640.** Let u = 3x, so 0 ≤ u ≤ 3π [1]. tan u = −1 gives u = 3π/4, 7π/4, 11π/4 [1]. x = u/3, so x = π/4, 7π/12, 11π/12 [1].
 <!-- id: methods12a2-tan-34 -->
 
 Explanation: One mark for the interval [0, 3π], one for three u-values, one for the three x-values. Stopping at two solutions misses the third period.
 
-**A642.** tan x = −1/√3 [1]. Reference angle π/6, with tan negative in quadrants 2 and 4 [1]. x = 5π/6 and x = −π/6 [1].
+**A641.** tan x = −1/√3 [1]. Reference angle π/6, with tan negative in quadrants 2 and 4 [1]. x = 5π/6 and x = −π/6 [1].
 <!-- id: methods12a2-tan-35 -->
 
 Explanation: One mark for tan x = −1/√3, one for the reference angle and quadrants, one for 5π/6 and −π/6. Giving 11π/6 instead of −π/6 ignores the interval [−π, π].
 
-**A643.** Dilation by factor 2 from the x-axis [1]. Dilation by factor 3 from the y-axis [1]. Translation 1 unit down [1]. Period = π ÷ (1/3) = 3π [1].
+**A642.** Dilation by factor 2 from the x-axis [1]. Dilation by factor 3 from the y-axis [1]. Translation 1 unit down [1]. Period = π ÷ (1/3) = 3π [1].
 <!-- id: methods12a2-tan-36 -->
 
 Explanation: One mark per transformation, one for the period 3π. Describing the dilation as factor 1/3 from the y-axis inverts the factor.
 
-**A644.** A. 2
+**A643.** A. 2
 <!-- id: methods12a2-tan-37 -->
 
 Explanation: tan(3π/4) = −1, so y = −2 × (−1) = 2. Giving −2 ignores the negative sign of tan(3π/4).
 
-**A645.** The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11. [1] Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25. [1]
+**A644.** The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11. [1] Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25. [1]
 <!-- id: methods12a2-tan-38 -->
 
 Explanation: One mark for 1.11, one for adding π to get 4.25. Adding 2π uses the period of sine and cosine, not tangent.
+
+**A645.** D. 3
+<!-- id: methods12a2-tan-39 -->
+
+Explanation: For k > 0 there is one solution in (0, π/2), and the solutions repeat every π. The others lie in (π, 3π/2) and (2π, 5π/2), so there are 3. The exact value of k doesn't matter.
 
 **A646.** B. Period π/2; asymptotes at x = π/4 + kπ/2
 <!-- id: vce-methods12-tf-c1 -->
@@ -6475,115 +6475,115 @@ Explanation: As x → ∞, e^(−x) → 0, so y → 3.
 
 Explanation: The argument must be positive: 2x − 6 > 0 gives x > 3.
 
-**A1212.** f⁻¹(x) = 2log_{e}((x + 1)/3), with domain (−1, ∞).
-<!-- id: methods-2-1-4 -->
-
-Explanation: Swap x and y: (x + 1)/3 = e^(y/2), so y = 2log_{e}((x + 1)/3). The domain of f⁻¹ is the range of f, which is (−1, ∞).
-
-**A1213.** B. x = −4
+**A1212.** B. x = −4
 <!-- id: methods-2-1-5 -->
 
 Explanation: The argument x + 4 approaches 0 as x → −4, so the asymptote is x = −4.
 
-**A1214.** B. f⁻¹(x) = ½log_{e}(x − 1), x > 1
+**A1213.** B. f⁻¹(x) = ½log_{e}(x − 1), x > 1
 <!-- id: methods-2-1-6 -->
 
 Explanation: Swap x and y: x = e^(2y) + 1, so e^(2y) = x − 1 and y = ½log_{e}(x − 1). The domain of f⁻¹ is the range of f, (1, ∞).
 
-**A1215.** Asymptote y = 2; y-intercept (0, 1); x-intercept (log_{e}(2), 0); range (−∞, 2).
+**A1214.** Asymptote y = 2; y-intercept (0, 1); x-intercept (log_{e}(2), 0); range (−∞, 2).
 <!-- id: methods-2-1-7 -->
 
 Explanation: At x = 0, y = 2 − 1 = 1. Setting y = 0 gives e^x = 2. Since e^x > 0, y < 2.
 
-**A1216.** D. f⁻¹(x) = e^(x − 3) + 2
+**A1215.** D. f⁻¹(x) = e^(x − 3) + 2
 <!-- id: methods-2-1-8 -->
 
 Explanation: Swap x and y: x − 3 = log_{e}(y − 2), so y = e^(x − 3) + 2, with domain R.
 
-**A1217.** A. (0, −2)
+**A1216.** A. (0, −2)
 <!-- id: methods-2-1-9 -->
 
 Explanation: At x = 0, y = 3e⁰ − 5 = 3 − 5 = −2.
 
-**A1218.** C. x = e^(−2)
+**A1217.** C. x = e^(−2)
 <!-- id: methods-2-1-10 -->
 
 Explanation: log_{e}(x) = −2 gives x = e^(−2).
 
-**A1219.** x-intercept x = 1 + e^(−1); vertical asymptote x = 1; there is no y-intercept because x = 0 is not in the domain.
+**A1218.** x-intercept x = 1 + e^(−1); vertical asymptote x = 1; there is no y-intercept because x = 0 is not in the domain.
 <!-- id: methods-2-1-11 -->
 
 Explanation: log_{e}(x − 1) = −1 gives x − 1 = e^(−1). The domain requires x > 1.
 
-**A1220.** C. x = log_{e}(3)
+**A1219.** C. x = log_{e}(3)
 <!-- id: methods-2-1-12 -->
 
 Explanation: 2e^x = 6 gives e^x = 3, so x = log_{e}(3).
 
-**A1221.** D. y = e^(−x) + 2
+**A1220.** D. y = e^(−x) + 2
 <!-- id: methods-2-1-13 -->
 
 Explanation: Reflection in the y-axis replaces x with −x; translating up adds 2.
 
-**A1222.** t = log_{e}(2)/0.15 ≈ 4.62 years.
+**A1221.** t = log_{e}(2)/0.15 ≈ 4.62 years.
 <!-- id: methods-2-1-14 -->
 
 Explanation: e^(−0.15t) = ½ gives 0.15t = log_{e}(2) ≈ 0.6931, so t ≈ 4.62. The answer does not depend on the initial value.
 
-**A1223.** B. y = log_{e}(x/3)
+**A1222.** B. y = log_{e}(x/3)
 <!-- id: methods-2-1-15 -->
 
 Explanation: A dilation by factor 3 from the y-axis replaces x with x/3.
 
-**A1224.** D. [0, e² − 1]
+**A1223.** D. [0, e² − 1]
 <!-- id: methods-2-1-16 -->
 
 Explanation: f is increasing, f(0) = 0 and f(2) = e² − 1, so the range is [0, e² − 1].
 
-**A1225.** C. 5log_{e}(4) hours
+**A1224.** C. 5log_{e}(4) hours
 <!-- id: methods-2-1-17 -->
 
 Explanation: e^(0.2t) = 4, so 0.2t = log_{e}(4) and t = 5log_{e}(4) ≈ 6.93 hours.
 
-**A1226.** A dilation by a factor of 2 from the x-axis, then a translation of 1 unit in the positive x-direction and 3 units in the positive y-direction.
+**A1225.** A dilation by a factor of 2 from the x-axis, then a translation of 1 unit in the positive x-direction and 3 units in the positive y-direction.
 <!-- id: methods-2-1-18 -->
 
 Explanation: Replacing x by x − 1 is a shift right by 1; multiplying by 2 dilates from the x-axis; adding 3 shifts up. The dilation must happen before the vertical translation.
 
-**A1227.** C. 20°C
+**A1226.** C. 20°C
 <!-- id: methods-2-1-19 -->
 
 Explanation: As t → ∞, e^(−0.05t) → 0, so T → 20°C (room temperature).
 
-**A1228.** B. log_{e}(2)/10
+**A1227.** B. log_{e}(2)/10
 <!-- id: methods-2-1-20 -->
 
 Explanation: e^(−10k) = ½ gives −10k = −log_{e}(2), so k = log_{e}(2)/10.
 
-**A1229.** a = 6, b = 4.
+**A1228.** a = 6, b = 4.
 <!-- id: methods-2-1-21 -->
 
 Explanation: At x = 1, log_{e}(1) = 0 so b = 4. At x = e, a + 4 = 10 so a = 6.
 
-**A1230.** A. a = 3, b = 2
+**A1229.** A. a = 3, b = 2
 <!-- id: methods-2-1-22 -->
 
 Explanation: At x = 0, y = a = 3. Then 3e^b = 3e² gives b = 2.
 
-**A1231.** A. y = x
+**A1230.** A. y = x
 <!-- id: methods-2-1-23 -->
 
 Explanation: The functions are inverses of each other, and inverse graphs are reflections in y = x.
 
-**A1232.** D. (−2, 2)
+**A1231.** D. (−2, 2)
 <!-- id: methods-2-1-24 -->
 
 Explanation: We need 4 − x² > 0, i.e. x² < 4, so −2 < x < 2.
 
-**A1233.** [−1, ∞)
+**A1232.** [−1, ∞)
 <!-- id: methods-2-1-25 -->
 
 Explanation: h is decreasing. h(e²) = 1 − 2 = −1, and h(x) → ∞ as x → 0⁺.
+
+**A1233.** (0, 2) and (log_{e}(2), 4).
+<!-- id: methods-2-1-26 -->
+
+Explanation: At the intersections 2e^x = 6 − 4e^(−x). Multiply by e^x and let u = e^x: 2u² − 6u + 4 = 0, so 2(u − 1)(u − 2) = 0 and u = 1 or u = 2. Then x = 0 or x = log_{e}(2), and y = 2e^x = 2u gives y = 2 or y = 4.
 
 **A1234.** Asymptote \(x = 2\); \(x\)-intercept \(x = 2 + \dfrac{1}{2e}\)
 <!-- id: methods-2-1-c1 -->
@@ -6804,50 +6804,50 @@ Explanation: y = 2sin(2x) has amplitude 2 and period 2π/2 = π.
 
 Explanation: A translation of π/3 to the right replaces x with x − π/3.
 
-**A1277.** A. 4
-<!-- id: methods-2-3-17 -->
-
-Explanation: The period is π, so [0, 2π] contains two full cycles, with 2 solutions in each: 4 solutions.
-
-**A1278.** A dilation by factor 3 from the x-axis, a dilation by factor ½ from the y-axis, then a translation of π/4 units in the negative x-direction and 1 unit in the negative y-direction.
+**A1277.** A dilation by factor 3 from the x-axis, a dilation by factor ½ from the y-axis, then a translation of π/4 units in the negative x-direction and 1 unit in the negative y-direction.
 <!-- id: methods-2-3-18 -->
 
 Explanation: Do the dilations before the translations. Note that the horizontal translation is π/4, not π/2, because the 2 has been factored out.
 
-**A1279.** C. a = 3, c = 4
+**A1278.** C. a = 3, c = 4
 <!-- id: methods-2-3-19 -->
 
 Explanation: a = (7 − 1)/2 = 3 and c = (7 + 1)/2 = 4.
 
-**A1280.** D. y = sin(x)
+**A1279.** D. y = sin(x)
 <!-- id: methods-2-3-20 -->
 
 Explanation: cos(x − π/2) = sin(x): shifting cosine π/2 to the right gives the sine curve.
 
-**A1281.** The maximum is 24°C, at t = 12 (noon).
+**A1280.** The maximum is 24°C, at t = 12 (noon).
 <!-- id: methods-2-3-21 -->
 
 Explanation: The maximum occurs when cos(πt/12) = −1, i.e. πt/12 = π, so t = 12. Then T = 18 + 6 = 24.
 
-**A1282.** D. 2π
+**A1281.** D. 2π
 <!-- id: methods-2-3-22 -->
 
 Explanation: The period of tan(nx) is π/n = π/(1/2) = 2π. The 3 is a dilation and does not change the period.
 
-**A1283.** A. 38 m
+**A1282.** A. 38 m
 <!-- id: methods-2-3-23 -->
 
 Explanation: The maximum is when cos = −1: 20 + 18 = 38 m.
 
-**A1284.** B. 20 minutes
+**A1283.** B. 20 minutes
 <!-- id: methods-2-3-24 -->
 
 Explanation: Period = 2π/(π/10) = 20 minutes.
 
-**A1285.** t = 20/3 ≈ 6.67 minutes
+**A1284.** t = 20/3 ≈ 6.67 minutes
 <!-- id: methods-2-3-25 -->
 
 Explanation: −18cos(πt/10) = 9 gives cos(πt/10) = −½. The first solution is πt/10 = 2π/3, so t = 20/3.
+
+**A1285.** D. y = sin(2x − π/3)
+<!-- id: methods-2-3-26 -->
+
+Explanation: The dilation gives y = sin(2x). Replacing x with x − π/6 gives y = sin(2(x − π/6)) = sin(2x − π/3). The answer sin(2x − π/6) forgets to multiply the translation by 2.
 
 **A1286.** B. Period \(\pi\), range \([-2, 4]\)
 <!-- id: methods-2-3-c1 -->
@@ -9189,100 +9189,100 @@ Explanation: f(0) + f(1) + f(2) = 1 + 2 + 5 = 8.
 
 Explanation: (1/3)∫₀³ x² dx = (1/3)(9) = 3.
 
-**A1738.** A. 2/π
-<!-- id: methods-6-4-7 -->
-
-Explanation: (1/π)∫₀^π sin x dx = (1/π)(2) = 2/π.
-
-**A1739.** B. e − 1
+**A1738.** B. e − 1
 <!-- id: methods-6-4-8 -->
 
 Explanation: (1/(1 − 0))∫₀¹ eˣ dx = e − 1.
 
-**A1740.** C. (1/(b − a)) ∫ₐᵇ f(x) dx
+**A1739.** C. (1/(b − a)) ∫ₐᵇ f(x) dx
 <!-- id: methods-6-4-9 -->
 
 Explanation: Average value is the integral divided by the interval length. (f(b) − f(a))/(b − a) is the average rate of change.
 
-**A1741.** D. 15 °C
+**A1740.** D. 15 °C
 <!-- id: methods-6-4-10 -->
 
 Explanation: The sine term has period 24, so its integral over one full period is 0, leaving (1/24)(15 × 24) = 15.
 
-**A1742.** A. 1/(e − 1)
+**A1741.** A. 1/(e − 1)
 <!-- id: methods-6-4-11 -->
 
 Explanation: (1/(e − 1))∫₁^e (1/x) dx = (1/(e − 1)) × 1.
 
-**A1743.** B. 7
+**A1742.** B. 7
 <!-- id: methods-6-4-12 -->
 
 Explanation: (1/4)[x² + x] from 1 to 5 = (1/4)(30 − 2) = 7.
 
-**A1744.** C. 20
+**A1743.** C. 20
 <!-- id: methods-6-4-13 -->
 
 Explanation: ∫₀⁴ f(x) dx = (4 − 0) × average value = 4 × 5 = 20.
 
-**A1745.** D. (h/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
+**A1744.** D. (h/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
 <!-- id: methods-6-4-14 -->
 
 Explanation: Each interior point belongs to two trapezia, so it is counted twice, and each trapezium has area (h/2)(sum of parallel sides).
 
-**A1746.** A. π/2
+**A1745.** A. π/2
 <!-- id: methods-6-4-15 -->
 
 Explanation: h = π/2: (π/4)[sin 0 + 2sin(π/2) + sin π] = (π/4)(2) = π/2.
 
-**A1747.** B. 400 m
+**A1746.** B. 400 m
 <!-- id: methods-6-4-16 -->
 
 Explanation: (10/2)[0 + 2(12) + 2(18) + 20] = 5 × 80 = 400 m.
 
-**A1748.** C. 2√3
+**A1747.** C. 2√3
 <!-- id: methods-6-4-17 -->
 
 Explanation: (1/k)∫₀ᵏ 3x² dx = k³/k = k² = 12, so k = √12 = 2√3.
 
-**A1749.** D. generally becomes more accurate
+**A1748.** D. generally becomes more accurate
 <!-- id: methods-6-4-18 -->
 
 Explanation: Narrower strips follow the curve more closely, so the error generally decreases.
 
-**A1750.** 22; an overestimate (exact value 64/3 ≈ 21.33)
+**A1749.** 22; an overestimate (exact value 64/3 ≈ 21.33)
 <!-- id: methods-6-4-19 -->
 
 Explanation: (1/2)[0 + 2(1 + 4 + 9) + 16] = 22. y = x² is concave up, so the chords lie above the curve.
 
-**A1751.** 2/π
+**A1750.** 2/π
 <!-- id: methods-6-4-20 -->
 
 Explanation: (1/(π/2))∫₀^(π/2) cos x dx = (2/π)(1) = 2/π.
 
-**A1752.** Average value 2; c = ∛2
+**A1751.** Average value 2; c = ∛2
 <!-- id: methods-6-4-21 -->
 
 Explanation: (1/2)∫₀² x³ dx = (1/2)(4) = 2. Solve c³ = 2.
 
-**A1753.** 17/24 ≈ 0.708; exact value log_{e} 2 ≈ 0.693, so it is an overestimate
+**A1752.** 17/24 ≈ 0.708; exact value log_{e} 2 ≈ 0.693, so it is an overestimate
 <!-- id: methods-6-4-22 -->
 
 Explanation: h = 0.5: (0.25)[1 + 2(2/3) + 1/2] = 17/24. 1/x is concave up for x > 0.
 
-**A1754.** 4 L/min
+**A1753.** 4 L/min
 <!-- id: methods-6-4-23 -->
 
 Explanation: (1/4)∫₀⁴ (6 − t) dt = (1/4)(24 − 8) = 4.
 
-**A1755.** 4.25; an underestimate (exact value 16/3 ≈ 5.33)
+**A1754.** 4.25; an underestimate (exact value 16/3 ≈ 5.33)
 <!-- id: methods-6-4-24 -->
 
 Explanation: 0.5[f(0.5) + f(1) + f(1.5) + f(2)] = 0.5(3.75 + 3 + 1.75 + 0) = 4.25. The function is decreasing, so right endpoints give heights below the curve.
 
-**A1756.** 2
+**A1755.** 2
 <!-- id: methods-6-4-25 -->
 
 Explanation: (1/9)∫₀⁹ √x dx = (1/9)(18) = 2.
+
+**A1756.** C. 7
+<!-- id: methods-6-4-26 -->
+
+Explanation: The integral over [0, 2] is 2 × 3 = 6 and over [2, 6] is 4 × 9 = 36, so the integral over [0, 6] is 42. The average is 42/6 = 7. Averaging 3 and 9 to get 6 ignores the different interval lengths.
 
 **A1757.** C. \(\dfrac{2}{\pi}\)
 <!-- id: methods-6-4-c1 -->

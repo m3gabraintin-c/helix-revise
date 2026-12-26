@@ -7115,35 +7115,35 @@ Explanation: The total area represents all particles; the area beyond Ea is the 
 
 Explanation: At higher temperature the average kinetic energy increases and the energies spread out; the number of particles is unchanged, so the area under the curve is constant.
 
-**A1339.** D. providing an alternative reaction pathway with a lower activation energy.
-<!-- id: chem34a1-mbc-3 -->
-
-Explanation: A catalyst lowers Ea by providing a different mechanism, so on the Maxwell–Boltzmann curve the Ea line moves left and more particles have sufficient energy. The curve itself and ΔH are unchanged.
-
-**A1340.** C. It increases the rates of both forward and reverse reactions by lowering the activation energy of each.
+**A1339.** C. It increases the rates of both forward and reverse reactions by lowering the activation energy of each.
 <!-- id: chem34a1-mbc-4 -->
 
 Explanation: The catalysed pathway is shared by both directions, so Ea is lowered for forward and reverse reactions equally (by the same amount). A catalyst is regenerated and does not change ΔH.
 
-**A1341.** A. heterogeneous catalysts that provide a surface where gas molecules adsorb and react.
+**A1340.** A. heterogeneous catalysts that provide a surface where gas molecules adsorb and react.
 <!-- id: chem34a1-mbc-5 -->
 
 Explanation: The solid metals are in a different phase from the gaseous reactants, so they are heterogeneous catalysts; gases adsorb onto the surface, bonds weaken, and products desorb.
 
-**A1342.** Axes: number of particles (vertical) against kinetic energy (horizontal); curve starts at origin, rises to a peak and has a long tail that approaches but never reaches zero; the T₂ curve is lower and broader with its peak shifted to the right, with the same area; with Ea marked, the area to the right of Ea is much larger at T₂, so a greater proportion of collisions are successful and the rate increases.
+**A1341.** Axes: number of particles (vertical) against kinetic energy (horizontal); curve starts at origin, rises to a peak and has a long tail that approaches but never reaches zero; the T₂ curve is lower and broader with its peak shifted to the right, with the same area; with Ea marked, the area to the right of Ea is much larger at T₂, so a greater proportion of collisions are successful and the rate increases.
 <!-- id: chem34a1-mbc-6 -->
 
 Explanation: A mark for correct axes and curve shape, a mark for the T₂ curve being lower, broader and shifted right with equal area, and a mark for the larger area beyond Ea at T₂. Drawing a taller T₂ peak is a common error.
 
-**A1343.** A catalyst lowers the activation energy, so the Ea line moves to the left and the area under the curve beyond Ea increases, meaning more particles can react; the curve depends only on temperature (the energy distribution of the particles), which a catalyst does not change.
+**A1342.** A catalyst lowers the activation energy, so the Ea line moves to the left and the area under the curve beyond Ea increases, meaning more particles can react; the curve depends only on temperature (the energy distribution of the particles), which a catalyst does not change.
 <!-- id: chem34a1-mbc-7 -->
 
 Explanation: One mark for the Ea line moving left, increasing the area beyond it. One for explaining that the curve depends only on temperature, which a catalyst doesn't change. Redrawing the curve shifted right confuses a catalyst with heating.
 
-**A1344.** MnO₂ is a catalyst that provides an alternative pathway with lower activation energy, so more collisions are successful and O₂ is produced rapidly (bubbling); because it is regenerated at the end of the reaction, its mass is unchanged; it is a heterogeneous catalyst (solid catalyst with aqueous reactant).
+**A1343.** MnO₂ is a catalyst that provides an alternative pathway with lower activation energy, so more collisions are successful and O₂ is produced rapidly (bubbling); because it is regenerated at the end of the reaction, its mass is unchanged; it is a heterogeneous catalyst (solid catalyst with aqueous reactant).
 <!-- id: chem34a1-mbc-8 -->
 
 Explanation: Award a mark for the lower-Ea alternative pathway explaining fast bubbling, a mark for the unchanged mass showing it's regenerated, and a mark for heterogeneous. Calling MnO₂ a reactant contradicts the recovered mass.
+
+**A1344.** C. the same curve, but a larger area to the right of the activation energy.
+<!-- id: chem34a1-mbc-9 -->
+
+Explanation: The curve depends on the temperature and the number of particles, which are the same in both samples. Y has the lower activation energy, so its line sits further left and a larger area (more particles) lies beyond it.
 
 **A1345.** C. Leaving the curve unchanged and moving the activation-energy line to a lower energy
 <!-- id: chem-3-2-c1 -->
@@ -8410,65 +8410,65 @@ Explanation: Alcohols follow CₙH₂ₙ₊₁OH; with n = 7 this is C₇H₁₅
 
 Explanation: Molar masses are similar, so dispersion forces are similar; the difference is due to hydrogen bonding.
 
-**A1594.** B. 2-methylbutane
-<!-- id: chem34a2-nom-1 -->
-
-Explanation: The longest carbon chain has 4 carbons (butane), with a methyl branch on carbon 2 when numbered to give the lowest locant. '3-methylbutane' numbers from the wrong end; '2-ethylpropane' does not use the longest chain.
-
-**A1595.** D. Butan-2-ol
+**A1594.** D. Butan-2-ol
 <!-- id: chem34a2-nom-2 -->
 
 Explanation: The parent chain has 4 carbons and the –OH is on carbon 2 when numbered to give it the lowest locant, so butan-2-ol. Numbering from the other end gives the incorrect butan-3-ol.
 
-**A1596.** A. Ethyl ethanoate
-<!-- id: chem34a2-nom-3 -->
-
-Explanation: The acid-derived part, CH₃COO–, has 2 carbons (ethanoate); the alcohol-derived part, –CH₂CH₃, is ethyl. The ester is named alkyl (from the alcohol) then alkanoate (from the acid): ethyl ethanoate.
-
-**A1597.** B. Propan-2-amine
+**A1595.** B. Propan-2-amine
 <!-- id: chem34a2-nom-4 -->
 
 Explanation: The amine group is on the middle carbon of a 3-carbon chain, so propan-2-amine. Propan-1-amine would be CH₃CH₂CH₂NH₂.
 
-**A1598.** C. 2-methylbut-2-ene
+**A1596.** C. 2-methylbut-2-ene
 <!-- id: chem34a2-nom-5 -->
 
 Explanation: The longest chain containing the double bond has 4 carbons. Numbering from the right gives the double bond locant 2 either way, so the tie is broken by giving the methyl group the lowest locant (2): 2-methylbut-2-ene.
 
-**A1599.** (a) CH₃CH₂CH(CH₃)CH₂COOH (carbon 1 is the carboxyl carbon, methyl on carbon 3); (b) CH₂ClCHClCH₃.
+**A1597.** (a) CH₃CH₂CH(CH₃)CH₂COOH (carbon 1 is the carboxyl carbon, methyl on carbon 3); (b) CH₂ClCHClCH₃.
 <!-- id: chem34a2-nom-6 -->
 
 Explanation: One mark per formula. In (a) numbering starts at the carboxyl carbon, so the methyl sits on carbon 3. In (b) the chlorines are on adjacent carbons 1 and 2. Numbering (a) from the methyl end is the usual error.
 
-**A1600.** The name does not use the longest carbon chain: an ethyl group on carbon 2 of butane extends the main chain to 5 carbons; drawing it as CH₃CH(CH₂CH₃)CH₂CH₃ shows the longest chain is 5 carbons with a methyl on carbon 3, so the correct name is 3-methylpentane.
+**A1598.** The name does not use the longest carbon chain: an ethyl group on carbon 2 of butane extends the main chain to 5 carbons; drawing it as CH₃CH(CH₂CH₃)CH₂CH₃ shows the longest chain is 5 carbons with a methyl on carbon 3, so the correct name is 3-methylpentane.
 <!-- id: chem34a2-nom-7 -->
 
 Explanation: First mark: explain that the name doesn't use the longest chain, since the ethyl branch extends it to five carbons. Second mark: 3-methylpentane. Giving 2-methylpentane suggests the structure was redrawn incorrectly.
 
-**A1601.** Propyl butanoate; CH₃CH₂CH₂COOCH₂CH₂CH₃.
+**A1599.** Propyl butanoate; CH₃CH₂CH₂COOCH₂CH₂CH₃.
 <!-- id: chem34a2-nom-8 -->
 
 Explanation: One mark for propyl butanoate, naming the alcohol part first. One for the formula with the acid's carbonyl in the right place. Writing butyl propanoate reverses the parts and loses both marks.
 
-**A1602.** D. butan-1-ol
+**A1600.** D. butan-1-ol
 <!-- id: chem-5-1-26 -->
 
 Explanation: Each end and each corner of the line is a carbon atom, so there are four carbons. The –OH group is on an end carbon.
 
-**A1603.** D. C₆H₁₂
+**A1601.** D. C₆H₁₂
 <!-- id: chem-5-1-27 -->
 
 Explanation: Each carbon in the ring is bonded to two others and to two hydrogen atoms, so the ring is six CH₂ groups. C₆H₁₄ is hexane and C₆H₆ is benzene.
 
-**A1604.** A. Its six carbon–carbon bonds all have the same length
+**A1602.** A. Its six carbon–carbon bonds all have the same length
 <!-- id: chem-5-1-28 -->
 
 Explanation: The bonding electrons are shared around the ring, so each bond is between a single and a double bond in length. This also makes benzene less reactive than an alkene.
 
-**A1605.** Carbon has four valence electrons, so each atom can form four covalent bonds, including double and triple bonds; carbon–carbon bonds are strong, so stable long chains, branches and rings can form (and the atoms can be arranged as different isomers).
+**A1603.** Carbon has four valence electrons, so each atom can form four covalent bonds, including double and triple bonds; carbon–carbon bonds are strong, so stable long chains, branches and rings can form (and the atoms can be arranged as different isomers).
 <!-- id: chem-5-1-29 -->
 
 Explanation: Carbon also forms stable bonds with other elements such as hydrogen, oxygen and nitrogen.
+
+**A1604.** D. CH₃CH(CH₃)CH(CH₃)CH₂CH₃
+<!-- id: chem34a2-nom-9 -->
+
+Explanation: Pentane has five carbons in the main chain, with methyl groups on carbons 2 and 3. The others are 2,4-dimethylpentane, 2,3-dimethylbutane and 2,2-dimethylpentane.
+
+**A1605.** A. HCOOCH₂CH₂CH₃
+<!-- id: chem34a2-nom-10 -->
+
+Explanation: CH₃COOCH₂CH₃ is an ester, with a carbon chain on both sides of –COO– or, in methanoates, H on one side. HCOOCH₂CH₂CH₃ is the ester propyl methanoate. CH₃CH₂CH₂COOH is a carboxylic acid with the same molecular formula, CH₃COCH₂CH₃ is a ketone, and HOCH₂CH₂CH₂CHO has hydroxyl and aldehyde groups.
 
 **A1606.** B. 4-methylpentan-2-ol
 <!-- id: chem-5-1-c1 -->
@@ -8602,45 +8602,45 @@ Explanation: The middle carbon of a five-carbon chain is carbon 3.
 
 Explanation: It is the only ketone with four carbons; a C=O on carbon 2 is the only possible ketone position.
 
-**A1632.** D. 2
-<!-- id: chem34a2-iso-1 -->
-
-Explanation: There are two: butane (straight chain) and 2-methylpropane (branched). Bending a chain or drawing it differently on paper does not create a new isomer.
-
-**A1633.** A. But-2-ene
+**A1632.** A. But-2-ene
 <!-- id: chem34a2-iso-2 -->
 
 Explanation: Cis–trans isomerism needs restricted rotation about C=C and two different groups on each carbon of the double bond. In but-2-ene each double-bond carbon has H and CH₃. But-1-ene and 2-methylpropene each have one carbon bearing two identical groups.
 
-**A1634.** B. Butan-2-ol
+**A1633.** B. Butan-2-ol
 <!-- id: chem34a2-iso-3 -->
 
 Explanation: In butan-2-ol, carbon 2 is bonded to four different groups: H, OH, CH₃ and CH₂CH₃. In propan-2-ol carbon 2 has two identical CH₃ groups, so it is not chiral.
 
-**A1635.** C. Their interaction with plane-polarised light or with other chiral molecules, such as enzymes
+**A1634.** C. Their interaction with plane-polarised light or with other chiral molecules, such as enzymes
 <!-- id: chem34a2-iso-4 -->
 
 Explanation: Enantiomers are non-superimposable mirror images with identical physical properties in a non-chiral environment. They rotate plane-polarised light in opposite directions and can interact differently with chiral biological molecules such as enzymes and receptors.
 
-**A1636.** B. 2
-<!-- id: chem34a2-iso-5 -->
-
-Explanation: Chlorine can be on an end carbon (1-chloropropane) or the middle carbon (2-chloropropane). 3-chloropropane is the same molecule as 1-chloropropane.
-
-**A1637.** There is no rotation about a carbon–carbon double bond, so groups attached to the double-bond carbons are fixed in position; in but-2-ene each double-bond carbon has two different groups (H and CH₃), so the CH₃ groups can be on the same side (cis) or opposite sides (trans); in propene one double-bond carbon has two identical H atoms, so swapping them gives the same molecule and no cis–trans isomers exist.
+**A1635.** There is no rotation about a carbon–carbon double bond, so groups attached to the double-bond carbons are fixed in position; in but-2-ene each double-bond carbon has two different groups (H and CH₃), so the CH₃ groups can be on the same side (cis) or opposite sides (trans); in propene one double-bond carbon has two identical H atoms, so swapping them gives the same molecule and no cis–trans isomers exist.
 <!-- id: chem34a2-iso-6 -->
 
 Explanation: Award a mark for no rotation about C=C, a mark for but-2-ene having two different groups on each double-bond carbon, and a mark for propene's carbon with two identical H atoms. Saying propene is 'too small' gives no chemical reason.
 
-**A1638.** Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol; butan-2-ol is chiral because carbon 2 is bonded to four different groups (H, OH, CH₃, C₂H₅).
+**A1636.** Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol; butan-2-ol is chiral because carbon 2 is bonded to four different groups (H, OH, CH₃, C₂H₅).
 <!-- id: chem34a2-iso-7 -->
 
 Explanation: Two marks for all four isomers correctly named (one mark for three). One mark for butan-2-ol being chiral, with its four different groups. Including ethers such as diethyl ether answers outside the question, which asks for alcohols.
 
-**A1639.** Biological receptors and enzymes are themselves chiral, so only one enantiomer may fit the active site and produce the desired effect; the other enantiomer may be inactive (wasting material) or cause harmful side effects, as in the case of thalidomide.
+**A1637.** Biological receptors and enzymes are themselves chiral, so only one enantiomer may fit the active site and produce the desired effect; the other enantiomer may be inactive (wasting material) or cause harmful side effects, as in the case of thalidomide.
 <!-- id: chem34a2-iso-8 -->
 
 Explanation: First mark: receptors and enzymes are chiral, so only one enantiomer may fit. Second mark: the other may be inactive or harmful, with an example such as thalidomide. Saying enantiomers have different formulas is wrong.
+
+**A1638.** B. 4
+<!-- id: chem34a2-iso-9 -->
+
+Explanation: The two CH₃ groups on carbon 2 are equivalent, so there are four different positions: either of those CH₃ groups, the CH, the CH₂ and the CH₃ at the other end. The products are 1-chloro-2-methylbutane, 2-chloro-2-methylbutane, 2-chloro-3-methylbutane and 1-chloro-3-methylbutane.
+
+**A1639.** C. CH₃CH₂CHClCH₃
+<!-- id: chem34a2-iso-10 -->
+
+Explanation: CH₃CH₂CHClCH₃ is 2-chlorobutane written from the other end. The others are 1-chlorobutane, 1-chloro-2-methylpropane and 2-chloro-2-methylpropane, which are its structural isomers.
 
 **A1640.** D. 4 isomers; 1 is chiral
 <!-- id: chem-5-2-c1 -->
@@ -9349,40 +9349,40 @@ Explanation: Link quantised energy levels to specific absorption wavenumbers.
 
 Explanation: IR radiation has the right energy to increase the vibrational energy of bonds. Electron transitions need UV–visible radiation, spin flips relate to NMR (radio waves), and ionisation is used in mass spectrometry.
 
-**A1779.** C. butanoic acid
-<!-- id: chem34a3-ir-2 -->
-
-Explanation: A very broad O–H band spanning roughly 2500–3300 cm⁻¹ is typical of the hydrogen-bonded O–H in carboxylic acids, and the absorption near 1710 cm⁻¹ is a C=O stretch. Butanal has C=O but no O–H; butan-1-ol has a broad O–H centred higher (about 3200–3600 cm⁻¹) and no C=O.
-
-**A1780.** B. A C=O band appears near 1730 cm⁻¹ while a broad band near 3200–3600 cm⁻¹ is still present
+**A1779.** B. A C=O band appears near 1730 cm⁻¹ while a broad band near 3200–3600 cm⁻¹ is still present
 <!-- id: chem34a3-ir-3 -->
 
 Explanation: Formation of the aldehyde introduces a C=O absorption; remaining alcohol still shows its broad O–H stretch. If the O–H band disappeared completely, all the alcohol would have reacted (assuming no acid formed).
 
-**A1781.** B. its complex pattern of absorptions is unique to a particular compound
+**A1780.** B. its complex pattern of absorptions is unique to a particular compound
 <!-- id: chem34a3-ir-4 -->
 
 Explanation: The fingerprint region contains many overlapping bending and single-bond absorptions; the overall pattern is characteristic of one compound and can be matched against a reference spectrum. O–H and C=O absorb above 1500 cm⁻¹.
 
-**A1782.** C. pentan-2-one and pentan-3-one
+**A1781.** C. pentan-2-one and pentan-3-one
 <!-- id: chem34a3-ir-5 -->
 
 Explanation: Pentan-2-one and pentan-3-one are both ketones with the same functional groups (C=O and C–H), so their absorptions above 1500 cm⁻¹ are nearly identical; they differ only in the fingerprint region. Each of the other pairs differs in the presence of O–H and/or C=O.
 
-**A1783.** Propan-1-ol: broad O–H (alcohol) absorption around 3200–3600 cm⁻¹ and no C=O absorption; propanal: strong C=O absorption around 1700–1740 cm⁻¹ and no broad O–H band; propanoic acid: both a C=O absorption near 1700 cm⁻¹ and a very broad O–H (acid) absorption from about 2500–3300 cm⁻¹ overlapping the C–H region.
+**A1782.** Propan-1-ol: broad O–H (alcohol) absorption around 3200–3600 cm⁻¹ and no C=O absorption; propanal: strong C=O absorption around 1700–1740 cm⁻¹ and no broad O–H band; propanoic acid: both a C=O absorption near 1700 cm⁻¹ and a very broad O–H (acid) absorption from about 2500–3300 cm⁻¹ overlapping the C–H region.
 <!-- id: chem34a3-ir-6 -->
 
 Explanation: One mark per compound, each identified by its specific absorptions and wavenumber ranges: alcohol O–H only, aldehyde C=O only, acid both with a very broad O–H. Answers that don't give approximate wavenumbers usually lose marks.
 
-**A1784.** Alcohol molecules are hydrogen bonded to each other in the liquid; the strength of these hydrogen bonds varies between molecules, so O–H bonds vibrate over a range of frequencies (wavenumbers), producing a broad absorption band.
+**A1783.** Alcohol molecules are hydrogen bonded to each other in the liquid; the strength of these hydrogen bonds varies between molecules, so O–H bonds vibrate over a range of frequencies (wavenumbers), producing a broad absorption band.
 <!-- id: chem34a3-ir-7 -->
 
 Explanation: First mark: alcohol molecules are hydrogen bonded in the liquid. Second mark: varying hydrogen bond strengths spread the O–H vibration over a range of wavenumbers. Saying 'O–H bonds are strong' doesn't explain broadness.
 
-**A1785.** The student is correct: the ester has no O–H group, so a pure sample shows no broad O–H absorption (a band there would indicate unreacted ethanol, ethanoic acid or water); a strong C=O absorption around 1735–1750 cm⁻¹ should be present (C–O and C–H absorptions are also acceptable).
+**A1784.** The student is correct: the ester has no O–H group, so a pure sample shows no broad O–H absorption (a band there would indicate unreacted ethanol, ethanoic acid or water); a strong C=O absorption around 1735–1750 cm⁻¹ should be present (C–O and C–H absorptions are also acceptable).
 <!-- id: chem34a3-ir-8 -->
 
 Explanation: One mark for agreeing, because the ester has no O–H, so an absorption there would mean an impurity. One for a strong C=O absorption around 1735–1750 cm⁻¹. Disagreeing because of ester C–H bonds misplaces those absorptions.
+
+**A1785.** B. methyl ethanoate
+<!-- id: chem34a3-ir-9 -->
+
+Explanation: The absorption near 1740 cm⁻¹ is a C=O stretch. All four compounds have the formula C₃H₆O₂ and a C=O bond, but only the ester methyl ethanoate has no O–H bond.
 
 **A1786.** B. A carboxylic acid
 <!-- id: chem-6-2-c1 -->
@@ -9521,40 +9521,40 @@ Explanation: Mention that relative areas (integration) give the relative number 
 
 Explanation: TMS is defined as 0 ppm and its signal appears at a lower chemical shift (more upfield) than almost all organic protons and carbons, so it does not overlap their signals. The other three statements are genuine reasons for using TMS.
 
-**A1813.** B. 3
-<!-- id: chem34a3-nmr-2 -->
-
-Explanation: The molecule is symmetrical about the C=O carbon. The two CH₃ carbons are equivalent, the two CH₂ carbons are equivalent, and the C=O carbon is unique, giving 3 carbon environments.
-
-**A1814.** D. sextet
+**A1813.** D. sextet
 <!-- id: chem34a3-nmr-3 -->
 
 Explanation: The middle CH₂ has 3 + 2 = 5 hydrogens on neighbouring carbons. By the n + 1 rule it is split into 6 lines, a sextet.
 
-**A1815.** B. ethanoic acid
+**A1814.** B. ethanoic acid
 <!-- id: chem34a3-nmr-4 -->
 
 Explanation: Ethanoic acid, CH₃COOH, has two H environments: CH₃ (3H, singlet near 2.1 ppm, no neighbouring H) and COOH (1H, singlet at about 9–13 ppm). Methyl methanoate, HCOOCH₃, also gives two singlets but in a 1 : 3 ratio with the methyl at about 3.7 ppm and the HCOO proton near 8 ppm, not 11.5 ppm.
 
-**A1816.** B. relative number of hydrogen atoms in each environment
+**A1815.** B. relative number of hydrogen atoms in each environment
 <!-- id: chem34a3-nmr-5 -->
 
 Explanation: Peak area (integration) is proportional to the number of hydrogen atoms producing that signal. The number of neighbouring hydrogens is shown by splitting, and electronegative neighbours affect chemical shift.
 
-**A1817.** Three signals (three H environments); CH₃: triplet (split by 2 H on CH₂), relative area 3, about 1.2 ppm; CH₂: quartet (split by 3 H on CH₃), relative area 2, about 3.6 ppm (shifted downfield by the O); OH: singlet, relative area 1, variable shift (about 2–5 ppm).
+**A1816.** Three signals (three H environments); CH₃: triplet (split by 2 H on CH₂), relative area 3, about 1.2 ppm; CH₂: quartet (split by 3 H on CH₃), relative area 2, about 3.6 ppm (shifted downfield by the O); OH: singlet, relative area 1, variable shift (about 2–5 ppm).
 <!-- id: chem34a3-nmr-6 -->
 
 Explanation: Award a mark for three signals, a mark for the CH₃ triplet (area 3) and CH₂ quartet (area 2), and a mark for the OH singlet (area 1). Applying the n + 1 rule backwards, calling CH₃ a quartet, is the usual error.
 
-**A1818.** Ethyl ethanoate has a CH₃ singlet near 2.0 ppm (CH₃ next to C=O), whereas methyl propanoate has a CH₃ singlet near 3.7 ppm (CH₃ bonded to O); in ethyl ethanoate the CH₂ quartet is near 4.1 ppm (CH₂ bonded to O), whereas in methyl propanoate the CH₂ quartet is near 2.3 ppm (CH₂ next to C=O). Both show a triplet/quartet/singlet pattern with areas 3 : 2 : 3, so chemical shift is the key difference.
+**A1817.** Ethyl ethanoate has a CH₃ singlet near 2.0 ppm (CH₃ next to C=O), whereas methyl propanoate has a CH₃ singlet near 3.7 ppm (CH₃ bonded to O); in ethyl ethanoate the CH₂ quartet is near 4.1 ppm (CH₂ bonded to O), whereas in methyl propanoate the CH₂ quartet is near 2.3 ppm (CH₂ next to C=O). Both show a triplet/quartet/singlet pattern with areas 3 : 2 : 3, so chemical shift is the key difference.
 <!-- id: chem34a3-nmr-7 -->
 
 Explanation: One mark per difference, and each must state the chemical shift and the reason, such as CH₃ near 2.0 ppm beside C=O versus near 3.7 ppm on O. Citing splitting patterns alone won't work, since both compounds show the same pattern.
 
-**A1819.** Propan-2-ol, CH₃CH(OH)CH₃; two ¹³C peaks show two carbon environments (the two equivalent CH₃ carbons and the CH carbon), whereas propan-1-ol would give three; the doublet with area 6 arises from 6 equivalent CH₃ hydrogens split by the single H on the adjacent CH carbon (n + 1 = 2).
+**A1818.** Propan-2-ol, CH₃CH(OH)CH₃; two ¹³C peaks show two carbon environments (the two equivalent CH₃ carbons and the CH carbon), whereas propan-1-ol would give three; the doublet with area 6 arises from 6 equivalent CH₃ hydrogens split by the single H on the adjacent CH carbon (n + 1 = 2).
 <!-- id: chem34a3-nmr-8 -->
 
 Explanation: A mark for propan-2-ol, a mark for two ¹³C peaks showing two carbon environments, and a mark for the area-6 doublet from six equivalent CH₃ hydrogens next to one CH. Choosing propan-1-ol ignores the two-peak ¹³C spectrum.
+
+**A1819.** B. 3-methylpentane
+<!-- id: chem34a3-nmr-9 -->
+
+Explanation: 3-methylpentane has four carbon environments: the two end CH₃ groups, the two CH₂ groups, the CH and the CH₃ branch. Hexane gives 3 peaks, 2-methylpentane 5 and 2,3-dimethylbutane 2.
 
 **A1820.** C. 6 : 1 : 1
 <!-- id: chem-6-3-c1 -->
@@ -9917,30 +9917,30 @@ Explanation: Secondary structure results from hydrogen bonding between backbone 
 
 Explanation: Denaturation disrupts the weaker interactions (hydrogen bonds, ionic interactions, dispersion forces) that maintain secondary, tertiary and quaternary structure. The covalent peptide bonds of the primary structure remain intact.
 
-**A1891.** B. providing an alternative reaction pathway with a lower activation energy
-<!-- id: chem34a3-prot-4 -->
-
-Explanation: Enzymes are biological catalysts: they provide an alternative pathway with lower activation energy, so a greater proportion of collisions are successful. They do not change ΔH or the position of equilibrium.
-
-**A1892.** B. 6
+**A1891.** B. 6
 <!-- id: chem34a3-prot-5 -->
 
 Explanation: Each sequence is a different primary structure, and a tripeptide has distinct N-terminal and C-terminal ends. The number of arrangements of three different units is 3 × 2 × 1 = 6. 27 would apply if each amino acid could be used more than once.
 
-**A1893.** Changing the pH alters the concentration of H⁺, which changes the charges on acidic and basic R groups (e.g. –COOH/–COO⁻ and –NH₂/–NH₃⁺) in the enzyme; this disrupts ionic interactions and hydrogen bonds that maintain the tertiary structure, changing the shape of the active site; the substrate can no longer bind as effectively (and charged groups involved in catalysis may be altered), so activity decreases; large changes cause denaturation.
+**A1892.** Changing the pH alters the concentration of H⁺, which changes the charges on acidic and basic R groups (e.g. –COOH/–COO⁻ and –NH₂/–NH₃⁺) in the enzyme; this disrupts ionic interactions and hydrogen bonds that maintain the tertiary structure, changing the shape of the active site; the substrate can no longer bind as effectively (and charged groups involved in catalysis may be altered), so activity decreases; large changes cause denaturation.
 <!-- id: chem34a3-prot-6 -->
 
 Explanation: Award marks for pH changing the charges on acidic and basic R groups, for disrupted ionic and hydrogen bonds changing the active site's shape, and for reduced substrate binding. Saying the enzyme 'dies' is not a chemical explanation.
 
-**A1894.** A coenzyme is a non-protein organic molecule that binds to an enzyme (often at or near the active site) and is required for the enzyme to catalyse its reaction, frequently by carrying electrons, atoms or groups; without enough of the vitamin, the coenzyme cannot be made, so the enzymes that depend on it are less active and those reactions proceed more slowly.
+**A1893.** A coenzyme is a non-protein organic molecule that binds to an enzyme (often at or near the active site) and is required for the enzyme to catalyse its reaction, frequently by carrying electrons, atoms or groups; without enough of the vitamin, the coenzyme cannot be made, so the enzymes that depend on it are less active and those reactions proceed more slowly.
 <!-- id: chem34a3-prot-7 -->
 
 Explanation: First mark: a coenzyme is a non-protein organic molecule needed for the enzyme to work, often carrying electrons or groups. Second mark: without the vitamin, dependent enzymes are less active. Calling coenzymes proteins loses the first mark.
 
-**A1895.** H₂NCH₂CONHCH(CH₃)COOH, i.e. glycine is at the N-terminal end: the –COOH of glycine and the –NH₂ of alanine join to form –CO–NH–; it is a condensation reaction releasing one H₂O molecule; the bond formed is a peptide (amide) bond.
+**A1894.** H₂NCH₂CONHCH(CH₃)COOH, i.e. glycine is at the N-terminal end: the –COOH of glycine and the –NH₂ of alanine join to form –CO–NH–; it is a condensation reaction releasing one H₂O molecule; the bond formed is a peptide (amide) bond.
 <!-- id: chem34a3-prot-8 -->
 
 Explanation: One mark for the dipeptide with glycine's carbonyl joined to alanine's nitrogen, one for condensation releasing water, and one for the peptide (amide) bond. Joining alanine's carboxyl to glycine's amino group forms the other dipeptide.
+
+**A1895.** D. an oxidation, because hydrogen atoms are lost.
+<!-- id: chem34a3-prot-9 -->
+
+Explanation: Each –SH group loses its hydrogen atom as the S–S bond forms. Losing hydrogen is oxidation, and no water is used up or released. The bridge helps hold the protein's tertiary structure together.
 
 **A1896.** C. Hydrogen bonds between backbone C=O and N–H groups in an α-helix
 <!-- id: chem-7-1-c1 -->
