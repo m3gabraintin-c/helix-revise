@@ -149,7 +149,358 @@ Common mistake: Repeating 'use fewer plastic bags'. The question asks for other 
 
 Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
 
-**A4.** Challenge: shared bikes (newspaper article)
+**A4.** A notice from the school library
+<!-- id: vce-chinese-sl34-ra4 -->
+*Multi-part question · 7 marks*
+
+**a.** 4 pm. *(1 mark)*
+
+1. 星期五…到下午四点: Friday until 4 pm. *(1 mark)*
+
+Common mistake: Giving 6 pm, which is the Monday–Thursday closing time.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** Five books, for three weeks. *(2 marks)*
+
+1. 一次可以借五本书: five books at a time. *(1 mark)*
+2. 借书时间是三个星期: for three weeks. *(1 mark)*
+
+Common mistake: Reading 三个星期 as three days. 星期 means week.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** 80 cents. *(1 mark)*
+
+1. 20 cents per day × 4 days = 80 cents. *(1 mark)*
+
+Common mistake: Reading 二十分 as 20 dollars. 分 is cents.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** No talking and no eating; it can only be used for study. *(2 marks)*
+
+1. 不能说话: no talking. *(1 mark)*
+2. 不能吃东西: no eating (only study). *(1 mark)*
+
+Common mistake: Giving the location (second floor) instead of the rules.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**e.** The library also opens on Saturday mornings. *(1 mark)*
+
+1. 考试期间…星期六上午也会开放. *(1 mark)*
+
+Common mistake: Saying it opens all weekend. Only Saturday morning is mentioned.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A5.** An email from a host family
+<!-- id: vce-chinese-sl34-ra5 -->
+*Multi-part question · 7 marks*
+
+**a.** Mrs Wang, her husband and their daughter Xiaoyu. *(1 mark)*
+
+1. 我、我先生和我们的女儿小雨. *(1 mark)*
+
+Common mistake: Counting Jack as one of the three people.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** She is sixteen, the same age as Jack, and she studies English. *(2 marks)*
+
+1. 十六岁，跟你一样大: 16, same age as Jack. *(1 mark)*
+2. 她在学校学英语: she studies English. *(1 mark)*
+
+Common mistake: Missing 跟你一样大, which tells you Jack's age too.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** It is on the second floor, with a desk and a large window that looks out over the Huangpu River. *(2 marks)*
+
+1. 二楼，有一张书桌: second floor, a desk. *(1 mark)*
+2. 大窗户，可以看到黄浦江: big window with a view of the river. *(1 mark)*
+
+Common mistake: Leaving out the view, which is the second detail.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** An umbrella, because July in Shanghai is hot and often rainy; slippers, because the family doesn't wear shoes inside. *(2 marks)*
+
+1. 带一把伞 because 常常下雨. *(1 mark)*
+2. 带一双拖鞋 because 家里不穿鞋. *(1 mark)*
+
+Common mistake: Naming the items without the reasons the question asks for.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A6.** A restaurant advertisement
+<!-- id: vce-chinese-sl34-ra6 -->
+*Multi-part question · 6 marks*
+
+**a.** Pork and Chinese cabbage, beef, and vegetarian. *(2 marks)*
+
+1. 猪肉白菜的、牛肉的: pork-and-cabbage and beef. *(1 mark)*
+2. 素的: vegetarian. *(1 mark)*
+
+Common mistake: Missing 素的, which means vegetarian.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** They are handmade every morning. *(1 mark)*
+
+1. 每天早上手工包的. *(1 mark)*
+
+Common mistake: Saying they are made to order. The text says every morning.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** From 1 to 7 December every customer gets a free bowl of hot and sour soup; students with a student card get 10% off. *(2 marks)*
+
+1. 免费得到一碗酸辣汤 (1–7 Dec). *(1 mark)*
+2. 学生证，打九折: 10% off for students. *(1 mark)*
+
+Common mistake: Reading 打九折 as 90% off. It means pay 90%, so 10% off.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** No, the restaurant is closed on Tuesdays. *(1 mark)*
+
+1. 星期二休息. *(1 mark)*
+
+Common mistake: Answering from the opening hours alone without checking the closed day.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A7.** A message about a school sports day
+<!-- id: vce-chinese-sl34-ra8 -->
+*Multi-part question · 5 marks*
+
+**a.** Sports day moves to the following Friday. *(1 mark)*
+
+1. 如果下雨，运动会改到下个星期五. *(1 mark)*
+
+Common mistake: Saying it is cancelled.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** Sports clothes and runners; a hat, water and sunscreen. *(2 marks)*
+
+1. 穿运动服和运动鞋: wear sports clothes and runners. *(1 mark)*
+2. 带帽子、水和防晒霜: bring a hat, water and sunscreen. *(1 mark)*
+
+Common mistake: Answering only half. 穿 introduces what to wear and 带 what to bring.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** A tug-of-war between teachers and students. *(1 mark)*
+
+1. 老师和学生的拔河比赛. *(1 mark)*
+
+Common mistake: Writing 'a relay race', which is a student event.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** It will be donated to the local children's hospital. *(1 mark)*
+
+1. 捐给当地的儿童医院. *(1 mark)*
+
+Common mistake: Saying it goes to the school.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A8.** A travel review
+<!-- id: vce-chinese-sl34-ra9 -->
+*Multi-part question · 7 marks*
+
+**a.** Because there were so many clay soldiers, each with a different facial expression. *(1 mark)*
+
+1. 那么多表情不同的兵俑. *(1 mark)*
+
+Common mistake: Saying it was quiet. 人非常多 means very crowded.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** They rode around the ancient city wall, about 14 km, taking over three hours; their legs hurt but the view was beautiful. *(2 marks)*
+
+1. 古城墙…一圈大概十四公里，三个多小时. *(1 mark)*
+2. 腿很疼，但是风景很美. *(1 mark)*
+
+Common mistake: Reading 十四 as 40.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** The writer loved the lamb and bread soup; the father found it too oily. *(2 marks)*
+
+1. 我最喜欢羊肉泡馍. *(1 mark)*
+2. 爸爸觉得太油了. *(1 mark)*
+
+Common mistake: Saying the father didn't eat at all.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** Nine out of ten; the hotel was too far from the city centre (40 minutes by taxi each time). *(2 marks)*
+
+1. 打九分. *(1 mark)*
+2. 酒店离市中心太远，打车四十分钟. *(1 mark)*
+
+Common mistake: Giving the problem without the score.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A9.** A club recruitment poster
+<!-- id: vce-chinese-sl34-ra10 -->
+*Multi-part question · 6 marks*
+
+**a.** Wednesdays at lunchtime, in Room 12. *(1 mark)*
+
+1. 每个星期三午饭时间在十二号教室. *(1 mark)*
+
+Common mistake: Leaving out the room or the time.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** To plant 100 trees at school and reduce plastic waste in the canteen. *(2 marks)*
+
+1. 种一百棵树. *(1 mark)*
+2. 减少食堂的塑料垃圾. *(1 mark)*
+
+Common mistake: Including last term's recycling bins, which is a past achievement.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** It put 20 recycling bins around the school and collected over 500 kg of paper. *(2 marks)*
+
+1. 放了二十个回收箱. *(1 mark)*
+2. 回收了五百多公斤的纸. *(1 mark)*
+
+Common mistake: Reading 五百多 as 'about 50'.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** Ten hours of community service each term. *(1 mark)*
+
+1. 每学期十个小时的社区服务时数. *(1 mark)*
+
+Common mistake: Saying members are paid.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A10.** A text message conversation
+<!-- id: vce-chinese-sl34-ra11 -->
+*Multi-part question · 6 marks*
+
+**a.** She has maths tutoring until 4 pm. *(1 mark)*
+
+1. 要去补习数学，四点才下课. *(1 mark)*
+
+Common mistake: Saying she has a maths exam.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** Eat hotpot. *(1 mark)*
+
+1. 去吃火锅. *(1 mark)*
+
+Common mistake: Writing 'go home'.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** Anna must be home before 10 pm; the film finishes at 9. *(2 marks)*
+
+1. 十点以前一定要回家. *(1 mark)*
+2. 电影九点就结束了. *(1 mark)*
+
+Common mistake: Not explaining why it is no problem.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** At the cinema entrance at 6:30; Xiaolin will buy the tickets first. *(2 marks)*
+
+1. 六点半在电影院门口见. *(1 mark)*
+2. 我先去买票. *(1 mark)*
+
+Common mistake: Giving 7 pm, which is the film time.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A11.** A school newsletter article
+<!-- id: vce-chinese-sl34-ra12 -->
+*Multi-part question · 6 marks*
+
+**a.** 'The hero in my heart' (my hero). *(1 mark)*
+
+1. 题目是“我心中的英雄”. *(1 mark)*
+
+Common mistake: Writing 'my grandmother', which is Lily's answer, not the topic.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** Her grandmother, who started learning English at 60 and can now shop and chat with neighbours on her own. *(2 marks)*
+
+1. 外婆六十岁才开始学英语. *(1 mark)*
+2. 现在可以自己去超市买东西、跟邻居聊天. *(1 mark)*
+
+Common mistake: Reading 外婆 as aunt. 外婆 is the mother's mother.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** Her clear pronunciation and moving content. *(2 marks)*
+
+1. 发音很清楚. *(1 mark)*
+2. 内容也很感人. *(1 mark)*
+
+Common mistake: Giving only one of the two points.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** A Chinese dictionary and a $50 voucher for a Chinese restaurant. *(1 mark)*
+
+1. 一本中文词典和…五十元礼券. *(1 mark)*
+
+Common mistake: Missing the voucher.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A12.** A health article for teenagers
+<!-- id: vce-chinese-sl34-ra13 -->
+*Multi-part question · 6 marks*
+
+**a.** Eight to ten hours a night. *(1 mark)*
+
+1. 每天睡八到十个小时. *(1 mark)*
+
+Common mistake: Writing seven hours.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**b.** 70% of the students at one high school don't get enough sleep. *(1 mark)*
+
+1. 百分之七十…睡不够. *(1 mark)*
+
+Common mistake: Reading 百分之七十 as 17%.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**c.** The screen light makes the brain think it is still daytime, so it is hard to fall asleep. *(2 marks)*
+
+1. 屏幕的光会让大脑觉得还是白天. *(1 mark)*
+2. 所以不容易睡着. *(1 mark)*
+
+Common mistake: Saying phones are noisy.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**d.** No phone for an hour before bed; go to bed and get up at the same time every day, including weekends. *(2 marks)*
+
+1. 睡觉前一个小时不要用手机. *(1 mark)*
+2. 每天在同一个时间睡觉和起床，周末也一样. *(1 mark)*
+
+Common mistake: Leaving out 'including weekends'.
+
+Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
+
+**A13.** Challenge: shared bikes (newspaper article)
 <!-- id: vce-chinese-sl34-ra-c1 -->
 *Multi-part question · 10 marks*
 
@@ -200,7 +551,7 @@ Topic: Reading: answer in English (vce-chinese-sl34-reading-english)
 
 #### Reading: answer in Chinese
 
-**A5.** A letter from Xiaoli about Spring Festival
+**A14.** A letter from Xiaoli about Spring Festival
 <!-- id: vce-chinese-sl34-rb1 -->
 *Multi-part question · 9 marks*
 
@@ -248,7 +599,7 @@ Common mistake: 只回答一半。这道题有两个问题，“问了什么”�
 
 Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
 
-**A6.** Shopping online: for and against (article)
+**A15.** Shopping online: for and against (article)
 <!-- id: vce-chinese-sl34-rb2 -->
 *Multi-part question · 7 marks*
 
@@ -294,7 +645,7 @@ Common mistake: 回答“不要在网上买东西”。作者没有反对网上�
 
 Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
 
-**A7.** Li Hua changes his habits (story)
+**A16.** Li Hua changes his habits (story)
 <!-- id: vce-chinese-sl34-rb3 -->
 *Multi-part question · 7 marks*
 
@@ -340,7 +691,384 @@ Common mistake: 只回答“难”或者“不难”。他的看法有两部分�
 
 Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
 
-**A8.** Challenge: Jack's email (to go or not to go?)
+**A17.** An email about moving house
+<!-- id: vce-chinese-sl34-rb4 -->
+*Multi-part question · 6 marks*
+
+**a.** 因为爸爸在悉尼找到了一份新工作。 *(1 mark)*
+
+1. 爸爸在那里找到了一份新工作。 *(1 mark)*
+
+Common mistake: 只写“要搬家”。题目问为什么。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 又高兴又难过。高兴是因为悉尼有很多漂亮的海滩，可以学冲浪；难过是因为要离开好朋友。 *(2 marks)*
+
+1. 高兴：海滩多，可以学冲浪。 *(1 mark)*
+2. 难过：要离开小明和其他好朋友。 *(1 mark)*
+
+Common mistake: 只写一种感觉。原文是“又高兴又难过”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 新家离海边很近，走路五分钟；新学校有中文课，他可以继续学中文。 *(2 marks)*
+
+1. 离海边很近，走路只要五分钟。 *(1 mark)*
+2. 新学校有中文课。 *(1 mark)*
+
+Common mistake: 只回答新家，忘了新学校。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 放假的时候去悉尼看他。 *(1 mark)*
+
+1. 放假的时候来悉尼看我。 *(1 mark)*
+
+Common mistake: 写“给他写信”。原文没有这样说。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A18.** A diary about a cooking class
+<!-- id: vce-chinese-sl34-rb5 -->
+*Multi-part question · 6 marks*
+
+**a.** 因为她是从四川来的。 *(1 mark)*
+
+1. 她是从四川来的。 *(1 mark)*
+
+Common mistake: 写“因为她喜欢吃辣”。原文说的是她从四川来。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 先学了怎么切菜，然后做了麻婆豆腐和宫保鸡丁。 *(2 marks)*
+
+1. 学了怎么切菜。 *(1 mark)*
+2. 做了麻婆豆腐和宫保鸡丁。 *(1 mark)*
+
+Common mistake: 只写菜名，忘了切菜。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 切葱的时候不小心切到了手指，不过不严重。 *(1 mark)*
+
+1. 切到了手指，还好不严重。 *(1 mark)*
+
+Common mistake: 写“菜做坏了”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 同学们都说作者的宫保鸡丁最好吃；妈妈说下个周末还想吃。 *(2 marks)*
+
+1. 同学们说我的宫保鸡丁最好吃。 *(1 mark)*
+2. 妈妈说下个周末还想吃。 *(1 mark)*
+
+Common mistake: 两个问题只回答了一个。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A19.** An article about a Chinese festival
+<!-- id: vce-chinese-sl34-rb6 -->
+*Multi-part question · 6 marks*
+
+**a.** 农历八月十五；月亮又大又圆。 *(2 marks)*
+
+1. 农历八月十五。 *(1 mark)*
+2. 月亮又大又圆。 *(1 mark)*
+
+Common mistake: 写成公历八月十五日。要写“农历”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 因为月饼是圆的，代表团圆。 *(1 mark)*
+
+1. 月饼是圆的，代表团圆。 *(1 mark)*
+
+Common mistake: 只写“因为好吃”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 嫦娥吃了一种药以后飞到了月亮上，从此住在那里。 *(1 mark)*
+
+1. 吃了药，飞到月亮上，住在那里。 *(1 mark)*
+
+Common mistake: 写嫦娥是月亮的女儿。原文没有这样说。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 口味越来越多，除了豆沙和莲蓉以外，还有冰淇淋月饼和巧克力月饼。 *(2 marks)*
+
+1. 口味越来越多。 *(1 mark)*
+2. 有冰淇淋月饼和巧克力月饼。 *(1 mark)*
+
+Common mistake: 只写传统口味。题目问变化。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A20.** A letter of advice
+<!-- id: vce-chinese-sl34-rb7 -->
+*Multi-part question · 5 marks*
+
+**a.** 常常觉得很累，晚上睡不着，白天上课不能集中注意力。 *(2 marks)*
+
+1. 很累，晚上睡不着。 *(1 mark)*
+2. 上课不能集中注意力。 *(1 mark)*
+
+Common mistake: 只写“很累”，漏了其他问题。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 因为每天放学以后要打工三个小时，回家以后还要做作业。 *(1 mark)*
+
+1. 打工三个小时，回家还要做作业。 *(1 mark)*
+
+Common mistake: 写“因为玩手机”。原文没有这样说。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 因为林小华需要打工的钱买电脑。 *(1 mark)*
+
+1. 需要打工的钱买电脑。 *(1 mark)*
+
+Common mistake: 写“因为父母要林小华打工”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 给一些建议。 *(1 mark)*
+
+1. 希望您能给我一些建议。 *(1 mark)*
+
+Common mistake: 写“帮忙做作业”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A21.** A notice about a homestay program
+<!-- id: vce-chinese-sl34-rb8 -->
+*Multi-part question · 6 marks*
+
+**a.** 明年二月来，待一个学期。 *(2 marks)*
+
+1. 明年二月。 *(1 mark)*
+2. 一个学期。 *(1 mark)*
+
+Common mistake: 把“一个学期”写成“一个月”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 给学生一个自己的房间；提供早饭和晚饭；周末带学生参加家庭活动（任意两件）。 *(2 marks)*
+
+1. 写出一件，例如：给学生一个自己的房间。 *(1 mark)*
+2. 再写出一件，例如：提供早饭和晚饭，或者周末带学生参加家庭活动。 *(1 mark)*
+
+Common mistake: 只写一件事。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 每个星期三百澳元的补贴。 *(1 mark)*
+
+1. 每个星期三百澳元。 *(1 mark)*
+
+Common mistake: 写成每个月三百澳元。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 在十一月三十日以前联系国际部的刘老师。 *(1 mark)*
+
+1. 十一月三十日以前联系刘老师。 *(1 mark)*
+
+Common mistake: 漏了截止日期。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A22.** A story about a lost wallet
+<!-- id: vce-chinese-sl34-rb9 -->
+*Multi-part question · 6 marks*
+
+**a.** 三百多块钱、一张银行卡和一张身份证。 *(2 marks)*
+
+1. 三百多块钱。 *(1 mark)*
+2. 银行卡和身份证。 *(1 mark)*
+
+Common mistake: 漏了身份证，而身份证在后面很重要。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 因为身份证上的地址就在公园旁边，所以作者自己送过去了。 *(1 mark)*
+
+1. 地址就在公园旁边。 *(1 mark)*
+
+Common mistake: 写“因为警察局太远”。原文没有这样说。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 因为钱包里的钱是她准备给孙子买生日礼物的。 *(1 mark)*
+
+1. 钱是给孙子买生日礼物的。 *(1 mark)*
+
+Common mistake: 只写“因为找到了钱包”，没有写原因。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 她想给作者一百块钱，作者没有要；她就给作者做了一碗热面条。 *(2 marks)*
+
+1. 想给一百块钱，作者没要。 *(1 mark)*
+2. 给作者做了一碗面条。 *(1 mark)*
+
+Common mistake: 写作者收了一百块钱。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A23.** An interview with an athlete
+<!-- id: vce-chinese-sl34-rb10 -->
+*Multi-part question · 6 marks*
+
+**a.** 七岁的时候爸爸带李华去体育馆，李华一看到乒乓球就喜欢上了。 *(1 mark)*
+
+1. 七岁，爸爸带李华去体育馆。 *(1 mark)*
+
+Common mistake: 漏了年龄或者是谁带李华去的。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 早上六点起床跑步，上午上课，下午训练四个小时。 *(2 marks)*
+
+1. 六点起床跑步，上午上课。 *(1 mark)*
+2. 下午训练四个小时。 *(1 mark)*
+
+Common mistake: 写成训练四天。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 不休息，周末也训练。 *(1 mark)*
+
+1. 周末也不休息。 *(1 mark)*
+
+Common mistake: 写“周末休息”，看错了“不”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 成功没有捷径；如果真心喜欢一件事，就要坚持下去，不怕失败。 *(2 marks)*
+
+1. 成功没有捷径。 *(1 mark)*
+2. 坚持下去，不怕失败。 *(1 mark)*
+
+Common mistake: 只写“要努力”，太笼统。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A24.** A blog about city and country life
+<!-- id: vce-chinese-sl34-rb11 -->
+*Multi-part question · 6 marks*
+
+**a.** 好处是交通方便，有地铁和很多商店；坏处是空气不好，人太多，上学路上很挤。 *(2 marks)*
+
+1. 好处：方便，有地铁和商店。 *(1 mark)*
+2. 坏处：空气不好，人多，很挤。 *(1 mark)*
+
+Common mistake: 只写好处或者只写坏处。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 空气新鲜，晚上能看到星星；邻居很热情，常常送自己种的菜。 *(2 marks)*
+
+1. 空气新鲜，能看到星星。 *(1 mark)*
+2. 邻居热情，送菜。 *(1 mark)*
+
+Common mistake: 写村子有电影院。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 没有电影院，买东西要坐一个小时的车去县城。 *(1 mark)*
+
+1. 没有电影院，买东西要坐一个小时车。 *(1 mark)*
+
+Common mistake: 漏了时间。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 更喜欢农村。 *(1 mark)*
+
+1. 现在我更喜欢农村。 *(1 mark)*
+
+Common mistake: 写“北京”。注意最后一句。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A25.** A post about learning to swim
+<!-- id: vce-chinese-sl34-rb12 -->
+*Multi-part question · 5 marks*
+
+**a.** 因为作者小时候掉进过河里。 *(1 mark)*
+
+1. 小时候掉进过河里。 *(1 mark)*
+
+Common mistake: 写“因为不会游泳”。这是结果，不是原因。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 作者连脸都不敢放进水里。 *(1 mark)*
+
+1. 连脸都不敢放进水里。 *(1 mark)*
+
+Common mistake: 看不懂“连…都…”，写作者游得很好。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 教练很有耐心，让作者先在浅水区练习呼吸。 *(1 mark)*
+
+1. 在浅水区练习呼吸。 *(1 mark)*
+
+Common mistake: 只写“教练很好”，没有具体方法。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 作者可以游二十五米了；作者明白了让人害怕的事情只要一步一步来也能做到。 *(2 marks)*
+
+1. 可以游二十五米。 *(1 mark)*
+2. 一步一步来，也能做到。 *(1 mark)*
+
+Common mistake: 只回答一个问题。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A26.** An advertisement for a summer job
+<!-- id: vce-chinese-sl34-rb13 -->
+*Multi-part question · 5 marks*
+
+**a.** 会说中文和英语、十八岁以上、性格开朗、喜欢跟人交流的年轻人。 *(2 marks)*
+
+1. 会说中文和英语。 *(1 mark)*
+2. 十八岁以上，开朗，喜欢交流。 *(1 mark)*
+
+Common mistake: 只写会说中文。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**b.** 三十二个小时（四天，每天八个小时）。 *(1 mark)*
+
+1. 4 × 8 = 32 小时。 *(1 mark)*
+
+Common mistake: 写成八个小时。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**c.** 帮助导游接待中国游客，带他们参观墨尔本的景点，比如大洋路和菲利普岛。 *(1 mark)*
+
+1. 接待中国游客，带他们参观景点。 *(1 mark)*
+
+Common mistake: 只写景点名字。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**d.** 把简历发到旅行社的电子邮箱。 *(1 mark)*
+
+1. 把简历发到电子邮箱。 *(1 mark)*
+
+Common mistake: 写“打电话”。
+
+Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
+
+**A27.** Challenge: Jack's email (to go or not to go?)
 <!-- id: vce-chinese-sl34-rb-c1 -->
 *Multi-part question · 11 marks*
 
@@ -392,7 +1120,7 @@ Topic: Reading: answer in Chinese (vce-chinese-sl34-reading-chinese)
 
 #### Comparing and using several texts
 
-**A9.** City or country? Three texts to compare
+**A28.** City or country? Three texts to compare
 <!-- id: vce-chinese-sl34-using-several-texts-1 -->
 *Multi-part question · 18 marks*
 
@@ -425,7 +1153,7 @@ Common mistake: 一篇一篇地抄短文。应该按内容比较，用自己的�
 
 Topic: Comparing and using several texts (vce-chinese-sl34-using-several-texts)
 
-**A10.** Paying by phone: three texts to compare
+**A29.** Paying by phone: three texts to compare
 <!-- id: vce-chinese-sl34-using-several-texts-2 -->
 *Multi-part question · 18 marks*
 
@@ -467,7 +1195,7 @@ Common mistake: 把广告里的话当作事实。广告的目的是卖东西，�
 
 Topic: Comparing and using several texts (vce-chinese-sl34-using-several-texts)
 
-**A11.** Group the information by idea and not by text, for example benefits first and then difficulties; use the report’s number as evidence of how common studying abroad is, and the blog and letter as contrasting personal views, saying whose view each one is; reach your own conclusion about why the experiences differ. Useful connectives: 虽然…但是… or 一方面…另一方面… for contrast, and 总的来说 for the conclusion.
+**A30.** Group the information by idea and not by text, for example benefits first and then difficulties; use the report’s number as evidence of how common studying abroad is, and the blog and letter as contrasting personal views, saying whose view each one is; reach your own conclusion about why the experiences differ. Useful connectives: 虽然…但是… or 一方面…另一方面… for contrast, and 总的来说 for the conclusion.
 <!-- id: vce-chinese-sl34-using-several-texts-c1 -->
 
 Explanation: One mark each for grouping by idea, treating facts and opinions differently, a conclusion and two suitable connectives. Copying one text after another isn’t a synthesis.
@@ -476,7 +1204,7 @@ Explanation: One mark each for grouping by idea, treating facts and opinions dif
 
 #### Personal and imaginative writing
 
-**A12.** Journal: my first day on exchange in China
+**A31.** Journal: my first day on exchange in China
 <!-- id: vce-chinese-sl34-w1 -->
 *Multi-part question · 10 marks*
 
@@ -502,7 +1230,7 @@ Common mistake: Listing events with no feelings or reflection, or writing a lett
 
 Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
 
-**A13.** Story: the day I got lost
+**A32.** Story: the day I got lost
 <!-- id: vce-chinese-sl34-w2 -->
 *Multi-part question · 10 marks*
 
@@ -528,7 +1256,133 @@ Common mistake: Telling the events as a list (first… then… then…) with no 
 
 Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
 
-**A14.** Challenge: a letter hidden in an old book (imaginative)
+**A33.** Story: an unexpected visitor
+<!-- id: vce-chinese-sl34-w6 -->
+*Multi-part question · 10 marks*
+
+**a.** An imaginative narrative with a title, a setting, a turning point and an ending. *(10 marks)*
+
+1. Content: a clear setting, a surprising visitor, a problem or twist, and a satisfying ending. *(4 marks)*
+2. Text type: title, 了 and 过 for completed events and experiences, dialogue in quotation marks, descriptive language. *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Retelling a well-known story instead of an original one.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A34.** Letter to your future self
+<!-- id: vce-chinese-sl34-w7 -->
+*Multi-part question · 10 marks*
+
+**a.** A personal letter with greeting and sign-off, describing present life and future hopes, with questions to the future self. *(10 marks)*
+
+1. Content: present life (study, friends, interests), specific hopes, questions to your future self. *(4 marks)*
+2. Text type: personal letter (亲爱的…, 你好, closing wishes, name and date). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Writing only about the future and nothing about now.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A35.** Speech: a person who influenced me
+<!-- id: vce-chinese-sl34-w8 -->
+*Multi-part question · 10 marks*
+
+**a.** A speech with a greeting to the audience, an introduction of the person, specific examples and a thank-you close. *(10 marks)*
+
+1. Content: who the person is, two concrete examples of their influence, how you changed. *(4 marks)*
+2. Text type: speech (各位老师、各位同学, 大家好; direct address; 谢谢大家). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Describing the person's appearance at length instead of their influence.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A36.** Blog: my first time living away from home
+<!-- id: vce-chinese-sl34-w9 -->
+*Multi-part question · 10 marks*
+
+**a.** A blog post with a title, informal tone, the experience, challenges and what was learned. *(10 marks)*
+
+1. Content: where and why, a challenge, how you coped, and what you learned. *(4 marks)*
+2. Text type: blog (title, informal friendly tone, may address readers directly, invite comments). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Writing in a formal report style that doesn't suit a blog.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A37.** Story: the last day of summer
+<!-- id: vce-chinese-sl34-w10 -->
+*Multi-part question · 10 marks*
+
+**a.** A narrative beginning with the given sentence, with a clear event, description and ending. *(10 marks)*
+
+1. Content: uses the opening line, an event that makes the day special, feelings and an ending. *(4 marks)*
+2. Text type: narrative (了/过, description, dialogue, time words 后来/突然/最后). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Changing the opening sentence the task gives.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A38.** Journal: a performance
+<!-- id: vce-chinese-sl34-w11 -->
+*Multi-part question · 10 marks*
+
+**a.** A dated journal entry about preparing, performing and feelings afterwards. *(10 marks)*
+
+1. Content: preparation, nerves, what happened on stage, reactions and reflection. *(4 marks)*
+2. Text type: journal (date, first person, feelings, reflection). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Forgetting to describe feelings before and after.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A39.** Letter to a pen pal about a festival
+<!-- id: vce-chinese-sl34-w12 -->
+*Multi-part question · 10 marks*
+
+**a.** A personal letter describing a festival, what you did, food and feelings, with a question to the pen pal. *(10 marks)*
+
+1. Content: which festival, what you did, food or customs, your feelings, a question back. *(4 marks)*
+2. Text type: personal letter (greeting, 你好, closing, name, date). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Explaining the festival like an encyclopedia instead of a personal experience.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A40.** Story: a mysterious message
+<!-- id: vce-chinese-sl34-w13 -->
+*Multi-part question · 10 marks*
+
+**a.** An imaginative narrative built around a mysterious message, with suspense and a resolution. *(10 marks)*
+
+1. Content: the message, how you reacted, what you discovered, and a resolution. *(4 marks)*
+2. Text type: narrative (title, suspense, dialogue, time words, 了/过). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Leaving the mystery unexplained with no ending.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A41.** Speech: thanking your teachers at graduation
+<!-- id: vce-chinese-sl34-w14 -->
+*Multi-part question · 10 marks*
+
+**a.** A formal speech with greetings, memories, thanks and wishes for the future. *(10 marks)*
+
+1. Content: shared memories, specific thanks to teachers and parents, hopes for the future. *(4 marks)*
+2. Text type: speech (formal greeting, 我代表…, 谢谢大家, appropriate register). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Thanking only one group when the task names both.
+
+Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imaginative)
+
+**A42.** Challenge: a letter hidden in an old book (imaginative)
 <!-- id: vce-chinese-sl34-wa-c1 -->
 *Multi-part question · 10 marks*
 
@@ -558,7 +1412,7 @@ Topic: Personal and imaginative writing (vce-chinese-sl34-writing-personal-imagi
 
 #### Persuasive and informative writing
 
-**A15.** Persuasive letter: keep Chinese at our school
+**A43.** Persuasive letter: keep Chinese at our school
 <!-- id: vce-chinese-sl34-w3 -->
 *Multi-part question · 10 marks*
 
@@ -588,7 +1442,7 @@ Common mistake: Using 你 instead of 您 for a principal, or forgetting the form
 
 Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
 
-**A16.** Informative article: a club at our school
+**A44.** Informative article: a club at our school
 <!-- id: vce-chinese-sl34-w4 -->
 *Multi-part question · 10 marks*
 
@@ -614,7 +1468,147 @@ Common mistake: Writing about your own feelings only, like a diary. An informati
 
 Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
 
-**A17.** Challenge: phones at school (persuasive article)
+**A45.** Article: should homework be banned?
+<!-- id: vce-chinese-sl34-w15 -->
+*Multi-part question · 10 marks*
+
+**a.** A persuasive article with a title, a clear position, two or three supported reasons and a conclusion. *(10 marks)*
+
+1. Content: clear opinion, two or three reasons with examples, and a response to the other side. *(4 marks)*
+2. Text type: article (title, author, paragraphs, persuasive language such as 我认为/首先/总之). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Sitting on the fence without a clear view.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A46.** Letter to the council about a skate park
+<!-- id: vce-chinese-sl34-w16 -->
+*Multi-part question · 10 marks*
+
+**a.** A formal persuasive letter with the request, reasons and a polite closing. *(10 marks)*
+
+1. Content: the request, who would benefit, reasons (health, safety, community), a suggested location. *(4 marks)*
+2. Text type: formal letter (尊敬的…, 此致敬礼, name, date). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Using a casual tone (嗨) in a formal letter.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A47.** Speech: young people and volunteering
+<!-- id: vce-chinese-sl34-w17 -->
+*Multi-part question · 10 marks*
+
+**a.** A persuasive speech with a hook, reasons, an example and a call to action. *(10 marks)*
+
+1. Content: benefits to others and to yourself, a real or realistic example, concrete ways to start. *(4 marks)*
+2. Text type: speech (greeting, rhetorical questions, call to action, 谢谢大家). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Listing benefits without a call to action.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A48.** Report: students' screen time
+<!-- id: vce-chinese-sl34-w18 -->
+*Multi-part question · 10 marks*
+
+**a.** An informative report with a title, introduction, findings with figures, and recommendations. *(10 marks)*
+
+1. Content: purpose of the survey, three findings with numbers, two recommendations. *(4 marks)*
+2. Text type: report (title, objective tone, headings or clear paragraphs, 调查显示/建议). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Giving opinions with no findings.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A49.** Article: why learn an Asian language
+<!-- id: vce-chinese-sl34-w19 -->
+*Multi-part question · 10 marks*
+
+**a.** An informative and persuasive article with a title, benefits with examples and a conclusion. *(10 marks)*
+
+1. Content: career, travel, culture and brain benefits, with examples relevant to Australia. *(4 marks)*
+2. Text type: article (title, paragraphs, linking words, conclusion). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Writing only about Chinese when the task is about Asian languages in general.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A50.** Letter to the principal about canteen food
+<!-- id: vce-chinese-sl34-w20 -->
+*Multi-part question · 10 marks*
+
+**a.** A formal letter describing the problem, suggesting changes and giving reasons. *(10 marks)*
+
+1. Content: the current problem, two or three specific suggestions, benefits for students. *(4 marks)*
+2. Text type: formal letter (尊敬的校长, 您好, 此致敬礼). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Complaining without making suggestions.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A51.** Speech: protecting the environment at school
+<!-- id: vce-chinese-sl34-w21 -->
+*Multi-part question · 10 marks*
+
+**a.** A persuasive speech with the problem, practical actions and a call to action. *(10 marks)*
+
+1. Content: a specific problem at school, three practical actions, a call to action. *(4 marks)*
+2. Text type: speech (greeting, direct address, rhetorical questions, thanks). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Talking only about global problems with no school actions.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A52.** Brochure text: visiting Melbourne
+<!-- id: vce-chinese-sl34-w22 -->
+*Multi-part question · 10 marks*
+
+**a.** An informative brochure with a heading, sections on attractions, food and transport, and practical tips. *(10 marks)*
+
+1. Content: three attractions, food, transport and a practical tip (weather, money). *(4 marks)*
+2. Text type: brochure (heading, sub-headings, short sections, inviting tone). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Writing a personal diary of your own visit.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A53.** Article: part-time work and Year 12
+<!-- id: vce-chinese-sl34-w23 -->
+*Multi-part question · 10 marks*
+
+**a.** A balanced discursive article that weighs both sides and reaches a conclusion. *(10 marks)*
+
+1. Content: advantages, disadvantages, and a reasoned conclusion with a suggestion. *(4 marks)*
+2. Text type: article (title, paragraphs, 一方面…另一方面…, 总的来说). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Giving only one side when the task asks for a discussion.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A54.** Email to a travel agency
+<!-- id: vce-chinese-sl34-w24 -->
+*Multi-part question · 10 marks*
+
+**a.** A formal email with subject, greeting, clear questions and a polite close. *(10 marks)*
+
+1. Content: who you are, which tour, at least three clear questions (cost, dates, accommodation, classes). *(4 marks)*
+2. Text type: formal email (subject line, 您好, 期待您的回复, name). *(2 marks)*
+3. Language: accurate and varied vocabulary and grammar, for example linking words (虽然…但是…, 不但…而且…, 首先/其次/最后), complements and measure words used correctly, and few errors in characters. *(4 marks)*
+
+Common mistake: Forgetting to ask clear questions.
+
+Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-informative)
+
+**A55.** Challenge: phones at school (persuasive article)
 <!-- id: vce-chinese-sl34-wb-c1 -->
 *Multi-part question · 10 marks*
 
@@ -646,67 +1640,67 @@ Topic: Persuasive and informative writing (vce-chinese-sl34-writing-persuasive-i
 
 #### Register, reported speech and evaluating
 
-**A18.** D. 尊敬的王校长：您好！
+**A56.** D. 尊敬的王校长：您好！
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-1 -->
 
 Explanation: 尊敬的 and 您好 are formal. 亲爱的 and 最近怎么样 suit friends and family.
 
-**A19.** A. 祝你天天开心！你的朋友，小安
+**A57.** A. 祝你天天开心！你的朋友，小安
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-2 -->
 
 Explanation: The other endings are for formal letters and notices.
 
-**A20.** B. 、
+**A58.** B. 、
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-3 -->
 
 Explanation: The enumeration comma (顿号) 、 separates words in a list. The ordinary comma ， separates parts of a sentence.
 
-**A21.** D. 《西游记》
+**A59.** D. 《西游记》
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-4 -->
 
 Explanation: Titles go inside 书名号 《》. Quotation marks “” are used for speech.
 
-**A22.** B. 老师说：“明天不上课。”
+**A60.** B. 老师说：“明天不上课。”
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-5 -->
 
 Explanation: Direct speech has a colon after 说 and then the exact words inside “”.
 
-**A23.** C. 八月十日 星期六 晴
+**A61.** C. 八月十日 星期六 晴
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-6 -->
 
 Explanation: A Chinese journal entry (日记) normally starts with the date, the day and the weather. The others suit an article for readers, a speech and a news report.
 
-**A24.** C. 总的来说，两种看法都有道理，但是我认为第一种更符合实际情况。
+**A62.** C. 总的来说，两种看法都有道理，但是我认为第一种更符合实际情况。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-7 -->
 
 Explanation: It weighs both views and gives a reasoned judgement. 总的来说 (overall) signals a conclusion.
 
-**A25.** 妈妈说她明天带我去看医生。
+**A63.** 妈妈说她明天带我去看医生。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-8 -->
 
 Explanation: Drop the colon and quotation marks, and change the pronouns: 我 becomes 她, and 你 becomes 我.
 
-**A26.** 小丽问我：“你周末有时间吗？” (你周末有没有时间？ is also correct.)
+**A64.** 小丽问我：“你周末有时间吗？” (你周末有没有时间？ is also correct.)
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-9 -->
 
 Explanation: Add a colon and quotation marks, change 我 to 你, and end the question with ？ inside the quotation marks.
 
-**A27.** For example: 我认为，长时间使用手机对健康有不良的影响。
+**A65.** For example: 我认为，长时间使用手机对健康有不良的影响。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-10 -->
 
 Explanation: More formal choices are 认为 for 觉得, 使用 for 用, 长时间 for 老, and a specific effect in place of 特别不好.
 
-**A28.** For example: 如果我们现在不减少使用塑料，将来海里的塑料可能会比鱼还多。
+**A66.** For example: 如果我们现在不减少使用塑料，将来海里的塑料可能会比鱼还多。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-11 -->
 
 Explanation: 如果…，…会/可能会… is a common way to persuade by describing what could happen.
 
-**A29.** For example: 在图书馆学习比较安静，找书也很方便，可是路上要花时间。在家学习虽然舒服，但是很容易看手机。比较起来，我认为考试以前去图书馆学习效果更好。
+**A67.** For example: 在图书馆学习比较安静，找书也很方便，可是路上要花时间。在家学习虽然舒服，但是很容易看手机。比较起来，我认为考试以前去图书馆学习效果更好。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-12 -->
 
 Explanation: One mark each for comparing on matching points, connectives such as 可是 and 虽然…但是, a clear judgement and accurate characters and punctuation.
 
-**A30.** For example: 尊敬的各位老师、各位家长：大家好！我知道，学中文的学生不多，学校也需要考虑费用的问题。但是我认为，如果现在取消中文课，学生失去的不只是一门课，还有了解世界的机会。
+**A68.** For example: 尊敬的各位老师、各位家长：大家好！我知道，学中文的学生不多，学校也需要考虑费用的问题。但是我认为，如果现在取消中文课，学生失去的不只是一门课，还有了解世界的机会。
 <!-- id: vce-chinese-sl34-writing-register-and-reporting-c1 -->
 
 Explanation: One mark each for a suitable greeting, acknowledging the concern, a clear position and persuasive, formal language. This is harder because the audience is likely to disagree.
@@ -715,114 +1709,609 @@ Explanation: One mark each for a suitable greeting, acknowledging the concern, a
 
 #### Conversation: family, friends and interests
 
-**A31.** 我家有四口人：爸爸、妈妈、哥哥和我。爸爸是工程师，妈妈是护士。我哥哥今年二十岁，在墨尔本大学学医。周末我们一家人常常一起去海边散步，有时候也一起做饭。
+**A69.** 我家有四口人：爸爸、妈妈、哥哥和我。爸爸是工程师，妈妈是护士。我哥哥今年二十岁，在墨尔本大学学医。周末我们一家人常常一起去海边散步，有时候也一起做饭。
 <!-- id: vce-chinese-sl34-gc1 -->
 
 Explanation: Useful structures: 我家有…口人; 在…学…; 常常 / 有时候. In the exam the assessors will follow up on what you say, so add a detail you are happy to talk about. Possible follow-up: 你跟哥哥的关系怎么样？
 
-**A32.** 我跟家人的关系很好。我最喜欢跟妈妈聊天，因为她很会听我说话。我跟哥哥小时候常常吵架，可是现在他上大学了，我们反而更亲近了。他常常帮我复习数学。
+**A70.** 我跟家人的关系很好。我最喜欢跟妈妈聊天，因为她很会听我说话。我跟哥哥小时候常常吵架，可是现在他上大学了，我们反而更亲近了。他常常帮我复习数学。
 <!-- id: vce-chinese-sl34-gc2 -->
 
 Explanation: Useful structures: 跟…的关系很好; 因为…; 反而 (on the contrary); 帮我… Tip: give a reason and an example, not just 很好.
 
-**A33.** 我最好的朋友叫莎拉，我们从七年级就认识了。她很幽默，也很热心，每次我不开心的时候，她都会想办法让我笑。我们都喜欢打网球，所以每个星期六下午一起去打球。
+**A71.** 我最好的朋友叫莎拉，我们从七年级就认识了。她很幽默，也很热心，每次我不开心的时候，她都会想办法让我笑。我们都喜欢打网球，所以每个星期六下午一起去打球。
 <!-- id: vce-chinese-sl34-gc3 -->
 
 Explanation: Useful structures: 我们从…就认识了; 每次…的时候，…都…; 想办法. Describe personality (幽默, 热心, 细心) with an example.
 
-**A34.** 我的爱好是画画和听音乐。我从小就喜欢画画，现在我每个星期都会画一两幅画。画画让我觉得很放松，特别是学习压力大的时候。我也喜欢听流行音乐，最近在听一些中文歌。
+**A72.** 我的爱好是画画和听音乐。我从小就喜欢画画，现在我每个星期都会画一两幅画。画画让我觉得很放松，特别是学习压力大的时候。我也喜欢听流行音乐，最近在听一些中文歌。
 <!-- id: vce-chinese-sl34-gc4 -->
 
 Explanation: Useful structures: 我的爱好是…; 从小就…; 让我觉得…; 特别是…的时候. Linking a hobby to Chinese (中文歌) invites a natural follow-up.
 
-**A35.** 周末我一般先睡个懒觉，然后去超市打工。星期六下午我常常跟朋友一起去打网球。星期天我会在家复习功课，晚上跟家人一起吃饭、看电视。
+**A73.** 周末我一般先睡个懒觉，然后去超市打工。星期六下午我常常跟朋友一起去打网球。星期天我会在家复习功课，晚上跟家人一起吃饭、看电视。
 <!-- id: vce-chinese-sl34-gc5 -->
 
 Explanation: Useful structures: 先…然后…; 睡懒觉; 打工; 复习功课. Use time words (星期六下午, 晚上) to organise your answer.
 
-**A36.** 我很喜欢运动，特别是游泳和篮球。我每个星期去游泳两次，每次游一个小时。我觉得运动不但对身体好，而且可以减轻学习压力。
+**A74.** 我很喜欢运动，特别是游泳和篮球。我每个星期去游泳两次，每次游一个小时。我觉得运动不但对身体好，而且可以减轻学习压力。
 <!-- id: vce-chinese-sl34-gc6 -->
 
 Explanation: Useful structures: 特别是…; 每个星期…两次; 不但…而且…; 减轻压力. Frequency and duration (两次, 一个小时) show accurate grammar.
 
-**A37.** 我最喜欢的节日是春节。每年春节，我们全家都会去奶奶家吃团圆饭，一起包饺子。长辈会给我们红包，红包里有压岁钱。我们还会去唐人街看舞狮表演，非常热闹。
+**A75.** 我最喜欢的节日是春节。每年春节，我们全家都会去奶奶家吃团圆饭，一起包饺子。长辈会给我们红包，红包里有压岁钱。我们还会去唐人街看舞狮表演，非常热闹。
 <!-- id: vce-chinese-sl34-gc7 -->
 
 Explanation: Useful vocabulary: 团圆饭, 包饺子, 红包, 压岁钱, 舞狮, 热闹. Talking about a cultural experience links naturally to learning Chinese.
 
-**A38.** 前年夏天，我跟父母去了上海和北京。在北京，我们爬了长城，我觉得长城又长又壮观。在上海，我们晚上去外滩看夜景，非常漂亮。这次旅行让我更想把中文学好，因为我希望下次能自己跟当地人聊天。
+**A76.** 前年夏天，我跟父母去了上海和北京。在北京，我们爬了长城，我觉得长城又长又壮观。在上海，我们晚上去外滩看夜景，非常漂亮。这次旅行让我更想把中文学好，因为我希望下次能自己跟当地人聊天。
 <!-- id: vce-chinese-sl34-gc8 -->
 
 Explanation: Useful structures: 去过 (experience); 又…又…; 让我更想…; 希望下次能… Past experiences show a range of tenses and aspect (了, 过).
 
-**A39.** 我每天大概花两个小时上网，主要是查资料和跟朋友聊天。上网的好处是很方便，可以很快找到需要的信息。坏处是很容易浪费时间，而且看屏幕太久对眼睛不好，所以我考试前会少用手机。
+**A77.** 我每天大概花两个小时上网，主要是查资料和跟朋友聊天。上网的好处是很方便，可以很快找到需要的信息。坏处是很容易浪费时间，而且看屏幕太久对眼睛不好，所以我考试前会少用手机。
 <!-- id: vce-chinese-sl34-gc9 -->
 
 Explanation: Useful structures: 花…时间…; 好处是…，坏处是…; 而且; 所以. Giving both sides and your own habit shows you can discuss, not just list.
 
-**A40.** 我在一家面包店打过工，每个星期六工作六个小时。打工让我学会了怎么跟顾客沟通，也让我知道了挣钱不容易。现在我花钱的时候会更小心。
+**A78.** 我在一家面包店打过工，每个星期六工作六个小时。打工让我学会了怎么跟顾客沟通，也让我知道了挣钱不容易。现在我花钱的时候会更小心。
 <!-- id: vce-chinese-sl34-gc10 -->
 
 Explanation: Useful structures: 打过工; 让我学会了…; 知道了…不容易; 会更… Reflecting on what you learned is a strong way to end an answer.
 
-**A41.** 我觉得两方面都有。一方面，网络让我们跟住在国外的亲戚联系更方便了。比如，我常常跟在北京的外婆视频聊天，她可以看到我长高了。另一方面，有时候我们一家人坐在一起吃饭，每个人却都在看手机，谁也不说话。所以我觉得，网络本身没有好坏，关键在于我们怎么用。我们家现在有一个规定：吃饭的时候不看手机。
+**A79.** 我家住在墨尔本东南边的一个小区，离市中心坐火车大概四十分钟。我很喜欢那里，因为附近有一个大公园，我常常在那儿跑步。唯一的缺点是公共汽车不多，去朋友家有点儿不方便。
+<!-- id: vce-chinese-sl34-gc21 -->
+
+Explanation: Useful structures: 离…坐火车大概…; 唯一的缺点是…. Giving one good point and one drawback sounds natural. Possible follow-up: 你希望以后住在哪儿？
+
+**A80.** 上个周末我过得很充实。星期六上午我去参加了朋友的生日聚会，我们先去打保龄球，然后吃了比萨饼。星期天下午我帮爸爸在花园里种了几棵西红柿，晚上又复习了两个小时的化学。
+<!-- id: vce-chinese-sl34-gc23 -->
+
+Explanation: Useful structures: 过得很充实; 先…然后…; 又. Use 了 for completed past actions. Possible follow-up: 你送了朋友什么生日礼物？
+
+**A81.** 我的爱好是摄影。十四岁生日的时候，爷爷送给我一台旧相机，从那以后我就迷上了拍照。我特别喜欢拍大自然，比如海边的日落和山上的花。现在我还在网上分享我的照片。
+<!-- id: vce-chinese-sl34-gc24 -->
+
+Explanation: Useful structures: 从那以后; 迷上了; 比如…. Saying how a hobby began gives the assessors an easy follow-up. Possible follow-up: 你最满意的一张照片是什么？
+
+**A82.** 我去年参加了州里的游泳比赛，比的是一百米自由泳。比赛以前我每天早上五点半就去游泳馆训练。虽然最后只得了第五名，但是我游出了自己最好的成绩，所以还是很满意。
+<!-- id: vce-chinese-sl34-gc25 -->
+
+Explanation: Useful structures: 比的是…; 虽然…但是…; 还是很满意. A result you're proud of despite not winning sounds genuine. Possible follow-up: 你明年还会参加吗？
+
+**A83.** 我什么音乐都听，不过最喜欢的是流行音乐。做作业的时候我喜欢听轻音乐，因为它能帮助我集中注意力。我也会弹吉他，有时候跟朋友一起唱歌。最近我开始听一些中文歌，觉得对学中文很有帮助。
+<!-- id: vce-chinese-sl34-gc26 -->
+
+Explanation: Useful structures: 什么…都…; 帮助我集中注意力; 对…很有帮助. Linking a hobby to learning Chinese is a natural bridge.
+
+**A84.** 我平时会帮家里做一些家务。每天晚饭以后我负责洗碗，周末我要打扫自己的房间，还要帮爸爸修剪草坪。刚开始我觉得很麻烦，但是现在我明白，家务是每个家庭成员的责任。
+<!-- id: vce-chinese-sl34-gc27 -->
+
+Explanation: Useful structures: 负责…; 刚开始…但是现在…; …的责任. Show a change in attitude to add depth.
+
+**A85.** 我家养了一只狗，叫豆豆，已经五岁了。它是一只金毛犬，非常聪明，也很听话。每天早上我带它去公园散步。我觉得养宠物让我更有责任心，而且回家的时候看见它，心情马上就好了。
+<!-- id: vce-chinese-sl34-gc28 -->
+
+Explanation: Useful structures: 养了一只…; 已经…岁了; 让我更有责任心. If you have no pet, say which pet you would like and why.
+
+**A86.** 我最喜欢吃妈妈做的红烧肉，又香又甜，每次我都能吃两碗饭。我也很喜欢日本菜，特别是寿司。周末有时候我自己学着做菜，上个星期我第一次做了蛋炒饭，家人都说好吃。
+<!-- id: vce-chinese-sl34-gc29 -->
+
+Explanation: Useful structures: 又…又…; 特别是; 第一次做了…. Mention something you can cook to invite follow-up questions.
+
+**A87.** 我会做几个简单的菜，比如西红柿炒鸡蛋、意大利面和沙拉。我是跟奶奶学的，她做菜特别好吃。我觉得会做饭很重要，因为以后上大学搬出去住，就得自己照顾自己了。
+<!-- id: vce-chinese-sl34-gc30 -->
+
+Explanation: Useful structures: 我是跟…学的; 就得…; 照顾自己. Link the skill to your future plans.
+
+**A88.** 我小时候很调皮，也很好奇，什么东西都想打开看看。有一次我把家里的闹钟拆了，结果装不回去，被妈妈说了一顿。现在想起来觉得很好笑。也许正是因为这样，我现在对工程很感兴趣。
+<!-- id: vce-chinese-sl34-gc31 -->
+
+Explanation: Useful structures: 有一次…结果…; 被…说了一顿; 也许正是因为这样. A short anecdote shows past-tense control.
+
+**A89.** 我最难忘的旅行是去年寒假跟家人去新西兰。我们开车环游南岛，看到了雪山、冰川和湖泊，风景美极了。最刺激的是我第一次尝试了蹦极，虽然很害怕，但是跳下去以后觉得特别兴奋。
+<!-- id: vce-chinese-sl34-gc32 -->
+
+Explanation: Useful structures: 最难忘的…是…; …美极了; 虽然…但是…. Describe feelings as well as places.
+
+**A90.** 我现在还是比较喜欢跟家人一起旅行，因为大家可以互相照顾，遇到问题也可以一起商量。不过，等我上了大学，我很想试试一个人去旅行，这样可以锻炼我的独立能力，也能认识更多新朋友。
+<!-- id: vce-chinese-sl34-gc33 -->
+
+Explanation: Useful structures: 还是比较喜欢…; 互相照顾; 等我…以后. Comparing now and the future gives a balanced answer.
+
+**A91.** 我过生日的时候，家人会给我做一个大蛋糕，晚上我们一起去饭馆吃饭。今年十七岁生日，我请了几个好朋友来家里开派对，我们一起烤肉、看电影、玩游戏，玩到很晚。那天我特别开心。
+<!-- id: vce-chinese-sl34-gc34 -->
+
+Explanation: Useful structures: 一般; 请…来家里; 玩到很晚. Use one specific birthday as an example.
+
+**A92.** 我觉得我是一个比较认真、有耐心的人。做事情的时候，我喜欢先做计划再开始。朋友们说我很会听别人说话，所以他们有烦恼的时候常常来找我。不过我有时候太追求完美，给自己很大的压力。
+<!-- id: vce-chinese-sl34-gc36 -->
+
+Explanation: Useful structures: 比较…的人; 先…再…; 太追求完美. Naming a weakness makes the answer honest and gives a follow-up.
+
+**A93.** 我爸爸对我的影响最大。他是一名医生，工作非常辛苦，可是从来不抱怨。他常常告诉我，做任何事情都要坚持。受他的影响，我现在学习遇到困难的时候，也不会轻易放弃。
+<!-- id: vce-chinese-sl34-gc37 -->
+
+Explanation: Useful structures: 对我的影响最大; 从来不…; 受他的影响. Give a concrete example of the influence.
+
+**A94.** 我跟爷爷奶奶的关系很好。他们住得离我们家不远，我每个星期天都去看他们。奶奶常常给我讲她小时候的故事，爷爷教我下象棋。我觉得从他们身上学到了很多书本上学不到的东西。
+<!-- id: vce-chinese-sl34-gc38 -->
+
+Explanation: Useful structures: 住得离…不远; 给我讲…; 从…身上学到了. Shows respect for elders, a common VCE theme.
+
+**A95.** 我很喜欢看电影，特别是科幻片。最近我看了一部关于太空探索的电影，讲的是一群科学家去另一个星球寻找新家园的故事。电影的画面非常壮观，故事也很感人，看完以后我想了很久。
+<!-- id: vce-chinese-sl34-gc39 -->
+
+Explanation: Useful structures: 特别是…; 讲的是…的故事; 看完以后. Summarise the plot in one sentence and give your reaction.
+
+**A96.** 社交媒体有好处也有坏处。好处是我们可以随时跟朋友联系，也能很快了解新闻。坏处是有的人花太多时间在网上，影响学习和睡眠；另外，网上的信息不一定都是真的。所以我觉得关键是要学会控制自己。
+<!-- id: vce-chinese-sl34-gc41 -->
+
+Explanation: Useful structures: 有好处也有坏处; 好处是…坏处是…; 关键是…. A clear two-sided structure suits opinion questions.
+
+**A97.** 我理想的周末是不用做作业，也不用打工。星期六我想跟朋友开车去海边，在沙滩上晒太阳、冲浪，晚上吃海鲜。星期天就在家里看书、听音乐，好好休息。可惜现在是十二年级，这样的周末很少。
+<!-- id: vce-chinese-sl34-gc43 -->
+
+Explanation: Useful structures: 理想的…是…; 不用…也不用…; 可惜. Use 想 and 就 to describe a hypothetical plan.
+
+**A98.** 我比较喜欢住在城市，因为城市交通方便，购物、看病都很容易，也有更多工作机会。不过农村空气好、安静，压力也小。所以我希望年轻的时候住在城市，老了以后搬到农村去。
+<!-- id: vce-chinese-sl34-gc44 -->
+
+Explanation: Useful structures: 比较喜欢…; 不过…; …的时候…, …以后…. Balance both sides before stating your preference.
+
+**A99.** 我的房间不大，但是很舒服。进门左边是我的书桌和电脑，右边是床，床旁边有一个大窗户，早上阳光可以照进来。墙上贴着我喜欢的乐队的海报。我每个周末都会整理房间，因为乱的话我没法安心学习。
+<!-- id: vce-chinese-sl34-gc45 -->
+
+Explanation: Useful structures: 进门左边是…; 墙上贴着…; …的话. Location words (左边, 旁边) show precise language.
+
+**A100.** 我家做饭做得最好的是我爸爸。他特别喜欢研究新菜，周末常常做中国菜和泰国菜。他做的麻婆豆腐又麻又辣，是我最爱吃的。我有时候在厨房帮他切菜，顺便学几招。
+<!-- id: vce-chinese-sl34-gc46 -->
+
+Explanation: Useful structures: …做得最好的是…; 又…又…; 顺便. 得 complements (做得最好) are worth showing.
+
+**A101.** 我觉得朋友之间最重要的是信任。真正的朋友不会在背后说你的坏话，遇到困难的时候也会帮你。另外，朋友之间也需要互相尊重，即使意见不同，也应该好好沟通，而不是吵架。
+<!-- id: vce-chinese-sl34-gc47 -->
+
+Explanation: Useful structures: 最重要的是…; 即使…也…; 而不是…. Give two qualities with a reason for each.
+
+**A102.** 有一次我跟好朋友因为一个小组作业吵架了。她觉得我做得太少，我觉得她太着急。我们一个星期没说话。后来我主动给她发了信息，我们见面好好谈了谈，发现都有不对的地方。现在我们的关系比以前更好了。
+<!-- id: vce-chinese-sl34-gc48 -->
+
+Explanation: Useful structures: 因为…吵架了; 主动; 比以前更好了. Narrate in order: cause, problem, resolution.
+
+**A103.** 我喜欢看书，尤其是小说。我最喜欢的一本书讲的是一个女孩在战争中照顾弟弟的故事。书里的主人公非常勇敢，让我很感动。看完以后，我更珍惜现在和平、安全的生活。
+<!-- id: vce-chinese-sl34-gc49 -->
+
+Explanation: Useful structures: 尤其是; 讲的是…的故事; 让我很感动; 更珍惜…. Explain what the book taught you.
+
+**A104.** 我家附近有一个大购物中心，里面有电影院、溜冰场和很多餐厅，周末很热闹。走路十分钟还有一个湖，湖边可以骑自行车、野餐。夏天的晚上，我常常跟家人去湖边散步。
+<!-- id: vce-chinese-sl34-gc50 -->
+
+Explanation: Useful structures: …附近有…; 走路十分钟; 湖边可以…. Recommend somewhere to a visitor as a follow-up.
+
+**A105.** 我会先带他去市中心的小巷看看墙上的涂鸦，然后去维多利亚女王市场吃东西。第二天我们可以开车去大洋路看十二门徒岩。晚上再去看一场澳式足球比赛，感受一下墨尔本人对体育的热情。
+<!-- id: vce-chinese-sl34-gc51 -->
+
+Explanation: Useful structures: 先…然后…再…; 第二天; 感受一下. A clear itinerary shows sequencing.
+
+**A106.** 我平时坐电车去学校，大概要二十五分钟。在电车上我常常听播客或者复习单词。如果天气好，我有时候骑自行车，既能锻炼身体，又很环保。下雨的时候，妈妈会开车送我。
+<!-- id: vce-chinese-sl34-gc52 -->
+
+Explanation: Useful structures: 坐…去…; 既…又…; 如果…有时候…. Mention more than one way and when you use each.
+
+**A107.** 我最喜欢秋天。墨尔本的秋天不冷不热，树叶变成黄色和红色，非常漂亮。秋天也是很多水果成熟的季节。夏天虽然可以去海边，但是有时候太热了，四十多度，我受不了。
+<!-- id: vce-chinese-sl34-gc53 -->
+
+Explanation: Useful structures: 不冷不热; 变成…; 受不了. Note that Australian seasons are the reverse of China's, a good follow-up.
+
+**A108.** 我觉得我的生活基本上是健康的。我每天吃早饭，多吃蔬菜水果，每个星期运动三四次。不过，因为今年学习压力大，我常常睡得很晚，有时候只睡六个小时。我打算以后早一点儿睡觉。
+<!-- id: vce-chinese-sl34-gc54 -->
+
+Explanation: Useful structures: 基本上; 不过…; 打算…. Admit one unhealthy habit and how you will change it.
+
+**A109.** 我挺喜欢网上购物的，因为方便，价格也常常比较便宜。我一般在网上买书和电子产品。但是买衣服我还是喜欢去商店，因为可以先试穿。另外，网上购物的包装太多，对环境不太好。
+<!-- id: vce-chinese-sl34-gc56 -->
+
+Explanation: Useful structures: 挺…的; 一般; 还是喜欢…; 对…不太好. Distinguish between what you buy online and in shops.
+
+**A110.** 我最近在学开车。上个月我拿到了学习驾照，现在每个周末爸爸陪我练习。刚开始我很紧张，换车道的时候手都在发抖，现在好多了。我希望明年能顺利通过路考。
+<!-- id: vce-chinese-sl34-gc57 -->
+
+Explanation: Useful structures: 拿到了…; 刚开始…现在好多了; 顺利通过. Describe progress over time.
+
+**A111.** 我最大的优点是做事认真负责，老师交给我的任务我一定按时完成。我最大的缺点是不太会拒绝别人，有时候答应了太多事情，结果自己很累。现在我在学着说“不”。
+<!-- id: vce-chinese-sl34-gc58 -->
+
+Explanation: Useful structures: 最大的优点是…; 不太会…; 学着…. Show you are working on the weakness.
+
+**A112.** 我的家人都很支持我学中文。虽然他们不会说中文，但是妈妈常常问我今天学了什么，还让我教她几句。去年爸爸专门带我去唐人街过春节，让我有机会练习说中文。
+<!-- id: vce-chinese-sl34-gc59 -->
+
+Explanation: Useful structures: 虽然…但是…; 让我教她; 专门. Even if your family is not Chinese-speaking, describe their encouragement.
+
+**A113.** 我参加过社区的志愿者活动。每个月有一个星期六，我去养老院陪老人聊天、下棋。有一位老爷爷以前是飞行员，他给我讲了很多有趣的故事。这个活动让我学会了关心别人，也让我觉得很充实。
+<!-- id: vce-chinese-sl34-gc60 -->
+
+Explanation: Useful structures: 参加过…; 陪…; 让我学会了…. A personal detail (the pilot) makes it vivid.
+
+**A114.** 这要看情况。考试前我比较喜欢一个人待着，安静地复习。可是放假的时候，我喜欢跟很多朋友在一起，去参加派对或者看演唱会。我觉得两种都需要，平衡最重要。
+<!-- id: vce-chinese-sl34-gc61 -->
+
+Explanation: Useful structures: 这要看情况; …的时候…; 平衡最重要. 'It depends' answers need examples for each case.
+
+**A115.** 我小时候的梦想是当宇航员，因为我觉得在太空里飘来飘去很酷。现在我的梦想变了，我想当一名环境工程师，因为我越来越关心气候变化的问题，想为保护地球做点儿事情。
+<!-- id: vce-chinese-sl34-gc62 -->
+
+Explanation: Useful structures: 小时候的梦想是…; 越来越…; 为…做点儿事情. Contrast past and present clearly.
+
+**A116.** 我最喜欢的是夏天的跨年夜。墨尔本每年跨年夜都会在河边放烟花，很多人带着野餐垫早早地去占位置。我们一家人每年都去，一边吃东西一边等烟花，十二点的时候大家一起倒计时，气氛特别热闹。
+<!-- id: vce-chinese-sl34-gc63 -->
+
+Explanation: Useful structures: 一边…一边…; 早早地; 气氛特别热闹. Describe atmosphere, not just events.
+
+**A117.** 我会说英语和中文，还会一点儿法语。英语是我的母语。中文我学了六年了，日常对话没问题，但是写汉字还有点儿难。法语是我初中的时候学的，现在差不多忘了。我希望以后能把中文学得更好。
+<!-- id: vce-chinese-sl34-gc64 -->
+
+Explanation: Useful structures: 会一点儿…; 没问题; 差不多忘了; 把…学得更好. Be honest about your level in each language.
+
+**A118.** 我跟妹妹长得很像，大家都说我们是双胞胎，其实她比我小三岁。不过我们的性格很不一样：我比较安静，喜欢看书；她非常活泼，喜欢跳舞和唱歌。虽然我们常常抢遥控器，但是感情很好。
+<!-- id: vce-chinese-sl34-gc65 -->
+
+Explanation: Useful structures: 长得很像; 其实; 比我小三岁; 虽然…但是…. If you are an only child, compare yourself with a cousin or friend.
+
+**A119.** 上个学期我得了一次重感冒，发烧到三十九度，在家休息了一个星期。那段时间我错过了两次测验，后来花了很多时间补课。从那以后，我更注意身体了，天气冷的时候一定多穿衣服。
+<!-- id: vce-chinese-sl34-gc66 -->
+
+Explanation: Useful structures: 得了…; 发烧到…度; 错过了; 从那以后. Shows past narration and a lesson learned.
+
+**A120.** 我是一个很喜欢做计划的人。每个星期天晚上，我会把下个星期的学习和活动写在日历上。这样我就不会忘记交作业。不过旅行的时候，我也喜欢随便一点儿，有时候不安排行程，反而会有意外的惊喜。
+<!-- id: vce-chinese-sl34-gc67 -->
+
+Explanation: Useful structures: 把…写在…上; 这样…就不会…; 反而. Contrast school life with holidays.
+
+**A121.** 我最想见的是一位研究气候变化的科学家。她在很多国家演讲，用简单的语言告诉大家地球面临的问题。如果能见到她，我想问她：作为一个普通的高中生，我们可以做些什么？
+<!-- id: vce-chinese-sl34-gc68 -->
+
+Explanation: Useful structures: 最想见的是…; 如果能…我想问…; 作为…. You can choose any real or general figure; explain your question for them.
+
+**A122.** 我觉得零花钱应该一部分用来买需要的东西，一部分存起来。我每个月有一百块零花钱，我会先存三十块，剩下的用来买书、跟朋友看电影。这样既能享受生活，又能慢慢学会理财。
+<!-- id: vce-chinese-sl34-gc69 -->
+
+Explanation: Useful structures: 一部分…一部分…; 剩下的; 既…又…; 理财. Numbers make the answer concrete.
+
+**A123.** 说实话，我挺喜欢下雨天的。下雨的时候我喜欢待在家里，泡一杯热巧克力，坐在窗边看书，听雨声。不过如果下雨天要出门上学，鞋子湿了就很难受，所以那种时候我就不太喜欢了。
+<!-- id: vce-chinese-sl34-gc70 -->
+
+Explanation: Useful structures: 说实话; 挺…的; 如果…就…; 那种时候. A light topic still deserves a reason and a contrast.
+
+**A124.** 我在墨尔本出生长大。墨尔本最特别的地方是文化非常多元，在这里你可以吃到世界各国的菜，听到很多种语言。墨尔本人也特别爱喝咖啡，几乎每条街上都有咖啡馆。我为我的城市感到骄傲。
+<!-- id: vce-chinese-sl34-gc71 -->
+
+Explanation: Useful structures: 出生长大; 最特别的地方是…; 几乎; 为…感到骄傲. If you grew up elsewhere, compare it with Melbourne.
+
+**A125.** 上个周末我们一家人去了亚拉河谷。我们先去了一个农场摘草莓，然后在酒庄的餐厅吃午饭（我只喝果汁）。下午我们去了一个巧克力工厂，买了很多巧克力。那天天气很好，大家都玩得很开心。
+<!-- id: vce-chinese-sl34-gc72 -->
+
+Explanation: Useful structures: 先…然后…; 下午; 玩得很开心. Use time words to order events.
+
+**A126.** 我觉得适度地玩电子游戏有一些好处，比如可以放松，有的游戏还能锻炼反应能力和团队合作。但是如果玩得太多，就会影响学习、睡眠，甚至让人上瘾。所以家长和学生都应该注意控制时间。
+<!-- id: vce-chinese-sl34-gc73 -->
+
+Explanation: Useful structures: 适度地; 比如…; 如果…就会…; 甚至. Use 适度 to take a balanced position.
+
+**A127.** 我最喜欢一个介绍中国美食的视频博主。她每个星期上传一个视频，教大家做家常菜，还会讲菜的历史。看她的视频不但能学做饭，还能练习听力。我跟着她学会了做小笼包。
+<!-- id: vce-chinese-sl34-gc74 -->
+
+Explanation: Useful structures: 视频博主; 每个星期上传…; 不但…还…; 跟着她学会了. Linking media to learning Chinese is useful.
+
+**A128.** 我们家有几个规矩。第一，吃饭的时候不能看手机，大家要一起聊天。第二，晚上十一点以前要回家，如果晚了一定要先打电话。刚开始我觉得太严格了，现在我觉得这些规矩让我们家的人更亲近。
+<!-- id: vce-chinese-sl34-gc75 -->
+
+Explanation: Useful structures: 第一…第二…; 不能…; 一定要先…; 刚开始…现在…. Numbered rules keep it organised.
+
+**A129.** 我觉得两方面都有。一方面，网络让我们跟住在国外的亲戚联系更方便了。比如，我常常跟在北京的外婆视频聊天，她可以看到我长高了。另一方面，有时候我们一家人坐在一起吃饭，每个人却都在看手机，谁也不说话。所以我觉得，网络本身没有好坏，关键在于我们怎么用。我们家现在有一个规定：吃饭的时候不看手机。
 <!-- id: vce-chinese-sl34-gc-c1 -->
 
 Explanation: Useful structures: 一方面…另一方面…; 比如; 却; 关键在于. Tip: an opinion question rewards a balanced view, an example from your own life and a conclusion. Possible follow-up: 你们家的规定有用吗？
 
 #### Conversation: school, learning Chinese and the future
 
-**A42.** 我今年学英语、数学、化学、心理学和中文。我最喜欢的科目是心理学，因为它让我了解人的想法和行为，而且老师上课很有意思。不过化学对我来说比较难，我需要多花时间复习。
+**A130.** 我今年学英语、数学、化学、心理学和中文。我最喜欢的科目是心理学，因为它让我了解人的想法和行为，而且老师上课很有意思。不过化学对我来说比较难，我需要多花时间复习。
 <!-- id: vce-chinese-sl34-gc11 -->
 
 Explanation: Useful structures: 我最喜欢的科目是…; 因为…而且…; 对我来说比较难. Naming a subject you find hard gives the assessors something to follow up.
 
-**A43.** 我学中文有几个原因。第一，我小时候去过中国，对中国文化很感兴趣。第二，我觉得中文很有用，将来可能对我的工作有帮助。第三，我有很多会说中文的朋友，我希望能跟他们用中文聊天。
+**A131.** 我学中文有几个原因。第一，我小时候去过中国，对中国文化很感兴趣。第二，我觉得中文很有用，将来可能对我的工作有帮助。第三，我有很多会说中文的朋友，我希望能跟他们用中文聊天。
 <!-- id: vce-chinese-sl34-gc12 -->
 
 Explanation: Useful structures: 有几个原因; 第一/第二/第三; 对…感兴趣; 对…有帮助. Numbered reasons make a clear, well-organised answer.
 
-**A44.** 我觉得汉字最难，因为很多字看起来差不多，很容易写错。为了解决这个问题，我每天都会用手机应用程序练习写字，还会把容易写错的字写在小卡片上，有空的时候就复习。
+**A132.** 我觉得汉字最难，因为很多字看起来差不多，很容易写错。为了解决这个问题，我每天都会用手机应用程序练习写字，还会把容易写错的字写在小卡片上，有空的时候就复习。
 <!-- id: vce-chinese-sl34-gc13 -->
 
 Explanation: Useful structures: 我觉得…最难; 看起来差不多; 为了…; 有空的时候就… Always pair a difficulty with what you do about it.
 
-**A45.** 我的学校在墨尔本东区，是一所男女同校的公立学校，有一千多个学生。我们学校的设备很好，有很大的图书馆和体育馆。我最喜欢学校的音乐活动，每年都有很精彩的音乐会。
+**A133.** 我的学校在墨尔本东区，是一所男女同校的公立学校，有一千多个学生。我们学校的设备很好，有很大的图书馆和体育馆。我最喜欢学校的音乐活动，每年都有很精彩的音乐会。
 <!-- id: vce-chinese-sl34-gc14 -->
 
 Explanation: Useful vocabulary: 男女同校, 公立/私立学校, 设备, 图书馆, 体育馆, 音乐会. Measure word: 一所学校.
 
-**A46.** 十二年级的压力确实很大，因为作业多，考试也多。为了减轻压力，我每天都会做一些运动，比如跑步或者游泳。我也会安排好时间，早点儿睡觉。遇到困难的时候，我会跟家人或者老师聊一聊。
+**A134.** 十二年级的压力确实很大，因为作业多，考试也多。为了减轻压力，我每天都会做一些运动，比如跑步或者游泳。我也会安排好时间，早点儿睡觉。遇到困难的时候，我会跟家人或者老师聊一聊。
 <!-- id: vce-chinese-sl34-gc15 -->
 
 Explanation: Useful structures: 确实; 为了减轻压力; 安排好时间; 遇到困难的时候. A range of strategies shows varied vocabulary.
 
-**A47.** 我参加了学校的辩论队和篮球队。辩论让我变得更自信，说话也更有条理。打篮球让我学会了团队合作。虽然课外活动占用了一些时间，但是我觉得很值得。
+**A135.** 我参加了学校的辩论队和篮球队。辩论让我变得更自信，说话也更有条理。打篮球让我学会了团队合作。虽然课外活动占用了一些时间，但是我觉得很值得。
 <!-- id: vce-chinese-sl34-gc16 -->
 
 Explanation: Useful structures: 参加了…; 让我变得更…; 虽然…但是…; 很值得. Say what each activity taught you.
 
-**A48.** 我毕业以后打算先休息一年，去打工和旅行，然后上大学学商业。我希望能在大学继续学中文，因为将来我想在跟中国有关系的公司工作。
+**A136.** 我毕业以后打算先休息一年，去打工和旅行，然后上大学学商业。我希望能在大学继续学中文，因为将来我想在跟中国有关系的公司工作。
 <!-- id: vce-chinese-sl34-gc17 -->
 
 Explanation: Useful structures: 打算; 先…然后…; 继续; 跟…有关系. Connecting your plans back to Chinese keeps the conversation flowing.
 
-**A49.** 我将来想当老师，因为我很喜欢跟小孩子在一起，而且我觉得教育非常重要。我的妈妈也是老师，她常常告诉我，看到学生进步是最快乐的事情。
+**A137.** 我将来想当老师，因为我很喜欢跟小孩子在一起，而且我觉得教育非常重要。我的妈妈也是老师，她常常告诉我，看到学生进步是最快乐的事情。
 <!-- id: vce-chinese-sl34-gc18 -->
 
 Explanation: Useful structures: 想当…; 跟…在一起; 我觉得…非常重要; 最快乐的事情. Give a personal reason, such as a family member's influence.
 
-**A50.** 我觉得学中文对我的将来有很大的帮助。现在中国和澳大利亚的关系很密切，很多公司需要会说中文的员工。另外，会说中文也能让我去中国旅行或者工作的时候更方便，更容易了解当地的文化。
+**A138.** 我觉得学中文对我的将来有很大的帮助。现在中国和澳大利亚的关系很密切，很多公司需要会说中文的员工。另外，会说中文也能让我去中国旅行或者工作的时候更方便，更容易了解当地的文化。
 <!-- id: vce-chinese-sl34-gc19 -->
 
 Explanation: Useful structures: 对…有很大的帮助; 关系很密切; 另外; 更容易… Two developed reasons are better than a long list.
 
-**A51.** 如果有机会去中国，我最想去西安看兵马俑，因为我对中国历史很感兴趣。我也想尝一尝各地的小吃，比如四川的火锅。最重要的是，我想多跟当地人用中文聊天，提高我的口语。
+**A139.** 如果有机会去中国，我最想去西安看兵马俑，因为我对中国历史很感兴趣。我也想尝一尝各地的小吃，比如四川的火锅。最重要的是，我想多跟当地人用中文聊天，提高我的口语。
 <!-- id: vce-chinese-sl34-gc20 -->
 
 Explanation: Useful structures: 如果…，我最想…; 尝一尝; 比如; 最重要的是. Hypotheticals (如果) show you can handle more complex grammar.
 
-**A52.** 如果我可以改变一件事，我会让学校早上晚一点儿开始上课。听说青少年需要更多睡眠，可是我们每天八点半就要上课，很多同学第一节课都很累，没办法集中精神。如果九点半上课，大家会更有精神，学习效果也会更好。当然，这样放学也会晚一点儿，可是我觉得这是值得的。
+**A140.** 我觉得应该。很多学生压力很大，可是不好意思跟别人说。如果学校有更多的辅导员，或者每个星期上一节关于心理健康的课，学生就会知道怎么照顾自己，有问题的时候也知道去找谁。
+<!-- id: vce-chinese-sl34-gc78 -->
+
+Explanation: Useful structures: 不好意思; 如果…就…; 知道去找谁. Suggest concrete measures. Possible follow-up: 你们学校有辅导员吗？
+
+**A141.** 我觉得有帮助，特别是申请奖学金或者一些需要面试的专业。课外活动能表现出一个人的领导能力和团队精神。不过我参加活动主要是因为喜欢，不只是为了申请大学。
+<!-- id: vce-chinese-sl34-gc79 -->
+
+Explanation: Useful structures: 特别是; 表现出…; 不只是为了…. Show your motivation is genuine. Possible follow-up: 你想申请奖学金吗？
+
+**A142.** 我最喜欢的老师是我的中文老师李老师。她上课很有耐心，常常用游戏和歌曲帮助我们记生词。我遇到困难的时候，她总是愿意在午饭时间给我辅导。因为她，我对中文越来越感兴趣。
+<!-- id: vce-chinese-sl34-gc80 -->
+
+Explanation: Useful structures: 很有耐心; 遇到困难的时候; 越来越…. End with how the teacher affected you. Possible follow-up: 你觉得好老师应该有什么特点？
+
+**A143.** 说实话，我不太喜欢我们的校服，因为夏天穿西装外套太热了。不过我也承认校服有好处，比如早上不用想穿什么，而且大家看起来都一样，不会比较衣服。
+<!-- id: vce-chinese-sl34-gc81 -->
+
+Explanation: Useful structures: 说实话; 不过我也承认…; 比如…而且…. Giving both sides shows maturity. Possible follow-up: 如果你可以设计校服，你会怎么改？
+
+**A144.** 我同意学校禁止上课用手机。第一，手机很容易让学生分心，上课不专心。第二，有的学生会在网上欺负别人。不过，我觉得老师应该允许我们用手机查词典，这对学语言很有帮助。
+<!-- id: vce-chinese-sl34-gc82 -->
+
+Explanation: Useful structures: 我同意…; 第一…第二…; 允许. State your view, give two reasons, then a sensible exception. Possible follow-up: 你自己每天用多长时间手机？
+
+**A145.** 刚开始学的时候，声调对我来说特别难，我常常把“买”和“卖”说错。后来我每天跟着录音读课文，还用手机录下自己的声音，跟老师的发音比较。现在我的声调准确多了。
+<!-- id: vce-chinese-sl34-gc84 -->
+
+Explanation: Useful structures: 对我来说; 把…说错; 跟…比较. A specific minimal pair (买/卖) makes it vivid. Possible follow-up: 你说错过什么好笑的话吗？
+
+**A146.** 去年最难忘的是学校组织我们去中部沙漠露营。我们一共走了五天，晚上睡在帐篷里，看到了满天的星星。虽然很累，可是我跟同学的关系变得更好了。
+<!-- id: vce-chinese-sl34-gc85 -->
+
+Explanation: Useful structures: 最难忘的是…; 一共…; 变得更好了. Use 了 and past time words for a past event. Possible follow-up: 旅行中遇到过什么困难吗？
+
+**A147.** 考试前两个星期，我会先做一个复习计划，把每一门课的内容分成小部分。我喜欢做以前的考试题，然后检查哪里做错了。复习中文的时候，我会跟同学互相练习口语。
+<!-- id: vce-chinese-sl34-gc86 -->
+
+Explanation: Useful structures: 先…然后…; 把…分成…; 互相. Describe a method in order. Possible follow-up: 你喜欢一个人复习还是跟同学一起？
+
+**A148.** 我觉得作业有点儿多，每天晚上至少要做两三个小时。有时候作业太多，我只能很晚才睡觉。不过作业也能帮助我复习上课学的内容，所以我觉得老师可以少留一点，但是不应该完全不留。
+<!-- id: vce-chinese-sl34-gc87 -->
+
+Explanation: Useful structures: 至少; 只能…才…; 不应该完全不…. A balanced view sounds thoughtful. Possible follow-up: 你一般什么时候做作业？
+
+**A149.** 我们学校的食堂不太大，可是东西又便宜又好吃。我最喜欢那里的鸡肉卷和水果沙拉。最近学校开始卖更健康的食物，减少了薯条和汽水，我觉得这个变化很好。
+<!-- id: vce-chinese-sl34-gc88 -->
+
+Explanation: Useful structures: 又…又…; 最近…开始…; 减少了. Mention a recent change to show you notice things. Possible follow-up: 你一般带午饭还是在食堂买？
+
+**A150.** 我觉得可以给学生一点儿选择，比如十二年级的学生可以选择早上第一节课在家自习。这样学生能多睡一会儿，学习效率更高。但是如果完全让学生自己决定，有的人可能会偷懒。
+<!-- id: vce-chinese-sl34-gc89 -->
+
+Explanation: Useful structures: 比如; 这样…; 但是如果…可能会…. Propose a limited version and name a risk. Possible follow-up: 你会怎么用这个时间？
+
+**A151.** 在学校我交到了几个很好的朋友。我们来自不同的国家，有越南、印度和希腊，所以我们常常互相介绍自己的文化和食物。跟他们在一起，我觉得自己的眼界开阔了很多。
+<!-- id: vce-chinese-sl34-gc90 -->
+
+Explanation: Useful structures: 来自…; 互相介绍; 眼界开阔了. Link friendship to learning about cultures. Possible follow-up: 你最喜欢哪个朋友家的菜？
+
+**A152.** 我去年参加了学校去北京的交流活动，在一个中国家庭住了两个星期。白天我跟中国学生一起上课，晚上跟寄宿家庭一起吃饭、聊天。这次经历让我的口语进步了很多。
+<!-- id: vce-chinese-sl34-gc91 -->
+
+Explanation: Useful structures: 参加了…活动; 白天…晚上…; 让我的口语进步了. If you haven't been, say where you'd like to go and why. Possible follow-up: 中国学校跟澳大利亚学校有什么不同？
+
+**A153.** 间隔年的好处是可以休息一下，打工存钱，或者去旅行了解世界，也能想清楚自己到底想学什么。坏处是有的人休息以后不想再学习了，而且比同学晚一年毕业。
+<!-- id: vce-chinese-sl34-gc93 -->
+
+Explanation: Useful structures: 好处是…坏处是…; 想清楚; 到底. Balanced pros and cons. Possible follow-up: 你自己会休息一年吗？
+
+**A154.** 我爸爸是会计，妈妈是小学老师。我不太想当会计，因为我觉得整天看数字有点儿无聊。不过我很佩服妈妈，她每天都很有耐心地教小孩子，所以我也考虑以后当老师。
+<!-- id: vce-chinese-sl34-gc94 -->
+
+Explanation: Useful structures: 整天; 佩服; 考虑. Compare yourself with each parent. Possible follow-up: 你妈妈教几年级？
+
+**A155.** 我想上莫纳什大学，因为它的药剂学专业很有名，而且离我家不远，我可以住在家里，省一些钱。我去过那里的开放日，觉得校园很大，设施也很好。
+<!-- id: vce-chinese-sl34-gc95 -->
+
+Explanation: Useful structures: 很有名; 离我家不远; 省钱. A concrete detail like an open day sounds genuine. Possible follow-up: 你需要多少分才能进这个专业？
+
+**A156.** 我不这么认为。上大学当然很好，可是也有很多人去学一门手艺，比如当电工或者厨师，也能有很好的发展。我觉得最重要的是找到自己喜欢、适合自己的路。
+<!-- id: vce-chinese-sl34-gc96 -->
+
+Explanation: Useful structures: 我不这么认为; 当然…可是…; 最重要的是…. Disagreeing politely is fine in the exam. Possible follow-up: 你认识做这种工作的人吗？
+
+**A157.** 我打算继续学，可能会把中文当作第二专业。我觉得如果现在放弃，以前学的就会慢慢忘了，很可惜。另外，大学有去中国留学一学期的机会，我很想参加。
+<!-- id: vce-chinese-sl34-gc97 -->
+
+Explanation: Useful structures: 把…当作…; 如果…就…; 很可惜. Show long-term commitment. Possible follow-up: 你想去中国哪个城市留学？
+
+**A158.** 我很想去国外工作几年，特别是去新加坡或者香港，因为那里有很多国际公司，也可以用中文。在国外工作可以了解不同的文化，还能锻炼自己独立生活的能力。不过最后我还是想回澳大利亚，因为家人都在这里。
+<!-- id: vce-chinese-sl34-gc98 -->
+
+Explanation: Useful structures: 特别是; 锻炼…能力; 最后还是…. End with a personal touch. Possible follow-up: 你会想家吗？
+
+**A159.** 我觉得好工作不一定是工资最高的工作。对我来说，好工作应该有意思，能让我不断学习新的东西，而且同事之间关系好。当然，工资也要够生活。
+<!-- id: vce-chinese-sl34-gc99 -->
+
+Explanation: Useful structures: 不一定是…; 对我来说; 不断. Rank your criteria. Possible follow-up: 你愿意为了高工资做没意思的工作吗？
+
+**A160.** 我爸爸妈妈很支持我，他们说只要我努力，做什么工作都可以。不过妈妈希望我上大学，因为她自己当年没有机会。我们有时候意见不一样，但是一般都能好好商量。
+<!-- id: vce-chinese-sl34-gc101 -->
+
+Explanation: Useful structures: 只要…都…; 当年; 好好商量. Showing a small disagreement makes the answer real. Possible follow-up: 你们最近商量了什么？
+
+**A161.** 成绩当然重要，因为它决定我们能上什么大学。可是我觉得交朋友、培养兴趣和学会照顾自己也很重要。这些能力在以后的生活中可能比分数更有用。
+<!-- id: vce-chinese-sl34-gc102 -->
+
+Explanation: Useful structures: …当然重要，可是…; 培养兴趣; 比分数更有用. Concede then argue. Possible follow-up: 你培养了什么兴趣？
+
+**A162.** 我习惯每天放学回家先休息半个小时，然后在书桌前学习。学习的时候我会把手机放在另一个房间，这样就不会分心。每学习五十分钟，我就休息十分钟，喝点水、走一走。
+<!-- id: vce-chinese-sl34-gc103 -->
+
+Explanation: Useful structures: 习惯…; 这样就不会…; 每…就…. Concrete habits beat general claims. Possible follow-up: 你晚上几点睡觉？
+
+**A163.** 我更喜欢在教室上课。在教室里，我可以直接问老师问题，也可以跟同学讨论。网上上课虽然方便，不用坐车，但是我很容易分心，而且看屏幕时间长了眼睛会累。
+<!-- id: vce-chinese-sl34-gc104 -->
+
+Explanation: Useful structures: 更喜欢…; 直接; 虽然…但是…. Compare both options. Possible follow-up: 你们疫情的时候网上上课吗？
+
+**A164.** 我认为应该。很多年轻人毕业以后不知道怎么交税、怎么存钱，甚至会借很多钱。如果学校教一些基本的理财知识，我们以后的生活会更容易。
+<!-- id: vce-chinese-sl34-gc106 -->
+
+Explanation: Useful structures: 我认为应该; 甚至; 如果…会…. Use an example problem to support your view. Possible follow-up: 你自己会存钱吗？
+
+**A165.** 我今年是学校的学生会代表，负责组织学校的活动，比如运动会和文化节。这个工作很忙，不过我学会了怎么安排时间，也学会了听取别人的意见。
+<!-- id: vce-chinese-sl34-gc107 -->
+
+Explanation: Useful structures: 负责…; 组织; 学会了…. Name a specific responsibility. Possible follow-up: 你们今年的文化节有什么活动？
+
+**A166.** 是的，每年春节的时候，学中文的学生会表演舞龙舞狮，还会在食堂卖饺子和春卷。去年我参加了书法比赛，写了一个大大的“福”字，还得了第二名。
+<!-- id: vce-chinese-sl34-gc108 -->
+
+Explanation: Useful structures: …的时候; 舞龙舞狮; 得了第二名. Add one thing you personally did. Possible follow-up: 你为什么写“福”字？
+
+**A167.** 我每天都会做一个简单的时间表，把学习和休息的时间都写下来。晚上十点以后我不再学习，一定要睡够八个小时。周末我会留半天时间做自己喜欢的事情，比如画画或者去海边。
+<!-- id: vce-chinese-sl34-gc109 -->
+
+Explanation: Useful structures: 把…都写下来; 不再…; 一定要…. Specific times make the answer credible. Possible follow-up: 你总是能按照时间表做吗？
+
+**A168.** 学习外语可以让我们跟更多的人交流，也能更深入地了解别的国家的文化。另外，有研究发现，学外语对大脑有好处，可以提高记忆力。将来找工作的时候，会说两种语言也是一个优势。
+<!-- id: vce-chinese-sl34-gc110 -->
+
+Explanation: Useful structures: 让我们…; 更深入地了解; 也是一个优势. Three short reasons with linking words. Possible follow-up: 你还想学别的语言吗？
+
+**A169.** 我理想的大学生活是一边学习，一边参加很多社团，认识来自世界各地的朋友。我希望能住在学校的宿舍，学会独立生活。假期的时候，我想去做实习，积累工作经验。
+<!-- id: vce-chinese-sl34-gc111 -->
+
+Explanation: Useful structures: 一边…一边…; 来自世界各地; 积累经验. Paint a picture with details. Possible follow-up: 你会想家吗？
+
+**A170.** 我不完全同意。有些学生知道自己想学什么，马上上大学很好。但是如果还不清楚，休息一年去工作或者旅行，可能会帮助他们找到方向，以后学习也会更有动力。
+<!-- id: vce-chinese-sl34-gc112 -->
+
+Explanation: Useful structures: 我不完全同意; 有些…但是如果…; 更有动力. A conditional answer avoids sounding one-sided. Possible follow-up: 你自己会马上上大学吗？
+
+**A171.** 我最近看了一部中国电影，叫《你好，李焕英》。电影讲的是一个女孩穿越回到过去，跟年轻的妈妈成为朋友的故事。电影又好笑又感人，看完以后我马上给妈妈打了电话。
+<!-- id: vce-chinese-sl34-gc113 -->
+
+Explanation: Useful structures: 讲的是…的故事; 又…又…; 看完以后. Summarise the plot in one sentence, then react. Possible follow-up: 你常常看中国电影吗？
+
+**A172.** 科技让学习更方便了，我们可以在网上找到很多资料，也可以用应用练习中文发音。可是科技也有坏处，比如有的学生太依赖电脑，不会自己思考，或者常常玩游戏，浪费时间。
+<!-- id: vce-chinese-sl34-gc114 -->
+
+Explanation: Useful structures: 让…更方便了; 依赖; 浪费时间. Balance positives and negatives. Possible follow-up: 你用什么应用学中文？
+
+**A173.** 我觉得会。很多简单、重复的工作以后可能会由机器来做，比如收银员和司机。所以我们现在要学会那些机器不容易做的事情，比如跟人沟通、创新和解决复杂的问题。
+<!-- id: vce-chinese-sl34-gc115 -->
+
+Explanation: Useful structures: 由…来做; 所以我们现在要…; 比如. Draw a conclusion for students. Possible follow-up: 你担心吗？
+
+**A174.** 我最有成就感的事是十一年级的时候，我第一次用中文在全校集会上做演讲。上台以前我非常紧张，手都在发抖。可是演讲结束以后，很多同学和老师都来祝贺我，我觉得所有的努力都值得了。
+<!-- id: vce-chinese-sl34-gc116 -->
+
+Explanation: Useful structures: 最有成就感的事是…; …以前…以后…; 值得了. Before-and-after feelings add drama. Possible follow-up: 你演讲的题目是什么？
+
+**A175.** 我觉得男女合校比较好。在合校里，男生和女生可以学会互相尊重、互相合作，这跟以后的工作和生活一样。不过我也听说有的学生在男校或者女校里更专心。
+<!-- id: vce-chinese-sl34-gc117 -->
+
+Explanation: Useful structures: 比较好; 互相尊重; 不过我也听说…. Acknowledge the other view. Possible follow-up: 你上的是什么学校？
+
+**A176.** 这个暑假我打算先在咖啡馆打工三个星期，存一些钱。然后跟家人去塔斯马尼亚露营，爬山、看风景。开学以前，我还要复习一下数学，为十二年级做准备。
+<!-- id: vce-chinese-sl34-gc118 -->
+
+Explanation: Useful structures: 先…然后…; 为…做准备; 开学以前. Mix fun plans and study plans. Possible follow-up: 你去过塔斯马尼亚吗？
+
+**A177.** 我觉得应该。很多年轻人离开家以后只会买外卖，既不健康又花钱。如果学校教一些简单的菜，比如炒饭和汤，学生以后就能照顾好自己。
+<!-- id: vce-chinese-sl34-gc119 -->
+
+Explanation: Useful structures: 只会…; 既不…又…; 就能照顾好自己. Give the problem and the benefit. Possible follow-up: 你会做什么菜？
+
+**A178.** 我的梦想是成为一名医生，到偏远地区帮助那些看病不方便的人。我知道学医需要很多年，而且很辛苦，但是我相信只要坚持，就一定能实现这个梦想。
+<!-- id: vce-chinese-sl34-gc120 -->
+
+Explanation: Useful structures: 我的梦想是成为…; 我知道…但是…; 只要…就…. Admit the difficulty, then show determination. Possible follow-up: 你为什么想去偏远地区？
+
+**A179.** 我觉得考试大部分是公平的，因为每个人做的题都一样。但是考试只能考一天的表现，有的同学那天生病或者太紧张，成绩就不好。所以我觉得平时的作业和项目也应该算分数。
+<!-- id: vce-chinese-sl34-gc121 -->
+
+Explanation: Useful structures: 大部分是…; 只能…; 也应该算…. Propose an improvement. Possible follow-up: 你考试的时候紧张吗？
+
+**A180.** 我一定会推荐。学中文虽然开始的时候很难，特别是声调和汉字，但是越学越有意思。而且学了中文以后，你可以跟十几亿人交流，也能看懂中文电影和歌曲。
+<!-- id: vce-chinese-sl34-gc122 -->
+
+Explanation: Useful structures: 一定会推荐; 越学越…; 十几亿人. Be enthusiastic but honest. Possible follow-up: 你会给初学者什么建议？
+
+**A181.** 十二年级我选了五门课。我的目标是每门课都拿到好成绩，特别是中文和英语。为了达到这个目标，我每个星期都会跟老师谈谈我的学习进度，也会参加学校的周末复习班。
+<!-- id: vce-chinese-sl34-gc123 -->
+
+Explanation: Useful structures: 我的目标是…; 为了达到这个目标; 谈谈学习进度. A goal plus a plan sounds organised. Possible follow-up: 你想考多少分？
+
+**A182.** 我觉得体育课很重要。学生每天坐着上课，需要运动来保持健康。运动也能减轻压力，让我们学习的时候更有精神。所以我反对十二年级取消体育课。
+<!-- id: vce-chinese-sl34-gc124 -->
+
+Explanation: Useful structures: 来保持健康; 更有精神; 我反对…. End with a clear position. Possible follow-up: 你最喜欢什么运动？
+
+**A183.** 这要看情况。如果一个星期只打工几个小时，不但不会影响学习，还能学到很多社会经验。可是如果打工时间太长，学生就会很累，没有时间做作业，成绩可能会下降。
+<!-- id: vce-chinese-sl34-gc125 -->
+
+Explanation: Useful structures: 这要看情况; 不但不…还…; 可能会下降. A conditional answer shows judgement. Possible follow-up: 你觉得一个星期打工多长时间比较合适？
+
+**A184.** 我理想的工作环境是一个开放、友好的办公室，同事们愿意互相帮助。我希望公司允许员工有时候在家工作，这样可以节省坐车的时间。另外，公司如果关心员工的健康就更好了。
+<!-- id: vce-chinese-sl34-gc126 -->
+
+Explanation: Useful structures: 愿意互相帮助; 允许…; 就更好了. List features with linking words. Possible follow-up: 你喜欢在家工作吗？
+
+**A185.** 除了语言以外，学中文还让我更有耐心了，因为记汉字需要每天坚持。我也了解了很多中国的传统，比如中秋节吃月饼、春节给红包。最重要的是，我学会了从不同的角度看问题。
+<!-- id: vce-chinese-sl34-gc127 -->
+
+Explanation: Useful structures: 除了…以外; 让我更有耐心了; 从不同的角度看问题. Go beyond 'it's useful'. Possible follow-up: 你最喜欢哪个中国节日？
+
+**A186.** 我觉得这要看个人的情况。早点儿独立可以锻炼自己，学会做饭、管理钱。但是现在墨尔本的房租很贵，很多年轻人跟父母住可以存钱，我觉得这也很合理。
+<!-- id: vce-chinese-sl34-gc128 -->
+
+Explanation: Useful structures: 这要看个人的情况; 锻炼自己; 也很合理. Refer to a local fact (rent) for realism. Possible follow-up: 你打算什么时候搬出去？
+
+**A187.** 我有一点儿担心。第一，我担心考试成绩不够好，上不了想上的专业。第二，我担心气候变化会让我们的生活越来越困难。不过我觉得担心没有用，最好的办法是现在好好努力。
+<!-- id: vce-chinese-sl34-gc129 -->
+
+Explanation: Useful structures: 我担心…; 上不了; 最好的办法是…. End on a positive note. Possible follow-up: 你平时为保护环境做什么？
+
+**A188.** 十年以后，我希望自己已经是一名有经验的工程师，在一家国际公司工作，可能常常去中国出差。我也希望有一个小房子，养一只狗，周末跟朋友一起去爬山。
+<!-- id: vce-chinese-sl34-gc130 -->
+
+Explanation: Useful structures: 十年以后…; 希望自己已经是…; 出差. Use 已经 to project into the future. Possible follow-up: 你为什么想养狗？
+
+**A189.** 如果我可以改变一件事，我会让学校早上晚一点儿开始上课。听说青少年需要更多睡眠，可是我们每天八点半就要上课，很多同学第一节课都很累，没办法集中精神。如果九点半上课，大家会更有精神，学习效果也会更好。当然，这样放学也会晚一点儿，可是我觉得这是值得的。
 <!-- id: vce-chinese-sl34-gc-c2 -->
 
 Explanation: Useful structures: 如果…就/会…; 没办法…; 当然…可是…. Tip: a hypothetical question tests 如果 sentences; give a reason and deal with a possible problem. Possible follow-up: 你觉得老师们会同意吗？
@@ -831,104 +2320,104 @@ Explanation: Useful structures: 如果…就/会…; 没办法…; 当然…可�
 
 #### Role-play: solving a problem
 
-**A53.** C. 你说得有道理，不过我觉得还有一个更好的办法。
+**A190.** C. 你说得有道理，不过我觉得还有一个更好的办法。
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-1 -->
 
 Explanation: It first accepts the other person’s view (有道理) and then offers an alternative after 不过.
 
-**A54.** A. 要不我们各让一步，这个周末去你家，下个周末来我家？
+**A191.** A. 要不我们各让一步，这个周末去你家，下个周末来我家？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-2 -->
 
 Explanation: 各让一步 means that each side gives way a little. 要不 introduces a suggestion.
 
-**A55.** B. 对了，刚才我们还没说好谁付钱，你看怎么办？
+**A192.** B. 对了，刚才我们还没说好谁付钱，你看怎么办？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-3 -->
 
 Explanation: 对了 and 刚才我们还没说好 return to a point that hasn’t been settled, and 你看怎么办 invites a reply.
 
-**A56.** A. 那我们就说定了，星期六早上十点在火车站见。
+**A193.** A. 那我们就说定了，星期六早上十点在火车站见。
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-4 -->
 
 Explanation: 就说定了 means “it’s settled”. Repeating the time and place makes sure that both sides agree.
 
-**A57.** D. 阿姨，不好意思，能不能麻烦您帮我一下？
+**A194.** D. 阿姨，不好意思，能不能麻烦您帮我一下？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-5 -->
 
 Explanation: 阿姨 is a respectful way to address a friend’s mother. 您 and 能不能麻烦您 make the request polite.
 
-**A58.** 爸爸妈妈，我知道你们是关心我，也明白学习很重要。不过打工让我学会了怎么安排时间，也让我更有信心。这样好不好：考试以前的一个月，我每个星期只工作一天；如果我的成绩下降了，我就不干了。你们觉得怎么样？
+**A195.** 爸爸妈妈，我知道你们是关心我，也明白学习很重要。不过打工让我学会了怎么安排时间，也让我更有信心。这样好不好：考试以前的一个月，我每个星期只工作一天；如果我的成绩下降了，我就不干了。你们觉得怎么样？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-6 -->
 
 Explanation: Useful structures: 我知道你们是…; 不过…; 这样好不好; 如果…就…. Show that you understand their worry, then offer a condition they can accept.
 
-**A59.** 叔叔、阿姨，我想跟你们商量一件事。星期五晚上我们球队训练，八点半才结束，所以我没办法八点以前到家。我知道你们担心我的安全。我可以跟队友一起坐车回来，上车以前给你们发短信，九点以前一定到家。你们看这样行吗？
+**A196.** 叔叔、阿姨，我想跟你们商量一件事。星期五晚上我们球队训练，八点半才结束，所以我没办法八点以前到家。我知道你们担心我的安全。我可以跟队友一起坐车回来，上车以前给你们发短信，九点以前一定到家。你们看这样行吗？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-7 -->
 
 Explanation: Useful structures: 想跟你们商量一件事; …才结束; 没办法; 你们看这样行吗. Explain why, show that you understand their concern and suggest a solution.
 
-**A60.** 小明，你最近是不是很忙？我们的作业下个星期就要交了，可是你的部分好像还没开始。是不是有什么困难？要不这样吧，我帮你找资料，你来写介绍，星期四我们一起检查。如果你觉得太多，我们也可以重新分一下。
+**A197.** 小明，你最近是不是很忙？我们的作业下个星期就要交了，可是你的部分好像还没开始。是不是有什么困难？要不这样吧，我帮你找资料，你来写介绍，星期四我们一起检查。如果你觉得太多，我们也可以重新分一下。
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-8 -->
 
 Explanation: Useful structures: 是不是…？; 就要…了; 要不这样吧; 重新分一下. Ask before you blame, and end with a clear plan and date.
 
-**A61.** 您好，这件毛衣是我上个星期六在这儿买的，回家以后才发现这里有一个小洞。这是发票，我还没穿过。能不能给我换一件新的？如果没有我的号码了，可以退钱吗？……好的，那我等您的电话，最晚星期五告诉我，谢谢您！
+**A198.** 您好，这件毛衣是我上个星期六在这儿买的，回家以后才发现这里有一个小洞。这是发票，我还没穿过。能不能给我换一件新的？如果没有我的号码了，可以退钱吗？……好的，那我等您的电话，最晚星期五告诉我，谢谢您！
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-9 -->
 
 Explanation: Useful structures: 是…买的; 才发现; 换一件; 退钱; 最晚. Give the facts, ask for what you want, have a second option and confirm the result.
 
-**A62.** 我知道你考试以后很累，想在海边好好儿休息，这个我完全理解。可是咱们去海边什么时候都可以，来一次中国不看兵马俑太可惜了。这样吧，我们先去西安玩儿三天，再坐飞机去青岛住四天，西安的酒店我来订，青岛的计划你来定。这样你可以休息，我也能看古迹，两个人都满意。你同意的话，我们今天晚上就看机票，怎么样？
+**A199.** 我知道你考试以后很累，想在海边好好儿休息，这个我完全理解。可是咱们去海边什么时候都可以，来一次中国不看兵马俑太可惜了。这样吧，我们先去西安玩儿三天，再坐飞机去青岛住四天，西安的酒店我来订，青岛的计划你来定。这样你可以休息，我也能看古迹，两个人都满意。你同意的话，我们今天晚上就看机票，怎么样？
 <!-- id: vce-chinese-sl34-role-play-solving-a-problem-c1 -->
 
 Explanation: Useful structures: 这个我完全理解; …太可惜了; 先…再…; 你同意的话. This is harder because both wishes are reasonable: accept theirs first, give yours a reason, divide the time and the jobs, and finish with the next step.
 
 #### Interview: a cultural product or practice
 
-**A63.** D. 中秋节
+**A200.** D. 中秋节
 <!-- id: vce-chinese-sl34-interview-culture-1 -->
 
 Explanation: 中秋节 (the Mid-Autumn Festival) is on the 15th day of the eighth lunar month. 端午节 is linked with 粽子 and dragon boats, and 清明节 with visiting family graves.
 
-**A64.** C. 它的发音跟“死”差不多。
+**A201.** C. 它的发音跟“死”差不多。
 <!-- id: vce-chinese-sl34-interview-culture-2 -->
 
 Explanation: 四 (sì) sounds like 死 (sǐ, “die”). 八 is popular because it sounds a little like 发, as in 发财 (get rich).
 
-**A65.** C. 在我看来，
+**A202.** C. 在我看来，
 <!-- id: vce-chinese-sl34-interview-culture-3 -->
 
 Explanation: 在我看来 means “in my view”. The others introduce a source, a time and a survey result.
 
-**A66.** C. 对不起，您能再说一遍吗？
+**A203.** C. 对不起，您能再说一遍吗？
 <!-- id: vce-chinese-sl34-interview-culture-4 -->
 
 Explanation: Asking for the question again is natural, and it keeps the conversation going.
 
-**A67.** 我选的是中国茶文化。我对这个题目感兴趣，是因为我奶奶每天都喝茶，客人来的时候也一定会先倒一杯茶。通过研究我了解到，喝茶不只是因为口渴，也是为了跟家人和朋友聊天、表示尊重。
+**A204.** 我选的是中国茶文化。我对这个题目感兴趣，是因为我奶奶每天都喝茶，客人来的时候也一定会先倒一杯茶。通过研究我了解到，喝茶不只是因为口渴，也是为了跟家人和朋友聊天、表示尊重。
 <!-- id: vce-chinese-sl34-interview-culture-5 -->
 
 Explanation: Useful structures: 我选的是…; 是因为…; 通过研究我了解到…; 不只是…也是…. Give a personal reason as well as a fact.
 
-**A68.** 以前过春节，大家都在家里做年夜饭，孩子们穿上新衣服去亲戚家拜年。现在很多家庭会去饭馆吃年夜饭，也有人用手机发红包、用视频拜年。虽然方式变了，但是一家人团圆的意思没有变。
+**A205.** 以前过春节，大家都在家里做年夜饭，孩子们穿上新衣服去亲戚家拜年。现在很多家庭会去饭馆吃年夜饭，也有人用手机发红包、用视频拜年。虽然方式变了，但是一家人团圆的意思没有变。
 <!-- id: vce-chinese-sl34-interview-culture-6 -->
 
 Explanation: Useful structures: 以前…现在…; 也有人…; 虽然…但是…; …没有变. Say what has changed, and then what has stayed the same.
 
-**A69.** 相同的是，两个地方的华人都会跟家人吃团圆饭，也都给孩子红包。不同的是，中国放长假，很多人回老家，可是在墨尔本，那几天大家还得上班上学，所以常常周末才庆祝。另外，墨尔本的春节在夏天，唐人街的舞龙舞狮也有很多不是华人的朋友来看。
+**A206.** 相同的是，两个地方的华人都会跟家人吃团圆饭，也都给孩子红包。不同的是，中国放长假，很多人回老家，可是在墨尔本，那几天大家还得上班上学，所以常常周末才庆祝。另外，墨尔本的春节在夏天，唐人街的舞龙舞狮也有很多不是华人的朋友来看。
 <!-- id: vce-chinese-sl34-interview-culture-7 -->
 
 Explanation: Useful structures: 相同的是…; 不同的是…; 还得…; …才…; 另外. A clear comparison covers the same points for each place.
 
-**A70.** “孝顺”的意思是尊敬、关心和照顾父母和长辈。英文里没有一个完全一样的词。比如，我的朋友每个星期天都去看他的爷爷奶奶，陪他们吃饭，帮他们买东西，大家都说他很孝顺。
+**A207.** “孝顺”的意思是尊敬、关心和照顾父母和长辈。英文里没有一个完全一样的词。比如，我的朋友每个星期天都去看他的爷爷奶奶，陪他们吃饭，帮他们买东西，大家都说他很孝顺。
 <!-- id: vce-chinese-sl34-interview-culture-8 -->
 
 Explanation: Useful structures: …的意思是…; 英文里没有一个完全一样的词; 比如. When there is no direct translation, give a definition and then an example.
 
-**A71.** 我觉得应该给年轻人机会，但是不应该强迫他们。传统艺术能让我们了解历史，比如练书法的时候，可以知道汉字是怎么变化的。不过每个人的兴趣不一样。如果学校的活动有意思一点儿，我想会有更多人愿意学。
+**A208.** 我觉得应该给年轻人机会，但是不应该强迫他们。传统艺术能让我们了解历史，比如练书法的时候，可以知道汉字是怎么变化的。不过每个人的兴趣不一样。如果学校的活动有意思一点儿，我想会有更多人愿意学。
 <!-- id: vce-chinese-sl34-interview-culture-9 -->
 
 Explanation: Useful structures: 应该…但是不应该…; 能让我们…; 不过; 如果…会…. Give a view, support it with an example and accept that others may differ.
 
-**A72.** 我不完全同意。的确，现在有的年轻人过节的时候只看手机，很少跟长辈聊天，这是一个问题。可是我在研究中发现，网络也能帮助传统文化。比如，有人在网上教别人剪纸，几万人一起学，其中很多人住在国外。所以在我看来，重要的不是用不用手机，而是我们怎么用它。如果老人愿意教，年轻人愿意学，传统文化就不会消失，只是会换一种样子。
+**A209.** 我不完全同意。的确，现在有的年轻人过节的时候只看手机，很少跟长辈聊天，这是一个问题。可是我在研究中发现，网络也能帮助传统文化。比如，有人在网上教别人剪纸，几万人一起学，其中很多人住在国外。所以在我看来，重要的不是用不用手机，而是我们怎么用它。如果老人愿意教，年轻人愿意学，传统文化就不会消失，只是会换一种样子。
 <!-- id: vce-chinese-sl34-interview-culture-c1 -->
 
 Explanation: Useful structures: 不完全同意; 的确…可是…; 我在研究中发现; 不是…而是…; 只是会…. This is harder because it asks you to evaluate: accept part of the claim, use evidence, then reach your own conclusion.
@@ -937,159 +2426,159 @@ Explanation: Useful structures: 不完全同意; 的确…可是…; 我在研�
 
 #### Verbs, aspect and complements
 
-**A73.** D. 着
+**A210.** D. 着
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-1 -->
 
 Explanation: 着 after a verb shows that a state continues: 开着 means “is open”. 过 is for past experience, and 在 goes before the verb.
 
-**A74.** C. 过
+**A211.** C. 过
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-2 -->
 
 Explanation: 从来没 + verb + 过 says that you have never had an experience. 了 isn’t used after 没.
 
-**A75.** A. 清楚
+**A212.** A. 清楚
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-3 -->
 
 Explanation: 看不清楚 is a potential complement: verb + 不 + result. The positive form is 看得清楚.
 
-**A76.** D. 快进来！
+**A213.** D. 快进来！
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-4 -->
 
 Explanation: 来 shows movement towards the speaker and 去 shows movement away. You are inside, so your friend should 进来.
 
-**A77.** D. 作业太多了，我今天做不完。
+**A214.** D. 作业太多了，我今天做不完。
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-5 -->
 
 Explanation: Verb + 不 + result (做不完) means that something can’t be achieved.
 
-**A78.** C. 我学了三年中文。
+**A215.** C. 我学了三年中文。
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-6 -->
 
 Explanation: A length of time comes after the verb and before the object: 学了 + 三年 + 中文. You can also say 我学中文学了三年.
 
-**A79.** D. 他写汉字写得很漂亮。
+**A216.** D. 他写汉字写得很漂亮。
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-7 -->
 
 Explanation: When the verb has an object, repeat the verb before 得: 写汉字 + 写得 + 很漂亮.
 
-**A80.** D. 地
+**A217.** D. 地
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-8 -->
 
 Explanation: 地 joins a description to the verb that follows it (高兴地说). 的 goes before a noun and 得 goes after a verb.
 
-**A81.** B. 的
+**A218.** B. 的
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-9 -->
 
 Explanation: 是…的 stresses the time, place or manner of something that has already happened.
 
-**A82.** A. 会
+**A219.** A. 会
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-10 -->
 
 Explanation: 会 is used for a skill that you have learnt. 要 is “want to” or “will”, and 应该 and 得 (děi) are “should” and “must”.
 
-**A83.** 我去过两次上海。 (or 我去过上海两次。)
+**A220.** 我去过两次上海。 (or 我去过上海两次。)
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-11 -->
 
 Explanation: 过 shows experience, and 两次 (not 二次) says how many times.
 
-**A84.** 我昨天没有去学校。
+**A221.** 我昨天没有去学校。
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-12 -->
 
 Explanation: 没有 already shows that the action didn’t happen, so 了 is not used.
 
-**A85.** 他在做作业 means that he is doing his homework now, as 在 shows an action in progress; 他做完作业了 means that he has finished it, as 完 gives the result and 了 shows completion.
+**A222.** 他在做作业 means that he is doing his homework now, as 在 shows an action in progress; 他做完作业了 means that he has finished it, as 完 gives the result and 了 shows completion.
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-13 -->
 
 Explanation: Ask whether the action is still going on or has reached a result.
 
-**A86.** 我昨天跟朋友在图书馆学习。 (昨天我跟朋友在图书馆学习 is also correct.)
+**A223.** 我昨天跟朋友在图书馆学习。 (昨天我跟朋友在图书馆学习 is also correct.)
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-14 -->
 
 Explanation: The usual order is subject + time + with whom + place + verb. In Chinese the place comes before the verb.
 
-**A87.** 那部电影让我感动得哭个不停。
+**A224.** 那部电影让我感动得哭个不停。
 <!-- id: vce-chinese-sl34-grammar-verbs-and-complements-c1 -->
 
 Explanation: 感动得 + result shows how strong the feeling was. 哭个不停 means “cry without stopping”.
 
 #### Sentence patterns and connectives
 
-**A88.** C. 今天比昨天冷一点儿。
+**A225.** C. 今天比昨天冷一点儿。
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-1 -->
 
 Explanation: The pattern is A 比 B + adjective + amount. 很 can’t be used with 比.
 
-**A89.** D. 没有
+**A226.** D. 没有
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-2 -->
 
 Explanation: A 没有 B + adjective means “A isn’t as … as B”. With 比, the sentence would say that trains are faster.
 
-**A90.** C. 被
+**A227.** C. 被
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-3 -->
 
 Explanation: 被 marks a passive sentence: the thing affected comes first, then 被 + who did it + verb + result.
 
-**A91.** B. 关上
+**A228.** B. 关上
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-4 -->
 
 Explanation: After 把 + object, the verb needs something with it, such as a result. 关上 means “close (shut)”.
 
-**A92.** C. 即使…也
+**A229.** C. 即使…也
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-5 -->
 
 Explanation: 即使…也… means “even if … still …”.
 
-**A93.** C. 连…都
+**A230.** C. 连…都
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-6 -->
 
 Explanation: 连…都… stresses a surprising case: “even …”.
 
-**A94.** C. All of us except Xiao Wang have been to China.
+**A231.** C. All of us except Xiao Wang have been to China.
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-7 -->
 
 Explanation: 除了…以外，都… excludes what comes after 除了. 除了…以外，还/也… adds to it.
 
-**A95.** D. You did say that you would come today.
+**A232.** D. You did say that you would come today.
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-8 -->
 
 Explanation: 不是…吗？ is a rhetorical question. The speaker is sure of the fact and may be annoyed.
 
-**A96.** A. 把
+**A233.** A. 把
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-9 -->
 
 Explanation: 把 is used for things with a handle or something you hold, such as 雨伞, 椅子 and 刀. 件 is for clothes and matters.
 
-**A97.** C. two-thirds
+**A234.** C. two-thirds
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-10 -->
 
 Explanation: In Chinese fractions, the whole comes first: 三分之二 is “two parts of three”.
 
-**A98.** D. 250 000
+**A235.** D. 250 000
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-11 -->
 
 Explanation: 万 is 10 000, so 二十五万 is 25 × 10 000.
 
-**A99.** 我的中文越来越好了。
+**A236.** 我的中文越来越好了。
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-12 -->
 
 Explanation: 越来越 + adjective shows gradual change. 很 isn’t used with it.
 
-**A100.** 他把牛奶喝完了。
+**A237.** 他把牛奶喝完了。
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-13 -->
 
 Explanation: Move the object (牛奶) in front of the verb, after 把. The result 完 stays with the verb.
 
-**A101.** 杯子被弟弟打破了。
+**A238.** 杯子被弟弟打破了。
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-14 -->
 
 Explanation: The thing affected (杯子) becomes the subject.
 
-**A102.** 我一下课就回家。
+**A239.** 我一下课就回家。
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-15 -->
 
 Explanation: 一 and 就 each go straight before a verb.
 
-**A103.** 虽然他比我小得多，但是他的中文说得比我好。 (虽然他比我小，但是… is also correct.)
+**A240.** 虽然他比我小得多，但是他的中文说得比我好。 (虽然他比我小，但是… is also correct.)
 <!-- id: vce-chinese-sl34-grammar-sentence-patterns-c1 -->
 
 Explanation: 很 can’t be used in a 比 sentence; use 得多 or 一点儿 instead. 虽然 is normally paired with 但是 or 可是.
@@ -1098,52 +2587,52 @@ Explanation: 很 can’t be used in a 比 sentence; use 得多 or 一点儿 inst
 
 #### Challenge set
 
-**A104.** 我认为学习中文对我的将来帮助很大。第一，我以后想当律师，墨尔本有很多说中文的客户，会说中文的话，我可以更好地帮助他们。第二，我打算大学的时候去中国做交换生，如果中文好，我就能更快地适应那里的生活。另外，学中文也让我交了很多新朋友。
+**A241.** 我认为学习中文对我的将来帮助很大。第一，我以后想当律师，墨尔本有很多说中文的客户，会说中文的话，我可以更好地帮助他们。第二，我打算大学的时候去中国做交换生，如果中文好，我就能更快地适应那里的生活。另外，学中文也让我交了很多新朋友。
 <!-- id: vce-chinese-sl34-challenge-1 -->
 
 Explanation: Useful structures: 第一…第二…另外…; 会说中文的话; 如果…就…. Tip: link the language to a specific plan, not just 'it is useful'. Possible follow-up: 你为什么想当律师？
 
-**A105.** 我从一个中国交换生那里听说，中国的高中生每天上课的时间比我们长，晚上还要上晚自习，考试的压力也很大。我们这里的学生一般下午三点半就放学了，有更多时间参加体育和音乐活动。不过，我觉得每个学生都不一样，不能说哪种方式一定更好。两种方式都有优点，比如中国学生很努力，我们的学生比较会独立思考。
+**A242.** 我从一个中国交换生那里听说，中国的高中生每天上课的时间比我们长，晚上还要上晚自习，考试的压力也很大。我们这里的学生一般下午三点半就放学了，有更多时间参加体育和音乐活动。不过，我觉得每个学生都不一样，不能说哪种方式一定更好。两种方式都有优点，比如中国学生很努力，我们的学生比较会独立思考。
 <!-- id: vce-chinese-sl34-challenge-2 -->
 
 Explanation: Useful structures: 从…那里听说; 比…长; 不过; 不能说…. Tip: compare carefully and avoid sweeping generalisations; say where your information comes from. Possible follow-up: 你更喜欢哪种学习方式？
 
-**A106.** 我基本同意。书上的知识很重要，可是去别的地方亲眼看一看，感受会更深。比如，我在书上读过很多关于长城的介绍，可是去年真的爬上长城的时候，才知道它有多么雄伟。不过，我觉得读书和旅行应该结合起来：先读书了解历史，旅行的时候才能看懂更多。
+**A243.** 我基本同意。书上的知识很重要，可是去别的地方亲眼看一看，感受会更深。比如，我在书上读过很多关于长城的介绍，可是去年真的爬上长城的时候，才知道它有多么雄伟。不过，我觉得读书和旅行应该结合起来：先读书了解历史，旅行的时候才能看懂更多。
 <!-- id: vce-chinese-sl34-challenge-3 -->
 
 Explanation: Useful structures: 我基本同意; 亲眼; 才知道; 应该结合起来. Tip: a qualified answer (基本同意…不过…) with a personal example is stronger than a simple yes.
 
-**A107.** 我最难忘的经历是去年在一家养老院做志愿者。每个星期六我都去陪老人聊天、下棋。一开始我很紧张，不知道说什么，可是后来一位张奶奶教我包饺子，我们成了好朋友。这次经历让我学会了耐心，也让我明白，有时候陪伴比礼物更重要。
+**A244.** 我最难忘的经历是去年在一家养老院做志愿者。每个星期六我都去陪老人聊天、下棋。一开始我很紧张，不知道说什么，可是后来一位张奶奶教我包饺子，我们成了好朋友。这次经历让我学会了耐心，也让我明白，有时候陪伴比礼物更重要。
 <!-- id: vce-chinese-sl34-challenge-4 -->
 
 Explanation: Useful structures: 一开始…后来…; 让我学会了…; 让我明白…. Tip: the second half of the question (影响) needs a reflection, not just more events. Possible follow-up: 你现在还去养老院吗？
 
-**A108.** B. 出来
+**A245.** B. 出来
 <!-- id: vce-chinese-sl34-challenge-5 -->
 
 Explanation: 想出来 means to come up with (an answer or idea). 想起来 means to recall something you once knew; 想下去 means to keep thinking.
 
-**A109.** B. 请你把作业交给老师。
+**A246.** B. 请你把作业交给老师。
 <!-- id: vce-chinese-sl34-challenge-6 -->
 
 Explanation: Pattern: subject + 把 + object + verb + other element (here 给老师). 把 comes before the object, and the verb follows the object.
 
-**A110.** D. 过
+**A247.** D. 过
 <!-- id: vce-chinese-sl34-challenge-7 -->
 
 Explanation: The reply 去过 shows the question is about experience, so 过 is needed: 你去过中国吗？
 
-**A111.** C. 台
+**A248.** C. 台
 <!-- id: vce-chinese-sl34-challenge-8 -->
 
 Explanation: 台 is used for machines and appliances (电脑, 电视). 张 is for flat things, 本 for books and 条 for long, thin things.
 
-**A112.** 学中文不但很有用，而且很有意思。
+**A249.** 学中文不但很有用，而且很有意思。
 <!-- id: vce-chinese-sl34-challenge-9 -->
 
 Explanation: 不但…而且… links two qualities of the same subject; put the subject before 不但.
 
-**A113.** 尊敬的校长：您好！我想向您反映一件事。
+**A250.** 尊敬的校长：您好！我想向您反映一件事。
 <!-- id: vce-chinese-sl34-challenge-10 -->
 
 Explanation: Use 尊敬的… as the greeting, 您 instead of 你, and the more formal 向您反映 (raise with you) instead of 跟你说.

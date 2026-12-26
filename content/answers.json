@@ -1887,6 +1887,14 @@
   ],
   "v": 0.635
  },
+ "vce-chinese-sl34-ra4#2": {
+  "tol": 0.5,
+  "unit": "cents",
+  "units": [
+   "cents"
+  ],
+  "v": 80.0
+ },
  "vce-foundation34-challenge-5": {
   "tol": 0.5,
   "unit": "cm^2",

@@ -16,7 +16,7 @@ python3 scripts/pending_report.py --write
 | `vce-bio12-drafts-2.json` | Biology (Units 1 & 2) | 40 | 0 | 31 of 36 |
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 150 | 70 | 33 of 37 |
-| `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 150 | 0 | 6 of 13 |
+| `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 0 | 13 | 4 of 13 |
 | `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 100 | 0 | 3 of 13 |
 | `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 32 |
 | `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 32 |
@@ -34,7 +34,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 |---|---|---|---|---|
 | Biology (Units 3 & 4) | 464 | 536 | 450 | 0 |
 | Psychology (Units 3 & 4) | 452 | 548 | 450 | 0 |
-| Chinese Second Language (Units 3 & 4) | 113 | 887 | 150 | 0 |
+| Chinese Second Language (Units 3 & 4) | 250 | 750 | 0 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
 | Specialist Mathematics (Units 1 & 2) | 1085 | 0 | 115 | 115 |
@@ -77,21 +77,7 @@ A reviewed draft that was turned down stays in its file with a `reason` field sa
 
 ## Chinese Second Language (Units 3 & 4) drafts
 
-File: `vce-chinese-sl34-drafts.json`, 150 drafts in simplified characters, each `{slug, q, t}` where `q` is in the
-same format as `data/vce-chinese-sl34.json` and `t` is its `T` entry. None are on the site yet.
-
-| Subtopic | Drafts | Ids |
-|---|---|---|
-| gc-personal (conversation) | 55 | gc21–gc75 |
-| gc-school-future (conversation) | 55 | gc76–gc130 |
-| reading-english | 10 passages, 41 parts | ra4–ra13 |
-| reading-chinese | 10 passages, 40 parts | rb4–rb13 |
-| writing-personal-imaginative | 10 tasks | w5–w14 |
-| writing-persuasive-informative | 10 tasks | w15–w24 |
-
-Checked before drafting: no id clashes, no prompt more than 80% similar to an existing one, and no traditional
-characters (OpenCC t2s leaves every character unchanged). Still to review: Chinese accuracy and register, marks per
-part, and that the writing tasks suit Units 3 & 4.
+File: `vce-chinese-sl34-drafts.json`. All 150 drafts were reviewed in December 2026: 137 are on the site under their draft ids, and 13 stay here. Each one left has a `reason` naming the question it repeats. To use one, change what it asks so that it no longer repeats that question, then import it like any other draft.
 
 ## English Units 1 & 2 drafts
 
