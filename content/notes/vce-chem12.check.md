@@ -49,3 +49,5 @@ Looked up after they went live, on 26 December 2026:
 - Outliers: VCAA's page on measurement terms says that they should be reported, not ignored. The refresher's warning was reworded to match.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: the atom economy formula, chromatography technique, antacid reactions, solubility curves and the definition of sustainable development. A teacher should read these first.
+
+21 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

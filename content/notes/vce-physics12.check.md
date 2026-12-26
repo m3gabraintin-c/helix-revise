@@ -26,3 +26,5 @@ Looked up after they went live, on 26 December 2026:
 - Random and systematic errors: VCAA's page on measurement terms for VCE Biology.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: LDRs, thermistors, LEDs, voltage dividers, Hooke's law and its energy formula, and half the range as an estimate of uncertainty. The uranium-235 decay counts were worked out from the mass and atomic numbers. A teacher should read these first.
+
+19 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.

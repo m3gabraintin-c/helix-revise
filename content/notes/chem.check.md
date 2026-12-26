@@ -51,3 +51,5 @@ Looked up after they went live, on 26 December 2026:
 - Accuracy, precision, repeatability and errors: VCAA's page on measurement terms for VCE Biology.
 
 Not confirmed against a source, and resting on the live questions and general knowledge: the results of the bromine water, hydrogen carbonate and ester tests, that extra substrate outcompetes a competitive inhibitor, artificial photosynthesis, and solvent extraction and distillation. A teacher should read these first.
+
+19 more hints cover every written question worth 3 or more marks in the subtopics that got the newest refreshers. Each was written after reading the question and its model answer. It points to a way in and doesn't give the answer. No teacher has read them.
