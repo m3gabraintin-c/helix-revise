@@ -1910,7 +1910,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. The legal reason for the decision
 - D. The order that the losing party must pay
 
-**Q235.** In Deing v Tarola (1993), police charged a man who wore a belt with raised metal studs under a law about regulated weapons. The Supreme Court decided that the belt was not a weapon because it had been designed as clothing. Explain one reason for interpretation and one effect shown by this case. (4 marks)
+**Q235.** In Deing v Tarola (1993), a man who wore a studded belt to hold up his trousers was convicted of possessing a regulated weapon. On appeal, the Supreme Court of Victoria decided that a regulated weapon is something with no common use except as a weapon, so the belt was not one. Explain one reason for interpretation and one effect shown by this case. (4 marks)
 <!-- id: legal34-sip-11 -->
 *Info: Application · about 4 marks · about 5 min · Exam relevance: High (comes up in most exams); short answer, as in the exam*
 
