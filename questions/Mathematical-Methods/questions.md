@@ -9004,7 +9004,24 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 
 *Written answer*
 
-**Q1113.** For which values of \(k\) does \(x^3 - 3x + k = 0\) have three distinct real solutions?
+**Q1113.** Finding a cubic from its graph
+<!-- id: methods-1-1-m1 -->
+*Info: Calculation, Proof · 5 marks · about 7.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 5 marks · Technology-free · Original SAC-style question*
+
+The graph of the cubic function \(f: \mathbb{R} \to \mathbb{R}\) is shown below. The axis intercepts are labelled.
+
+*[Diagram: Graph of a cubic y = f(x). It crosses the x-axis at x = −2, rises to a peak left of the y-axis, falls through the y-axis at y = 4, touches the x-axis at x = 1 without crossing it, then rises.]*
+
+**a.** Explain why the rule for \(f\) can be written as \(f(x) = a(x + 2)(x - 1)^2\), where \(a\) is a real constant. *(1 mark)*
+
+**b.** Show that \(a = 2\). *(1 mark)*
+
+**c.** Find the coordinates of the local maximum. *(2 marks)*
+
+**d.** Find the values of \(k\) for which \(f(x) = k\) has exactly three solutions. *(1 mark)*
+
+**Q1114.** For which values of \(k\) does \(x^3 - 3x + k = 0\) have three distinct real solutions?
 <!-- id: methods-1-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -9018,7 +9035,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Factor and remainder theorems (Mathematical Methods, Units 1 & 2); Polynomial graphs and key features; Polynomial long division*
 
-**Q1114.** What is the remainder when P(x) = x³ − 2x² + 3x − 5 is divided by x − 2?
+**Q1115.** What is the remainder when P(x) = x³ − 2x² + 3x − 5 is divided by x − 2?
 <!-- id: methods-1-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9027,7 +9044,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 1
 - D. −1
 
-**Q1115.** Which of the following is a factor of x³ − 7x + 6?
+**Q1116.** Which of the following is a factor of x³ − 7x + 6?
 <!-- id: methods-1-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9036,7 +9053,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. x + 2
 - D. x + 3
 
-**Q1116.** If x + 1 is a factor of 2x³ + kx² − 5x + 2, what is the value of k?
+**Q1117.** If x + 1 is a factor of 2x³ + kx² − 5x + 2, what is the value of k?
 <!-- id: methods-1-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9045,13 +9062,13 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. −9
 - D. 1
 
-**Q1117.** Use the factor theorem to show that x − 2 is a factor of P(x) = x³ − 3x² − 6x + 16, and hence factorise P(x) and find all its roots.
+**Q1118.** Use the factor theorem to show that x − 2 is a factor of P(x) = x³ − 3x² − 6x + 16, and hence factorise P(x) and find all its roots.
 <!-- id: methods-1-2-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1118.** What is the remainder when 4x³ + x + 2 is divided by 2x − 1?
+**Q1119.** What is the remainder when 4x³ + x + 2 is divided by 2x − 1?
 <!-- id: methods-1-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9060,7 +9077,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 7
 - D. 36
 
-**Q1119.** Which is the full factorisation of x³ + 2x² − 5x − 6?
+**Q1120.** Which is the full factorisation of x³ + 2x² − 5x − 6?
 <!-- id: methods-1-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9069,7 +9086,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. (x + 1)(x − 2)(x + 3)
 - D. (x − 1)(x − 2)(x + 3)
 
-**Q1120.** P(x) = x³ + ax + b is divisible by x − 1 and leaves a remainder of 6 when divided by x + 1. Find a and b.
+**Q1121.** P(x) = x³ + ax + b is divisible by x − 1 and leaves a remainder of 6 when divided by x + 1. Find a and b.
 <!-- id: methods-1-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9078,13 +9095,13 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. a = −4, b = −3
 - D. a = −4, b = 3
 
-**Q1121.** Solve 2x³ − x² − 13x − 6 = 0.
+**Q1122.** Solve 2x³ − x² − 13x − 6 = 0.
 <!-- id: methods-1-2-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1122.** What is the quotient when x³ − 8 is divided by x − 2?
+**Q1123.** What is the quotient when x³ − 8 is divided by x − 2?
 <!-- id: methods-1-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9093,7 +9110,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. x² + 4
 - D. x² + 4x + 4
 
-**Q1123.** Which statement correctly expresses the division of 2x³ + 3x² − x + 5 by x + 1?
+**Q1124.** Which statement correctly expresses the division of 2x³ + 3x² − x + 5 by x + 1?
 <!-- id: methods-1-2-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9102,7 +9119,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 2x³ + 3x² − x + 5 = (x + 1)(2x² + 5x + 4) + 1
 - D. 2x³ + 3x² − x + 5 = (x + 1)(2x² − x + 2) + 3
 
-**Q1124.** How many real solutions does x³ − x² + x − 1 = 0 have?
+**Q1125.** How many real solutions does x³ − x² + x − 1 = 0 have?
 <!-- id: methods-1-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9111,13 +9128,13 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 1
 - D. 0
 
-**Q1125.** P(x) = x³ + ax² + bx + 6. Given x − 1 is a factor of P(x) and the remainder when P(x) is divided by x − 2 is 12, find a and b.
+**Q1126.** P(x) = x³ + ax² + bx + 6. Given x − 1 is a factor of P(x) and the remainder when P(x) is divided by x − 2 is 12, find a and b.
 <!-- id: methods-1-2-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1126.** Which of the following could NOT be a rational root of 2x³ − 3x² + 5x − 6 = 0?
+**Q1127.** Which of the following could NOT be a rational root of 2x³ − 3x² + 5x − 6 = 0?
 <!-- id: methods-1-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9126,7 +9143,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 6
 - D. 1/3
 
-**Q1127.** If P(a) = 0 for a polynomial P(x), which statement must be true?
+**Q1128.** If P(a) = 0 for a polynomial P(x), which statement must be true?
 <!-- id: methods-1-2-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9135,7 +9152,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. P(x) leaves a remainder of a when divided by x
 - D. P(0) = a
 
-**Q1128.** For what value of a does x³ − ax² + 4 leave a remainder of 0 when divided by x − 2?
+**Q1129.** For what value of a does x³ − ax² + 4 leave a remainder of 0 when divided by x − 2?
 <!-- id: methods-1-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9144,13 +9161,13 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 1
 - D. 4
 
-**Q1129.** Find the remainder when 3x⁴ − 2x³ + x − 7 is divided by x + 2.
+**Q1130.** Find the remainder when 3x⁴ − 2x³ + x − 7 is divided by x + 2.
 <!-- id: methods-1-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1130.** Given that x − 3 is a factor of x³ − 4x² + x + 6, what is the solution set of x³ − 4x² + x + 6 = 0?
+**Q1131.** Given that x − 3 is a factor of x³ − 4x² + x + 6, what is the solution set of x³ − 4x² + x + 6 = 0?
 <!-- id: methods-1-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9159,7 +9176,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. {−1, 2, 3}
 - D. {1, 2, 3}
 
-**Q1131.** What is the remainder when x¹⁰⁰ − 1 is divided by x + 1?
+**Q1132.** What is the remainder when x¹⁰⁰ − 1 is divided by x + 1?
 <!-- id: methods-1-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9168,7 +9185,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. 1
 - D. 0
 
-**Q1132.** When a polynomial P(x) is divided by x − 3, the remainder is 5. What is P(3)?
+**Q1133.** When a polynomial P(x) is divided by x − 3, the remainder is 5. What is P(3)?
 <!-- id: methods-1-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9177,13 +9194,13 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. −5
 - D. 3
 
-**Q1133.** Divide x³ + 4x² − 3x + 1 by x − 1, stating the quotient and remainder.
+**Q1134.** Divide x³ + 4x² − 3x + 1 by x − 1, stating the quotient and remainder.
 <!-- id: methods-1-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1134.** Which is the factorisation of x³ + 27?
+**Q1135.** Which is the factorisation of x³ + 27?
 <!-- id: methods-1-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9192,7 +9209,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. (x − 3)(x² + 3x + 9)
 - D. (x + 3)³
 
-**Q1135.** Which is the full factorisation of x³ − 3x² − 4x + 12?
+**Q1136.** Which is the full factorisation of x³ − 3x² − 4x + 12?
 <!-- id: methods-1-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9201,7 +9218,7 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. (x − 3)(x − 2)(x + 2)
 - D. (x − 3)(x² + 4)
 
-**Q1136.** For every real value of k, which is always a factor of P(x) = x³ + kx² + kx + 1?
+**Q1137.** For every real value of k, which is always a factor of P(x) = x³ + kx² + kx + 1?
 <!-- id: methods-1-2-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9210,19 +9227,19 @@ The wheel has 12 cabins, 3 of which are VIP cabins. Four friends are each random
 - C. x − k
 - D. x + 1
 
-**Q1137.** Find m and n such that x² − 1 is a factor of x³ + mx² + nx + 2.
+**Q1138.** Find m and n such that x² − 1 is a factor of x³ + mx² + nx + 2.
 <!-- id: methods-1-2-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1138.** Explain why x³ + x + 1 = 0 has no rational solutions.
+**Q1139.** Explain why x³ + x + 1 = 0 has no rational solutions.
 <!-- id: methods-1-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1139.** Finding unknown coefficients
+**Q1140.** Finding unknown coefficients
 <!-- id: methods-1-2-m1 -->
 *Info: Calculation, Proof · 5 marks · about 7.5 min · Exam relevance: Medium (comes up regularly in exams); technology-free extended response, as in Exam 1*
 *Multi-part question · 5 marks · Technology-free · Original SAC-style question*
@@ -9235,7 +9252,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 **c.** Hence solve \(p(x) \le 0\). *(1 mark)*
 
-**Q1140.** When \(P(x)\) is divided by \(x - 1\) the remainder is 3, and when divided by \(x + 2\) the remainder is \(-3\). Find the remainder when \(P(x)\) is divided by \((x - 1)(x + 2)\).
+**Q1141.** When \(P(x)\) is divided by \(x - 1\) the remainder is 3, and when divided by \(x + 2\) the remainder is \(-3\). Find the remainder when \(P(x)\) is divided by \((x - 1)(x + 2)\).
 <!-- id: methods-1-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9246,7 +9263,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Transformations of graphs (Mathematical Methods, Units 1 & 2); Graphs of the basic functions*
 
-**Q1141.** The graph of y = x² is translated 3 units to the right and 2 units up. What is the rule of the image?
+**Q1142.** The graph of y = x² is translated 3 units to the right and 2 units up. What is the rule of the image?
 <!-- id: methods-1-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9255,7 +9272,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = (x − 3)² − 2
 - D. y = (x − 2)² + 3
 
-**Q1142.** Which is the rule of the image of y = f(x) after a dilation by a factor of 2 from the y-axis?
+**Q1143.** Which is the rule of the image of y = f(x) after a dilation by a factor of 2 from the y-axis?
 <!-- id: methods-1-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9264,7 +9281,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2f(x)
 - D. y = ½f(x)
 
-**Q1143.** The graph of y = √x is dilated by a factor of 3 from the x-axis. What is the rule of the image?
+**Q1144.** The graph of y = √x is dilated by a factor of 3 from the x-axis. What is the rule of the image?
 <!-- id: methods-1-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9273,13 +9290,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 3√x
 - D. y = (1/3)√x
 
-**Q1144.** Describe a sequence of transformations that maps the graph of y = √x onto the graph of y = 3√(2 − x).
+**Q1145.** Describe a sequence of transformations that maps the graph of y = √x onto the graph of y = 3√(2 − x).
 <!-- id: methods-1-3-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1145.** What is the rule of the image of y = e^x after a reflection in the y-axis?
+**Q1146.** What is the rule of the image of y = e^x after a reflection in the y-axis?
 <!-- id: methods-1-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9288,7 +9305,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = log_{e}(x)
 - D. y = e^(−x)
 
-**Q1146.** The graph of y = 1/x is reflected in the x-axis and then translated 2 units to the left. What is the rule of the image?
+**Q1147.** The graph of y = 1/x is reflected in the x-axis and then translated 2 units to the left. What is the rule of the image?
 <!-- id: methods-1-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9297,7 +9314,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −1/x + 2
 - D. y = 1/(x + 2)
 
-**Q1147.** What is the rule of the image of y = x³ after a dilation by a factor of ½ from the y-axis?
+**Q1148.** What is the rule of the image of y = x³ after a dilation by a factor of ½ from the y-axis?
 <!-- id: methods-1-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9306,13 +9323,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = (x/2)³
 - D. y = 2x³
 
-**Q1148.** The graph of y = x³ is dilated by a factor of 2 from the y-axis, then translated 1 unit left and 4 units down. Find the rule of the image.
+**Q1149.** The graph of y = x³ is dilated by a factor of 2 from the y-axis, then translated 1 unit left and 4 units down. Find the rule of the image.
 <!-- id: methods-1-3-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1149.** The graph of y = x² is translated 1 unit up and then dilated by a factor of 2 from the x-axis. What is the rule of the image?
+**Q1150.** The graph of y = x² is translated 1 unit up and then dilated by a factor of 2 from the x-axis. What is the rule of the image?
 <!-- id: methods-1-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9321,7 +9338,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2x² + 2
 - D. y = 2(x + 1)²
 
-**Q1150.** Which sequence of transformations maps y = x² onto y = −2(x + 1)² + 3?
+**Q1151.** Which sequence of transformations maps y = x² onto y = −2(x + 1)² + 3?
 <!-- id: methods-1-3-10 -->
 *Info: Calculation · 1 mark · about 2 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9330,7 +9347,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. A dilation by factor 2 from the y-axis, a reflection in the x-axis, then a translation 1 unit left and 3 units up
 - D. A dilation by factor 2 from the x-axis, a reflection in the x-axis, then a translation 1 unit left and 3 units up
 
-**Q1151.** The graph of y = f(x) has a turning point at (2, 5). Where is the corresponding turning point of y = f(x − 1) − 3?
+**Q1152.** The graph of y = f(x) has a turning point at (2, 5). Where is the corresponding turning point of y = f(x − 1) − 3?
 <!-- id: methods-1-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9339,13 +9356,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (3, 8)
 - D. (1, 8)
 
-**Q1152.** The graph of y = x² is reflected in the x-axis, then translated 3 units up, then dilated by a factor of 2 from the x-axis. Find the rule of the image.
+**Q1153.** The graph of y = x² is reflected in the x-axis, then translated 3 units up, then dilated by a factor of 2 from the x-axis. Find the rule of the image.
 <!-- id: methods-1-3-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1153.** The graph of y = f(x) has an x-intercept at (4, 0). What is the corresponding x-intercept of y = f(2x)?
+**Q1154.** The graph of y = f(x) has an x-intercept at (4, 0). What is the corresponding x-intercept of y = f(2x)?
 <!-- id: methods-1-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9354,7 +9371,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (4, 0)
 - D. (−4, 0)
 
-**Q1154.** Let f(x) = √(x − 1). What is the domain of y = f(−x)?
+**Q1155.** Let f(x) = √(x − 1). What is the domain of y = f(−x)?
 <!-- id: methods-1-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9363,7 +9380,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −1]
 - D. [−1, ∞)
 
-**Q1155.** The range of y = f(x) is [0, 4]. What is the range of y = −3f(x) + 1?
+**Q1156.** The range of y = f(x) is [0, 4]. What is the range of y = −3f(x) + 1?
 <!-- id: methods-1-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9372,13 +9389,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [−11, −1]
 - D. [−11, 1]
 
-**Q1156.** The graph of y = f(x) has a turning point at (−1, 4) and a y-intercept at (0, 3). Find the corresponding points on the graph of y = 2f(x + 3) − 1.
+**Q1157.** The graph of y = f(x) has a turning point at (−1, 4) and a y-intercept at (0, 3). Find the corresponding points on the graph of y = 2f(x + 3) − 1.
 <!-- id: methods-1-3-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1157.** What are the equations of the asymptotes of y = 2/(x − 3) + 1?
+**Q1158.** What are the equations of the asymptotes of y = 2/(x − 3) + 1?
 <!-- id: methods-1-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9387,7 +9404,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 3 and y = 2
 - D. x = 1 and y = 3
 
-**Q1158.** What is the equation of the vertical asymptote of y = log_{e}(x + 2) − 1?
+**Q1159.** What is the equation of the vertical asymptote of y = log_{e}(x + 2) − 1?
 <!-- id: methods-1-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9396,7 +9413,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −1
 - D. x = 0
 
-**Q1159.** Which transformation maps y = sin(x) onto y = sin(2x)?
+**Q1160.** Which transformation maps y = sin(x) onto y = sin(2x)?
 <!-- id: methods-1-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9405,13 +9422,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. A dilation by a factor of ½ from the y-axis
 - D. A dilation by a factor of ½ from the x-axis
 
-**Q1160.** Show that the graph of y = (2x)² can be obtained from y = x² by two different single dilations, and name them.
+**Q1161.** Show that the graph of y = (2x)² can be obtained from y = x² by two different single dilations, and name them.
 <!-- id: methods-1-3-20 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1161.** Dilating y = x² by a factor of 3 from the y-axis gives the same graph as dilating y = x² by what factor from the x-axis?
+**Q1162.** Dilating y = x² by a factor of 3 from the y-axis gives the same graph as dilating y = x² by what factor from the x-axis?
 <!-- id: methods-1-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9420,7 +9437,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. 1/9
 
-**Q1162.** What is the range of y = 1/(x − 1)² − 2?
+**Q1163.** What is the range of y = 1/(x − 1)² − 2?
 <!-- id: methods-1-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9429,7 +9446,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −2)
 - D. R \ {−2}
 
-**Q1163.** The graph of y = e^x is reflected in the x-axis and then translated 4 units up. What is the range of the image?
+**Q1164.** The graph of y = e^x is reflected in the x-axis and then translated 4 units up. What is the range of the image?
 <!-- id: methods-1-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9438,19 +9455,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −4)
 - D. (−4, ∞)
 
-**Q1164.** Describe the transformations that map y = 1/x onto y = 3/(x − 2) + 1, and state the asymptotes of the image.
+**Q1165.** Describe the transformations that map y = 1/x onto y = 3/(x − 2) + 1, and state the asymptotes of the image.
 <!-- id: methods-1-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1165.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis and then reflected in the x-axis. Find the rule of the image and state its domain.
+**Q1166.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis and then reflected in the x-axis. Find the rule of the image and state its domain.
 <!-- id: methods-1-3-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1166.** Which sequence of transformations maps the graph of \(y = \sqrt{x}\) onto the graph of \(y = 3\sqrt{2 - x} + 1\)?
+**Q1167.** Which sequence of transformations maps the graph of \(y = \sqrt{x}\) onto the graph of \(y = 3\sqrt{2 - x} + 1\)?
 <!-- id: methods-1-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 2 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -9464,7 +9481,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Dilations, reflections and translations; Function notation*
 
-**Q1167.** Find the image of y = x² under the transformation T(x, y) = (x + 2, 3y).
+**Q1168.** Find the image of y = x² under the transformation T(x, y) = (x + 2, 3y).
 <!-- id: methods-1-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9473,7 +9490,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 3(x − 2)²
 - D. y = 3x² + 2
 
-**Q1168.** What is the image of the point (3, 4) under T(x, y) = (2x, y − 1)?
+**Q1169.** What is the image of the point (3, 4) under T(x, y) = (2x, y − 1)?
 <!-- id: methods-1-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9482,7 +9499,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (5, 3)
 - D. (6, 3)
 
-**Q1169.** Which mapping represents a reflection in the x-axis?
+**Q1170.** Which mapping represents a reflection in the x-axis?
 <!-- id: methods-1-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9491,13 +9508,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (x, y) → (−x, −y)
 - D. (x, y) → (y, x)
 
-**Q1170.** Find the rule of the image of y = x² under T(x, y) = (x/2 − 1, 3y + 2).
+**Q1171.** Find the rule of the image of y = x² under T(x, y) = (x/2 − 1, 3y + 2).
 <!-- id: methods-1-4-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1171.** The transformation T(x, y) = (x/2, y) is which of the following?
+**Q1172.** The transformation T(x, y) = (x/2, y) is which of the following?
 <!-- id: methods-1-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9506,7 +9523,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. A dilation by a factor of ½ from the x-axis
 - D. A dilation by a factor of 2 from the x-axis
 
-**Q1172.** Find the image of y = √x under T(x, y) = (−x, 2y + 1).
+**Q1173.** Find the image of y = √x under T(x, y) = (−x, 2y + 1).
 <!-- id: methods-1-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9515,7 +9532,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2√(−x) + 1
 - D. y = √(−2x) + 1
 
-**Q1173.** Which transformation maps y = x² onto y = (x − 1)² + 5?
+**Q1174.** Which transformation maps y = x² onto y = (x − 1)² + 5?
 <!-- id: methods-1-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9524,13 +9541,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. T(x, y) = (x − 1, y − 5)
 - D. T(x, y) = (x + 1, y + 5)
 
-**Q1174.** Find a transformation T, written as T(x, y) = (…, …), that maps y = √x onto y = 1 − √(x + 3).
+**Q1175.** Find a transformation T, written as T(x, y) = (…, …), that maps y = √x onto y = 1 − √(x + 3).
 <!-- id: methods-1-4-8 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1175.** Under T(x, y) = (3x − 1, −y + 2), which point maps to (5, −4)?
+**Q1176.** Under T(x, y) = (3x − 1, −y + 2), which point maps to (5, −4)?
 <!-- id: methods-1-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9539,7 +9556,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (2, −2)
 - D. (4/3, 6)
 
-**Q1176.** The transformation [x'; y'] = [[2, 0], [0, −1]][x; y] + [0; 3] (rows separated by semicolons) is equivalent to which mapping?
+**Q1177.** The transformation [x'; y'] = [[2, 0], [0, −1]][x; y] + [0; 3] (rows separated by semicolons) is equivalent to which mapping?
 <!-- id: methods-1-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9548,7 +9565,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. T(x, y) = (−x, 2y + 3)
 - D. T(x, y) = (2x, −(y + 3))
 
-**Q1177.** Find the image of y = e^x under T(x, y) = (x − 3, 2y).
+**Q1178.** Find the image of y = e^x under T(x, y) = (x − 3, 2y).
 <!-- id: methods-1-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9557,13 +9574,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2e^(x + 3)
 - D. y = e^(2x + 3)
 
-**Q1178.** Find a transformation that maps y = 2(x + 1)² − 3 back onto y = x².
+**Q1179.** Find a transformation that maps y = 2(x + 1)² − 3 back onto y = x².
 <!-- id: methods-1-4-12 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1179.** Which transformation maps y = x³ onto y = 8x³?
+**Q1180.** Which transformation maps y = x³ onto y = 8x³?
 <!-- id: methods-1-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9572,7 +9589,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. T(x, y) = (8x, y)
 - D. T(x, y) = (x/2, y)
 
-**Q1180.** Find the image of the line y = 2x + 1 under T(x, y) = (x, 3y).
+**Q1181.** Find the image of the line y = 2x + 1 under T(x, y) = (x, 3y).
 <!-- id: methods-1-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9581,7 +9598,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = (2/3)x + 1/3
 - D. y = 6x + 1
 
-**Q1181.** What is the domain of the image of y = log_{e}(x) under T(x, y) = (−x, y + 4)?
+**Q1182.** What is the domain of the image of y = log_{e}(x) under T(x, y) = (−x, y + 4)?
 <!-- id: methods-1-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9590,13 +9607,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−4, ∞)
 - D. (−∞, 4)
 
-**Q1182.** A transformation is a dilation by a factor of 2 from the y-axis, then a reflection in the x-axis, then a translation 3 units left. Write it in mapping notation and in matrix form.
+**Q1183.** A transformation is a dilation by a factor of 2 from the y-axis, then a reflection in the x-axis, then a translation 3 units left. Write it in mapping notation and in matrix form.
 <!-- id: methods-1-4-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1183.** The point (−1, 2) is a turning point of y = f(x). What is the corresponding turning point after T(x, y) = (2x + 1, y − 3)?
+**Q1184.** The point (−1, 2) is a turning point of y = f(x). What is the corresponding turning point after T(x, y) = (2x + 1, y − 3)?
 <!-- id: methods-1-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9605,7 +9622,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−1, −1)
 - D. (−3, −1)
 
-**Q1184.** What is the inverse of the transformation T(x, y) = (2x + 4, y − 1)?
+**Q1185.** What is the inverse of the transformation T(x, y) = (2x + 4, y − 1)?
 <!-- id: methods-1-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9614,7 +9631,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. T⁻¹(x, y) = ((x − 4)/2, y − 1)
 - D. T⁻¹(x, y) = ((x − 4)/2, y + 1)
 
-**Q1185.** Find the image of y = 1/x under T(x, y) = (x, −2y).
+**Q1186.** Find the image of y = 1/x under T(x, y) = (x, −2y).
 <!-- id: methods-1-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9623,13 +9640,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2/x
 - D. y = 1/(2x)
 
-**Q1186.** Find the rule and the equation of the horizontal asymptote of the image of y = e^x under T(x, y) = (2x, y + 1).
+**Q1187.** Find the rule and the equation of the horizontal asymptote of the image of y = e^x under T(x, y) = (2x, y + 1).
 <!-- id: methods-1-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1187.** Which mapping takes the graph of y = f(x) onto the graph of y = f(x + 5) − 2?
+**Q1188.** Which mapping takes the graph of y = f(x) onto the graph of y = f(x + 5) − 2?
 <!-- id: methods-1-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9638,7 +9655,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (x, y) → (x − 5, y + 2)
 - D. (x, y) → (x + 5, y + 2)
 
-**Q1188.** What is the period of the image of y = sin(x) under T(x, y) = (3x, y)?
+**Q1189.** What is the period of the image of y = sin(x) under T(x, y) = (3x, y)?
 <!-- id: methods-1-4-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9647,7 +9664,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6π
 - D. 3π
 
-**Q1189.** What are the asymptotes of the image of y = 1/x under T(x, y) = (x + 1, 2y − 3)?
+**Q1190.** What are the asymptotes of the image of y = 1/x under T(x, y) = (x + 1, 2y − 3)?
 <!-- id: methods-1-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9656,19 +9673,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −1 and y = 3
 - D. x = 1 and y = −3
 
-**Q1190.** Compare the images of y = f(x) under T₁(x, y) = (2x + 2, y) and T₂(x, y) = (2(x + 2), y).
+**Q1191.** Compare the images of y = f(x) under T₁(x, y) = (2x + 2, y) and T₂(x, y) = (2(x + 2), y).
 <!-- id: methods-1-4-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1191.** Find values of a, b, c and d such that T(x, y) = (ax + b, cy + d) maps y = x³ onto y = 1 − (2x − 4)³.
+**Q1192.** Find values of a, b, c and d such that T(x, y) = (ax + b, cy + d) maps y = x³ onto y = 1 − (2x − 4)³.
 <!-- id: methods-1-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1192.** Which transformation maps the graph of \(y = x^2\) onto the graph of \(y = -2(x + 1)^2 + 3\)?
+**Q1193.** Which transformation maps the graph of \(y = x^2\) onto the graph of \(y = -2(x + 1)^2 + 3\)?
 <!-- id: methods-1-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -9682,7 +9699,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Dilations, reflections and translations; Index laws, including fractional and negative powers*
 
-**Q1193.** What is the maximal domain of \(f(x) = x^{\frac{3}{4}}\)?
+**Q1194.** What is the maximal domain of \(f(x) = x^{\frac{3}{4}}\)?
 <!-- id: methods-1-5-1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9691,7 +9708,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \((0, \infty)\)
 - D. \(R\)
 
-**Q1194.** The graph of \(y = x^{\frac{1}{3}}\) has, at the origin,
+**Q1195.** The graph of \(y = x^{\frac{1}{3}}\) has, at the origin,
 <!-- id: methods-1-5-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9700,7 +9717,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a cusp
 - D. a vertical asymptote
 
-**Q1195.** The graph of \(y = x^{\frac{2}{3}}\), with domain \(R\), has
+**Q1196.** The graph of \(y = x^{\frac{2}{3}}\), with domain \(R\), has
 <!-- id: methods-1-5-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9709,7 +9726,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. an asymptote at \(x = 0\)
 - D. a point of inflection at the origin
 
-**Q1196.** The equations of the asymptotes of \(y = \dfrac{3}{(x + 2)^2} - 1\) are
+**Q1197.** The equations of the asymptotes of \(y = \dfrac{3}{(x + 2)^2} - 1\) are
 <!-- id: methods-1-5-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9718,7 +9735,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(x = -2\) and \(y = 3\)
 - D. \(x = -1\) and \(y = -2\)
 
-**Q1197.** The range of \(f(x) = 4 - \dfrac{2}{x^2}\) over its maximal domain is
+**Q1198.** The range of \(f(x) = 4 - \dfrac{2}{x^2}\) over its maximal domain is
 <!-- id: methods-1-5-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9727,7 +9744,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(R \setminus \{4\}\)
 - D. \((-\infty, 4]\)
 
-**Q1198.** For \(0 < x < 1\), which list is in increasing order?
+**Q1199.** For \(0 < x < 1\), which list is in increasing order?
 <!-- id: methods-1-5-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9736,7 +9753,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(x^2,\ x^{\frac{1}{2}},\ x\)
 - D. \(x,\ x^2,\ x^{\frac{1}{2}}\)
 
-**Q1199.** Which rule could describe a graph with asymptotes \(x = 1\) and \(y = 2\) that lies above \(y = 2\) on both sides of \(x = 1\)?
+**Q1200.** Which rule could describe a graph with asymptotes \(x = 1\) and \(y = 2\) that lies above \(y = 2\) on both sides of \(x = 1\)?
 <!-- id: methods-1-5-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9745,7 +9762,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(y = 2 - \dfrac{1}{(x - 1)^2}\)
 - D. \(y = \dfrac{1}{x - 1} + 2\)
 
-**Q1200.** The graph of \(y = a\sqrt{x + b}\) has its end point at \((-4, 0)\) and passes through \((5, 6)\). The value of \(a\) is
+**Q1201.** The graph of \(y = a\sqrt{x + b}\) has its end point at \((-4, 0)\) and passes through \((5, 6)\). The value of \(a\) is
 <!-- id: methods-1-5-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9754,7 +9771,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(\dfrac{6}{5}\)
 - D. 18
 
-**Q1201.** The function \(f: R \to R,\ f(x) = x^5\) has the inverse function
+**Q1202.** The function \(f: R \to R,\ f(x) = x^5\) has the inverse function
 <!-- id: methods-1-5-9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9763,7 +9780,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(f^{-1}(x) = x^{\frac{1}{5}}\), with domain \([0, \infty)\)
 - D. \(f^{-1}(x) = \dfrac{x}{5}\), with domain \(R\)
 
-**Q1202.** How many points do the graphs of \(y = x^{\frac{1}{3}}\) and \(y = x\) have in common?
+**Q1203.** How many points do the graphs of \(y = x^{\frac{1}{3}}\) and \(y = x\) have in common?
 <!-- id: methods-1-5-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9772,37 +9789,37 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 1
 
-**Q1203.** State the maximal domain and range of \(f(x) = 5 - 2\sqrt{x - 3}\).
+**Q1204.** State the maximal domain and range of \(f(x) = 5 - 2\sqrt{x - 3}\).
 <!-- id: methods-1-5-11 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1204.** Find the axis intercepts of \(y = \dfrac{8}{(x - 1)^2} - 2\).
+**Q1205.** Find the axis intercepts of \(y = \dfrac{8}{(x - 1)^2} - 2\).
 <!-- id: methods-1-5-12 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1205.** Solve \(x^{\frac{2}{3}} = 9\) for \(x \in R\).
+**Q1206.** Solve \(x^{\frac{2}{3}} = 9\) for \(x \in R\).
 <!-- id: methods-1-5-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1206.** The graph of \(y = \dfrac{a}{x^2} + b\) passes through \((1, 7)\) and \((2, 1)\). Find \(a\) and \(b\), and state the equations of the asymptotes.
+**Q1207.** The graph of \(y = \dfrac{a}{x^2} + b\) passes through \((1, 7)\) and \((2, 1)\). Find \(a\) and \(b\), and state the equations of the asymptotes.
 <!-- id: methods-1-5-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1207.** Describe how the graph of \(y = x^{-2}\) differs from the graph of \(y = x^{-1}\) in the quadrants it occupies, and explain why.
+**Q1208.** Describe how the graph of \(y = x^{-2}\) differs from the graph of \(y = x^{-1}\) in the quadrants it occupies, and explain why.
 <!-- id: methods-1-5-15 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1208.** Let \(f(x) = \sqrt{x}\) for \(x \ge 0\) and \(g(x) = \dfrac{x}{k}\), where \(k > 0\). The graphs meet at the origin and at one other point \(P\). Find the coordinates of \(P\) in terms of \(k\), and the value of \(k\) for which the area enclosed by the graphs is 36 square units.
+**Q1209.** Let \(f(x) = \sqrt{x}\) for \(x \ge 0\) and \(g(x) = \dfrac{x}{k}\), where \(k > 0\). The graphs meet at the origin and at one other point \(P\). Find the coordinates of \(P\) in terms of \(k\), and the value of \(k\) for which the area enclosed by the graphs is 36 square units.
 <!-- id: methods-1-5-c1 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9815,7 +9832,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Exponential graphs (Mathematical Methods, Units 1 & 2); Logarithms and log laws (Mathematical Methods, Units 1 & 2); Dilations, reflections and translations*
 
-**Q1209.** What is the range of f: R → R, f(x) = 2e^(3x) − 5?
+**Q1210.** What is the range of f: R → R, f(x) = 2e^(3x) − 5?
 <!-- id: methods-2-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9824,7 +9841,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −5)
 - D. R
 
-**Q1210.** What is the equation of the horizontal asymptote of y = 3 − 4e^(−x)?
+**Q1211.** What is the equation of the horizontal asymptote of y = 3 − 4e^(−x)?
 <!-- id: methods-2-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9833,7 +9850,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 0
 - D. y = −3
 
-**Q1211.** What is the maximal domain of f(x) = log_{e}(2x − 6)?
+**Q1212.** What is the maximal domain of f(x) = log_{e}(2x − 6)?
 <!-- id: methods-2-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9842,7 +9859,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [3, ∞)
 - D. (6, ∞)
 
-**Q1212.** What is the equation of the vertical asymptote of y = log_{e}(x + 4) − 2?
+**Q1213.** What is the equation of the vertical asymptote of y = log_{e}(x + 4) − 2?
 <!-- id: methods-2-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9851,7 +9868,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −2
 - D. y = −2
 
-**Q1213.** Find the inverse of f: R → R, f(x) = e^(2x) + 1.
+**Q1214.** Find the inverse of f: R → R, f(x) = e^(2x) + 1.
 <!-- id: methods-2-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9860,13 +9877,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = 2log_{e}(x − 1), x > 1
 - D. f⁻¹(x) = log_{e}(2x − 2), x > 1
 
-**Q1214.** For y = 2 − e^x, state the equation of the asymptote, the axis intercepts and the range.
+**Q1215.** For y = 2 − e^x, state the equation of the asymptote, the axis intercepts and the range.
 <!-- id: methods-2-1-7 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1215.** Find the inverse of f: (2, ∞) → R, f(x) = log_{e}(x − 2) + 3.
+**Q1216.** Find the inverse of f: (2, ∞) → R, f(x) = log_{e}(x − 2) + 3.
 <!-- id: methods-2-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9875,7 +9892,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = e^x − 1
 - D. f⁻¹(x) = e^(x − 3) + 2
 
-**Q1216.** What are the coordinates of the y-intercept of y = 3e^(2x) − 5?
+**Q1217.** What are the coordinates of the y-intercept of y = 3e^(2x) − 5?
 <!-- id: methods-2-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9884,7 +9901,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, −8)
 - D. (0, 3)
 
-**Q1217.** Find the x-intercept of y = log_{e}(x) + 2.
+**Q1218.** Find the x-intercept of y = log_{e}(x) + 2.
 <!-- id: methods-2-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9893,13 +9910,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = e^(−2)
 - D. x = e²
 
-**Q1218.** For g: (1, ∞) → R, g(x) = log_{e}(x − 1) + 1, find the x-intercept and the asymptote, and explain why there is no y-intercept.
+**Q1219.** For g: (1, ∞) → R, g(x) = log_{e}(x − 1) + 1, find the x-intercept and the asymptote, and explain why there is no y-intercept.
 <!-- id: methods-2-1-11 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1219.** Find the x-intercept of y = 2e^x − 6.
+**Q1220.** Find the x-intercept of y = 2e^x − 6.
 <!-- id: methods-2-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9908,7 +9925,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = log_{e}(3)
 - D. x = 3
 
-**Q1220.** The graph of y = e^x is reflected in the y-axis and then translated 2 units up. The rule of the image is
+**Q1221.** The graph of y = e^x is reflected in the y-axis and then translated 2 units up. The rule of the image is
 <!-- id: methods-2-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9917,13 +9934,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −e^x + 2
 - D. y = e^(−x) + 2
 
-**Q1221.** A car's value is modelled by V = 32 000e^(−0.15t) dollars, t years after purchase. Find, correct to two decimal places, how long it takes for the value to halve.
+**Q1222.** A car's value is modelled by V = 32 000e^(−0.15t) dollars, t years after purchase. Find, correct to two decimal places, how long it takes for the value to halve.
 <!-- id: methods-2-1-14 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1222.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis. The rule of the image is
+**Q1223.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis. The rule of the image is
 <!-- id: methods-2-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9932,7 +9949,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = log_{e}(3x)
 - D. y = 3log_{e}(x)
 
-**Q1223.** What is the range of f: [0, 2] → R, f(x) = e^x − 1?
+**Q1224.** What is the range of f: [0, 2] → R, f(x) = e^x − 1?
 <!-- id: methods-2-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9941,7 +9958,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [0, e²]
 - D. [0, e² − 1]
 
-**Q1224.** A bacteria population is modelled by N(t) = 500e^(0.2t), where t is in hours. How long does it take the population to reach 2000?
+**Q1225.** A bacteria population is modelled by N(t) = 500e^(0.2t), where t is in hours. How long does it take the population to reach 2000?
 <!-- id: methods-2-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9950,13 +9967,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 5log_{e}(4) hours
 - D. 20 hours
 
-**Q1225.** Describe a sequence of transformations that maps the graph of y = e^x onto the graph of y = 2e^(x − 1) + 3.
+**Q1226.** Describe a sequence of transformations that maps the graph of y = e^x onto the graph of y = 2e^(x − 1) + 3.
 <!-- id: methods-2-1-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1226.** A cup of tea cools according to T = 20 + 70e^(−0.05t) °C, where t is in minutes. What temperature does the tea approach in the long term?
+**Q1227.** A cup of tea cools according to T = 20 + 70e^(−0.05t) °C, where t is in minutes. What temperature does the tea approach in the long term?
 <!-- id: methods-2-1-19 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9965,7 +9982,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 20°C
 - D. 0°C
 
-**Q1227.** A radioactive mass is modelled by M = 80e^(−kt) grams, t in years. If half the mass remains after 10 years, the value of k is
+**Q1228.** A radioactive mass is modelled by M = 80e^(−kt) grams, t in years. If half the mass remains after 10 years, the value of k is
 <!-- id: methods-2-1-20 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9974,13 +9991,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10log_{e}(2)
 - D. log_{e}(10)/2
 
-**Q1228.** The graph of y = a log_{e}(x) + b passes through (1, 4) and (e, 10). Find a and b.
+**Q1229.** The graph of y = a log_{e}(x) + b passes through (1, 4) and (e, 10). Find a and b.
 <!-- id: methods-2-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1229.** The graph of y = ae^(bx) passes through (0, 3) and (1, 3e²). The values of a and b are
+**Q1230.** The graph of y = ae^(bx) passes through (0, 3) and (1, 3e²). The values of a and b are
 <!-- id: methods-2-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9989,7 +10006,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a = 1, b = 3
 - D. a = 3e², b = 1
 
-**Q1230.** The graphs of y = e^x and y = log_{e}(x) are reflections of each other in the line
+**Q1231.** The graphs of y = e^x and y = log_{e}(x) are reflections of each other in the line
 <!-- id: methods-2-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9998,7 +10015,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 0 (the y-axis)
 - D. y = −x
 
-**Q1231.** What is the maximal domain of f(x) = log_{e}(4 − x²)?
+**Q1232.** What is the maximal domain of f(x) = log_{e}(4 − x²)?
 <!-- id: methods-2-1-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10007,19 +10024,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, 2)
 - D. (−2, 2)
 
-**Q1232.** Find the range of h: (0, e²] → R, h(x) = 1 − log_{e}(x).
+**Q1233.** Find the range of h: (0, e²] → R, h(x) = 1 − log_{e}(x).
 <!-- id: methods-2-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1233.** The graphs of y = 2e^x and y = 6 − 4e^(−x) meet at two points. Find the exact coordinates of both points.
+**Q1234.** The graphs of y = 2e^x and y = 6 − 4e^(−x) meet at two points. Find the exact coordinates of both points.
 <!-- id: methods-2-1-26 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1234.** Let \(f(x) = \log_e(2x - 4) + 1\). State the equation of the asymptote and find the exact \(x\)-intercept.
+**Q1235.** Let \(f(x) = \log_e(2x - 4) + 1\). State the equation of the asymptote and find the exact \(x\)-intercept.
 <!-- id: methods-2-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10030,7 +10047,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Logarithms and log laws (Mathematical Methods, Units 1 & 2); Exponential equations and modelling (Mathematical Methods, Units 1 & 2)*
 
-**Q1235.** Evaluate log_{2}(32).
+**Q1236.** Evaluate log_{2}(32).
 <!-- id: methods-2-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10039,7 +10056,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. 5
 
-**Q1236.** log_{e}(8) − log_{e}(2) is equal to
+**Q1237.** log_{e}(8) − log_{e}(2) is equal to
 <!-- id: methods-2-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10048,7 +10065,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. log_{e}(6)
 - D. log_{e}(16)
 
-**Q1237.** Evaluate 2log_{3}(6) − log_{3}(4).
+**Q1238.** Evaluate 2log_{3}(6) − log_{3}(4).
 <!-- id: methods-2-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10057,13 +10074,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. 1
 
-**Q1238.** Solve 2e^(3x) − 5 = 9 for x, giving an exact answer.
+**Q1239.** Solve 2e^(3x) − 5 = 9 for x, giving an exact answer.
 <!-- id: methods-2-2-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1239.** Solve e^(2x) = 7 for x.
+**Q1240.** Solve e^(2x) = 7 for x.
 <!-- id: methods-2-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10072,7 +10089,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 2log_{e}(7)
 - D. x = e^(7/2)
 
-**Q1240.** Solve 3^x = 10 for x.
+**Q1241.** Solve 3^x = 10 for x.
 <!-- id: methods-2-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10081,13 +10098,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = log_{e}(10)/log_{e}(3)
 - D. x = log_{e}(3)/log_{e}(10)
 
-**Q1241.** Solve log_{2}(x) + log_{2}(x + 2) = 3.
+**Q1242.** Solve log_{2}(x) + log_{2}(x + 2) = 3.
 <!-- id: methods-2-2-7 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1242.** Solve log_{2}(x + 3) = 4.
+**Q1243.** Solve log_{2}(x + 3) = 4.
 <!-- id: methods-2-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10096,7 +10113,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 16
 - D. x = 1
 
-**Q1243.** Solve log_{e}(x) + log_{e}(x − 3) = log_{e}(10).
+**Q1244.** Solve log_{e}(x) + log_{e}(x − 3) = log_{e}(10).
 <!-- id: methods-2-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10105,7 +10122,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −2 only
 - D. x = 10/3
 
-**Q1244.** Solve e^(2x) − 5e^x + 6 = 0.
+**Q1245.** Solve e^(2x) − 5e^x + 6 = 0.
 <!-- id: methods-2-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10114,13 +10131,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −log_{e}(2) or x = −log_{e}(3)
 - D. x = log_{e}(2) or x = log_{e}(3)
 
-**Q1245.** Solve e^x − 6e^(−x) = 1 for x.
+**Q1246.** Solve e^x − 6e^(−x) = 1 for x.
 <!-- id: methods-2-2-11 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1246.** Solve e^(2x) − e^x − 12 = 0.
+**Q1247.** Solve e^(2x) − e^x − 12 = 0.
 <!-- id: methods-2-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10129,7 +10146,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = log_{e}(3) only
 - D. x = log_{e}(4) or x = log_{e}(−3)
 
-**Q1247.** For x > 0, e^(3log_{e}(x)) simplifies to
+**Q1248.** For x > 0, e^(3log_{e}(x)) simplifies to
 <!-- id: methods-2-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10138,13 +10155,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x³
 - D. 3x
 
-**Q1248.** Find the exact value of log_{e}(e²) + log_{e}(1) − 3log_{e}(e^(−1)).
+**Q1249.** Find the exact value of log_{e}(e²) + log_{e}(1) − 3log_{e}(e^(−1)).
 <!-- id: methods-2-2-14 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1249.** Evaluate log_{e}(√e).
+**Q1250.** Evaluate log_{e}(√e).
 <!-- id: methods-2-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10153,7 +10170,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. ½
 - D. √e
 
-**Q1250.** If log_{a}(2) = p and log_{a}(3) = q, then log_{a}(12) equals
+**Q1251.** If log_{a}(2) = p and log_{a}(3) = q, then log_{a}(12) equals
 <!-- id: methods-2-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10162,7 +10179,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. p + 2q
 - D. 2p + q
 
-**Q1251.** log_{e}(x) − 2log_{e}(y) + log_{e}(z) can be written as
+**Q1252.** log_{e}(x) − 2log_{e}(y) + log_{e}(z) can be written as
 <!-- id: methods-2-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10171,13 +10188,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. log_{e}(xz/(2y))
 - D. log_{e}(x − 2y + z)
 
-**Q1252.** Solve 5^(2x) = 3^(x + 1) for x, giving an exact answer and a value correct to three decimal places.
+**Q1253.** Solve 5^(2x) = 3^(x + 1) for x, giving an exact answer and a value correct to three decimal places.
 <!-- id: methods-2-2-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1253.** Solve 2^(x + 1) = 5^x for x.
+**Q1254.** Solve 2^(x + 1) = 5^x for x.
 <!-- id: methods-2-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10186,7 +10203,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = log_{e}(5)/log_{e}(2) − 1
 - D. x = log_{e}(2)/log_{e}(5)
 
-**Q1254.** Solve log_{e}(2x − 1) = 3.
+**Q1255.** Solve log_{e}(2x − 1) = 3.
 <!-- id: methods-2-2-20 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10195,13 +10212,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 2
 - D. x = e³/2 + 1
 
-**Q1255.** Solve log_{e}(x + 1) − log_{e}(x) = log_{e}(3).
+**Q1256.** Solve log_{e}(x + 1) − log_{e}(x) = log_{e}(3).
 <!-- id: methods-2-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1256.** Solve 4^x − 3 × 2^x − 4 = 0.
+**Q1257.** Solve 4^x − 3 × 2^x − 4 = 0.
 <!-- id: methods-2-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10210,7 +10227,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 4
 - D. x = 2
 
-**Q1257.** Solve log_{3}(x) = −2.
+**Q1258.** Solve log_{3}(x) = −2.
 <!-- id: methods-2-2-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10219,7 +10236,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 9
 - D. x = −9
 
-**Q1258.** For x > 0, log_{e}(1/x²) is equal to
+**Q1259.** For x > 0, log_{e}(1/x²) is equal to
 <!-- id: methods-2-2-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10228,13 +10245,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −2log_{e}(x)
 - D. ½log_{e}(x)
 
-**Q1259.** Two towns have populations P = 1200e^(0.04t) and Q = 900e^(0.07t), t years from now. Find when the populations are equal, correct to two decimal places.
+**Q1260.** Two towns have populations P = 1200e^(0.04t) and Q = 900e^(0.07t), t years from now. Find when the populations are equal, correct to two decimal places.
 <!-- id: methods-2-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1260.** Solve \(\log_2(x) + \log_2(x - 2) = 3\).
+**Q1261.** Solve \(\log_2(x) + \log_2(x - 2) = 3\).
 <!-- id: methods-2-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10245,7 +10262,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Graphs of sine and cosine (Mathematical Methods, Units 1 & 2); The tangent function (Mathematical Methods, Units 1 & 2); Dilations, reflections and translations*
 
-**Q1261.** What is the period of y = 3sin(2x)?
+**Q1262.** What is the period of y = 3sin(2x)?
 <!-- id: methods-2-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10254,7 +10271,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. π/2
 
-**Q1262.** What is the amplitude of y = −4cos(x/2) + 1?
+**Q1263.** What is the amplitude of y = −4cos(x/2) + 1?
 <!-- id: methods-2-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10263,7 +10280,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. 4
 
-**Q1263.** What is the period of y = tan(3x)?
+**Q1264.** What is the period of y = tan(3x)?
 <!-- id: methods-2-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10272,13 +10289,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. π/3
 - D. π
 
-**Q1264.** State the amplitude, period and range of y = −2cos(3x) + 1.
+**Q1265.** State the amplitude, period and range of y = −2cos(3x) + 1.
 <!-- id: methods-2-3-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1265.** What is the range of y = 2sin(x) − 3?
+**Q1266.** What is the range of y = 2sin(x) − 3?
 <!-- id: methods-2-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10287,7 +10304,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [−3, 2]
 - D. [−5, 1]
 
-**Q1266.** What is the range of y = 5 − 3cos(2x)?
+**Q1267.** What is the range of y = 5 − 3cos(2x)?
 <!-- id: methods-2-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10296,13 +10313,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [2, 8]
 - D. [−8, −2]
 
-**Q1267.** A function of the form y = a sin(nx) + c, with a > 0 and n > 0, has a maximum of 10, a minimum of 2 and a period of 4. Find a, n and c.
+**Q1268.** A function of the form y = a sin(nx) + c, with a > 0 and n > 0, has a maximum of 10, a minimum of 2 and a period of 4. Find a, n and c.
 <!-- id: methods-2-3-7 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1268.** What is the period of y = 2cos(πx/4)?
+**Q1269.** What is the period of y = 2cos(πx/4)?
 <!-- id: methods-2-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10311,7 +10328,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. π/8
 - D. 8π
 
-**Q1269.** The vertical asymptotes of y = tan(2x) occur at
+**Q1270.** The vertical asymptotes of y = tan(2x) occur at
 <!-- id: methods-2-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10320,7 +10337,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = kπ/2, k ∈ Z
 - D. x = π/2 + kπ, k ∈ Z
 
-**Q1270.** For y = 3sin(x − π/4) + 2, what is the smallest x ≥ 0 at which the maximum occurs?
+**Q1271.** For y = 3sin(x − π/4) + 2, what is the smallest x ≥ 0 at which the maximum occurs?
 <!-- id: methods-2-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10329,13 +10346,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/4
 - D. x = π/2
 
-**Q1271.** Find the x-intercepts of f(x) = 2sin(2x) + 1 for x ∈ [0, π].
+**Q1272.** Find the x-intercepts of f(x) = 2sin(2x) + 1 for x ∈ [0, π].
 <!-- id: methods-2-3-11 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1272.** The water depth at a Port Phillip Bay pier is d(t) = 4 + 1.5cos(πt/6) metres, t hours after midnight. What is the period of the tide?
+**Q1273.** The water depth at a Port Phillip Bay pier is d(t) = 4 + 1.5cos(πt/6) metres, t hours after midnight. What is the period of the tide?
 <!-- id: methods-2-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10344,7 +10361,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 12 hours
 - D. π/6 hours
 
-**Q1273.** Using d(t) = 4 + 1.5cos(πt/6) metres for the water depth at a pier, what is the minimum depth?
+**Q1274.** Using d(t) = 4 + 1.5cos(πt/6) metres for the water depth at a pier, what is the minimum depth?
 <!-- id: methods-2-3-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10353,13 +10370,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4 m
 - D. 5.5 m
 
-**Q1274.** State the equations of the vertical asymptotes of y = tan(x/2) for x ∈ [−2π, 2π].
+**Q1275.** State the equations of the vertical asymptotes of y = tan(x/2) for x ∈ [−2π, 2π].
 <!-- id: methods-2-3-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1275.** Which function has amplitude 2 and period π?
+**Q1276.** Which function has amplitude 2 and period π?
 <!-- id: methods-2-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10368,7 +10385,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2sin(x/2)
 - D. y = ½sin(2x)
 
-**Q1276.** The graph of y = sin(x) is translated π/3 units in the positive x-direction. The rule of the image is
+**Q1277.** The graph of y = sin(x) is translated π/3 units in the positive x-direction. The rule of the image is
 <!-- id: methods-2-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10377,13 +10394,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = sin(3x − π)
 - D. y = sin(x − π/3)
 
-**Q1277.** Describe a sequence of transformations that maps y = sin(x) onto y = 3sin(2(x + π/4)) − 1.
+**Q1278.** Describe a sequence of transformations that maps y = sin(x) onto y = 3sin(2(x + π/4)) − 1.
 <!-- id: methods-2-3-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1278.** The function f(x) = a sin(bx) + c, with a > 0, has a maximum value of 7 and a minimum value of 1. The values of a and c are
+**Q1279.** The function f(x) = a sin(bx) + c, with a > 0, has a maximum value of 7 and a minimum value of 1. The values of a and c are
 <!-- id: methods-2-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10392,7 +10409,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a = 3, c = 4
 - D. a = 3, c = 1
 
-**Q1279.** The graph of y = cos(x − π/2) is identical to the graph of
+**Q1280.** The graph of y = cos(x − π/2) is identical to the graph of
 <!-- id: methods-2-3-20 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10401,13 +10418,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −sin(x)
 - D. y = sin(x)
 
-**Q1280.** The temperature in Mildura on a summer day is T(t) = 18 − 6cos(πt/12) °C, t hours after midnight, 0 ≤ t ≤ 24. Find the maximum temperature and when it occurs.
+**Q1281.** The temperature in Mildura on a summer day is T(t) = 18 − 6cos(πt/12) °C, t hours after midnight, 0 ≤ t ≤ 24. Find the maximum temperature and when it occurs.
 <!-- id: methods-2-3-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1281.** What is the period of y = 3tan(x/2)?
+**Q1282.** What is the period of y = 3tan(x/2)?
 <!-- id: methods-2-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10416,7 +10433,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. π
 - D. 2π
 
-**Q1282.** A Ferris wheel ride at a Melbourne festival has height h(t) = 20 − 18cos(πt/10) metres after t minutes. What is the maximum height?
+**Q1283.** A Ferris wheel ride at a Melbourne festival has height h(t) = 20 − 18cos(πt/10) metres after t minutes. What is the maximum height?
 <!-- id: methods-2-3-23 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10425,7 +10442,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 18 m
 - D. 2 m
 
-**Q1283.** For the Ferris wheel with height h(t) = 20 − 18cos(πt/10) metres after t minutes, how long does one full rotation take?
+**Q1284.** For the Ferris wheel with height h(t) = 20 − 18cos(πt/10) metres after t minutes, how long does one full rotation take?
 <!-- id: methods-2-3-24 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10434,13 +10451,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10 minutes
 - D. π/10 minutes
 
-**Q1284.** A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.
+**Q1285.** A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.
 <!-- id: methods-2-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1285.** The graph of y = sin(x) is dilated by a factor of ½ from the y-axis, then translated π/6 units in the positive x-direction. The rule of the image is
+**Q1286.** The graph of y = sin(x) is dilated by a factor of ½ from the y-axis, then translated π/6 units in the positive x-direction. The rule of the image is
 <!-- id: methods-2-3-26 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10449,7 +10466,24 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = sin(x/2 − π/12)
 - D. y = sin(2x − π/3)
 
-**Q1286.** For \(f(x) = 3\sin\left(2x - \frac{\pi}{3}\right) + 1\), the period and range are:
+**Q1287.** A mass on a spring
+<!-- id: methods-2-3-m1 -->
+*Info: Application, Calculation · 7 marks · about 10.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+A mass hanging from a spring is held at its highest point and let go. The graph shows its height, \(y\) cm above a bench, \(t\) seconds after it is released.
+
+*[Diagram: Graph of height y in centimetres against time t in seconds for t from 0 to 12. A smooth wave starts at its highest point (0, 17), falls to a lowest point at (3, 5), returns to a highest point at (6, 17), and then repeats once more.]*
+
+**a.** State the period and the amplitude of the motion. *(2 marks)*
+
+**b.** The height is modelled by \(y = p + q\cos(nt)\), where \(p\), \(q\) and \(n\) are positive constants. Find \(p\) and \(n\). *(2 marks)*
+
+**c.** Find the first two times when the mass is 14 cm above the bench. *(2 marks)*
+
+**d.** For how many seconds in each cycle is the mass more than 14 cm above the bench? *(1 mark)*
+
+**Q1288.** For \(f(x) = 3\sin\left(2x - \frac{\pi}{3}\right) + 1\), the period and range are:
 <!-- id: methods-2-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -10463,7 +10497,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Unit circle and exact values (Mathematical Methods, Units 1 & 2); Solving trigonometric equations (Mathematical Methods, Units 1 & 2); Circular function graphs and transformations*
 
-**Q1287.** What is the exact value of sin(π/3)?
+**Q1289.** What is the exact value of sin(π/3)?
 <!-- id: methods-2-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10472,7 +10506,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/2
 - D. √3
 
-**Q1288.** What is the exact value of cos(5π/6)?
+**Q1290.** What is the exact value of cos(5π/6)?
 <!-- id: methods-2-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10481,7 +10515,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/2
 - D. −1/2
 
-**Q1289.** What is the exact value of tan(3π/4)?
+**Q1291.** What is the exact value of tan(3π/4)?
 <!-- id: methods-2-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10490,13 +10524,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −1
 - D. 1
 
-**Q1290.** Solve 2sin(2x) = 1 for x ∈ [0, 2π].
+**Q1292.** Solve 2sin(2x) = 1 for x ∈ [0, 2π].
 <!-- id: methods-2-4-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1291.** What is the exact value of sin(7π/6)?
+**Q1293.** What is the exact value of sin(7π/6)?
 <!-- id: methods-2-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10505,7 +10539,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −√3/2
 - D. √3/2
 
-**Q1292.** What is the exact value of cos(−π/4)?
+**Q1294.** What is the exact value of cos(−π/4)?
 <!-- id: methods-2-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10514,13 +10548,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −1/2
 - D. 1/2
 
-**Q1293.** Find the general solution of cos(3x) = −½.
+**Q1295.** Find the general solution of cos(3x) = −½.
 <!-- id: methods-2-4-7 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1294.** What is the exact value of tan(−π/3)?
+**Q1296.** What is the exact value of tan(−π/3)?
 <!-- id: methods-2-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10529,7 +10563,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/√3
 - D. −1/√3
 
-**Q1295.** If sin(θ) = 0.6, then sin(π + θ) equals
+**Q1297.** If sin(θ) = 0.6, then sin(π + θ) equals
 <!-- id: methods-2-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10538,7 +10572,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −0.6
 - D. 0.6
 
-**Q1296.** If cos(θ) = 0.3, then cos(2π − θ) equals
+**Q1298.** If cos(θ) = 0.3, then cos(2π − θ) equals
 <!-- id: methods-2-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10547,13 +10581,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −0.7
 - D. −0.3
 
-**Q1297.** Solve sin²(x) = ¾ for x ∈ [0, 2π].
+**Q1299.** Solve sin²(x) = ¾ for x ∈ [0, 2π].
 <!-- id: methods-2-4-11 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1298.** If sin(x) = 4/5 and x ∈ (π/2, π), then cos(x) equals
+**Q1300.** If sin(x) = 4/5 and x ∈ (π/2, π), then cos(x) equals
 <!-- id: methods-2-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10562,7 +10596,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −4/5
 - D. −3/5
 
-**Q1299.** Solve sin(x) = ½ for x ∈ [0, 2π].
+**Q1301.** Solve sin(x) = ½ for x ∈ [0, 2π].
 <!-- id: methods-2-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10571,13 +10605,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/6, 5π/6
 - D. x = π/6, 11π/6
 
-**Q1300.** Find the exact value of sin(5π/4) + cos(5π/3).
+**Q1302.** Find the exact value of sin(5π/4) + cos(5π/3).
 <!-- id: methods-2-4-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1301.** Solve cos(x) = −½ for x ∈ [0, 2π].
+**Q1303.** Solve cos(x) = −½ for x ∈ [0, 2π].
 <!-- id: methods-2-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10586,7 +10620,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/3, 5π/3
 - D. x = 4π/3, 5π/3
 
-**Q1302.** Solve tan(x) = √3 for x ∈ [0, 2π].
+**Q1304.** Solve tan(x) = √3 for x ∈ [0, 2π].
 <!-- id: methods-2-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10595,7 +10629,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/3, 2π/3
 - D. x = π/3, 4π/3
 
-**Q1303.** The general solution of sin(x) = 0 is
+**Q1305.** The general solution of sin(x) = 0 is
 <!-- id: methods-2-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10604,13 +10638,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = kπ, k ∈ Z
 - D. x = π/2 + 2kπ, k ∈ Z
 
-**Q1304.** Solve tan(2x) = −1 for x ∈ [0, π].
+**Q1306.** Solve tan(2x) = −1 for x ∈ [0, π].
 <!-- id: methods-2-4-18 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1305.** The general solution of cos(x) = √3/2 is
+**Q1307.** The general solution of cos(x) = √3/2 is
 <!-- id: methods-2-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10619,7 +10653,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = kπ + π/6, k ∈ Z
 - D. x = 2kπ ± π/3, k ∈ Z
 
-**Q1306.** The general solution of tan(x) = 1 is
+**Q1308.** The general solution of tan(x) = 1 is
 <!-- id: methods-2-4-20 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10628,13 +10662,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = ±π/4 + 2kπ, k ∈ Z
 - D. x = π/4 + 2kπ, k ∈ Z
 
-**Q1307.** Given cos(θ) = −5/13 and θ ∈ (π, 3π/2), find the exact values of sin(θ) and tan(θ).
+**Q1309.** Given cos(θ) = −5/13 and θ ∈ (π, 3π/2), find the exact values of sin(θ) and tan(θ).
 <!-- id: methods-2-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1308.** The general solution of sin(2x) = √3/2 is
+**Q1310.** The general solution of sin(2x) = √3/2 is
 <!-- id: methods-2-4-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10643,7 +10677,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/6 + kπ/2, k ∈ Z
 - D. x = π/3 + 2kπ or x = 2π/3 + 2kπ, k ∈ Z
 
-**Q1309.** Solve 2cos(x) + √2 = 0 for x ∈ [0, 2π].
+**Q1311.** Solve 2cos(x) + √2 = 0 for x ∈ [0, 2π].
 <!-- id: methods-2-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10652,7 +10686,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 3π/4, 7π/4
 - D. x = 3π/4, 5π/4
 
-**Q1310.** Solve sin(x) = cos(x) for x ∈ [0, 2π].
+**Q1312.** Solve sin(x) = cos(x) for x ∈ [0, 2π].
 <!-- id: methods-2-4-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10661,13 +10695,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/4, 3π/4
 - D. x = π/4, 5π/4
 
-**Q1311.** Find the general solution of √3 sin(x) = cos(x).
+**Q1313.** Find the general solution of √3 sin(x) = cos(x).
 <!-- id: methods-2-4-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1312.** Find the general solution of \(2\cos(2x) = \sqrt{3}\).
+**Q1314.** Find the general solution of \(2\cos(2x) = \sqrt{3}\).
 <!-- id: methods-2-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10678,7 +10712,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Exponential and logarithmic graphs; First principles and differentiability*
 
-**Q1313.** Let \(f(x) = \begin{cases} x + 2, & x < 1 \\ x^2, & x \ge 1 \end{cases}\). The value of \(f(1)\) is
+**Q1315.** Let \(f(x) = \begin{cases} x + 2, & x < 1 \\ x^2, & x \ge 1 \end{cases}\). The value of \(f(1)\) is
 <!-- id: methods-2-5-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10687,7 +10721,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. 2
 
-**Q1314.** Let \(f(x) = \begin{cases} x + 2, & x < 1 \\ x^2, & x \ge 1 \end{cases}\). At \(x = 1\) the function is
+**Q1316.** Let \(f(x) = \begin{cases} x + 2, & x < 1 \\ x^2, & x \ge 1 \end{cases}\). At \(x = 1\) the function is
 <!-- id: methods-2-5-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10696,7 +10730,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. not defined
 - D. continuous but not differentiable
 
-**Q1315.** The function \(f(x) = \begin{cases} 2x + a, & x \le 3 \\ x^2 - 1, & x > 3 \end{cases}\) is continuous for all \(x\). The value of \(a\) is
+**Q1317.** The function \(f(x) = \begin{cases} 2x + a, & x \le 3 \\ x^2 - 1, & x > 3 \end{cases}\) is continuous for all \(x\). The value of \(a\) is
 <!-- id: methods-2-5-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10705,7 +10739,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. -2
 - D. 8
 
-**Q1316.** The range of \(f(x) = \begin{cases} x^2, & -2 \le x \le 1 \\ 2 - x, & 1 < x \le 4 \end{cases}\) is
+**Q1318.** The range of \(f(x) = \begin{cases} x^2, & -2 \le x \le 1 \\ 2 - x, & 1 < x \le 4 \end{cases}\) is
 <!-- id: methods-2-5-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10714,7 +10748,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \([-2, 4]\)
 - D. \([0, 4]\)
 
-**Q1317.** A graph is made of the line segment from \((0, 0)\) to \((2, 4)\) and the horizontal line \(y = 4\) for \(x > 2\). Its rule is
+**Q1319.** A graph is made of the line segment from \((0, 0)\) to \((2, 4)\) and the horizontal line \(y = 4\) for \(x > 2\). Its rule is
 <!-- id: methods-2-5-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10723,7 +10757,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(f(x) = \begin{cases} 2x, & 0 \le x \le 4 \\ 4, & x > 4 \end{cases}\)
 - D. \(f(x) = \begin{cases} 2x, & 0 \le x \le 2 \\ 4, & x > 2 \end{cases}\)
 
-**Q1318.** A courier charges $8 for a parcel of up to 2 kg, plus $3 for each kilogram (or part of a kilogram in proportion) above 2 kg. For \(x > 2\), the cost in dollars of sending \(x\) kg is
+**Q1320.** A courier charges $8 for a parcel of up to 2 kg, plus $3 for each kilogram (or part of a kilogram in proportion) above 2 kg. For \(x > 2\), the cost in dollars of sending \(x\) kg is
 <!-- id: methods-2-5-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10732,7 +10766,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(8 + 3x - 2\)
 - D. \(3x + 8\)
 
-**Q1319.** Let \(f(x) = \begin{cases} x^2 + 1, & x \le 2 \\ 4x - 3, & x > 2 \end{cases}\). At \(x = 2\), \(f\) is
+**Q1321.** Let \(f(x) = \begin{cases} x^2 + 1, & x \le 2 \\ 4x - 3, & x > 2 \end{cases}\). At \(x = 2\), \(f\) is
 <!-- id: methods-2-5-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10741,7 +10775,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. neither continuous nor differentiable
 - D. continuous and differentiable
 
-**Q1320.** The number of solutions of \(f(x) = 2\), where \(f(x) = \begin{cases} -x, & x < 0 \\ x^2 - 4x + 5, & x \ge 0 \end{cases}\), is
+**Q1322.** The number of solutions of \(f(x) = 2\), where \(f(x) = \begin{cases} -x, & x < 0 \\ x^2 - 4x + 5, & x \ge 0 \end{cases}\), is
 <!-- id: methods-2-5-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10750,7 +10784,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. 3
 
-**Q1321.** Water flows into a tank at 5 litres per minute for the first 10 minutes, then at 2 litres per minute. The tank starts empty. The volume in litres after \(t\) minutes, for \(t > 10\), is
+**Q1323.** Water flows into a tank at 5 litres per minute for the first 10 minutes, then at 2 litres per minute. The tank starts empty. The volume in litres after \(t\) minutes, for \(t > 10\), is
 <!-- id: methods-2-5-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10759,7 +10793,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(2t + 30\)
 - D. \(7t - 20\)
 
-**Q1322.** If \(f(x) = \begin{cases} 3x^2, & 0 \le x \le 1 \\ 3, & 1 < x \le 4 \end{cases}\), then \(\displaystyle\int_0^4 f(x)\,dx\) equals
+**Q1324.** If \(f(x) = \begin{cases} 3x^2, & 0 \le x \le 1 \\ 3, & 1 < x \le 4 \end{cases}\), then \(\displaystyle\int_0^4 f(x)\,dx\) equals
 <!-- id: methods-2-5-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10768,37 +10802,37 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 12
 - D. 10
 
-**Q1323.** Find the values of \(a\) and \(b\) for which \(f(x) = \begin{cases} ax^2 + b, & x < 1 \\ 6x - 1, & x \ge 1 \end{cases}\) is differentiable at \(x = 1\).
+**Q1325.** Find the values of \(a\) and \(b\) for which \(f(x) = \begin{cases} ax^2 + b, & x < 1 \\ 6x - 1, & x \ge 1 \end{cases}\) is differentiable at \(x = 1\).
 <!-- id: methods-2-5-11 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1324.** Explain why \(f(x) = \begin{cases} x^2, & x \le 1 \\ x^2 + 1, & x > 1 \end{cases}\) is not differentiable at \(x = 1\), even though both branches have gradient \(2x\).
+**Q1326.** Explain why \(f(x) = \begin{cases} x^2, & x \le 1 \\ x^2 + 1, & x > 1 \end{cases}\) is not differentiable at \(x = 1\), even though both branches have gradient \(2x\).
 <!-- id: methods-2-5-12 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1325.** Income tax in a made-up country is 0% on the first $20 000 of income and 25% on every dollar above $20 000. Write a hybrid function \(T(x)\) for the tax in dollars on an income of \(x\) dollars, \(x \ge 0\), and find the income on which the tax is $9000.
+**Q1327.** Income tax in a made-up country is 0% on the first $20 000 of income and 25% on every dollar above $20 000. Write a hybrid function \(T(x)\) for the tax in dollars on an income of \(x\) dollars, \(x \ge 0\), and find the income on which the tax is $9000.
 <!-- id: methods-2-5-13 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1326.** A tide gauge reads \(h(t) = 3 + 2\sin\left(\dfrac{\pi t}{6}\right)\) metres for \(0 \le t \le 6\). For \(6 < t \le 12\) the gauge is faulty and stays at its reading from \(t = 6\). Write down the hybrid rule for the reading, and find when it is greater than 4 m.
+**Q1328.** A tide gauge reads \(h(t) = 3 + 2\sin\left(\dfrac{\pi t}{6}\right)\) metres for \(0 \le t \le 6\). For \(6 < t \le 12\) the gauge is faulty and stays at its reading from \(t = 6\). Write down the hybrid rule for the reading, and find when it is greater than 4 m.
 <!-- id: methods-2-5-14 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1327.** Let \(f(x) = \begin{cases} e^{x}, & x < 0 \\ 1 - x, & x \ge 0 \end{cases}\). Find the area of the region bounded by the graph of \(f\), the \(x\)-axis and the line \(x = -1\).
+**Q1329.** Let \(f(x) = \begin{cases} e^{x}, & x < 0 \\ 1 - x, & x \ge 0 \end{cases}\). Find the area of the region bounded by the graph of \(f\), the \(x\)-axis and the line \(x = -1\).
 <!-- id: methods-2-5-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1328.** A skate ramp is modelled by \(h(x) = \begin{cases} 4 - x^2, & 0 \le x \le 1 \\ mx + c, & 1 < x \le p \end{cases}\), where \(h\) metres is the height and the ramp reaches the ground at \(x = p\). The two sections join smoothly. Find \(m\), \(c\) and \(p\), and the area under the ramp.
+**Q1330.** A skate ramp is modelled by \(h(x) = \begin{cases} 4 - x^2, & 0 \le x \le 1 \\ mx + c, & 1 < x \le p \end{cases}\), where \(h\) metres is the height and the ramp reaches the ground at \(x = p\). The two sections join smoothly. Find \(m\), \(c\) and \(p\), and the area under the ramp.
 <!-- id: methods-2-5-c1 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10811,7 +10845,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Functions, relations, domain and range (Mathematical Methods, Units 1 & 2); Interval notation*
 
-**Q1329.** What is the maximal (implied) domain of f(x) = √(4 − 2x)?
+**Q1331.** What is the maximal (implied) domain of f(x) = √(4 − 2x)?
 <!-- id: methods-3-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10820,7 +10854,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x ≤ 4
 - D. x < 2
 
-**Q1330.** What is the maximal domain of f(x) = log_{e}(x − 3)?
+**Q1332.** What is the maximal domain of f(x) = log_{e}(x − 3)?
 <!-- id: methods-3-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10829,7 +10863,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−3, ∞)
 - D. (0, ∞)
 
-**Q1331.** What is the range of f: R → R, f(x) = x² − 6x + 11?
+**Q1333.** What is the range of f: R → R, f(x) = x² − 6x + 11?
 <!-- id: methods-3-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10838,13 +10872,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [2, ∞)
 - D. (2, ∞)
 
-**Q1332.** State the maximal domain and the range of f(x) = √(9 − x²).
+**Q1334.** State the maximal domain and the range of f(x) = √(9 − x²).
 <!-- id: methods-3-1-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1333.** What is the range of f: R → R, f(x) = 2e^(−x) + 1?
+**Q1335.** What is the range of f: R → R, f(x) = 2e^(−x) + 1?
 <!-- id: methods-3-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10853,7 +10887,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. R
 - D. (1, ∞)
 
-**Q1334.** What is the maximal domain of f(x) = 1/(x² − 9)?
+**Q1336.** What is the maximal domain of f(x) = 1/(x² − 9)?
 <!-- id: methods-3-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10862,7 +10896,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. R \ {9}
 - D. (−3, 3)
 
-**Q1335.** What is the range of f: [−1, 2] → R, f(x) = x²?
+**Q1337.** What is the range of f: [−1, 2] → R, f(x) = x²?
 <!-- id: methods-3-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10871,13 +10905,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [−1, 4]
 - D. [0, 2]
 
-**Q1336.** Let f(x) = x − 1 and g(x) = x². Find f(g(x)) and g(f(x)) and state whether they are equal.
+**Q1338.** Let f(x) = x − 1 and g(x) = x². Find f(g(x)) and g(f(x)) and state whether they are equal.
 <!-- id: methods-3-1-8 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1337.** If f(x) = x² + 1 and g(x) = 2x − 3, then f(g(x)) is equal to
+**Q1339.** If f(x) = x² + 1 and g(x) = 2x − 3, then f(g(x)) is equal to
 <!-- id: methods-3-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10886,7 +10920,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4x² − 12x + 10
 - D. 4x² − 12x + 8
 
-**Q1338.** If f(x) = x² + 1 and g(x) = 2x − 3, the value of g(f(2)) is
+**Q1340.** If f(x) = x² + 1 and g(x) = 2x − 3, the value of g(f(2)) is
 <!-- id: methods-3-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10895,7 +10929,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10
 - D. 7
 
-**Q1339.** Let f(x) = √x and g(x) = x − 4. The maximal domain of h(x) = f(g(x)) is
+**Q1341.** Let f(x) = √x and g(x) = x − 4. The maximal domain of h(x) = f(g(x)) is
 <!-- id: methods-3-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10904,13 +10938,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [−4, ∞)
 - D. R
 
-**Q1340.** Let f: [0, ∞) → R, f(x) = √x and g: R → R, g(x) = x + 2. Explain why g(f(x)) is defined, and state its rule, domain and range.
+**Q1342.** Let f: [0, ∞) → R, f(x) = √x and g: R → R, g(x) = x + 2. Explain why g(f(x)) is defined, and state its rule, domain and range.
 <!-- id: methods-3-1-12 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1341.** Let g: (0, ∞) → R, g(x) = log_{e}(x) and f: D → R, f(x) = x². For g(f(x)) to be defined, which of the following could be D?
+**Q1343.** Let g: (0, ∞) → R, g(x) = log_{e}(x) and f: D → R, f(x) = x². For g(f(x)) to be defined, which of the following could be D?
 <!-- id: methods-3-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10919,7 +10953,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [0, ∞)
 - D. (−1, 1)
 
-**Q1342.** If f(x) = e^x and g(x) = x², then g(f(x)) is equal to
+**Q1344.** If f(x) = e^x and g(x) = x², then g(f(x)) is equal to
 <!-- id: methods-3-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10928,7 +10962,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e^(2x)
 - D. e^(x + 2)
 
-**Q1343.** If f(x) = e^x and g(x) = x², both with domain R, what is the range of f(g(x))?
+**Q1345.** If f(x) = e^x and g(x) = x², both with domain R, what is the range of f(g(x))?
 <!-- id: methods-3-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10937,13 +10971,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1, ∞)
 - D. [1, ∞)
 
-**Q1344.** Find the maximal domain of f(x) = log_{e}(5 − x) + √(x + 2).
+**Q1346.** Find the maximal domain of f(x) = log_{e}(5 − x) + √(x + 2).
 <!-- id: methods-3-1-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1345.** What is the maximal domain of f(x) = log_{e}(x² − 4x)?
+**Q1347.** What is the maximal domain of f(x) = log_{e}(x² − 4x)?
 <!-- id: methods-3-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10952,7 +10986,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (4, ∞)
 - D. [0, 4]
 
-**Q1346.** What is the range of f(x) = 3 − √(x + 1) over its maximal domain?
+**Q1348.** What is the range of f(x) = 3 − √(x + 1) over its maximal domain?
 <!-- id: methods-3-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10961,7 +10995,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, 1]
 - D. R
 
-**Q1347.** What is the range of f(x) = 1/(x − 2) + 3 over its maximal domain?
+**Q1349.** What is the range of f(x) = 1/(x − 2) + 3 over its maximal domain?
 <!-- id: methods-3-1-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10970,13 +11004,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. R \ {3}
 - D. (3, ∞)
 
-**Q1348.** Express h(x) = (2x + 1)³ as a composite h(x) = f(g(x)), stating the rules for f and g.
+**Q1350.** Express h(x) = (2x + 1)³ as a composite h(x) = f(g(x)), stating the rules for f and g.
 <!-- id: methods-3-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1349.** If f(x) = 3x − 2, then f(f(x)) is equal to
+**Q1351.** If f(x) = 3x − 2, then f(f(x)) is equal to
 <!-- id: methods-3-1-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10985,7 +11019,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6x − 4
 - D. 9x − 8
 
-**Q1350.** What is the range of f: (1, e³] → R, f(x) = log_{e}(x)?
+**Q1352.** What is the range of f: (1, e³] → R, f(x) = log_{e}(x)?
 <!-- id: methods-3-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10994,7 +11028,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1, 3]
 - D. (0, e³]
 
-**Q1351.** Which one of the following functions is one-to-one?
+**Q1353.** Which one of the following functions is one-to-one?
 <!-- id: methods-3-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11003,19 +11037,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f: [0, 2π] → R, f(x) = cos(x)
 - D. f: R → R, f(x) = |x|
 
-**Q1352.** Let f(x) = e^(2x) and g: (0, ∞) → R, g(x) = log_{e}(x). Find the rule, domain and range of f(g(x)).
+**Q1354.** Let f(x) = e^(2x) and g: (0, ∞) → R, g(x) = log_{e}(x). Find the rule, domain and range of f(g(x)).
 <!-- id: methods-3-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1353.** Find the range of f: [−3, 1] → R, f(x) = −2(x + 1)² + 5.
+**Q1355.** Find the range of f: [−3, 1] → R, f(x) = −2(x + 1)² + 5.
 <!-- id: methods-3-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1354.** Let \(f(x) = \sqrt{x - 1}\) and \(g(x) = 3 - x^2\). The maximal domain of \(f \circ g\) is:
+**Q1356.** Let \(f(x) = \sqrt{x - 1}\) and \(g(x) = 3 - x^2\). The maximal domain of \(f \circ g\) is:
 <!-- id: methods-3-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -11029,7 +11063,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Inverse functions (Mathematical Methods, Units 1 & 2); Domain, range and composite functions*
 
-**Q1355.** If f(x) = 3x − 6, then f⁻¹(x) is
+**Q1357.** If f(x) = 3x − 6, then f⁻¹(x) is
 <!-- id: methods-3-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11038,7 +11072,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (x + 6)/3
 - D. (x − 6)/3
 
-**Q1356.** Let f: R → R, f(x) = e^x + 2. The rule of the inverse function is
+**Q1358.** Let f: R → R, f(x) = e^x + 2. The rule of the inverse function is
 <!-- id: methods-3-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11047,7 +11081,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = e^(x − 2)
 - D. f⁻¹(x) = log_{e}(x − 2)
 
-**Q1357.** Let f: (0, ∞) → R, f(x) = log_{e}(2x). The rule of f⁻¹ is
+**Q1359.** Let f: (0, ∞) → R, f(x) = log_{e}(2x). The rule of f⁻¹ is
 <!-- id: methods-3-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11056,13 +11090,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = e^(x/2)
 - D. f⁻¹(x) = e^(2x)
 
-**Q1358.** Find the rule and domain of the inverse of f: (−∞, 2] → R, f(x) = (x − 2)².
+**Q1360.** Find the rule and domain of the inverse of f: (−∞, 2] → R, f(x) = (x − 2)².
 <!-- id: methods-3-2-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1359.** Let f: [1, ∞) → R, f(x) = (x − 1)². The inverse function is
+**Q1361.** Let f: [1, ∞) → R, f(x) = (x − 1)². The inverse function is
 <!-- id: methods-3-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11071,7 +11105,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹: [0, ∞) → R, f⁻¹(x) = √x − 1
 - D. f⁻¹: [−1, ∞) → R, f⁻¹(x) = √(x + 1)
 
-**Q1360.** Let f: (−∞, −2] → R, f(x) = (x + 2)² + 3. The rule for f⁻¹ is
+**Q1362.** Let f: (−∞, −2] → R, f(x) = (x + 2)² + 3. The rule for f⁻¹ is
 <!-- id: methods-3-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11080,7 +11114,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = −2 − √(x − 3)
 - D. f⁻¹(x) = −2 − √(x + 3)
 
-**Q1361.** Let f: [0, 2] → R, f(x) = x² + 1. The domain of f⁻¹ is
+**Q1363.** Let f: [0, 2] → R, f(x) = x² + 1. The domain of f⁻¹ is
 <!-- id: methods-3-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11089,13 +11123,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [1, ∞)
 - D. [1, 5]
 
-**Q1362.** Find the rule and domain of the inverse of f: R → R, f(x) = 3e^(x/2) − 1.
+**Q1364.** Find the rule and domain of the inverse of f: R → R, f(x) = 3e^(x/2) − 1.
 <!-- id: methods-3-2-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1363.** The function f(x) = x² will have an inverse function if its domain is restricted. Which is the largest such domain that contains x = −3?
+**Q1365.** The function f(x) = x² will have an inverse function if its domain is restricted. Which is the largest such domain that contains x = −3?
 <!-- id: methods-3-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11104,7 +11138,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. R
 - D. [0, ∞)
 
-**Q1364.** Let f(x) = 1/(x − 2) + 1, x ≠ 2. The rule for f⁻¹ is
+**Q1366.** Let f(x) = 1/(x − 2) + 1, x ≠ 2. The rule for f⁻¹ is
 <!-- id: methods-3-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11113,7 +11147,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = 1/(x − 2) + 1
 - D. f⁻¹(x) = 1/(x − 1) − 2
 
-**Q1365.** Let f(x) = 2x³ + 5. The value of f⁻¹(21) is
+**Q1367.** Let f(x) = 2x³ + 5. The value of f⁻¹(21) is
 <!-- id: methods-3-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11122,13 +11156,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. 13
 
-**Q1366.** Explain why f: R → R, f(x) = x² + 4x has no inverse function, and give the largest domain of the form [a, ∞) for which an inverse exists.
+**Q1368.** Explain why f: R → R, f(x) = x² + 4x has no inverse function, and give the largest domain of the form [a, ∞) for which an inverse exists.
 <!-- id: methods-3-2-12 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1367.** The graph of y = f⁻¹(x) is obtained from the graph of y = f(x) by a reflection in the
+**Q1369.** The graph of y = f⁻¹(x) is obtained from the graph of y = f(x) by a reflection in the
 <!-- id: methods-3-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11137,7 +11171,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. line y = −x
 - D. line y = x
 
-**Q1368.** Let f: (1, ∞) → R, f(x) = log_{e}(x − 1) + 2. The domain and range of f⁻¹ are
+**Q1370.** Let f: (1, ∞) → R, f(x) = log_{e}(x − 1) + 2. The domain and range of f⁻¹ are
 <!-- id: methods-3-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11146,7 +11180,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. domain R, range (2, ∞)
 - D. domain (2, ∞), range (1, ∞)
 
-**Q1369.** Let f: [−4, ∞) → R, f(x) = √(x + 4). The inverse function is
+**Q1371.** Let f: [−4, ∞) → R, f(x) = √(x + 4). The inverse function is
 <!-- id: methods-3-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11155,13 +11189,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹: [0, ∞) → R, f⁻¹(x) = x² + 4
 - D. f⁻¹: [0, ∞) → R, f⁻¹(x) = (x − 4)²
 
-**Q1370.** Find the coordinates of all points of intersection of the graphs of f(x) = x³ and y = f⁻¹(x).
+**Q1372.** Find the coordinates of all points of intersection of the graphs of f(x) = x³ and y = f⁻¹(x).
 <!-- id: methods-3-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1371.** The graphs of f(x) = 2x − 3 and y = f⁻¹(x) intersect at the point
+**Q1373.** The graphs of f(x) = 2x − 3 and y = f⁻¹(x) intersect at the point
 <!-- id: methods-3-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11170,7 +11204,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (3, 3)
 - D. (0, −3)
 
-**Q1372.** Let f(x) = e^(2x − 1). The rule of f⁻¹ is
+**Q1374.** Let f(x) = e^(2x − 1). The rule of f⁻¹ is
 <!-- id: methods-3-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11179,7 +11213,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = 2log_{e}(x) + 1
 - D. f⁻¹(x) = (log_{e}(x) + 1)/2
 
-**Q1373.** Which one of the following functions does NOT have an inverse function?
+**Q1375.** Which one of the following functions does NOT have an inverse function?
 <!-- id: methods-3-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11188,13 +11222,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f: R → R, f(x) = e^(−x)
 - D. f: [0, ∞) → R, f(x) = √x
 
-**Q1374.** Let f: (−3, ∞) → R, f(x) = log_{e}(x + 3) − 1. Find f⁻¹ and state its range.
+**Q1376.** Let f: (−3, ∞) → R, f(x) = log_{e}(x + 3) − 1. Find f⁻¹ and state its range.
 <!-- id: methods-3-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1375.** Let f(x) = (2x + 1)/(x − 3), x ≠ 3. The rule of f⁻¹ is
+**Q1377.** Let f(x) = (2x + 1)/(x − 3), x ≠ 3. The rule of f⁻¹ is
 <!-- id: methods-3-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11203,7 +11237,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = (3x − 1)/(x + 2)
 - D. f⁻¹(x) = (2x − 1)/(x + 3)
 
-**Q1376.** A linear function f has inverse f⁻¹(x) = 2x − 6. The rule for f is
+**Q1378.** A linear function f has inverse f⁻¹(x) = 2x − 6. The rule for f is
 <!-- id: methods-3-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11212,7 +11246,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = x/2 + 3
 - D. f(x) = (x − 6)/2
 
-**Q1377.** Which one of the following functions is its own inverse?
+**Q1379.** Which one of the following functions is its own inverse?
 <!-- id: methods-3-2-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11221,19 +11255,36 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = x + 5
 - D. f(x) = 5 − x
 
-**Q1378.** Let f: (−1, ∞) → R, f(x) = 2/(x + 1). Find the rule and domain of f⁻¹.
+**Q1380.** Let f: (−1, ∞) → R, f(x) = 2/(x + 1). Find the rule and domain of f⁻¹.
 <!-- id: methods-3-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1379.** Let f: [2, ∞) → R, f(x) = √(2x − 4). Find f⁻¹(3) without finding the rule for f⁻¹.
+**Q1381.** Let f: [2, ∞) → R, f(x) = √(2x − 4). Find f⁻¹(3) without finding the rule for f⁻¹.
 <!-- id: methods-3-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1380.** Let \(f: [a, \infty) \to \mathbb{R}\), \(f(x) = (x - 2)^2 + 1\). Find the smallest value of \(a\) for which \(f\) has an inverse, and the rule and domain of \(f^{-1}\) for that \(a\).
+**Q1382.** Half a parabola and its inverse
+<!-- id: methods-3-2-m1 -->
+*Info: Calculation, Conceptual · 7 marks · about 10.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+The graph of \(f: (-\infty, 1] \to \mathbb{R}\) is shown below. It is the left half of a parabola, ending at the turning point of that parabola.
+
+*[Diagram: Graph of y = f(x) for x up to 1. The curve falls from the upper left, crosses the x-axis at x = −1, crosses the y-axis at y = −3 and ends at a closed point labelled (1, −4), the turning point.]*
+
+**a.** Show that \(f(x) = (x - 1)^2 - 4\). *(2 marks)*
+
+**b.** State the domain of \(f^{-1}\). *(1 mark)*
+
+**c.** Find the rule for \(f^{-1}\). *(2 marks)*
+
+**d.** The graphs of \(f\) and \(f^{-1}\) meet at one point, which lies on the line \(y = x\). Find its \(x\)-coordinate. *(2 marks)*
+
+**Q1383.** Let \(f: [a, \infty) \to \mathbb{R}\), \(f(x) = (x - 2)^2 + 1\). Find the smallest value of \(a\) for which \(f\) has an inverse, and the rule and domain of \(f^{-1}\) for that \(a\).
 <!-- id: methods-3-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11244,7 +11295,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Domain, range and composite functions; Log laws and exponential equations*
 
-**Q1381.** Let f: R → R, f(x) = x² and g: [0, ∞) → R, g(x) = √x. The domain of f + g is
+**Q1384.** Let f: R → R, f(x) = x² and g: [0, ∞) → R, g(x) = √x. The domain of f + g is
 <!-- id: methods-3-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11253,7 +11304,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, ∞)
 - D. R \ {0}
 
-**Q1382.** Let f(x) = log_{e}(x) and g(x) = √(4 − x), each with its maximal domain. The domain of f + g is
+**Q1385.** Let f(x) = log_{e}(x) and g(x) = √(4 − x), each with its maximal domain. The domain of f + g is
 <!-- id: methods-3-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11262,7 +11313,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [0, 4]
 - D. (−∞, 4]
 
-**Q1383.** If f(x) = x + 1 and g(x) = x − 1, then (fg)(x) is
+**Q1386.** If f(x) = x + 1 and g(x) = x − 1, then (fg)(x) is
 <!-- id: methods-3-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11271,13 +11322,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x² − 1
 - D. x² − 2x + 1
 
-**Q1384.** Let f(x) = √(x + 1) and g(x) = √(3 − x), each with its maximal domain. State the rule and domain of f + g.
+**Q1387.** Let f(x) = √(x + 1) and g(x) = √(3 − x), each with its maximal domain. State the rule and domain of f + g.
 <!-- id: methods-3-3-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1385.** If f(x) = 3x and g(x) = x², the value of (f + g)(2) is
+**Q1388.** If f(x) = 3x and g(x) = x², the value of (f + g)(2) is
 <!-- id: methods-3-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11286,7 +11337,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 16
 - D. 10
 
-**Q1386.** Which one of the following functions satisfies f(x + y) = f(x) + f(y) for all real x and y?
+**Q1389.** Which one of the following functions satisfies f(x + y) = f(x) + f(y) for all real x and y?
 <!-- id: methods-3-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11295,7 +11346,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = x²
 - D. f(x) = e^x
 
-**Q1387.** Which one of the following functions satisfies f(xy) = f(x) + f(y) for all x, y > 0?
+**Q1390.** Which one of the following functions satisfies f(xy) = f(x) + f(y) for all x, y > 0?
 <!-- id: methods-3-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11304,13 +11355,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = x²
 - D. f(x) = 2x
 
-**Q1388.** Show that f(x) = log_{e}(x) satisfies f(x/y) = f(x) − f(y) for all x, y > 0.
+**Q1391.** Show that f(x) = log_{e}(x) satisfies f(x/y) = f(x) − f(y) for all x, y > 0.
 <!-- id: methods-3-3-8 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1389.** Which one of the following functions satisfies f(−x) = f(x) for all real x?
+**Q1392.** Which one of the following functions satisfies f(−x) = f(x) for all real x?
 <!-- id: methods-3-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11319,13 +11370,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = e^x
 - D. f(x) = x² + x
 
-**Q1390.** Find the value of k such that f(x) = e^(kx) satisfies f(x + 1) = 2f(x) for all real x.
+**Q1393.** Find the value of k such that f(x) = e^(kx) satisfies f(x + 1) = 2f(x) for all real x.
 <!-- id: methods-3-3-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1391.** Which one of the following functions satisfies f(2x) = [f(x)]² for all real x?
+**Q1394.** Which one of the following functions satisfies f(2x) = [f(x)]² for all real x?
 <!-- id: methods-3-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11334,7 +11385,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = e^x
 - D. f(x) = log_{e}(x)
 
-**Q1392.** If f(x) = log_{e}(x), then for a, b > 0, f(a) + f(b) is equal to
+**Q1395.** If f(x) = log_{e}(x), then for a, b > 0, f(a) + f(b) is equal to
 <!-- id: methods-3-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11343,13 +11394,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. log_{e}(a/b)
 - D. log_{e}(ab)
 
-**Q1393.** Find the value of n such that f(x) = xⁿ satisfies f(2x) = 8f(x) for all real x.
+**Q1396.** Find the value of n such that f(x) = xⁿ satisfies f(2x) = 8f(x) for all real x.
 <!-- id: methods-3-3-16 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1394.** If f(x) = e^x, then f(a)/f(b) is equal to
+**Q1397.** If f(x) = e^x, then f(a)/f(b) is equal to
 <!-- id: methods-3-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11358,7 +11409,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(b − a)
 - D. f(a/b)
 
-**Q1395.** Let f(x) = x². Which one of the following is true for all real x and y?
+**Q1398.** Let f(x) = x². Which one of the following is true for all real x and y?
 <!-- id: methods-3-3-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11367,7 +11418,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x − y) = f(x) − f(y)
 - D. f(2x) = 2f(x)
 
-**Q1396.** Let f(x) = x² and g(x) = −x, both with domain R. The range of f + g is
+**Q1399.** Let f(x) = x² and g(x) = −x, both with domain R. The range of f + g is
 <!-- id: methods-3-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11376,13 +11427,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [−1/4, ∞)
 - D. [1/4, ∞)
 
-**Q1397.** Let f(x) = x² − 1 and g(x) = x + 1, both with domain R. Find (fg)(x) in factorised form and state its x-intercepts.
+**Q1400.** Let f(x) = x² − 1 and g(x) = x + 1, both with domain R. Find (fg)(x) in factorised form and state its x-intercepts.
 <!-- id: methods-3-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1398.** Let f(x) = 1/x and g(x) = log_{e}(x + 2), each with its maximal domain. The domain of fg is
+**Q1401.** Let f(x) = 1/x and g(x) = log_{e}(x + 2), each with its maximal domain. The domain of fg is
 <!-- id: methods-3-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11391,7 +11442,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. R \ {0}
 - D. (−2, 0) ∪ (0, ∞)
 
-**Q1399.** If f(x) = sin(x) and g(x) = cos(x), then (fg)(x) can be written as
+**Q1402.** If f(x) = sin(x) and g(x) = cos(x), then (fg)(x) can be written as
 <!-- id: methods-3-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11400,7 +11451,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2sin(2x)
 - D. sin(x²)
 
-**Q1400.** The function f(x) = 2x + b satisfies f(x + y) = f(x) + f(y) − 3 for all real x and y. The value of b is
+**Q1403.** The function f(x) = 2x + b satisfies f(x + y) = f(x) + f(y) − 3 for all real x and y. The value of b is
 <!-- id: methods-3-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11409,19 +11460,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 6
 
-**Q1401.** A function f satisfies f(x + y) = f(x) + f(y) for all real x and y. Show that f(0) = 0.
+**Q1404.** A function f satisfies f(x + y) = f(x) + f(y) for all real x and y. Show that f(0) = 0.
 <!-- id: methods-3-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1402.** Let f(x) = ax² for a real constant a. Determine whether f(x + y) + f(x − y) = 2f(x) + 2f(y) for all real x and y.
+**Q1405.** Let f(x) = ax² for a real constant a. Determine whether f(x + y) + f(x − y) = 2f(x) + 2f(y) for all real x and y.
 <!-- id: methods-3-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1403.** Which function satisfies \(f(x + y) = f(x)\,f(y)\) for all real \(x\) and \(y\)?
+**Q1406.** Which function satisfies \(f(x + y) = f(x)\,f(y)\) for all real \(x\) and \(y\)?
 <!-- id: methods-3-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -11435,7 +11486,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Linear functions and coordinate geometry (Mathematical Methods, Units 1 & 2); Quadratic functions (Mathematical Methods, Units 1 & 2); Solving simultaneous linear equations*
 
-**Q1404.** For which value of k does the system kx + 2y = 4, 2x + y = 1 have no solution?
+**Q1407.** For which value of k does the system kx + 2y = 4, 2x + y = 1 have no solution?
 <!-- id: methods-3-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11444,7 +11495,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. k = 4
 - D. k = −4
 
-**Q1405.** For which value of k does the system x + ky = 3, kx + 4y = 6 have infinitely many solutions?
+**Q1408.** For which value of k does the system x + ky = 3, kx + 4y = 6 have infinitely many solutions?
 <!-- id: methods-3-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11453,7 +11504,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. k = 4
 - D. k = 2
 
-**Q1406.** For which values of k does the system x + ky = 3, kx + 4y = 6 have a unique solution?
+**Q1409.** For which values of k does the system x + ky = 3, kx + 4y = 6 have a unique solution?
 <!-- id: methods-3-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11462,13 +11513,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. k ∈ R \ {4}
 - D. k ∈ {−2, 2}
 
-**Q1407.** Find the value(s) of k for which the system 3x + ky = 5, kx + 12y = 10 has infinitely many solutions.
+**Q1410.** Find the value(s) of k for which the system 3x + ky = 5, kx + 12y = 10 has infinitely many solutions.
 <!-- id: methods-3-4-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1408.** The lines mx − y = 2 and 3x + y = 5 are parallel when m equals
+**Q1411.** The lines mx − y = 2 and 3x + y = 5 are parallel when m equals
 <!-- id: methods-3-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11477,7 +11528,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/3
 - D. −1/3
 
-**Q1409.** The system x + 2y = a, 2x + 4y = 6 has infinitely many solutions when a equals
+**Q1412.** The system x + 2y = a, 2x + 4y = 6 has infinitely many solutions when a equals
 <!-- id: methods-3-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11486,7 +11537,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. 1.5
 
-**Q1410.** The system y = (k − 1)x + 4 and 2y = 10x + 8 has infinitely many solutions when k equals
+**Q1413.** The system y = (k − 1)x + 4 and 2y = 10x + 8 has infinitely many solutions when k equals
 <!-- id: methods-3-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11495,13 +11546,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −6
 - D. 6
 
-**Q1411.** Solve x + my = 2, 2x + y = 1 for x and y in terms of m, stating any restriction on m.
+**Q1414.** Solve x + my = 2, 2x + y = 1 for x and y in terms of m, stating any restriction on m.
 <!-- id: methods-3-4-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1412.** When k = 6, the system 2x + 3y = 7, 4x + ky = 14 has
+**Q1415.** When k = 6, the system 2x + 3y = 7, 4x + ky = 14 has
 <!-- id: methods-3-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11510,7 +11561,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. exactly one solution
 - D. exactly two solutions
 
-**Q1413.** When k = 5, the solution of the system 2x + 3y = 7, 4x + ky = 14 is
+**Q1416.** When k = 5, the solution of the system 2x + 3y = 7, 4x + ky = 14 is
 <!-- id: methods-3-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11519,7 +11570,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 2, y = 1
 - D. x = 7, y = −7/3
 
-**Q1414.** Given x + y + z = 6, y + z = 5 and z = 2, the value of x is
+**Q1417.** Given x + y + z = 6, y + z = 5 and z = 2, the value of x is
 <!-- id: methods-3-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11528,13 +11579,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1
 - D. 6
 
-**Q1415.** Find the values of k for which the line y = kx − 1 is tangent to the parabola y = x².
+**Q1418.** Find the values of k for which the line y = kx − 1 is tangent to the parabola y = x².
 <!-- id: methods-3-4-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1416.** The system kx + 3y = 1, 2x + (k − 1)y = 4 does NOT have a unique solution when
+**Q1419.** The system kx + 3y = 1, 2x + (k − 1)y = 4 does NOT have a unique solution when
 <!-- id: methods-3-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11543,7 +11594,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. k = 0 or k = 1
 - D. k = −2 or k = 3
 
-**Q1417.** When k = 3, the system kx + 3y = 1, 2x + (k − 1)y = 4 has
+**Q1420.** When k = 3, the system kx + 3y = 1, 2x + (k − 1)y = 4 has
 <!-- id: methods-3-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11552,7 +11603,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a unique solution
 - D. exactly two solutions
 
-**Q1418.** The line y = x + k and the parabola y = x² have exactly one point of intersection when k equals
+**Q1421.** The line y = x + k and the parabola y = x² have exactly one point of intersection when k equals
 <!-- id: methods-3-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11561,13 +11612,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −4
 - D. 0
 
-**Q1419.** Solve the system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.
+**Q1422.** Solve the system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2.
 <!-- id: methods-3-4-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1420.** The line y = mx does not intersect the parabola y = x² + 1 when
+**Q1423.** The line y = mx does not intersect the parabola y = x² + 1 when
 <!-- id: methods-3-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11576,7 +11627,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −2 < m < 2
 - D. m = ±2
 
-**Q1421.** The general solution of the system x + y = 4, 2x + 2y = 8 can be written, for t ∈ R, as
+**Q1424.** The general solution of the system x + y = 4, 2x + 2y = 8 can be written, for t ∈ R, as
 <!-- id: methods-3-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11585,7 +11636,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = t, y = 8 − 2t
 - D. x = t, y = 4 − t
 
-**Q1422.** The horizontal line y = k meets the graph of y = x² − 4x + 3 at exactly one point when k equals
+**Q1425.** The horizontal line y = k meets the graph of y = x² − 4x + 3 at exactly one point when k equals
 <!-- id: methods-3-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11594,13 +11645,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1
 - D. −4
 
-**Q1423.** The parabola y = ax² + bx + c passes through (0, 3), (1, 4) and (2, 9). Find a, b and c.
+**Q1426.** The parabola y = ax² + bx + c passes through (0, 3), (1, 4) and (2, 9). Find a, b and c.
 <!-- id: methods-3-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1424.** The system x + y + z = 1, x + 2y + z = 2, 2x + 3y + 2z = k has infinitely many solutions when k equals
+**Q1427.** The system x + y + z = 1, x + 2y + z = 2, 2x + 3y + 2z = k has infinitely many solutions when k equals
 <!-- id: methods-3-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11609,7 +11660,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. 4
 
-**Q1425.** A Melbourne café sold 30 drinks: coffees at $5 each and teas at $4 each, taking $138 in total. How many coffees were sold?
+**Q1428.** A Melbourne café sold 30 drinks: coffees at $5 each and teas at $4 each, taking $138 in total. How many coffees were sold?
 <!-- id: methods-3-4-22 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11618,7 +11669,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 18
 - D. 15
 
-**Q1426.** When p = 2, the solution set of the system px + 4y = 8, x + py = 4 can be written, for t ∈ R, as
+**Q1429.** When p = 2, the solution set of the system px + 4y = 8, x + py = 4 can be written, for t ∈ R, as
 <!-- id: methods-3-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11627,19 +11678,19 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 4 + 2t, y = t
 - D. x = 4 − 2t, y = t
 
-**Q1427.** Describe geometrically what it means for a system of two linear equations in x and y to have no solution, and state the condition on the coefficients.
+**Q1430.** Describe geometrically what it means for a system of two linear equations in x and y to have no solution, and state the condition on the coefficients.
 <!-- id: methods-3-4-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1428.** For which values of a does the system (a + 1)x + 2y = 3, 3x + ay = 4 have no solution? State when it has a unique solution.
+**Q1431.** For which values of a does the system (a + 1)x + 2y = 3, 3x + ay = 4 have no solution? State when it has a unique solution.
 <!-- id: methods-3-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1429.** For which value of \(k\) does the system \(kx + 2y = 3\), \(8x + ky = 6\) have no solution?
+**Q1432.** For which value of \(k\) does the system \(kx + 2y = 3\), \(8x + ky = 6\) have no solution?
 <!-- id: methods-3-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -11653,7 +11704,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Log laws and exponential equations; Exact values and general solutions; Simultaneous equations with parameters*
 
-**Q1430.** If \(ax + b = c\), where \(a \ne 0\), then \(x\) equals
+**Q1433.** If \(ax + b = c\), where \(a \ne 0\), then \(x\) equals
 <!-- id: methods-3-5-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11662,7 +11713,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(\dfrac{c}{a} - b\)
 - D. \(c - b - a\)
 
-**Q1431.** If \(ax = bx + c\), where \(a \ne b\), then \(x\) equals
+**Q1434.** If \(ax = bx + c\), where \(a \ne b\), then \(x\) equals
 <!-- id: methods-3-5-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11671,7 +11722,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(\dfrac{c}{a + b}\)
 - D. \(\dfrac{c}{a - b}\)
 
-**Q1432.** The equation \(x^2 + kx + 9 = 0\) has no real solutions when
+**Q1435.** The equation \(x^2 + kx + 9 = 0\) has no real solutions when
 <!-- id: methods-3-5-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11680,7 +11731,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(k < 6\)
 - D. \(k < -6\) or \(k > 6\)
 
-**Q1433.** The solution of \(e^{2x} = k\) for \(x\), where \(k > 0\), is
+**Q1436.** The solution of \(e^{2x} = k\) for \(x\), where \(k > 0\), is
 <!-- id: methods-3-5-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11689,7 +11740,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(2\log_e(k)\)
 - D. \(\log_e\left(\sqrt{k}\right)\)
 
-**Q1434.** The equation \(e^{x} = k - 3\) has a real solution when
+**Q1437.** The equation \(e^{x} = k - 3\) has a real solution when
 <!-- id: methods-3-5-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11698,7 +11749,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(k > 0\)
 - D. \(k \ge 3\)
 
-**Q1435.** The equation \(2\sin(x) = k\) has at least one real solution when
+**Q1438.** The equation \(2\sin(x) = k\) has at least one real solution when
 <!-- id: methods-3-5-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11707,7 +11758,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(-2 \le k \le 2\)
 - D. \(0 \le k \le 2\)
 
-**Q1436.** The equation \(x^3 - 3x = k\) has exactly three real solutions when
+**Q1439.** The equation \(x^3 - 3x = k\) has exactly three real solutions when
 <!-- id: methods-3-5-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11716,7 +11767,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(-2 \le k \le 2\)
 - D. \(-2 < k < 2\)
 
-**Q1437.** If \(\log_e(x) + \log_e(a) = 2\), where \(a > 0\), then \(x\) equals
+**Q1440.** If \(\log_e(x) + \log_e(a) = 2\), where \(a > 0\), then \(x\) equals
 <!-- id: methods-3-5-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11725,7 +11776,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(\dfrac{2}{a}\)
 - D. \(e^2 - a\)
 
-**Q1438.** The solutions of \(x^2 - (a + 3)x + 3a = 0\) are
+**Q1441.** The solutions of \(x^2 - (a + 3)x + 3a = 0\) are
 <!-- id: methods-3-5-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11734,7 +11785,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(x = -a\) and \(x = -3\)
 - D. \(x = 3a\) and \(x = 1\)
 
-**Q1439.** For \(a > 0\), the general solution of \(\cos(ax) = 1\) is
+**Q1442.** For \(a > 0\), the general solution of \(\cos(ax) = 1\) is
 <!-- id: methods-3-5-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11743,37 +11794,37 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. \(x = \dfrac{2\pi n}{a},\ n \in Z\)
 - D. \(x = 2\pi n - a,\ n \in Z\)
 
-**Q1440.** Solve \(\dfrac{1}{x} + \dfrac{1}{a} = \dfrac{1}{b}\) for \(x\), where \(a \ne b\) and \(a, b \ne 0\).
+**Q1443.** Solve \(\dfrac{1}{x} + \dfrac{1}{a} = \dfrac{1}{b}\) for \(x\), where \(a \ne b\) and \(a, b \ne 0\).
 <!-- id: methods-3-5-11 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1441.** Solve \(m e^{-kt} + c = d\) for \(t\), where \(k \ne 0\) and \(\dfrac{d - c}{m} > 0\).
+**Q1444.** Solve \(m e^{-kt} + c = d\) for \(t\), where \(k \ne 0\) and \(\dfrac{d - c}{m} > 0\).
 <!-- id: methods-3-5-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1442.** Find the values of \(k\) for which \(kx^2 + 4x + k = 0\) has two distinct real solutions.
+**Q1445.** Find the values of \(k\) for which \(kx^2 + 4x + k = 0\) has two distinct real solutions.
 <!-- id: methods-3-5-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1443.** The line \(y = x + c\) is a tangent to the graph of \(y = \sqrt{x}\). Find the value of \(c\).
+**Q1446.** The line \(y = x + c\) is a tangent to the graph of \(y = \sqrt{x}\). Find the value of \(c\).
 <!-- id: methods-3-5-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1444.** Find, in terms of \(a\), the coordinates of the stationary points of \(f(x) = x^3 - 3a^2x\), where \(a > 0\), and state the nature of each.
+**Q1447.** Find, in terms of \(a\), the coordinates of the stationary points of \(f(x) = x^3 - 3a^2x\), where \(a > 0\), and state the nature of each.
 <!-- id: methods-3-5-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1445.** Consider \(f(x) = e^{x} - kx\), where \(k\) is a real constant. Find the values of \(k\) for which the equation \(f(x) = 0\) has exactly two solutions.
+**Q1448.** Consider \(f(x) = e^{x} - kx\), where \(k\) is a real constant. Find the values of \(k\) for which the equation \(f(x) = 0\) has exactly two solutions.
 <!-- id: methods-3-5-c1 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11786,7 +11837,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Differentiation from first principles (Mathematical Methods, Units 1 & 2); Limits*
 
-**Q1446.** Which expression defines f′(x) from first principles?
+**Q1449.** Which expression defines f′(x) from first principles?
 <!-- id: methods-4-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11795,7 +11846,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. lim(h→0) [f(x) − f(x + h)]/h
 - D. lim(h→0) [f(x + h) + f(x)]/h
 
-**Q1447.** For f(x) = x², the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
+**Q1450.** For f(x) = x², the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
 <!-- id: methods-4-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11804,7 +11855,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2x + h²
 - D. x + h
 
-**Q1448.** For f(x) = 3x² − 5x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
+**Q1451.** For f(x) = 3x² − 5x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
 <!-- id: methods-4-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11813,7 +11864,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6x + 3h − 5
 - D. 3x + 6h − 5
 
-**Q1449.** Evaluate lim(h→0) [(2 + h)³ − 8]/h.
+**Q1452.** Evaluate lim(h→0) [(2 + h)³ − 8]/h.
 <!-- id: methods-4-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11822,7 +11873,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 12
 
-**Q1450.** For f(x) = 1/x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
+**Q1453.** For f(x) = 1/x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:
 <!-- id: methods-4-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11831,7 +11882,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −1/x²
 - D. −h/(x(x + h))
 
-**Q1451.** The average rate of change of f(x) = x³ over the interval [1, 3] is:
+**Q1454.** The average rate of change of f(x) = x³ over the interval [1, 3] is:
 <!-- id: methods-4-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11840,7 +11891,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 12
 - D. 14
 
-**Q1452.** For f(x) = |x − 2|, which statement is true at x = 2?
+**Q1455.** For f(x) = |x − 2|, which statement is true at x = 2?
 <!-- id: methods-4-1-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11849,7 +11900,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f is continuous but not differentiable at x = 2
 - D. f′(2) = 1
 
-**Q1453.** If f(x) = 4x^(3/2), then f′(x) equals:
+**Q1456.** If f(x) = 4x^(3/2), then f′(x) equals:
 <!-- id: methods-4-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11858,7 +11909,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4√x
 - D. 6√x
 
-**Q1454.** If y = 2/x³, then dy/dx equals:
+**Q1457.** If y = 2/x³, then dy/dx equals:
 <!-- id: methods-4-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11867,7 +11918,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6/x⁴
 - D. −2/x⁴
 
-**Q1455.** If y = (x³ − 4x)/(2x) for x ≠ 0, then dy/dx equals:
+**Q1458.** If y = (x³ − 4x)/(2x) for x ≠ 0, then dy/dx equals:
 <!-- id: methods-4-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11876,7 +11927,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x − 2
 - D. 3x² − 4
 
-**Q1456.** If f(x) = 5x⁴ − 2x + 7, then f′(−1) equals:
+**Q1459.** If f(x) = 5x⁴ − 2x + 7, then f′(−1) equals:
 <!-- id: methods-4-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11885,7 +11936,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −22
 - D. 18
 
-**Q1457.** The gradient of y = x³ − 3x is zero when:
+**Q1460.** The gradient of y = x³ − 3x is zero when:
 <!-- id: methods-4-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11894,7 +11945,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 1 only
 - D. x = ±1
 
-**Q1458.** f(x) = x² for x < 1 and f(x) = ax + b for x ≥ 1. For f to be differentiable at x = 1, the values of a and b are:
+**Q1461.** f(x) = x² for x < 1 and f(x) = ax + b for x ≥ 1. For f to be differentiable at x = 1, the values of a and b are:
 <!-- id: methods-4-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11903,7 +11954,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a = 2, b = 1
 - D. a = −1, b = 2
 
-**Q1459.** For f(x) = x^(1/3), which statement about x = 0 is correct?
+**Q1462.** For f(x) = x^(1/3), which statement about x = 0 is correct?
 <!-- id: methods-4-1-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11912,7 +11963,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f′(0) = 1/3
 - D. f is not defined at x = 0
 
-**Q1460.** Evaluate lim(h→0) [√(9 + h) − 3]/h.
+**Q1463.** Evaluate lim(h→0) [√(9 + h) − 3]/h.
 <!-- id: methods-4-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11921,7 +11972,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/6
 - D. 0
 
-**Q1461.** Evaluate lim(h→0) [sin(π/3 + h) − sin(π/3)]/h.
+**Q1464.** Evaluate lim(h→0) [sin(π/3 + h) − sin(π/3)]/h.
 <!-- id: methods-4-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11930,7 +11981,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 1/2
 
-**Q1462.** Which of the following functions is NOT differentiable for all real x?
+**Q1465.** Which of the following functions is NOT differentiable for all real x?
 <!-- id: methods-4-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11939,7 +11990,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = e^x
 - D. f(x) = sin(x)
 
-**Q1463.** For f(x) = x², at what value of x does the instantaneous rate of change equal the average rate of change over [1, 3]?
+**Q1466.** For f(x) = x², at what value of x does the instantaneous rate of change equal the average rate of change over [1, 3]?
 <!-- id: methods-4-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11948,49 +11999,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 1
 - D. x = 2.5
 
-**Q1464.** Use first principles to find the derivative of f(x) = x² + 4x.
+**Q1467.** Use first principles to find the derivative of f(x) = x² + 4x.
 <!-- id: methods-4-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1465.** Use first principles to show that the derivative of f(x) = x³ is 3x².
+**Q1468.** Use first principles to show that the derivative of f(x) = x³ is 3x².
 <!-- id: methods-4-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1466.** State the values of x at which f(x) = |x² − 4| is not differentiable, and explain why.
+**Q1469.** State the values of x at which f(x) = |x² − 4| is not differentiable, and explain why.
 <!-- id: methods-4-1-21 -->
 *Info: Conceptual · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1467.** If f(x) = x² + kx and f′(3) = 10, find k.
+**Q1470.** If f(x) = x² + kx and f′(3) = 10, find k.
 <!-- id: methods-4-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1468.** f(x) = ax² for x ≤ 2 and f(x) = 8x − b for x > 2. Find a and b so that f is differentiable at x = 2.
+**Q1471.** f(x) = ax² for x ≤ 2 and f(x) = 8x − b for x > 2. Find a and b so that f is differentiable at x = 2.
 <!-- id: methods-4-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1469.** Find the coordinates of the points on y = x³ − 6x² + 9x + 1 where the gradient is zero.
+**Q1472.** Find the coordinates of the points on y = x³ − 6x² + 9x + 1 where the gradient is zero.
 <!-- id: methods-4-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1470.** For f(x) = √x, find the average rate of change over [4, 9] and the instantaneous rate of change at x = 4.
+**Q1473.** For f(x) = √x, find the average rate of change over [4, 9] and the instantaneous rate of change at x = 4.
 <!-- id: methods-4-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1471.** Where is \(f(x) = |x^2 - 4|\) not differentiable?
+**Q1474.** Where is \(f(x) = |x^2 - 4|\) not differentiable?
 <!-- id: methods-4-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12004,7 +12055,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Derivatives of polynomials (Mathematical Methods, Units 1 & 2); Index laws (Mathematical Methods, Units 1 & 2)*
 
-**Q1472.** If y = (2x + 1)⁵, then dy/dx equals:
+**Q1475.** If y = (2x + 1)⁵, then dy/dx equals:
 <!-- id: methods-4-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12013,7 +12064,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10(2x + 1)⁵
 - D. 2(2x + 1)⁴
 
-**Q1473.** If y = √(x² + 1), then dy/dx equals:
+**Q1476.** If y = √(x² + 1), then dy/dx equals:
 <!-- id: methods-4-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12022,7 +12073,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2x/√(x² + 1)
 - D. x√(x² + 1)
 
-**Q1474.** If y = 1/(3x − 2)², then dy/dx equals:
+**Q1477.** If y = 1/(3x − 2)², then dy/dx equals:
 <!-- id: methods-4-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12031,7 +12082,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −6/(3x − 2)³
 - D. −6/(3x − 2)²
 
-**Q1475.** The derivative of x²(x − 1)³ is:
+**Q1478.** The derivative of x²(x − 1)³ is:
 <!-- id: methods-4-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12040,7 +12091,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2x(x − 1)³ − 3x²(x − 1)²
 - D. 2x(x − 1)³ + 3x²(x − 1)²
 
-**Q1476.** The derivative of x/(x + 1) is:
+**Q1479.** The derivative of x/(x + 1) is:
 <!-- id: methods-4-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12049,7 +12100,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (2x + 1)/(x + 1)²
 - D. x/(x + 1)²
 
-**Q1477.** The derivative of (2x − 1)/(x + 3) is:
+**Q1480.** The derivative of (2x − 1)/(x + 3) is:
 <!-- id: methods-4-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12058,7 +12109,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 5/(x + 3)²
 - D. 2
 
-**Q1478.** f(x) = g(x)h(x), where g(2) = 3, g′(2) = −1, h(2) = 4 and h′(2) = 5. Then f′(2) equals:
+**Q1481.** f(x) = g(x)h(x), where g(2) = 3, g′(2) = −1, h(2) = 4 and h′(2) = 5. Then f′(2) equals:
 <!-- id: methods-4-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12067,7 +12118,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 11
 - D. 12
 
-**Q1479.** f(x) = g(x²) and g′(4) = 3. Then f′(2) equals:
+**Q1482.** f(x) = g(x²) and g′(4) = 3. Then f′(2) equals:
 <!-- id: methods-4-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12076,7 +12127,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6
 - D. 12
 
-**Q1480.** If y = u³ and u = 2x² − 1, then dy/dx at x = 1 equals:
+**Q1483.** If y = u³ and u = 2x² − 1, then dy/dx at x = 1 equals:
 <!-- id: methods-4-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12085,7 +12136,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. 7
 
-**Q1481.** For y = u/v, where u and v are functions of x, the quotient rule states dy/dx =
+**Q1484.** For y = u/v, where u and v are functions of x, the quotient rule states dy/dx =
 <!-- id: methods-4-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12094,7 +12145,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (v·u′ + u·v′)/v²
 - D. u′/v′
 
-**Q1482.** The derivative of x√(x + 1) simplifies to:
+**Q1485.** The derivative of x√(x + 1) simplifies to:
 <!-- id: methods-4-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12103,7 +12154,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (3x + 2)/(2√(x + 1))
 - D. (x + 2)/(2√(x + 1))
 
-**Q1483.** If f(x) = (x² − 3)⁴, then f′(2) equals:
+**Q1486.** If f(x) = (x² − 3)⁴, then f′(2) equals:
 <!-- id: methods-4-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12112,7 +12163,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8
 - D. 16
 
-**Q1484.** f(x) = g(x)/h(x), where g(1) = 2, g′(1) = 3, h(1) = 1 and h′(1) = 4. Then f′(1) equals:
+**Q1487.** f(x) = g(x)/h(x), where g(1) = 2, g′(1) = 3, h(1) = 1 and h′(1) = 4. Then f′(1) equals:
 <!-- id: methods-4-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12121,7 +12172,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 11
 - D. 3/4
 
-**Q1485.** The derivative of (x² + 1)/x is:
+**Q1488.** The derivative of (x² + 1)/x is:
 <!-- id: methods-4-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12130,7 +12181,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2x
 - D. (1 − x²)/x²
 
-**Q1486.** If y = (3x + 2)^(−1/2), then dy/dx equals:
+**Q1489.** If y = (3x + 2)^(−1/2), then dy/dx equals:
 <!-- id: methods-4-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12139,7 +12190,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −(3/2)(3x + 2)^(−3/2)
 - D. −(3/2)(3x + 2)^(−1/2)
 
-**Q1487.** f(x) = [g(x)]³, where g(0) = 2 and g′(0) = −1. Then f′(0) equals:
+**Q1490.** f(x) = [g(x)]³, where g(0) = 2 and g′(0) = −1. Then f′(0) equals:
 <!-- id: methods-4-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12148,7 +12199,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −6
 - D. −12
 
-**Q1488.** Which function requires both the product rule and the chain rule to differentiate?
+**Q1491.** Which function requires both the product rule and the chain rule to differentiate?
 <!-- id: methods-4-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12157,7 +12208,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = x² + (2x − 1)
 - D. y = (x + 1)/(x − 1)
 
-**Q1489.** The derivative of (x + 1)²(x − 2) is:
+**Q1492.** The derivative of (x + 1)²(x − 2) is:
 <!-- id: methods-4-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12166,49 +12217,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3x² + 3
 - D. 3x² − 4x
 
-**Q1490.** Differentiate y = (x² − 5x)⁶.
+**Q1493.** Differentiate y = (x² − 5x)⁶.
 <!-- id: methods-4-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1491.** Differentiate y = x³/(x − 2), giving your answer in factorised form.
+**Q1494.** Differentiate y = x³/(x − 2), giving your answer in factorised form.
 <!-- id: methods-4-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1492.** Find the values of x for which the gradient of y = x/(x² + 1) is zero.
+**Q1495.** Find the values of x for which the gradient of y = x/(x² + 1) is zero.
 <!-- id: methods-4-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1493.** For f(x) = x²√(4 − x), x < 4, find f′(x) and the values of x where f′(x) = 0.
+**Q1496.** For f(x) = x²√(4 − x), x < 4, find f′(x) and the values of x where f′(x) = 0.
 <!-- id: methods-4-2-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1494.** h(x) = f(g(x)), where g(1) = 3, g′(1) = 5 and f′(3) = −2. Find h′(1).
+**Q1497.** h(x) = f(g(x)), where g(1) = 3, g′(1) = 5 and f′(3) = −2. Find h′(1).
 <!-- id: methods-4-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1495.** Use the chain rule to show that the derivative of 1/g(x) is −g′(x)/[g(x)]².
+**Q1498.** Use the chain rule to show that the derivative of 1/g(x) is −g′(x)/[g(x)]².
 <!-- id: methods-4-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1496.** Differentiate y = (2x + 3)³(x − 1)² and fully factorise the result.
+**Q1499.** Differentiate y = (2x + 3)³(x − 1)² and fully factorise the result.
 <!-- id: methods-4-2-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1497.** Differentiate \(y = x e^{-x^2}\) and fully factorise the result.
+**Q1500.** Differentiate \(y = x e^{-x^2}\) and fully factorise the result.
 <!-- id: methods-4-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12219,7 +12270,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Chain, product and quotient rules; Exponential and logarithmic graphs; Circular function graphs and transformations*
 
-**Q1498.** If y = e^(3x), then dy/dx equals:
+**Q1501.** If y = e^(3x), then dy/dx equals:
 <!-- id: methods-4-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12228,7 +12279,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1/3)e^(3x)
 - D. 3xe^(3x)
 
-**Q1499.** If y = log_{e}(5x), x > 0, then dy/dx equals:
+**Q1502.** If y = log_{e}(5x), x > 0, then dy/dx equals:
 <!-- id: methods-4-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12237,7 +12288,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/(5x)
 - D. log_{e}(5)/x
 
-**Q1500.** If y = log_{e}(x² + 1), then dy/dx equals:
+**Q1503.** If y = log_{e}(x² + 1), then dy/dx equals:
 <!-- id: methods-4-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12246,7 +12297,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2x/(x² + 1)
 - D. (x² + 1)/(2x)
 
-**Q1501.** If y = sin(2x), then dy/dx equals:
+**Q1504.** If y = sin(2x), then dy/dx equals:
 <!-- id: methods-4-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12255,7 +12306,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2sin(2x)
 - D. 2cos(2x)
 
-**Q1502.** If y = cos(3x), then dy/dx equals:
+**Q1505.** If y = cos(3x), then dy/dx equals:
 <!-- id: methods-4-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12264,7 +12315,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −sin(3x)
 - D. −3cos(3x)
 
-**Q1503.** The derivative of tan(x) is:
+**Q1506.** The derivative of tan(x) is:
 <!-- id: methods-4-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12273,7 +12324,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. sin(x)/cos(x)
 - D. 1/sin²(x)
 
-**Q1504.** The derivative of xe^x is:
+**Q1507.** The derivative of xe^x is:
 <!-- id: methods-4-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12282,7 +12333,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (x + 1)e^x
 - D. (x − 1)e^x
 
-**Q1505.** If y = e^(x²), then dy/dx equals:
+**Q1508.** If y = e^(x²), then dy/dx equals:
 <!-- id: methods-4-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12291,7 +12342,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2e^(x²)
 - D. 2xe^(x²)
 
-**Q1506.** The derivative of log_{e}(x)/x, x > 0, is:
+**Q1509.** The derivative of log_{e}(x)/x, x > 0, is:
 <!-- id: methods-4-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12300,7 +12351,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/x²
 - D. (1 + log_{e} x)/x²
 
-**Q1507.** If f(x) = sin²(x), then f′(x) equals:
+**Q1510.** If f(x) = sin²(x), then f′(x) equals:
 <!-- id: methods-4-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12309,7 +12360,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. cos²(x)
 - D. 2sin(x)
 
-**Q1508.** The derivative of e^(−x)sin(x) is:
+**Q1511.** The derivative of e^(−x)sin(x) is:
 <!-- id: methods-4-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12318,7 +12369,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e^(−x)(cos x − sin x)
 - D. e^(−x)(sin x − cos x)
 
-**Q1509.** If f(x) = log_{e}(cos x), for 0 < x < π/2, then f′(x) equals:
+**Q1512.** If f(x) = log_{e}(cos x), for 0 < x < π/2, then f′(x) equals:
 <!-- id: methods-4-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12327,7 +12378,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −cos(x)/sin(x)
 - D. −tan(x)
 
-**Q1510.** The gradient of y = e^(2x) at x = 0 is:
+**Q1513.** The gradient of y = e^(2x) at x = 0 is:
 <!-- id: methods-4-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12336,7 +12387,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. e²
 
-**Q1511.** If f(x) = 3sin(πx/2), then f′(1) equals:
+**Q1514.** If f(x) = 3sin(πx/2), then f′(1) equals:
 <!-- id: methods-4-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12345,7 +12396,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. −3π/2
 
-**Q1512.** For x > 1, the derivative of log_{e}((x − 1)/(x + 1)) is:
+**Q1515.** For x > 1, the derivative of log_{e}((x − 1)/(x + 1)) is:
 <!-- id: methods-4-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12354,7 +12405,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2/(x² − 1)
 - D. 1/(x² − 1)
 
-**Q1513.** If y = tan(2x), the value of dy/dx at x = π/8 is:
+**Q1516.** If y = tan(2x), the value of dy/dx at x = π/8 is:
 <!-- id: methods-4-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12363,7 +12414,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8
 - D. 4
 
-**Q1514.** For y = e^x cos(x) with 0 ≤ x ≤ π, dy/dx = 0 when x equals:
+**Q1517.** For y = e^x cos(x) with 0 ≤ x ≤ π, dy/dx = 0 when x equals:
 <!-- id: methods-4-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12372,7 +12423,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3π/4
 - D. 0
 
-**Q1515.** The derivative of log_{e}(e^(3x) + 1) is:
+**Q1518.** The derivative of log_{e}(e^(3x) + 1) is:
 <!-- id: methods-4-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12381,49 +12432,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/(e^(3x) + 1)
 - D. 3e^(3x)·log_{e}(e^(3x) + 1)
 
-**Q1516.** Differentiate y = x²e^(−2x) and find the x-values of its stationary points.
+**Q1519.** Differentiate y = x²e^(−2x) and find the x-values of its stationary points.
 <!-- id: methods-4-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1517.** For y = log_{e}(x² − 4x + 5), find dy/dx and the value of x where the gradient is zero.
+**Q1520.** For y = log_{e}(x² − 4x + 5), find dy/dx and the value of x where the gradient is zero.
 <!-- id: methods-4-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1518.** If f(x) = x sin(x), find f′(π).
+**Q1521.** If f(x) = x sin(x), find f′(π).
 <!-- id: methods-4-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1519.** Find the values of k for which y = e^(kx) satisfies d²y/dx² − 5(dy/dx) + 6y = 0.
+**Q1522.** Find the values of k for which y = e^(kx) satisfies d²y/dx² − 5(dy/dx) + 6y = 0.
 <!-- id: methods-4-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1520.** Differentiate f(x) = cos³(x).
+**Q1523.** Differentiate f(x) = cos³(x).
 <!-- id: methods-4-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1521.** For f(x) = log_{e}(√(2x + 1)), find f′(x) and f′(4).
+**Q1524.** For f(x) = log_{e}(√(2x + 1)), find f′(x) and f′(4).
 <!-- id: methods-4-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1522.** If y = e^(sin x), find dy/dx and its value at x = 0.
+**Q1525.** If y = e^(sin x), find dy/dx and its value at x = 0.
 <!-- id: methods-4-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1523.** \(\dfrac{d}{dx}\log_e(\cos x)\) equals:
+**Q1526.** \(\dfrac{d}{dx}\log_e(\cos x)\) equals:
 <!-- id: methods-4-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12437,7 +12488,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Exponential, logarithmic and circular derivatives; Tangents and stationary points (Mathematical Methods, Units 1 & 2); Equation of a straight line*
 
-**Q1524.** The equation of the tangent to y = x² at the point (3, 9) is:
+**Q1527.** The equation of the tangent to y = x² at the point (3, 9) is:
 <!-- id: methods-4-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12446,7 +12497,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = 2x + 3
 - D. y = 6x − 27
 
-**Q1525.** The gradient of the normal to y = x³ at x = 1 is:
+**Q1528.** The gradient of the normal to y = x³ at x = 1 is:
 <!-- id: methods-4-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12455,7 +12506,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/3
 - D. −3
 
-**Q1526.** The equation of the normal to y = √x at the point (4, 2) is:
+**Q1529.** The equation of the normal to y = √x at the point (4, 2) is:
 <!-- id: methods-4-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12464,7 +12515,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −4x + 18
 - D. y = 4x − 14
 
-**Q1527.** The equation of the tangent to y = e^x at x = 0 is:
+**Q1530.** The equation of the tangent to y = e^x at x = 0 is:
 <!-- id: methods-4-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12473,7 +12524,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = x − 1
 - D. y = x + 1
 
-**Q1528.** The equation of the tangent to y = log_{e}(x) at x = e is:
+**Q1531.** The equation of the tangent to y = log_{e}(x) at x = e is:
 <!-- id: methods-4-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12482,7 +12533,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = x − e + 1
 - D. y = x/e − 1
 
-**Q1529.** At which point on y = x² − 4x + 1 is the tangent parallel to the line y = 2x + 5?
+**Q1532.** At which point on y = x² − 4x + 1 is the tangent parallel to the line y = 2x + 5?
 <!-- id: methods-4-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12491,7 +12542,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (3, 4)
 - D. (2, −3)
 
-**Q1530.** The equation of the tangent to y = sin(x) at x = π is:
+**Q1533.** The equation of the tangent to y = sin(x) at x = π is:
 <!-- id: methods-4-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12500,7 +12551,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −x + π
 - D. y = −x − π
 
-**Q1531.** The radius of a spherical balloon increases at 2 cm/s. Given V = (4/3)πr³, the rate of increase of volume when r = 5 cm is:
+**Q1534.** The radius of a spherical balloon increases at 2 cm/s. Given V = (4/3)πr³, the rate of increase of volume when r = 5 cm is:
 <!-- id: methods-4-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12509,7 +12560,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1000π/3) cm³/s
 - D. 200π cm³/s
 
-**Q1532.** The depth of water at a Port Phillip pier is h(t) = 3 + 2sin(πt/6) metres, t hours after midnight. The rate of change of depth at t = 2 is:
+**Q1535.** The depth of water at a Port Phillip pier is h(t) = 3 + 2sin(πt/6) metres, t hours after midnight. The rate of change of depth at t = 2 is:
 <!-- id: methods-4-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12518,7 +12569,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. √3π/6 m/h
 - D. 1 m/h
 
-**Q1533.** A population of possums is modelled by P(t) = 500e^(0.04t), t in years. The rate of growth at t = 0 is:
+**Q1536.** A population of possums is modelled by P(t) = 500e^(0.04t), t in years. The rate of growth at t = 0 is:
 <!-- id: methods-4-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12527,7 +12578,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0.04 possums per year
 - D. 520 possums per year
 
-**Q1534.** A particle has displacement x(t) = t³ − 6t² + 9t metres for t ≥ 0. Its velocity is zero when:
+**Q1537.** A particle has displacement x(t) = t³ − 6t² + 9t metres for t ≥ 0. Its velocity is zero when:
 <!-- id: methods-4-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12536,7 +12587,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. t = 1 and t = 3
 - D. t = 2 only
 
-**Q1535.** A particle has displacement x(t) = t³ − 6t² + 9t metres. Its velocity at t = 2 seconds is:
+**Q1538.** A particle has displacement x(t) = t³ − 6t² + 9t metres. Its velocity at t = 2 seconds is:
 <!-- id: methods-4-4-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12545,7 +12596,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0 m/s
 - D. −3 m/s
 
-**Q1536.** The normal to y = x² at (1, 1) meets the curve again at:
+**Q1539.** The normal to y = x² at (1, 1) meets the curve again at:
 <!-- id: methods-4-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12554,7 +12605,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−1, 1)
 - D. (−2, 4)
 
-**Q1537.** For a circle, A = πr². The rate of change of area with respect to radius when r = 3 cm is:
+**Q1540.** For a circle, A = πr². The rate of change of area with respect to radius when r = 3 cm is:
 <!-- id: methods-4-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12563,7 +12614,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3π cm²/cm
 - D. 2π cm²/cm
 
-**Q1538.** A tangent to y = x³ passes through the point (0, −2). The x-coordinate of the point of tangency is:
+**Q1541.** A tangent to y = x³ passes through the point (0, −2). The x-coordinate of the point of tangency is:
 <!-- id: methods-4-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12572,7 +12623,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1
 - D. √2
 
-**Q1539.** A Bendigo bakery's cost of making x loaves is C(x) = 0.02x² + 15x + 400 dollars. The marginal cost C′(100) is:
+**Q1542.** A Bendigo bakery's cost of making x loaves is C(x) = 0.02x² + 15x + 400 dollars. The marginal cost C′(100) is:
 <!-- id: methods-4-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12581,7 +12632,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. $23 per loaf
 - D. $19 per loaf
 
-**Q1540.** The temperature of a coffee is T(t) = 20 + 70e^(−0.1t) °C after t minutes. The rate of change of temperature at t = 10 is:
+**Q1543.** The temperature of a coffee is T(t) = 20 + 70e^(−0.1t) °C after t minutes. The rate of change of temperature at t = 10 is:
 <!-- id: methods-4-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12590,7 +12641,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −70e^(−1) °C/min
 - D. −0.1e^(−1) °C/min
 
-**Q1541.** The equation of the tangent to y = 1/x at x = 2 is:
+**Q1544.** The equation of the tangent to y = 1/x at x = 2 is:
 <!-- id: methods-4-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12599,49 +12650,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = x/4
 - D. y = −x/2 + 3/2
 
-**Q1542.** Find the equations of the tangent and the normal to y = x³ − 2x at x = 1.
+**Q1545.** Find the equations of the tangent and the normal to y = x³ − 2x at x = 1.
 <!-- id: methods-4-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1543.** The side length of a square tile is increasing at 0.5 cm/s. Find the rate at which its area is increasing when the side length is 8 cm.
+**Q1546.** The side length of a square tile is increasing at 0.5 cm/s. Find the rate at which its area is increasing when the side length is 8 cm.
 <!-- id: methods-4-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1544.** Find the equation of the tangent to y = 2e^(x − 1) at x = 1.
+**Q1547.** Find the equation of the tangent to y = 2e^(x − 1) at x = 1.
 <!-- id: methods-4-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1545.** A particle has displacement x(t) = 4t − t² metres. Find the average velocity over [0, 3] and the instantaneous velocity at t = 3.
+**Q1548.** A particle has displacement x(t) = 4t − t² metres. Find the average velocity over [0, 3] and the instantaneous velocity at t = 3.
 <!-- id: methods-4-4-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1546.** Find the coordinates of the point on y = x² + 3x − 4 where the tangent is perpendicular to the line y = −x/5 + 2.
+**Q1549.** Find the coordinates of the point on y = x² + 3x − 4 where the tangent is perpendicular to the line y = −x/5 + 2.
 <!-- id: methods-4-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1547.** Find the equation of the tangent to y = log_{e}(x) at x = e², and its x-intercept.
+**Q1550.** Find the equation of the tangent to y = log_{e}(x) at x = e², and its x-intercept.
 <!-- id: methods-4-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1548.** Water flows into a cylindrical tank of radius 2 m at 0.5 m³/min. Find the rate at which the water level rises.
+**Q1551.** Water flows into a cylindrical tank of radius 2 m at 0.5 m³/min. Find the rate at which the water level rises.
 <!-- id: methods-4-4-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1549.** Find the points on \(y = x^2\) at which the tangent passes through the point \((1, -3)\).
+**Q1552.** Find the points on \(y = x^2\) at which the tangent passes through the point \((1, -3)\).
 <!-- id: methods-4-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12654,7 +12705,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Exponential, logarithmic and circular derivatives; Tangents and stationary points (Mathematical Methods, Units 1 & 2)*
 
-**Q1550.** Let f(x) = x³ − 3x. The stationary points of f occur at
+**Q1553.** Let f(x) = x³ − 3x. The stationary points of f occur at
 <!-- id: methods-5-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12663,7 +12714,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 1 only
 - D. x = −√3, x = 0 and x = √3
 
-**Q1551.** Let f(x) = x³ − 3x. The coordinates of the local maximum are
+**Q1554.** Let f(x) = x³ − 3x. The coordinates of the local maximum are
 <!-- id: methods-5-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12672,7 +12723,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−1, −2)
 - D. (1, 2)
 
-**Q1552.** For y = x⁴ − 4x³, the stationary point at x = 0 is a
+**Q1555.** For y = x⁴ − 4x³, the stationary point at x = 0 is a
 <!-- id: methods-5-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12681,7 +12732,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. stationary point of inflection
 - D. point where the derivative is undefined
 
-**Q1553.** The local minimum value of y = x⁴ − 4x³ is
+**Q1556.** The local minimum value of y = x⁴ − 4x³ is
 <!-- id: methods-5-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12690,7 +12741,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 27
 - D. −27
 
-**Q1554.** The stationary point of f(x) = xe^(−x) is
+**Q1557.** The stationary point of f(x) = xe^(−x) is
 <!-- id: methods-5-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12699,7 +12750,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, 0)
 - D. (−1, −e)
 
-**Q1555.** For f(x) = x log_{e}(x), x > 0, the stationary point occurs at x =
+**Q1558.** For f(x) = x log_{e}(x), x > 0, the stationary point occurs at x =
 <!-- id: methods-5-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12708,7 +12759,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1
 - D. e²
 
-**Q1556.** The function f(x) = x²e^x has stationary points at
+**Q1559.** The function f(x) = x²e^x has stationary points at
 <!-- id: methods-5-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12717,7 +12768,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 0 and x = −2
 - D. x = −2 only
 
-**Q1557.** A twice-differentiable function has f′(a) = 0 and f″(a) = −5. At x = a the graph of f has a
+**Q1560.** A twice-differentiable function has f′(a) = 0 and f″(a) = −5. At x = a the graph of f has a
 <!-- id: methods-5-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12726,7 +12777,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. non-stationary point of inflection
 - D. local maximum
 
-**Q1558.** For f(x) = x³, the stationary point at the origin is a
+**Q1561.** For f(x) = x³, the stationary point at the origin is a
 <!-- id: methods-5-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12735,7 +12786,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. local maximum
 - D. point where f is not differentiable
 
-**Q1559.** For y = 2x³ + 3x² − 12x + 1, the local minimum is at
+**Q1562.** For y = 2x³ + 3x² − 12x + 1, the local minimum is at
 <!-- id: methods-5-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12744,7 +12795,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1, 6)
 - D. (−2, −6)
 
-**Q1560.** For f(x) = sin(x) + cos(x), 0 ≤ x ≤ 2π, the stationary points occur at
+**Q1563.** For f(x) = sin(x) + cos(x), 0 ≤ x ≤ 2π, the stationary points occur at
 <!-- id: methods-5-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12753,7 +12804,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/4 and x = 5π/4
 - D. x = π/2 and x = 3π/2
 
-**Q1561.** The maximum value of f(x) = sin(x) + cos(x) is
+**Q1564.** The maximum value of f(x) = sin(x) + cos(x) is
 <!-- id: methods-5-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12762,7 +12813,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/√2
 - D. √2
 
-**Q1562.** The function f(x) = x³ + kx has exactly two stationary points when
+**Q1565.** The function f(x) = x³ + kx has exactly two stationary points when
 <!-- id: methods-5-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12771,7 +12822,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. k ≤ 0
 - D. k ≠ 0
 
-**Q1563.** For f(x) = (x − 2)²(x + 1), the local maximum is at
+**Q1566.** For f(x) = (x − 2)²(x + 1), the local maximum is at
 <!-- id: methods-5-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12780,7 +12831,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−1, 0)
 - D. (0, −4)
 
-**Q1564.** The function f(x) = e^(2x) − 4x has a stationary point at x =
+**Q1567.** The function f(x) = e^(2x) − 4x has a stationary point at x =
 <!-- id: methods-5-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12789,7 +12840,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. ½ log_{e}(2)
 - D. log_{e}(½)
 
-**Q1565.** For y = x + 4/x, x > 0, the minimum turning point is
+**Q1568.** For y = x + 4/x, x > 0, the minimum turning point is
 <!-- id: methods-5-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12798,7 +12849,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−2, −4)
 - D. (2, 4)
 
-**Q1566.** If f′(x) = (x − 1)²(x + 3), then at x = 1 the graph of f has a
+**Q1569.** If f′(x) = (x − 1)²(x + 3), then at x = 1 the graph of f has a
 <!-- id: methods-5-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12807,7 +12858,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. local minimum
 - D. non-stationary point of inflection
 
-**Q1567.** If f′(x) = (x − 1)²(x + 3), then at x = −3 the graph of f has a
+**Q1570.** If f′(x) = (x − 1)²(x + 3), then at x = −3 the graph of f has a
 <!-- id: methods-5-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12816,49 +12867,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. stationary point of inflection
 - D. non-stationary point of inflection
 
-**Q1568.** Find the coordinates and nature of the stationary points of f(x) = x³ − 6x² + 9x + 2.
+**Q1571.** Find the coordinates and nature of the stationary points of f(x) = x³ − 6x² + 9x + 2.
 <!-- id: methods-5-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1569.** The curve y = x³ + ax² + b has a stationary point at (2, −3). Find a and b.
+**Q1572.** The curve y = x³ + ax² + b has a stationary point at (2, −3). Find a and b.
 <!-- id: methods-5-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1570.** Show that f(x) = x³ + 3x + 1 has no stationary points.
+**Q1573.** Show that f(x) = x³ + 3x + 1 has no stationary points.
 <!-- id: methods-5-1-21 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1571.** A student claims: 'If f′(a) = 0 and f″(a) = 0 then x = a must be a point of inflection.' Give a counterexample.
+**Q1574.** A student claims: 'If f′(a) = 0 and f″(a) = 0 then x = a must be a point of inflection.' Give a counterexample.
 <!-- id: methods-5-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1572.** Find the coordinates and nature of the stationary point of f(x) = cos(2x) for 0 < x < π.
+**Q1575.** Find the coordinates and nature of the stationary point of f(x) = cos(2x) for 0 < x < π.
 <!-- id: methods-5-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1573.** Find the stationary point of y = log_{e}(x) − x and determine its nature.
+**Q1576.** Find the stationary point of y = log_{e}(x) − x and determine its nature.
 <!-- id: methods-5-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1574.** The function f(x) = x³ − 3px has a local minimum at x = 2. Find p and the local minimum value.
+**Q1577.** The function f(x) = x³ − 3px has a local minimum at x = 2. Find p and the local minimum value.
 <!-- id: methods-5-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1575.** The graph of \(f(x) = x^3 - 6x^2 + kx\) has two distinct stationary points if and only if:
+**Q1578.** The graph of \(f(x) = x^3 - 6x^2 + kx\) has two distinct stationary points if and only if:
 <!-- id: methods-5-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12872,7 +12923,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Stationary points and their nature; Domain, range and composite functions; Area and volume formulas*
 
-**Q1576.** Two positive numbers have a sum of 20. The maximum value of their product is
+**Q1579.** Two positive numbers have a sum of 20. The maximum value of their product is
 <!-- id: methods-5-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12881,7 +12932,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 75
 - D. 200
 
-**Q1577.** A rectangle has a perimeter of 40 m. Its maximum possible area is
+**Q1580.** A rectangle has a perimeter of 40 m. Its maximum possible area is
 <!-- id: methods-5-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12890,7 +12941,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 400 m²
 - D. 80 m²
 
-**Q1578.** A farmer near Echuca has 200 m of fencing to enclose a rectangular paddock against a straight river bank (no fence along the river). The maximum area is
+**Q1581.** A farmer near Echuca has 200 m of fencing to enclose a rectangular paddock against a straight river bank (no fence along the river). The maximum area is
 <!-- id: methods-5-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12899,7 +12950,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 5000 m²
 - D. 4000 m²
 
-**Q1579.** An open box is made from a 12 cm by 12 cm sheet by cutting squares of side x cm from each corner. The volume is maximised when x =
+**Q1582.** An open box is made from a 12 cm by 12 cm sheet by cutting squares of side x cm from each corner. The volume is maximised when x =
 <!-- id: methods-5-2-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12908,7 +12959,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. 2
 
-**Q1580.** For the open box made from a 12 cm by 12 cm sheet by cutting squares of side x cm from the corners, the maximum volume is
+**Q1583.** For the open box made from a 12 cm by 12 cm sheet by cutting squares of side x cm from the corners, the maximum volume is
 <!-- id: methods-5-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12917,7 +12968,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 144 cm³
 - D. 96 cm³
 
-**Q1581.** A business's weekly profit is P(x) = −2x² + 120x − 1000 dollars, where x is the number of units sold. The maximum weekly profit is
+**Q1584.** A business's weekly profit is P(x) = −2x² + 120x − 1000 dollars, where x is the number of units sold. The maximum weekly profit is
 <!-- id: methods-5-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12926,7 +12977,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. $1800
 - D. $3600
 
-**Q1582.** For profit P(x) = −2x² + 120x − 1000, the number of units that maximises profit is
+**Q1585.** For profit P(x) = −2x² + 120x − 1000, the number of units that maximises profit is
 <!-- id: methods-5-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12935,7 +12986,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 30
 - D. 20
 
-**Q1583.** If x + 2y = 12 with x, y > 0, the maximum value of xy is
+**Q1586.** If x + 2y = 12 with x, y > 0, the maximum value of xy is
 <!-- id: methods-5-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12944,7 +12995,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 24
 - D. 18
 
-**Q1584.** The absolute maximum of f(x) = x³ − 3x on the interval [0, 3] is
+**Q1587.** The absolute maximum of f(x) = x³ − 3x on the interval [0, 3] is
 <!-- id: methods-5-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12953,7 +13004,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. −2
 
-**Q1585.** The absolute minimum of f(x) = x³ − 3x on the interval [−2, 2] is
+**Q1588.** The absolute minimum of f(x) = x³ − 3x on the interval [−2, 2] is
 <!-- id: methods-5-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12962,7 +13013,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −14
 - D. 0
 
-**Q1586.** A closed cylindrical can has volume 16π cm³. The radius that minimises its total surface area is
+**Q1589.** A closed cylindrical can has volume 16π cm³. The radius that minimises its total surface area is
 <!-- id: methods-5-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12971,7 +13022,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2 cm
 - D. 1 cm
 
-**Q1587.** The minimum distance from the point (0, 2) to the curve y = x² is
+**Q1590.** The minimum distance from the point (0, 2) to the curve y = x² is
 <!-- id: methods-5-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12980,7 +13031,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3/2
 - D. √7/2
 
-**Q1588.** A cricket ball is hit vertically so that its height is h(t) = 20t − 5t² metres after t seconds. Its maximum height is
+**Q1591.** A cricket ball is hit vertically so that its height is h(t) = 20t − 5t² metres after t seconds. Its maximum height is
 <!-- id: methods-5-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12989,7 +13040,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10 m
 - D. 15 m
 
-**Q1589.** The total cost of a truck trip from Melbourne to Albury is C(v) = 8v + 28 800/v dollars, where v km/h is the average speed. The cost is minimised when v =
+**Q1592.** The total cost of a truck trip from Melbourne to Albury is C(v) = 8v + 28 800/v dollars, where v km/h is the average speed. The cost is minimised when v =
 <!-- id: methods-5-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12998,7 +13049,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 72
 - D. 80
 
-**Q1590.** A rectangle has its base on the x-axis and its upper corners on y = 12 − x². The maximum area of the rectangle is
+**Q1593.** A rectangle has its base on the x-axis and its upper corners on y = 12 − x². The maximum area of the rectangle is
 <!-- id: methods-5-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13007,7 +13058,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 32
 - D. 16√2
 
-**Q1591.** To find the absolute maximum of a differentiable function on a closed interval [a, b], you must check
+**Q1594.** To find the absolute maximum of a differentiable function on a closed interval [a, b], you must check
 <!-- id: methods-5-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13016,7 +13067,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. only the points where f″(x) = 0
 - D. the stationary points in the interval and the endpoints
 
-**Q1592.** The revenue from selling tickets at a Bendigo festival is R(p) = p(500 − 10p) dollars, where p is the ticket price in dollars. The maximum revenue is
+**Q1595.** The revenue from selling tickets at a Bendigo festival is R(p) = p(500 − 10p) dollars, where p is the ticket price in dollars. The maximum revenue is
 <!-- id: methods-5-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13025,7 +13076,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. $2500
 - D. $5000
 
-**Q1593.** Two numbers have a sum of 10. The minimum value of the sum of their squares is
+**Q1596.** Two numbers have a sum of 10. The minimum value of the sum of their squares is
 <!-- id: methods-5-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13034,49 +13085,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 100
 - D. 0
 
-**Q1594.** A rectangular garden bed of area 72 m² is built against a house wall, so fencing is needed on only three sides. Find the dimensions that minimise the length of fencing, and the minimum length.
+**Q1597.** A rectangular garden bed of area 72 m² is built against a house wall, so fencing is needed on only three sides. Find the dimensions that minimise the length of fencing, and the minimum length.
 <!-- id: methods-5-2-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1595.** An open-topped box with a square base has volume 32 000 cm³. Find the base length that minimises the surface area, and the minimum surface area.
+**Q1598.** An open-topped box with a square base has volume 32 000 cm³. Find the base length that minimises the surface area, and the minimum surface area.
 <!-- id: methods-5-2-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1596.** Find the absolute maximum and minimum values of f(x) = 2x³ − 9x² + 12x on [0, 3].
+**Q1599.** Find the absolute maximum and minimum values of f(x) = 2x³ − 9x² + 12x on [0, 3].
 <!-- id: methods-5-2-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1597.** A possum population in a Gippsland reserve is modelled by P(t) = 100 + 30te^(−0.5t), t ≥ 0 years. Find when the population is greatest and the maximum population (nearest whole number).
+**Q1600.** A possum population in a Gippsland reserve is modelled by P(t) = 100 + 30te^(−0.5t), t ≥ 0 years. Find when the population is greatest and the maximum population (nearest whole number).
 <!-- id: methods-5-2-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1598.** A rectangle is inscribed in a semicircle of radius 10 cm with one side on the diameter. Find the maximum area of the rectangle.
+**Q1601.** A rectangle is inscribed in a semicircle of radius 10 cm with one side on the diameter. Find the maximum area of the rectangle.
 <!-- id: methods-5-2-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1599.** The depth of water in a tank is d(t) = t³ − 12t² + 36t + 10 cm for 0 ≤ t ≤ 8 hours. Find the maximum depth and when it occurs.
+**Q1602.** The depth of water in a tank is d(t) = t³ − 12t² + 36t + 10 cm for 0 ≤ t ≤ 8 hours. Find the maximum depth and when it occurs.
 <!-- id: methods-5-2-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1600.** Explain why solving f′(x) = 0 alone may not give the absolute maximum of f on a closed interval.
+**Q1603.** Explain why solving f′(x) = 0 alone may not give the absolute maximum of f on a closed interval.
 <!-- id: methods-5-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1601.** A rectangle has its base on the \(x\)-axis and its two upper vertices on the parabola \(y = 12 - x^2\). Find the maximum area of the rectangle.
+**Q1604.** A rectangle has its base on the \(x\)-axis and its two upper vertices on the parabola \(y = 12 - x^2\). Find the maximum area of the rectangle.
 <!-- id: methods-5-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -13087,7 +13138,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Stationary points and their nature; Polynomial graphs and key features*
 
-**Q1602.** The function f(x) = x² − 6x + 5 is strictly decreasing on
+**Q1605.** The function f(x) = x² − 6x + 5 is strictly decreasing on
 <!-- id: methods-5-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13096,7 +13147,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, 5]
 - D. [1, 5]
 
-**Q1603.** The function f(x) = x³ − 12x is strictly increasing on each of the intervals
+**Q1606.** The function f(x) = x³ − 12x is strictly increasing on each of the intervals
 <!-- id: methods-5-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13105,7 +13156,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −2√3] and [2√3, ∞)
 - D. [2, ∞) only
 
-**Q1604.** The function f(x) = e^(−x²) is strictly increasing on
+**Q1607.** The function f(x) = e^(−x²) is strictly increasing on
 <!-- id: methods-5-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13114,7 +13165,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, 0]
 - D. [−1, 1]
 
-**Q1605.** The function f(x) = log_{e}(x) − 2x, x > 0, is strictly increasing on
+**Q1608.** The function f(x) = log_{e}(x) − 2x, x > 0, is strictly increasing on
 <!-- id: methods-5-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13123,7 +13174,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [2, ∞)
 - D. (0, 1/2]
 
-**Q1606.** If f′(x) > 0 for all x in (a, b), then
+**Q1609.** If f′(x) > 0 for all x in (a, b), then
 <!-- id: methods-5-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13132,7 +13183,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f has a local maximum in (a, b)
 - D. f″(x) > 0 for all x in (a, b)
 
-**Q1607.** The graph of a cubic y = f(x) with positive leading coefficient has turning points at x = −1 and x = 3. The graph of y = f′(x) is
+**Q1610.** The graph of a cubic y = f(x) with positive leading coefficient has turning points at x = −1 and x = 3. The graph of y = f′(x) is
 <!-- id: methods-5-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13141,7 +13192,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a straight line with x-intercept 1
 - D. a cubic with x-intercepts −1 and 3
 
-**Q1608.** At a local maximum of y = f(x), the graph of y = f′(x)
+**Q1611.** At a local maximum of y = f(x), the graph of y = f′(x)
 <!-- id: methods-5-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13150,7 +13201,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. crosses the x-axis from above to below
 - D. has a turning point above the x-axis
 
-**Q1609.** At a stationary point of inflection of y = f(x), the graph of y = f′(x)
+**Q1612.** At a stationary point of inflection of y = f(x), the graph of y = f′(x)
 <!-- id: methods-5-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13159,7 +13210,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. has a vertical asymptote
 - D. touches the x-axis at a turning point
 
-**Q1610.** The graph of the derivative of f(x) = 1/x is
+**Q1613.** The graph of the derivative of f(x) = 1/x is
 <!-- id: methods-5-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13168,7 +13219,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a straight line through the origin
 - D. identical to the graph of y = 1/x
 
-**Q1611.** A quadratic function f has a maximum turning point at x = 2. The graph of y = f′(x) is
+**Q1614.** A quadratic function f has a maximum turning point at x = 2. The graph of y = f′(x) is
 <!-- id: methods-5-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13177,7 +13228,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a straight line with negative gradient and y-intercept 2
 - D. the horizontal line y = 2
 
-**Q1612.** For f(x) = sin(x), 0 ≤ x ≤ 2π, the graph of y = f′(x) has x-intercepts at
+**Q1615.** For f(x) = sin(x), 0 ≤ x ≤ 2π, the graph of y = f′(x) has x-intercepts at
 <!-- id: methods-5-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13186,7 +13237,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = π/2 and x = 3π/2
 - D. x = π/4 and x = 5π/4
 
-**Q1613.** For f(x) = √x, the graph of y = f′(x) is
+**Q1616.** For f(x) = √x, the graph of y = f′(x) is
 <!-- id: methods-5-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13195,7 +13246,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a straight line
 - D. defined for x > 0, always positive and decreasing
 
-**Q1614.** For f(x) = x³ + 3x² + 3x, which statement is true?
+**Q1617.** For f(x) = x³ + 3x² + 3x, which statement is true?
 <!-- id: methods-5-3-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13204,7 +13255,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f has a local minimum at x = −1
 - D. f has two stationary points
 
-**Q1615.** The graph of y = f′(x) is a straight line through (0, −4) and (2, 0). The graph of f has
+**Q1618.** The graph of y = f′(x) is a straight line through (0, −4) and (2, 0). The graph of f has
 <!-- id: methods-5-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13213,7 +13264,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a local minimum at x = 0
 - D. a stationary point of inflection at x = 2
 
-**Q1616.** If f′(x) = (x + 2)(x − 1)(x − 4), then f is strictly decreasing on
+**Q1619.** If f′(x) = (x + 2)(x − 1)(x − 4), then f is strictly decreasing on
 <!-- id: methods-5-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13222,7 +13273,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (−∞, −2] and [1, 4]
 - D. (−∞, 1]
 
-**Q1617.** The function f(x) = xe^x is strictly decreasing on
+**Q1620.** The function f(x) = xe^x is strictly decreasing on
 <!-- id: methods-5-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13231,7 +13282,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [0, ∞)
 - D. (−∞, −1]
 
-**Q1618.** If f is a differentiable even function, then f′ is
+**Q1621.** If f is a differentiable even function, then f′ is
 <!-- id: methods-5-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13240,49 +13291,66 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a constant function
 - D. never odd
 
-**Q1619.** State the intervals on which f(x) = 2x³ − 3x² − 12x + 4 is strictly increasing.
+**Q1622.** State the intervals on which f(x) = 2x³ − 3x² − 12x + 4 is strictly increasing.
 <!-- id: methods-5-3-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1620.** Describe the key features of the graph of y = f′(x) for f(x) = x³ − 3x.
+**Q1623.** Describe the key features of the graph of y = f′(x) for f(x) = x³ − 3x.
 <!-- id: methods-5-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1621.** Show that f(x) = e^x − x is strictly increasing for x ≥ 0.
+**Q1624.** Show that f(x) = e^x − x is strictly increasing for x ≥ 0.
 <!-- id: methods-5-3-21 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1622.** The graph of y = f′(x) is negative for x < 1, zero at x = 1, positive for 1 < x < 5, zero at x = 5 and positive for x > 5. Describe the stationary points of f.
+**Q1625.** The graph of y = f′(x) is negative for x < 1, zero at x = 1, positive for 1 < x < 5, zero at x = 5 and positive for x > 5. Describe the stationary points of f.
 <!-- id: methods-5-3-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1623.** A cubic function f has a local maximum at (−2, 5) and a local minimum at (3, −1). State the values of x for which f′(x) < 0.
+**Q1626.** A cubic function f has a local maximum at (−2, 5) and a local minimum at (3, −1). State the values of x for which f′(x) < 0.
 <!-- id: methods-5-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1624.** For f(x) = x + 2cos(x), 0 ≤ x ≤ 2π, find the interval on which f is strictly decreasing.
+**Q1627.** For f(x) = x + 2cos(x), 0 ≤ x ≤ 2π, find the interval on which f is strictly decreasing.
 <!-- id: methods-5-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1625.** Find the values of k for which f(x) = x³ + kx² + 3x is strictly increasing for all real x.
+**Q1628.** Find the values of k for which f(x) = x³ + kx² + 3x is strictly increasing for all real x.
 <!-- id: methods-5-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1626.** \(f(x) = x^3 - 3x^2 - 9x + 1\) is strictly decreasing on:
+**Q1629.** Reading a derivative graph
+<!-- id: methods-5-3-m1 -->
+*Info: Calculation, Conceptual · 7 marks · about 10.5 min · Exam relevance: Medium (comes up regularly in exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+The graph below shows \(y = f'(x)\), the derivative of a function \(f: \mathbb{R} \to \mathbb{R}\). The graph of \(f'\) is a parabola.
+
+*[Diagram: Graph of the derivative y = f′(x), a downward-opening parabola. It crosses the x-axis at x = −1 and x = 3 and the y-axis at y = 3. It is above the x-axis between x = −1 and x = 3 and below it elsewhere.]*
+
+**a.** State the \(x\)-coordinate of each stationary point of \(f\), and the nature of each. *(2 marks)*
+
+**b.** State the largest interval on which \(f\) is strictly increasing. *(1 mark)*
+
+**c.** Find the greatest gradient of the graph of \(f\). *(2 marks)*
+
+**d.** Given that \(f(0) = 1\), find the rule for \(f\). *(2 marks)*
+
+**Q1630.** \(f(x) = x^3 - 3x^2 - 9x + 1\) is strictly decreasing on:
 <!-- id: methods-5-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13296,7 +13364,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: Low (comes up less often in exams) · Prerequisites: Tangents, normals and rates of change; Iterating a rule on a CAS calculator*
 
-**Q1627.** Newton's method for solving f(x) = 0 uses the iteration
+**Q1631.** Newton's method for solving f(x) = 0 uses the iteration
 <!-- id: methods-5-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13305,7 +13373,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x_{n+1} = x_{n} − f′(x_{n})/f(x_{n})
 - D. x_{n+1} = f(x_{n})/f′(x_{n})
 
-**Q1628.** Using Newton's method on f(x) = x² − 5 with x₀ = 2, the value of x₁ is
+**Q1632.** Using Newton's method on f(x) = x² − 5 with x₀ = 2, the value of x₁ is
 <!-- id: methods-5-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13314,7 +13382,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2.5
 - D. 2.2
 
-**Q1629.** Using Newton's method on f(x) = x³ − 2x − 5 with x₀ = 2, the value of x₁ is
+**Q1633.** Using Newton's method on f(x) = x³ − 2x − 5 with x₀ = 2, the value of x₁ is
 <!-- id: methods-5-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13323,7 +13391,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2.1
 - D. 2.01
 
-**Q1630.** Newton's method is applied to f(x) = x² − 2 with x₀ = 1. Correct to four decimal places, x₂ is
+**Q1634.** Newton's method is applied to f(x) = x² − 2 with x₀ = 1. Correct to four decimal places, x₂ is
 <!-- id: methods-5-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13332,7 +13400,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1.4286
 - D. 1.4167
 
-**Q1631.** Newton's method fails at the first step if the initial value x₀ is
+**Q1635.** Newton's method fails at the first step if the initial value x₀ is
 <!-- id: methods-5-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13341,7 +13409,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a negative number
 - D. greater than the root
 
-**Q1632.** Using Newton's method on f(x) = e^x − 3 with x₀ = 1, the exact value of x₁ is
+**Q1636.** Using Newton's method on f(x) = e^x − 3 with x₀ = 1, the exact value of x₁ is
 <!-- id: methods-5-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13350,7 +13418,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e/3
 - D. e − 2
 
-**Q1633.** Geometrically, the value x₁ from Newton's method is
+**Q1637.** Geometrically, the value x₁ from Newton's method is
 <!-- id: methods-5-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13359,7 +13427,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. the x-intercept of the tangent to y = f(x) at x = x₀
 - D. the midpoint of x₀ and the true root
 
-**Q1634.** Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0, the value of x₁ is
+**Q1638.** Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0, the value of x₁ is
 <!-- id: methods-5-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13368,7 +13436,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 1
 
-**Q1635.** Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0 gives x₁ = 1. The value of x₂ is
+**Q1639.** Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0 gives x₁ = 1. The value of x₂ is
 <!-- id: methods-5-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13377,7 +13445,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1.25
 - D. 0.6823
 
-**Q1636.** Using Newton's method on f(x) = cos(x) − x with x₀ = 0, the value of x₁ is
+**Q1640.** Using Newton's method on f(x) = cos(x) − x with x₀ = 0, the value of x₁ is
 <!-- id: methods-5-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13386,7 +13454,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. π/2
 
-**Q1637.** Using Newton's method on f(x) = x² − 7 with x₀ = 3, the exact value of x₁ is
+**Q1641.** Using Newton's method on f(x) = x² − 7 with x₀ = 3, the exact value of x₁ is
 <!-- id: methods-5-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13395,7 +13463,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8/3
 - D. 5/2
 
-**Q1638.** If x₀ is chosen very close to a stationary point of f, Newton's method will typically
+**Q1642.** If x₀ is chosen very close to a stationary point of f, Newton's method will typically
 <!-- id: methods-5-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13404,7 +13472,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. give x₁ exactly equal to the root
 - D. give an x₁ far from x₀, because the tangent is nearly horizontal
 
-**Q1639.** Using Newton's method on f(x) = log_{e}(x) − 1 with x₀ = 2, the exact value of x₁ is
+**Q1643.** Using Newton's method on f(x) = log_{e}(x) − 1 with x₀ = 2, the exact value of x₁ is
 <!-- id: methods-5-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13413,7 +13481,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2 + log_{e}(2)
 - D. 2log_{e}(2)
 
-**Q1640.** If f(x₀) = 0 exactly and f′(x₀) ≠ 0, Newton's method gives x₁ =
+**Q1644.** If f(x₀) = 0 exactly and f′(x₀) ≠ 0, Newton's method gives x₁ =
 <!-- id: methods-5-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13422,7 +13490,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. an undefined value
 - D. x₀ − 1
 
-**Q1641.** Using Newton's method on f(x) = x³ − x − 1 with x₀ = 1.5, the value of x₁ correct to three decimal places is
+**Q1645.** Using Newton's method on f(x) = x³ − x − 1 with x₀ = 1.5, the value of x₁ correct to three decimal places is
 <!-- id: methods-5-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13431,7 +13499,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1.348
 - D. 1.325
 
-**Q1642.** To approximate ∛10 using Newton's method, a suitable equation to solve is
+**Q1646.** To approximate ∛10 using Newton's method, a suitable equation to solve is
 <!-- id: methods-5-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13440,7 +13508,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x − 1000 = 0
 - D. x³ − 10 = 0
 
-**Q1643.** Using Newton's method on f(x) = x² − 2x − 1 with x₀ = 2, the value of x₁ is
+**Q1647.** Using Newton's method on f(x) = x² − 2x − 1 with x₀ = 2, the value of x₁ is
 <!-- id: methods-5-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13449,7 +13517,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2.25
 - D. 3
 
-**Q1644.** Using Newton's method on f(x) = x³ − 3x + 1 with x₀ = 0, the exact value of x₁ is
+**Q1648.** Using Newton's method on f(x) = x³ − 3x + 1 with x₀ = 0, the exact value of x₁ is
 <!-- id: methods-5-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (comes up less often in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13458,49 +13526,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 3
 - D. −3
 
-**Q1645.** Use Newton's method with x₀ = 2 to find x₁ and x₂ for f(x) = x³ − 3x − 1. Give x₂ correct to four decimal places.
+**Q1649.** Use Newton's method with x₀ = 2 to find x₁ and x₂ for f(x) = x³ − 3x − 1. Give x₂ correct to four decimal places.
 <!-- id: methods-5-4-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1646.** Explain why Newton's method cannot be used on f(x) = x³ − 3x + 1 with x₀ = 1.
+**Q1650.** Explain why Newton's method cannot be used on f(x) = x³ − 3x + 1 with x₀ = 1.
 <!-- id: methods-5-4-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1647.** Use one step of Newton's method with x₀ = 1 to find the exact value of x₁ for the equation e^x = 3 − x.
+**Q1651.** Use one step of Newton's method with x₀ = 1 to find the exact value of x₁ for the equation e^x = 3 − x.
 <!-- id: methods-5-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1648.** Use two iterations of Newton's method with x₀ = 3 to approximate √10, giving x₂ to five decimal places.
+**Q1652.** Use two iterations of Newton's method with x₀ = 3 to approximate √10, giving x₂ to five decimal places.
 <!-- id: methods-5-4-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1649.** State a suitable rule for deciding when to stop Newton's method when an answer is needed correct to three decimal places.
+**Q1653.** State a suitable rule for deciding when to stop Newton's method when an answer is needed correct to three decimal places.
 <!-- id: methods-5-4-23 -->
 *Info: Recall · about 3 marks · about 4.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1650.** Find the x-intercept of the tangent to y = x³ − 5 at x = 2, and explain how this relates to Newton's method.
+**Q1654.** Find the x-intercept of the tangent to y = x³ − 5 at x = 2, and explain how this relates to Newton's method.
 <!-- id: methods-5-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1651.** Apply Newton's method to f(x) = x³ − 2x + 2 with x₀ = 0. Find x₁ and x₂ and comment on the result.
+**Q1655.** Apply Newton's method to f(x) = x³ − 2x + 2 with x₀ = 0. Find x₁ and x₂ and comment on the result.
 <!-- id: methods-5-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1652.** Use Newton's method with \(x_0 = 2\) to find \(x_2\) for \(x^3 - 2x - 5 = 0\), correct to four decimal places.
+**Q1656.** Use Newton's method with \(x_0 = 2\) to find \(x_2\) for \(x^3 - 2x - 5 = 0\), correct to four decimal places.
 <!-- id: methods-5-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (comes up less often in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -13513,7 +13581,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Exponential, logarithmic and circular derivatives; Antidifferentiation (Mathematical Methods, Units 1 & 2)*
 
-**Q1653.** Find ∫(3x² − 4x + 5) dx.
+**Q1657.** Find ∫(3x² − 4x + 5) dx.
 <!-- id: methods-6-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13522,7 +13590,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x³ − 4x² + 5x + c
 - D. x³ − 2x² + c
 
-**Q1654.** An antiderivative of e^(3x) is
+**Q1658.** An antiderivative of e^(3x) is
 <!-- id: methods-6-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13531,7 +13599,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e^(3x)
 - D. (1/4)e^(4x)
 
-**Q1655.** For x > 0, ∫ (1/x) dx is
+**Q1659.** For x > 0, ∫ (1/x) dx is
 <!-- id: methods-6-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13540,7 +13608,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. log_{e}(x) + c
 - D. e^x + c
 
-**Q1656.** For x > −1/2, ∫ 1/(2x + 1) dx is
+**Q1660.** For x > −1/2, ∫ 1/(2x + 1) dx is
 <!-- id: methods-6-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13549,7 +13617,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −1/(2x + 1)² + c
 - D. (1/2)log_{e}(2x + 1) + c
 
-**Q1657.** Find ∫ sin(2x) dx.
+**Q1661.** Find ∫ sin(2x) dx.
 <!-- id: methods-6-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13558,7 +13626,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −2cos(2x) + c
 - D. 2cos(2x) + c
 
-**Q1658.** Find ∫ cos(x/3) dx.
+**Q1662.** Find ∫ cos(x/3) dx.
 <!-- id: methods-6-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13567,7 +13635,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −3sin(x/3) + c
 - D. −(1/3)sin(x/3) + c
 
-**Q1659.** Find ∫ (2x − 1)⁴ dx.
+**Q1663.** Find ∫ (2x − 1)⁴ dx.
 <!-- id: methods-6-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13576,7 +13644,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (1/10)(2x − 1)⁵ + c
 - D. 8(2x − 1)³ + c
 
-**Q1660.** Find ∫ √x dx.
+**Q1664.** Find ∫ √x dx.
 <!-- id: methods-6-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13585,7 +13653,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (2/3)x^(1/2) + c
 - D. (2/3)x^(3/2) + c
 
-**Q1661.** For x ≠ 0, ∫ (1/x²) dx is
+**Q1665.** For x ≠ 0, ∫ (1/x²) dx is
 <!-- id: methods-6-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13594,7 +13662,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −2/x³ + c
 - D. log_{e}(x²) + c
 
-**Q1662.** Given f′(x) = 6x² − 2 and f(1) = 5, the rule for f(x) is
+**Q1666.** Given f′(x) = 6x² − 2 and f(1) = 5, the rule for f(x) is
 <!-- id: methods-6-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13603,7 +13671,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f(x) = 6x³ − 2x + 1
 - D. f(x) = 2x³ − 2x
 
-**Q1663.** Given that d/dx(x log_{e}(x)) = log_{e}(x) + 1, ∫ log_{e}(x) dx for x > 0 is
+**Q1667.** Given that d/dx(x log_{e}(x)) = log_{e}(x) + 1, ∫ log_{e}(x) dx for x > 0 is
 <!-- id: methods-6-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13612,7 +13680,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x log_{e}(x) − x + c
 - D. x log_{e}(x) + x + c
 
-**Q1664.** Given that d/dx(x e^x) = e^x + x e^x, ∫ x e^x dx is
+**Q1668.** Given that d/dx(x e^x) = e^x + x e^x, ∫ x e^x dx is
 <!-- id: methods-6-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13621,7 +13689,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x e^x + e^x + c
 - D. x e^x − e^x + c
 
-**Q1665.** Find ∫ (e^x + e^(−x)) dx.
+**Q1669.** Find ∫ (e^x + e^(−x)) dx.
 <!-- id: methods-6-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13630,7 +13698,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −e^x + e^(−x) + c
 - D. 2e^x + c
 
-**Q1666.** For x < 1/2, ∫ 4/(1 − 2x) dx is
+**Q1670.** For x < 1/2, ∫ 4/(1 − 2x) dx is
 <!-- id: methods-6-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13639,7 +13707,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −4log_{e}(1 − 2x) + c
 - D. −8log_{e}(1 − 2x) + c
 
-**Q1667.** Which of the following is an antiderivative of 2sin(x)cos(x)?
+**Q1671.** Which of the following is an antiderivative of 2sin(x)cos(x)?
 <!-- id: methods-6-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13648,7 +13716,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. sin²(x)
 - D. sin(2x)
 
-**Q1668.** For x > 0, ∫ (x² + 1)/x dx is
+**Q1672.** For x > 0, ∫ (x² + 1)/x dx is
 <!-- id: methods-6-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13657,7 +13725,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (x³/3 + x)log_{e}(x) + c
 - D. x²/2 + log_{e}(x) + c
 
-**Q1669.** Water flows into a Gippsland farm tank at dV/dt = 20 − 2t litres per minute, for 0 ≤ t ≤ 10. The tank initially holds 50 L. The volume after 5 minutes is
+**Q1673.** Water flows into a Gippsland farm tank at dV/dt = 20 − 2t litres per minute, for 0 ≤ t ≤ 10. The tank initially holds 50 L. The volume after 5 minutes is
 <!-- id: methods-6-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13666,7 +13734,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 150 L
 - D. 175 L
 
-**Q1670.** Find ∫ e^(2x + 1) dx.
+**Q1674.** Find ∫ e^(2x + 1) dx.
 <!-- id: methods-6-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13675,49 +13743,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e^(2x + 1) + c
 - D. (1/2)e^(2x) + c
 
-**Q1671.** Find ∫ (4x³ − 6/x²) dx, x ≠ 0.
+**Q1675.** Find ∫ (4x³ − 6/x²) dx, x ≠ 0.
 <!-- id: methods-6-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1672.** Find an antiderivative of 3cos(2x) − e^(−x).
+**Q1676.** Find an antiderivative of 3cos(2x) − e^(−x).
 <!-- id: methods-6-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1673.** Given f′(x) = e^(2x) and f(0) = 3, find f(x).
+**Q1677.** Given f′(x) = e^(2x) and f(0) = 3, find f(x).
 <!-- id: methods-6-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1674.** Differentiate x sin(x), and hence find ∫ x cos(x) dx.
+**Q1678.** Differentiate x sin(x), and hence find ∫ x cos(x) dx.
 <!-- id: methods-6-1-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1675.** For x > 2/3, find ∫ 1/(3x − 2) dx.
+**Q1679.** For x > 2/3, find ∫ 1/(3x − 2) dx.
 <!-- id: methods-6-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1676.** A particle moves in a straight line with velocity v(t) = 3t² − 12 m/s. Its initial position is x(0) = 4 m. Find x(t) and the position at t = 2.
+**Q1680.** A particle moves in a straight line with velocity v(t) = 3t² − 12 m/s. Its initial position is x(0) = 4 m. Find x(t) and the position at t = 2.
 <!-- id: methods-6-1-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1677.** Show that log_{e}(x² + 1) is an antiderivative of 2x/(x² + 1), and hence find ∫ x/(x² + 1) dx.
+**Q1681.** Show that log_{e}(x² + 1) is an antiderivative of 2x/(x² + 1), and hence find ∫ x/(x² + 1) dx.
 <!-- id: methods-6-1-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1678.** An antiderivative of \(\dfrac{1}{(2x + 1)^3}\) is:
+**Q1682.** An antiderivative of \(\dfrac{1}{(2x + 1)^3}\) is:
 <!-- id: methods-6-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13731,7 +13799,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antiderivatives and integration rules*
 
-**Q1679.** Evaluate ∫₀² 3x² dx.
+**Q1683.** Evaluate ∫₀² 3x² dx.
 <!-- id: methods-6-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13740,7 +13808,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8
 - D. 16
 
-**Q1680.** Evaluate ∫₁³ (2x + 1) dx.
+**Q1684.** Evaluate ∫₁³ (2x + 1) dx.
 <!-- id: methods-6-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13749,7 +13817,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 7
 - D. 10
 
-**Q1681.** Evaluate ∫₀¹ e^(2x) dx.
+**Q1685.** Evaluate ∫₀¹ e^(2x) dx.
 <!-- id: methods-6-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13758,7 +13826,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e²/2
 - D. 2(e² − 1)
 
-**Q1682.** Evaluate ∫₀^(π/2) cos(x) dx.
+**Q1686.** Evaluate ∫₀^(π/2) cos(x) dx.
 <!-- id: methods-6-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13767,7 +13835,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. −1
 - D. π/2
 
-**Q1683.** Evaluate ∫₁^e (1/x) dx.
+**Q1687.** Evaluate ∫₁^e (1/x) dx.
 <!-- id: methods-6-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13776,7 +13844,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1
 - D. 0
 
-**Q1684.** If ∫₁⁴ f(x) dx = 6, then ∫₁⁴ (2f(x) + 1) dx equals
+**Q1688.** If ∫₁⁴ f(x) dx = 6, then ∫₁⁴ (2f(x) + 1) dx equals
 <!-- id: methods-6-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13785,7 +13853,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 16
 - D. 15
 
-**Q1685.** If ∫₂⁵ f(x) dx = 7, then ∫₅² f(x) dx equals
+**Q1689.** If ∫₂⁵ f(x) dx = 7, then ∫₅² f(x) dx equals
 <!-- id: methods-6-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13794,7 +13862,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 1/7
 
-**Q1686.** If ∫₀³ f(x) dx = 4 and ∫₃⁶ f(x) dx = −1, then ∫₀⁶ f(x) dx equals
+**Q1690.** If ∫₀³ f(x) dx = 4 and ∫₃⁶ f(x) dx = −1, then ∫₀⁶ f(x) dx equals
 <!-- id: methods-6-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13803,7 +13871,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. −1
 
-**Q1687.** Evaluate ∫₀^π sin(x) dx.
+**Q1691.** Evaluate ∫₀^π sin(x) dx.
 <!-- id: methods-6-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13812,7 +13880,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. 1
 
-**Q1688.** Let F(x) = ∫₁ˣ (t² + 1) dt. Then F′(x) is
+**Q1692.** Let F(x) = ∫₁ˣ (t² + 1) dt. Then F′(x) is
 <!-- id: methods-6-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13821,7 +13889,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x³/3 + x − 4/3
 - D. x² + 1
 
-**Q1689.** If ∫₀ᵃ 2x dx = 9 and a > 0, then a equals
+**Q1693.** If ∫₀ᵃ 2x dx = 9 and a > 0, then a equals
 <!-- id: methods-6-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13830,7 +13898,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4.5
 - D. 81
 
-**Q1690.** If ∫₀ᵏ eˣ dx = 1, then k equals
+**Q1694.** If ∫₀ᵏ eˣ dx = 1, then k equals
 <!-- id: methods-6-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13839,7 +13907,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e − 1
 - D. 2
 
-**Q1691.** Evaluate ∫₋₁¹ x³ dx.
+**Q1695.** Evaluate ∫₋₁¹ x³ dx.
 <!-- id: methods-6-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13848,7 +13916,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 0
 - D. 2
 
-**Q1692.** Evaluate ∫₀^(π/4) sin(2x) dx.
+**Q1696.** Evaluate ∫₀^(π/4) sin(2x) dx.
 <!-- id: methods-6-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13857,7 +13925,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. 1/2
 
-**Q1693.** Evaluate ∫₁² (1/x²) dx.
+**Q1697.** Evaluate ∫₁² (1/x²) dx.
 <!-- id: methods-6-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13866,7 +13934,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 7/4
 - D. 1
 
-**Q1694.** If ∫₀² f(x) dx = 5, then ∫₀² (f(x) − 3x) dx equals
+**Q1698.** If ∫₀² f(x) dx = 5, then ∫₀² (f(x) − 3x) dx equals
 <!-- id: methods-6-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13875,7 +13943,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 11
 - D. −7
 
-**Q1695.** Evaluate ∫₀⁴ √x dx.
+**Q1699.** Evaluate ∫₀⁴ √x dx.
 <!-- id: methods-6-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13884,7 +13952,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 16/3
 - D. 32/3
 
-**Q1696.** Given that d/dx log_{e}(x² + 1) = 2x/(x² + 1), evaluate ∫₀¹ x/(x² + 1) dx.
+**Q1700.** Given that d/dx log_{e}(x² + 1) = 2x/(x² + 1), evaluate ∫₀¹ x/(x² + 1) dx.
 <!-- id: methods-6-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13893,49 +13961,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/2
 - D. (1/2)log_{e}(2)
 
-**Q1697.** Evaluate ∫₁² (x³ − 2x) dx.
+**Q1701.** Evaluate ∫₁² (x³ − 2x) dx.
 <!-- id: methods-6-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1698.** Evaluate ∫₀^(log_{e} 3) eˣ dx.
+**Q1702.** Evaluate ∫₀^(log_{e} 3) eˣ dx.
 <!-- id: methods-6-2-20 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1699.** Evaluate ∫₀^(π/6) cos(3x) dx.
+**Q1703.** Evaluate ∫₀^(π/6) cos(3x) dx.
 <!-- id: methods-6-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1700.** Find the value of k > 1 such that ∫₁ᵏ (1/x) dx = 2.
+**Q1704.** Find the value of k > 1 such that ∫₁ᵏ (1/x) dx = 2.
 <!-- id: methods-6-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1701.** Given ∫₁⁵ g(x) dx = 8, find (a) ∫₁⁵ (3 − g(x)) dx and (b) ∫₅¹ 2g(x) dx.
+**Q1705.** Given ∫₁⁵ g(x) dx = 8, find (a) ∫₁⁵ (3 − g(x)) dx and (b) ∫₅¹ 2g(x) dx.
 <!-- id: methods-6-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1702.** Evaluate ∫₀¹ (2x + 1)³ dx.
+**Q1706.** Evaluate ∫₀¹ (2x + 1)³ dx.
 <!-- id: methods-6-2-24 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1703.** Find d/dx ∫₂ˣ √(t³ + 1) dt, and evaluate this derivative at x = 2.
+**Q1707.** Find d/dx ∫₂ˣ √(t³ + 1) dt, and evaluate this derivative at x = 2.
 <!-- id: methods-6-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1704.** Given \(\displaystyle\int_1^3 f(x)\,dx = 5\), the value of \(\displaystyle\int_3^1 \big(2f(x) - 3\big)\,dx\) is:
+**Q1708.** Given \(\displaystyle\int_1^3 f(x)\,dx = 5\), the value of \(\displaystyle\int_3^1 \big(2f(x) - 3\big)\,dx\) is:
 <!-- id: methods-6-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13949,7 +14017,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Definite integrals and fundamental theorem; Polynomial graphs and key features; Finding points of intersection*
 
-**Q1705.** Find the area between y = x² and the x-axis from x = 0 to x = 3.
+**Q1709.** Find the area between y = x² and the x-axis from x = 0 to x = 3.
 <!-- id: methods-6-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13958,7 +14026,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 6
 - D. 3
 
-**Q1706.** Find the area of the region enclosed by y = x² − 3x and the x-axis.
+**Q1710.** Find the area of the region enclosed by y = x² − 3x and the x-axis.
 <!-- id: methods-6-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13967,7 +14035,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 9 square units
 - D. 3/2 square units
 
-**Q1707.** Find the total area between y = sin(x) and the x-axis for 0 ≤ x ≤ 2π.
+**Q1711.** Find the total area between y = sin(x) and the x-axis for 0 ≤ x ≤ 2π.
 <!-- id: methods-6-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13976,7 +14044,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 4
 - D. 2π
 
-**Q1708.** Find the area enclosed between y = x and y = x².
+**Q1712.** Find the area enclosed between y = x and y = x².
 <!-- id: methods-6-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13985,7 +14053,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 5/6
 - D. 1/6
 
-**Q1709.** Find the area enclosed by y = 4 − x² and the x-axis.
+**Q1713.** Find the area enclosed by y = 4 − x² and the x-axis.
 <!-- id: methods-6-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13994,7 +14062,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8
 - D. 64/3
 
-**Q1710.** Find the area bounded by y = eˣ, the x-axis, x = 0 and x = 2.
+**Q1714.** Find the area bounded by y = eˣ, the x-axis, x = 0 and x = 2.
 <!-- id: methods-6-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14003,7 +14071,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e² + 1
 - D. 2e²
 
-**Q1711.** Find the area bounded by y = 1/x, the x-axis, x = 1 and x = 4.
+**Q1715.** Find the area bounded by y = 1/x, the x-axis, x = 1 and x = 4.
 <!-- id: methods-6-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14012,7 +14080,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2log_{e}(2)
 - D. 4log_{e}(2)
 
-**Q1712.** Find the total area bounded by y = x³, the x-axis, x = −1 and x = 2.
+**Q1716.** Find the total area bounded by y = x³, the x-axis, x = −1 and x = 2.
 <!-- id: methods-6-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14021,7 +14089,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 17/2
 - D. 17/4
 
-**Q1713.** Which integral gives the area enclosed by y = x² and y = 2x?
+**Q1717.** Which integral gives the area enclosed by y = x² and y = 2x?
 <!-- id: methods-6-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14030,7 +14098,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. ∫₀⁴ (2x − x²) dx
 - D. ∫₀² (2x + x²) dx
 
-**Q1714.** Find the area enclosed by y = x² and y = 2x.
+**Q1718.** Find the area enclosed by y = x² and y = 2x.
 <!-- id: methods-6-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14039,7 +14107,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 8/3
 - D. 4
 
-**Q1715.** Find the total area between y = cos(x) and the x-axis for 0 ≤ x ≤ π.
+**Q1719.** Find the total area between y = cos(x) and the x-axis for 0 ≤ x ≤ π.
 <!-- id: methods-6-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14048,7 +14116,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 2
 - D. π
 
-**Q1716.** Find the area bounded by y = √x, the x-axis and the line x = 9.
+**Q1720.** Find the area bounded by y = √x, the x-axis and the line x = 9.
 <!-- id: methods-6-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14057,7 +14125,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 9
 - D. 18
 
-**Q1717.** Find the area enclosed by y = x + 2 and y = x².
+**Q1721.** Find the area enclosed by y = x + 2 and y = x².
 <!-- id: methods-6-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14066,7 +14134,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10/3
 - D. 5/2
 
-**Q1718.** f(x) ≥ 0 for a ≤ x ≤ b and f(x) ≤ 0 for b ≤ x ≤ c. The total area between y = f(x) and the x-axis from x = a to x = c is
+**Q1722.** f(x) ≥ 0 for a ≤ x ≤ b and f(x) ≤ 0 for b ≤ x ≤ c. The total area between y = f(x) and the x-axis from x = a to x = c is
 <!-- id: methods-6-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14075,7 +14143,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (∫ from b to c of f(x) dx) − (∫ from a to b of f(x) dx)
 - D. |∫ from a to c of f(x) dx|
 
-**Q1719.** Find the area between y = eˣ and y = e^(−x) from x = 0 to x = 1.
+**Q1723.** Find the area between y = eˣ and y = e^(−x) from x = 0 to x = 1.
 <!-- id: methods-6-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14084,7 +14152,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. e + 1/e − 2
 - D. 2 − e − 1/e
 
-**Q1720.** The region bounded by y = 2x, the x-axis and the line x = k (k > 0) has area 16. The value of k is
+**Q1724.** The region bounded by y = 2x, the x-axis and the line x = k (k > 0) has area 16. The value of k is
 <!-- id: methods-6-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14093,7 +14161,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 16
 - D. 4
 
-**Q1721.** Find the total area enclosed between y = x³ and y = x.
+**Q1725.** Find the total area enclosed between y = x³ and y = x.
 <!-- id: methods-6-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14102,7 +14170,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1/4
 - D. 1
 
-**Q1722.** Find the area between y = cos(x) and y = sin(x) from x = 0 to x = π/4.
+**Q1726.** Find the area between y = cos(x) and y = sin(x) from x = 0 to x = π/4.
 <!-- id: methods-6-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14111,49 +14179,49 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 1 − √2/2
 - D. √2 + 1
 
-**Q1723.** Find the area enclosed by y = x² − 1 and the x-axis.
+**Q1727.** Find the area enclosed by y = x² − 1 and the x-axis.
 <!-- id: methods-6-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1724.** Find the area enclosed between y = x² and y = 8 − x².
+**Q1728.** Find the area enclosed between y = x² and y = 8 − x².
 <!-- id: methods-6-3-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1725.** Find the area bounded by y = 1/x, the x-axis and the lines x = 1 and x = e².
+**Q1729.** Find the area bounded by y = 1/x, the x-axis and the lines x = 1 and x = e².
 <!-- id: methods-6-3-21 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1726.** Find the total area between y = sin(2x) and the x-axis for 0 ≤ x ≤ π.
+**Q1730.** Find the total area between y = sin(2x) and the x-axis for 0 ≤ x ≤ π.
 <!-- id: methods-6-3-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1727.** Find the total area enclosed by y = x(x − 2)(x + 1) and the x-axis.
+**Q1731.** Find the total area enclosed by y = x(x − 2)(x + 1) and the x-axis.
 <!-- id: methods-6-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1728.** Find k > 0 such that the area bounded by y = eˣ, the x-axis, x = 0 and x = k is 2.
+**Q1732.** Find k > 0 such that the area bounded by y = eˣ, the x-axis, x = 0 and x = k is 2.
 <!-- id: methods-6-3-24 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1729.** Explain why ∫₀^(2π) sin(x) dx does not give the area between y = sin(x) and the x-axis over that interval, and state the area.
+**Q1733.** Explain why ∫₀^(2π) sin(x) dx does not give the area between y = sin(x) and the x-axis over that interval, and state the area.
 <!-- id: methods-6-3-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1730.** Area between a parabola and a line
+**Q1734.** Area between a parabola and a line
 <!-- id: methods-6-3-m1 -->
 *Info: Calculation, Conceptual · 5 marks · about 7.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
 *Multi-part question · 5 marks · Technology-free · Original SAC-style question*
@@ -14168,7 +14236,24 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 **d.** Explain why the line \(x = \frac{3}{2}\) divides the region into two parts of equal area. *(1 mark)*
 
-**Q1731.** Find the exact area enclosed between the graphs of \(y = \sin x\) and \(y = \cos x\) for \(\frac{\pi}{4} \le x \le \frac{5\pi}{4}\).
+**Q1735.** The region between a root curve and a line
+<!-- id: methods-6-3-m2 -->
+*Info: Calculation, Proof · 7 marks · about 10.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+The shaded region below is enclosed by the two graphs shown.
+
+*[Diagram: Two graphs that start at the origin: the curve y = √x and the dashed line y = x/2. The curve is above the line until they meet again at x = 4. The region between them from x = 0 to x = 4 is shaded.]*
+
+**a.** Show that the two graphs meet at \(x = 0\) and \(x = 4\). *(1 mark)*
+
+**b.** Find the area of the shaded region. *(2 marks)*
+
+**c.** Find the greatest vertical distance between the two graphs for \(0 \le x \le 4\). *(2 marks)*
+
+**d.** What fraction of the shaded region lies to the left of the line \(x = 1\)? *(2 marks)*
+
+**Q1736.** Find the exact area enclosed between the graphs of \(y = \sin x\) and \(y = \cos x\) for \(\frac{\pi}{4} \le x \le \frac{5\pi}{4}\).
 <!-- id: methods-6-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14179,7 +14264,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Definite integrals and fundamental theorem; Area of a trapezium*
 
-**Q1732.** Using the trapezium rule with strips of width 1, an approximation to ∫₀² x² dx is
+**Q1737.** Using the trapezium rule with strips of width 1, an approximation to ∫₀² x² dx is
 <!-- id: methods-6-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14188,7 +14273,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 3
 - D. 6
 
-**Q1733.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀⁴ √x dx is
+**Q1738.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀⁴ √x dx is
 <!-- id: methods-6-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14197,7 +14282,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 4√2 + 4
 - D. 2√2 + 2
 
-**Q1734.** If f″(x) > 0 for all x in [a, b], the trapezium rule approximation to ∫ₐᵇ f(x) dx will be
+**Q1739.** If f″(x) > 0 for all x in [a, b], the trapezium rule approximation to ∫ₐᵇ f(x) dx will be
 <!-- id: methods-6-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14206,7 +14291,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. exactly equal to the integral
 - D. impossible to classify
 
-**Q1735.** Using the trapezium rule with two strips of equal width, an approximation to ∫₁³ (1/x) dx is
+**Q1740.** Using the trapezium rule with two strips of equal width, an approximation to ∫₁³ (1/x) dx is
 <!-- id: methods-6-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14215,7 +14300,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 5/6
 - D. 3/2
 
-**Q1736.** Using left-endpoint rectangles of width 1, an approximation to ∫₀³ (x² + 1) dx is
+**Q1741.** Using left-endpoint rectangles of width 1, an approximation to ∫₀³ (x² + 1) dx is
 <!-- id: methods-6-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14224,7 +14309,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 8
 - D. 12.5
 
-**Q1737.** The average value of f(x) = x² over [0, 3] is
+**Q1742.** The average value of f(x) = x² over [0, 3] is
 <!-- id: methods-6-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14233,7 +14318,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.5
 - D. 3
 
-**Q1738.** The average value of f(x) = eˣ over [0, 1] is
+**Q1743.** The average value of f(x) = eˣ over [0, 1] is
 <!-- id: methods-6-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14242,7 +14327,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (e − 1)/2
 - D. (e + 1)/2
 
-**Q1739.** The average value of a continuous function f over [a, b] is given by
+**Q1744.** The average value of a continuous function f over [a, b] is given by
 <!-- id: methods-6-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14251,7 +14336,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (1/(b − a)) ∫ₐᵇ f(x) dx
 - D. (b − a) ∫ₐᵇ f(x) dx
 
-**Q1740.** The temperature in Melbourne on a spring day is modelled by T(t) = 15 + 5sin(πt/12) °C, where t is hours after 6 am. The average temperature over 0 ≤ t ≤ 24 is
+**Q1745.** The temperature in Melbourne on a spring day is modelled by T(t) = 15 + 5sin(πt/12) °C, where t is hours after 6 am. The average temperature over 0 ≤ t ≤ 24 is
 <!-- id: methods-6-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14260,7 +14345,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 10 °C
 - D. 15 °C
 
-**Q1741.** The average value of f(x) = 1/x over [1, e] is
+**Q1746.** The average value of f(x) = 1/x over [1, e] is
 <!-- id: methods-6-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14269,7 +14354,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (1 + 1/e)/2
 - D. e − 1
 
-**Q1742.** The average value of f(x) = 2x + 1 over [1, 5] is
+**Q1747.** The average value of f(x) = 2x + 1 over [1, 5] is
 <!-- id: methods-6-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14278,7 +14363,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 6
 - D. 11
 
-**Q1743.** If the average value of f over [0, 4] is 5, then ∫₀⁴ f(x) dx equals
+**Q1748.** If the average value of f over [0, 4] is 5, then ∫₀⁴ f(x) dx equals
 <!-- id: methods-6-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14287,7 +14372,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 20
 - D. 10
 
-**Q1744.** For n strips of equal width h with endpoints x₀, x₁, …, xₙ, the trapezium rule approximation is
+**Q1749.** For n strips of equal width h with endpoints x₀, x₁, …, xₙ, the trapezium rule approximation is
 <!-- id: methods-6-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14296,7 +14381,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2h[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
 - D. (h/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
 
-**Q1745.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀^π sin(x) dx is
+**Q1750.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀^π sin(x) dx is
 <!-- id: methods-6-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14305,7 +14390,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. π
 - D. π/4
 
-**Q1746.** A car's speed is recorded at t = 0, 10, 20 and 30 seconds as 0, 12, 18 and 20 m/s respectively. Using the trapezium rule, the distance travelled in the 30 seconds is approximately
+**Q1751.** A car's speed is recorded at t = 0, 10, 20 and 30 seconds as 0, 12, 18 and 20 m/s respectively. Using the trapezium rule, the distance travelled in the 30 seconds is approximately
 <!-- id: methods-6-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14314,7 +14399,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 300 m
 - D. 800 m
 
-**Q1747.** The average value of f(x) = 3x² over [0, k], where k > 0, is 12. The value of k is
+**Q1752.** The average value of f(x) = 3x² over [0, k], where k > 0, is 12. The value of k is
 <!-- id: methods-6-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14323,7 +14408,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2√3
 - D. 144
 
-**Q1748.** When the number of equal-width trapezia used to approximate a definite integral of a smooth function is increased, the approximation
+**Q1753.** When the number of equal-width trapezia used to approximate a definite integral of a smooth function is increased, the approximation
 <!-- id: methods-6-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14332,49 +14417,49 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. does not change
 - D. generally becomes more accurate
 
-**Q1749.** Use the trapezium rule with strips of width 1 to approximate ∫₀⁴ x² dx. Is this an over- or under-estimate?
+**Q1754.** Use the trapezium rule with strips of width 1 to approximate ∫₀⁴ x² dx. Is this an over- or under-estimate?
 <!-- id: methods-6-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1750.** Find the average value of f(x) = cos(x) over [0, π/2].
+**Q1755.** Find the average value of f(x) = cos(x) over [0, π/2].
 <!-- id: methods-6-4-20 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1751.** Find the average value of f(x) = x³ over [0, 2], and the value of c in [0, 2] where f(c) equals this average.
+**Q1756.** Find the average value of f(x) = x³ over [0, 2], and the value of c in [0, 2] where f(c) equals this average.
 <!-- id: methods-6-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1752.** Use the trapezium rule with two strips of equal width to approximate ∫₁² (1/x) dx, and compare with the exact value.
+**Q1757.** Use the trapezium rule with two strips of equal width to approximate ∫₁² (1/x) dx, and compare with the exact value.
 <!-- id: methods-6-4-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1753.** Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
+**Q1758.** Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
 <!-- id: methods-6-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1754.** Use right-endpoint rectangles of width 0.5 to approximate ∫₀² (4 − x²) dx. State whether this is an over- or under-estimate.
+**Q1759.** Use right-endpoint rectangles of width 0.5 to approximate ∫₀² (4 − x²) dx. State whether this is an over- or under-estimate.
 <!-- id: methods-6-4-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1755.** Find the average value of f(x) = √x over [0, 9].
+**Q1760.** Find the average value of f(x) = √x over [0, 9].
 <!-- id: methods-6-4-25 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1756.** The average value of f over [0, 2] is 3, and its average value over [2, 6] is 9. The average value of f over [0, 6] is
+**Q1761.** The average value of f over [0, 2] is 3, and its average value over [2, 6] is 9. The average value of f over [0, 6] is
 <!-- id: methods-6-4-26 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14383,7 +14468,26 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 7
 - D. 12
 
-**Q1757.** The average value of \(f(x) = \sin x\) over \([0, \pi]\) is:
+**Q1762.** Estimating an area with trapeziums
+<!-- id: methods-6-4-m1 -->
+*Info: Calculation, Conceptual · 7 marks · about 10.5 min · Exam relevance: Medium (comes up regularly in exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+The graph shows \(y = f(x)\) for \(0 \le x \le 4\), where \(f(x) = ax(4 - x)\) and \(a\) is a constant. Four trapeziums of equal width are used to estimate the area under the curve. The first and last are triangles, since \(f(0) = f(4) = 0\).
+
+*[Diagram: A dome-shaped curve from (0, 0) to (4, 0) passing through the labelled points (1, 3), (2, 4) and (3, 3). Straight lines join neighbouring points, and the four strips of width 1 under these lines are shaded. The curve lies above each straight line.]*
+
+**a.** Use the four trapeziums to estimate the area under the curve. *(2 marks)*
+
+**b.** Show that \(a = 1\). *(1 mark)*
+
+**c.** Find the exact area under the curve. *(2 marks)*
+
+**d.** Use the graph to explain why the estimate in part a is less than the exact area. *(1 mark)*
+
+**e.** Find the average value of \(f\) over the interval \([0, 4]\). *(1 mark)*
+
+**Q1763.** The average value of \(f(x) = \sin x\) over \([0, \pi]\) is:
 <!-- id: methods-6-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -14397,7 +14501,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Increasing, decreasing and derivative graphs; Antiderivatives and integration rules*
 
-**Q1758.** \(F\) is an antiderivative of \(f\). Where \(f(x) < 0\), the graph of \(y = F(x)\) is
+**Q1764.** \(F\) is an antiderivative of \(f\). Where \(f(x) < 0\), the graph of \(y = F(x)\) is
 <!-- id: methods-6-5-1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14406,7 +14510,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. decreasing
 - D. below the \(x\)-axis
 
-**Q1759.** The graph of \(y = f(x)\) crosses the \(x\)-axis at \(x = 4\), from negative to positive. If \(F'(x) = f(x)\), then at \(x = 4\) the graph of \(y = F(x)\) has
+**Q1765.** The graph of \(y = f(x)\) crosses the \(x\)-axis at \(x = 4\), from negative to positive. If \(F'(x) = f(x)\), then at \(x = 4\) the graph of \(y = F(x)\) has
 <!-- id: methods-6-5-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14415,7 +14519,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. a stationary point of inflection
 - D. a local minimum
 
-**Q1760.** The graph of \(y = f(x)\) touches the \(x\)-axis at \(x = 2\) and is positive on both sides of it. At \(x = 2\), the graph of an antiderivative of \(f\) has
+**Q1766.** The graph of \(y = f(x)\) touches the \(x\)-axis at \(x = 2\) and is positive on both sides of it. At \(x = 2\), the graph of an antiderivative of \(f\) has
 <!-- id: methods-6-5-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14424,7 +14528,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. a local maximum
 - D. a stationary point of inflection
 
-**Q1761.** Two different antiderivatives of the same function on an interval have graphs that are
+**Q1767.** Two different antiderivatives of the same function on an interval have graphs that are
 <!-- id: methods-6-5-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14433,7 +14537,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. vertical translations of each other
 - D. reflections of each other in the \(x\)-axis
 
-**Q1762.** The graph of \(y = f(x)\) is a straight line with a positive gradient that crosses the \(x\)-axis at \(x = 3\). The graph of an antiderivative of \(f\) is
+**Q1768.** The graph of \(y = f(x)\) is a straight line with a positive gradient that crosses the \(x\)-axis at \(x = 3\). The graph of an antiderivative of \(f\) is
 <!-- id: methods-6-5-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14442,7 +14546,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. a parabola with a maximum at \(x = 3\)
 - D. a parabola with a minimum at \(x = 3\)
 
-**Q1763.** The graph of \(y = f(x)\) is the horizontal line \(y = -2\). If \(F'(x) = f(x)\) and \(F(0) = 5\), the graph of \(y = F(x)\) is
+**Q1769.** The graph of \(y = f(x)\) is the horizontal line \(y = -2\). If \(F'(x) = f(x)\) and \(F(0) = 5\), the graph of \(y = F(x)\) is
 <!-- id: methods-6-5-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14451,7 +14555,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. a line with gradient \(-2\) and \(y\)-intercept 5
 - D. a parabola with \(y\)-intercept 5
 
-**Q1764.** If \(f(x) = (x + 1)(x - 5)\) and \(F'(x) = f(x)\), then \(F\) has a local maximum at
+**Q1770.** If \(f(x) = (x + 1)(x - 5)\) and \(F'(x) = f(x)\), then \(F\) has a local maximum at
 <!-- id: methods-6-5-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14460,7 +14564,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. \(x = 2\)
 - D. \(x = 1\)
 
-**Q1765.** \(F\) is an antiderivative of \(f\), and the graph of \(y = f(x)\) has a local maximum at \(x = 1\). At \(x = 1\) the graph of \(y = F(x)\)
+**Q1771.** \(F\) is an antiderivative of \(f\), and the graph of \(y = f(x)\) has a local maximum at \(x = 1\). At \(x = 1\) the graph of \(y = F(x)\)
 <!-- id: methods-6-5-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14469,7 +14573,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. has gradient zero
 - D. has a local minimum
 
-**Q1766.** For \(0 \le x \le 2\) the graph of \(y = f(x)\) is the line from \((0, 0)\) to \((2, 4)\), and for \(2 < x \le 5\) it is the line \(y = 4\). If \(F'(x) = f(x)\) and \(F(0) = 0\), then \(F(5)\) equals
+**Q1772.** For \(0 \le x \le 2\) the graph of \(y = f(x)\) is the line from \((0, 0)\) to \((2, 4)\), and for \(2 < x \le 5\) it is the line \(y = 4\). If \(F'(x) = f(x)\) and \(F(0) = 0\), then \(F(5)\) equals
 <!-- id: methods-6-5-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14478,7 +14582,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 20
 - D. 4
 
-**Q1767.** The graph of \(y = F(x)\), where \(F'(x) = f(x)\), passes through \((1, 6)\), and \(\displaystyle\int_1^4 f(x)\,dx = -2\). The value of \(F(4)\) is
+**Q1773.** The graph of \(y = F(x)\), where \(F'(x) = f(x)\), passes through \((1, 6)\), and \(\displaystyle\int_1^4 f(x)\,dx = -2\). The value of \(F(4)\) is
 <!-- id: methods-6-5-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14487,37 +14591,37 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. -2
 - D. 8
 
-**Q1768.** The gradient function of \(f\) is \(f'(x) = 3x^2 - 12\), and the graph of \(y = f(x)\) passes through \((1, 0)\). Find \(f(x)\) and the coordinates of its local maximum.
+**Q1774.** The gradient function of \(f\) is \(f'(x) = 3x^2 - 12\), and the graph of \(y = f(x)\) passes through \((1, 0)\). Find \(f(x)\) and the coordinates of its local maximum.
 <!-- id: methods-6-5-11 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1769.** The graph of \(y = f(x)\) has \(x\)-intercepts at \(x = -2\), \(x = 0\) and \(x = 3\) only. \(f\) is negative for \(x < -2\), positive for \(-2 < x < 0\), negative for \(0 < x < 3\) and positive for \(x > 3\). Describe the stationary points of an antiderivative \(F\).
+**Q1775.** The graph of \(y = f(x)\) has \(x\)-intercepts at \(x = -2\), \(x = 0\) and \(x = 3\) only. \(f\) is negative for \(x < -2\), positive for \(-2 < x < 0\), negative for \(0 < x < 3\) and positive for \(x > 3\). Describe the stationary points of an antiderivative \(F\).
 <!-- id: methods-6-5-12 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1770.** The graph of \(y = f(x)\) consists of line segments joining \((0, 2)\), \((2, 2)\), \((4, -2)\) and \((6, -2)\) in that order. If \(F'(x) = f(x)\) and \(F(0) = 1\), find the maximum value of \(F\) on \([0, 6]\).
+**Q1776.** The graph of \(y = f(x)\) consists of line segments joining \((0, 2)\), \((2, 2)\), \((4, -2)\) and \((6, -2)\) in that order. If \(F'(x) = f(x)\) and \(F(0) = 1\), find the maximum value of \(F\) on \([0, 6]\).
 <!-- id: methods-6-5-13 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1771.** Explain why knowing the graph of \(y = f(x)\) is not enough to draw the graph of one particular antiderivative, and state what extra information is needed.
+**Q1777.** Explain why knowing the graph of \(y = f(x)\) is not enough to draw the graph of one particular antiderivative, and state what extra information is needed.
 <!-- id: methods-6-5-14 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1772.** Let \(f(x) = \cos(x)\) for \(0 \le x \le 2\pi\), and let \(F\) be the antiderivative of \(f\) with \(F(0) = 2\). State the rule for \(F\) and the values of \(x\) where \(F\) has its maximum and its minimum.
+**Q1778.** Let \(f(x) = \cos(x)\) for \(0 \le x \le 2\pi\), and let \(F\) be the antiderivative of \(f\) with \(F(0) = 2\). State the rule for \(F\) and the values of \(x\) where \(F\) has its maximum and its minimum.
 <!-- id: methods-6-5-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1773.** Let \(F(x) = \displaystyle\int_0^x (t^2 - 4t + 3)\,dt\) for \(x \ge 0\). Find where \(F\) is strictly decreasing, and find the minimum value of \(F\) for \(x \ge 0\).
+**Q1779.** Let \(F(x) = \displaystyle\int_0^x (t^2 - 4t + 3)\,dt\) for \(x \ge 0\). Find where \(F\) is strictly decreasing, and find the minimum value of \(F\) for \(x \ge 0\).
 <!-- id: methods-6-5-c1 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14530,7 +14634,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Probability rules and Venn diagrams (Mathematical Methods, Units 1 & 2)*
 
-**Q1774.** A discrete random variable X has Pr(X = x) = kx for x = 1, 2, 3, 4. What is the value of k?
+**Q1780.** A discrete random variable X has Pr(X = x) = kx for x = 1, 2, 3, 4. What is the value of k?
 <!-- id: methods-7-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14539,7 +14643,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.01
 - D. 0.2
 
-**Q1775.** A discrete random variable X has Pr(X = x) = k(x + 1) for x = 0, 1, 2. What is the value of k?
+**Q1781.** A discrete random variable X has Pr(X = x) = k(x + 1) for x = 0, 1, 2. What is the value of k?
 <!-- id: methods-7-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14548,7 +14652,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1/5
 - D. 1/2
 
-**Q1776.** Which of the following sets of probabilities could form the probability distribution of a discrete random variable with three possible values?
+**Q1782.** Which of the following sets of probabilities could form the probability distribution of a discrete random variable with three possible values?
 <!-- id: methods-7-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14557,7 +14661,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.2, 0.3, 0.5
 - D. 0.3, 0.3, 0.3
 
-**Q1777.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find Pr(X ≥ 2).
+**Q1783.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find Pr(X ≥ 2).
 <!-- id: methods-7-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14566,7 +14670,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.2
 - D. 0.6
 
-**Q1778.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. What is the mode of X?
+**Q1784.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. What is the mode of X?
 <!-- id: methods-7-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14575,7 +14679,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1
 - D. 1.5
 
-**Q1779.** X takes the values 1, 2, 3, 4 with probabilities 0.3, 0.15, 0.25 and 0.3 respectively. What is the median of X?
+**Q1785.** X takes the values 1, 2, 3, 4 with probabilities 0.3, 0.15, 0.25 and 0.3 respectively. What is the median of X?
 <!-- id: methods-7-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14584,7 +14688,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2.5
 - D. 4
 
-**Q1780.** X has Pr(X = x) = x²/30 for x = 1, 2, 3, 4. Find Pr(X = 3).
+**Q1786.** X has Pr(X = x) = x²/30 for x = 1, 2, 3, 4. Find Pr(X = 3).
 <!-- id: methods-7-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14593,7 +14697,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 3/10
 - D. 8/15
 
-**Q1781.** Two fair coins are tossed and X is the number of heads. Find Pr(X = 1).
+**Q1787.** Two fair coins are tossed and X is the number of heads. Find Pr(X = 1).
 <!-- id: methods-7-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14602,7 +14706,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 3/4
 - D. 1/2
 
-**Q1782.** Two fair six-sided dice are rolled and X is the sum of the numbers shown. Find Pr(X = 7).
+**Q1788.** Two fair six-sided dice are rolled and X is the sum of the numbers shown. Find Pr(X = 7).
 <!-- id: methods-7-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14611,7 +14715,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1/12
 - D. 5/36
 
-**Q1783.** Two fair six-sided dice are rolled and X is the larger of the two numbers shown. Find Pr(X = 3).
+**Q1789.** Two fair six-sided dice are rolled and X is the larger of the two numbers shown. Find Pr(X = 3).
 <!-- id: methods-7-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14620,7 +14724,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1/12
 - D. 7/36
 
-**Q1784.** A bag contains 3 red and 2 blue marbles. Two marbles are drawn without replacement and X is the number of red marbles drawn. Find Pr(X = 1).
+**Q1790.** A bag contains 3 red and 2 blue marbles. Two marbles are drawn without replacement and X is the number of red marbles drawn. Find Pr(X = 1).
 <!-- id: methods-7-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14629,7 +14733,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 3/5
 - D. 2/5
 
-**Q1785.** A random variable X takes the values 0, 1, 2 with probabilities 0.2, a and 2a respectively. Find a.
+**Q1791.** A random variable X takes the values 0, 1, 2 with probabilities 0.2, a and 2a respectively. Find a.
 <!-- id: methods-7-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14638,7 +14742,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 4/5
 - D. 4/15
 
-**Q1786.** X takes the values 1, 2, 3 and its cumulative probabilities are Pr(X ≤ 1) = 0.3, Pr(X ≤ 2) = 0.7 and Pr(X ≤ 3) = 1. Find Pr(X = 2).
+**Q1792.** X takes the values 1, 2, 3 and its cumulative probabilities are Pr(X ≤ 1) = 0.3, Pr(X ≤ 2) = 0.7 and Pr(X ≤ 3) = 1. Find Pr(X = 2).
 <!-- id: methods-7-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14647,7 +14751,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.3
 - D. 0.35
 
-**Q1787.** Which of the following is a continuous random variable rather than a discrete one?
+**Q1793.** Which of the following is a continuous random variable rather than a discrete one?
 <!-- id: methods-7-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14656,7 +14760,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. The number of red lights a driver stops at on the way to school
 - D. The number of late trams on Route 96 in a week
 
-**Q1788.** X has Pr(X = x) = k/x for x = 1, 2, 3. Find k.
+**Q1794.** X has Pr(X = x) = k/x for x = 1, 2, 3. Find k.
 <!-- id: methods-7-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14665,7 +14769,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 6/11
 - D. 3/11
 
-**Q1789.** X takes the values −1, 0, 2 with probabilities p, 2p and 0.4 respectively. Find Pr(X ≤ 0).
+**Q1795.** X takes the values −1, 0, 2 with probabilities p, 2p and 0.4 respectively. Find Pr(X ≤ 0).
 <!-- id: methods-7-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14674,7 +14778,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.8
 - D. 0.6
 
-**Q1790.** Three fair coins are tossed. What is the probability of getting at least one head?
+**Q1796.** Three fair coins are tossed. What is the probability of getting at least one head?
 <!-- id: methods-7-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14683,7 +14787,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 3/8
 - D. 1/2
 
-**Q1791.** X has Pr(X = x) = (5 − x)/10 for x = 1, 2, 3, 4. Find Pr(X > 2).
+**Q1797.** X has Pr(X = x) = (5 − x)/10 for x = 1, 2, 3, 4. Find Pr(X > 2).
 <!-- id: methods-7-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14692,49 +14796,49 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.2
 - D. 0.5
 
-**Q1792.** X has Pr(X = x) = c(x² + 1) for x = 0, 1, 2. Find the value of c.
+**Q1798.** X has Pr(X = x) = c(x² + 1) for x = 0, 1, 2. Find the value of c.
 <!-- id: methods-7-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1793.** State the two conditions that a function p(x) must satisfy to be the probability function of a discrete random variable.
+**Q1799.** State the two conditions that a function p(x) must satisfy to be the probability function of a discrete random variable.
 <!-- id: methods-7-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1794.** X takes the values 1, 2, 3, 4 with probabilities 0.1, 0.2, 0.3 and 0.4 respectively. Find Pr(1 < X ≤ 3).
+**Q1800.** X takes the values 1, 2, 3, 4 with probabilities 0.1, 0.2, 0.3 and 0.4 respectively. Find Pr(1 < X ≤ 3).
 <!-- id: methods-7-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1795.** Two fair six-sided dice are rolled and X is the absolute difference of the two numbers. Find Pr(X = 0) and Pr(X = 1).
+**Q1801.** Two fair six-sided dice are rolled and X is the absolute difference of the two numbers. Find Pr(X = 0) and Pr(X = 1).
 <!-- id: methods-7-1-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1796.** A box contains 4 white and 6 black counters. Two counters are drawn without replacement and X is the number of white counters drawn. Write the probability distribution of X.
+**Q1802.** A box contains 4 white and 6 black counters. Two counters are drawn without replacement and X is the number of white counters drawn. Write the probability distribution of X.
 <!-- id: methods-7-1-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1797.** X takes the values 1, 2, 3, 4 with Pr(X = 1) = Pr(X = 2) = a and Pr(X = 3) = Pr(X = 4) = b. Given Pr(X ≤ 2) = 0.3, find a and b.
+**Q1803.** X takes the values 1, 2, 3, 4 with Pr(X = 1) = Pr(X = 2) = a and Pr(X = 3) = Pr(X = 4) = b. Given Pr(X ≤ 2) = 0.3, find a and b.
 <!-- id: methods-7-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1798.** X takes the values 0, 1, 2, 3 with probabilities 0.35, 0.25, 0.3 and 0.1 respectively. Find the mode and the median of X.
+**Q1804.** X takes the values 0, 1, 2, 3 with probabilities 0.35, 0.25, 0.3 and 0.1 respectively. Find the mode and the median of X.
 <!-- id: methods-7-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1799.** \(\Pr(X = x) = kx\) for \(x \in \{1, 2, 3, 4\}\). Find \(k\) and \(\Pr(X \ge 3 \mid X \ge 2)\).
+**Q1805.** \(\Pr(X = x) = kx\) for \(x \in \{1, 2, 3, 4\}\). Find \(k\) and \(\Pr(X \ge 3 \mid X \ge 2)\).
 <!-- id: methods-7-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14745,7 +14849,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Discrete random variables and distributions*
 
-**Q1800.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find E(X).
+**Q1806.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find E(X).
 <!-- id: methods-7-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14754,7 +14858,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.7
 - D. 1.2
 
-**Q1801.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively, and E(X) = 1.7. Find Var(X).
+**Q1807.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively, and E(X) = 1.7. Find Var(X).
 <!-- id: methods-7-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14763,7 +14867,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.01
 - D. 0.81
 
-**Q1802.** E(X) = 4 and Var(X) = 2. Find E(3X − 1).
+**Q1808.** E(X) = 4 and Var(X) = 2. Find E(3X − 1).
 <!-- id: methods-7-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14772,7 +14876,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 13
 - D. 3
 
-**Q1803.** E(X) = 4 and Var(X) = 2. Find Var(3X − 1).
+**Q1809.** E(X) = 4 and Var(X) = 2. Find Var(3X − 1).
 <!-- id: methods-7-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14781,7 +14885,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 17
 - D. 5
 
-**Q1804.** A random variable X has E(X) = 2 and Var(X) = 5. Find E(X²).
+**Q1810.** A random variable X has E(X) = 2 and Var(X) = 5. Find E(X²).
 <!-- id: methods-7-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14790,7 +14894,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 9
 - D. 1
 
-**Q1805.** X is the number shown when a fair six-sided die is rolled. Find E(X).
+**Q1811.** X is the number shown when a fair six-sided die is rolled. Find E(X).
 <!-- id: methods-7-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14799,7 +14903,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 6
 - D. 3.5
 
-**Q1806.** X is the number shown when a fair six-sided die is rolled. Find Var(X).
+**Q1812.** X is the number shown when a fair six-sided die is rolled. Find Var(X).
 <!-- id: methods-7-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14808,7 +14912,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 7/2
 - D. 35/6
 
-**Q1807.** At a school fete, it costs $5 to roll a fair die once. A player receives $12 if a six is rolled and nothing otherwise. What is the player's expected profit per game?
+**Q1813.** At a school fete, it costs $5 to roll a fair die once. A player receives $12 if a six is rolled and nothing otherwise. What is the player's expected profit per game?
 <!-- id: methods-7-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14817,7 +14921,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. −$1
 - D. $7
 
-**Q1808.** A random variable has Var(X) = 0.64. What is the standard deviation of X?
+**Q1814.** A random variable has Var(X) = 0.64. What is the standard deviation of X?
 <!-- id: methods-7-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14826,7 +14930,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.8
 - D. 0.08
 
-**Q1809.** Var(X) = 3. Find Var(5 − 2X).
+**Q1815.** Var(X) = 3. Find Var(5 − 2X).
 <!-- id: methods-7-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14835,7 +14939,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 17
 - D. 12
 
-**Q1810.** X takes the values 1, 2, 3 with probabilities 0.2, 0.5 and 0.3 respectively. Find E(X).
+**Q1816.** X takes the values 1, 2, 3 with probabilities 0.2, 0.5 and 0.3 respectively. Find E(X).
 <!-- id: methods-7-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14844,7 +14948,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.9
 - D. 2.3
 
-**Q1811.** X has Pr(X = x) = x/10 for x = 1, 2, 3, 4. Find E(X).
+**Q1817.** X has Pr(X = x) = x/10 for x = 1, 2, 3, 4. Find E(X).
 <!-- id: methods-7-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14853,7 +14957,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2
 - D. 3.5
 
-**Q1812.** X takes the values 0, 1, 2 with probabilities p, 0.5 and 0.5 − p respectively. Given E(X) = 1.1, find p.
+**Q1818.** X takes the values 0, 1, 2 with probabilities p, 0.5 and 0.5 − p respectively. Given E(X) = 1.1, find p.
 <!-- id: methods-7-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14862,7 +14966,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.2
 - D. 0.25
 
-**Q1813.** X takes the values 1, 2 and k with probabilities 0.3, 0.3 and 0.4 respectively. Given E(X) = 3, find k.
+**Q1819.** X takes the values 1, 2 and k with probabilities 0.3, 0.3 and 0.4 respectively. Given E(X) = 3, find k.
 <!-- id: methods-7-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14871,7 +14975,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 4.5
 - D. 5.25
 
-**Q1814.** Which one of the following statements is always true for a random variable X?
+**Q1820.** Which one of the following statements is always true for a random variable X?
 <!-- id: methods-7-2-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14880,7 +14984,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. Var(2X) = 2Var(X)
 - D. E(X²) = [E(X)]²
 
-**Q1815.** An insurer charges a $400 premium for a policy. There is a 2% chance of a claim of $15 000 and otherwise no claim. What is the insurer's expected profit per policy?
+**Q1821.** An insurer charges a $400 premium for a policy. There is a 2% chance of a claim of $15 000 and otherwise no claim. What is the insurer's expected profit per policy?
 <!-- id: methods-7-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14889,7 +14993,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. $400
 - D. $700
 
-**Q1816.** X has standard deviation 3. If Y = 2X + 4, what is the standard deviation of Y?
+**Q1822.** X has standard deviation 3. If Y = 2X + 4, what is the standard deviation of Y?
 <!-- id: methods-7-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14898,7 +15002,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 6
 - D. 12
 
-**Q1817.** E(X) = 2 and E(X²) = 7. Find Var(2X + 1).
+**Q1823.** E(X) = 2 and E(X²) = 7. Find Var(2X + 1).
 <!-- id: methods-7-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14907,49 +15011,49 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 29
 - D. 12
 
-**Q1818.** X takes the values −2, 0 and 3 with probabilities 0.25, 0.35 and 0.4 respectively. Find E(X) and Var(X).
+**Q1824.** X takes the values −2, 0 and 3 with probabilities 0.25, 0.35 and 0.4 respectively. Find E(X) and Var(X).
 <!-- id: methods-7-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1819.** Explain why Var(aX + b) = a²Var(X) does not depend on b.
+**Q1825.** Explain why Var(aX + b) = a²Var(X) does not depend on b.
 <!-- id: methods-7-2-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1820.** A school raffle sells 500 tickets at $2 each. There is one $300 prize and two $50 prizes. Find the expected net gain from buying one ticket.
+**Q1826.** A school raffle sells 500 tickets at $2 each. There is one $300 prize and two $50 prizes. Find the expected net gain from buying one ticket.
 <!-- id: methods-7-2-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1821.** X takes the values 1, 2, 3 with probabilities 0.25, 0.5 and 0.25 respectively. Find E(X) and the standard deviation of X, correct to three decimal places.
+**Q1827.** X takes the values 1, 2, 3 with probabilities 0.25, 0.5 and 0.25 respectively. Find E(X) and the standard deviation of X, correct to three decimal places.
 <!-- id: methods-7-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1822.** E(X) = 3 and Var(X) = 4. Find E(X²) and E((X − 1)²).
+**Q1828.** E(X) = 3 and Var(X) = 4. Find E(X²) and E((X − 1)²).
 <!-- id: methods-7-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1823.** X has Pr(X = x) = kx for x = 1, 2, 3. Find k and E(X).
+**Q1829.** X has Pr(X = x) = kx for x = 1, 2, 3. Find k and E(X).
 <!-- id: methods-7-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1824.** X takes the values 0, 1, 2 with probabilities a, b and 0.3 respectively. Given E(X) = 1, find a and b.
+**Q1830.** X takes the values 0, 1, 2 with probabilities a, b and 0.3 respectively. Given E(X) = 1, find a and b.
 <!-- id: methods-7-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1825.** A random variable has \(\text{E}(X) = 3\) and \(\text{Var}(X) = 2\). The value of \(\text{E}(X^2)\) is:
+**Q1831.** A random variable has \(\text{E}(X) = 3\) and \(\text{Var}(X) = 2\). The value of \(\text{E}(X^2)\) is:
 <!-- id: methods-7-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -14963,7 +15067,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Discrete random variables and distributions; Permutations and combinations (Mathematical Methods, Units 1 & 2)*
 
-**Q1826.** X ~ Bi(10, 0.3). Find E(X).
+**Q1832.** X ~ Bi(10, 0.3). Find E(X).
 <!-- id: methods-7-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14972,7 +15076,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2.1
 - D. 7
 
-**Q1827.** X ~ Bi(10, 0.3). Find Var(X).
+**Q1833.** X ~ Bi(10, 0.3). Find Var(X).
 <!-- id: methods-7-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14981,7 +15085,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.21
 - D. 1.45
 
-**Q1828.** X ~ Bi(5, 0.5). Find Pr(X = 2).
+**Q1834.** X ~ Bi(5, 0.5). Find Pr(X = 2).
 <!-- id: methods-7-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14990,7 +15094,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 5/16
 - D. 1/2
 
-**Q1829.** X ~ Bi(4, 0.2). Find Pr(X = 0).
+**Q1835.** X ~ Bi(4, 0.2). Find Pr(X = 0).
 <!-- id: methods-7-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14999,7 +15103,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.8
 - D. 0.4096
 
-**Q1830.** X ~ Bi(4, 0.2). Find Pr(X ≥ 1).
+**Q1836.** X ~ Bi(4, 0.2). Find Pr(X ≥ 1).
 <!-- id: methods-7-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15008,7 +15112,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.2
 - D. 0.8
 
-**Q1831.** X ~ Bi(3, 0.4). Find Pr(X = 2).
+**Q1837.** X ~ Bi(3, 0.4). Find Pr(X = 2).
 <!-- id: methods-7-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15017,7 +15121,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.432
 - D. 0.16
 
-**Q1832.** Which one of the following random variables is best modelled by a binomial distribution?
+**Q1838.** Which one of the following random variables is best modelled by a binomial distribution?
 <!-- id: methods-7-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15026,7 +15130,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. The number of goals kicked from 10 independent shots, each with probability 0.7 of success
 - D. The time taken to complete 10 laps of a running track
 
-**Q1833.** X ~ Bi(n, p) with E(X) = 6 and Var(X) = 4.2. Find n.
+**Q1839.** X ~ Bi(n, p) with E(X) = 6 and Var(X) = 4.2. Find n.
 <!-- id: methods-7-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15035,7 +15139,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 25
 - D. 20
 
-**Q1834.** X ~ Bi(n, 0.5) and Pr(X = 0) = 1/64. Find n.
+**Q1840.** X ~ Bi(n, 0.5) and Pr(X = 0) = 1/64. Find n.
 <!-- id: methods-7-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15044,7 +15148,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 8
 - D. 32
 
-**Q1835.** A fair die is rolled 4 times. Correct to three decimal places, what is the probability of rolling at least one six?
+**Q1841.** A fair die is rolled 4 times. Correct to three decimal places, what is the probability of rolling at least one six?
 <!-- id: methods-7-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15053,7 +15157,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.667
 - D. 0.167
 
-**Q1836.** Each ticket in a promotion has probability 0.2 of winning, independently. What is the smallest number of tickets needed so that the probability of at least one win exceeds 0.95?
+**Q1842.** Each ticket in a promotion has probability 0.2 of winning, independently. What is the smallest number of tickets needed so that the probability of at least one win exceeds 0.95?
 <!-- id: methods-7-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15062,7 +15166,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 14
 - D. 15
 
-**Q1837.** X ~ Bi(12, 0.25). Find the standard deviation of X.
+**Q1843.** X ~ Bi(12, 0.25). Find the standard deviation of X.
 <!-- id: methods-7-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15071,7 +15175,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.73
 - D. 1.5
 
-**Q1838.** X ~ Bi(7, 0.6). Which expression gives Pr(X = 3)?
+**Q1844.** X ~ Bi(7, 0.6). Which expression gives Pr(X = 3)?
 <!-- id: methods-7-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15080,7 +15184,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (0.6)³ (0.4)⁴
 - D. 7C3 (0.6)³ (0.4)³
 
-**Q1839.** X ~ Bi(6, 1/3). Find Pr(X = 6).
+**Q1845.** X ~ Bi(6, 1/3). Find Pr(X = 6).
 <!-- id: methods-7-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15089,7 +15193,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2/243
 - D. 64/729
 
-**Q1840.** X ~ Bi(3, 0.5). Find Pr(X ≤ 1).
+**Q1846.** X ~ Bi(3, 0.5). Find Pr(X ≤ 1).
 <!-- id: methods-7-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15098,7 +15202,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1/2
 - D. 7/8
 
-**Q1841.** About 15% of commuters in a Melbourne suburb cycle to work. If 20 commuters are chosen at random, what is the expected number who cycle?
+**Q1847.** About 15% of commuters in a Melbourne suburb cycle to work. If 20 commuters are chosen at random, what is the expected number who cycle?
 <!-- id: methods-7-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15107,7 +15211,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 17
 - D. 3
 
-**Q1842.** For a fixed number of trials n, the variance of X ~ Bi(n, p) is largest when p equals
+**Q1848.** For a fixed number of trials n, the variance of X ~ Bi(n, p) is largest when p equals
 <!-- id: methods-7-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15116,7 +15220,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0
 - D. 0.25
 
-**Q1843.** X ~ Bi(5, p) and Pr(X = 0) = 0.32768. Find p.
+**Q1849.** X ~ Bi(5, p) and Pr(X = 0) = 0.32768. Find p.
 <!-- id: methods-7-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15125,49 +15229,49 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 0.3
 - D. 0.25
 
-**Q1844.** X ~ Bi(5, 0.3). Find Pr(X = 2), correct to four decimal places.
+**Q1850.** X ~ Bi(5, 0.3). Find Pr(X = 2), correct to four decimal places.
 <!-- id: methods-7-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1845.** State the conditions required for a random variable to follow a binomial distribution.
+**Q1851.** State the conditions required for a random variable to follow a binomial distribution.
 <!-- id: methods-7-3-20 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1846.** A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
+**Q1852.** A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
 <!-- id: methods-7-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1847.** X ~ Bi(n, p) has mean 8 and standard deviation 2. Find n and p.
+**Q1853.** X ~ Bi(n, p) has mean 8 and standard deviation 2. Find n and p.
 <!-- id: methods-7-3-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1848.** A factory produces light globes, 5% of which are defective, independently. What is the minimum number of globes that must be tested so that the probability of finding at least one defective globe is at least 0.9?
+**Q1854.** A factory produces light globes, 5% of which are defective, independently. What is the minimum number of globes that must be tested so that the probability of finding at least one defective globe is at least 0.9?
 <!-- id: methods-7-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1849.** X ~ Bi(4, 0.5). Find Pr(X = 4 | X ≥ 3).
+**Q1855.** X ~ Bi(4, 0.5). Find Pr(X = 4 | X ≥ 3).
 <!-- id: methods-7-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1850.** A student guesses every answer on a 10-question multiple-choice quiz, each question having 4 options. Find the probability that exactly 3 answers are correct, correct to four decimal places.
+**Q1856.** A student guesses every answer on a 10-question multiple-choice quiz, each question having 4 options. Find the probability that exactly 3 answers are correct, correct to four decimal places.
 <!-- id: methods-7-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1851.** Pies at a bakery
+**Q1857.** Pies at a bakery
 <!-- id: methods-7-3-m1 -->
 *Info: Calculation, Application · 7 marks · about 11 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B*
 *Multi-part question · 7 marks · Technology-active (CAS) · Original SAC-style question*
@@ -15182,7 +15286,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 **d.** Find the smallest number of customers that must be sampled so that the probability that at least one of them buys a pie is greater than 0.99. *(2 marks)*
 
-**Q1852.** \(X \sim \text{Bi}(n, p)\) with \(\text{E}(X) = 6\) and \(\text{Var}(X) = 4.2\). The values of \(n\) and \(p\) are:
+**Q1858.** \(X \sim \text{Bi}(n, p)\) with \(\text{E}(X) = 6\) and \(\text{Var}(X) = 4.2\). The values of \(n\) and \(p\) are:
 <!-- id: methods-7-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -15196,7 +15300,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Conditional probability and independence (Mathematical Methods, Units 1 & 2); Discrete random variables and distributions*
 
-**Q1853.** Pr(A) = 0.5, Pr(B) = 0.4 and Pr(A ∩ B) = 0.2. Find Pr(A | B).
+**Q1859.** Pr(A) = 0.5, Pr(B) = 0.4 and Pr(A ∩ B) = 0.2. Find Pr(A | B).
 <!-- id: methods-7-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15205,7 +15309,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.5
 - D. 0.1
 
-**Q1854.** A and B are independent events with Pr(A) = 0.3 and Pr(B) = 0.6. Find Pr(A ∩ B).
+**Q1860.** A and B are independent events with Pr(A) = 0.3 and Pr(B) = 0.6. Find Pr(A ∩ B).
 <!-- id: methods-7-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15214,7 +15318,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.3
 - D. 0.5
 
-**Q1855.** A and B are mutually exclusive events with Pr(A) = 0.3 and Pr(B) = 0.5. Find Pr(A ∪ B).
+**Q1861.** A and B are mutually exclusive events with Pr(A) = 0.3 and Pr(B) = 0.5. Find Pr(A ∪ B).
 <!-- id: methods-7-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15223,7 +15327,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.8
 - D. 0.5
 
-**Q1856.** A and B are mutually exclusive events, each with non-zero probability. Which statement is true?
+**Q1862.** A and B are mutually exclusive events, each with non-zero probability. Which statement is true?
 <!-- id: methods-7-4-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15232,7 +15336,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. A and B are independent if Pr(A) + Pr(B) = 1
 - D. A and B cannot be independent
 
-**Q1857.** Pr(A) = 0.4 and Pr(B | A) = 0.25. Find Pr(A ∩ B).
+**Q1863.** Pr(A) = 0.4 and Pr(B | A) = 0.25. Find Pr(A ∩ B).
 <!-- id: methods-7-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15241,7 +15345,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.16
 - D. 0.625
 
-**Q1858.** For events A and B with Pr(B) > 0, the statement Pr(A | B) = Pr(A) means that
+**Q1864.** For events A and B with Pr(B) > 0, the statement Pr(A | B) = Pr(A) means that
 <!-- id: methods-7-4-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15250,7 +15354,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. B is a subset of A
 - D. A′ and B are mutually exclusive
 
-**Q1859.** A bag contains 5 red and 3 green balls. Two are drawn without replacement. Find the probability that both are red.
+**Q1865.** A bag contains 5 red and 3 green balls. Two are drawn without replacement. Find the probability that both are red.
 <!-- id: methods-7-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15259,7 +15363,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 5/14
 - D. 3/14
 
-**Q1860.** A bag contains 5 red and 3 green balls. Two are drawn without replacement. Given the first ball is green, find the probability that the second ball is red.
+**Q1866.** A bag contains 5 red and 3 green balls. Two are drawn without replacement. Given the first ball is green, find the probability that the second ball is red.
 <!-- id: methods-7-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15268,7 +15372,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 15/56
 - D. 5/7
 
-**Q1861.** 2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Find the probability that a randomly chosen person tests positive.
+**Q1867.** 2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Find the probability that a randomly chosen person tests positive.
 <!-- id: methods-7-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15277,7 +15381,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.95
 - D. 0.019
 
-**Q1862.** 2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Correct to three decimal places, find the probability that a person who tests positive has the condition.
+**Q1868.** 2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Correct to three decimal places, find the probability that a person who tests positive has the condition.
 <!-- id: methods-7-4-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15286,7 +15390,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.019
 - D. 0.838
 
-**Q1863.** Pr(A) = 0.6, Pr(B) = 0.5 and Pr(A ∪ B) = 0.8. Which one of the following is true?
+**Q1869.** Pr(A) = 0.6, Pr(B) = 0.5 and Pr(A ∪ B) = 0.8. Which one of the following is true?
 <!-- id: methods-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15295,7 +15399,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. A and B are independent
 - D. Pr(A ∩ B) = 0.1
 
-**Q1864.** Pr(A′) = 0.7, Pr(B) = 0.4 and Pr(A ∩ B) = 0.12. Find Pr(A ∩ B′).
+**Q1870.** Pr(A′) = 0.7, Pr(B) = 0.4 and Pr(A ∩ B) = 0.12. Find Pr(A ∩ B′).
 <!-- id: methods-7-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15304,7 +15408,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.42
 - D. 0.18
 
-**Q1865.** Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2. Find Pr(B).
+**Q1871.** Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2. Find Pr(B).
 <!-- id: methods-7-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15313,7 +15417,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.4
 - D. 0.26
 
-**Q1866.** Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2, so Pr(B) = 0.32. Find Pr(A | B).
+**Q1872.** Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2, so Pr(B) = 0.32. Find Pr(A | B).
 <!-- id: methods-7-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15322,7 +15426,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.3
 - D. 0.18
 
-**Q1867.** Two fair dice are rolled. Given that the first die shows a 3, what is the probability that the sum is 8?
+**Q1873.** Two fair dice are rolled. Given that the first die shows a 3, what is the probability that the sum is 8?
 <!-- id: methods-7-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15331,7 +15435,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/6
 - D. 1/5
 
-**Q1868.** A and B are independent events with Pr(A) = 0.5 and Pr(B) = 0.3. Find Pr(A′ ∩ B′).
+**Q1874.** A and B are independent events with Pr(A) = 0.5 and Pr(B) = 0.3. Find Pr(A′ ∩ B′).
 <!-- id: methods-7-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15340,49 +15444,49 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.65
 - D. 0.35
 
-**Q1869.** Pr(A) = 0.4, Pr(B) = 0.25 and Pr(A ∪ B) = 0.55. Show that A and B are independent.
+**Q1875.** Pr(A) = 0.4, Pr(B) = 0.25 and Pr(A ∪ B) = 0.55. Show that A and B are independent.
 <!-- id: methods-7-4-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1870.** Explain the difference between mutually exclusive events and independent events.
+**Q1876.** Explain the difference between mutually exclusive events and independent events.
 <!-- id: methods-7-4-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1871.** On a given day in Melbourne the probability of rain is 0.3. If it rains, the probability that a student's tram is late is 0.4; otherwise it is 0.1. Find the probability the tram is late, and the probability it rained given the tram was late.
+**Q1877.** On a given day in Melbourne the probability of rain is 0.3. If it rains, the probability that a student's tram is late is 0.4; otherwise it is 0.1. Find the probability the tram is late, and the probability it rained given the tram was late.
 <!-- id: methods-7-4-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1872.** Pr(A) = 0.5, Pr(B) = 0.6 and Pr(A | B) = 0.4. Find Pr(A ∩ B) and Pr(B | A).
+**Q1878.** Pr(A) = 0.5, Pr(B) = 0.6 and Pr(A | B) = 0.4. Find Pr(A ∩ B) and Pr(B | A).
 <!-- id: methods-7-4-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1873.** In a Year 12 cohort, 60% study Mathematical Methods, 40% study Chemistry and 25% study both. Find the probability a Methods student also studies Chemistry, and determine whether the two subjects are chosen independently.
+**Q1879.** In a Year 12 cohort, 60% study Mathematical Methods, 40% study Chemistry and 25% study both. Find the probability a Methods student also studies Chemistry, and determine whether the two subjects are chosen independently.
 <!-- id: methods-7-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1874.** A and B are independent with Pr(A) = 0.3 and Pr(B) = 0.8. Find Pr(A ∪ B).
+**Q1880.** A and B are independent with Pr(A) = 0.3 and Pr(B) = 0.8. Find Pr(A ∪ B).
 <!-- id: methods-7-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1875.** A box of 12 batteries contains 3 faulty ones. Two are drawn without replacement. Find the probability that exactly one is faulty.
+**Q1881.** A box of 12 batteries contains 3 faulty ones. Two are drawn without replacement. Find the probability that exactly one is faulty.
 <!-- id: methods-7-4-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1876.** \(\Pr(A) = 0.4\), \(\Pr(B) = 0.5\) and \(\Pr(A \cup B) = 0.7\). Are \(A\) and \(B\) independent? Justify your answer.
+**Q1882.** \(\Pr(A) = 0.4\), \(\Pr(B) = 0.5\) and \(\Pr(A \cup B) = 0.7\). Are \(A\) and \(B\) independent? Justify your answer.
 <!-- id: methods-7-4-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -15395,7 +15499,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Definite integrals and fundamental theorem; Expected value and variance*
 
-**Q1877.** The continuous random variable X has probability density function f(x) = kx² for 0 ≤ x ≤ 3, and 0 elsewhere. The value of k is
+**Q1883.** The continuous random variable X has probability density function f(x) = kx² for 0 ≤ x ≤ 3, and 0 elsewhere. The value of k is
 <!-- id: methods-8-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15404,7 +15508,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/27
 - D. 3
 
-**Q1878.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X < 0.5) is
+**Q1884.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X < 0.5) is
 <!-- id: methods-8-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15413,7 +15517,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.75
 - D. 0.125
 
-**Q1879.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is
+**Q1885.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is
 <!-- id: methods-8-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15422,7 +15526,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 2/3
 - D. 3/4
 
-**Q1880.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is
+**Q1886.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is
 <!-- id: methods-8-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15431,7 +15535,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/6
 - D. 1/18
 
-**Q1881.** Each function below is defined on 0 ≤ x ≤ 2 and is 0 elsewhere. Which one is NOT a probability density function?
+**Q1887.** Each function below is defined on 0 ≤ x ≤ 2 and is 0 elsewhere. Which one is NOT a probability density function?
 <!-- id: methods-8-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15440,7 +15544,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. f(x) = 1/2
 - D. f(x) = 3x²/8
 
-**Q1882.** X is a continuous random variable with probability density function f. For any real number a, P(X = a) is equal to
+**Q1888.** X is a continuous random variable with probability density function f. For any real number a, P(X = a) is equal to
 <!-- id: methods-8-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15449,7 +15553,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. ∫₋∞^a f(x) dx
 - D. 1/2
 
-**Q1883.** X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. P(X < π/3) is
+**Q1889.** X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. P(X < π/3) is
 <!-- id: methods-8-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15458,7 +15562,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/4
 - D. √3/4
 
-**Q1884.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. The median of X is
+**Q1890.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. The median of X is
 <!-- id: methods-8-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15467,7 +15571,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/4
 - D. 1/√2
 
-**Q1885.** The time, X hours, a customer waits on a phone help line has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. P(X > 2) is
+**Q1891.** The time, X hours, a customer waits on a phone help line has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. P(X > 2) is
 <!-- id: methods-8-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15476,7 +15580,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. e^(−2)
 - D. 0.5e^(−1)
 
-**Q1886.** X has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. E(X) is
+**Q1892.** X has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. E(X) is
 <!-- id: methods-8-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15485,7 +15589,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 4
 - D. 1
 
-**Q1887.** A continuous random variable X has E(X) = 5 and Var(X) = 4. Var(3X − 2) is
+**Q1893.** A continuous random variable X has E(X) = 5 and Var(X) = 4. Var(3X − 2) is
 <!-- id: methods-8-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15494,7 +15598,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 36
 - D. 10
 
-**Q1888.** X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. P(3 < X < 5) is
+**Q1894.** X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. P(3 < X < 5) is
 <!-- id: methods-8-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15503,7 +15607,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 2/3
 - D. 1/3
 
-**Q1889.** X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. Var(X) is
+**Q1895.** X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. Var(X) is
 <!-- id: methods-8-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15512,7 +15616,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 12
 - D. √3
 
-**Q1890.** The probability density function of X is f(x) = k(4 − x) for 0 ≤ x ≤ 4, and 0 elsewhere. The value of k is
+**Q1896.** The probability density function of X is f(x) = k(4 − x) for 0 ≤ x ≤ 4, and 0 elsewhere. The value of k is
 <!-- id: methods-8-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15521,7 +15625,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1/16
 - D. 1/2
 
-**Q1891.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X > 0.5 | X > 0.25) is
+**Q1897.** X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X > 0.5 | X > 0.25) is
 <!-- id: methods-8-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15530,7 +15634,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.8
 - D. 0.6
 
-**Q1892.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. The value of a such that P(X ≤ a) = 0.125 is
+**Q1898.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. The value of a such that P(X ≤ a) = 0.125 is
 <!-- id: methods-8-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15539,7 +15643,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.042
 - D. 0.5
 
-**Q1893.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is
+**Q1899.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is
 <!-- id: methods-8-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15548,7 +15652,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 3/5
 - D. 1/4
 
-**Q1894.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is
+**Q1900.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is
 <!-- id: methods-8-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15557,49 +15661,68 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 9/16
 - D. 3/16
 
-**Q1895.** The probability density function of X is f(x) = k/x for 1 ≤ x ≤ e², and 0 elsewhere. Find the value of k.
+**Q1901.** The probability density function of X is f(x) = k/x for 1 ≤ x ≤ e², and 0 elsewhere. Find the value of k.
 <!-- id: methods-8-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1896.** X has probability density function f(x) = (x + 1)/4 for 0 ≤ x ≤ 2, and 0 elsewhere. Find P(X > 1).
+**Q1902.** X has probability density function f(x) = (x + 1)/4 for 0 ≤ x ≤ 2, and 0 elsewhere. Find P(X > 1).
 <!-- id: methods-8-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1897.** X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. Find E(X).
+**Q1903.** X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. Find E(X).
 <!-- id: methods-8-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1898.** The lifetime, X years, of a phone battery has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. Find the exact median lifetime.
+**Q1904.** The lifetime, X years, of a phone battery has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. Find the exact median lifetime.
 <!-- id: methods-8-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1899.** State the two conditions a function f must satisfy to be a probability density function of a continuous random variable.
+**Q1905.** State the two conditions a function f must satisfy to be a probability density function of a continuous random variable.
 <!-- id: methods-8-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1900.** A continuous random variable X has E(X) = 3 and Var(X) = 2. Find E(X²).
+**Q1906.** A continuous random variable X has E(X) = 3 and Var(X) = 2. Find E(X²).
 <!-- id: methods-8-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1901.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Find P(0.2 < X < 0.6).
+**Q1907.** X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Find P(0.2 < X < 0.6).
 <!-- id: methods-8-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1902.** A continuous random variable has density \(f(x) = 3x^2\) for \(0 \le x \le 1\). Its median is:
+**Q1908.** A triangular probability density function
+<!-- id: methods-8-1-m1 -->
+*Info: Calculation, Proof · 7 marks · about 10.5 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1*
+*Multi-part question · 7 marks · Technology-free · Original SAC-style question*
+
+The continuous random variable \(X\) has probability density function \(f\). Its graph is made of two line segments, as shown, and \(f(x) = 0\) for \(x < 0\) and \(x > 6\).
+
+*[Diagram: Graph of y = f(x) made of two line segments. The first rises from (0, 0) to a peak at x = 2, where the height is labelled h. The second falls from the peak to (6, 0).]*
+
+**a.** Show that \(h = \frac{1}{3}\). *(1 mark)*
+
+**b.** Find \(\Pr(X < 2)\). *(1 mark)*
+
+**c.** Find the rule for \(f(x)\) when \(2 \le x \le 6\). *(1 mark)*
+
+**d.** Find the median of \(X\). *(2 marks)*
+
+**e.** Find \(\Pr(X > 4 \mid X > 2)\). *(2 marks)*
+
+**Q1909.** A continuous random variable has density \(f(x) = 3x^2\) for \(0 \le x \le 1\). Its median is:
 <!-- id: methods-8-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -15613,7 +15736,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Probability density functions; Expected value and variance*
 
-**Q1903.** The mass of apples from a Goulburn Valley orchard is normally distributed with mean 70 g and variance 25 g². The probability that a randomly chosen apple has mass greater than 80 g is closest to
+**Q1910.** The mass of apples from a Goulburn Valley orchard is normally distributed with mean 70 g and variance 25 g². The probability that a randomly chosen apple has mass greater than 80 g is closest to
 <!-- id: methods-8-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15622,7 +15745,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.0228
 - D. 0.1587
 
-**Q1904.** Heights of Year 12 students at a Melbourne school are normally distributed with mean 172 cm and standard deviation 8 cm. Approximately 95% of students have heights between
+**Q1911.** Heights of Year 12 students at a Melbourne school are normally distributed with mean 172 cm and standard deviation 8 cm. Approximately 95% of students have heights between
 <!-- id: methods-8-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15631,7 +15754,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 168 cm and 176 cm
 - D. 156 cm and 188 cm
 
-**Q1905.** Scores on a SAC are normally distributed with mean 65 and standard deviation 10. The standardised score (z-score) of a student who scored 78 is
+**Q1912.** Scores on a SAC are normally distributed with mean 65 and standard deviation 10. The standardised score (z-score) of a student who scored 78 is
 <!-- id: methods-8-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15640,7 +15763,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 13
 - D. −1.3
 
-**Q1906.** Jess scored 72 on a Methods test (mean 60, standard deviation 8) and 80 on an English test (mean 70, standard deviation 5). Relative to her classmates, which statement is correct?
+**Q1913.** Jess scored 72 on a Methods test (mean 60, standard deviation 8) and 80 on an English test (mean 70, standard deviation 5). Relative to her classmates, which statement is correct?
 <!-- id: methods-8-2-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15649,7 +15772,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. She did equally well in both tests
 - D. She did better in English because her raw score was higher
 
-**Q1907.** If Z is a standard normal random variable, P(Z < −1.5) is closest to
+**Q1914.** If Z is a standard normal random variable, P(Z < −1.5) is closest to
 <!-- id: methods-8-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15658,7 +15781,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.0668
 - D. 0.0228
 
-**Q1908.** X is normally distributed with mean 50. If P(X < a) = 0.3, then P(X > 100 − a) is
+**Q1915.** X is normally distributed with mean 50. If P(X < a) = 0.3, then P(X > 100 − a) is
 <!-- id: methods-8-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15667,7 +15790,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.6
 - D. 0.3
 
-**Q1909.** X is normally distributed with mean 50 and P(X > 60) = 0.1. The standard deviation of X is closest to
+**Q1916.** X is normally distributed with mean 50 and P(X > 60) = 0.1. The standard deviation of X is closest to
 <!-- id: methods-8-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15676,7 +15799,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 12.82
 - D. 11.11
 
-**Q1910.** If Z is a standard normal random variable, P(−0.5 < Z < 1.5) is closest to
+**Q1917.** If Z is a standard normal random variable, P(−0.5 < Z < 1.5) is closest to
 <!-- id: methods-8-2-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15685,7 +15808,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.3753
 - D. 0.5328
 
-**Q1911.** A Victorian dairy fills milk cartons with volumes normally distributed with mean 1000 mL and standard deviation 4 mL. The proportion of cartons containing between 996 mL and 1008 mL is closest to
+**Q1918.** A Victorian dairy fills milk cartons with volumes normally distributed with mean 1000 mL and standard deviation 4 mL. The proportion of cartons containing between 996 mL and 1008 mL is closest to
 <!-- id: methods-8-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15694,7 +15817,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.8186
 - D. 0.8413
 
-**Q1912.** Bags of coffee beans have masses normally distributed with mean 250 g and standard deviation 10 g. The mass exceeded by only 5% of bags is closest to
+**Q1919.** Bags of coffee beans have masses normally distributed with mean 250 g and standard deviation 10 g. The mass exceeded by only 5% of bags is closest to
 <!-- id: methods-8-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15703,7 +15826,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 255.0 g
 - D. 266.4 g
 
-**Q1913.** If X ~ N(μ, σ²) and Z = (X − μ)/σ, then the mean and standard deviation of Z are
+**Q1920.** If X ~ N(μ, σ²) and Z = (X − μ)/σ, then the mean and standard deviation of Z are
 <!-- id: methods-8-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15712,7 +15835,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0 and σ
 - D. μ and 1
 
-**Q1914.** X is normally distributed with standard deviation 3 and P(X < 20) = 0.8. The mean of X is closest to
+**Q1921.** X is normally distributed with standard deviation 3 and P(X < 20) = 0.8. The mean of X is closest to
 <!-- id: methods-8-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15721,7 +15844,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 19.16
 - D. 17.60
 
-**Q1915.** X is normally distributed with P(X < 40) = 0.2 and P(X > 60) = 0.1. The standard deviation of X is closest to
+**Q1922.** X is normally distributed with P(X < 40) = 0.2 and P(X > 60) = 0.1. The standard deviation of X is closest to
 <!-- id: methods-8-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15730,7 +15853,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 9.42
 - D. 10.00
 
-**Q1916.** X is normally distributed with mean 20 and standard deviation 4. If Y = 3X + 5, then Y is normally distributed with
+**Q1923.** X is normally distributed with mean 20 and standard deviation 4. If Y = 3X + 5, then Y is normally distributed with
 <!-- id: methods-8-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15739,7 +15862,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. mean 65 and standard deviation 48
 - D. mean 65 and standard deviation 12
 
-**Q1917.** For any normal distribution, the proportion of values within 1.5 standard deviations of the mean is closest to
+**Q1924.** For any normal distribution, the proportion of values within 1.5 standard deviations of the mean is closest to
 <!-- id: methods-8-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15748,7 +15871,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.6827
 - D. 0.4332
 
-**Q1918.** If Z is a standard normal random variable, the value of c such that P(−c < Z < c) = 0.95 is closest to
+**Q1925.** If Z is a standard normal random variable, the value of c such that P(−c < Z < c) = 0.95 is closest to
 <!-- id: methods-8-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15757,7 +15880,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 2.576
 - D. 2.00
 
-**Q1919.** IQ scores are normally distributed with mean 100 and standard deviation 15. Given that a person's IQ is above 115, the probability that it is above 130 is closest to
+**Q1926.** IQ scores are normally distributed with mean 100 and standard deviation 15. Given that a person's IQ is above 115, the probability that it is above 130 is closest to
 <!-- id: methods-8-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15766,7 +15889,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.1434
 - D. 0.8566
 
-**Q1920.** The life of a brand of torch battery is normally distributed with mean 500 hours and standard deviation 40 hours. The probability that a battery lasts less than 450 hours is closest to
+**Q1927.** The life of a brand of torch battery is normally distributed with mean 500 hours and standard deviation 40 hours. The probability that a battery lasts less than 450 hours is closest to
 <!-- id: methods-8-2-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15775,49 +15898,66 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.2113
 - D. 0.1056
 
-**Q1921.** X is normally distributed with mean 80 and standard deviation 6. Find P(74 < X < 92), correct to four decimal places.
+**Q1928.** X is normally distributed with mean 80 and standard deviation 6. Find P(74 < X < 92), correct to four decimal places.
 <!-- id: methods-8-2-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1922.** Explain why, for a normally distributed random variable X, P(X ≤ a) = P(X < a).
+**Q1929.** Explain why, for a normally distributed random variable X, P(X ≤ a) = P(X < a).
 <!-- id: methods-8-2-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1923.** X ~ N(30, 5²). Find k such that P(X > k) = 0.15, correct to two decimal places.
+**Q1930.** X ~ N(30, 5²). Find k such that P(X > k) = 0.15, correct to two decimal places.
 <!-- id: methods-8-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1924.** X ~ N(50, 4²). Use the 68–95–99.7% rule to estimate the percentage of values between 42 and 54.
+**Q1931.** X ~ N(50, 4²). Use the 68–95–99.7% rule to estimate the percentage of values between 42 and 54.
 <!-- id: methods-8-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1925.** The lengths of snapper caught in Port Phillip Bay are normally distributed with mean 32 cm and standard deviation 5 cm. The legal minimum length is 28 cm. Find the probability that a randomly caught snapper is of legal length, correct to four decimal places.
+**Q1932.** The lengths of snapper caught in Port Phillip Bay are normally distributed with mean 32 cm and standard deviation 5 cm. The legal minimum length is 28 cm. Find the probability that a randomly caught snapper is of legal length, correct to four decimal places.
 <!-- id: methods-8-2-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1926.** Using the snapper distribution N(32, 5²) with a legal minimum length of 28 cm, find the probability that three independently caught snapper are all of legal length, correct to three decimal places.
+**Q1933.** Using the snapper distribution N(32, 5²) with a legal minimum length of 28 cm, find the probability that three independently caught snapper are all of legal length, correct to three decimal places.
 <!-- id: methods-8-2-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1927.** X is normally distributed with standard deviation 2 and P(X < 15) = 0.05. Find the mean of X, correct to two decimal places.
+**Q1934.** X is normally distributed with standard deviation 2 and P(X < 15) = 0.05. Find the mean of X, correct to two decimal places.
 <!-- id: methods-8-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1928.** \(X\) is normally distributed with \(\Pr(X > 60) = 0.1\) and \(\Pr(X < 40) = 0.2\). Find \(\mu\) and \(\sigma\), correct to two decimal places.
+**Q1935.** The mass of a mandarin
+<!-- id: methods-8-2-m1 -->
+*Info: Application, Calculation · 6 marks · about 9 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B*
+*Multi-part question · 6 marks · Technology-active (CAS) · Original SAC-style question*
+
+The masses of mandarins from an orchard, \(X\) grams, are normally distributed. The graph of the probability density function of \(X\) is shown, with the area of each shaded tail labelled.
+
+*[Diagram: A bell-shaped normal curve over an axis of mass in grams. The tail to the left of 105 is shaded and labelled 0.1056. The tail to the right of 135 is shaded and also labelled 0.1056.]*
+
+**a.** Explain why the mean mass is 120 g. *(1 mark)*
+
+**b.** Find \(\Pr(105 < X < 135)\). *(1 mark)*
+
+**c.** Find the standard deviation of \(X\), correct to the nearest gram. *(2 marks)*
+
+**d.** Mandarins with a mass of more than 135 g are sold as 'large'. Taking \(\sigma = 12\), find the probability that a large mandarin has a mass of more than 140 g. Give your answer correct to two decimal places. *(2 marks)*
+
+**Q1936.** \(X\) is normally distributed with \(\Pr(X > 60) = 0.1\) and \(\Pr(X < 40) = 0.2\). Find \(\mu\) and \(\sigma\), correct to two decimal places.
 <!-- id: methods-8-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -15828,7 +15968,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Binomial distribution; Normal distribution and standardisation*
 
-**Q1929.** In a large population, the proportion of people with a certain trait is p = 0.4. For random samples of size 100, E(P̂) is
+**Q1937.** In a large population, the proportion of people with a certain trait is p = 0.4. For random samples of size 100, E(P̂) is
 <!-- id: methods-8-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15837,7 +15977,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.24
 - D. 0.6
 
-**Q1930.** In a large population p = 0.4. For random samples of size 100, the standard deviation of P̂ is closest to
+**Q1938.** In a large population p = 0.4. For random samples of size 100, the standard deviation of P̂ is closest to
 <!-- id: methods-8-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15846,7 +15986,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.0024
 - D. 0.49
 
-**Q1931.** If the sample size used to estimate a population proportion is multiplied by 4, the standard deviation of the sample proportion is
+**Q1939.** If the sample size used to estimate a population proportion is multiplied by 4, the standard deviation of the sample proportion is
 <!-- id: methods-8-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15855,7 +15995,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. halved
 - D. unchanged
 
-**Q1932.** Forty per cent of Victorian households own a cat. Using the normal approximation, the probability that a random sample of 100 households has a sample proportion greater than 0.5 is closest to
+**Q1940.** Forty per cent of Victorian households own a cat. Using the normal approximation, the probability that a random sample of 100 households has a sample proportion greater than 0.5 is closest to
 <!-- id: methods-8-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15864,7 +16004,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.9794
 - D. 0.0206
 
-**Q1933.** A random sample of 20 people is taken. Which of the following is NOT a possible value of the sample proportion P̂?
+**Q1941.** A random sample of 20 people is taken. Which of the following is NOT a possible value of the sample proportion P̂?
 <!-- id: methods-8-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15873,7 +16013,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.05
 - D. 0.6
 
-**Q1934.** In a population p = 0.3. For random samples of size 10, the exact probability that P̂ = 0.2 is closest to
+**Q1942.** In a population p = 0.3. For random samples of size 10, the exact probability that P̂ = 0.2 is closest to
 <!-- id: methods-8-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15882,7 +16022,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.3000
 - D. 0.0900
 
-**Q1935.** A poll of 500 Victorian voters found that 42% supported a proposal. The value 0.42 is best described as
+**Q1943.** A poll of 500 Victorian voters found that 42% supported a proposal. The value 0.42 is best described as
 <!-- id: methods-8-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15891,7 +16031,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. a sample statistic
 - D. a margin of error
 
-**Q1936.** Which combination gives the smallest standard deviation of the sample proportion?
+**Q1944.** Which combination gives the smallest standard deviation of the sample proportion?
 <!-- id: methods-8-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15900,7 +16040,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. p = 0.9, n = 50
 - D. p = 0.5, n = 400
 
-**Q1937.** For a fixed sample size n, the standard deviation of P̂ is greatest when p equals
+**Q1945.** For a fixed sample size n, the standard deviation of P̂ is greatest when p equals
 <!-- id: methods-8-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15909,7 +16049,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1
 - D. 0.25
 
-**Q1938.** If p = 0.5, the sample size needed so that the standard deviation of P̂ is 0.02 is
+**Q1946.** If p = 0.5, the sample size needed so that the standard deviation of P̂ is 0.02 is
 <!-- id: methods-8-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15918,7 +16058,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1250
 - D. 2500
 
-**Q1939.** Twenty per cent of commuters on a Melbourne train line use a myki pass. For samples of 64 commuters, the normal approximation gives P(P̂ < 0.1) closest to
+**Q1947.** Twenty per cent of commuters on a Melbourne train line use a myki pass. For samples of 64 commuters, the normal approximation gives P(P̂ < 0.1) closest to
 <!-- id: methods-8-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15927,7 +16067,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.0228
 - D. 0.9772
 
-**Q1940.** A fair coin is tossed 4 times. The probability that the sample proportion of heads is at least 0.75 is
+**Q1948.** A fair coin is tossed 4 times. The probability that the sample proportion of heads is at least 0.75 is
 <!-- id: methods-8-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15936,7 +16076,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.6875
 - D. 0.3125
 
-**Q1941.** In a population p = 0.3. For samples of size 50, Var(P̂) is
+**Q1949.** In a population p = 0.3. For samples of size 50, Var(P̂) is
 <!-- id: methods-8-3-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15945,7 +16085,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.21
 - D. 0.042
 
-**Q1942.** X is the number of successes in a random sample of size n, where X ~ Bi(n, p). The sample proportion P̂ is defined as
+**Q1950.** X is the number of successes in a random sample of size n, where X ~ Bi(n, p). The sample proportion P̂ is defined as
 <!-- id: methods-8-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15954,7 +16094,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. X/p
 - D. nX
 
-**Q1943.** A teacher simulates 1000 random samples, each of size 50, from a population with p = 0.3 and records each p̂. Which statement is true?
+**Q1951.** A teacher simulates 1000 random samples, each of size 50, from a population with p = 0.3 and records each p̂. Which statement is true?
 <!-- id: methods-8-3-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15963,7 +16103,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. The spread of the p̂ values would decrease if each sample had size 200
 - D. The p̂ values are exactly normally distributed
 
-**Q1944.** A researcher wants a random sample of students at a Geelong secondary school. Which method gives a random sample?
+**Q1952.** A researcher wants a random sample of students at a Geelong secondary school. Which method gives a random sample?
 <!-- id: methods-8-3-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15972,7 +16112,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. Surveying the researcher's own Year 12 class
 - D. Using a random number generator to select students from the complete enrolment list
 
-**Q1945.** In a population p = 0.6. For samples of size 150, the normal approximation gives P(0.55 < P̂ < 0.65) closest to
+**Q1953.** In a population p = 0.6. For samples of size 150, the normal approximation gives P(0.55 < P̂ < 0.65) closest to
 <!-- id: methods-8-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15981,7 +16121,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.8944
 - D. 0.3944
 
-**Q1946.** For samples of size 100, the standard deviation of P̂ is 0.03. A possible value of p is
+**Q1954.** For samples of size 100, the standard deviation of P̂ is 0.03. A possible value of p is
 <!-- id: methods-8-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -15990,49 +16130,49 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.03
 - D. 0.09
 
-**Q1947.** Define the sample proportion P̂ and state its mean and standard deviation for random samples of size n from a large population with proportion p.
+**Q1955.** Define the sample proportion P̂ and state its mean and standard deviation for random samples of size n from a large population with proportion p.
 <!-- id: methods-8-3-19 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1948.** In a large population p = 0.15. Find the standard deviation of P̂ for samples of size 200, correct to four decimal places.
+**Q1956.** In a large population p = 0.15. Find the standard deviation of P̂ for samples of size 200, correct to four decimal places.
 <!-- id: methods-8-3-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1949.** In a population p = 0.4. For samples of size 5, find the exact probability that P̂ = 0.4.
+**Q1957.** In a population p = 0.4. For samples of size 5, find the exact probability that P̂ = 0.4.
 <!-- id: methods-8-3-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1950.** Explain why a normal approximation to the distribution of P̂ would be poor for samples of size 20 when p = 0.05.
+**Q1958.** Explain why a normal approximation to the distribution of P̂ would be poor for samples of size 20 when p = 0.05.
 <!-- id: methods-8-3-22 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1951.** Thirty-five per cent of Melbourne households have rooftop solar panels. For random samples of 400 households, use the normal approximation to find P(P̂ > 0.38), correct to three decimal places.
+**Q1959.** Thirty-five per cent of Melbourne households have rooftop solar panels. For random samples of 400 households, use the normal approximation to find P(P̂ > 0.38), correct to three decimal places.
 <!-- id: methods-8-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1952.** A pollster wants to halve the standard deviation of the sample proportion from her current sample of 100 people. What sample size is needed? Explain.
+**Q1960.** A pollster wants to halve the standard deviation of the sample proportion from her current sample of 100 people. What sample size is needed? Explain.
 <!-- id: methods-8-3-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1953.** A fair coin is tossed 10 times. Find the exact probability that the sample proportion of heads is at most 0.2, correct to four decimal places.
+**Q1961.** A fair coin is tossed 10 times. Find the exact probability that the sample proportion of heads is at most 0.2, correct to four decimal places.
 <!-- id: methods-8-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1954.** A student simulates 500 random samples from a population with \(p = 0.4\), first with \(n = 25\) and then with \(n = 100\). Compared with the first, the second dotplot of \(\hat{p}\) values will be
+**Q1962.** A student simulates 500 random samples from a population with \(p = 0.4\), first with \(n = 25\) and then with \(n = 100\). Compared with the first, the second dotplot of \(\hat{p}\) values will be
 <!-- id: methods-8-3-26 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16041,13 +16181,13 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. centred near 0.4 and about half as spread out
 - D. centred near 0.4 and about a quarter as spread out
 
-**Q1955.** Describe how to use random numbers between 0 and 1 to simulate one value of \(\hat{P}\) for samples of size 30 from a population with \(p = 0.35\).
+**Q1963.** Describe how to use random numbers between 0 and 1 to simulate one value of \(\hat{P}\) for samples of size 30 from a population with \(p = 0.35\).
 <!-- id: methods-8-3-27 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1956.** In a population, \(p = 0.3\). For random samples of size 50, find the standard deviation of \(\hat{P}\) and \(\Pr(\hat{P} \ge 0.4)\), both correct to four decimal places (use the binomial distribution for the probability).
+**Q1964.** In a population, \(p = 0.3\). For random samples of size 50, find the standard deviation of \(\hat{P}\) and \(\Pr(\hat{P} \ge 0.4)\), both correct to four decimal places (use the binomial distribution for the probability).
 <!-- id: methods-8-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -16058,7 +16198,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Distribution of sample proportions*
 
-**Q1957.** In a random sample of 400 Victorian adults, 30% said they cycle to work at least once a week. An approximate 95% confidence interval for the population proportion is closest to
+**Q1965.** In a random sample of 400 Victorian adults, 30% said they cycle to work at least once a week. An approximate 95% confidence interval for the population proportion is closest to
 <!-- id: methods-8-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16067,7 +16207,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. (0.255, 0.345)
 - D. (0.210, 0.390)
 
-**Q1958.** The width of an approximate confidence interval p̂ ± M is
+**Q1966.** The width of an approximate confidence interval p̂ ± M is
 <!-- id: methods-8-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16076,7 +16216,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. p̂ + M
 - D. 2M
 
-**Q1959.** A 95% confidence interval for p is (0.31, 0.39). The best interpretation is
+**Q1967.** A 95% confidence interval for p is (0.31, 0.39). The best interpretation is
 <!-- id: methods-8-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16085,7 +16225,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 95% of the population has a value between 0.31 and 0.39
 - D. p equals 0.35 with 95% certainty
 
-**Q1960.** For a fixed sample, increasing the confidence level from 90% to 99% will
+**Q1968.** For a fixed sample, increasing the confidence level from 90% to 99% will
 <!-- id: methods-8-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16094,7 +16234,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. move the centre of the interval
 - D. have no effect on the interval
 
-**Q1961.** The z-value used for an approximate 90% confidence interval is closest to
+**Q1969.** The z-value used for an approximate 90% confidence interval is closest to
 <!-- id: methods-8-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16103,7 +16243,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 1.645
 - D. 2.576
 
-**Q1962.** An approximate confidence interval for p is (0.42, 0.58). The sample proportion and margin of error are
+**Q1970.** An approximate confidence interval for p is (0.42, 0.58). The sample proportion and margin of error are
 <!-- id: methods-8-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16112,7 +16252,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. p̂ = 0.58, M = 0.16
 - D. p̂ = 0.50, M = 0.08
 
-**Q1963.** An approximate 95% confidence interval for p is (0.42, 0.58). The sample size used was closest to
+**Q1971.** An approximate 95% confidence interval for p is (0.42, 0.58). The sample size used was closest to
 <!-- id: methods-8-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16121,7 +16261,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 38
 - D. 300
 
-**Q1964.** Using p̂ = 0.5, the smallest sample size giving a margin of error of at most 0.03 for an approximate 95% confidence interval is
+**Q1972.** Using p̂ = 0.5, the smallest sample size giving a margin of error of at most 0.03 for an approximate 95% confidence interval is
 <!-- id: methods-8-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16130,7 +16270,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 33
 - D. 534
 
-**Q1965.** To halve the width of an approximate confidence interval for p (with p̂ and confidence level unchanged), the sample size must be
+**Q1973.** To halve the width of an approximate confidence interval for p (with p̂ and confidence level unchanged), the sample size must be
 <!-- id: methods-8-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16139,7 +16279,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. multiplied by 4
 - D. halved
 
-**Q1966.** A council claims that 50% of residents support a new bike lane. A survey gives a 95% confidence interval of (0.38, 0.46). The most appropriate conclusion is
+**Q1974.** A council claims that 50% of residents support a new bike lane. A survey gives a 95% confidence interval of (0.38, 0.46). The most appropriate conclusion is
 <!-- id: methods-8-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16148,7 +16288,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. The survey proves that exactly 42% of residents support the lane
 - D. The survey suggests the claim is not correct because 0.5 lies outside the interval
 
-**Q1967.** In a random sample of 200 Year 12 students, 15% study a language other than English. An approximate 99% confidence interval for p is closest to
+**Q1975.** In a random sample of 200 Year 12 students, 15% study a language other than English. An approximate 99% confidence interval for p is closest to
 <!-- id: methods-8-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16157,7 +16297,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. (0.108, 0.192)
 - D. (0.125, 0.175)
 
-**Q1968.** For a large population, which of the following does NOT affect the width of an approximate confidence interval for p?
+**Q1976.** For a large population, which of the following does NOT affect the width of an approximate confidence interval for p?
 <!-- id: methods-8-4-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16166,7 +16306,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. The confidence level
 - D. The sample proportion
 
-**Q1969.** Twenty independent random samples are each used to construct an approximate 95% confidence interval for the same p. The expected number of intervals that contain p is
+**Q1977.** Twenty independent random samples are each used to construct an approximate 95% confidence interval for the same p. The expected number of intervals that contain p is
 <!-- id: methods-8-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16175,7 +16315,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 19
 - D. 18
 
-**Q1970.** Three independent approximate 95% confidence intervals are constructed for p. The probability that all three contain p is closest to
+**Q1978.** Three independent approximate 95% confidence intervals are constructed for p. The probability that all three contain p is closest to
 <!-- id: methods-8-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16184,7 +16324,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 0.143
 - D. 0.857
 
-**Q1971.** An approximate 95% confidence interval for p is (0.210, 0.390). The sample size used was closest to
+**Q1979.** An approximate 95% confidence interval for p is (0.210, 0.390). The sample size used was closest to
 <!-- id: methods-8-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16193,7 +16333,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 200
 - D. 400
 
-**Q1972.** Which statement about an approximate confidence interval for p is correct?
+**Q1980.** Which statement about an approximate confidence interval for p is correct?
 <!-- id: methods-8-4-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16202,7 +16342,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. Both p and the interval are fixed
 - D. p̂ is the unknown parameter being estimated
 
-**Q1973.** In a random sample of 500 Victorian adults, 160 had received a flu vaccination this year. An approximate 95% confidence interval for p is closest to
+**Q1981.** In a random sample of 500 Victorian adults, 160 had received a flu vaccination this year. An approximate 95% confidence interval for p is closest to
 <!-- id: methods-8-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16211,7 +16351,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. (0.279, 0.361)
 - D. (0.300, 0.340)
 
-**Q1974.** Using the same sample data, an approximate 90% confidence interval for p compared with an approximate 95% interval is
+**Q1982.** Using the same sample data, an approximate 90% confidence interval for p compared with an approximate 95% interval is
 <!-- id: methods-8-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16220,49 +16360,49 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. the same width, with a different centre
 - D. narrower, with the same centre
 
-**Q1975.** In a random sample of 600 VCE students, 390 had a part-time job. Find an approximate 95% confidence interval for the proportion of all VCE students with a part-time job, with endpoints correct to three decimal places.
+**Q1983.** In a random sample of 600 VCE students, 390 had a part-time job. Find an approximate 95% confidence interval for the proportion of all VCE students with a part-time job, with endpoints correct to three decimal places.
 <!-- id: methods-8-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1976.** A 95% confidence interval for the proportion of Victorians who walk daily is (0.47, 0.55). Interpret this interval.
+**Q1984.** A 95% confidence interval for the proportion of Victorians who walk daily is (0.47, 0.55). Interpret this interval.
 <!-- id: methods-8-4-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1977.** In a random sample of 250 people, p̂ = 0.4. Find the margin of error for an approximate 90% confidence interval, correct to three decimal places.
+**Q1985.** In a random sample of 250 people, p̂ = 0.4. Find the margin of error for an approximate 90% confidence interval, correct to three decimal places.
 <!-- id: methods-8-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1978.** A preliminary estimate gives p̂ = 0.2. Find the smallest sample size needed so that the margin of error of an approximate 95% confidence interval is at most 0.04.
+**Q1986.** A preliminary estimate gives p̂ = 0.2. Find the smallest sample size needed so that the margin of error of an approximate 95% confidence interval is at most 0.04.
 <!-- id: methods-8-4-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1979.** An approximate 95% confidence interval for p is (0.52, 0.60). Find p̂, the margin of error, and the approximate sample size used.
+**Q1987.** An approximate 95% confidence interval for p is (0.52, 0.60). Find p̂, the margin of error, and the approximate sample size used.
 <!-- id: methods-8-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1980.** A water authority claims that 70% of residents support water restrictions. A survey gives an approximate 95% confidence interval of (0.61, 0.67). Comment on the claim.
+**Q1988.** A water authority claims that 70% of residents support water restrictions. A survey gives an approximate 95% confidence interval of (0.61, 0.67). Comment on the claim.
 <!-- id: methods-8-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1981.** Explain why the confidence interval p̂ ± z√(p̂(1 − p̂)/n) is described as approximate.
+**Q1989.** Explain why the confidence interval p̂ ± z√(p̂(1 − p̂)/n) is described as approximate.
 <!-- id: methods-8-4-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1982.** A simulation takes 200 random samples from a population with \(p = 0.6\) and calculates an approximate 95% confidence interval from each. The number of intervals that contain 0.6 is expected to be about
+**Q1990.** A simulation takes 200 random samples from a population with \(p = 0.6\) and calculates an approximate 95% confidence interval from each. The number of intervals that contain 0.6 is expected to be about
 <!-- id: methods-8-4-26 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -16271,13 +16411,13 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 95
 - D. 200
 
-**Q1983.** Two students each take a random sample of 100 from the same population and calculate an approximate 95% confidence interval for \(p\). Their intervals are different. Explain why, and state whether one of them must have made a mistake.
+**Q1991.** Two students each take a random sample of 100 from the same population and calculate an approximate 95% confidence interval for \(p\). Their intervals are different. Explain why, and state whether one of them must have made a mistake.
 <!-- id: methods-8-4-27 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1984.** To halve the width of an approximate 95% confidence interval for \(p\) (with the same \(\hat{p}\)), the sample size must be:
+**Q1992.** To halve the width of an approximate 95% confidence interval for \(p\) (with the same \(\hat{p}\)), the sample size must be:
 <!-- id: methods-8-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -16291,7 +16431,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Binomial distribution; Normal distribution and standardisation*
 
-**Q1985.** \(X \sim \text{Bi}(10, p)\). When \(p = 0.2\), the graph of the probability mass function is
+**Q1993.** \(X \sim \text{Bi}(10, p)\). When \(p = 0.2\), the graph of the probability mass function is
 <!-- id: methods-8-5-1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16300,7 +16440,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. uniform
 - D. positively skewed
 
-**Q1986.** For \(X \sim \text{Bi}(n, p)\), the graph of the probability mass function is symmetrical when
+**Q1994.** For \(X \sim \text{Bi}(n, p)\), the graph of the probability mass function is symmetrical when
 <!-- id: methods-8-5-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16309,7 +16449,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(p = 0.1\)
 - D. \(n\) is even
 
-**Q1987.** The graphs of the probability mass functions of \(\text{Bi}(20, 0.3)\) and \(\text{Bi}(20, 0.7)\) are
+**Q1995.** The graphs of the probability mass functions of \(\text{Bi}(20, 0.3)\) and \(\text{Bi}(20, 0.7)\) are
 <!-- id: methods-8-5-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16318,7 +16458,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. reflections of each other in the line \(x = 10\)
 - D. translations of each other by 8 units
 
-**Q1988.** The mean of a normal distribution increases and the standard deviation stays the same. The graph of the probability density function
+**Q1996.** The mean of a normal distribution increases and the standard deviation stays the same. The graph of the probability density function
 <!-- id: methods-8-5-4 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16327,7 +16467,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. becomes wider and lower
 - D. is translated to the right
 
-**Q1989.** The standard deviation of a normal distribution is doubled and the mean stays the same. The maximum height of the graph is
+**Q1997.** The standard deviation of a normal distribution is doubled and the mean stays the same. The maximum height of the graph is
 <!-- id: methods-8-5-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16336,7 +16476,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. unchanged
 - D. doubled
 
-**Q1990.** \(A \sim N(50, 4^2)\) and \(B \sim N(50, 7^2)\). Which statement is true?
+**Q1998.** \(A \sim N(50, 4^2)\) and \(B \sim N(50, 7^2)\). Which statement is true?
 <!-- id: methods-8-5-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16345,7 +16485,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(\Pr(A > 50) < \Pr(B > 50)\)
 - D. \(\Pr(A > 60) = \Pr(B > 60)\)
 
-**Q1991.** The graphs of two normal distributions have their peaks at \(x = 20\) and \(x = 30\). The peak at 20 is higher. Which could describe them, in that order?
+**Q1999.** The graphs of two normal distributions have their peaks at \(x = 20\) and \(x = 30\). The peak at 20 is higher. Which could describe them, in that order?
 <!-- id: methods-8-5-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16354,7 +16494,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(N(20, 5^2)\) and \(N(30, 3^2)\)
 - D. \(N(20, 3^2)\) and \(N(30, 5^2)\)
 
-**Q1992.** For \(X \sim \text{Bi}(n, 0.3)\), as \(n\) increases the graph of the probability mass function becomes
+**Q2000.** For \(X \sim \text{Bi}(n, 0.3)\), as \(n\) increases the graph of the probability mass function becomes
 <!-- id: methods-8-5-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16363,7 +16503,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. concentrated at \(x = 0\)
 - D. more strongly skewed
 
-**Q1993.** The most likely value of \(X \sim \text{Bi}(9, 0.5)\) is
+**Q2001.** The most likely value of \(X \sim \text{Bi}(9, 0.5)\) is
 <!-- id: methods-8-5-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16372,7 +16512,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. 4 only
 - D. 5 only
 
-**Q1994.** \(X\) has probability density function \(f(x) = \dfrac{2x}{k^2}\) for \(0 \le x \le k\), and 0 elsewhere. As \(k\) increases, the graph
+**Q2002.** \(X\) has probability density function \(f(x) = \dfrac{2x}{k^2}\) for \(0 \le x \le k\), and 0 elsewhere. As \(k\) increases, the graph
 <!-- id: methods-8-5-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -16381,37 +16521,37 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. becomes wider and its maximum height falls
 - D. becomes wider and its maximum height rises
 
-**Q1995.** \(X \sim \text{Bi}(8, p)\). Describe the shape of the graph of the probability mass function when \(p = 0.1\), \(p = 0.5\) and \(p = 0.9\).
+**Q2003.** \(X \sim \text{Bi}(8, p)\). Describe the shape of the graph of the probability mass function when \(p = 0.1\), \(p = 0.5\) and \(p = 0.9\).
 <!-- id: methods-8-5-11 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1996.** \(X \sim N(\mu, 5^2)\) and \(\Pr(X > 40) = 0.5\). The mean is then increased by 5 with no change in the standard deviation. Find the new value of \(\Pr(X > 40)\), correct to two decimal places.
+**Q2004.** \(X \sim N(\mu, 5^2)\) and \(\Pr(X > 40) = 0.5\). The mean is then increased by 5 with no change in the standard deviation. Find the new value of \(\Pr(X > 40)\), correct to two decimal places.
 <!-- id: methods-8-5-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1997.** \(X \sim \text{Bi}(n, p)\) has mean 12. Find the standard deviation when \(p = 0.25\) and when \(p = 0.75\), and state which graph is more spread out.
+**Q2005.** \(X \sim \text{Bi}(n, p)\) has mean 12. Find the standard deviation when \(p = 0.25\) and when \(p = 0.75\), and state which graph is more spread out.
 <!-- id: methods-8-5-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1998.** The probability density function of \(X\) is \(f(x) = \dfrac{1}{b}\) for \(0 \le x \le b\), and 0 elsewhere. Find \(\text{E}(X)\) in terms of \(b\), and describe what happens to the graph and the mean when \(b\) is doubled.
+**Q2006.** The probability density function of \(X\) is \(f(x) = \dfrac{1}{b}\) for \(0 \le x \le b\), and 0 elsewhere. Find \(\text{E}(X)\) in terms of \(b\), and describe what happens to the graph and the mean when \(b\) is doubled.
 <!-- id: methods-8-5-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1999.** A machine fills bags with a mean of \(\mu\) grams and a standard deviation of 4 grams, normally distributed. The bags are labelled 500 g. Explain, using the graph, two ways to reduce the proportion of bags under 500 g.
+**Q2007.** A machine fills bags with a mean of \(\mu\) grams and a standard deviation of 4 grams, normally distributed. The bags are labelled 500 g. Explain, using the graph, two ways to reduce the proportion of bags under 500 g.
 <!-- id: methods-8-5-15 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q2000.** \(X\) has probability density function \(f(x) = (n + 1)x^n\) for \(0 \le x \le 1\), and 0 elsewhere, where \(n > 0\). Find the median and the mean in terms of \(n\), and describe what happens to both as \(n\) becomes large.
+**Q2008.** \(X\) has probability density function \(f(x) = (n + 1)x^n\) for \(0 \le x \le 1\), and 0 elsewhere, where \(n > 0\). Find the median and the mean in terms of \(n\), and describe what happens to both as \(n\) becomes large.
 <!-- id: methods-8-5-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -16422,14 +16562,14 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 #### Challenge set
 
-**Q2001.** Find the value of \(k\) for which the line \(y = kx\) is a tangent to the curve \(y = e^x\), and the point of contact.
+**Q2009.** Find the value of \(k\) for which the line \(y = kx\) is a tangent to the curve \(y = e^x\), and the point of contact.
 <!-- id: methods-challenge-1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Tangents, normals and rates of change*
 
 *Written answer*
 
-**Q2002.** The area enclosed by \(y = x^2\) and \(y = 2x - x^2\) is:
+**Q2010.** The area enclosed by \(y = x^2\) and \(y = 2x - x^2\) is:
 <!-- id: methods-challenge-2 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Area under and between curves*
@@ -16439,14 +16579,14 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(\frac{1}{3}\)
 - D. \(\frac{1}{6}\)
 
-**Q2003.** Solve \(e^{2x} - 3e^x + 2 = 0\).
+**Q2011.** Solve \(e^{2x} - 3e^x + 2 = 0\).
 <!-- id: methods-challenge-3 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Log laws and exponential equations*
 
 *Written answer*
 
-**Q2004.** Let \(f(x) = (x - a)^2(x - b)\) where \(a < b\). The \(x\)-coordinate of the local minimum is:
+**Q2012.** Let \(f(x) = (x - a)^2(x - b)\) where \(a < b\). The \(x\)-coordinate of the local minimum is:
 <!-- id: methods-challenge-4 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Stationary points and their nature*
@@ -16456,7 +16596,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(\dfrac{a + b}{2}\)
 - D. \(\dfrac{a + 2b}{3}\)
 
-**Q2005.** Two fair dice are rolled. Given that the sum is 8, the probability that at least one die shows a 6 is:
+**Q2013.** Two fair dice are rolled. Given that the sum is 8, the probability that at least one die shows a 6 is:
 <!-- id: methods-challenge-5 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Conditional probability and independence*
@@ -16466,21 +16606,21 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(\frac{11}{36}\)
 - D. \(\frac{1}{18}\)
 
-**Q2006.** A random variable has density \(f(x) = \dfrac{k}{x}\) for \(1 \le x \le e\). Find \(k\) and \(\text{E}(X)\).
+**Q2014.** A random variable has density \(f(x) = \dfrac{k}{x}\) for \(1 \le x \le e\). Find \(k\) and \(\text{E}(X)\).
 <!-- id: methods-challenge-6 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Probability density functions*
 
 *Written answer*
 
-**Q2007.** For \(f(x) = x^3\) and \(a > 0\), find \(c \in (0, a)\) where the instantaneous rate of change equals the average rate of change over \([0, a]\).
+**Q2015.** For \(f(x) = x^3\) and \(a > 0\), find \(c \in (0, a)\) where the instantaneous rate of change equals the average rate of change over \([0, a]\).
 <!-- id: methods-challenge-7 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Tangents, normals and rates of change*
 
 *Written answer*
 
-**Q2008.** Let \(f(x) = 2x^3 + 1\). The gradient of the graph of \(y = f^{-1}(x)\) at \(x = 3\) is:
+**Q2016.** Let \(f(x) = 2x^3 + 1\). The gradient of the graph of \(y = f^{-1}(x)\) at \(x = 3\) is:
 <!-- id: methods-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Inverse functions*
@@ -16490,14 +16630,14 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 - C. \(\frac{1}{54}\)
 - D. \(\frac{1}{3}\)
 
-**Q2009.** Each trial succeeds with probability 0.1, independently. Find the least number of trials so that the probability of at least one success exceeds 0.95.
+**Q2017.** Each trial succeeds with probability 0.1, independently. Find the least number of trials so that the probability of at least one success exceeds 0.95.
 <!-- id: methods-challenge-9 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Binomial distribution*
 
 *Written answer*
 
-**Q2010.** How many solutions does \(\sin(2x) = \frac{1}{2}\) have for \(x \in [0, 2\pi]\)?
+**Q2018.** How many solutions does \(\sin(2x) = \frac{1}{2}\) have for \(x \in [0, 2\pi]\)?
 <!-- id: methods-challenge-10 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Exact values and general solutions*
@@ -16509,7 +16649,7 @@ At a bakery, 20% of customers buy a pie. A random sample of 12 customers is take
 
 ### Exam-style questions (mixed topics)
 
-**Q2011.** A cubic curve and a probability density function
+**Q2019.** A cubic curve and a probability density function
 <!-- id: methods-x1 -->
 *Info: Calculation, Proof · 14 marks · about 20 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Chain, product and quotient rules, Stationary points and their nature, Tangents, normals and rates of change, Area under and between curves, Probability density functions*
 *Multi-part question · 14 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -16536,7 +16676,7 @@ The continuous random variable \(X\) has probability density function \[g(x) = \
 
 **g.** Find the median of \(X\), correct to three decimal places. *(2 marks)*
 
-**Q2012.** Seedlings in a nursery
+**Q2020.** Seedlings in a nursery
 <!-- id: methods-x2 -->
 *Info: Application, Calculation, Recall · 12 marks · about 18 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Exponential and logarithmic graphs, Exponential, logarithmic and circular derivatives, Log laws and exponential equations, Binomial distribution, Normal distribution and standardisation, Approximate confidence intervals for p*
 *Multi-part question · 12 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -16563,7 +16703,7 @@ Individual seedlings vary. Ten weeks after planting, the heights of the seedling
 
 **g.** In a random sample of 200 seedlings, 174 were ready for sale. Find an approximate 95% confidence interval for the proportion of all the nursery's seedlings that are ready for sale. Give the end points correct to three decimal places. *(2 marks)*
 
-**Q2013.** A sine curve and a probability
+**Q2021.** A sine curve and a probability
 <!-- id: methods-x3 -->
 *Info: Calculation, Proof · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Exact values and general solutions, Exponential, logarithmic and circular derivatives, Area under and between curves, Probability density functions, Conditional probability and independence*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -16584,7 +16724,7 @@ The continuous random variable \(X\) has probability density function \[g(x) = \
 
 **d.iii.** Find \(\Pr\left(X < \frac{\pi}{6} \mid X < \frac{\pi}{4}\right)\). *(2 marks)*
 
-**Q2014.** A cooling cup of coffee
+**Q2022.** A cooling cup of coffee
 <!-- id: methods-x4 -->
 *Info: Application, Calculation · 12 marks · about 18 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Exponential and logarithmic graphs, Exponential, logarithmic and circular derivatives, Log laws and exponential equations, Trapezium approximation and average value, Normal distribution and standardisation, Binomial distribution*
 *Multi-part question · 12 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -16607,7 +16747,7 @@ At a café, the serving temperature of coffees is normally distributed with mean
 
 **f.** A customer orders 5 coffees. Assuming their temperatures are independent, find the probability that exactly 2 are served below 70 °C, correct to four decimal places. *(2 marks)*
 
-**Q2015.** A logarithm and its inverse
+**Q2023.** A logarithm and its inverse
 <!-- id: methods-x5 -->
 *Info: Calculation · 9 marks · about 14 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Inverse functions, Exponential, logarithmic and circular derivatives, Tangents, normals and rates of change, Log laws and exponential equations, Area under and between curves, Transformation mapping notation*
 *Multi-part question · 9 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -16626,7 +16766,7 @@ Let \(f: (-1, \infty) \to \mathbb{R}\), \(f(x) = 2\log_e(x + 1)\).
 
 **f.** The graph of \(y = f(x)\) is dilated by a factor of 2 from the \(y\)-axis and then translated 1 unit in the positive direction of the \(x\)-axis. Find the rule of the image. *(2 marks)*
 
-**Q2016.** Challenge: a family of cubics
+**Q2024.** Challenge: a family of cubics
 <!-- id: methods-cx1 -->
 *Challenge question*
 *Info: Calculation, Proof · 12 marks · about 18 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Stationary points and their nature, Tangents, normals and rates of change, Factor and remainder theorems, Area under and between curves, Probability density functions*
@@ -16650,7 +16790,7 @@ For \(a = 1\), let \(g(x) = k(3x - x^3)\) for \(0 \le x \le \sqrt{3}\) (and 0 el
 
 **g.** Find \(\Pr(X < 1)\). *(2 marks)*
 
-**Q2017.** Challenge: a bottling machine
+**Q2025.** Challenge: a bottling machine
 <!-- id: methods-cx2 -->
 *Challenge question*
 *Info: Calculation, Application · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Normal distribution and standardisation, Conditional probability and independence, Binomial distribution, Approximate confidence intervals for p*
