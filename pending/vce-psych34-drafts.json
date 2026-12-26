@@ -1302,7 +1302,8 @@
   "model_answer": "Explicit memory, which depends heavily on the hippocampus and cortex, is affected early, so the person forgets recent events, names and conversations. Implicit memory, such as procedural skills, is initially more intact, so a person who cannot remember when they last practised might still be able to knit or play a familiar tune.",
   "explanation": "One mark for early loss of explicit/new memories, and one for relative preservation of implicit/procedural memories with an example.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-7: recent events are forgotten while skills are kept."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -1312,7 +1313,8 @@
   "model_answer": "As neurons are lost from the cortex, the person's ability to plan, remember the steps and carry them out in order (executive function and memory) declines. They may forget a step, leave out ingredients or become confused about how long to cook something, so tasks that were once automatic become difficult or unsafe.",
   "explanation": "One mark for the loss of neurons in the cortex affecting memory/planning, and one for the resulting difficulty remembering or sequencing the steps of the task.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-alz-8: the effects of neuron loss on daily tasks."
  },
  {
   "slug": "vce-psych34-alzheimers-disease",
@@ -1322,7 +1324,8 @@
   "model_answer": "The family could put up a large calendar or a prominently placed notepad and reminders by the phone and door so the person can check the date, appointments and tasks without relying on memory. They could also keep daily routines consistent and put labels on cupboards so the person can do familiar tasks with less confusion.",
   "explanation": "One mark for a practical support strategy, and one for explaining how it reduces reliance on memory or confusion.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: supporting a relative at home isn't in it, only what Alzheimer's disease shows about memory."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1338,7 +1341,8 @@
   "answer_index": 2,
   "explanation": "The method of loci (memory palace) uses vivid images of items placed at familiar locations, and recalling the locations helps retrieve the items in order. Acrostics and acronyms use initial letters to form sentences or words, and chunking groups items into smaller numbers of meaningful units.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-mne-2: what the method of loci is."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1354,7 +1358,8 @@
   "answer_index": 3,
   "explanation": "A mnemonic is any technique or device (such as an acronym, acrostic, rhyme or visual image) that organises information to make it easier to encode and recall. It is not a scan, a disorder or a drug.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-mne-6: what a mnemonic is."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1370,7 +1375,8 @@
   "answer_index": 0,
   "explanation": "Rhymes and sayings use rhythm, sound and meaning to chunk information and give extra retrieval cues, so the rule is easier to store and recall. They do not change the rule itself or shift memory into the implicit system, and they are not simply about length.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: spelling rhymes aren't in it, which names acronyms, acrostics, the method of loci and sung narrative."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1386,7 +1392,8 @@
   "answer_index": 1,
   "explanation": "The keyword method pairs a sound-alike keyword (for example, a familiar word with a similar sound) with an image connecting that keyword to the new word's meaning, which gives vivid, meaningful cues. Repetition, lists on the wall and daily testing are useful study methods but they are not the keyword mnemonic because they do not use a sound-alike keyword and image.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: the keyword method isn't in it."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1402,27 +1409,8 @@
   "answer_index": 2,
   "explanation": "The first letters of the items are formed into the word or sentence, so remembering that one meaningful chunk triggers the first letter of each item and the rest follows. The items themselves are not changed, they work for words and lists of all kinds, and some rehearsal is still needed to learn the mnemonic.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-mnemonics",
-  "id": "vce-psych34-d159",
-  "type": "written",
-  "prompt": "Explain how an acronym could be used to remember the six main stages of the scientific method or another ordered list, and why it helps. (2 marks)",
-  "model_answer": "The learner takes the first letter of each item in the list and arranges them into a pronounceable word or familiar abbreviation, for example using a word like OSCAR for the steps. The single word is easy to hold in short-term memory and each letter acts as a retrieval cue for the next item, which helps the learner recall the whole list in the correct order.",
-  "explanation": "One mark for forming a word from the first letters of the items, and one for explaining how the letters act as retrieval cues to recall the ordered list.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-mnemonics",
-  "id": "vce-psych34-d160",
-  "type": "written",
-  "prompt": "Describe two limitations of using mnemonics to study for exams. (2 marks)",
-  "model_answer": "A mnemonic helps you recall the items but may not help you understand them, so if the question asks you to explain or apply the idea using a mnemonic alone is not enough. Mnemonics can also take time to create and may be forgotten themselves, or lose their usefulness if the letter cue does not clearly link to the actual content.",
-  "explanation": "One mark per valid limitation, e.g. memorising without understanding, time needed to create them, or cues not being meaningful.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-mne-4: why mnemonics improve memory."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1432,7 +1420,8 @@
   "model_answer": "Short-term memory can hold only about 7 plus or minus 2 items, so a list of 15 separate items exceeds its capacity. Grouping the items into five related chunks (for example, five groups of three foods) reduces the number of items to five chunks, which fits comfortably within short-term memory capacity and can be rehearsed more easily.",
   "explanation": "One mark for STM's limited capacity of about seven items, and one for chunking reducing the number of items to be held.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-mne-8: chunking and the capacity of short-term memory."
  },
  {
   "slug": "vce-psych34-mnemonics",
@@ -1442,23 +1431,8 @@
   "model_answer": "Choose a familiar route or place, such as walking through your house from the front door to the kitchen. Create a vivid, unusual image for each main point and place it at a different location along the route, for example leaving a giant skeleton key at the front door for the key point. When giving the presentation, mentally walk through the locations in order, and each image cues the next point in the sequence.",
   "explanation": "One mark for choosing a familiar route/place, one for placing a vivid image for each point at a location, and one for walking the route in order to retrieve the points.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-consciousness-and-measuring-sleep",
-  "id": "vce-psych34-d163",
-  "type": "mcq",
-  "prompt": "Consciousness is described as a continuum because",
-  "options": [
-   "a person is either fully awake or fully unconscious with nothing in between",
-   "consciousness changes only during sleep",
-   "it can be measured directly with a ruler",
-   "awareness ranges from high levels such as alert attention, through daydreaming and sleep, to very low levels such as coma"
-  ],
-  "answer_index": 3,
-  "explanation": "Consciousness is not all-or-nothing: it varies in level and content along a continuum from focused alertness through relaxed states, daydreaming and sleep to unconsciousness (for example, coma or anaesthesia). It changes throughout the day, not only during sleep, and is measured through techniques such as EEG rather than directly with a ruler.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-mne-7: how to use the method of loci."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1474,7 +1448,8 @@
   "answer_index": 0,
   "explanation": "An EEG uses electrodes on the scalp to record brain wave patterns, which change between wakefulness and each sleep stage. An EOG records eye movements, an EMG records muscle activity and an ECG records heart activity, so none of these measures brain waves.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-2: an EEG records brain activity."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1490,7 +1465,8 @@
   "answer_index": 1,
   "explanation": "An EMG records the electrical activity of muscles; during REM sleep the chin muscles become almost completely relaxed (atonia), which helps identify REM. Brain waves are recorded by an EEG, eye movements by an EOG and blood oxygen by a pulse oximeter.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-7: what an EMG records and what it shows in REM sleep."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1506,23 +1482,8 @@
   "answer_index": 2,
   "explanation": "Sleep researchers use objective measures, which record physiological data such as brain waves, eye movements and muscle tone, and subjective measures, in which the person reports on their sleep through diaries, questionnaires or interviews. The other options are not the standard categories used to classify sleep measures.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-consciousness-and-measuring-sleep",
-  "id": "vce-psych34-d167",
-  "type": "mcq",
-  "prompt": "What is a disadvantage of objective sleep measures such as polysomnography in a sleep laboratory?",
-  "options": [
-   "They provide data that cannot be repeated.",
-   "They rely entirely on the person's memory of their sleep.",
-   "They cannot measure eye movements.",
-   "The equipment and unfamiliar setting may disturb a person's usual sleep and the procedure is expensive and time-consuming."
-  ],
-  "answer_index": 3,
-  "explanation": "Being attached to electrodes in a laboratory can change a person's normal sleep patterns (and the equipment is costly and takes a whole night), which can reduce the validity of the data. Objective measures do not rely on memory, can be repeated, and polysomnography does include EOG measurement of eye movements.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-4: objective and subjective measures told apart."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1538,7 +1499,8 @@
   "answer_index": 0,
   "explanation": "A sleep diary relies on the person remembering and estimating when they slept and woke, and phone apps estimate sleep from movement or sound rather than brain activity, so both are less precise than objective measures such as EEG. They are not more accurate than EEG, cannot record brain waves directly and can be used at home.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-8: the limits of self-reports."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1548,7 +1510,8 @@
   "model_answer": "The content of consciousness refers to what a person is aware of at a given moment, such as the thoughts, feelings and sensations they are experiencing (for example, noticing a friend's voice while also feeling hungry). The level of consciousness refers to how aware and alert a person is, ranging from high alertness through drowsiness to unconsciousness (for example, being alert during a test compared with being asleep).",
   "explanation": "One mark for defining content (what is in awareness) with an example, and one for defining level (how aware/alert) with an example.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: the content of consciousness as a separate idea isn't in it."
  },
  {
   "slug": "vce-psych34-consciousness-and-measuring-sleep",
@@ -1558,17 +1521,8 @@
   "model_answer": "The EEG records the electrical activity of the brain through electrodes on the scalp, producing patterns of waves that change as the person moves from relaxed wakefulness into each stage of sleep and into REM. Researchers can use these brain wave patterns to identify the stages of sleep, their timing and duration, and to detect abnormalities during sleep.",
   "explanation": "One mark for describing what the EEG records (brain wave activity), and one for its use in identifying sleep stages or changes in sleep.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-consciousness-and-measuring-sleep",
-  "id": "vce-psych34-d171",
-  "type": "written",
-  "prompt": "A student says that because sleep is a lower level of consciousness, the brain is inactive during sleep. Evaluate this statement. (2 marks)",
-  "model_answer": "The statement is not correct. Sleep is indeed a lower level of consciousness because the person is not aware of their surroundings and is less responsive, but the brain remains active. The EEG shows ongoing and changing electrical activity, including the high-frequency activity of REM sleep that resembles wakefulness, and the brain works during sleep to consolidate memories and release hormones such as growth hormone.",
-  "explanation": "One mark for agreeing that sleep is a lower level of consciousness, and one for explaining that the brain is still active (e.g. EEG activity, REM, consolidation).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-7: what an EEG records and how it shows sleep stages."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1584,7 +1538,8 @@
   "answer_index": 1,
   "explanation": "NREM stage 3, also called slow-wave sleep, shows large, slow delta waves and is the deepest stage, making a person very hard to wake. Stage 1 has light mixed waves, stage 2 shows sleep spindles and K-complexes, and REM has fast low-amplitude activity resembling wakefulness.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-2: delta waves in NREM stage 3."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1600,7 +1555,8 @@
   "answer_index": 2,
   "explanation": "REM sleep is marked by rapid eye movements, a very active brain with fast low-amplitude waves, and temporary paralysis (atonia) of most skeletal muscles, along with vivid dreaming. Delta waves and sleep spindles/K-complexes belong to NREM stages 3 and 2, and the body muscles are relaxed rather than tense in REM.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-1: the features of REM sleep."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1616,7 +1572,8 @@
   "answer_index": 3,
   "explanation": "A typical night contains about four to six sleep cycles, each lasting around 90 minutes (roughly 70 to 100 minutes), moving through NREM stages and then REM. A person does not sleep in a single eight-hour cycle, and the other figures are far from the research evidence.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-cr-c1: about five cycles of about 90 minutes a night."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1632,7 +1589,8 @@
   "answer_index": 0,
   "explanation": "After falling asleep, a person moves from light NREM stage 1 into stage 2 and then stage 3, and then returns through lighter NREM stages before entering REM sleep about 70 to 90 minutes later. The other options put REM first or place the stages out of order.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-8: the order of stages in a sleep cycle."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1648,17 +1606,8 @@
   "answer_index": 1,
   "explanation": "REM episodes are short at the start of the night (a few minutes) and become longer as the night goes on, with the longest REM periods occurring in the early morning, while stage 3 slow-wave sleep dominates the first cycles. REM is not constant, does not disappear, and does not occur only in the first hour.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-nrem-and-rem-sleep",
-  "id": "vce-psych34-d177",
-  "type": "written",
-  "prompt": "Describe two differences between NREM stage 2 sleep and REM sleep. (2 marks)",
-  "model_answer": "In NREM stage 2 the EEG shows sleep spindles and K-complexes (theta activity with bursts), the eyes are still and muscles are relaxed but not paralysed. In REM sleep the EEG shows fast, low-amplitude waves resembling wakefulness, there are rapid eye movements, most body muscles are temporarily paralysed, and vivid dreaming is most common on waking.",
-  "explanation": "One mark per valid difference with the correct stage identified, e.g. EEG pattern, eye movements, muscle tone, dreaming or ease of waking.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-4: REM periods get longer towards morning."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1668,7 +1617,8 @@
   "model_answer": "REM sleep is called paradoxical because the brain appears highly active, with fast low-amplitude EEG waves similar to being awake and vivid dreaming, while the body's skeleton muscles are almost completely paralysed. So the person is deeply asleep and hard to rouse in terms of movement, yet their brain shows wake-like activity.",
   "explanation": "One mark for the brain being highly active/wake-like, and one for the body being paralysed, so the two are contradictory.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-1: an active brain and paralysed muscles in REM sleep. The term paradoxical sleep isn't in the study design."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1678,7 +1628,8 @@
   "model_answer": "The EEG would show fast, low-amplitude waves that look like wakefulness rather than the slow delta waves or sleep spindles of NREM. The EOG would show rapid eye movements, and the EMG would show a very low level of muscle activity in the chin muscles, reflecting muscle paralysis. Together, rapid eye movements, wake-like EEG and muscle atonia identify REM sleep.",
   "explanation": "One mark each for the expected EEG pattern, the EOG (rapid eye movements) and the EMG (low muscle tone/atonia).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cms-7: using an EEG, an EOG and an EMG to identify REM sleep."
  },
  {
   "slug": "vce-psych34-nrem-and-rem-sleep",
@@ -1688,7 +1639,8 @@
   "model_answer": "NREM stage 3 (slow-wave sleep) is when the body restores and repairs itself: growth hormone is released, tissues are repaired, energy is restored and the immune system is strengthened. It is also when the body is most relaxed and hardest to wake, so it is important for feeling refreshed.",
   "explanation": "One mark for a valid function of deep sleep such as physical restoration, growth hormone release or immune function, and one for the link to feeling restored or difficulty waking.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: theories of what each sleep stage is for aren't in it."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1704,7 +1656,8 @@
   "answer_index": 2,
   "explanation": "Circadian rhythms, such as the sleep-wake cycle and changes in body temperature and hormone levels, repeat about every 24 hours and are driven by an internal pacemaker in the hypothalamus. Ultradian rhythms last less than 24 hours (such as the 90-minute sleep cycle), and circadian rhythms are innate biological processes rather than habits.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-1: a circadian rhythm lasts about 24 hours."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1720,7 +1673,8 @@
   "answer_index": 3,
   "explanation": "An ultradian rhythm has a period shorter than 24 hours, and the 90-minute cycles of NREM and REM sleep across a night are the main example in this topic. The sleep-wake cycle and daily temperature changes are circadian (about 24 hours), and a yearly migration is an infradian rhythm.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-4: the 90-minute sleep cycle is ultradian. The options also didn't name types of rhythm, which is what the question asked for."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1736,7 +1690,8 @@
   "answer_index": 0,
   "explanation": "The suprachiasmatic nucleus in the hypothalamus is the body's master clock, receiving information about light from the eyes and coordinating circadian rhythms. The pineal gland secretes melatonin under the SCN's control, the thalamus relays sensory information and the amygdala handles emotions, so none of these is the master pacemaker.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-2: the suprachiasmatic nucleus is the main body clock."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1752,7 +1707,8 @@
   "answer_index": 1,
   "explanation": "Core body temperature follows a circadian rhythm, rising through the day to a peak in the late afternoon or early evening and dropping to its minimum in the early hours of the morning when sleep is deepest. It does not stay constant, does not peak just after waking, and does not rise through the night.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: daily changes in body temperature aren't in it."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1768,7 +1724,8 @@
   "answer_index": 2,
   "explanation": "Infradian rhythms have a period longer than 24 hours, for example the menstrual cycle (about 28 days) or seasonal changes in animals. Ultradian rhythms are shorter than 24 hours (like the 90-minute sleep cycle), and the other options do not describe rhythms longer than a day.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: infradian rhythms aren't in it."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1778,7 +1735,8 @@
   "model_answer": "Light entering the eye is detected by receptors in the retina, which send signals along a nerve pathway to the suprachiasmatic nucleus in the hypothalamus. During daylight the SCN inhibits the pineal gland, so melatonin is not released and the person stays alert. When it gets dark, the SCN stops inhibiting the pineal gland, which then releases melatonin into the blood; melatonin promotes sleepiness and the person feels ready to sleep.",
   "explanation": "One mark for light detected by the retina and signalled to the SCN, one for the SCN inhibiting or allowing the pineal gland, and one for melatonin being released in darkness to promote sleepiness (and suppressed in light).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-7: how the suprachiasmatic nucleus and pineal gland respond to light."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1788,7 +1746,8 @@
   "model_answer": "Body temperature rises through the day and peaks in the late afternoon or early evening, then falls overnight to its lowest point in the early hours of the morning, before rising again before waking. Alertness follows a similar pattern: it tends to be highest in the late morning and early evening and lowest in the early hours of the morning (about 2 to 4 am) and in the mid-afternoon dip.",
   "explanation": "One mark for the pattern of body temperature across the 24 hours, and one for the pattern of alertness.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: daily changes in body temperature aren't in it."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1798,7 +1757,8 @@
   "model_answer": "An ultradian rhythm is a biological cycle that repeats more often than once a day (with a period of less than 24 hours). The sleep cycle, in which a person passes through NREM stages and then REM sleep and repeats this pattern about four to six times a night, lasts roughly 70 to 100 minutes (about 90 minutes), which is shorter than 24 hours and repeats regularly through the night.",
   "explanation": "One mark for defining an ultradian rhythm as a cycle shorter than 24 hours, and one for explaining how the 90-minute sleep cycle fits this definition.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-6: what makes the sleep cycle an ultradian rhythm."
  },
  {
   "slug": "vce-psych34-circadian-and-ultradian-rhythms",
@@ -1808,23 +1768,8 @@
   "model_answer": "Their internal circadian clock, set by the SCN in response to light, is still producing a pattern suited to being awake during the day and sleeping at night. When they work at night and sleep during the day, their internal rhythm is out of step with the external light-dark cycle (desynchronisation), so sleep is shorter and lighter and alertness during the night is low because melatonin levels are high and body temperature is low.",
   "explanation": "One mark for the mismatch between the internal circadian rhythm and the external light-dark cues, and one for the effect on sleep quality or alertness.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-across-the-lifespan",
-  "id": "vce-psych34-d190",
-  "type": "mcq",
-  "prompt": "How does the total amount of sleep typically change from infancy to older adulthood?",
-  "options": [
-   "It increases with age",
-   "It remains about the same from birth to old age",
-   "It is highest in adolescence",
-   "It decreases with age, from around 14 to 17 hours a day in newborns to about 7 to 8 hours in older adults"
-  ],
-  "answer_index": 3,
-  "explanation": "Total sleep duration declines across the lifespan: newborn babies sleep about 14 to 17 hours a day, children about 9 to 11 hours, adolescents 8 to 10 hours and older adults around 7 to 8 hours (with more time awake overnight). It does not increase with age, stay constant or peak in adolescence.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-cur-5: night work puts the body clock out of step with light."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1840,23 +1785,8 @@
   "answer_index": 0,
   "explanation": "Older adults generally spend less time asleep, wake more often during the night and have an earlier sleep-wake schedule, often taking naps in the daytime. They do not sleep in one long block or spend most of the night in REM, and they still need sleep.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-across-the-lifespan",
-  "id": "vce-psych34-d192",
-  "type": "mcq",
-  "prompt": "Why do newborn babies spend about half of their sleep in REM sleep?",
-  "options": [
-   "Because their muscles are fully developed and need exercise",
-   "Because REM sleep is thought to be important for brain development and the formation of neural pathways in the rapidly growing infant brain",
-   "Because they are unable to enter deep NREM sleep",
-   "Because they are dreaming about events from their day"
-  ],
-  "answer_index": 1,
-  "explanation": "REM sleep is thought to stimulate brain growth and the strengthening of neural connections, which fits with the high proportion of REM (about 50%) in newborns whose brains are developing rapidly. The high REM share is not due to muscle exercise, babies do enter deep sleep, and newborns do not have daytime events to dream about in the adult sense.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-sal-2: sleep in older age is lighter and more broken."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1872,7 +1802,8 @@
   "answer_index": 2,
   "explanation": "During puberty melatonin is released later at night (a phase delay), which shifts the body clock later, so adolescents naturally feel sleepy later and struggle to wake early. Adolescents do not need less sleep than children, their SCN is not damaged, and the pattern is biological rather than simply a choice.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-sal-3: later melatonin release in adolescence."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1888,17 +1819,8 @@
   "answer_index": 3,
   "explanation": "Young children have a lot of slow-wave sleep, which supports growth and brain development, and this proportion falls through adolescence and adulthood and becomes very small in older age. It does not increase with age, stay constant or begin only in old age.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-across-the-lifespan",
-  "id": "vce-psych34-d195",
-  "type": "written",
-  "prompt": "Describe how the total sleep time and the pattern of sleep change from infancy to adolescence. (3 marks)",
-  "model_answer": "Newborns sleep about 14 to 17 hours per day in short bouts across the day and night, with about half in REM sleep. By childhood, total sleep decreases to about 9 to 11 hours, sleep is consolidated into one main night-time period, and the proportion of REM falls to around 20 to 25% while deep slow-wave sleep remains significant. Adolescents need about 8 to 10 hours, but their circadian rhythm shifts later so they tend to fall asleep and wake later.",
-  "explanation": "One mark each for infancy (many hours, fragmented, high REM), childhood (fewer hours, consolidated night sleep, lower REM), and adolescence (8 to 10 hours, delayed sleep phase).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-sal-2: NREM stage 3 declines with age."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1908,7 +1830,8 @@
   "model_answer": "Adolescents experience a biological delay in their circadian rhythm, with melatonin released later, so they are not ready to sleep until later at night and need to sleep later in the morning. Early school start times force them to wake during a time when their body clock still expects sleep, which can lead to insufficient sleep, daytime sleepiness and reduced concentration in class.",
   "explanation": "One mark for the delayed circadian rhythm/melatonin shift in adolescence, and one for the mismatch with early school start times leading to sleep loss or daytime sleepiness.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-sal-7: early school starts and the adolescent body clock."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1918,7 +1841,8 @@
   "model_answer": "Newborns spend about half their sleep in REM sleep, far more than adults. REM sleep is thought to provide the brain with stimulation that promotes the growth of neural connections and brain development, so the high proportion in infancy matches the rapid brain growth occurring at this time (it may also support learning).",
   "explanation": "One mark for the high proportion of REM in infants, and one for its role in brain development/neural connections (or learning).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats draft vce-psych34-d192, a question on the same point that was added."
  },
  {
   "slug": "vce-psych34-sleep-across-the-lifespan",
@@ -1928,7 +1852,8 @@
   "model_answer": "Older adults often wake more often during the night and spend more time awake in bed because deep NREM stage 3 sleep declines, making sleep lighter and more fragmented. They also tend to feel sleepy earlier in the evening and wake earlier in the morning because their circadian rhythm shifts earlier with age; naps during the day can add to this pattern.",
   "explanation": "One mark per valid change (e.g. fragmented sleep, more night waking, earlier timing, daytime napping, less slow-wave sleep) with a correct explanation.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-sal-8: two changes in the sleep of older adults."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -1944,7 +1869,8 @@
   "answer_index": 0,
   "explanation": "Partial (inadequate) sleep deprivation is getting less sleep than the body needs over a period (which can accumulate as a sleep debt), while total sleep deprivation is going without sleep entirely for a period of time. The other options confuse the terms with specific hours, age groups or sleep disorders.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-4: total and partial sleep deprivation compared."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -1960,7 +1886,8 @@
   "answer_index": 1,
   "explanation": "Affective effects concern emotions and mood, so increased irritability, mood swings and anxiety are affective effects. Slowed reaction time and microsleeps are behavioural effects of sleep deprivation, and difficulty concentrating is a cognitive effect.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-3: irritability as an affective effect."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -1976,7 +1903,8 @@
   "answer_index": 2,
   "explanation": "A microsleep is an involuntary, very brief episode of sleep (often lasting only seconds) that can happen when a person is severely sleep deprived, even with their eyes open, and is a major danger for drivers. It is not a dream, a full sleep cycle or a planned nap.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-1: what a microsleep is."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -1992,7 +1920,8 @@
   "answer_index": 3,
   "explanation": "Behavioural effects of sleep deprivation include slowed reaction time, reduced coordination and an increased risk of microsleeps or falling asleep at the wheel, which greatly increases the risk of crashes. Concentration and energy fall rather than improve, and night vision is not enhanced.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-2: slower reactions after 24 hours awake."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2008,7 +1937,8 @@
   "answer_index": 0,
   "explanation": "Studies show that staying awake for around 17 to 19 hours impairs performance (such as reaction time and attention) to a level comparable with a BAC of about 0.05%, which is the general learner or probationary limit in Victoria. This is not like being fully alert, 0.5% would be far beyond any legal limit, and coffee does not reverse these effects.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-sd-c1: 17 hours awake compared with a blood alcohol concentration of 0.05%."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2024,7 +1954,8 @@
   "answer_index": 1,
   "explanation": "Missing sleep over a number of nights accumulates a sleep debt, and although recovery sleep (including extra slow-wave and REM sleep) helps, performance may not fully return to normal immediately, so recovery takes time. Coffee does not reverse sleep loss, three hours of sleep is far short of what is needed, and sleep deprivation affects people of all ages.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-8: whether lost sleep can be made up at once."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2034,7 +1965,8 @@
   "model_answer": "Cognitive effect: reduced attention and concentration, so the person makes more errors and finds it harder to solve problems or remember information. Affective effect: increased irritability and mood swings, with a lower tolerance for frustration and more feelings of stress or anxiety.",
   "explanation": "One mark for a valid cognitive effect (e.g. poor concentration, memory problems, slowed thinking), and one for a valid affective effect (e.g. irritability, mood swings).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-10: cognitive and affective effects of too little sleep."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2044,7 +1976,8 @@
   "model_answer": "After 24 hours without sleep the driver experiences cognitive effects such as poor concentration and slowed attention, and behavioural effects such as much slower reaction time and difficulty staying on task. They are likely to experience microsleeps, brief involuntary lapses into sleep that can occur with the eyes open, during which they cannot react to hazards. Research shows that being awake for about 17 to 19 hours gives performance similar to a BAC of about 0.05%, and after 24 hours the impairment is even greater, so the risk of a crash is high.",
   "explanation": "One mark for cognitive/behavioural effects such as poor concentration and slowed reaction time, one for microsleeps and the loss of control of the car, and one for reference to the BAC comparison or the high crash risk.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-7: the effects of 24 hours awake on a driver."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2054,7 +1987,8 @@
   "model_answer": "After nights of five hours, the student builds a sleep debt, so they are likely to have poor concentration, slower thinking and reaction times, poorer memory for what they studied, and more irritability and stress, all of which can lower exam performance. Although extra sleep on the weekend helps, recovery is not instant because the body needs to make up both slow-wave and REM sleep deficits and restore alertness over time.",
   "explanation": "One mark for valid effects of accumulated partial sleep deprivation on performance, and one for explaining that recovery sleep helps but is not immediate or complete.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-8: lost sleep can't be made up at once."
  },
  {
   "slug": "vce-psych34-sleep-deprivation",
@@ -2064,7 +1998,8 @@
   "model_answer": "Sleep deprivation slows reaction time, which could make a worker slower to respond to a hazard such as a machine fault or an oncoming vehicle. It also increases the likelihood of microsleeps and lapses in attention, which could cause a worker to miss a warning signal or fall asleep during a dangerous task such as driving.",
   "explanation": "One mark per behavioural effect (slowed reaction time, microsleeps, reduced coordination, poor decision making) with a clear link to safety at work.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sd-7: slower reactions and microsleeps as a safety risk."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2080,7 +2015,8 @@
   "answer_index": 2,
   "explanation": "In advanced sleep phase disorder the body clock runs early: the person falls asleep and wakes several hours earlier than typical, feeling sleepy in the early evening and waking around 2 or 3 am, most commonly in older adults. A shift later is delayed sleep phase disorder, the other options describe insomnia or sleep apnoea.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-10: sleep onset and waking are too early in advanced sleep phase disorder."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2096,7 +2032,8 @@
   "answer_index": 3,
   "explanation": "Bright light therapy uses a light box (often 10 000 lux) shortly after waking to reset the suprachiasmatic nucleus and advance the sleep-wake cycle. Melatonin is usually taken in the evening for delayed sleep phase disorder (morning melatonin could shift the clock the wrong way), sleep restriction therapy treats insomnia by limiting time in bed, and CBT is psychological treatment.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-2: bright light therapy after waking."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2112,7 +2049,8 @@
   "answer_index": 0,
   "explanation": "Melatonin signals darkness or the start of night, so taking a small dose in the early evening (several hours before the target bedtime) advances the circadian clock and helps the person feel sleepy earlier. Morning melatonin would shift the clock later, and taking it at breakfast or lunch is not the recommended timing.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-7: when to take melatonin for delayed sleep phase disorder."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2128,7 +2066,8 @@
   "answer_index": 1,
   "explanation": "Jet lag is a temporary circadian rhythm disruption caused by crossing time zones quickly, so the internal clock set by Melbourne daylight is out of step with London time until it adjusts to the new light-dark cycle. It is not a persistent phase disorder, sleep apnoea involves breathing interruptions, and advanced sleep phase disorder has an early-shifted clock.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-5: jet lag after flying from Melbourne to London."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2144,7 +2083,8 @@
   "answer_index": 2,
   "explanation": "Shift workers need to manage their light exposure so the body clock gets clear signals: bright light during the night shift and a dark, quiet, cool bedroom during daytime sleep, with a consistent routine. A bright noisy room, saving sleep for weekends and caffeine before sleep all make sleep harder and worsen the mismatch.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-challenge-10: light and darkness for shift workers."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2154,7 +2094,8 @@
   "model_answer": "In delayed sleep phase disorder the sleep-wake cycle is shifted much later than normal, so the person cannot fall asleep until very late at night (often after 2 or 3 am) and finds it very hard to wake in the morning. For a teenager needing to be at school early, this means they may be sleeping only a few hours before lessons, causing daytime sleepiness, poor concentration and lateness, even though their sleep-wake pattern is not under their control.",
   "explanation": "One mark for describing the delayed sleep onset and difficulty waking early, and one for linking this to insufficient sleep and poor functioning at school.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-6: delayed sleep phase disorder and its effects on a teenager."
  },
  {
   "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
@@ -2164,17 +2105,8 @@
   "model_answer": "Bright light therapy involves sitting in front of a bright light box (usually for about 30 minutes) at a specific time, typically soon after waking. Light detected by the retina signals the suprachiasmatic nucleus, which suppresses melatonin and shifts the body clock, helping to re-set the sleep-wake cycle to match the desired schedule.",
   "explanation": "One mark for the method (bright light exposure at the right time of day), and one for the mechanism (light signals the SCN and shifts the circadian rhythm/melatonin timing).",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-circadian-rhythm-sleep-disorders-and-treatments",
-  "id": "vce-psych34-d216",
-  "type": "written",
-  "prompt": "Compare jet lag with shift work as causes of circadian rhythm disruption. (2 marks)",
-  "model_answer": "Jet lag is caused by rapidly crossing time zones, which makes the internal clock out of step with the new local light-dark cycle, and it is temporary because the body clock adapts within days. Shift work causes ongoing disruption because the person has to be awake and work when the circadian rhythm expects sleep, and this mismatch can persist as long as the person works night or rotating shifts.",
-  "explanation": "One mark for the cause and temporary nature of jet lag, and one for shift work causing a continuing mismatch with the circadian rhythm.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-crsd-7: how bright light therapy works."
  },
  {
   "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
@@ -2190,7 +2122,8 @@
   "answer_index": 3,
   "explanation": "Zeitgebers are external cues such as light, meal times, social routines and alarm clocks that synchronise (entrain) the internal circadian rhythm to the 24-hour day; morning sunlight is the strongest example. Sleep need is internal, and EEG activity and dreams are not external time-giving cues.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-shz-3: light as a zeitgeber."
  },
  {
   "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
@@ -2206,7 +2139,8 @@
   "answer_index": 0,
   "explanation": "Regular bedtimes and wake times act as social and behavioural zeitgebers, giving the body clock consistent signals that help it stay synchronised. There is no 'pharmacological' or 'digestive' zeitgeber in this context, and an ultradian cue relates to cycles shorter than a day rather than a daily routine.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-shz-2: regular bed and wake times. Two of the wrong options were made-up terms."
  },
  {
   "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
@@ -2222,23 +2156,8 @@
   "answer_index": 1,
   "explanation": "Good sleep hygiene includes a cool, dark and quiet bedroom, a regular routine, limiting caffeine and avoiding bright screens (which can delay melatonin release) before sleep. Coffee before bed, bright screen use in bed and irregular bedtimes all make it harder to fall asleep.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
-  "id": "vce-psych34-d220",
-  "type": "mcq",
-  "prompt": "What does 'sleep onset latency' mean?",
-  "options": [
-   "The total time spent asleep during the night",
-   "The number of times a person wakes during the night",
-   "The time it takes to fall asleep after going to bed",
-   "The time spent in REM sleep"
-  ],
-  "answer_index": 2,
-  "explanation": "Sleep onset latency is the period from getting into bed (lights out) to actually falling asleep, often used as a measure of sleep difficulties or of the success of a sleep hygiene program. It is not total sleep time, night waking or REM duration.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-shz-2: an example of good sleep hygiene."
  },
  {
   "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
@@ -2254,7 +2173,8 @@
   "answer_index": 3,
   "explanation": "Bright light, including blue light from screens, is detected by the retina and signals the SCN to suppress melatonin from the pineal gland, making the body clock later and making it harder to fall asleep. Light does not destroy the pineal gland, it reduces rather than raises melatonin, and it does not speed up the night's sleep cycles (it can delay sleep).",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-sh-c1: why a phone screen delays sleep."
  },
  {
   "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
@@ -2264,37 +2184,8 @@
   "model_answer": "A zeitgeber is an external environmental cue that synchronises (entrains) the body's internal circadian rhythm to the 24-hour day. Examples include light, meal times, social activities and alarm clocks. Light is especially important because it is detected by the retina and signals the suprachiasmatic nucleus, regulating melatonin release and keeping the sleep-wake cycle matched to day and night.",
   "explanation": "One mark for defining a zeitgeber as an external cue that synchronises the circadian rhythm, and one for examples (with light identified as the main one).",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
-  "id": "vce-psych34-d223",
-  "type": "written",
-  "prompt": "Describe three sleep hygiene practices and explain how each improves sleep. (3 marks)",
-  "model_answer": "Keep the bedroom dark, quiet and cool, because these conditions reduce disturbances and signal to the body that it is time to sleep. Keep a regular bedtime and waking time, because consistent timing strengthens the sleep-wake circadian rhythm. Avoid caffeine (a stimulant) and bright screens in the hour or two before bed, because caffeine delays sleep onset and screen light suppresses melatonin, making the body clock later.",
-  "explanation": "One mark for each practice with a correct explanation; accept sleep environment, regular timing, limiting caffeine, avoiding screens, regular exercise earlier in the day or a wind-down routine.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
-  "id": "vce-psych34-d224",
-  "type": "written",
-  "prompt": "A study finds that students who completed a sleep hygiene program had a lower mean sleep onset latency afterwards than before. Explain whether this evidence shows the program is effective. (2 marks)",
-  "model_answer": "The decrease in mean sleep onset latency (time taken to fall asleep) suggests students fell asleep faster after the program, which supports its effectiveness. However, because there may be no control group, the improvement could be due to other factors (for example, the term being less stressful, or the effect of being in a study), so a controlled trial would be needed before firmly concluding the program caused the improvement.",
-  "explanation": "One mark for interpreting the lower sleep onset latency as a positive sign, and one for a valid caveat such as the absence of a control group or other explanations.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-sleep-hygiene-and-zeitgebers",
-  "id": "vce-psych34-d225",
-  "type": "written",
-  "prompt": "Explain why eating meals at regular times can help keep the body's rhythms in step with the day. (2 marks)",
-  "model_answer": "Meal times are a zeitgeber: eating at regular times gives the body clock a predictable daily cue (separate from light) that helps reset the stomach and liver and their associated circadian rhythms. Regular meals therefore support the internal clock in staying synchronised with the day-night cycle, so sleep-wake rhythm is more consistent and the person feels hungry and digest food at expected times.",
-  "explanation": "One mark for identifying meal times as a zeitgeber, and one for explaining how regular meal timing helps synchronise the body's rhythms.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-shz-7: light as a zeitgeber."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2310,7 +2201,8 @@
   "answer_index": 0,
   "explanation": "A continuum means mental health is not a simple yes/no category: it exists in degrees from high mental wellbeing through mental health problems to diagnosed mental disorders, and a person's position can change with circumstances and over time. It does not mean mental health is fixed, that categories are binary, or that severe illness is all that matters.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-5: what the mental health continuum means."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2326,7 +2218,8 @@
   "answer_index": 1,
   "explanation": "Mental health problems (such as mild anxiety or short-term low mood) interfere with thoughts, feelings or behaviour but are generally less severe, more common and shorter lasting than mental disorders such as major depressive disorder or schizophrenia. They are not more severe than disorders, do involve symptoms and affect people of all ages.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-3: a mental health problem compared with a mental disorder."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2342,7 +2235,8 @@
   "answer_index": 2,
   "explanation": "A mental disorder is a diagnosed condition involving clinically significant disturbance in thinking, emotional regulation or behaviour that causes distress or difficulty functioning, usually lasting more than a brief period. It is not a one-day reaction, is not a personal failing, and cannot be prevented simply by avoiding all stress (some stress is a normal part of life).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-3: what sets a mental disorder apart."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2358,7 +2252,8 @@
   "answer_index": 3,
   "explanation": "Mental wellbeing is more than the absence of illness: it is a state in which the person can cope with normal stressors, be productive and connect with others, while still experiencing both positive and negative emotions. Being mentally healthy does not mean having no difficulties or never needing help.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-1: what mental wellbeing is."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2374,7 +2269,8 @@
   "answer_index": 0,
   "explanation": "Because mental health is a continuum, a person can move back towards better wellbeing with support and treatment and live a productive life, even if they remain aware of their earlier difficulties. Labels are not permanent, the person did have a real mental health issue, and people's position on the continuum can change, so it is not fixed for life.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-mw-c1: a person can move along the continuum."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2384,7 +2280,8 @@
   "model_answer": "Mentally healthy: the person copes with normal stressors, is productive and maintains relationships, for example a student who is managing study, sport and friendships well. Mental health problem: the person has mild to moderate, often short-term difficulties, for example feeling very anxious before exams for a few weeks but still functioning. Mental disorder: a diagnosable condition that significantly interferes with daily life over a longer period, for example major depression requiring treatment.",
   "explanation": "One mark for each part of the continuum correctly described with a suitable example.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-6: the parts of the continuum."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2394,7 +2291,8 @@
   "model_answer": "Mental health varies in degree and type: a person can be at any point from flourishing to having a diagnosed disorder, and the same person can move along the continuum over time depending on internal and external factors. Treating it as two categories ignores mental health problems that are real and distressing but less severe than a disorder, and would mean that anyone with symptoms must be labelled 'ill' or dismissed as 'well'.",
   "explanation": "One mark for the idea that mental health varies in degree and can change over time, and one for explaining why binary categories are inaccurate or unhelpful.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-5: why a continuum is better than two categories."
  },
  {
   "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
@@ -2404,17 +2302,8 @@
   "model_answer": "A mental health problem is a mild to moderate difficulty that affects thoughts, feelings or behaviour, is often short lasting and may resolve with support, for example feeling low or anxious for a few weeks after a break-up. A mental disorder is a more severe, diagnosed condition that persists and significantly impairs everyday functioning, for example major depressive disorder or an anxiety disorder that meets clinical criteria.",
   "explanation": "One mark for the difference in severity/duration and diagnosis, and one for a suitable example of each.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-mental-wellbeing-and-the-mental-health-continuum",
-  "id": "vce-psych34-d234",
-  "type": "written",
-  "prompt": "Explain why a person can be mentally healthy and still experience difficult emotions such as sadness or stress. (2 marks)",
-  "model_answer": "Being mentally healthy does not mean feeling happy all the time; it is about being able to cope with normal stressors, function productively and maintain relationships while experiencing the full range of emotions. So a mentally healthy person still feels sad after a loss or stressed before an exam, but they can manage these feelings and recover.",
-  "explanation": "One mark for the idea that mental health is not the absence of negative emotions, and one for the ability to cope/function despite them.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-mw-3: a mental health problem compared with a mental disorder."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2430,39 +2319,8 @@
   "answer_index": 1,
   "explanation": "The SEWB model is holistic and is usually described as having seven interconnected dimensions: connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors. The other options do not match this model, which centres connections rather than just individual health.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-social-and-emotional-wellbeing",
-  "id": "vce-psych34-d236",
-  "type": "mcq",
-  "prompt": "Which of the following best describes the 'connection to community' dimension of SEWB?",
-  "options": [
-   "Maintaining personal fitness",
-   "Earning a high income",
-   "Feeling a sense of belonging and shared responsibility through being part of a community, such as participating in community events and supporting others",
-   "Living alone independently"
-  ],
-  "answer_index": 2,
-  "explanation": "Connection to community relates to belonging to and participating in a community, with shared roles, support and responsibility for others. Personal fitness belongs to connection to body or mind and emotions, income is not one of the dimensions, and living alone without connections does not reflect community connection.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-social-and-emotional-wellbeing",
-  "id": "vce-psych34-d237",
-  "type": "mcq",
-  "prompt": "Which of the following best reflects the 'connection to body' dimension of SEWB?",
-  "options": [
-   "Knowing the history of one's ancestors",
-   "Speaking an Aboriginal language",
-   "Spending time at a sacred site",
-   "Caring for physical health and wellbeing, such as looking after one's body and feeling strong and healthy"
-  ],
-  "answer_index": 3,
-  "explanation": "Connection to body is about physical health and feeling well and strong, including looking after one's body and living healthily. Ancestors and spirituality relate to the spirituality and ancestors dimension, language to connection to culture, and sacred sites to connection to Country.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-se-c1: the seven domains."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2478,7 +2336,8 @@
   "answer_index": 0,
   "explanation": "The SEWB framework recognises the historical and social determinants of wellbeing, including colonisation, the Stolen Generations, disconnection from Country and culture, and racism. Eye colour, car type and hours of sleep are not the SEWB-specific factors highlighted (sleep is a general influence on wellbeing but not a core SEWB principle).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sew-4: racism and discrimination affect wellbeing."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2494,7 +2353,8 @@
   "answer_index": 1,
   "explanation": "Connection to mind and emotions is about mental health, self-regulation and being able to express and manage feelings in healthy ways, not about never having negative emotions. It is a separate dimension from connection to Country and includes both thoughts and emotions.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The wrong options were too weak to use, such as \"It means a person never feels sad or angry.\""
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2504,7 +2364,8 @@
   "model_answer": "The biomedical model focuses mainly on physical and biological causes of illness (such as brain chemistry, genetics) and treats the individual's symptoms. The SEWB framework is holistic: it understands wellbeing as shaped by connections to body, mind and emotions, family and kinship, community, culture, Country, spirituality and ancestors, as well as individual factors, and it also recognises historical and social influences such as colonisation.",
   "explanation": "One mark for the biomedical focus on individual biological causes/treatment, and one for SEWB's holistic, connection-based and cultural/historical view.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sew-3: the framework compared with a biomedical approach."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2514,7 +2375,8 @@
   "model_answer": "Connection to culture gives young people a strong sense of identity, belonging and pride through language, stories, art, ceremony and cultural practices. Knowing their culture and having Elders and community who share it helps them feel confident about who they are and how they fit into their community, which supports their wellbeing and resilience.",
   "explanation": "One mark for a culturally specific element (language, stories, ceremony, art), and one for linking it to identity, belonging, pride or wellbeing.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sew-11: how culture supports identity and wellbeing."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2524,7 +2386,8 @@
   "model_answer": "The term 'social and emotional wellbeing' reflects a holistic and strengths-based view: it recognises that wellbeing comes from connections to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors, not just from the individual mind. It also acknowledges the social, historical and collective factors (colonisation, community, culture) that affect wellbeing.",
   "explanation": "One mark for holistic/connection-based meaning, and one for the collective, cultural or historical aspects that the term captures.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sew-1: why the concept is wider than mental health."
  },
  {
   "slug": "vce-psych34-social-and-emotional-wellbeing",
@@ -2534,7 +2397,8 @@
   "model_answer": "Connection to community: the health service could employ Aboriginal and Torres Strait Islander health workers and run community events or men's and women's groups that bring people together. Connection to Country: the service could support on-Country programs, such as camps on traditional lands led by Elders, where young people learn about their culture and Country.",
   "explanation": "One mark per dimension with a relevant example of a service or program that would strengthen it.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sew-8: what a health service can do to support two domains."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2550,7 +2414,8 @@
   "answer_index": 2,
   "explanation": "A specific phobia requires a marked, persistent and excessive fear of a specific object or situation (triggered almost every time it is met), with avoidance or endurance through distress, lasting at least several months and causing significant impairment. Fear that is proportionate, brief or objectless does not meet the criteria, and a phobia is distressing rather than enjoyed.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-1: the features of a specific phobia."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2566,7 +2431,8 @@
   "answer_index": 3,
   "explanation": "In classical conditioning terms the frightening experience of being trapped was the unconditioned stimulus that automatically produced fear (unconditioned response). The lift, previously neutral, was paired with that experience and became a conditioned stimulus that now triggers the conditioned response of fear. Seeing others avoid lifts is observational learning, the experience clearly contributed, and avoidance being rewarded is operant conditioning (which maintains rather than precipitates the phobia).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-7: classical conditioning of a phobia of lifts."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2582,7 +2448,8 @@
   "answer_index": 0,
   "explanation": "When the person avoids the feared situation, their anxiety drops; this removal of an unpleasant feeling is negative reinforcement, which makes avoidance more likely next time and prevents them from learning that the feared object is harmless, so the phobia persists. Punishment would decrease avoidance, nobody rewards the avoidance with a pleasant stimulus in this explanation, and avoidance maintains rather than extinguishes fear.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-8: avoidance is negatively reinforced."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2598,7 +2465,8 @@
   "answer_index": 1,
   "explanation": "Seeing a role model (such as a parent) show fear of spiders and behave as if they are dangerous can lead a child to learn that spiders are to be feared through observational learning, even with no direct frightening event. Observational learning is about learning from others' responses, not genes, and the direct injury in the other option describes classical conditioning.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-4: learning a fear by watching a parent."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2614,7 +2482,8 @@
   "answer_index": 2,
   "explanation": "Every time the feared stimulus triggers fear, the neural pathway involved is activated and strengthened through LTP, making the connection between the object and the fear response stronger and faster, which helps explain why phobias persist. It strengthens rather than weakens the pathway, does not erase the memory of the stimulus, and does not stop the body's normal adrenaline response.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-5: long-term potentiation strengthens a fear memory."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2624,7 +2493,8 @@
   "model_answer": "Classical conditioning: the person has a painful injection (unconditioned stimulus) that produces pain and fear (unconditioned response); the needle and the clinic become conditioned stimuli that now trigger fear and anxiety (conditioned response). Operant conditioning: the person avoids going to the doctor or having blood tests, which removes the unpleasant anxiety, so avoidance is negatively reinforced and becomes more likely, preventing them from learning that needles are not always painful, so the phobia is maintained.",
   "explanation": "One mark for classical conditioning of the fear to the needle, one for avoidance being negatively reinforced (anxiety removed), and one for explaining how this maintains the phobia.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-challenge-1: classical conditioning starts a phobia and operant conditioning keeps it going."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2634,17 +2504,8 @@
   "model_answer": "When a person with arachnophobia sees a spider, the amygdala signals the fear response and the sympathetic nervous system activates the fight-flight-freeze response, releasing adrenaline and causing a racing heart, fast breathing and muscle tension. The person inherits a nervous system that can learn fear quickly (an evolutionary tendency to fear potentially dangerous things like snakes or spiders), and the strong bodily reaction reinforces the intense fear.",
   "explanation": "One mark for the fight-flight-freeze/sympathetic activation, and one for a biological contribution such as the amygdala's role or a genetic/evolutionary predisposition to fear certain stimuli.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-specific-phobia-contributing-factors",
-  "id": "vce-psych34-d251",
-  "type": "written",
-  "prompt": "Describe two ways in which a person's cognitions (thoughts) could contribute to maintaining a phobia of flying. (2 marks)",
-  "model_answer": "The person may hold an exaggerated belief about danger, such as 'turbulence means the plane will crash', which makes them interpret normal events as threatening and increases anxiety. They may also pay selective attention to signs of danger (the engine noise, the seatbelt sign) and ignore the evidence that flying is safe, so each flight confirms their fear.",
-  "explanation": "One mark per cognitive factor, e.g. unrealistic beliefs about danger or likelihood, attention bias to threat cues, or catastrophic interpretations, with a clear link to maintained anxiety.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: the biological factors it names are GABA dysfunction and long-term potentiation, not the fight-flight-freeze response or inherited fears."
  },
  {
   "slug": "vce-psych34-specific-phobia-contributing-factors",
@@ -2654,7 +2515,8 @@
   "model_answer": "The fear is stored as a memory of the association between the conditioned stimulus and the frightening event, and repeated activation strengthens the pathway via long-term potentiation. Because the person avoids the feared object, they never experience it without fear, so the conditioned response is not extinguished. The avoidance itself is negatively reinforced (it removes anxiety), so the pattern is maintained, and the body's fight-flight-freeze response also supports the strong reaction.",
   "explanation": "One mark for the memory/association and LTP, one for avoidance preventing extinction, and one for negative reinforcement maintaining the avoidance.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-sp-8: avoidance keeps a phobia going."
  },
  {
   "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
@@ -2670,7 +2532,8 @@
   "answer_index": 3,
   "explanation": "Systematic desensitisation builds a fear hierarchy, teaches relaxation, and moves up the steps so that each exposure is paired with calm, which replaces the fear response through counterconditioning (often using graded exposure). Flooding is the single intensive exposure to the most feared object, medication is a biological treatment and avoidance maintains rather than removes a phobia.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-spi-1: what systematic desensitisation is."
  },
  {
   "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
@@ -2686,7 +2549,8 @@
   "answer_index": 0,
   "explanation": "Flooding involves immediate, extended exposure to the most frightening situation without the option to escape, so the person learns that the feared outcome does not occur and the anxiety peaks and then falls. Gradual graded exposure is systematic desensitisation, and medication and family psychoeducation are other kinds of treatment.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-spi-4: what flooding is."
  },
  {
   "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
@@ -2702,39 +2566,8 @@
   "answer_index": 1,
   "explanation": "Because benzodiazepines enhance GABA's inhibitory effect, they rapidly calm neural activity and reduce acute anxiety, which can help a person manage a specific event (such as a flight), although they do not treat the underlying fear. SSRIs act on serotonin over weeks, these drugs reduce rather than increase arousal, and they do not deliberately stop new memory formation.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
-  "id": "vce-psych34-d256",
-  "type": "mcq",
-  "prompt": "Which of the following is an example of a biological intervention for a specific phobia?",
-  "options": [
-   "Graded exposure therapy",
-   "Psychoeducation for the person's family",
-   "Anti-anxiety medication such as a benzodiazepine",
-   "Cognitive restructuring of unhelpful thoughts"
-  ],
-  "answer_index": 2,
-  "explanation": "Biological interventions act on the body or brain, such as medication that alters neurotransmitter activity (for example, a benzodiazepine enhancing GABA). Graded exposure and cognitive restructuring are psychological interventions, and family psychoeducation is a social intervention.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
-  "id": "vce-psych34-d257",
-  "type": "mcq",
-  "prompt": "Which statement about the effectiveness of cognitive behavioural therapy (CBT) for specific phobia is best supported by evidence?",
-  "options": [
-   "CBT has no evidence of helping people with phobias.",
-   "CBT only works for depression and never for anxiety.",
-   "CBT replaces fear with a positive feeling by using medication.",
-   "CBT, especially when it includes graded exposure, is an effective treatment that helps people change unhelpful thoughts and reduce avoidance over time."
-  ],
-  "answer_index": 3,
-  "explanation": "Research evidence supports CBT, particularly exposure-based CBT, as an effective psychological treatment for specific phobia because it changes catastrophic thoughts and reduces avoidance. It does have evidence, it is widely used for anxiety disorders and not only depression, and it works through psychological techniques rather than medication.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-spi-2: how a benzodiazepine reduces anxiety."
  },
  {
   "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
@@ -2744,7 +2577,8 @@
   "model_answer": "First the therapist and person build a fear hierarchy from least to most frightening, for example seeing a dog far away, then a small dog on a lead nearby, then stroking a friendly dog. The person learns a relaxation technique such as slow breathing. Then they work through the hierarchy step by step, using relaxation at each step and moving to the next only when they feel calm at the current one, so that relaxation becomes associated with the feared situation (counterconditioning).",
   "explanation": "One mark for constructing a graded hierarchy, one for the relaxation technique, and one for progressing through the steps while pairing exposure with relaxation (counterconditioning).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-spi-6: the steps of systematic desensitisation."
  },
  {
   "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
@@ -2754,17 +2588,8 @@
   "model_answer": "Advantage: flooding can work very quickly, sometimes in one session, because the person stays in the feared situation long enough to learn that nothing bad happens and the anxiety falls, so it may be suitable when time is limited. Limitation: it is very distressing and people may drop out or refuse the treatment, and it can be unsafe or unsuitable for some people or phobias, so consent and careful assessment are required.",
   "explanation": "One mark for a valid advantage (speed/effectiveness), and one for a valid limitation (distress, drop-out, suitability/consent).",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-specific-phobia-evidence-based-interventions",
-  "id": "vce-psych34-d260",
-  "type": "written",
-  "prompt": "Explain why psychological and biological interventions are often more effective for a specific phobia when combined with social support. (2 marks)",
-  "model_answer": "Psychological treatment such as graded exposure takes effort and courage, and support from family and friends who understand the phobia can encourage the person to keep practising the steps and to attend sessions. Social support also reduces feelings of isolation and stress, which lowers overall anxiety and makes it easier to try the feared situations, while medication can help the person manage anxiety enough to take part in psychological treatment.",
-  "explanation": "One mark for social support encouraging adherence or providing encouragement, and one for support reducing stress/isolation or helping the person engage with treatment.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-spi-8: an advantage and a disadvantage of flooding."
  },
  {
   "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
@@ -2780,7 +2605,8 @@
   "answer_index": 0,
   "explanation": "Biological protective factors relate to the body and brain, such as adequate sleep, nutrition, exercise and good physical health, which support brain function and stress regulation. Self-efficacy and problem-solving are psychological protective factors, and a trusted adult is a social protective factor.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-pf-2: sleep and exercise as biological protective factors."
  },
  {
   "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
@@ -2796,39 +2622,8 @@
   "answer_index": 1,
   "explanation": "Social protective factors are about relationships and support networks; having supportive friends and family who can help in difficult times is a social protective factor. Sleep, self-esteem and genetic influences are biological or psychological factors.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
-  "id": "vce-psych34-d263",
-  "type": "mcq",
-  "prompt": "A protective factor does not guarantee good mental health because",
-  "options": [
-   "protective factors have no effect at all",
-   "protective factors only work for adults",
-   "mental wellbeing depends on the balance and interaction of protective and risk factors, and a person can still develop a mental health problem despite having protective factors",
-   "only risk factors matter"
-  ],
-  "answer_index": 2,
-  "explanation": "Protective factors reduce the likelihood of mental health difficulties or help a person cope with adversity, but they do not make someone immune: wellbeing reflects the balance and interaction of protective and risk factors, which can change over time. Protective factors do have real effects, do apply to young people, and risk factors are not the only influence.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
-  "id": "vce-psych34-d264",
-  "type": "mcq",
-  "prompt": "What is self-efficacy?",
-  "options": [
-   "The number of friends a person has",
-   "A person's genetic resistance to disease",
-   "The amount of sleep a person gets each night",
-   "A person's belief in their own ability to complete tasks and reach goals"
-  ],
-  "answer_index": 3,
-  "explanation": "Self-efficacy is a psychological quality: a person's belief in their capability to succeed at a task or cope with a challenge, which encourages them to persist and try things. It is not friends, genes or sleep, although those can influence it.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-pf-4: family and friends as a social protective factor."
  },
  {
   "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
@@ -2844,7 +2639,8 @@
   "answer_index": 0,
   "explanation": "The finding shows an association (correlation) between team sport and higher wellbeing, but it cannot prove that sport causes better wellbeing because a third factor (such as social support) or a self-selection effect could explain the difference. The study does not show a definite cause or that there is no relationship, and the claim that happy students are forced to play sport is not supported.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-pf-5: a correlation with wellbeing doesn't show causation."
  },
  {
   "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
@@ -2854,7 +2650,8 @@
   "model_answer": "A risk factor is a characteristic or circumstance that increases the likelihood of developing a mental health problem or experiencing poorer wellbeing, for example chronic sleep deprivation or social isolation. A protective factor is a characteristic or circumstance that reduces the likelihood of a problem or helps the person cope with stress, for example a supportive family or good coping strategies.",
   "explanation": "One mark for the difference between increasing and reducing likelihood/helping coping, and one for a valid example of each.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-pf-6: risk and protective factors compared."
  },
  {
   "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
@@ -2864,17 +2661,8 @@
   "model_answer": "Self-efficacy is the belief in one's ability to handle challenges, so a young person with high self-efficacy will attempt difficult tasks and persist, seeing problems as manageable and reducing the impact of stress. A trusted adult provides social support, someone to talk to and practical help, so when self-efficacy is not enough there is someone who can assist; together the psychological and social protective factors help the young person cope with risk factors.",
   "explanation": "One mark for explaining self-efficacy's protective role, and one for explaining the adult's social support role and how they combine.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-protective-factors-for-mental-wellbeing",
-  "id": "vce-psych34-d268",
-  "type": "written",
-  "prompt": "A school wants to improve students' mental wellbeing. Suggest two protective factors the school could try to strengthen through programs, and explain how each would help. (2 marks)",
-  "model_answer": "Social support: the school could run peer mentoring or team activities that build supportive friendships and connection to school, so students have people to turn to when stressed. Psychological protective factors such as coping skills: the school could teach students problem-solving, help-seeking and relaxation techniques, so that they can manage everyday stressors effectively.",
-  "explanation": "One mark for each program suggestion linked to a protective factor (social, psychological or biological), with an explanation of how it would help.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-pf-8: psychological and social protective factors work together."
  },
  {
   "slug": "vce-psych34-experimental-design-and-variables",
@@ -2890,7 +2678,8 @@
   "answer_index": 1,
   "explanation": "The independent variable is the one the researcher manipulates, here the condition of the room (noisy vs quiet) during learning. The number of words remembered is the dependent variable being measured, while the length of the list and participants' age would be controlled (extraneous variables) rather than manipulated.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The stem contradicts itself: it says the study is about music, then compares a noisy room with a quiet one."
  },
  {
   "slug": "vce-psych34-experimental-design-and-variables",
@@ -2906,39 +2695,8 @@
   "answer_index": 2,
   "explanation": "The dependent variable is the outcome measured by the researcher, here the reaction time (in milliseconds) that is expected to change because of sleep. The hours of sleep is the independent variable, while task difficulty and age are controlled or extraneous variables.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-experimental-design-and-variables",
-  "id": "vce-psych34-d271",
-  "type": "mcq",
-  "prompt": "What is the main advantage of a repeated measures design compared with an independent groups design?",
-  "options": [
-   "It avoids order effects completely.",
-   "It allows the researcher to use fewer variables.",
-   "It does not require a control condition.",
-   "It controls for differences between participants because the same people are used in both conditions, so fewer participants are needed."
-  ],
-  "answer_index": 3,
-  "explanation": "In a repeated measures design each participant completes every condition, so individual differences such as ability or personality are held constant and the same participants serve as their own control. However, it is at risk of order effects (which can be balanced with counterbalancing), it does not remove all variables, and the comparison is between conditions rather than a separate control group.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-experimental-design-and-variables",
-  "id": "vce-psych34-d272",
-  "type": "mcq",
-  "prompt": "Which situation shows an experimenter expectancy (experimenter bias) effect?",
-  "options": [
-   "The researcher unconsciously gives more encouragement to participants in the group they expect to do better, which affects the results",
-   "Participants in the medication group improve because they know they are receiving treatment",
-   "Participants are randomly allocated to groups",
-   "The dependent variable is measured on a ratio scale"
-  ],
-  "answer_index": 0,
-  "explanation": "Experimenter expectancy (bias) occurs when the researcher's expectations unintentionally influence the participants' behaviour or the recording of results, so one condition appears to work better (this can be controlled with a double-blind procedure). Participants improving because they know they are treated is the placebo effect, random allocation is a control technique, and the scale of measurement is unrelated to bias.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ed-6: naming the dependent variable."
  },
  {
   "slug": "vce-psych34-experimental-design-and-variables",
@@ -2954,7 +2712,8 @@
   "answer_index": 1,
   "explanation": "The control group serves as a baseline: it is treated the same as the experimental group except that it does not receive the independent variable, so any difference in the dependent variable can be attributed to the IV. It is not the group receiving the treatment, should not be selected just from the researcher's friends, and the measured outcome is the dependent variable, not the group.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ed-2: what a control group is."
  },
  {
   "slug": "vce-psych34-experimental-design-and-variables",
@@ -2964,7 +2723,8 @@
   "model_answer": "An extraneous variable is any unwanted variable that may affect the dependent variable (such as the time of day or room temperature) and is controlled or held constant where possible. A confounding variable is an extraneous variable that has not been controlled and systematically varies with the independent variable, so the researcher cannot tell whether it or the IV caused the change in the DV.",
   "explanation": "One mark for defining extraneous variables as unwanted variables that may affect the DV, and one for defining confounding variables as extraneous variables that vary with the IV and confuse the cause.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ed-5: what makes an extraneous variable a confounding variable."
  },
  {
   "slug": "vce-psych34-experimental-design-and-variables",
@@ -2974,17 +2734,8 @@
   "model_answer": "Counterbalancing is used to control order effects (such as practice, fatigue or boredom) that could affect results when the same participants do both conditions. It is done by splitting the participants so that half complete condition A then B, and the other half complete B then A (or by varying the order randomly), so order effects are spread evenly across the conditions.",
   "explanation": "One mark for the purpose (controlling order effects), and one for describing how the order is varied across participants.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-experimental-design-and-variables",
-  "id": "vce-psych34-d276",
-  "type": "written",
-  "prompt": "A researcher wants to test whether a new relaxation app lowers anxiety in Year 12 students. Identify the independent variable, the dependent variable, a likely extraneous variable, and how it could be controlled. (3 marks)",
-  "model_answer": "Independent variable: whether the student uses the relaxation app or a control activity (using or not using the app). Dependent variable: anxiety level, measured by a validated anxiety questionnaire score or a physiological measure before and after. Extraneous variable: sleep on the night before testing (or test time of day), which could be controlled by having all participants assessed at the same time of day and asking about/controlling sleep, and by random allocation to groups.",
-  "explanation": "One mark for the IV, one for the DV with a measurement method, and one for a plausible extraneous variable with a control method.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ed-4: counterbalancing for order effects."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3000,7 +2751,8 @@
   "answer_index": 2,
   "explanation": "Qualitative data are non-numerical, descriptive information such as participants' own words about their feelings, often collected through interviews or open-ended questions. Times in milliseconds, hours of sleep and scale scores are all numerical measurements, so they are quantitative.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ds-1: quantitative and qualitative data told apart."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3016,7 +2768,8 @@
   "answer_index": 3,
   "explanation": "The mean is calculated from all the scores, so one very large or very small value pulls it towards that extreme, whereas the median (middle score) and mode (most common score) are not dragged by outliers. The range is a measure of dispersion, not central tendency, but it is also greatly affected by outliers.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-ds-c1: an outlier distorts the mean."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3032,7 +2785,8 @@
   "answer_index": 0,
   "explanation": "The null hypothesis states that there is no real difference between conditions (or no relationship between variables) and any apparent difference is due to chance. The alternative (experimental or research) hypothesis predicts that the IV will affect the DV, and conclusions are reached after data analysis rather than being hypotheses.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: hypothesis testing with a null hypothesis isn't in it."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3048,7 +2802,8 @@
   "answer_index": 1,
   "explanation": "If the result is not statistically significant, the probability (p-value) of getting a difference at least this large by chance is 0.05 or more, so the null hypothesis is retained rather than rejected. This does not prove there is no difference (it may be too small to detect), does not mean the experiment had an error, and is different from significance at 0.01.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ds-3: what a significance level of 0.05 means."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3064,7 +2819,8 @@
   "answer_index": 2,
   "explanation": "A sample of 40 adolescents can support a generalisation to comparable adolescent groups (especially if it was randomly selected), but it cannot automatically be extended to different age groups or cultures, and statistical significance never proves a hypothesis beyond doubt. It is not worthless just because it is smaller than the whole population.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-ev-c1: how far a result can be generalised from its sample."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3074,7 +2830,8 @@
   "model_answer": "The mean is the arithmetic average, calculated by adding all scores and dividing by the number of scores; the median is the middle score when the data are placed in order. The median may be more suitable when the data contain extreme scores (outliers) or are skewed, because it is not affected by them and gives a more typical value than the pulled mean.",
   "explanation": "One mark for defining the mean and median, and one for explaining that the median is preferable with outliers/skewed data.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ds-6: when the median is better than the mean."
  },
  {
   "slug": "vce-psych34-data-statistics-and-conclusions",
@@ -3084,17 +2841,8 @@
   "model_answer": "Statistical significance only shows that a difference is unlikely to be due to chance (for example p < 0.05), not how large or meaningful the difference is. In a very large sample, a tiny difference (e.g. half a point on a sleep quality score) can be statistically significant but have no real effect on people's lives, so effect size and practical impact must also be considered.",
   "explanation": "One mark for significance only testing whether the result is likely due to chance, and one for the need to consider the size or practical meaning of the effect.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-data-statistics-and-conclusions",
-  "id": "vce-psych34-d284",
-  "type": "written",
-  "prompt": "A study finds that students who sleep more hours report lower stress. Explain why we cannot conclude from this that sleeping more reduces stress. (2 marks)",
-  "model_answer": "The finding is a correlation (an association), not evidence of causation. A third factor such as being organised or having fewer commitments could lead to both more sleep and lower stress, or the direction could be reversed (less stressed students find it easier to sleep). An experiment manipulating sleep would be needed to establish that more sleep causes lower stress.",
-  "explanation": "One mark for the finding being a correlation that does not prove causation, and one for a plausible alternative explanation such as a third variable or reverse direction.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ds-7: why a significant result may not matter in practice."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3110,7 +2858,8 @@
   "answer_index": 3,
   "explanation": "Informed consent requires that participants know what the study involves and voluntarily agree to take part, including the right to withdraw. Confidentiality is about protecting participants' personal information, deception is withholding information (allowed only under strict conditions), and debriefing occurs after the study.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ev-6: informed consent."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3126,7 +2875,8 @@
   "answer_index": 0,
   "explanation": "Construct validity is the extent to which the measures actually assess the construct they are supposed to measure (mood); comparing several measures such as a standard scale, questionnaires and interviews helps confirm they are really tapping mood. Internal validity concerns whether the IV caused the DV, external validity is about generalising, and random allocation is a control technique rather than a type of validity.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: construct validity isn't in it."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3142,7 +2892,8 @@
   "answer_index": 1,
   "explanation": "External validity is about generalisability: whether the findings can be applied to other people, settings and situations beyond the particular sample and laboratory. Internal validity is about whether the IV caused the change in the DV, consistency of measurement is reliability, and statistical accuracy is a separate matter.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-ev-c1: what external validity is."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3158,7 +2909,8 @@
   "answer_index": 2,
   "explanation": "Reliability is consistency of measurement and validity is accuracy of measuring the intended construct; a scale that gives the same result every time (reliable) could still be measuring the wrong thing (invalid). Reliability and validity are different concepts, and aim for high reliability along with validity rather than the reverse.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ev-8: reliability and validity compared."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3168,7 +2920,8 @@
   "model_answer": "A debriefing takes place at the end of a study, when the researcher explains the true purpose and methods of the research and checks that participants understand, answers any questions and provides support if needed. It is important because it removes any effects of deception, ensures participants leave without distress, and gives them the opportunity to withdraw their data.",
   "explanation": "One mark for describing debriefing (explaining the study afterwards), and one for its importance (removing deception, addressing distress, checking understanding).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ev-2: what debriefing is for."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3178,7 +2931,8 @@
   "model_answer": "Demand characteristics occur when participants guess the purpose of the study and change their behaviour to fit what they think is expected (for example, anxious people in the control group may report feeling better because they are being studied), and the placebo effect makes people improve simply because they believe they are receiving a treatment. Either can make the effect of the medication look larger than it really is, so the change in the DV may be due to expectations rather than the IV, lowering internal validity; a double-blind procedure with a placebo controls these.",
   "explanation": "One mark for explaining demand characteristics or the placebo effect, and one for linking them to results being caused by expectations rather than the IV (loss of internal validity).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: demand characteristics aren't in it. Placebos are covered by live question psych34a3-ed-7."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3188,7 +2942,8 @@
   "model_answer": "Participants must give informed consent after being told the purpose, procedures, risks and their right to withdraw at any time without penalty. The researcher must also keep participants' data confidential and anonymous (for example, using coded IDs) and debrief participants afterwards; if the study involves discomfort, the researcher must minimise harm and ensure participants' wellbeing is protected.",
   "explanation": "One mark per ethical requirement correctly described, e.g. informed consent, right to withdraw, confidentiality/anonymity, debriefing, no harm or protection of wellbeing.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a3-ev-6: describe ethical principles for a study with people."
  },
  {
   "slug": "vce-psych34-ethics-and-validity",
@@ -3198,7 +2953,8 @@
   "model_answer": "This suggests poor reliability, because reliability is about consistency: two measures of the same thing should give similar results, and here they disagree. It could also raise concerns about validity if one of the measures (for example the self-report) is not accurately assessing stress, so the researcher would need to check which measure is valid as well as whether the measures are consistent across occasions.",
   "explanation": "One mark for identifying inconsistency between measures as a reliability issue, and one for noting the possible validity problem (one measure might not accurately assess stress).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The model answer isn't sound: stress can change between two days, and a saliva test and a questionnaire measure different things, so the results don't show poor reliability."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3214,7 +2970,8 @@
   "answer_index": 3,
   "explanation": "Reuptake removes serotonin from the gap; if it is blocked, more serotonin remains and binds to postsynaptic receptors for longer, which is how many antidepressant medications work. Blocking reuptake does not reduce the amount of serotonin in the gap, stop release, or convert serotonin into GABA.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats draft vce-psych34-d24, on the effect of blocking reuptake, which was added in part 1."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3230,7 +2987,8 @@
   "answer_index": 0,
   "explanation": "During the resistance stage of the GAS, cortisol stays elevated via the HPA axis while the person copes with the ongoing stressor; if this continues for weeks, the body enters exhaustion and immune function is suppressed (making colds more likely). A brief adrenaline spike describes the alarm reaction only, melatonin rises at night rather than during the day, and insulin is not the main GAS hormone.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a1-gas-4: the exhaustion stage of the general adaptation syndrome."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3246,7 +3004,8 @@
   "answer_index": 1,
   "explanation": "The different wording changed later reports (speed estimates and false details), showing that memory is reconstructive and can be influenced by post-event information and leading questions. This does not mean memory is an exact recording, and the study shows memory was distorted rather than improved or simply based on not paying attention.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: leading questions and the reconstruction of memory aren't in it."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3262,23 +3021,8 @@
   "answer_index": 2,
   "explanation": "REM sleep has fast, low-amplitude EEG activity resembling wakefulness, whereas NREM stage 3 has large, slow delta waves, so the second option is the pattern that would support the conclusion. The first option reverses the patterns, the third would show no difference, and REM certainly does not show zero electrical activity.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-challenge",
-  "id": "vce-psych34-d297",
-  "type": "mcq",
-  "prompt": "Participants are randomly allocated to receive either 10 minutes of bright light therapy or 10 minutes of dim light immediately after waking for two weeks, and their time to fall asleep in the evening is measured. Why is the dim light group included?",
-  "options": [
-   "To increase the total number of participants in the study",
-   "To make sure all participants improve",
-   "To act as a second independent variable",
-   "To provide a baseline comparison so that any change in the bright light group can be attributed to the bright light rather than to the routine or expectations"
-  ],
-  "answer_index": 3,
-  "explanation": "The dim light group is a control that experiences the same routine (waking, using a light for 10 minutes) but without the active treatment, so if the bright light group falls asleep sooner, the change can be attributed to bright light itself rather than the routine or expectation. It is not there just to increase sample size, is not designed to make everyone improve, and is a control condition rather than a second IV.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question psych34a2-nrs-7: the brain waves of REM and NREM stage 3 compared."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3288,7 +3032,8 @@
   "model_answer": "The child may have observed the parent reacting with fear to a spider (attention, retention, reproduction and motivation), learning that spiders are dangerous through vicarious experience (observational learning). If the child then had a frightening experience, such as a spider crawling on them (unconditioned stimulus), while already anxious, classical conditioning could pair the spider (conditioned stimulus) with fear (conditioned response). The phobia is then maintained by avoidance (negative reinforcement) and strengthened by LTP, so a genetic explanation is not needed.",
   "explanation": "One mark for observational learning from the parent, one for classical conditioning pairing the spider with fear, and one for a maintaining factor such as avoidance/negative reinforcement.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-psych34-challenge-1: how conditioning explains a phobia. The rest repeats psych34a3-sp-4, on watching a parent."
  },
  {
   "slug": "vce-psych34-challenge",
@@ -3298,16 +3043,7 @@
   "model_answer": "Sleep is needed for memory consolidation, so going without sleep means newly learned information is less likely to be transferred from short-term to long-term memory, and the student also has cognitive effects such as poor attention and poor recall. The lack of sleep affects mood (affective effect), increasing irritability and stress, and the HPA axis/GAS response to the stressor keeps cortisol elevated, which can further interfere with memory and mood.",
   "explanation": "One mark for memory/consolidation being impaired by lack of sleep, one for another effect such as cognitive inattention or affective irritability, and one for a correct link to a concept such as the multi-store model, memory consolidation or the stress response.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-psych34-challenge",
-  "id": "vce-psych34-d300",
-  "type": "written",
-  "prompt": "A study finds that teenagers who use their phones for more than three hours before bed have longer sleep onset latency. Design a simple follow-up study to test whether restricting phone use before bed causes faster sleep onset. Identify the IV, DV, experimental design and one ethical consideration. (4 marks)",
-  "model_answer": "IV: phone restriction (no phone for the hour before bed vs usual phone use). DV: sleep onset latency, measured with a sleep diary or actigraphy over one week. Design: independent groups (randomly allocating participants to restriction or control) or repeated measures with counterbalancing so order effects are controlled. Ethical consideration: informed consent from a parent/guardian as participants are minors, and confidentiality of the sleep data.",
-  "explanation": "One mark for the IV and DV, one for a suitable design (independent groups or repeated measures with counterbalancing), one for a control such as random allocation or a control group, and one for an ethical consideration (parental consent, confidentiality, right to withdraw).",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Too open to mark fairly: it asks for any \"two concepts from this course\", and the marks depended on a third."
  }
 ]
