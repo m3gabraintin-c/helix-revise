@@ -1,0 +1,231 @@
+{
+ "vce-legal34-offences-burden-and-standard-of-proof": {
+  "points": [
+   "Summary offences are less serious and are heard in the Magistrates’ Court without a jury. Indictable offences are serious and can be heard before a judge and jury in the County or Supreme Court.",
+   "Some indictable offences, such as theft, can be heard summarily if the court thinks it is appropriate and the accused agrees. This is quicker, and the maximum penalty is lower.",
+   "The prosecution has the burden of proof. The accused doesn’t have to prove their innocence, although the burden can shift when they raise a defence such as mental impairment.",
+   "The standard of proof is beyond reasonable doubt. ‘Probably guilty’ isn’t enough.",
+   "The presumption of innocence means the accused is treated as not guilty until the charge is proved. The burden and the standard of proof both protect it."
+  ],
+  "watch": "Mixing up burden and standard. The burden is who has to prove the case; the standard is how strongly it must be proved."
+ },
+ "vce-legal34-rights-of-the-accused-and-of-victims": {
+  "points": [
+   "An accused has the right to be tried without unreasonable delay, the right to silence and, for indictable offences heard at trial, the right to trial by jury.",
+   "The right to silence means that the accused doesn’t have to answer police questions or give evidence, and the jury can’t treat their silence as a sign of guilt.",
+   "A criminal jury usually has 12 members. For many offences a judge can later accept a majority verdict of 11 out of 12, but murder needs a unanimous one.",
+   "Some victims can give evidence using alternative arrangements, such as a remote room, a screen or a support person.",
+   "Victims also have the right to be informed about the proceedings and, if they are on the Victims Register, about the offender’s likely release."
+  ],
+  "watch": "Describing a right without saying what it does. For the marks, link it to a result, such as less trauma for a victim or less risk of a wrong conviction."
+ },
+ "vce-legal34-the-principles-of-justice-in-criminal-cases": {
+  "points": [
+   "The three principles of justice are fairness, equality and access.",
+   "Fairness is about processes: an impartial decision-maker, open hearings and the chance to take part and be heard.",
+   "Equality means that people are treated in the same way, unless treating them the same would cause a disadvantage. Then they may need different treatment, such as an interpreter.",
+   "Access means that people can engage with the justice system on an informed basis, so they understand their rights and the process.",
+   "Costs, time and cultural differences can harm each principle. For example, a long delay can fade memories (fairness) or lead a victim to withdraw (access)."
+  ],
+  "watch": "Treating equality as ‘everyone gets the same’. Identical treatment can leave someone at a disadvantage, and the principle allows for that."
+ },
+ "vce-legal34-legal-assistance-and-plea-negotiations": {
+  "points": [
+   "Victoria Legal Aid gives free information to everyone and some free advice. Its duty lawyers help people at court on the day.",
+   "A lawyer for a whole case is harder to get. The person must meet an income and assets test, and the case must fit the guidelines.",
+   "Community legal centres are independent and not for profit. Some serve a local area, and others focus on one type of law or one group of people.",
+   "Plea negotiations are private talks between the prosecution and the accused about the charges. The accused may plead guilty to fewer or less serious charges.",
+   "They save time and cost and spare victims a trial, but the result may not seem to match the harm done."
+  ],
+  "watch": "Saying that plea negotiations set the sentence. The parties can agree on charges, but the court decides the sentence."
+ },
+ "vce-legal34-criminal-courts-and-key-personnel": {
+  "points": [
+   "The Magistrates’ Court hears summary offences and committals, the County Court hears most indictable offences, and the Supreme Court hears the most serious ones, such as murder.",
+   "A court hierarchy allows specialisation, as each court builds expertise in its type of case. It also allows appeals, so a higher court can correct errors.",
+   "The judge acts as an impartial umpire, rules on the law, directs the jury and sentences an offender who is found guilty.",
+   "The jury listens to the evidence and decides the verdict. In a summary hearing, the magistrate does this job as well as applying the law and sentencing.",
+   "The parties choose what evidence and witnesses to present. Most accused people need a lawyer because the rules are complex and the prosecution is experienced."
+  ],
+  "watch": "Giving the jury the judge’s job. The jury decides guilty or not guilty. It doesn’t set the sentence."
+ },
+ "vce-legal34-sanctions-and-their-purposes": {
+  "points": [
+   "The five purposes of sanctions are punishment, rehabilitation, deterrence, denunciation and protection of the community.",
+   "Specific deterrence is aimed at the offender. General deterrence is aimed at other people who might offend.",
+   "A fine is a money penalty. It mainly punishes and deters, and its effect depends on how much money the offender has.",
+   "A community correction order lets the offender stay in the community under conditions. Unpaid work punishes, and drug treatment supports rehabilitation.",
+   "Imprisonment takes away liberty. It protects the community while the offender is in prison, but many people reoffend after release."
+  ],
+  "watch": "Listing purposes without linking them to the sanction. Name the part of the sanction, such as a treatment condition, that achieves the purpose."
+ },
+ "vce-legal34-sentencing-factors": {
+  "points": [
+   "Aggravating factors make the offence more serious and can increase the sentence. Examples are using a weapon, breaching trust or targeting a vulnerable person.",
+   "Mitigating factors can reduce the sentence. Examples are remorse, no prior convictions and good prospects of rehabilitation.",
+   "A guilty plea can reduce the sentence, and an early plea usually earns a larger reduction because it saves more time, cost and stress.",
+   "A victim impact statement tells the court how the offence has affected the victim. Family members can make one if the victim has died.",
+   "Two people can receive different sentences for the same offence because their circumstances differ."
+  ],
+  "watch": "Naming a factor and stopping there. Say which way it moves the sentence and why."
+ },
+ "vce-legal34-starting-a-civil-claim": {
+  "points": [
+   "In a civil dispute, the plaintiff has the burden of proof. The standard is the balance of probabilities, which means more likely than not.",
+   "The burden can shift. A defendant who raises a defence or makes a counterclaim must prove it.",
+   "Before suing, weigh up the costs: legal fees, court fees and the risk of paying some of the other side’s costs.",
+   "A claim must start within its limitation period. For breach of contract in Victoria, this is generally six years.",
+   "Think about enforcement too. Winning is worth little if the defendant has no money or can’t be found."
+  ],
+  "watch": "Using criminal words. A defendant in a civil case is liable or not liable, never ‘guilty’, and there is no prosecution."
+ },
+ "vce-legal34-mediation-conciliation-and-arbitration": {
+  "points": [
+   "In mediation, a neutral third party helps the parties to talk and reach their own agreement. The mediator doesn’t decide or suggest the outcome.",
+   "In conciliation, the third party usually has expertise in the area and can suggest options. The parties still decide whether to settle.",
+   "In arbitration, the arbitrator hears both sides and makes a binding decision.",
+   "All three are usually cheaper, quicker and more private than a trial.",
+   "Mediation and conciliation suit parties who need to keep a relationship and are willing to compromise. They are less suitable where there is a history of threats or a big gap in power."
+  ],
+  "watch": "Saying that a conciliator decides the dispute. They can suggest a solution, but only an arbitrator imposes one."
+ },
+ "vce-legal34-civil-courts-personnel-and-class-actions": {
+  "points": [
+   "The Magistrates’ Court hears civil claims of up to $100 000. The County and Supreme Courts can hear claims of any amount.",
+   "A hierarchy gives administrative convenience, as small claims are heard quickly in lower courts and complex ones go higher. It also allows appeals.",
+   "Judges use case management powers, such as ordering mediation, setting dates or limiting witnesses, to save time and cost.",
+   "A civil jury is optional and usually has six members. The party who asks for one pays the jury fees.",
+   "A class action needs at least seven people with claims that arise from the same or similar circumstances. A lead plaintiff runs it for the group."
+  ],
+  "watch": "Assuming that every civil trial has a jury. Most are decided by a judge alone."
+ },
+ "vce-legal34-cav-vcat-and-the-courts": {
+  "points": [
+   "Consumer Affairs Victoria (CAV) gives free information and can help some consumers and traders, or landlords and tenants, to settle. It can’t make a binding decision.",
+   "VCAT is a tribunal that hears disputes such as consumer and tenancy matters. It can make binding orders, costs less than a court and is less formal.",
+   "VCAT can’t hear every dispute. For example, it can’t decide whether a state law breaks the Constitution.",
+   "Appeals from VCAT are generally limited to questions of law, and they go to the Supreme Court.",
+   "Courts suit large or complex claims, or cases where the strict rules of evidence matter. They usually cost more and take longer."
+  ],
+  "watch": "Recommending CAV when the other side refuses to cooperate. It can’t force anyone to settle, so a tribunal or court is needed for a binding result."
+ },
+ "vce-legal34-justice-in-civil-disputes": {
+  "points": [
+   "Costs can stop people from starting or continuing a claim, which harms access. Lawyers, experts and court fees all add up.",
+   "Costs can also harm equality when one side can pay for senior lawyers and the other represents themselves.",
+   "Time affects fairness because witnesses forget details. It may also push a party to settle for less than their claim is worth.",
+   "Some features help: CAV’s free service, VCAT’s low fees, case management, mediation, class actions and interpreters.",
+   "Online hearings can improve access for people who live far away, but they can shut out someone without a reliable connection."
+  ],
+  "watch": "Writing about costs or time in general. Name the principle, then explain how the cost or delay affects it for a party in the case."
+ },
+ "vce-legal34-remedies": {
+  "points": [
+   "Remedies aim to return the plaintiff, as far as possible, to the position they were in before their rights were infringed.",
+   "Damages are money. Special damages cover losses that can be calculated exactly, such as medical bills. General damages cover losses such as pain and suffering.",
+   "Aggravated damages compensate for extra harm such as humiliation. Exemplary damages punish the defendant. Nominal damages are a small sum that shows a right was infringed.",
+   "A prohibitory injunction stops someone from doing something. A mandatory injunction makes them do something.",
+   "Money can’t restore health or a reputation, so damages may not achieve their purpose fully."
+  ],
+  "watch": "Saying that all damages punish the defendant. The main purpose is to compensate the plaintiff; only exemplary damages aim to punish."
+ },
+ "vce-legal34-parliament-s-law-making-role-and-powers": {
+  "points": [
+   "The Crown’s representative gives royal assent to bills passed by both houses. This is the Governor-General for the Commonwealth and the Governor in Victoria.",
+   "The government is formed in the lower house, and most bills start there. The upper house reviews them and can amend or reject most bills.",
+   "Exclusive powers belong only to the Commonwealth, such as currency and customs. Residual powers were left with the states, such as public transport.",
+   "Concurrent powers, such as marriage and taxation, are shared by the Commonwealth and the states.",
+   "Under section 109, if a state law and a Commonwealth law on a concurrent matter conflict, the Commonwealth law prevails and the state law is invalid to the extent of the inconsistency."
+  ],
+  "watch": "Saying that section 109 cancels the whole state law. Only the inconsistent part is invalid."
+ },
+ "vce-legal34-factors-affecting-parliament-s-law-making": {
+  "points": [
+   "In a bicameral parliament, a bill must pass both houses. The second house gives another chance to find problems.",
+   "If the government doesn’t control the upper house, it has to negotiate with the opposition or the crossbench. Laws may improve, but they may also be delayed or weakened.",
+   "If the government controls both houses, bills can pass quickly with less scrutiny.",
+   "International pressures come from treaties, trading partners and overseas groups. A treaty doesn’t automatically become Australian law, so parliament must pass an Act.",
+   "Members are elected, so they should reflect the views of the people. They may avoid unpopular laws, especially before an election."
+  ],
+  "watch": "Giving only one side. Each factor can help parliament to make law or limit it, and ‘discuss’ questions want both."
+ },
+ "vce-legal34-constitutional-checks-on-parliament": {
+  "points": [
+   "The High Court can declare a law invalid if it goes beyond the Constitution. A person with standing must bring the case first.",
+   "The Constitution says that both houses must be ‘directly chosen by the people’. The High Court has used this to protect voting, as in Roach v Electoral Commissioner (2007).",
+   "The separation of powers divides legislative, executive and judicial power. The legislature and the executive overlap in Australia, but the courts are kept separate.",
+   "There are five express rights: freedom of religion, trial by jury for Commonwealth indictable offences, free interstate trade, just terms when property is acquired, and no discrimination based on state of residence.",
+   "Express rights can only be changed by referendum. An ordinary Act can’t remove them."
+  ],
+  "watch": "Saying that the Constitution protects all human rights. It has only five express rights, and some of them limit only the Commonwealth."
+ },
+ "vce-legal34-statutory-interpretation-and-precedent": {
+  "points": [
+   "Courts interpret an Act when its words are unclear, when a word is out of date, or when the Act didn’t foresee the situation.",
+   "The ratio decidendi is the reason for the decision, and it can bind lower courts in the same hierarchy. Obiter dicta are other comments and can only persuade.",
+   "A precedent is binding if it comes from a higher court in the same hierarchy and the material facts are similar. Otherwise it may be persuasive.",
+   "Reversing happens to the same case on appeal. Overruling happens when a higher court changes the precedent in a later, different case.",
+   "Distinguishing means finding a material difference in the facts. Disapproving means disagreeing with a precedent, sometimes while still having to follow it."
+  ],
+  "watch": "Swapping reversing and overruling. Ask whether it is the same case (reversing) or a new one (overruling)."
+ },
+ "vce-legal34-factors-affecting-courts-law-making": {
+  "points": [
+   "The doctrine of precedent gives consistency, but it limits lower courts because they must follow higher ones.",
+   "Judicial conservatism means that judges are cautious and leave major change to parliament. Judicial activism means that judges are more willing to consider social change when they decide.",
+   "Courts can only make law when a case comes before them. High costs and long delays mean that some cases never do.",
+   "A person needs standing, which means a special interest in the case beyond that of an ordinary member of the public.",
+   "The High Court isn’t bound by any other court, so it has the most freedom to change the common law."
+  ],
+  "watch": "Saying that judges can fix any bad law they notice. They have to wait for a suitable case and decide only the issues in it."
+ },
+ "vce-legal34-courts-and-parliament": {
+  "points": [
+   "Parliament is supreme. It can pass an Act that overrides a common law rule made by the courts.",
+   "Codification means that parliament passes an Act that confirms a common law principle. Abrogation means that it passes one that cancels it.",
+   "Mabo (1992) and the Native Title Act 1993 are an example of parliament building on a court decision. After Trigwell (1979), Victoria’s parliament abrogated the old rule in 1984.",
+   "Courts can influence parliament through comments in judgments, or through a decision that causes public concern.",
+   "Parliament can’t use an ordinary Act to override the High Court’s interpretation of the Constitution. That needs a referendum."
+  ],
+  "watch": "Mixing up codification and abrogation. Codify is to confirm; abrogate is to abolish."
+ },
+ "vce-legal34-reasons-for-law-reform-and-individual-influence": {
+  "points": [
+   "Laws may need to change because of new community values, new technology, a need for more protection, or a gap or problem in the existing law.",
+   "A petition is a formal written request to parliament. It is cheap and shows support, but parliament doesn’t have to act on it.",
+   "A demonstration can attract media attention. It can also lose support if it becomes violent or disruptive.",
+   "Going to court can change the law or show that it is unfair, even if the case is lost. It is expensive, slow and needs standing.",
+   "The media can inform people and put pressure on parliament. Social media does this quickly, but false information can spread too."
+  ],
+  "watch": "Describing a method without judging it. ‘Evaluate’ needs strengths, weaknesses and a view on how well it works."
+ },
+ "vce-legal34-law-reform-bodies-and-inquiries": {
+  "points": [
+   "The Victorian Law Reform Commission (VLRC) is independent. It investigates matters referred by the Attorney-General and can look into minor legal issues raised by the public.",
+   "A Royal Commission is set up by the government to investigate a matter of public importance. It is independent and can compel people to give evidence.",
+   "A parliamentary committee is made up of members of parliament. It holds inquiries and reports to parliament.",
+   "All three can hear from the public and make recommendations. Parliament and the government don’t have to follow them.",
+   "Influence depends on things such as community support, cost, timing and whether the government agrees."
+  ],
+  "watch": "Saying that these bodies change the law. They recommend; parliament makes the law."
+ },
+ "vce-legal34-constitutional-reform-and-referendums": {
+  "points": [
+   "The wording of the Constitution can only be changed through section 128. The bill usually passes both houses of the Commonwealth Parliament and then goes to a referendum.",
+   "A referendum needs a double majority: most voters across Australia, and most voters in at least four of the six states.",
+   "Votes from the territories count towards the national total only.",
+   "Success is more likely with support from the major parties, a clear proposal and good public information.",
+   "In 1967 the change was supported by about 91% of voters. In 2023 the Voice proposal got about 40% and no state voted yes."
+  ],
+  "example": {
+   "question": "A proposal gets 53% of the national vote. It wins in Victoria, New South Wales and Tasmania, and in the ACT. Does it pass?",
+   "steps": [
+    "National majority: 53% is more than 50%, so this part is met.",
+    "States: Victoria, New South Wales and Tasmania make three. The ACT is a territory, so it doesn’t count here.",
+    "At least four states are needed, and 3 is less than 4."
+   ],
+   "answer": "No. It has the national majority but not a majority in four states."
+  },
+  "watch": "Counting the territories as states. Territory votes help the national majority but can’t help to reach four states."
+ }
+}
