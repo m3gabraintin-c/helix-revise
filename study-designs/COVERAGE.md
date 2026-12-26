@@ -1281,12 +1281,12 @@ VCE Literature Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language` | 8 |
+| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
 | U3A1-K2 | how a text's context informs its viewpoints, assumptions and ideas | `vce-literature34-context-and-viewpoint` | 8 |
-| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint` | 8 |
-| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations` | 8 |
-| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions` | 8 |
+| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
+| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
+| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-comparing-an-original-and-its-adaptation`, `vce-literature34-analytical-writing-conventions` | 20 |
+| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ### U3A2: Developing interpretations
 
@@ -1294,31 +1294,31 @@ VCE Literature Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 |---|---|---|---|
 | U3A2-K1 | historical, social and cultural context of a text | `vce-literature34-context-and-ideas` | 8 |
 | U3A2-K2 | a text's ideas and how they are presented | `vce-literature34-context-and-ideas` | 8 |
-| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions` | 8 |
+| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
 | U3A2-K4 | interpreting a set text through close reading and context | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions` | 8 |
+| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
+| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-close-reading-prose` | 21 |
+| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-critical-readings-and-supplementary-texts`, `vce-literature34-analytical-writing-conventions` | 21 |
+| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ### U4A1: Creative responses to texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text` | 8 |
-| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text` | 8 |
-| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation` | 8 |
+| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
+| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-reflecting-on-a-creative-response`, `vce-literature34-analytical-writing-conventions` | 19 |
+| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
+| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
 
 ### U4A2: Close analysis of texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages` | 8 |
-| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages` | 8 |
-| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis` | 8 |
+| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-prose`, `vce-literature34-close-reading-drama` | 47 |
+| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-prose` | 21 |
+| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
 | U4A2-K4 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions` | 8 |
+| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ## Mathematical Methods
 
