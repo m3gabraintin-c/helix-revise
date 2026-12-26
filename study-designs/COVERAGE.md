@@ -1637,47 +1637,47 @@ VCE Psychology Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 | U3A2-K4 | the Atkinson-Shiffrin multi-store model | `vce-psych34-atkinson-shiffrin-multi-store-model`, `vce-psych34-explicit-and-implicit-memory` | 29 |
 | U3A2-K5 | brain regions in explicit and implicit memory: hippocampus, amygdala, neocortex, basal ganglia, cerebellum | `vce-psych34-explicit-and-implicit-memory`, `vce-psych34-brain-regions-in-memory` | 25 |
 | U3A2-K6 | episodic and semantic memory in autobiographical events and imagined futures; evidence from Alzheimer’s disease and aphantasia | `vce-psych34-autobiographical-memory-and-aphantasia`, `vce-psych34-alzheimers-disease` | 27 |
-| U3A2-K7 | mnemonics: acronyms, acrostics, the method of loci, and sung narrative such as Songlines in oral cultures | `vce-psych34-mnemonics` | 9 |
+| U3A2-K7 | mnemonics: acronyms, acrostics, the method of loci, and sung narrative such as Songlines in oral cultures | `vce-psych34-mnemonics` | 11 |
 
 ### U4A1: How does sleep affect mental processes and behaviour?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | sleep as an altered state of consciousness: REM and NREM, and ways of measuring sleep | `vce-psych34-consciousness-and-measuring-sleep`, `vce-psych34-nrem-and-rem-sleep` | 20 |
+| U4A1-K1 | sleep as an altered state of consciousness: REM and NREM, and ways of measuring sleep | `vce-psych34-consciousness-and-measuring-sleep`, `vce-psych34-nrem-and-rem-sleep` | 24 |
 | U4A1-K2 | circadian and ultradian rhythms, the suprachiasmatic nucleus and melatonin | `vce-psych34-circadian-and-ultradian-rhythms` | 9 |
-| U4A1-K3 | changes in sleep across the life span | `vce-psych34-sleep-across-the-lifespan` | 9 |
+| U4A1-K3 | changes in sleep across the life span | `vce-psych34-sleep-across-the-lifespan` | 12 |
 | U4A1-K4 | effects of partial and full sleep deprivation, including comparison with blood alcohol concentration | `vce-psych34-sleep-deprivation` | 11 |
-| U4A1-K5 | circadian rhythm disorders: delayed and advanced sleep phase, shift work; bright light therapy | `vce-psych34-circadian-rhythm-sleep-disorders-and-treatments` | 11 |
-| U4A1-K6 | sleep hygiene and zeitgebers | `vce-psych34-sleep-hygiene-and-zeitgebers` | 9 |
+| U4A1-K5 | circadian rhythm disorders: delayed and advanced sleep phase, shift work; bright light therapy | `vce-psych34-circadian-rhythm-sleep-disorders-and-treatments` | 12 |
+| U4A1-K6 | sleep hygiene and zeitgebers | `vce-psych34-sleep-hygiene-and-zeitgebers` | 13 |
 
 ### U4A2: What influences mental wellbeing?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | mental wellbeing: levels of functioning, resilience, and social and emotional wellbeing | `vce-psych34-mental-wellbeing-and-the-mental-health-continuum`, `vce-psych34-social-and-emotional-wellbeing` | 26 |
-| U4A2-K2 | mental wellbeing as a continuum: internal and external factors; stress, anxiety and phobia | `vce-psych34-mental-wellbeing-and-the-mental-health-continuum` | 13 |
-| U4A2-K3 | biological, psychological and social factors that contribute to specific phobia | `vce-psych34-specific-phobia-contributing-factors` | 12 |
-| U4A2-K4 | evidence-based interventions for specific phobia | `vce-psych34-specific-phobia-evidence-based-interventions` | 12 |
-| U4A2-K5 | biological, psychological and social protective factors | `vce-psych34-protective-factors-for-mental-wellbeing` | 12 |
-| U4A2-K6 | cultural determinants: cultural continuity and self-determination | `vce-psych34-social-and-emotional-wellbeing` | 13 |
+| U4A2-K1 | mental wellbeing: levels of functioning, resilience, and social and emotional wellbeing | `vce-psych34-mental-wellbeing-and-the-mental-health-continuum`, `vce-psych34-social-and-emotional-wellbeing` | 29 |
+| U4A2-K2 | mental wellbeing as a continuum: internal and external factors; stress, anxiety and phobia | `vce-psych34-mental-wellbeing-and-the-mental-health-continuum` | 14 |
+| U4A2-K3 | biological, psychological and social factors that contribute to specific phobia | `vce-psych34-specific-phobia-contributing-factors` | 13 |
+| U4A2-K4 | evidence-based interventions for specific phobia | `vce-psych34-specific-phobia-evidence-based-interventions` | 15 |
+| U4A2-K5 | biological, psychological and social protective factors | `vce-psych34-protective-factors-for-mental-wellbeing` | 15 |
+| U4A2-K6 | cultural determinants: cultural continuity and self-determination | `vce-psych34-social-and-emotional-wellbeing` | 15 |
 
 ### U4A3: How is scientific inquiry used to investigate mental processes and psychological functioning?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A3-K1 | concepts and key terms of the chosen investigation | `vce-psych34-experimental-design-and-variables` | 9 |
-| U4A3-K2 | scientific methodology, including independent, dependent and controlled variables and types of design | `vce-psych34-experimental-design-and-variables`, `vce-psych34-investigation-methodologies-and-sampling` | 25 |
+| U4A3-K1 | concepts and key terms of the chosen investigation | `vce-psych34-experimental-design-and-variables` | 14 |
+| U4A3-K2 | scientific methodology, including independent, dependent and controlled variables and types of design | `vce-psych34-experimental-design-and-variables`, `vce-psych34-investigation-methodologies-and-sampling` | 30 |
 | U4A3-K3 | techniques for generating primary quantitative data | `vce-psych34-investigation-methodologies-and-sampling`, `vce-psych34-measurement-error-and-describing-data` | 32 |
 | U4A3-K4 | accuracy, precision, reproducibility, repeatability and validity of measurements | `vce-psych34-ethics-and-validity`, `vce-psych34-measurement-error-and-describing-data` | 25 |
 | U4A3-K5 | health, safety and ethical guidelines | `vce-psych34-ethics-and-validity` | 9 |
-| U4A3-K6 | evidence that supports or refutes a hypothesis, model or theory | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-evaluating-and-communicating-research` | 25 |
-| U4A3-K7 | organising, analysing and evaluating data; sources of error and uncertainty | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-measurement-error-and-describing-data` | 25 |
+| U4A3-K6 | evidence that supports or refutes a hypothesis, model or theory | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-evaluating-and-communicating-research` | 26 |
+| U4A3-K7 | organising, analysing and evaluating data; sources of error and uncertainty | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-measurement-error-and-describing-data` | 26 |
 | U4A3-K8 | authenticating data with a logbook | `vce-psych34-evaluating-and-communicating-research` | 16 |
 | U4A3-K9 | assumptions and limitations of methods and data | `vce-psych34-evaluating-and-communicating-research` | 16 |
 | U4A3-K10 | criteria for evaluating the validity of measurements and research | `vce-psych34-ethics-and-validity`, `vce-psych34-evaluating-and-communicating-research` | 25 |
 | U4A3-K11 | conventions of science communication: terms, representations, units, references | `vce-psych34-evaluating-and-communicating-research` | 16 |
 | U4A3-K12 | the scientific poster | `vce-psych34-evaluating-and-communicating-research` | 16 |
-| U4A3-K13 | key findings, their implications and links to key concepts | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-evaluating-and-communicating-research` | 25 |
+| U4A3-K13 | key findings, their implications and links to key concepts | `vce-psych34-data-statistics-and-conclusions`, `vce-psych34-evaluating-and-communicating-research` | 26 |
 
 ## Specialist Mathematics
 

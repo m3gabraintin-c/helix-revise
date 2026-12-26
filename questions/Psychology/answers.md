@@ -6714,7 +6714,17 @@ Explanation: Award a mark for choosing a familiar route, up to two for placing v
 
 Explanation: One mark for STM's limited capacity of about 7 ± 2 items, one for grouping items into meaningful units, and one for each chunk counting as one item. Describing chunking as rehearsal confuses two different strategies.
 
-**A1263.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
+**A1263.** For example, "All Rabbits Run Miles Rapidly". The sentence is easier to remember than five separate terms, and the first letter of each word is a cue for retrieving one stage, in the correct order.
+<!-- id: psych34a2-mne-9 -->
+
+Explanation: One mark for a sentence whose words start with A, R, R, M and R in that order, and one for explaining that the first letters act as retrieval cues. A single made-up word such as ARRMR is an acronym, not an acrostic.
+
+**A1264.** A mnemonic helps a person recall items, such as the names of stages, but it doesn't help them understand or apply those ideas. It also only works if the mnemonic itself is remembered and each cue leads back to the right item, so two items with the same first letter can be confused.
+<!-- id: psych34a2-mne-10 -->
+
+Explanation: One mark for each valid limitation. The time taken to create a mnemonic is also accepted.
+
+**A1265.** B. They link knowledge to places on Country through story, song and movement, giving many retrieval cues
 <!-- id: vce-psych34-mn-c1 -->
 
 Explanation: Songlines combine the advantages of the method of loci (place-based cues) with narrative, music and repetition.
@@ -6723,359 +6733,419 @@ Explanation: Songlines combine the advantages of the method of loci (place-based
 
 #### Consciousness and measuring sleep
 
-**A1264.** B. the level of awareness a person has of their internal states and external environment
+**A1266.** B. the level of awareness a person has of their internal states and external environment
 <!-- id: psych34a2-cms-1 -->
 
 Explanation: Consciousness is the awareness of internal and external stimuli, and it exists on a continuum from normal waking consciousness to altered states such as sleep.
 
-**A1265.** D. Electroencephalograph (EEG)
+**A1267.** D. Electroencephalograph (EEG)
 <!-- id: psych34a2-cms-2 -->
 
 Explanation: An EEG records electrical brain activity via electrodes on the scalp. EMG measures muscle tension and EOG eye movement.
 
-**A1266.** B. eye movements
+**A1268.** B. eye movements
 <!-- id: psych34a2-cms-3 -->
 
 Explanation: EOG records eye movements, helping to identify rapid eye movements during REM sleep.
 
-**A1267.** D. A participant's description of their dreams or sleepiness after waking
+**A1269.** D. A participant's description of their dreams or sleepiness after waking
 <!-- id: psych34a2-cms-4 -->
 
 Explanation: Subjective measures are based on a person's own report. Physiological measures such as EEG and heart rate are objective.
 
-**A1268.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
+**A1270.** A. It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report
 <!-- id: psych34a2-cms-5 -->
 
 Explanation: Video monitoring provides objective data on behaviours such as movement and sleep position, but cannot record brain activity.
 
-**A1269.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
+**A1271.** NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).
 <!-- id: psych34a2-cms-6 -->
 
 Explanation: A mark for NWC as alert awareness of thoughts and surroundings, a mark for an ASC differing in awareness, perception or control, and a mark for a valid example. Defining an ASC as being unconscious is too narrow.
 
-**A1270.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
+**A1272.** EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).
 <!-- id: psych34a2-cms-7 -->
 
 Explanation: One mark per device for what it records and its REM pattern: EEG fast low-amplitude waves, EOG rapid eye movements, EMG very low muscle tone. One for linking at least two to identifying REM. Confusing EOG with EMG is the usual error.
 
-**A1271.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
+**A1273.** Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.
 <!-- id: psych34a2-cms-8 -->
 
 Explanation: One mark for an advantage such as access to subjective dream content. Up to two for a limitation and its consequence, such as forgetting dreams leading to inaccurate data. A limitation stated without its effect earns one of those two.
 
-**A1272.** B. The time a person went to bed and how rested they felt on waking
+**A1274.** B. The time a person went to bed and how rested they felt on waking
 <!-- id: psych34a2-cms-9 -->
 
 Explanation: A sleep diary is a self-report. Brain waves, muscle activity and eye movements need an EEG, EMG and EOG.
 
-**A1273.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
+**A1275.** The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty; video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of; each makes up for a weakness of the other, as one night in a clinic may not be typical.
 <!-- id: psych34a2-cms-10 -->
 
 Explanation: Link the strength of one method to the weakness of the other.
 
-**A1274.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
+**A1276.** B. Awareness varies by degrees, from very low to very high.
+<!-- id: psych34a2-cms-11 -->
+
+Explanation: Levels of awareness range from unconsciousness, such as a coma, through sleep and daydreaming to focused attention, with no sharp line between them. A person can move along the continuum many times a day, and not in a set order.
+
+**A1277.** D. The unfamiliar room and equipment may change how the person sleeps.
+<!-- id: psych34a2-cms-12 -->
+
+Explanation: Sleeping in a strange room with electrodes attached may not reflect how a person sleeps at home, which lowers the validity of the results. The measures are objective, so they don't depend on memory, and an EEG, EOG and EMG together can tell REM from NREM sleep.
+
+**A1278.** The statement is only partly correct. Sleep does involve a lower level of awareness than normal waking consciousness. However, the brain stays active: an EEG shows changing brain waves through the night, and in REM sleep they are fast and low in amplitude, much like those of a person who is awake.
+<!-- id: psych34a2-cms-13 -->
+
+Explanation: One mark for accepting that awareness is lower during sleep, and one for evidence that the brain is still active, such as EEG activity in REM sleep.
+
+**A1279.** D. EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone
 <!-- id: vce-psych34-ms-c1 -->
 
 Explanation: REM looks 'awake' on the EEG, the eyes move rapidly, and skeletal muscles are nearly paralysed (atonia).
 
 #### NREM and REM sleep
 
-**A1275.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
+**A1280.** B. Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis
 <!-- id: psych34a2-nrs-1 -->
 
 Explanation: REM sleep shows brain activity similar to wakefulness with rapid eye movements and muscle atonia. Sleep spindles and K-complexes are features of NREM stage 2.
 
-**A1276.** C. Large amplitude, low frequency delta waves
+**A1281.** C. Large amplitude, low frequency delta waves
 <!-- id: psych34a2-nrs-2 -->
 
 Explanation: NREM stage 3 is dominated by delta waves, and it is the deepest stage of sleep and hardest to wake from.
 
-**A1277.** B. NREM stage 2
+**A1282.** B. NREM stage 2
 <!-- id: psych34a2-nrs-3 -->
 
 Explanation: Sleep spindles and K-complexes are characteristic of NREM stage 2.
 
-**A1278.** D. It increases, with REM periods becoming longer toward morning
+**A1283.** D. It increases, with REM periods becoming longer toward morning
 <!-- id: psych34a2-nrs-4 -->
 
 Explanation: REM periods become longer in later cycles, while NREM stage 3 is concentrated in the first half of the night.
 
-**A1279.** D. report that they have been dreaming vividly
+**A1284.** D. report that they have been dreaming vividly
 <!-- id: psych34a2-nrs-5 -->
 
 Explanation: Vivid dreaming is more commonly reported on waking from REM, although dreams can also occur in NREM. Muscle paralysis does not persist after waking.
 
-**A1280.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
+**A1285.** Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).
 <!-- id: psych34a2-nrs-6 -->
 
 Explanation: First mark: NREM 1 is light sleep, the transition from waking. Second mark: two physiological features such as theta waves, slowed breathing or hypnic jerks. Describing delta waves belongs to stage 3 and won't earn the mark.
 
-**A1281.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
+**A1286.** Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).
 <!-- id: psych34a2-nrs-7 -->
 
 Explanation: One mark per criterion, with REM and NREM 3 contrasted on brain waves, muscle tone and ease of waking, plus one for comparative language throughout. Saying NREM 3 has muscle paralysis reverses the stages.
 
-**A1282.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
+**A1287.** A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).
 <!-- id: psych34a2-nrs-8 -->
 
 Explanation: A mark for the order NREM 1, 2, 3, back to 2, then REM, a mark for the 90-minute cycle repeating 4–5 times, and a mark for proportions shifting across the night. Describing sleep as a straight run from 1 to REM contradicts the question.
 
-**A1283.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
+**A1288.** In NREM stage 2 an EEG shows sleep spindles and K-complexes, whereas in REM sleep it shows fast, low-amplitude waves similar to wakefulness. In NREM stage 2 an EOG shows little or no eye movement, whereas in REM sleep it shows rapid eye movements.
+<!-- id: psych34a2-nrs-9 -->
+
+Explanation: One mark for each difference, with both stages described. A difference in muscle tone on an EMG is also accepted: muscles are relaxed in stage 2 but almost completely paralysed in REM sleep.
+
+**A1289.** D. NREM stage 3 is most common in early cycles, and REM periods get longer towards morning
 <!-- id: vce-psych34-nr-c1 -->
 
 Explanation: Deep NREM sleep is concentrated in the first half of the night; REM periods lengthen in later cycles.
 
 #### Circadian and ultradian rhythms
 
-**A1284.** C. lasts about 24 hours
+**A1290.** C. lasts about 24 hours
 <!-- id: psych34a2-cur-1 -->
 
 Explanation: Circadian rhythms (e.g. the sleep-wake cycle) last approximately 24 hours. Ultradian rhythms are shorter than 24 hours, such as the approximately 90-minute sleep cycle.
 
-**A1285.** A. The suprachiasmatic nucleus (SCN)
+**A1291.** A. The suprachiasmatic nucleus (SCN)
 <!-- id: psych34a2-cur-2 -->
 
 Explanation: The SCN in the hypothalamus receives light information from the retina and regulates circadian rhythms, signalling the pineal gland to adjust melatonin release.
 
-**A1286.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
+**A1292.** B. a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness
 <!-- id: psych34a2-cur-3 -->
 
 Explanation: The pineal gland releases melatonin in response to darkness, signalled by the SCN, which promotes sleep onset.
 
-**A1287.** A. The 90-minute cycle through stages of sleep
+**A1293.** A. The 90-minute cycle through stages of sleep
 <!-- id: psych34a2-cur-4 -->
 
 Explanation: Ultradian rhythms are cycles shorter than 24 hours that repeat within a day, such as sleep stage cycles. The sleep-wake cycle is circadian.
 
-**A1288.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
+**A1294.** D. Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work
 <!-- id: psych34a2-cur-5 -->
 
 Explanation: Working against light-dark cues causes desynchronisation of the internal clock, leading to sleep problems and reduced alertness.
 
-**A1289.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
+**A1295.** Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).
 <!-- id: psych34a2-cur-6 -->
 
 Explanation: One mark for each rhythm's definition and one for each sleep example. Circadian is about 24 hours; ultradian is shorter, such as the 90-minute sleep cycle. Calling the sleep cycle circadian is the most common slip.
 
-**A1290.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
+**A1296.** The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).
 <!-- id: psych34a2-cur-7 -->
 
 Explanation: Award a mark for the retina signalling reduced light to the SCN, a mark for the SCN prompting the pineal gland to release more melatonin, and a mark for melatonin promoting sleepiness. Saying the SCN releases melatonin itself loses the second mark.
 
-**A1291.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
+**A1297.** Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).
 <!-- id: psych34a2-cur-8 -->
 
 Explanation: One mark for her rhythm still being set to Melbourne time, one for London's light cues and melatonin timing being out of sync, and one for the SCN taking days to adjust. Blaming only the long flight ignores the time-zone mechanism.
 
-**A1292.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
+**A1298.** A. Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle
 <!-- id: vce-psych34-cr-c1 -->
 
 Explanation: Ultradian rhythms are shorter than 24 hours. The sleep–wake cycle, regulated by the SCN and melatonin, is circadian.
 
 #### Sleep across the lifespan
 
-**A1293.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
+**A1299.** C. sleep for more hours and spend a greater proportion of sleep in REM sleep
 <!-- id: psych34a2-sal-1 -->
 
 Explanation: Newborns sleep for about 14 to 17 hours per day, with about half of it REM sleep, which is thought to be important for brain development.
 
-**A1294.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
+**A1300.** A. A decrease in NREM stage 3 sleep and more frequent awakenings
 <!-- id: psych34a2-sal-2 -->
 
 Explanation: Older adults experience less deep slow-wave sleep, lighter sleep, and more frequent awakenings, with total sleep time reducing slightly.
 
-**A1295.** C. A delay in the release of melatonin shifts their circadian rhythm later
+**A1301.** C. A delay in the release of melatonin shifts their circadian rhythm later
 <!-- id: psych34a2-sal-3 -->
 
 Explanation: During puberty, a phase delay in melatonin release moves the circadian rhythm later, making early sleep difficult.
 
-**A1296.** B. 7 to 9 hours
+**A1302.** B. 7 to 9 hours
 <!-- id: psych34a2-sal-4 -->
 
 Explanation: Adults (and most people aged 18 to 64) typically need about 7 to 9 hours of sleep per night.
 
-**A1297.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
+**A1303.** D. The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood
 <!-- id: psych34a2-sal-5 -->
 
 Explanation: REM makes up about 50% of newborn sleep, and gradually falls to roughly 20 to 25% in adults and slightly less in older age.
 
-**A1298.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
+**A1304.** Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).
 <!-- id: psych34a2-sal-6 -->
 
 Explanation: One mark per difference, such as total sleep time, proportion of REM, or polyphasic sleep. Each needs both the newborn and adult comparison, not just a description of newborns.
 
-**A1299.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
+**A1305.** Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).
 <!-- id: psych34a2-sal-7 -->
 
 Explanation: Four marks: the adolescent delay in melatonin, later sleep onset, the 8–10 hour need, and better alignment improving alertness. Saying teens are simply lazy or stay up on phones ignores the biological shift.
 
-**A1300.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
+**A1306.** Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.
 <!-- id: psych34a2-sal-8 -->
 
 Explanation: One mark for each of two age-related changes, and one for a daytime effect such as sleepiness or reduced concentration. Saying older adults need much less sleep overstates the change.
 
-**A1301.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
+**A1307.** A. It falls, from more than 14 hours to about 7 or 8 hours.
+<!-- id: psych34a2-sal-9 -->
+
+Explanation: Newborns typically sleep for about 14 to 17 hours a day, teenagers need about 8 to 10 hours, adults about 7 to 9 and older adults about 7 to 8. The steepest fall happens in early childhood.
+
+**A1308.** B. Their brains are developing rapidly.
+<!-- id: psych34a2-sal-10 -->
+
+Explanation: REM sleep is thought to support brain development, and a newborn's brain is growing and forming connections quickly. The share of REM sleep falls to about 20 to 25% in adulthood. Muscles are not active in REM sleep in this way, newborns also have NREM sleep, and their circadian rhythm is not yet established.
+
+**A1309.** Newborns sleep for about 14 to 17 hours a day in short periods spread over the day and night, and about half of this is REM sleep. By the school years, children sleep for about 9 to 11 hours, mostly in one block at night, with a smaller share of REM sleep. Adolescents need about 8 to 10 hours, but melatonin is released later in the evening, so they tend to fall asleep and wake later.
+<!-- id: psych34a2-sal-11 -->
+
+Explanation: One mark for each stage of life, with a correct feature such as total sleep, share of REM sleep or timing. The change must be clear, so a list of hours with no stage named earns no marks.
+
+**A1310.** A. Melatonin is released later in the evening, delaying their sleep–wake cycle
 <!-- id: vce-psych34-sl-c1 -->
 
 Explanation: Adolescents experience a sleep–wake cycle shift of about 1–2 hours, while still needing 8–10 hours of sleep.
 
 #### Sleep deprivation
 
-**A1302.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
+**A1311.** B. A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake
 <!-- id: psych34a3-sd-1 -->
 
 Explanation: Microsleeps are involuntary lapses lasting seconds, often with eyes open, and are a hallmark of sleep deprivation. A nap is deliberate; microsleeps are not.
 
-**A1303.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
+**A1312.** A. slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%
 <!-- id: psych34a3-sd-2 -->
 
 Explanation: Research comparing performance after prolonged wakefulness found that about 17-19 hours awake is comparable to a BAC of about 0.05%, and about 24 hours is comparable to about 0.10%.
 
-**A1304.** B. Increased irritability and mood swings
+**A1313.** B. Increased irritability and mood swings
 <!-- id: psych34a3-sd-3 -->
 
 Explanation: Affective functioning refers to mood and emotional responses. Irritability is affective; the others are cognitive or behavioural effects.
 
-**A1305.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
+**A1314.** C. Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented
 <!-- id: psych34a3-sd-4 -->
 
 Explanation: Total deprivation is going without sleep entirely for a period; partial is a reduction in total sleep time (restricted or disrupted sleep), which is the more common everyday form.
 
-**A1306.** D. cognitive functioning
+**A1315.** D. cognitive functioning
 <!-- id: psych34a3-sd-5 -->
 
 Explanation: Reduced concentration, attention and problem-solving accuracy are cognitive effects. Behavioural effects would include slowed reaction time or impaired coordination.
 
-**A1307.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
+**A1316.** Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.
 <!-- id: psych34a3-sd-6 -->
 
 Explanation: A mark for defining total deprivation with an example, a mark for partial deprivation with an example, and a mark for the difference. Using an all-nighter as the partial example confuses the two.
 
-**A1308.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
+**A1317.** Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.
 <!-- id: psych34a3-sd-7 -->
 
 Explanation: Award marks for a behavioural effect, a cognitive effect, the 24-hour BAC equivalence of about 0.10%, and the comparison with the 0.05% legal limit. Omitting the BAC comparison loses up to two marks.
 
-**A1309.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
+**A1318.** Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.
 <!-- id: psych34a3-sd-8 -->
 
 Explanation: One mark for an immediate cognitive or behavioural effect, one for an affective effect, and one for a judgement that the claim ignores these costs. Agreeing with the claim without addressing next-day impairment loses the evaluation mark.
 
-**A1310.** D. 0.10
+**A1319.** D. 0.10
 <!-- id: psych34a3-sd-9 -->
 
 Explanation: About 24 hours awake is comparable to a BAC of 0.10. About 17 hours awake is comparable to 0.05.
 
-**A1311.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
+**A1320.** Affective: more irritable or quicker to react emotionally; behavioural: falling asleep in class or slower, clumsier movements; cognitive: trouble concentrating or remembering what was taught.
 <!-- id: psych34a3-sd-10 -->
 
 Explanation: Give one effect of each type, and make sure it’s in the right category.
 
-**A1312.** A. 0.05%
+**A1321.** A. 0.05%
 <!-- id: vce-psych34-sd-c1 -->
 
 Explanation: About 17 hours awake ≈ BAC 0.05%; about 24 hours ≈ BAC 0.10%, above the legal driving limit.
 
 #### Circadian rhythm sleep disorders and treatments
 
-**A1313.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
+**A1322.** B. a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later
 <!-- id: psych34a3-crsd-1 -->
 
 Explanation: In DSPD the circadian rhythm is delayed so that the person's natural sleep and wake times are later than conventional. Falling asleep and waking too early describes advanced sleep phase disorder.
 
-**A1314.** D. Bright light therapy
+**A1323.** D. Bright light therapy
 <!-- id: psych34a3-crsd-2 -->
 
 Explanation: Morning bright light exposure suppresses melatonin and advances the circadian phase, which helps move a delayed cycle earlier.
 
-**A1315.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
+**A1324.** A. Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers
 <!-- id: psych34a3-crsd-3 -->
 
 Explanation: Shift work forces wakefulness and sleep at times that conflict with the endogenous circadian rhythm and the cues from the light-dark cycle, producing circadian misalignment.
 
-**A1316.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
+**A1325.** C. it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle
 <!-- id: psych34a3-crsd-4 -->
 
 Explanation: Melatonin is secreted by the pineal gland in darkness; taken at an appropriate time it helps shift the timing of the circadian rhythm. The GABA option describes benzodiazepine-type action.
 
-**A1317.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
+**A1326.** D. It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm
 <!-- id: psych34a3-crsd-5 -->
 
 Explanation: Jet lag is a temporary misalignment between the circadian rhythm and external cues at the new time zone. It resolves as the body clock re-entrains.
 
-**A1318.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
+**A1327.** DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.
 <!-- id: psych34a3-crsd-6 -->
 
 Explanation: One mark for describing DSPD as a delayed sleep-wake cycle, one for an effect on daily functioning, and one for linking it to the clash between body clock and schedule. Calling DSPD insomnia misses the circadian cause.
 
-**A1319.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
+**A1328.** Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.
 <!-- id: psych34a3-crsd-7 -->
 
 Explanation: Two marks per treatment: what it involves and how it shifts the rhythm earlier. Light goes in the morning; melatonin goes in the evening. Reversing the timing would delay the cycle further and loses marks.
 
-**A1320.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
+**A1329.** Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.
 <!-- id: psych34a3-crsd-8 -->
 
 Explanation: A mark for light as the main zeitgeber, a mark for daylight suppressing melatonin and signalling wakefulness, and a mark for the resulting misalignment with night work. Answers that don't use the term zeitgeber ignore the question's focus.
 
-**A1321.** B. Advanced sleep phase disorder; in the early evening
+**A1330.** B. Advanced sleep phase disorder; in the early evening
 <!-- id: psych34a3-crsd-9 -->
 
 Explanation: His sleep comes too early, so the phase is advanced. Light in the evening delays melatonin and moves his sleep later.
 
-**A1322.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
+**A1331.** Advanced: sleep onset and waking are earlier than desired; bright light in the evening is used to delay melatonin and shift the rhythm later. Delayed: sleep onset and waking are later than desired; bright light in the morning is used to suppress melatonin and shift the rhythm earlier.
 <!-- id: psych34a3-crsd-10 -->
 
 Explanation: Morning light moves sleep earlier, and evening light moves it later.
 
-**A1323.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
+**A1332.** Both put the body clock out of step with the light-dark cycle or the times a person needs to sleep. Jet lag follows fast travel across time zones and is temporary, because the body clock adjusts to the new local cues within days. Shift work can cause a continuing mismatch, because the person keeps being exposed to daylight when they need to sleep.
+<!-- id: psych34a3-crsd-11 -->
+
+Explanation: One mark for the cause of each, and one for jet lag being temporary while the effects of shift work can continue for as long as the shifts do.
+
+**A1333.** B. In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier
 <!-- id: vce-psych34-cd-c1 -->
 
 Explanation: Morning light advances the circadian rhythm. (Evening light is used for advanced sleep phase disorder.)
 
 #### Sleep hygiene and zeitgebers
 
-**A1324.** C. an external environmental cue that helps synchronise the body's circadian rhythm
+**A1334.** C. an external environmental cue that helps synchronise the body's circadian rhythm
 <!-- id: psych34a3-shz-1 -->
 
 Explanation: Zeitgebers (time-givers) such as light, meals and social cues entrain the endogenous circadian rhythm to the 24-hour day.
 
-**A1325.** A. Keeping a consistent bedtime and wake time, including on weekends
+**A1335.** A. Keeping a consistent bedtime and wake time, including on weekends
 <!-- id: psych34a3-shz-2 -->
 
 Explanation: A regular sleep-wake schedule supports the circadian rhythm. Screens, caffeine and long late naps all interfere with sleep onset.
 
-**A1326.** C. Light
+**A1336.** C. Light
 <!-- id: psych34a3-shz-3 -->
 
 Explanation: Light detected by the retina signals the suprachiasmatic nucleus and regulates melatonin release, so it is the dominant zeitgeber.
 
-**A1327.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
+**A1337.** A. screen emits light, which suppresses melatonin secretion and delays sleep onset
 <!-- id: psych34a3-shz-4 -->
 
 Explanation: Light, especially blue-enriched light from screens, suppresses melatonin from the pineal gland and delays sleepiness. Removing the device is a sleep hygiene strategy.
 
-**A1328.** C. A decrease in the mean sleep onset latency
+**A1338.** C. A decrease in the mean sleep onset latency
 <!-- id: psych34a3-shz-5 -->
 
 Explanation: Sleep onset latency is the time taken to fall asleep; a reduction after the program indicates improved sleep, though a control group would be needed to attribute this to the program.
 
-**A1329.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
+**A1339.** Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.
 <!-- id: psych34a3-shz-6 -->
 
 Explanation: One mark for defining sleep hygiene, then one for each of two practices suited to falling asleep. Practices that don't relate to sleep onset, such as a healthy breakfast, earn less.
 
-**A1330.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
+**A1340.** Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.
 <!-- id: psych34a3-shz-7 -->
 
 Explanation: Award a mark for the retina signalling the SCN, a mark for the SCN regulating melatonin from the pineal gland, and a mark for regular light keeping the rhythm aligned to 24 hours. Leaving out the SCN skips the body clock itself.
 
-**A1331.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
+**A1341.** His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.
 <!-- id: psych34a3-shz-8 -->
 
 Explanation: Award marks for late weekend light delaying his rhythm, the Monday mismatch with school, a practical fix such as consistent wake times, and how the fix re-entrains the cycle. A fix without its mechanism loses the final mark.
 
-**A1332.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
+**A1342.** C. The time taken to fall asleep after going to bed
+<!-- id: psych34a3-shz-9 -->
+
+Explanation: Sleep onset latency runs from trying to fall asleep to falling asleep. A shorter time is often used as evidence that a sleep hygiene program or treatment has worked. The time from sleep onset to the first REM period is called REM latency.
+
+**A1343.** Going to bed and getting up at the same times each day keeps the circadian rhythm steady. Turning off bright screens before bed avoids light that suppresses melatonin and delays sleep. Avoiding caffeine in the afternoon and evening helps, because it is a stimulant that makes it harder to fall asleep.
+<!-- id: psych34a3-shz-10 -->
+
+Explanation: One mark for each practice with a correct reason. A dark, quiet, cool bedroom is also accepted, because it reduces disturbances. A practice named without a reason earns no mark.
+
+**A1344.** The result is consistent with the program working, because the students fell asleep faster after it. It doesn't show that the program was the cause, because without a control group something else that changed over the same time, such as less schoolwork, could explain the improvement.
+<!-- id: psych34a3-shz-11 -->
+
+Explanation: One mark for recognising that the result supports the program, and one for explaining why a cause can't be concluded without a control group.
+
+**A1345.** Regular meal times are a zeitgeber, which is an external cue that helps to synchronise the circadian rhythm with the 24-hour day. Eating at about the same times each day gives the body a consistent signal, so sleep and waking are more likely to happen at regular times. Meals are a weaker cue than light.
+<!-- id: psych34a3-shz-12 -->
+
+Explanation: One mark for identifying meal times as a zeitgeber, and one for explaining that regular timing helps to synchronise the circadian rhythm.
+
+**A1346.** C. Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release
 <!-- id: vce-psych34-sh-c1 -->
 
 Explanation: Light, especially blue light, tells the SCN it is daytime. Mental stimulation from the content adds to the problem.
@@ -7084,320 +7154,370 @@ Explanation: Light, especially blue light, tells the SCN it is daytime. Mental s
 
 #### Mental wellbeing and the mental health continuum
 
-**A1333.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
+**A1347.** A. A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community
 <!-- id: psych34a3-mw-1 -->
 
 Explanation: Mental wellbeing is more than the absence of illness; it is a state of functioning and capacity to cope and contribute. The first option confuses wellbeing with the absence of disorder.
 
-**A1334.** B. at the mentally healthy / good mental wellbeing end
+**A1348.** B. at the mentally healthy / good mental wellbeing end
 <!-- id: psych34a3-mw-2 -->
 
 Explanation: The continuum runs from mentally healthy functioning, through mental health problems and mental disorders, to severe mental illness. Position can move over time.
 
-**A1335.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
+**A1349.** A. A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time
 <!-- id: psych34a3-mw-3 -->
 
 Explanation: Problems are milder and often temporary (e.g. stress after an exam); a mental disorder is diagnosed against criteria (e.g. DSM-5-TR) and involves significant, persistent distress or impairment.
 
-**A1336.** C. a mental health problem
+**A1350.** C. a mental health problem
 <!-- id: psych34a3-mw-4 -->
 
 Explanation: Temporary difficulties that affect functioning but do not meet diagnostic criteria in severity or duration are mental health problems.
 
-**A1337.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
+**A1351.** A. People's mental health can vary in degree and shift position over time in response to internal and external factors
 <!-- id: psych34a3-mw-5 -->
 
 Explanation: A continuum recognises gradations and change over time. Fixed categories ignore the fluctuation that occurs with stress, support, treatment and life events.
 
-**A1338.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
+**A1352.** The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.
 <!-- id: psych34a3-mw-6 -->
 
 Explanation: One mark for the range from wellbeing to severe illness, one for internal and external factors shifting position, and one for movement in either direction. Describing the continuum as two categories misses the point.
 
-**A1339.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
+**A1353.** Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.
 <!-- id: psych34a3-mw-7 -->
 
 Explanation: One mark for wellbeing with an example, one for illness with an example, and one for wellbeing being more than the absence of illness. Examples that are just bad days don't meet the threshold for illness.
 
-**A1340.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
+**A1354.** He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.
 <!-- id: psych34a3-mw-8 -->
 
 Explanation: A mark for movement towards a mental health problem caused by job loss and isolation, a mark for not assuming a disorder, and a mark for what could help him move back. Diagnosing him with depression overreaches.
 
-**A1341.** C. manage daily tasks and keep up positive relationships
+**A1355.** C. manage daily tasks and keep up positive relationships
 <!-- id: psych34a3-mw-9 -->
 
 Explanation: Levels of functioning describe how well someone meets the demands of everyday life. Functioning well doesn’t mean never feeling sad or stressed.
 
-**A1342.** B. Returning to usual activities and mood some months after a serious setback
+**A1356.** B. Returning to usual activities and mood some months after a serious setback
 <!-- id: psych34a3-mw-10 -->
 
 Explanation: Resilience is the ability to cope with adversity and return to a state of positive functioning. It doesn’t mean being unaffected.
 
-**A1343.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
+**A1357.** D. Anxiety is worry about something that may happen; a phobia is an intense fear of a particular object or situation
 <!-- id: psych34a3-mw-11 -->
 
 Explanation: Mild anxiety is common and can help. A specific phobia is a disorder in which fear is out of proportion and interferes with daily life.
 
-**A1344.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
+**A1358.** Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end; Sam’s fear is out of proportion and persistent; it interferes with Sam’s work and functioning, so it sits closer to the mental disorder end.
 <!-- id: psych34a3-mw-12 -->
 
 Explanation: Use severity, duration and effect on functioning to justify each position.
 
-**A1345.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
+**A1359.** Mental wellbeing doesn't mean feeling happy all the time. Sadness after a loss or stress before an exam is a normal response. A person with good mental wellbeing can manage these emotions, keep functioning in daily life and recover, which shows resilience.
+<!-- id: psych34a3-mw-13 -->
+
+Explanation: One mark for difficult emotions being a normal part of life, and one for the person still coping, functioning or recovering.
+
+**A1360.** B. A person's position can move over time, and someone with a disorder can still have high wellbeing
 <!-- id: vce-psych34-mw-c1 -->
 
 Explanation: The continuum (mentally healthy, mental health problems, mental disorders) is fluid. Temporary, situational stress is usually a 'problem', not a disorder.
 
 #### Social and emotional wellbeing
 
-**A1346.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
+**A1361.** A. A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors
 <!-- id: psych34a3-sew-1 -->
 
 Explanation: SEWB is a multidimensional, holistic concept, with wellbeing of the individual understood as bound up with family, community, culture and Country.
 
-**A1347.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
+**A1362.** C. Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance
 <!-- id: psych34a3-sew-2 -->
 
 Explanation: Connection to Country, including the land, waters and community, is one of the interrelated domains of SEWB.
 
-**A1348.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
+**A1363.** A. views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors
 <!-- id: psych34a3-sew-3 -->
 
 Explanation: SEWB integrates individual, community, cultural and historical contexts, whereas a narrow biomedical approach emphasises individual biology.
 
-**A1349.** C. Racism and discrimination
+**A1364.** C. Racism and discrimination
 <!-- id: psych34a3-sew-4 -->
 
 Explanation: Racism, discrimination, and the ongoing impacts of dispossession and removal from family are risk factors, while kinship, culture and culturally safe services are protective.
 
-**A1350.** A. Spending time with extended family and fulfilling kinship obligations
+**A1365.** A. Spending time with extended family and fulfilling kinship obligations
 <!-- id: psych34a3-sew-5 -->
 
 Explanation: Kinship systems and extended family roles and responsibilities are central to identity and support, and so to SEWB.
 
-**A1351.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
+**A1366.** SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.
 <!-- id: psych34a3-sew-6 -->
 
 Explanation: One mark for SEWB as a holistic concept linking wellbeing to connections with others, culture and land. One mark per correctly named domain. Describing SEWB as only individual mental health misses its collective basis.
 
-**A1352.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
+**A1367.** Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.
 <!-- id: psych34a3-sew-7 -->
 
 Explanation: Award a mark for connection to Country and culture being part of identity, a mark for loss reducing belonging and support, and a mark for the interconnected effect on other domains. Answers that don't refer to SEWB's domains miss the framework.
 
-**A1353.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
+**A1368.** Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.
 <!-- id: psych34a3-sew-8 -->
 
 Explanation: Two marks per strategy: one for a culturally appropriate strategy, one for linking it to a named SEWB domain. Strategies should be community-led. A generic counselling service with no cultural basis won't earn full marks.
 
-**A1354.** D. Passing on cultural knowledge and practices from one generation to the next
+**A1369.** D. Passing on cultural knowledge and practices from one generation to the next
 <!-- id: psych34a3-sew-9 -->
 
 Explanation: Continuity links people to their ancestors, identity and community, which supports wellbeing. It depends on culture being lived and shared.
 
-**A1355.** A. A community-controlled health service that sets its own priorities and programs
+**A1370.** A. A community-controlled health service that sets its own priorities and programs
 <!-- id: psych34a3-sew-10 -->
 
 Explanation: Self-determination is the right of people to make decisions about their own lives and communities. The other examples leave the decisions with outsiders.
 
-**A1356.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
+**A1371.** Cultural continuity: passing on language, ceremony and knowledge of Country; this strengthens identity, belonging and connection, which protect wellbeing. Self-determination: communities control decisions about their own lives, such as running their own health services; this builds a sense of control and purpose, and services fit the community’s needs and values.
 <!-- id: psych34a3-sew-11 -->
 
 Explanation: Define each term, then give the link to wellbeing.
 
-**A1357.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
+**A1372.** Elders teaching language on Country shows cultural continuity; because knowledge is passed between generations; the elected community board shows self-determination; because the community makes the decisions about its own program.
 <!-- id: psych34a3-sew-12 -->
 
 Explanation: Quote the feature from the scenario in each justification.
 
-**A1358.** C. Connection to personal wealth
+**A1373.** C. Volunteering at a local Aboriginal-run youth group
+<!-- id: psych34a3-sew-13 -->
+
+Explanation: Connection to community is about belonging, taking part and supporting others in the community. Staying active fits connection to body, managing worry fits connection to mind and emotions, and time with a grandmother fits connection to family and kinship.
+
+**A1374.** D. Getting treatment that keeps diabetes under control
+<!-- id: psych34a3-sew-14 -->
+
+Explanation: Connection to body is about physical health, including getting care for an illness. Language fits connection to culture, taking part in a land council fits connection to community, and caring for Country fits connection to Country. The domains overlap, so one activity can support several.
+
+**A1375.** C. Connection to personal wealth
 <!-- id: vce-psych34-se-c1 -->
 
 Explanation: The domains are connection to body; mind and emotions; family and kinship; community; culture; Country; and spirituality and ancestors.
 
 #### Specific phobia: contributing factors
 
-**A1359.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
+**A1376.** A. Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance
 <!-- id: psych34a3-sp-1 -->
 
 Explanation: A specific phobia involves marked, irrational fear of a particular object or situation, usually lasting six months or more, with avoidance or intense distress.
 
-**A1360.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
+**A1377.** C. Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated
 <!-- id: psych34a3-sp-2 -->
 
 Explanation: GABA is the main inhibitory neurotransmitter that dampens neural activity; dysfunction in its action can lead to heightened fear and anxiety responses.
 
-**A1361.** B. conditioned stimulus
+**A1378.** B. conditioned stimulus
 <!-- id: psych34a3-sp-3 -->
 
 Explanation: Before the incident the dog was a neutral stimulus; paired with the fall (UCS) it becomes a conditioned stimulus that elicits fear (CR). Fear of small dogs shows stimulus generalisation.
 
-**A1362.** B. Observing a parent react with extreme fear to spiders
+**A1379.** B. Observing a parent react with extreme fear to spiders
 <!-- id: psych34a3-sp-4 -->
 
 Explanation: Observational learning from a family member or media is part of the social/psychological learning pathway. Low GABA is biological. The conditioning option is psychological.
 
-**A1363.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
+**A1380.** A. It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered
 <!-- id: psych34a3-sp-5 -->
 
 Explanation: Repeated activation of the neural pathways linking the stimulus and fear response strengthens the synapses (LTP), supporting persistence of the phobia.
 
-**A1364.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
+**A1381.** Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.
 <!-- id: psych34a3-sp-6 -->
 
 Explanation: One mark for each factor in the three categories, applied to flying, and one for noting their interaction. Factors that don't fit their category, such as observational learning listed as biological, lose marks.
 
-**A1365.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
+**A1382.** UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.
 <!-- id: psych34a3-sp-7 -->
 
 Explanation: One mark per term: the UCS (trapped in the lift), the UCR (fear), the CS (the lift) and the CR (fear of the lift). The lift must be identified as neutral before conditioning for full credit.
 
-**A1366.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
+**A1383.** Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.
 <!-- id: psych34a3-sp-8 -->
 
 Explanation: A mark for avoidance reducing anxiety, a mark for this negatively reinforcing avoidance, and a mark for the fear never being extinguished. Calling the relief positive reinforcement misreads which stimulus is removed.
 
-**A1367.** C. memory bias
+**A1384.** C. memory bias
 <!-- id: psych34a3-sp-9 -->
 
 Explanation: Memory bias is the distorted recall of threatening information about the phobic stimulus. It keeps the fear going.
 
-**A1368.** C. catastrophic thinking
+**A1385.** C. catastrophic thinking
 <!-- id: psych34a3-sp-10 -->
 
 Explanation: Catastrophic thinking overestimates the danger and expects the worst possible outcome. Memory bias is about how the past is recalled.
 
-**A1369.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
+**A1386.** Stigma is a sense of shame or disapproval linked to having a mental health problem; a person may hide the phobia and not seek help, so they miss out on treatment and the fear continues.
 <!-- id: psych34a3-sp-11 -->
 
 Explanation: It’s a social factor that maintains the phobia. It doesn’t cause the original fear.
 
-**A1370.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
+**A1387.** Memory bias: the person remembers a bumpy flight as far more dangerous than it was, or recalls only the frightening moments, so flying continues to seem unsafe. Catastrophic thinking: the person expects the worst possible outcome, such as "any turbulence means the plane will crash", which raises their anxiety and makes them avoid flying.
+<!-- id: psych34a3-sp-12 -->
+
+Explanation: One mark for each, applied to flying. Memory bias distorts past events, while catastrophic thinking exaggerates what will happen next, and mixing up the two is a common error.
+
+**A1388.** A. Operant conditioning: avoidance is negatively reinforced by the removal of anxiety
 <!-- id: vce-psych34-pf-c1 -->
 
 Explanation: Classical conditioning can precipitate a phobia; operant conditioning (negative reinforcement of avoidance) perpetuates it.
 
 #### Specific phobia: evidence-based interventions
 
-**A1371.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
+**A1389.** D. a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response
 <!-- id: psych34a3-spi-1 -->
 
 Explanation: Systematic desensitisation uses counterconditioning: relaxation is paired with each step of a fear hierarchy. Immediate full exposure describes flooding.
 
-**A1372.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
+**A1390.** A. reduces anxiety by enhancing the inhibitory effect of GABA on neural activity
 <!-- id: psych34a3-spi-2 -->
 
 Explanation: Benzodiazepines are GABA agonists: they enhance GABA's inhibitory action and reduce arousal. They provide short-term symptom relief only, and have risks such as dependence.
 
-**A1373.** D. Cognitive behavioural therapy (CBT)
+**A1391.** D. Cognitive behavioural therapy (CBT)
 <!-- id: psych34a3-spi-3 -->
 
 Explanation: CBT targets unhelpful thoughts and behaviours, and often includes exposure. Medication and diet are biological.
 
-**A1374.** D. flooding
+**A1392.** D. flooding
 <!-- id: psych34a3-spi-4 -->
 
 Explanation: Flooding involves immediate, prolonged exposure to the feared stimulus until the fear response extinguishes. It is effective but can be distressing, so informed consent matters.
 
-**A1375.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
+**A1393.** B. Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment
 <!-- id: psych34a3-spi-5 -->
 
 Explanation: Social interventions involve the person's social environment, such as psychoeducation, support groups and family involvement.
 
-**A1376.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
+**A1394.** Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.
 <!-- id: psych34a3-spi-6 -->
 
 Explanation: Four marks: relaxation training, building a fear hierarchy, graded exposure while relaxed, and relaxation replacing fear. Starting at the most feared item describes flooding, not systematic desensitisation.
 
-**A1377.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
+**A1395.** Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.
 <!-- id: psych34a3-spi-7 -->
 
 Explanation: One mark for the quick anxiety relief through enhanced GABA, one for failing to address the learned cause, and one for risks such as dependence, concluding they're best combined with therapy. An evaluation with no judgement loses the last mark.
 
-**A1378.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
+**A1396.** Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.
 <!-- id: psych34a3-spi-8 -->
 
 Explanation: One mark for a similarity, one for the key difference (gradual with relaxation versus immediate full exposure), one for an advantage of flooding, and one for a disadvantage. Listing flooding's features without comparing them loses marks.
 
-**A1379.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
+**A1397.** C. It corrects fast, shallow breathing and so reduces the physical signs of anxiety
 <!-- id: psych34a3-spi-9 -->
 
 Explanation: Slow, controlled breathing restores the balance of oxygen and carbon dioxide and lowers arousal. It can be used before or during exposure to the stimulus.
 
-**A1380.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
+**A1398.** B. Avoidance is negatively reinforced, so allowing it keeps the phobia going
 <!-- id: psych34a3-spi-10 -->
 
 Explanation: Avoiding the stimulus brings relief, which strengthens the avoidance. Families can gently encourage the person to face the fear.
 
-**A1381.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
+**A1399.** Stop encouraging avoidance, by helping Alex to approach bridges gradually; challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it.
 <!-- id: psych34a3-spi-11 -->
 
 Explanation: These are the two things that families and supporters are taught to do.
 
-**A1382.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
+**A1400.** C. Breathing retraining
+<!-- id: psych34a3-spi-12 -->
+
+Explanation: Breathing retraining is a biological intervention because it corrects fast, shallow breathing and so reduces the body's stress response. Medication that enhances GABA is another. Cognitive behavioural therapy and systematic desensitisation are psychological, and psychoeducation for the family is social.
+
+**A1401.** A. It helps them to challenge unhelpful thoughts and change avoidance behaviour.
+<!-- id: psych34a3-spi-13 -->
+
+Explanation: CBT works on both thoughts and behaviour: the person learns to question beliefs such as "every dog will bite me" and to stop avoiding what they fear. Medication acts on GABA, no therapy erases the memory, and helping a person avoid the object would keep the phobia going.
+
+**A1402.** Family can encourage the person to practise each step of the fear hierarchy and keep going to sessions, which is hard when the steps cause anxiety. They can also stop helping the person to avoid dogs, so that avoidance is no longer reinforced.
+<!-- id: psych34a3-spi-14 -->
+
+Explanation: One mark for each way with its effect on treatment. Challenging the person's unrealistic thoughts about dogs is also accepted. Comforting the person by keeping dogs away is an error, because it reinforces avoidance.
+
+**A1403.** C. They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence
 <!-- id: vce-psych34-pi-c1 -->
 
 Explanation: Benzodiazepines are GABA agonists that relieve symptoms short term. Systematic desensitisation and CBT target the conditioned response and thinking.
 
 #### Protective factors for mental wellbeing
 
-**A1383.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
+**A1404.** A. a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity
 <!-- id: psych34a3-pf-1 -->
 
 Explanation: Protective factors promote resilience and wellbeing; risk factors increase vulnerability.
 
-**A1384.** D. Regular physical exercise and adequate sleep
+**A1405.** D. Regular physical exercise and adequate sleep
 <!-- id: psych34a3-pf-2 -->
 
 Explanation: Exercise and sleep support brain function and stress regulation. Self-efficacy is psychological; friendships and housing are social.
 
-**A1385.** B. A positive sense of self-efficacy and effective coping strategies
+**A1406.** B. A positive sense of self-efficacy and effective coping strategies
 <!-- id: psych34a3-pf-3 -->
 
 Explanation: Self-efficacy (belief in one's ability to succeed) and adaptive coping help a person manage stressors. The others are social or biological factors.
 
-**A1386.** C. Social
+**A1407.** C. Social
 <!-- id: psych34a3-pf-4 -->
 
 Explanation: Family support and community connectedness are social protective factors that buffer against stress.
 
-**A1387.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
+**A1408.** A. There is an association between social support and lower depressive symptoms, but causation cannot be concluded
 <!-- id: psych34a3-pf-5 -->
 
 Explanation: A correlational design shows association only. Reverse causation or a third variable could explain the relationship.
 
-**A1388.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
+**A1409.** Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.
 <!-- id: psych34a3-pf-6 -->
 
 Explanation: A mark for defining a risk factor with an example, a mark for a protective factor with an example, and a mark for their opposite effects. Examples that could be either, such as 'family', need a direction to earn the mark.
 
-**A1389.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
+**A1410.** Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.
 <!-- id: psych34a3-pf-7 -->
 
 Explanation: One mark per factor, each in the right category with a brief explanation of how it helps. Social support listed as psychological, or sleep as social, loses that mark.
 
-**A1390.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
+**A1411.** Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.
 <!-- id: psych34a3-pf-8 -->
 
 Explanation: Up to three marks for at least two protective factors, each applied to Max and explained as buffering the stressor. Listing factors without linking them to his situation caps at one or two.
 
-**A1391.** D. A friend whose encouragement makes a person feel motivated to keep going
+**A1412.** D. A friend whose encouragement makes a person feel motivated to keep going
 <!-- id: psych34a3-pf-9 -->
 
 Explanation: Energising support increases motivation and a sense of being able to cope. Authentic support is genuine and free of strings, unlike the last two examples.
 
-**A1392.** A. trains a person to notice present thoughts and feelings without judging them
+**A1413.** A. trains a person to notice present thoughts and feelings without judging them
 <!-- id: psych34a3-pf-10 -->
 
 Explanation: Paying attention to the present in an accepting way can reduce worry about the past and future. It doesn’t remove negative thoughts.
 
-**A1393.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
+**A1414.** The brain needs nutrients and water to function, including to make neurotransmitters; a balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors.
 <!-- id: psych34a3-pf-11 -->
 
 Explanation: Say how it affects the body or brain, then link that to wellbeing.
 
-**A1394.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
+**A1415.** C. Protective factors lower the risk but don't remove it.
+<!-- id: psych34a3-pf-12 -->
+
+Explanation: Protective factors make a mental health problem less likely and can help a person to recover, but other internal and external factors, such as a major loss, still affect wellbeing. They matter at every age, and are most useful when a person is under stress.
+
+**A1416.** D. "I can work out how to handle this if I keep at it."
+<!-- id: psych34a3-pf-13 -->
+
+Explanation: Self-efficacy is a person's belief that they can succeed at a task or cope with a situation, and it is a psychological protective factor. Close friends are a social factor and good sleep is a biological one. Thinking you are better than others is not a belief about a particular ability.
+
+**A1417.** Social: a peer mentoring program builds supportive relationships, so students have someone to turn to when they are stressed. Psychological: lessons in challenging unhelpful thoughts give students a strategy to manage worry before it grows.
+<!-- id: psych34a3-pf-14 -->
+
+Explanation: One mark for each program matched to the correct type of factor with how it helps. Mindfulness meditation is also accepted as psychological. Advice on sleep or nutrition is biological, so it doesn't earn either mark.
+
+**A1418.** B. Adequate sleep; cognitive behavioural strategies; support from family and friends
 <!-- id: vce-psych34-pr-c1 -->
 
 Explanation: Biological: adequate diet and sleep. Psychological: cognitive behavioural strategies, mindfulness. Social: support from family, friends and community.
@@ -7406,387 +7526,417 @@ Explanation: Biological: adequate diet and sleep. Psychological: cognitive behav
 
 #### Experimental design and variables
 
-**A1395.** C. the variable that the researcher manipulates or that differs between conditions
+**A1419.** C. the variable that the researcher manipulates or that differs between conditions
 <!-- id: psych34a3-ed-1 -->
 
 Explanation: The IV is systematically manipulated; the DV is measured. Uncontrolled variables that affect the DV are extraneous or confounding.
 
-**A1396.** A. control group
+**A1420.** A. control group
 <!-- id: psych34a3-ed-2 -->
 
 Explanation: The control group is the baseline for comparison and receives no active treatment (here, a placebo). The experimental group receives the IV.
 
-**A1397.** C. repeated measures design
+**A1421.** C. repeated measures design
 <!-- id: psych34a3-ed-3 -->
 
 Explanation: In a repeated measures design every participant experiences all conditions, which controls individual participant differences but risks order effects.
 
-**A1398.** A. Counterbalancing the order of conditions
+**A1422.** A. Counterbalancing the order of conditions
 <!-- id: psych34a3-ed-4 -->
 
 Explanation: Counterbalancing varies the order in which participants complete conditions so that practice or fatigue effects are spread equally.
 
-**A1399.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
+**A1423.** D. An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect
 <!-- id: psych34a3-ed-5 -->
 
 Explanation: A confounding variable is an uncontrolled variable that influences the DV in a way that is mixed up with the IV's effect. Random error is not systematic.
 
-**A1400.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
+**A1424.** IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.
 <!-- id: psych34a3-ed-6 -->
 
 Explanation: One mark each for the IV and the DV, and one for each of two relevant controlled variables. Listing the music itself as a controlled variable confuses it with the IV.
 
-**A1401.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
+**A1425.** Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.
 <!-- id: psych34a3-ed-7 -->
 
 Explanation: A mark for random allocation assigning participants by chance, a mark for evening out participant variables, and a mark for a placebo controlling expectation effects. Defining a placebo without its purpose earns half.
 
-**A1402.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
+**A1426.** Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.
 <!-- id: psych34a3-ed-8 -->
 
 Explanation: One mark for the self-selected groups differing in other ways, one for the weakened internal validity, and one for random allocation as the fix. Suggesting a larger sample doesn't solve the self-selection problem.
 
-**A1403.** D. A confounding variable, because it differs systematically between groups and may affect the DV
+**A1427.** A. Differences between participants don't affect the comparison.
+<!-- id: psych34a3-ed-9 -->
+
+Explanation: In a within-subjects design the same people complete every condition, so differences such as ability or age are the same in each. Fewer participants are needed too. Its weakness is order effects, such as practice and fatigue, which can be reduced by counterbalancing.
+
+**A1428.** A. A researcher encourages the group they expect to do better, which raises its scores.
+<!-- id: psych34a3-ed-10 -->
+
+Explanation: An experimenter effect happens when the researcher's expectations or behaviour influence the results, often without them noticing. A double-blind procedure helps to prevent it. Feeling better after a sugar pill is the placebo effect, improving with practice is an order effect, and drawing names is random allocation.
+
+**A1429.** Independent variable: whether or not the student uses the relaxation app. Dependent variable: anxiety, such as the score on an anxiety questionnaire after two weeks. Extraneous variable: how anxious students were at the start, which can be controlled by randomly allocating them to the two groups.
+<!-- id: psych34a3-ed-11 -->
+
+Explanation: One mark for the independent variable, one for the dependent variable with how it is measured, and one for a relevant extraneous variable with a suitable control. Testing everyone on the same day also controls for stress from upcoming exams.
+
+**A1430.** B. To show whether any change is due to the brightness of the light
+<!-- id: psych34a3-ed-12 -->
+
+Explanation: The dim light group is a control group. It has the same routine, and its members may have similar expectations, so a difference between the groups can be linked to the brightness of the light. Each person is in one group only, and there is one dependent variable, the time taken to fall asleep.
+
+**A1431.** Independent variable: whether or not a phone is used in the hour before bed. Dependent variable: the average time taken to fall asleep over one week, recorded in a sleep diary. Design: between subjects, with participants randomly allocated to the no-phone group or the usual-phone-use group. Ethical guideline: informed consent, which must come from a parent or guardian for participants under 18.
+<!-- id: psych34a3-ed-13 -->
+
+Explanation: One mark for each part. A within-subjects design with counterbalancing is also accepted. Confidentiality or withdrawal rights are other suitable guidelines, if they are applied to this study.
+
+**A1432.** D. A confounding variable, because it differs systematically between groups and may affect the DV
 <!-- id: vce-psych34-ed-c1 -->
 
 Explanation: An extraneous variable becomes confounding when it varies with the IV, so the results cannot be attributed to caffeine alone. Random allocation helps prevent this.
 
 #### Data, statistics and conclusions
 
-**A1404.** C. The number of words recalled from a list
+**A1433.** C. The number of words recalled from a list
 <!-- id: psych34a3-ds-1 -->
 
 Explanation: Quantitative data are numerical measurements. Descriptions in words are qualitative.
 
-**A1405.** A. There are a few unusually high scores
+**A1434.** A. There are a few unusually high scores
 <!-- id: psych34a3-ds-2 -->
 
 Explanation: A mean greater than the median suggests that some high outliers are pulling the mean up (positive skew).
 
-**A1406.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
+**A1435.** B. the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect
 <!-- id: psych34a3-ds-3 -->
 
 Explanation: p < 0.05 means the results are statistically significant. A p-value does not give the probability that the hypothesis is true or the effect's size.
 
-**A1407.** B. There is a strong negative association: more screen use is associated with less sleep
+**A1436.** B. There is a strong negative association: more screen use is associated with less sleep
 <!-- id: psych34a3-ds-4 -->
 
 Explanation: −0.85 shows a strong negative relationship. Correlation does not prove causation.
 
-**A1408.** C. the small sample size limiting the generalisability of the results
+**A1437.** C. the small sample size limiting the generalisability of the results
 <!-- id: psych34a3-ds-5 -->
 
 Explanation: Small samples may not be representative, so conclusions may not generalise to the population.
 
-**A1409.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
+**A1438.** Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.
 <!-- id: psych34a3-ds-6 -->
 
 Explanation: One mark for the mean, 50 ÷ 6 = 8.33. One for the median, (7 + 8) ÷ 2 = 7.5. One for choosing the median because 14 is an outlier. Taking 7 as the median forgets there are six scores.
 
-**A1410.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
+**A1439.** Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.
 <!-- id: psych34a3-ds-7 -->
 
 Explanation: A mark for significance meaning results unlikely due to chance at a set p level, a mark for it not showing effect size, and a mark for large samples making tiny effects significant. Saying significance proves the hypothesis overstates it.
 
-**A1411.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
+**A1440.** Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.
 <!-- id: psych34a3-ds-8 -->
 
 Explanation: One mark for a conclusion stating an association in this sample, one for not claiming causation, and one for a limitation to generalising. Concluding that exercise causes lower anxiety loses the second mark.
 
-**A1412.** B. Median (3), because the outlier of 18 distorts the mean
+**A1441.** The direction could be reversed: students who are less stressed may find it easier to sleep. A third variable could also affect both: students with less homework may have more time to sleep and less to worry about.
+<!-- id: psych34a3-ds-9 -->
+
+Explanation: One mark for a possible reversed direction, and one for a plausible third variable linked to both sleep and stress. Saying only that "correlation is not causation" does not give a reason, so it earns no marks.
+
+**A1442.** B. Median (3), because the outlier of 18 distorts the mean
 <!-- id: vce-psych34-ds-c1 -->
 
 Explanation: The mean is pulled upward by the outlier; the median is resistant to extreme values. The range measures spread, not central tendency.
 
 #### Ethics and validity
 
-**A1413.** A. Right to withdraw
+**A1443.** A. Right to withdraw
 <!-- id: psych34a3-ev-1 -->
 
 Explanation: The right to withdraw is part of voluntary participation. Participants may leave, and may withdraw their data, without penalty.
 
-**A1414.** C. Debriefing the participants and explaining the true purpose
+**A1444.** C. Debriefing the participants and explaining the true purpose
 <!-- id: psych34a3-ev-2 -->
 
 Explanation: Where deception is used, it must be justified, minimal and followed by a debrief that explains the true aim and addresses any distress.
 
-**A1415.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
+**A1445.** A. The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors
 <!-- id: psych34a3-ev-3 -->
 
 Explanation: Internal validity is about whether changes in the DV are caused by the IV. Generalisability is external validity.
 
-**A1416.** C. Using a random sample from a range of schools across the state
+**A1446.** C. Using a random sample from a range of schools across the state
 <!-- id: psych34a3-ev-4 -->
 
 Explanation: A larger, randomly selected representative sample allows results to be generalised to the population.
 
-**A1417.** B. precise but not accurate
+**A1447.** B. precise but not accurate
 <!-- id: psych34a3-ev-5 -->
 
 Explanation: Precision is closeness of repeated measurements to each other; accuracy (trueness) is closeness to the true value. A systematic error can cause precise but inaccurate data.
 
-**A1418.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
+**A1448.** Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.
 <!-- id: psych34a3-ev-6 -->
 
 Explanation: One mark per principle, each named and briefly described. Three descriptions of the same principle, such as consent, withdrawal and voluntary participation, may count as fewer than three.
 
-**A1419.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
+**A1449.** Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.
 <!-- id: psych34a3-ev-7 -->
 
 Explanation: Up to three marks for conditions such as necessity with no alternative and ethics approval, full debriefing, and the right to withdraw data. Saying deception is fine if participants won't find out contradicts debriefing requirements.
 
-**A1420.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
+**A1450.** Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.
 <!-- id: psych34a3-ev-8 -->
 
 Explanation: One mark for reliability as consistency, one for validity as measuring what's intended, and one for a fitting way to improve reliability. Suggesting a way to improve validity instead answers the wrong part.
 
-**A1421.** B. External validity
+**A1451.** B. External validity
 <!-- id: vce-psych34-ev-c1 -->
 
 Explanation: External validity is whether results can be generalised beyond the sample and setting. Internal validity is whether the study measured what it claimed.
 
 #### Investigation methodologies and sampling
 
-**A1422.** B. Case study
+**A1452.** B. Case study
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-1 -->
 
 Explanation: A case study is an in-depth investigation of one person, group or event. It gives rich detail, but the findings may not apply to other people.
 
-**A1423.** C. every participant completes all of the conditions
+**A1453.** C. every participant completes all of the conditions
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-2 -->
 
 Explanation: Because the same people are in every condition, participant differences don’t confound the comparison. The second option describes a between-subjects design.
 
-**A1424.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
+**A1454.** A. sleep is a between-subjects variable and time of day is a within-subjects variable
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-3 -->
 
 Explanation: Each person is either sleep-deprived or rested (between-subjects), but everyone is tested at both times (within-subjects).
 
-**A1425.** D. 20
+**A1455.** D. 20
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-4 -->
 
 Explanation: Seniors make up 400/1000 = 40% of the population, so they should make up 40% of the sample: 0.40 × 50 = 20.
 
-**A1426.** B. Using a random number generator to pick 40 names from the full school roll
+**A1456.** B. Using a random number generator to pick 40 names from the full school roll
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-5 -->
 
 Explanation: In random sampling every member of the population has an equal chance of being chosen. Volunteers, whole classes and passers-by don’t give everyone that chance.
 
-**A1427.** A. Fieldwork
+**A1457.** A. Fieldwork
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-6 -->
 
 Explanation: Fieldwork gathers data in a natural setting, for example by observation or interview. Behaviour is realistic, but extraneous variables can’t be controlled.
 
-**A1428.** C. To avoid participants improving simply because they have already done the task once
+**A1458.** C. To avoid participants improving simply because they have already done the task once
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-7 -->
 
 Explanation: Order effects such as practice and fatigue can’t occur when each person is tested once. The cost is that differences between participants may affect the result.
 
-**A1429.** D. Less sleep is associated with higher stress, but the cause is not known
+**A1459.** D. Less sleep is associated with higher stress, but the cause is not known
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-8 -->
 
 Explanation: A correlational study can’t show direction or rule out a third variable, such as a heavy workload that raises stress and cuts sleep.
 
-**A1430.** C. What do studies from the past ten years show about mindfulness and anxiety?
+**A1460.** C. What do studies from the past ten years show about mindfulness and anxiety?
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-9 -->
 
 Explanation: A literature review collates and analyses secondary data that others have published. The other questions need new, primary data.
 
-**A1431.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
+**A1461.** Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed); between-subjects: no order effects, because each participant completes only one condition.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-10 -->
 
 Explanation: State an advantage of each, not an advantage of one and a problem with the same one.
 
-**A1432.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
+**A1462.** Divide the population into strata (women and men); work out the proportion of each: 60% women and 40% men, so 24 women and 16 men; randomly select that number from each stratum, for example with a random number generator.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-11 -->
 
 Explanation: One mark is for the strata, one for the correct numbers and one for random selection within each stratum.
 
-**A1433.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
+**A1463.** Random sampling selects participants from the population so that everyone has an equal chance of being chosen; this makes the sample more representative and improves external validity. Random allocation places participants already in the sample into conditions by chance; this spreads participant differences evenly across groups and improves internal validity.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-12 -->
 
 Explanation: Sampling is about who is in the study. Allocation is about which group they’re in.
 
-**A1434.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
+**A1464.** Randomly allocate participants to two groups; the experimental group does the breathing exercise before the test, and the control group sits quietly for the same time; both groups take the same maths test under the same conditions while heart rate is measured; compare the mean heart rate of the two groups.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-13 -->
 
 Explanation: Include allocation, the two conditions, something controlled and how the dependent variable is measured.
 
-**A1435.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
+**A1465.** Strength: it gives detailed evidence about damage that would be unethical to cause deliberately; limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-14 -->
 
 Explanation: Relate both points to this case.
 
-**A1436.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
+**A1466.** Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval; limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way.
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-15 -->
 
 Explanation: A simulation can’t give evidence that its own model is correct.
 
-**A1437.** D. Having half of the participants complete the two sleep conditions in the opposite order
+**A1467.** D. Having half of the participants complete the two sleep conditions in the opposite order
 <!-- id: vce-psych34-investigation-methodologies-and-sampling-c1 -->
 
 Explanation: Everyone had normal sleep first, so order or something that happened that week could explain the change. Counterbalancing the order controls for this.
 
 #### Measurement, error and describing data
 
-**A1438.** D. A systematic error, so the readings are less accurate
+**A1468.** D. A systematic error, so the readings are less accurate
 <!-- id: vce-psych34-measurement-error-and-describing-data-1 -->
 
 Explanation: Every reading is shifted by the same amount in the same direction, so the spread doesn’t change but all the values are too high.
 
-**A1439.** B. A 30% decrease
+**A1469.** B. A 30% decrease
 <!-- id: vce-psych34-measurement-error-and-describing-data-2 -->
 
 Explanation: Percentage change = (28 − 40) ÷ 40 × 100 = −30%. Divide by the starting value.
 
-**A1440.** A. Scores in Group B are more spread out around the mean than those in Group A
+**A1470.** A. Scores in Group B are more spread out around the mean than those in Group A
 <!-- id: vce-psych34-measurement-error-and-describing-data-3 -->
 
 Explanation: Standard deviation describes how far scores typically lie from the mean. The averages here are the same.
 
-**A1441.** B. The mean, as its calculation uses the value of every score
+**A1471.** B. The mean, as its calculation uses the value of every score
 <!-- id: vce-psych34-measurement-error-and-describing-data-4 -->
 
 Explanation: An extreme score pulls the mean towards it. The median and mode usually change little or not at all.
 
-**A1442.** B. 65%
+**A1472.** B. 65%
 <!-- id: vce-psych34-measurement-error-and-describing-data-5 -->
 
 Explanation: 52 ÷ 80 × 100 = 65%. The figure of 35% is the students who did not report poor sleep.
 
-**A1443.** C. A bar chart with one bar for each age group
+**A1473.** C. A bar chart with one bar for each age group
 <!-- id: vce-psych34-measurement-error-and-describing-data-6 -->
 
 Explanation: Age groups are separate categories, so a bar chart suits them. Line graphs are for a continuous independent variable.
 
-**A1444.** D. Look into its cause, such as a distraction, and report how it was treated
+**A1474.** D. Look into its cause, such as a distraction, and report how it was treated
 <!-- id: vce-psych34-measurement-error-and-describing-data-7 -->
 
 Explanation: An outlier shouldn’t be dismissed automatically. It could be a personal error or real variation, and readers need to know what was done with it.
 
-**A1445.** D. repeatable
+**A1475.** D. repeatable
 <!-- id: vce-psych34-measurement-error-and-describing-data-8 -->
 
 Explanation: Repeatability is agreement between measurements taken under the same conditions. The questionnaire could still be measuring the wrong thing, so this isn’t evidence of validity.
 
-**A1446.** C. reduce the influence that any one unusual participant has on the mean
+**A1476.** C. reduce the influence that any one unusual participant has on the mean
 <!-- id: vce-psych34-measurement-error-and-describing-data-9 -->
 
 Explanation: A larger sample gives less weight to chance differences. It doesn’t fix a biased sampling method, a faulty measure or the lack of a manipulated variable.
 
-**A1447.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
+**A1477.** Accuracy is how close the tracker’s reading is to the true hours of sleep; precision is how close repeated readings of the same sleep are to one another.
 <!-- id: vce-psych34-measurement-error-and-describing-data-10 -->
 
 Explanation: A tracker can be precise and still be wrong by the same amount every night.
 
-**A1448.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
+**A1478.** Mean = 60 ÷ 6 = 10; median = (7 + 9) ÷ 2 = 8; the median, because the outlier of 21 pulls the mean above most of the scores.
 <!-- id: vce-psych34-measurement-error-and-describing-data-11 -->
 
 Explanation: Five of the six scores are at or below the mean of 10, which shows it isn’t typical.
 
-**A1449.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
+**A1479.** (6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease; there was no control group, so stress may have fallen for another reason, such as exams ending.
 <!-- id: vce-psych34-measurement-error-and-describing-data-12 -->
 
 Explanation: One mark for the calculation with its direction and one for the reason.
 
-**A1450.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
+**A1480.** Random errors vary unpredictably, reducing precision; taking more readings and using the mean reduces their effect. Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy; calibrating or changing the instrument or procedure reduces them.
 <!-- id: vce-psych34-measurement-error-and-describing-data-13 -->
 
 Explanation: Repeating a measurement doesn’t help with a systematic error, because the same error is in every reading.
 
-**A1451.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
+**A1481.** Class 2 had a slightly higher average (72% compared with 70%); Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely.
 <!-- id: vce-psych34-measurement-error-and-describing-data-14 -->
 
 Explanation: Compare both the average and the spread, and use the figures.
 
-**A1452.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
+**A1482.** Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch; random error: small variations in the researcher’s own reaction time when pressing the button; a personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging.
 <!-- id: vce-psych34-measurement-error-and-describing-data-15 -->
 
 Explanation: The study design keeps personal errors separate from measurement errors.
 
-**A1453.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
+**A1483.** C. The means differ slightly, but the overlap in scores and small groups make the effect uncertain
 <!-- id: vce-psych34-measurement-error-and-describing-data-c1 -->
 
 Explanation: The 0.4 h difference is small next to a spread of about 2.5 h, and with six people in each group chance could easily produce it. That isn’t the same as showing there’s no effect.
 
 #### Evaluating and communicating research
 
-**A1454.** C. To record and authenticate the data as the investigation is carried out
+**A1484.** C. To record and authenticate the data as the investigation is carried out
 <!-- id: vce-psych34-evaluating-and-communicating-research-1 -->
 
 Explanation: The logbook shows that the work is the student’s own and lets others follow what was done. Naming participants beside results would breach confidentiality.
 
-**A1455.** B. A one-sentence statement of the key finding
+**A1485.** B. A one-sentence statement of the key finding
 <!-- id: vce-psych34-evaluating-and-communicating-research-2 -->
 
 Explanation: The communication statement gives the reader the main finding straight away. Raw data stays in the logbook.
 
-**A1456.** C. Discussion
+**A1486.** C. Discussion
 <!-- id: vce-psych34-evaluating-and-communicating-research-3 -->
 
 Explanation: The discussion interprets the findings and evaluates limitations. The results section only presents the processed data.
 
-**A1457.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
+**A1487.** B. Cultural bias, as prior knowledge of the kings helps some people more than others
 <!-- id: vce-psych34-evaluating-and-communicating-research-4 -->
 
 Explanation: The scores partly reflect familiarity with European history, so the test isn’t a valid measure of memory across cultures.
 
-**A1458.** C. The results do not support the hypothesis
+**A1488.** C. The results do not support the hypothesis
 <!-- id: vce-psych34-evaluating-and-communicating-research-5 -->
 
 Explanation: One study can support or fail to support a hypothesis, but it doesn’t prove anything. Changing the hypothesis afterwards would lack integrity.
 
-**A1459.** A. The claim goes well beyond what a small self-selected sample can show
+**A1489.** A. The claim goes well beyond what a small self-selected sample can show
 <!-- id: vce-psych34-evaluating-and-communicating-research-6 -->
 
 Explanation: People who volunteer may already expect to benefit, and 14 is a small sample. “Cure” is also much stronger than any result such a study could give.
 
-**A1460.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
+**A1490.** A. Participants who slept for eight hours recalled more words (M = 14.2) than those who slept for four (M = 9.7).
 <!-- id: vce-psych34-evaluating-and-communicating-research-7 -->
 
 Explanation: Scientific writing is objective, concise and backed by data. It avoids emotion, exaggeration and claims of proof.
 
-**A1461.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
+**A1491.** C. “My uncle stopped drinking coffee, and his sleep improved within a week.”
 <!-- id: vce-psych34-evaluating-and-communicating-research-8 -->
 
 Explanation: One person’s experience can’t rule out other explanations, such as less stress at the time. The others report data collected systematically.
 
-**A1462.** B. A tightly controlled laboratory experiment that used only university psychology students
+**A1492.** B. A tightly controlled laboratory experiment that used only university psychology students
 <!-- id: vce-psych34-evaluating-and-communicating-research-9 -->
 
 Explanation: Tight control means the independent variable probably caused the result (internal validity), but a narrow sample and an artificial setting limit how far it generalises (external validity).
 
-**A1463.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
+**A1493.** A conclusion states what the results show about the hypothesis or question; an implication is what the finding could mean beyond the study, such as for practice, policy or further research.
 <!-- id: vce-psych34-evaluating-and-communicating-research-10 -->
 
 Explanation: Example: “sleep improved recall” is a conclusion, and “schools could start later” is a possible implication.
 
-**A1464.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
+**A1494.** It gives credit to the original authors and avoids plagiarism; it lets readers find the sources and judge their quality.
 <!-- id: vce-psych34-evaluating-and-communicating-research-11 -->
 
 Explanation: One reason is about honesty and one is about being able to check.
 
-**A1465.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
+**A1495.** Only 50 of 4000 users (1.25%) replied, so the sample is very small; people who benefited may be more likely to reply or to still be using the app, so it is not representative; there is no control group, so stress may have fallen for other reasons; the company gains from a positive result, and self-reports may be biased. Overall, the evidence does not support the claim well.
 <!-- id: vce-psych34-evaluating-and-communicating-research-12 -->
 
 Explanation: Any three developed criticisms and a judgement. Use the figures.
 
-**A1466.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
+**A1496.** The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country; scores for people from other cultures may then not reflect their wellbeing, which lowers validity; develop or adapt the questionnaire with people from those cultures (or use one validated with them).
 <!-- id: vce-psych34-evaluating-and-communicating-research-13 -->
 
 Explanation: Name what is biased, the effect on the results and a fix.
 
-**A1467.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
+**A1497.** Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall; limitation: the sample was small and made up of friends (convenience sampling); effect: the finding may not generalise to the wider population.
 <!-- id: vce-psych34-evaluating-and-communicating-research-14 -->
 
 Explanation: Avoid “prove”. Say “in this sample” when the sample is limited.
 
-**A1468.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
+**A1498.** Any three: the size of each sample; how participants were selected and whether they represent the population; whether participants were randomly allocated and compared with a control group; how the outcome was measured and whether the measure is valid; whether the finding has been reproduced.
 <!-- id: vce-psych34-evaluating-and-communicating-research-15 -->
 
 Explanation: Name features of the evidence. Don’t choose the study you agree with.
 
-**A1469.** C. Anxious students may be more likely to use the room, so the cause could run the other way
+**A1499.** C. Anxious students may be more likely to use the room, so the cause could run the other way
 <!-- id: vce-psych34-evaluating-and-communicating-research-c1 -->
 
 Explanation: Students chose whether to use the room, so the groups differed from the start. The association doesn’t show that the room caused the anxiety.
@@ -7795,59 +7945,59 @@ Explanation: Students chose whether to use the room, so the groups differed from
 
 #### Challenge set
 
-**A1470.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
+**A1500.** Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.
 <!-- id: vce-psych34-challenge-1 -->
 
 Explanation: Name each element of classical conditioning and the type of reinforcement.
 
-**A1471.** B. Both the placebo effect and the experimenter effect
+**A1501.** B. Both the placebo effect and the experimenter effect
 <!-- id: vce-psych34-challenge-2 -->
 
 Explanation: Neither participants nor the researcher who interacts with them knows the condition, so expectations cannot bias either.
 
-**A1472.** A. Control order effects such as practice and fatigue
+**A1502.** A. Control order effects such as practice and fatigue
 <!-- id: vce-psych34-challenge-3 -->
 
 Explanation: Half the participants do the conditions in one order and half in the reverse order, so order effects are spread evenly.
 
-**A1473.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
+**A1503.** C. The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing
 <!-- id: vce-psych34-challenge-4 -->
 
 Explanation: Explicit and implicit aspects of the same event depend on different brain regions.
 
-**A1474.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
+**A1504.** Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.
 <!-- id: vce-psych34-challenge-5 -->
 
 Explanation: Give one specific effect for each type and state that both are impaired.
 
-**A1475.** A. Can affect many neurons at once and alter their responsiveness over a longer period
+**A1505.** A. Can affect many neurons at once and alter their responsiveness over a longer period
 <!-- id: vce-psych34-challenge-6 -->
 
 Explanation: Neuromodulators such as dopamine and serotonin spread more widely and change how neurons respond to other neurotransmitters.
 
-**A1476.** A. It is a convenience sample that may not represent the population of interest
+**A1506.** A. It is a convenience sample that may not represent the population of interest
 <!-- id: vce-psych34-challenge-7 -->
 
 Explanation: Gym users at one university may differ from the wider population (age, fitness, attitudes), limiting generalisation.
 
-**A1477.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
+**A1507.** A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.
 <!-- id: vce-psych34-challenge-8 -->
 
 Explanation: The model focuses on the person–environment interaction, not the stressor alone.
 
-**A1478.** A. Beneficence
+**A1508.** A. Beneficence
 <!-- id: vce-psych34-challenge-9 -->
 
 Explanation: Beneficence is commitment to maximising benefits and minimising risks and harms. Non-maleficence is avoiding harm.
 
-**A1479.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
+**A1509.** D. Bright light during the night shift and dark, blackout conditions when sleeping during the day
 <!-- id: vce-psych34-challenge-10 -->
 
 Explanation: Light during the shift promotes alertness; darkness during daytime sleep allows melatonin release. A consistent schedule also helps.
 
 ### Exam-style questions (mixed topics)
 
-**A1480.** Exam stress and a breathing study
+**A1510.** Exam stress and a breathing study
 <!-- id: vce-psych34-x1 -->
 *Multi-part question · 11 marks*
 
@@ -7911,7 +8061,7 @@ Common mistake: Confusing random allocation with random sampling. Random samplin
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1481.** Late nights, memory and a nervous bell
+**A1511.** Late nights, memory and a nervous bell
 <!-- id: vce-psych34-x2 -->
 *Multi-part question · 11 marks*
 
@@ -7968,7 +8118,7 @@ Common mistake: Naming the exam as the conditioned stimulus. The exam is the unc
 
 Topic: Classical conditioning (vce-psych34-classical-conditioning)
 
-**A1482.** A fear of dogs
+**A1512.** A fear of dogs
 <!-- id: vce-psych34-x3 -->
 *Multi-part question · 10 marks*
 
@@ -8017,7 +8167,7 @@ Common mistake: Describing flooding, where she would be exposed to the most fear
 
 Topic: Specific phobia: evidence-based interventions (vce-psych34-specific-phobia-evidence-based-interventions)
 
-**A1483.** Night shifts and sleep
+**A1513.** Night shifts and sleep
 <!-- id: vce-psych34-x4 -->
 *Multi-part question · 10 marks*
 
@@ -8066,7 +8216,7 @@ Common mistake: Naming a between-subjects design. The same nurses are tested twi
 
 Topic: Experimental design and variables (vce-psych34-experimental-design-and-variables)
 
-**A1484.** Challenge: exam stress and sleep
+**A1514.** Challenge: exam stress and sleep
 <!-- id: vce-psych34-cx1 -->
 *Multi-part question · 10 marks*
 
@@ -8115,7 +8265,7 @@ Common mistake: Recommending exercise without explaining how it suits her situat
 
 Topic: Coping strategies and flexibility (vce-psych34-coping-strategies-and-flexibility)
 
-**A1485.** Challenge: testing a phobia treatment
+**A1515.** Challenge: testing a phobia treatment
 <!-- id: vce-psych34-cx2 -->
 *Multi-part question · 10 marks*
 

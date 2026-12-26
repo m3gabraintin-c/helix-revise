@@ -15,5 +15,5 @@ These files are generated from the data/ files; question and answer text is verb
 - [Literature](Literature/questions.md) — 185 questions ([answers](Literature/answers.md))
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 2017 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
 - [Physics](Physics/questions.md) — 2019 questions (12 multi-part) ([answers](Physics/answers.md))
-- [Psychology](Psychology/questions.md) — 1485 questions (12 multi-part) ([answers](Psychology/answers.md))
+- [Psychology](Psychology/questions.md) — 1515 questions (12 multi-part) ([answers](Psychology/answers.md))
 - [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 2028 questions (32 multi-part) ([answers](Specialist-Mathematics/answers.md))
