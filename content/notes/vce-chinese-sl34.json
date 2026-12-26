@@ -1,0 +1,192 @@
+{
+ "vce-chinese-sl34-reading-english": {
+  "points": [
+   "Read the questions first, then look for the matching part of the text. Questions usually follow its order.",
+   "Check the marks. Two marks nearly always need two separate details.",
+   "Look out for connectives: 不过 and 可是 (but), 因为…所以… (because), 除了…以外 (apart from), 先…然后… (first, then).",
+   "Take care with numbers: 打九折 is 10% off, 百分之七十 is 70%, 两个星期 is two weeks."
+  ],
+  "example": {
+   "question": "商店说：“学生打八折。” How much does a student pay for a $50 book?",
+   "steps": [
+    "打八折 means paying 80% of the price.",
+    "0.8 × 50 = 40."
+   ],
+   "answer": "$40"
+  },
+  "watch": "Translating a whole sentence and hoping that the answer is in it. Give the detail that the question asks for, in clear English."
+ },
+ "vce-chinese-sl34-reading-chinese": {
+  "points": [
+   "Find the question word first: 什么时候, 为什么, 怎么, 哪些, 多长时间.",
+   "Answer in full sentences, and change 我 in the text to 他, 她 or a name in your answer.",
+   "Use the text's words, but leave out what the question doesn't ask for.",
+   "If there are two questions in one part, answer both of them."
+  ],
+  "example": {
+   "question": "小文说：“我不去爬山，因为我的脚很疼。” 小文为什么不去爬山？",
+   "steps": [
+    "Question word: 为什么, so begin with 因为.",
+    "Change 我的 to 他的 (or 小文的)."
+   ],
+   "answer": "因为小文的脚很疼，所以他不去爬山。"
+  },
+  "watch": "Copying a long section word for word. Markers want to see that you can pick out the point."
+ },
+ "vce-chinese-sl34-using-several-texts": {
+  "points": [
+   "Make a quick table with one column for each text and one row for each idea: benefits, problems, opinions, numbers.",
+   "Organise your answer by idea and not by text.",
+   "Say whose view each point is: 根据调查 (according to the survey), 陈先生认为 (Mr Chen thinks).",
+   "Compare with 相同的是…, 不同的是…, 跟…比起来 and 一方面…另一方面….",
+   "Finish with your own judgement, and keep to the text type that the task asks for."
+  ],
+  "watch": "Summarising text one, then text two, then text three. That lists information and doesn't compare it."
+ },
+ "vce-chinese-sl34-writing-personal-imaginative": {
+  "points": [
+   "Diary: date and weather on the first line, then events and feelings in the first person.",
+   "Letter: 亲爱的…, 你好！, a closing wish, your name and the date. Story: a title, a setting, a problem and an ending.",
+   "Use time words to order events: 刚开始, 后来, 突然, 最后.",
+   "Show feeling with detail, such as 我紧张得说不出话来, and not only with 我很紧张."
+  ],
+  "example": {
+   "question": "Improve: 我到了北京。我很高兴。",
+   "steps": [
+    "Add when, or what you saw.",
+    "Use 得 to show how strong the feeling was."
+   ],
+   "answer": "一走出北京机场，我就看见了来接我的朋友，高兴得跳了起来。"
+  },
+  "watch": "Listing events with 然后…然后…. Vary your connectives, and say how each event felt."
+ },
+ "vce-chinese-sl34-writing-persuasive-informative": {
+  "points": [
+   "Persuasive: give a clear opinion, two or three reasons with examples, an answer to the other side, and a conclusion.",
+   "Informative: use a title, accurate facts in a sensible order, and an even tone.",
+   "Match the text type: 尊敬的… for a formal letter, 各位老师、各位同学 for a speech, a title for an article.",
+   "Useful frames: 首先…其次…最后…, 有人认为…但是…, 总的来说."
+  ],
+  "example": {
+   "question": "Write a sentence that answers this objection: 学中文太难了。",
+   "steps": [
+    "Accept part of it: 虽然….",
+    "Turn to your view: 但是…."
+   ],
+   "answer": "虽然中文不容易学，但是每天练习一点儿，很快就能跟别人聊天了。"
+  },
+  "watch": "Choosing a side and never mentioning the other one. A short reply to an objection makes your case stronger."
+ },
+ "vce-chinese-sl34-writing-register-and-reporting": {
+  "points": [
+   "Formal: 您, 尊敬的, 认为, 此致敬礼. Informal: 你, 亲爱的, 觉得, 祝你天天开心.",
+   "Reported speech has no quotation marks, and the pronouns change: 他说他明天来.",
+   "Report a yes-or-no question with 有没有, 是不是 or V不V, and not with 吗.",
+   "Punctuation: 、 separates items in a list, 《》 goes around titles, and “” around direct speech."
+  ],
+  "example": {
+   "question": "Change to reported speech: 小明说：“我今天很忙。”",
+   "steps": [
+    "Take out the colon and the quotation marks.",
+    "Change 我 to 他."
+   ],
+   "answer": "小明说他今天很忙。"
+  },
+  "watch": "Leaving 吗 in a reported question. 他问我去不去 is right, and 他问我去吗 isn't."
+ },
+ "vce-chinese-sl34-gc-personal": {
+  "points": [
+   "Give more than you're asked for: an answer, a reason or example, and a feeling or an opinion.",
+   "Prepare ideas on family, friends, hobbies, home, food, holidays and festivals, but don't recite a script.",
+   "Use some stronger patterns: 不但…而且…, 越来越…, 从…开始, 虽然…但是….",
+   "If you don't understand, ask politely: 对不起，您能再说一遍吗？"
+  ],
+  "example": {
+   "question": "你周末喜欢做什么？ Give three sentences.",
+   "steps": [
+    "Answer: what you do.",
+    "Add when or with whom, then a reason."
+   ],
+   "answer": "我周末喜欢打篮球。每个星期六上午，我都跟几个朋友在公园打两个小时。打完球以后，虽然很累，但是心情特别好。"
+  },
+  "watch": "Learning whole answers by heart. A follow-up question will show whether you can talk about the topic."
+ },
+ "vce-chinese-sl34-gc-school-future": {
+  "points": [
+   "Prepare ideas on subjects, teachers, Year 12 stress, part-time work, learning Chinese, university and travel.",
+   "For opinions, use 我认为… or 在我看来…, then a reason and an example.",
+   "For plans, use 打算, 希望, 如果…就… and 毕业以后.",
+   "Link your answers to China or to learning Chinese where that's natural."
+  ],
+  "example": {
+   "question": "你毕业以后打算做什么？",
+   "steps": [
+    "Plan: 我打算….",
+    "Reason: 因为….",
+    "What you'll do if it doesn't work: 如果…就…."
+   ],
+   "answer": "我打算上大学学护理，因为我喜欢帮助别人。如果考得不够好，我就先工作一年，明年再申请。"
+  },
+  "watch": "Mixing up 想 and 要, or giving a plan with no reason. Say 因为… after every plan."
+ },
+ "vce-chinese-sl34-role-play-solving-a-problem": {
+  "points": [
+   "Know your goal and what you're willing to give up before you begin.",
+   "Open politely, explain the problem, suggest a solution, listen, then agree on the details.",
+   "Useful phrases: 你说得有道理，不过…, 要不我们…, 你看这样行吗？, 那就说定了.",
+   "Go back to anything that hasn't been settled: 对了，刚才我们还没说好…."
+  ],
+  "example": {
+   "question": "Your friend wants to see a film, and you want to eat out. Suggest a compromise.",
+   "steps": [
+    "Show that you've listened: 你说得有道理.",
+    "Use 要不… to suggest doing both."
+   ],
+   "answer": "你说得有道理，那个电影我也想看。要不我们先去吃饭，再去看七点半那场，你看行吗？"
+  },
+  "watch": "Repeating your view more firmly each time. Offer a compromise (各让一步) and check that the other person agrees."
+ },
+ "vce-chinese-sl34-interview-culture": {
+  "points": [
+   "Choose a cultural product or practice that you can explain simply, and know why it interests you.",
+   "Prepare its background, what it means to people, how it has changed, and how it compares with life in Australia.",
+   "Mark opinions with 在我看来 or 我觉得, and research with 通过研究我了解到.",
+   "Explain words that have no exact English match, such as 孝顺, with an example."
+  ],
+  "watch": "Reciting facts. The interviewer will ask what you think, so prepare opinions with reasons."
+ },
+ "vce-chinese-sl34-grammar-verbs-and-complements": {
+  "points": [
+   "了 marks a completed action or a new situation, 过 past experience, 着 a continuing state, and 在 an action in progress.",
+   "Use 没(有) for past negatives, and drop 了: 我昨天没去学校.",
+   "Result complements say how an action ended: 做完, 看清楚. Put 得 or 不 in the middle for can or can't: 做得完, 做不完.",
+   "的 goes before a noun, 地 before a verb, and 得 after a verb: 他高兴地说, 他说得很好."
+  ],
+  "example": {
+   "question": "Translate: ‘I can't finish this book today.’",
+   "steps": [
+    "Verb and result: 看完.",
+    "Add 不 for ‘can't’: 看不完."
+   ],
+   "answer": "这本书我今天看不完。"
+  },
+  "watch": "Writing 没…了 for something that didn't happen. 我没有去了 is wrong, and 我没有去 is right."
+ },
+ "vce-chinese-sl34-grammar-sentence-patterns": {
+  "points": [
+   "Compare: A 比 B + adjective (+ 一点儿 or 得多). For ‘not as … as’, use A 没有 B + adjective.",
+   "把 puts the object before the verb, and the verb needs a result: 我把作业做完了. 被 marks who did it: 手机被弟弟弄坏了.",
+   "Pairs: 虽然…但是…, 因为…所以…, 只要…就…, 即使…也…, 连…都…, 一…就….",
+   "Large numbers go by 万 (10 000): 二十五万 is 250 000."
+  ],
+  "example": {
+   "question": "Rewrite with 把: 妹妹喝完了果汁。",
+   "steps": [
+    "Move the object 果汁 in front of the verb, after 把.",
+    "Keep the result 完, and put 了 at the end."
+   ],
+   "answer": "妹妹把果汁喝完了。"
+  },
+  "watch": "Putting 很 in a 比 sentence. Say 他比我高得多, and not 他比我很高."
+ }
+}
