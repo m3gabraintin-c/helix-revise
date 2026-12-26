@@ -1450,7 +1450,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 *Info: Recall · 1 mark · about 1 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, for revision (the exam has no multiple choice)*
 
 - A. the inflation target
-- B. Australia's estimated potential growth rate of around 2 to 3 per cent
+- B. Australia's estimated potential growth rate of around 2 per cent
 - C. the budget deficit
 - D. the unemployment rate
 
