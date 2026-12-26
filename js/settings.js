@@ -9,6 +9,7 @@ import { GOAL_KEY, getGoal } from "./home.js";
 import { groups, byArea, areaSplit } from "./subjects.js";
 import { subjShort } from "./format.js";
 import { hasExam, saveSnapshot } from "./mastery.js";
+import { markBackup, lastBackupTxt } from "./backup-note.js";
 import { DATE_RE, examDates, saveExam, examDayTxt, daysTo } from "./plan.js";
 
 function settingsView() {
@@ -33,6 +34,7 @@ function settingsView() {
         <p class="small muted" id="goalmsg" role="status"></p></section>
       <section class="stack" aria-labelledby="bk-h"><h2 id="bk-h" class="h2s">Back up your progress</h2>
         <p class="small muted">The backup holds your quiz scores, error log, mistake analysis, activity history and settings. It contains no personal details. To move your progress to another device, download a backup here and restore it there. Restoring adds the backup to what is already on the device, so nothing here is lost.</p>
+        <p class="small" id="bkLast">${lastBackupTxt()}</p>
         <button class="btn btn-primary" id="bkDown" type="button">Download backup</button>
         <div class="stack" style="gap:8px"><label for="bkFile">Restore from a backup</label><input type="file" id="bkFile" accept=".json,application/json"></div>
         <p class="small" id="bkMsg" role="alert"></p></section>
@@ -50,7 +52,7 @@ function settingsView() {
   app.querySelector("#goalmsg").parentNode.addEventListener("change", e => {
     try { localStorage.setItem(GOAL_KEY, e.target.value); app.querySelector("#goalmsg").textContent = `Saved: ${e.target.value} questions a day.`; } catch { app.querySelector("#goalmsg").textContent = "Your browser would not save the goal."; }
   });
-  app.querySelector("#bkDown").addEventListener("click", downloadBackup);
+  app.querySelector("#bkDown").addEventListener("click", () => { const err = downloadBackup(); backupMsg(err); if (!err) app.querySelector("#bkLast").textContent = lastBackupTxt(); });
   const offBtn = app.querySelector("#offBtn");
   if (offBtn) offBtn.addEventListener("click", async () => {
     const msg = app.querySelector("#offMsg"), n = subjects.length; let saved = 0, failed = 0;
@@ -152,16 +154,18 @@ const backupMerge = (cur, inc) => {
 /* </backup-check> */
 function backupMsg(text) { app.querySelector("#bkMsg").textContent = text; }
 const helixKeys = () => { const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("helix-")) ks.push(k); } return ks; };
+// Returns "" once the download has started, or why it couldn't. Also used by the reminder on the home page (js/backup-note.js).
 function downloadBackup() {
-  backupMsg("");
   flushAct(); flushMis(); saveSnapshot(); // write out answers still waiting in memory, so the backup is current
   let data;
+  try { markBackup(); } catch {} // before the copy is made, so the file holds its own date
   try { data = Object.fromEntries(helixKeys().map(k => [k, localStorage.getItem(k)])); }
-  catch { backupMsg("Your browser is not letting this site read its saved progress, so there is no backup to download."); return; }
+  catch { return "Your browser is not letting this site read its saved progress, so there is no backup to download."; }
   const url = URL.createObjectURL(new Blob([JSON.stringify({ app: "helix-revise", version: BK_VERSION, exported: new Date().toISOString(), data }, null, 2)], { type: "application/json" }));
   const a = Object.assign(document.createElement("a"), { href: url, download: `helix-revise-backup-${today()}.json` });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  return "";
 }
 async function restoreBackup(file) {
   backupMsg("");
@@ -183,4 +187,4 @@ async function restoreBackup(file) {
   location.reload();
 }
 
-export { settingsView };
+export { settingsView, downloadBackup };

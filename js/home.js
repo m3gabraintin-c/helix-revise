@@ -11,6 +11,7 @@ import { groupedGrids } from "./subjects.js";
 import { DAY, dayStart, isSyllabus, subjShort } from "./format.js";
 import { planSummaryHtml } from "./plan.js";
 import { dashData, dashQuiz } from "./dash-data.js";
+import { backupNote } from "./backup-note.js";
 
 // ---- views ----
 // Dune grass on a misty shoreline. Stems: [baseX, tipX, tipY, bend, headLength, opacity]
@@ -52,7 +53,7 @@ function shoreSvg() {
     </svg>`;
 }
 function home() {
-  app.innerHTML = `<div class="wrap w5 view stack-lg"><div id="cont"></div><div class="hero-wrap"><div class="hero">
+  app.innerHTML = `<div class="wrap w5 view stack-lg"><div id="cont"></div><div id="bnote"></div><div class="hero-wrap"><div class="hero">
       <span class="call">VCE Units 1–4</span>
       <h1>Revise one quiz at a time.</h1>
       <p class="lead">Self-marking quizzes for ${subjects.length} subjects across VCE Units 1–4, organised by topic, with your progress saved on your device.</p>
@@ -65,6 +66,7 @@ function home() {
   const pr = app.querySelector("#mypr"); if (pr && hid) pr.remove();
   else if (pr) pr.querySelector("#mypx").onclick = () => { try { localStorage.setItem("helix-subjects-prompt-v1", "1"); } catch {} pr.remove(); app.querySelector(".hero a").focus(); };
   todayCard(app.querySelector("#cont"));
+  backupNote(app.querySelector("#bnote"));
 }
 /* <streak> */
 // counts: { day number: questions answered that day }. Days run from the first one with answers up to yesterday, then today

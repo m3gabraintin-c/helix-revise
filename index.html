@@ -42,6 +42,7 @@
 <link rel="modulepreload" href="js/mistake-panel.js">
 <link rel="modulepreload" href="js/exam-list.js">
 <link rel="modulepreload" href="js/dash-data.js">
+<link rel="modulepreload" href="js/backup-note.js">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("helix-theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="dark"?"#1b1c19":"#e3ddd0"}else if(matchMedia("(prefers-color-scheme: dark)").matches)document.querySelector('meta[name=theme-color]').content="#1b1c19"}catch(e){}try{var rd=JSON.parse(localStorage.getItem("helix-reading-v1"))||{},ds=document.documentElement.dataset;if(rd.size)ds.text=rd.size;if(rd.spacing)ds.spacing=rd.spacing;if(rd.font)ds.font=rd.font;if(rd.width)ds.width=rd.width;if(rd.font==="easy")document.head.appendChild(Object.assign(document.createElement("link"),{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"}))}catch(e){}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -219,7 +220,7 @@ footer.site p:has(a) { line-height: 2.1; }
 .bar { flex: 1; height: 2px; background: color-mix(in srgb, var(--ink) 35%, transparent); overflow: visible; }
 .bar > div { height: 2px; background: var(--ink); position: relative; transition: width var(--dur) var(--ease); }
 .bar > div::after { content: ""; position: absolute; right: -6px; top: 50%; transform: translateY(-50%); width: 12px; height: 12px; border-radius: 50%; background: var(--ink); }
-.bar-pct { width: 40px; text-align: right; font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar-pct { min-width: 40px; white-space: nowrap; text-align: right; font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 .topic { overflow: hidden; transition: box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease); }
 .topic.open { box-shadow: none; }
@@ -299,6 +300,8 @@ textarea.ans:focus { border-color: var(--ink); box-shadow: 0 0 0 3px color-mix(i
 .model b { display: block; margin-bottom: 4px; }
 .verdict { font-size: 0.875rem; font-weight: 600; }
 .verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+#bnote:empty { display: none; }
+.bnote #bnMsg:empty { display: none; }
 .fcard { min-height: 17rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; }
 .fcard .eyebrow { margin: 0; }
 .fterm { font-family: var(--font-display); font-size: clamp(1.6rem, 6vw, 2.25rem); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; overflow-wrap: anywhere; }

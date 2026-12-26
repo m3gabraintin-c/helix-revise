@@ -13,7 +13,7 @@ const MODULES = [
   "js/exams.js", "js/error-log.js", "js/format.js", "js/mastery.js", "js/plan.js", "js/dashboard.js", "js/stats.js",
   "js/mistakes-page.js", "js/mastery-page.js", "js/share.js", "js/custom.js", "js/about.js", "js/settings.js", "js/router.js",
   "js/header-search.js", "js/shortcuts.js", "js/launch.js", "js/app.js",
-  "js/dash-data.js", "js/flashcards.js", "js/exam-list.js", "js/mistake-panel.js", "js/mistakes-import.js",
+  "js/dash-data.js", "js/backup-note.js", "js/flashcards.js", "js/exam-list.js", "js/mistake-panel.js", "js/mistakes-import.js",
 ];
 const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", ...MODULES];
 const PRECACHE_CORS = [KATEX + "katex.min.css", KATEX + "katex.min.js", KATEX + "contrib/auto-render.min.js"];

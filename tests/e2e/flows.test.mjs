@@ -116,3 +116,42 @@ test("pick a subject, answer five, keep progress across a reload, redo the misse
   assert.deepEqual(errors, [], "uncaught errors");
   await ctx.close();
 });
+
+test("the backup reminder: shows on the home page only, downloads a file, and stays away once dismissed", async () => {
+  const ctx = await browser.newContext({ serviceWorkers: "block", acceptDownloads: true });
+  await ctx.route("**/*", r => new URL(r.request().url()).hostname === "127.0.0.1" ? r.continue() : r.abort());
+  const page = await ctx.newPage(), errors = [];
+  page.on("pageerror", e => errors.push(e.message));
+  const home = async () => { await page.goto(base + "#about"); await page.goto(base + "#"); await page.reload(); await page.waitForSelector('[data-act="today"]'); };
+  await page.goto(base);
+  await page.evaluate(([ids, slug]) => {
+    const t = Math.floor(Date.now() / 1000);
+    localStorage.setItem("helix-activity-v1", JSON.stringify({ since: t - 9000, legacy: false, trimmed: false, s: [], a: Array.from({ length: 120 }, (_, k) => [t - 9000 + k * 60, ids[k % ids.length], -1, slug, 1, 1, 30, "s1"]) }));
+  }, [[...BANK.keys()], SLUG]);
+  await home();
+  assert.match(await page.locator(".bnote").innerText(), /answered 120 questions[\s\S]*haven't made a backup yet/);
+
+  await page.click('[data-act="today"]');
+  await page.waitForSelector(".qcard");
+  assert.equal(await page.locator(".bnote").count(), 0, "never during a quiz");
+
+  await home();
+  await page.click("#bnHide");
+  assert.equal(await page.locator(".bnote").count(), 0);
+  await home();
+  assert.equal(await page.locator(".bnote").count(), 0, "a dismissal lasts across visits");
+
+  await page.evaluate(() => localStorage.removeItem("helix-backup-v1"));
+  await home();
+  const [file] = await Promise.all([page.waitForEvent("download"), page.click("#bnDown")]);
+  const saved = JSON.parse(readFileSync(await file.path(), "utf8"));
+  assert.equal(JSON.parse(saved.data["helix-activity-v1"]).a.length, 120, "the file holds the history");
+  assert.ok(JSON.parse(saved.data["helix-backup-v1"]).last, "and its own date");
+  await page.waitForFunction(() => /Backup downloaded/.test(document.getElementById("bnMsg").textContent));
+  await home();
+  assert.equal(await page.locator(".bnote").count(), 0, "no reminder after a backup");
+  await page.goto(base + "#settings");
+  assert.match(await page.locator("#bkLast").innerText(), /Last backup on this device: \d/);
+  assert.deepEqual(errors, [], "uncaught errors");
+  await ctx.close();
+});
