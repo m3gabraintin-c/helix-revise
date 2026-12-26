@@ -17,7 +17,7 @@ python3 scripts/pending_report.py --write
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 150 | 70 | 33 of 37 |
 | `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 0 | 13 | 4 of 13 |
-| `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 100 | 0 | 3 of 13 |
+| `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 0 | 6 | 2 of 13 |
 | `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 32 |
 | `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 32 |
 | `vce-psych12-drafts-2.json` | Psychology (Units 1 & 2) | 40 | 0 | 27 of 32 |
@@ -39,7 +39,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
 | Specialist Mathematics (Units 1 & 2) | 1085 | 0 | 115 | 115 |
 | Physics (Units 1 & 2) | 1109 | 0 | 500 | 500 |
-| English and EAL (Units 1 & 2) | 129 | 871 | 100 | 0 |
+| English and EAL (Units 1 & 2) | 223 | 777 | 0 | 0 |
 
 No draft uses an id that is already on the site.
 
@@ -81,15 +81,7 @@ File: `vce-chinese-sl34-drafts.json`. All 150 drafts were reviewed in December 2
 
 ## English Units 1 & 2 drafts
 
-File: `vce-english12-drafts.json`, 100 drafts in the same `{slug, q, t}` shape as the Chinese drafts. None are on the site yet.
-
-| Subtopic | Drafts | Ids |
-|---|---|---|
-| argument (language analysis and persuasive techniques) | 35 MCQ, 10 written | vce-english12-argument-a11–a55 |
-| crafting | 15 MCQ, 10 written | vce-english12-crafting-w7–w31 |
-| burial-rites-essays (text response skills) | 15 MCQ, 15 written | vce-english12-burial-rites-e4–e33 |
-
-Every passage and excerpt is original and short. The Burial Rites items test essay skills (contentions, topic sentences, unpacking prompts) and refer to the novel without quoting it. MCQ options are shuffled with `random.Random(id)`. No prompt is more than 75% similar to an existing one. Still to review: accuracy of the Burial Rites details, and mark values (written items are 2 or 3 marks).
+File: `vce-english12-drafts.json`. All 100 drafts were reviewed in December 2026: 94 are on the site under their draft ids, and 6 stay here. Each one left has a `reason` naming the question it repeats.
 
 ## Specialist Mathematics 1&2 partial fractions drafts
 

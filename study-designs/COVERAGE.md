@@ -988,7 +988,7 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 | U1A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 14 |
 | U1A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
 | U1A1-K3 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 26 |
+| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 51 |
 | U1A1-K5 | discussion, and building on the ideas of others | `vce-english12-discussion-and-sentence-skills` | 13 |
 | U1A1-K6 | conventions of discussion and debate | `vce-english12-discussion-and-sentence-skills` | 13 |
 | U1A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
@@ -997,12 +997,12 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U1A2-K1 | features of effective and cohesive writing | `vce-english12-crafting` | 6 |
+| U1A2-K1 | features of effective and cohesive writing | `vce-english12-crafting` | 31 |
 | U1A2-K2 | ways to generate and develop ideas | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 18 |
+| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
 | U1A2-K4 | modes of language: written, spoken and multimodal | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K5 | the power of language to create meaning | `vce-english12-crafting` | 6 |
-| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 18 |
+| U1A2-K5 | the power of language to create meaning | `vce-english12-crafting` | 31 |
+| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
 | U1A2-K7 | writing processes: drafting, feedback, revising and editing | `vce-english12-writing-process-and-language-choices` | 12 |
 | U1A2-K8 | the value of working with other writers | `vce-english12-writing-process-and-language-choices` | 12 |
 | U1A2-K9 | standard and non-standard language conventions | `vce-english12-writing-process-and-language-choices` | 12 |
@@ -1015,7 +1015,7 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 | U2A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
 | U2A1-K3 | historical context, and social and cultural values, in a text | `vce-english12-burial-rites-ideas`, `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 37 |
 | U2A1-K4 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 19 |
+| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 44 |
 | U2A1-K6 | conventions of discussion about texts | `vce-english12-discussion-and-sentence-skills` | 13 |
 | U2A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
 
@@ -1023,14 +1023,14 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 21 |
-| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 21 |
+| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
+| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
 | U2A2-K3 | the role of visuals in argument | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 22 |
+| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
 | U2A2-K5 | features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound | `vce-english12-visuals-and-spoken-argument` | 12 |
 | U2A2-K6 | the effect of context on argument | `vce-english12-visuals-and-spoken-argument` | 12 |
 | U2A2-K7 | conventions of discussion, including active listening and questioning | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 22 |
+| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
 | U2A2-K9 | features of a point of view text for oral presentation | `vce-english12-presenting-a-point-of-view` | 11 |
 | U2A2-K10 | conventions of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
 
