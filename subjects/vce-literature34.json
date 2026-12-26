@@ -52,6 +52,16 @@
      "dot_points": [
       "U3A1-K4"
      ]
+    },
+    {
+     "slug": "vce-literature34-comparing-an-original-and-its-adaptation",
+     "name": "Comparing an original and its adaptation",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K4",
+      "U3A1-K5"
+     ]
     }
    ]
   },
@@ -81,6 +91,16 @@
       "U3A2-K5",
       "U3A2-K6"
      ]
+    },
+    {
+     "slug": "vce-literature34-critical-readings-and-supplementary-texts",
+     "name": "Critical readings and supplementary texts",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K5",
+      "U3A2-K7"
+     ]
     }
    ]
   },
@@ -99,6 +119,17 @@
      "name": "Techniques of adaptation",
      "weight": 2,
      "dot_points": [
+      "U4A1-K4"
+     ]
+    },
+    {
+     "slug": "vce-literature34-reflecting-on-a-creative-response",
+     "name": "Reflecting on a creative response",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K3",
       "U4A1-K4"
      ]
     }
@@ -121,6 +152,36 @@
      "dot_points": [
       "U4A2-K3"
      ]
+    },
+    {
+     "slug": "vce-literature34-close-reading-poetry",
+     "name": "Close reading: poetry",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1",
+      "U4A2-K1",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "slug": "vce-literature34-close-reading-prose",
+     "name": "Close reading: prose",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K6",
+      "U4A2-K1",
+      "U4A2-K2"
+     ]
+    },
+    {
+     "slug": "vce-literature34-close-reading-drama",
+     "name": "Close reading: drama",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K1",
+      "U4A2-K1",
+      "U4A2-K3"
+     ]
     }
    ]
   },
@@ -137,6 +198,16 @@
       "U3A2-K8",
       "U4A1-K2",
       "U4A2-K4",
+      "U4A2-K5"
+     ]
+    },
+    {
+     "slug": "vce-literature34-improving-analytical-writing",
+     "name": "Improving analytical writing",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K6",
+      "U3A2-K8",
       "U4A2-K5"
      ]
     }
