@@ -8,13 +8,18 @@
   "additionalProperties": {
     "if": { "required": ["expr"] },
     "then": {
-      "description": "An algebraic answer, marked by evaluating it and the typed answer at sample points.",
+      "description": "An algebraic answer, marked by evaluating it and the typed answer at sample points. With vars [] it is an exact value such as 3√2.",
       "type": "object",
       "required": ["expr"],
       "additionalProperties": false,
+      "dependentRequired": { "units": ["unit"], "exact": ["vars"], "tol": ["vars"] },
       "properties": {
         "expr": { "type": "string", "minLength": 1 },
-        "vars": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" }, "minItems": 1, "uniqueItems": true },
+        "vars": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" }, "uniqueItems": true, "description": "The letters the answer uses (x when left out). An empty list means an exact value." },
+        "exact": { "const": true, "description": "Exact values only: a decimal approximation is marked wrong." },
+        "tol": { "type": "number", "exclusiveMinimum": 0, "description": "Exact values only: how far off a decimal may be when the question doesn't ask for an exact value." },
+        "unit": { "type": "string", "minLength": 1 },
+        "units": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true },
         "anti": { "const": true, "description": "An antiderivative: answers that differ by a constant are accepted." }
       }
     },

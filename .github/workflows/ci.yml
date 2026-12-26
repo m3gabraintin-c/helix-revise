@@ -36,6 +36,8 @@ jobs:
         run: python3 scripts/roundtrip_check.py --selftest
       - name: Duplicate finder's text matching
         run: python3 scripts/find_duplicates.py --selftest
+      - name: Auto-marked answer finder
+        run: python3 scripts/extract_answers.py --selftest
       - name: Install KaTeX for the LaTeX test
         run: npm ci
       - name: Unit tests (including every question's LaTeX through KaTeX)
