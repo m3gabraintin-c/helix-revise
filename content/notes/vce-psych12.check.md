@@ -32,4 +32,15 @@ Arithmetic examples recomputed; descriptive examples checked by reading.
 
 ## Added 26 December 2026
 
-Five more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Five more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- Neurodiversity: Harvard Health. Psychologists and psychiatrists: Healthdirect.
+- Upward comparison on social media lowers self-esteem: a meta-analysis of 48 experiments, reported by PsyPost.
+- Likes as rewards that lead to faster posting: a 2021 study in Nature Communications. It didn't test unpredictable rewards, so that point now says 'one explanation'.
+- A dissenter, or a private answer, lowers conformity: OpenStax Psychology and Simply Psychology. The refresher now says 'privately, such as in writing', as the sources support that and not writing your view first.
+- Noticing your own name, inattentional blindness and the effect of practice: an open psychology textbook. Tasks that share a sense interfere more: this follows Wickens' resource model.
+- Spatial neglect: Wikipedia. Visual agnosia and prosopagnosia: StatPearls. Synaesthesia as automatic and consistent: a review in PubMed Central (PMC6834010).
+
+Not confirmed against a source, and resting on the live questions and general knowledge: the definition of anti-conformity, how social media feeds affect views, and how Aboriginal Community Controlled Health Organisations work. A teacher should read these first.

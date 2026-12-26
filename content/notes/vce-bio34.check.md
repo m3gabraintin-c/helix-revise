@@ -4,4 +4,13 @@
 
 ## Added 26 December 2026
 
-Four more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Four more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- Modes of transmission: CDC's epidemiology course. Isolation and quarantine: US Department of Health and Human Services.
+- Smallpox in 1789, and no earlier exposure among First Nations peoples: National Museum of Australia. It says that the First Fleet was the most likely source, but that how it spread isn't clear.
+- The approaches to bioethics and the ethical concepts: BioNinja's VCE Biology notes.
+- Accuracy, precision, repeatability, reproducibility, errors and outliers: VCAA's page on measurement terms for VCE Biology.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: the full list of methodologies, methods for identifying pathogens, laboratory safety rules and what a VCE poster must include. A teacher should read these first.

@@ -15,4 +15,14 @@ Each hint was read against the model answer to check it points at the method wit
 
 ## Added 26 December 2026
 
-Five more refreshers, written against the dot points and live questions of their subtopics. The 4 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Five more refreshers, written against the dot points and live questions of their subtopics. The 4 worked examples were checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- Equivalent and effective dose, and the weighting factors: ARPANSA.
+- Technetium-99m as a gamma emitter with a half-life of about 6 hours: ANSTO.
+- Short range of alpha particles in tissue, and less harm to nearby cells: a review in PubMed Central (PMC6930656). Beta particles travel further, so they spare less tissue than alpha.
+- Silicon diodes at about 0.7 V: All About Circuits.
+- Random and systematic errors: VCAA's page on measurement terms for VCE Biology.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: LDRs, thermistors, LEDs, voltage dividers, Hooke's law and its energy formula, and half the range as an estimate of uncertainty. The uranium-235 decay counts were worked out from the mass and atomic numbers. A teacher should read these first.

@@ -38,4 +38,11 @@ Arithmetic examples recomputed (SA:V, dilution-free counts, ratios); descriptive
 
 ## Added 26 December 2026
 
-Three more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Three more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- The three approaches to bioethics and the five ethical concepts: BioNinja's VCE Biology notes.
+- Outliers, accuracy, precision and repeatability: VCAA's page on measurement terms for VCE Biology. It says that outliers should be reported, not ignored, so one point was corrected.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: the difference between a law and a theory, choosing graphs, species naming, and consent and privacy rules. A teacher should read these first.

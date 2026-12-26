@@ -672,7 +672,7 @@
    "Primary data are data that you collected. Secondary data were collected by someone else.",
    "Use a line graph for continuous data, such as change over time, and a bar chart for separate groups.",
    "Percentage change \\(= \\dfrac{\\text{final} - \\text{initial}}{\\text{initial}} \\times 100\\). It allows a fair comparison when the starting values differ.",
-   "A conclusion should stay within the data. Mention the limitations, and look for a cause before you leave out an outlier."
+   "A conclusion should stay within the data. Mention the limitations. Report any outlier, look for a cause and repeat the trial if you can."
   ],
   "example": {
    "question": "A potato cylinder’s mass falls from 5.00 g to 4.40 g in salt water. Find the percentage change.",

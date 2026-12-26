@@ -700,6 +700,6 @@
    ],
    "answer": "4.8%"
   },
-  "watch": "Including an outlier in the mean without comment. Look for a cause, repeat the trial if you can, and say how you treated it."
+  "watch": "Dropping or ignoring an outlier without comment. Report it, look for a cause, repeat the trial if you can, and say how you treated it."
  }
 }
