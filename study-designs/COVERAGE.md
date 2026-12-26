@@ -885,97 +885,97 @@ VCE Economics Study Design, accredited from 2023. Source: https://www.vcaa.vic.e
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | relative scarcity, opportunity cost, the PPF and the three economic questions | `vce-economics34-scarcity-opportunity-cost-and-the-ppf` | 8 |
-| U3A1-K2 | allocative, productive, dynamic and intertemporal efficiency and the PPF | `vce-economics34-types-of-efficiency` | 8 |
-| U3A1-K3 | conditions for a free and perfectly competitive market | `vce-economics34-types-of-efficiency` | 8 |
-| U3A1-K4 | the law of demand, income effect and substitution effect | `vce-economics34-demand` | 8 |
-| U3A1-K5 | the demand curve: movements along and shifts | `vce-economics34-demand` | 8 |
-| U3A1-K6 | non-price factors affecting demand | `vce-economics34-demand` | 8 |
-| U3A1-K7 | the law of supply and the profit motive | `vce-economics34-supply` | 8 |
-| U3A1-K8 | the supply curve: movements along and shifts | `vce-economics34-supply` | 8 |
-| U3A1-K9 | non-price factors affecting supply | `vce-economics34-supply` | 8 |
-| U3A1-K10 | effects of supply and demand changes on equilibrium price and quantity | `vce-economics34-equilibrium-and-relative-prices` | 8 |
-| U3A1-K11 | meaning and significance of price elasticity of demand and supply | `vce-economics34-price-elasticity` | 8 |
-| U3A1-K12 | factors affecting price elasticity of demand | `vce-economics34-price-elasticity` | 8 |
-| U3A1-K13 | factors affecting price elasticity of supply | `vce-economics34-price-elasticity` | 8 |
-| U3A1-K14 | relative prices and resource allocation | `vce-economics34-equilibrium-and-relative-prices` | 8 |
-| U3A1-K15 | free and competitive markets, efficient allocation and living standards | `vce-economics34-equilibrium-and-relative-prices` | 8 |
-| U3A1-K16 | market failure: public goods, externalities, asymmetric information, common access resources | `vce-economics34-types-of-market-failure` | 8 |
-| U3A1-K17 | government intervention: indirect taxes, subsidies, regulation, advertising, direct provision | `vce-economics34-government-intervention-in-markets` | 8 |
-| U3A1-K18 | one government intervention that unintentionally reduces efficiency | `vce-economics34-government-intervention-in-markets` | 8 |
+| U3A1-K1 | relative scarcity, opportunity cost, the PPF and the three economic questions | `vce-economics34-scarcity-opportunity-cost-and-the-ppf` | 13 |
+| U3A1-K2 | allocative, productive, dynamic and intertemporal efficiency and the PPF | `vce-economics34-types-of-efficiency` | 13 |
+| U3A1-K3 | conditions for a free and perfectly competitive market | `vce-economics34-types-of-efficiency` | 13 |
+| U3A1-K4 | the law of demand, income effect and substitution effect | `vce-economics34-demand` | 13 |
+| U3A1-K5 | the demand curve: movements along and shifts | `vce-economics34-demand` | 13 |
+| U3A1-K6 | non-price factors affecting demand | `vce-economics34-demand` | 13 |
+| U3A1-K7 | the law of supply and the profit motive | `vce-economics34-supply` | 13 |
+| U3A1-K8 | the supply curve: movements along and shifts | `vce-economics34-supply` | 13 |
+| U3A1-K9 | non-price factors affecting supply | `vce-economics34-supply` | 13 |
+| U3A1-K10 | effects of supply and demand changes on equilibrium price and quantity | `vce-economics34-equilibrium-and-relative-prices` | 13 |
+| U3A1-K11 | meaning and significance of price elasticity of demand and supply | `vce-economics34-price-elasticity` | 13 |
+| U3A1-K12 | factors affecting price elasticity of demand | `vce-economics34-price-elasticity` | 13 |
+| U3A1-K13 | factors affecting price elasticity of supply | `vce-economics34-price-elasticity` | 13 |
+| U3A1-K14 | relative prices and resource allocation | `vce-economics34-equilibrium-and-relative-prices` | 13 |
+| U3A1-K15 | free and competitive markets, efficient allocation and living standards | `vce-economics34-equilibrium-and-relative-prices` | 13 |
+| U3A1-K16 | market failure: public goods, externalities, asymmetric information, common access resources | `vce-economics34-types-of-market-failure` | 13 |
+| U3A1-K17 | government intervention: indirect taxes, subsidies, regulation, advertising, direct provision | `vce-economics34-government-intervention-in-markets` | 13 |
+| U3A1-K18 | one government intervention that unintentionally reduces efficiency | `vce-economics34-government-intervention-in-markets` | 13 |
 
 ### U3A2: Domestic macroeconomic goals
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | material and non-material living standards and factors affecting them | `vce-economics34-living-standards-and-the-circular-flow` | 8 |
-| U3A2-K2 | the five-sector circular flow of income | `vce-economics34-living-standards-and-the-circular-flow` | 8 |
-| U3A2-K3 | the business cycle and its causes | `vce-economics34-the-business-cycle-ad-and-as` | 8 |
-| U3A2-K4 | aggregate demand and the factors affecting it | `vce-economics34-the-business-cycle-ad-and-as` | 8 |
-| U3A2-K5 | aggregate supply and the factors affecting it | `vce-economics34-the-business-cycle-ad-and-as` | 8 |
-| U3A2-K6 | the goal of strong and sustainable economic growth | `vce-economics34-strong-and-sustainable-economic-growth` | 8 |
-| U3A2-K7 | measuring growth with real GDP | `vce-economics34-strong-and-sustainable-economic-growth` | 8 |
-| U3A2-K8 | consequences of growth that is too high or too low | `vce-economics34-strong-and-sustainable-economic-growth` | 8 |
-| U3A2-K9 | the goal of full employment and the NAIRU | `vce-economics34-full-employment` | 8 |
-| U3A2-K10 | labour force classifications | `vce-economics34-full-employment` | 8 |
-| U3A2-K11 | participation rate, unemployment rate and under-utilisation rate | `vce-economics34-full-employment` | 8 |
-| U3A2-K12 | cyclical and structural unemployment | `vce-economics34-full-employment` | 8 |
-| U3A2-K13 | consequences of not achieving full employment | `vce-economics34-full-employment` | 8 |
-| U3A2-K14 | the goal of low and stable inflation | `vce-economics34-low-and-stable-inflation` | 8 |
-| U3A2-K15 | inflation, disinflation and deflation | `vce-economics34-low-and-stable-inflation` | 8 |
-| U3A2-K16 | measuring inflation with the CPI: headline and underlying | `vce-economics34-low-and-stable-inflation` | 8 |
-| U3A2-K17 | demand inflation and cost inflation | `vce-economics34-low-and-stable-inflation` | 8 |
-| U3A2-K18 | consequences of not achieving low and stable inflation | `vce-economics34-low-and-stable-inflation` | 8 |
-| U3A2-K19 | AD and AS factors behind recent achievement of the goals | `vce-economics34-recent-performance-against-the-goals` | 8 |
+| U3A2-K1 | material and non-material living standards and factors affecting them | `vce-economics34-living-standards-and-the-circular-flow` | 13 |
+| U3A2-K2 | the five-sector circular flow of income | `vce-economics34-living-standards-and-the-circular-flow` | 13 |
+| U3A2-K3 | the business cycle and its causes | `vce-economics34-the-business-cycle-ad-and-as` | 13 |
+| U3A2-K4 | aggregate demand and the factors affecting it | `vce-economics34-the-business-cycle-ad-and-as` | 13 |
+| U3A2-K5 | aggregate supply and the factors affecting it | `vce-economics34-the-business-cycle-ad-and-as` | 13 |
+| U3A2-K6 | the goal of strong and sustainable economic growth | `vce-economics34-strong-and-sustainable-economic-growth` | 13 |
+| U3A2-K7 | measuring growth with real GDP | `vce-economics34-strong-and-sustainable-economic-growth` | 13 |
+| U3A2-K8 | consequences of growth that is too high or too low | `vce-economics34-strong-and-sustainable-economic-growth` | 13 |
+| U3A2-K9 | the goal of full employment and the NAIRU | `vce-economics34-full-employment` | 13 |
+| U3A2-K10 | labour force classifications | `vce-economics34-full-employment` | 13 |
+| U3A2-K11 | participation rate, unemployment rate and under-utilisation rate | `vce-economics34-full-employment` | 13 |
+| U3A2-K12 | cyclical and structural unemployment | `vce-economics34-full-employment` | 13 |
+| U3A2-K13 | consequences of not achieving full employment | `vce-economics34-full-employment` | 13 |
+| U3A2-K14 | the goal of low and stable inflation | `vce-economics34-low-and-stable-inflation` | 13 |
+| U3A2-K15 | inflation, disinflation and deflation | `vce-economics34-low-and-stable-inflation` | 13 |
+| U3A2-K16 | measuring inflation with the CPI: headline and underlying | `vce-economics34-low-and-stable-inflation` | 13 |
+| U3A2-K17 | demand inflation and cost inflation | `vce-economics34-low-and-stable-inflation` | 13 |
+| U3A2-K18 | consequences of not achieving low and stable inflation | `vce-economics34-low-and-stable-inflation` | 13 |
+| U3A2-K19 | AD and AS factors behind recent achievement of the goals | `vce-economics34-recent-performance-against-the-goals` | 12 |
 
 ### U3A3: Australia and the international economy
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A3-K1 | gains from international trade | `vce-economics34-trade-and-the-balance-of-payments` | 8 |
-| U3A3-K2 | the balance of payments and its components | `vce-economics34-trade-and-the-balance-of-payments` | 8 |
-| U3A3-K3 | cyclical and structural influences on the current account | `vce-economics34-trade-and-the-balance-of-payments` | 8 |
-| U3A3-K4 | net foreign debt and net foreign equity | `vce-economics34-trade-and-the-balance-of-payments` | 8 |
-| U3A3-K5 | the exchange rate: measurement and influences | `vce-economics34-exchange-rate-and-terms-of-trade` | 8 |
-| U3A3-K6 | the terms of trade: measurement and influences | `vce-economics34-exchange-rate-and-terms-of-trade` | 8 |
-| U3A3-K7 | international competitiveness and its influences | `vce-economics34-international-competitiveness` | 8 |
-| U3A3-K8 | effects of the terms of trade, exchange rate and competitiveness on the goals and living standards | `vce-economics34-international-competitiveness` | 8 |
+| U3A3-K1 | gains from international trade | `vce-economics34-trade-and-the-balance-of-payments` | 13 |
+| U3A3-K2 | the balance of payments and its components | `vce-economics34-trade-and-the-balance-of-payments` | 13 |
+| U3A3-K3 | cyclical and structural influences on the current account | `vce-economics34-trade-and-the-balance-of-payments` | 13 |
+| U3A3-K4 | net foreign debt and net foreign equity | `vce-economics34-trade-and-the-balance-of-payments` | 13 |
+| U3A3-K5 | the exchange rate: measurement and influences | `vce-economics34-exchange-rate-and-terms-of-trade` | 13 |
+| U3A3-K6 | the terms of trade: measurement and influences | `vce-economics34-exchange-rate-and-terms-of-trade` | 13 |
+| U3A3-K7 | international competitiveness and its influences | `vce-economics34-international-competitiveness` | 13 |
+| U3A3-K8 | effects of the terms of trade, exchange rate and competitiveness on the goals and living standards | `vce-economics34-international-competitiveness` | 13 |
 
 ### U4A1: Aggregate demand policies and domestic economic stability
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | why aggregate demand policies are used to stabilise the business cycle | `vce-economics34-aggregate-demand-policies-and-the-rba` | 8 |
-| U4A1-K2 | the RBA's charter and role in monetary policy | `vce-economics34-aggregate-demand-policies-and-the-rba` | 8 |
-| U4A1-K3 | the cash rate target and interest rates | `vce-economics34-aggregate-demand-policies-and-the-rba` | 8 |
-| U4A1-K4 | one recent unconventional monetary policy tool | `vce-economics34-aggregate-demand-policies-and-the-rba` | 8 |
-| U4A1-K5 | the monetary policy transmission mechanism and its four channels | `vce-economics34-transmission-and-stance-of-monetary-policy` | 8 |
-| U4A1-K6 | stance of monetary policy | `vce-economics34-transmission-and-stance-of-monetary-policy` | 8 |
-| U4A1-K7 | recent monetary policy stance and its likely effects | `vce-economics34-transmission-and-stance-of-monetary-policy` | 8 |
-| U4A1-K8 | strengths and weaknesses of monetary policy | `vce-economics34-transmission-and-stance-of-monetary-policy` | 8 |
-| U4A1-K9 | government revenue: direct and indirect, progressive, regressive and proportional taxes, other revenue | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K10 | government expenses: current and capital spending, transfer payments | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K11 | budget outcome: balanced, deficit, surplus | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K12 | the underlying cash balance, including as a share of GDP | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K13 | financing a deficit or using a surplus | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K14 | budget outcome and government debt | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 8 |
-| U4A1-K15 | automatic stabilisers | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
-| U4A1-K16 | discretionary stabilisers | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
-| U4A1-K17 | effects of automatic and discretionary changes on the budget outcome and debt | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
-| U4A1-K18 | stance of budgetary policy | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
-| U4A1-K19 | recent budgetary policy stance and its likely effects | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
-| U4A1-K20 | strengths and weaknesses of budgetary policy | `vce-economics34-automatic-and-discretionary-stabilisers` | 8 |
+| U4A1-K1 | why aggregate demand policies are used to stabilise the business cycle | `vce-economics34-aggregate-demand-policies-and-the-rba` | 13 |
+| U4A1-K2 | the RBA's charter and role in monetary policy | `vce-economics34-aggregate-demand-policies-and-the-rba` | 13 |
+| U4A1-K3 | the cash rate target and interest rates | `vce-economics34-aggregate-demand-policies-and-the-rba` | 13 |
+| U4A1-K4 | one recent unconventional monetary policy tool | `vce-economics34-aggregate-demand-policies-and-the-rba` | 13 |
+| U4A1-K5 | the monetary policy transmission mechanism and its four channels | `vce-economics34-transmission-and-stance-of-monetary-policy` | 13 |
+| U4A1-K6 | stance of monetary policy | `vce-economics34-transmission-and-stance-of-monetary-policy` | 13 |
+| U4A1-K7 | recent monetary policy stance and its likely effects | `vce-economics34-transmission-and-stance-of-monetary-policy` | 13 |
+| U4A1-K8 | strengths and weaknesses of monetary policy | `vce-economics34-transmission-and-stance-of-monetary-policy` | 13 |
+| U4A1-K9 | government revenue: direct and indirect, progressive, regressive and proportional taxes, other revenue | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K10 | government expenses: current and capital spending, transfer payments | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K11 | budget outcome: balanced, deficit, surplus | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K12 | the underlying cash balance, including as a share of GDP | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K13 | financing a deficit or using a surplus | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K14 | budget outcome and government debt | `vce-economics34-revenue-expenses-and-the-budget-outcome` | 13 |
+| U4A1-K15 | automatic stabilisers | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
+| U4A1-K16 | discretionary stabilisers | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
+| U4A1-K17 | effects of automatic and discretionary changes on the budget outcome and debt | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
+| U4A1-K18 | stance of budgetary policy | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
+| U4A1-K19 | recent budgetary policy stance and its likely effects | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
+| U4A1-K20 | strengths and weaknesses of budgetary policy | `vce-economics34-automatic-and-discretionary-stabilisers` | 13 |
 
 ### U4A2: Aggregate supply policies
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | aggregate supply policies complementing aggregate demand policies | `vce-economics34-how-aggregate-supply-policies-work` | 8 |
-| U4A2-K2 | how aggregate supply policies work through factors of production, costs and productivity | `vce-economics34-how-aggregate-supply-policies-work` | 8 |
-| U4A2-K3 | one budgetary AS policy: training and education, R&D, subsidies, infrastructure or tax reform | `vce-economics34-how-aggregate-supply-policies-work` | 8 |
-| U4A2-K4 | skilled immigration policy and its effects | `vce-economics34-immigration-and-trade-liberalisation` | 8 |
-| U4A2-K5 | trade liberalisation and its short- and long-term effects | `vce-economics34-immigration-and-trade-liberalisation` | 8 |
-| U4A2-K6 | one market-based environmental policy and its effects | `vce-economics34-market-based-environmental-policy` | 8 |
+| U4A2-K1 | aggregate supply policies complementing aggregate demand policies | `vce-economics34-how-aggregate-supply-policies-work` | 13 |
+| U4A2-K2 | how aggregate supply policies work through factors of production, costs and productivity | `vce-economics34-how-aggregate-supply-policies-work` | 13 |
+| U4A2-K3 | one budgetary AS policy: training and education, R&D, subsidies, infrastructure or tax reform | `vce-economics34-how-aggregate-supply-policies-work` | 13 |
+| U4A2-K4 | skilled immigration policy and its effects | `vce-economics34-immigration-and-trade-liberalisation` | 13 |
+| U4A2-K5 | trade liberalisation and its short- and long-term effects | `vce-economics34-immigration-and-trade-liberalisation` | 13 |
+| U4A2-K6 | one market-based environmental policy and its effects | `vce-economics34-market-based-environmental-policy` | 13 |
 
 ## English and EAL
 
@@ -1211,67 +1211,67 @@ VCE Legal Studies Study Design, accredited from 2024. Source: https://www.vcaa.v
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | summary and indictable offences | `vce-legal34-offences-burden-and-standard-of-proof` | 8 |
-| U3A1-K2 | burden of proof, standard of proof and presumption of innocence in criminal cases | `vce-legal34-offences-burden-and-standard-of-proof` | 8 |
-| U3A1-K3 | rights of an accused: trial without unreasonable delay, silence, trial by jury | `vce-legal34-rights-of-the-accused-and-of-victims` | 8 |
-| U3A1-K4 | rights of victims: alternative arrangements for evidence, being informed of proceedings and of the offender's likely release | `vce-legal34-rights-of-the-accused-and-of-victims` | 8 |
-| U3A1-K5 | the principles of justice (fairness, equality, access) in a criminal case | `vce-legal34-the-principles-of-justice-in-criminal-cases` | 8 |
-| U3A1-K6 | Victoria Legal Aid and community legal centres helping an accused and victims | `vce-legal34-legal-assistance-and-plea-negotiations` | 8 |
-| U3A1-K7 | purposes and appropriateness of plea negotiations | `vce-legal34-legal-assistance-and-plea-negotiations` | 8 |
-| U3A1-K8 | reasons for the court hierarchy in criminal cases: specialisation and appeals | `vce-legal34-criminal-courts-and-key-personnel` | 8 |
-| U3A1-K9 | roles of the judge or magistrate, jury and parties in a criminal case | `vce-legal34-criminal-courts-and-key-personnel` | 8 |
-| U3A1-K10 | the need for legal practitioners in a criminal case | `vce-legal34-criminal-courts-and-key-personnel` | 8 |
-| U3A1-K11 | how costs, time and cultural differences affect the principles of justice | `vce-legal34-the-principles-of-justice-in-criminal-cases` | 8 |
-| U3A1-K12 | purposes of sanctions: rehabilitation, punishment, deterrence, denunciation, protection | `vce-legal34-sanctions-and-their-purposes` | 8 |
-| U3A1-K13 | fines, community correction orders and imprisonment and their purposes | `vce-legal34-sanctions-and-their-purposes` | 8 |
-| U3A1-K14 | sentencing factors: aggravating and mitigating factors, guilty pleas, victim impact statements | `vce-legal34-sentencing-factors` | 8 |
+| U3A1-K1 | summary and indictable offences | `vce-legal34-offences-burden-and-standard-of-proof` | 14 |
+| U3A1-K2 | burden of proof, standard of proof and presumption of innocence in criminal cases | `vce-legal34-offences-burden-and-standard-of-proof` | 14 |
+| U3A1-K3 | rights of an accused: trial without unreasonable delay, silence, trial by jury | `vce-legal34-rights-of-the-accused-and-of-victims` | 14 |
+| U3A1-K4 | rights of victims: alternative arrangements for evidence, being informed of proceedings and of the offender's likely release | `vce-legal34-rights-of-the-accused-and-of-victims` | 14 |
+| U3A1-K5 | the principles of justice (fairness, equality, access) in a criminal case | `vce-legal34-the-principles-of-justice-in-criminal-cases` | 14 |
+| U3A1-K6 | Victoria Legal Aid and community legal centres helping an accused and victims | `vce-legal34-legal-assistance-and-plea-negotiations` | 14 |
+| U3A1-K7 | purposes and appropriateness of plea negotiations | `vce-legal34-legal-assistance-and-plea-negotiations` | 14 |
+| U3A1-K8 | reasons for the court hierarchy in criminal cases: specialisation and appeals | `vce-legal34-criminal-courts-and-key-personnel` | 14 |
+| U3A1-K9 | roles of the judge or magistrate, jury and parties in a criminal case | `vce-legal34-criminal-courts-and-key-personnel` | 14 |
+| U3A1-K10 | the need for legal practitioners in a criminal case | `vce-legal34-criminal-courts-and-key-personnel` | 14 |
+| U3A1-K11 | how costs, time and cultural differences affect the principles of justice | `vce-legal34-the-principles-of-justice-in-criminal-cases` | 14 |
+| U3A1-K12 | purposes of sanctions: rehabilitation, punishment, deterrence, denunciation, protection | `vce-legal34-sanctions-and-their-purposes` | 14 |
+| U3A1-K13 | fines, community correction orders and imprisonment and their purposes | `vce-legal34-sanctions-and-their-purposes` | 14 |
+| U3A1-K14 | sentencing factors: aggravating and mitigating factors, guilty pleas, victim impact statements | `vce-legal34-sentencing-factors` | 14 |
 
 ### U3A2: The Victorian civil justice system
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | burden and standard of proof in civil disputes | `vce-legal34-starting-a-civil-claim` | 8 |
-| U3A2-K2 | factors before starting a civil claim: costs, limitation of actions, enforcement | `vce-legal34-starting-a-civil-claim` | 8 |
-| U3A2-K3 | the principles of justice (fairness, equality, access) in a civil dispute | `vce-legal34-justice-in-civil-disputes` | 8 |
-| U3A2-K4 | purposes and appropriateness of mediation, conciliation and arbitration | `vce-legal34-mediation-conciliation-and-arbitration` | 8 |
-| U3A2-K5 | reasons for the court hierarchy in civil disputes: administrative convenience and appeals | `vce-legal34-civil-courts-personnel-and-class-actions` | 8 |
-| U3A2-K6 | roles of the judge or magistrate (including case management), jury and parties in a civil dispute | `vce-legal34-civil-courts-personnel-and-class-actions` | 8 |
-| U3A2-K7 | the need for legal practitioners in a civil dispute | `vce-legal34-civil-courts-personnel-and-class-actions` | 8 |
-| U3A2-K8 | class actions | `vce-legal34-civil-courts-personnel-and-class-actions` | 8 |
-| U3A2-K9 | Consumer Affairs Victoria, VCAT and the courts as dispute resolution institutions | `vce-legal34-cav-vcat-and-the-courts` | 8 |
-| U3A2-K10 | how costs and time affect the principles of justice in a civil dispute | `vce-legal34-justice-in-civil-disputes` | 8 |
-| U3A2-K11 | damages and injunctions and their purposes | `vce-legal34-remedies` | 8 |
+| U3A2-K1 | burden and standard of proof in civil disputes | `vce-legal34-starting-a-civil-claim` | 14 |
+| U3A2-K2 | factors before starting a civil claim: costs, limitation of actions, enforcement | `vce-legal34-starting-a-civil-claim` | 14 |
+| U3A2-K3 | the principles of justice (fairness, equality, access) in a civil dispute | `vce-legal34-justice-in-civil-disputes` | 14 |
+| U3A2-K4 | purposes and appropriateness of mediation, conciliation and arbitration | `vce-legal34-mediation-conciliation-and-arbitration` | 14 |
+| U3A2-K5 | reasons for the court hierarchy in civil disputes: administrative convenience and appeals | `vce-legal34-civil-courts-personnel-and-class-actions` | 14 |
+| U3A2-K6 | roles of the judge or magistrate (including case management), jury and parties in a civil dispute | `vce-legal34-civil-courts-personnel-and-class-actions` | 14 |
+| U3A2-K7 | the need for legal practitioners in a civil dispute | `vce-legal34-civil-courts-personnel-and-class-actions` | 14 |
+| U3A2-K8 | class actions | `vce-legal34-civil-courts-personnel-and-class-actions` | 14 |
+| U3A2-K9 | Consumer Affairs Victoria, VCAT and the courts as dispute resolution institutions | `vce-legal34-cav-vcat-and-the-courts` | 14 |
+| U3A2-K10 | how costs and time affect the principles of justice in a civil dispute | `vce-legal34-justice-in-civil-disputes` | 14 |
+| U3A2-K11 | damages and injunctions and their purposes | `vce-legal34-remedies` | 14 |
 
 ### U4A1: The people and the law-makers
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | roles of the Crown and the Houses of Parliament in law-making | `vce-legal34-parliament-s-law-making-role-and-powers` | 8 |
-| U4A1-K2 | exclusive, concurrent and residual law-making powers | `vce-legal34-parliament-s-law-making-role-and-powers` | 8 |
-| U4A1-K3 | significance of section 109 of the Constitution | `vce-legal34-parliament-s-law-making-role-and-powers` | 8 |
-| U4A1-K4 | one High Court case affecting state and Commonwealth law-making powers | `vce-legal34-parliament-s-law-making-role-and-powers` | 8 |
-| U4A1-K5 | factors affecting parliament's law-making: bicameral structure, international pressures, representative nature | `vce-legal34-factors-affecting-parliament-s-law-making` | 8 |
-| U4A1-K6 | Constitutional checks on parliament: High Court and representative government, separation of powers, express rights | `vce-legal34-constitutional-checks-on-parliament` | 8 |
-| U4A1-K7 | reasons for and effects of statutory interpretation | `vce-legal34-statutory-interpretation-and-precedent` | 8 |
-| U4A1-K8 | doctrine of precedent: binding and persuasive precedent; reversing, overruling, distinguishing, disapproving | `vce-legal34-statutory-interpretation-and-precedent` | 8 |
-| U4A1-K9 | factors affecting courts' law-making: precedent, judicial conservatism and activism, costs and time, standing | `vce-legal34-factors-affecting-courts-law-making` | 8 |
-| U4A1-K10 | relationship between courts and parliament: supremacy of parliament, courts influencing parliament, codification, abrogation | `vce-legal34-courts-and-parliament` | 8 |
+| U4A1-K1 | roles of the Crown and the Houses of Parliament in law-making | `vce-legal34-parliament-s-law-making-role-and-powers` | 14 |
+| U4A1-K2 | exclusive, concurrent and residual law-making powers | `vce-legal34-parliament-s-law-making-role-and-powers` | 14 |
+| U4A1-K3 | significance of section 109 of the Constitution | `vce-legal34-parliament-s-law-making-role-and-powers` | 14 |
+| U4A1-K4 | one High Court case affecting state and Commonwealth law-making powers | `vce-legal34-parliament-s-law-making-role-and-powers` | 14 |
+| U4A1-K5 | factors affecting parliament's law-making: bicameral structure, international pressures, representative nature | `vce-legal34-factors-affecting-parliament-s-law-making` | 14 |
+| U4A1-K6 | Constitutional checks on parliament: High Court and representative government, separation of powers, express rights | `vce-legal34-constitutional-checks-on-parliament` | 14 |
+| U4A1-K7 | reasons for and effects of statutory interpretation | `vce-legal34-statutory-interpretation-and-precedent` | 14 |
+| U4A1-K8 | doctrine of precedent: binding and persuasive precedent; reversing, overruling, distinguishing, disapproving | `vce-legal34-statutory-interpretation-and-precedent` | 14 |
+| U4A1-K9 | factors affecting courts' law-making: precedent, judicial conservatism and activism, costs and time, standing | `vce-legal34-factors-affecting-courts-law-making` | 14 |
+| U4A1-K10 | relationship between courts and parliament: supremacy of parliament, courts influencing parliament, codification, abrogation | `vce-legal34-courts-and-parliament` | 14 |
 
 ### U4A2: The people and reform
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | reasons for law reform | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 8 |
-| U4A2-K2 | influencing law reform: petitions, demonstrations, use of the courts | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 8 |
-| U4A2-K3 | role of the media, including social media, in law reform | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 8 |
-| U4A2-K4 | the Victorian Law Reform Commission and its influence | `vce-legal34-law-reform-bodies-and-inquiries` | 8 |
-| U4A2-K5 | one recent VLRC inquiry into the civil or criminal justice system | `vce-legal34-law-reform-bodies-and-inquiries` | 8 |
-| U4A2-K6 | Royal Commissions and parliamentary committees in law reform | `vce-legal34-law-reform-bodies-and-inquiries` | 8 |
-| U4A2-K7 | one recent Royal Commission or parliamentary committee inquiry | `vce-legal34-law-reform-bodies-and-inquiries` | 8 |
-| U4A2-K8 | reasons for constitutional reform | `vce-legal34-constitutional-reform-and-referendums` | 8 |
-| U4A2-K9 | referendum requirements: passage through both Houses and a double majority | `vce-legal34-constitutional-reform-and-referendums` | 8 |
-| U4A2-K10 | factors affecting the success of a referendum | `vce-legal34-constitutional-reform-and-referendums` | 8 |
-| U4A2-K11 | the 1967 referendum and the 2023 Voice referendum | `vce-legal34-constitutional-reform-and-referendums` | 8 |
+| U4A2-K1 | reasons for law reform | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 14 |
+| U4A2-K2 | influencing law reform: petitions, demonstrations, use of the courts | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 14 |
+| U4A2-K3 | role of the media, including social media, in law reform | `vce-legal34-reasons-for-law-reform-and-individual-influence` | 14 |
+| U4A2-K4 | the Victorian Law Reform Commission and its influence | `vce-legal34-law-reform-bodies-and-inquiries` | 14 |
+| U4A2-K5 | one recent VLRC inquiry into the civil or criminal justice system | `vce-legal34-law-reform-bodies-and-inquiries` | 14 |
+| U4A2-K6 | Royal Commissions and parliamentary committees in law reform | `vce-legal34-law-reform-bodies-and-inquiries` | 14 |
+| U4A2-K7 | one recent Royal Commission or parliamentary committee inquiry | `vce-legal34-law-reform-bodies-and-inquiries` | 14 |
+| U4A2-K8 | reasons for constitutional reform | `vce-legal34-constitutional-reform-and-referendums` | 14 |
+| U4A2-K9 | referendum requirements: passage through both Houses and a double majority | `vce-legal34-constitutional-reform-and-referendums` | 14 |
+| U4A2-K10 | factors affecting the success of a referendum | `vce-legal34-constitutional-reform-and-referendums` | 14 |
+| U4A2-K11 | the 1967 referendum and the 2023 Voice referendum | `vce-legal34-constitutional-reform-and-referendums` | 14 |
 
 ## Literature
 
