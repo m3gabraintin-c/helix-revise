@@ -35,4 +35,17 @@ Python checks run in a compute job. Every example with a number, formula or equa
 
 ## Added 26 December 2026
 
-Six more refreshers, written against the dot points and live questions of their subtopics. The 5 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Six more refreshers, written against the dot points and live questions of their subtopics. The 5 worked examples were checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- Bio-PE isn't readily biodegradable, and PLA can be hydrolysed to lactic acid: a review in PubMed Central (PMC8771173).
+- Supply risk for helium and phosphorus: RSC Education.
+- Clean rain at about pH 5.6, and SO₂ and NOₓ as causes of acid rain: US EPA.
+- Rusting, salt and zinc: Chemguide. Magnesium blocks: OpenLearn.
+- Clearing deep-rooted plants and salinity, and what conductivity shows: NSW Government dryland salinity booklet.
+- Less dissolved oxygen in warm water: US Geological Survey.
+- Green chemistry principles: Yale's list of the 12 principles.
+- Outliers: VCAA's page on measurement terms says that they should be reported, not ignored. The refresher's warning was reworded to match.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: the atom economy formula, chromatography technique, antacid reactions, solubility curves and the definition of sustainable development. A teacher should read these first.

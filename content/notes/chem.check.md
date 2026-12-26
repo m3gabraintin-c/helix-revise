@@ -39,4 +39,15 @@ Method: every equation was run through a script that counts atoms and charge on 
 
 ## Added 26 December 2026
 
-Five more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Five more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- PEM electrolysis half-equations, and H⁺ moving from anode to cathode: US Department of Energy.
+- Dichromate with primary, secondary and tertiary alcohols: Chemguide.
+- Impurities lower and widen a melting range: LibreTexts (Nichols). It adds that a few mixtures also melt sharply.
+- Chiral centres, optical isomers and competitive inhibitors: SimpleStudy's VCE Chemistry notes.
+- Enzymes denatured by heat and extreme pH, and slowed but not denatured by cold: Open Oregon biology text.
+- Accuracy, precision, repeatability and errors: VCAA's page on measurement terms for VCE Biology.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: the results of the bromine water, hydrogen carbonate and ester tests, that extra substrate outcompetes a competitive inhibitor, artificial photosynthesis, and solvent extraction and distillation. A teacher should read these first.

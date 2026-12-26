@@ -38,4 +38,13 @@ Python checks run in a compute job, independent of the notes text; descriptive e
 
 ## Added 26 December 2026
 
-Three more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
+Three more refreshers, written against the dot points and live questions of their subtopics. The 3 worked examples were checked with Python. No teacher has read them.
+
+Looked up after they went live, on 26 December 2026:
+
+- Inverters turn the DC from solar panels into AC: US Department of Energy.
+- RMS and peak voltage: Control.com textbook.
+- Standing waves on a string (wavelengths, frequencies, no energy carried along): University of Tennessee.
+- Error, uncertainty, accuracy and precision: VCAA's page on measurement terms for VCE Biology, and AQA's vocabulary list.
+
+Not confirmed against a source, and resting on the live questions and general knowledge: that a photovoltaic cell needs no changing flux, transformers with a steady DC input, and what a VCE poster and logbook must include. A teacher should read these first.
