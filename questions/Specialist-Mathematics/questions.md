@@ -11114,22 +11114,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−π/2, π/2)
 - D. [0, π]
 
-**Q1358.** The maximal domain of y = sin⁻¹(2x − 1) is
-<!-- id: specialist-3-3-7 -->
-*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
-
-- A. [0, 1]
-- B. [−1, 1]
-- C. [−1/2, 1/2]
-- D. [0, 2]
-
-**Q1359.** Solve tan⁻¹(2x) = π/6.
+**Q1358.** Solve tan⁻¹(2x) = π/6.
 <!-- id: specialist-3-3-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1360.** The range of y = 3 tan⁻¹(x) + π/2 is
+**Q1359.** The range of y = 3 tan⁻¹(x) + π/2 is
 <!-- id: specialist-3-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11138,7 +11129,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−3π/2, 3π/2)
 - D. (0, π)
 
-**Q1361.** The exact value of cos(sin⁻¹(3/5)) is
+**Q1360.** The exact value of cos(sin⁻¹(3/5)) is
 <!-- id: specialist-3-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11147,7 +11138,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4/5
 - D. 3/4
 
-**Q1362.** The exact value of sin(cos⁻¹(−5/13)) is
+**Q1361.** The exact value of sin(cos⁻¹(−5/13)) is
 <!-- id: specialist-3-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11156,13 +11147,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5/13
 - D. 12/13
 
-**Q1363.** Show that sin(tan⁻¹(x)) = x/√(1 + x²) for all real x.
+**Q1362.** Show that sin(tan⁻¹(x)) = x/√(1 + x²) for all real x.
 <!-- id: specialist-3-3-12 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1364.** The exact value of sin⁻¹(sin(5π/6)) is
+**Q1363.** The exact value of sin⁻¹(sin(5π/6)) is
 <!-- id: specialist-3-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11171,7 +11162,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −π/6
 - D. −5π/6
 
-**Q1365.** The exact value of cos⁻¹(cos(−π/3)) is
+**Q1364.** The exact value of cos⁻¹(cos(−π/3)) is
 <!-- id: specialist-3-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11180,7 +11171,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2π/3
 - D. 5π/3
 
-**Q1366.** For 0 < x ≤ 1, tan(cos⁻¹(x)) is equal to
+**Q1365.** For 0 < x ≤ 1, tan(cos⁻¹(x)) is equal to
 <!-- id: specialist-3-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11189,13 +11180,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √(1 − x²)/x
 - D. 1/x
 
-**Q1367.** Find tan(tan⁻¹(2) + tan⁻¹(3)) and hence find the exact value of tan⁻¹(2) + tan⁻¹(3).
+**Q1366.** Find tan(tan⁻¹(2) + tan⁻¹(3)) and hence find the exact value of tan⁻¹(2) + tan⁻¹(3).
 <!-- id: specialist-3-3-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1368.** The maximal domain of y = cos⁻¹(x/3) is
+**Q1367.** The maximal domain of y = cos⁻¹(x/3) is
 <!-- id: specialist-3-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11204,7 +11195,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [−1, 1]
 - D. [−3, 3]
 
-**Q1369.** The range of y = 2 sin⁻¹(x) is
+**Q1368.** The range of y = 2 sin⁻¹(x) is
 <!-- id: specialist-3-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11213,7 +11204,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [−2, 2]
 - D. [0, 2π]
 
-**Q1370.** The exact value of tan⁻¹(√3) − tan⁻¹(1) is
+**Q1369.** The exact value of tan⁻¹(√3) − tan⁻¹(1) is
 <!-- id: specialist-3-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11222,13 +11213,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5π/12
 - D. π/4
 
-**Q1371.** Evaluate sin⁻¹(sin(2π/3)) and explain why it is not 2π/3.
+**Q1370.** Evaluate sin⁻¹(sin(2π/3)) and explain why it is not 2π/3.
 <!-- id: specialist-3-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1372.** For −1 ≤ x ≤ 1, sin⁻¹(x) + cos⁻¹(x) is equal to
+**Q1371.** For −1 ≤ x ≤ 1, sin⁻¹(x) + cos⁻¹(x) is equal to
 <!-- id: specialist-3-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11237,7 +11228,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. π/4
 
-**Q1373.** The exact value of sec(tan⁻¹(2)) is
+**Q1372.** The exact value of sec(tan⁻¹(2)) is
 <!-- id: specialist-3-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11246,7 +11237,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2/√5
 - D. √5
 
-**Q1374.** If sin⁻¹(x) = π/3, then x equals
+**Q1373.** If sin⁻¹(x) = π/3, then x equals
 <!-- id: specialist-3-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11255,13 +11246,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/√3
 - D. √3
 
-**Q1375.** Find the maximal domain and range of y = sin⁻¹(x² − 1).
+**Q1374.** Find the maximal domain and range of y = sin⁻¹(x² − 1).
 <!-- id: specialist-3-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1376.** The horizontal asymptotes of y = tan⁻¹(x) are
+**Q1375.** The horizontal asymptotes of y = tan⁻¹(x) are
 <!-- id: specialist-3-3-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11269,6 +11260,15 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - B. y = π/2 and y = −π/2
 - C. y = π and y = −π
 - D. y = 0 and y = π
+
+**Q1376.** The graph of y = a sin⁻¹(x/b), where a > 0 and b > 0, has endpoints (−4, −3π/2) and (4, 3π/2). The values of a and b are
+<!-- id: specialist-3-3-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. a = 3, b = 4
+- B. a = 4, b = 3
+- C. a = 3/2, b = 4
+- D. a = 3, b = 1/4
 
 **Q1377.** The maximal domain of \(f(x) = \sin^{-1}(2x - 1)\) is:
 <!-- id: specialist-3-3-c1 -->
@@ -11728,16 +11728,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 3
 
-**Q1431.** ∫ 1/(x² − 1) dx equals
-<!-- id: specialist-4-2-2 -->
-*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
-
-- A. ½log_{e}|(x + 1)/(x − 1)| + c
-- B. ½log_{e}|(x − 1)/(x + 1)| + c
-- C. log_{e}|x² − 1| + c
-- D. tan⁻¹(x) + c
-
-**Q1432.** The correct partial fraction form for (2x + 3)/((x − 1)²(x + 4)) is
+**Q1431.** The correct partial fraction form for (2x + 3)/((x − 1)²(x + 4)) is
 <!-- id: specialist-4-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11746,13 +11737,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
 - D. A/(x − 1) + B/(x + 4) + C/(x + 4)²
 
-**Q1433.** Express (x + 5)/((x + 1)(x² + 4)) in partial fractions.
+**Q1432.** Express (x + 5)/((x + 1)(x² + 4)) in partial fractions.
 <!-- id: specialist-4-2-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1434.** The correct partial fraction form for (x + 5)/((x + 1)(x² + 4)) is
+**Q1433.** The correct partial fraction form for (x + 5)/((x + 1)(x² + 4)) is
 <!-- id: specialist-4-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11761,7 +11752,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A/(x + 1) + B/x + C/(x² + 4)
 - D. A/(x + 1) + (Bx + C)/(x² + 4)
 
-**Q1435.** The value of ∫₂³ 1/(x(x − 1)) dx is
+**Q1434.** The value of ∫₂³ 1/(x(x − 1)) dx is
 <!-- id: specialist-4-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11770,7 +11761,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(3/2)
 - D. log_{e}(2)
 
-**Q1436.** (3x + 1)/((x + 1)(x − 1)) expressed in partial fractions is
+**Q1435.** (3x + 1)/((x + 1)(x − 1)) expressed in partial fractions is
 <!-- id: specialist-4-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11779,13 +11770,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(x + 1) + 2/(x − 1)
 - D. 1/(x + 1) − 2/(x − 1)
 
-**Q1437.** Hence, or otherwise, find ∫ (x + 5)/((x + 1)(x² + 4)) dx.
+**Q1436.** Hence, or otherwise, find ∫ (x + 5)/((x + 1)(x² + 4)) dx.
 <!-- id: specialist-4-2-8 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1438.** ∫ (x² + 1)/(x − 1) dx equals
+**Q1437.** ∫ (x² + 1)/(x − 1) dx equals
 <!-- id: specialist-4-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11794,7 +11785,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x²/2 + x + 2log_{e}|x − 1| + c
 - D. x + 2log_{e}|x − 1| + c
 
-**Q1439.** ∫ 5/((x + 2)(x − 3)) dx equals
+**Q1438.** ∫ 5/((x + 2)(x − 3)) dx equals
 <!-- id: specialist-4-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11803,7 +11794,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}|(x + 2)(x − 3)| + c
 - D. log_{e}|(x − 3)/(x + 2)| + c
 
-**Q1440.** If 1/(x(x + 1)²) = A/x + B/(x + 1) + C/(x + 1)², then
+**Q1439.** If 1/(x(x + 1)²) = A/x + B/(x + 1) + C/(x + 1)², then
 <!-- id: specialist-4-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11812,13 +11803,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A = 1, B = −1, C = 1
 - D. A = −1, B = 1, C = −1
 
-**Q1441.** Evaluate ∫₂⁴ (x + 1)/(x(x − 1)) dx, giving your answer in the form log_{e}(k).
+**Q1440.** Evaluate ∫₂⁴ (x + 1)/(x(x − 1)) dx, giving your answer in the form log_{e}(k).
 <!-- id: specialist-4-2-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1442.** ∫ 1/(x(x + 1)²) dx equals
+**Q1441.** ∫ 1/(x(x + 1)²) dx equals
 <!-- id: specialist-4-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11827,7 +11818,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}|x| + log_{e}|x + 1| + 1/(x + 1) + c
 - D. log_{e}|x| − log_{e}|x + 1| − log_{e}(x + 1)² + c
 
-**Q1443.** The value of ∫₀¹ 2/(x² + 3x + 2) dx is
+**Q1442.** The value of ∫₀¹ 2/(x² + 3x + 2) dx is
 <!-- id: specialist-4-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11836,7 +11827,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2log_{e}(4/3)
 - D. 2log_{e}(3/2)
 
-**Q1444.** To find ∫ x³/(x² − 4) dx using partial fractions, the first step should be to
+**Q1443.** To find ∫ x³/(x² − 4) dx using partial fractions, the first step should be to
 <!-- id: specialist-4-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11845,13 +11836,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. complete the square in the denominator
 - D. divide, since the numerator's degree is not less than the denominator's
 
-**Q1445.** Find ∫ x²/(x² − 1) dx.
+**Q1444.** Find ∫ x²/(x² − 1) dx.
 <!-- id: specialist-4-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1446.** ∫ (2x + 3)/(x² + 3x + 5) dx equals
+**Q1445.** ∫ (2x + 3)/(x² + 3x + 5) dx equals
 <!-- id: specialist-4-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11860,7 +11851,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan⁻¹(x² + 3x + 5) + c
 - D. (2x + 3)log_{e}(x² + 3x + 5) + c
 
-**Q1447.** x/((x + 1)(x + 2)) expressed in partial fractions is
+**Q1446.** x/((x + 1)(x + 2)) expressed in partial fractions is
 <!-- id: specialist-4-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11869,7 +11860,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(x + 1) − 2/(x + 2)
 - D. 2/(x + 1) − 1/(x + 2)
 
-**Q1448.** ∫ x/((x + 1)(x + 2)) dx equals
+**Q1447.** ∫ x/((x + 1)(x + 2)) dx equals
 <!-- id: specialist-4-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11878,13 +11869,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
 - D. 2log_{e}|x + 2| + log_{e}|x + 1| + c
 
-**Q1449.** Evaluate ∫₀¹ 4/((x + 1)(x + 3)) dx exactly.
+**Q1448.** Evaluate ∫₀¹ 4/((x + 1)(x + 3)) dx exactly.
 <!-- id: specialist-4-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1450.** If (x + 5)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4), then A equals
+**Q1449.** If (x + 5)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4), then A equals
 <!-- id: specialist-4-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11893,7 +11884,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −4/5
 - D. 4/5
 
-**Q1451.** The value of ∫₃⁴ 1/(x² − 4) dx is
+**Q1450.** The value of ∫₃⁴ 1/(x² − 4) dx is
 <!-- id: specialist-4-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11902,7 +11893,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ¼log_{e}(3/5)
 - D. log_{e}(5/3)
 
-**Q1452.** A kangaroo population on a reserve is modelled by a logistic equation, requiring ∫ 1/(P(100 − P)) dP for 0 < P < 100. This integral equals
+**Q1451.** A kangaroo population on a reserve is modelled by a logistic equation, requiring ∫ 1/(P(100 − P)) dP for 0 < P < 100. This integral equals
 <!-- id: specialist-4-2-23 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11911,17 +11902,26 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(P(100 − P)) + c
 - D. 100log_{e}(P/(100 − P)) + c
 
-**Q1453.** Find ∫ (3x − 1)/(x − 1)² dx.
+**Q1452.** Find ∫ (3x − 1)/(x − 1)² dx.
 <!-- id: specialist-4-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1454.** Show that 1/(N(1 − N)) = 1/N + 1/(1 − N) and hence find ∫ 1/(N(1 − N)) dN for 0 < N < 1.
+**Q1453.** Show that 1/(N(1 − N)) = 1/N + 1/(1 − N) and hence find ∫ 1/(N(1 − N)) dN for 0 < N < 1.
 <!-- id: specialist-4-2-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
+
+**Q1454.** For a > 3, ∫₃ᵃ 2/(x² − 1) dx = log_{e}(3/2). The value of a is
+<!-- id: specialist-4-2-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 5
+- B. 7
+- C. 9
+- D. 15
 
 **Q1455.** \(\displaystyle\int \frac{1}{x^2 - 1}\,dx\) equals:
 <!-- id: specialist-4-2-c1 -->

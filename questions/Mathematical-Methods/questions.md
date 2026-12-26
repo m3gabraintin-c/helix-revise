@@ -5003,16 +5003,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. period π and the same asymptotes, but steeper branches
 - D. period π and asymptotes at x = π/6 + kπ/3
 
-**Q623.** If sin x = 3/5 and π/2 < x < π, then tan x equals
-<!-- id: methods12a2-tan-16 -->
-*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
-
-- A. 3/4
-- B. −4/3
-- C. 4/3
-- D. −3/4
-
-**Q624.** The period of y = tan(πx) is
+**Q623.** The period of y = tan(πx) is
 <!-- id: methods12a2-tan-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5021,7 +5012,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π²
 - D. 1/π
 
-**Q625.** On the interval −π/2 < x < π/2, the graph of y = −tan x is
+**Q624.** On the interval −π/2 < x < π/2, the graph of y = −tan x is
 <!-- id: methods12a2-tan-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5030,7 +5021,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. decreasing with a y-intercept of −1
 - D. increasing with an asymptote at x = 0
 
-**Q626.** The number of x-intercepts of y = tan(2x) for 0 ≤ x ≤ π is
+**Q625.** The number of x-intercepts of y = tan(2x) for 0 ≤ x ≤ π is
 <!-- id: methods12a2-tan-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5039,7 +5030,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 3
 
-**Q627.** The period of y = 2 tan(3x) + 1 is
+**Q626.** The period of y = 2 tan(3x) + 1 is
 <!-- id: methods12a2-tan-20 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5048,7 +5039,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/3
 - D. 3π
 
-**Q628.** A tangent graph passes through the origin and has consecutive asymptotes at x = −π/6 and x = π/6. Its equation is
+**Q627.** A tangent graph passes through the origin and has consecutive asymptotes at x = −π/6 and x = π/6. Its equation is
 <!-- id: methods12a2-tan-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5057,7 +5048,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = tan(6x)
 - D. y = tan(3x/2)
 
-**Q629.** The value of tan(3π/2) is
+**Q628.** The value of tan(3π/2) is
 <!-- id: methods12a2-tan-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5066,7 +5057,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −1
 - D. undefined
 
-**Q630.** The domain of y = tan x is
+**Q629.** The domain of y = tan x is
 <!-- id: methods12a2-tan-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5075,7 +5066,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. all real x except x = π/2 + 2kπ, k ∈ Z
 - D. −π/2 < x < π/2
 
-**Q631.** The solutions of tan x = 1/√3 for −π ≤ x ≤ π are
+**Q630.** The solutions of tan x = 1/√3 for −π ≤ x ≤ π are
 <!-- id: methods12a2-tan-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5084,7 +5075,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/6 and −5π/6
 - D. −π/6 and −5π/6
 
-**Q632.** The y-intercept of y = tan(x/2 + π/4) + 1 is
+**Q631.** The y-intercept of y = tan(x/2 + π/4) + 1 is
 <!-- id: methods12a2-tan-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5093,73 +5084,73 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. π/4
 
-**Q633.** State the period of y = 3 tan(4x) and find its vertical asymptotes for 0 ≤ x ≤ π/2. (3 marks)
+**Q632.** State the period of y = 3 tan(4x) and find its vertical asymptotes for 0 ≤ x ≤ π/2. (3 marks)
 <!-- id: methods12a2-tan-26 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q634.** Solve tan x = −√3 for 0 ≤ x ≤ 2π. (2 marks)
+**Q633.** Solve tan x = −√3 for 0 ≤ x ≤ 2π. (2 marks)
 <!-- id: methods12a2-tan-27 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q635.** Solve tan(x − π/6) = 1 for 0 ≤ x ≤ 2π. (3 marks)
+**Q634.** Solve tan(x − π/6) = 1 for 0 ≤ x ≤ 2π. (3 marks)
 <!-- id: methods12a2-tan-28 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q636.** Using sin(−x) = −sin x and cos(−x) = cos x, show that tan(−x) = −tan x. (2 marks)
+**Q635.** Using sin(−x) = −sin x and cos(−x) = cos x, show that tan(−x) = −tan x. (2 marks)
 <!-- id: methods12a2-tan-29 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q637.** Let f(x) = tan(x + π/4) for −π ≤ x ≤ π. State the period, the equations of the asymptotes, the x-intercepts and the y-intercept. (4 marks)
+**Q636.** Let f(x) = tan(x + π/4) for −π ≤ x ≤ π. State the period, the equations of the asymptotes, the x-intercepts and the y-intercept. (4 marks)
 <!-- id: methods12a2-tan-30 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q638.** A function of the form y = a tan(bx), where a and b are positive, has period π/2 and passes through the point (π/8, 3). Find a and b. (3 marks)
+**Q637.** A function of the form y = a tan(bx), where a and b are positive, has period π/2 and passes through the point (π/8, 3). Find a and b. (3 marks)
 <!-- id: methods12a2-tan-31 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q639.** If sin x = −5/13 and π < x < 3π/2, find the exact value of tan x. (2 marks)
+**Q638.** If sin x = −5/13 and π < x < 3π/2, find the exact value of tan x. (2 marks)
 <!-- id: methods12a2-tan-32 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q640.** Explain, using the unit circle, why the period of y = tan x is π. (3 marks)
+**Q639.** Explain, using the unit circle, why the period of y = tan x is π. (3 marks)
 <!-- id: methods12a2-tan-33 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q641.** Solve tan(3x) = −1 for 0 ≤ x ≤ π. (3 marks)
+**Q640.** Solve tan(3x) = −1 for 0 ≤ x ≤ π. (3 marks)
 <!-- id: methods12a2-tan-34 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q642.** Solve √3 tan x + 1 = 0 for −π ≤ x ≤ π. (3 marks)
+**Q641.** Solve √3 tan x + 1 = 0 for −π ≤ x ≤ π. (3 marks)
 <!-- id: methods12a2-tan-35 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q643.** Describe a sequence of transformations that maps the graph of y = tan x onto the graph of y = 2 tan(x/3) − 1, and state the period of the new graph. (4 marks)
+**Q642.** Describe a sequence of transformations that maps the graph of y = tan x onto the graph of y = 2 tan(x/3) − 1, and state the period of the new graph. (4 marks)
 <!-- id: methods12a2-tan-36 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q644.** The value of y = −2 tan(x) at x = 3π/4 is
+**Q643.** The value of y = −2 tan(x) at x = 3π/4 is
 <!-- id: methods12a2-tan-37 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5168,11 +5159,20 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. −1
 
-**Q645.** Solve tan(x) = 2 for 0 ≤ x ≤ 2π, giving answers correct to two decimal places. (2 marks)
+**Q644.** Solve tan(x) = 2 for 0 ≤ x ≤ 2π, giving answers correct to two decimal places. (2 marks)
 <!-- id: methods12a2-tan-38 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
+
+**Q645.** If k > 0, the number of solutions of tan x = k for 0 ≤ x ≤ 3π is
+<!-- id: methods12a2-tan-39 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 2
+- B. 4
+- C. 6
+- D. 3
 
 **Q646.** The graph of y = tan(2x) has period and asymptotes:
 <!-- id: vce-methods12-tf-c1 -->
@@ -9842,13 +9842,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [3, ∞)
 - D. (6, ∞)
 
-**Q1212.** Find the rule and domain of the inverse of f: R → R, f(x) = 3e^(x/2) − 1.
-<!-- id: methods-2-1-4 -->
-*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
-
-*Written answer*
-
-**Q1213.** What is the equation of the vertical asymptote of y = log_{e}(x + 4) − 2?
+**Q1212.** What is the equation of the vertical asymptote of y = log_{e}(x + 4) − 2?
 <!-- id: methods-2-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9857,7 +9851,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = −2
 - D. y = −2
 
-**Q1214.** Find the inverse of f: R → R, f(x) = e^(2x) + 1.
+**Q1213.** Find the inverse of f: R → R, f(x) = e^(2x) + 1.
 <!-- id: methods-2-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9866,13 +9860,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = 2log_{e}(x − 1), x > 1
 - D. f⁻¹(x) = log_{e}(2x − 2), x > 1
 
-**Q1215.** For y = 2 − e^x, state the equation of the asymptote, the axis intercepts and the range.
+**Q1214.** For y = 2 − e^x, state the equation of the asymptote, the axis intercepts and the range.
 <!-- id: methods-2-1-7 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1216.** Find the inverse of f: (2, ∞) → R, f(x) = log_{e}(x − 2) + 3.
+**Q1215.** Find the inverse of f: (2, ∞) → R, f(x) = log_{e}(x − 2) + 3.
 <!-- id: methods-2-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9881,7 +9875,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. f⁻¹(x) = e^x − 1
 - D. f⁻¹(x) = e^(x − 3) + 2
 
-**Q1217.** What are the coordinates of the y-intercept of y = 3e^(2x) − 5?
+**Q1216.** What are the coordinates of the y-intercept of y = 3e^(2x) − 5?
 <!-- id: methods-2-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9890,7 +9884,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, −8)
 - D. (0, 3)
 
-**Q1218.** Find the x-intercept of y = log_{e}(x) + 2.
+**Q1217.** Find the x-intercept of y = log_{e}(x) + 2.
 <!-- id: methods-2-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9899,13 +9893,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = e^(−2)
 - D. x = e²
 
-**Q1219.** For g: (1, ∞) → R, g(x) = log_{e}(x − 1) + 1, find the x-intercept and the asymptote, and explain why there is no y-intercept.
+**Q1218.** For g: (1, ∞) → R, g(x) = log_{e}(x − 1) + 1, find the x-intercept and the asymptote, and explain why there is no y-intercept.
 <!-- id: methods-2-1-11 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1220.** Find the x-intercept of y = 2e^x − 6.
+**Q1219.** Find the x-intercept of y = 2e^x − 6.
 <!-- id: methods-2-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9914,7 +9908,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = log_{e}(3)
 - D. x = 3
 
-**Q1221.** The graph of y = e^x is reflected in the y-axis and then translated 2 units up. The rule of the image is
+**Q1220.** The graph of y = e^x is reflected in the y-axis and then translated 2 units up. The rule of the image is
 <!-- id: methods-2-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9923,13 +9917,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −e^x + 2
 - D. y = e^(−x) + 2
 
-**Q1222.** A car's value is modelled by V = 32 000e^(−0.15t) dollars, t years after purchase. Find, correct to two decimal places, how long it takes for the value to halve.
+**Q1221.** A car's value is modelled by V = 32 000e^(−0.15t) dollars, t years after purchase. Find, correct to two decimal places, how long it takes for the value to halve.
 <!-- id: methods-2-1-14 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1223.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis. The rule of the image is
+**Q1222.** The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis. The rule of the image is
 <!-- id: methods-2-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9938,7 +9932,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = log_{e}(3x)
 - D. y = 3log_{e}(x)
 
-**Q1224.** What is the range of f: [0, 2] → R, f(x) = e^x − 1?
+**Q1223.** What is the range of f: [0, 2] → R, f(x) = e^x − 1?
 <!-- id: methods-2-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9947,7 +9941,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. [0, e²]
 - D. [0, e² − 1]
 
-**Q1225.** A bacteria population is modelled by N(t) = 500e^(0.2t), where t is in hours. How long does it take the population to reach 2000?
+**Q1224.** A bacteria population is modelled by N(t) = 500e^(0.2t), where t is in hours. How long does it take the population to reach 2000?
 <!-- id: methods-2-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9956,13 +9950,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 5log_{e}(4) hours
 - D. 20 hours
 
-**Q1226.** Describe a sequence of transformations that maps the graph of y = e^x onto the graph of y = 2e^(x − 1) + 3.
+**Q1225.** Describe a sequence of transformations that maps the graph of y = e^x onto the graph of y = 2e^(x − 1) + 3.
 <!-- id: methods-2-1-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1227.** A cup of tea cools according to T = 20 + 70e^(−0.05t) °C, where t is in minutes. What temperature does the tea approach in the long term?
+**Q1226.** A cup of tea cools according to T = 20 + 70e^(−0.05t) °C, where t is in minutes. What temperature does the tea approach in the long term?
 <!-- id: methods-2-1-19 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9971,7 +9965,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 20°C
 - D. 0°C
 
-**Q1228.** A radioactive mass is modelled by M = 80e^(−kt) grams, t in years. If half the mass remains after 10 years, the value of k is
+**Q1227.** A radioactive mass is modelled by M = 80e^(−kt) grams, t in years. If half the mass remains after 10 years, the value of k is
 <!-- id: methods-2-1-20 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9980,13 +9974,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10log_{e}(2)
 - D. log_{e}(10)/2
 
-**Q1229.** The graph of y = a log_{e}(x) + b passes through (1, 4) and (e, 10). Find a and b.
+**Q1228.** The graph of y = a log_{e}(x) + b passes through (1, 4) and (e, 10). Find a and b.
 <!-- id: methods-2-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1230.** The graph of y = ae^(bx) passes through (0, 3) and (1, 3e²). The values of a and b are
+**Q1229.** The graph of y = ae^(bx) passes through (0, 3) and (1, 3e²). The values of a and b are
 <!-- id: methods-2-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9995,7 +9989,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a = 1, b = 3
 - D. a = 3e², b = 1
 
-**Q1231.** The graphs of y = e^x and y = log_{e}(x) are reflections of each other in the line
+**Q1230.** The graphs of y = e^x and y = log_{e}(x) are reflections of each other in the line
 <!-- id: methods-2-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10004,7 +9998,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. x = 0 (the y-axis)
 - D. y = −x
 
-**Q1232.** What is the maximal domain of f(x) = log_{e}(4 − x²)?
+**Q1231.** What is the maximal domain of f(x) = log_{e}(4 − x²)?
 <!-- id: methods-2-1-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10013,9 +10007,15 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. (0, 2)
 - D. (−2, 2)
 
-**Q1233.** Find the range of h: (0, e²] → R, h(x) = 1 − log_{e}(x).
+**Q1232.** Find the range of h: (0, e²] → R, h(x) = 1 − log_{e}(x).
 <!-- id: methods-2-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1233.** The graphs of y = 2e^x and y = 6 − 4e^(−x) meet at two points. Find the exact coordinates of both points.
+<!-- id: methods-2-1-26 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
@@ -10377,22 +10377,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = sin(3x − π)
 - D. y = sin(x − π/3)
 
-**Q1277.** How many solutions does sin(2x) = 0.5 have for x ∈ [0, 2π]?
-<!-- id: methods-2-3-17 -->
-*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
-
-- A. 4
-- B. 2
-- C. 8
-- D. 3
-
-**Q1278.** Describe a sequence of transformations that maps y = sin(x) onto y = 3sin(2(x + π/4)) − 1.
+**Q1277.** Describe a sequence of transformations that maps y = sin(x) onto y = 3sin(2(x + π/4)) − 1.
 <!-- id: methods-2-3-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1279.** The function f(x) = a sin(bx) + c, with a > 0, has a maximum value of 7 and a minimum value of 1. The values of a and c are
+**Q1278.** The function f(x) = a sin(bx) + c, with a > 0, has a maximum value of 7 and a minimum value of 1. The values of a and c are
 <!-- id: methods-2-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10401,7 +10392,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. a = 3, c = 4
 - D. a = 3, c = 1
 
-**Q1280.** The graph of y = cos(x − π/2) is identical to the graph of
+**Q1279.** The graph of y = cos(x − π/2) is identical to the graph of
 <!-- id: methods-2-3-20 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10410,13 +10401,13 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. y = −sin(x)
 - D. y = sin(x)
 
-**Q1281.** The temperature in Mildura on a summer day is T(t) = 18 − 6cos(πt/12) °C, t hours after midnight, 0 ≤ t ≤ 24. Find the maximum temperature and when it occurs.
+**Q1280.** The temperature in Mildura on a summer day is T(t) = 18 − 6cos(πt/12) °C, t hours after midnight, 0 ≤ t ≤ 24. Find the maximum temperature and when it occurs.
 <!-- id: methods-2-3-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1282.** What is the period of y = 3tan(x/2)?
+**Q1281.** What is the period of y = 3tan(x/2)?
 <!-- id: methods-2-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10425,7 +10416,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. π
 - D. 2π
 
-**Q1283.** A Ferris wheel ride at a Melbourne festival has height h(t) = 20 − 18cos(πt/10) metres after t minutes. What is the maximum height?
+**Q1282.** A Ferris wheel ride at a Melbourne festival has height h(t) = 20 − 18cos(πt/10) metres after t minutes. What is the maximum height?
 <!-- id: methods-2-3-23 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10434,7 +10425,7 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 18 m
 - D. 2 m
 
-**Q1284.** For the Ferris wheel with height h(t) = 20 − 18cos(πt/10) metres after t minutes, how long does one full rotation take?
+**Q1283.** For the Ferris wheel with height h(t) = 20 − 18cos(πt/10) metres after t minutes, how long does one full rotation take?
 <!-- id: methods-2-3-24 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10443,11 +10434,20 @@ Let \(p(x) = x^3 + ax^2 - 4x + b\), where \(a\) and \(b\) are real constants. Wh
 - C. 10 minutes
 - D. π/10 minutes
 
-**Q1285.** A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.
+**Q1284.** A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.
 <!-- id: methods-2-3-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
+
+**Q1285.** The graph of y = sin(x) is dilated by a factor of ½ from the y-axis, then translated π/6 units in the positive x-direction. The rule of the image is
+<!-- id: methods-2-3-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. y = sin(2x − π/6)
+- B. y = sin(2x + π/3)
+- C. y = sin(x/2 − π/12)
+- D. y = sin(2x − π/3)
 
 **Q1286.** For \(f(x) = 3\sin\left(2x - \frac{\pi}{3}\right) + 1\), the period and range are:
 <!-- id: methods-2-3-c1 -->
@@ -14233,16 +14233,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 1.5
 - D. 3
 
-**Q1738.** The average value of f(x) = sin(x) over [0, π] is
-<!-- id: methods-6-4-7 -->
-*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
-
-- A. 2/π
-- B. 0
-- C. 2
-- D. π/2
-
-**Q1739.** The average value of f(x) = eˣ over [0, 1] is
+**Q1738.** The average value of f(x) = eˣ over [0, 1] is
 <!-- id: methods-6-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14251,7 +14242,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (e − 1)/2
 - D. (e + 1)/2
 
-**Q1740.** The average value of a continuous function f over [a, b] is given by
+**Q1739.** The average value of a continuous function f over [a, b] is given by
 <!-- id: methods-6-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14260,7 +14251,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (1/(b − a)) ∫ₐᵇ f(x) dx
 - D. (b − a) ∫ₐᵇ f(x) dx
 
-**Q1741.** The temperature in Melbourne on a spring day is modelled by T(t) = 15 + 5sin(πt/12) °C, where t is hours after 6 am. The average temperature over 0 ≤ t ≤ 24 is
+**Q1740.** The temperature in Melbourne on a spring day is modelled by T(t) = 15 + 5sin(πt/12) °C, where t is hours after 6 am. The average temperature over 0 ≤ t ≤ 24 is
 <!-- id: methods-6-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14269,7 +14260,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 10 °C
 - D. 15 °C
 
-**Q1742.** The average value of f(x) = 1/x over [1, e] is
+**Q1741.** The average value of f(x) = 1/x over [1, e] is
 <!-- id: methods-6-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14278,7 +14269,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. (1 + 1/e)/2
 - D. e − 1
 
-**Q1743.** The average value of f(x) = 2x + 1 over [1, 5] is
+**Q1742.** The average value of f(x) = 2x + 1 over [1, 5] is
 <!-- id: methods-6-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14287,7 +14278,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 6
 - D. 11
 
-**Q1744.** If the average value of f over [0, 4] is 5, then ∫₀⁴ f(x) dx equals
+**Q1743.** If the average value of f over [0, 4] is 5, then ∫₀⁴ f(x) dx equals
 <!-- id: methods-6-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14296,7 +14287,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 20
 - D. 10
 
-**Q1745.** For n strips of equal width h with endpoints x₀, x₁, …, xₙ, the trapezium rule approximation is
+**Q1744.** For n strips of equal width h with endpoints x₀, x₁, …, xₙ, the trapezium rule approximation is
 <!-- id: methods-6-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14305,7 +14296,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2h[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
 - D. (h/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]
 
-**Q1746.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀^π sin(x) dx is
+**Q1745.** Using the trapezium rule with two strips of equal width, an approximation to ∫₀^π sin(x) dx is
 <!-- id: methods-6-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14314,7 +14305,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. π
 - D. π/4
 
-**Q1747.** A car's speed is recorded at t = 0, 10, 20 and 30 seconds as 0, 12, 18 and 20 m/s respectively. Using the trapezium rule, the distance travelled in the 30 seconds is approximately
+**Q1746.** A car's speed is recorded at t = 0, 10, 20 and 30 seconds as 0, 12, 18 and 20 m/s respectively. Using the trapezium rule, the distance travelled in the 30 seconds is approximately
 <!-- id: methods-6-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14323,7 +14314,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 300 m
 - D. 800 m
 
-**Q1748.** The average value of f(x) = 3x² over [0, k], where k > 0, is 12. The value of k is
+**Q1747.** The average value of f(x) = 3x² over [0, k], where k > 0, is 12. The value of k is
 <!-- id: methods-6-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14332,7 +14323,7 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. 2√3
 - D. 144
 
-**Q1749.** When the number of equal-width trapezia used to approximate a definite integral of a smooth function is increased, the approximation
+**Q1748.** When the number of equal-width trapezia used to approximate a definite integral of a smooth function is increased, the approximation
 <!-- id: methods-6-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -14341,47 +14332,56 @@ The graphs of \(f(x) = 4x - x^2\) and \(g(x) = x\) intersect at two points.
 - C. does not change
 - D. generally becomes more accurate
 
-**Q1750.** Use the trapezium rule with strips of width 1 to approximate ∫₀⁴ x² dx. Is this an over- or under-estimate?
+**Q1749.** Use the trapezium rule with strips of width 1 to approximate ∫₀⁴ x² dx. Is this an over- or under-estimate?
 <!-- id: methods-6-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1751.** Find the average value of f(x) = cos(x) over [0, π/2].
+**Q1750.** Find the average value of f(x) = cos(x) over [0, π/2].
 <!-- id: methods-6-4-20 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1752.** Find the average value of f(x) = x³ over [0, 2], and the value of c in [0, 2] where f(c) equals this average.
+**Q1751.** Find the average value of f(x) = x³ over [0, 2], and the value of c in [0, 2] where f(c) equals this average.
 <!-- id: methods-6-4-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1753.** Use the trapezium rule with two strips of equal width to approximate ∫₁² (1/x) dx, and compare with the exact value.
+**Q1752.** Use the trapezium rule with two strips of equal width to approximate ∫₁² (1/x) dx, and compare with the exact value.
 <!-- id: methods-6-4-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1754.** Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
+**Q1753.** Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
 <!-- id: methods-6-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1755.** Use right-endpoint rectangles of width 0.5 to approximate ∫₀² (4 − x²) dx. State whether this is an over- or under-estimate.
+**Q1754.** Use right-endpoint rectangles of width 0.5 to approximate ∫₀² (4 − x²) dx. State whether this is an over- or under-estimate.
 <!-- id: methods-6-4-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1756.** Find the average value of f(x) = √x over [0, 9].
+**Q1755.** Find the average value of f(x) = √x over [0, 9].
 <!-- id: methods-6-4-25 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
+
+**Q1756.** The average value of f over [0, 2] is 3, and its average value over [2, 6] is 9. The average value of f over [0, 6] is
+<!-- id: methods-6-4-26 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. 6
+- B. 42
+- C. 7
+- D. 12
 
 **Q1757.** The average value of \(f(x) = \sin x\) over \([0, \pi]\) is:
 <!-- id: methods-6-4-c1 -->

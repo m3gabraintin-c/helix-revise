@@ -1811,15 +1811,15 @@ Explanation: One mark per part: λ = 6.00 × 10⁻⁷ m, v = 2.26 × 10⁸ m s�
 
 Explanation: A mark for refractive index depending on wavelength, larger for violet, a mark for each colour refracting through a different angle, and a mark for the separation growing at the second face. Saying the prism adds colour to white light is a misconception.
 
-**A358.** D. 1.24 × 10⁸ m s⁻¹
-<!-- id: physics12a1-ref-38 -->
-
-Explanation: v = c/n = 3.00 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹. Multiplying c by n gives a speed greater than c, which is impossible.
-
-**A359.** (a) sin θ₁ = 1.47 × sin 25.0° = 0.621 [1], so θ₁ = 38.4° [1]. (b) v = c/n = 3.00 × 10⁸ ÷ 1.47 = 2.04 × 10⁸ m s⁻¹ [1].
+**A358.** (a) sin θ₁ = 1.47 × sin 25.0° = 0.621 [1], so θ₁ = 38.4° [1]. (b) v = c/n = 3.00 × 10⁸ ÷ 1.47 = 2.04 × 10⁸ m s⁻¹ [1].
 <!-- id: physics12a1-ref-39 -->
 
 Explanation: Two marks for sin θ₁ = 1.47 × sin 25.0° = 0.621 and θ₁ = 38.4°. One for v = 2.04 × 10⁸ m s⁻¹. Dividing by 1.47 instead of multiplying finds the wrong angle.
+
+**A359.** C. 1.50
+<!-- id: physics12a1-ref-40 -->
+
+Explanation: v = d/t = 0.40 ÷ (2.0 × 10⁻⁹) = 2.0 × 10⁸ m s⁻¹. Then n = c/v = (3.00 × 10⁸) ÷ (2.0 × 10⁸) = 1.50.
 
 **A360.** About 25°
 <!-- id: vce-physics12-rs-c1 -->
@@ -9761,130 +9761,130 @@ Explanation: From n = 4 the possible drops are 4→3, 4→2, 4→1, 3→2, 3→1
 
 #### Wave-particle duality of light
 
-**A1859.** C. behaves as a wave
-<!-- id: physics-7-4-1 -->
-
-Explanation: The interference pattern of bright and dark bands comes from superposition of waves, which a simple particle model cannot explain.
-
-**A1860.** D. The photoelectric effect
+**A1859.** D. The photoelectric effect
 <!-- id: physics-7-4-2 -->
 
 Explanation: The threshold frequency and instant emission require light to arrive in discrete packets of energy hf.
 
-**A1861.** A. Light shows wave or particle behaviour depending on the experiment, and neither model alone explains all observations.
+**A1860.** A. Light shows wave or particle behaviour depending on the experiment, and neither model alone explains all observations.
 <!-- id: physics-7-4-3 -->
 
 Explanation: This is wave-particle duality: interference needs the wave model, while the photoelectric effect needs the photon model.
 
-**A1862.** Light shows both wave and particle behaviour, and which appears depends on the experiment. Young's double-slit interference pattern is evidence for the wave model; the photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model.
+**A1861.** Light shows both wave and particle behaviour, and which appears depends on the experiment. Young's double-slit interference pattern is evidence for the wave model; the photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model.
 <!-- id: physics-7-4-4 -->
 
 Explanation: One wave and one particle experiment, each correctly linked to its model.
 
-**A1863.** B. individual dots that gradually build up an interference pattern
+**A1862.** B. individual dots that gradually build up an interference pattern
 <!-- id: physics-7-4-5 -->
 
 Explanation: Each photon arrives as a localised particle, yet the probability of arrival follows the wave interference pattern.
 
-**A1864.** C. slows down in water, supporting the wave model
+**A1863.** C. slows down in water, supporting the wave model
 <!-- id: physics-7-4-6 -->
 
 Explanation: Newton's model needed light to speed up in a denser medium to explain refraction; measurements showed it slows down, as the wave model predicts.
 
-**A1865.** D. 4.0 mm
+**A1864.** D. 4.0 mm
 <!-- id: physics-7-4-7 -->
 
 Explanation: Δx = λL/d = (6.0 × 10^-7 × 2.0)/3.0 × 10^-4 = 4.0 × 10^-3 m.
 
-**A1866.** Each photon is detected at a single point on the screen, showing particle behaviour. As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference.
+**A1865.** Each photon is detected at a single point on the screen, showing particle behaviour. As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference.
 <!-- id: physics-7-4-8 -->
 
 Explanation: Both aspects needed: localised detection and build-up of fringes.
 
-**A1867.** A. 1.5λ
+**A1866.** A. 1.5λ
 <!-- id: physics-7-4-9 -->
 
 Explanation: Dark bands occur at path differences of (n − ½)λ: 0.5λ for the first and 1.5λ for the second.
 
-**A1868.** B. the wavelength is similar to or larger than the gap width
-<!-- id: physics-7-4-10 -->
-
-Explanation: The amount of spreading depends on the ratio λ/w; it is significant when λ/w is around 1 or greater.
-
-**A1869.** C. carry momentum, which is transferred to the sail when they reflect
+**A1867.** C. carry momentum, which is transferred to the sail when they reflect
 <!-- id: physics-7-4-11 -->
 
 Explanation: Photons have momentum p = h/λ; reflection reverses their momentum, exerting a force on the sail.
 
-**A1870.** Δx = λL/d = (5.32 × 10^-7 × 1.5)/2.5 × 10^-4 = 3.2 × 10^-3 m (3.2 mm).
+**A1868.** Δx = λL/d = (5.32 × 10^-7 × 1.5)/2.5 × 10^-4 = 3.2 × 10^-3 m (3.2 mm).
 <!-- id: physics-7-4-12 -->
 
 Explanation: Convert nm and mm to metres before substituting.
 
-**A1871.** D. becomes wider
+**A1869.** D. becomes wider
 <!-- id: physics-7-4-13 -->
 
 Explanation: Narrower slits increase λ/w, so the light spreads through larger angles.
 
-**A1872.** A. E (photon energy) and f (frequency)
+**A1870.** A. E (photon energy) and f (frequency)
 <!-- id: physics-7-4-14 -->
 
 Explanation: Photon energy is a particle (quantum) idea, frequency is a wave property, and h links the two models.
 
-**A1873.** B. doubles
+**A1871.** B. doubles
 <!-- id: physics-7-4-15 -->
 
 Explanation: Δx = λL/d, so the fringe spacing is directly proportional to L.
 
-**A1874.** Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap. Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce.
+**A1872.** Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap. Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce.
 <!-- id: physics-7-4-16 -->
 
 Explanation: Focus on the dark bands as the key evidence for interference.
 
-**A1875.** C. move closer together
+**A1873.** C. move closer together
 <!-- id: physics-7-4-17 -->
 
 Explanation: Blue light has a shorter wavelength, and Δx = λL/d.
 
-**A1876.** D. Dark bands appear where light from both slits arrives
+**A1874.** D. Dark bands appear where light from both slits arrives
 <!-- id: physics-7-4-18 -->
 
 Explanation: Dark bands come from destructive interference, where waves arriving half a wavelength out of phase cancel; particles alone would simply add.
 
-**A1877.** A. Light of any frequency should eventually eject electrons if it is intense enough.
+**A1875.** A. Light of any frequency should eventually eject electrons if it is intense enough.
 <!-- id: physics-7-4-19 -->
 
 Explanation: The wave model links energy to intensity, so it predicts no threshold and a time delay with dim light, which contradicts the observations.
 
-**A1878.** Each photon of a given frequency carries the same energy, E = hf. A more intense beam contains more photons arriving each second, so the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged.
+**A1876.** Each photon of a given frequency carries the same energy, E = hf. A more intense beam contains more photons arriving each second, so the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged.
 <!-- id: physics-7-4-20 -->
 
 Explanation: Intensity is related to photon number, not photon energy.
 
-**A1879.** B. 1.1 × 10^-27 kg m s^-1
+**A1877.** B. 1.1 × 10^-27 kg m s^-1
 <!-- id: physics-7-4-21 -->
 
 Explanation: p = E/c = (2.0 × 1.60 × 10^-19)/3.00 × 10^8 = 1.07 × 10^-27 kg m s^-1.
 
-**A1880.** C. 600 nm
+**A1878.** C. 600 nm
 <!-- id: physics-7-4-22 -->
 
 Explanation: λ = Δx·d/L = (3.0 × 10^-3 × 4.0 × 10^-4)/2.0 = 6.0 × 10^-7 m.
 
-**A1881.** D. matter, as well as light, displays wave-particle duality
+**A1879.** D. matter, as well as light, displays wave-particle duality
 <!-- id: physics-7-4-23 -->
 
 Explanation: Each electron is detected at a point (particle) but the distribution forms interference fringes (wave), just like single photons.
 
-**A1882.** Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths. The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band).
+**A1880.** Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths. The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band).
 <!-- id: physics-7-4-24 -->
 
 Explanation: Whole numbers of λ give bright bands; half-integers give dark bands.
 
-**A1883.** The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons). Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p. Together they show both light and matter have dual natures.
+**A1881.** The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons). Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p. Together they show both light and matter have dual natures.
 <!-- id: physics-7-4-25 -->
 
 Explanation: Need the 'reverse' behaviour shown for each.
+
+**A1882.** B. is more likely to be detected at P than at Q
+<!-- id: physics-7-4-26 -->
+
+Explanation: Each photon is detected whole, at one point. The intensity from the wave model tells you how likely a detection is at each place, so the pattern only appears after many photons. Every photon has the same energy, hf.
+
+**A1883.** C. 600 nm and 20 μm
+<!-- id: physics-7-4-27 -->
+
+Explanation: The spreading depends on λ/w. In the order given, the ratios are 0.020, 0.015, 0.030 and 0.010, so 600 nm light through the 20 μm slit spreads the most.
 
 **A1884.** B. Below the threshold frequency, no photoelectrons are emitted however intense the light
 <!-- id: physics-7-4-c1 -->

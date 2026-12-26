@@ -7762,100 +7762,100 @@ Explanation: tan⁻¹ has range (−π/2, π/2); tan(−π/4) = −1.
 
 Explanation: cos is restricted to [0, π] to define its inverse, so this is the range of cos⁻¹.
 
-**A1358.** A. [0, 1]
-<!-- id: specialist-3-3-7 -->
-
-Explanation: Require −1 ≤ 2x − 1 ≤ 1, so 0 ≤ x ≤ 1.
-
-**A1359.** x = √3/6 (= 1/(2√3))
+**A1358.** x = √3/6 (= 1/(2√3))
 <!-- id: specialist-3-3-8 -->
 
 Explanation: 2x = tan(π/6) = 1/√3, so x = 1/(2√3) = √3/6.
 
-**A1360.** B. (−π, 2π)
+**A1359.** B. (−π, 2π)
 <!-- id: specialist-3-3-9 -->
 
 Explanation: tan⁻¹ x ∈ (−π/2, π/2); multiplying by 3 gives (−3π/2, 3π/2), then adding π/2 gives (−π, 2π).
 
-**A1361.** C. 4/5
+**A1360.** C. 4/5
 <!-- id: specialist-3-3-10 -->
 
 Explanation: sin⁻¹(3/5) is in [−π/2, π/2] where cos ≥ 0, so cos = √(1 − 9/25) = 4/5.
 
-**A1362.** D. 12/13
+**A1361.** D. 12/13
 <!-- id: specialist-3-3-11 -->
 
 Explanation: cos⁻¹(−5/13) lies in (π/2, π) where sin > 0, so sin = √(1 − 25/169) = 12/13.
 
-**A1363.** Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²). Then sin θ = tan θ cos θ = x/√(1 + x²).
+**A1362.** Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²). Then sin θ = tan θ cos θ = x/√(1 + x²).
 <!-- id: specialist-3-3-12 -->
 
 Explanation: Marking tip: must justify the positive square root using the range of tan⁻¹.
 
-**A1364.** A. π/6
+**A1363.** A. π/6
 <!-- id: specialist-3-3-13 -->
 
 Explanation: sin(5π/6) = 1/2, and the angle in [−π/2, π/2] with sine 1/2 is π/6.
 
-**A1365.** B. π/3
+**A1364.** B. π/3
 <!-- id: specialist-3-3-14 -->
 
 Explanation: cos(−π/3) = 1/2, and the angle in [0, π] with cosine 1/2 is π/3.
 
-**A1366.** C. √(1 − x²)/x
+**A1365.** C. √(1 − x²)/x
 <!-- id: specialist-3-3-15 -->
 
 Explanation: If θ = cos⁻¹x then cos θ = x and sin θ = √(1 − x²) (θ ∈ [0, π/2)), so tan θ = √(1 − x²)/x.
 
-**A1367.** tan(sum) = (2 + 3)/(1 − 2×3) = −1. Both angles lie in (π/4, π/2), so the sum lies in (π/2, π); hence tan⁻¹2 + tan⁻¹3 = 3π/4.
+**A1366.** tan(sum) = (2 + 3)/(1 − 2×3) = −1. Both angles lie in (π/4, π/2), so the sum lies in (π/2, π); hence tan⁻¹2 + tan⁻¹3 = 3π/4.
 <!-- id: specialist-3-3-16 -->
 
 Explanation: Use the compound angle formula for tan, then choose the angle in the correct interval.
 
-**A1368.** D. [−3, 3]
+**A1367.** D. [−3, 3]
 <!-- id: specialist-3-3-17 -->
 
 Explanation: Require −1 ≤ x/3 ≤ 1, so −3 ≤ x ≤ 3.
 
-**A1369.** A. [−π, π]
+**A1368.** A. [−π, π]
 <!-- id: specialist-3-3-18 -->
 
 Explanation: sin⁻¹ x ∈ [−π/2, π/2], so 2 sin⁻¹ x ∈ [−π, π].
 
-**A1370.** B. π/12
+**A1369.** B. π/12
 <!-- id: specialist-3-3-19 -->
 
 Explanation: tan⁻¹(√3) = π/3 and tan⁻¹(1) = π/4; π/3 − π/4 = π/12.
 
-**A1371.** π/3. sin(2π/3) = √3/2, and sin⁻¹ returns a value in [−π/2, π/2]; 2π/3 is outside this range.
+**A1370.** π/3. sin(2π/3) = √3/2, and sin⁻¹ returns a value in [−π/2, π/2]; 2π/3 is outside this range.
 <!-- id: specialist-3-3-20 -->
 
 Explanation: sin⁻¹(sin x) = x only for x ∈ [−π/2, π/2].
 
-**A1372.** C. π/2
+**A1371.** C. π/2
 <!-- id: specialist-3-3-21 -->
 
 Explanation: If sin⁻¹x = θ then cos(π/2 − θ) = x with π/2 − θ ∈ [0, π], so cos⁻¹x = π/2 − θ.
 
-**A1373.** D. √5
+**A1372.** D. √5
 <!-- id: specialist-3-3-22 -->
 
 Explanation: With tan θ = 2 and θ ∈ (−π/2, π/2), sec²θ = 1 + 4 = 5 and sec θ > 0, so sec θ = √5.
 
-**A1374.** A. √3/2
+**A1373.** A. √3/2
 <!-- id: specialist-3-3-23 -->
 
 Explanation: x = sin(π/3) = √3/2.
 
-**A1375.** Domain [−√2, √2]; range [−π/2, π/2].
+**A1374.** Domain [−√2, √2]; range [−π/2, π/2].
 <!-- id: specialist-3-3-24 -->
 
 Explanation: Require −1 ≤ x² − 1 ≤ 1, i.e. 0 ≤ x² ≤ 2; x² − 1 takes all values in [−1, 1], so the full range of sin⁻¹ is achieved.
 
-**A1376.** B. y = π/2 and y = −π/2
+**A1375.** B. y = π/2 and y = −π/2
 <!-- id: specialist-3-3-25 -->
 
 Explanation: As x → ∞, tan⁻¹ x → π/2, and as x → −∞, tan⁻¹ x → −π/2.
+
+**A1376.** A. a = 3, b = 4
+<!-- id: specialist-3-3-26 -->
+
+Explanation: The domain is −1 ≤ x/b ≤ 1, so −b ≤ x ≤ b and b = 4. At the right endpoint sin⁻¹(1) = π/2, so aπ/2 = 3π/2 and a = 3.
 
 **A1377.** C. \([0, 1]\)
 <!-- id: specialist-3-3-c1 -->
@@ -8135,125 +8135,125 @@ Explanation: \(x = u + 1\) and \(dx = du\): \(\int (u + 1)u^{1/2}\,du = \int (u^
 
 Explanation: 1 = A(x + 2) + B(x − 1); substituting x = 1 gives 1 = 3A, so A = 1/3.
 
-**A1431.** B. ½log_{e}|(x − 1)/(x + 1)| + c
-<!-- id: specialist-4-2-2 -->
-
-Explanation: 1/(x² − 1) = ½(1/(x − 1) − 1/(x + 1)), which integrates to ½(log_{e}|x − 1| − log_{e}|x + 1|) + c.
-
-**A1432.** C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
+**A1431.** C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
 <!-- id: specialist-4-2-3 -->
 
 Explanation: A repeated linear factor (x − 1)² requires terms over both (x − 1) and (x − 1)².
 
-**A1433.** 4/(5(x + 1)) + (9 − 4x)/(5(x² + 4))
+**A1432.** 4/(5(x + 1)) + (9 − 4x)/(5(x² + 4))
 <!-- id: specialist-4-2-4 -->
 
 Explanation: From x + 5 = A(x² + 4) + (Bx + C)(x + 1): x = −1 gives A = 4/5; x² coefficients give B = −4/5; constants give 5 = 4A + C, so C = 9/5.
 
-**A1434.** D. A/(x + 1) + (Bx + C)/(x² + 4)
+**A1433.** D. A/(x + 1) + (Bx + C)/(x² + 4)
 <!-- id: specialist-4-2-5 -->
 
 Explanation: An irreducible quadratic factor needs a linear numerator Bx + C; x² + 4 cannot be factorised over R.
 
-**A1435.** A. log_{e}(4/3)
+**A1434.** A. log_{e}(4/3)
 <!-- id: specialist-4-2-6 -->
 
 Explanation: 1/(x(x − 1)) = 1/(x − 1) − 1/x, so the value is [log_{e}|x − 1| − log_{e}|x|]₂³ = (log_{e}2 − log_{e}3) + log_{e}2 = log_{e}(4/3).
 
-**A1436.** B. 1/(x + 1) + 2/(x − 1)
+**A1435.** B. 1/(x + 1) + 2/(x − 1)
 <!-- id: specialist-4-2-7 -->
 
 Explanation: 3x + 1 = A(x − 1) + B(x + 1): x = 1 gives B = 2, x = −1 gives A = 1.
 
-**A1437.** (4/5)log_{e}|x + 1| − (2/5)log_{e}(x² + 4) + (9/10)tan⁻¹(x/2) + c
+**A1436.** (4/5)log_{e}|x + 1| − (2/5)log_{e}(x² + 4) + (9/10)tan⁻¹(x/2) + c
 <!-- id: specialist-4-2-8 -->
 
 Explanation: Split (9 − 4x)/(5(x² + 4)) into −(4/5)·x/(x² + 4), giving a log term, and (9/5)·1/(x² + 4), giving (9/5)(1/2)tan⁻¹(x/2).
 
-**A1438.** C. x²/2 + x + 2log_{e}|x − 1| + c
+**A1437.** C. x²/2 + x + 2log_{e}|x − 1| + c
 <!-- id: specialist-4-2-9 -->
 
 Explanation: Division gives (x² + 1)/(x − 1) = x + 1 + 2/(x − 1), which then integrates term by term.
 
-**A1439.** D. log_{e}|(x − 3)/(x + 2)| + c
+**A1438.** D. log_{e}|(x − 3)/(x + 2)| + c
 <!-- id: specialist-4-2-10 -->
 
 Explanation: 5/((x + 2)(x − 3)) = 1/(x − 3) − 1/(x + 2).
 
-**A1440.** A. A = 1, B = −1, C = −1
+**A1439.** A. A = 1, B = −1, C = −1
 <!-- id: specialist-4-2-11 -->
 
 Explanation: 1 = A(x + 1)² + Bx(x + 1) + Cx: x = 0 gives A = 1, x = −1 gives C = −1, and the x² coefficient gives A + B = 0, so B = −1.
 
-**A1441.** log_{e}(9/2)
+**A1440.** log_{e}(9/2)
 <!-- id: specialist-4-2-12 -->
 
 Explanation: (x + 1)/(x(x − 1)) = −1/x + 2/(x − 1); [2log_{e}|x − 1| − log_{e}|x|]₂⁴ = (2log_{e3} − log_{e}4) − (0 − log_{e}2) = log_{e}(9/2).
 
-**A1442.** B. log_{e}|x| − log_{e}|x + 1| + 1/(x + 1) + c
+**A1441.** B. log_{e}|x| − log_{e}|x + 1| + 1/(x + 1) + c
 <!-- id: specialist-4-2-13 -->
 
 Explanation: Using 1/x − 1/(x + 1) − 1/(x + 1)², the last term integrates to +1/(x + 1).
 
-**A1443.** C. 2log_{e}(4/3)
+**A1442.** C. 2log_{e}(4/3)
 <!-- id: specialist-4-2-14 -->
 
 Explanation: 2/((x + 1)(x + 2)) = 2/(x + 1) − 2/(x + 2); evaluating gives 2log_{e2} − 2log_{e3} + 2log_{e2} = 2log_{e}(4/3).
 
-**A1444.** D. divide, since the numerator's degree is not less than the denominator's
+**A1443.** D. divide, since the numerator's degree is not less than the denominator's
 <!-- id: specialist-4-2-15 -->
 
 Explanation: Partial fractions apply directly only to proper rational functions; division gives x + 4x/(x² − 4).
 
-**A1445.** x + ½log_{e}|(x − 1)/(x + 1)| + c
+**A1444.** x + ½log_{e}|(x − 1)/(x + 1)| + c
 <!-- id: specialist-4-2-16 -->
 
 Explanation: Divide first: x²/(x² − 1) = 1 + 1/(x² − 1) = 1 + ½(1/(x − 1) − 1/(x + 1)).
 
-**A1446.** A. log_{e}(x² + 3x + 5) + c
+**A1445.** A. log_{e}(x² + 3x + 5) + c
 <!-- id: specialist-4-2-17 -->
 
 Explanation: The numerator is the derivative of the denominator, and x² + 3x + 5 > 0 for all x, so no modulus is needed.
 
-**A1447.** B. −1/(x + 1) + 2/(x + 2)
+**A1446.** B. −1/(x + 1) + 2/(x + 2)
 <!-- id: specialist-4-2-18 -->
 
 Explanation: x = A(x + 2) + B(x + 1): x = −1 gives A = −1; x = −2 gives B = 2.
 
-**A1448.** C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
+**A1447.** C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
 <!-- id: specialist-4-2-19 -->
 
 Explanation: Using −1/(x + 1) + 2/(x + 2), integrate each term to a logarithm.
 
-**A1449.** 2log_{e}(3/2) (equivalently log_{e}(9/4))
+**A1448.** 2log_{e}(3/2) (equivalently log_{e}(9/4))
 <!-- id: specialist-4-2-20 -->
 
 Explanation: 4/((x + 1)(x + 3)) = 2/(x + 1) − 2/(x + 3); evaluating gives (2log_{e2} − 2log_{e4}) − (0 − 2log_{e3}) = 2log_{e}(3/2).
 
-**A1450.** D. 4/5
+**A1449.** D. 4/5
 <!-- id: specialist-4-2-21 -->
 
 Explanation: Substituting x = −1 into x + 5 = A(x² + 4) + (Bx + C)(x + 1) gives 4 = 5A.
 
-**A1451.** A. ¼log_{e}(5/3)
+**A1450.** A. ¼log_{e}(5/3)
 <!-- id: specialist-4-2-22 -->
 
 Explanation: 1/(x² − 4) = ¼(1/(x − 2) − 1/(x + 2)), so the value is ¼[log_{e}|(x − 2)/(x + 2)|]₃⁴ = ¼(log_{e}(1/3) − log_{e}(1/5)) = ¼log_{e}(5/3).
 
-**A1452.** B. (1/100)log_{e}(P/(100 − P)) + c
+**A1451.** B. (1/100)log_{e}(P/(100 − P)) + c
 <!-- id: specialist-4-2-23 -->
 
 Explanation: 1/(P(100 − P)) = (1/100)(1/P + 1/(100 − P)), and ∫1/(100 − P) dP = −log_{e}(100 − P).
 
-**A1453.** 3log_{e}|x − 1| − 2/(x − 1) + c
+**A1452.** 3log_{e}|x − 1| − 2/(x − 1) + c
 <!-- id: specialist-4-2-24 -->
 
 Explanation: (3x − 1)/(x − 1)² = 3/(x − 1) + 2/(x − 1)², since 3(x − 1) + 2 = 3x − 1; the second term integrates to −2/(x − 1).
 
-**A1454.** log_{e}(N/(1 − N)) + c
+**A1453.** log_{e}(N/(1 − N)) + c
 <!-- id: specialist-4-2-25 -->
 
 Explanation: Combining gives ((1 − N) + N)/(N(1 − N)) = 1/(N(1 − N)). Integrating: log_{e} N − log_{e}(1 − N) + c. Watch the sign from the chain rule on 1 − N.
+
+**A1454.** B. 7
+<!-- id: specialist-4-2-26 -->
+
+Explanation: 2/(x² − 1) = 1/(x − 1) − 1/(x + 1), so the integral is log_{e}((a − 1)/(a + 1)) − log_{e}(2/4) = log_{e}(2(a − 1)/(a + 1)). Setting 2(a − 1)/(a + 1) = 3/2 gives 4a − 4 = 3a + 3, so a = 7.
 
 **A1455.** C. \(\frac{1}{2}\log_e\left|\dfrac{x - 1}{x + 1}\right| + c\)
 <!-- id: specialist-4-2-c1 -->

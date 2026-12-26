@@ -11053,16 +11053,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. shifts to the right with the total area increasing.
 - D. stays the same but the activation energy decreases.
 
-**Q1339.** A catalyst increases the rate of a reaction by
-<!-- id: chem34a1-mbc-3 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. increasing the average kinetic energy of the reactant particles.
-- B. increasing the enthalpy change of the reaction.
-- C. shifting the Maxwell–Boltzmann curve to higher energies.
-- D. providing an alternative reaction pathway with a lower activation energy.
-
-**Q1340.** Which statement about a catalyst in a reversible reaction is correct?
+**Q1339.** Which statement about a catalyst in a reversible reaction is correct?
 <!-- id: chem34a1-mbc-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11071,7 +11062,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It increases the rates of both forward and reverse reactions by lowering the activation energy of each.
 - D. It is consumed during the reaction.
 
-**Q1341.** Platinum and rhodium in a car's catalytic converter speed up the conversion of CO and NO into CO₂ and N₂. These metals are best described as
+**Q1340.** Platinum and rhodium in a car's catalytic converter speed up the conversion of CO and NO into CO₂ and N₂. These metals are best described as
 <!-- id: chem34a1-mbc-5 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -11080,23 +11071,32 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. reactants that are slowly used up.
 - D. enzymes that denature at high temperature.
 
-**Q1342.** Describe (in words) a Maxwell–Boltzmann distribution for a gas at temperature T₁ and the same gas at a higher temperature T₂. Use it to explain why reaction rate increases with temperature. (3 marks)
+**Q1341.** Describe (in words) a Maxwell–Boltzmann distribution for a gas at temperature T₁ and the same gas at a higher temperature T₂. Use it to explain why reaction rate increases with temperature. (3 marks)
 <!-- id: chem34a1-mbc-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1343.** On a Maxwell–Boltzmann distribution, show how adding a catalyst changes the proportion of particles able to react. Explain why the curve itself does not change. (2 marks)
+**Q1342.** On a Maxwell–Boltzmann distribution, show how adding a catalyst changes the proportion of particles able to react. Explain why the curve itself does not change. (2 marks)
 <!-- id: chem34a1-mbc-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1344.** Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). Adding manganese(IV) oxide powder causes rapid bubbling, and the MnO₂ can be recovered unchanged in mass. Explain these observations and identify the type of catalyst. (3 marks)
+**Q1343.** Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). Adding manganese(IV) oxide powder causes rapid bubbling, and the MnO₂ can be recovered unchanged in mass. Explain these observations and identify the type of catalyst. (3 marks)
 <!-- id: chem34a1-mbc-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1344.** Identical samples of a reaction mixture at the same temperature are given different catalysts. The activation energy is 60 kJ mol⁻¹ with catalyst X and 45 kJ mol⁻¹ with catalyst Y. Compared with the sample using X, the Maxwell–Boltzmann diagram for the sample using Y has
+<!-- id: chem34a1-mbc-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. a curve with its peak at a higher energy, but the same activation energy.
+- B. a flatter and broader curve, but the same activation energy.
+- C. the same curve, but a larger area to the right of the activation energy.
+- D. the same curve, but a smaller area to the right of the activation energy.
 
 **Q1345.** Adding a catalyst to a reaction mixture changes a Maxwell–Boltzmann distribution diagram by:
 <!-- id: chem-3-2-c1 -->
@@ -13152,16 +13152,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Written answer*
 
-**Q1594.** What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?
-<!-- id: chem34a2-nom-1 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. Pentane
-- B. 2-methylbutane
-- C. 3-methylbutane
-- D. 2-ethylpropane
-
-**Q1595.** What is the IUPAC name of CH₃CH₂CH(OH)CH₃?
+**Q1594.** What is the IUPAC name of CH₃CH₂CH(OH)CH₃?
 <!-- id: chem34a2-nom-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13170,16 +13161,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-hydroxybutane
 - D. Butan-2-ol
 
-**Q1596.** What is the IUPAC name of CH₃COOCH₂CH₃?
-<!-- id: chem34a2-nom-3 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. Ethyl ethanoate
-- B. Methyl propanoate
-- C. Propyl methanoate
-- D. Ethyl methanoate
-
-**Q1597.** What is the IUPAC name of CH₃CH(NH₂)CH₃?
+**Q1595.** What is the IUPAC name of CH₃CH(NH₂)CH₃?
 <!-- id: chem34a2-nom-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13188,7 +13170,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylethanamine
 - D. Aminopropane-1
 
-**Q1598.** What is the IUPAC name of CH₃CH=C(CH₃)CH₃?
+**Q1596.** What is the IUPAC name of CH₃CH=C(CH₃)CH₃?
 <!-- id: chem34a2-nom-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13197,25 +13179,25 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylbut-2-ene
 - D. Pent-2-ene
 
-**Q1599.** Write the semi-structural (condensed) formula for (a) 3-methylpentanoic acid and (b) 1,2-dichloropropane. (2 marks)
+**Q1597.** Write the semi-structural (condensed) formula for (a) 3-methylpentanoic acid and (b) 1,2-dichloropropane. (2 marks)
 <!-- id: chem34a2-nom-6 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1600.** A student named a compound '2-ethylbutane'. Explain why this name is incorrect and give the correct IUPAC name. (2 marks)
+**Q1598.** A student named a compound '2-ethylbutane'. Explain why this name is incorrect and give the correct IUPAC name. (2 marks)
 <!-- id: chem34a2-nom-7 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1601.** Propan-1-ol reacts with butanoic acid. Name the ester produced and write its semi-structural formula. (2 marks)
+**Q1599.** Propan-1-ol reacts with butanoic acid. Name the ester produced and write its semi-structural formula. (2 marks)
 <!-- id: chem34a2-nom-8 -->
 *Info: Recall · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1602.** A skeletal structure is a zigzag line with four carbon positions and an –OH group at one end. Which compound is it?
+**Q1600.** A skeletal structure is a zigzag line with four carbon positions and an –OH group at one end. Which compound is it?
 <!-- id: chem-5-1-26 -->
 *Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13224,7 +13206,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. pentan-1-ol
 - D. butan-1-ol
 
-**Q1603.** What is the molecular formula of cyclohexane?
+**Q1601.** What is the molecular formula of cyclohexane?
 <!-- id: chem-5-1-27 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13233,7 +13215,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. C₆H₁₀
 - D. C₆H₁₂
 
-**Q1604.** Which statement about benzene is correct?
+**Q1602.** Which statement about benzene is correct?
 <!-- id: chem-5-1-28 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13242,11 +13224,29 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. It reacts with bromine water as quickly as hexene does
 - D. It has three short double bonds and three long single bonds
 
-**Q1605.** Explain two features of the carbon atom that allow it to form such a large number of different compounds. (2 marks)
+**Q1603.** Explain two features of the carbon atom that allow it to form such a large number of different compounds. (2 marks)
 <!-- id: chem-5-1-29 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1604.** Which semi-structural formula represents 2,3-dimethylpentane?
+<!-- id: chem34a2-nom-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. CH₃CH(CH₃)CH₂CH(CH₃)CH₃
+- B. CH₃CH(CH₃)CH(CH₃)CH₃
+- C. CH₃C(CH₃)₂CH₂CH₂CH₃
+- D. CH₃CH(CH₃)CH(CH₃)CH₂CH₃
+
+**Q1605.** Which compound belongs to the same homologous series as CH₃COOCH₂CH₃?
+<!-- id: chem34a2-nom-10 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. HCOOCH₂CH₂CH₃
+- B. CH₃CH₂CH₂COOH
+- C. CH₃COCH₂CH₃
+- D. HOCH₂CH₂CH₂CHO
 
 **Q1606.** The IUPAC name of CH₃CH(CH₃)CH₂CH(OH)CH₃ is:
 <!-- id: chem-5-1-c1 -->
@@ -13466,16 +13466,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 
 *Written answer*
 
-**Q1632.** How many structural isomers have the molecular formula C₄H₁₀?
-<!-- id: chem34a2-iso-1 -->
-*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. 1
-- B. 3
-- C. 4
-- D. 2
-
-**Q1633.** Which compound can exist as cis and trans isomers?
+**Q1632.** Which compound can exist as cis and trans isomers?
 <!-- id: chem34a2-iso-2 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13484,7 +13475,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-methylpropene
 - D. Ethene
 
-**Q1634.** Which molecule contains a chiral carbon atom?
+**Q1633.** Which molecule contains a chiral carbon atom?
 <!-- id: chem34a2-iso-3 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13493,7 +13484,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Butan-1-ol
 - D. 2-methylpropan-2-ol
 
-**Q1635.** Two enantiomers of a compound are compared. In which property would they differ?
+**Q1634.** Two enantiomers of a compound are compared. In which property would they differ?
 <!-- id: chem34a2-iso-4 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -13502,32 +13493,41 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Their interaction with plane-polarised light or with other chiral molecules, such as enzymes
 - D. Solubility in water
 
-**Q1636.** How many structural isomers have the formula C₃H₇Cl?
-<!-- id: chem34a2-iso-5 -->
-*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. 1
-- B. 2
-- C. 3
-- D. 4
-
-**Q1637.** Explain why but-2-ene exists as cis and trans isomers, but propene (CH₂=CHCH₃) does not. (3 marks)
+**Q1635.** Explain why but-2-ene exists as cis and trans isomers, but propene (CH₂=CHCH₃) does not. (3 marks)
 <!-- id: chem34a2-iso-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1638.** Name the four structural isomers of C₄H₉OH that are alcohols, and identify which one is chiral. (3 marks)
+**Q1636.** Name the four structural isomers of C₄H₉OH that are alcohols, and identify which one is chiral. (3 marks)
 <!-- id: chem34a2-iso-7 -->
 *Info: Recall · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1639.** Many medicines contain a chiral carbon. Explain why pharmaceutical companies may need to produce a single enantiomer rather than a mixture of both. (2 marks)
+**Q1637.** Many medicines contain a chiral carbon. Explain why pharmaceutical companies may need to produce a single enantiomer rather than a mixture of both. (2 marks)
 <!-- id: chem34a2-iso-8 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1638.** One hydrogen atom in 2-methylbutane, CH₃CH(CH₃)CH₂CH₃, is replaced by a chlorine atom. Ignoring stereoisomers, how many different products are possible?
+<!-- id: chem34a2-iso-9 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. 3
+- B. 4
+- C. 5
+- D. 2
+
+**Q1639.** Which formula represents the same compound as CH₃CHClCH₂CH₃, rather than an isomer of it?
+<!-- id: chem34a2-iso-10 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. CH₃CH₂CH₂CH₂Cl
+- B. (CH₃)₂CHCH₂Cl
+- C. CH₃CH₂CHClCH₃
+- D. (CH₃)₃CCl
 
 **Q1640.** How many structural isomers have the formula C₄H₉Cl, and how many of them have a chiral carbon?
 <!-- id: chem-5-2-c1 -->
@@ -14684,16 +14684,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. nuclei to flip their spin in a magnetic field
 - D. the molecule to ionise and fragment
 
-**Q1779.** An IR spectrum shows a very broad absorption from about 2500 to 3300 cm⁻¹ and a strong, sharp absorption near 1710 cm⁻¹. The compound is most likely
-<!-- id: chem34a3-ir-2 -->
-*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. butan-1-ol
-- B. butanal
-- C. butanoic acid
-- D. butan-1-amine
-
-**Q1780.** Propan-1-ol is oxidised by acidified potassium dichromate and the product is analysed by IR. Which change in the spectrum would confirm that some propanal has formed while some propan-1-ol remains?
+**Q1779.** Propan-1-ol is oxidised by acidified potassium dichromate and the product is analysed by IR. Which change in the spectrum would confirm that some propanal has formed while some propan-1-ol remains?
 <!-- id: chem34a3-ir-3 -->
 *Info: Data analysis · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14702,7 +14693,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. A C≡N band appears near 2250 cm⁻¹
 - D. Only the C–H band near 2900 cm⁻¹ is present
 
-**Q1781.** The region of an IR spectrum below about 1500 cm⁻¹ is called the fingerprint region because
+**Q1780.** The region of an IR spectrum below about 1500 cm⁻¹ is called the fingerprint region because
 <!-- id: chem34a3-ir-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14711,7 +14702,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. it is the only region where C=O bonds absorb
 - D. no absorptions occur there for organic compounds
 
-**Q1782.** Which pair of compounds would be most difficult to distinguish using only the absorptions above 1500 cm⁻¹ in their IR spectra?
+**Q1781.** Which pair of compounds would be most difficult to distinguish using only the absorptions above 1500 cm⁻¹ in their IR spectra?
 <!-- id: chem34a3-ir-5 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14720,23 +14711,32 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. pentan-2-one and pentan-3-one
 - D. ethyl ethanoate and ethanol
 
-**Q1783.** A bottle is labelled either propanal, propan-1-ol or propanoic acid. Describe how IR spectroscopy could identify which compound it contains, referring to specific absorptions. (3 marks)
+**Q1782.** A bottle is labelled either propanal, propan-1-ol or propanoic acid. Describe how IR spectroscopy could identify which compound it contains, referring to specific absorptions. (3 marks)
 <!-- id: chem34a3-ir-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1784.** Explain why the O–H absorption in the IR spectrum of a liquid alcohol is broad rather than sharp. (2 marks)
+**Q1783.** Explain why the O–H absorption in the IR spectrum of a liquid alcohol is broad rather than sharp. (2 marks)
 <!-- id: chem34a3-ir-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1785.** An ester, ethyl ethanoate, is made from ethanol and ethanoic acid. A student says the IR spectrum of the purified product should contain no absorption between 3200 and 3600 cm⁻¹. Explain whether the student is correct and identify one absorption that should be present. (2 marks)
+**Q1784.** An ester, ethyl ethanoate, is made from ethanol and ethanoic acid. A student says the IR spectrum of the purified product should contain no absorption between 3200 and 3600 cm⁻¹. Explain whether the student is correct and identify one absorption that should be present. (2 marks)
 <!-- id: chem34a3-ir-8 -->
 *Info: Application · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1785.** A compound has the molecular formula C₃H₆O₂. Its IR spectrum shows a strong absorption near 1740 cm⁻¹ but no O–H absorption. The compound could be
+<!-- id: chem34a3-ir-9 -->
+*Info: Application · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. propanoic acid
+- B. methyl ethanoate
+- C. 3-hydroxypropanal
+- D. 1-hydroxypropan-2-one
 
 **Q1786.** An IR spectrum shows a very broad absorption from 2500 to 3300 cm⁻¹ and a strong sharp absorption near 1710 cm⁻¹. The compound is most likely:
 <!-- id: chem-6-2-c1 -->
@@ -14965,16 +14965,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. Its signal appears at a higher chemical shift than most organic compounds
 - D. It gives a strong signal from a small amount
 
-**Q1813.** How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?
-<!-- id: chem34a3-nmr-2 -->
-*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. 2
-- B. 3
-- C. 4
-- D. 5
-
-**Q1814.** In the high-resolution ¹H NMR spectrum of 1-chloropropane, CH₃CH₂CH₂Cl, the signal for the middle CH₂ group would be split into a
+**Q1813.** In the high-resolution ¹H NMR spectrum of 1-chloropropane, CH₃CH₂CH₂Cl, the signal for the middle CH₂ group would be split into a
 <!-- id: chem34a3-nmr-3 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14983,7 +14974,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. quintet
 - D. sextet
 
-**Q1815.** A compound with molecular formula C₂H₄O₂ gives a ¹H NMR spectrum with two singlets, at about 2.1 ppm and about 11.5 ppm, in the area ratio 3 : 1. The compound is
+**Q1814.** A compound with molecular formula C₂H₄O₂ gives a ¹H NMR spectrum with two singlets, at about 2.1 ppm and about 11.5 ppm, in the area ratio 3 : 1. The compound is
 <!-- id: chem34a3-nmr-4 -->
 *Info: Conceptual · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -14992,7 +14983,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 2-hydroxyethanal
 - D. ethane-1,2-diol
 
-**Q1816.** The relative areas under the peaks in a ¹H NMR spectrum indicate the
+**Q1815.** The relative areas under the peaks in a ¹H NMR spectrum indicate the
 <!-- id: chem34a3-nmr-5 -->
 *Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15001,23 +14992,32 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. number of carbon atoms bonded to each hydrogen
 - D. electronegativity of the atoms near each hydrogen
 
-**Q1817.** Predict the high-resolution ¹H NMR spectrum of ethanol, CH₃CH₂OH. For each signal give the splitting pattern and relative peak area. Assume the O–H hydrogen does not couple with other hydrogens. (3 marks)
+**Q1816.** Predict the high-resolution ¹H NMR spectrum of ethanol, CH₃CH₂OH. For each signal give the splitting pattern and relative peak area. Assume the O–H hydrogen does not couple with other hydrogens. (3 marks)
 <!-- id: chem34a3-nmr-6 -->
 *Info: Application · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1818.** Ethyl ethanoate (CH₃COOCH₂CH₃) and methyl propanoate (CH₃CH₂COOCH₃) are isomers. Describe two differences in their ¹H NMR spectra that would allow them to be distinguished. (2 marks)
+**Q1817.** Ethyl ethanoate (CH₃COOCH₂CH₃) and methyl propanoate (CH₃CH₂COOCH₃) are isomers. Describe two differences in their ¹H NMR spectra that would allow them to be distinguished. (2 marks)
 <!-- id: chem34a3-nmr-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1819.** An alcohol with molecular formula C₃H₈O gives a ¹³C NMR spectrum with only two peaks. Its ¹H NMR spectrum contains a doublet with relative area 6. Identify the alcohol and explain the evidence. (3 marks)
+**Q1818.** An alcohol with molecular formula C₃H₈O gives a ¹³C NMR spectrum with only two peaks. Its ¹H NMR spectrum contains a doublet with relative area 6. Identify the alcohol and explain the evidence. (3 marks)
 <!-- id: chem34a3-nmr-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1819.** Which isomer of C₆H₁₄ gives exactly four peaks in its ¹³C NMR spectrum?
+<!-- id: chem34a3-nmr-9 -->
+*Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. Hexane
+- B. 3-methylpentane
+- C. 2-methylpentane
+- D. 2,3-dimethylbutane
 
 **Q1820.** The ¹H NMR spectrum of propan-2-ol, (CH₃)₂CHOH, shows peak areas in the ratio:
 <!-- id: chem-6-3-c1 -->
@@ -15607,16 +15607,7 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. tertiary
 - D. quaternary
 
-**Q1891.** An enzyme increases the rate of a reaction in the body by
-<!-- id: chem34a3-prot-4 -->
-*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
-
-- A. increasing the temperature of the reactants
-- B. providing an alternative reaction pathway with a lower activation energy
-- C. making the reaction more exothermic
-- D. shifting the equilibrium position towards products
-
-**Q1892.** Three different amino acids, X, Y and Z, are each used once to form a tripeptide. How many different tripeptides are possible?
+**Q1891.** Three different amino acids, X, Y and Z, are each used once to form a tripeptide. How many different tripeptides are possible?
 <!-- id: chem34a3-prot-5 -->
 *Info: Calculation · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
 
@@ -15625,23 +15616,32 @@ A gas barbecue burns propane, C₃H₈ (M = 44.0 g/mol). A full cylinder holds 2
 - C. 9
 - D. 27
 
-**Q1893.** Explain, with reference to the active site, why a change in pH can reduce the activity of an enzyme. (3 marks)
+**Q1892.** Explain, with reference to the active site, why a change in pH can reduce the activity of an enzyme. (3 marks)
 <!-- id: chem34a3-prot-6 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1894.** Many water-soluble vitamins act as coenzymes. Explain what a coenzyme is and why a deficiency of such a vitamin could slow certain metabolic reactions. (2 marks)
+**Q1893.** Many water-soluble vitamins act as coenzymes. Explain what a coenzyme is and why a deficiency of such a vitamin could slow certain metabolic reactions. (2 marks)
 <!-- id: chem34a3-prot-7 -->
 *Info: Conceptual · about 2 marks · about 2.5 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
 
-**Q1895.** Draw or describe the structure of the dipeptide formed when the amino group of alanine (H₂NCH(CH₃)COOH) reacts with the carboxyl group of glycine (H₂NCH₂COOH). Name the type of reaction and the bond formed. (3 marks)
+**Q1894.** Draw or describe the structure of the dipeptide formed when the amino group of alanine (H₂NCH(CH₃)COOH) reacts with the carboxyl group of glycine (H₂NCH₂COOH). Name the type of reaction and the bond formed. (3 marks)
 <!-- id: chem34a3-prot-8 -->
 *Info: Conceptual · about 3 marks · about 4 min · Exam relevance: High (comes up in most exams); short answer, as in Section B*
 
 *Written answer*
+
+**Q1895.** Two cysteine side chains, –CH₂SH, join to form a disulfide bridge, –CH₂S–SCH₂–. This reaction is best described as
+<!-- id: chem34a3-prot-9 -->
+*Info: Recall · 1 mark · about 1 min · Exam relevance: High (comes up in most exams); multiple choice, as in Section A*
+
+- A. a condensation, because water is released.
+- B. a hydrolysis, because water is used up.
+- C. a reduction, because hydrogen atoms are lost.
+- D. an oxidation, because hydrogen atoms are lost.
 
 **Q1896.** Which interaction is NOT part of a protein's tertiary structure?
 <!-- id: chem-7-1-c1 -->
