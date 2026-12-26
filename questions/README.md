@@ -2,7 +2,7 @@
 
 These files are generated from the data/ files; question and answer text is verbatim. Maths is written in LaTeX between \( \) or \[ \], which the website typesets.
 
-- [Biology](Biology/questions.md) — 1490 questions (12 multi-part) ([answers](Biology/answers.md))
+- [Biology](Biology/questions.md) — 1528 questions (12 multi-part) ([answers](Biology/answers.md))
 - [Business-Management](Business-Management/questions.md) — 277 questions ([answers](Business-Management/answers.md))
 - [Chemistry](Chemistry/questions.md) — 2182 questions (12 multi-part) ([answers](Chemistry/answers.md))
 - [Chinese-Second-Language](Chinese-Second-Language/questions.md) — 319 questions (55 multi-part) ([answers](Chinese-Second-Language/answers.md))

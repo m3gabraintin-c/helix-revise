@@ -549,8 +549,7 @@ def questions(rows=False):
 
 # What a person decided after reading a listed question. Add to this when you rule one out or raise one.
 NOTES = {
-    "general-1-4-18": "**Needs a fix.** The 68–95–99.7% rule gives 83.85%, but the exact probability is 83.9995%, so a student with a calculator picks 84% and is "
-                      "marked wrong. Proposed fix: start the question \"Using the 68–95–99.7% rule,\" and change the 84% option to 68%.",
+    "general-1-4-18": "Fine: the question asks for the 68–95–99.7% rule, which gives 83.85%. The exact probability is 83.9995%.",
     "methods-7-4-16": "Fine: 0.6 is Pr(B | A), and 9/16 = 0.5625 only rounds to it.",
     "methods12a3-an-1": "Fine: the option leaves out + c on purpose.",
 }

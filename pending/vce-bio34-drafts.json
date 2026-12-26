@@ -1131,7 +1131,8 @@
   "answer_index": 2,
   "explanation": "In animals, pyruvate is reduced to lactate when oxygen is short, which regenerates NAD+ for glycolysis. Ethanol and carbon dioxide are the products in yeast, while carbon dioxide and water are the products of aerobic respiration.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-1: the products of anaerobic respiration in human muscle."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1147,7 +1148,8 @@
   "answer_index": 3,
   "explanation": "Fermentation transfers hydrogen from NADH back to pyruvate (forming lactate or ethanol), leaving NAD+ to accept more electrons in glycolysis. It produces no extra ATP and no oxygen; it exists only to keep the small ATP supply from glycolysis going.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-2: fermentation regenerates NAD⁺ for glycolysis."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1163,7 +1165,8 @@
   "answer_index": 0,
   "explanation": "Yeast converts pyruvate to ethanol and carbon dioxide during anaerobic fermentation, which is used in brewing and baking. Lactic acid is the product in animal muscle, and the other combinations are not products of yeast fermentation.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-6: yeast makes ethanol and carbon dioxide."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1179,7 +1182,8 @@
   "answer_index": 1,
   "explanation": "In fermentation the glucose molecule is not fully oxidised, so the products (lactate or ethanol) still contain most of the original chemical energy. Anaerobic respiration does make ATP (a net 2 per glucose from glycolysis), and oxygen does not destroy glycolytic enzymes.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-5: glucose is only partly broken down, so less ATP is made."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1195,7 +1199,8 @@
   "answer_index": 2,
   "explanation": "The extra oxygen is used to oxidise the lactic acid that accumulated during anaerobic respiration (repaying the oxygen debt), converting it back to glucose in the liver. The runner does not breathe deeply to remove glucose or make more lactate, and cooling is a minor effect compared with the oxygen debt.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: oxygen debt isn't in it."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1211,17 +1216,8 @@
   "answer_index": 3,
   "explanation": "Yeast ferments sugars in the dough, giving off carbon dioxide gas, and the bubbles trapped in the gluten stretch the dough and make it rise. Yeast fermentation does not produce oxygen or lactic acid, and the ethanol produced mostly evaporates during baking rather than making the dough rise.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
-  "id": "vce-bio34-d157",
-  "type": "written",
-  "prompt": "Compare lactic acid fermentation in animals with ethanol fermentation in yeast. (2 marks)",
-  "model_answer": "Both happen when oxygen is unavailable, both regenerate NAD+ from NADH so that glycolysis can continue, and both yield only the net 2 ATP per glucose from glycolysis. In animal cells (for example in hard-working muscles) pyruvate is reduced to lactate, while in yeast pyruvate is converted to ethanol and carbon dioxide, as used in brewing and baking.",
-  "explanation": "One mark for the shared purpose (regenerating NAD+ to keep glycolysis going) and one for the different products.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-8: carbon dioxide from yeast makes dough rise."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1231,7 +1227,8 @@
   "model_answer": "Oxygen debt is the extra oxygen needed after vigorous exercise to break down the lactic acid that built up in the muscles during anaerobic respiration. The person breathes deeply and quickly to take in this oxygen, which is carried to the liver and used to convert lactate back into glucose (or oxidise it); once the lactate is removed, the debt is repaid.",
   "explanation": "One mark for defining the oxygen needed to deal with lactic acid and one for how the extra oxygen is taken in and used.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: oxygen debt isn't in it."
  },
  {
   "slug": "vce-bio34-anaerobic-respiration-and-fermentation",
@@ -1241,7 +1238,8 @@
   "model_answer": "Anaerobic respiration produces only the net 2 ATP per glucose from glycolysis, far less than aerobic respiration, so the muscle's ATP supply is used up quickly during intense exercise. Lactic acid also builds up and lowers the pH of the muscle, which interferes with enzyme activity and contributes to fatigue, so the sprinter cannot keep going for long.",
   "explanation": "One mark for the small ATP yield of anaerobic respiration and one for the limiting effect of lactic acid accumulation.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-an-7: why a sprinter can't rely on anaerobic respiration for long."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1257,7 +1255,8 @@
   "answer_index": 0,
   "explanation": "A fermenter has probes and controllers for temperature, pH, oxygen and nutrients, and a stirrer to mix the culture so that the microorganisms grow and make product efficiently. Colour, tank size, gravity and wind speed are not controlled variables of fermentation, although the tank size is chosen in advance.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: industrial fermenters aren't in it, only fermentation of biomass for biofuel."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1273,7 +1272,8 @@
   "answer_index": 1,
   "explanation": "An optimum temperature gives the fastest enzyme-controlled growth and product formation, while a temperature that is too high denatures the enzymes and one that is too low slows the microbes down. Fermenters do not aim to kill the culture, and the temperature control is unrelated to oxygen dissolving or freezing.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: industrial fermenters aren't in it, only fermentation of biomass for biofuel."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1289,7 +1289,8 @@
   "answer_index": 2,
   "explanation": "Lactase hydrolyses lactose into the simpler sugars glucose and galactose, which people who are lactose intolerant can digest, and these sugars taste sweeter than lactose. Lactase does not add lactose, kill bacteria or change fat into protein.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: enzymes used in food production aren't in it."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1305,7 +1306,8 @@
   "answer_index": 3,
   "explanation": "Fermentation by yeast to make bread and beer has been used for thousands of years and is a traditional biotechnology. CRISPR gene editing and gel electrophoresis are modern molecular techniques, and a light microscope is a tool for observation rather than a biotechnology.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: traditional food biotechnology isn't in it."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1321,23 +1323,8 @@
   "answer_index": 0,
   "explanation": "Penicillin is produced by the mould Penicillium, which needs controlled temperature, pH, oxygen and nutrients with no competing microbes, so fermenters are ideal. It does not need sunlight, is not made by bacteria, and the fermenter supports rather than stops the mould's growth.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-biotechnology-to-improve-yield",
-  "id": "vce-bio34-d165",
-  "type": "mcq",
-  "prompt": "Biogas (mainly methane) can be produced from farm waste. Which process and organisms are involved?",
-  "options": [
-   "Aerobic respiration by yeast in an open tank",
-   "Anaerobic digestion by bacteria in a sealed digester",
-   "Photosynthesis by algae in a pond",
-   "Fermentation by lactic acid bacteria only"
-  ],
-  "answer_index": 1,
-  "explanation": "In a sealed digester, anaerobic bacteria (including methanogens) break down organic waste and produce methane and carbon dioxide, which can be burned as fuel. The process must be anaerobic, so an open aerobic tank is wrong, and algae or lactic acid bacteria do not produce methane.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: penicillin production in fermenters isn't in it."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1347,7 +1334,8 @@
   "model_answer": "A recombinant plasmid carrying the human insulin gene is inserted into bacteria, which are grown in large fermenters. The fermenter supplies nutrients and oxygen, and temperature, pH and agitation are controlled so that the bacteria grow and express the gene efficiently while contamination is prevented. The bacteria make human insulin, which is extracted from the culture and purified for people with diabetes.",
   "explanation": "One mark for the recombinant bacteria, one for controlled fermenter conditions, and one for extraction and purification of the insulin.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a1-rpt-11: the steps from transformed bacteria to purified human insulin."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1357,7 +1345,8 @@
   "model_answer": "Enzymes are specific, so they catalyse only the intended reaction and make fewer unwanted by-products; for example, lactase converts lactose into glucose and galactose without affecting the other parts of milk. They also work at moderate temperatures and normal pressures, so they need less energy than high-temperature chemical processes.",
   "explanation": "One mark for specificity (with or without an example) and one for working at mild conditions and saving energy.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: industrial uses of enzymes aren't in it."
  },
  {
   "slug": "vce-bio34-biotechnology-to-improve-yield",
@@ -1367,7 +1356,8 @@
   "model_answer": "Temperature is controlled by a cooling jacket or heater because if it gets too high the enzymes of the microorganisms denature, while if it is too low growth and product formation slow down. Dissolved oxygen is monitored because aerobic microbes need oxygen for respiration and growth, so air is bubbled through and the mixture is stirred to keep the oxygen level and nutrients evenly distributed.",
   "explanation": "One mark per factor with a correct reason: temperature for enzyme activity, oxygen for aerobic respiration, pH for enzyme activity, or stirring for mixing and oxygen.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: industrial fermenters aren't in it, only fermentation of biomass for biofuel."
  },
  {
   "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
@@ -1383,23 +1373,8 @@
   "answer_index": 2,
   "explanation": "Bacteria are living, cellular organisms, so a bacterium is a cellular pathogen. Prions are misfolded proteins, viroids are naked circles of RNA, and viruses are non-cellular because they consist only of nucleic acid enclosed in a protein coat (some with an envelope).",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
-  "id": "vce-bio34-d170",
-  "type": "mcq",
-  "prompt": "Which option lists only chemical barriers against infection?",
-  "options": [
-   "Keratinised epidermis and tight junctions between cells",
-   "Mucus in the airways and hair in the nose",
-   "Cilia and the flushing action of urine",
-   "Sebum on the skin, lysozyme in tears and saliva, and hydrochloric acid in the stomach"
-  ],
-  "answer_index": 3,
-  "explanation": "Chemical barriers are secretions that destroy or inhibit pathogens: sebum and sweat contain antimicrobial substances, lysozyme breaks down bacterial cell walls, and stomach acid has a very low pH that denatures proteins. Keratin, tight junctions, mucus, nose hairs and cilia are physical barriers (mucus is sticky rather than a chemical killer, though it may contain some antimicrobial substances).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-pb-1: sorting pathogens into cellular and non-cellular."
  },
  {
   "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
@@ -1415,7 +1390,8 @@
   "answer_index": 0,
   "explanation": "Gastric juice has a pH of roughly 1.5 to 2, which denatures the proteins and enzymes of most microorganisms in swallowed food. Antibodies are not secreted by stomach acid, and the acid lowers rather than raises the pH.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-pb-8: how stomach acid acts as a barrier."
  },
  {
   "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
@@ -1431,7 +1407,8 @@
   "answer_index": 1,
   "explanation": "Microbiological barriers work by competition and antagonism: the resident flora occupy attachment sites, use up nutrients and sometimes release inhibitory compounds, so pathogens find it hard to establish. Normal flora do not make antibodies or carry out phagocytosis.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-pb-9: normal bacteria compete with pathogens."
  },
  {
   "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
@@ -1447,7 +1424,8 @@
   "answer_index": 2,
   "explanation": "A pathogen is any agent that causes disease, and this includes cellular pathogens (bacteria, fungi, protozoa) and non-cellular ones (viruses, prions). Many microorganisms are harmless or beneficial, and pathogens are not restricted to single-celled or hospital environments.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-pb-6: what a pathogen is."
  },
  {
   "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
@@ -1457,53 +1435,8 @@
   "model_answer": "Mucus in the airways is sticky and traps inhaled pathogens; cilia on the cells lining the trachea sweep the mucus and trapped pathogens up towards the throat so they are swallowed or coughed out (the mucociliary escalator). Stomach acid (HCl) gives a very low pH that denatures the proteins of most swallowed microbes, so they are killed before they can colonise the gut.",
   "explanation": "One mark each for mucus trapping, cilia sweeping it away, and stomach acid denaturing and killing microbes.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
-  "id": "vce-bio34-d175",
-  "type": "written",
-  "prompt": "Explain why a person with an extensive burn is at greater risk of infection. (2 marks)",
-  "model_answer": "The burn destroys the skin, so the physical barrier of the intact epidermis and keratin, and the chemical barriers of sebum and sweat, are lost over a large area. Pathogens can enter directly through the raw, moist tissue (which also provides warm, nutrient-rich conditions), so the person is much more likely to be infected by bacteria such as Staphylococcus aureus.",
-  "explanation": "One mark for loss of the skin's physical and chemical barriers, and one for pathogens having direct access to underlying tissue.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
-  "id": "vce-bio34-d176",
-  "type": "written",
-  "prompt": "Compare physical, chemical and microbiological barriers to infection, giving one example of each. (3 marks)",
-  "model_answer": "Physical barriers stop pathogens entering or remove them mechanically: for example, the keratinised epidermis of the skin, or mucus and cilia in the airways. Chemical barriers are secretions that destroy or inhibit pathogens: for example, hydrochloric acid in the stomach or lysozyme in tears. Microbiological barriers are the normal flora that compete with pathogens for space and nutrients, for example the bacteria that normally live in the gut or on the skin.",
-  "explanation": "One mark for each barrier type correctly described with an appropriate example.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-pathogens-and-physical-and-chemical-barriers",
-  "id": "vce-bio34-d177",
-  "type": "written",
-  "prompt": "A student says that bacteria are always harmful to humans. Evaluate this statement. (2 marks)",
-  "model_answer": "The statement is incorrect. Many bacteria are harmless or beneficial: the normal gut and skin flora compete with pathogens for space and nutrients, and bacteria such as Lactobacillus are used to make yoghurt and cheese. Only some bacteria are pathogens that cause disease, for example Streptococcus pyogenes, and even these may live harmlessly on the body until they enter damaged tissue or the person becomes immunocompromised.",
-  "explanation": "One mark for stating the statement is wrong with a correct example of useful or harmless bacteria, and one for explaining that only some bacteria are pathogens.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-innate-immunity",
-  "id": "vce-bio34-d178",
-  "type": "mcq",
-  "prompt": "Which cells are the main phagocytes that leave the blood and engulf pathogens in infected tissue?",
-  "options": [
-   "Plasma cells and memory B cells",
-   "Cytotoxic T cells and helper T cells",
-   "Mast cells and red blood cells",
-   "Neutrophils and macrophages"
-  ],
-  "answer_index": 3,
-  "explanation": "Neutrophils are the first phagocytes recruited to an infection and macrophages are large phagocytes resident in tissues; both engulf and digest pathogens. Plasma cells secrete antibodies, T cells act in cell-mediated immunity, and mast cells release histamine.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-pb-5: mucus and cilia clear the airways. Its third mark repeats bio34a2-pb-8, on stomach acid."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1519,7 +1452,8 @@
   "answer_index": 0,
   "explanation": "Histamine released by mast cells and damaged tissue cells widens arterioles (causing redness and heat) and makes capillary walls leakier (causing swelling), bringing plasma proteins and phagocytes to the site. Histamine is not an antibody, does not form pores, and is not an antigen-presenting molecule.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-2: the effects of histamine."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1535,23 +1469,8 @@
   "answer_index": 1,
   "explanation": "Interferons are cytokines that bind to receptors on neighbouring uninfected cells and cause them to produce antiviral proteins, so the spread of the virus is limited. They do not digest viral DNA directly, are not antibodies, and they contribute to fever rather than lowering body temperature.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-innate-immunity",
-  "id": "vce-bio34-d181",
-  "type": "mcq",
-  "prompt": "Which of the following belongs to the first line of defence rather than the second line?",
-  "options": [
-   "Phagocytosis by neutrophils",
-   "The inflammatory response",
-   "The flushing action of urine along the urethra",
-   "Natural killer cells destroying virus-infected cells"
-  ],
-  "answer_index": 2,
-  "explanation": "The first line of defence consists of physical, chemical and microbiological barriers that stop pathogens entering, such as skin, mucus, acid and the flushing of the urinary tract. Phagocytosis, inflammation and natural killer cells are all non-specific defences inside the body, so they belong to the second line.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-4: interferons make neighbouring cells more resistant."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1567,7 +1486,8 @@
   "answer_index": 3,
   "explanation": "Complement proteins circulate in an inactive form and become activated in a cascade at the surface of microbes, where they enhance phagocytosis (opsonisation), increase inflammation and form a membrane attack complex that lyses some bacteria. The system is part of innate immunity and does not consist of antibodies or gut bacteria.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-8: what complement proteins do."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1577,7 +1497,8 @@
   "model_answer": "The bacterium is enclosed in a vesicle (phagosome) that fuses with a lysosome, whose hydrolytic enzymes and reactive oxygen species digest the bacterium. The macrophage then displays antigen fragments from the digested bacterium on its surface MHC class II markers so that helper T cells can be activated.",
   "explanation": "One mark for fusion with lysosomes and digestion by enzymes, and one for antigen presentation on MHC markers (or exocytosis of debris).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-6: how a phagocyte digests a bacterium."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1587,17 +1508,8 @@
   "model_answer": "Redness and heat are caused by histamine-induced vasodilation, which brings more blood to the area. Swelling is caused by increased capillary permeability, so plasma fluid leaks out of the capillaries into the tissue, and pain is caused by chemicals such as bradykinin and prostaglandins stimulating pain receptors as well as by the pressure of the swelling.",
   "explanation": "One mark per sign with its correct cause; any two of redness/heat (vasodilation), swelling (increased permeability) or pain (chemicals or pressure).",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-innate-immunity",
-  "id": "vce-bio34-d185",
-  "type": "written",
-  "prompt": "Distinguish between the first, second and third lines of defence against infection. (3 marks)",
-  "model_answer": "The first line consists of physical, chemical and microbiological barriers such as the skin, mucus and stomach acid, which prevent pathogens from entering the body. The second line is the innate immune response, including phagocytosis, the inflammatory response, natural killer cells and the complement system, which is non-specific and acts quickly without memory. The third line is adaptive immunity, carried out by B and T lymphocytes, which is specific to particular antigens, produces memory and gives a faster, stronger response on re-exposure.",
-  "explanation": "One mark for each line correctly described, including the non-specific, no-memory nature of the second line and the specific, memory-forming nature of the third.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-7: the signs of inflammation and their causes."
  },
  {
   "slug": "vce-bio34-innate-immunity",
@@ -1607,7 +1519,8 @@
   "model_answer": "Chemicals released by pathogens and leucocytes reset the body's thermostat in the hypothalamus, raising body temperature; a moderate fever slows the reproduction of many pathogens and speeds up immune processes such as phagocytosis and enzyme reactions. A very high fever, however, can denature the body's own proteins and enzymes, disturb water and salt balance and damage the brain, so it must be treated.",
   "explanation": "One mark for a benefit of moderate fever (slower pathogen growth or faster immune reactions), and one for harm at very high temperature (denatured body enzymes or brain damage).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inn-5: how a fever helps to fight infection. The rest, on the dangers of a high fever, isn't in the study design."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1623,7 +1536,8 @@
   "answer_index": 0,
   "explanation": "Dendritic cells, macrophages and B cells carry MHC class II markers and are specialised to capture, process and present antigens to helper T cells. Red blood cells have no nucleus or MHC markers, neutrophils are primarily phagocytes that do not activate helper T cells efficiently, and plasma cells secrete antibodies rather than present antigen.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-6: which cells carry MHC class II markers."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1639,39 +1553,8 @@
   "answer_index": 1,
   "explanation": "Helper (CD4+) T cells have receptors that bind antigen presented on MHC class II by antigen-presenting cells. Cytotoxic T cells recognise antigen on MHC class I of infected body cells, natural killer cells do not use T cell receptors, and B cells recognise free antigen with their antibodies.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
-  "id": "vce-bio34-d189",
-  "type": "mcq",
-  "prompt": "What is lymph?",
-  "options": [
-   "Blood plasma that has been filtered by the kidney",
-   "The fluid that fills the inside of a lymph node's lymphocytes only",
-   "Fluid similar to plasma that has left capillaries to bathe tissue cells and is collected by lymph capillaries",
-   "A digestive secretion released into the small intestine"
-  ],
-  "answer_index": 2,
-  "explanation": "Lymph is tissue fluid formed when plasma leaks from capillaries; it is taken up by blind-ending lymph capillaries and returned to the bloodstream through lymph vessels, passing through lymph nodes on the way. It is not kidney filtrate, it contains lymphocytes and other cells rather than being made of them, and it is not a digestive juice.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
-  "id": "vce-bio34-d190",
-  "type": "mcq",
-  "prompt": "In which organs do B cells meet antigen and receive help from helper T cells so that they can be activated?",
-  "options": [
-   "In the thymus only",
-   "In the red bone marrow only",
-   "In the liver and pancreas",
-   "In secondary lymphoid organs such as the lymph nodes and spleen"
-  ],
-  "answer_index": 3,
-  "explanation": "Naive B cells and helper T cells encounter antigen and each other in the secondary lymphoid organs: lymph nodes, spleen and mucosa-associated lymphoid tissue. The thymus is where T cells mature and the bone marrow is where B cells mature, but activation to antigen happens in the secondary organs.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-2: antigen on MHC class II is presented to helper T cells."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1687,7 +1570,8 @@
   "answer_index": 0,
   "explanation": "MHC class I molecules are present on all nucleated cells and carry fragments of proteins synthesised inside the cell, so a virus-infected cell displays viral peptides that cytotoxic T cells can recognise. Antigens taken in from outside are presented on MHC class II of antigen-presenting cells, and MHC markers are proteins that hold peptides, not carbohydrates or antibodies.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-6: the source of the antigens shown on MHC class I."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1697,7 +1581,8 @@
   "model_answer": "The donor organ's cells carry MHC markers that differ from the recipient's own self-markers, so the recipient's immune system recognises the donor tissue as non-self. Recipient helper and cytotoxic T cells become activated against the foreign MHC molecules and attack the donor cells, and antibodies may also bind to them, causing rejection unless immunosuppressive drugs are given.",
   "explanation": "One mark for the donor MHC being recognised as foreign, and one for T cells (and/or antibodies) attacking the transplant.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-7: why an organ from an unrelated donor is rejected."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1707,7 +1592,8 @@
   "model_answer": "Lymph capillaries collect excess tissue fluid and carry it through lymph vessels to lymph nodes, which contain many lymphocytes and macrophages. The fluid brings antigens from infected tissues, so antigen-presenting cells can activate B and T cells in the nodes, where the lymphocytes proliferate and differentiate. The lymphatics also carry antibodies and activated lymphocytes back to the bloodstream and filter out pathogens as lymph passes through the nodes, where they are destroyed by phagocytes.",
   "explanation": "One mark for returning tissue fluid and carrying antigens to lymph nodes, one for lymphocytes being activated and multiplying in the nodes, and one for filtering or destroying pathogens.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-8: the lymphatic system in starting an adaptive response."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1717,7 +1603,8 @@
   "model_answer": "The macrophage engulfs an antigen such as a bacterium and digests it, then displays antigen fragments on its surface bound to MHC class II markers. A helper T cell whose receptor is complementary to that antigen-MHC complex binds to it, and the macrophage releases cytokines that help activate the helper T cell.",
   "explanation": "One mark for displaying processed antigen on MHC class II, and one for the complementary helper T cell binding and being stimulated (e.g. by cytokines).",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-2: an antigen-presenting cell activates a helper T cell with MHC class II."
  },
  {
   "slug": "vce-bio34-antigen-presentation-and-the-lymphatic-system",
@@ -1727,7 +1614,8 @@
   "model_answer": "MHC class I markers are found on all nucleated body cells and present antigens produced inside the cell (such as viral proteins) to cytotoxic T cells. MHC class II markers are found mainly on antigen-presenting cells (dendritic cells, macrophages and B cells) and present antigens taken in from outside the cell to helper T cells.",
   "explanation": "One mark for the location and role of MHC class I, and one for the location and role of MHC class II.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-6: MHC class I and class II compared."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1743,23 +1631,8 @@
   "answer_index": 1,
   "explanation": "B lymphocytes carry antibody-like receptors on their surface; after being selected by antigen and helped by T cells they divide and differentiate into plasma cells that secrete antibodies. T cells do not produce antibodies and natural killer cells destroy abnormal cells directly.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-humoral-immunity",
-  "id": "vce-bio34-d197",
-  "type": "mcq",
-  "prompt": "Which description of the structure of an antibody molecule is correct?",
-  "options": [
-   "A single polypeptide chain folded into a globular shape",
-   "Two polypeptide chains, each with three antigen-binding sites",
-   "Four polypeptide chains (two heavy and two light) held together in a Y shape with two antigen-binding sites",
-   "A chain of amino acids attached to a lipid tail"
-  ],
-  "answer_index": 2,
-  "explanation": "An antibody is a quaternary protein made of two heavy chains and two light chains held by disulfide bonds; the variable regions at the tips of the two arms form two identical antigen-binding sites. It is not a single chain or a lipid-linked molecule.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-6: B cells differentiate into plasma cells."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1775,7 +1648,8 @@
   "answer_index": 3,
   "explanation": "On first exposure a naive B cell must be selected, proliferate and differentiate into plasma cells, which takes several days, so antibody appears slowly and in smaller amounts, with IgM produced first before class switching to IgG. The rapid, high response describes the secondary response, and antibodies are certainly made during the primary response.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-7: the lag and low peak of a primary response. The rest, on IgM and IgG, isn't in the study design."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1791,7 +1665,8 @@
   "answer_index": 0,
   "explanation": "Antibodies neutralise toxins by binding to them, blocking their attachment to host cell receptors; the antigen-antibody complexes are then cleared by phagocytes. Antibodies do not carry out phagocytosis or release perforin, and they do not convert the toxin into another antibody.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-4: antibodies neutralise a target by blocking its attachment."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1807,7 +1682,8 @@
   "answer_index": 1,
   "explanation": "Clonal selection of B cells requires the antigen to bind the B cell receptor and, for most antigens, stimulation by cytokines from a helper T cell that recognises the same antigen. B cells do not divide before meeting antigen, and histamine and antibodies are not activating signals.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-2: a B cell needs antigen and helper T cell cytokines."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1817,7 +1693,8 @@
   "model_answer": "The antigen binds to the B cell whose surface receptors are complementary to it (clonal selection), and the B cell processes and presents the antigen on MHC class II to a helper T cell. The helper T cell releases cytokines that stimulate the B cell to divide repeatedly (clonal expansion), producing a clone of identical cells. These differentiate into plasma cells that secrete large amounts of the specific antibody, and into long-lived memory B cells.",
   "explanation": "One mark for clonal selection, one for clonal expansion and differentiation into plasma and memory cells, and one for antibody secretion by plasma cells.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-6: the steps from naive B cell to antibodies."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1827,7 +1704,8 @@
   "model_answer": "After the first exposure, clonal expansion produced memory B cells and memory helper T cells that remain in the body. When the antigen is encountered again, these memory cells are already specific for it and are present in much greater numbers, so they are activated more quickly and proliferate to form more plasma cells sooner. As a result antibody levels rise faster and reach a much higher peak, with more IgG produced.",
   "explanation": "One mark for memory cells formed in the first response, one for their greater number and faster activation, and one for more plasma cells producing a higher antibody titre sooner.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-5: memory cells make the secondary response faster and larger."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1837,7 +1715,8 @@
   "model_answer": "Antibodies bind to antigens on the bacterium's surface and their constant regions form a bridge to receptors on the phagocyte. This marks the bacterium for recognition so that the phagocyte binds and engulfs it more efficiently and destroys it in a lysosome.",
   "explanation": "One mark for antibodies binding the bacterium and linking to the phagocyte, and one for more efficient uptake and destruction.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-7: how opsonisation works."
  },
  {
   "slug": "vce-bio34-humoral-immunity",
@@ -1847,7 +1726,8 @@
   "model_answer": "Antibodies are proteins that circulate in body fluids such as blood and lymph, so they can bind and neutralise the toxin that is dissolved in the blood. A virus that is inside a muscle cell is hidden from antibodies, which cannot cross the cell membrane, so cell-mediated immunity by cytotoxic T cells is needed to destroy the infected cell.",
   "explanation": "One mark for antibodies acting only in body fluids, and one for viruses inside cells being inaccessible to antibodies so cytotoxic T cells are required.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-cmi-7: antibodies can't reach a virus inside a host cell."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1863,7 +1743,8 @@
   "answer_index": 2,
   "explanation": "Helper T cells release cytokines that act as signals for B cells (and cytotoxic T cells) to divide and differentiate, so they coordinate both branches of adaptive immunity. They do not secrete antibodies, carry out phagocytosis, or form pores themselves.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-cmi-4: helper T cells are needed for both B cells and cytotoxic T cells."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1879,7 +1760,8 @@
   "answer_index": 3,
   "explanation": "When a body cell is infected, viral proteins made inside it are displayed as peptides on MHC class I, and the cytotoxic T cell whose receptor is complementary to that antigen-MHC complex binds to it and then kills the cell. Cytotoxic T cells do not recognise free virus, are restricted to MHC class I, and do not secrete antibodies.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-cmi-2: a cytotoxic T cell recognises viral antigen on MHC class I."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1895,7 +1777,8 @@
   "answer_index": 0,
   "explanation": "Regulatory T cells damp down the immune response after an infection has been cleared and prevent lymphocytes from attacking the body's own tissues. Killing infected cells is done by cytotoxic T cells, antibodies come from plasma cells, and antigen presentation is done by antigen-presenting cells.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: regulatory T cells aren't in it, only helper and cytotoxic T cells."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1911,7 +1794,8 @@
   "answer_index": 1,
   "explanation": "Cytotoxic T cells kill by perforin and granzyme release, apoptosis-inducing receptor interactions such as Fas/FasL, or cytokines such as interferon gamma. They do not secrete antibodies, which are produced only by plasma cells and work with complement to lyse bacteria rather than being this killing mechanism.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: it depends on Fas ligand and caspases, which aren't in it."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1927,7 +1811,8 @@
   "answer_index": 2,
   "explanation": "T cell precursors leave the bone marrow and mature in the thymus, where T cells whose receptors bind strongly to self-antigens are removed or suppressed (self-tolerance). The bone marrow is where B cells mature, and the spleen and lymph nodes are where mature lymphocytes become activated.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-ap-5: T cells mature in the thymus."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1937,7 +1822,8 @@
   "model_answer": "Viral proteins made inside the infected cell are broken down and displayed as peptides on MHC class I markers on the cell surface. The cytotoxic T cell whose receptor is complementary to this antigen-MHC I complex binds to the infected cell, and after activation it releases perforin, which forms pores in the target cell membrane, and granzymes, which enter and activate caspases. These trigger apoptosis (programmed cell death), so the virus is destroyed with its host cell.",
   "explanation": "One mark for recognising viral antigen on MHC class I, one for releasing perforin and granzymes (or Fas/FasL), and one for causing apoptosis of the target cell.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-bio34-cm-c1: how a cytotoxic T cell destroys an infected cell."
  },
  {
   "slug": "vce-bio34-cell-mediated-immunity",
@@ -1947,27 +1833,8 @@
   "model_answer": "Helper T cells that recognise the same antigen release cytokines (such as interleukins) that stimulate the cytotoxic T cell to divide and differentiate into a large clone of effector and memory cells. Without these signals the cytotoxic T cell response is much weaker.",
   "explanation": "One mark for helper T cells releasing cytokines, and one for the effect of stimulating clonal expansion or differentiation of cytotoxic T cells.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-cell-mediated-immunity",
-  "id": "vce-bio34-d212",
-  "type": "written",
-  "prompt": "Explain why cell-mediated immunity alone is usually not enough to clear tetanus bacteria that are multiplying in damaged tissue. (2 marks)",
-  "model_answer": "The bacteria multiply outside the body's cells in deep damaged tissue where oxygen is low, so they may not be displayed on MHC class I of infected body cells for cytotoxic T cells to detect. Helper T cells can still activate macrophages to engulf the bacteria and B cells to make antibodies that neutralise the toxin, so both humoral and cell-mediated responses are needed.",
-  "explanation": "One mark for the bacteria being extracellular or in tissue sites not accessible to cytotoxic T cells, and one for antibodies (neutralising the toxin) or activated macrophages being required to clear them.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-cell-mediated-immunity",
-  "id": "vce-bio34-d213",
-  "type": "written",
-  "prompt": "Explain why cytotoxic T cells do not normally attack healthy body cells. (2 marks)",
-  "model_answer": "Healthy body cells display MHC class I markers carrying only self-peptides, and T cells whose receptors react strongly with self-antigens are deleted or inactivated during maturation in the thymus (self-tolerance). Cytotoxic T cells only become activated when their receptors bind antigen that is non-self, such as a viral peptide, presented on MHC class I.",
-  "explanation": "One mark for self-tolerance established in the thymus, and one for healthy cells presenting only self-peptides and therefore not triggering activation.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-cmi-4: cytotoxic T cells need helper T cells for clonal expansion."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -1983,23 +1850,8 @@
   "answer_index": 3,
   "explanation": "Antivenom is given by medical intervention (artificial) and the antibodies are pre-made in another animal, so the recipient's own immune system does not make them (passive). Immunity is immediate but short-lived, unlike active immunity which involves the person's own lymphocytes and memory cells.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-types-of-immunity-and-vaccination",
-  "id": "vce-bio34-d215",
-  "type": "mcq",
-  "prompt": "A child catches chickenpox, recovers and is unlikely to catch it again. This is an example of",
-  "options": [
-   "natural active immunity",
-   "natural passive immunity",
-   "artificial active immunity",
-   "innate immunity"
-  ],
-  "answer_index": 0,
-  "explanation": "The child met the live pathogen naturally and their own immune system made antibodies and memory cells, which is natural active immunity. Passive immunity involves receiving someone else's antibodies, artificial active immunity comes from a vaccine, and innate immunity is non-specific with no memory.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-2: antivenom gives immediate, short-lived protection."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2015,7 +1867,8 @@
   "answer_index": 1,
   "explanation": "An attenuated vaccine contains pathogens that have been weakened so they multiply only slightly and do not cause disease, as in MMR. A toxoid vaccine contains an inactivated toxin, a subunit vaccine contains a purified protein, and an mRNA vaccine contains nucleic acid rather than a live organism.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: kinds of vaccine aren't in it, only vaccination programs and herd immunity."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2031,7 +1884,8 @@
   "answer_index": 2,
   "explanation": "The vaccine delivers mRNA enclosed in lipid particles; cells in the arm take it up, translate it into the viral antigen (for example a spike protein), which is displayed on MHC markers and presented to lymphocytes, stimulating an adaptive response with memory cells. The mRNA stays in the cytoplasm, is not inserted into chromosomes, and is neither an antibody nor a live virus.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-4: how an mRNA vaccine works."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2047,7 +1901,8 @@
   "answer_index": 3,
   "explanation": "When a high proportion of a population is immune, each infected person has few susceptible contacts, so chains of transmission break and unvaccinated people (such as newborn babies) are much less likely to meet the pathogen. It does not require 100% coverage, and vaccinated people do not become carriers.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-5: what herd immunity does."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2057,17 +1912,8 @@
   "model_answer": "Active immunity occurs when a person's own immune system is exposed to an antigen and makes its own antibodies and memory cells, so protection is slow to develop but long-lasting; examples are recovering from an infection (natural active) or receiving a vaccine (artificial active). Passive immunity occurs when pre-made antibodies are given from another source, so protection is immediate but short-lived because no memory cells are formed and the antibodies are broken down; examples are antibodies crossing the placenta or in breast milk (natural passive) and an antivenom or immunoglobulin injection (artificial passive).",
   "explanation": "One mark for active immunity with an example, one for passive immunity with an example, and one for contrasting memory cells and the duration of protection.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-types-of-immunity-and-vaccination",
-  "id": "vce-bio34-d220",
-  "type": "written",
-  "prompt": "Explain why a vaccine made from a weakened or killed pathogen protects against disease without causing the disease itself. (2 marks)",
-  "model_answer": "The weakened or killed pathogen cannot multiply enough (or at all) to cause illness, but its antigens are still recognised as non-self by the immune system. This activates clonal selection and expansion of B and T cells and produces memory cells and antibodies, so that a later infection by the real pathogen is met by a fast, strong secondary response.",
-  "explanation": "One mark for the pathogen being unable to cause disease while its antigens remain, and one for memory cells/antibodies being produced that protect against later infection.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-6: active and passive immunity compared for 3 marks."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2077,7 +1923,8 @@
   "model_answer": "A live attenuated vaccine contains a weakened pathogen that is still able to multiply to a small extent, and in an immunocompromised person whose immune system cannot control even a weakened microorganism it could cause serious disease. Killed, subunit or mRNA vaccines, which cannot replicate, are used instead.",
   "explanation": "One mark for the weakened pathogen still being able to replicate, and one for the immunocompromised person being unable to control it and therefore at risk of disease.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: it depends on knowing the kinds of vaccine and who can't have them."
  },
  {
   "slug": "vce-bio34-types-of-immunity-and-vaccination",
@@ -2087,23 +1934,8 @@
   "model_answer": "Passive immunisation gives ready-made antibodies that are not made by the recipient, so no memory cells are produced; the antibodies are proteins that are gradually broken down by the body, and once they are gone the protection is lost. Vaccination makes the person's own B and T cells respond, producing memory cells that remain for years and can rapidly produce new antibodies if the antigen is met again.",
   "explanation": "One mark for the absence of memory cells and antibody breakdown in passive immunity, and one for memory cells giving long-term protection after vaccination.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
-  "id": "vce-bio34-d223",
-  "type": "mcq",
-  "prompt": "Which definition best describes an emerging disease?",
-  "options": [
-   "A disease that has newly appeared in a population or is rapidly increasing in incidence or geographic range",
-   "A known disease that had been controlled and is now increasing again",
-   "Any inherited genetic disorder that appears in a family",
-   "A disease that affects only non-human animals"
-  ],
-  "answer_index": 0,
-  "explanation": "An emerging disease is a new or newly recognised disease, or one whose incidence or range is increasing rapidly, such as COVID-19 or Ebola. A previously controlled disease that returns is described as a re-emerging disease, and inherited disorders are not infectious diseases.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-6: why passive immunity is short-lived and active immunity lasts."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2119,7 +1951,8 @@
   "answer_index": 1,
   "explanation": "Zoonoses such as Ebola, SARS and Hendra virus arise when a pathogen in an animal reservoir gets the opportunity to infect humans, and activities that bring people, livestock and wildlife into closer contact increase that chance. Vaccination and sanitation reduce disease, and urban population movement is not the main driver of novel zoonotic emergence.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-edi-8: close contact with animals lets a pathogen cross into humans."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2135,7 +1968,8 @@
   "answer_index": 2,
   "explanation": "Viruses are tiny and replicate only by using host ribosomes, enzymes and energy supplies, so there are few virus-specific targets such as reverse transcriptase or protease and drugs can easily harm the patient's own cells. Bacteria are larger cells with their own enzymes and structures that antibiotics can target selectively.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: how antiviral drugs are developed isn't in it."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2151,7 +1985,8 @@
   "answer_index": 3,
   "explanation": "Monoclonal antibodies are specific for one antigen, so they can target a protein found mainly on the cancer cells, blocking receptors that drive growth, flagging the cell for phagocytes and natural killer cells, or carrying a cytotoxic payload. They do not act by general toxicity or by random mutation, and they do not suppress the patient's antibody production.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-edi-7: how a monoclonal antibody treats cancer."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2167,7 +2002,8 @@
   "answer_index": 0,
   "explanation": "Antibodies made in mice are recognised as foreign by the human immune system, which may make antibodies against the drug and clear it quickly. Humanising replaces the constant regions and most of the rest of the molecule with human sequences while keeping the mouse-derived antigen-binding site, so the drug persists longer and causes fewer reactions.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: humanised antibodies aren't in it."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2177,7 +2013,8 @@
   "model_answer": "A mouse is injected with the chosen antigen and, after an immune response, antibody-producing B cells (plasma cells) are taken from its spleen. These are fused with myeloma (cancer) cells that can divide indefinitely, and the resulting hybridoma cells are grown in selective medium so that only fused cells survive. The hybridomas are screened to find the clone that makes the antibody specific for the antigen, and that clone is cultured to produce large amounts of identical (monoclonal) antibody.",
   "explanation": "One mark for fusing an antigen-specific B cell with a myeloma cell, one for selecting/cloning the hybridoma, and one for harvesting the identical antibodies.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-edi-3: monoclonal antibodies are made by hybridoma cells."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2187,7 +2024,8 @@
   "model_answer": "The test strip contains mobile monoclonal antibodies that bind to the hormone hCG (found in urine only during pregnancy) and carry it to a fixed line of different anti-hCG antibodies, which bind the hormone-antibody complexes and produce a coloured line. If hCG is present the labelled antibodies are held at the line and a visible stripe appears; if there is no hCG, no line forms.",
   "explanation": "One mark for antibodies specific to the hormone hCG, and one for the antibody-antigen complexes producing the visible line when hCG is present.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: it covers monoclonal antibodies for autoimmune disease and cancer, not pregnancy tests."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2197,7 +2035,8 @@
   "model_answer": "Deforestation and land clearing bring people and livestock into closer contact with wild animals that carry pathogens, so a virus or bacterium that normally circulates in a forest animal can more easily spill over into humans (as with Ebola or Hendra virus). Urbanisation and international travel can then help the new pathogen spread quickly between people and countries.",
   "explanation": "One mark for identifying an activity such as land clearing, wildlife trade, intensive farming or urbanisation, and one for explaining how it increases contact or transmission, allowing spillover or spread.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-edi-8: habitat destruction brings people into contact with new pathogens."
  },
  {
   "slug": "vce-bio34-emerging-diseases-and-immunotherapy",
@@ -2207,7 +2046,8 @@
   "model_answer": "Measles is highly contagious, so when the proportion of immune people drops below the level needed for herd immunity, an infected person can pass the virus to many susceptible contacts. Each case infects more than one other person, so chains of transmission continue and outbreaks spread, starting often in under-vaccinated groups such as unvaccinated children.",
   "explanation": "One mark for falling immunity breaking herd immunity (more susceptible contacts), and one for the virus spreading in chains and causing outbreaks.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-tiv-8: falling vaccination rates lead to outbreaks."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2223,7 +2063,8 @@
   "answer_index": 1,
   "explanation": "A silent mutation is a base substitution that alters the codon but still codes for the same amino acid, because the genetic code is degenerate (for example, several codons code for the same amino acid). Missense, nonsense and frameshift mutations all change the amino acid sequence of the protein.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a1-tgc-16: a base change may leave the amino acid the same."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2239,7 +2080,8 @@
   "answer_index": 2,
   "explanation": "Codons are read in groups of three, so inserting or deleting a number of bases that is not a multiple of three shifts the reading frame for every codon downstream and changes the rest of the protein. Single base substitutions do not shift the frame, and methylation affects gene expression rather than the sequence.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-mgd-2: an insertion or deletion shifts the reading frame."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2255,7 +2097,8 @@
   "answer_index": 3,
   "explanation": "When a few individuals colonise a new area they carry only a small, unrepresentative sample of the original gene pool, so the new population can have very different allele frequencies (and rare alleles may become common or be lost). Migration between populations is gene flow, and differential survival is natural selection.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-mgd-6: what the founder effect is."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2271,7 +2114,8 @@
   "answer_index": 0,
   "explanation": "Genetic drift is the random change in allele frequencies from generation to generation, for example when chance events determine which individuals breed; in small populations sampling error is large, so an allele can be lost or fixed quickly. Drift is random rather than adaptive, and new alleles come from mutation.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-mgd-4: drift is strongest in small populations."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2287,7 +2131,8 @@
   "answer_index": 1,
   "explanation": "A nonsense mutation creates a premature stop codon, so translation stops early and a shortened, usually non-functional protein is made. A missense mutation substitutes one amino acid for another, a silent mutation does not change the amino acid, and a duplication repeats a segment of DNA.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-bio34-challenge-9: a substitution can create an early stop codon."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2297,7 +2142,8 @@
   "model_answer": "A somatic mutation occurs in a body cell (such as a skin cell) and is not passed on to offspring; it affects only the individual, although it may lead to cancer. A germline mutation occurs in a gamete or in the cells that produce gametes and can be passed to offspring, so it can spread through a population and contribute to genetic variation and evolution.",
   "explanation": "One mark for the difference in the cell type where each occurs, and one for stating that only germline mutations are inherited.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-mgd-8: somatic and germline mutations compared."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2307,7 +2153,8 @@
   "model_answer": "Gene flow occurs when fertile individuals or gametes (for example pollen) move from one population into another and interbreed. This introduces alleles from one population into the other and removes them from the first, so over time the allele frequencies in the two gene pools become more similar and the populations become more genetically alike.",
   "explanation": "One mark for individuals or gametes migrating and interbreeding, and one for alleles being exchanged so the gene pools become more similar.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-mgd-5: gene flow makes two gene pools more alike."
  },
  {
   "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
@@ -2317,33 +2164,8 @@
   "model_answer": "The 5 founding wallabies carried only a small, random sample of the alleles present in the mainland gene pool, so some alleles that were common on the mainland may have been absent from the founders and rare alleles may have been present. Because the population grew from these few individuals, the island population inherited that unrepresentative sample and drifted further by chance, so its allele frequencies differ from the mainland's.",
   "explanation": "One mark for the founders carrying a small, unrepresentative sample of alleles, and one for the new population's allele frequencies therefore differing from the source population.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-mutations-gene-flow-and-genetic-drift",
-  "id": "vce-bio34-d240",
-  "type": "written",
-  "prompt": "Explain why genetic drift has a greater effect on small populations than on large populations. (2 marks)",
-  "model_answer": "In a small population, the alleles carried by the next generation depend on which few individuals happen to survive and reproduce, so chance events such as a single death or failure to breed can change allele frequencies greatly. In a large population the law of averages means the random loss or gain of a few individuals has only a tiny effect on allele frequencies, so drift is much weaker.",
-  "explanation": "One mark for chance events having a proportionally larger effect in small populations, and one for the smaller effect of random sampling error in large populations.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-natural-selection-and-selective-breeding",
-  "id": "vce-bio34-d241",
-  "type": "mcq",
-  "prompt": "In evolutionary terms, an individual's fitness is best measured by",
-  "options": [
-   "its physical strength compared with other individuals",
-   "how long it lives",
-   "the number of surviving offspring it produces relative to other individuals in the population",
-   "its body size"
-  ],
-  "answer_index": 2,
-  "explanation": "Fitness is about reproductive success: an individual that leaves more surviving fertile offspring passes on more of its alleles to the next generation. Strength, lifespan and body size matter only if they lead to greater representation of the individual's alleles in the next generation.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question vce-bio34-mg-c1: the founder effect on an island."
  },
  {
   "slug": "vce-bio34-natural-selection-and-selective-breeding",
@@ -2359,7 +2181,8 @@
   "answer_index": 3,
   "explanation": "The birds act as a selection pressure against green beetles in this environment, so brown beetles survive and reproduce more often and the brown allele increases in frequency: natural selection. Genetic drift would be a random change unrelated to colour, gene flow requires migration, and mutation pressure is far too slow to explain this change.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-nss-4: birds eat the more visible colour form."
  },
  {
   "slug": "vce-bio34-natural-selection-and-selective-breeding",
@@ -2375,39 +2198,8 @@
   "answer_index": 0,
   "explanation": "In selective breeding (artificial selection) humans decide which individuals reproduce, which increases the frequency of desired alleles in the breed, but breeding only from a few champions narrows the gene pool and can concentrate inherited disorders. Breeders do not create new alleles, and the selecting agent is human choice rather than the environment.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-natural-selection-and-selective-breeding",
-  "id": "vce-bio34-d244",
-  "type": "mcq",
-  "prompt": "Why is heritable variation necessary for natural selection to change a population over time?",
-  "options": [
-   "Variation is needed to make mutations occur",
-   "Without genetic differences between individuals, they cannot differ in reproductive success in a way that is inherited, so allele frequencies cannot change",
-   "Variation allows organisms to deliberately adapt to the environment",
-   "Without variation there can be no gene flow between populations"
-  ],
-  "answer_index": 1,
-  "explanation": "Natural selection requires individuals to differ in a heritable trait that affects survival or reproduction; if all individuals were genetically identical there would be no alleles to become more or less common. Variation does not make mutations occur and organisms do not choose to adapt.",
-  "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-natural-selection-and-selective-breeding",
-  "id": "vce-bio34-d245",
-  "type": "mcq",
-  "prompt": "Which of the following is an adaptation?",
-  "options": [
-   "A sunburn gained during a summer holiday",
-   "A scar left after an operation",
-   "An inherited thick layer of blubber that helps a seal stay warm in cold water",
-   "A dog sitting in the shade on a hot day"
-  ],
-  "answer_index": 2,
-  "explanation": "An adaptation is a heritable characteristic that has evolved because it improves an organism's survival and reproduction in its environment, such as blubber in seals. Sunburn, scars and an individual dog's behaviour are acquired during the animal's lifetime and are not inherited, so they are not adaptations in the evolutionary sense.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-nss-3: humans choose which animals breed, which reduces diversity."
  },
  {
   "slug": "vce-bio34-natural-selection-and-selective-breeding",
@@ -2417,7 +2209,8 @@
   "model_answer": "The finches in the population already vary in beak size because of existing genetic differences. During the drought only large, hard seeds remain, so birds with deep, strong beaks can crack and eat them while birds with smaller beaks cannot get enough food and survive less well. The deep-beaked birds therefore reproduce more and pass on their alleles for deep beaks, so over generations the proportion of deep-beaked finches in the population increases.",
   "explanation": "One mark for existing heritable variation, one for the environment (drought and hard seeds) selecting birds with deep beaks, and one for those birds reproducing more and passing on the alleles.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-12: hard seeds select for finches with strong beaks."
  },
  {
   "slug": "vce-bio34-natural-selection-and-selective-breeding",
@@ -2427,27 +2220,8 @@
   "model_answer": "Advantage: it produces animals or crops with desirable traits such as higher milk yield or faster growth, because the desired alleles become more common. Disadvantage: breeding from a small number of individuals reduces genetic diversity, so the population is more uniform and may be vulnerable to a single new disease or inherited disorder (for example hip dysplasia in some dog breeds).",
   "explanation": "One mark for a valid advantage with explanation, and one for a valid disadvantage such as reduced genetic diversity and disease vulnerability.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-natural-selection-and-selective-breeding",
-  "id": "vce-bio34-d248",
-  "type": "written",
-  "prompt": "Explain why the environment is described as the selecting agent in natural selection. (2 marks)",
-  "model_answer": "Conditions in the environment, such as predators, food supply, temperature or disease, determine which individuals with certain inherited traits survive and reproduce more successfully and which do not. Because the environment therefore decides which alleles are passed on in greater numbers, it acts as the selecting pressure on the population.",
-  "explanation": "One mark for environmental factors affecting survival and reproduction, and one for this differential reproductive success changing allele frequencies.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-natural-selection-and-selective-breeding",
-  "id": "vce-bio34-d249",
-  "type": "written",
-  "prompt": "Compare natural selection with selective breeding, giving one similarity and two differences. (3 marks)",
-  "model_answer": "Similarity: both are processes in which individuals with certain heritable traits leave more offspring, so the alleles for those traits increase in frequency over generations. Difference 1: in natural selection the environment is the selecting agent, whereas in selective breeding humans choose which individuals mate. Difference 2: natural selection usually acts slowly over many generations and tends to maintain genetic diversity if environments vary, whereas selective breeding can produce rapid change in a few generations but narrows genetic diversity and can increase inherited defects.",
-  "explanation": "One mark for a valid similarity, and one mark for each of two correct differences (selecting agent, speed, effect on genetic diversity).",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-nss-5: low diversity makes a crop vulnerable to disease."
  },
  {
   "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
@@ -2463,23 +2237,8 @@
   "answer_index": 3,
   "explanation": "Resistance arises by chance mutation or by horizontal gene transfer such as conjugation, transformation or transduction before the antibiotic is applied. The antibiotic does not create the mutation; it is a selection pressure that kills susceptible cells and lets resistant ones survive and multiply.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
-  "id": "vce-bio34-d251",
-  "type": "mcq",
-  "prompt": "Which of the following best explains why taking antibiotics for a viral infection such as a cold should be avoided?",
-  "options": [
-   "Antibiotics have no effect on viruses but kill beneficial bacteria and select for resistant bacteria",
-   "Antibiotics kill viruses and so reduce the number of viral variants",
-   "Antibiotics make viruses mutate into bacteria",
-   "Antibiotics prevent the body from making antibodies against the virus"
-  ],
-  "answer_index": 0,
-  "explanation": "Antibiotics target bacterial structures such as cell walls and ribosomes, which viruses do not have, so they do not treat viral illness. Unnecessary courses destroy normal flora and expose bacteria in the body to a selection pressure that favours resistant strains.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-aar-1: resistance is present before the antibiotic is used."
  },
  {
   "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
@@ -2495,49 +2254,8 @@
   "answer_index": 1,
   "explanation": "Resistance genes are often carried on plasmids that can pass through a conjugation bridge from one bacterium to another, or be taken up as free DNA (transformation) or carried by bacteriophages (transduction). Vertical transmission to offspring happens during cell division, not between species, and bacteria do not make antibodies.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
-  "id": "vce-bio34-d253",
-  "type": "mcq",
-  "prompt": "A doctor chooses a narrow-spectrum antibiotic rather than a broad-spectrum one when the pathogen is known. Why is this preferred?",
-  "options": [
-   "Narrow-spectrum drugs are always cheaper",
-   "Narrow-spectrum drugs act faster against viruses",
-   "It targets the specific pathogen while causing less harm to the normal flora, reducing the selection pressure for resistance",
-   "Broad-spectrum drugs cannot be taken by mouth"
-  ],
-  "answer_index": 2,
-  "explanation": "A narrow-spectrum antibiotic kills only the type of bacterium causing the infection, so the resident bacteria are disturbed less and fewer bacteria are exposed to the selection pressure that favours resistance. Narrow-spectrum drugs are not better against viruses, and cost or route of administration are not the main reason.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
-  "id": "vce-bio34-d254",
-  "type": "mcq",
-  "prompt": "Why is antibiotic resistance more likely to develop in bacteria that cause hospital-acquired infections?",
-  "options": [
-   "Patients in hospital have no immune system at all",
-   "Hospitals are always too cold for bacteria to survive",
-   "Bacteria in hospitals reproduce much faster than anywhere else",
-   "Hospitals contain many patients treated with antibiotics, so resistant strains are strongly selected and spread easily between vulnerable patients"
-  ],
-  "answer_index": 3,
-  "explanation": "High rates of antibiotic use in hospitals create a strong, frequent selection pressure for resistant bacteria, and close contact between vulnerable patients, staff and equipment allows the resistant strains to spread. Resistance is not caused by temperature or by a universally faster reproduction rate.",
-  "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
-  "id": "vce-bio34-d255",
-  "type": "written",
-  "prompt": "Explain how the overuse of antibiotics in livestock can contribute to antibiotic-resistant infections in humans. (2 marks)",
-  "model_answer": "Routine use of antibiotics in livestock exposes bacteria in the animals to a selection pressure that favours resistant strains, which multiply in the animals. Resistant bacteria or their resistance plasmids can then reach people through food, water or contact with animals and spread resistance genes to human bacteria.",
-  "explanation": "One mark for the antibiotic use selecting for resistant bacteria in animals, and one for these bacteria or their resistance genes reaching humans.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-aar-2: plasmids carry resistance genes between bacteria."
  },
  {
   "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
@@ -2547,17 +2265,8 @@
   "model_answer": "The first doses kill the most susceptible bacteria, but some partly resistant ones may still be alive. Stopping early lets these survivors reproduce and pass on their resistance alleles, and the remaining infection may return, so completing the course kills them and reduces the chance that resistant bacteria are selected.",
   "explanation": "One mark for survivors that are more resistant remaining if the course stops early, and one for these multiplying and spreading resistance or causing relapse.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
-  "id": "vce-bio34-d257",
-  "type": "written",
-  "prompt": "Describe two strategies used to slow the development of antibiotic resistance in hospitals and the community. (2 marks)",
-  "model_answer": "Antibiotics should be prescribed only for confirmed bacterial infections, using narrow-spectrum drugs where possible and stopping unnecessary prescriptions, which lowers the selection pressure. Infection control measures such as hand washing, sterilising equipment and isolating patients with resistant infections help stop resistant bacteria from spreading to other people.",
-  "explanation": "One mark for prudent prescribing to reduce the selection pressure, and one for infection control to limit the spread of resistant bacteria.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-aar-3: why a course of antibiotics should be finished."
  },
  {
   "slug": "vce-bio34-antibiotic-and-antiviral-resistance",
@@ -2567,7 +2276,8 @@
   "model_answer": "A virus would need to acquire mutations that give resistance to every drug in the combination at the same time to survive the treatment, which is extremely unlikely because each drug works on a different step or enzyme. If a variant is resistant to one drug, the others still stop it from replicating, so resistant variants are not selected and spread.",
   "explanation": "One mark for resistance needing mutations to several drugs at once, and one for the remaining drugs still blocking any variant resistant to only one of them.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-aar-7: why HIV is treated with several drugs at once."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2583,7 +2293,8 @@
   "answer_index": 0,
   "explanation": "A pre-zygotic barrier prevents fertilisation from happening at all, and breeding at different times (temporal isolation) means gametes never meet. Sterile offspring and hybrids that die or cannot reproduce are post-zygotic barriers, because a zygote has already formed.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-4: breeding at different times isolates two populations of frogs."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2599,7 +2310,8 @@
   "answer_index": 1,
   "explanation": "Allopatric speciation happens when a geographical barrier (the river) separates populations so that there is no gene flow; each group experiences different selection pressures and mutations and accumulates genetic differences until they become reproductively isolated. Sympatric speciation occurs without geographical separation, and artificial selection involves humans choosing mates.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-2: allopatric speciation after a geographical barrier."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2615,23 +2327,8 @@
   "answer_index": 2,
   "explanation": "Polyploidy means having three or more sets of chromosomes instead of the usual two, for example tetraploid (4n). Polyploid plants can arise when chromosome separation fails during meiosis, and many can still reproduce by self-fertilisation or with other polyploids, so they are not always sterile.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-speciation",
-  "id": "vce-bio34-d262",
-  "type": "mcq",
-  "prompt": "Why can the biological species concept not be applied to all organisms?",
-  "options": [
-   "It only works for plants",
-   "It requires DNA sequencing that is not yet available",
-   "It only applies to bacteria",
-   "It cannot be applied to asexual organisms or to fossils, whose interbreeding cannot be observed"
-  ],
-  "answer_index": 3,
-  "explanation": "The biological species concept defines a species by interbreeding under natural conditions and producing fertile offspring, which cannot be tested for organisms that reproduce asexually, for extinct species known only from fossils, or for populations that are geographically separated in nature. It is not limited to plants or bacteria and does not depend on DNA sequencing.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-5: polyploidy in plants."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2647,7 +2344,8 @@
   "answer_index": 0,
   "explanation": "The different flower shapes, matched to different pollinators, prevent cross-pollination by mechanical isolation, and the specific pollinator behaviour gives behavioural isolation; both are pre-zygotic barriers. Habitat and temporal isolation refer to different places or different times, and gametic isolation refers to gametes failing to fuse.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The answer names two different barriers, behavioural and mechanical, so the question has no single correct term."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2657,7 +2355,8 @@
   "model_answer": "A geographical barrier such as a mountain range, river or sea divides a single population into two groups that cannot interbreed, so gene flow between them stops. Each group is exposed to different selection pressures and environments and accumulates different mutations and allele frequencies over many generations. Eventually the two populations become so genetically different that they cannot produce fertile offspring, giving two separate species; an example is the chimpanzee and bonobo separated by the Congo River.",
   "explanation": "One mark for the barrier preventing gene flow, one for separate selection/mutation leading to genetic divergence, and one for reproductive isolation/example.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-6: how a geographical barrier leads to a new species."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2667,17 +2366,8 @@
   "model_answer": "If chromosome separation fails during meiosis, a plant can produce diploid gametes; when these fuse with each other or fertilise another plant, a polyploid zygote forms with three or more sets of chromosomes. The polyploid cannot produce fertile offspring with the diploid parent species because their hybrid offspring are usually sterile (for example triploid), so the polyploid is instantly reproductively isolated and can reproduce with itself as a new species.",
   "explanation": "One mark for polyploidy arising from a failure in gamete or chromosome separation, and one for the polyploid being reproductively isolated from the parent.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-speciation",
-  "id": "vce-bio34-d266",
-  "type": "written",
-  "prompt": "Explain why reproductive isolation is the key requirement for two populations to become separate species. (2 marks)",
-  "model_answer": "If the two populations can still interbreed, gene flow will keep mixing their alleles and prevent them from diverging. Once pre-zygotic or post-zygotic barriers stop interbreeding (or make hybrids infertile), each population can follow its own evolutionary path, and its gene pool remains distinct from that of the other.",
-  "explanation": "One mark for gene flow preventing divergence if interbreeding continues, and one for isolation allowing independent change and distinct gene pools.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-5: polyploidy isolates a plant from its parent species."
  },
  {
   "slug": "vce-bio34-speciation",
@@ -2687,23 +2377,8 @@
   "model_answer": "(a) Pre-zygotic: gametic or habitat-related isolation prevents fertilisation, so no zygote is formed. (b) Post-zygotic: a zygote forms and the mule develops, but it is sterile because its chromosomes cannot pair properly during meiosis, so no fertile offspring are produced.",
   "explanation": "One mark for correct classification of each barrier with a reason.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-fossil-record-and-dating",
-  "id": "vce-bio34-d268",
-  "type": "mcq",
-  "prompt": "Which of the following is a relative dating method?",
-  "options": [
-   "Potassium-argon dating of volcanic ash",
-   "Working out the age of a fossil from the position of the rock layer it lies in compared with other layers",
-   "Carbon-14 dating of a bone",
-   "Measuring the tree rings in the rock nearby"
-  ],
-  "answer_index": 1,
-  "explanation": "Relative dating orders fossils by their position in the rock layers (superposition): fossils in lower layers are older than those in layers above. Potassium-argon and carbon-14 dating give absolute ages from the ratio of radioactive parent to daughter isotopes.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-spe-3: why a mule shows that two species are separate. Part (a) also named the wrong barrier."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2719,7 +2394,8 @@
   "answer_index": 2,
   "explanation": "After about 10 half-lives (roughly 60 000 years) nearly all the carbon-14 in a sample has decayed, so the amount left is too small to measure reliably; for older fossils other isotopes such as potassium-40 or uranium are used. Carbon-14 is not restricted to water and is not used on volcanic rock.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-4: carbon-14 can't date a very old fossil."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2735,7 +2411,8 @@
   "answer_index": 3,
   "explanation": "Because sedimentary layers are laid down in order, the lower layer is older than the upper one, so a fossil in the lower layer must be more than 50 million years old. It is not younger and cannot be exactly the same age, and its age is at least bracketed as older than 50 million years.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-2: lower layers are older."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2751,23 +2428,8 @@
   "answer_index": 0,
   "explanation": "Fossilisation requires special conditions such as rapid burial in sediment without oxygen, so soft-bodied organisms and many others leave no fossils, and erosion, heat and pressure destroy many that were formed. The record is therefore patchy, though it still contains fossils of living species (such as stromatolites) and provides evidence of structure, age and evolutionary change.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-fossil-record-and-dating",
-  "id": "vce-bio34-d272",
-  "type": "mcq",
-  "prompt": "Which of the following are best described as transitional fossils?",
-  "options": [
-   "Fossils of organisms that lived for only a very short time",
-   "Fossils such as Tiktaalik or Archaeopteryx that show features of two different groups, giving evidence of common ancestry",
-   "Fossils found in the wrong rock layer after an earthquake",
-   "Fossils that formed from minerals that replaced the original shell"
-  ],
-  "answer_index": 1,
-  "explanation": "Transitional fossils show a mosaic of characteristics linking an ancestral group and its descendants; Tiktaalik has fish-like gills and scales with limb-like fins and a neck, and Archaeopteryx has reptile-like teeth and a bony tail with feathers. The other options describe short-lived species, disturbed strata or permineralisation, not transitional forms.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-6: why the fossil record is incomplete."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2777,7 +2439,8 @@
   "model_answer": "An index fossil belongs to a species that existed for only a short period of time, was widespread and abundant, and so is found only in rock layers of a particular age. If such a fossil is found in the rock layer, the layer can be placed at that known age and compared with other layers containing the same fossil.",
   "explanation": "One mark for the features of an index fossil (short-lived, widespread), and one for using it to assign an age to the layer.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-8: how index fossils date rock layers."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2787,7 +2450,8 @@
   "model_answer": "Radioactive isotopes in the material decay at a constant rate, each with a known half-life, turning into stable daughter products. By measuring the ratio of parent isotope to daughter isotope in the ash (for example potassium-40 to argon-40), scientists can calculate how many half-lives have passed since the rock solidified. This gives an absolute age in years, which can then be used to bracket the age of fossils in sedimentary layers above and below the ash.",
   "explanation": "One mark for constant decay and known half-life, one for measuring the parent-to-daughter ratio, and one for calculating the age in years.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-7: how volcanic ash is dated from an isotope ratio."
  },
  {
   "slug": "vce-bio34-fossil-record-and-dating",
@@ -2797,7 +2461,8 @@
   "model_answer": "Only a small fraction of organisms that ever lived became fossils, because soft-bodied organisms decay quickly, scavengers and oxygen destroy remains, and fossilisation needs rapid burial in fine sediment. Many fossils that did form have since been destroyed or altered by erosion, heat, pressure and plate tectonics, so the record has gaps and is biased towards hard-bodied, marine and sedentary organisms.",
   "explanation": "One mark for the special conditions needed for fossilisation excluding many organisms, and one for destruction of fossils by geological processes.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-frd-6: why the fossil record is incomplete."
  },
  {
   "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
@@ -2813,7 +2478,8 @@
   "answer_index": 2,
   "explanation": "Analogous structures are similar in function but have different underlying structure and evolutionary origins, which is evidence of convergent evolution as two unrelated lineages adapt to similar niches such as flight. Homologous structures share a common plan inherited from a common ancestor, and vestigial structures are reduced remnants with little or no function.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-erp-2: analogous wings."
  },
  {
   "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
@@ -2829,23 +2495,8 @@
   "answer_index": 3,
   "explanation": "Vestigial structures are remnants of organs that had a function in an ancestor but are reduced and have little or no use now; whales' pelvic bones no longer support hind limbs and the human appendix is a reduced caecum. They are inherited, not acquired during life, and they are not analogous or fully functional.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
-  "id": "vce-bio34-d278",
-  "type": "mcq",
-  "prompt": "Which of the following provides the strongest evidence that all living organisms share a common ancestor?",
-  "options": [
-   "Comparisons of DNA, RNA and proteins show that all organisms use the same genetic code and share many genes such as those for ribosomal RNA and ATP synthase",
-   "All organisms have similar body shapes",
-   "All organisms live in water at some stage of their life",
-   "All organisms produce the same number of offspring"
-  ],
-  "answer_index": 0,
-  "explanation": "Universal features such as the genetic code, the use of ATP as an energy currency and homologous genes for fundamental proteins indicate inheritance from a common ancestor. Body shape and habitat vary widely, and reproductive output differs among species, so these are not universal evidence.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-erp-6: what vestigial structures are, with an example."
  },
  {
   "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
@@ -2861,23 +2512,8 @@
   "answer_index": 1,
   "explanation": "Each branch point (node) of a phylogenetic tree shows the most recent common ancestor from which the descendant lineages diverged. Branch lengths may represent time or amount of change, but the node itself is an ancestor, not an extinction event or a count of differences.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
-  "id": "vce-bio34-d280",
-  "type": "mcq",
-  "prompt": "Which comparison would give the most reliable estimate of the evolutionary relationship between two species of mammal that are extinct?",
-  "options": [
-   "Comparing their body size",
-   "Comparing the habitats they lived in",
-   "Comparing the amino acid sequence of a protein conserved in all mammals, from fossil collagen",
-   "Comparing their coat colours"
-  ],
-  "answer_index": 2,
-  "explanation": "Sequences of conserved molecules such as collagen or mitochondrial DNA can be obtained from well-preserved fossils, and the number of differences reflects the time since the species shared a common ancestor, while body size, habitat and colour can change quickly with the environment (convergent evolution).",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-erp-4: a node is a common ancestor."
  },
  {
   "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
@@ -2887,17 +2523,8 @@
   "model_answer": "Homologous structures are body parts that share the same basic structure, position and embryonic origin even though they may have different functions, such as the forelimbs of humans, bats and whales. This common plan is best explained by inheritance from a shared ancestor, with the structure being modified and adapted for different functions (divergent evolution).",
   "explanation": "One mark for defining homologous structures as sharing basic structure and origin despite different functions, and one for linking this to inheritance from a common ancestor.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
-  "id": "vce-bio34-d282",
-  "type": "written",
-  "prompt": "Explain how comparing DNA sequences is used to construct a phylogenetic tree. (3 marks)",
-  "model_answer": "The DNA of the species is sequenced and the homologous sequences are aligned. The number of base differences between each pair of species is counted, and species with fewer differences are inferred to share a more recent common ancestor. These distances are used to group species into clades and draw a tree, with species that split most recently placed on branches joined at the most recent nodes.",
-  "explanation": "One mark for aligning/sequencing homologous DNA, one for fewer differences indicating a more recent common ancestor, and one for using the distances to group species into branches of the tree.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-erp-1: homologous forelimbs show common ancestry."
  },
  {
   "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
@@ -2907,17 +2534,8 @@
   "model_answer": "It supports divergent evolution (homology) rather than convergent evolution. (Note: sharks contain cartilaginous fins, not the same bones as a whale flipper; had the structures truly shared this bony pattern, the shared structure would indicate a common ancestor and modification for swimming.) The whale flipper contains the same set of bones as the human arm (humerus, radius, ulna, carpals, digits) arranged differently, showing it is homologous with the human arm and its similarity to a shark fin in function is analogy.",
   "explanation": "One mark for identifying homology based on shared internal structure, and one for linking this to a common ancestor and divergent evolution rather than convergent evolution.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees",
-  "id": "vce-bio34-d284",
-  "type": "written",
-  "prompt": "Explain how a well-preserved fossil such as Archaeopteryx can provide evidence of relatedness between birds and dinosaurs. (2 marks)",
-  "model_answer": "Archaeopteryx has a mosaic of features: bird-like feathers and wings together with dinosaur-like teeth, a long bony tail and claws on the wings. This combination supports the conclusion that birds and non-avian theropod dinosaurs share a recent common ancestor and that birds evolved from dinosaurs, fitting the pattern expected from a transitional fossil.",
-  "explanation": "One mark for naming the mosaic of bird and dinosaur features, and one for linking this to a shared ancestor between birds and theropod dinosaurs.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The stem is false: a shark's fin is supported by cartilage and doesn't have the bones of a human arm. The model answer had to correct its own question."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -2933,23 +2551,8 @@
   "answer_index": 3,
   "explanation": "A short, broad bowl-shaped pelvis supports the internal organs while standing and stabilises the trunk, and long legs relative to the arms are adaptations for efficient bipedal walking. Brain size, brow ridge and jaw shape vary among hominins and are not direct indicators of upright walking.",
   "higher_only": false,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-human-evolution",
-  "id": "vce-bio34-d286",
-  "type": "mcq",
-  "prompt": "The oldest fossils of Homo sapiens, dated to about 300 000 years ago, have been found in",
-  "options": [
-   "Africa (for example Jebel Irhoud in Morocco)",
-   "Australia",
-   "Europe",
-   "North America"
-  ],
-  "answer_index": 0,
-  "explanation": "The earliest known Homo sapiens fossils are from Africa, including Jebel Irhoud in Morocco (about 315 000 years) and Omo Kibish in Ethiopia, supporting an African origin. Europe was reached later, and Australia and the Americas were peopled much later still.",
-  "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-hev-2: a short, broad pelvis suits upright walking."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -2965,7 +2568,8 @@
   "answer_index": 1,
   "explanation": "Homo erectus, which spread from Africa into Asia, had a larger brain than earlier Homo species, made more sophisticated stone tools and is associated with some of the earliest evidence of controlled fire. Homo habilis was earlier and smaller-brained, Australopithecus afarensis was a small-brained bipedal ape, and Neanderthals came later.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "No option fits the stem: the brain of Homo erectus was well below the size of a modern human's. The use of fire isn't in the study design either."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -2981,7 +2585,8 @@
   "answer_index": 2,
   "explanation": "Mitochondrial DNA is inherited only from the mother, does not recombine and accumulates mutations at a roughly steady rate, so its sequence differences can be used as a molecular clock to trace maternal ancestry back to Africa. Y-chromosome DNA traces paternal lineage only, skull shapes are less precise, and blood groups are not a good clock.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-hev-7: why mitochondrial DNA is used to trace human origins."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -2997,7 +2602,8 @@
   "answer_index": 3,
   "explanation": "Around the time Homo erectus began using fire and more varied, softer foods, individuals with smaller teeth and jaws could still eat an adequate diet, so selection for massive jaws and cheek teeth decreased. Jaws and brains do not shrink or grow as a direct trade-off, and surgery does not cause inherited change.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside the study design: the effect of cooking on jaws isn't in it, and it was presented as settled."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -3007,7 +2613,8 @@
   "model_answer": "The foramen magnum is positioned more centrally under the skull, so the head balances on top of a vertical spine rather than in front of it. The pelvis is shorter and broader (bowl-shaped) and the legs are longer relative to the arms, and the spine has an S-shaped curve, which together support upright walking and an energy-efficient stride.",
   "explanation": "One mark for each correct skeletal feature with its function; accept foramen magnum position, bowl-shaped pelvis, longer legs or S-shaped spine.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-hev-6: two skeletal features of a bipedal hominin."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -3017,7 +2624,8 @@
   "model_answer": "DNA from living people outside Africa contains about 1–2% Neanderthal DNA and some populations (such as Aboriginal Australians and people from Papua New Guinea) also carry Denisovan DNA, showing that when Homo sapiens migrated out of Africa they interbred with these archaic hominins. This means the out-of-Africa model is not a simple replacement of other hominins but includes gene flow, and some of these inherited genes affect immunity, skin and adaptation to altitude.",
   "explanation": "One mark for interbreeding/gene flow between Homo sapiens and archaic hominins after leaving Africa, and one for the consequence such as a revised out-of-Africa model or inherited adaptations.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-hev-3: DNA shows interbreeding with Neanderthals and Denisovans."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -3027,7 +2635,8 @@
   "model_answer": "Mitochondrial DNA is inherited only through the maternal line and Y-chromosome DNA only through the paternal line, and neither recombines, so mutations accumulate in a lineage over time without being shuffled. This allows scientists to trace separate maternal and paternal lineages back to common ancestors and use the mutation rate as a clock to estimate when populations migrated, whereas nuclear DNA is recombined each generation and makes lineage tracing harder.",
   "explanation": "One mark for uniparental inheritance without recombination, and one for the consequence: mutations accumulate in a traceable lineage that can be used to date migrations.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-hev-7: DNA inherited from one parent doesn't recombine."
  },
  {
   "slug": "vce-bio34-human-evolution",
@@ -3037,7 +2646,8 @@
   "model_answer": "Fossils show a sequence of change over time, including transitional forms such as Tiktaalik that link groups. Comparative anatomy reveals homologous structures and vestigial organs that are best explained by common ancestry with modification. DNA evidence shows shared genes and patterns of sequence differences that match the relationships suggested by anatomy (for example humans and chimpanzees sharing about 98% of DNA). Multiple independent lines of evidence all point to the same conclusion, which makes the theory robust and widely accepted.",
   "explanation": "One mark each for how fossils, comparative anatomy and DNA support evolution; accept a strong answer covering all three with examples or the idea of independent lines of evidence.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Outside this subtopic: it asks for the general evidence for evolution, not human evolution. Live questions in the fossil and relatedness subtopics cover each line of evidence."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3053,7 +2663,8 @@
   "answer_index": 0,
   "explanation": "The genetic code is degenerate: GGA and GGT both code for glycine, so changing the third base of the codon does not change the amino acid. Only a frameshift would alter every later amino acid, and neither shortening nor doubling occurs here.",
   "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a1-tgc-16: a base change may leave the amino acid the same. It didn't say which strand was given, and the answer depends on that."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3069,7 +2680,8 @@
   "answer_index": 1,
   "explanation": "Antibodies are produced only by plasma cells, which differentiate from B lymphocytes, so destroying B cells abolishes antibody responses. Mast cells, neutrophils and mucus are part of innate or inflammatory defences and do not make antibodies.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-hum-6: only B cells give rise to antibody-secreting cells."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3085,7 +2697,8 @@
   "answer_index": 2,
   "explanation": "A competitive inhibitor has a shape similar to the substrate and occupies the active site, blocking the substrate but not being converted, and its effect can be reduced by increasing substrate concentration. A non-competitive inhibitor binds at another site, and a coenzyme or cofactor is a helper, not a blocker.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a2-inh-11: what a competitive inhibitor is."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3101,17 +2714,8 @@
   "answer_index": 3,
   "explanation": "Ampicillin acts as a selection agent: it kills cells that have not taken up the plasmid, since the plasmid's resistance gene protects the transformed cells, so only transformed colonies survive on the plate. It does not insert DNA, produce a colour (that is a reporter gene such as lacZ) or supply energy.",
   "higher_only": true,
-  "batch": "draft-1"
- },
- {
-  "slug": "vce-bio34-challenge",
-  "id": "vce-bio34-d298",
-  "type": "written",
-  "prompt": "A student isolates mitochondria and supplies them with oxygen and pyruvate but no NAD+, and finds ATP production soon stops. Explain why. (3 marks)",
-  "model_answer": "Pyruvate enters the mitochondrial matrix and is converted to acetyl-CoA and then oxidised in the Krebs cycle, where NAD+ is reduced to NADH and FAD is reduced to FADH2. Without NAD+, the Krebs cycle and pyruvate oxidation cannot run because there is no electron acceptor, so no NADH or FADH2 is produced. Without these carriers to feed electrons to the electron transport chain, H+ ions are not pumped and ATP synthesis stops; the mitochondria are not given glucose either, so glycolysis in the cytosol cannot supply the NADH.",
-  "explanation": "One mark for NAD+ being needed as an electron acceptor in the Krebs cycle, one for NADH/FADH2 being needed to supply electrons to the electron transport chain, and one for the link to the H+ gradient and ATP synthesis stopping.",
-  "higher_only": true,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a1-rpt-3: ampicillin selects bacteria that took up the plasmid."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3121,7 +2725,8 @@
   "model_answer": "Some bacteria in the population have resistance alleles that arose by random mutation or were picked up on plasmids from other bacteria (by conjugation, transformation or transduction). When the antibiotic is used widely, susceptible bacteria are killed, but resistant ones survive and reproduce, passing on their resistance genes to their offspring. Under continued exposure, resistant strains multiply, and horizontal transfer can spread the resistance genes to other bacteria and species, so the antibiotic is no longer effective.",
   "explanation": "One mark for the origin of resistance (mutation or horizontal gene transfer), one for the antibiotic as a selection pressure favouring resistant bacteria, and one for the spread of resistance by reproduction or gene transfer.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "Repeats live question bio34a3-aar-6: how a hospital population becomes resistant."
  },
  {
   "slug": "vce-bio34-challenge",
@@ -3131,6 +2736,7 @@
   "model_answer": "The C4 plant would be expected to grow faster, especially at high light intensity and warm temperature. Its PEP carboxylase fixes CO2 efficiently and concentrates it around RuBisCO in bundle-sheath cells, so photorespiration is reduced and less of the ATP and NADPH from the light reactions is wasted, allowing more carbohydrate to be built per unit of light absorbed.",
   "explanation": "One mark for choosing the C4 plant, and one for explaining that concentrating CO2 around RuBisCO reduces photorespiration so less energy is wasted.",
   "higher_only": false,
-  "batch": "draft-1"
+  "batch": "draft-1",
+  "reason": "The answer depends on the light and temperature, which weren't given. C4 plants only have the advantage when it's hot or bright."
  }
 ]
