@@ -6,11 +6,10 @@ import {
 import { noteBody, getNote } from "./content.js";
 import { esc, app, ratio, bar } from "./helpers.js";
 import { typeset } from "./maths.js";
-import { progress, elog } from "./progress.js";
+import { progress, elog, elFilter } from "./progress.js";
 import { runQuiz } from "./quiz.js";
-import { examSection } from "./exams.js";
-import { elFilter } from "./error-log.js";
 import { masteryNow, masteryLevel, solidPlus, levelPill } from "./mastery.js";
+import { examSection } from "./exam-list.js";
 
 // Long lists of subjects are split by learning area (DATA.F[id].area), in the order the areas first appear.
 const AREA_SPLIT = 8;

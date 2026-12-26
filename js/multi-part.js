@@ -4,7 +4,7 @@ import { loadContent, sidOf, aiNote, hintMap } from "./content.js";
 import { esc, txt, listenBtn, marksTxt } from "./helpers.js";
 import { typeset } from "./maths.js";
 import { checkAnswer, autoOf, autoHtml, autoWire, badMsg } from "./marking.js";
-import { mpartHtml } from "./mistakes-page.js";
+import { mpartHtml } from "./mistake-panel.js";
 
 // ---- multi-part questions ----
 // st = { parts: [{ open, got, draft }] } belongs to the caller, so re-rendering a question restores the student's place.

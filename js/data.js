@@ -63,18 +63,21 @@ const loadSubject = sid => ready[sid] ? Promise.resolve() : pending[sid] || (pen
 const ensureSubjects = ids => Promise.all([...new Set(ids)].filter(id => subjById[id]).map(loadSubject)).then(() => {});
 // Which subject holds a question id: ids are unique per stem, and the catalogue maps stems to subjects.
 const sidOfId = id => { const i = DATA.P[String(id).replace(/\d+$/, "")]; return i === undefined ? "" : subjects[i].id; };
+// Fills the page while something loads ("Loading…"), or says that it couldn't (title) with a Try again button.
+function loadNotice(title, again) {
+  const host = document.getElementById("app"), box = 'class="wrap w2 view stack" style="text-align:center;align-items:center;padding-block:4rem"';
+  if (!title) { host.innerHTML = `<div ${box}><p class="muted" role="status">Loading…</p></div>`; return; }
+  host.innerHTML = `<div ${box} role="alert"><h1 class="page-h1">${title}</h1><p class="muted">${location.protocol === "file:" ? "Open the site through a web server (python3 -m http.server), not as a file." : "Check your connection and try again."}</p><button class="btn btn-primary" type="button" id="retry">Try again</button></div>`;
+  host.querySelector("#retry").onclick = () => again();
+}
 // Cross-subject pages call need(ids, again): true when those subjects are loaded; otherwise it shows "Loading…", loads them
 // and runs again(), or shows the error with a Try again button (which reloads just the missing files).
 function need(ids, again) {
   const miss = [...new Set(ids)].filter(id => subjById[id] && !ready[id]);
   if (!miss.length) return true;
-  const hash = location.hash, host = document.getElementById("app");
-  host.innerHTML = `<div class="wrap w2 view stack" style="text-align:center;align-items:center;padding-block:4rem"><p class="muted" role="status">Loading…</p></div>`;
-  ensureSubjects(miss).then(() => { if (location.hash === hash) again(); }, () => {
-    if (location.hash !== hash) return;
-    host.innerHTML = `<div class="wrap w2 view stack" style="text-align:center;align-items:center;padding-block:4rem" role="alert"><h1 class="page-h1">Could not load these questions</h1><p class="muted">${location.protocol === "file:" ? "Open the site through a web server (python3 -m http.server), not as a file." : "Check your connection and try again."}</p><button class="btn btn-primary" type="button" id="retry">Try again</button></div>`;
-    host.querySelector("#retry").onclick = () => again();
-  });
+  const hash = location.hash;
+  loadNotice();
+  ensureSubjects(miss).then(() => { if (location.hash === hash) again(); }, () => { if (location.hash === hash) loadNotice("Could not load these questions", again); });
   return false;
 }
 const challenge = new Set(DATA.C || []); // ids of harder questions, shown with a Challenge tag
@@ -95,6 +98,6 @@ const subCount = Object.keys(subBySlug).length;
 
 export {
   OFF_COURSE, OFF_LABEL, hiddenSlug, subjects, subjById, mineIds, hasMine, mySubjects, myIds, saveMine, bank, qById, slugOfQ, exams, examById, QT,
-  DIFF, ready, ensureSubjects, sidOfId, need, challenge, subBySlug, examStubs, examSid, count, slugMarks, subjSlugs,
+  DIFF, ready, ensureSubjects, sidOfId, loadNotice, need, challenge, subBySlug, examStubs, examSid, count, slugMarks, subjSlugs,
   subjBankQs, subjQs, subjMarks, totalQs, examCount, subCount
 };

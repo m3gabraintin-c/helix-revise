@@ -5,7 +5,7 @@ import { QTYPES } from "./question-info.js";
 import { MasteryEngine } from "./mastery-engine.js";
 import { subjShort, pct } from "./format.js";
 import { MCFG, masteryNow, snaps, snapBefore, changeTxt, LEVEL_CLASS } from "./mastery.js";
-import { dsec } from "./dashboard.js";
+import { dsec } from "./dash-data.js";
 
 // ---- topic mastery page (#mastery): how it is worked out, and every subtopic's figures ----
 let mpSubj = "";

@@ -1,9 +1,9 @@
 // About, privacy and not-found pages.
 import { subjects, subjQs, totalQs, examCount, subCount } from "./data.js";
 import { esc, app } from "./helpers.js";
+import { REPO } from "./content.js";
 import { groups } from "./subjects.js";
 
-const REPO = "https://github.com/m3gabraintin-c/helix-revise";
 function aboutView() {
   const rows = groups().map(g => `<li><b>${esc(g)}:</b> ${subjects.filter(s => s.group === g).map(s => `${esc(s.name)} (${subjQs(s).toLocaleString("en-AU")})`).join(", ")}</li>`).join("");
   app.innerHTML = `<div class="wrap w2 view stack-lg prose">
@@ -41,4 +41,4 @@ function notFound() {
   app.innerHTML = `<div class="wrap w2 view stack" style="text-align:center;align-items:center;padding-block:4rem"><h1 class="page-h1">Page not found</h1><a class="link" href="#topics">Back to all subjects</a></div>`;
 }
 
-export { REPO, aboutView, privacyView, notFound };
+export { aboutView, privacyView, notFound };

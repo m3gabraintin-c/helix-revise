@@ -1,11 +1,10 @@
 // The quiz runner used by every practice set, and focus mode.
 import { slugOfQ, challenge, subBySlug } from "./data.js";
 import { misIdx, addMistake } from "./mistakes.js";
-import { reportInfo, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote } from "./content.js";
-import { diffOf, diffChip, esc, txt, listenBtn, shuffle, app, marksTxt, TECH } from "./helpers.js";
+import { reportInfo, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote, REPO } from "./content.js";
+import { diffOf, diffChip, esc, txt, listenBtn, shuffle, app, marksTxt, TECH, printHash } from "./helpers.js";
 import { qinfoHtml } from "./question-info.js";
 import { typeset } from "./maths.js";
-import { printHash } from "./print.js";
 import { saveScore, elog, inLog, logResult } from "./progress.js";
 import { raiseCover, clock, estSecs, capSecs } from "./activity.js";
 import { MasteryEngine } from "./mastery-engine.js";
@@ -14,8 +13,7 @@ import { checkAnswer, ANS, loadAnswers, autoOf, autoHtml, autoWire, badMsg, ansS
 import { multiState, tally, mountMulti } from "./multi-part.js";
 import { fmtDur } from "./format.js";
 import { masteryNow } from "./mastery.js";
-import { mpanelHtml } from "./mistakes-page.js";
-import { REPO } from "./about.js";
+import { mpanelHtml } from "./mistake-panel.js";
 
 // Focus mode: html.quizzing hides the site header and footer while a question is on screen. route() and the results screen
 // turn it off, and the observer does too if the quiz's host leaves the page without a route change (for example a back button that redraws the view).

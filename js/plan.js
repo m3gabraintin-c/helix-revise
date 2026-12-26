@@ -4,7 +4,7 @@ import { esc } from "./helpers.js";
 import { nowS, act } from "./activity.js";
 import { DAY, dayStart, weekStart, isSyllabus, subjShort } from "./format.js";
 import { hasExam, masteryNow, masteryLevel, solidPlus } from "./mastery.js";
-import { dsec } from "./dashboard.js";
+import { dsec } from "./dash-data.js";
 
 // ---- exam dates and the weekly plan ----
 // Dates are kept as { subjectId: "YYYY-MM-DD" } in helix-exams-v1. The plan is worked out each time and stores nothing.

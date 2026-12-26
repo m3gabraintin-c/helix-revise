@@ -1,9 +1,8 @@
 // Printable worksheets (#print=).
 import { qById, QT } from "./data.js";
-import { esc, txt, app } from "./helpers.js";
+import { esc, txt, app, PRINT_MAX, PRINT_ID } from "./helpers.js";
 import { typeset } from "./maths.js";
 import { htmlEl } from "./quiz.js";
-import { SHARE_ID } from "./share.js";
 
 /* <worksheet> */
 // Builds a printable worksheet: numbered questions with space to write, then an answers section that starts on a new page.
@@ -27,13 +26,10 @@ const worksheetHtml = (qs, { txt, esc, marksOf }) => {
   return `<ol class="wsq">${qHtml}</ol><section class="wsans"><h2>Answers</h2><ol>${aHtml}</ol></section>`;
 };
 /* </worksheet> */
-// Printable worksheet: #print=<id>.<id>…&n=<title>, the share-link format with its own, larger limit.
-const PRINT_MAX = 50;
-const printHash = (ids, name) => "print=" + [...new Set(ids)].filter(id => SHARE_ID.test(id)).slice(0, PRINT_MAX).join(".") + (name ? "&n=" + encodeURIComponent(String(name).slice(0, 60)) : "");
 function printView(h) {
   const m = /^print=([^&]*)(?:&n=(.*))?$/.exec(h); let name = "";
   try { name = m && m[2] ? decodeURIComponent(m[2]).slice(0, 60) : ""; } catch {}
-  const ids = m ? m[1].split(".").filter(id => SHARE_ID.test(id)).slice(0, PRINT_MAX) : [];
+  const ids = m ? m[1].split(".").filter(id => PRINT_ID.test(id)).slice(0, PRINT_MAX) : [];
   const show = () => {
     const qs = ids.map(id => qById[id]).filter(Boolean);
     if (!qs.length) { app.innerHTML = `<div class="wrap w2 view stack"><h1 class="page-h1">Nothing to print</h1><p class="muted">This worksheet link has no questions that still exist.</p><a class="link" href="#topics">Back to all subjects</a></div>`; return; }
@@ -51,4 +47,4 @@ function printView(h) {
 }
 window.addEventListener("hashchange", () => { if (!location.hash.startsWith("#print=")) htmlEl.classList.remove("printing"); });
 
-export { printHash, printView };
+export { printView };
