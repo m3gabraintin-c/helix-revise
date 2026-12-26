@@ -69,4 +69,21 @@ jobs:
           npm install --no-save playwright@1.63.0 axe-core@4.14.1
           npx playwright install --with-deps chromium
       - name: Browser smoke tests
-        run: node --test tests/e2e/*.test.mjs
+        run: node --test $(ls tests/e2e/*.test.mjs | grep -v phone)
+
+  # The main pages at phone size, in Safari's engine and in Chromium (tests/e2e/phone.test.mjs).
+  phone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install KaTeX, so maths has its real width
+        run: npm ci
+      - name: Install Playwright, Chromium and WebKit
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium webkit
+      - name: Phone-size tests
+        run: node --test tests/e2e/phone.test.mjs
