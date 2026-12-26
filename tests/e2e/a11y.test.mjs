@@ -77,6 +77,8 @@ for (const scheme of ["light", "dark"]) {
     await page.waitForSelector(".result");
     bad.push(...await audit(page, "results", notes));
     for (const h of ["test-specialist", "topics", "dashboard", "mastery", "errors", "mistakes", "custom", "settings", "about"]) await at(h, "#" + h);
+    await at("cards-chem", "flashcard"); await page.click(".fcard #reveal"); await page.waitForTimeout(300); // the definition fades in
+    bad.push(...await audit(page, "flashcard turned over", notes));
     if (notes.length) console.log(`axe, not failing (moderate/minor, ${scheme}):\n  ` + notes.join("\n  "));
     assert.deepEqual(bad, [], "serious or critical accessibility violations");
     await ctx.close();

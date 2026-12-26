@@ -116,3 +116,9 @@ test("an unreadable copy on the device is replaced by a readable backup; an unre
   assert.equal(backupMerge({ "helix-errors-v1": "{bad" }, { "helix-errors-v1": J({ auto: true, items: {} }) })["helix-errors-v1"], J({ auto: true, items: {} }));
   assert.equal(backupMerge({ "helix-errors-v1": J({ auto: true, items: {} }) }, { "helix-errors-v1": "{bad" })["helix-errors-v1"], J({ auto: true, items: {} }));
 });
+
+test("merging joins each flashcard's answers and keeps them from its latest miss", () => {
+  const cur = { "helix-cards-v1": J({ chem: { acid: [[10, 1], [30, 1]], base: [[5, 1]] } }) };
+  const inc = { "helix-cards-v1": J({ chem: { acid: [[10, 1], [20, 0]], ion: [[7, 0]] }, physics: { mass: [[1, 1]] } }) };
+  assert.deepEqual(P(backupMerge(cur, inc), "helix-cards-v1"), { chem: { acid: [[20, 0], [30, 1]], base: [[5, 1]], ion: [[7, 0]] }, physics: { mass: [[1, 1]] } });
+});

@@ -62,6 +62,7 @@ The pure logic in `js/` sits in marked blocks such as `/* <mastery-engine> */ �
 | `exam-plan`, `ics` | `plan.test.mjs`, `ics.test.mjs` |
 | `share-codec` | `share.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
+| `flashcards` | `flashcards.test.mjs` |
 
 `data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `modules.test.mjs` checks that every import in `js/` matches an export that `sw.js` lists every module, and that `index.html` preloads exactly the first-load ones. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `js/maths.js` loads: when you upgrade KaTeX, bump `package.json` too.
 
@@ -73,6 +74,8 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
 
 `tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses.
+
+`tests/e2e/flashcards.test.mjs` does a flashcard round with the keyboard, reloads, and does another offline.
 
 `tests/e2e/a11y.test.mjs` runs axe-core on the home, subject, practice, answered-question, results, exam-style test, record and settings pages in light and dark mode, and on the admin page (it starts `admin/server.py` on a free port). Any serious or critical violation fails it; moderate and minor ones are printed only.
 

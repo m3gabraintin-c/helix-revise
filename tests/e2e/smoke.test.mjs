@@ -190,7 +190,7 @@ test("a subtopic sprint draws only from that subtopic and raises its progress", 
 
 test("every page and every subtopic quiz renders without errors", async () => {
   const { page, errors, close } = await open();
-  const pages = ["topics", "exam", "custom", "errors", "dashboard", "settings", "mistakes", "mastery", "privacy", "about"];
+  const pages = ["topics", "exam", "custom", "errors", "dashboard", "settings", "mistakes", "mastery", "privacy", "about", "cards-chem"];
   for (const s of subjects) pages.push("s-" + s.id);
   for (const [sid, stubs] of Object.entries(CAT.X)) if (stubs.length) pages.push("test-" + sid, "x-" + stubs[0][0]);
   for (const sl of Object.keys(CAT.N)) pages.push(sl);

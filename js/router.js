@@ -2,6 +2,7 @@
 import { DATA } from "./catalogue.js";
 import { subjById, exams, examById, sidOfId, need, loadNotice, subBySlug, examStubs, examSid } from "./data.js";
 import { recordSids } from "./mistakes.js";
+import { GLOSSARY_SIDS } from "./content.js";
 import { stopSpeech, app } from "./helpers.js";
 import { home } from "./home.js";
 import { subjectsView, subjectView, quizView } from "./subjects.js";
@@ -10,7 +11,8 @@ import { focusMode } from "./quiz.js";
 // Home, subject pages and quizzes load with the site. These pages load the first time they're opened, then stay in memory.
 // sw.js stores every one of them on the first visit, so they still open offline.
 const LAZY = {
-  about: () => import("./about.js"), custom: () => import("./custom.js"), dashboard: () => import("./dashboard.js"),
+  about: () => import("./about.js"), cards: () => import("./flashcards.js"), custom: () => import("./custom.js"),
+  dashboard: () => import("./dashboard.js"),
   errors: () => import("./error-log.js"), exams: () => import("./exams.js"), mastery: () => import("./mastery-page.js"),
   mistakes: () => import("./mistakes-page.js"), print: () => import("./print.js"), search: () => import("./search.js"),
   settings: () => import("./settings.js"), share: () => import("./share.js"), stats: () => import("./stats.js"),
@@ -19,6 +21,7 @@ const loaded = {}; // page name -> its module
 const hasTest = h => h.startsWith("test-") && (examStubs[h.slice(5)] || []).length > 0;
 const isX = h => h.startsWith("x-") && !!examSid[h.slice(2)];
 const statsSid = h => h.startsWith("stats-") ? h.slice(6).split("?")[0] : "";
+const cardsSid = h => h.startsWith("cards-") && GLOSSARY_SIDS.has(h.slice(6)) ? h.slice(6) : "";
 // Which of them a route needs: "" for the pages that are already here.
 function lazyPage(h) {
   if (!h || h === "topics" || (h.startsWith("s-") && subjById[h.slice(2)]) || (subBySlug[h] && h in DATA.N)) return "";
@@ -27,6 +30,7 @@ function lazyPage(h) {
   if (h === "search" || h.startsWith("search?")) return "search";
   if (h === "custom" || h.startsWith("custom?band=")) return "custom";
   if (h === "exam" || h === "exam-mode" || isX(h) || hasTest(h)) return "exams";
+  if (cardsSid(h)) return "cards";
   if (subjById[statsSid(h)]) return "stats";
   return ["errors", "dashboard", "settings", "mistakes", "mastery"].includes(h) ? h : "about"; // about.js also has "Page not found"
 }
@@ -75,6 +79,7 @@ function route(moveFocus) {
   else if (h === "exam-mode") M.examModeView();
   else if (isX(h)) M.examPage("x:" + h.slice(2), [examById[h.slice(2)]], examById[h.slice(2)].title);
   else if (hasTest(h)) M.examPage("t:" + h.slice(5), exams[h.slice(5)], `${subjById[h.slice(5)].name}: exam-style test`);
+  else if (page === "cards") M.cardsView(cardsSid(h));
   else if (page === "stats") M.statsView(statsSid(h), +(/[?&]days=(\d+)/.exec(h) || [])[1]);
   else if (page === "errors") M.errorsView();
   else if (page === "dashboard") M.dashboardView();
