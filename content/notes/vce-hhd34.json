@@ -1,0 +1,260 @@
+{
+ "vce-hhd34-concepts-of-health-and-wellbeing": {
+  "points": [
+   "Health and wellbeing has five dimensions: physical, social, emotional, mental and spiritual.",
+   "Emotional is about recognising, understanding and managing feelings. Mental is about the mind: thinking, stress levels, confidence and self-esteem.",
+   "It is dynamic because it changes over time, and subjective because people see it differently.",
+   "A disease has signs or symptoms that can be diagnosed. Illness is how unwell a person feels.",
+   "Optimal health and wellbeing is a resource. It helps individuals to study and work, countries to be productive and spend less on care, and the world to limit the spread of disease."
+  ],
+  "watch": "Mixing up emotional and mental. If it is about feelings and how they are expressed, it’s emotional; if it is about thinking or stress, it’s mental."
+ },
+ "vce-hhd34-measuring-health-status": {
+  "points": [
+   "Incidence is new cases in a period. Prevalence is all cases at a given time.",
+   "Morbidity is about ill health in a population, and mortality is about deaths.",
+   "Life expectancy is how long a person can expect to live if current death rates don’t change. HALE counts only the years in full health.",
+   "Burden of disease is measured in DALYs. One DALY is one year of healthy life lost. DALYs = YLL (early death) + YLD (living with illness or disability).",
+   "Under-five and infant mortality are given per 1000 live births. Maternal mortality is given per 100 000 live births."
+  ],
+  "example": {
+   "question": "A town of 80 000 people has 200 new cases of a disease in a year. What is the incidence per 100 000 people?",
+   "steps": [
+    "200 ÷ 80 000 = 0.0025.",
+    "0.0025 × 100 000 = 250."
+   ],
+   "answer": "250 per 100 000."
+  },
+  "watch": "Describing data without using it. Quote the figures and their units, then say what they show."
+ },
+ "vce-hhd34-factors-in-health-variations": {
+  "points": [
+   "Biological factors relate to the body, such as genetics, body weight, blood pressure, cholesterol, glucose regulation and birth weight.",
+   "Sociocultural factors are social and cultural conditions, such as income, education, employment, social connections and early life experiences.",
+   "Environmental factors are the physical surroundings, such as housing, workplaces, roads, climate and distance to health services.",
+   "Groups that are often compared are males and females, high and low socioeconomic groups, people inside and outside major cities, and Aboriginal and Torres Strait Islander peoples and non-Indigenous Australians.",
+   "Build a chain: the factor, how it affects behaviour or the body, the condition, and then the health status indicator."
+  ],
+  "watch": "Stopping at the factor. ‘Low income’ earns little until you explain how it leads to a difference in health status."
+ },
+ "vce-hhd34-smoking-vaping-and-alcohol": {
+  "points": [
+   "Tobacco smoke damages blood vessels and lungs and contains substances that cause cancer. It contributes to cardiovascular disease, many cancers and chronic respiratory disease.",
+   "Second-hand smoke harms people who don’t smoke, including children.",
+   "Vaping has grown among young people. Nicotine is addictive and can affect the developing brain, and long-term effects aren’t fully known.",
+   "Alcohol contributes to injuries, liver disease, some cancers and mental ill-health.",
+   "Alcohol during pregnancy can cause fetal alcohol spectrum disorder. Link each effect to YLL, YLD or another indicator."
+  ],
+  "watch": "Writing that smoking ‘causes bad health’. Name a condition, then link it to an indicator such as mortality or DALYs."
+ },
+ "vce-hhd34-overweight-obesity-and-nutrition": {
+  "points": [
+   "Overweight and obesity raise the risk of type 2 diabetes, cardiovascular disease, some cancers and joint problems such as osteoarthritis.",
+   "Too much saturated and trans fat raises LDL cholesterol. Too much salt raises blood pressure. Too much sugar adds energy and contributes to dental caries.",
+   "Too little fibre is linked to colorectal cancer and constipation. Too little iron can lead to anaemia.",
+   "Low intake of dairy foods can mean too little calcium, which increases the risk of osteoporosis.",
+   "Many Australians eat fewer vegetables than recommended, so they miss out on fibre and protective nutrients."
+  ],
+  "example": {
+   "question": "A person has a mass of 72 kg and a height of 1.60 m. What is their BMI?",
+   "steps": [
+    "1.60² = 2.56.",
+    "72 ÷ 2.56 = 28.125, or 28.1 to one decimal place."
+   ],
+   "answer": "28.1, which is in the overweight range (25 to under 30) for adults."
+  },
+  "watch": "Jumping from a food straight to a disease. Put the step in between, such as salt → high blood pressure → cardiovascular disease."
+ },
+ "vce-hhd34-improvements-since-1900": {
+  "points": [
+   "Life expectancy has risen a lot since 1900, and infant mortality and deaths from infectious diseases have fallen sharply.",
+   "Old public health changed the physical environment, with clean water, sewerage, better housing and waste removal.",
+   "The biomedical approach diagnoses and treats disease, using doctors, hospitals, medicines and technology.",
+   "Better medical technology includes vaccines, antibiotics, scans and heart surgery.",
+   "As fewer people died young from infections, more lived long enough to develop chronic diseases such as cancer and heart disease."
+  ],
+  "example": {
+   "question": "A death rate fell from 200 to 50 per 100 000. What was the percentage fall?",
+   "steps": [
+    "Fall: 200 − 50 = 150.",
+    "150 ÷ 200 × 100 = 75%."
+   ],
+   "answer": "75%."
+  },
+  "watch": "Calling every improvement ‘biomedical’. Ask whether the action treats a person who is ill or changes conditions for everyone."
+ },
+ "vce-hhd34-the-social-model-and-the-ottawa-charter": {
+  "points": [
+   "The social model of health deals with the causes behind poor health, such as income, education and living conditions.",
+   "Its principles include addressing the broader determinants of health, reducing inequities, empowering people and communities, enabling access to health care, and working across sectors.",
+   "The Ottawa Charter has five action areas: build healthy public policy, create supportive environments, strengthen community action, develop personal skills, and reorient health services.",
+   "Health promotion helps people to increase control over their health and improve it.",
+   "Reorienting health services means moving the system’s focus towards prevention, not only treatment."
+  ],
+  "watch": "Naming an action area without evidence. Point to the detail in the program that shows it, such as cooking classes for ‘develop personal skills’."
+ },
+ "vce-hhd34-aboriginal-and-torres-strait-islander-health-programs": {
+  "points": [
+   "Programs work best when Aboriginal and Torres Strait Islander communities lead or help to design them.",
+   "Features to look for are cultural respect, local workers, support from Elders, easy access and a real community need.",
+   "Social justice means fair access to resources and opportunities. Equity means giving extra support where the need is greater.",
+   "Tackling Indigenous Smoking is one example. Local teams run culturally appropriate campaigns and help people to quit.",
+   "To evaluate a program, use evidence of results, such as changes in attendance or illness, as well as its features."
+  ],
+  "watch": "Writing as if all communities are the same. There are many peoples, languages and cultures, so refer to the community in the question."
+ },
+ "vce-hhd34-healthy-eating-initiatives-and-challenges": {
+  "points": [
+   "The Australian Dietary Guidelines give advice based on evidence about the types and amounts of food to eat.",
+   "The Australian Guide to Healthy Eating shows the proportions of the five food groups on a plate. Grains, and vegetables and legumes, take up the most space.",
+   "The Aboriginal and Torres Strait Islander Guide to Healthy Eating includes culturally relevant and traditional foods.",
+   "Challenges to change can be sociocultural (income, time, culture), environmental (access to fresh food) or commercial (marketing).",
+   "Information alone may not change behaviour if healthy food is expensive, far away or unfamiliar."
+  ],
+  "example": {
+   "question": "Sales of a snack fall from 60 tonnes to 51 tonnes. What is the percentage fall?",
+   "steps": [
+    "60 − 51 = 9 tonnes.",
+    "9 ÷ 60 × 100 = 15%."
+   ],
+   "answer": "15%."
+  },
+  "watch": "Evaluating a guide by describing the picture. Explain how well it could change what people eat, and who it may not reach."
+ },
+ "vce-hhd34-australia-s-health-system": {
+  "points": [
+   "Medicare is universal. It covers treatment as a public patient in a public hospital and all or part of the cost of many services, such as GP visits. It doesn’t cover most dental care.",
+   "It is funded through general taxation, the Medicare levy and the Medicare levy surcharge.",
+   "The Pharmaceutical Benefits Scheme (PBS) subsidises many prescription medicines. Patients pay part of the price, and a safety net helps people who need a lot of medicine.",
+   "The National Disability Insurance Scheme (NDIS) funds support for eligible people with a permanent and significant disability.",
+   "Private health insurance gives more choice and can shorten some waits, but people pay premiums. Judge each part on funding, sustainability, access and equity."
+  ],
+  "example": {
+   "question": "The Medicare levy is 2% of taxable income. What does a person with a taxable income of $85 000 pay?",
+   "steps": [
+    "0.02 × 85 000 = $1700."
+   ],
+   "answer": "$1700."
+  },
+  "watch": "Using access and equity as the same word. Access is whether people can get care; equity is whether those with greater need get more support."
+ },
+ "vce-hhd34-human-development-and-the-hdi": {
+  "points": [
+   "Human development is about creating an environment where people can reach their potential, live lives they value and have choices.",
+   "The Human Development Index (HDI) covers three areas: a long and healthy life, knowledge, and a decent standard of living.",
+   "Its four indicators are life expectancy at birth, mean years of schooling, expected years of schooling, and gross national income per capita.",
+   "The score runs from 0 to 1. A higher score means higher human development.",
+   "Its strength is that it covers more than income. Its limits are that it uses averages and leaves out things such as inequality, safety and political freedom."
+  ],
+  "watch": "Saying that the HDI measures happiness or equality. It has only four indicators, and none of them shows how evenly gains are shared."
+ },
+ "vce-hhd34-differences-between-countries": {
+  "points": [
+   "Low-income countries often depend on a small range of industries, and many people don’t have safe water, sanitation or health care.",
+   "They generally have higher under-five and maternal mortality, more infectious disease and lower life expectancy.",
+   "As incomes rise, the burden usually moves from infectious to chronic diseases.",
+   "Factors behind the differences include safe water, sanitation, poverty, discrimination, and the global marketing of tobacco, alcohol and processed foods.",
+   "Link each factor to health status and to human development, such as missed school or fewer choices."
+  ],
+  "example": {
+   "question": "Under-five mortality is 60 per 1000 in one country and 5 per 1000 in another. How many times higher is it?",
+   "steps": [
+    "60 ÷ 5 = 12."
+   ],
+   "answer": "12 times higher."
+  },
+  "watch": "Writing only about health when the question asks about human development too. Mention education, income, or control over decisions."
+ },
+ "vce-hhd34-sustainability": {
+  "points": [
+   "Sustainability means meeting today’s needs without stopping future generations from meeting theirs.",
+   "Environmental sustainability protects natural resources, such as clean water, soil, biodiversity and a stable climate.",
+   "Social sustainability is about equal rights, inclusion, peace and access to services such as education and health care.",
+   "Economic sustainability is about steady, fair income and jobs that last, often from a range of industries.",
+   "The three dimensions affect each other. A mine that pollutes a river can harm health, farming and jobs at once."
+  ],
+  "watch": "Treating sustainability as only environmental. Cover the social and economic dimensions too, and link them to health or human development."
+ },
+ "vce-hhd34-global-trends": {
+  "points": [
+   "Climate change brings more extreme weather, rising seas, less reliable crops and new areas for diseases spread by mosquitoes.",
+   "Conflict and mass migration damage services and can crowd people into places where disease spreads. People who flee within their own country are internally displaced.",
+   "World trade and tourism can create jobs and income, but can also spread tobacco, processed foods, poor working conditions or disease.",
+   "Digital technologies can bring health care and education to remote places through telehealth and online learning.",
+   "People without devices or internet access can fall further behind."
+  ],
+  "watch": "Giving only harms. Trade, tourism and technology have positive and negative effects, so read whether the question asks for both."
+ },
+ "vce-hhd34-the-sdgs-and-sdg-3": {
+  "points": [
+   "There are 17 Sustainable Development Goals (SDGs), which countries agreed to work towards by 2030.",
+   "SDG 3 is good health and wellbeing: ensure healthy lives and promote wellbeing for all at all ages.",
+   "Its targets include reducing maternal and child deaths, ending epidemics such as malaria and tuberculosis, and achieving universal health coverage.",
+   "Other goals support it: SDG 1 (no poverty), 2 (zero hunger), 4 (quality education), 5 (gender equality) and 6 (clean water and sanitation).",
+   "The links go both ways. Healthy children learn more, and educated parents tend to have healthier children."
+  ],
+  "example": {
+   "question": "A country’s maternal mortality ratio falls from 260 to 180 in 10 years. If the yearly fall continues, how long until it reaches 100?",
+   "steps": [
+    "Yearly fall: (260 − 180) ÷ 10 = 8.",
+    "Still to fall: 180 − 100 = 80.",
+    "80 ÷ 8 = 10."
+   ],
+   "answer": "10 more years."
+  },
+  "watch": "Naming two goals without linking them. Explain the step that connects them, such as safe water reducing diarrhoeal disease."
+ },
+ "vce-hhd34-the-who": {
+  "points": [
+   "The World Health Organization (WHO) is the United Nations agency for health. Its goal is the highest possible level of health for all peoples.",
+   "It sets standards and guidelines, collects data, supports countries and coordinates responses to emergencies.",
+   "Its priorities include universal health coverage, protection from health emergencies and dealing with the causes of poor health.",
+   "Member countries and voluntary donors fund it.",
+   "It advises and coordinates. Each country’s own government makes and enforces its health laws."
+  ],
+  "example": {
+   "question": "A vaccine program raises coverage from 60% to 85% of 120 000 babies. How many more are vaccinated?",
+   "steps": [
+    "85% − 60% = 25 percentage points.",
+    "0.25 × 120 000 = 30 000."
+   ],
+   "answer": "30 000 more babies."
+  },
+  "watch": "Saying that the WHO makes laws or runs hospitals in each country. It guides and supports; governments decide and carry out."
+ },
+ "vce-hhd34-aid-and-australia-s-aid-program": {
+  "points": [
+   "Bilateral aid goes from one government to another. Multilateral aid goes through an international organisation, such as a United Nations agency.",
+   "Non-government organisations (NGOs), such as Oxfam, often run smaller projects with local communities.",
+   "Emergency aid meets urgent needs after a disaster. Longer-term aid builds skills, services and infrastructure.",
+   "Australia’s aid program is managed by the Department of Foreign Affairs and Trade and focuses on the Indo-Pacific region.",
+   "Effective aid meets a real local need, involves the community, is affordable and culturally suitable, and keeps working after the funding ends."
+  ],
+  "example": {
+   "question": "Of 50 pumps installed, 35 still work after three years. What percentage is that?",
+   "steps": [
+    "35 ÷ 50 × 100 = 70%."
+   ],
+   "answer": "70%."
+  },
+  "watch": "Classifying aid by who receives it. Look at the path the money takes: government to government, through an international body, or from an NGO."
+ },
+ "vce-hhd34-individual-and-social-action": {
+  "points": [
+   "Individual action is something one person can do, such as donating, volunteering, buying fair trade products or wasting less food.",
+   "Social action is people working together for change, such as a campaign, petition or community project.",
+   "Advocacy means speaking up to influence decisions, for example by writing to a member of parliament.",
+   "Money is often more useful than goods after a disaster, because it can be used quickly for what is needed most.",
+   "Check an organisation before giving: how it spends money, what it has achieved and whether it works with local people."
+  ],
+  "example": {
+   "question": "A class raises $960 for water filters at $12 each. Each filter serves five people. How many people benefit?",
+   "steps": [
+    "960 ÷ 12 = 80 filters.",
+    "80 × 5 = 400."
+   ],
+   "answer": "400 people."
+  },
+  "watch": "Describing an action without its effect. Finish the chain: what the action provides, how it changes health, and how that supports human development."
+ }
+}
