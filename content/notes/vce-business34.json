@@ -1,0 +1,262 @@
+{
+ "vce-business34-types-of-businesses-and-objectives": {
+  "points": [
+   "Sole traders and partnerships have unlimited liability, so owners may have to use personal assets to pay business debts.",
+   "A private limited company and a public listed company are separate legal entities, and shareholders have limited liability. Anyone can buy shares in a listed company on the stock exchange.",
+   "A social enterprise trades to meet a social or environmental need and puts most of its profit towards it. A government business enterprise is owned by the government but operates as a business.",
+   "Common objectives are to make a profit, increase market share, improve efficiency or effectiveness, fulfil a market or social need, and meet shareholder expectations.",
+   "Efficiency is how well resources are used. Effectiveness is how well objectives are achieved."
+  ],
+  "example": {
+   "question": "A business earned $3 million in an industry with total sales of $20 million. What is its market share?",
+   "steps": [
+    "3 ÷ 20 × 100 = 15%."
+   ],
+   "answer": "15%."
+  },
+  "watch": "Treating efficiency and effectiveness as the same thing. A business can make products cheaply and still miss its sales target."
+ },
+ "vce-business34-stakeholders": {
+  "points": [
+   "A stakeholder is a person or group with a vested interest in the business’s activities.",
+   "Owners usually want profit and a return on their investment. Managers and employees want job security, fair pay and recognition.",
+   "Customers want quality at a fair price. Suppliers want regular orders and to be paid on time. The community wants jobs and a clean, safe area.",
+   "Conflict happens when meeting one group’s interests harms another’s, such as cutting wages to increase profit.",
+   "Some decisions suit several groups. Profit sharing, for example, can reward employees while owners gain from better results."
+  ],
+  "watch": "Saying only that groups ‘disagree’. Name what each one wants, then show how the decision helps one and harms the other."
+ },
+ "vce-business34-management-styles-and-skills": {
+  "points": [
+   "Autocratic managers decide alone and give orders. Persuasive managers also decide alone, but explain the decision to win support.",
+   "Consultative managers ask for ideas and then decide themselves. Participative managers share the decision. Laissez-faire managers set broad goals and leave employees to it.",
+   "The best style depends on the nature of the task, the time available, the experience of employees and the manager’s preference.",
+   "Autocratic suits a crisis or strict safety rules. Participative and laissez-faire suit skilled, experienced teams with time to think.",
+   "Key skills are communication, delegation, planning, leading, decision-making and interpersonal skills. Link the skill to the style, such as delegation with laissez-faire."
+  ],
+  "watch": "Mixing up consultative and participative. Ask who makes the final decision: the manager alone, or the manager and employees together."
+ },
+ "vce-business34-corporate-culture": {
+  "points": [
+   "Corporate culture is the shared values and beliefs of a business and its people.",
+   "Official culture is what the business says, for example in its mission statement, policies and slogans.",
+   "Real culture is what happens day to day: how people behave, speak to each other and get rewarded.",
+   "A gap between the two can reduce trust and motivation, and may harm the business’s reputation.",
+   "A positive culture supports objectives because committed employees tend to work better and stay longer."
+  ],
+  "watch": "Describing culture with only the mission statement. To judge the real culture, look at behaviour and at what gets rewarded."
+ },
+ "vce-business34-motivation-theories": {
+  "points": [
+   "Maslow: people are motivated by unmet needs, from the bottom up. The levels are physiological, safety, social, esteem and self-actualisation.",
+   "Locke and Latham: goals motivate when they have clarity, challenge, commitment, feedback and task complexity that suits the person.",
+   "Lawrence and Nohria: people have four drives, to acquire, bond, learn and defend. All four should be met.",
+   "Link each level, principle or drive to a workplace action, such as a permanent contract for Maslow’s safety needs.",
+   "Maslow’s needs are met in order, but the four drives work at the same time."
+  ],
+  "watch": "Using Maslow’s order for the four drives. The drives aren’t a hierarchy, and meeting one very well doesn’t make up for ignoring another."
+ },
+ "vce-business34-motivation-strategies": {
+  "points": [
+   "The main strategies are performance-related pay, career advancement, investment in training, support and sanction.",
+   "Performance-related pay can lift motivation quickly, but the effect may fade and it can hurt teamwork.",
+   "Career advancement and training tend to work over a longer period, because they give people growth and recognition.",
+   "Support, such as counselling or flexible hours, can reduce stress and build loyalty.",
+   "Sanctions may change behaviour fast through fear, but they can cause resentment and don’t usually motivate for long."
+  ],
+  "watch": "Forgetting the time frame. Say whether the effect is short term or long term and why, because questions often ask for both."
+ },
+ "vce-business34-training-and-performance-management": {
+  "points": [
+   "On-the-job training happens at work. It is cheaper and relevant, but the trainer may pass on bad habits.",
+   "Off-the-job training happens away from the usual job, often with experts. It costs more and takes people away from work.",
+   "Management by objectives: the manager and employee agree on goals, the employee works towards them, and they review the results together.",
+   "Appraisals are formal assessments against set criteria. In a self-evaluation, employees rate themselves. In an employee observation, others watch them work and give feedback.",
+   "Good performance management helps both sides. The business gets closer to its objectives and employees learn how to improve."
+  ],
+  "watch": "Defining ‘off-the-job’ as online training. It means learning away from doing the job itself, wherever that happens."
+ },
+ "vce-business34-termination-and-workplace-relations": {
+  "points": [
+   "Retirement and resignation are usually voluntary. Redundancy happens when a job is no longer needed, and dismissal when behaviour or performance is unacceptable.",
+   "Entitlements are what the law requires, such as unused annual leave and, in many cases, notice and redundancy pay.",
+   "Transition considerations help people to move on, such as counselling, job-search help or a reference.",
+   "Awards set minimum pay and conditions for an industry or occupation. An enterprise agreement usually covers one business and must leave employees better off overall than the award.",
+   "In mediation, a third party helps both sides to reach an agreement. In arbitration, an independent person such as a member of the Fair Work Commission makes a binding decision."
+  ],
+  "watch": "Calling every job loss a dismissal. In a redundancy, the job has gone; the person hasn’t done anything wrong."
+ },
+ "vce-business34-operations-systems": {
+  "points": [
+   "An operations system has three parts: inputs, processes and outputs.",
+   "Inputs are resources such as materials, labour, equipment and information. Processes change them. Outputs are the finished goods or services.",
+   "Manufacturers make physical goods that can be stored and often use a lot of machinery.",
+   "Services can’t be touched or stored, and customers are often present while they are produced.",
+   "Good operations management lowers cost per unit and improves quality, which supports objectives such as profit."
+  ],
+  "example": {
+   "question": "A workshop uses 300 labour hours to make 1500 units. After a change, it uses 320 hours to make 1920 units. What happens to output per hour?",
+   "steps": [
+    "Before: 1500 ÷ 300 = 5 units an hour.",
+    "After: 1920 ÷ 320 = 6 units an hour."
+   ],
+   "answer": "It rises from 5 to 6 units an hour, so productivity improves."
+  },
+  "watch": "Listing equipment as a process. An oven is an input; baking is the process."
+ },
+ "vce-business34-technology-materials-and-quality-strategies": {
+  "points": [
+   "Technology includes automated production lines, robotics, computer-aided design and manufacture, artificial intelligence and online services.",
+   "Forecasting predicts demand. A master production schedule sets what will be made and when. Materials requirement planning works out the materials needed.",
+   "Just in Time means that materials arrive as they are needed. It cuts storage costs but relies on dependable suppliers.",
+   "Quality control inspects and removes faults. Quality assurance uses an external standard. Total Quality Management makes quality everyone’s job, all the time.",
+   "Judge each strategy by its effect on efficiency (use of resources) and effectiveness (achieving objectives)."
+  ],
+  "example": {
+   "question": "Each table needs 4 legs. A factory will make 250 tables and has 180 legs in stock. How many must it order?",
+   "steps": [
+    "Legs needed: 250 × 4 = 1000.",
+    "1000 − 180 = 820."
+   ],
+   "answer": "820 legs."
+  },
+  "watch": "Mixing up quality control and quality assurance. Control means internal checks for faults; assurance means being certified against an outside standard."
+ },
+ "vce-business34-waste-minimisation-and-lean-management": {
+  "points": [
+   "Waste minimisation means reducing, reusing and recycling, usually in that order.",
+   "Lean management removes anything that doesn’t add value for the customer, including waiting, extra stock and faults.",
+   "The lean principles are pull, one-piece flow, takt and zero defects.",
+   "Pull means making something only when a customer wants it. One-piece flow moves items through each step one at a time.",
+   "Takt time = available production time ÷ customer demand. It is the pace needed to match demand."
+  ],
+  "example": {
+   "question": "A line runs for 420 minutes a day and customers want 140 units a day. What is the takt time?",
+   "steps": [
+    "420 ÷ 140 = 3."
+   ],
+   "answer": "3 minutes per unit."
+  },
+  "watch": "Dividing the wrong way for takt time. It is time divided by units, so the answer is in minutes (or seconds) per unit."
+ },
+ "vce-business34-csr-and-global-operations": {
+  "points": [
+   "Corporate social responsibility (CSR) means going further than the law requires for people and the environment.",
+   "In operations, CSR can apply to inputs (ethical suppliers), processes (renewable energy) and outputs (less packaging).",
+   "Global sourcing of inputs means buying materials overseas. Overseas manufacture means making the product in another country. Global outsourcing means paying an overseas business to do part of the work.",
+   "Going global can cut costs and give access to skills or large-scale production.",
+   "The risks include delays, less control over quality, exchange rate changes and poor working conditions at a supplier."
+  ],
+  "example": {
+   "question": "A part costs $8.50 locally, or $5.80 overseas plus $1.20 freight. What does a business save on 20 000 parts by buying overseas?",
+   "steps": [
+    "Overseas cost: 5.80 + 1.20 = $7.00.",
+    "Saving on each part: 8.50 − 7.00 = $1.50.",
+    "20 000 × 1.50 = $30 000."
+   ],
+   "answer": "$30 000."
+  },
+  "watch": "Counting legal requirements as CSR. Paying the minimum wage is the law. CSR starts with what the business chooses to do beyond it."
+ },
+ "vce-business34-business-change-and-kpis": {
+  "points": [
+   "Business change is any alteration to how a business operates. A proactive business acts early; a reactive one acts after a problem appears.",
+   "Key performance indicators (KPIs) measure how well a business is meeting its objectives.",
+   "They include market share, net profit, productivity growth, number of sales, staff absenteeism and turnover, wastage, customer complaints, website hits and workplace accidents.",
+   "Use KPIs together. Sales can rise while profit falls, so one figure rarely tells the whole story.",
+   "Compare a KPI with something: last year, a target or the industry average."
+  ],
+  "example": {
+   "question": "A business has 80 employees on average, and 12 leave in a year. What is its staff turnover?",
+   "steps": [
+    "12 ÷ 80 × 100 = 15%."
+   ],
+   "answer": "15%."
+  },
+  "watch": "Reading every rise as good news. Higher sales are good, but higher absenteeism, wastage or complaints are not."
+ },
+ "vce-business34-driving-and-restraining-forces": {
+  "points": [
+   "Lewin’s Force Field Analysis lists driving forces, which push for a change, and restraining forces, which push against it.",
+   "Driving forces include owners, managers, employees, competitors, customers, legislation, technology, globalisation, innovation, societal attitudes and the search for lower costs or more profit.",
+   "Restraining forces include managers, employees, time, organisational inertia, legislation and financial considerations.",
+   "The steps are to identify the forces, weight them, rank them, respond with an action plan, and evaluate.",
+   "To help a change succeed, strengthen the driving forces or weaken the restraining ones."
+  ],
+  "example": {
+   "question": "Driving forces score 5, 3 and 2. Restraining forces score 4 and 4. Which side is stronger?",
+   "steps": [
+    "Driving: 5 + 3 + 2 = 10.",
+    "Restraining: 4 + 4 = 8."
+   ],
+   "answer": "The driving forces, 10 to 8, so the change is more likely to succeed."
+  },
+  "watch": "Assuming that a group is always on one side. Employees, managers and legislation can drive one change and restrain another."
+ },
+ "vce-business34-porter-s-generic-strategies": {
+  "points": [
+   "Porter’s Generic Strategies are two ways to gain a competitive advantage: lower cost and differentiation.",
+   "Lower cost means having lower costs than rivals while selling a similar product. The business can cut prices or keep a larger margin.",
+   "Differentiation means offering something unique that customers value, so the business can charge a higher price.",
+   "Lower cost relies on scale, technology and simple products. Its risk is that a rival finds a cheaper way.",
+   "Differentiation relies on quality, design, service or brand. Its risk is that rivals copy it."
+  ],
+  "example": {
+   "question": "Business A’s cost is $25 a unit and its price is $40. Business B’s cost is $18 and its price is $35. Which earns more on each unit?",
+   "steps": [
+    "A: 40 − 25 = $15.",
+    "B: 35 − 18 = $17."
+   ],
+   "answer": "Business B, by $2 a unit."
+  },
+  "watch": "Writing that lower cost means a lower price. It is about the business’s own costs; it can then choose whether to cut the price."
+ },
+ "vce-business34-leadership-and-management-strategies-for-change": {
+  "points": [
+   "Leadership matters in change because people need a clear vision, reasons for the change and someone to trust.",
+   "Strategies to respond to KPIs include staff training, staff motivation, a change in management style, more investment in technology, better quality and cost cutting.",
+   "Others are lean production, redeploying resources, innovation, and global sourcing, manufacture or outsourcing.",
+   "Match the strategy to the KPI. High absenteeism points to motivation or support; high wastage points to lean production.",
+   "Every strategy has a cost. Cost cutting, for example, can work quickly but may harm quality and morale."
+  ],
+  "watch": "Recommending a strategy without linking it to the KPI. Name the KPI, explain what is probably causing it, then show how the strategy would change it."
+ },
+ "vce-business34-culture-and-the-learning-organisation": {
+  "points": [
+   "To develop its culture, a business can lead by example, reward the right behaviour, hire people who share its values, and train staff in them.",
+   "Senge’s Learning Organisation has five principles: personal mastery, mental models, shared vision, team learning and systems thinking.",
+   "Personal mastery is learning by individuals. Team learning is people thinking and learning together.",
+   "Mental models are deep assumptions that need to be questioned. Shared vision is a common picture of the future.",
+   "Systems thinking means seeing how the parts of the business affect each other. It ties the other four together."
+  ],
+  "watch": "Listing the five principles without using them. Say what each would look like in the business in the question."
+ },
+ "vce-business34-overcoming-resistance-and-lewin-s-model": {
+  "points": [
+   "Low-risk strategies are communication, empowerment, support and incentives. They take longer but build trust.",
+   "High-risk strategies are manipulation and threat. They can work quickly, but they can damage trust and motivation.",
+   "Lewin’s Three-step Change Model is unfreeze, change (move), refreeze.",
+   "Unfreeze: show why change is needed and prepare people. Change: put it in place with training and support.",
+   "Refreeze: make it the normal way of working, for example by updating procedures and rewarding people who use it."
+  ],
+  "watch": "Mixing up Lewin’s two models. Force Field Analysis weighs the forces for and against a change; the Three-step Model is a process for carrying it out."
+ },
+ "vce-business34-effects-of-change-and-evaluating-it": {
+  "points": [
+   "Change affects stakeholders in different ways. Owners may gain profit while employees lose jobs or have to learn new skills.",
+   "Customers may get better prices or service, but some can be left out, such as people who don’t use the internet.",
+   "CSR during change includes giving honest, early information, offering retraining and limiting harm to the community.",
+   "To judge a change, compare KPIs before and after it with the objective.",
+   "Look at several KPIs. A change can fix one problem and cause another."
+  ],
+  "example": {
+   "question": "Wastage was 10% before a change. The target was 6%, and it is now 7%. Did the change work?",
+   "steps": [
+    "Fall so far: 10 − 7 = 3 percentage points.",
+    "Fall needed: 10 − 6 = 4 percentage points."
+   ],
+   "answer": "It helped, but it hasn’t met the objective yet."
+  },
+  "watch": "Saying that a change worked because a KPI improved. Check whether it reached the target and what happened to the other KPIs."
+ }
+}
