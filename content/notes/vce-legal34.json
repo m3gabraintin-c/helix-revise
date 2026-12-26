@@ -13,7 +13,7 @@
   "points": [
    "An accused has the right to be tried without unreasonable delay, the right to silence and, for indictable offences heard at trial, the right to trial by jury.",
    "The right to silence means that the accused doesn’t have to answer police questions or give evidence, and the jury can’t treat their silence as a sign of guilt.",
-   "A criminal jury usually has 12 members. For many offences a judge can later accept a majority verdict of 11 out of 12, but murder needs a unanimous one.",
+   "A criminal jury usually has 12 members. For many offences a judge can later accept a majority verdict of 11 out of 12, but murder, treason and Commonwealth offences need a unanimous one.",
    "Some victims can give evidence using alternative arrangements, such as a remote room, a screen or a support person.",
    "Victims also have the right to be informed about the proceedings and, if they are on the Victims Register, about the offender’s likely release."
   ],
@@ -95,7 +95,7 @@
    "A hierarchy gives administrative convenience, as small claims are heard quickly in lower courts and complex ones go higher. It also allows appeals.",
    "Judges use case management powers, such as ordering mediation, setting dates or limiting witnesses, to save time and cost.",
    "A civil jury is optional and usually has six members. The party who asks for one pays the jury fees.",
-   "A class action needs at least seven people with claims that arise from the same or similar circumstances. A lead plaintiff runs it for the group."
+   "A class action needs at least seven people with claims against the same defendant that arise from the same or similar circumstances. A lead plaintiff runs it for the group."
   ],
   "watch": "Assuming that every civil trial has a jury. Most are decided by a judge alone."
  },
@@ -104,7 +104,7 @@
    "Consumer Affairs Victoria (CAV) gives free information and can help some consumers and traders, or landlords and tenants, to settle. It can’t make a binding decision.",
    "VCAT is a tribunal that hears disputes such as consumer and tenancy matters. It can make binding orders, costs less than a court and is less formal.",
    "VCAT can’t hear every dispute. For example, it can’t decide whether a state law breaks the Constitution.",
-   "Appeals from VCAT are generally limited to questions of law, and they go to the Supreme Court.",
+   "Appeals from VCAT are generally limited to questions of law. They go to the Supreme Court, which must give permission first.",
    "Courts suit large or complex claims, or cases where the strict rules of evidence matter. They usually cost more and take longer."
   ],
   "watch": "Recommending CAV when the other side refuses to cooperate. It can’t force anyone to settle, so a tribunal or court is needed for a binding result."
@@ -154,7 +154,7 @@
    "The High Court can declare a law invalid if it goes beyond the Constitution. A person with standing must bring the case first.",
    "The Constitution says that both houses must be ‘directly chosen by the people’. The High Court has used this to protect voting, as in Roach v Electoral Commissioner (2007).",
    "The separation of powers divides legislative, executive and judicial power. The legislature and the executive overlap in Australia, but the courts are kept separate.",
-   "There are five express rights: freedom of religion, trial by jury for Commonwealth indictable offences, free interstate trade, just terms when property is acquired, and no discrimination based on state of residence.",
+   "VCE Legal Studies lists five express rights: freedom of religion, trial by jury for Commonwealth indictable offences, free interstate trade, just terms when property is acquired, and no discrimination based on state of residence.",
    "Express rights can only be changed by referendum. An ordinary Act can’t remove them."
   ],
   "watch": "Saying that the Constitution protects all human rights. It has only five express rights, and some of them limit only the Commonwealth."

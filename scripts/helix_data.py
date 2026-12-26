@@ -12,8 +12,10 @@ CATALOGUE = os.path.join(DIR, "index.json")
 
 
 def _dump(path, obj):
-    with open(path, "w", encoding="utf-8") as f:
+    tmp = path + ".tmp"  # written beside the file and swapped in, so a test running at the same time never reads half a file
+    with open(tmp, "w", encoding="utf-8") as f:
         f.write(json.dumps(obj, separators=(",", ":"), ensure_ascii=False) + "\n")
+    os.replace(tmp, path)
 
 
 def _load(path):

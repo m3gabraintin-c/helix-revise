@@ -33,3 +33,7 @@ Python (math, cmath, fractions) checks run in a compute job; Simpson's rule with
 - specialist-8-3: margin 1.96 × 1.2 = 2.352; interval (45.848, 50.552).
 - specialist-8-4: z = 6/2.5 = 2.4; two-tailed p = 0.016395 via erf.
 - specialist-challenge: 7^(2n) − 1 is 0 mod 48 for n = 1 to 7 (and equals 48 × (1, 50, 2451, 120100) for n = 1 to 4), matching 48(49m+1).
+
+## Added 26 December 2026
+
+Five more refreshers, written against the dot points and live questions of their subtopics. The worked examples were checked with Python and SymPy: specialist-4-5 (answer differentiated), specialist-7-5 (determinant is 0 when m = 7), specialist-9-1, specialist-9-2 and specialist-9-3 (derivatives). No teacher has read them.

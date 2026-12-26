@@ -605,5 +605,101 @@
    "answer": "\\(k=\\tfrac1e\\), point of contact \\((e,1)\\)."
   },
   "watch": "Assuming the point of contact is the given point. A line through the origin touches the curve elsewhere, so find \\(a\\) first."
+ },
+ "methods-1-5": {
+  "points": [
+   "For \\(y=x^{\\frac{p}{q}}\\) with \\(\\frac{p}{q}\\) positive and in lowest terms, the maximal domain is \\([0,\\infty)\\) if \\(q\\) is even and \\(R\\) if \\(q\\) is odd.",
+   "\\(y=x^{\\frac13}\\) has a vertical tangent at the origin. \\(y=x^{\\frac23}\\) is never negative and has a cusp there.",
+   "\\(y=\\dfrac{a}{(x-h)^2}+k\\) has asymptotes \\(x=h\\) and \\(y=k\\). Both branches are above \\(y=k\\) if \\(a>0\\) and below it if \\(a<0\\).",
+   "\\(y=a\\sqrt{x-h}+k\\) has its end point at \\((h,k)\\) and domain \\([h,\\infty)\\).",
+   "For \\(0<x<1\\), a higher positive power gives a smaller value. For \\(x>1\\), it gives a larger one."
+  ],
+  "example": {
+   "question": "For \\(y=3-\\dfrac{12}{(x+1)^2}\\), find the asymptotes, the axis intercepts and the range.",
+   "steps": [
+    "Asymptotes: \\(x=-1\\) and \\(y=3\\).",
+    "When \\(y=0\\): \\((x+1)^2=4\\), so \\(x=1\\) or \\(x=-3\\).",
+    "When \\(x=0\\): \\(y=3-12=-9\\).",
+    "\\(\\dfrac{12}{(x+1)^2}\\) takes every positive value, so \\(y<3\\)."
+   ],
+   "answer": "Asymptotes \\(x=-1\\), \\(y=3\\); intercepts \\((1,0)\\), \\((-3,0)\\), \\((0,-9)\\); range \\((-\\infty,3)\\)."
+  },
+  "watch": "Losing a solution of an equation such as \\(x^{\\frac23}=9\\). Here \\(x^{\\frac13}=\\pm3\\), so \\(x=\\pm27\\)."
+ },
+ "methods-2-5": {
+  "points": [
+   "A hybrid (piecewise) function has different rules on different parts of its domain. Check which part \\(x\\) is in before you substitute.",
+   "It is continuous at a join if both rules give the same value there.",
+   "It is differentiable at a join if it is continuous there and the gradients from both sides are equal.",
+   "To solve \\(f(x)=k\\), solve each rule separately and reject answers outside that rule’s domain.",
+   "To integrate across a join, split the integral at the join and add the parts."
+  ],
+  "example": {
+   "question": "Find \\(a\\) and \\(b\\) so that \\(f(x)=\\begin{cases}x^2+a,&x<2\\\\bx+1,&x\\ge2\\end{cases}\\) is differentiable at \\(x=2\\).",
+   "steps": [
+    "Equal gradients: \\(2x=b\\) at \\(x=2\\), so \\(b=4\\).",
+    "Equal values: \\(2^2+a=2b+1\\), so \\(4+a=9\\)."
+   ],
+   "answer": "\\(a=5\\), \\(b=4\\)"
+  },
+  "watch": "Checking only the gradients. If the graph has a jump at the join, it isn’t differentiable there even when the gradients match."
+ },
+ "methods-3-5": {
+  "points": [
+   "Solve a literal equation in the usual way, but treat the other letters as numbers. Collect the terms in \\(x\\) on one side, then factorise.",
+   "State any restriction, such as \\(a\\ne b\\) before you divide by \\(a-b\\).",
+   "For a quadratic, use \\(\\Delta=b^2-4ac\\): two real solutions if \\(\\Delta>0\\), one if \\(\\Delta=0\\) and none if \\(\\Delta<0\\).",
+   "For other equations, use the graph. The solutions of \\(f(x)=k\\) are where \\(y=f(x)\\) meets the line \\(y=k\\), so the turning points give the boundary values.",
+   "Use the range to decide when solutions exist: \\(e^x=k\\) needs \\(k>0\\), and \\(\\sin(x)=k\\) needs \\(-1\\le k\\le1\\)."
+  ],
+  "example": {
+   "question": "Find the values of \\(k\\) for which \\(x^2+kx+k+3=0\\) has two distinct real solutions.",
+   "steps": [
+    "\\(\\Delta=k^2-4(k+3)=k^2-4k-12\\)",
+    "Factorise: \\(\\Delta=(k-6)(k+2)\\).",
+    "\\(\\Delta>0\\) outside the zeros of this upright parabola."
+   ],
+   "answer": "\\(k<-2\\) or \\(k>6\\)"
+  },
+  "watch": "Forgetting that \\(kx^2+\\dots\\) is a quadratic only when \\(k\\ne0\\). Check \\(k=0\\) separately."
+ },
+ "methods-6-5": {
+  "points": [
+   "If \\(F'(x)=f(x)\\), then the value of \\(f\\) is the gradient of \\(F\\).",
+   "\\(F\\) is increasing where \\(f(x)>0\\) and decreasing where \\(f(x)<0\\).",
+   "Where \\(f\\) crosses the \\(x\\)-axis, \\(F\\) has a turning point: a local maximum if \\(f\\) goes from positive to negative, and a local minimum if it goes from negative to positive.",
+   "Where \\(f\\) touches the axis without crossing it, \\(F\\) has a stationary point of inflection.",
+   "The antiderivatives of a function differ by a constant, so their graphs are vertical translations. You need one point to fix the graph. The change \\(F(b)-F(a)\\) is \\(\\displaystyle\\int_a^b f(x)\\,dx\\)."
+  ],
+  "example": {
+   "question": "\\(F'(x)=3x^2-6x\\) and \\(F(0)=4\\). Find the turning points of \\(y=F(x)\\).",
+   "steps": [
+    "\\(F(x)=x^3-3x^2+c\\), and \\(F(0)=4\\) gives \\(c=4\\).",
+    "\\(3x(x-2)=0\\) when \\(x=0\\) or \\(x=2\\).",
+    "\\(F'\\) goes from positive to negative at \\(x=0\\), and from negative to positive at \\(x=2\\).",
+    "\\(F(2)=8-12+4=0\\)"
+   ],
+   "answer": "Local maximum at \\((0,4)\\); local minimum at \\((2,0)\\)."
+  },
+  "watch": "Reading the turning points of \\(f\\) as turning points of \\(F\\). It’s the \\(x\\)-intercepts of \\(f\\) that matter."
+ },
+ "methods-8-5": {
+  "points": [
+   "The graph of \\(\\text{Bi}(n,p)\\) is symmetrical when \\(p=0.5\\), positively skewed when \\(p<0.5\\) and negatively skewed when \\(p>0.5\\).",
+   "As \\(n\\) increases, the binomial graph gets closer to a symmetrical bell shape. Its centre is near \\(np\\), and its standard deviation is \\(\\sqrt{np(1-p)}\\).",
+   "For \\(N(\\mu,\\sigma^2)\\), changing \\(\\mu\\) translates the curve sideways. The shape stays the same.",
+   "Increasing \\(\\sigma\\) makes the normal curve wider and lower, because the area under it must stay 1. Doubling \\(\\sigma\\) halves the maximum height.",
+   "For any probability density function, stretching the graph sideways must also lower it, to keep the area equal to 1."
+  ],
+  "example": {
+   "question": "\\(X\\sim\\text{Bi}(n,0.4)\\) has a mean of 10. Find \\(n\\) and the standard deviation, and describe the skew.",
+   "steps": [
+    "\\(np=10\\), so \\(n=10\\div0.4=25\\).",
+    "\\(\\sigma=\\sqrt{25\\times0.4\\times0.6}=\\sqrt6\\)",
+    "\\(p<0.5\\), so the skew is positive. It is slight, because \\(p\\) is close to 0.5 and \\(n\\) is fairly large."
+   ],
+   "answer": "\\(n=25\\), \\(\\sigma=\\sqrt6\\approx2.45\\), slightly positively skewed."
+  },
+  "watch": "Reading \\(N(50,4^2)\\) as a standard deviation of 16. The second number is the variance, so \\(\\sigma=4\\)."
  }
 }

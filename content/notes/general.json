@@ -625,5 +625,100 @@
    "answer": "$12,715.98 (to the nearest cent)."
   },
   "watch": "Using 6% per month or 24 months with a yearly rate. Match the rate to the period: 0.5% per month for 24 months."
+ },
+ "general-2-5": {
+  "points": [
+   "A two-way frequency table compares two categorical variables. The explanatory variable usually goes in the columns, and the response variable goes in the rows.",
+   "Groups are often different sizes, so change each column to percentages of its column total before you compare. Each column then adds to 100%.",
+   "In a percentage segmented bar chart, every bar has a height of 100%. Read a segment by subtracting its lower edge from its upper edge.",
+   "There is an association if the percentages differ clearly between the groups. If the bars look almost the same, there is little or no association.",
+   "To describe an association, quote two percentages for the same category, one from each group."
+  ],
+  "example": {
+   "question": "In a survey, 28 of 80 city students and 30 of 50 country students have a part-time job. Does having a job appear to be associated with where students live?",
+   "steps": [
+    "City: \\(\\dfrac{28}{80} \\times 100 = 35\\%\\).",
+    "Country: \\(\\dfrac{30}{50} \\times 100 = 60\\%\\).",
+    "The percentages are 25 percentage points apart, which is a clear difference."
+   ],
+   "answer": "Yes. 60% of country students have a job, compared with 35% of city students."
+  },
+  "watch": "Comparing frequencies when the groups have different sizes. 60 out of 200 is a smaller share than 45 out of 100, even though 60 is larger."
+ },
+ "general-2-6": {
+  "points": [
+   "Use a back-to-back stem plot for a numerical variable and a categorical variable with two categories. Use parallel boxplots for two or more categories.",
+   "To find a median from a stem plot, count from the smallest value. On the left side of a back-to-back plot, the leaves increase as you move away from the stem.",
+   "Compare the medians first, then the spread using the IQR. A clear difference in either one suggests an association.",
+   "Each section of a boxplot holds about 25% of the data, however long it is.",
+   "The fences are \\(Q_1 - 1.5 \\times \\text{IQR}\\) and \\(Q_3 + 1.5 \\times \\text{IQR}\\). Values outside them are possible outliers."
+  ],
+  "example": {
+   "question": "Daily steps, in thousands, have the five-number summaries Group A: 4, 6, 8, 10, 13 and Group B: 5, 9, 11, 14, 23. Compare the medians, and check whether 23 is an outlier in Group B.",
+   "steps": [
+    "Medians: A is 8 thousand and B is 11 thousand.",
+    "IQR for B: \\(14 - 9 = 5\\).",
+    "Upper fence for B: \\(14 + 1.5 \\times 5 = 21.5\\)."
+   ],
+   "answer": "Group B typically takes more steps (median 11 thousand compared with 8 thousand). 23 is an outlier because it is above 21.5."
+  },
+  "watch": "Saying that one group ‘is higher’ without values. Quote both medians, with units, and name both variables."
+ },
+ "general-5-5": {
+  "points": [
+   "Each line of an amortisation table for a loan shows the payment, the interest, the principal reduction and the new balance.",
+   "Interest = previous balance × interest rate per period. For 6% per annum compounding monthly, the rate per month is 0.5%.",
+   "For a loan or an annuity that pays you: principal reduction = payment − interest, and new balance = previous balance − principal reduction.",
+   "For an investment with extra payments, both the interest and the payment are added to the balance.",
+   "With equal loan repayments, the balance falls, so the interest falls and the principal reduction grows. The last payment is often slightly different so that the balance is exactly $0.00."
+  ],
+  "example": {
+   "question": "A $20 000 loan charges 4.8% per annum, compounding monthly. The repayments are $500 a month. Find the balance after two payments.",
+   "steps": [
+    "Monthly rate: \\(4.8\\% \\div 12 = 0.4\\%\\).",
+    "Payment 1: interest \\(0.004 \\times 20\\,000 = \\$80\\), principal reduction \\(500 - 80 = \\$420\\), balance $19 580.",
+    "Payment 2: interest \\(0.004 \\times 19\\,580 = \\$78.32\\), principal reduction \\(500 - 78.32 = \\$421.68\\)."
+   ],
+   "answer": "$19 580 − $421.68 = $19 158.32"
+  },
+  "watch": "Working out the interest from the original loan each time. Use the balance from the line above."
+ },
+ "general-7-5": {
+  "points": [
+   "In a transition diagram, each circle is a state and each arrow shows the proportion that moves from one state to another. A loop shows the proportion that stays.",
+   "The proportions on the arrows leaving a state, including its loop, add to 1.",
+   "To write the transition matrix, put ‘from’ along the columns and ‘to’ down the rows. Each column then adds to 1.",
+   "A missing arrow is a 0 in the matrix.",
+   "To find the next number in a state, add up everything that arrives, including the loop."
+  ],
+  "example": {
+   "question": "Each day, 90% of the bikes at station P stay there and 10% move to Q. Of the bikes at Q, 60% stay and 40% move to P. Today P has 60 bikes and Q has 40. How many are expected at each station tomorrow?",
+   "steps": [
+    "\\(T = \\begin{bmatrix} 0.9 & 0.4 \\\\ 0.1 & 0.6 \\end{bmatrix}\\), with columns for ‘today’ in the order P, Q.",
+    "P: \\(0.9 \\times 60 + 0.4 \\times 40 = 54 + 16 = 70\\).",
+    "Q: \\(0.1 \\times 60 + 0.6 \\times 40 = 6 + 24 = 30\\)."
+   ],
+   "answer": "70 bikes at P and 30 at Q. The total is still 100."
+  },
+  "watch": "Swapping rows and columns. Check that each column adds to 1 when the columns are the ‘from’ states."
+ },
+ "general-8-5": {
+  "points": [
+   "Prim’s algorithm finds a minimum spanning tree: the least total weight that connects every vertex.",
+   "For Prim’s, start at any vertex. At each step, add the edge of least weight that joins a vertex in the tree to one that isn’t. Stop when all \\(n\\) vertices are in, after \\(n - 1\\) edges.",
+   "Dijkstra’s algorithm finds the shortest path from one starting vertex to the others.",
+   "For Dijkstra’s, give the start the value 0. Take the unfinished vertex with the smallest value, then update its neighbours if going through it is shorter.",
+   "Once a vertex has been taken, its value is final. Trace back through the vertices to write the path."
+  ],
+  "example": {
+   "question": "A network has edges AB 3, AC 4, BC 2, CD 5 and BD 9. Find the shortest path from A to D and the weight of the minimum spanning tree.",
+   "steps": [
+    "Dijkstra’s from A: B gets 3 and C gets 4, because going through B would cost \\(3 + 2 = 5\\).",
+    "From B, D gets \\(3 + 9 = 12\\). From C, D improves to \\(4 + 5 = 9\\).",
+    "Prim’s from A: add AB (3), BC (2), then CD (5)."
+   ],
+   "answer": "The shortest path is A–C–D, with length 9. The minimum spanning tree has weight 10 and doesn’t include AC."
+  },
+  "watch": "Using a minimum spanning tree to answer a shortest path question. The tree makes the total weight small, not the distance between two particular vertices."
  }
 }
