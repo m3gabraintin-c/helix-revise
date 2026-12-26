@@ -1010,7 +1010,7 @@ Explanation: In McBain v Victoria (2000), a court applied section 109 to a simil
 
 Explanation: Use similarities and differences.
 
-**A195.** The Court gave a wide meaning to ‘other like services’ in section 51(v) of the Constitution. This allowed the Commonwealth to make laws about radio broadcasting, so its law-making power expanded. The states could still make laws in the area because the power is concurrent, but under section 109 a Commonwealth law would prevail over an inconsistent state law.
+**A195.** The Court gave a wide meaning to the words of section 51(v). Most of the judges saw broadcasting as a form of telephonic service, even though radio broadcasts did not exist when the Constitution was written. This allowed the Commonwealth to make laws about radio broadcasting, so its law-making power expanded. The states could still make laws in the area because the power is concurrent, but under section 109 a Commonwealth law would prevail over an inconsistent state law.
 <!-- id: legal34-plm-13 -->
 
 Explanation: A case can change how powers are shared without changing the words of the Constitution.
@@ -1218,7 +1218,7 @@ Explanation: Disapproving doesn’t change the law by itself, but it may encoura
 
 Explanation: Obiter dictum is a remark made ‘by the way’. It isn’t binding, but it can be persuasive.
 
-**A235.** Reason: the meaning of ‘weapon’ was unclear, because the law could have been read to include everyday items that could hurt someone. The court had to decide what the words covered. Effect: the interpretation narrowed the law, so it applied only to items designed as weapons. The man’s conviction was set aside, and the decision could guide lower courts in similar cases.
+**A235.** Reason: the meaning of ‘weapon’ was unclear, because the law could have been read to include everyday items that could hurt someone. The court had to decide what the words covered. Effect: the interpretation narrowed the law, so it did not cover items with a common everyday use. The man’s conviction was overturned, and the decision could guide lower courts in similar cases.
 <!-- id: legal34-sip-11 -->
 
 Explanation: Two marks for the reason and two for the effect.
@@ -1573,7 +1573,7 @@ Explanation: A double majority needs a national majority and a majority in at le
 **A303.** D. In the national total only
 <!-- id: legal34-crr-9 -->
 
-Explanation: Territory voters have been able to vote in referendums since 1977, but territories don’t count as states.
+Explanation: A referendum in 1977 gave territory voters the right to vote in future referendums, but territories don’t count as states.
 
 **A304.** C. Voters are confused about the proposal
 <!-- id: legal34-crr-10 -->
@@ -1590,7 +1590,7 @@ Explanation: Check both parts of the double majority.
 
 Explanation: Two marks for timing and two for information.
 
-**A307.** The evidence supports the claim. In 1967 all major parties supported the change, no official ‘no’ case was sent to voters, and the vote was overwhelming in every state. In 2023 the Opposition campaigned against the proposal, and it failed nationally and in every state. No referendum has passed without bipartisan support. Other factors also mattered, though. In 2023 voters were concerned about a lack of detail and heard conflicting information, while the 1967 proposal followed a long campaign and was easier to explain. Bipartisan support appears to be necessary, but it isn’t enough alone, because some proposals with support from both sides have also failed.
+**A307.** The evidence supports the claim. In 1967 all major parties supported the change, no official ‘no’ case was sent to voters, and the vote was overwhelming in every state. In 2023 the Opposition campaigned against the proposal, and it failed nationally and in every state. Proposals that a major party opposed have generally failed. Other factors also mattered, though. In 2023 voters were concerned about a lack of detail and heard conflicting information, while the 1967 proposal followed a long campaign and was easier to explain. Bipartisan support appears to be necessary, but it isn’t enough alone, because some proposals with support from both major parties have also failed, such as the other question asked in 1967, about the size of the House of Representatives.
 <!-- id: legal34-crr-13 -->
 
 Explanation: Use the figures, and test the claim against other factors.
