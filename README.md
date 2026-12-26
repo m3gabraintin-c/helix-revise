@@ -242,7 +242,7 @@ python3 scripts/validate_data.py            # validate
 python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
 ```
 
-`scripts/check_maths.py` recomputes Methods (Units 1&2 and 3&4) and Specialist 1&2 answers with SymPy where it can read the question: derivatives, antiderivatives and definite integrals, equations to solve, polynomial division and partial fractions. It writes `reports/maths_check.md` (possible mismatches, plus counts of what it could and couldn't check) and never changes data. It isn't in CI. It needs `sympy`:
+`scripts/check_maths.py` recomputes Methods, Specialist (both Units 1&2 and 3&4) and General 3&4 answers with SymPy where it can read the question. It covers derivatives, integrals, equations (including simultaneous, complex and differential ones), polynomial division, partial fractions and unknown coefficients. `scripts/check_maths_kinds.py` adds exact trig values, complex numbers, vectors, matrices, probability distributions, events, confidence intervals, statistics, recurrence relations, loans, annuities and depreciation. A question it can't read with confidence is left unchecked, never guessed. It also tries every wrong option of a multiple-choice question and lists any that fits as well. It writes `reports/maths_check.md` (possible mismatches, options that also fit, and counts of what it could and couldn't check) and never changes data. When you've read a listed question, record the verdict in `NOTES` in the script. It isn't in CI. It needs `sympy`:
 
 ```bash
 python3 -m pip install sympy
