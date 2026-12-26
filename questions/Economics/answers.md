@@ -907,7 +907,7 @@ Explanation: Supply-side shocks raise costs and prices.
 
 Explanation: A very tight labour market pushes up wages, adding to inflation.
 
-**A174.** B. Australia's estimated potential growth rate of around 2 to 3 per cent
+**A174.** B. Australia's estimated potential growth rate of around 2 per cent
 <!-- id: econ34-rec-5 -->
 
 Explanation: Growth close to potential is considered sustainable.
@@ -942,7 +942,7 @@ Explanation: Figures are also often revised.
 
 Explanation: Use figures for each goal and make a clear judgement.
 
-**A181.** Use current data: unemployment compared with the NAIRU (around 4 to 4.5%) and CPI inflation compared with the 2–3% target, plus real GDP growth. A strong answer states the actual figures, judges each goal (for example, unemployment remained low so full employment was largely achieved; inflation fell back towards the target band so the goal was partly achieved; growth was below potential, so not achieved), and explains causes: AD factors such as high interest rates and weak household consumption slowing growth, and AS factors such as weak productivity growth and earlier supply disruptions affecting inflation.
+**A181.** Use current data: unemployment compared with an estimate of the NAIRU, and CPI inflation compared with the 2–3% target. A strong answer states the actual figures and judges each goal. For example, in late 2026 inflation was well above 3%, so low and stable inflation was not achieved. Unemployment rose to 4.9% in October 2026 but stayed fairly low, so full employment was largely achieved. It then explains causes: AD factors such as strong business investment adding to inflation and higher interest rates slowing household spending, and AS factors such as weak productivity growth and higher energy costs after conflict in the Middle East.
 <!-- id: vce-economics34-rec-c1 -->
 
 Explanation: Challenge: accurate recent data, a judgement for each goal and both AD and AS causes. Marked on the quality of evidence.
@@ -1281,7 +1281,7 @@ Explanation: Every step in the chain is needed.
 
 Explanation: Apply the channel to both households.
 
-**A246.** Use current data: identify the cash rate decisions and whether the stance was contractionary, neutral or expansionary relative to the neutral rate. For example, after holding the cash rate at a restrictive level to bring inflation down, the RBA began lowering it as inflation returned towards the 2–3% target, moving towards a less restrictive stance. Evaluate effects: restrictive policy reduced AD through the cash-flow and wealth channels, helping return inflation to target but slowing growth; easing supports growth and employment but risks inflation if done too early. Time lags mean the full effects appear later.
+**A246.** Use current data: identify the cash rate decisions and whether the stance was contractionary, neutral or expansionary relative to the neutral rate. For example, the RBA cut the cash rate three times in 2025, from 4.35% to 3.60%, as inflation fell. When inflation rose above the 2–3% target again, it raised the rate five times in 2026, to 4.85%, which it judged to be restrictive. Evaluate effects: the 2025 cuts supported growth and employment. The 2026 rises reduce AD through the cash-flow, saving and wealth channels, which should bring inflation back towards the target but slow growth and raise unemployment. Time lags of a year or more mean the full effects appear later.
 <!-- id: vce-economics34-tsm-c1 -->
 
 Explanation: Challenge: accurate stance with evidence and its effect on each goal, mindful of lags. Marked on quality of evidence.
