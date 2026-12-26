@@ -36,6 +36,8 @@ after(async () => { await browser?.close(); server?.close(); });
 
 test("a subject opened on the first visit still practises offline, with the Offline badge showing", async () => {
   const ctx = await browser.newContext(); // service workers allowed (the default)
+  // Seeded, because the first card must be a single question: a multi-part one has no confidence buttons to look for.
+  await ctx.addInitScript(() => { let a = 7; Math.random = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; });
   await ctx.route(url => !url.href.startsWith(base), r => r.abort());
   const page = await ctx.newPage(), errors = [];
   page.on("pageerror", e => errors.push(e.message));

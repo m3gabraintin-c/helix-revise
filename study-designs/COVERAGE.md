@@ -137,29 +137,29 @@ VCE Mathematics Study Design (General Mathematics), accredited from 2023. Source
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A1-K1 | types of data | `general-1-1` | 26 |
-| U34A1-K2 | displaying categorical data: frequency tables, two-way tables and segmented bar charts | `general-1-1`, `general-2-5` | 42 |
-| U34A1-K3 | displaying numerical data: dot plots, stem plots, histograms and the log (base 10) scale | `general-1-1` | 26 |
-| U34A1-K4 | using distributions to answer statistical questions | `general-1-1` | 26 |
+| U34A1-K1 | types of data | `general-1-1` | 27 |
+| U34A1-K2 | displaying categorical data: frequency tables, two-way tables and segmented bar charts | `general-1-1`, `general-2-5` | 43 |
+| U34A1-K3 | displaying numerical data: dot plots, stem plots, histograms and the log (base 10) scale | `general-1-1` | 27 |
+| U34A1-K4 | using distributions to answer statistical questions | `general-1-1` | 27 |
 | U34A1-K5 | five-number summary, boxplots, fences and outliers | `general-1-2` | 26 |
 | U34A1-K6 | sample mean and standard deviation, and comparing distributions | `general-1-3` | 26 |
 | U34A1-K7 | the normal model, the 68–95–99.7% rule and z-scores | `general-1-4` | 26 |
 | U34A1-K8 | response and explanatory variables | `general-2-1` | 28 |
 | U34A1-K9 | two-way tables and percentage segmented bar charts to describe association between two categorical variables | `general-2-5` | 16 |
-| U34A1-K10 | back-to-back stem plots, parallel dot plots and boxplots to describe association between a numerical and a categorical variable | `general-2-6` | 16 |
+| U34A1-K10 | back-to-back stem plots, parallel dot plots and boxplots to describe association between a numerical and a categorical variable | `general-2-6` | 17 |
 | U34A1-K11 | scatterplots: direction, form and strength | `general-2-1` | 28 |
-| U34A1-K12 | answering statistical questions about associations | `general-2-5`, `general-2-6` | 32 |
+| U34A1-K12 | answering statistical questions about associations | `general-2-5`, `general-2-6` | 33 |
 | U34A1-K13 | Pearson's correlation coefficient, r | `general-2-1` | 28 |
 | U34A1-K14 | cause and effect; observation compared with experiment | `general-2-1` | 28 |
 | U34A1-K15 | the least squares line and its coefficients | `general-2-2` | 26 |
 | U34A1-K16 | interpreting slope and intercept; prediction and extrapolation | `general-2-2` | 26 |
-| U34A1-K17 | coefficient of determination | `general-2-3` | 26 |
-| U34A1-K18 | residual analysis | `general-2-3` | 26 |
+| U34A1-K17 | coefficient of determination | `general-2-3` | 27 |
+| U34A1-K18 | residual analysis | `general-2-3` | 27 |
 | U34A1-K19 | transforming data to linearity: square, log (base 10) and reciprocal | `general-2-4` | 26 |
 | U34A1-K20 | predicting from a line fitted to transformed data | `general-2-4` | 26 |
 | U34A1-K21 | features of time series plots: trend, seasonality, irregular fluctuations, structural change and outliers | `general-3-1` | 26 |
-| U34A1-K22 | smoothing with moving means, including centring | `general-3-2` | 26 |
-| U34A1-K23 | smoothing with moving medians | `general-3-2` | 26 |
+| U34A1-K22 | smoothing with moving means, including centring | `general-3-2` | 27 |
+| U34A1-K23 | smoothing with moving medians | `general-3-2` | 27 |
 | U34A1-K24 | seasonal indices and seasonal adjustment | `general-3-3` | 26 |
 | U34A1-K25 | fitting a trend line and forecasting, with its limitations | `general-3-4` | 26 |
 
@@ -193,24 +193,24 @@ VCE Mathematics Study Design (General Mathematics), accredited from 2023. Source
 | U34A2-K24 | the equilibrium state matrix | `general-7-2` | 26 |
 | U34A2-K25 | transition diagrams and their matrices, including life-cycle models | `general-7-5` | 16 |
 | U34A2-K26 | matrix recurrence relations with culling and restocking | `general-7-4` | 26 |
-| U34A2-K27 | graph terminology, planar graphs, Euler's rule, digraphs and networks | `general-8-1` | 29 |
-| U34A2-K28 | matrices that represent graphs, digraphs and networks | `general-8-1` | 29 |
-| U34A2-K29 | walks, trails, paths, cycles and circuits | `general-8-1` | 29 |
-| U34A2-K30 | Eulerian trails and circuits | `general-8-1` | 29 |
-| U34A2-K31 | Hamiltonian paths and cycles | `general-8-1` | 29 |
-| U34A2-K32 | trees and spanning trees | `general-8-2` | 26 |
+| U34A2-K27 | graph terminology, planar graphs, Euler's rule, digraphs and networks | `general-8-1` | 30 |
+| U34A2-K28 | matrices that represent graphs, digraphs and networks | `general-8-1` | 30 |
+| U34A2-K29 | walks, trails, paths, cycles and circuits | `general-8-1` | 30 |
+| U34A2-K30 | Eulerian trails and circuits | `general-8-1` | 30 |
+| U34A2-K31 | Hamiltonian paths and cycles | `general-8-1` | 30 |
+| U34A2-K32 | trees and spanning trees | `general-8-2` | 27 |
 | U34A2-K33 | minimum spanning trees by inspection and Prim's algorithm | `general-8-5` | 16 |
-| U34A2-K34 | minimum connector problems | `general-8-2` | 26 |
-| U34A2-K35 | flow problems: capacity, sources and sinks | `general-8-3` | 26 |
-| U34A2-K36 | maximum-flow minimum-cut | `general-8-3` | 26 |
-| U34A2-K37 | shortest paths by inspection | `general-8-2` | 26 |
+| U34A2-K34 | minimum connector problems | `general-8-2` | 27 |
+| U34A2-K35 | flow problems: capacity, sources and sinks | `general-8-3` | 27 |
+| U34A2-K36 | maximum-flow minimum-cut | `general-8-3` | 27 |
+| U34A2-K37 | shortest paths by inspection | `general-8-2` | 27 |
 | U34A2-K38 | Dijkstra's algorithm | `general-8-5` | 16 |
-| U34A2-K39 | bipartite graphs and matching | `general-8-3` | 26 |
-| U34A2-K40 | optimum assignment and the Hungarian algorithm | `general-8-3` | 26 |
-| U34A2-K41 | activity networks and dummy activities | `general-8-4` | 28 |
-| U34A2-K42 | forward and backward scanning: earliest and latest starting times | `general-8-4` | 28 |
-| U34A2-K43 | critical path and float times | `general-8-4` | 28 |
-| U34A2-K44 | crashing | `general-8-4` | 28 |
+| U34A2-K39 | bipartite graphs and matching | `general-8-3` | 27 |
+| U34A2-K40 | optimum assignment and the Hungarian algorithm | `general-8-3` | 27 |
+| U34A2-K41 | activity networks and dummy activities | `general-8-4` | 29 |
+| U34A2-K42 | forward and backward scanning: earliest and latest starting times | `general-8-4` | 29 |
+| U34A2-K43 | critical path and float times | `general-8-4` | 29 |
+| U34A2-K44 | crashing | `general-8-4` | 29 |
 
 ## Mathematical Methods
 
@@ -220,19 +220,19 @@ VCE Mathematics Study Design (Mathematical Methods), accredited from 2023. Sourc
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A1-K1 | graphs of polynomial functions and their key features | `methods-1-1` | 26 |
-| U34A1-K2 | graphs of power, exponential, logarithmic and circular functions and their key features | `methods-1-5`, `methods-2-1`, `methods-2-3` | 68 |
+| U34A1-K1 | graphs of polynomial functions and their key features | `methods-1-1` | 27 |
+| U34A1-K2 | graphs of power, exponential, logarithmic and circular functions and their key features | `methods-1-5`, `methods-2-1`, `methods-2-3` | 69 |
 | U34A1-K3 | transforming a graph to y = Af(n(x + b)) + c, and the inverse transformation | `methods-1-3`, `methods-1-4` | 52 |
 | U34A1-K4 | how the graph of a function relates to the graph of its image, including families from one changing parameter | `methods-1-3` | 26 |
 | U34A1-K5 | graphs of sum, difference, product and composite functions | `methods-3-3` | 23 |
-| U34A1-K6 | modelling with polynomial, power, circular, exponential and logarithmic functions, including simple hybrid functions | `methods-2-1`, `methods-2-3`, `methods-2-5` | 68 |
+| U34A1-K6 | modelling with polynomial, power, circular, exponential and logarithmic functions, including simple hybrid functions | `methods-2-1`, `methods-2-3`, `methods-2-5` | 69 |
 
 ### U34A2: Algebra, number and structure
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
 | U34A2-K1 | solving polynomial equations, including numerically | `methods-1-2`, `methods-5-4` | 53 |
-| U34A2-K2 | inverse functions: when they exist, and using them to solve equations | `methods-3-2` | 26 |
+| U34A2-K2 | inverse functions: when they exist, and using them to solve equations | `methods-3-2` | 27 |
 | U34A2-K3 | composite functions and when they are defined | `methods-3-1` | 26 |
 | U34A2-K4 | solving f(x) = g(x) over an interval by graphical, numerical and algebraic methods | `methods-2-2`, `methods-2-4` | 52 |
 | U34A2-K5 | literal equations, and general solutions of equations with one parameter | `methods-3-5` | 16 |
@@ -242,32 +242,32 @@ VCE Mathematics Study Design (Mathematical Methods), accredited from 2023. Sourc
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A3-K1 | graphs of the derivative and of an anti-derivative, deduced from the graph of a function | `methods-5-3`, `methods-6-5` | 41 |
+| U34A3-K1 | graphs of the derivative and of an anti-derivative, deduced from the graph of a function | `methods-5-3`, `methods-6-5` | 42 |
 | U34A3-K2 | derivatives of power, exponential, logarithmic and circular functions, including tan | `methods-4-1`, `methods-4-3` | 52 |
 | U34A3-K3 | sum, product, quotient and chain rules | `methods-4-2`, `methods-4-4` | 52 |
-| U34A3-K4 | using differentiation to sketch graphs: stationary points, points of inflection, strictly increasing and decreasing intervals | `methods-5-1`, `methods-5-3` | 51 |
+| U34A3-K4 | using differentiation to sketch graphs: stationary points, points of inflection, strictly increasing and decreasing intervals | `methods-5-1`, `methods-5-3` | 52 |
 | U34A3-K5 | maximum and minimum values over an interval, including end points, and optimisation | `methods-5-2` | 26 |
 | U34A3-K6 | anti-derivatives of polynomials, powers, exponentials, sine and cosine, including linear arguments | `methods-6-1` | 26 |
-| U34A3-K7 | the definite integral as a limit of a sum; the trapezium rule | `methods-6-4` | 26 |
+| U34A3-K7 | the definite integral as a limit of a sum; the trapezium rule | `methods-6-4` | 27 |
 | U34A3-K8 | anti-differentiation by recognition; the fundamental theorem of calculus | `methods-6-1`, `methods-6-2` | 52 |
 | U34A3-K9 | properties of anti-derivatives and definite integrals | `methods-6-2` | 26 |
-| U34A3-K10 | applying integration: rates of change, areas under and between curves, average value | `methods-6-3`, `methods-6-4` | 53 |
+| U34A3-K10 | applying integration: rates of change, areas under and between curves, average value | `methods-6-3`, `methods-6-4` | 55 |
 
 ### U34A4: Data analysis, probability and statistics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A4-K1 | random variables, discrete and continuous | `methods-7-1`, `methods-8-1` | 52 |
+| U34A4-K1 | random variables, discrete and continuous | `methods-7-1`, `methods-8-1` | 53 |
 | U34A4-K2 | discrete distributions given by graphs, tables and probability mass functions | `methods-7-1` | 26 |
 | U34A4-K3 | mean, variance and standard deviation of a discrete random variable | `methods-7-2` | 26 |
 | U34A4-K4 | Bernoulli trials and the binomial distribution | `methods-7-3` | 27 |
 | U34A4-K5 | effect of the parameters on the graph of a probability mass function | `methods-8-5` | 16 |
 | U34A4-K6 | discrete probabilities over values and intervals, including conditional probability | `methods-7-3`, `methods-7-4` | 51 |
-| U34A4-K7 | probability density functions: constructing them and using them to define a distribution | `methods-8-1` | 26 |
-| U34A4-K8 | mean, variance and standard deviation of a continuous random variable | `methods-8-1` | 26 |
-| U34A4-K9 | standard normal and transformed normal distributions | `methods-8-2` | 26 |
+| U34A4-K7 | probability density functions: constructing them and using them to define a distribution | `methods-8-1` | 27 |
+| U34A4-K8 | mean, variance and standard deviation of a continuous random variable | `methods-8-1` | 27 |
+| U34A4-K9 | standard normal and transformed normal distributions | `methods-8-2` | 27 |
 | U34A4-K10 | effect of the parameters on the graph of a probability density function | `methods-8-5` | 16 |
-| U34A4-K11 | continuous probabilities over intervals, including conditional probability | `methods-8-1`, `methods-8-2` | 52 |
+| U34A4-K11 | continuous probabilities over intervals, including conditional probability | `methods-8-1`, `methods-8-2` | 54 |
 | U34A4-K12 | population parameters and sample statistics | `methods-8-3` | 28 |
 | U34A4-K13 | simulating random samples to show the distribution of the sample proportion and variation in confidence intervals | `methods-8-3`, `methods-8-4` | 56 |
 | U34A4-K14 | the sample proportion as a random variable | `methods-8-3` | 28 |
@@ -282,46 +282,46 @@ VCE Physics Study Design, accredited from 2023. Source: https://www.vcaa.vic.edu
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | Newton’s three laws in one and two dimensions | `physics-3-1` | 26 |
+| U3A1-K1 | Newton’s three laws in one and two dimensions | `physics-3-1` | 27 |
 | U3A1-K2 | uniform circular motion in a horizontal plane, including banked tracks | `physics-3-3` | 26 |
 | U3A1-K3 | satellite motion as uniform circular motion | `physics-1-3` | 26 |
 | U3A1-K4 | circular motion in a vertical plane at the highest and lowest points | `physics-3-3` | 26 |
 | U3A1-K5 | projectile motion, including the effects of air resistance | `physics-3-2` | 26 |
-| U3A1-K6 | conservation of energy and momentum in one dimension | `physics-3-4` | 28 |
-| U3A1-K7 | impulse in collisions | `physics-3-4` | 28 |
-| U3A1-K8 | work done, including the area under a force–distance graph | `physics-3-4` | 28 |
-| U3A1-K9 | kinetic, elastic and gravitational potential energy; elastic and inelastic collisions | `physics-3-4` | 28 |
+| U3A1-K6 | conservation of energy and momentum in one dimension | `physics-3-4` | 29 |
+| U3A1-K7 | impulse in collisions | `physics-3-4` | 29 |
+| U3A1-K8 | work done, including the area under a force–distance graph | `physics-3-4` | 29 |
+| U3A1-K9 | kinetic, elastic and gravitational potential energy; elastic and inelastic collisions | `physics-3-4` | 29 |
 
 ### U3A2: How do things move without contact?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | gravitational, electric and magnetic fields compared; monopoles and dipoles | `physics-2-1`, `physics-2-2` | 57 |
-| U3A2-K2 | fields around a point mass or charge: direction, shape and the inverse square law | `physics-1-1`, `physics-1-2`, `physics-2-1` | 80 |
-| U3A2-K3 | potential energy changes for a mass or charge moving in a field | `physics-1-4`, `physics-2-1` | 54 |
+| U3A2-K1 | gravitational, electric and magnetic fields compared; monopoles and dipoles | `physics-2-1`, `physics-2-2` | 58 |
+| U3A2-K2 | fields around a point mass or charge: direction, shape and the inverse square law | `physics-1-1`, `physics-1-2`, `physics-2-1` | 81 |
+| U3A2-K3 | potential energy changes for a mass or charge moving in a field | `physics-1-4`, `physics-2-1` | 56 |
 | U3A2-K4 | magnetic fields of magnets, wires, loops and solenoids | `physics-2-2` | 29 |
 | U3A2-K5 | static and changing fields; uniform and non-uniform fields | `physics-2-2` | 29 |
-| U3A2-K6 | electric fields that accelerate a charge | `physics-2-1`, `physics-2-4` | 54 |
-| U3A2-K7 | magnetic fields that change the path of a charged particle | `physics-2-3` | 26 |
-| U3A2-K8 | gravitational fields and changes in gravitational potential energy, including from graphs | `physics-1-2`, `physics-1-4` | 52 |
+| U3A2-K6 | electric fields that accelerate a charge | `physics-2-1`, `physics-2-4` | 55 |
+| U3A2-K7 | magnetic fields that change the path of a charged particle | `physics-2-3` | 27 |
+| U3A2-K8 | gravitational fields and changes in gravitational potential energy, including from graphs | `physics-1-2`, `physics-1-4` | 53 |
 | U3A2-K9 | satellites in circular orbits | `physics-1-3` | 26 |
 | U3A2-K10 | interaction of fields: attraction and repulsion | `physics-1-1`, `physics-2-2` | 55 |
-| U3A2-K11 | force on a current-carrying conductor | `physics-2-3` | 26 |
-| U3A2-K12 | simple DC motors, the split ring commutator and torque | `physics-2-3` | 26 |
+| U3A2-K11 | force on a current-carrying conductor | `physics-2-3` | 27 |
+| U3A2-K12 | simple DC motors, the split ring commutator and torque | `physics-2-3` | 27 |
 | U3A2-K13 | particle accelerators, including synchrotrons | `physics-2-4` | 26 |
 
 ### U3A3: How are fields used in electricity generation?
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A3-K1 | magnetic flux | `physics-5-1` | 26 |
-| U3A3-K2 | induced emf: rate of change of flux, number of loops, and direction | `physics-5-1`, `physics-5-2` | 52 |
-| U3A3-K3 | DC generators and alternators: split ring commutators and slip rings | `physics-5-3` | 26 |
+| U3A3-K1 | magnetic flux | `physics-5-1` | 27 |
+| U3A3-K2 | induced emf: rate of change of flux, number of loops, and direction | `physics-5-1`, `physics-5-2` | 53 |
+| U3A3-K3 | DC generators and alternators: split ring commutators and slip rings | `physics-5-3` | 27 |
 | U3A3-K4 | photovoltaic cells and the need for an inverter | `physics-5-5` | 9 |
-| U3A3-K5 | sinusoidal AC: frequency, period, amplitude, peak-to-peak values | `physics-5-3` | 26 |
-| U3A3-K6 | RMS voltage compared with constant DC | `physics-5-3` | 26 |
-| U3A3-K7 | ideal transformers | `physics-5-4` | 26 |
-| U3A3-K8 | power loss in transmission lines | `physics-5-4` | 26 |
+| U3A3-K5 | sinusoidal AC: frequency, period, amplitude, peak-to-peak values | `physics-5-3` | 27 |
+| U3A3-K6 | RMS voltage compared with constant DC | `physics-5-3` | 27 |
+| U3A3-K7 | ideal transformers | `physics-5-4` | 27 |
+| U3A3-K8 | power loss in transmission lines | `physics-5-4` | 27 |
 
 ### U4A1: How has understanding about the physical world changed?
 
@@ -985,54 +985,54 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U1A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 14 |
-| U1A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
-| U1A1-K3 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 51 |
-| U1A1-K5 | discussion, and building on the ideas of others | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U1A1-K6 | conventions of discussion and debate | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U1A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U1A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 34 |
+| U1A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 59 |
+| U1A1-K3 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 44 |
+| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 76 |
+| U1A1-K5 | discussion, and building on the ideas of others | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U1A1-K6 | conventions of discussion and debate | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U1A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ### U1A2: Crafting texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
 | U1A2-K1 | features of effective and cohesive writing | `vce-english12-crafting` | 31 |
-| U1A2-K2 | ways to generate and develop ideas | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
-| U1A2-K4 | modes of language: written, spoken and multimodal | `vce-english12-writing-process-and-language-choices` | 12 |
+| U1A2-K2 | ways to generate and develop ideas | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 57 |
+| U1A2-K4 | modes of language: written, spoken and multimodal | `vce-english12-writing-process-and-language-choices` | 26 |
 | U1A2-K5 | the power of language to create meaning | `vce-english12-crafting` | 31 |
-| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
-| U1A2-K7 | writing processes: drafting, feedback, revising and editing | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K8 | the value of working with other writers | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K9 | standard and non-standard language conventions | `vce-english12-writing-process-and-language-choices` | 12 |
+| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 57 |
+| U1A2-K7 | writing processes: drafting, feedback, revising and editing | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K8 | the value of working with other writers | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K9 | standard and non-standard language conventions | `vce-english12-writing-process-and-language-choices` | 26 |
 
 ### U2A1: Reading and exploring texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U2A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 14 |
-| U2A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
-| U2A1-K3 | historical context, and social and cultural values, in a text | `vce-english12-burial-rites-ideas`, `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 37 |
-| U2A1-K4 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 44 |
-| U2A1-K6 | conventions of discussion about texts | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U2A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U2A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 34 |
+| U2A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 59 |
+| U2A1-K3 | historical context, and social and cultural values, in a text | `vce-english12-burial-rites-ideas`, `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 57 |
+| U2A1-K4 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 44 |
+| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 64 |
+| U2A1-K6 | conventions of discussion about texts | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U2A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ### U2A2: Exploring argument
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
-| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
-| U2A2-K3 | the role of visuals in argument | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
-| U2A2-K5 | features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K6 | the effect of context on argument | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K7 | conventions of discussion, including active listening and questioning | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
-| U2A2-K9 | features of a point of view text for oral presentation | `vce-english12-presenting-a-point-of-view` | 11 |
-| U2A2-K10 | conventions of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 76 |
+| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 76 |
+| U2A2-K3 | the role of visuals in argument | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 79 |
+| U2A2-K5 | features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K6 | the effect of context on argument | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K7 | conventions of discussion, including active listening and questioning | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 79 |
+| U2A2-K9 | features of a point of view text for oral presentation | `vce-english12-presenting-a-point-of-view` | 22 |
+| U2A2-K10 | conventions of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ## English and EAL
 
@@ -1105,46 +1105,46 @@ VCE Mathematics Study Design (Foundation Mathematics), accredited from 2023. Sou
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 18 |
-| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
-| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
-| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 18 |
+| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 24 |
+| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 24 |
+| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 24 |
+| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 24 |
 
 ### U34A2: Data analysis, probability and statistics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 18 |
-| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 18 |
-| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 18 |
+| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 25 |
+| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 24 |
+| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 24 |
 
 ### U34A3: Financial and consumer mathematics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 18 |
-| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 18 |
-| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 18 |
-| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
-| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
-| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
+| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 25 |
+| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 24 |
+| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 24 |
+| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
+| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
+| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
 
 ### U34A4: Space and measurement
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 18 |
-| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 18 |
-| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 18 |
+| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 24 |
+| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 24 |
+| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 24 |
 
 ## Health and Human Development
 

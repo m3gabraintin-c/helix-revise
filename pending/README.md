@@ -13,21 +13,14 @@ python3 scripts/pending_report.py --write
 <!-- pending-report:start (python3 scripts/pending_report.py --write) -->
 | File | Subject | To review | Rejected | Subtopics covered |
 |---|---|---|---|---|
-| `general-diagram-drafts.json` | General Mathematics (Units 3 & 4) | 8 | 0 | 8 of 38 |
-| `methods-diagram-drafts.json` | Mathematical Methods (Units 3 & 4) | 8 | 0 | 8 of 38 |
-| `physics-diagram-drafts.json` | Physics (Units 3 & 4) | 8 | 0 | 8 of 36 |
 | `vce-bio12-drafts-2.json` | Biology (Units 1 & 2) | 40 | 0 | 31 of 36 |
 | `vce-bio34-drafts-2.json` | Biology (Units 3 & 4) | 300 | 0 | 33 of 37 |
 | `vce-bio34-drafts.json` | Biology (Units 3 & 4) | 0 | 182 | 33 of 37 |
 | `vce-chinese-sl34-drafts.json` | Chinese Second Language (Units 3 & 4) | 0 | 13 | 4 of 13 |
 | `vce-english12-drafts.json` | English and EAL (Units 1 & 2) | 0 | 6 | 2 of 13 |
-| `vce-physics12-drafts-2.json` | Physics (Units 1 & 2) | 200 | 0 | 27 of 32 |
-| `vce-physics12-drafts.json` | Physics (Units 1 & 2) | 300 | 0 | 27 of 32 |
 | `vce-psych12-drafts-2.json` | Psychology (Units 1 & 2) | 40 | 0 | 27 of 32 |
 | `vce-psych34-drafts-2.json` | Psychology (Units 3 & 4) | 300 | 0 | 34 of 37 |
 | `vce-psych34-drafts.json` | Psychology (Units 3 & 4) | 0 | 205 | 34 of 37 |
-| `vce-spec12-drafts-2.json` | Specialist Mathematics (Units 1 & 2) | 110 | 0 | 31 of 40 |
-| `vce-spec12-partial-fractions-drafts.json` | Specialist Mathematics (Units 1 & 2) | 5 | 0 | 1 of 40 |
 | `vce12-unreviewed.json` | Biology (Units 1 & 2) | 77 | 0 | 27 of 36 |
 | `vce12-unreviewed.json` | Psychology (Units 1 & 2) | 79 | 0 | 15 of 32 |
 
@@ -35,17 +28,12 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 
 | Subject | On the site | Room left | Drafts to review | Drafts with no room |
 |---|---|---|---|---|
-| Mathematical Methods (Units 3 & 4) | 923 | 77 | 8 | 0 |
-| General Mathematics (Units 3 & 4) | 931 | 69 | 8 | 0 |
-| Physics (Units 3 & 4) | 898 | 102 | 8 | 0 |
 | Biology (Units 3 & 4) | 502 | 498 | 300 | 0 |
 | Psychology (Units 3 & 4) | 482 | 518 | 300 | 0 |
 | Chinese Second Language (Units 3 & 4) | 319 | 681 | 0 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
-| Specialist Mathematics (Units 1 & 2) | 1085 | 0 | 115 | 115 |
-| Physics (Units 1 & 2) | 1109 | 0 | 500 | 500 |
-| English and EAL (Units 1 & 2) | 223 | 777 | 0 | 0 |
+| English and EAL (Units 1 & 2) | 300 | 700 | 0 | 0 |
 
 No draft uses an id that is already on the site.
 
@@ -89,26 +77,14 @@ File: `vce-chinese-sl34-drafts.json`. All 150 drafts were reviewed in December 2
 
 File: `vce-english12-drafts.json`. All 100 drafts were reviewed in December 2026: 94 are on the site under their draft ids, and 6 stay here. Each one left has a `reason` naming the question it repeats.
 
-## Specialist Mathematics 1&2 partial fractions drafts
+## Biology and Psychology drafts
 
-File: `vce-spec12-partial-fractions-drafts.json`, 5 drafts for `vce-spec12-polynomials-and-partial-fractions` (ids `vce-spec12-pp-55` to `-59`), written with the `vce-questions` skill (`.claude/skills/vce-questions/`) as its test run. Each entry is `{slug, q, t, verify}`: `q` is the row as it would go in `data/vce-spec12.json`, `t` its `T` entry, and `verify` the SymPy checks of the answer and the distractors. `python3 .claude/skills/vce-questions/check_drafts.py pending/vce-spec12-partial-fractions-drafts.json` re-runs every check. A scratch merge into a copy of `data/` passes `validate_data.py`.
-
-- pp-55 (MCQ): two linear factors. Distractors: constants swapped, x-coefficients only (rebuilds to 5x + 6), sign slip at x = −2.
-- pp-56 (MCQ): repeated linear factor. Distractors: A and B swapped, B copied from the numerator, A(x − 1) expanded as Ax + A.
-- pp-57 (MCQ): find C with an irreducible quadratic factor. Distractors: B's value or a sign slip on the constant terms (−2), A (3), the numerator's constant (1).
-- pp-58 (written, 3 marks): improper fraction, divide first, then decompose.
-- pp-59 (written, 2 marks): reverse direction, recombine to find the numerator. A first idea (a telescoping sum of 2/(n(n + 2))) was dropped as a repeat of pp-48.
-
-## Biology, Physics, Psychology and Specialist drafts
-
-- `vce-bio34-drafts.json`, `vce-psych34-drafts.json` and `vce-physics12-drafts.json` came from FreeCode's round 1 (18 Dec 2026).
-- The `-drafts-2.json` files came from its round 2. `vce-spec12-drafts-2.json` holds what was left after 150 of its drafts went on the site.
+- `vce-bio34-drafts.json` and `vce-psych34-drafts.json` came from FreeCode's round 1 (18 Dec 2026).
+- The `-drafts-2.json` files came from its round 2.
 - `vce12-unreviewed.json` holds the Biology and Psychology 1&2 drafts left from the first big batch. They have no ids.
 
 Ids in the other files end `-dN` and don't follow the live id scheme, so give each question a live id when it goes on the site. Some drafts still have a `batch` field: leave it out of `data/`.
 
-## Questions with diagrams (Methods, Physics and General 3 & 4)
+## Removed drafts
 
-Files: `methods-diagram-drafts.json`, `physics-diagram-drafts.json` and `general-diagram-drafts.json`, with 8 multi-part questions each. Every question needs its picture: the numbers a student must read are in the diagram, and in its alt text. The curves, points and columns were drawn from the same values that were used to work out the answers, and each draft's `verify` list repeats its calculations in SymPy. All 24 pictures were checked against their answers at 360 px wide, in light and dark mode.
-
-When you add one, put it before the subtopic's `-cN` item and drop `verify`. `write_data()` adds the new `-mN` id stem.
+The last 500 Physics and 115 Specialist Mathematics Units 1 & 2 drafts were deleted unreviewed in December 2026, because both subjects already have more than 1,000 questions. To get one of the files back, run `git checkout 7fc8e70 -- pending/<file>` with `vce-physics12-drafts.json`, `vce-physics12-drafts-2.json`, `vce-spec12-drafts-2.json` or `vce-spec12-partial-fractions-drafts.json`.
