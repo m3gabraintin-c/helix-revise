@@ -985,54 +985,54 @@ VCE English and English as an Additional Language Study Design (Units 1 and 2), 
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U1A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 14 |
-| U1A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
-| U1A1-K3 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 51 |
-| U1A1-K5 | discussion, and building on the ideas of others | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U1A1-K6 | conventions of discussion and debate | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U1A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U1A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 34 |
+| U1A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 59 |
+| U1A1-K3 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 44 |
+| U1A1-K4 | features of personal and analytical writing about texts | `vce-english12-burial-rites-personal`, `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 76 |
+| U1A1-K5 | discussion, and building on the ideas of others | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U1A1-K6 | conventions of discussion and debate | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U1A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ### U1A2: Crafting texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
 | U1A2-K1 | features of effective and cohesive writing | `vce-english12-crafting` | 31 |
-| U1A2-K2 | ways to generate and develop ideas | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
-| U1A2-K4 | modes of language: written, spoken and multimodal | `vce-english12-writing-process-and-language-choices` | 12 |
+| U1A2-K2 | ways to generate and develop ideas | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K3 | purpose, context and audience | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 57 |
+| U1A2-K4 | modes of language: written, spoken and multimodal | `vce-english12-writing-process-and-language-choices` | 26 |
 | U1A2-K5 | the power of language to create meaning | `vce-english12-crafting` | 31 |
-| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 43 |
-| U1A2-K7 | writing processes: drafting, feedback, revising and editing | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K8 | the value of working with other writers | `vce-english12-writing-process-and-language-choices` | 12 |
-| U1A2-K9 | standard and non-standard language conventions | `vce-english12-writing-process-and-language-choices` | 12 |
+| U1A2-K6 | ideas and techniques in mentor texts | `vce-english12-crafting`, `vce-english12-writing-process-and-language-choices` | 57 |
+| U1A2-K7 | writing processes: drafting, feedback, revising and editing | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K8 | the value of working with other writers | `vce-english12-writing-process-and-language-choices` | 26 |
+| U1A2-K9 | standard and non-standard language conventions | `vce-english12-writing-process-and-language-choices` | 26 |
 
 ### U2A1: Reading and exploring texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U2A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 14 |
-| U2A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 39 |
-| U2A1-K3 | historical context, and social and cultural values, in a text | `vce-english12-burial-rites-ideas`, `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 37 |
-| U2A1-K4 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 24 |
-| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 44 |
-| U2A1-K6 | conventions of discussion about texts | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U2A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U2A1-K1 | inferential reading and viewing strategies | `vce-english12-reading-unseen-passages` | 34 |
+| U2A1-K2 | ideas, concerns and tensions in a text | `vce-english12-burial-rites-plot`, `vce-english12-burial-rites-ideas`, `vce-english12-reading-unseen-passages` | 59 |
+| U2A1-K3 | historical context, and social and cultural values, in a text | `vce-english12-burial-rites-ideas`, `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 57 |
+| U2A1-K4 | vocabulary, text structures and language features, and how they make meaning | `vce-english12-burial-rites-craft`, `vce-english12-reading-unseen-passages` | 44 |
+| U2A1-K5 | features of analytical writing about texts: structure, evidence and discussion | `vce-english12-burial-rites-essays`, `vce-english12-reading-unseen-passages` | 64 |
+| U2A1-K6 | conventions of discussion about texts | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U2A1-K7 | syntax, punctuation and spelling of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ### U2A2: Exploring argument
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
-| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 65 |
-| U2A2-K3 | the role of visuals in argument | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
-| U2A2-K5 | features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K6 | the effect of context on argument | `vce-english12-visuals-and-spoken-argument` | 12 |
-| U2A2-K7 | conventions of discussion, including active listening and questioning | `vce-english12-discussion-and-sentence-skills` | 13 |
-| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 66 |
-| U2A2-K9 | features of a point of view text for oral presentation | `vce-english12-presenting-a-point-of-view` | 11 |
-| U2A2-K10 | conventions of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 13 |
+| U2A2-K1 | contention and supporting arguments: sequence, evidence and reasoning | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 76 |
+| U2A2-K2 | language and persuasive strategies | `vce-english12-argument`, `vce-english12-presenting-a-point-of-view` | 76 |
+| U2A2-K3 | the role of visuals in argument | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K4 | how arguments position audiences | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 79 |
+| U2A2-K5 | features of spoken and audiovisual texts: intonation, volume, pace, pausing, stress and sound | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K6 | the effect of context on argument | `vce-english12-visuals-and-spoken-argument` | 25 |
+| U2A2-K7 | conventions of discussion, including active listening and questioning | `vce-english12-discussion-and-sentence-skills` | 27 |
+| U2A2-K8 | features of analytical responses to argument | `vce-english12-argument`, `vce-english12-visuals-and-spoken-argument` | 79 |
+| U2A2-K9 | features of a point of view text for oral presentation | `vce-english12-presenting-a-point-of-view` | 22 |
+| U2A2-K10 | conventions of Standard Australian English | `vce-english12-discussion-and-sentence-skills` | 27 |
 
 ## English and EAL
 
@@ -1105,46 +1105,46 @@ VCE Mathematics Study Design (Foundation Mathematics), accredited from 2023. Sou
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 18 |
-| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
-| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
-| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 18 |
-| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 18 |
+| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 24 |
+| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 24 |
+| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 24 |
+| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 24 |
+| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 24 |
 
 ### U34A2: Data analysis, probability and statistics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 18 |
-| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 18 |
-| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 18 |
-| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 18 |
+| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 24 |
+| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 25 |
+| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 24 |
+| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 24 |
 
 ### U34A3: Financial and consumer mathematics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 18 |
-| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 18 |
-| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 18 |
-| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
-| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
-| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
+| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 25 |
+| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 24 |
+| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 24 |
+| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
+| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
+| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 24 |
 
 ### U34A4: Space and measurement
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 18 |
-| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 18 |
-| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 18 |
-| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 18 |
+| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 24 |
+| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 24 |
+| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 24 |
+| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 24 |
 
 ## Health and Human Development
 
@@ -1281,44 +1281,44 @@ VCE Literature Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
-| U3A1-K2 | how a text's context informs its viewpoints, assumptions and ideas | `vce-literature34-context-and-viewpoint` | 8 |
-| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
-| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
-| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-comparing-an-original-and-its-adaptation`, `vce-literature34-analytical-writing-conventions` | 20 |
-| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
+| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 50 |
+| U3A1-K2 | how a text's context informs its viewpoints, assumptions and ideas | `vce-literature34-context-and-viewpoint` | 16 |
+| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint`, `vce-literature34-comparing-an-original-and-its-adaptation` | 32 |
+| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations`, `vce-literature34-comparing-an-original-and-its-adaptation` | 32 |
+| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-comparing-an-original-and-its-adaptation`, `vce-literature34-analytical-writing-conventions` | 32 |
+| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 32 |
 
 ### U3A2: Developing interpretations
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | historical, social and cultural context of a text | `vce-literature34-context-and-ideas` | 8 |
-| U3A2-K2 | a text's ideas and how they are presented | `vce-literature34-context-and-ideas` | 8 |
-| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
-| U3A2-K4 | interpreting a set text through close reading and context | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
-| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-close-reading-prose` | 21 |
-| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-critical-readings-and-supplementary-texts`, `vce-literature34-analytical-writing-conventions` | 21 |
-| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
+| U3A2-K1 | historical, social and cultural context of a text | `vce-literature34-context-and-ideas` | 16 |
+| U3A2-K2 | a text's ideas and how they are presented | `vce-literature34-context-and-ideas` | 16 |
+| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions`, `vce-literature34-critical-readings-and-supplementary-texts` | 33 |
+| U3A2-K4 | interpreting a set text through close reading and context | `vce-literature34-building-and-testing-interpretations` | 16 |
+| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-critical-readings-and-supplementary-texts` | 33 |
+| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-close-reading-prose` | 33 |
+| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-critical-readings-and-supplementary-texts`, `vce-literature34-analytical-writing-conventions` | 33 |
+| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 32 |
 
 ### U4A1: Creative responses to texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
-| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-reflecting-on-a-creative-response`, `vce-literature34-analytical-writing-conventions` | 19 |
-| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
-| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
+| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 31 |
+| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-reflecting-on-a-creative-response`, `vce-literature34-analytical-writing-conventions` | 31 |
+| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 31 |
+| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation`, `vce-literature34-reflecting-on-a-creative-response` | 31 |
 
 ### U4A2: Close analysis of texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-prose`, `vce-literature34-close-reading-drama` | 47 |
-| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-prose` | 21 |
-| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
-| U4A2-K4 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
+| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-prose`, `vce-literature34-close-reading-drama` | 67 |
+| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-prose` | 33 |
+| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 50 |
+| U4A2-K4 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 16 |
+| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 32 |
 
 ## Mathematical Methods
 

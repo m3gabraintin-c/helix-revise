@@ -33,7 +33,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 | Chinese Second Language (Units 3 & 4) | 319 | 681 | 0 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
-| English and EAL (Units 1 & 2) | 223 | 777 | 0 | 0 |
+| English and EAL (Units 1 & 2) | 300 | 700 | 0 | 0 |
 
 No draft uses an id that is already on the site.
 

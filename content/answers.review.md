@@ -1,201 +1,201 @@
-# answers.json review sample (40 of 687)
+# answers.json review sample (40 of 693)
 
-## vce-chem12-x4#1
-- Question: Calculate the percentage by mass of sulfate in the fertiliser.
-- Model answer: 30.6%
-- Extracted: `{"v": 30.6, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
+## vce-chem12-rm-c1
+- Question: Boron is 19.9% ¹⁰B (isotopic mass 10.0) and 80.1% ¹¹B (isotopic mass 11.0). Calculate the relative atomic mass of boron.
+- Model answer: 10.8
+- Extracted: `{"v": 10.8, "tol": 0.05}`
 
-## physics-x1#2
-- Question: Calculate the period of the orbit, in minutes.
-- Model answer: 96.5 minutes
-- Extracted: `{"v": 96.5, "tol": 0.05, "unit": "minutes", "units": ["minutes"]}`
+## physics-cx1#1
+- Question: Calculate the speed of the electrons.
+- Model answer: 2.7 × 10⁷ m/s
+- Extracted: `{"v": 27000000.0, "tol": 500000.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
 
-## vce-chem12-cx2#2
-- Question: What volume would this carbon dioxide occupy at SLC?
-- Model answer: 3.72 × 10³ L
-- Extracted: `{"v": 3720.0, "tol": 5.0, "unit": "L", "units": ["L"]}`
+## vce-chem12-challenge-4
+- Question: 0.010 mol of AgNO₃ is mixed with 0.015 mol of NaCl in solution. What mass of AgCl (M = 143.4 g/mol) forms?
+- Model answer: 1.43 g
+- Extracted: `{"v": 1.43, "tol": 0.005, "unit": "g", "units": ["g"]}`
 
-## specialist-9-3-15
-- Question: Find the gradient of the curve \(e^{xy} = x + y\) at the point \((0, 1)\).
-- Model answer: \(0\)
-- Extracted: `{"v": 0.0, "tol": 0.5}`
+## specialist-8-1-24
+- Question: A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
+- Model answer: Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
+- Extracted: `{"v": 36.0, "tol": 0.5}`
 
-## specialist-4-4-25
-- Question: Find the exact surface area generated when y = x³, 0 ≤ x ≤ 1, is rotated about the x-axis.
-- Model answer: (π/27)(10√10 − 1)
-- Extracted: `{"expr": "(π/27)(10√10 - 1)", "vars": [], "exact": true}`
+## specialist-4-3-4
+- Question: Evaluate ∫₀^(√3) 1/(3 + x²) dx exactly.
+- Model answer: π/(4√3) = √3π/12
+- Extracted: `{"expr": "√3π/12", "vars": [], "exact": true}`
 
-## found34-lon-7
-- Question: A $1500 TV is bought on a payment plan of 12 monthly payments of $140. Calculate the extra amount paid compared with the cash price. (2 marks)
-- Model answer: Total paid = 12 × $140 = $1680, so extra = 1680 − 1500 = $180
-- Extracted: `{"v": 180.0, "tol": 0.5, "unit": "$", "units": ["$"]}`
+## found34-lon-6
+- Question: Calculate the simple interest earned when $8000 is invested at 3.5% per annum for 4 years. (2 marks)
+- Model answer: I = 8000 × 0.035 × 4 = $1120
+- Extracted: `{"v": 1120.0, "tol": 0.5, "unit": "$", "units": ["$"]}`
 
-## vce-physics12-x4#1
-- Question: Calculate the speed of light in the glass.
-- Model answer: 2.0 × 10⁸ m s⁻¹
-- Extracted: `{"v": 200000000.0, "tol": 5000000.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+## vce-physics12-x2#1
+- Question: Calculate the distance travelled in the 5.0 s.
+- Model answer: 25 m
+- Extracted: `{"v": 25.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
 
-## methods-6-3-24
-- Question: Find k > 0 such that the area bounded by y = eˣ, the x-axis, x = 0 and x = k is 2.
-- Model answer: k = log_{e}(3)
-- Extracted: `{"expr": "log_e(3)", "vars": [], "tol": 0.005}`
+## methods-6-1-21
+- Question: Given f′(x) = e^(2x) and f(0) = 3, find f(x).
+- Model answer: f(x) = (1/2)e^(2x) + 5/2
+- Extracted: `{"expr": "(1/2)e^(2x) + 5/2"}`
 
-## vce-methods12-cx1#5
-- Question: Find the average rate of change of f between x = −1 and x = 3.
-- Model answer: −8
-- Extracted: `{"v": -8.0, "tol": 0.5}`
+## vce-foundation34-challenge-1
+- Question: $12 000 is invested at 4.8% per annum, compounding monthly. Calculate its value after 3 years, to the nearest cent. (3 marks)
+- Model answer: A = 12 000 × (1 + 0.048 ÷ 12)³⁶ = 12 000 × 1.004³⁶ = $13 854.63
+- Extracted: `{"v": 13854.63, "tol": 0.005, "unit": "$", "units": ["$"]}`
 
-## methods-4-2-19
-- Question: Differentiate y = (x² − 5x)⁶.
-- Model answer: dy/dx = 6(x² − 5x)⁵(2x − 5).
-- Extracted: `{"expr": "6(x² − 5x)⁵(2x − 5)"}`
+## methods-2-3-m1#3
+- Question: For how many seconds in each cycle is the mass more than 14 cm above the bench?
+- Model answer: 2 seconds
+- Extracted: `{"v": 2.0, "tol": 0.0, "unit": "seconds", "units": ["seconds"]}`
 
-## general-5-4-22
-- Question: Tom has $3000 at 3% p.a. compounding monthly and adds $400 per month. How many months until his balance first exceeds $25 000?
-- Model answer: Finance solver: N ≈ 50.71, so 51 months.
-- Extracted: `{"v": 51.0, "tol": 0.0, "unit": "months", "units": ["months"]}`
+## general-5-2-20
+- Question: A $300 000 loan at 5.4% p.a. compounding monthly has repayments of $1,824.39 over 25 years. After 2 years the rate rises to 6.0% p.a. Find the new monthly repayment needed to finish the loan on time.
+- Model answer: Balance after 24 months ≈ $288,005.54. Over the remaining 276 months at 0.5% per month, the new repayment ≈ $1,926.32.
+- Extracted: `{"v": 1926.32, "tol": 0.005, "unit": "$", "units": ["$"]}`
 
-## methods12a3-cp-36
-- Question: A and B are independent events with Pr(A) = 0.3 and Pr(B) = 0.6. Find the probability that exactly one of A and B occurs. (3 marks)
-- Model answer: Pr(A ∩ B′) = 0.3 × 0.4 = 0.12 [1] Pr(A′ ∩ B) = 0.7 × 0.6 = 0.42 [1] Pr(exactly one) = 0.12 + 0.42 = 0.54 [1]
-- Extracted: `{"v": 0.54, "tol": 0.005}`
+## methods12a3-an-30
+- Question: Find ∫ (x² − 4)/(x + 2) dx, for x ≠ −2. (3 marks)
+- Model answer: Factorise the numerator: x² − 4 = (x − 2)(x + 2) [1]; cancel to get x − 2 [1]; integrate to get x²/2 − 2x + c [1].
+- Extracted: `{"expr": "x²/2 − 2x", "anti": true}`
 
-## found34-sum-6
-- Question: The weekly wages of five casual workers are $420, $380, $510, $450 and $1240. Calculate the mean weekly wage. (1 mark)
-- Model answer: (420 + 380 + 510 + 450 + 1240) ÷ 5 = $600
-- Extracted: `{"v": 600.0, "tol": 0.5, "unit": "$", "units": ["$"]}`
+## found34-shp-22
+- Question: A ladder leans against a wall. Its foot is 1.5 m from the wall, and it reaches 3.6 m up the wall. Calculate the length of the ladder. (2 marks)
+- Model answer: The wall and the ground meet at a right angle, so length² = 1.5² + 3.6² = 2.25 + 12.96 = 15.21. Length = √15.21 = 3.9 m.
+- Extracted: `{"v": 3.9, "tol": 0.039, "unit": "m", "units": ["m"]}`
 
-## methods-8-2-m1#3
-- Question: Mandarins with a mass of more than 135 g are sold as 'large'. Taking \(\sigma = 12\), find the probability that a large mandarin has a mass of more than 140 g. Give your answer correct to two decimal places.
-- Model answer: 0.45
-- Extracted: `{"v": 0.45, "tol": 0.005}`
+## methods-8-2-21
+- Question: X ~ N(30, 5²). Find k such that P(X > k) = 0.15, correct to two decimal places.
+- Model answer: P(Z > 1.0364) = 0.15, so k = 30 + 1.0364 × 5 ≈ 35.18.
+- Extracted: `{"v": 35.18, "tol": 0.005}`
 
 ## chem-4-5-11
 - Question: An electrolyser operates at 2.00 × 10³ A. Calculate the time, in hours, needed to produce 1.00 kg of hydrogen. (3 marks)
 - Model answer: n(H₂) = 1000 ÷ 2.0 = 500 mol, so n(e⁻) = 2 × 500 = 1.00 × 10³ mol; Q = 1.00 × 10³ × 96 500 = 9.65 × 10⁷ C; t = Q ÷ I = 9.65 × 10⁷ ÷ 2.00 × 10³ = 4.83 × 10⁴ s = 13.4 h.
 - Extracted: `{"v": 13.4, "tol": 0.1, "unit": "h", "units": ["h"]}`
 
-## vce-spec12-sp-13
-- Question: Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
-- Model answer: a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
-- Extracted: `{"v": 7.0, "tol": 0.5}`
+## vce-spec12-sc-15
+- Question: A ship sails 15 km from P to Q on a bearing of 030°, then 8 km from Q to R on a bearing of 150°. Find the distance PR. (3 marks)
+- Model answer: The bearing of P from Q is 210°, so angle PQR = 210° − 150° = 60° [1]. PR² = 15² + 8² − 2(15)(8)cos 60° = 225 + 64 − 120 [1] = 169, so PR = 13 km [1].
+- Extracted: `{"v": 13.0, "tol": 1e-09, "unit": "km", "units": ["km"]}`
+
+## vce-methods12-x2#3
+- Question: The rule can also be written as \(N(t) = 500e^{kt}\). Find the exact value of \(k\).
+- Model answer: \(k = \dfrac{\log_e 2}{3}\)
+- Extracted: `{"expr": "(log_e 2)/3", "vars": [], "exact": true}`
+
+## vce-spec12-pf-13
+- Question: Find |−5 + 12i|. (1 mark)
+- Model answer: |z| = √(25 + 144) = 13 [1]
+- Extracted: `{"v": 13.0, "tol": 0.5}`
+
+## physics-x1#5
+- Question: Calculate the wavelength of these radio waves. Use c = 3.00 × 10⁸ m s⁻¹.
+- Model answer: 0.200 m
+- Extracted: `{"v": 0.2, "tol": 0.0005, "unit": "m", "units": ["m"]}`
 
 ## vce-physics12-challenge-9
 - Question: A motor that is 75% efficient lifts a 50 kg load through 10 m. How much electrical energy does it use?
 - Model answer: About 6.5 × 10³ J
 - Extracted: `{"v": 6500.0, "tol": 50.0, "unit": "J", "units": ["J"]}`
 
-## vce-spec12-pp-m2#1
-- Question: Find \(A\).
-- Model answer: \(A = 2\)
-- Extracted: `{"v": 2.0, "tol": 0.5}`
-
-## physics-x3#1
-- Question: Calculate the average EMF induced in the coil.
-- Model answer: 160 V
-- Extracted: `{"v": 160.0, "tol": 0.5, "unit": "V", "units": ["V"]}`
-
-## vce-physics12-springs-and-hookes-law-8
-- Question: A toy uses a spring with k = 320 N m⁻¹ that is compressed by 5.0 cm to launch a 0.010 kg ball straight up. Calculate the maximum height that the ball could reach above its lowest point, ignoring air resistance. (g = 9.8 N kg⁻¹) (3 marks)
-- Model answer: Energy stored = ½ × 320 × 0.050² = 0.40 J [1]; at the top, all of this is gravitational potential energy: mgΔh = 0.40 [1]; Δh = 0.40 ÷ (0.010 × 9.8) = 4.1 m [1].
-- Extracted: `{"v": 4.1, "tol": 0.05, "unit": "m", "units": ["m"]}`
-
-## specialist-5-1-21
-- Question: Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.
-- Model answer: ∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.
-- Extracted: `{"expr": "2x - 1"}`
+## specialist-4-4-4
+- Question: Find the exact volume of the solid formed when the region under y = sin(x), 0 ≤ x ≤ π, is rotated about the x-axis.
+- Model answer: π²/2
+- Extracted: `{"expr": "π²/2", "vars": [], "exact": true}`
 
 ## chem-challenge-4
 - Question: Two electrolytic cells containing Ag⁺(aq) and Cu²⁺(aq) are connected in series. 1.08 g of silver is deposited. What mass of copper is deposited?
 - Model answer: 0.318 g
 - Extracted: `{"v": 0.318, "tol": 0.0005, "unit": "g", "units": ["g"]}`
 
-## methods-x4#3
-- Question: Find the average temperature of the coffee over the first 10 minutes, correct to two decimal places.
-- Model answer: 64.25 °C
-- Extracted: `{"v": 64.25, "tol": 0.005, "unit": "°C", "units": ["°C"]}`
+## methods-x2#5
+- Question: Find the probability that at least 8 seeds in a tray germinate, correct to four decimal places.
+- Model answer: \(0.9298\)
+- Extracted: `{"v": 0.9298, "tol": 5e-05}`
 
-## specialist-x2#3
-- Question: Using \(v\dfrac{dv}{dx} = 9.8 - 0.2v\), where \(x\) m is the distance fallen, find the distance the parcel falls before its velocity reaches 30 m/s. Give your answer correct to one decimal place.
-- Model answer: 82.1 m
-- Extracted: `{"v": 82.1, "tol": 0.05, "unit": "m", "units": ["m"]}`
+## specialist-cx1#2
+- Question: Find the horizontal distance travelled before the ball lands, correct to two decimal places.
+- Model answer: 81.63 m
+- Extracted: `{"v": 81.63, "tol": 0.005, "unit": "m", "units": ["m"]}`
 
-## vce-chem12-green-chemistry-and-research-8
-- Question: Calculate the atom economy for making iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂. (M: Fe₂O₃ = 159.6, CO = 28.0, Fe = 55.8, CO₂ = 44.0 g mol⁻¹) (3 marks)
-- Model answer: Mass of wanted product = 2 × 55.8 = 111.6 g [1]; total mass of products = 111.6 + 3 × 44.0 = 243.6 g [1]; atom economy = 111.6 ÷ 243.6 × 100 = 45.8% [1].
-- Extracted: `{"v": 45.8, "tol": 0.1, "unit": "%", "units": ["%", "percent"]}`
+## vce-chem12-cx1#4
+- Question: Downstream, the river water is diluted tenfold by a clean creek. Predict the new pH, assuming the acid is strong.
+- Model answer: pH = 3.30
+- Extracted: `{"v": 3.3, "tol": 0.005}`
 
-## general-x4#3
-- Question: Find the determinant of the coefficient matrix.
-- Model answer: 10
-- Extracted: `{"v": 10.0, "tol": 0.5}`
+## general-x3#2
+- Question: Using the 68–95–99.7% rule, find the percentage of runners with times between 22 and 31 minutes.
+- Model answer: 81.5%
+- Extracted: `{"v": 81.5, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
 
-## general-5-3-20
-- Question: An annuity is modelled by V₀ = 100 000, V_{n+1} = 1.005 V_{n} − 1200 (n in months). Find V₂.
-- Model answer: V₁ = 100 500 − 1200 = 99 300; V₂ = 99 300 × 1.005 − 1200 = $98 596.50.
-- Extracted: `{"v": 98596.5, "tol": 0.005, "unit": "$", "units": ["$"]}`
+## general-5-1-19
+- Question: Find the effective annual interest rate, correct to two decimal places, for 5.4% per annum compounding monthly.
+- Model answer: r_{eff} = (1 + 0.054/12)^12 − 1 = 1.0045^12 − 1 ≈ 5.54%
+- Extracted: `{"v": 5.54, "tol": 0.005, "unit": "%", "units": ["%", "percent"]}`
 
 ## chem12a3-gl-26
 - Question: Magnesium reacts with hydrochloric acid: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Calculate the mass of magnesium needed to produce 2.48 L of hydrogen gas at SLC. (3 marks)
 - Model answer: n(H₂) = 2.48 ÷ 24.8 = 0.100 mol [1]; n(Mg) = n(H₂) = 0.100 mol, from the 1 : 1 ratio [1]; m(Mg) = 0.100 × 24.3 = 2.43 g [1].
 - Extracted: `{"v": 2.43, "tol": 0.01, "unit": "g", "units": ["g"]}`
 
-## methods-2-3-25
-- Question: A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.
-- Model answer: t = 20/3 ≈ 6.67 minutes
-- Extracted: `{"v": 6.67, "tol": 0.005, "unit": "minutes", "units": ["minutes"]}`
+## methods-2-2-11
+- Question: Solve e^x − 6e^(−x) = 1 for x.
+- Model answer: x = log_{e}(3)
+- Extracted: `{"expr": "log_e(3)", "vars": [], "tol": 0.005}`
 
-## general-5-4-c1
-- Question: $10 000 is invested at 3.6% p.a. compounding monthly, with $500 added at the end of each month. After how many months does it first exceed $50 000?
-- Model answer: 69 months
-- Extracted: `{"v": 69.0, "tol": 0.0, "unit": "months", "units": ["months"]}`
+## general-5-2-21
+- Question: A $200 000 loan at 6% p.a. compounding monthly has repayments of $1,432.86. Find the interest paid in the first year (nearest cent).
+- Model answer: Balance after 12 months ≈ $194,660.43. Principal repaid = $5,339.57. Interest = 12 × $1,432.86 − $5,339.57 = $11,854.75.
+- Extracted: `{"v": 11854.75, "tol": 0.005, "unit": "$", "units": ["$"]}`
 
 ## chem-8-2-20
 - Question: Ethene can be made by dehydrating ethanol or by cracking ethane (C₂H₆ → C₂H₄ + H₂). Calculate the atom economy for ethene in the cracking reaction. M(C₂H₆) = 30.0, M(C₂H₄) = 28.0 g/mol.
 - Model answer: AE = 28.0 ÷ 30.0 × 100 = 93.3%
 - Extracted: `{"v": 93.3, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
 
-## physics-7-1-8
-- Question: Ultraviolet light of wavelength 250 nm shines on zinc (work function 4.3 eV). Calculate the maximum kinetic energy of the photoelectrons in eV. (hc = 1.24 × 10^-6 eV m)
-- Model answer: Photon energy = 1.24 × 10^-6/250 × 10^-9 = 4.96 eV. Ek max = 4.96 − 4.3 ≈ 0.66 eV (about 1.1 × 10^-19 J).
-- Extracted: `{"v": 0.66, "tol": 0.005, "unit": "eV", "units": ["eV"]}`
+## physics-5-4-m1#2
+- Question: What percentage of the power from the supply reaches the shed?
+- Model answer: 92%
+- Extracted: `{"v": 92.0, "tol": 0.5, "unit": "%", "units": ["%", "percent"]}`
 
-## general-3-2-21
-- Question: Quarterly sales at a Ballarat store were Q1: 40, Q2: 52, Q3: 48, Q4: 60, then the next Q1: 44. Calculate the centred 4-point moving mean for Q3.
-- Model answer: First 4-mean: (40+52+48+60)/4 = 50. Second 4-mean: (52+48+60+44)/4 = 51. Centred value for Q3 = (50 + 51)/2 = 50.5.
-- Extracted: `{"v": 50.5, "tol": 0.05}`
+## general-2-4-20
+- Question: A transformed model is y = 15 + 4x². Predict y when x = 3.
+- Model answer: y = 15 + 4 × 9 = 15 + 36 = 51.
+- Extracted: `{"v": 51.0, "tol": 0.5}`
 
-## methods-7-3-21
-- Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
-- Model answer: 0.6554
-- Extracted: `{"v": 0.6554, "tol": 5e-05}`
+## methods-6-4-23
+- Question: Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
+- Model answer: 4 L/min
+- Extracted: `{"v": 4.0, "tol": 0.5, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`
 
-## general-x4#6
-- Question: In the long term, how many customers will Fast have, to the nearest whole number?
-- Model answer: 667
-- Extracted: `{"v": 667.0, "tol": 0.0}`
+## general-x3#3
+- Question: Find the seasonal index for spring.
+- Model answer: 1.00
+- Extracted: `{"v": 1.0, "tol": 0.005}`
 
-## vce-spec12-cx1#3
-- Question: Use \(\det M\) to find the area enclosed by the image ellipse in part b.
-- Model answer: \(6\pi\) square units
-- Extracted: `{"expr": "6π", "vars": [], "tol": 0.05, "unit": "square units", "units": ["square units", "units²", "units^2", "sq units"]}`
+## vce-spec12-cg-m3#0
+- Question: Find \(PD\).
+- Model answer: \(6\)
+- Extracted: `{"v": 6.0, "tol": 0.5}`
 
-## methods-x4#6
-- Question: A customer orders 5 coffees. Assuming their temperatures are independent, find the probability that exactly 2 are served below 70 °C, correct to four decimal places.
-- Model answer: \(0.0798\)
-- Extracted: `{"v": 0.0798, "tol": 5e-05}`
+## methods-x3#4
+- Question: Find \(\Pr\left(X < \frac{\pi}{6}\right)\).
+- Model answer: \(\frac{1}{4}\)
+- Extracted: `{"v": 0.25, "tol": 1e-09}`
 
-## specialist-5-3-19
-- Question: Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.
-- Model answer: y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.
-- Extracted: `{"v": 1.3361, "tol": 5e-05}`
+## specialist-4-5-13
+- Question: Use integration by parts to evaluate \(\displaystyle\int_0^1 \tan^{-1}(x)\,dx\).
+- Model answer: \(\dfrac{\pi}{4} - \dfrac{1}{2}\log_e(2)\)
+- Extracted: `{"expr": "(π)/4 - 1/2log_e(2)", "vars": [], "tol": 0.0005}`
 
-## methods-6-4-20
-- Question: Find the average value of f(x) = cos(x) over [0, π/2].
-- Model answer: 2/π
-- Extracted: `{"expr": "2/π", "vars": [], "tol": 0.0005}`
+## methods-6-2-21
+- Question: Evaluate ∫₀^(π/6) cos(3x) dx.
+- Model answer: 1/3
+- Extracted: `{"v": 0.333333333333, "tol": 0.0005}`
 
-## specialist-4-4-4
-- Question: Find the exact volume of the solid formed when the region under y = sin(x), 0 ≤ x ≤ π, is rotated about the x-axis.
-- Model answer: π²/2
-- Extracted: `{"expr": "π²/2", "vars": [], "exact": true}`
+## specialist-4-3-8
+- Question: Find ∫ (2x + 3)/(x² + 1) dx.
+- Model answer: log_{e}(x² + 1) + 3tan⁻¹(x) + c
+- Extracted: `{"expr": "log_e(x² + 1) + 3arctan(x)", "anti": true}`
