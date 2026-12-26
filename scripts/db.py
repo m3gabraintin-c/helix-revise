@@ -433,8 +433,9 @@ def main(cmd):
         errs = validate(open_db()); print("\n".join(errs[:100]) or "no problems"); print(len(errs), "problems")
         if errs: raise SystemExit(1)
     elif cmd == "check":
-        ok = same(export_data(open_db()), read_files()); print("round trip", "OK" if ok else "DIFFERS")
-        if not ok: raise SystemExit(1)
+        con = open_db(); errs = validate(con); print("\n".join(errs[:30] + [f"{len(errs)} problems"]) if errs else "rules OK")
+        ok = same(export_data(con), read_files()); print("round trip", "OK" if ok else "DIFFERS")
+        if errs or not ok: raise SystemExit(1)
     elif cmd == "export":
         con = open_db(); errs = validate(con)
         if errs: raise SystemExit(f"{len(errs)} problems; fix them first (python scripts/db.py validate)")

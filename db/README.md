@@ -29,7 +29,7 @@ Other commands:
 | Command | What it does |
 |---|---|
 | `python scripts/db.py validate` | Checks every consistency rule. |
-| `python scripts/db.py check` | Confirms the database reproduces `DATA` exactly. |
+| `python scripts/db.py check` | Confirms the database reproduces `DATA` exactly and passes every rule in `validate`. CI runs it. |
 | `python scripts/db.py export` | Database to `data/` and `questions/`, without the admin page. |
 | `python scripts/roundtrip_check.py` | In a temporary folder: `data/` into a fresh database, back out to data files, then `data.sql` into another fresh database and out again. Every file must match `data/` byte for byte (ids, question order, LaTeX backslashes, Chinese text), apart from the order of lookups the site never iterates (`T`, `C`, `M`, `N`, `E` and subtopic keys of `Q`), which is printed as a note. CI runs it with `--selftest`, which plants losses and checks each is caught. |
 
