@@ -45,7 +45,7 @@ In a Claude Code cloud container Playwright and Chromium are preinstalled global
 
 To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses modules and `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
 
-The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). CI runs both.
+The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly and passes every consistency rule, such as each subtopic having an area of study). CI runs both.
 
 ## How the tests work, and what a failure means
 

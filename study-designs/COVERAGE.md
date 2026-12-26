@@ -828,54 +828,54 @@ VCE Chinese Second Language Study Design, accredited from 2020. Source: https://
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | ideas and vocabulary related to the chosen subtopic | `vce-chinese-sl34-gc-personal`, `vce-chinese-sl34-gc-school-future`, `vce-chinese-sl34-role-play-solving-a-problem` | 131 |
-| U3A1-K2 | negotiating, persuading and expressing a point of view or preference | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
-| U3A1-K3 | starting, keeping up and closing a spoken exchange; returning to unresolved issues and confirming outcomes | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
-| U3A1-K4 | suitable forms of address, turn-taking and other culturally appropriate behaviour | `vce-chinese-sl34-role-play-solving-a-problem` | 10 |
+| U3A1-K1 | ideas and vocabulary related to the chosen subtopic | `vce-chinese-sl34-gc-personal`, `vce-chinese-sl34-gc-school-future`, `vce-chinese-sl34-role-play-solving-a-problem` | 140 |
+| U3A1-K2 | negotiating, persuading and expressing a point of view or preference | `vce-chinese-sl34-role-play-solving-a-problem` | 19 |
+| U3A1-K3 | starting, keeping up and closing a spoken exchange; returning to unresolved issues and confirming outcomes | `vce-chinese-sl34-role-play-solving-a-problem` | 19 |
+| U3A1-K4 | suitable forms of address, turn-taking and other culturally appropriate behaviour | `vce-chinese-sl34-role-play-solving-a-problem` | 19 |
 
 ### U3A2: Interpretive communication
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A2-K1 | vocabulary and grammar for understanding and conveying information | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 58 |
-| U3A2-K2 | finding key ideas and details in texts in Chinese | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 30 |
-| U3A2-K3 | linking and comparing information from several texts in a written response | `vce-chinese-sl34-using-several-texts` | 3 |
-| U3A2-K4 | terms and concepts without a direct English equivalent | `vce-chinese-sl34-interview-culture` | 10 |
+| U3A2-K1 | vocabulary and grammar for understanding and conveying information | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 88 |
+| U3A2-K2 | finding key ideas and details in texts in Chinese | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 39 |
+| U3A2-K3 | linking and comparing information from several texts in a written response | `vce-chinese-sl34-using-several-texts` | 12 |
+| U3A2-K4 | terms and concepts without a direct English equivalent | `vce-chinese-sl34-interview-culture` | 18 |
 
 ### U3A3: Presentational communication
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
 | U3A3-K1 | features of personal, informative and imaginative writing and text types | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-persuasive-informative` | 25 |
-| U3A3-K2 | vocabulary and grammar for expressing personal ideas, retelling information or telling a story | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 43 |
-| U3A3-K3 | direct and reported speech | `vce-chinese-sl34-writing-register-and-reporting` | 13 |
-| U3A3-K4 | tense, time words, register, characters and punctuation | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-register-and-reporting` | 25 |
+| U3A3-K2 | vocabulary and grammar for expressing personal ideas, retelling information or telling a story | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-grammar-verbs-and-complements`, `vce-chinese-sl34-grammar-sentence-patterns` | 73 |
+| U3A3-K3 | direct and reported speech | `vce-chinese-sl34-writing-register-and-reporting` | 26 |
+| U3A3-K4 | tense, time words, register, characters and punctuation | `vce-chinese-sl34-writing-personal-imaginative`, `vce-chinese-sl34-writing-register-and-reporting` | 38 |
 
 ### U4A1: Interpersonal communication
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | a cultural product or practice and its social and cultural context | `vce-chinese-sl34-interview-culture` | 10 |
-| U4A1-K2 | presenting information in an interview and responding to questions | `vce-chinese-sl34-interview-culture` | 10 |
-| U4A1-K3 | comparing cultural contexts across time, place and communities | `vce-chinese-sl34-interview-culture` | 10 |
-| U4A1-K4 | separating fact from personal opinion; explaining terms without a direct English equivalent | `vce-chinese-sl34-interview-culture` | 10 |
+| U4A1-K1 | a cultural product or practice and its social and cultural context | `vce-chinese-sl34-interview-culture` | 18 |
+| U4A1-K2 | presenting information in an interview and responding to questions | `vce-chinese-sl34-interview-culture` | 18 |
+| U4A1-K3 | comparing cultural contexts across time, place and communities | `vce-chinese-sl34-interview-culture` | 18 |
+| U4A1-K4 | separating fact from personal opinion; explaining terms without a direct English equivalent | `vce-chinese-sl34-interview-culture` | 18 |
 
 ### U4A2: Interpretive communication
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | analysing ideas and points of view in several texts | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 30 |
-| U4A2-K2 | using information from texts in a different text type | `vce-chinese-sl34-using-several-texts` | 3 |
-| U4A2-K3 | features of text types; characters, layout and punctuation | `vce-chinese-sl34-using-several-texts`, `vce-chinese-sl34-writing-register-and-reporting` | 16 |
+| U4A2-K1 | analysing ideas and points of view in several texts | `vce-chinese-sl34-reading-english`, `vce-chinese-sl34-reading-chinese`, `vce-chinese-sl34-using-several-texts` | 39 |
+| U4A2-K2 | using information from texts in a different text type | `vce-chinese-sl34-using-several-texts` | 12 |
+| U4A2-K3 | features of text types; characters, layout and punctuation | `vce-chinese-sl34-using-several-texts`, `vce-chinese-sl34-writing-register-and-reporting` | 38 |
 
 ### U4A3: Presentational communication
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
 | U4A3-K1 | issues related to the chosen subtopic | `vce-chinese-sl34-writing-persuasive-informative` | 13 |
-| U4A3-K2 | evaluative writing: comparing positions and justifying conclusions | `vce-chinese-sl34-writing-register-and-reporting` | 13 |
-| U4A3-K3 | persuasive writing: justifying opinions and describing hypothetical outcomes | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 26 |
-| U4A3-K4 | register and language that suit the audience, purpose and text type | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 26 |
+| U4A3-K2 | evaluative writing: comparing positions and justifying conclusions | `vce-chinese-sl34-writing-register-and-reporting` | 26 |
+| U4A3-K3 | persuasive writing: justifying opinions and describing hypothetical outcomes | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 39 |
+| U4A3-K4 | register and language that suit the audience, purpose and text type | `vce-chinese-sl34-writing-persuasive-informative`, `vce-chinese-sl34-writing-register-and-reporting` | 39 |
 
 ## Economics
 
@@ -1105,46 +1105,46 @@ VCE Mathematics Study Design (Foundation Mathematics), accredited from 2023. Sou
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 8 |
-| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 8 |
-| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 8 |
-| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 8 |
-| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 8 |
-| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 8 |
-| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 8 |
+| U34A1-K1 | mathematical conventions and notation for numbers and operations | `vce-foundation34-number-notation-and-estimation` | 18 |
+| U34A1-K2 | rational and measurement-related irrational numbers in practical contexts | `vce-foundation34-number-notation-and-estimation` | 18 |
+| U34A1-K3 | ratios, proportions, percentages, direct and indirect variation | `vce-foundation34-ratios-rates-and-variation` | 18 |
+| U34A1-K4 | symbolic expressions, equations and formulas; transposition | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
+| U34A1-K5 | simultaneous equations and break-even points | `vce-foundation34-formulas-and-simultaneous-equations` | 18 |
+| U34A1-K6 | estimation and approximation: intervals, rounding, significant figures, floor and ceiling, percentage error | `vce-foundation34-number-notation-and-estimation` | 18 |
+| U34A1-K7 | interpreting numerical results in context | `vce-foundation34-number-notation-and-estimation` | 18 |
 
 ### U34A2: Data analysis, probability and statistics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 8 |
-| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 8 |
-| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 8 |
-| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 8 |
-| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 8 |
-| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 8 |
+| U34A2-K1 | categorical and numerical data | `vce-foundation34-collecting-and-representing-data` | 18 |
+| U34A2-K2 | data collection: purpose, audience, surveys, errors and misrepresentation | `vce-foundation34-collecting-and-representing-data` | 18 |
+| U34A2-K3 | tables, spreadsheets and graphs, including contemporary chart types | `vce-foundation34-collecting-and-representing-data` | 18 |
+| U34A2-K4 | measures of centre and spread: mean, median, mode, standard deviation, percentiles, cumulative frequency | `vce-foundation34-summary-statistics` | 18 |
+| U34A2-K5 | long-term data and relative frequencies: epidemics, climate, environment | `vce-foundation34-long-term-data-and-inference` | 18 |
+| U34A2-K6 | interpolation, extrapolation, inferences and limitations | `vce-foundation34-long-term-data-and-inference` | 18 |
 
 ### U34A3: Financial and consumer mathematics
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 8 |
-| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 8 |
-| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 8 |
-| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 8 |
-| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 8 |
-| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 8 |
+| U34A3-K1 | money management: investments, loans, credit, mortgages versus renting, debt consolidation | `vce-foundation34-loans-investments-and-mortgages` | 18 |
+| U34A3-K2 | taxation and superannuation: local rates, state and national | `vce-foundation34-tax-super-and-business-transactions` | 18 |
+| U34A3-K3 | business transactions: GST, invoicing, BAS, superannuation, leave entitlements | `vce-foundation34-tax-super-and-business-transactions` | 18 |
+| U34A3-K4 | comparing financial products and services such as insurance and phone plans | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
+| U34A3-K5 | financial risk and returns at personal, community and national levels | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
+| U34A3-K6 | interpreting financial and economic indicators and trends | `vce-foundation34-comparing-products-risk-and-indicators` | 18 |
 
 ### U34A4: Space and measurement
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 8 |
-| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 8 |
-| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 8 |
-| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 8 |
-| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 8 |
-| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 8 |
+| U34A4-K1 | properties of shapes and objects | `vce-foundation34-shapes-transformations-and-scale` | 18 |
+| U34A4-K2 | transformations, symmetry, similarity, angle properties and projections | `vce-foundation34-shapes-transformations-and-scale` | 18 |
+| U34A4-K3 | scaling for 2D and 3D plans, diagrams and models | `vce-foundation34-shapes-transformations-and-scale` | 18 |
+| U34A4-K4 | metric and non-metric measures and unit conversion | `vce-foundation34-units-area-and-volume` | 18 |
+| U34A4-K5 | perimeter, area, surface area, volume, capacity and density of compound shapes | `vce-foundation34-units-area-and-volume` | 18 |
+| U34A4-K6 | measurement error, tolerance, accuracy and precision | `vce-foundation34-measurement-error` | 18 |
 
 ## Health and Human Development
 
@@ -1281,12 +1281,12 @@ VCE Literature Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language` | 8 |
+| U3A1-K1 | how literary form, features and language make meaning | `vce-literature34-form-features-and-language`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
 | U3A1-K2 | how a text's context informs its viewpoints, assumptions and ideas | `vce-literature34-context-and-viewpoint` | 8 |
-| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint` | 8 |
-| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations` | 8 |
-| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions` | 8 |
+| U3A1-K3 | how creators' viewpoints shape adaptations | `vce-literature34-context-and-viewpoint`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
+| U3A1-K4 | differences in meaning when a text is adapted or transformed | `vce-literature34-meaning-across-adaptations`, `vce-literature34-comparing-an-original-and-its-adaptation` | 20 |
+| U3A1-K5 | conventions of presentation, discussion and debate | `vce-literature34-comparing-an-original-and-its-adaptation`, `vce-literature34-analytical-writing-conventions` | 20 |
+| U3A1-K6 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ### U3A2: Developing interpretations
 
@@ -1294,31 +1294,31 @@ VCE Literature Study Design, accredited from 2023. Source: https://www.vcaa.vic.
 |---|---|---|---|
 | U3A2-K1 | historical, social and cultural context of a text | `vce-literature34-context-and-ideas` | 8 |
 | U3A2-K2 | a text's ideas and how they are presented | `vce-literature34-context-and-ideas` | 8 |
-| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions` | 8 |
+| U3A2-K3 | views, values and assumptions endorsed, challenged or marginalised | `vce-literature34-views-values-and-assumptions`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
 | U3A2-K4 | interpreting a set text through close reading and context | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations` | 8 |
-| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions` | 8 |
+| U3A2-K5 | a second interpretation through supplementary reading | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-critical-readings-and-supplementary-texts` | 21 |
+| U3A2-K6 | how literary form, features and language make meaning | `vce-literature34-building-and-testing-interpretations`, `vce-literature34-close-reading-prose` | 21 |
+| U3A2-K7 | conventions of presentation, discussion and debate | `vce-literature34-critical-readings-and-supplementary-texts`, `vce-literature34-analytical-writing-conventions` | 21 |
+| U3A2-K8 | features of analytical responses: structure, conventions, language | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ### U4A1: Creative responses to texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text` | 8 |
-| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text` | 8 |
-| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation` | 8 |
+| U4A1-K1 | point of view, context and form of the original text | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
+| U4A1-K2 | conventions of presentation, discussion and debate | `vce-literature34-reflecting-on-a-creative-response`, `vce-literature34-analytical-writing-conventions` | 19 |
+| U4A1-K3 | how form, features and language convey the original text's ideas | `vce-literature34-reading-the-original-text`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
+| U4A1-K4 | techniques for creating or adapting a text and the views they represent | `vce-literature34-techniques-of-adaptation`, `vce-literature34-reflecting-on-a-creative-response` | 19 |
 
 ### U4A2: Close analysis of texts
 
 | Id | Key knowledge | Subtopics | Questions |
 |---|---|---|---|
-| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages` | 8 |
-| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages` | 8 |
-| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis` | 8 |
+| U4A2-K1 | how nuances of language shape understanding of the whole text | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-prose`, `vce-literature34-close-reading-drama` | 47 |
+| U4A2-K2 | links between key passages in building a coherent view | `vce-literature34-language-and-key-passages`, `vce-literature34-close-reading-prose` | 21 |
+| U4A2-K3 | views and values suggested in a text | `vce-literature34-views-and-values-in-close-analysis`, `vce-literature34-close-reading-poetry`, `vce-literature34-close-reading-drama` | 34 |
 | U4A2-K4 | conventions of presentation, discussion and debate | `vce-literature34-analytical-writing-conventions` | 8 |
-| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions` | 8 |
+| U4A2-K5 | language conventions of formal textual analysis | `vce-literature34-analytical-writing-conventions`, `vce-literature34-improving-analytical-writing` | 20 |
 
 ## Mathematical Methods
 

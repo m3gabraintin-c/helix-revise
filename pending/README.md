@@ -34,7 +34,7 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 |---|---|---|---|---|
 | Biology (Units 3 & 4) | 464 | 536 | 450 | 0 |
 | Psychology (Units 3 & 4) | 452 | 548 | 450 | 0 |
-| Chinese Second Language (Units 3 & 4) | 250 | 750 | 0 | 0 |
+| Chinese Second Language (Units 3 & 4) | 319 | 681 | 0 | 0 |
 | Biology (Units 1 & 2) | 1014 | 0 | 117 | 117 |
 | Psychology (Units 1 & 2) | 1021 | 0 | 119 | 119 |
 | Specialist Mathematics (Units 1 & 2) | 1085 | 0 | 115 | 115 |
