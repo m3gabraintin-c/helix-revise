@@ -1,0 +1,897 @@
+[
+ {
+  "slug": "general-8-2",
+  "q": {
+   "id": "general-8-2-m1",
+   "type": "multi",
+   "title": "Walking tracks between campsites",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The network shows seven campsites, A to G, and the walking tracks between them. The number on each edge is the length of the track in kilometres.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 205\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M28.5 95.2 L69.5 47.8\"/><text class=\"hl\" x=\"49\" y=\"76.5\" text-anchor=\"middle\">4</text><path class=\"ln\" d=\"M29.1 114.3 L76.9 162.7\"/><text class=\"hl\" x=\"53\" y=\"143.5\" text-anchor=\"middle\">7</text><path class=\"ln\" d=\"M78.8 51 L85.2 159\"/><text class=\"hl\" x=\"82\" y=\"110\" text-anchor=\"middle\">2</text><path class=\"ln\" d=\"M90.5 41.7 L147.5 58.3\"/><text class=\"hl\" x=\"119\" y=\"55\" text-anchor=\"middle\">8</text><path class=\"ln\" d=\"M93.3 161.2 L152.7 72.8\"/><text class=\"hl\" x=\"123\" y=\"122\" text-anchor=\"middle\">5</text><path class=\"ln\" d=\"M99 172 L177 172\"/><text class=\"hl\" x=\"138\" y=\"177\" text-anchor=\"middle\">9</text><path class=\"ln\" d=\"M163.4 74.5 L186.6 159.5\"/><text class=\"hl\" x=\"175\" y=\"122\" text-anchor=\"middle\">3</text><path class=\"ln\" d=\"M172.5 58.3 L227.5 41.7\"/><text class=\"hl\" x=\"200\" y=\"55\" text-anchor=\"middle\">6</text><path class=\"ln\" d=\"M194.5 159.8 L235.5 50.2\"/><text class=\"hl\" x=\"215\" y=\"110\" text-anchor=\"middle\">2</text><path class=\"ln\" d=\"M201.3 165.6 L270.7 126.4\"/><text class=\"hl\" x=\"236\" y=\"151\" text-anchor=\"middle\">5</text><path class=\"ln\" d=\"M245.9 49.6 L276.1 108.4\"/><text class=\"hl\" x=\"261\" y=\"84\" text-anchor=\"middle\">4</text><circle class=\"nd\" cx=\"20\" cy=\"105\" r=\"13\"/><text x=\"20\" y=\"110\" text-anchor=\"middle\">A</text><circle class=\"nd\" cx=\"78\" cy=\"38\" r=\"13\"/><text x=\"78\" y=\"43\" text-anchor=\"middle\">B</text><circle class=\"nd\" cx=\"86\" cy=\"172\" r=\"13\"/><text x=\"86\" y=\"177\" text-anchor=\"middle\">C</text><circle class=\"nd\" cx=\"160\" cy=\"62\" r=\"13\"/><text x=\"160\" y=\"67\" text-anchor=\"middle\">D</text><circle class=\"nd\" cx=\"190\" cy=\"172\" r=\"13\"/><text x=\"190\" y=\"177\" text-anchor=\"middle\">E</text><circle class=\"nd\" cx=\"240\" cy=\"38\" r=\"13\"/><text x=\"240\" y=\"43\" text-anchor=\"middle\">F</text><circle class=\"nd\" cx=\"282\" cy=\"120\" r=\"13\"/><text x=\"282\" y=\"125\" text-anchor=\"middle\">G</text></svg>",
+      "alt": "A network of seven campsites. The tracks and their lengths in kilometres are: A to B, 4; A to C, 7; B to C, 2; B to D, 8; C to D, 5; C to E, 9; D to E, 3; D to F, 6; E to F, 2; E to G, 5; F to G, 4."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "What is the degree of vertex D?",
+     "marks": 1,
+     "answer": "4",
+     "steps": [
+      {
+       "working": "Four tracks meet at D, going to B, C, E and F, so its degree is 4.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding the lengths of the tracks. The degree counts the edges that meet at the vertex.",
+     "topic": "general-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the shortest route from A to G, and its length.",
+     "marks": 2,
+     "answer": "A–B–C–D–E–G, 19 km",
+     "steps": [
+      {
+       "working": "The shortest route is A–B–C–D–E–G.",
+       "marks": 1
+      },
+      {
+       "working": "Its length is \\(4 + 2 + 5 + 3 + 5 = 19\\) km.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Going straight from A to C because it uses fewer tracks. A–B–C is 6 km, which is shorter than the 7 km track from A to C.",
+     "topic": "general-8-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Phone cable is to be laid along some of the tracks so that all seven campsites are connected. Find the least length of cable needed.",
+     "marks": 2,
+     "answer": "20 km",
+     "steps": [
+      {
+       "working": "Find a minimum spanning tree with six edges: B–C (2), E–F (2), D–E (3), A–B (4), F–G (4) and C–D (5).",
+       "marks": 1
+      },
+      {
+       "working": "\\(2 + 2 + 3 + 4 + 4 + 5 = 20\\) km",
+       "marks": 1
+      }
+     ],
+     "mistake": "Using the shortest route from A to G. That route misses campsite F.",
+     "topic": "general-8-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The track between D and E is closed. By how many kilometres does the shortest route from A to G increase?",
+     "marks": 2,
+     "answer": "1 km",
+     "steps": [
+      {
+       "working": "Without D–E, the shortest route is A–B–C–E–G, with length \\(4 + 2 + 9 + 5 = 20\\) km.",
+       "marks": 1
+      },
+      {
+       "working": "The increase is \\(20 - 19 = 1\\) km.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Going D–F–G instead: A–B–C–D–F–G is \\(4 + 2 + 5 + 6 + 4 = 21\\) km, which is longer.",
+     "topic": "general-8-2"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "4+2+5+3+5",
+    "equals": "19"
+   },
+   {
+    "expr": "2+2+3+4+4+5",
+    "equals": "20"
+   },
+   {
+    "expr": "4+2+9+5-19",
+    "equals": "1"
+   },
+   {
+    "expr": "4+2+5+6+4",
+    "equals": "21"
+   }
+  ]
+ },
+ {
+  "slug": "general-8-4",
+  "q": {
+   "id": "general-8-4-m1",
+   "type": "multi",
+   "title": "Renovating a kitchen",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The activity network shows the eight activities, A to H, needed to renovate a kitchen. Each edge is labelled with an activity and its duration in days.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 205\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M24 105.5 L69.6 54.4\"/><path class=\"pt\" d=\"M73.3 50.2 L66 53.5 L70.9 57.8z\"/><text class=\"hl\" x=\"30\" y=\"75.5\" text-anchor=\"middle\">A, 3</text><path class=\"ln\" d=\"M24.6 113.8 L82.3 161.9\"/><path class=\"pt\" d=\"M86.6 165.5 L83.1 158.3 L78.9 163.3z\"/><text class=\"hl\" x=\"46\" y=\"155\" text-anchor=\"middle\">B, 5</text><path class=\"ln\" d=\"M78.7 51 L90.6 157.5\"/><path class=\"pt\" d=\"M91.2 163 L93.6 155.4 L87.2 156.1z\"/><text class=\"hl\" x=\"109\" y=\"112.5\" text-anchor=\"middle\">C, 4</text><path class=\"ln\" d=\"M84 45 L167.4 45\"/><path class=\"pt\" d=\"M173 45 L165.7 41.7 L165.7 48.3z\"/><text class=\"hl\" x=\"129\" y=\"37\" text-anchor=\"middle\">D, 6</text><path class=\"ln\" d=\"M98 170 L155.4 170\"/><path class=\"pt\" d=\"M161 170 L153.7 166.7 L153.7 173.3z\"/><text class=\"hl\" x=\"130\" y=\"162\" text-anchor=\"middle\">E, 2</text><path class=\"ln\" d=\"M172.4 165.9 L222.8 118.6\"/><path class=\"pt\" d=\"M226.9 114.8 L219.3 117.4 L223.8 122.2z\"/><text class=\"hl\" x=\"214\" y=\"153\" text-anchor=\"middle\">F, 7</text><path class=\"ln\" d=\"M183.7 49.7 L224.1 100.2\"/><path class=\"pt\" d=\"M227.6 104.5 L225.6 96.8 L220.5 100.9z\"/><text class=\"hl\" x=\"222\" y=\"76.5\" text-anchor=\"middle\">G, 4</text><path class=\"ln\" d=\"M238 110 L271.4 110\"/><path class=\"pt\" d=\"M277 110 L269.7 106.7 L269.7 113.3z\"/><text class=\"hl\" x=\"258\" y=\"101\" text-anchor=\"middle\">H, 3</text><circle class=\"nd\" cx=\"20\" cy=\"110\" r=\"6\"/><circle class=\"nd\" cx=\"78\" cy=\"45\" r=\"6\"/><circle class=\"nd\" cx=\"92\" cy=\"170\" r=\"6\"/><circle class=\"nd\" cx=\"168\" cy=\"170\" r=\"6\"/><circle class=\"nd\" cx=\"180\" cy=\"45\" r=\"6\"/><circle class=\"nd\" cx=\"232\" cy=\"110\" r=\"6\"/><circle class=\"nd\" cx=\"284\" cy=\"110\" r=\"6\"/><text x=\"2\" y=\"140\">start</text><text x=\"280\" y=\"132\" text-anchor=\"middle\">finish</text></svg>",
+      "alt": "A directed activity network from start to finish. From the start, A (3 days) and B (5 days) begin. C (4 days) and D (6 days) follow A. B and C both lead to the start of E (2 days), which is followed by F (7 days). D is followed by G (4 days). F and G both lead to the start of H (3 days), which ends at the finish."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the earliest starting time of activity E.",
+     "marks": 1,
+     "answer": "7 days",
+     "steps": [
+      {
+       "working": "E follows both B and C. B can finish after 5 days, and A then C after \\(3 + 4 = 7\\) days. E must wait for both, so its earliest start is 7 days.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Choosing 5, the smaller value. An activity can't start until every activity before it is finished.",
+     "topic": "general-8-4"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Write down the critical path and the minimum time to finish the renovation.",
+     "marks": 2,
+     "answer": "A–C–E–F–H, 19 days",
+     "steps": [
+      {
+       "working": "The longest path from start to finish is A–C–E–F–H.",
+       "marks": 1
+      },
+      {
+       "working": "\\(3 + 4 + 2 + 7 + 3 = 19\\) days",
+       "marks": 1
+      }
+     ],
+     "mistake": "Choosing the shortest path through the network. The critical path is the longest one, because all the activities must be done.",
+     "topic": "general-8-4"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the float time of activity D.",
+     "marks": 2,
+     "answer": "3 days",
+     "steps": [
+      {
+       "working": "H starts at day 16, so G must start by day \\(16 - 4 = 12\\) and D by day \\(12 - 6 = 6\\).",
+       "marks": 1
+      },
+      {
+       "working": "The earliest start of D is day 3, so the float is \\(6 - 3 = 3\\) days.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Subtracting the duration of D from the project time. Float is the latest start minus the earliest start.",
+     "topic": "general-8-4"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Extra workers can shorten activity F by up to 5 days, at a cost of $200 for each day saved. Find the shortest possible time for the renovation, and the least cost of achieving it.",
+     "marks": 2,
+     "answer": "16 days, at a cost of $600",
+     "steps": [
+      {
+       "working": "The path A–D–G–H takes \\(3 + 6 + 4 + 3 = 16\\) days, so shortening F can't bring the renovation below 16 days.",
+       "marks": 1
+      },
+      {
+       "working": "This saves \\(19 - 16 = 3\\) days, so F is shortened by 3 days at a cost of \\(3 \\times \\$200 = \\$600\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Shortening F by all 5 days for $1000. After 3 days, A–D–G–H is critical too, so the last 2 days save nothing.",
+     "topic": "general-8-4"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "3+4+2+7+3",
+    "equals": "19"
+   },
+   {
+    "expr": "16-4-6-3",
+    "equals": "3"
+   },
+   {
+    "expr": "3+6+4+3",
+    "equals": "16"
+   },
+   {
+    "expr": "200*(19-16)",
+    "equals": "600"
+   }
+  ]
+ },
+ {
+  "slug": "general-8-3",
+  "q": {
+   "id": "general-8-3-m1",
+   "type": "multi",
+   "title": "Water through a pipe network",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The network shows pipes that carry water from a source, S, to a town, T. The number on each edge is the capacity of the pipe in litres per second. The dashed line is Cut 1.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 215\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M30.3 97.1 L82.5 57\"/><path class=\"pt\" d=\"M86.9 53.5 L79.1 55.4 L83.1 60.6z\"/><text class=\"hl\" x=\"44\" y=\"71\" text-anchor=\"middle\">12</text><path class=\"ln\" d=\"M30 113.3 L82.9 157.5\"/><path class=\"pt\" d=\"M87.2 161 L83.7 153.9 L79.5 158.9z\"/><text class=\"hl\" x=\"49\" y=\"153.5\" text-anchor=\"middle\">9</text><path class=\"ln\" d=\"M98 58 L98 150.4\"/><path class=\"pt\" d=\"M98 156 L101.3 148.7 L94.7 148.7z\"/><text class=\"hl\" x=\"110\" y=\"98.5\" text-anchor=\"middle\">3</text><path class=\"ln\" d=\"M111 45 L185.4 45\"/><path class=\"pt\" d=\"M191 45 L183.7 41.7 L183.7 48.3z\"/><text class=\"hl\" x=\"159.5\" y=\"37\" text-anchor=\"middle\">6</text><path class=\"ln\" d=\"M111 170 L185.4 170\"/><path class=\"pt\" d=\"M191 170 L183.7 166.7 L183.7 173.3z\"/><text class=\"hl\" x=\"179.5\" y=\"163\" text-anchor=\"middle\">10</text><path class=\"ln\" d=\"M205 58 L205 150.4\"/><path class=\"pt\" d=\"M205 156 L208.3 148.7 L201.7 148.7z\"/><text class=\"hl\" x=\"218\" y=\"112.5\" text-anchor=\"middle\">2</text><path class=\"ln\" d=\"M215.3 53 L266.5 93\"/><path class=\"pt\" d=\"M271 96.4 L267.2 89.3 L263.2 94.5z\"/><text class=\"hl\" x=\"251.5\" y=\"71\" text-anchor=\"middle\">7</text><path class=\"ln\" d=\"M214.9 161.6 L267 117.6\"/><path class=\"pt\" d=\"M271.3 114 L263.6 116.2 L267.8 121.2z\"/><text class=\"hl\" x=\"253.5\" y=\"153.5\" text-anchor=\"middle\">9</text><circle class=\"nd\" cx=\"20\" cy=\"105\" r=\"13\"/><text x=\"20\" y=\"110\" text-anchor=\"middle\">S</text><circle class=\"nd\" cx=\"98\" cy=\"45\" r=\"13\"/><text x=\"98\" y=\"50\" text-anchor=\"middle\">A</text><circle class=\"nd\" cx=\"98\" cy=\"170\" r=\"13\"/><text x=\"98\" y=\"175\" text-anchor=\"middle\">B</text><circle class=\"nd\" cx=\"205\" cy=\"45\" r=\"13\"/><text x=\"205\" y=\"50\" text-anchor=\"middle\">C</text><circle class=\"nd\" cx=\"205\" cy=\"170\" r=\"13\"/><text x=\"205\" y=\"175\" text-anchor=\"middle\">D</text><circle class=\"nd\" cx=\"282\" cy=\"105\" r=\"13\"/><text x=\"282\" y=\"110\" text-anchor=\"middle\">T</text><path class=\"ds\" d=\"M50 20 L76 86 L98 116 L146 140 L146 205\"/><text x=\"40\" y=\"14\" text-anchor=\"middle\">Cut 1</text></svg>",
+      "alt": "A directed flow network from S to T. The capacities in litres per second are: S to A, 12; S to B, 9; A to B, 3; A to C, 6; B to D, 10; C to D, 2; C to T, 7; D to T, 9. A dashed line labelled Cut 1 crosses the pipes S to A, A to B and B to D, so that S and B are on one side and A, C, D and T are on the other."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the capacity of Cut 1.",
+     "marks": 1,
+     "answer": "22 litres per second",
+     "steps": [
+      {
+       "working": "Cut 1 has S and B on the source side. The pipes S→A and B→D cross it from the source side to the town side. A→B crosses the other way, so it isn't counted: \\(12 + 10 = 22\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding the 3 from A→B to get 25. Water in that pipe flows back towards the source side of the cut.",
+     "topic": "general-8-3"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the maximum flow from S to T.",
+     "marks": 2,
+     "answer": "15 litres per second",
+     "steps": [
+      {
+       "working": "By the maximum-flow minimum-cut theorem, look for the cut with the smallest capacity. It crosses A→C and D→T, with C→D crossing in the other direction.",
+       "marks": 1
+      },
+      {
+       "working": "\\(6 + 9 = 15\\) litres per second",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding the capacities of the pipes into T, \\(7 + 9 = 16\\). Pipe C→T can never be full, because only 6 litres per second can reach C.",
+     "topic": "general-8-3"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "When the flow is at its maximum, how much of the total capacity of the two pipes leaving S is not used?",
+     "marks": 1,
+     "answer": "6 litres per second",
+     "steps": [
+      {
+       "working": "The pipes leaving S can carry \\(12 + 9 = 21\\) and the maximum flow is 15, so \\(21 - 15 = 6\\) litres per second isn't used.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Assuming the pipes leaving S are full. The flow is limited further along the network.",
+     "topic": "general-8-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The pipe from D to T is replaced by one with a capacity of 14 litres per second. Find the new maximum flow.",
+     "marks": 2,
+     "answer": "16 litres per second",
+     "steps": [
+      {
+       "working": "The cut in part b now has capacity \\(6 + 14 = 20\\), so it's no longer the smallest. The smallest cut is now through A→C and B→D.",
+       "marks": 1
+      },
+      {
+       "working": "\\(6 + 10 = 16\\) litres per second",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding the extra 5 to get 20. The flow is now held back by other pipes.",
+     "topic": "general-8-3"
+    }
+   ]
+  },
+  "t": [
+   [
+    "calc",
+    "apply"
+   ],
+   6,
+   9.0
+  ],
+  "verify": [
+   {
+    "expr": "12+10",
+    "equals": "22"
+   },
+   {
+    "expr": "6+9",
+    "equals": "15"
+   },
+   {
+    "expr": "12+9-15",
+    "equals": "6"
+   },
+   {
+    "expr": "6+10",
+    "equals": "16"
+   }
+  ]
+ },
+ {
+  "slug": "general-8-1",
+  "q": {
+   "id": "general-8-1-m1",
+   "type": "multi",
+   "title": "Paths in a park",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The graph shows five picnic areas in a park, A to E, and the paths that join them.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 200\" aria-hidden=\"true\" focusable=\"false\"><path class=\"ln\" d=\"M41.8 108.9 L78.2 49.1\"/><path class=\"ln\" d=\"M98 38 L202 38\"/><path class=\"ln\" d=\"M221.8 49.1 L258.2 108.9\"/><path class=\"ln\" d=\"M253.2 125.4 L161.8 166.6\"/><path class=\"ln\" d=\"M138.2 166.6 L46.8 125.4\"/><path class=\"ln\" d=\"M90.7 49.7 L144.3 160.3\"/><path class=\"ln\" d=\"M209.3 49.7 L155.7 160.3\"/><circle class=\"nd\" cx=\"35\" cy=\"120\" r=\"13\"/><text x=\"35\" y=\"125\" text-anchor=\"middle\">A</text><circle class=\"nd\" cx=\"85\" cy=\"38\" r=\"13\"/><text x=\"85\" y=\"43\" text-anchor=\"middle\">B</text><circle class=\"nd\" cx=\"215\" cy=\"38\" r=\"13\"/><text x=\"215\" y=\"43\" text-anchor=\"middle\">C</text><circle class=\"nd\" cx=\"265\" cy=\"120\" r=\"13\"/><text x=\"265\" y=\"125\" text-anchor=\"middle\">D</text><circle class=\"nd\" cx=\"150\" cy=\"172\" r=\"13\"/><text x=\"150\" y=\"177\" text-anchor=\"middle\">E</text></svg>",
+      "alt": "A graph with five vertices, A to E, and seven edges: A to B, B to C, C to D, D to E, E to A, B to E and C to E. No edges cross."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Verify Euler's formula for this connected planar graph.",
+     "marks": 2,
+     "answer": "\\(v = 5\\), \\(e = 7\\), \\(f = 4\\) and \\(5 - 7 + 4 = 2\\)",
+     "steps": [
+      {
+       "working": "There are \\(v = 5\\) vertices, \\(e = 7\\) edges and \\(f = 4\\) faces, counting the region outside the graph.",
+       "marks": 1
+      },
+      {
+       "working": "\\(v - e + f = 5 - 7 + 4 = 2\\), so Euler's formula holds.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Counting 3 faces. The infinite region around the graph is also a face.",
+     "topic": "general-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "A ranger wants to walk along every path exactly once. Explain why this is possible, and state where the walk must start and finish.",
+     "marks": 2,
+     "answer": "Exactly two vertices, B and C, have an odd degree, so there is an Eulerian trail. It must start at B and finish at C, or the reverse.",
+     "steps": [
+      {
+       "working": "B and C have degree 3, and A, D and E have even degrees. With exactly two odd vertices, an Eulerian trail exists.",
+       "marks": 1
+      },
+      {
+       "working": "The walk must start at one of the odd vertices and finish at the other: B and C.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying the walk can start anywhere. That's only true when every vertex has an even degree.",
+     "topic": "general-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "The ranger wants to be able to walk along every path exactly once and finish where they started. Between which two picnic areas should one new path be built?",
+     "marks": 1,
+     "answer": "B and C",
+     "steps": [
+      {
+       "working": "An Eulerian circuit needs every degree to be even. A second path between B and C makes both of their degrees 4.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Joining A and D, because they have the fewest paths. That would give four vertices with an odd degree.",
+     "topic": "general-8-1"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Starting at A and going to B first, write down a Hamiltonian cycle for the original graph.",
+     "marks": 1,
+     "answer": "A–B–C–D–E–A",
+     "steps": [
+      {
+       "working": "A–B–C–D–E–A visits every vertex once and returns to the start.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out the return to A. Without the last step, it's a Hamiltonian path rather than a cycle.",
+     "topic": "general-8-1"
+    }
+   ]
+  },
+  "t": [
+   [
+    "concept",
+    "apply"
+   ],
+   6,
+   9.0
+  ],
+  "verify": [
+   {
+    "expr": "5-7+4",
+    "equals": "2"
+   }
+  ]
+ },
+ {
+  "slug": "general-2-6",
+  "q": {
+   "id": "general-2-6-m1",
+   "type": "multi",
+   "title": "Waiting times at two cafés",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The boxplots show the times, in minutes, that customers waited for their coffee at two cafés on one morning.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 200\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M16 156 L16 10\"/><path class=\"gr\" d=\"M28.4 156 L28.4 10\"/><path class=\"gr\" d=\"M40.7 156 L40.7 10\"/><path class=\"gr\" d=\"M53.1 156 L53.1 10\"/><path class=\"gr\" d=\"M65.5 156 L65.5 10\"/><path class=\"gr\" d=\"M77.8 156 L77.8 10\"/><path class=\"gr\" d=\"M90.2 156 L90.2 10\"/><path class=\"gr\" d=\"M102.5 156 L102.5 10\"/><path class=\"gr\" d=\"M114.9 156 L114.9 10\"/><path class=\"gr\" d=\"M127.3 156 L127.3 10\"/><path class=\"gr\" d=\"M139.6 156 L139.6 10\"/><path class=\"gr\" d=\"M152 156 L152 10\"/><path class=\"gr\" d=\"M164.4 156 L164.4 10\"/><path class=\"gr\" d=\"M176.7 156 L176.7 10\"/><path class=\"gr\" d=\"M189.1 156 L189.1 10\"/><path class=\"gr\" d=\"M201.5 156 L201.5 10\"/><path class=\"gr\" d=\"M213.8 156 L213.8 10\"/><path class=\"gr\" d=\"M226.2 156 L226.2 10\"/><path class=\"gr\" d=\"M238.5 156 L238.5 10\"/><path class=\"gr\" d=\"M250.9 156 L250.9 10\"/><path class=\"gr\" d=\"M263.3 156 L263.3 10\"/><path class=\"gr\" d=\"M275.6 156 L275.6 10\"/><path class=\"gr\" d=\"M288 156 L288 10\"/><path class=\"ax\" d=\"M16 156 L288 156\"/><path class=\"ax\" d=\"M16 156 L16 160\"/><text x=\"16\" y=\"173\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M40.7 156 L40.7 160\"/><text x=\"40.7\" y=\"173\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M65.5 156 L65.5 160\"/><text x=\"65.5\" y=\"173\" text-anchor=\"middle\">4</text><path class=\"ax\" d=\"M90.2 156 L90.2 160\"/><text x=\"90.2\" y=\"173\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M114.9 156 L114.9 160\"/><text x=\"114.9\" y=\"173\" text-anchor=\"middle\">8</text><path class=\"ax\" d=\"M139.6 156 L139.6 160\"/><text x=\"139.6\" y=\"173\" text-anchor=\"middle\">10</text><path class=\"ax\" d=\"M164.4 156 L164.4 160\"/><text x=\"164.4\" y=\"173\" text-anchor=\"middle\">12</text><path class=\"ax\" d=\"M189.1 156 L189.1 160\"/><text x=\"189.1\" y=\"173\" text-anchor=\"middle\">14</text><path class=\"ax\" d=\"M213.8 156 L213.8 160\"/><text x=\"213.8\" y=\"173\" text-anchor=\"middle\">16</text><path class=\"ax\" d=\"M238.5 156 L238.5 160\"/><text x=\"238.5\" y=\"173\" text-anchor=\"middle\">18</text><path class=\"ax\" d=\"M263.3 156 L263.3 160\"/><text x=\"263.3\" y=\"173\" text-anchor=\"middle\">20</text><path class=\"ax\" d=\"M288 156 L288 160\"/><text x=\"288\" y=\"173\" text-anchor=\"middle\">22</text><text x=\"150\" y=\"194\" text-anchor=\"middle\">Waiting time (minutes)</text><path class=\"ln\" d=\"M40.7 58.7 L65.5 58.7\"/><path class=\"ln\" d=\"M127.3 58.7 L176.7 58.7\"/><rect class=\"nd\" x=\"65.5\" y=\"41.1\" width=\"61.8\" height=\"35\"/><path class=\"cv\" d=\"M90.2 41.1 L90.2 76.2\"/><path class=\"ln\" d=\"M40.7 51.4 L40.7 66\"/><path class=\"ln\" d=\"M176.7 51.4 L176.7 66\"/><path class=\"ln\" d=\"M77.8 121.9 L114.9 121.9\"/><path class=\"ln\" d=\"M164.4 121.9 L226.2 121.9\"/><rect class=\"nd\" x=\"114.9\" y=\"104.4\" width=\"49.5\" height=\"35\"/><path class=\"cv\" d=\"M127.3 104.4 L127.3 139.5\"/><path class=\"ln\" d=\"M77.8 114.6 L77.8 129.2\"/><path class=\"ln\" d=\"M226.2 114.6 L226.2 129.2\"/><circle class=\"pt\" cx=\"263.3\" cy=\"121.9\" r=\"3.5\"/><text class=\"hl\" x=\"221.2\" y=\"63.7\">Café A</text><text class=\"hl\" x=\"19.7\" y=\"126.9\">Café B</text></svg>",
+      "alt": "Two boxplots on the same scale of waiting time in minutes. Café A: minimum 2, first quartile 4, median 6, third quartile 9, maximum 13. Café B: minimum 5, first quartile 8, median 9, third quartile 12, upper whisker ends at 17, with a separate dot at 20."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Write down the median and the interquartile range (IQR) of the waiting times at Café A.",
+     "marks": 2,
+     "answer": "Median 6 minutes, IQR 5 minutes",
+     "steps": [
+      {
+       "working": "The line inside the box is at 6, so the median is 6 minutes.",
+       "marks": 1
+      },
+      {
+       "working": "\\(IQR = Q_3 - Q_1 = 9 - 4 = 5\\) minutes",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving the range, \\(13 - 2 = 11\\). The IQR is the length of the box only.",
+     "topic": "general-1-2"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Show that the waiting time of 20 minutes at Café B is an outlier.",
+     "marks": 2,
+     "answer": "The upper fence is \\(12 + 1.5 \\times 4 = 18\\), and \\(20 > 18\\).",
+     "steps": [
+      {
+       "working": "\\(IQR = 12 - 8 = 4\\), so the upper fence is \\(Q_3 + 1.5 \\times IQR = 12 + 1.5 \\times 4 = 18\\).",
+       "marks": 1
+      },
+      {
+       "working": "20 is greater than 18, so it is an outlier.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Adding \\(1.5 \\times IQR\\) to the median. The upper fence is measured from \\(Q_3\\).",
+     "topic": "general-1-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "What percentage of the Café A customers waited longer than 9 minutes?",
+     "marks": 1,
+     "answer": "25%",
+     "steps": [
+      {
+       "working": "9 minutes is \\(Q_3\\) for Café A, so 25% of the times are above it.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving 50%, by reading 9 as the median. It's the median for Café B, not Café A.",
+     "topic": "general-1-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Do the boxplots support the claim that waiting time is associated with the café? Refer to the medians, with their values.",
+     "marks": 2,
+     "answer": "Yes. The median waiting time was 6 minutes at Café A and 9 minutes at Café B, so waiting time changes with the café.",
+     "steps": [
+      {
+       "working": "The median for Café A, 6 minutes, is lower than the median for Café B, 9 minutes.",
+       "marks": 1
+      },
+      {
+       "working": "The medians are different, so the boxplots support the claim that waiting time is associated with the café.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Comparing the maximum values. One very long wait doesn't describe a typical customer, so use the medians.",
+     "topic": "general-2-6"
+    }
+   ]
+  },
+  "t": [
+   [
+    "data",
+    "calc"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "9-4",
+    "equals": "5"
+   },
+   {
+    "expr": "12+Rational(3,2)*(12-8)",
+    "equals": "18"
+   }
+  ]
+ },
+ {
+  "slug": "general-2-3",
+  "q": {
+   "id": "general-2-3-m1",
+   "type": "multi",
+   "title": "Training hours and running times",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The scatterplot shows the weekly training time, in hours, and the 5 km running time, in minutes, of eight runners. The least squares line, with training time as the explanatory variable, has been drawn. It passes through \\((0, 34)\\) and \\((4, 28)\\). Point K is one of the runners.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 250\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M58.4 214 L58.4 26\"/><path class=\"gr\" d=\"M86.9 214 L86.9 26\"/><path class=\"gr\" d=\"M115.3 214 L115.3 26\"/><path class=\"gr\" d=\"M143.8 214 L143.8 26\"/><path class=\"gr\" d=\"M172.2 214 L172.2 26\"/><path class=\"gr\" d=\"M200.7 214 L200.7 26\"/><path class=\"gr\" d=\"M229.1 214 L229.1 26\"/><path class=\"gr\" d=\"M257.6 214 L257.6 26\"/><path class=\"gr\" d=\"M286 214 L286 26\"/><path class=\"gr\" d=\"M30 190.5 L286 190.5\"/><path class=\"gr\" d=\"M30 167 L286 167\"/><path class=\"gr\" d=\"M30 143.5 L286 143.5\"/><path class=\"gr\" d=\"M30 120 L286 120\"/><path class=\"gr\" d=\"M30 96.5 L286 96.5\"/><path class=\"gr\" d=\"M30 73 L286 73\"/><path class=\"gr\" d=\"M30 49.5 L286 49.5\"/><path class=\"gr\" d=\"M30 26 L286 26\"/><path class=\"ax\" d=\"M30 214 L286 214\"/><path class=\"ax\" d=\"M30 214 L30 26\"/><path class=\"ax\" d=\"M30 214 L30 218\"/><text x=\"30\" y=\"231\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M58.4 214 L58.4 218\"/><text x=\"58.4\" y=\"231\" text-anchor=\"middle\">1</text><path class=\"ax\" d=\"M86.9 214 L86.9 218\"/><text x=\"86.9\" y=\"231\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M115.3 214 L115.3 218\"/><text x=\"115.3\" y=\"231\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M143.8 214 L143.8 218\"/><text x=\"143.8\" y=\"231\" text-anchor=\"middle\">4</text><path class=\"ax\" d=\"M172.2 214 L172.2 218\"/><text x=\"172.2\" y=\"231\" text-anchor=\"middle\">5</text><path class=\"ax\" d=\"M200.7 214 L200.7 218\"/><text x=\"200.7\" y=\"231\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M229.1 214 L229.1 218\"/><text x=\"229.1\" y=\"231\" text-anchor=\"middle\">7</text><path class=\"ax\" d=\"M257.6 214 L257.6 218\"/><text x=\"257.6\" y=\"231\" text-anchor=\"middle\">8</text><path class=\"ax\" d=\"M286 214 L286 218\"/><text x=\"286\" y=\"231\" text-anchor=\"middle\">9</text><path class=\"ax\" d=\"M26 214 L30 214\"/><text x=\"23\" y=\"219\" text-anchor=\"end\">20</text><path class=\"ax\" d=\"M26 167 L30 167\"/><text x=\"23\" y=\"172\" text-anchor=\"end\">24</text><path class=\"ax\" d=\"M26 120 L30 120\"/><text x=\"23\" y=\"125\" text-anchor=\"end\">28</text><path class=\"ax\" d=\"M26 73 L30 73\"/><text x=\"23\" y=\"78\" text-anchor=\"end\">32</text><path class=\"ax\" d=\"M26 26 L30 26\"/><text x=\"23\" y=\"31\" text-anchor=\"end\">36</text><text x=\"158\" y=\"246\" text-anchor=\"middle\">Training (hours per week)</text><text x=\"2\" y=\"12\">5 km time (minutes)</text><path class=\"cv\" d=\"M30 49.5 L277.5 202.8\"/><circle class=\"pt\" cx=\"58.4\" cy=\"43.6\" r=\"4\"/><circle class=\"pt\" cx=\"86.9\" cy=\"96.5\" r=\"4\"/><circle class=\"pt\" cx=\"115.3\" cy=\"120\" r=\"4\"/><circle class=\"pt\" cx=\"143.8\" cy=\"125.9\" r=\"4\"/><circle class=\"pt\" cx=\"172.2\" cy=\"120\" r=\"4\"/><circle class=\"pt\" cx=\"200.7\" cy=\"178.8\" r=\"4\"/><circle class=\"pt\" cx=\"229.1\" cy=\"161.1\" r=\"4\"/><circle class=\"pt\" cx=\"257.6\" cy=\"184.6\" r=\"4\"/><text class=\"hl\" x=\"181.2\" y=\"115\">K</text></svg>",
+      "alt": "Scatterplot of 5 km time in minutes against weekly training time in hours, for eight runners, with a falling least squares line through (0, 34) and (4, 28). The points are: (1, 34.5), (2, 30), (3, 28), (4, 27.5), (5, 28), (6, 23), (7, 24.5), (8, 22.5). The point (5, 28) is labelled K."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "Find the equation of the least squares line in terms of the variables time and training.",
+     "marks": 2,
+     "answer": "time \\(= 34 - 1.5 \\times\\) training",
+     "steps": [
+      {
+       "working": "The slope is \\(\\frac{28 - 34}{4 - 0} = -1.5\\).",
+       "marks": 1
+      },
+      {
+       "working": "The line meets the vertical axis at 34, so time \\(= 34 - 1.5 \\times\\) training.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out the negative sign. The line falls from left to right.",
+     "topic": "general-2-2"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Interpret the slope of the line in terms of the two variables.",
+     "marks": 1,
+     "answer": "On average, the 5 km time decreases by 1.5 minutes for each extra hour of training per week.",
+     "steps": [
+      {
+       "working": "The slope is −1.5, so on average the time falls by 1.5 minutes for each additional hour of weekly training.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Leaving out 'on average' or the units, or saying that training causes the change.",
+     "topic": "general-2-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the residual for runner K.",
+     "marks": 2,
+     "answer": "1.5 minutes",
+     "steps": [
+      {
+       "working": "K trains for 5 hours and has a time of 28 minutes. The line predicts \\(34 - 1.5 \\times 5 = 26.5\\) minutes.",
+       "marks": 1
+      },
+      {
+       "working": "\\(\\text{residual} = \\text{actual} - \\text{predicted} = 28 - 26.5 = 1.5\\) minutes",
+       "marks": 1
+      }
+     ],
+     "mistake": "Subtracting the other way to get −1.5. K is above the line, so the residual is positive.",
+     "topic": "general-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "The coefficient of determination is \\(r^2 = 0.863\\). Interpret this value in terms of the two variables.",
+     "marks": 1,
+     "answer": "86.3% of the variation in 5 km time can be explained by the variation in training time.",
+     "steps": [
+      {
+       "working": "86.3% of the variation in 5 km time can be explained by the variation in weekly training time.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Swapping the variables. The response variable, 5 km time, is the one whose variation is explained.",
+     "topic": "general-2-3"
+    },
+    {
+     "kind": "part",
+     "label": "e",
+     "question": "Give a reason why the line shouldn't be used to predict the time of a runner who trains for 14 hours a week.",
+     "marks": 1,
+     "answer": "14 hours is far outside the data (1 to 8 hours), so this would be extrapolation.",
+     "steps": [
+      {
+       "working": "The data only covers 1 to 8 hours of training. Predicting for 14 hours is extrapolation, and the trend may not continue that far.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying only that the prediction would be inaccurate. Name the reason, extrapolation, and refer to the range of the data.",
+     "topic": "general-2-2"
+    }
+   ]
+  },
+  "t": [
+   [
+    "data",
+    "calc"
+   ],
+   7,
+   10.5
+  ],
+  "verify": [
+   {
+    "expr": "Rational(28-34,4)",
+    "equals": "Rational(-3,2)"
+   },
+   {
+    "expr": "28-(34-Rational(3,2)*5)",
+    "equals": "Rational(3,2)"
+   }
+  ]
+ },
+ {
+  "slug": "general-3-2",
+  "q": {
+   "id": "general-3-2-m1",
+   "type": "multi",
+   "title": "Smoothing monthly bike sales",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The time series plot shows the number of bikes sold by a shop in each of nine months.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 235\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M56.7 199 L56.7 26\"/><path class=\"gr\" d=\"M83.3 199 L83.3 26\"/><path class=\"gr\" d=\"M110 199 L110 26\"/><path class=\"gr\" d=\"M136.7 199 L136.7 26\"/><path class=\"gr\" d=\"M163.3 199 L163.3 26\"/><path class=\"gr\" d=\"M190 199 L190 26\"/><path class=\"gr\" d=\"M216.7 199 L216.7 26\"/><path class=\"gr\" d=\"M243.3 199 L243.3 26\"/><path class=\"gr\" d=\"M270 199 L270 26\"/><path class=\"gr\" d=\"M30 179.8 L286 179.8\"/><path class=\"gr\" d=\"M30 160.6 L286 160.6\"/><path class=\"gr\" d=\"M30 141.3 L286 141.3\"/><path class=\"gr\" d=\"M30 122.1 L286 122.1\"/><path class=\"gr\" d=\"M30 102.9 L286 102.9\"/><path class=\"gr\" d=\"M30 83.7 L286 83.7\"/><path class=\"gr\" d=\"M30 64.4 L286 64.4\"/><path class=\"gr\" d=\"M30 45.2 L286 45.2\"/><path class=\"gr\" d=\"M30 26 L286 26\"/><path class=\"ax\" d=\"M30 199 L286 199\"/><path class=\"ax\" d=\"M30 199 L30 26\"/><path class=\"ax\" d=\"M56.7 199 L56.7 203\"/><text x=\"56.7\" y=\"216\" text-anchor=\"middle\">1</text><path class=\"ax\" d=\"M83.3 199 L83.3 203\"/><text x=\"83.3\" y=\"216\" text-anchor=\"middle\">2</text><path class=\"ax\" d=\"M110 199 L110 203\"/><text x=\"110\" y=\"216\" text-anchor=\"middle\">3</text><path class=\"ax\" d=\"M136.7 199 L136.7 203\"/><text x=\"136.7\" y=\"216\" text-anchor=\"middle\">4</text><path class=\"ax\" d=\"M163.3 199 L163.3 203\"/><text x=\"163.3\" y=\"216\" text-anchor=\"middle\">5</text><path class=\"ax\" d=\"M190 199 L190 203\"/><text x=\"190\" y=\"216\" text-anchor=\"middle\">6</text><path class=\"ax\" d=\"M216.7 199 L216.7 203\"/><text x=\"216.7\" y=\"216\" text-anchor=\"middle\">7</text><path class=\"ax\" d=\"M243.3 199 L243.3 203\"/><text x=\"243.3\" y=\"216\" text-anchor=\"middle\">8</text><path class=\"ax\" d=\"M270 199 L270 203\"/><text x=\"270\" y=\"216\" text-anchor=\"middle\">9</text><path class=\"ax\" d=\"M26 199 L30 199\"/><text x=\"23\" y=\"204\" text-anchor=\"end\">8</text><path class=\"ax\" d=\"M26 160.6 L30 160.6\"/><text x=\"23\" y=\"165.6\" text-anchor=\"end\">12</text><path class=\"ax\" d=\"M26 122.1 L30 122.1\"/><text x=\"23\" y=\"127.1\" text-anchor=\"end\">16</text><path class=\"ax\" d=\"M26 83.7 L30 83.7\"/><text x=\"23\" y=\"88.7\" text-anchor=\"end\">20</text><path class=\"ax\" d=\"M26 45.2 L30 45.2\"/><text x=\"23\" y=\"50.2\" text-anchor=\"end\">24</text><text x=\"158\" y=\"231\" text-anchor=\"middle\">Month</text><text x=\"2\" y=\"12\">Bikes sold</text><path class=\"cv\" d=\"M56.7 160.6 L83.3 122.1 L110 179.8 L136.7 45.2 L163.3 141.3 L190 102.9 L216.7 122.1 L243.3 83.7 L270 64.4\"/><circle class=\"pt\" cx=\"56.7\" cy=\"160.6\" r=\"4\"/><circle class=\"pt\" cx=\"83.3\" cy=\"122.1\" r=\"4\"/><circle class=\"pt\" cx=\"110\" cy=\"179.8\" r=\"4\"/><circle class=\"pt\" cx=\"136.7\" cy=\"45.2\" r=\"4\"/><circle class=\"pt\" cx=\"163.3\" cy=\"141.3\" r=\"4\"/><circle class=\"pt\" cx=\"190\" cy=\"102.9\" r=\"4\"/><circle class=\"pt\" cx=\"216.7\" cy=\"122.1\" r=\"4\"/><circle class=\"pt\" cx=\"243.3\" cy=\"83.7\" r=\"4\"/><circle class=\"pt\" cx=\"270\" cy=\"64.4\" r=\"4\"/></svg>",
+      "alt": "Time series plot of bikes sold in months 1 to 9, with the points joined by lines. The values are 12, 16, 10, 24, 14, 18, 16, 20 and 22."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "In which month is there a possible outlier, and what is the overall trend in the data?",
+     "marks": 1,
+     "answer": "Month 4, and an increasing trend",
+     "steps": [
+      {
+       "working": "Month 4, with 24 sales, stands well above its neighbours, and the values generally increase over the nine months.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Naming month 9 because it has a high value. It fits the increasing trend, but month 4 doesn't.",
+     "topic": "general-3-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Find the three-median smoothed value for month 4.",
+     "marks": 1,
+     "answer": "14",
+     "steps": [
+      {
+       "working": "The values for months 3, 4 and 5 are 10, 24 and 14. In order they are 10, 14, 24, so the median is 14.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Taking the middle value without putting them in order, which gives 24.",
+     "topic": "general-3-2"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "Find the three-mean smoothed value for month 4, and explain why it is greater than the three-median smoothed value.",
+     "marks": 2,
+     "answer": "16. The mean is pulled up by the unusually large value, 24, but the median isn't.",
+     "steps": [
+      {
+       "working": "\\(\\frac{10 + 24 + 14}{3} = 16\\)",
+       "marks": 1
+      },
+      {
+       "working": "The unusually large value of 24 raises the mean. The median depends only on the middle value, so it isn't affected by how large 24 is.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Saying that the mean is always greater than the median. Here it's greater because of the one large value.",
+     "topic": "general-3-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Find the four-mean smoothed value with centring for month 3.",
+     "marks": 2,
+     "answer": "15.75",
+     "steps": [
+      {
+       "working": "The mean of months 1 to 4 is \\(\\frac{12 + 16 + 10 + 24}{4} = 15.5\\), and the mean of months 2 to 5 is \\(\\frac{16 + 10 + 24 + 14}{4} = 16\\).",
+       "marks": 1
+      },
+      {
+       "working": "Centring gives \\(\\frac{15.5 + 16}{2} = 15.75\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Stopping at one four-mean. Its centre is between two months, so two neighbouring means must be averaged.",
+     "topic": "general-3-2"
+    }
+   ]
+  },
+  "t": [
+   [
+    "data",
+    "calc"
+   ],
+   6,
+   9.0
+  ],
+  "verify": [
+   {
+    "expr": "Rational(10+24+14,3)",
+    "equals": "16"
+   },
+   {
+    "expr": "(Rational(12+16+10+24,4)+Rational(16+10+24+14,4))/2",
+    "equals": "Rational(63,4)"
+   }
+  ]
+ },
+ {
+  "slug": "general-1-1",
+  "q": {
+   "id": "general-1-1-m1",
+   "type": "multi",
+   "title": "Travel times to school",
+   "source": "Original SAC-style question",
+   "tech": "active",
+   "pieces": [
+    {
+     "kind": "info",
+     "text": "The histogram shows the time, in minutes, that 40 students took to travel to school. The first column is for times from 0 to less than 10 minutes.",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 300 230\" aria-hidden=\"true\" focusable=\"false\"><path class=\"gr\" d=\"M30 181.1 L286 181.1\"/><path class=\"gr\" d=\"M30 168.2 L286 168.2\"/><path class=\"gr\" d=\"M30 155.2 L286 155.2\"/><path class=\"gr\" d=\"M30 142.3 L286 142.3\"/><path class=\"gr\" d=\"M30 129.4 L286 129.4\"/><path class=\"gr\" d=\"M30 116.5 L286 116.5\"/><path class=\"gr\" d=\"M30 103.5 L286 103.5\"/><path class=\"gr\" d=\"M30 90.6 L286 90.6\"/><path class=\"gr\" d=\"M30 77.7 L286 77.7\"/><path class=\"gr\" d=\"M30 64.8 L286 64.8\"/><path class=\"gr\" d=\"M30 51.8 L286 51.8\"/><path class=\"gr\" d=\"M30 38.9 L286 38.9\"/><path class=\"gr\" d=\"M30 26 L286 26\"/><rect class=\"br\" x=\"30\" y=\"142.3\" width=\"42.7\" height=\"51.7\"/><rect class=\"br\" x=\"72.7\" y=\"64.8\" width=\"42.7\" height=\"129.2\"/><rect class=\"br\" x=\"115.3\" y=\"38.9\" width=\"42.7\" height=\"155.1\"/><rect class=\"br\" x=\"158\" y=\"90.6\" width=\"42.7\" height=\"103.4\"/><rect class=\"br\" x=\"200.7\" y=\"142.3\" width=\"42.7\" height=\"51.7\"/><rect class=\"br\" x=\"243.3\" y=\"168.2\" width=\"42.7\" height=\"25.8\"/><path class=\"ax\" d=\"M30 194 L286 194\"/><path class=\"ax\" d=\"M30 194 L30 26\"/><path class=\"ax\" d=\"M30 194 L30 198\"/><text x=\"30\" y=\"211\" text-anchor=\"middle\">0</text><path class=\"ax\" d=\"M72.7 194 L72.7 198\"/><text x=\"72.7\" y=\"211\" text-anchor=\"middle\">10</text><path class=\"ax\" d=\"M115.3 194 L115.3 198\"/><text x=\"115.3\" y=\"211\" text-anchor=\"middle\">20</text><path class=\"ax\" d=\"M158 194 L158 198\"/><text x=\"158\" y=\"211\" text-anchor=\"middle\">30</text><path class=\"ax\" d=\"M200.7 194 L200.7 198\"/><text x=\"200.7\" y=\"211\" text-anchor=\"middle\">40</text><path class=\"ax\" d=\"M243.3 194 L243.3 198\"/><text x=\"243.3\" y=\"211\" text-anchor=\"middle\">50</text><path class=\"ax\" d=\"M286 194 L286 198\"/><text x=\"286\" y=\"211\" text-anchor=\"middle\">60</text><path class=\"ax\" d=\"M26 194 L30 194\"/><text x=\"23\" y=\"199\" text-anchor=\"end\">0</text><path class=\"ax\" d=\"M26 168.2 L30 168.2\"/><text x=\"23\" y=\"173.2\" text-anchor=\"end\">2</text><path class=\"ax\" d=\"M26 142.3 L30 142.3\"/><text x=\"23\" y=\"147.3\" text-anchor=\"end\">4</text><path class=\"ax\" d=\"M26 116.5 L30 116.5\"/><text x=\"23\" y=\"121.5\" text-anchor=\"end\">6</text><path class=\"ax\" d=\"M26 90.6 L30 90.6\"/><text x=\"23\" y=\"95.6\" text-anchor=\"end\">8</text><path class=\"ax\" d=\"M26 64.8 L30 64.8\"/><text x=\"23\" y=\"69.8\" text-anchor=\"end\">10</text><path class=\"ax\" d=\"M26 38.9 L30 38.9\"/><text x=\"23\" y=\"43.9\" text-anchor=\"end\">12</text><text x=\"158\" y=\"226\" text-anchor=\"middle\">Travel time (minutes)</text><text x=\"2\" y=\"12\">Number of students</text></svg>",
+      "alt": "Histogram of travel time in minutes with six columns, each 10 minutes wide. The numbers of students are: 0 to less than 10, 4; 10 to less than 20, 10; 20 to less than 30, 12; 30 to less than 40, 8; 40 to less than 50, 4; 50 to less than 60, 2."
+     }
+    },
+    {
+     "kind": "part",
+     "label": "a",
+     "question": "What percentage of the students took less than 20 minutes?",
+     "marks": 1,
+     "answer": "35%",
+     "steps": [
+      {
+       "working": "\\(4 + 10 = 14\\) students, and \\(\\frac{14}{40} \\times 100 = 35\\%\\).",
+       "marks": 1
+      }
+     ],
+     "mistake": "Giving 14%. That is the number of students, not the percentage.",
+     "topic": "general-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "b",
+     "question": "Describe the shape of the distribution, and state the modal interval.",
+     "marks": 2,
+     "answer": "Positively skewed, with a modal interval of 20 to less than 30 minutes",
+     "steps": [
+      {
+       "working": "The distribution is positively skewed, with a longer tail to the right.",
+       "marks": 1
+      },
+      {
+       "working": "The tallest column, with 12 students, is for 20 to less than 30 minutes.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Calling it negatively skewed because most of the data is on the left. The skew is named after the side with the long tail.",
+     "topic": "general-1-1"
+    },
+    {
+     "kind": "part",
+     "label": "c",
+     "question": "In which interval does the median lie?",
+     "marks": 1,
+     "answer": "20 to less than 30 minutes",
+     "steps": [
+      {
+       "working": "The median of 40 values lies between the 20th and 21st. The first two columns hold 14 values and the third brings the total to 26, so both are in the interval 20 to less than 30.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Choosing the middle of the axis, 30 minutes. The median depends on how many values are in each column.",
+     "topic": "general-1-2"
+    },
+    {
+     "kind": "part",
+     "label": "d",
+     "question": "Explain why the interquartile range must be less than 30 minutes.",
+     "marks": 2,
+     "answer": "\\(Q_1\\) is at least 10 and \\(Q_3\\) is less than 40, so \\(Q_3 - Q_1 < 30\\).",
+     "steps": [
+      {
+       "working": "\\(Q_1\\) is between the 10th and 11th values, in the interval 10 to less than 20. \\(Q_3\\) is between the 30th and 31st values, in the interval 30 to less than 40.",
+       "marks": 1
+      },
+      {
+       "working": "The IQR is greatest when \\(Q_1\\) is as small as 10 and \\(Q_3\\) is just under 40, so it must be less than \\(40 - 10 = 30\\) minutes.",
+       "marks": 1
+      }
+     ],
+     "mistake": "Subtracting the middles of the intervals to get 20. That is an estimate of the IQR, not its greatest possible value.",
+     "topic": "general-1-2"
+    }
+   ]
+  },
+  "t": [
+   [
+    "data",
+    "calc"
+   ],
+   6,
+   9.0
+  ],
+  "verify": [
+   {
+    "expr": "Rational(4+10,40)*100",
+    "equals": "35"
+   },
+   {
+    "expr": "40-10",
+    "equals": "30"
+   }
+  ]
+ }
+]

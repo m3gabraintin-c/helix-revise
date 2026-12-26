@@ -91,7 +91,7 @@ def main(path):
         if i in seen: p(f"id {i} is used twice in this file")
         seen.add(i)
         stem = re.sub(r"\d+$", "", i)
-        if stems.get(stem) != sid:
+        if stems.get(stem) != sid and not (isinstance(q, dict) and stem == slug + "-m"):  # write_data adds a new -mN stem
             p(f"id stem {stem!r} isn't one of {sid}'s (data/index.json P); reuse an existing stem such as the subtopic's own")
         if re.search(r"-c\d+$", i): p("-cN ids are challenge items; draft ordinary questions")
         types = t[0] if isinstance(t[0], list) else [t[0]]
