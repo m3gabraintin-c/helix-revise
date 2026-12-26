@@ -286,5 +286,89 @@
    "A uniform beam's weight acts at its midpoint."
   ],
   "watch": "An object topples once the line through its centre of mass passes outside its base."
+ },
+ "vce-physics12-decay-series-and-nuclear-medicine": {
+  "points": [
+   "A decay series shows the steps from an unstable nucleus to a stable one.",
+   "Alpha decay lowers the mass number by 4 and the atomic number by 2. Beta-minus decay keeps the mass number and raises the atomic number by 1.",
+   "Equivalent dose (Sv) allows for the type of radiation. Effective dose also allows for how sensitive each tissue is: multiply each equivalent dose by its tissue weighting factor, then add.",
+   "For imaging, use a gamma emitter with a half-life of hours. The gamma rays leave the body, and the exposure soon falls.",
+   "For therapy, alpha or beta emitters that collect in a tumour release their energy over a short distance and spare more healthy tissue."
+  ],
+  "example": {
+   "question": "How many alpha and beta-minus decays take uranium-235 (\\(Z = 92\\)) to lead-207 (\\(Z = 82\\))?",
+   "steps": [
+    "Mass number: \\(235 - 207 = 28\\), and \\(28 \\div 4 = 7\\) alpha decays.",
+    "Seven alpha decays take \\(Z\\) to \\(92 - 14 = 78\\).",
+    "\\(82 - 78 = 4\\)"
+   ],
+   "answer": "7 alpha and 4 beta-minus decays"
+  },
+  "watch": "Finding the number of beta decays first. Only alpha decay changes the mass number, so start with that."
+ },
+ "vce-physics12-electronic-components-and-voltage-dividers": {
+  "points": [
+   "A diode lets current flow in one direction only. A silicon diode conducts at about 0.7 V, and then its current rises steeply.",
+   "An LED transforms electrical energy into light. It needs a series resistor to limit the current.",
+   "The resistance of an LDR falls in brighter light. The resistance of an NTC thermistor falls as it gets hotter.",
+   "In a voltage divider, the voltage is shared in proportion to resistance: \\(V_{\\text{out}} = \\dfrac{R_{\\text{out}}}{R_{\\text{total}}} \\times V_{\\text{in}}\\).",
+   "A potentiometer is a divider with a sliding contact, so its output can be varied."
+  ],
+  "example": {
+   "question": "A 2.0 kΩ resistor and a 4.0 kΩ resistor are in series across 12 V. Find the voltage across the 4.0 kΩ resistor.",
+   "steps": [
+    "Total resistance: \\(2.0 + 4.0 = 6.0\\) kΩ",
+    "\\(V = \\dfrac{4.0}{6.0} \\times 12\\)"
+   ],
+   "answer": "8.0 V"
+  },
+  "watch": "Using the full supply voltage to find an LED’s resistor. Subtract the LED’s voltage first."
+ },
+ "vce-physics12-springs-and-hookes-law": {
+  "points": [
+   "Hooke’s law: \\(F = -kx\\). The force is proportional to the extension or compression, and it acts in the opposite direction.",
+   "The spring constant \\(k\\), in N m⁻¹, measures stiffness. A stiffer spring extends less for the same force.",
+   "On a graph of force against extension, the gradient is \\(k\\) and the area under the line is the energy stored.",
+   "The energy stored is \\(E = \\dfrac{1}{2}kx^2\\), so doubling the extension gives four times the energy.",
+   "Without friction, a spring’s energy can all become kinetic or gravitational potential energy, so set the two equal."
+  ],
+  "example": {
+   "question": "A spring with \\(k = 200\\) N m⁻¹ is stretched by 10 cm. Find the force needed and the energy stored.",
+   "steps": [
+    "\\(x = 0.10\\) m",
+    "\\(F = kx = 200 \\times 0.10 = 20\\) N",
+    "\\(E = \\dfrac{1}{2} \\times 200 \\times 0.10^2 = 1.0\\) J"
+   ],
+   "answer": "20 N and 1.0 J"
+  },
+  "watch": "Using the length of the spring for \\(x\\), or leaving \\(x\\) in centimetres. It is the change in length, in metres."
+ },
+ "vce-physics12-physics-of-contemporary-issues": {
+  "points": [
+   "Start with the issue, then choose the physics that explains it. State the idea and link it to the evidence.",
+   "A strong response makes a claim, supports it with physics and data, and gives a limitation.",
+   "Check each source. Who wrote it, what data does it give, and does the writer gain from the claim?",
+   "Test claims with a calculation where you can, such as an efficiency or a change in kinetic energy.",
+   "Match the language to the audience. For the public, explain terms in plain words but keep the physics correct."
+  ],
+  "watch": "Giving an opinion with no physics in it. ‘It’s safer’ needs a reason, such as a longer stopping time and so a smaller force."
+ },
+ "vce-physics12-designing-a-physics-investigation": {
+  "points": [
+   "Change one variable, measure another and control the rest. Say how you will keep each controlled variable the same.",
+   "Random errors scatter the readings. Repeat and average, or time many swings and divide.",
+   "Systematic errors shift every reading the same way, such as a worn ruler. Check the zero and calibrate the instrument.",
+   "One estimate of uncertainty is half the range of repeated readings: mean ± half the range.",
+   "If theory predicts a straight line through the origin, an intercept suggests a systematic error or something the theory leaves out, such as friction."
+  ],
+  "example": {
+   "question": "Four readings of a time are 1.20, 1.24, 1.22 and 1.26 s. Give the mean with its uncertainty.",
+   "steps": [
+    "Mean: \\(\\dfrac{4.92}{4} = 1.23\\) s",
+    "Half the range: \\(\\dfrac{1.26 - 1.20}{2} = 0.03\\) s"
+   ],
+   "answer": "\\(1.23 \\pm 0.03\\) s"
+  },
+  "watch": "Counting zeros at the front as significant figures. 0.00820 m has three significant figures: 8, 2 and the last 0."
  }
 }

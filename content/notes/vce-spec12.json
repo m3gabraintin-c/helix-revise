@@ -554,6 +554,132 @@
   },
   "watch": "Stopping one step short in a 'hence' chain. A challenge part usually needs a result from an earlier part, so reuse it rather than starting again."
  },
+ "vce-spec12-karnaugh-maps-and-binary-numbers": {
+  "points": [
+   "In binary, the place values from the right are 1, 2, 4, 8, 16 and so on. To write a number in binary, take out the largest power of 2 each time.",
+   "To add in binary, \\(1+1=10_2\\), so write 0 and carry 1.",
+   "The columns of a Karnaugh map go 00, 01, 11, 10, so that only one variable changes between neighbours. The first and last columns are neighbours too.",
+   "Group the 1s in rectangles of 1, 2, 4 or 8 squares. Make each group as large as you can. Groups may overlap.",
+   "In each group, keep the variables that don’t change. A variable that is always 0 is written with ¬. Join the groups with +."
+  ],
+  "example": {
+   "question": "A function of \\(x\\), \\(y\\) and \\(z\\) is 1 only for \\(xyz\\) = 001, 011 and 111. Simplify it (· is AND, + is OR).",
+   "steps": [
+    "Group 001 with 011: \\(y\\) changes, \\(x\\) is 0 and \\(z\\) is 1. This gives ¬x·z.",
+    "Group 011 with 111: \\(x\\) changes, and \\(y\\) and \\(z\\) are 1. This gives y·z."
+   ],
+   "answer": "¬x·z + y·z"
+  },
+  "watch": "Making a group of 3 or 6 squares, or missing a group that wraps around the edge of the map."
+ },
+ "vce-spec12-recurrence-relations-and-finance": {
+  "points": [
+   "\\(u_{n+1}=au_n+b\\) with a starting value gives each term from the one before.",
+   "The fixed value satisfies \\(u=au+b\\), so \\(u=\\dfrac{b}{1-a}\\) if \\(a\\ne1\\). If \\(-1<a<1\\), the terms approach it.",
+   "The rule for the \\(n\\)th term is \\(u_n=a^n(u_0-F)+F\\), where \\(F\\) is the fixed value.",
+   "For a loan, \\(L_{n+1}=RL_n-d\\), where \\(R=1+\\) the interest rate per period and \\(d\\) is the repayment. For savings, add \\(d\\).",
+   "If a payment equals the interest for each period, the balance stays the same."
+  ],
+  "example": {
+   "question": "\\(u_0=10\\) and \\(u_{n+1}=0.5u_n+6\\). Find a rule for \\(u_n\\) and the long-term value.",
+   "steps": [
+    "Fixed value: \\(F=\\dfrac{6}{1-0.5}=12\\)",
+    "\\(u_0-F=10-12=-2\\)",
+    "Check: \\(u_1=0.5\\times10+6=11\\), and \\(12-2\\times0.5=11\\)."
+   ],
+   "answer": "\\(u_n=12-2\\times0.5^n\\), which approaches 12."
+  },
+  "watch": "Using the yearly rate with monthly payments. Divide the yearly rate by 12 first."
+ },
+ "vce-spec12-three-dimensional-trigonometry": {
+  "points": [
+   "Find a right-angled triangle inside the solid and draw it flat, with its lengths marked.",
+   "The longest diagonal of an \\(a\\) by \\(b\\) by \\(c\\) box is \\(\\sqrt{a^2+b^2+c^2}\\).",
+   "The angle between a line and a plane is the angle between the line and its projection (its shadow) on the plane.",
+   "For the angle between two planes, draw a line in each at right angles to the edge where they meet, and find the angle between those lines.",
+   "For bearings and angles of elevation, draw a separate plan view of the ground and a side view of each vertical triangle."
+  ],
+  "example": {
+   "question": "A square pyramid has a base with side 10 cm and a height of 12 cm. Find the angle between a sloping face and the base, to one decimal place.",
+   "steps": [
+    "From the centre to the midpoint of a base edge is 5 cm.",
+    "\\(\\tan\\theta=\\dfrac{12}{5}\\)"
+   ],
+   "answer": "\\(\\theta\\approx67.4°\\)"
+  },
+  "watch": "Using the wrong line on a pyramid. A sloping face uses the midpoint of a base edge; a sloping edge uses a corner."
+ },
+ "vce-spec12-inverse-circular-functions-and-sum-formulas": {
+  "points": [
+   "\\(\\sin^{-1}\\) has domain \\([-1,1]\\) and range \\(\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\). \\(\\cos^{-1}\\) has domain \\([-1,1]\\) and range \\([0,\\pi]\\).",
+   "\\(\\tan^{-1}\\) has domain \\(R\\) and range \\(\\left(-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)\\).",
+   "To find the domain of \\(\\cos^{-1}(2x-1)\\), solve \\(-1\\le2x-1\\le1\\).",
+   "Products to sums: \\(2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)\\).",
+   "Sums to products: \\(\\sin P+\\sin Q=2\\sin\\dfrac{P+Q}{2}\\cos\\dfrac{P-Q}{2}\\) and \\(\\cos P+\\cos Q=2\\cos\\dfrac{P+Q}{2}\\cos\\dfrac{P-Q}{2}\\)."
+  ],
+  "example": {
+   "question": "Find the exact value of \\(\\sin75°+\\sin15°\\).",
+   "steps": [
+    "\\(\\dfrac{75°+15°}{2}=45°\\) and \\(\\dfrac{75°-15°}{2}=30°\\)",
+    "\\(2\\sin45°\\cos30°=2\\times\\dfrac{\\sqrt2}{2}\\times\\dfrac{\\sqrt3}{2}\\)"
+   ],
+   "answer": "\\(\\dfrac{\\sqrt6}{2}\\)"
+  },
+  "watch": "Cancelling \\(\\sin^{-1}(\\sin x)\\) to \\(x\\) without checking the range. \\(\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)\\) is \\(\\dfrac{\\pi}{3}\\)."
+ },
+ "vce-spec12-relative-velocity-and-statics": {
+  "points": [
+   "The velocity of A relative to B is \\(\\mathbf{v}_A-\\mathbf{v}_B\\).",
+   "For a boat in a current or a plane in wind, add the vectors: actual velocity = velocity through the water or air + velocity of the water or air.",
+   "An object in equilibrium has forces that add to the zero vector. Resolve them into two perpendicular directions, and make each sum 0.",
+   "The work done by a constant force is \\(\\mathbf{F}\\cdot\\mathbf{s}\\). Newton’s second law is \\(\\mathbf{F}=m\\mathbf{a}\\).",
+   "Two particles collide only if they are at the same place at the same time. For the closest approach, make the squared distance as small as possible."
+  ],
+  "example": {
+   "question": "A boat heads due north at 6 km/h through the water. The current flows east at 2.5 km/h. Find its actual speed.",
+   "steps": [
+    "The two velocities are perpendicular, so use Pythagoras’ theorem.",
+    "\\(\\sqrt{6^2+2.5^2}=\\sqrt{42.25}\\)"
+   ],
+   "answer": "6.5 km/h"
+  },
+  "watch": "Finding where two paths cross and calling it a collision. Both coordinates must match at the same value of \\(t\\)."
+ },
+ "vce-spec12-loci-and-conics": {
+  "points": [
+   "A locus is the set of all points that fit a rule. Let the point be \\(P(x,y)\\), write the rule with distances, then square and simplify.",
+   "Points at equal distances from two fixed points lie on the perpendicular bisector.",
+   "A parabola is the set of points that are equally far from a focus and a line (the directrix). \\(x^2=4ay\\) has focus \\((0,a)\\) and directrix \\(y=-a\\).",
+   "A constant sum of distances from two points gives an ellipse. A constant difference gives a hyperbola.",
+   "For parametric equations, eliminate \\(t\\). For polar equations, use \\(x=r\\cos\\theta\\), \\(y=r\\sin\\theta\\) and \\(r^2=x^2+y^2\\)."
+  ],
+  "example": {
+   "question": "Find the focus and directrix of the parabola \\(x^2=12y\\).",
+   "steps": [
+    "Compare with \\(x^2=4ay\\): \\(4a=12\\), so \\(a=3\\)."
+   ],
+   "answer": "Focus \\((0,3)\\), directrix \\(y=-3\\)."
+  },
+  "watch": "Squaring only part of an equation. If \\(PA=2PB\\), then \\(PA^2=4PB^2\\)."
+ },
+ "vce-spec12-discrete-random-variables-and-sums": {
+  "points": [
+   "\\(\\text{E}(X)=\\sum x\\Pr(X=x)\\) and \\(\\text{Var}(X)=\\text{E}(X^2)-[\\text{E}(X)]^2\\).",
+   "\\(\\text{E}(aX+b)=a\\text{E}(X)+b\\) and \\(\\text{Var}(aX+b)=a^2\\text{Var}(X)\\).",
+   "\\(2X\\) doubles one result. \\(X_1+X_2\\) adds two separate results. They have the same mean but different variances.",
+   "For \\(n\\) independent copies with mean \\(\\mu\\) and variance \\(\\sigma^2\\), the sum has mean \\(n\\mu\\) and variance \\(n\\sigma^2\\).",
+   "So the standard deviation of the sum is \\(\\sqrt n\\,\\sigma\\), and that of the sample mean is \\(\\dfrac{\\sigma}{\\sqrt n}\\)."
+  ],
+  "example": {
+   "question": "\\(X\\) has mean 10 and standard deviation 2. \\(X_1,\\dots,X_9\\) are independent copies of \\(X\\). Find the mean and standard deviation of their sum.",
+   "steps": [
+    "Mean: \\(9\\times10=90\\)",
+    "Variance: \\(9\\times2^2=36\\)"
+   ],
+   "answer": "Mean 90, standard deviation 6."
+  },
+  "watch": "Adding standard deviations. Add the variances of independent variables first, then take the square root."
+ },
  "vce-spec12-circle-geometry-and-proof": {
   "points": [
    "The angle at the centre is twice the angle at the circumference on the same arc. So angles in the same segment are equal, and the angle in a semicircle is \\(90^\\circ\\).",

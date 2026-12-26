@@ -655,5 +655,43 @@
    "answer": "40 offspring are expected to be aabb (1/16 × 640), and 360 offspring are expected to show both dominant phenotypes (9/16 × 640)."
   },
   "watch": "Adding probabilities for events that must both happen instead of multiplying them, or using 9 : 3 : 3 : 1 for a single gene. For independent genes, multiply the fractions and then multiply by the total number of offspring."
+ },
+ "vce-bio12-planning-a-biological-investigation": {
+  "points": [
+   "The independent variable is what you change, and the dependent variable is what you measure. Keep the controlled variables the same.",
+   "A hypothesis links the two variables in a testable prediction, with a biological reason.",
+   "Choose a methodology that suits the question: a controlled experiment tests cause and effect, fieldwork studies nature, and a simulation or model is useful when the real process is hard to study.",
+   "A control group shows what happens without the treatment. Larger samples and repeats reduce the effect of variation between individuals.",
+   "Assess risks before you start. For work with people, get informed consent and keep their data private."
+  ],
+  "watch": "Mixing up a controlled variable with a control group. The first is a factor kept the same; the second is a group without the treatment."
+ },
+ "vce-bio12-evidence-analysis-and-reporting": {
+  "points": [
+   "A law describes a pattern. A theory is a well-tested explanation that is supported by much evidence.",
+   "Primary data are data that you collected. Secondary data were collected by someone else.",
+   "Use a line graph for continuous data, such as change over time, and a bar chart for separate groups.",
+   "Percentage change \\(= \\dfrac{\\text{final} - \\text{initial}}{\\text{initial}} \\times 100\\). It allows a fair comparison when the starting values differ.",
+   "A conclusion should stay within the data. Mention the limitations, and look for a cause before you leave out an outlier."
+  ],
+  "example": {
+   "question": "A potato cylinder’s mass falls from 5.00 g to 4.40 g in salt water. Find the percentage change.",
+   "steps": [
+    "Change: \\(4.40 - 5.00 = -0.60\\) g",
+    "\\(\\dfrac{-0.60}{5.00} \\times 100\\)"
+   ],
+   "answer": "−12%, a 12% decrease"
+  },
+  "watch": "Writing species names incorrectly. Use italics, with a capital only for the genus: Eucalyptus regnans, then E. regnans."
+ },
+ "vce-bio12-bioethical-issues-and-secondary-sources": {
+  "points": [
+   "A bioethical issue asks what ought to be done, so it involves values as well as facts.",
+   "Three approaches: consequences-based looks at outcomes, duty- or rule-based looks at the action itself, and virtues-based asks what a good person would do.",
+   "Five concepts: integrity, justice, beneficence (doing good), non-maleficence (avoiding harm) and respect.",
+   "Judge a source by its author’s expertise, its evidence, possible bias and how recent it is. An anecdote is weak evidence.",
+   "Social, economic, legal and political factors can all affect a decision. Reference your sources, so that others can check them."
+  ],
+  "watch": "Naming an approach or a concept without applying it. Say what it leads to in this case."
  }
 }

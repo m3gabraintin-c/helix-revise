@@ -29,3 +29,7 @@ Every numerical result in the worked examples was recomputed (arithmetic, roots,
 - vce-methods12-applications-of-differentiation: A = 20x − 2x², A'(5) = 0, A(5) = 50, A'' = −4 < 0; y = 10 when x = 5.
 - vce-methods12-antidifferentiation: f(1) = 4 gives c = 3; f(2) = 9; definite integral = 9 − 4 = 5 (direct check gives 6 − 1 = 5).
 - vce-methods12-challenge: f(−1) = 4, f(1) = 0, f(−2) = 0, f(2) = 4; (x − 1)²(x + 2) expands to x³ − 3x + 2; solutions x = −2 and x = 1 in [−2, 2].
+
+## Added 26 December 2026
+
+Four more refreshers, written against the dot points and live questions of their subtopics. Checked with Python and SymPy: the common point and member of the family of lines, the bus probability (0.6), the distribution of red balls, and one step of Newton’s method (1.75). No teacher has read them.

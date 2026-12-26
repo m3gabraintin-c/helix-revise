@@ -602,5 +602,104 @@
    "answer": "pH = 1.95"
   },
   "watch": "Averaging the two concentrations, or forgetting to add the volumes to get the total volume. Work out which reactant is in excess first."
+ },
+ "vce-chem12-chromatography": {
+  "points": [
+   "Components move between a stationary phase, such as paper, and a mobile phase, the solvent.",
+   "A component that is attracted more to the solvent travels further. One that is attracted more to the paper or plate travels less.",
+   "\\(R_f = \\dfrac{\\text{distance moved by the component}}{\\text{distance moved by the solvent front}}\\). It has no unit and is never more than 1.",
+   "Compare \\(R_f\\) values only if the solvent, the stationary phase and the temperature are the same.",
+   "Draw the starting line in pencil, and keep the spots above the level of the solvent."
+  ],
+  "example": {
+   "question": "A dye moves 2.8 cm while the solvent front moves 8.0 cm. Find its \\(R_f\\) value.",
+   "steps": [
+    "\\(R_f = \\dfrac{2.8}{8.0}\\)"
+   ],
+   "answer": "0.35"
+  },
+  "watch": "Measuring from the bottom of the paper. Both distances start at the pencil line."
+ },
+ "vce-chem12-critical-elements-biomass-and-bioplastics": {
+  "points": [
+   "A critical element is important to technology or society, and its supply is at risk. Examples are helium and phosphorus.",
+   "In a circular economy, materials are reused and recycled, so less has to be mined. Recovering metals from old devices is called urban mining.",
+   "Biomass from plants can replace fossil fuels as a source of carbon compounds.",
+   "In addition polymerisation, C=C bonds open and there is no other product. In condensation polymerisation, a small molecule such as water also forms.",
+   "Hydrolysis breaks the links in condensation polymers such as PLA, so the monomers can be used again."
+  ],
+  "watch": "Assuming that every bioplastic is biodegradable. Bio-PE is made from plants, but it lasts as long as PE made from oil."
+ },
+ "vce-chem12-acids-and-redox-in-society": {
+  "points": [
+   "Antacids are weak bases, such as Mg(OH)₂ and CaCO₃, that neutralise some of the hydrochloric acid in the stomach.",
+   "Clean rain is slightly acidic because of dissolved CO₂. Sulfur dioxide and nitrogen oxides make acid rain, which damages limestone and harms life in lakes.",
+   "A change of 1 pH unit is a tenfold change in the concentration of H₃O⁺ ions.",
+   "Iron needs both oxygen and water to rust. Salt speeds it up. A more reactive metal, such as zinc or magnesium, is oxidised instead and protects the iron.",
+   "In a simple cell, electrons flow through the wire from the more reactive metal, where oxidation occurs, to the other electrode."
+  ],
+  "example": {
+   "question": "An antacid tablet contains 0.583 g of Mg(OH)₂ (\\(M = 58.3\\) g mol⁻¹). What amount of HCl can it neutralise?",
+   "steps": [
+    "\\(\\text{Mg(OH)}_2 + 2\\text{HCl} \\rightarrow \\text{MgCl}_2 + 2\\text{H}_2\\text{O}\\)",
+    "\\(n(\\text{Mg(OH)}_2) = \\dfrac{0.583}{58.3} = 0.0100\\) mol"
+   ],
+   "answer": "\\(2 \\times 0.0100 = 0.0200\\) mol"
+  },
+  "watch": "Forgetting the mole ratio. One mole of Mg(OH)₂ or CaCO₃ neutralises two moles of HCl."
+ },
+ "vce-chem12-solubility-curves-salinity-and-water-quality": {
+  "points": [
+   "A solubility curve shows the greatest mass of a solute that dissolves in 100 g of water at each temperature.",
+   "A point on the curve is a saturated solution. Below the curve, the solution is unsaturated.",
+   "Most solids dissolve better in hot water. Gases dissolve less, so warm rivers hold less oxygen for fish.",
+   "Electrical conductivity shows the total concentration of dissolved ions, but not which ions they are.",
+   "Clearing deep-rooted plants lets the water table rise and brings salt to the surface. A precipitation reaction can remove some ions from wastewater."
+  ],
+  "example": {
+   "question": "A salt has a solubility of 50 g per 100 g of water at 60 °C and 30 g per 100 g at 20 °C. A saturated solution in 200 g of water is cooled from 60 °C to 20 °C. What mass crystallises?",
+   "steps": [
+    "Dissolved at 60 °C: \\(50 \\times 2 = 100\\) g",
+    "Dissolved at 20 °C: \\(30 \\times 2 = 60\\) g"
+   ],
+   "answer": "\\(100 - 60 = 40\\) g"
+  },
+  "watch": "Forgetting to scale for the mass of water. Solubility is usually given per 100 g of water, not for the amount in the question."
+ },
+ "vce-chem12-green-chemistry-and-research": {
+  "points": [
+   "Green chemistry aims to prevent waste, use safer solvents, save energy and use renewable feedstocks. Catalysts help by letting reactions run at lower temperatures.",
+   "Atom economy \\(= \\dfrac{\\text{mass of the wanted product}}{\\text{total mass of all products}} \\times 100\\), using the balanced equation.",
+   "Sustainable development meets present needs without stopping future generations from meeting theirs.",
+   "A linear economy takes, makes and throws away. A circular economy keeps materials in use.",
+   "When you judge a source, ask who wrote it, what evidence it gives, whether the writers gain from the claim, and whether other sources agree."
+  ],
+  "example": {
+   "question": "Lime is made by CaCO₃ → CaO + CO₂. Calculate the atom economy for CaO. (\\(M\\): CaO = 56.1, CO₂ = 44.0 g mol⁻¹)",
+   "steps": [
+    "Total mass of products for one mole: \\(56.1 + 44.0 = 100.1\\) g",
+    "\\(\\dfrac{56.1}{100.1} \\times 100\\)"
+   ],
+   "answer": "56.0%"
+  },
+  "watch": "Treating a high atom economy as proof that a process is green. Solvents, energy and safety matter too."
+ },
+ "vce-chem12-designing-a-chemistry-investigation": {
+  "points": [
+   "Change one variable (independent), measure another (dependent) and keep the others the same (controlled).",
+   "A hypothesis is a testable prediction with a reason. A law describes a pattern, and a theory explains why it happens.",
+   "Precise results are close together. Accurate results are close to the true value.",
+   "A systematic error shifts every reading the same way. It cancels when you subtract two readings from the same instrument.",
+   "In a risk assessment, name the hazard, what could happen, and the control that reduces the risk."
+  ],
+  "example": {
+   "question": "A student finds that the molar volume of a gas is 26.0 L mol⁻¹. The accepted value is 24.8 L mol⁻¹. Find the percentage error.",
+   "steps": [
+    "Difference: \\(26.0 - 24.8 = 1.2\\)",
+    "\\(\\dfrac{1.2}{24.8} \\times 100\\)"
+   ],
+   "answer": "4.8%"
+  },
+  "watch": "Including an outlier in the mean without comment. Look for a cause, repeat the trial if you can, and say how you treated it."
  }
 }

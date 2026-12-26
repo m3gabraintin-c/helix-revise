@@ -262,5 +262,51 @@
    "Reliability is consistency; validity is measuring what you claim to. Precise isn't the same as accurate."
   ],
   "watch": "Measurements can be precise (close together) but not accurate (far from the true value)."
+ },
+ "vce-psych34-investigation-methodologies-and-sampling": {
+  "points": [
+   "A controlled experiment changes an independent variable to test for cause. A correlational study measures variables as they are, so it can’t show cause.",
+   "A case study looks at one person, group or event in detail. Other methodologies include fieldwork, literature reviews, modelling and simulation.",
+   "Within subjects: everyone does every condition. Between subjects: each person does one. A mixed design uses both.",
+   "Random sampling gives everyone in the population an equal chance of selection. Stratified sampling keeps the proportions of subgroups the same.",
+   "Random allocation puts participants into groups by chance. Counterbalancing changes the order of conditions to control order effects."
+  ],
+  "example": {
+   "question": "A club has 150 adults and 100 children. A stratified sample of 40 people is needed. How many children should be chosen?",
+   "steps": [
+    "Total: \\(150 + 100 = 250\\)",
+    "Children: \\(\\dfrac{100}{250} \\times 40\\)"
+   ],
+   "answer": "16 children"
+  },
+  "watch": "Mixing up random sampling and random allocation. Sampling is about who takes part; allocation is about which group they go in."
+ },
+ "vce-psych34-measurement-error-and-describing-data": {
+  "points": [
+   "The mean uses every score, so an outlier can pull it up or down. The median is the middle score and is affected less.",
+   "Standard deviation shows how spread out the scores are around the mean. A small value means that they are close to it.",
+   "Accuracy is closeness to the true value. Precision is closeness between repeated readings.",
+   "Random errors vary unpredictably; use more readings. Systematic errors shift every reading the same way; fix the instrument or method.",
+   "Percentage change \\(= \\dfrac{\\text{new} - \\text{old}}{\\text{old}} \\times 100\\)."
+  ],
+  "example": {
+   "question": "Five people recall 5, 6, 7, 8 and 19 words. Find the mean and the median.",
+   "steps": [
+    "Mean: \\(\\dfrac{45}{5} = 9\\)",
+    "The scores are in order, and the middle one is 7."
+   ],
+   "answer": "Mean 9, median 7. The outlier of 19 pulls the mean up."
+  },
+  "watch": "Dividing by the new score when you find a percentage change. Always divide by the original."
+ },
+ "vce-psych34-evaluating-and-communicating-research": {
+  "points": [
+   "Internal validity: the independent variable, and not something else, explains the results. External validity: the findings apply to other people and settings.",
+   "Say that results support or don’t support the hypothesis. Avoid ‘prove’.",
+   "A conclusion says what the results show. An implication says what they could mean for practice, policy or more research.",
+   "On a poster, put the key finding in the centre, limitations in the discussion and sources in the reference list.",
+   "Look for cultural bias, self-selected samples, missing control groups and claims that go beyond the data."
+  ],
+  "watch": "Assuming the direction of a link. If people in a support program are more anxious, their anxiety may be why they joined."
  }
 }

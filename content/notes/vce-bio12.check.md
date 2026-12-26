@@ -35,3 +35,7 @@ Arithmetic examples recomputed (SA:V, dilution-free counts, ratios); descriptive
 - vce-bio12-interdependencies-and-keystone-species: checked by reading (commensalism and keystone logic).
 - vce-bio12-aboriginal-and-torres-strait-islander-ecological-knowledge: checked by reading (cultural burning).
 - vce-bio12-challenge: 1/4 × 1/4 = 1/16 and 640 × 1/16 = 40; 3/4 × 3/4 = 9/16 and 640 × 9/16 = 360.
+
+## Added 26 December 2026
+
+Three more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.

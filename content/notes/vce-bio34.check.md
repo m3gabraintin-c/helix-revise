@@ -1,3 +1,7 @@
 # How the vce-bio34 refreshers and hints were checked
 - 32 refreshers, one per subtopic (the challenge set has none). Each was read against that subtopic's questions and model answers so the key points and watch-outs match what the questions mark. They're kept to definitions and relationships, so there are no worked examples to compute.
 - 60 hints on single questions (keys are question ids): the hardest question in each subtopic by DIFF predicted % correct, then the next hardest, with at most 3 per subtopic. Each hint was read against the model answer to make sure it names the method or idea without giving the answer.
+
+## Added 26 December 2026
+
+Four more refreshers, written against the dot points and live questions of their subtopics. The worked example was checked with Python. The facts rest on the live questions and general knowledge, and weren't looked up. No teacher has read them.
