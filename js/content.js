@@ -9,7 +9,7 @@ const reportInfo = q => { const sb = subBySlug[slugOfQ[q.id]], sid = sidOf(q), s
 // ---- study content: 60-second refreshers, hints and glossary (AI-written pilots in content/<kind>/<subjectId>.json) ----
 // Each file is fetched once, on demand. A missing file, or opening the site from file://, resolves to null and the feature stays hidden.
 const contentCache = {};
-const loadContent = (kind, sid) => contentCache[kind + "/" + sid] || (contentCache[kind + "/" + sid] = fetch(`content/${kind}/${sid}.json`).then(r => r.ok ? r.json() : null).catch(() => null));
+const loadContent = (kind, sid) => contentCache[kind + "/" + sid] || (contentCache[kind + "/" + sid] = fetch(`content/${kind}/${sid}.json`).then(r => r.ok ? r.json() : null).catch(() => { delete contentCache[kind + "/" + sid]; return null; })); // a dropped connection is tried again next time
 const sidOf = q => q.subject || (slugOfQ[q.id] && subBySlug[slugOfQ[q.id]].subject);
 const issueLink = what => `<a class="link" href="${REPO}/issues/new?title=${encodeURIComponent("Mistake in " + what)}">report a mistake</a>`;
 const aiNote = what => `AI-written. Check it against your notes; ${issueLink(what)}.`;

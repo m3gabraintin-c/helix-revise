@@ -42,8 +42,8 @@ try { const raw = localStorage.getItem(MKEY); if (raw) { mis = readMis(raw); if 
 if (!mis) mis = { imported: false, m: [] };
 let misIdx = new Map(mis.m.map(r => [r.k, r]));
 const setMis = o => { mis = o; misIdx = new Map(mis.m.map(r => [r.k, r])); };
-// Replaces an unreadable stored copy with an empty one (misIdx is rebuilt by the import that follows).
-const restartMis = () => { misErr = ""; mis = { imported: false, m: [] }; };
+// Replaces an unreadable stored copy with this visit's records (the import that follows rebuilds misIdx and saves).
+const restartMis = m => { misErr = ""; mis = { imported: false, m }; };
 // Records added or edited in this tab since the last write. A write starts from what is stored and lays these on top
 // (the later edit wins), so two open tabs never undo each other.
 let misDirty = new Set(), misTimer = 0;

@@ -5,6 +5,7 @@ import { esc, shuffle, app } from "./helpers.js";
 import { home } from "./home.js";
 import { runQuiz } from "./quiz.js";
 import { isSyllabus, subjShort } from "./format.js";
+import { route } from "./router.js";
 
 /* <launch-params> */
 // Links that open a practice set straight away: ?subject=<id>&subtopic=<slug>&n=<count>, e.g. from a study planner.
@@ -42,7 +43,7 @@ function launch() {
   clean(L.slug ? "#" + L.slug : "#s-" + L.sid);
   const go = () => {
     const sj = subjById[L.sid], pool = L.slug ? bank[L.slug] || [] : subjSlugs(sj).filter(isSyllabus).flatMap(sl => bank[sl] || []);
-    const title = L.slug ? subBySlug[L.slug].name : `${sj.name}: mixed practice`, back = () => { location.hash = L.slug ? L.slug : "s-" + L.sid; };
+    const title = L.slug ? subBySlug[L.slug].name : `${sj.name}: mixed practice`, back = () => route(true); // the address is already the subtopic's or subject's, so setting it again would do nothing
     app.innerHTML = `<div class="wrap w2 view stack-lg" style="gap:24px"><div class="stack" style="gap:4px"><button class="link" id="lback" style="align-self:flex-start">← ${esc(L.slug ? subBySlug[L.slug].name : sj.name)}</button><p class="call">${esc(subjShort(L.sid))}</p><h1 class="page-h1">${esc(title)}</h1></div><div id="quiz"></div></div>`;
     app.querySelector("#lback").onclick = back;
     runQuiz(app.querySelector("#quiz"), shuffle(pool).slice(0, L.n), { onBack: back, backLabel: L.slug ? "Back to the subtopic" : "Back to the subject", kind: L.slug ? "sub" : "mix", ref: L.slug || L.sid });

@@ -12,7 +12,8 @@ const multiState = q => ({ parts: q.parts.map(() => ({ open: false, shown: 0, go
 const tally = st => ({ got: st.parts.reduce((a, s) => a + (s.got || 0), 0), marked: st.parts.filter(s => s.got !== null).length });
 const tableHtml = t => `<div class="tscroll"><table class="dtab"><tbody>${t.rows.map(r => `<tr>${r.map((c, k) => k ? `<td>${txt(c)}</td>` : `<th scope="row">${txt(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 // Diagram SVGs come from DATA (checked by scripts/verify.py) and carry aria-hidden; the wrapper gives the text alternative.
-const infoHtml = p => `<div class="info">${p.text ? `<p>${txt(p.text)}</p>` : ""}${p.table ? tableHtml(p.table) : ""}${p.diagram ? `<div class="dia" role="img" aria-label="${esc(p.diagram.alt)}">${p.diagram.svg}</div>` : ""}</div>${listenBtn()}`;
+const infoBody = p => `${p.text ? `<p>${txt(p.text)}</p>` : ""}${p.table ? tableHtml(p.table) : ""}${p.diagram ? `<div class="dia" role="img" aria-label="${esc(p.diagram.alt)}">${p.diagram.svg}</div>` : ""}`;
+const infoHtml = p => `<div class="info">${infoBody(p)}</div>${listenBtn()}`;
 const stepLi = (x, marks) => `<li>${txt(x.working)}${marks && x.marks ? ` <span class="mk">${marksTxt(x.marks)}</span>` : ""}</li>`;
 const solBody = (p, label) => `<b>Answer</b><p>${txt(p.answer)}</p>
       ${p.sample ? `<b class="sub">Sample response</b><div class="sample">${p.sample.map(x => `<p>${txt(x)}</p>`).join("")}</div>` : ""}
@@ -95,4 +96,4 @@ function mountMulti(host, q, st, hl, onChange) {
       if (slot && hintMap[q.id + "#" + p.n] && !s.open && !s.shown && !slot.contains(document.activeElement)) { slot.innerHTML = slotHtml(q, p, s); typeset(slot); } }); });
 }
 
-export { multiState, tally, infoHtml, solBody, mountMulti };
+export { multiState, tally, infoBody, infoHtml, solBody, mountMulti };

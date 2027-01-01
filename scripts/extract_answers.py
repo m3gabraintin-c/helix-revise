@@ -469,6 +469,8 @@ def main():
         if not item and subj in EXPR_SUBJECTS and '#' not in key:
             item, r2 = extract_expr(prompt, ans)
             reason = reason if not item and r2 == 'question_not_single_expression' else r2
+        if item and subj in MATHS and item.get('tol') == 0.5 and item['v'] == int(item['v']) and not re.search(r'≈|\babout\b|approx|nearest|estimate|correct to', prompt + ans, re.I):
+            item['tol'] = 1e-9  # an exact whole number, so 3.6 must not pass for 4 (as in extract_worked)
         item = item or second_pass(subj, key, prompt, ans)
         if item:
             out[key] = item

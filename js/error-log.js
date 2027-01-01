@@ -11,7 +11,8 @@ import { mpanelHtml, ltabs } from "./mistake-panel.js";
 // ---- error log page ----
 let elRemoved = null; // the last removed entry, for Undo
 const elRows = () => Object.entries(elog.items).map(([k, e]) => {
-  const q = qById[e.id], p = q && q.type === "multi" && e.part !== null ? q.parts[e.part] : null, sub = subBySlug[e.slug];
+  let q = qById[e.id]; const p = q && q.type === "multi" ? q.parts[e.part] : null, sub = subBySlug[e.slug];
+  if (q && q.type === "multi" && !p) q = undefined; // the question is still here, but not this part of it
   return { k, e, q, p, sub, subject: sub ? sub.subject : q && q.subject };
 });
 function elItem({ k, e, q, p, sub }, n, lm) {
@@ -43,9 +44,9 @@ function errorsView(focusSel) {
   const all = elSelect(elRows(), { show: "all" });
   const shown = elSelect(all, elFilter);
   // Subtopics with entries in the chosen subject, in the subject's own order.
-  const slugOpts = elFilter.subject ? (subjById[elFilter.subject] || { allTopics: [] }).allTopics.flatMap(t => t.subtopics).filter(sb => all.some(r => r.e.slug === sb.slug)) : [];
+  const slugOpts = elFilter.subject ? (subjById[elFilter.subject] || { allTopics: [] }).allTopics.flatMap(t => t.subtopics).filter(sb => sb.slug === elFilter.slug || all.some(r => r.e.slug === sb.slug)) : [];
   const open = shown.filter(r => !r.e.done && r.q);
-  const subjOpts = subjects.filter(sj => all.some(r => r.subject === sj.id));
+  const subjOpts = subjects.filter(sj => sj.id === elFilter.subject || all.some(r => r.subject === sj.id));
   const count = (list, f) => list.reduce((m, r) => { const k = f(r); if (k) m[k] = (m[k] || 0) + 1; return m; }, {});
   // Why marks were lost, from the categories on each open entry's latest mistake (an entry can have several).
   const lm = misLatest(), rc = {}; let unc = 0;
@@ -89,15 +90,15 @@ function errorsView(focusSel) {
     const after = (li, msg) => { const n = [...list.children].indexOf(li); errorsView(); const items = app.querySelectorAll(".ellist > li"); const h = items[Math.min(n, items.length - 1)];
       (h ? h.querySelector("h2") : app.querySelector("h1")).focus(); app.querySelector("#elstatus").innerHTML = msg; wireUndo(); };
     list.onchange = ev => { const x = entry(ev.target); if (!x || !x.e) return;
-      if (ev.target.matches("[data-done]")) { x.e.done = ev.target.checked; saveLog();
+      if (ev.target.matches("[data-done]")) { x.e.done = ev.target.checked; saveLog(x.k);
         if (elFilter.show !== "all") after(x.li, x.e.done ? "Marked as resolved. It is now under Show: Resolved." : "Moved back to To review."); }
     };
-    list.oninput = ev => { const x = entry(ev.target); if (x && x.e && ev.target.matches("[data-note]")) { x.e.note = ev.target.value; saveLog(); } };
+    list.oninput = ev => { const x = entry(ev.target); if (x && x.e && ev.target.matches("[data-note]")) { x.e.note = ev.target.value; saveLog(x.k); } };
     list.onclick = ev => { const b = ev.target.closest("[data-remove]"); if (!b) return; const x = entry(b);
-      elRemoved = { k: x.k, e: x.e }; delete elog.items[x.k]; saveLog();
+      elRemoved = { k: x.k, e: x.e }; delete elog.items[x.k]; saveLog(x.k);
       after(x.li, `Removed from your error log. <button class="link" id="elundo">Undo</button>`); };
   }
-  function wireUndo() { const u = app.querySelector("#elundo"); if (u) u.onclick = () => { if (elRemoved) { elog.items[elRemoved.k] = elRemoved.e; saveLog(); elRemoved = null; errorsView("h1"); app.querySelector("#elstatus").textContent = "Restored."; } }; }
+  function wireUndo() { const u = app.querySelector("#elundo"); if (u) u.onclick = () => { if (elRemoved) { elog.items[elRemoved.k] = elRemoved.e; saveLog(elRemoved.k); elRemoved = null; errorsView("h1"); app.querySelector("#elstatus").textContent = "Restored."; } }; }
   if (focusSel) { const f = app.querySelector(focusSel); if (f) { if (f.matches("h1")) f.tabIndex = -1; f.focus(); } }
 }
 

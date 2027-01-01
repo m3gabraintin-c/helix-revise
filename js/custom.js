@@ -28,7 +28,7 @@ function customView(bandArg) {
       return `<fieldset class="pick"><legend class="sr">${esc(t.name)}</legend><label class="all"><input type="checkbox" id="t-${t.number}" data-all="${t.number}" ${all ? "checked" : ""}>${t.number}. ${esc(t.name)}</label>
           <div class="grid">${t.subtopics.map(s => `<label><input type="checkbox" id="s-${s.slug}" data-sub="${s.slug}" ${selected.has(s.slug) ? "checked" : ""}>${esc(s.name)}</label>`).join("")}</div></fieldset>`;
     }).join("")}</div>
-      <fieldset class="pick"><legend class="small" style="font-weight:500">Difficulty</legend><div class="grid">${BANDS.map(([n, st], i) => `<label><input type="checkbox" data-band="${i}" ${cBands.has(i) ? "checked" : ""}>${n} <span class="xs muted">${st}</span></label>`).join("")}</div></fieldset>
+      <fieldset class="pick"><legend class="small" style="font-weight:500">Difficulty</legend><div class="grid">${BANDS.map(([n, st], i) => `<label><input type="checkbox" id="band-${i}" data-band="${i}" ${cBands.has(i) ? "checked" : ""}>${n} <span class="xs muted">${st}</span></label>`).join("")}</div></fieldset>
       <label class="stack small" style="gap:6px;font-weight:500" for="corder">Order<select class="subj-sel" id="corder"><option value="mix">Mixed</option><option value="easy" ${cEasyFirst ? "selected" : ""}>Easiest first</option></select></label>
       <div class="dock">
         <span class="small muted" id="avail">${poolSize()} available</span><button class="btn btn-primary go" id="start" ${poolSize() ? "" : "disabled"}>Start quiz</button></div>`;

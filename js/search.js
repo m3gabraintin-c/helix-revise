@@ -45,6 +45,7 @@ function searchView(params) {
   const qEl = app.querySelector("#qsq"), sEl = app.querySelector("#qss"), msg = app.querySelector("#qsmsg"), out = app.querySelector("#qsout");
   let run = 0;
   const go = async () => {
+    if (!qEl.isConnected) return; // the student left the page while a search was waiting
     const q = qEl.value.trim(), sc = sEl.value, me = ++run;
     history.replaceState(null, "", "#search?" + new URLSearchParams({ q, s: sc }).toString());
     if (!q) { msg.textContent = ""; out.innerHTML = ""; return; }

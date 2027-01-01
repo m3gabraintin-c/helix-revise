@@ -1,6 +1,6 @@
 // Mistake analysis page (#mistakes).
 import { subjects, subjById, qById, subBySlug } from "./data.js";
-import { MCAT, mis, misErr, misWarn, misIdx, restartMis, misDirty, flushMis } from "./mistakes.js";
+import { MCAT, mis, misErr, misWarn, restartMis } from "./mistakes.js";
 import { esc, txt, app } from "./helpers.js";
 import { typeset } from "./maths.js";
 import { elog, ekey } from "./progress.js";
@@ -160,9 +160,7 @@ function mistakesView(focusSel) {
     else if (a === "more") { const n = app.querySelectorAll(".mhist > li").length; mfil.limit += 20; redo(); const li = app.querySelectorAll(".mhist > li")[n]; if (li) { const l = li.querySelector("a"); if (l) l.focus(); } }
     else if (a === "retry") redo("h1");
     else if (a === "reset") { // replace the unreadable copy: import what is on the device, keeping this visit's mistakes
-      const live = mis.m; restartMis(); importMistakes();
-      live.forEach(r => { if (!misIdx.has(r.k)) { mis.m.push(r); misIdx.set(r.k, r); } misDirty.add(r.k); });
-      mis.m.sort((x, y) => x.t - y.t); misDirty.add(""); flushMis(); redo("h1"); }
+      restartMis(mis.m); importMistakes(); redo("h1"); }
     else if (a === "practise" && misPractise.length) {
       app.innerHTML = `<div class="wrap w2 view stack-lg" style="gap:24px"><div class="stack" style="gap:4px"><button class="link" id="mback" style="align-self:flex-start">← Back to mistake analysis</button><h1 class="page-h1">Practise previous mistakes</h1></div><div id="quiz"></div></div>`;
       const back = () => { mistakesView("h1"); window.scrollTo(0, 0); };

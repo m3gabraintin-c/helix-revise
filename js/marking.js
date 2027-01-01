@@ -60,6 +60,9 @@ function parseExpr(str, vars = ["x"]) {
     else if (starts(peek())) { const b = power(); if (!b) return null; const l = a; a = e => l(e) * b(e); } else return a; } }
   function unary() { if (eat("-")) { const a = unary(); return a && (e => -a(e)); } if (eat("+")) return unary(); return power(); }
   function power() { const a = atom(); if (!a) return null; if (eat("^")) { const b = unary(); return b && (e => Math.pow(a(e), b(e))); } return a; }
+  // Without brackets a function takes the number and letters straight after it: sin 2x is sin(2x), cos 2πx is cos(2πx), but sin x cos x
+  // and sin 2x e^x are products. pi: also take a π (after ln it is more likely a separate factor).
+  function bareArg(pi) { let a = power(); while (a && peek() && (peek().t === "v" || (pi && peek().t === "n" && peek().v === Math.PI))) { const b = power(); if (!b) return null; const l = a; a = e => l(e) * b(e); } return a; }
   function atom() {
     const tok = T[k++]; if (!tok) return null;
     if (tok.t === "n") { const v = tok.v; return () => v; }
@@ -68,7 +71,7 @@ function parseExpr(str, vars = ["x"]) {
     if (tok.t === "√") { const a = atom(); return a && (e => Math.sqrt(a(e))); }
     if (tok.t === "f") {
       let p = null; if (eat("^")) { p = atom(); if (!p) return null; } // sin^2(x) or sin²x = (sin x)^2
-      const arg = peek() && peek().t === "(" ? atom() : power(); if (!arg) return null;
+      const arg = peek() && peek().t === "(" ? atom() : bareArg(tok.v !== "ln" && tok.v !== "log"); if (!arg) return null;
       const f = tok.v === "log" ? (b => v => Math.log(v) / Math.log(b))(tok.b) : EFN[tok.v];
       return p ? e => Math.pow(f(arg(e)), p(e)) : e => f(arg(e));
     }

@@ -2,20 +2,22 @@
 import { qById, QT } from "./data.js";
 import { esc, txt, app, PRINT_MAX, PRINT_ID } from "./helpers.js";
 import { typeset } from "./maths.js";
+import { infoBody } from "./multi-part.js";
 import { htmlEl } from "./quiz.js";
 
 /* <worksheet> */
 // Builds a printable worksheet: numbered questions with space to write, then an answers section that starts on a new page.
-// txt renders question text (maths included), esc escapes plain text, marksOf(q) gives a question's marks.
+// txt renders question text (maths included), esc escapes plain text, marksOf(q) gives a question's marks, info(p) draws an
+// information piece: its text, table and diagram.
 const wsLines = n => Array.from({ length: n }, () => '<div class="wsline"></div>').join("");
 const wsMarks = m => `<span class="wsmarks">${m} ${m === 1 ? "mark" : "marks"}</span>`;
-const worksheetHtml = (qs, { txt, esc, marksOf }) => {
+const worksheetHtml = (qs, { txt, esc, marksOf, info }) => {
   const L = k => String.fromCharCode(65 + k);
   const qHtml = qs.map(q => {
     if (q.type === "mcq") return `<li>${wsMarks(1)}<div>${txt(q.prompt)}</div><ol class="wsopts">${q.options.map((o, k) => `<li><b>${L(k)}.</b> ${txt(o)}</li>`).join("")}</ol></li>`;
     if (q.type === "multi") return `<li>${wsMarks(q.marks)}<div><b>${txt(q.title)}</b></div>${q.pieces.map(p => p.kind === "part"
       ? `<div class="wspart">${wsMarks(p.marks)}<b>${esc(p.label)}.</b> ${txt(p.question)}${p.sample ? wsLines(10) : wsLines(Math.max(2, p.marks * 2))}</div>`
-      : `<div class="wsinfo">${txt(p.text || "")}</div>`).join("")}</li>`;
+      : `<div class="wsinfo">${info(p)}</div>`).join("")}</li>`;
     const m = marksOf(q); return `<li>${wsMarks(m)}<div>${txt(q.prompt)}</div>${wsLines(Math.max(3, m * 3))}</li>`;
   }).join("");
   const aHtml = qs.map(q => {
@@ -38,7 +40,7 @@ function printView(h) {
     app.innerHTML = `<div class="ws"><div class="wsbar row" style="gap:12px;margin-bottom:16px"><button class="btn btn-primary" id="wsprint" type="button">Print</button><button class="link" id="wsback" type="button">Back</button><span class="small muted">Prints on A4: questions first, answers on a separate page.</span></div>
         <h1>${esc(name || "Practice worksheet")}</h1><p class="small muted">${qs.length} ${qs.length === 1 ? "question" : "questions"} · ${marks} marks · Helix Revise</p>
         <p class="small" style="margin:8px 0 20px">Name: ________________________ &nbsp; Date: ____________</p>
-        ${worksheetHtml(qs, { txt, esc, marksOf: q => (QT[q.id] || [])[1] || 2 })}</div>`;
+        ${worksheetHtml(qs, { txt, esc, info: infoBody, marksOf: q => (QT[q.id] || [])[1] || 2 })}</div>`;
     typeset(app);
     app.querySelector("#wsprint").onclick = () => window.print();
     app.querySelector("#wsback").onclick = () => history.back();

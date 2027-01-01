@@ -53,7 +53,8 @@ function route(moveFocus) {
   if (loaded.exams) loaded.exams.leaveExam(); // leaving a page ends its exam timers and pauses its clock
   stopSpeech(); // and stops any read-aloud
   focusMode(null); // any route change leaves focus mode; a quiz view turns it back on
-  const h = location.hash.startsWith("#share=") ? location.hash.slice(1) : decodeURIComponent(location.hash.slice(1)); // a share link keeps its encoding so the name survives "&"
+  let h = location.hash.slice(1);
+  if (!/^(share=|print=|search\?)/.test(h)) try { h = decodeURIComponent(h); } catch {} // those three decode their own values, so "&", "+" and "%" survive; a stray % is "Page not found"
   const page = lazyPage(h), M = loaded[page];
   if (page && !M) {
     const hash = location.hash;
@@ -99,5 +100,15 @@ function route(moveFocus) {
 // Hash routing would treat "#app" as a page, so the skip link focuses <main> directly.
 document.querySelector(".skip").onclick = e => { e.preventDefault(); app.focus(); };
 window.addEventListener("hashchange", () => route(true));
+// A link to the address already showing changes no hash, but the page may have turned into a quiz since (Today, the error log,
+// mistake practice), so draw it again. A subtopic quiz or an exam in progress is left alone: redrawing would lose the student's place.
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a || a.matches(".skip") || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.hash !== location.hash) return;
+  e.preventDefault();
+  const h = location.hash.slice(1);
+  if ((subBySlug[h] && document.documentElement.classList.contains("quizzing")) || app.querySelector("#xfin, #xlock")) return;
+  route(true);
+});
 
 export { route };

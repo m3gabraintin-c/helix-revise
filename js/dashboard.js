@@ -108,7 +108,7 @@ function dashHtml() {
     ["100 questions answered", "Answer 100 questions.", Math.min(d.n, 100), 100],
     ["First subtopic Secure", "Reach Secure in any subtopic.", Math.min(lvAll.filter(solidPlus).length, 1), 1],
     ["First subtopic Mastered", "Reach Mastered in any subtopic.", Math.min(lvAll.filter(l => l === "Mastered").length, 1), 1],
-    ["A whole topic Mastered", "Reach Mastered in every practised subtopic of one topic.", Math.min(topicsReady, 1), 1],
+    ["A whole topic Mastered", "Reach Mastered in every subtopic of one topic.", Math.min(topicsReady, 1), 1],
     ["Studied on 7 different days", "Answer questions on 7 different days.", Math.min(d.days.size, 7), 7],
   ];
   const milesHtml = miles.map(([name, how, got, need]) => { const ok = got >= need;

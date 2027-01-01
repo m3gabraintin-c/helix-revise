@@ -18,7 +18,7 @@
 ## specialist-8-1-24
 - Question: A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
 - Model answer: Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
-- Extracted: `{"v": 36.0, "tol": 0.5}`
+- Extracted: `{"v": 36.0, "tol": 1e-09}`
 
 ## specialist-4-3-4
 - Question: Evaluate ∫₀^(√3) 1/(3 + x²) dx exactly.
@@ -28,7 +28,7 @@
 ## found34-lon-6
 - Question: Calculate the simple interest earned when $8000 is invested at 3.5% per annum for 4 years. (2 marks)
 - Model answer: I = 8000 × 0.035 × 4 = $1120
-- Extracted: `{"v": 1120.0, "tol": 0.5, "unit": "$", "units": ["$"]}`
+- Extracted: `{"v": 1120.0, "tol": 1e-09, "unit": "$", "units": ["$"]}`
 
 ## vce-physics12-x2#1
 - Question: Calculate the distance travelled in the 5.0 s.
@@ -88,7 +88,7 @@
 ## vce-spec12-pf-13
 - Question: Find |−5 + 12i|. (1 mark)
 - Model answer: |z| = √(25 + 144) = 13 [1]
-- Extracted: `{"v": 13.0, "tol": 0.5}`
+- Extracted: `{"v": 13.0, "tol": 1e-09}`
 
 ## physics-x1#5
 - Question: Calculate the wavelength of these radio waves. Use c = 3.00 × 10⁸ m s⁻¹.
@@ -163,12 +163,12 @@
 ## general-2-4-20
 - Question: A transformed model is y = 15 + 4x². Predict y when x = 3.
 - Model answer: y = 15 + 4 × 9 = 15 + 36 = 51.
-- Extracted: `{"v": 51.0, "tol": 0.5}`
+- Extracted: `{"v": 51.0, "tol": 1e-09}`
 
 ## methods-6-4-23
 - Question: Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
 - Model answer: 4 L/min
-- Extracted: `{"v": 4.0, "tol": 0.5, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`
+- Extracted: `{"v": 4.0, "tol": 1e-09, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`
 
 ## general-x3#3
 - Question: Find the seasonal index for spring.
@@ -178,7 +178,7 @@
 ## vce-spec12-cg-m3#0
 - Question: Find \(PD\).
 - Model answer: \(6\)
-- Extracted: `{"v": 6.0, "tol": 0.5}`
+- Extracted: `{"v": 6.0, "tol": 1e-09}`
 
 ## methods-x3#4
 - Question: Find \(\Pr\left(X < \frac{\pi}{6}\right)\).

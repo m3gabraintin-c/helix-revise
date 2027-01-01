@@ -11,11 +11,13 @@ import { dayStart, dateNum } from "./format.js";
 // already gave in the error log.
 function importMistakes() {
   if (mis.imported || misErr) return;
-  const recs = [], latest = new Map(), key = (id, part) => id + "#" + part;
-  for (const r of act.a) if (r[4] < r[5] && qById[r[1]]) {
+  const live = mis.m, recs = [], latest = new Map(), key = (id, part) => id + "#" + part;
+  const had = new Set(live.map(r => key(r.id, r.part) + "@" + r.t)); // recorded while the import was waiting, so not brought in twice
+  for (const r of live) latest.set(key(r.id, r.part), r);
+  for (const r of act.a) if (r[4] < r[5] && qById[r[1]] && !had.has(key(r[1], r[2]) + "@" + r[0])) {
     const x = { k: "h" + r[0].toString(36) + "-" + recs.length.toString(36), t: r[0], id: r[1], part: r[2], slug: r[3], got: r[4], of: r[5],
       pick: null, cats: [], note: "", why: "", stuck: "", src: "history", ed: r[0] };
-    recs.push(x); latest.set(key(x.id, x.part), x);
+    recs.push(x); const k = key(x.id, x.part); if (!latest.has(k) || latest.get(k).t <= x.t) latest.set(k, x);
   }
   for (const e of Object.values(elog.items)) {
     const q = qById[e.id]; if (!q || !e.last || !(e.got < e.of)) continue;
@@ -30,7 +32,7 @@ function importMistakes() {
     if (Number.isInteger(e.pick) && x.pick === null) x.pick = e.pick;
     if (e.draft && !x.draft) x.draft = clip(e.draft, DRAFT_MAX);
   }
-  recs.sort((a, b) => a.t - b.t);
+  recs.push(...live); recs.sort((a, b) => a.t - b.t);
   setMis({ imported: true, m: recs });
   recs.forEach(r => misDirty.add(r.k)); misDirty.add(""); // "" makes sure the imported flag is written even with nothing to import
   flushMis();

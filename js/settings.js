@@ -59,6 +59,7 @@ function settingsView() {
     // The service worker stores these responses; before it controls the page (first visit) there is nothing to save them into.
     if (!navigator.serviceWorker.controller) { msg.textContent = "Offline use is not ready yet. Reload the page once, then try again."; return; }
     offBtn.disabled = true; msg.textContent = `Saved 0 of ${n} subjects`;
+    await fetch("content/answers.json").then(r => r.arrayBuffer()).catch(() => {}); // so typed answers are still marked offline
     for (const sj of subjects) {
       try { const r = await fetch(`data/${sj.id}.json`); if (!r.ok) throw 0; await r.arrayBuffer();
         if (GLOSSARY_SIDS.has(sj.id)) await fetch(`content/glossary/${sj.id}.json`).then(x => x.arrayBuffer()); // for the flashcards
@@ -69,7 +70,7 @@ function settingsView() {
     msg.textContent = failed ? `Saved ${saved} of ${n} subjects. ${failed} could not be saved; check your connection and try again.` : `Saved all ${n} subjects. They now work offline.`;
     offBtn.disabled = false;
   });
-  app.querySelector("#bkFile").addEventListener("change", e => { if (e.target.files[0]) restoreBackup(e.target.files[0]); });
+  app.querySelector("#bkFile").addEventListener("change", e => { const f = e.target.files[0]; if (f) restoreBackup(f).then(() => { e.target.value = ""; }); }); // cleared, so the same file can be chosen again
   app.querySelector("fieldset").addEventListener("change", e => {
     const v = e.target.value;
     if (v) document.documentElement.dataset.theme = v; else delete document.documentElement.dataset.theme;
@@ -89,7 +90,8 @@ function setReading(k, v) {
 }
 /* <backup-check> */
 // Checks a backup file's text before anything changes: { data, exported } if usable, otherwise { error }.
-const BK_MAX = 5 * 1024 * 1024, BK_VERSION = 1; // BK_VERSION: the backup format this copy of the site writes and understands
+// The browser holds about 5 million characters for the site. In the file, quotes are escaped and some characters take 3 bytes, so a full history can pass 5 MB.
+const BK_MAX = 20 * 1024 * 1024, BK_VERSION = 1; // BK_VERSION: the backup format this copy of the site writes and understands
 const backupCheck = (size, text) => {
   if (size >= BK_MAX) return { error: "That file is too big to be a Helix Revise backup, so nothing was changed." };
   let o = null; try { o = JSON.parse(text); } catch {}
@@ -110,7 +112,7 @@ const BK_MERGE = {
   "helix-activity-v1": (c, i) => {
     if (!Array.isArray(c.a) || !Array.isArray(i.a)) return null;
     const a = bkUnion(c.a, i.a, JSON.stringify).sort((x, y) => x[0] - y[0]).slice(-20000);
-    const s = bkUnion(c.s || [], i.s || [], JSON.stringify).slice(-2000);
+    const s = bkUnion(c.s || [], i.s || [], JSON.stringify).sort((x, y) => x[4] - y[4]).slice(-2000); // by finishing time: the newest are kept and listed first
     return { since: Math.min(...[c.since, i.since].filter(Number.isFinite)), legacy: !!(c.legacy || i.legacy), trimmed: !!(c.trimmed || i.trimmed), a, s };
   },
   "helix-progress-v2": (c, i) => {
@@ -120,10 +122,15 @@ const BK_MERGE = {
       else out[k] = { ...w, attempts: Math.max(v.attempts || 0, w.attempts || 0) }; }
     return out;
   },
-  "helix-errors-v1": (c, i) => c.items && i.items ? { auto: c.auto !== false, items: { ...i.items, ...c.items } } : null,
+  "helix-errors-v1": (c, i) => { // an entry in both: the one answered most recently, or this device's. A note is never dropped.
+    if (!c.items || !i.items) return null;
+    const at = e => [e.last, e.right, e.cleared].filter(x => typeof x === "string").sort().pop() || "", items = { ...i.items };
+    for (const [k, e] of Object.entries(c.items)) { const o = i.items[k], [a, b] = o && at(o) > at(e) ? [o, e] : [e, o]; items[k] = b && b.note && !a.note ? { ...a, note: b.note } : a; }
+    return { auto: c.auto !== false, items };
+  },
   "helix-mistakes-v1": (c, i) => {
     if (!Array.isArray(c.m) || !Array.isArray(i.m)) return null;
-    const by = new Map(); for (const r of [...i.m, ...c.m]) { const o = by.get(r.k); if (!o || r.t >= o.t) by.set(r.k, r); }
+    const by = new Map(); for (const r of [...i.m, ...c.m]) { const o = by.get(r.k); if (!o || (r.ed || r.t) >= (o.ed || o.t)) by.set(r.k, r); } // the later edit wins; the device's copy on a tie
     return { imported: !!(c.imported || i.imported), m: [...by.values()].sort((x, y) => x.t - y.t).slice(-3000) };
   },
   "helix-mastery-v1": (c, i) => Array.isArray(c.snaps) && Array.isArray(i.snaps)
