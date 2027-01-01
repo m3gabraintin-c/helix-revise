@@ -108,7 +108,7 @@
  ],
  "physics-2-2-20": [
   "Inside, the fields from every loop point in the same direction along the axis",
-  "Add together, giving a strong, nearly uniform field",
+  "They add together, giving a strong, nearly uniform field",
   "Outside, the field lines spread out over a much larger region (and contributions from opposite sides of loops partly cancel), so the field is much weaker"
  ],
  "physics-2-2-21": [
@@ -168,7 +168,7 @@
  ],
  "physics-2-4-24": [
   "Any gas molecules in the tube would collide with the electrons",
-  "Scattering them out of the beam and causing them to lose energy",
+  "Collisions scatter electrons out of the beam and make them lose energy",
   "A high vacuum lets the beam travel long distances (for hours in a storage ring) without these collisions"
  ],
  "physics-2-4-25": [
@@ -318,7 +318,7 @@
  ],
  "physics-4-2-23": [
   "γ = 2, so 1 − v²/c² = 0.25",
-  "v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s"
+  "So v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s"
  ],
  "physics-4-2-24": [
   "For v = 30 m/s, v/c = 1 × 10⁻⁷, so v²/c² = 1 × 10⁻¹⁴ and γ ≈ 1 + 5 × 10⁻¹⁵. The difference from 1 is far too small to notice",
@@ -634,7 +634,7 @@
  ],
  "physics-7-3-12": [
   "Atoms in the gas absorb only photons whose energies exactly match differences between their energy levels",
-  "Those wavelengths are removed from the beam",
+  "So those wavelengths are removed from the beam",
   "The re-emitted light goes in all directions, so dark lines appear on the continuous spectrum at those wavelengths"
  ],
  "physics-7-3-20": [

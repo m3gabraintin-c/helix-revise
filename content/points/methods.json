@@ -304,7 +304,7 @@
  "methods-3-4-24": [
   "The lines are parallel and have no point in common",
   "They have the same gradient, so the determinant of the coefficient matrix is 0",
-  "Are not multiples of each other"
+  "The equations are not multiples of each other"
  ],
  "methods-3-4-25": [
   "Setting the determinant a(a + 1) − 6 to 0",

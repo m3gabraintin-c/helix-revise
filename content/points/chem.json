@@ -5,7 +5,7 @@
  ],
  "chem-1-1-8": [
   "Fatty acid methyl esters (biodiesel) and glycerol",
-  "The methyl esters are the biodiesel fuel"
+  "Naming the methyl esters as the biodiesel fuel"
  ],
  "chem-1-1-12": [
   "Biodiesel contains ester functional groups whose oxygen atoms can accept hydrogen bonds from water molecules, so it attracts and absorbs water",
@@ -396,7 +396,7 @@
  ],
  "chem-4-1-25": [
   "They are inert: they conduct electricity",
-  "Do not react themselves, so the products depend only on the species in the electrolyte"
+  "They do not react themselves, so the products depend only on the species in the electrolyte"
  ],
  "chem34a2-ely-6": [
   "Cathode: 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) (water, −0.83 V, is a stronger oxidant than K⁺, −2.93 V)",
@@ -625,7 +625,7 @@
  "chem-6-1-25": [
   "The sample is vaporised and ionised (an electron is knocked off to form positive ions, some of which fragment)",
   "The ions are accelerated, then deflected by a magnetic field according to their mass-to-charge ratio",
-  "Detected; the detector records relative abundance against m/z"
+  "The ions are detected, and the detector records relative abundance against m/z"
  ],
  "chem34a3-ms-6": [
   "The molecular ion is the whole molecule with one electron removed (charge 1+), so its m/z equals its mass, which is the relative molecular mass (the lost electron has negligible mass)",
@@ -728,7 +728,7 @@
  ],
  "chem-6-4-22": [
   "Each compound has a different balance of attraction to the stationary phase",
-  "Solubility in the mobile phase (for example, due to differences in polarity)",
+  "Each compound has a different solubility in the mobile phase (for example, due to differences in polarity)",
   "The compound more strongly adsorbed to the stationary phase moves more slowly and has a longer retention time"
  ],
  "chem-6-4-23": [
@@ -972,7 +972,7 @@
  "chem-8-4-4": [
   "A linear economy follows a take–make–use–dispose model in which resources are extracted, made into products and discarded as waste",
   "A circular economy designs out waste",
-  "Keeps materials in use for as long as possible through reuse, repair and recycling, with materials recovered at the end of a product's life"
+  "It keeps materials in use for as long as possible through reuse, repair and recycling"
  ],
  "chem-8-4-12": [
   "Thermosetting polymers have strong covalent cross-links between chains, so they do not soften or melt when heated and cannot be remoulded",
@@ -1007,7 +1007,7 @@
  ],
  "chem-challenge-10": [
   "The enzyme is denatured: heat disrupts the hydrogen bonds, ionic interactions and dispersion forces of its tertiary structure",
-  "Changing the active site so the substrate no longer fits",
+  "This changes the active site, so the substrate no longer fits",
   "Peptide bonds (primary structure) are not broken, but the original shape is not restored"
  ],
  "chem-4-5-10": [

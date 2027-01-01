@@ -751,7 +751,7 @@
  "specialist-8-4-20": [
   "z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455",
   "Reject H₀ at the 5% level (0.0455 < 0.05)",
-  "Not at the 1% level (0.0455 > 0.01)"
+  "Do not reject H₀ at the 1% level (0.0455 > 0.01)"
  ],
  "specialist-8-4-22": [
   "Type I: concluding the mean life is less than 30 hours when it actually is 30 hours",
