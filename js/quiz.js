@@ -1,7 +1,7 @@
 // The quiz runner used by every practice set, and focus mode.
 import { slugOfQ, challenge, subBySlug } from "./data.js";
 import { misIdx, addMistake } from "./mistakes.js";
-import { reportInfo, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote, REPO } from "./content.js";
+import { reportInfo, loadContent, sidOf, aiNote, hintMap, pointMap, reportUrl, glossify, noteBody, getNote, REPO } from "./content.js";
 import { diffOf, diffChip, esc, txt, listenBtn, shuffle, app, marksTxt, TECH, printHash } from "./helpers.js";
 import { qinfoHtml } from "./question-info.js";
 import { typeset } from "./maths.js";
@@ -23,12 +23,13 @@ new MutationObserver(() => { if (fmHost && !fmHost.isConnected) focusMode(null);
 
 // Quiz runner. Renders into `host`. opts: { slug, backHref } or { onBack, backLabel } for a button instead of a link.
 // Each result is { got, of } in marks: MCQ and written questions are worth 1 mark, multi-part questions the sum of their parts.
+// A written question with marking points (content/points) is worth one mark a point.
 // Lost marks go to the error log (logResult) as each question is marked.
 function runQuiz(host, initial, opts) {
   // Sprints (opts.sprint): the quiz is a slice of the pool of 5, 10, 20 or all (0) questions, remembered in localStorage.
   // Only a run that covers the whole pool can set a subtopic's best score, so a best-of-10 never stands in for the subtopic.
   const mix = l => opts.ordered ? [...l] : shuffle(l); // opts.ordered keeps the given order (Build a quiz, easy first)
-  let pool = initial, queue = mix(pool), cap = 0, i = 0, results = [], picked = null, revealed = false, mst = null, sdraft = "", chk = null, selfMark = false, qhint = false; // qhint: the hint for a single question is open; chk: result of Check on an auto-marked question; selfMark: "Mark it myself instead"
+  let pool = initial, queue = mix(pool), cap = 0, i = 0, results = [], picked = null, revealed = false, mst = null, sdraft = "", chk = null, selfMark = false, qhint = false, ticks = new Set(); // ticks: the marking points ticked so far; qhint: the hint for a single question is open; chk: result of Check on an auto-marked question; selfMark: "Mark it myself instead"
   const sprintOn = !!opts.sprint && initial.length > 5, seen = new Map(), SPK = "helix-sprint-v1";
   if (sprintOn) { try { const v = localStorage.getItem(SPK); cap = v === "all" ? 0 : [5, 10, 20].includes(+v) ? +v : 10; } catch { cap = 10; } }
   let told = false; // opts.onDone has been called for this run
@@ -45,13 +46,13 @@ function runQuiz(host, initial, opts) {
     endSession(sess, order.length, sum("got"), sum("of")); };
   let mk = ""; // the mistake record for the current question, when it lost its mark
   let conf = null; // how sure the student said they were, before answering (optional)
-  const record = (got, extra) => { const q = order[i], row = addAttempt(sess, q, null, got, 1, capSecs(qClock(), estSecs(q)), conf);
-    mk = got < 1 ? addMistake(row, q, null, extra).k : ""; commit({ got, of: 1, by: [[testedSlug(q, null), got, 1]] }); focusTo = "after"; render(); };
+  const record = (got, extra, of = 1) => { const q = order[i], row = addAttempt(sess, q, null, got, of, capSecs(qClock(), estSecs(q)), conf);
+    mk = got < of ? addMistake(row, q, null, extra).k : ""; commit({ got, of, pts: !!(extra && extra.miss), by: [[testedSlug(q, null), got, of]] }); focusTo = "after"; render(); };
   let early = false; // finished before the end: results cover the questions answered, and the best score is not saved
-  const restart = (p, c, q2) => { pool = p; queue = q2 || mix(pool); cap = c; told = false; order = take(); m0 = opts.sprint ? masteryNow() : null; i = 0; results = []; picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; early = false; sess = newSession(opts.kind || "mix", opts.ref); shown = -1; focusTo = "prompt"; render(); };
+  const restart = (p, c, q2) => { ticks = new Set(); pool = p; queue = q2 || mix(pool); cap = c; told = false; order = take(); m0 = opts.sprint ? masteryNow() : null; i = 0; results = []; picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; early = false; sess = newSession(opts.kind || "mix", opts.ref); shown = -1; focusTo = "prompt"; render(); };
   const finishEarly = () => { if (opts.slug) raiseCover(opts.slug); order = order.slice(0, results.length); i = order.length; early = true; mst = null; mk = ""; conf = null;
     endSession(sess, order.length, sum("got"), sum("of")); focusTo = "result"; render(); host.scrollIntoView({ block: "nearest" }); };
-  const next = () => { picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; i++; focusTo = i >= order.length ? "result" : "prompt"; render(); host.scrollIntoView({ block: "nearest" }); };
+  const next = () => { ticks = new Set(); picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; i++; focusTo = i >= order.length ? "result" : "prompt"; render(); host.scrollIntoView({ block: "nearest" }); };
   const nextLabel = () => i + 1 === order.length ? "See results" : "Next question";
   const multiStatus = q => { const t = tally(mst); return t.marked === q.parts.length ? `All parts marked: ${t.got} of ${marksTxt(q.marks)}.${t.got < q.marks ? ` Parts that lost marks are saved to your mistake analysis${elog.auto ? " and error log" : ""} when you continue.` : ""}` : `${t.marked} of ${q.parts.length} parts marked. Show each solution and give yourself a mark to continue.`; };
   const logLine = q => inLog(q, null) ? `<p class="small muted" data-logline tabindex="-1">Saved to your <a class="link" href="#errors">error log</a>.</p>` : `<button class="link" id="addlog" style="align-self:flex-start">Add to error log</button>`;
@@ -67,6 +68,19 @@ function runQuiz(host, initial, opts) {
         <p class="small">${weak ? `Weakest this sprint: ${esc(subBySlug[weak].name)} (${by[weak].of - by[weak].got} ${by[weak].of - by[weak].got === 1 ? "mark" : "marks"} lost).` : "You lost no marks this sprint."}</p>
         ${slugs.length ? `<div class="stack" style="width:100%;text-align:left;gap:8px"><h2 class="h2s">Mastery change</h2><ul class="mlist">${slugs.map(row).join("")}</ul></div>` : ""}`;
   }
+  // Marking points for a written question: one tick, one mark. Without them (not loaded, or none written) it is Got it / Missed it.
+  const pointsOf = q => q.type === "short" && pointMap[q.id] || null;
+  const pointsHtml = (q, pts, done) => done ? `<div><b class="small">Marking points</b><ul class="ptr">${pts.map((p, k) => `<li class="${ticks.has(k) ? "hit" : ""}"><b class="small">${ticks.has(k) ? "Made" : "Missed"}</b><span>${txt(p)}</span></li>`).join("")}</ul></div>`
+    : `<fieldset class="pts"><legend>Tick each point your answer made</legend>${pts.map((p, k) => `<label><input type="checkbox" data-pt="${k}" ${ticks.has(k) ? "checked" : ""}><span>${txt(p)}</span></label>`).join("")}</fieldset>
+        <div class="row" style="gap:8px"><button class="btn btn-primary" id="savept">${saveTxt(pts)}</button><button class="btn btn-ghost" id="got">Made all</button><button class="btn btn-ghost" id="miss">Made none</button></div>
+        <p class="xs muted">One mark a point. Accept the same idea in other words, or another point that answers the question as well. ${aiNote("marking points for " + q.id)}</p>`;
+  const saveTxt = pts => `Save mark: ${ticks.size} of ${pts.length}`;
+  const savePoints = (q, pts) => { const miss = pts.filter((_, k) => !ticks.has(k)), got = ticks.size, x = { draft: sdraft, miss };
+    logResult(q, null, got, pts.length, x); record(got, x, pts.length); };
+  const loadPoints = q => { const sid = sidOf(q); if (!sid || q.type !== "short" || q.id in pointMap) return;
+    loadContent("points", sid).then(p => { if (!p) return; Object.assign(pointMap, p);
+      // Swap the two buttons for the tick list if they are already showing and nothing has been marked.
+      if (p[q.id] && order[i] === q && revealed && results.length === i && host.isConnected) { focusTo = "model"; render(); } }); };
   // A hint for a single (not multi-part) question, keyed by its id in content/hints/<subject>.json. Offered until the answer is seen.
   const qhintHtml = (q, done) => {
     const h = hintMap[q.id];
@@ -128,9 +142,9 @@ function runQuiz(host, initial, opts) {
       body = `<div class="stack" style="gap:12px;align-items:flex-start"><label class="sr" for="ans-${esc(q.id)}">Your answer</label><textarea class="ans" id="ans-${esc(q.id)}" placeholder="Write your answer (optional), then reveal the model answer."></textarea><button class="btn btn-primary" id="reveal">Show answer</button></div>`;
     } else {
       // The explanation sits with the model answer, so it is there while you mark yourself.
-      body = `<div class="stack"><div class="model" data-focus="model"><b>Model answer</b><p>${txt(q.answer)}</p>${q.explanation ? `<b class="sub">Explanation</b><p>${txt(q.explanation)}</p>` : ""}</div>${listenBtn()}${answered ? "" :`<div class="row" style="gap:8px"><span class="small muted" style="width:100%">Did you get it?</span><button class="btn btn-good" id="got">Got it</button><button class="btn btn-bad" id="miss">Missed it</button></div>`}</div>`;
+      body = `<div class="stack"><div class="model" data-focus="model"><b>Model answer</b><p>${txt(q.answer)}</p>${q.explanation ? `<b class="sub">Explanation</b><p>${txt(q.explanation)}</p>` : ""}</div>${listenBtn()}${pointsOf(q) && (!answered || res.pts) ? pointsHtml(q, pointsOf(q), answered) : answered ? "" : `<div class="row" style="gap:8px"><span class="small muted" style="width:100%">Did you get it?</span><button class="btn btn-good" id="got">Got it</button><button class="btn btn-bad" id="miss">Missed it</button></div>`}</div>`;
     }
-    const after = answered ? `<div class="stack" data-focus="after" style="margin-top:20px;align-items:flex-start">${q.type === "mcq" ? `<p class="verdict ${res.got ? "ok" : "no"}">${res.got ? "Correct!" : `Not quite. The answer is ${String.fromCharCode(65 + q.answer)}.`}</p>${q.explanation ? `<p class="small muted">${txt(q.explanation)}</p>` : ""}` : `<p class="verdict ${res.got ? "ok" : "no"}">${chk ? (res.got ? "Correct" : `Not quite: the answer is ${esc(ansShown(autoOf(q.id)))}`) : res.got ? "Marked as got it." : "Marked as missed."}</p>${chk && chk.note ? `<p class="small muted">${esc(chk.note)}</p>` : ""}`}${res.got < res.of && mk && misIdx.get(mk) ? mpanelHtml(misIdx.get(mk)) : ""}${logLine(q)}<button class="btn btn-primary" id="next">${nextLabel()}</button></div>` : "";
+    const after = answered ? `<div class="stack" data-focus="after" style="margin-top:20px;align-items:flex-start">${q.type === "mcq" ? `<p class="verdict ${res.got ? "ok" : "no"}">${res.got ? "Correct!" : `Not quite. The answer is ${String.fromCharCode(65 + q.answer)}.`}</p>${q.explanation ? `<p class="small muted">${txt(q.explanation)}</p>` : ""}` : `<p class="verdict ${res.got === res.of ? "ok" : "no"}">${chk ? (res.got ? "Correct" : `Not quite: the answer is ${esc(ansShown(autoOf(q.id)))}`) : res.pts ? `You gave yourself ${res.got} of ${marksTxt(res.of)}.` : res.got ? "Marked as got it." : "Marked as missed."}</p>${chk && chk.note ? `<p class="small muted">${esc(chk.note)}</p>` : ""}`}${res.got < res.of && mk && misIdx.get(mk) ? mpanelHtml(misIdx.get(mk)) : ""}${logLine(q)}<button class="btn btn-primary" id="next">${nextLabel()}</button></div>` : "";
     const kind = q.type === "mcq" ? "Multiple choice" : q.type === "multi" ? `Multi-part · ${marksTxt(q.marks)}` : (q.type === "short" && autoOf(q.id) && !selfMark ? "Written · auto-marked" : "Written · self-mark");
     // Asked before the answer is seen, so it reflects how sure the student really was. It feeds topic mastery.
     const confHtml = q.type !== "multi" && !answered && !(q.type === "short" && revealed) ? `<fieldset class="conf"><legend>How sure are you? <span class="muted">(optional)</span></legend>${[[0, "Guessing"], [1, "Unsure"], [2, "Sure"]].map(([v, t]) =>
@@ -146,7 +160,7 @@ function runQuiz(host, initial, opts) {
         <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${q.type === "multi" ? "" : `<div id="qhint">${qhintHtml(q, answered || revealed)}</div>`}${confHtml}${body}${after}</div>
         ${results.length && results.length < order.length && order.length > 5 ? `<button class="link qend" id="endq">Finish now and see results for the ${results.length} ${results.length === 1 ? "question" : "questions"} answered</button>` : ""}
         <p class="xs"><a class="link" href="${esc(reportUrl(REPO, reportInfo(q)))}" target="_blank" rel="noopener">Report a problem with this question</a></p>
-        <p class="xs muted keys">Keys: ${q.type === "mcq" ? "1–9 or A–I choose · " : q.type === "short" ? (autoOf(q.id) && !selfMark && !revealed ? "Enter checks your answer · " : "R show answer (Ctrl/⌘+Enter while typing) · G got it · M missed it · ") : ""}Enter next</p></div>`;
+        <p class="xs muted keys">Keys: ${q.type === "mcq" ? "1–9 or A–I choose · " : q.type === "short" ? (autoOf(q.id) && !selfMark && !revealed ? "Enter checks your answer · " : `R show answer (Ctrl/⌘+Enter while typing) · ${pointsOf(q) ? "1–9 tick a point, then Enter saves · G all · M none" : "G got it · M missed it"} · `) : ""}Enter next</p></div>`;
     host.querySelectorAll(".opt").forEach(b => b.onclick = () => { const k = +b.dataset.k, g = k === q.answer ? 1 : 0; picked = k; logResult(q, null, g, 1, { pick: k, draft: "" }); record(g, { pick: k }); });
     const $ = id => host.querySelector("#" + id);
     host.querySelectorAll("[data-conf]").forEach(x => x.onchange = () => { conf = +x.value; });
@@ -156,13 +170,19 @@ function runQuiz(host, initial, opts) {
       render(); host.querySelector("[name=sp-len]:checked").focus(); });
     if ($("reveal")) $("reveal").onclick = () => { sdraft = host.querySelector("textarea.ans").value.trim(); revealed = true; focusTo = "model"; render(); };
     if ($("selfmark")) $("selfmark").onclick = () => { selfMark = true; focusTo = "prompt"; render(); };
-    if ($("got")) $("got").onclick = () => { logResult(q, null, 1, 1, { draft: sdraft }); record(1); };
-    if ($("miss")) $("miss").onclick = () => { logResult(q, null, 0, 1, { draft: sdraft }); record(0, { draft: sdraft }); };
+    const pts = pointsOf(q);
+    host.querySelectorAll("[data-pt]").forEach(x => x.onchange = () => { ticks[x.checked ? "add" : "delete"](+x.dataset.pt); $("savept").textContent = saveTxt(pts); });
+    if ($("savept")) { $("savept").onclick = () => savePoints(q, pts);
+      $("got").onclick = () => { ticks = new Set(pts.keys()); savePoints(q, pts); };
+      $("miss").onclick = () => { ticks = new Set(); savePoints(q, pts); }; }
+    else if ($("got")) $("got").onclick = () => { logResult(q, null, 1, 1, { draft: sdraft }); record(1); };
+    if ($("miss") && !$("savept")) $("miss").onclick = () => { logResult(q, null, 0, 1, { draft: sdraft }); record(0, { draft: sdraft }); };
     if ($("next")) $("next").onclick = next;
     if ($("endq")) $("endq").onclick = finishEarly;
     if (q.type !== "multi") wireHint(q, answered || revealed);
+    loadPoints(q);
     if ($("addlog")) $("addlog").onclick = () => {
-      logResult(q, null, res.got, 1, q.type === "mcq" ? { pick: picked, draft: "" } : { draft: sdraft }, true);
+      logResult(q, null, res.got, res.of, q.type === "mcq" ? { pick: picked, draft: "" } : { draft: sdraft, ...(res.pts && { miss: pts.filter((_, k) => !ticks.has(k)) }) }, true);
       $("addlog").outerHTML = logLine(q);
       host.querySelector("[data-logline]").focus(); // the button is gone, so keep focus on its replacement
     };

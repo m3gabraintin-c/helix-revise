@@ -76,6 +76,9 @@ for (const scheme of ["light", "dark"]) {
     }
     await page.waitForSelector(".result");
     bad.push(...await audit(page, "results", notes));
+    await at("share=chem34a2-lc-8", "written question", "#reveal"); await page.click("#reveal"); await page.waitForSelector("#savept");
+    await page.locator("[data-pt]").first().check(); bad.push(...await audit(page, "marking points", notes));
+    await page.click("#savept"); await page.waitForSelector(".ptr"); bad.push(...await audit(page, "marking points, marked", notes));
     for (const h of ["test-specialist", "topics", "dashboard", "mastery", "errors", "mistakes", "custom", "settings", "about"]) await at(h, "#" + h);
     await at("cards-chem", "flashcard"); await page.click(".fcard #reveal"); await page.waitForTimeout(300); // the definition fades in
     bad.push(...await audit(page, "flashcard turned over", notes));

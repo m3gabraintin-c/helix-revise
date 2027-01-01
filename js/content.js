@@ -16,6 +16,7 @@ const aiNote = what => `AI-written. Check it against your notes; ${issueLink(wha
 // Subjects with a glossary, so the subject page can link to its flashcards without a fetch. tests/flashcards.test.mjs checks it.
 const GLOSSARY_SIDS = new Set(["chem", "general", "methods", "physics", "specialist", "vce-bio12", "vce-bio34", "vce-chem12", "vce-methods12", "vce-physics12", "vce-psych12", "vce-psych34", "vce-spec12"]);
 const hintMap = {}; // "<question id>#<part>" -> hint text, filled as each subject's hints load
+const pointMap = {}; // question id -> marking points, one a mark, filled as each subject's points load
 
 /* <report-link> */
 // A plain link that opens a new GitHub issue from .github/ISSUE_TEMPLATE/wrong-answer.yml, with the question's
@@ -94,4 +95,4 @@ const noteBody = (n, slug) => { const ex = n.example;
       <p class="xs muted">AI-written summary. Check it against your notes; ${issueLink("60-second refresher: " + subBySlug[slug].name)}.</p>`; };
 const getNote = async slug => { const d = await loadContent("notes", subBySlug[slug].subject); return d && d[slug] && d[slug].points ? d[slug] : null; };
 
-export { REPO, GLOSSARY_SIDS, reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, reportUrl, glossify, noteBody, getNote };
+export { REPO, GLOSSARY_SIDS, reportInfo, contentCache, loadContent, sidOf, aiNote, hintMap, pointMap, reportUrl, glossify, noteBody, getNote };

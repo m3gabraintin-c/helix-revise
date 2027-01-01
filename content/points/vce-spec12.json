@@ -1,0 +1,1858 @@
+{
+ "vce-spec12-pl-13": [
+  "p ∧ q column: T, T, F, F, F, F, F, F",
+  "(p ∧ q) → r column: T, F, T, T, T, T, T, T",
+  "The statement is false only when p and q are true and r is false"
+ ],
+ "vce-spec12-pl-14": [
+  "For (p, q) = TT, TF, FT, FF: ¬(p ∧ q) takes values F, T, T, T",
+  "¬p ∨ ¬q takes values F, T, T, T. The columns are identical, so the statements are logically equivalent"
+ ],
+ "vce-spec12-pl-15": [
+  "Contrapositive: If a quadrilateral is not a rectangle, then it is not a square",
+  "Converse: If a quadrilateral is a rectangle, then it is a square. This is false, since a 2 cm by 3 cm rectangle is not a square"
+ ],
+ "vce-spec12-pl-16": [
+  "Negation: there exists a real x such that x² − 4x + 3 ≤ 0",
+  "Take x = 2: 4 − 8 + 3 = −1 ≤ 0, so the negation is true (and the original statement is false)"
+ ],
+ "vce-spec12-pl-17": [
+  "Since p → q ≡ ¬p ∨ q, the statement is (¬p ∨ q) ∧ (p ∧ ¬q)",
+  "Now (¬p ∨ q) ∧ p ≡ (¬p ∧ p) ∨ (q ∧ p) ≡ F ∨ (p ∧ q) ≡ p ∧ q",
+  "Then (p ∧ q) ∧ ¬q ≡ p ∧ (q ∧ ¬q) ≡ p ∧ F ≡ F, so the statement is always false, a contradiction"
+ ],
+ "vce-spec12-pl-18": [
+  "If x > 2 then x is positive and x² > 2x > 4, so p → q is true",
+  "For q → p take x = −3: x² = 9 > 4 but x > 2 is false, so q → p is false",
+  "Since one direction fails, p ↔ q is not true for all real x"
+ ],
+ "vce-spec12-pl-24": [
+  "(a) ¬(p ∧ q)",
+  "(b) q → p"
+ ],
+ "vce-spec12-pl-25": [
+  "Converse: 'If all of the angles of a triangle are 60°, then the triangle is equilateral'; this is true",
+  "Contrapositive: 'If a triangle does not have all angles equal to 60°, then it is not equilateral'; this is true"
+ ],
+ "vce-spec12-pl-c1": [
+  "An implication is false only when its antecedent is true and its consequent is false",
+  "Suppose the whole statement is false: then (p → q) ∧ (q → r) is true and p → r is false",
+  "p → r false forces p = T and r = F; then p → q true forces q = T",
+  "But then q → r is T → F, which is false, contradicting the antecedent being true. So the statement can never be false and is a tautology"
+ ],
+ "vce-spec12-ba-13": [
+  "Factor out x: x·(y + ¬y·z)",
+  "Use the distributive law: y + ¬y·z = (y + ¬y)·(y + z) = 1·(y + z) = y + z",
+  "So the expression equals x·(y + z) = x·y + x·z"
+ ],
+ "vce-spec12-ba-14": [
+  "By De Morgan, ¬(x·y) = ¬x + ¬y, so the expression is (x + y)·(¬x + ¬y)",
+  "Expanding: x·¬x + x·¬y + y·¬x + y·¬y = 0 + x·¬y + ¬x·y + 0 = x·¬y + ¬x·y"
+ ],
+ "vce-spec12-ba-15": [
+  "Output = x·y + ¬(y + z)",
+  "When x = y = z = 0: 0 + ¬(0) = 0 + 1 = 1"
+ ],
+ "vce-spec12-ba-16": [
+  "Sum of products: x·¬y·z + x·y·z",
+  "Factor: x·z·(¬y + y)",
+  "Since ¬y + y = 1, the output simplifies to x·z"
+ ],
+ "vce-spec12-ba-17": [
+  "Expression: x·y + ¬x·z",
+  "When x = 1, ¬x = 0 so the expression reduces to y: current flows exactly when y is closed (z has no effect)"
+ ],
+ "vce-spec12-ba-18": [
+  "By De Morgan, x + y = ¬(¬x·¬y)",
+  "A NAND gate with both inputs equal to a gives ¬a, so ¬x = NAND(x, x) and ¬y = NAND(y, y)",
+  "Then x + y = NAND(NAND(x, x), NAND(y, y)), which uses only NAND gates"
+ ],
+ "vce-spec12-ba-23": [
+  "Expanding gives x·¬x + x·z + y·¬x + y·z = 0 + x·z + ¬x·y + y·z",
+  "The term y·z is absorbed because y·z = x·y·z + ¬x·y·z, and x·y·z is absorbed by x·z while ¬x·y·z is absorbed by ¬x·y. Hence the output simplifies to x·z + ¬x·y",
+  "When x = 1, y = 0 and z = 0: (1 + 0)·(0 + 0) = 0"
+ ],
+ "vce-spec12-ba-24": [
+  "X·y + x·¬y = x·(y + ¬y) = x·1 = x",
+  "So the expression becomes x + ¬x·z",
+  "Using the distributive law, x + ¬x·z = (x + ¬x)·(x + z) = 1·(x + z) = x + z"
+ ],
+ "vce-spec12-ba-25": [
+  "Regroup as (y + x)·(y + ¬x)",
+  "This equals y + x·¬x = y + 0 = y"
+ ],
+ "vce-spec12-ba-c1": [
+  "Write y·z = y·z·(x + ¬x) = x·y·z + ¬x·y·z",
+  "Then x·y + x·y·z = x·y·(1 + z) = x·y",
+  "Also ¬x·z + ¬x·y·z = ¬x·z·(1 + y) = ¬x·z",
+  "Hence the left side equals x·y + ¬x·z"
+ ],
+ "vce-spec12-dp-13": [
+  "Let the integers be n, n + 1 and n + 2, where n is an integer",
+  "Their sum is n + (n + 1) + (n + 2) = 3n + 3",
+  "= 3(n + 1). Since n + 1 is an integer, the sum is divisible by 3"
+ ],
+ "vce-spec12-dp-14": [
+  "Let the integers be 2m + 1 and 2n + 1, where m and n are integers",
+  "Their product is (2m + 1)(2n + 1) = 4mn + 2m + 2n + 1",
+  "= 2(2mn + m + n) + 1. Since 2mn + m + n is an integer, the product is odd"
+ ],
+ "vce-spec12-dp-15": [
+  "(a − b)² ≥ 0 for all real a and b, since a square is non-negative",
+  "Expanding gives a² − 2ab + b² ≥ 0, so a² + b² ≥ 2ab"
+ ],
+ "vce-spec12-dp-16": [
+  "Take n = 3 as a counterexample",
+  "Then 2³ = 8 and 3² = 9, and 8 > 9 is false, so the statement is false"
+ ],
+ "vce-spec12-dp-17": [
+  "Since a | b, b = am for some integer m, and since b | c, c = bk for some integer k",
+  "Substituting, c = (am)k = a(mk)",
+  "Since mk is an integer, a | c"
+ ],
+ "vce-spec12-dp-18": [
+  "(⇒) If n is even then n = 2k, so n + 3 = 2k + 3 = 2(k + 1) + 1, which is odd",
+  "(⇐) If n + 3 is odd then n + 3 = 2m + 1, so n = 2m − 2 = 2(m − 1), which is even. Both directions hold, so the statement is proved"
+ ],
+ "vce-spec12-dp-24": [
+  "If n is even, write n = 2k. Then n² + n = 4k² + 2k = 2(2k² + k), which is even",
+  "If n is odd, write n = 2k + 1. Then n² + n = (4k² + 4k + 1) + (2k + 1) = 4k² + 6k + 2 = 2(2k² + 3k + 1), which is even",
+  "Every integer is either even or odd, so n² + n is even for every integer n"
+ ],
+ "vce-spec12-dp-25": [
+  "Take x = −2",
+  "Then √(x²) = √((−2)²) = √4 = 2, but x = −2, so √(x²) ≠ x"
+ ],
+ "vce-spec12-dp-c1": [
+  "Let the integers be n, n + 1, n + 2 and n + 3. Pair the outer and inner terms: n(n + 3) = n² + 3n and (n + 1)(n + 2) = n² + 3n + 2",
+  "Let m = n² + 3n, so the product plus 1 is m(m + 2) + 1",
+  "= m² + 2m + 1 = (m + 1)²",
+  "Since m + 1 = n² + 3n + 1 is an integer, the expression is a perfect square, (n² + 3n + 1)²"
+ ],
+ "vce-spec12-cc-13": [
+  "The contrapositive is: if n is odd then n² is odd",
+  "Let n = 2k + 1; then n² = 4k² + 4k + 1",
+  "= 2(2k² + 2k) + 1, which is odd. The contrapositive is true, so the original statement is true"
+ ],
+ "vce-spec12-cc-14": [
+  "The contrapositive is: if m < 8 and n < 8 then m + n < 15",
+  "Since m and n are integers, m ≤ 7 and n ≤ 7, so m + n ≤ 14 < 15"
+ ],
+ "vce-spec12-cc-15": [
+  "Assume √2 = a/b, where a and b are integers with no common factor",
+  "Then a² = 2b², so a² is even and hence a is even",
+  "Let a = 2k: 4k² = 2b², so b² = 2k², b² is even and b is even",
+  "Then a and b share the factor 2, contradicting that they have no common factor. Hence √2 is irrational"
+ ],
+ "vce-spec12-cc-16": [
+  "Assume there are finitely many primes p₁, p₂, …, pₙ",
+  "Let N = p₁p₂…pₙ + 1",
+  "N > 1, so N has a prime factor, which must be one of the pᵢ. Then pᵢ divides N and pᵢ divides p₁p₂…pₙ, so pᵢ divides their difference, 1",
+  "This is impossible, so there are infinitely many primes"
+ ],
+ "vce-spec12-cc-17": [
+  "Assume there is a largest even integer, N",
+  "Then N + 2 is also an even integer",
+  "But N + 2 > N, contradicting that N is the largest. Hence there is no largest even integer"
+ ],
+ "vce-spec12-cc-18": [
+  "Assume log₂3 = m/n, where m and n are positive integers",
+  "Then 2^(m/n) = 3, so 2^m = 3^n",
+  "The left side is even and the right side is odd, which is a contradiction, so log₂3 is irrational"
+ ],
+ "vce-spec12-cc-25": [
+  "The contrapositive is: if n is even, then 5n − 3 is odd",
+  "Suppose n is even, so n = 2k for some integer k",
+  "Then 5n − 3 = 10k − 3 = 2(5k − 2) + 1, which is odd"
+ ],
+ "vce-spec12-cc-c1": [
+  "Assume √2 + √3 = r, where r is rational (r > 0)",
+  "Then √3 = r − √2, and squaring gives 3 = r² − 2r√2 + 2",
+  "So √2 = (r² − 1)/(2r), where r ≠ 0 since r > 0",
+  "The right side is rational, contradicting that √2 is irrational. Hence √2 + √3 is irrational"
+ ],
+ "vce-spec12-mi-13": [
+  "Let P(n) be 1 + 2 + … + n = n(n + 1)/2. Base case n = 1: LHS = 1 and RHS = 1 × 2/2 = 1, so P(1) is true",
+  "Assume P(k) is true for some integer k ≥ 1: 1 + 2 + … + k = k(k + 1)/2",
+  "Then 1 + 2 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2",
+  "This is P(k + 1). Since P(1) is true and P(k) ⇒ P(k + 1), P(n) is true for all integers n ≥ 1 by induction"
+ ],
+ "vce-spec12-mi-14": [
+  "Base case n = 1: LHS = 1 and RHS = 2 − 1 = 1, so the formula holds",
+  "Assume 1 + 2 + … + 2^(k − 1) = 2^k − 1 for some k ≥ 1",
+  "Adding the next term 2^k: (2^k − 1) + 2^k = 2 × 2^k − 1 = 2^(k + 1) − 1",
+  "This is the formula for n = k + 1, so by induction it is true for all integers n ≥ 1"
+ ],
+ "vce-spec12-mi-15": [
+  "Base case n = 1: 7 − 1 = 6, which is divisible by 6",
+  "Assume 7^k − 1 = 6m for some integer m",
+  "Then 7^(k + 1) − 1 = 7(7^k − 1) + 6 = 42m + 6 = 6(7m + 1)",
+  "This is divisible by 6. By induction, 7ⁿ − 1 is divisible by 6 for all n ≥ 1"
+ ],
+ "vce-spec12-mi-16": [
+  "Base case n = 4: 4! = 24 > 16 = 2⁴",
+  "Assume k! > 2^k for some k ≥ 4. Then (k + 1)! = (k + 1) × k! > (k + 1) × 2^k > 2 × 2^k = 2^(k + 1), since k + 1 ≥ 5 > 2",
+  "So the statement holds for n = k + 1, and by induction for all n ≥ 4"
+ ],
+ "vce-spec12-mi-17": [
+  "Base case n = 1: 1 + 2 = 3, divisible by 3. Assume k³ + 2k = 3m for some integer m",
+  "Then (k + 1)³ + 2(k + 1) = k³ + 3k² + 3k + 1 + 2k + 2 = (k³ + 2k) + 3(k² + k + 1)",
+  "= 3m + 3(k² + k + 1) = 3(m + k² + k + 1), which is divisible by 3. By induction the result holds for all n ≥ 1"
+ ],
+ "vce-spec12-mi-18": [
+  "The statement is false for n = 3, since 9 < 8 is false",
+  "The inductive step cannot carry the true case n = 1 forward to n = 2, because it only works for k ≥ 3; starting instead from the first true case after that, n = 5 (25 < 32), it proves n² < 2ⁿ only for n ≥ 5"
+ ],
+ "vce-spec12-mi-24": [
+  "Base case n = 1: 4¹ − 1 = 3, which is divisible by 3",
+  "Assume that for some integer k ≥ 1, 4ᵏ − 1 = 3m for some integer m",
+  "Then 4^(k + 1) − 1 = 4 × 4ᵏ − 1 = 4(4ᵏ − 1) + 3 = 4(3m) + 3 = 3(4m + 1), which is divisible by 3, so the statement holds for n = k + 1 and hence for all n ≥ 1 by induction"
+ ],
+ "vce-spec12-mi-25": [
+  "Base case n = 1: the left side is 2 and the right side is 1 × 4/2 = 2, so the statement holds",
+  "Assume the statement holds for n = k, that is, 2 + 5 + … + (3k − 1) = k(3k + 1)/2",
+  "For n = k + 1 the next term is 3(k + 1) − 1 = 3k + 2, so the sum becomes k(3k + 1)/2 + (3k + 2) = (3k² + k + 6k + 4)/2 = (3k² + 7k + 4)/2",
+  "Since 3k² + 7k + 4 = (k + 1)(3k + 4), this equals (k + 1)(3(k + 1) + 1)/2, which is the statement for n = k + 1. Hence by induction the formula holds for all n ≥ 1"
+ ],
+ "vce-spec12-mi-c1": [
+  "Base case n = 1: LHS = 1 × 1! = 1 and RHS = 2! − 1 = 1, so the formula holds",
+  "Assume 1 × 1! + … + k × k! = (k + 1)! − 1",
+  "Add (k + 1) × (k + 1)!: (k + 1)! − 1 + (k + 1)(k + 1)! = (k + 1)!(1 + k + 1) − 1 = (k + 2)(k + 1)! − 1",
+  "= (k + 2)! − 1, which is the formula for n = k + 1. By induction it is true for all n ≥ 1"
+ ],
+ "vce-spec12-cg-31": [
+  "Let AB be a diameter with centre O and P a point on the circle. OA = OP = OB (radii), so triangles OAP and OBP are isosceles: ∠OAP = ∠OPA = x and ∠OBP = ∠OPB = y",
+  "The angle sum of triangle APB gives x + y + (x + y) = 180°",
+  "So x + y = 90°, that is ∠APB = 90°"
+ ],
+ "vce-spec12-cg-33": [
+  "∠ABC + ∠ADC = 180°, so 4∠ADC = 180°",
+  "∠ADC = 45° and ∠ABC = 135°"
+ ],
+ "vce-spec12-cg-35": [
+  "CP × PD = AP × PB = 40",
+  "With CP = t and PD = 14 − t: t(14 − t) = 40, so t² − 14t + 40 = 0",
+  "(t − 4)(t − 10) = 0, so CP = 4 and PD = 10"
+ ],
+ "vce-spec12-cg-37": [
+  "Let the tangents touch the circle, centre O, at A and B. ∠OAP = ∠OBP = 90° since a tangent is perpendicular to the radius",
+  "OA = OB (radii) and OP is common, so triangles OAP and OBP are congruent (RHS)",
+  "Hence PA = PB"
+ ],
+ "vce-spec12-cg-38": [
+  "Let ABCD be cyclic with centre O. ∠BAD stands on arc BCD, so the angle at the centre on that arc is 2∠BAD",
+  "∠BCD stands on arc BAD, so the angle at the centre on that arc is 2∠BCD",
+  "The two angles at the centre make a full revolution: 2∠BAD + 2∠BCD = 360°, so ∠BAD + ∠BCD = 180°"
+ ],
+ "vce-spec12-cg-39": [
+  "By the alternate segment theorem, ∠ACB = 48°",
+  "∠BAC = 180° − 75° − 48° = 57°"
+ ],
+ "vce-spec12-cg-41": [
+  "The distance between the centres is 9 + 4 = 13 cm",
+  "The tangent length is √(13² − (9 − 4)²) = √144 = 12 cm"
+ ],
+ "vce-spec12-cg-42": [
+  "Let O be the centre, AB the chord and M the foot of the perpendicular from O. ∠OMA = ∠OMB = 90°, OA = OB (radii) and OM is common",
+  "So triangles OMA and OMB are congruent (RHS) and AM = MB"
+ ],
+ "vce-spec12-cg-43": [
+  "Converse: if ABCD is a quadrilateral with ∠A + ∠C = 180°, then ABCD is cyclic",
+  "It is true: a quadrilateral with a pair of supplementary opposite angles is cyclic"
+ ],
+ "vce-spec12-cg-44": [
+  "Join AC and BD. ∠CAB = ∠CDB (angles in the same segment, on arc CB) and ∠APC = ∠DPB (vertically opposite)",
+  "So triangles APC and DPB are similar (AA)",
+  "Hence AP/DP = CP/BP, which gives AP × PB = CP × PD"
+ ],
+ "vce-spec12-cg-46": [
+  "∠A + ∠C = 180°, so 4x = 180 and x = 45",
+  "∠B = 90°, so ∠D = 180° − 90° = 90°"
+ ],
+ "vce-spec12-cg-49": [
+  "Let T be on the tangent, so the angle to prove about is ∠TAB. ∠TAD = 90° (tangent ⊥ radius) and ∠ABD = 90° (angle in a semicircle)",
+  "So ∠TAB = 90° − ∠BAD and, in triangle ABD, ∠ADB = 90° − ∠BAD, hence ∠TAB = ∠ADB",
+  "∠ADB = ∠ACB (angles in the same segment on arc AB), so ∠TAB = ∠ACB"
+ ],
+ "vce-spec12-cg-50": [
+  "Opposite angles of a parallelogram are equal, and opposite angles of a cyclic quadrilateral add to 180°",
+  "So each of them is 90°, and a parallelogram with a right angle is a rectangle"
+ ],
+ "vce-spec12-cg-51": [
+  "AD is a transversal of the parallel lines, so ∠BAD = ∠ADC (alternate angles)",
+  "∠BAD stands on chord BD and ∠ADC stands on chord AC, at points of the same circle",
+  "Equal angles at the circumference stand on equal chords, so BD = AC"
+ ],
+ "vce-spec12-cg-52": [
+  "∠BAC = 90°, so BC is a diameter (converse of the angle in a semicircle)",
+  "The centre is the midpoint of BC, (4, 3), and the radius is BC/2 = 10/2 = 5"
+ ],
+ "vce-spec12-cg-54": [
+  "The triangle formed by the chord and two radii is equilateral, so the chord subtends 60° at the centre",
+  "At the major arc it subtends 30°, and at the minor arc 180° − 30° = 150°"
+ ],
+ "vce-spec12-cg-c1": [
+  "Join TA and TB. By the alternate segment theorem, ∠PTA = ∠TBA, that is ∠PTA = ∠PBT",
+  "∠TPA = ∠BPT, the same angle at P",
+  "So triangles PTA and PBT are similar (AA)",
+  "Hence PT/PB = PA/PT, so PT² = PA × PB"
+ ],
+ "vce-spec12-cg-c2": [
+  "Let the incircle with centre I touch BC, CA and AB. The radii to the two legs are perpendicular to them and the angle at C is 90°, so those radii and the legs form a square of side r, giving tangent lengths r from C",
+  "The tangent lengths from B and A are then a − r and b − r",
+  "The hypotenuse is made of the tangents from A and B: c = (a − r) + (b − r), so r = (a + b − c)/2",
+  "For 5, 12, 13: r = (5 + 12 − 13)/2 = 2"
+ ],
+ "vce-spec12-nd-13": [
+  "Let x = 0.3111…. Then 10x = 3.111… and 100x = 31.111…",
+  "Subtracting, 90x = 31.111… − 3.111… = 28",
+  "So x = 28/90 = 14/45"
+ ],
+ "vce-spec12-nd-14": [
+  "Multiply by (2 + √3)/(2 + √3): (2 + √3)²/(4 − 3)",
+  "= 4 + 4√3 + 3 = 7 + 4√3"
+ ],
+ "vce-spec12-nd-15": [
+  "Let the odd integer be 2k + 1. Then (2k + 1)² = 4k² + 4k + 1 = 4k(k + 1) + 1",
+  "k(k + 1) is a product of consecutive integers so is even, k(k + 1) = 2m",
+  "Hence (2k + 1)² = 8m + 1, remainder 1"
+ ],
+ "vce-spec12-nd-16": [
+  "1071 = 2 × 462 + 147",
+  "462 = 3 × 147 + 21",
+  "147 = 7 × 21 + 0, so the HCF is 21"
+ ],
+ "vce-spec12-nd-18": [
+  "Using (a + b)² − (a − b)² = 4ab",
+  "The expression is 4√6 × √2 = 4√12 = 8√3"
+ ],
+ "vce-spec12-nd-24": [
+  "Multiply the numerator and denominator by √7 + √5: 6(√7 + √5)/((√7 − √5)(√7 + √5))",
+  "The denominator becomes 7 − 5 = 2, so the expression simplifies to 6(√7 + √5)/2 = 3(√7 + √5)"
+ ],
+ "vce-spec12-nd-25": [
+  "1599 = 2 × 650 + 299 and 650 = 2 × 299 + 52",
+  "Then 299 = 5 × 52 + 39 and 52 = 1 × 39 + 13",
+  "Finally 39 = 3 × 13 + 0, so the last non-zero remainder, and hence the HCF, is 13"
+ ],
+ "vce-spec12-nd-27": [
+  "The power set is {∅, {1}, {{2}}, {1, {2}}}",
+  "{2} is an element of A. It isn’t a subset of A, as 2 is not an element of A"
+ ],
+ "vce-spec12-nd-c1": [
+  "Factorise: n⁵ − n = n(n⁴ − 1) = n(n − 1)(n + 1)(n² + 1)",
+  "Every integer is congruent to 0, 1, 2, 3 or 4 (mod 5). If n ≡ 0, 1 or 4, then n, n − 1 or n + 1 is divisible by 5",
+  "If n ≡ 2 or 3, then n² ≡ 4 (mod 5), so n² + 1 ≡ 0 (mod 5)",
+  "In every case one factor is divisible by 5, so n⁵ − n is divisible by 5"
+ ],
+ "vce-spec12-ap-13": [
+  "i = 1: y = 1 × 2 + 1 = 3",
+  "i = 2: y = 3 × 2 + 2 = 8; i = 3: y = 8 × 2 + 3 = 19. Output is 19"
+ ],
+ "vce-spec12-ap-14": [
+  "s ← 0",
+  "| for i from 1 to n | s ← s + (2i − 1)",
+  "| end for | print s"
+ ],
+ "vce-spec12-ap-15": [
+  "Pass 1: a = 35, b = 21",
+  "Pass 2: a = 21, b = 14; pass 3: a = 14, b = 7",
+  "Pass 4: a = 7, b = 0, so the output is 7 (the HCF of 91 and 35)"
+ ],
+ "vce-spec12-ap-16": [
+  "f(1.5) = 0.875 > 0, so the root is in [1, 1.5]",
+  "f(1.25) ≈ −0.297 < 0, so the root is in [1.25, 1.5]",
+  "f(1.375) ≈ 0.225 > 0, so the root is in [1.25, 1.375]",
+  "The final interval has width 0.125"
+ ],
+ "vce-spec12-ap-17": [
+  "Take a = 9, b = 2, c = 5: m ← 9; b > 9 is false; c > b (5 > 2) is true so m ← 5, and 5 is printed instead of 9",
+  "The error is that c is compared with b instead of with the current maximum",
+  "Correct line: if c > m then m ← c"
+ ],
+ "vce-spec12-ap-18": [
+  "For d = 2, 3, 4, 5, 6, n mod d is 1, 1, 3, 1, 1, so isPrime stays true",
+  "For d = 7, 91 mod 7 = 0 so isPrime ← false",
+  "The loop then ends and false is printed (91 = 7 × 13 is not prime)"
+ ],
+ "vce-spec12-ap-19": [
+  "t = 1/2, 1/4, 1/8, 1/16 and s = 1/2, 3/4, 7/8, 15/16",
+  "The output is 15/16",
+  "s is a geometric series with a = 1/2, r = 1/2, so it approaches (1/2)/(1 − 1/2) = 1"
+ ],
+ "vce-spec12-ap-24": [
+  "p ← 1 | while 2p ≤ n | p ← 2p | end while | print p",
+  "The variable p starts at 2⁰ = 1 and is doubled as long as it stays at most n",
+  "When the loop stops, p is a power of 2 with p ≤ n and 2p > n, so p is the largest such power; for n = 20 the loop runs for p = 2, 4, 8, 16 and prints 16"
+ ],
+ "vce-spec12-ap-25": [
+  "For d = 1, 2, 3 the condition n mod d = 0 holds, so best becomes 1, 2, 3; the loop stops when d = 4 because 16 > 12, and the output is 3",
+  "The algorithm prints the largest divisor of n that is less than or equal to √n",
+  "For n = 12 this is 3, the smaller member of the factor pair 3 × 4 = 12"
+ ],
+ "vce-spec12-ap-c1": [
+  "n takes the values 6, 3, 10, 5, 16, 8, 4, 2, 1",
+  "(3 is odd so 3n + 1 = 10 is reached from 3, and so on)",
+  "The loop makes 8 changes, so steps = 8",
+  "The largest value reached is 16, so m = 16 and the output is 8, 16"
+ ],
+ "vce-spec12-gt-31": [
+  "The sum of the vertex degrees equals twice the number of edges",
+  "5 + 4 + 3 + 2 + 2 = 16, so there are 8 edges"
+ ],
+ "vce-spec12-gt-32": [
+  "The degree sum is 2e, which is even",
+  "The even degrees add to an even number, so the odd degrees must also add to an even number",
+  "A sum of odd numbers is even only if there is an even number of them"
+ ],
+ "vce-spec12-gt-35": [
+  "K₅ has v = 5 and e = 10",
+  "A simple planar graph has e ≤ 3v − 6 = 9, and 10 > 9, so K₅ is not planar"
+ ],
+ "vce-spec12-gt-36": [
+  "A simple planar graph with v ≥ 3 has e ≤ 3v − 6 = 15",
+  "Since 16 > 15, the graph is not planar"
+ ],
+ "vce-spec12-gt-37": [
+  "The degrees are A 3, B 2, C 3, D 2, so exactly two vertices are odd and a trail exists",
+  "For example A–B–C–D–A–C"
+ ],
+ "vce-spec12-gt-39": [
+  "A cycle in a bipartite graph alternates between the two parts",
+  "It therefore visits equal numbers from each part, but the parts have 2 and 3 vertices"
+ ],
+ "vce-spec12-gt-40": [
+  "Fix a starting vertex: the other 4 can be ordered in 4! = 24 ways",
+  "Each cycle is counted twice, once in each direction, giving 12"
+ ],
+ "vce-spec12-gt-41": [
+  "Let there be k leaves, so v = 4 + k and e = 3 + k",
+  "Degree sum: 12 + k = 2(3 + k)",
+  "So k = 6"
+ ],
+ "vce-spec12-gt-43": [
+  "C to C: one walk out and back along each of its 3 edges, so 3",
+  "A to B: only A–C–B, so 1"
+ ],
+ "vce-spec12-gt-44": [
+  "The degree sum would be 9k, a product of two odd numbers, which is odd",
+  "The degree sum must equal 2e, which is even, so no such graph exists"
+ ],
+ "vce-spec12-gt-45": [
+  "Each face has 3 edges and each edge borders 2 faces, so 3f = 2e",
+  "Euler: v − e + 2e/3 = 2",
+  "So v − e/3 = 2 and e = 3v − 6"
+ ],
+ "vce-spec12-gt-46": [
+  "For c components, v − e + f = 1 + c",
+  "9 − 10 + f = 3, so f = 4"
+ ],
+ "vce-spec12-gt-47": [
+  "The most edges a disconnected graph can have is K₉ plus an isolated vertex: 36 edges",
+  "So 37 edges guarantee it is connected"
+ ],
+ "vce-spec12-gt-48": [
+  "With n vertices the possible degrees are 0 to n − 1",
+  "Degrees 0 and n − 1 cannot both occur, since one vertex joins nothing and another joins everything",
+  "So at most n − 1 different degrees are shared by n vertices, and by the pigeonhole principle two are equal"
+ ],
+ "vce-spec12-gt-49": [
+  "The complement has 21 − 12 = 9 edges",
+  "It is K₃ and K₄ as two separate components"
+ ],
+ "vce-spec12-gt-50": [
+  "The graph and its complement share the 10 edges of K₅ equally, so it has 5 edges",
+  "The cycle C₅ is an example"
+ ],
+ "vce-spec12-gt-52": [
+  "Teams are vertices and matches are edges of K₉",
+  "There are 9 × 8/2 = 36 matches"
+ ],
+ "vce-spec12-gt-53": [
+  "Every face has at least 4 edges, so 2e ≥ 4f, giving f ≤ e/2",
+  "Euler: 2 = v − e + f ≤ v − e/2",
+  "So e ≤ 2v − 4"
+ ],
+ "vce-spec12-gt-54": [
+  "e = v + f − 2 = 10",
+  "A simple planar graph on 5 vertices has at most 3 × 5 − 6 = 9 edges, so it must have a loop or a multiple edge"
+ ],
+ "vce-spec12-gt-c1": [
+  "n = 1: one vertex and 0 edges, so true",
+  "Assume every tree with k vertices has k − 1 edges",
+  "Take a tree with k + 1 vertices and remove a degree-1 vertex and its edge; what remains is connected with no cycles, so it is a tree on k vertices with k − 1 edges",
+  "Restoring the leaf gives k edges, which is (k + 1) − 1, so the result holds for all n"
+ ],
+ "vce-spec12-gt-c2": [
+  "Colour each edge of K₆ red (friends) or blue (strangers)",
+  "A vertex A has 5 edges, so at least 3 share a colour, say red, going to B, C and D",
+  "If any edge among B, C, D is red, it forms a red triangle with A",
+  "Otherwise BCD is a blue triangle, so a one-coloured triangle always exists"
+ ],
+ "vce-spec12-ss-13": [
+  "u₁ = S₁ = 1 × 4/2 = 2",
+  "S₄ = 4 × 13/2 = 26 and S₅ = 5 × 16/2 = 40",
+  "u₅ = S₅ − S₄ = 14"
+ ],
+ "vce-spec12-ss-14": [
+  "ar = 6 and a/(1 − r) = 27, so a = 27(1 − r)",
+  "Then 27r(1 − r) = 6, so 9r² − 9r + 2 = 0",
+  "(3r − 1)(3r − 2) = 0, so r = 1/3 or 2/3",
+  "Both satisfy |r| < 1, giving a = 18 (r = 1/3) or a = 9 (r = 2/3)"
+ ],
+ "vce-spec12-ss-15": [
+  "uₙ₊₁ = 1.01uₙ − 300",
+  "u₁ = 1.01 × 10 000 − 300 = 9800",
+  "u₂ = 1.01 × 9800 − 300 = 9598, so the balance is $9598"
+ ],
+ "vce-spec12-ss-16": [
+  "tₙ₊₁ − tₙ = (5 − 3(n + 1)) − (5 − 3n) = −3, a constant, so it is arithmetic",
+  "t₁ = 2 and d = −3",
+  "S₂₀ = (20/2)(2 × 2 + 19 × (−3)) = 10 × (−53) = −530"
+ ],
+ "vce-spec12-ss-17": [
+  "The first term is 3 × 2/5 = 6/5 and the common ratio is 2/5",
+  "Since |r| < 1, S∞ = (6/5)/(1 − 2/5) = (6/5)/(3/5) = 2"
+ ],
+ "vce-spec12-ss-19": [
+  "This is geometric with a = 200 and r = 1.5",
+  "S₄ = 200(1.5⁴ − 1)/0.5 = 400 × 4.0625 = $1625"
+ ],
+ "vce-spec12-ss-24": [
+  "Dividing, u₅/u₂ = r³ = 48/6 = 8, so r = 2 and u₁ = 6/2 = 3",
+  "Then Sₙ = 3(2ⁿ − 1)/1 = 3(2ⁿ − 1)",
+  "We need 3(2ⁿ − 1) > 700, so 2ⁿ > 234.3…; since 2⁷ = 128 and 2⁸ = 256, the least n is 8, and S₈ = 3 × 255 = 765"
+ ],
+ "vce-spec12-ss-25": [
+  "Here a = 4 and d = 5, so Sₙ = n/2 (2 × 4 + (n − 1) × 5) = n(5n + 3)/2",
+  "We need n(5n + 3)/2 > 500, that is 5n² + 3n − 1000 > 0",
+  "Solving 5n² + 3n − 1000 = 0 gives n ≈ 13.85 (the negative root is rejected), so the least integer is n = 14; check: S₁₃ = 13 × 68/2 = 442 and S₁₄ = 14 × 73/2 = 511"
+ ],
+ "vce-spec12-ss-c1": [
+  "vₙ₊₁ = uₙ₊₁ − 2 = 3uₙ − 6 = 3(uₙ − 2) = 3vₙ",
+  "v₁ = 5 − 2 = 3",
+  "So vₙ is geometric with a = 3, r = 3: vₙ = 3ⁿ, hence uₙ = 3ⁿ + 2",
+  "u₆ = 729 + 2 = 731"
+ ],
+ "vce-spec12-cp-13": [
+  "(n + 2)!/n! = (n + 2)(n + 1)",
+  "N!/(n − 1)! = n. The difference is n² + 3n + 2 − n = n² + 2n + 2"
+ ],
+ "vce-spec12-cp-14": [
+  "(a) Treat the maths books as a block: 5! arrangements of 5 items",
+  "Times 3! inside the block, 120 × 6 = 720",
+  "(b) Two blocks in 2! orders, 3! and 4! inside: 2 × 6 × 24 = 288"
+ ],
+ "vce-spec12-cp-15": [
+  "The first digit must be 5, 6, 7, 8 or 9, so 5 choices",
+  "The remaining three places have 8, 7 and 6 choices: 5 × 8 × 7 × 6 = 1680"
+ ],
+ "vce-spec12-cp-17": [
+  "8!/(2! × 3!)",
+  "= 3360",
+  "Treat AA as one block: 7!/3!",
+  "= 840"
+ ],
+ "vce-spec12-cp-18": [
+  "(a) 26 × 26 × 10 × 9 × 8 = 676 × 720",
+  "= 486 720",
+  "(b) 26 × 25 × 720 = 468 000"
+ ],
+ "vce-spec12-cp-24": [
+  "First seat the 4 girls in a row, which can be done in 4! = 24 ways",
+  "This creates 5 gaps (before, between and after the girls) in which to place the boys",
+  "The 4 boys must occupy 4 of these 5 gaps, one boy per gap, which can be done in ⁵P₄ = 5 × 4 × 3 × 2 = 120 ways. The total is therefore 24 × 120 = 2880"
+ ],
+ "vce-spec12-cp-25": [
+  "There are 7 letters with two Ls and two Os, so the total number of arrangements is 7!/(2! × 2!) = 1260",
+  "If the two Ls are treated as one block, there are 6 objects including two Os, giving 6!/2! = 360 arrangements with the Ls together",
+  "Therefore the number with the Ls apart is 1260 − 360 = 900",
+  "Each arrangement is counted correctly because the block method uniquely identifies the arrangements where the two Ls are adjacent"
+ ],
+ "vce-spec12-cp-c1": [
+  "ARRANGE has 7 letters with A × 2 and R × 2, so the total is 7!/(2! × 2!) = 1260",
+  "With the Rs together (block RR) there are 6 units with A × 2: 6!/2! = 360",
+  "Subtract: 1260 − 360",
+  "= 900"
+ ],
+ "vce-spec12-cb-13": [
+  "The binomial coefficients are 1, 4, 6, 4, 1",
+  "The terms are (2x)⁴, 4(2x)³(−1), 6(2x)²(−1)², 4(2x)(−1)³, (−1)⁴",
+  "So (2x − 1)⁴ = 16x⁴ − 32x³ + 24x² − 8x + 1"
+ ],
+ "vce-spec12-cb-15": [
+  "ⁿCᵣ + ⁿCᵣ₊₁ = n!/(r!(n − r)!) + n!/((r + 1)!(n − r − 1)!). Use the common denominator (r + 1)!(n − r)!",
+  "= n![(r + 1) + (n − r)]/((r + 1)!(n − r)!)",
+  "= n!(n + 1)/((r + 1)!(n − r)!) = (n + 1)!/((r + 1)!(n − r)!) = ⁿ⁺¹Cᵣ₊₁"
+ ],
+ "vce-spec12-cb-17": [
+  "The general term is ⁸Cᵣ x⁸⁻ʳ (2/x)ʳ = ⁸Cᵣ 2ʳ x⁸⁻²ʳ",
+  "8 − 2r = 6 gives r = 1, and the coefficient is 8 × 2 = 16"
+ ],
+ "vce-spec12-cb-18": [
+  "Any two of the 10 vertices form a line segment: ¹⁰C₂ = 45",
+  "Subtract the 10 sides: 45 − 10 = 35 diagonals"
+ ],
+ "vce-spec12-cb-c1": [
+  "The coefficients are 4·ⁿC₂ (for x²) and 8·ⁿC₃ (for x³)",
+  "So 8·ⁿC₃ = 4 × 4·ⁿC₂, i.e. ⁿC₃ = 2·ⁿC₂",
+  "Then n(n − 1)(n − 2)/6 = n(n − 1), so (n − 2)/3 = 2 (n(n − 1) ≠ 0) and n = 8",
+  "The coefficient of x² is 4 × ⁸C₂ = 4 × 28 = 112"
+ ],
+ "vce-spec12-pi-13": [
+  "⌊200/3⌋ = 66 and ⌊200/7⌋ = 28",
+  "Divisible by both means by 21: ⌊200/21⌋ = 9",
+  "So 66 + 28 − 9 = 85"
+ ],
+ "vce-spec12-pi-14": [
+  "Singles: ⌊1000/6⌋ = 166, ⌊1000/10⌋ = 100, ⌊1000/15⌋ = 66",
+  "Each pair has lowest common multiple 30, so each pairwise count is ⌊1000/30⌋ = 33",
+  "All three also have lowest common multiple 30, giving 33",
+  "Total: 166 + 100 + 66 − 3 × 33 + 33 = 266"
+ ],
+ "vce-spec12-pi-15": [
+  "There are only four possible remainders on division by 4 (0, 1, 2, 3)",
+  "Five integers must include two with the same remainder (pigeonhole), and their difference is then a multiple of 4"
+ ],
+ "vce-spec12-pi-16": [
+  "There are 12 months, and ⌈30/12⌉ = 3",
+  "If at most 2 people had a birthday in each month, there would be at most 24 people, contradicting 30"
+ ],
+ "vce-spec12-pi-17": [
+  "|T ∪ C ∪ J| = 35 + 28 + 20 − 12 − 9 − 7 + 3",
+  "= 58",
+  "So 60 − 58 = 2 people like none"
+ ],
+ "vce-spec12-pi-18": [
+  "Join the midpoints of the sides to split the triangle into four equilateral triangles of side 1 cm",
+  "With 5 points and 4 small triangles, two points lie in the same small triangle (pigeonhole)",
+  "The greatest distance between two points in a triangle of side 1 cm is 1 cm"
+ ],
+ "vce-spec12-pi-19": [
+  "(a) Three colours, so 4 socks guarantee a pair",
+  "(b) The worst case is taking all 6 white and 4 grey first, 10 socks, so 12 socks are needed to guarantee two black"
+ ],
+ "vce-spec12-pi-25": [
+  "Group the set into the four pairs {1, 8}, {2, 7}, {3, 6} and {4, 5}, each of which sums to 9",
+  "By the pigeonhole principle, choosing 5 numbers from only 4 pairs forces at least two chosen numbers to come from the same pair, and that pair adds to 9"
+ ],
+ "vce-spec12-pi-c1": [
+  "Write each chosen number as 2ᵏ × m with m odd",
+  "The odd numbers from 1 to 19 are 1, 3, …, 19, so there are only 10 possible values of m",
+  "With 11 numbers, two have the same m (pigeonhole), say 2ᵃm and 2ᵇm",
+  "If a < b, then 2ᵃm divides 2ᵇm, otherwise the reverse, so one divides the other"
+ ],
+ "vce-spec12-ma-13": [
+  "Det A = 4 × 1 − 3 × 1 = 1",
+  "A⁻¹ = (1/1)[1 −3; −1 4] ="
+ ],
+ "vce-spec12-ma-14": [
+  "Write [5 2; 3 1][x; y] = [1; 0]",
+  "Det = 5 − 6 = −1, so the inverse is −1[1 −2; −3 5] = [−1 2; 3 −5]",
+  "Then [x; y] = [−1 2; 3 −5][1; 0] = [−1; 3], so x = −1 and y = 3"
+ ],
+ "vce-spec12-ma-15": [
+  "The matrix has no inverse when its determinant is zero: k² − 16 = 0",
+  "So k = 4 or k = −4"
+ ],
+ "vce-spec12-ma-16": [
+  "AB = [2×1 + 1×2, 2×(−1) + 0; 0 + 3×2, 0] =",
+  "BA = [1×2 + 0, 1×1 − 1×3; 2×2, 2×1] =",
+  "The matrices differ (for example the (1, 1) entries are 4 and 2), so AB ≠ BA"
+ ],
+ "vce-spec12-ma-17": [
+  "X = BA⁻¹, since X multiplies A on the left of A, so we multiply on the right by A⁻¹",
+  "Det A = 3 − 2 = 1, so A⁻¹ =",
+  "X = [3 4][3 −2; −1 1] = [9 − 4, −6 + 4] ="
+ ],
+ "vce-spec12-ma-18": [
+  "There is no unique solution when det = 0: 6 − k = 0",
+  "So k = 6",
+  "Then the equations are 2x + 6y = 5 and x + 3y = 4",
+  "Doubling the second gives 2x + 6y = 8, which contradicts 2x + 6y = 5, so there are no solutions"
+ ],
+ "vce-spec12-ma-19": [
+  "[2 1; 1 3][c; m] = [9.5; 11.5]",
+  "Det = 6 − 1 = 5, so the inverse is (1/5)[3 −1; −1 2]",
+  "c = (28.5 − 11.5)/5 = 3.40 and m = (−9.5 + 23)/5 = 2.70, so a coffee costs $3.40 and a muffin costs $2.70"
+ ],
+ "vce-spec12-ma-24": [
+  "A² = [2 3; 1 2][2 3; 1 2] =",
+  "Then A² − 4A + I = − + =, so A² − 4A + I = 0",
+  "Rearranging gives A(4I − A) = I",
+  "Hence A⁻¹ = 4I − A = − ="
+ ],
+ "vce-spec12-ma-25": [
+  "Write [4 3; 2 5][x; y] = [10; 12]. The determinant is 20 − 6 = 14, so the inverse is (1/14)[5 −3; −2 4]",
+  "Then [x; y] = (1/14)[5 −3; −2 4][10; 12] = (1/14)[50 − 36; −20 + 48] = (1/14)[14; 28]",
+  "Hence x = 1 and y = 2, which check in both equations"
+ ],
+ "vce-spec12-ma-c1": [
+  "A² = [4 − 3, −2 + 1; 6 − 3, −3 + 1] =, and A − I =, so A² = A − I",
+  "Then A³ = A·A² = A(A − I) = A² − A = (A − I) − A = −I",
+  "So A × (−A²) = −A³ = I, giving A⁻¹ = −A² = I − A",
+  "Hence A⁻¹ = [−1 1; −3 2]"
+ ],
+ "vce-spec12-lt-13": [
+  "Dilation D = and rotation R =",
+  "The combined matrix is RD = [0 −1; 1 0][2 0; 0 1] ="
+ ],
+ "vce-spec12-lt-14": [
+  "The transformation is (x, y) → (2x, 3y), so x′ = 2x and y′ = 3y",
+  "Hence x = x′/2 and y = y′/3",
+  "Substituting gives x′²/4 + y′²/9 = 1, an ellipse"
+ ],
+ "vce-spec12-lt-15": [
+  "Images: (0, 0) → (0, 0), (1, 0) → (2, −1), (0, 2) → (2, 6)",
+  "Det M = 6 + 1 = 7",
+  "The original area is 1, so the image area is 7 × 1 = 7 square units"
+ ],
+ "vce-spec12-lt-16": [
+  "Det M = 6 − 5 = 1, so M⁻¹ =",
+  "The required point is M⁻¹[4; 7]",
+  "= [1; 1], so the point is (1, 1)"
+ ],
+ "vce-spec12-lt-17": [
+  "Translation gives (4 − 1, −3 + 5) = (3, 2)",
+  "Reflection in y = x swaps coordinates, giving (2, 3)"
+ ],
+ "vce-spec12-lt-18": [
+  "The rotation sends (x, y) to (−y, x) and the dilation then gives (x′, y′) = (−y, 3x)",
+  "So x = y′/3 and y = −x′",
+  "Substitute into y = x²: −x′ = (y′/3)²",
+  "The image is x = −y²/9"
+ ],
+ "vce-spec12-lt-19": [
+  "Det = k² − 2",
+  "The area scales by |det|, so |k² − 2| = 5",
+  "k² − 2 = −5 has no real solution, so k² = 7 and k = √7"
+ ],
+ "vce-spec12-lt-24": [
+  "Reflection in y = x has matrix F =, and rotation 90° anticlockwise has matrix R =",
+  "The composite applies F first and then R, so its matrix is RF = [0 −1; 1 0][0 1; 1 0] = [−1 0; 0 1]",
+  "This matrix sends (x, y) to (−x, y), so the composite is a reflection in the y-axis"
+ ],
+ "vce-spec12-lt-25": [
+  "The determinant is 3 × 4 − 1 × (−2) = 14, so the area is multiplied by 14 and the image has area 140 square units",
+  "The image of the point is M[1; −2] = [3 × 1 + 1 × (−2); −2 × 1 + 4 × (−2)] = [1; −10]",
+  "Since the determinant is positive, orientation is preserved, so the area is 140 square units with no sign change needed"
+ ],
+ "vce-spec12-lt-c1": [
+  "R(φ)R(θ) = [cos φ −sin φ; sin φ cos φ][cos θ −sin θ; sin θ cos θ]",
+  "The top row is [cos φ cos θ − sin φ sin θ, −cos φ sin θ − sin φ cos θ] = [cos(θ + φ), −sin(θ + φ)]",
+  "The bottom row is [sin φ cos θ + cos φ sin θ, −sin φ sin θ + cos φ cos θ] = [sin(θ + φ), cos(θ + φ)]",
+  "So R(φ)R(θ) = R(θ + φ): a rotation by θ followed by a rotation by φ is a single rotation by θ + φ"
+ ],
+ "vce-spec12-sc-14": [
+  "sin B = 5√3 sin 30° / 5 = √3/2",
+  "So B = 60° or B = 120°",
+  "If B = 60° then C = 90° and c = 5 sin 90° / sin 30° = 10",
+  "If B = 120° then C = 30° and c = 5 sin 30° / sin 30° = 5"
+ ],
+ "vce-spec12-sc-17": [
+  "½ × 10 × 14 × sin θ = 35, so 70 sin θ = 35",
+  "sin θ = ½, and since θ is acute, θ = 30°"
+ ],
+ "vce-spec12-sc-18": [
+  "The largest angle C is opposite 15: cos C = (13² + 14² − 15²)/(2 × 13 × 14) = 140/364",
+  "= 5/13",
+  "Then sin C = √(1 − 25/169) = 12/13",
+  "Area = ½ × 13 × 14 × 12/13 = 84 cm²"
+ ],
+ "vce-spec12-sc-c1": [
+  "By the sine rule, sin B = 10 sin 30° / a = 5/a",
+  "A real triangle needs sin B ≤ 1 and a two-triangle case needs sin B < 1, so a > 5",
+  "The two possible angles are B and 180° − B with B acute; the second triangle needs 30° + (180° − B) < 180°, i.e. B > 30°",
+  "So sin B > ½, giving 5/a > ½ and a < 10. Hence 5 < a < 10"
+ ],
+ "vce-spec12-ci-14": [
+  "LHS = [sin²θ + (1 + cos θ)²] / [sin θ(1 + cos θ)]",
+  "The numerator is sin²θ + 1 + 2cos θ + cos²θ = 2 + 2cos θ = 2(1 + cos θ)",
+  "Cancelling (1 + cos θ) gives 2/sin θ = 2 cosec θ = RHS"
+ ],
+ "vce-spec12-ci-15": [
+  "tan 15° = (tan 45° − tan 30°)/(1 + tan 45° tan 30°) = (1 − 1/√3)/(1 + 1/√3)",
+  "= (√3 − 1)/(√3 + 1)",
+  "Rationalise: (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3"
+ ],
+ "vce-spec12-ci-16": [
+  "Use cos 2x = 2cos²x − 1: 2cos²x − cos x − 1 = 0",
+  "Factorise: (2cos x + 1)(cos x − 1) = 0",
+  "cos x = 1 gives x = 0 or 2π",
+  "cos x = −½ gives x = 2π/3 or 4π/3"
+ ],
+ "vce-spec12-ci-18": [
+  "Period = 2π/3",
+  "Range: y ≤ −2 or y ≥ 2",
+  "Asymptotes occur where sin 3x = 0, i.e. x = kπ/3, so in the interval the asymptote is x = π/3"
+ ],
+ "vce-spec12-ci-19": [
+  "Perimeter: 2r + rθ = 20, so rθ = 20 − 2r. Area: ½r(rθ) = 16 gives r(20 − 2r)/2 = 16",
+  "So r² − 10r + 16 = 0",
+  "r = 2 or r = 8",
+  "If r = 2 then θ = 16/2 = 8 > 2π, which is impossible, so r = 8 cm and θ = 4/8 = 0.5 rad"
+ ],
+ "vce-spec12-ci-23": [
+  "Using the Pythagorean identity, 1 − cos²θ = sin²θ",
+  "Then (1 − cos²θ)/(sin θ cos θ) = sin²θ/(sin θ cos θ) = sin θ/cos θ = tan θ"
+ ],
+ "vce-spec12-ci-24": [
+  "Converting, 150° = 5π/6 radians",
+  "The arc length is rθ = 12 × 5π/6 = 10π cm",
+  "The area is ½r²θ = ½ × 144 × 5π/6 = 60π cm²"
+ ],
+ "vce-spec12-ci-c1": [
+  "cos 3θ = cos(2θ + θ) = cos 2θ cos θ − sin 2θ sin θ",
+  "Substitute cos 2θ = 2cos²θ − 1 and sin 2θ = 2 sin θ cos θ: = (2cos²θ − 1)cos θ − 2 sin²θ cos θ",
+  "Replace sin²θ with 1 − cos²θ: = 2cos³θ − cos θ − 2cos θ(1 − cos²θ)",
+  "= 2cos³θ − cos θ − 2cos θ + 2cos³θ = 4cos³θ − 3cos θ"
+ ],
+ "vce-spec12-te-31": [
+  "cos x = −√3/2, basic angle π/6, cosine negative in quadrants 2 and 3",
+  "x = 5π/6 or x = 7π/6"
+ ],
+ "vce-spec12-te-32": [
+  "sin x = 1/√2, basic angle π/4, sine positive in quadrants 1 and 2",
+  "x = π/4 + 2nπ or x = 3π/4 + 2nπ, n ∈ Z"
+ ],
+ "vce-spec12-te-33": [
+  "For 0 ≤ x ≤ π, 2x − π/3 lies in [−π/3, 5π/3]",
+  "In that interval sin θ = √3/2 at θ = π/3 and 2π/3",
+  "2x = 2π/3 or π, so x = π/3 or x = π/2"
+ ],
+ "vce-spec12-te-34": [
+  "(2 sin x + 1)(sin x − 1) = 0",
+  "sin x = 1 gives x = π/2",
+  "sin x = −1/2 gives x = 7π/6 or 11π/6"
+ ],
+ "vce-spec12-te-35": [
+  "Use cos²x = 1 − sin²x: 2 − 2sin²x + 3 sin x − 3 = 0, so 2sin²x − 3 sin x + 1 = 0",
+  "(2 sin x − 1)(sin x − 1) = 0, so sin x = 1/2 or sin x = 1",
+  "x = π/6, π/2 or 5π/6"
+ ],
+ "vce-spec12-te-36": [
+  "sin x/cos x − 2 sin x = 0, so sin x(1 − 2cos x) = 0 (cos x ≠ 0)",
+  "sin x = 0 gives x = 0, π or 2π",
+  "cos x = 1/2 gives x = π/3 or 5π/3"
+ ],
+ "vce-spec12-te-37": [
+  "R = √2",
+  "α = π/4",
+  "x − π/4 = π/4 or 3π/4",
+  "x = π/2 or x = π"
+ ],
+ "vce-spec12-te-38": [
+  "3x = ±2π/3 + 2nπ, n ∈ Z",
+  "x = ±2π/9 + 2nπ/3, n ∈ Z"
+ ],
+ "vce-spec12-te-39": [
+  "Cos²x = 1/4, so cos x = 1/2 or cos x = −1/2",
+  "x = π/3, 2π/3, 4π/3 or 5π/3"
+ ],
+ "vce-spec12-te-40": [
+  "One solution is π/5, and by symmetry another is π − π/5 = 4π/5",
+  "x = π/5 + 2nπ or x = 4π/5 + 2nπ, n ∈ Z"
+ ],
+ "vce-spec12-te-41": [
+  "tan x = ±1/√3, basic angle π/6",
+  "x = −5π/6, −π/6, π/6 or 5π/6"
+ ],
+ "vce-spec12-te-42": [
+  "sin(x + π/4) = −1/√2, and for 0 ≤ x ≤ 2π, x + π/4 lies in [π/4, 9π/4]",
+  "In that interval sine equals −1/√2 at 5π/4 and 7π/4",
+  "x = π or x = 3π/2"
+ ],
+ "vce-spec12-te-43": [
+  "5 sin x + 12 cos x = 13 sin(x + α), where R = √(25 + 144) = 13",
+  "Maximum 13 + 2 = 15 and minimum −13 + 2 = −11"
+ ],
+ "vce-spec12-te-44": [
+  "tan 2x = 1/√3 with 0 ≤ 2x ≤ 2π, so 2x = π/6 or 7π/6",
+  "x = π/12 or x = 7π/12"
+ ],
+ "vce-spec12-te-45": [
+  "x/2 lies in [0, 2π], where cos θ = 1/2 at θ = π/3 and 5π/3",
+  "x = 2π/3 or x = 10π/3"
+ ],
+ "vce-spec12-te-46": [
+  "sin 2x = 2/3 with 0 ≤ 2x ≤ 2π, so 2x ≈ 0.7297 or 2x ≈ π − 0.7297 ≈ 2.4119",
+  "x ≈ 0.36 or x ≈ 1.21"
+ ],
+ "vce-spec12-te-47": [
+  "x = 0 and x = 2π satisfy the equation, since 2(0) + 1 = 1",
+  "CAS solve on [0, 2π] also gives x ≈ 2.2143 (exactly 2 tan⁻¹ 2)",
+  "x = 0, x ≈ 2.21 or x = 2π"
+ ],
+ "vce-spec12-te-48": [
+  "sin(πt/6) = 0.75, so πt/6 ≈ 0.8481 or π − 0.8481 ≈ 2.2935",
+  "t ≈ 1.62 or t ≈ 4.38 hours after midnight"
+ ],
+ "vce-spec12-te-49": [
+  "Sin⁴x − cos⁴x = (sin²x − cos²x)(sin²x + cos²x) = sin²x − cos²x",
+  "= −(cos²x − sin²x) = −cos 2x",
+  "So cos 2x = −1/2 with 0 ≤ 2x ≤ 2π, giving 2x = 2π/3 or 4π/3",
+  "x = π/3 or x = 2π/3"
+ ],
+ "vce-spec12-te-50": [
+  "4 sin x cos x = 2 sin 2x, so sin 2x = √3/2 with 0 ≤ 2x ≤ 2π: 2x = π/3 or 2π/3",
+  "x = π/6 or x = π/3"
+ ],
+ "vce-spec12-te-52": [
+  "If α = sin⁻¹(1/3), the solutions are α, π − α, 2π + α and 3π − α",
+  "Their sum is 6π"
+ ],
+ "vce-spec12-te-53": [
+  "cos x = k/2, which has two solutions in [0, 2π) when −1 < k/2 < 1",
+  "So −2 < k < 2"
+ ],
+ "vce-spec12-te-54": [
+  "cos x ≠ 0 at a solution (otherwise sin x = ±1 ≠ 0), so divide: tan x = −1",
+  "x = −π/4 + nπ, n ∈ Z"
+ ],
+ "vce-spec12-te-c1": [
+  "cos x + 4cos³x − 3cos x = 4cos³x − 2cos x = 0",
+  "2cos x(2cos²x − 1) = 0, so cos x = 0 or cos x = ±1/√2",
+  "cos x = 0 gives x = π/2",
+  "cos x = ±1/√2 gives x = π/4 or 3π/4"
+ ],
+ "vce-spec12-te-c2": [
+  "Let s = sin x, so s² + s = k with −1 ≤ s ≤ 1",
+  "f(s) = s² + s = (s + 1/2)² − 1/4 has its minimum −1/4 at s = −1/2, inside [−1, 1]",
+  "Its maximum on [−1, 1] is at s = 1: f(1) = 2 (f(−1) = 0)",
+  "So −1/4 ≤ k ≤ 2"
+ ],
+ "vce-spec12-vo-13": [
+  "3a = 6i − 15j and 2b = −6i + 2j",
+  "3a + 2b = (6 − 6)i + (−15 + 2)j = −13j"
+ ],
+ "vce-spec12-vo-14": [
+  "|p| = √(25 + 144) = 13",
+  "The unit vector is (−5i + 12j)/13",
+  "Multiplying by 26 gives −10i + 24j"
+ ],
+ "vce-spec12-vo-15": [
+  "AB = (3 − (−1))i + (5 − 2)j = 4i + 3j",
+  "BC = (7 − 3)i + (8 − 5)j = 4i + 3j",
+  "AB = BC, so the segments are parallel and share the point B; hence A, B and C lie on one line"
+ ],
+ "vce-spec12-vo-16": [
+  "|v| = √(4 + 12) = 4",
+  "The reference angle satisfies tan α = 2√3/2 = √3, so α = 60°",
+  "The vector is in the second quadrant, so the angle is 180° − 60° = 120°"
+ ],
+ "vce-spec12-vo-17": [
+  "The first force is 50 cos 40° i + 50 sin 40° j ≈ 38.3i + 32.1j",
+  "The resultant is ≈ 58.3i + 32.1j N",
+  "Its magnitude is √(58.3² + 32.1²) ≈ 66.6 N"
+ ],
+ "vce-spec12-vo-18": [
+  "a + λb = (2 + λ)i + (3 − 2λ)j",
+  "Parallel to 3i + j means (2 + λ)/3 = (3 − 2λ)/1",
+  "Then 2 + λ = 9 − 6λ, so 7λ = 7 and λ = 1"
+ ],
+ "vce-spec12-vo-19": [
+  "Taking i as east and j as north, the velocity is 2.5i + 6j",
+  "Speed = √(6.25 + 36) = √42.25 = 6.5 m/s",
+  "The angle east of north satisfies tan θ = 2.5/6 = 5/12, so θ ≈ 22.6°",
+  "The bearing is about 023°"
+ ],
+ "vce-spec12-vo-23": [
+  "OP = (1/3)a and OQ = (1/2)b",
+  "Hence PQ = OQ − OP = −(1/3)a + (1/2)b"
+ ],
+ "vce-spec12-vo-24": [
+  "The unit vector in the direction of 3i − 4j is (3i − 4j)/5, since |3i − 4j| = 5",
+  "The opposite direction is (−3i + 4j)/5, so multiplying by 10 gives −6i + 8j"
+ ],
+ "vce-spec12-vo-c1": [
+  "The position vector of B is a + c",
+  "M is the midpoint of AB, so OM = a + ½c",
+  "N is the midpoint of BC, so ON = OB − ½a = ½a + c, since BC = −a",
+  "Then MN = ON − OM = (½a + c) − (a + ½c) = ½(c − a) = ½AC, so MN is parallel to AC and half its length"
+ ],
+ "vce-spec12-sp-14": [
+  "A · b = 6 − 4 = 2, |a| = √10, |b| = √20, so cos θ = 2/√200 = √2/10",
+  "θ ≈ 81.9°"
+ ],
+ "vce-spec12-sp-15": [
+  "A · b = 4(k + 1) − 3k = 0",
+  "So k + 4 = 0 and k = −4"
+ ],
+ "vce-spec12-sp-16": [
+  "A · b = 21 + 4 = 25 and |b| = 5, so the scalar resolute is 25/5 = 5",
+  "Vector resolute = 5 × (3i + 4j)/5 = 3i + 4j",
+  "Perpendicular component = a − (3i + 4j) = 4i − 3j"
+ ],
+ "vce-spec12-sp-17": [
+  "BA = (−3, −4) and BC = (4, −3)",
+  "BA · BC = −12 + 12",
+  "= 0, so BA ⊥ BC and angle ABC = 90°"
+ ],
+ "vce-spec12-sp-19": [
+  "|a + b|² = (a + b) · (a + b)",
+  "= |a|² + 2a · b + |b|²",
+  "A · b = 2×3×cos 60° = 3",
+  "|a + b|² = 4 + 6 + 9 = 19, so |a + b| = √19"
+ ],
+ "vce-spec12-sp-24": [
+  "AB = (2, 3) and AC = (3, −2)",
+  "AB · AC = 2 × 3 + 3 × (−2) = 0, so the angle ∠BAC is 90°",
+  "Also |AB| = √13 and |AC| = √13, so the two sides meeting at A are equal; the triangle is right-angled and isosceles"
+ ],
+ "vce-spec12-sp-25": [
+  "First a · b = |a||b|cos 60° = 2 × 3 × 1/2 = 3",
+  "Then |2a − b|² = 4|a|² − 4a · b + |b|² = 4 × 4 − 4 × 3 + 9",
+  "This equals 16 − 12 + 9 = 13, so |2a − b| = √13"
+ ],
+ "vce-spec12-vg-14": [
+  "AB = (−10, −5), and AP = (3/5)AB = (−6, −3)",
+  "P = (2 − 6, 5 − 3) = (−4, 2)"
+ ],
+ "vce-spec12-vg-15": [
+  "AB = (3, 1) and AC = (9, 3)",
+  "AC = 3AB, and the vectors share the point A, so A, B, C are collinear"
+ ],
+ "vce-spec12-vg-16": [
+  "PQ = (4, 1) and SR = (4, 1)",
+  "PQ = SR, so PQRS is a parallelogram",
+  "QR = (3, 4) and PQ · QR = 12 + 4 = 16 ≠ 0, so the angle at Q is not 90° and it is not a rectangle"
+ ],
+ "vce-spec12-vg-17": [
+  "Let AB = b and AC = c, so AM = b/2 and AN = c/2",
+  "MN = AN − AM = (c − b)/2",
+  "BC = c − b, so MN = (1/2)BC, hence MN ∥ BC and MN = (1/2)BC"
+ ],
+ "vce-spec12-vg-18": [
+  "Let OABC be a parallelogram with OA = a and OC = c, so OB = a + c",
+  "The midpoint of OB has position (a + c)/2",
+  "The midpoint of AC has position (a + c)/2, the same point, so the diagonals bisect each other"
+ ],
+ "vce-spec12-vg-19": [
+  "Let O be the centre, AB a diameter and P on the circle. Take OA = a, OB = −a and OP = p, with |p| = |a|",
+  "AP = p − a and BP = p + a",
+  "AP · BP = (p − a) · (p + a) = |p|² − |a|²",
+  "= 0, so AP ⊥ BP and angle APB = 90°"
+ ],
+ "vce-spec12-vg-24": [
+  "AB = (2, −1) and DC = C − D = (2, −1), so AB = DC and ABCD is a parallelogram",
+  "The diagonals are AC = (3, 1) and BD = D − B = (−1, 3)",
+  "Their scalar product is 3 × (−1) + 1 × 3 = 0, so the diagonals are perpendicular",
+  "A parallelogram with perpendicular diagonals is a rhombus (also AB and BC both have length √5)"
+ ],
+ "vce-spec12-vg-25": [
+  "AB = (3, 2) and DC = C − D = (3, 2)",
+  "Since AB = DC, the sides AB and DC are equal in length and parallel, so ABCD is a parallelogram",
+  "The adjacent side BC = (4, −2) has length √20, while |AB| = √13; since adjacent sides are not equal, ABCD is not a rhombus"
+ ],
+ "vce-spec12-vg-c1": [
+  "OM = (a + b)/2, so OG = (a + b)/3",
+  "AG = OG − OA = (b − 2a)/3",
+  "ON = b/2, so AN = b/2 − a",
+  "AG = (2/3)AN, so AG is parallel to AN and shares A, hence A, G, N are collinear"
+ ],
+ "vce-spec12-ca-14": [
+  "(4 + 3i)(2 + i)/((2 − i)(2 + i)) = (8 + 4i + 6i + 3i²)/5",
+  "= (5 + 10i)/5 = 1 + 2i"
+ ],
+ "vce-spec12-ca-15": [
+  "The left side is (3x + y) + (x + 3y)i, so 3x + y = 7 and x + 3y = 5",
+  "Solving gives x = 2 and y = 1"
+ ],
+ "vce-spec12-ca-16": [
+  "Let (a + bi)² = 5 + 12i, so a² − b² = 5 and 2ab = 12",
+  "Then ab = 6, and a = 3, b = 2 satisfies both",
+  "The square roots are ±(3 + 2i)"
+ ],
+ "vce-spec12-ca-17": [
+  "z² = 4 + 4i + i² = 3 + 4i",
+  "z³ = (3 + 4i)(2 + i) = 6 + 3i + 8i + 4i²",
+  "= 2 + 11i"
+ ],
+ "vce-spec12-ca-18": [
+  "z · z̄ = (x + yi)(x − yi) = x² − y²i²",
+  "= x² + y²",
+  "So 1/(3 − 4i) = (3 + 4i)/((3 − 4i)(3 + 4i)) = (3 + 4i)/25"
+ ],
+ "vce-spec12-ca-19": [
+  "W̄ = 3 + i, so z + w̄ = 4 + 3i",
+  "zw = (1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i",
+  "Multiply by the conjugate: (4 + 3i)(5 − 5i)/50",
+  "= (35 − 5i)/50 = (7 − i)/10"
+ ],
+ "vce-spec12-ca-23": [
+  "z z̄ = (3 + 2i)(3 − 2i) = 9 + 4 = 13",
+  "Hence 1/z = z̄/(z z̄) = (3 − 2i)/13 = 3/13 − (2/13)i"
+ ],
+ "vce-spec12-ca-24": [
+  "Expanding gives (2x + y) + (2y − x)i = 7 + 4i",
+  "Equating real and imaginary parts gives 2x + y = 7 and −x + 2y = 4",
+  "Solving: from the second equation x = 2y − 4, so 4y − 8 + y = 7, giving y = 3 and x = 2"
+ ],
+ "vce-spec12-ca-c1": [
+  "Let z = x + yi. Then x² − y² + 2xyi = x − yi, so x² − y² = x and 2xy = −y",
+  "Hence y(2x + 1) = 0",
+  "If y = 0, then x² = x, so z = 0 or z = 1",
+  "If x = −1/2, then 1/4 − y² = −1/2, so y = ±√3/2 and z = −1/2 ± (√3/2)i"
+ ],
+ "vce-spec12-pf-14": [
+  "r = √(9 + 9) = 3√2",
+  "The point is in the second quadrant, so θ = 3π/4, giving 3√2 cis(3π/4)"
+ ],
+ "vce-spec12-pf-15": [
+  "2√3(cos(−π/3) + i sin(−π/3)) = 2√3(1/2 − (√3/2)i)",
+  "= √3 − 3i"
+ ],
+ "vce-spec12-pf-16": [
+  "zw = 2√2 cis(π/4 − π/2) = 2√2 cis(−π/4)",
+  "z/w = (2/√2) cis(π/4 + π/2) = √2 cis(3π/4)",
+  "zw = 2√2(√2/2 − (√2/2)i) = 2 − 2i"
+ ],
+ "vce-spec12-pf-17": [
+  "1 − √3 i = 2 cis(−π/3)",
+  "(1 − √3 i)⁴ = 16 cis(−4π/3) = 16 cis(2π/3)",
+  "= −8 + 8√3 i"
+ ],
+ "vce-spec12-pf-18": [
+  "iz = 4i + 2i² = −2 + 4i",
+  "Z̄ = 4 − 2i",
+  "Multiplying by i rotates z by π/2 anticlockwise about the origin, and the conjugate reflects z in the real axis"
+ ],
+ "vce-spec12-pf-19": [
+  "|z| = 2 and Arg(z) = 2π/3",
+  "z = 2 cis(2π/3)",
+  "(b) z³ = 8 cis(2π) = 8",
+  "(c) z⁹⁹ = (z³)³³ = 8³³ = 2⁹⁹"
+ ],
+ "vce-spec12-pf-23": [
+  "The locus is the perpendicular bisector of the line segment joining the points (2, 1) and (4, −1)",
+  "The midpoint is (3, 0) and the segment has gradient −1, so the bisector has gradient 1 through (3, 0), giving y = x − 3"
+ ],
+ "vce-spec12-pf-24": [
+  "Here r = √(1 + 3) = 2, and the point lies in the third quadrant with related angle tan⁻¹(√3) = π/3, so θ = −π + π/3 = −2π/3 and −1 − √3 i = 2 cis(−2π/3)",
+  "By De Moivre's theorem, (2 cis(−2π/3))⁶ = 2⁶ cis(6 × (−2π/3)) = 64 cis(−4π)",
+  "Since −4π differs from 0 by 4π, cis(−4π) = 1 and the value is 64"
+ ],
+ "vce-spec12-pf-c1": [
+  "1 + cos θ = 2cos²(θ/2)",
+  "sin θ = 2 sin(θ/2)cos(θ/2)",
+  "So z = 2cos(θ/2)(cos(θ/2) + i sin(θ/2)) = 2cos(θ/2) cis(θ/2)",
+  "Since −π/2 < θ/2 < π/2, cos(θ/2) > 0, so |z| = 2cos(θ/2) and Arg(z) = θ/2"
+ ],
+ "vce-spec12-sq-14": [
+  "Discriminant = 4 − 40 = −36",
+  "z = (2 ± 6i)/2 = 1 ± 3i"
+ ],
+ "vce-spec12-sq-15": [
+  "The other root is 1 − 4i, so the sum is 2 and the product is 1 + 16 = 17",
+  "The equation is z² − 2z + 17 = 0"
+ ],
+ "vce-spec12-sq-16": [
+  "(2i)³ − 3(2i)² + 4(2i) − 12 = −8i + 12 + 8i − 12 = 0",
+  "By the conjugate root theorem −2i is also a root, so z² + 4 is a factor and the cubic is (z² + 4)(z − 3)",
+  "The roots are 2i, −2i and 3"
+ ],
+ "vce-spec12-sq-17": [
+  "Since (z − 2) is a factor, P(z) = (z − 2)(z² − 2z + 2)",
+  "Solve z² − 2z + 2 = 0: z = (2 ± √(−4))/2",
+  "The roots are 2, 1 + i and 1 − i"
+ ],
+ "vce-spec12-sq-18": [
+  "1 − 2i is also a root, so the quadratic factor is z² − 2z + 5",
+  "The sum of the roots is 3, so the third root is 3 − 2 = 1",
+  "P(z) = (z² − 2z + 5)(z − 1) = z³ − 3z² + 7z − 5, so a = 7 and b = −5"
+ ],
+ "vce-spec12-sq-19": [
+  "z⁴ − 16 = (z² − 4)(z² + 4)",
+  "z² − 4 = (z − 2)(z + 2)",
+  "z² + 4 = (z − 2i)(z + 2i)",
+  "So the solutions are z = 2, −2, 2i, −2i"
+ ],
+ "vce-spec12-sq-23": [
+  "P(1) = 1 − 3 + 7 − 5 = 0, so z = 1 is a root and z − 1 is a factor",
+  "Dividing gives P(z) = (z − 1)(z² − 2z + 5)",
+  "Solving z² − 2z + 5 = 0 gives z = 1 ± 2i, so the roots are 1, 1 + 2i and 1 − 2i"
+ ],
+ "vce-spec12-sq-24": [
+  "Since the coefficients are real, the conjugate 1 − i is also a root, so (z − 1 − i)(z − 1 + i) = z² − 2z + 2 is a factor",
+  "Dividing, P(z) = (z² − 2z + 2)(z − 1), as expanding confirms",
+  "Hence the roots are z = 1, z = 1 + i and z = 1 − i"
+ ],
+ "vce-spec12-sq-c1": [
+  "1 − 2i is also a root, so z² − 2z + 5 is a factor",
+  "Dividing, P(z) = (z² − 2z + 5)(z² − 4z + 5)",
+  "Solve z² − 4z + 5 = 0: z = (4 ± √(−4))/2",
+  "The roots are 1 ± 2i and 2 ± i"
+ ],
+ "vce-spec12-pp-31": [
+  "Synthetic division by −2 on 2, 3, −4, 5 gives 2, −1, −2 with remainder 9",
+  "Quotient 2x² − x − 2, remainder 9 (check: P(−2) = −16 + 12 + 8 + 5 = 9)"
+ ],
+ "vce-spec12-pp-33": [
+  "P(−1) = −1 + 2 + 5 − 6 = 0, so x + 1 is a factor",
+  "Dividing gives x³ + 2x² − 5x − 6 = (x + 1)(x² + x − 6)",
+  "= (x + 1)(x − 2)(x + 3)"
+ ],
+ "vce-spec12-pp-34": [
+  "P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5. P(−2) = 0: −8 + 4a − 2b − 6 = 0, so 2a − b = 7",
+  "Adding: 3a = 12, so a = 4 and b = 1",
+  "The constant term −6 = (−1)(2)(c) gives c = 3, so the third factor is x + 3"
+ ],
+ "vce-spec12-pp-36": [
+  "P(3) = 54 − 27 − 33 + 6 = 0, so x − 3 is a factor",
+  "2x³ − 3x² − 11x + 6 = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2)",
+  "x = 3, x = 1/2 or x = −2"
+ ],
+ "vce-spec12-pp-37": [
+  "4x + 5 = A(x − 1) + B(x + 2). x = −2: −3 = −3A, so A = 1; x = 1: 9 = 3B, so B = 3",
+  "(4x + 5)/((x + 2)(x − 1)) = 1/(x + 2) + 3/(x − 1)"
+ ],
+ "vce-spec12-pp-38": [
+  "Form: A/x + B/(x − 1) + C/(x − 1)², so x² + 1 = A(x − 1)² + Bx(x − 1) + Cx",
+  "x = 0: A = 1. x = 1: C = 2. Coefficient of x²: A + B = 1, so B = 0",
+  "(x² + 1)/(x(x − 1)²) = 1/x + 2/(x − 1)²"
+ ],
+ "vce-spec12-pp-39": [
+  "Form: A/(x − 1) + (Bx + C)/(x² + 1). x = 1: 4 = 2A, so A = 2",
+  "3x² − x + 2 − 2(x² + 1) = x² − x = x(x − 1), so Bx + C = x: B = 1, C = 0",
+  "(3x² − x + 2)/((x − 1)(x² + 1)) = 2/(x − 1) + x/(x² + 1)"
+ ],
+ "vce-spec12-pp-40": [
+  "Degrees are equal, so divide: 2x² − x + 3 = 2(x² − 1) + (5 − x), giving 2 + (5 − x)/(x² − 1)",
+  "5 − x = A(x + 1) + B(x − 1): x = 1 gives A = 2, x = −1 gives B = −3",
+  "(2x² − x + 3)/(x² − 1) = 2 + 2/(x − 1) − 3/(x + 1)"
+ ],
+ "vce-spec12-pp-42": [
+  "P(x) = 2(x − 1/2)(x + 1)(x − 3) = (2x − 1)(x² − 2x − 3)",
+  "= 2x³ − 5x² − 4x + 3"
+ ],
+ "vce-spec12-pp-43": [
+  "The divisor has degree 2, so P(x) = (x − 1)(x + 3)Q(x) + ax + b",
+  "P(1) = a + b = 4 and P(−3) = −3a + b = −8",
+  "So a = 3, b = 1 and the remainder is 3x + 1"
+ ],
+ "vce-spec12-pp-44": [
+  "Let P(x) = xⁿ − aⁿ. Then P(a) = aⁿ − aⁿ = 0",
+  "By the factor theorem, x − a is a factor of P(x) for every positive integer n"
+ ],
+ "vce-spec12-pp-45": [
+  "x² + x − 2 = (x − 1)(x + 2), so P(1) = 0 and P(−2) = 0",
+  "P(1) = a + b − 2 = 0 and P(−2) = 16 − 8a + 4b + 10 + 2 = 0, so −2a + b = −7",
+  "a = 3, b = −1 (check: (x² + x − 2)(x² + 2x − 1) = x⁴ + 3x³ − x² − 5x + 2)"
+ ],
+ "vce-spec12-pp-46": [
+  "Write the dividend as x⁴ + 0x³ + 2x² − 3x + 1. First term x²: subtracting x²(x² + x − 1) leaves −x³ + 3x² − 3x + 1",
+  "Next term −x: subtracting −x(x² + x − 1) leaves 4x² − 4x + 1. Next term 4: subtracting 4(x² + x − 1) leaves −8x + 5",
+  "Quotient x² − x + 4, remainder 5 − 8x"
+ ],
+ "vce-spec12-pp-47": [
+  "x² + 2x + 3 = A(x − 1)(x + 1) + Bx(x + 1) + Cx(x − 1)",
+  "x = 0: 3 = −A, so A = −3. x = 1: 6 = 2B, so B = 3. x = −1: 2 = 2C, so C = 1",
+  "(x² + 2x + 3)/(x(x − 1)(x + 1)) = −3/x + 3/(x − 1) + 1/(x + 1)"
+ ],
+ "vce-spec12-pp-48": [
+  "1/k − 1/(k + 2) = (k + 2 − k)/(k(k + 2)) = 2/(k(k + 2))",
+  "Summing, the terms telescope: (1 − 1/3) + (1/2 − 1/4) + (1/3 − 1/5) + … + (1/n − 1/(n + 2))",
+  "Only 1 + 1/2 and −1/(n + 1) − 1/(n + 2) survive, so the sum is 3/2 − 1/(n + 1) − 1/(n + 2)",
+  "As n → ∞ the sum tends to 3/2"
+ ],
+ "vce-spec12-pp-49": [
+  "CAS solve gives three real solutions",
+  "x ≈ −1.35, x ≈ 1.28 or x ≈ 4.07"
+ ],
+ "vce-spec12-pp-50": [
+  "P(x) = (x − 1)(x − 2)(x + 3)(x − d) and its constant term is (−1)(−2)(3)(−d) = −6d = 12, so d = −2 and the fourth factor is x + 2",
+  "CAS expand: (x² − 3x + 2)(x² + 5x + 6) = x⁴ + 2x³ − 7x² − 8x + 12",
+  "a = 2, b = −7, c = −8"
+ ],
+ "vce-spec12-pp-52": [
+  "Candidates p/q have p dividing 4 and q dividing 3: ±1, ±2, ±4, ±1/3, ±2/3, ±4/3",
+  "P(2) = 24 − 4 − 24 + 4 = 0, and 3x³ − x² − 12x + 4 = (x − 2)(3x² + 5x − 2) = (x − 2)(3x − 1)(x + 2)",
+  "The rational roots are x = 2, x = −2 and x = 1/3"
+ ],
+ "vce-spec12-pp-53": [
+  "P(1) = 1 + a + b + 3 = 5, so a + b = 1",
+  "P(−2) = −8 + 4a − 2b + 3 = −13, so 2a − b = −4",
+  "Adding: 3a = −3, so a = −1 and b = 2"
+ ],
+ "vce-spec12-pp-54": [
+  "Form: A/(x + 1) + B/(x + 1)² + C/(x − 2), so 2x² − 3x + 7 = A(x + 1)(x − 2) + B(x − 2) + C(x + 1)²",
+  "x = 2: 9 = 9C, so C = 1. x = −1: 12 = −3B, so B = −4",
+  "Coefficient of x²: A + C = 2, so A = 1",
+  "(2x² − 3x + 7)/((x + 1)²(x − 2)) = 1/(x + 1) − 4/(x + 1)² + 1/(x − 2)"
+ ],
+ "vce-spec12-pp-c1": [
+  "The remainder has degree at most 2: P(x) = (x − 1)(x − 2)(x − 3)Q(x) + ax² + bx + c",
+  "So a + b + c = 2, 4a + 2b + c = 3 and 9a + 3b + c = 6",
+  "Subtracting: 3a + b = 1 and 5a + b = 3, so a = 1, b = −2, c = 3",
+  "The remainder is x² − 2x + 3"
+ ],
+ "vce-spec12-pp-c2": [
+  "Let the roots be 3 − d, 3 and 3 + d, since their sum is 9 and so the middle root is 3",
+  "Product: 3(9 − d²) = 15, so d² = 4 and d = ±2",
+  "The roots are 1, 3 and 5",
+  "b = 1 × 3 + 3 × 5 + 1 × 5 = 23"
+ ],
+ "vce-spec12-ia-32": [
+  "(2x − 3)(x + 2) ≥ 0, with roots x = 3/2 and x = −2",
+  "The parabola is upright, so x ≤ −2 or x ≥ 3/2"
+ ],
+ "vce-spec12-ia-33": [
+  "−7 ≤ 3x − 2 ≤ 7, so −5 ≤ 3x ≤ 9",
+  "−5/3 ≤ x ≤ 3"
+ ],
+ "vce-spec12-ia-35": [
+  "3/(x − 1) − 1 = (4 − x)/(x − 1) ≥ 0",
+  "The critical values are x = 4 (numerator zero) and x = 1 (excluded)",
+  "A sign diagram gives 1 < x ≤ 4"
+ ],
+ "vce-spec12-ia-36": [
+  "P(1) = 0, and x³ + x² − 10x + 8 = (x − 1)(x² + 2x − 8) = (x − 1)(x − 2)(x + 4)",
+  "Roots −4, 1, 2; a positive cubic is negative to the left of the smallest root and between the middle and largest roots",
+  "x < −4 or 1 < x < 2"
+ ],
+ "vce-spec12-ia-37": [
+  "2x − 1 = x + 4 gives x = 5",
+  "2x − 1 = −(x + 4) gives x = −1"
+ ],
+ "vce-spec12-ia-38": [
+  "Both sides are non-negative, so square: x² − 6x + 9 > x² + 2x + 1",
+  "−8x > −8, so x < 1"
+ ],
+ "vce-spec12-ia-39": [
+  "The parabola must be upright, so k > 0",
+  "It must have no real roots: 16 − 4k² < 0, so k² > 4",
+  "With k > 0, k > 2"
+ ],
+ "vce-spec12-ia-40": [
+  "x² − 2x − 3 = (x − 3)(x + 1), so the x-intercepts are (−1, 0) and (3, 0)",
+  "The y-intercept is |−3| = 3, so (0, 3)",
+  "The vertex (1, −4) of the parabola is reflected to the local maximum (1, 4)"
+ ],
+ "vce-spec12-ia-41": [
+  "x² − 5 = 4 gives x² = 9, so x = ±3",
+  "x² − 5 = −4 gives x² = 1, so x = ±1"
+ ],
+ "vce-spec12-ia-42": [
+  "x² = |x|², so (|x| − 5)(|x| + 1) = 0",
+  "|x| = −1 is impossible, so |x| = 5 and x = ±5"
+ ],
+ "vce-spec12-ia-43": [
+  "x/(x − 2) − x = (x − x(x − 2))/(x − 2) = x(3 − x)/(x − 2) > 0",
+  "Critical values 0, 2 (excluded) and 3",
+  "A sign diagram gives x < 0 or 2 < x < 3"
+ ],
+ "vce-spec12-ia-44": [
+  "a = (a − b) + b, so by the triangle inequality |a| ≤ |a − b| + |b|",
+  "Subtracting |b| gives |a − b| ≥ |a| − |b|"
+ ],
+ "vce-spec12-ia-45": [
+  "x² − 6x + 10 = (x − 3)² + 1",
+  "(x − 3)² ≥ 0, so x² − 6x + 10 ≥ 1 > 0 for all real x"
+ ],
+ "vce-spec12-ia-46": [
+  "CAS gives the roots x ≈ −2.38, −0.29, 0.75 and 1.92",
+  "The quartic is positive outside the outer roots and between the middle two: x ≤ −2.38, −0.29 ≤ x ≤ 0.75 or x ≥ 1.92"
+ ],
+ "vce-spec12-ia-47": [
+  "CAS gives the roots x ≈ −0.93, 3.35 and 9.59",
+  "P(x) > 0 for 3.35 < x < 9.59 (the root −0.93 is outside x ≥ 0)"
+ ],
+ "vce-spec12-ia-49": [
+  "|x + 2| ≤ 3, since |x − (−2)| is the distance from x to −2",
+  "−3 ≤ x + 2 ≤ 3, so −5 ≤ x ≤ 1"
+ ],
+ "vce-spec12-ia-50": [
+  "1/(x + 1) − 1/(x − 1) = ((x − 1) − (x + 1))/((x + 1)(x − 1)) = −2/((x + 1)(x − 1))",
+  "This is negative when (x + 1)(x − 1) > 0",
+  "x < −1 or x > 1"
+ ],
+ "vce-spec12-ia-51": [
+  "x² + 3x − 10 ≤ 0, so (x + 5)(x − 2) ≤ 0",
+  "−5 ≤ x ≤ 2"
+ ],
+ "vce-spec12-ia-52": [
+  "x² + 3 = mx − 1 gives x² − mx + 4 = 0, which must have no real solutions",
+  "m² − 16 < 0, so −4 < m < 4"
+ ],
+ "vce-spec12-ia-53": [
+  "For x ≥ 5: 2x − 6 = 6, so x = 6",
+  "For 1 ≤ x ≤ 5: the sum is 4, never 6",
+  "For x ≤ 1: 6 − 2x = 6, so x = 0. Solutions: x = 0 or x = 6"
+ ],
+ "vce-spec12-ia-c1": [
+  "For x ≥ 1: 2x + 1 ≤ 5, so 1 ≤ x ≤ 2",
+  "For −2 ≤ x ≤ 1: (1 − x) + (x + 2) = 3 ≤ 5, true for all such x",
+  "For x ≤ −2: −2x − 1 ≤ 5, so −3 ≤ x ≤ −2",
+  "Combining: −3 ≤ x ≤ 2"
+ ],
+ "vce-spec12-ia-c2": [
+  "An absolute value is non-negative, so x > 0 is needed, and the inequality is −x < x² − 2x < x",
+  "x² − 2x > −x gives x(x − 1) > 0, so x < 0 or x > 1",
+  "x² − 2x < x gives x(x − 3) < 0, so 0 < x < 3",
+  "Both hold for 1 < x < 3"
+ ],
+ "vce-spec12-rf-13": [
+  "Vertical asymptote: x + 2 = 0, so x = −2",
+  "Horizontal asymptote: as x → ±∞, y → 3x/x, so y = 3"
+ ],
+ "vce-spec12-rf-14": [
+  "X-intercept: 2x + 3 = 0, so (−3/2, 0)",
+  "Y-intercept: y = 3/(−1) = −3, so (0, −3)",
+  "Asymptotes: x = 1 and y = 2"
+ ],
+ "vce-spec12-rf-15": [
+  "f(x) = 0 at x = ±3, so vertical asymptotes x = 3 and x = −3",
+  "f has a minimum of −9 at x = 0, so 1/f has a local maximum at (0, −1/9)"
+ ],
+ "vce-spec12-rf-16": [
+  "Asymptotes: x = 1 and y = 3",
+  "Since 2/(x − 1)² > 0, the range is y > 3",
+  "When x = 0, y = 2/1 + 3 = 5, so the y-intercept is (0, 5)"
+ ],
+ "vce-spec12-rf-17": [
+  "(√x − 1/√x)² = x − 2 + 1/x",
+  "Since a square is non-negative, x − 2 + 1/x ≥ 0, so x + 1/x ≥ 2",
+  "Equality when √x = 1/√x, that is x = 1"
+ ],
+ "vce-spec12-rf-18": [
+  "Vertical asymptote x = 2 gives c = −2",
+  "Horizontal asymptote y = a gives a = 3",
+  "Y-intercept b/c = 1 gives b = −2, so y = (3x − 2)/(x − 2)",
+  "X-intercept: 3x − 2 = 0, so (2/3, 0)"
+ ],
+ "vce-spec12-rf-19": [
+  "Domain: 2x + 1 ≠ 0, so x ≠ −1/2",
+  "Horizontal asymptote y = 1/2 is never reached, so range is y ≠ 1/2"
+ ],
+ "vce-spec12-rf-23": [
+  "Since x > 0, multiplying by x gives 2x² + 8 ≤ 9x, that is 2x² − 9x + 8 ≤ 0",
+  "The roots of 2x² − 9x + 8 = 0 are x = (9 ± √(81 − 64))/4 = (9 ± √17)/4",
+  "Since the parabola opens upwards, the inequality holds between the roots, and both roots are positive, so the solution is (9 − √17)/4 ≤ x ≤ (9 + √17)/4"
+ ],
+ "vce-spec12-rf-24": [
+  "The denominator is zero at x = −3, and the numerator is −13 there, so the vertical asymptote is x = −3",
+  "As x becomes large the ratio approaches 2/1, so the horizontal asymptote is y = 2"
+ ],
+ "vce-spec12-rf-c1": [
+  "x + 4/x = k with x ≠ 0 gives x² − kx + 4 = 0",
+  "Discriminant: k² − 16",
+  "Two solutions need k² − 16 > 0",
+  "So k < −4 or k > 4 (and x = 0 is never a root since the constant term is 4)"
+ ],
+ "vce-spec12-cn-13": [
+  "(x + 4)² + (y − 1)² = 16 + 1 − 8 = 9",
+  "Centre (−4, 1), radius 3"
+ ],
+ "vce-spec12-cn-14": [
+  "r² = (5 − 2)² + (1 + 3)² = 9 + 16 = 25",
+  "Equation: (x − 2)² + (y + 3)² = 25"
+ ],
+ "vce-spec12-cn-15": [
+  "Substitute: x² + (x + 1)² = 5, so 2x² + 2x − 4 = 0",
+  "x² + x − 2 = 0, so x = 1 or x = −2",
+  "Points (1, 2) and (−2, −1)"
+ ],
+ "vce-spec12-cn-16": [
+  "Dividing by 36: x²/4 + y²/9 = 1",
+  "Intercepts: (±2, 0) and (0, ±3)",
+  "Domain −2 ≤ x ≤ 2 and range −3 ≤ y ≤ 3"
+ ],
+ "vce-spec12-cn-17": [
+  "Centre (2, −1)",
+  "a = 3, so vertices (5, −1) and (−1, −1)",
+  "Asymptotes y + 1 = ±(4/3)(x − 2)"
+ ],
+ "vce-spec12-cn-18": [
+  "4(x + 1)² − 4 − [(y − 2)² − 4] − 4 = 0, so 4(x + 1)² − (y − 2)² = 4",
+  "(x + 1)² − (y − 2)²/4 = 1, a hyperbola",
+  "Centre (−1, 2), a = 1, b = 2, asymptotes y − 2 = ±2(x + 1)"
+ ],
+ "vce-spec12-cn-19": [
+  "Substitute: x² + (x + k)² = 25, so 2x² + 2kx + k² − 25 = 0",
+  "Discriminant: 4k² − 8(k² − 25) = 200 − 4k²",
+  "Tangent when discriminant = 0: k² = 50",
+  "k = ±5√2"
+ ],
+ "vce-spec12-cn-23": [
+  "Completing the square in x gives x² − 6x = (x − 3)² − 9, and in y gives y² + 8y = (y + 4)² − 16",
+  "Substituting, (x − 3)² + (y + 4)² = −21 + 9 + 16 = 4",
+  "Since the right side is positive, this is a circle with centre (3, −4) and radius 2"
+ ],
+ "vce-spec12-cn-24": [
+  "The circle is (x + 2)² + (y − 3)² = 25",
+  "Expanding, x² + 4x + 4 + y² − 6y + 9 = 25, which simplifies to x² + y² + 4x − 6y − 12 = 0"
+ ],
+ "vce-spec12-cn-c1": [
+  "The vertex is 4 units from the centre horizontally, so a = 4",
+  "Asymptote gradient b/a = 3/4, so b = 3",
+  "Equation: (x − 1)²/16 − (y − 2)²/9 = 1",
+  "At x = 9: 64/16 = 4, so (y − 2)²/9 = 3, (y − 2)² = 27, y = 2 ± 3√3"
+ ],
+ "vce-spec12-pe-14": [
+  "cos t = x/3 and sin t = (y − 1)/2, so x²/9 + (y − 1)²/4 = 1",
+  "For 0 ≤ t ≤ π, sin t ranges over 0 to 1, so y ranges from 1 to 3",
+  "So 1 ≤ y ≤ 3, and the curve is the upper half of the ellipse"
+ ],
+ "vce-spec12-pe-15": [
+  "x = 2 + 5 cos t, y = −1 + 5 sin t",
+  "0 ≤ t ≤ 2π"
+ ],
+ "vce-spec12-pe-16": [
+  "t = x/2, so y = 4x − x²/4",
+  "y = t(8 − t) = 0 gives t = 8 (t = 0 is the start)",
+  "Position x = 16, so the ball lands at (16, 0)"
+ ],
+ "vce-spec12-pe-17": [
+  "x² = t² + 2 + 1/t²",
+  "y² = t² − 2 + 1/t²",
+  "Subtracting gives x² − y² = 4, which is a hyperbola (x²/4 − y²/4 = 1)"
+ ],
+ "vce-spec12-pe-18": [
+  "t = 0 gives (1, 3) and t = 3 gives (7, 0)",
+  "t = (x − 1)/2, so y = 3 − (x − 1)/2 = (7 − x)/2",
+  "Domain 1 ≤ x ≤ 7"
+ ],
+ "vce-spec12-pe-19": [
+  "t = x/2, so A's path is y = x²/4",
+  "Equal x-coordinates: 2t = 8 − 2t gives t = 2",
+  "At t = 2, A has y = 4 and B has y = 4, so they collide",
+  "Position (4, 4)"
+ ],
+ "vce-spec12-pe-23": [
+  "Rearranging y = 1/(t − 1) gives t − 1 = 1/y, so t = 1 + 1/y (with y ≠ 0)",
+  "Then x = t/(t − 1) = (1 + 1/y)/(1/y) = y + 1, so the Cartesian equation is y = x − 1",
+  "Since 1/(t − 1) is never zero, y ≠ 0, so the point (1, 0) is missing from the curve"
+ ],
+ "vce-spec12-pe-24": [
+  "From x/3 = sin t and y/2 = cos t, the identity sin²t + cos²t = 1 gives x²/9 + y²/4 = 1",
+  "On the x-axis y = 0 gives x = ±3, so the points are (3, 0) and (−3, 0)",
+  "On the y-axis x = 0 gives y = ±2, so the points are (0, 2) and (0, −2)"
+ ],
+ "vce-spec12-pe-c1": [
+  "cos 2t = 1 − 2 sin²t",
+  "So y = 1 − 2x²",
+  "Since −1 ≤ sin t ≤ 1, the domain is −1 ≤ x ≤ 1",
+  "At x = 0, y = 1 and at x = ±1, y = −1, so the range is −1 ≤ y ≤ 1"
+ ],
+ "vce-spec12-po-13": [
+  "r = √(12 + 4) = 4",
+  "The point is in the second quadrant with tan θ = −1/√3, so θ = 5π/6"
+ ],
+ "vce-spec12-po-14": [
+  "x = 6 cos(2π/3) = −3",
+  "y = 6 sin(2π/3) = 3√3. So (−3, 3√3)"
+ ],
+ "vce-spec12-po-15": [
+  "Multiply by r: r² = −4r cos θ",
+  "x² + y² = −4x, so (x + 2)² + y² = 4",
+  "Centre (−2, 0), radius 2"
+ ],
+ "vce-spec12-po-16": [
+  "Expanding: x² + y² + 6y = 0",
+  "r² + 6r sin θ = 0, so r = −6 sin θ",
+  "For r ≥ 0 the maximum is 6, at θ = 3π/2"
+ ],
+ "vce-spec12-po-17": [
+  "(a) Maximum r = 6 at θ = 0",
+  "(b) 1 + cos θ = 0 gives θ = π",
+  "(c) At θ = π/2, r = 3, so the point is (3 cos(π/2), 3 sin(π/2)) = (0, 3)"
+ ],
+ "vce-spec12-po-18": [
+  "6 = a(3π), so a = 2/π",
+  "When θ = π, r = (2/π)π = 2",
+  "Cartesian: (2 cos π, 2 sin π) = (−2, 0)"
+ ],
+ "vce-spec12-po-19": [
+  "Equate: 4 cos θ = 2",
+  "cos θ = 1/2",
+  "θ = ±π/3, giving polar points (2, π/3) and (2, −π/3)",
+  "Cartesian: (1, √3) and (1, −√3)"
+ ],
+ "vce-spec12-po-23": [
+  "Since tan(π/4) = 1, the ray is the part of the line y = x with x ≥ 0",
+  "On the ray, y = r sin(π/4) = r/√2, which increases with r, so the greatest y-coordinate occurs at r = 5 and equals 5/√2 = 5√2/2"
+ ],
+ "vce-spec12-po-24": [
+  "Substituting x = r cos θ and x² + y² = r² gives r² = 6r cos θ",
+  "For r ≠ 0 this is r = 6 cos θ (the pole r = 0 is already on the curve), which is the polar equation",
+  "Completing the square in x gives (x − 3)² + y² = 9, so the circle has centre (3, 0) and radius 3"
+ ],
+ "vce-spec12-po-c1": [
+  "Multiply by r: r² = 6r cos θ + 8r sin θ",
+  "x² + y² = 6x + 8y",
+  "x² − 6x + y² − 8y = 0, so (x − 3)² + (y − 4)² = 25",
+  "Centre (3, 4), radius 5"
+ ],
+ "vce-spec12-sr-13": [
+  "The mean of all 8000 residents (unknown) is the parameter, and 34 minutes is the statistic",
+  "The statistic is calculated from the sample and is used to estimate the parameter"
+ ],
+ "vce-spec12-sr-14": [
+  "The sampling fraction is 60/600 = 1/10",
+  "Year 10: 24, Year 11: 18, Year 12: 18"
+ ],
+ "vce-spec12-sr-15": [
+  "Let digits 0 to 7 represent germination and 8, 9 represent failure",
+  "Generate 5 digits per trial, count trials with exactly 4 germinating, and divide by the total number of trials"
+ ],
+ "vce-spec12-sr-16": [
+  "Sum = 30",
+  "Mean = 30/10 = 3 boxes",
+  "Runs with 2 or fewer boxes: 2, 1, 1, 2, 1, which is 5 of 10, so 0.5"
+ ],
+ "vce-spec12-sr-17": [
+  "Selection bias (a self-selected, voluntary response sample)",
+  "Callers are those with strong opinions or who listen to the station, so they do not represent all residents",
+  "Use a simple random sample of residents from the electoral roll (or a stratified sample)"
+ ],
+ "vce-spec12-sr-18": [
+  "The 2000-trial simulation is closer: |0.317 − 0.333| ≈ 0.016 compared with |0.36 − 0.333| ≈ 0.027",
+  "More trials reduce random variation, so the estimate tends to be closer to the true probability",
+  "This is a tendency only; a small simulation can happen to be close and a large one can still deviate"
+ ],
+ "vce-spec12-sr-19": [
+  "Let digit 1 represent a correct guess and 2, 3, 4 incorrect",
+  "Generate 5 digits per trial and count the 1s",
+  "Trials with at least 2 correct: 2, 3, 2, which is 3 trials",
+  "Estimate 3/10 = 0.3"
+ ],
+ "vce-spec12-sr-23": [
+  "A population parameter is a numerical value that describes an entire population, for example the mean height of all 800 students in a school",
+  "A sample statistic is a value calculated from a sample, for example the mean height of 50 randomly selected students; this statistic is used to estimate the population parameter"
+ ],
+ "vce-spec12-sr-24": [
+  "Assign the digits 0 to 7 to a score and the digits 8 or 9 to a miss, so that 8 of the 10 equally likely digits represent a score, matching probability 0.8",
+  "For each simulation, read 20 random digits and count how many are scores",
+  "Repeat for 10 simulations and record how many of the 10 runs have 16 or more scores; divide that count by 10 to estimate the probability of scoring at least 16 out of 20"
+ ],
+ "vce-spec12-sr-c1": [
+  "Sum = 36",
+  "Mean = 36/8 = 4.5 boxes",
+  "More than 4 boxes in the runs 5, 7, 6, which is 3 of 8, so 0.375",
+  "Run many more trials, since 8 is small and the estimates vary a lot"
+ ],
+ "vce-spec12-sm-13": [
+  "E(x̄) = μ = 45",
+  "sd(x̄) = 16/√64 = 2"
+ ],
+ "vce-spec12-sm-14": [
+  "n = 16: 30/4 = 7.5; n = 64: 30/8 = 3.75",
+  "The standard deviation of the sample mean is halved"
+ ],
+ "vce-spec12-sm-15": [
+  "sd(x̄) = 12/6 = 2",
+  "71 and 79 are 2 standard deviations either side of 75",
+  "Probability ≈ 0.95"
+ ],
+ "vce-spec12-sm-16": [
+  "X̄ is normal with mean 30",
+  "sd(x̄) = 6/3 = 2",
+  "34 is 2 sd above the mean, so P ≈ 0.025"
+ ],
+ "vce-spec12-sm-17": [
+  "sd(x̄) = 1.5/10 = 0.15",
+  "3.5 = 3.2 + 2(0.15), so P ≈ 0.025",
+  "The sample size is large, so x̄ is approximately normal even though the population is skewed"
+ ],
+ "vce-spec12-sm-18": [
+  "σ/√n = 20/5 = 4, consistent",
+  "For n = 100: 20/10 = 2",
+  "Both distributions of sample means are centred at the population mean μ"
+ ],
+ "vce-spec12-sm-19": [
+  "About 95% lies within 2 standard deviations of the mean",
+  "So 2 sd(x̄) = 1, giving sd(x̄) = 0.5",
+  "10/√n = 0.5, so √n = 20",
+  "n = 400"
+ ],
+ "vce-spec12-sm-23": [
+  "When samples are large, the distribution of the sample mean becomes approximately normal with mean μ and standard deviation σ/√n, regardless of the shape of the population distribution",
+  "This result is called the central limit theorem"
+ ],
+ "vce-spec12-sm-24": [
+  "Because the population is normally distributed, the sample mean x̄ is also normally distributed with mean 150 g",
+  "Its standard deviation is 12/√9 = 4 g",
+  "The value 154 is one standard deviation above the mean, so P(x̄ > 154) = 0.16 (about 16%)"
+ ],
+ "vce-spec12-challenge-3": [
+  "The terms are 6, 6 + 2d and 6 + 6d, so (6 + 2d)² = 6(6 + 6d)",
+  "Expanding: 36 + 24d + 4d² = 36 + 36d, so 4d² − 12d = 0 and 4d(d − 3) = 0",
+  "Since d ≠ 0, d = 3, giving terms 6, 12, 24 and common ratio 2"
+ ],
+ "vce-spec12-challenge-5": [
+  "A has no inverse when det A = k(k + 1) − 6 = 0",
+  "Then k² + k − 6 = (k + 3)(k − 2) = 0, so k = 2 or k = −3",
+  "When k = 1, A = and det A = 2 − 6 = −4, so A⁻¹ = (1/−4)[2 −2; −3 1] = [−1/2 1/2; 3/4 −1/4]"
+ ],
+ "vce-spec12-karnaugh-maps-and-binary-numbers-9": [
+  "Group 000 with 001: z changes, so this gives ¬x·¬y",
+  "Group 101 with 111: y changes, so this gives x·z",
+  "The expression is ¬x·¬y + x·z"
+ ],
+ "vce-spec12-karnaugh-maps-and-binary-numbers-10": [
+  "The triples are 011, 101, 110 and 111",
+  "One correct group of two, such as 011 with 111 to give y·z",
+  "The other two groups, giving x·z and x·y",
+  "The expression is x·y + y·z + x·z"
+ ],
+ "vce-spec12-karnaugh-maps-and-binary-numbers-11": [
+  "10110₂ = 16 + 4 + 2 = 22 and 1101₂ = 8 + 4 + 1 = 13",
+  "The sum is 35",
+  "As 35 = 32 + 2 + 1, the sum is 100011₂"
+ ],
+ "vce-spec12-karnaugh-maps-and-binary-numbers-12": [
+  "Every place value in binary except the last is a multiple of 2",
+  "So the number is a multiple of 2 plus its last digit, and it is even exactly when that digit is 0"
+ ],
+ "vce-spec12-karnaugh-maps-and-binary-numbers-c1": [
+  "The squares 010, 011, 110 and 111 all have y = 1, so they form a group that gives y",
+  "The square 101 can be grouped with 111, which gives x·z",
+  "So f = y + x·z",
+  "By De Morgan’s laws, ¬f = ¬y·¬(x·z) = ¬y·(¬x + ¬z)"
+ ],
+ "vce-spec12-recurrence-relations-and-finance-8": [
+  "F₀ = 1000 and Fₙ₊₁ = 0.8Fₙ + 500",
+  "In the long term, F = 0.8F + 500, so 0.2F = 500 and F = 2500"
+ ],
+ "vce-spec12-recurrence-relations-and-finance-9": [
+  "Fₙ₊₁ − 2500 = 0.8Fₙ − 2000 = 0.8(Fₙ − 2500), so Fₙ − 2500 is geometric with first term 1000 − 2500 = −1500",
+  "So Fₙ = 2500 − 1500 × 0.8ⁿ",
+  "Fₙ > 2000 needs 0.8ⁿ < 1/3",
+  "0.8⁴ = 0.4096 and 0.8⁵ = 0.32768, so it first happens after 5 years"
+ ],
+ "vce-spec12-recurrence-relations-and-finance-10": [
+  "V₀ = 5000 and Vₙ₊₁ = 1.04Vₙ + 1000",
+  "The fixed value is V = 1000/(1 − 1.04) = −25 000",
+  "So Vₙ = 1.04ⁿ(5000 + 25 000) − 25 000 = 30 000 × 1.04ⁿ − 25 000"
+ ],
+ "vce-spec12-recurrence-relations-and-finance-11": [
+  "7 = 2a + b and 22 = 7a + b",
+  "Subtracting gives 15 = 5a, so a = 3 and b = 1",
+  "Then u₃ = 3 × 22 + 1 = 67"
+ ],
+ "vce-spec12-recurrence-relations-and-finance-c1": [
+  "For n = 0: a⁰u₀ + 0 = u₀, so the formula is true",
+  "Assume that it is true for n = k",
+  "uₖ₊₁ = a(aᵏu₀ + b(aᵏ − 1)/(a − 1)) + b",
+  "This simplifies to the formula for n = k + 1, so it is true for all integers n ≥ 0"
+ ],
+ "vce-spec12-three-dimensional-trigonometry-7": [
+  "OA = √3h and OB = h",
+  "Angle AOB = 90°, so 3h² + h² = 100²",
+  "h = 50 m"
+ ],
+ "vce-spec12-three-dimensional-trigonometry-9": [
+  "The diagonal of the base is √(a² + a²) = √2a, and the height is a",
+  "So tan θ = a/(√2a) = 1/√2",
+  "The factor a cancels, because all cubes are similar"
+ ],
+ "vce-spec12-three-dimensional-trigonometry-c1": [
+  "Let M be the midpoint of the edge where the two faces meet",
+  "The line in each face from M to the opposite vertex is perpendicular to this edge and has length √(2² − 1²) = √3",
+  "The two opposite vertices are 2 apart",
+  "By the cosine rule, cos θ = (3 + 3 − 4)/(2 × √3 × √3) = 2/6 = 1/3"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-10": [
+  "If θ = sin⁻¹(3/5), θ is acute and cos θ = 4/5",
+  "If φ = tan⁻¹(1/3), a right-angled triangle gives sin φ = 1/√10 and cos φ = 3/√10",
+  "So sin 2φ = 2 × 1/√10 × 3/√10 = 3/5"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-11": [
+  "cos 3x + cos x = 2 cos 2x cos x = 0",
+  "cos x = 0 gives x = π/2",
+  "x = π/4 or x = 3π/4"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-12": [
+  "sin 3x + sin x = 2 sin 2x cos x",
+  "cos 3x + cos x = 2 cos 2x cos x",
+  "Dividing gives sin 2x/cos 2x = tan 2x"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-13": [
+  "The domain is −3 ≤ x ≤ 3",
+  "Range [−π, π]",
+  "The endpoints are (−3, π) and (3, −π)"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-14": [
+  "Let A = tan⁻¹(1/2) and B = tan⁻¹(1/3). tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1",
+  "A and B are both between 0 and π/4, so 0 < A + B < π/2",
+  "The only angle in this interval with a tangent of 1 is π/4"
+ ],
+ "vce-spec12-inverse-circular-functions-and-sum-formulas-c1": [
+  "Let θ = sin⁻¹(x), so x = sin θ with −π/2 ≤ θ ≤ π/2",
+  "cos(π/2 − θ) = sin θ = x",
+  "0 ≤ π/2 − θ ≤ π, so cos⁻¹(x) = π/2 − θ and the sum is π/2"
+ ],
+ "vce-spec12-relative-velocity-and-statics-7": [
+  "The part of the swimmer’s velocity upstream must be 1 m/s, so sin θ = 1/2 and θ = 30° upstream from the line straight across",
+  "The speed across is 2 cos 30° = √3 m/s",
+  "The time is 60/√3 = 35 s"
+ ],
+ "vce-spec12-relative-velocity-and-statics-8": [
+  "Let the tensions be S (at 30°) and T (at 60°)",
+  "Horizontally, S cos 30° = T cos 60°, so T = √3S",
+  "Vertically, S sin 30° + T sin 60° = 50, so S/2 + 3S/2 = 50",
+  "So S = 25 N and T = 25√3 N (about 43.3 N)"
+ ],
+ "vce-spec12-relative-velocity-and-statics-9": [
+  "Equal x-coordinates: 2 + 3t = 10 − t, so t = 2",
+  "At t = 2, the y-coordinates are 1 + 4 = 5 and 7 − 2 = 5, which are equal",
+  "So the particles collide at t = 2, at the point (8, 5)"
+ ],
+ "vce-spec12-relative-velocity-and-statics-c1": [
+  "After t hours, the position of B relative to A is (10 − 3t)i + 4tj",
+  "The square of the distance is (10 − 3t)² + 16t² = 25t² − 60t + 100",
+  "This is smallest when t = 60/50 = 1.2 hours",
+  "The square is then 36 − 72 + 100 = 64, so the shortest distance is 8 km, at 1:12 pm"
+ ],
+ "vce-spec12-loci-and-conics-7": [
+  "x² + y² = (x − 4)² + (y − 2)², so 0 = −8x + 16 − 4y + 4",
+  "This gives y = −2x + 5"
+ ],
+ "vce-spec12-loci-and-conics-8": [
+  "x² + y² = 4[(x − 3)² + y²], so 3x² − 24x + 36 + 3y² = 0",
+  "Dividing by 3 gives x² − 8x + 12 + y² = 0, or (x − 4)² + y² = 4",
+  "This is a circle with centre (4, 0) and radius 2"
+ ],
+ "vce-spec12-loci-and-conics-9": [
+  "The distance to the focus equals the distance to the directrix: (x − 3)² + (y − 1)² = (x + 1)²",
+  "So (y − 1)² = (x + 1)² − (x − 3)² = 8x − 8",
+  "The equation is (y − 1)² = 8(x − 1)"
+ ],
+ "vce-spec12-loci-and-conics-10": [
+  "t = y/4, so x = 2y²/16 = y²/8, or y² = 8x",
+  "This is a parabola of the form y² = 4ax with a = 2",
+  "The focus is (2, 0) and the directrix is x = −2"
+ ],
+ "vce-spec12-loci-and-conics-c1": [
+  "r + r cos θ = 4, so r = 4 − x",
+  "Squaring gives x² + y² = 16 − 8x + x²",
+  "y² = −8(x − 2), which is a parabola",
+  "Vertex (2, 0)"
+ ],
+ "vce-spec12-discrete-random-variables-and-sums-7": [
+  "X₁ + X₂ = 2 for (0, 2), (2, 0) and (1, 1)",
+  "The probability is 0.37",
+  "Pr(2X = 2) = Pr(X = 1) = 0.5, which is different"
+ ],
+ "vce-spec12-discrete-random-variables-and-sums-8": [
+  "a + b = 0.6",
+  "a + 5b = 1.8",
+  "a = 0.3 and b = 0.3"
+ ],
+ "vce-spec12-discrete-random-variables-and-sums-9": [
+  "The expected prize is 100 × 0.01 + 20 × 0.05 = 1 + 1 = $2",
+  "The expected gain is 2 − 5 = −$3",
+  "Over a large number of tickets, a buyer would lose about $3 per ticket on average"
+ ],
+ "vce-spec12-discrete-random-variables-and-sums-10": [
+  "Both means are 7",
+  "Var(2X) = 4 × 35/12 = 35/3",
+  "Var(X₁ + X₂) = 2 × 35/12 = 35/6"
+ ],
+ "vce-spec12-discrete-random-variables-and-sums-c1": [
+  "E(S) = nμ, where S = X₁ + X₂ + … + Xₙ",
+  "Var(S) = nσ²",
+  "The sample mean is S/n, so its mean is nμ/n = μ",
+  "Its variance is (1/n²) × nσ² = σ²/n, so its standard deviation is σ/√n"
+ ]
+}

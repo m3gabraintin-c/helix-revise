@@ -167,6 +167,8 @@ test("a subtopic sprint draws only from that subtopic and raises its progress", 
   const { page, errors, close } = await open("#" + slug);
   await page.waitForSelector(".qcard");
   await page.check('input[name="sp-len"][value="5"]');
+  const points = json("content/points/methods.json"); // written questions marked point by point
+  let marks = 0;
   for (let n = 0; n < 5; n++) {
     await page.waitForSelector(".qcard");
     const conf = page.locator('.qcard input[name^="conf-"]'); // methods-1-1 has no multi-part questions (26 questions, 26 marks)
@@ -175,11 +177,12 @@ test("a subtopic sprint draws only from that subtopic and raises its progress", 
     assert.equal(bank.get(id)?.slug, slug, `sprint on ${slug} showed ${id}, from ${bank.get(id)?.slug}`);
     const q = bank.get(id).q;
     if (q[1] === 0) await page.locator(`.qcard .opts .opt[data-k="${q[4]}"]`).click();
-    else { await page.keyboard.press("r"); await page.keyboard.press("g"); } // written: show the model answer (R), mark it right (G)
+    else { await page.keyboard.press("r"); if (points[id]) await page.waitForSelector("#savept"); await page.keyboard.press("g"); } // written: show the model answer (R), mark it right (G)
+    marks += points[id] ? points[id].length : 1;
     await page.keyboard.press("Enter");
   }
   await page.waitForSelector(".result");
-  assert.match(await page.locator(".result").innerText(), /\b5\b[^\n]*\b5\b/, "results card should show 5 out of 5 marks");
+  assert.match(await page.locator(".result").innerText(), new RegExp(`\\b${marks}\\b[^\\n]*\\b${marks}\\b`), "results card should show full marks");
   // Answered all 5 right, so the subtopic bar rises to 5 of its 26 marks (raiseCover in js/activity.js).
   const prog = await store(page, "helix-progress-v2");
   assert.deepEqual({ best: prog?.[slug]?.best, total: prog?.[slug]?.total }, { best: 5, total: CAT.N[slug][1] },

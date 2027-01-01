@@ -6,7 +6,7 @@ import { typeset } from "./maths.js";
 import { elog, saveLog, CLEAR_AFTER, elSelect, elFilter } from "./progress.js";
 import { infoHtml, solBody } from "./multi-part.js";
 import { runQuiz } from "./quiz.js";
-import { mpanelHtml, ltabs } from "./mistake-panel.js";
+import { mpanelHtml, missHtml, ltabs } from "./mistake-panel.js";
 
 // ---- error log page ----
 let elRemoved = null; // the last removed entry, for Undo
@@ -31,7 +31,7 @@ function elItem({ k, e, q, p, sub }, n, lm) {
       ${p ? `${ctx.length ? `<details class="elmore"><summary>Show the question's context</summary><div class="info">${ctx.map(infoHtml).join("")}</div></details>` : ""}<p class="pq">${txt(p.question)} <span class="pmarks">${marksTxt(p.marks)}</span></p>` : ""}
       ${q.type === "mcq" ? `<ul class="elopts">${q.options.map((o, j) => `<li><b>${String.fromCharCode(65 + j)}.</b> ${txt(o)}</li>`).join("")}</ul>` : ""}
       <p class="xs muted">Logged ${e.times} ${e.times === 1 ? "time" : "times"} · last on ${esc(e.last)} · scored ${e.got} of ${marksTxt(e.of)}${e.right && e.right >= e.last ? ` · <b>Right on ${esc(e.right)}</b>` : ""}${e.done ? (e.cleared ? ` · <b>Cleared on ${esc(e.cleared)}</b> after ${CLEAR_AFTER} right in a row` : " · <b>Resolved</b>") : e.streak ? ` · right ${e.streak} of ${CLEAR_AFTER} in a row` : ""}</p>
-      ${yours}
+      ${yours}${q.type === "short" && e.miss && e.miss.length && e.got < e.of ? missHtml(e.miss) : ""}
       <details class="elmore"><summary>Show the ${q.type === "multi" ? "solution" : "answer"}</summary><div class="model">${sol}</div></details>
       ${mr ? mpanelHtml(mr, { compare: false, status: false }) : ""}
       <div class="elfields">

@@ -1,0 +1,1834 @@
+{
+ "methods12a1-lin-6": [
+  "Midpoint of AB = (2, 4)",
+  "Gradient of AB = 4/6 = 2/3, so perpendicular gradient = −3/2",
+  "y − 4 = −(3/2)(x − 2), giving y = −3x/2 + 7, or 3x + 2y = 14"
+ ],
+ "methods12a1-lin-7": [
+  "From the second equation y = 5x − 7",
+  "Substitute: 3x + 10x − 14 = 12, so 13x = 26, x = 2 and y = 3",
+  "The solution (2, 3) is the point of intersection of the two lines"
+ ],
+ "methods12a1-lin-8": [
+  "Interpreting both the gradient (cost per km) and the intercept (fixed fee) in context",
+  "Setting up the equation",
+  "d = 10 km"
+ ],
+ "methods12a1-lin-28": [
+  "(a) AB = √((5 − (−4))² + (−9 − 3)²) = √(81 + 144)",
+  "= √225 = 15",
+  "(b) Midpoint = ((−4 + 5)/2, (3 + (−9))/2) = (1/2, −3)"
+ ],
+ "methods12a1-lin-29": [
+  "Gradient of AB = 2/4 = 1/2",
+  "Gradient of AC = 2/(−1) = −2",
+  "The product is −1, so AB ⊥ AC and the angle at A is 90°",
+  "AB = √20, AC = √5, so area = ½ × √20 × √5 = ½ × 10 = 5 square units"
+ ],
+ "methods12a1-lin-30": [
+  "Substitute y = 2x − 1: 3x + 2(2x − 1) = 12",
+  "7x − 2 = 12, so x = 2",
+  "y = 2(2) − 1 = 3, so the intersection is (2, 3)"
+ ],
+ "methods12a1-lin-33": [
+  "(a) 40 + 8t = 15 + 13t",
+  "So 25 = 5t and t = 5 hours",
+  "(b) C = 40 + 8(5) = $80",
+  "(c) At t = 3: X = $64, Y = $54, so Company Y is cheaper"
+ ],
+ "methods12a1-lin-34": [
+  "Put y = 0: 3x = 30, so the x-intercept is (10, 0)",
+  "Put x = 0: −5y = 30, so the y-intercept is (0, −6)",
+  "Rearranging gives y = (3/5)x − 6, so the gradient is 3/5"
+ ],
+ "methods12a1-lin-35": [
+  "Let the point be (a, 0): (a − 1)² + 9 = (a − 5)² + 1",
+  "a² − 2a + 10 = a² − 10a + 26, so 8a = 16",
+  "a = 2, so the point is (2, 0). Check: both distances are √10"
+ ],
+ "methods12a1-lin-36": [
+  "Gradient of AB = (4 − (−2))/(2 − (−1)) = 6/3 = 2",
+  "Gradient of BC = (8 − 4)/(4 − 2) = 2; equal gradients with the common point B, so the points are collinear"
+ ],
+ "methods12a1-lin-37": [
+  "X: (−2 + x)/2 = 3, so x = 8",
+  "Y: (4 + y)/2 = −1, so y = −6, giving Q(8, −6)",
+  "PQ = √(10² + (−10)²) = √200 = 10√2"
+ ],
+ "methods12a1-lin-38": [
+  "y − 1 = −(3/4)(x − 8)",
+  "Multiply by 4: 4y − 4 = −3x + 24, so 3x + 4y = 28",
+  "Put y = 0: x = 28/3"
+ ],
+ "methods12a1-fdr-6": [
+  "(a) f(−2) = 2(4) + 6 = 14",
+  "(b) f(a + 1) = 2(a² + 2a + 1) − 3a − 3 = 2a² + a − 1",
+  "(c) f(a + 1) − f(a) = (2a² + a − 1) − (2a² − 3a) = 4a − 1"
+ ],
+ "methods12a1-fdr-7": [
+  "(a) Need 9 − x² ≥ 0, so domain = [−3, 3]",
+  "The output is a square root so is ≥ 0, with maximum √9 = 3 at x = 0, so range = [0, 3]",
+  "(b) x² + y² = 9 is a circle; for example x = 0 gives y = 3 and y = −3",
+  "So one input has two outputs and it fails the vertical line test"
+ ],
+ "methods12a1-fdr-8": [
+  "(a) f(−2) = 1; f(1) = 1; f(3) = 9",
+  "(b) For x < 1, x + 3 takes values in (−∞, 4)",
+  "For x ≥ 1, x² takes values in [1, ∞)",
+  "The union covers every real number, so range = R"
+ ],
+ "methods12a1-fdr-27": [
+  "(a) x + 2 ≠ 0, so domain = R \\ {−2}",
+  "(b) 3/(x + 2) never equals 0, so g(x) never equals −1; range = R \\ {−1}",
+  "(c) Vertical asymptote x = −2",
+  "Horizontal asymptote y = −1"
+ ],
+ "methods12a1-fdr-28": [
+  "(−∞, −3] ∪ (2, ∞)",
+  "The numbers not in the set are (−3, 2]"
+ ],
+ "methods12a1-fdr-29": [
+  "(a) f(x) = (x + 1)² − 9",
+  "Range = [−9, ∞)",
+  "(b) The vertex x = −1 is outside [0, 3], so f is increasing on the domain",
+  "f(0) = −8 and f(3) = 7, so range = [−8, 7]"
+ ],
+ "methods12a1-fdr-30": [
+  "(a) When x = 5, y² = 4 so y = 2 or y = −2",
+  "One input gives two outputs, so a vertical line cuts the graph twice and it is not a function",
+  "(b) Domain = [1, ∞) and range = [0, ∞)"
+ ],
+ "methods12a1-fdr-31": [
+  "(a) Length = 20 − w, so A(w) = w(20 − w) = 20w − w²",
+  "(b) Both side lengths must be positive, so domain = (0, 20)",
+  "The maximum is A(10) = 100 and A approaches 0 at the ends, so range = (0, 100]"
+ ],
+ "methods12a1-fdr-32": [
+  "(a) f(x) = 2x − 4 for x ≥ 2 and f(x) = 4 − 2x for x < 2",
+  "(b) Domain = R",
+  "Absolute value is non-negative and 0 is reached at x = 2, so range = [0, ∞)"
+ ],
+ "methods12a1-fdr-33": [
+  "f is decreasing, so the largest value is f(−2) = 5, included",
+  "The smallest value approaches f(5) = −2 but is not reached as x = 5 is excluded, so range = (−2, 5]"
+ ],
+ "methods12a1-fdr-34": [
+  "(a) f(0) = 0 and f(2) = 0, so two different inputs give the same output",
+  "Equivalently a horizontal line such as y = 0 cuts the graph twice",
+  "(b) The turning point is at x = 1, so restricting to [1, ∞) makes f one-to-one"
+ ],
+ "methods12a1-fdr-36": [
+  "f(x) = (x − 1)² − 1 so the minimum is f(1) = −1",
+  "f(−2) = 8 is included in the domain and exceeds the limiting value f(3) = 3",
+  "Range [−1, 8]"
+ ],
+ "methods12a1-quad-6": [
+  "Quadratic formula: x = (−2 ± √(4 + 48))/6",
+  "= (−2 ± √52)/6 = (−2 ± 2√13)/6 = (−1 ± √13)/3"
+ ],
+ "methods12a1-quad-7": [
+  "Y-intercept: (0, −5)",
+  "X-intercepts: (x − 5)(x + 1) = 0, so (5, 0) and (−1, 0)",
+  "Turning point: y = (x − 2)² − 9, so minimum at (2, −9)",
+  "Upward-opening parabola through these points, symmetric about x = 2"
+ ],
+ "methods12a1-quad-8": [
+  "Set x² + 1 = 2x + k, so x² − 2x + (1 − k) = 0",
+  "Discriminant Δ = 4 − 4(1 − k) = 4k. (a) Tangent when Δ = 0, so k = 0",
+  "(touching at (1, 2)). (b) Two intersections when Δ > 0, so k > 0"
+ ],
+ "methods12a1-quad-27": [
+  "Factorise: (2x + 1)(x − 3) = 0",
+  "So x = −½ or x = 3"
+ ],
+ "methods12a1-quad-28": [
+  "Complete the square: y = (x + 3)² − 9 + 2 = (x + 3)² − 7",
+  "Turning point is (−3, −7)"
+ ],
+ "methods12a1-quad-29": [
+  "Use y = a(x + 2)(x − 3)",
+  "At x = 0: −6a = −12, so a = 2",
+  "y = 2(x + 2)(x − 3) = 2x² − 2x − 12"
+ ],
+ "methods12a1-quad-30": [
+  "Δ = k² − 4(k + 3) = k² − 4k − 12",
+  "Δ = (k − 6)(k + 2), which is zero at k = 6 and k = −2",
+  "Two distinct solutions need Δ > 0, so k < −2 or k > 6"
+ ],
+ "methods12a1-quad-31": [
+  "(a) −5t(t − 3) = 0, so the ball lands at t = 3 s",
+  "(b) The maximum occurs midway at t = 1.5 s",
+  "Where h = −5(2.25) + 22.5 = 11.25 m"
+ ],
+ "methods12a1-quad-32": [
+  "Y-intercept: (0, 3)",
+  "X-intercepts: −(x − 3)(x + 1) = 0, so (3, 0) and (−1, 0)",
+  "Turning point: y = −(x − 1)² + 4, so maximum at (1, 4)",
+  "Downward-opening parabola through these points, symmetric about x = 1"
+ ],
+ "methods12a1-quad-33": [
+  "Set equal: x² − 2x − 3 = 2x + 2, so x² − 4x − 5 = 0",
+  "(x − 5)(x + 1) = 0, so x = 5 or x = −1",
+  "Points are (5, 12) and (−1, 0)"
+ ],
+ "methods12a1-quad-35": [
+  "(x + 2)² − 4 − 7 = 0, so (x + 2)² = 11",
+  "x = −2 ± √11"
+ ],
+ "methods12a1-quad-36": [
+  "Reflection in the x-axis",
+  "Dilation by a factor of 2 from the x-axis",
+  "Translation 1 unit to the left and 5 units up",
+  "Y-intercept: y = −2(1) + 5 = 3, so (0, 3)"
+ ],
+ "methods12a1-quad-37": [
+  "Δ = 9 − 4(2)(4) = −23",
+  "Since Δ < 0 there are no real roots, so no x-intercepts",
+  "Minimum at x = 3/4: y = 2(9/16) − 9/4 + 4 = 23/8"
+ ],
+ "methods12a1-cq-6": [
+  "f(x) = x(x² − x − 6) = x(x − 3)(x + 2)",
+  "X-intercepts at −2, 0 and 3; y-intercept (0, 0)",
+  "Positive leading coefficient, so y → −∞ as x → −∞ and y → ∞ as x → ∞",
+  "Graph crosses the axis at each intercept (three single factors), positive between −2 and 0 and negative between 0 and 3"
+ ],
+ "methods12a1-cq-7": [
+  "Form: y = a(x + 3)²(x − 2)",
+  "At x = 0: a(9)(−2) = −18a = 18, so a = −1",
+  "y = −(x + 3)²(x − 2). Leading coefficient negative, so y → −∞ as x → ∞"
+ ],
+ "methods12a1-cq-8": [
+  "(a) X-intercepts at −3, 0, 2. At x = 0 the factor is squared so the graph touches the axis and turns (flat); crosses at −3 and 2",
+  "Leading coefficient −1 (degree 4), so y → −∞ at both ends",
+  "(b) Test: f(1) = −1(−1)(4) = 4 > 0, f(−1) = −1(−3)(2) = 6 > 0, f(3) < 0, f(−4) < 0",
+  "So f(x) > 0 for −3 < x < 2, x ≠ 0, i.e. (−3, 0) ∪ (0, 2)"
+ ],
+ "methods12a1-cq-22": [
+  "X-intercepts at x = −1 and x = 2",
+  "Y-intercept: (1)²(2) = 2, so (0, 2)",
+  "The factor (x + 1) is squared, so the graph touches the x-axis and turns at x = −1; it crosses at x = 2",
+  "The leading term is −x³ (negative), so y → ∞ as x → −∞ and y → −∞ as x → ∞"
+ ],
+ "methods12a1-cq-23": [
+  "Let u = x², so u² − 3u − 4 = 0 and (u − 4)(u + 1) = 0, giving (x² − 4)(x² + 1) = 0",
+  "x² = 4 gives x = ±2",
+  "x² = −1 has no real solutions, so the only x-intercepts are (−2, 0) and (2, 0)"
+ ],
+ "methods12a1-cq-24": [
+  "Form: y = a(x − 2)²(x + 1)(x − 4)",
+  "At x = 0: a(4)(1)(−4) = −16a = 16, so a = −1",
+  "y = −(x − 2)²(x + 1)(x − 4)"
+ ],
+ "methods12a1-cq-25": [
+  "f has even degree and negative leading coefficient, so f(x) → −∞ as x → −∞ and as x → ∞",
+  "g has odd degree and positive leading coefficient, so g(x) → −∞ as x → −∞ and g(x) → ∞ as x → ∞"
+ ],
+ "methods12a1-cq-26": [
+  "(a) y = −(x − 3)³ + 2",
+  "(b) The inflection point moves from (0, 0) to (3, 2)",
+  "(c) Y-intercept: −(−3)³ + 2 = 27 + 2 = 29, so (0, 29)",
+  "X-intercept: (x − 3)³ = 2, so x = 3 + ∛2 ≈ 4.26"
+ ],
+ "methods12a1-cq-27": [
+  "x³ − 9x = x(x − 3)(x + 3), with roots −3, 0 and 3",
+  "Positive leading coefficient: the graph is below the axis for x < −3 and for 0 < x < 3, and above for −3 < x < 0 and x > 3",
+  "So x³ − 9x ≤ 0 for x ≤ −3 or 0 ≤ x ≤ 3 (roots included)"
+ ],
+ "methods12a1-cq-28": [
+  "The ends of a cubic go in opposite directions (one up, one down), so the continuous graph must cross the x-axis at least once",
+  "The ends of a quartic go in the same direction, so with a positive leading coefficient the graph can stay entirely above the axis",
+  "Example: y = x⁴ + 1 (any quartic whose minimum is above the axis)"
+ ],
+ "methods12a1-cq-29": [
+  "Form: y = a(x + 2)(x − 1)(x − 3)",
+  "At x = 2: a(4)(1)(−1) = −4a = 8",
+  "So a = −2 and y = −2(x + 2)(x − 1)(x − 3)",
+  "At x = 0: −2(2)(−1)(−3) = −12, so the y-intercept is (0, −12)"
+ ],
+ "methods12a1-cq-30": [
+  "(a) The base is (12 − 2x) by (8 − 2x) and the height is x, so V = x(12 − 2x)(8 − 2x)",
+  "(b) X-intercepts at x = 0, 4 and 6",
+  "The cut must be positive and less than half the shorter side, so 0 < x < 4"
+ ],
+ "methods12a1-cq-36": [
+  "f(1) = 0 gives a + b = −7 and f(2) = 0 gives 4a + 2b = −14",
+  "Solving gives a = 0 and b = −7",
+  "f(x) = x³ − 7x + 6 = (x − 1)(x − 2)(x + 3), so the third intercept is x = −3"
+ ],
+ "methods12a1-cq-37": [
+  "y = (x² − 4)² = (x − 2)²(x + 2)²",
+  "X-intercepts at x = ±2, where the graph touches the axis (repeated factors)",
+  "Y-intercept (0, 16), which is a local maximum",
+  "Positive leading coefficient so y → ∞ as x → ±∞, giving a W-shape"
+ ],
+ "methods12a1-frt-6": [
+  "P(2) = 8 − 12 − 8 + 12 = 0, so (x − 2) is a factor",
+  "Division gives P(x) = (x − 2)(x² − x − 6)",
+  "= (x − 2)(x − 3)(x + 2)"
+ ],
+ "methods12a1-frt-7": [
+  "P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5",
+  "P(−1) = 2: −1 + a − b − 6 = 2, so a − b = 9",
+  "Adding: 2a = 14, a = 7 and b = −2"
+ ],
+ "methods12a1-frt-8": [
+  "Q(x) = x² + 4x + 3",
+  "Remainder R = P(2) = 8 + 8 − 10 + 1 = 7",
+  "P(x) = (x − 2)(x² + 4x + 3) + 7"
+ ],
+ "methods12a1-frt-28": [
+  "P(−3) = −27 + 18 + 15 − 6 = 0, so (x + 3) is a factor",
+  "Division gives P(x) = (x + 3)(x² − x − 2)",
+  "= (x + 3)(x − 2)(x + 1)"
+ ],
+ "methods12a1-frt-29": [
+  "P(3) = 27 + 9k − 21 + 6 = 12 + 9k = −6",
+  "So k = −2",
+  "Then P(x) = x³ − 2x² − 7x + 6 and P(−1) = −1 − 2 + 7 + 6 = 10, so the remainder is 10"
+ ],
+ "methods12a1-frt-30": [
+  "Let P(x) = x³ − 3x² − 6x + 8. P(1) = 1 − 3 − 6 + 8 = 0, so (x − 1) is a factor",
+  "Division gives P(x) = (x − 1)(x² − 2x − 8)",
+  "= (x − 1)(x − 4)(x + 2)",
+  "So x = 1, x = 4 or x = −2"
+ ],
+ "methods12a1-frt-31": [
+  "P(1) = 1 + 1 − 7 − 1 + 6 = 0",
+  "P(−1) = 1 − 1 − 7 + 1 + 6 = 0",
+  "So (x − 1)(x + 1) = x² − 1 is a factor, and dividing gives P(x) = (x² − 1)(x² + x − 6)",
+  "= (x − 1)(x + 1)(x − 2)(x + 3)"
+ ],
+ "methods12a1-frt-33": [
+  "P(−1/2) = −1/4 + 7/4 − k/2 − 3 = 0",
+  "so −3/2 − k/2 = 0 and k = −3",
+  "Division gives P(x) = (2x + 1)(x² + 3x − 3), so the quotient is x² + 3x − 3"
+ ],
+ "methods12a1-frt-34": [
+  "P(−2) = −8 + 16 + 2 − 6 = 4",
+  "Since P(−2) ≠ 0, (x + 2) is not a factor of P(x)"
+ ],
+ "methods12a1-frt-35": [
+  "V(−3) = −27 + 27 + 12 − 12 = 0, so (x + 3) is a factor",
+  "Division gives V(x) = (x + 3)(x² − 4)",
+  "= (x + 3)(x − 2)(x + 2), so the dimensions are (x + 3), (x − 2) and (x + 2) cm",
+  "When x = 5: 8 × 3 × 7 = 168 cm³"
+ ],
+ "methods12a1-frt-36": [
+  "Let P(x) = 2x³ − 3x² − 11x + 6. P(3) = 54 − 27 − 33 + 6 = 0, so (x − 3) is a factor",
+  "Division gives P(x) = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2)",
+  "So x = 3, x = 1/2 or x = −2"
+ ],
+ "methods12a1-frt-37": [
+  "P(1) = 1 − 5 + 7 − 3 = 0, so (x − 1) is a factor",
+  "Division gives P(x) = (x − 1)(x² − 4x + 3)",
+  "= (x − 1)²(x − 3), so (x − 1) is the repeated factor"
+ ],
+ "methods12a1-frt-38": [
+  "P(x) = (x − 3)(x² + 2x − 1) + 4",
+  "= x³ − x² − 7x + 3 + 4, which gives P(x) = x³ − x² − 7x + 7",
+  "P(3) = 27 − 9 − 21 + 7 = 4, as required"
+ ],
+ "vce-methods12-fr-c1": [
+  "a = −1",
+  "Remainder 6"
+ ],
+ "methods12a1-spe-6": [
+  "Try x = 2: 8 − 12 − 20 + 24 = 0, so (x − 2) is a factor",
+  "Dividing: (x − 2)(x² − x − 12)",
+  "= (x − 2)(x − 4)(x + 3), so x = 2, 4 or −3"
+ ],
+ "methods12a1-spe-7": [
+  "x² = 1 or x² = 9",
+  "x = ±1 or x = ±3",
+  "(u + 3)(u − 2) = 0, where u = x²",
+  "x = ±√2, with x² = −3 rejected"
+ ],
+ "methods12a1-spe-8": [
+  "x(x + 2)(x + 5) = 120, so x³ + 7x² + 10x − 120 = 0",
+  "Try x = 3: 27 + 63 + 30 − 120 = 0, so (x − 3) is a factor",
+  "Dividing: (x − 3)(x² + 10x + 40) = 0; the quadratic has discriminant 100 − 160 < 0 so no further real roots",
+  "x = 3, so the dimensions are 3 cm, 5 cm, 8 cm (3 × 5 × 8 = 120)"
+ ],
+ "methods12a1-spe-26": [
+  "x(x² − 9) = x(x − 3)(x + 3) = 0",
+  "x = 0, x = 3 or x = −3"
+ ],
+ "methods12a1-spe-27": [
+  "Try x = 2: 8 + 8 − 10 − 6 = 0, so (x − 2) is a factor",
+  "Dividing gives (x − 2)(x² + 4x + 3)",
+  "= (x − 2)(x + 1)(x + 3), so x = 2, −1 or −3"
+ ],
+ "methods12a1-spe-28": [
+  "Group: x²(2x − 1) − 4(2x − 1)",
+  "= (2x − 1)(x² − 4) = (2x − 1)(x − 2)(x + 2)",
+  "So x = 1/2, x = 2 or x = −2"
+ ],
+ "methods12a1-spe-29": [
+  "Let u = x²: 2u² − 11u + 5 = 0",
+  "(2u − 1)(u − 5) = 0, so u = 1/2 or u = 5",
+  "x² = 1/2 gives x = ±√2/2",
+  "x² = 5 gives x = ±√5"
+ ],
+ "methods12a1-spe-30": [
+  "Substitute x = −1: −1 + k + 4 − 6 = 0",
+  "So k = 3",
+  "Dividing x³ + 3x² − 4x − 6 by (x + 1) gives (x + 1)(x² + 2x − 6)",
+  "The quadratic gives x = −1 ± √7, so the solutions are x = −1, −1 + √7 and −1 − √7"
+ ],
+ "methods12a1-spe-31": [
+  "The box has base (12 − 2x) by (12 − 2x) and height x, so x(12 − 2x)² = 128, giving 4x³ − 48x² + 144x − 128 = 0 and x³ − 12x² + 36x − 32 = 0",
+  "Try x = 2: 8 − 48 + 72 − 32 = 0, so (x − 2) is a factor",
+  "Dividing: (x − 2)(x² − 10x + 16) = (x − 2)(x − 2)(x − 8), so x = 2 or x = 8",
+  "Since 12 − 2x > 0 requires x < 6, x = 8 is rejected and x = 2 cm"
+ ],
+ "methods12a1-spe-32": [
+  "Let u = x² − 3x: u² − 2u − 8 = 0",
+  "(u − 4)(u + 2) = 0, so u = 4 or u = −2",
+  "x² − 3x − 4 = 0 gives (x − 4)(x + 1) = 0, so x = 4 or x = −1",
+  "x² − 3x + 2 = 0 gives (x − 1)(x − 2) = 0, so x = 1 or x = 2"
+ ],
+ "methods12a1-spe-33": [
+  "Try x = 1: 1 − 7 + 14 − 8 = 0, so (x − 1) is a factor",
+  "Dividing gives (x − 1)(x² − 6x + 8)",
+  "= (x − 1)(x − 2)(x − 4), so x = 1, 2 or 4"
+ ],
+ "methods12a1-spe-34": [
+  "Dividing by x² assumes x ≠ 0, so the solution x = 0 is lost",
+  "Correctly, x³ − 4x² = x²(x − 4) = 0, so x = 0 or x = 4"
+ ],
+ "methods12a1-spe-37": [
+  "Test x = 3: 27 + 36 − 33 − 30 = 0, so (x − 3) is a factor",
+  "x³ + 4x² − 11x − 30 = (x − 3)(x² + 7x + 10) = (x − 3)(x + 2)(x + 5)",
+  "Solutions x = 3, x = −2, x = −5"
+ ],
+ "methods12a1-spe-38": [
+  "x²(x + 2) = 45, so x³ + 2x² − 45 = 0",
+  "27 + 18 − 45 = 0, so x = 3 is a solution",
+  "x³ + 2x² − 45 = (x − 3)(x² + 5x + 15) and the discriminant 25 − 60 < 0, so no other real solutions",
+  "The base has side 3 cm"
+ ],
+ "vce-methods12-sp-c1": [
+  "(x − 1) is a factor, leaving x² − x − 6 (or another correct factor and quotient)",
+  "x = −2, 1, 3"
+ ],
+ "methods12a1-pwr-6": [
+  "Asymptotes: x = 1 and y = 2",
+  "Y-intercept: 3/(−1) + 2 = −1, so (0, −1)",
+  "X-intercept: 3/(x − 1) = −2, so x − 1 = −3/2 and x = −1/2, so (−1/2, 0)",
+  "Domain R \\ {1}, range R \\ {2}"
+ ],
+ "methods12a1-pwr-7": [
+  "4/x = x + 3, so 4 = x² + 3x (x ≠ 0) and x² + 3x − 4 = 0",
+  "(x + 4)(x − 1) = 0, so x = 1 or x = −4",
+  "Points: (1, 4) and (−4, −1)"
+ ],
+ "methods12a1-pwr-8": [
+  "(1, 2): a(1)^n = 2, so a = 2",
+  "(2, 16): 2(2^n) = 16, so 2^n = 8 and n = 3",
+  "y = 2x³; f(−x) = −2x³ = −f(x), so it is an odd function"
+ ],
+ "methods12a1-pwr-26": [
+  "Asymptotes: x = −1 and y = 4",
+  "Domain: R \\ {−1}",
+  "Range: R \\ {4}"
+ ],
+ "methods12a1-pwr-27": [
+  "Form: y = a/(x − 1) + 3",
+  "Substitute (3, 5): 5 = a/2 + 3",
+  "So a = 4 and y = 4/(x − 1) + 3"
+ ],
+ "methods12a1-pwr-28": [
+  "f(−x) = (−x)⁻³ = −x⁻³ = −f(x), so the function is odd",
+  "Domain: R \\ {0}"
+ ],
+ "methods12a1-pwr-29": [
+  "2x + 5 = 2(x + 1) + 3, so y = 3/(x + 1) + 2",
+  "Asymptotes: x = −1 and y = 2",
+  "Y-intercept: when x = 0, y = 5, so (0, 5)"
+ ],
+ "methods12a1-pwr-30": [
+  "16^(3/4) = (⁴√16)³ = 2³ = 8",
+  "125^(−2/3) = 1/(∛125)² = 1/5² = 1/25"
+ ],
+ "methods12a1-pwr-31": [
+  "Dilation by a factor of 2 from the x-axis (y = 2/x)",
+  "Reflection in the x-axis (y = −2/x)",
+  "Translation 3 units to the left and 1 unit up"
+ ],
+ "methods12a1-pwr-32": [
+  "6 = k/4, so k = 24",
+  "With 8 pumps, T = 24/8 = 3 hours",
+  "24/n = 2, so n = 12 pumps"
+ ],
+ "methods12a1-pwr-33": [
+  "Raise both sides of x^(3/2) = 27 to the power 2/3",
+  "x = 27^(2/3) = 9",
+  "x^(−1/3) = 1/2 gives x^(1/3) = 2",
+  "So x = 8"
+ ],
+ "methods12a1-pwr-34": [
+  "X⁻² = x⁻⁴ gives x⁴ = x², so x²(x² − 1) = 0 and x = ±1 (x ≠ 0)",
+  "Points: (1, 1) and (−1, 1)",
+  "For |x| > 1, x⁻² > x⁻⁴ (e.g. x = 2: 1/4 > 1/16), so y = x⁻² is higher"
+ ],
+ "methods12a1-pwr-35": [
+  "Swap x and y: x = 1/(y − 2) + 3",
+  "Rearrange: y − 2 = 1/(x − 3), so f⁻¹(x) = 1/(x − 3) + 2",
+  "Domain R \\ {3}, range R \\ {2}"
+ ],
+ "methods12a1-pwr-38": [
+  "Asymptotes x = 3 and y = 2",
+  "Domain R \\ {3}",
+  "Range (−∞, 2)",
+  "Solving 1/(x − 3)² = 2 gives (x − 3)² = 1/2, so x = 3 ± √2/2"
+ ],
+ "methods12a1-pwr-39": [
+  "2 = k/9 so k = 18",
+  "y = 18/36 = 1/2 when x = −6",
+  "f(−x) = 18/(−x)² = f(x), so the function is even and symmetrical about the y-axis"
+ ],
+ "methods12a1-trf-6": [
+  "Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 5 units up",
+  "Vertex (−1, 5)",
+  "Y-intercept: −2(1) + 5 = 3, so (0, 3)"
+ ],
+ "methods12a1-trf-7": [
+  "Each point (x, y) maps to (x + 1, −y + 2)",
+  "(−3, 4) → (−2, −2)",
+  "(0, 0) → (1, 2); (2, −1) → (3, 3)"
+ ],
+ "methods12a1-trf-8": [
+  "(a) Dilation gives y = 2(x³ − x)",
+  "Reflection in the y-axis replaces x with −x: y = 2(−x³ + x) = −2x³ + 2x",
+  "(b) (x, y) → (−x, 2y), so (2, 6) → (−2, 12)",
+  "Check: −2(−8) + 2(−2) = 16 − 4 = 12"
+ ],
+ "methods12a1-trf-27": [
+  "y = (x − 2)² − 3",
+  "Translation 2 units right and 3 units down, so the vertex is (2, −3)"
+ ],
+ "methods12a1-trf-28": [
+  "Equation y = 2/(x + 1) − 3",
+  "Asymptotes x = −1 and y = −3",
+  "Y-intercept 2 − 3 = −1, so (0, −1); x-intercept 2/(x + 1) = 3 gives x = −1/3, so (−1/3, 0)"
+ ],
+ "methods12a1-trf-29": [
+  "x/2 = 4 gives x = 8",
+  "y = 3(−6) + 1 = −17, so the image point is (8, −17)"
+ ],
+ "methods12a1-trf-30": [
+  "Translation: y = (x + 2)²; dilation: y = 3(x + 2)²; reflection: y = −3(x + 2)²",
+  "Vertex (−2, 0)",
+  "Y-intercept: −3(2)² = −12, so (0, −12)"
+ ],
+ "methods12a1-trf-31": [
+  "g(x) = −√(x/4) + 3",
+  "Domain [0, ∞)",
+  "Range (−∞, 3]",
+  "X-intercept: √(x/4) = 3, x/4 = 9, so x = 36"
+ ],
+ "methods12a1-trf-32": [
+  "Reflection in the x-axis, translation 3 units left and 6 units up",
+  "Vertex (−3, 6)",
+  "(x + 3)² = 6 gives x = −3 ± √6"
+ ],
+ "methods12a1-trf-34": [
+  "y = a(x + 1)² + 3",
+  "At x = 1: 4a + 3 = −5, so a = −2 and y = −2(x + 1)² + 3",
+  "Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 3 units up"
+ ],
+ "methods12a1-trf-35": [
+  "(a) y = 4(x + 1)² − 1",
+  "(b) Dilation by factor 4 from the x-axis, translation 1 unit left and 1 unit down",
+  "(c) 4(x + 1)² = 1 gives (x + 1)² = 1/4",
+  "So x = −1/2 and x = −3/2"
+ ],
+ "methods12a1-trf-36": [
+  "Each point (x, y) maps to (x − 1, 2y). x-intercepts (−2, 0) and (4, 0)",
+  "Turning point (1, 18)",
+  "It is still a maximum since the dilation factor is positive"
+ ],
+ "methods12a1-trf-39": [
+  "Dilation from the y-axis replaces x with x/2, giving y = 4/x²",
+  "Reflection and translation give y = −4/(x − 1)² + 4",
+  "Asymptotes x = 1 and y = 4",
+  "Range (−∞, 4)"
+ ],
+ "methods12a1-inv-6": [
+  "Domain of f: x + 3 ≥ 0, so [−3, ∞); range [−1, ∞)",
+  "Swap: x = √(y + 3) − 1, so √(y + 3) = x + 1 and y = (x + 1)² − 3",
+  "F⁻¹(x) = (x + 1)² − 3",
+  "With domain equal to the range of f, [−1, ∞)"
+ ],
+ "methods12a1-inv-7": [
+  "(a) f(x) = (x − 2)² − 3 has its turning point at x = 2, so the largest such domain is [2, ∞)",
+  "(b) x = (y − 2)² − 3, so y − 2 = √(x + 3) (positive root since y ≥ 2)",
+  "F⁻¹(x) = 2 + √(x + 3)",
+  "Domain [−3, ∞)"
+ ],
+ "methods12a1-inv-8": [
+  "f(f(x)) = ((x + 3)/(x − 1) + 3) / ((x + 3)/(x − 1) − 1)",
+  "Numerator: (x + 3 + 3x − 3)/(x − 1) = 4x/(x − 1); denominator: (x + 3 − x + 1)/(x − 1) = 4/(x − 1)",
+  "So f(f(x)) = 4x/4 = x, hence f = f⁻¹"
+ ],
+ "methods12a1-inv-25": [
+  "Swap and solve: x = 5 − 2y, so y = (5 − x)/2, giving f⁻¹(x) = (5 − x)/2",
+  "Domain of f⁻¹ is R",
+  "Range of f⁻¹ is R"
+ ],
+ "methods12a1-inv-26": [
+  "Swap: x = 2/(y + 1) − 3, so x + 3 = 2/(y + 1)",
+  "Then y + 1 = 2/(x + 3), so f⁻¹(x) = 2/(x + 3) − 1",
+  "Domain of f⁻¹ = range of f = R \\ {−3}",
+  "Range of f⁻¹ = domain of f = R \\ {−1}"
+ ],
+ "methods12a1-inv-27": [
+  "g(h(x)) = 3 × (x + 7)/3 − 7 = x + 7 − 7 = x",
+  "h(g(x)) = (3x − 7 + 7)/3 = x, so h = g⁻¹"
+ ],
+ "methods12a1-inv-28": [
+  "Swap: x = (y + 1)² − 5, so (y + 1)² = x + 5",
+  "Since y ≤ −1, y + 1 = −√(x + 5), so f⁻¹(x) = −1 − √(x + 5)",
+  "Domain of f⁻¹ = range of f = [−5, ∞)",
+  "Range of f⁻¹ = domain of f = (−∞, −1]"
+ ],
+ "methods12a1-inv-29": [
+  "Swap: x = √(2y + 3), so x² = 2y + 3 and f⁻¹(x) = (x² − 3)/2",
+  "Domain of f⁻¹ = range of f = [0, ∞)",
+  "Intersection lies on y = x: √(2x + 3) = x, so 2x + 3 = x², i.e. (x − 3)(x + 1) = 0",
+  "x = −1 is rejected since √1 ≠ −1, so the point is (3, 3)"
+ ],
+ "methods12a1-inv-30": [
+  "Swap: x = (3y + 1)/(y − 2), so xy − 2x = 3y + 1",
+  "Then y(x − 3) = 2x + 1, so f⁻¹(x) = (2x + 1)/(x − 3)",
+  "Domain of f⁻¹ = range of f = R \\ {3}",
+  "Range of f⁻¹ = domain of f = R \\ {2}"
+ ],
+ "methods12a1-inv-31": [
+  "A horizontal line such as y = 0 cuts the graph at two points",
+  "So f is not one-to-one, e.g. f(−2) = f(2) = 0",
+  "Restricting the domain to x ≥ 0 (or x ≤ 0) makes f one-to-one, so an inverse exists"
+ ],
+ "methods12a1-inv-32": [
+  "Swap: x = 2ʸ + 1, so 2ʸ = x − 1 and f⁻¹(x) = log₂(x − 1)",
+  "Domain of f⁻¹ = range of f = (1, ∞)",
+  "Range of f⁻¹ = domain of f = R"
+ ],
+ "methods12a1-inv-33": [
+  "Swap: x = (y − 1)³ + 2, so (y − 1)³ = x − 2",
+  "F⁻¹(x) = 1 + ∛(x − 2)",
+  "F⁻¹(10) = 1 + ∛8 = 3"
+ ],
+ "methods12a1-inv-34": [
+  "For x ≤ 3, |x − 3| = 3 − x, so f(x) = 4 − x",
+  "Swap: x = 4 − y, so f⁻¹(x) = 4 − x",
+  "Domain of f⁻¹ = range of f = [1, ∞)",
+  "Range of f⁻¹ = domain of f = (−∞, 3]"
+ ],
+ "methods12a1-inv-35": [
+  "Make C the subject: F − 32 = 1.8C",
+  "So C = (F − 32)/1.8",
+  "When F = 86, C = 54/1.8 = 30°C"
+ ],
+ "methods12a1-inv-36": [
+  "Swap: x = −√(4 − y), so x² = 4 − y",
+  "F⁻¹(x) = 4 − x²",
+  "Domain of f⁻¹ = range of f = (−∞, 0]",
+  "Range of f⁻¹ = domain of f = (−∞, 4]"
+ ],
+ "methods12a1-inv-39": [
+  "f(x) = (x + 2)² − 4 so f⁻¹(x) = √(x + 4) − 2",
+  "Domain of f⁻¹ is [−4, ∞) (the range of f)",
+  "Solve f(x) = x: x² + 3x = 0 so x = 0 or x = −3",
+  "x = −3 is outside the domain, so the intersection is (0, 0)"
+ ],
+ "methods12a2-idx-7": [
+  "(a^(1/2) b⁻¹)⁴ = a²b⁻⁴",
+  "(a^(3/2) b²)⁻² = a⁻³b⁻⁴",
+  "Product = a^(2 − 3) b^(−4 − 4) = a⁻¹b⁻⁸ = 1/(a b⁸)"
+ ],
+ "methods12a2-idx-8": [
+  "Common denominator: [(2 − √3) + (2 + √3)] / [(2 + √3)(2 − √3)]",
+  "Numerator = 4",
+  "Denominator = 4 − 3 = 1, so the sum is 4"
+ ],
+ "methods12a2-idx-26": [
+  "(3x²y⁻¹)² = 9x⁴y⁻²",
+  "(x⁻³y)³ = x⁻⁹y³",
+  "Product = 9x⁻⁵y = 9y/x⁵"
+ ],
+ "methods12a2-idx-28": [
+  "Let u = 2ˣ so u² − 5u + 4 = 0",
+  "(u − 1)(u − 4) = 0 so u = 1 or u = 4",
+  "2ˣ = 1 gives x = 0",
+  "2ˣ = 4 gives x = 2"
+ ],
+ "methods12a2-idx-29": [
+  "(√2)⁵ = 2^(5/2)",
+  "2^(5/2) ÷ 2^(−1/2) = 2^(5/2 + 1/2) = 2³ = 8"
+ ],
+ "methods12a2-idx-30": [
+  "Multiply top and bottom by (3 + √5)",
+  "Denominator = 9 − 5 = 4",
+  "10(3 + √5)/4 = (15 + 5√5)/2"
+ ],
+ "methods12a2-idx-31": [
+  "√18 = 3√2, √50 = 5√2, √8 = 2√2",
+  "3√2 + 5√2 − 2√2 = 6√2"
+ ],
+ "methods12a2-idx-32": [
+  "(√7 + 2)² = 11 + 4√7 and (√7 − 2)² = 11 − 4√7",
+  "Difference = 8√7"
+ ],
+ "methods12a2-idx-35": [
+  "(8a³)^(2/3) = 8^(2/3) a² = 4a²",
+  "(a^(1/2))² = a",
+  "4a² ÷ a = 4a"
+ ],
+ "methods12a2-idx-36": [
+  "Multiply top and bottom by (2 + √3)",
+  "Denominator = 4 − 3 = 1",
+  "Numerator (2 + √3)² = 7 + 4√3, so a = 7, b = 4"
+ ],
+ "methods12a2-idx-39": [
+  "Multiply top and bottom by (√5 + √2)",
+  "Numerator (√5 + √2)² = 5 + 2√10 + 2 = 7 + 2√10",
+  "Denominator 5 − 2 = 3"
+ ],
+ "methods12a2-expg-6": [
+  "(a) y = −8",
+  "(b) f(0) = 2 − 8 = −6, so (0, −6)",
+  "2^(x + 1) = 8 = 2³, so x = 2, giving (2, 0)",
+  "Range (−8, ∞)"
+ ],
+ "methods12a2-expg-7": [
+  "Translate 1 unit right, reflect in the x-axis, translate 3 units up",
+  "Asymptote y = 3",
+  "y-intercept: −2⁻¹ + 3 = 5/2, i.e. (0, 2.5)"
+ ],
+ "methods12a2-expg-8": [
+  "c = −2 from the asymptote",
+  "a = 3",
+  "y = 10"
+ ],
+ "methods12a2-expg-28": [
+  "Horizontal asymptote y = 2",
+  "Y-intercept: 4 × 1 + 2 = 6, so (0, 6)"
+ ],
+ "methods12a2-expg-29": [
+  "Set y = 0: 5 × 2^x = 20, so 2^x = 4",
+  "2^x = 2², so x = 2 and the intercept is (2, 0)"
+ ],
+ "methods12a2-expg-30": [
+  "Substitute: 9a = 18",
+  "a = 2",
+  "y = 2 × 3⁻¹ = 2/3"
+ ],
+ "methods12a2-expg-31": [
+  "b³ = 64, so b = 4",
+  "b > 1 so the function is increasing",
+  "y = 4⁻² = 1/16"
+ ],
+ "methods12a2-expg-32": [
+  "They share the y-intercept (0, 1) (or the horizontal asymptote y = 0)",
+  "(1/2)^x = 2^(−x), so one is the reflection of the other in the y-axis"
+ ],
+ "methods12a2-expg-33": [
+  "(a) y = 2",
+  "(b) f(0) = 3⁻¹ + 2 = 7/3, so (0, 7/3)",
+  "(c) 3^(x − 1) > 0 so f(x) > 2 for all x and never equals 0",
+  "(d) Range (2, ∞)"
+ ],
+ "methods12a2-expg-34": [
+  "Translate 1 unit to the left",
+  "Dilate by factor 2 from the x-axis",
+  "Translate 5 units down",
+  "Asymptote y = −5"
+ ],
+ "methods12a2-expg-35": [
+  "a + c = 4 and 8a + c = 25",
+  "Subtracting: 7a = 21, so a = 3 and c = 1",
+  "Rule y = 3 × 2^x + 1"
+ ],
+ "methods12a2-expg-36": [
+  "Equate: 2^x + 1 = 3 × 2^x − 7, so 2 × 2^x = 8",
+  "2^x = 4, so x = 2",
+  "y = 4 + 1 = 5, so the point is (2, 5)"
+ ],
+ "methods12a2-expg-37": [
+  "P(0) = 200",
+  "P(2) = 200 × 2.25 = 450",
+  "Horizontal asymptote P = 0"
+ ],
+ "methods12a2-expg-38": [
+  "(a) f(0) = 6 − 1 = 5, so (0, 5)",
+  "(b) As x → ∞, 2^(−x) → 0, so y = 6",
+  "(c) 2^(−x) > 0 so f(x) < 6; range (−∞, 6)"
+ ],
+ "methods12a2-expg-39": [
+  "Equation y = 3^(−x) − 4",
+  "Asymptote y = −4",
+  "Y-intercept: 1 − 4 = −3, so (0, −3)"
+ ],
+ "methods12a2-log-7": [
+  "log₄ 32 = log₂ 32 / log₂ 4 = 5/2",
+  "(b) Log₅ 9 = log₃ 9 / log₃ 5",
+  "The product = log₃ 9 = 2"
+ ],
+ "methods12a2-log-8": [
+  "Domain (3, ∞) and asymptote x = 3",
+  "f(x) = 0: log₂(x − 3) = −1",
+  "x − 3 = 1/2, x = 7/2"
+ ],
+ "methods12a2-log-28": [
+  "2 log₃ 5 = log₃ 25, so the first two terms cancel to 0",
+  "Remaining term log₃ 9 = 2"
+ ],
+ "methods12a2-log-32": [
+  "(a) 12 = 2² × 3, so log_{a} 12 = 2(0.35) + 0.55",
+  "= 1.25",
+  "(b) log_{a}(2/3) = 0.35 − 0.55 = −0.2"
+ ],
+ "methods12a2-log-33": [
+  "Swap x and y: x = 2 log₅ y − 1",
+  "Log₅ y = (x + 1)/2",
+  "F⁻¹(x) = 5^((x + 1)/2)",
+  "Domain R (all reals), range (0, ∞)"
+ ],
+ "methods12a2-log-34": [
+  "log_{a}(1/b) = log_{a} 1 − log_{a} b by the quotient law",
+  "Since log_{a} 1 = 0, this equals −log_{a} b"
+ ],
+ "methods12a2-log-36": [
+  "(a) Log₂(x²/y) = 2 log₂ x − log₂ y = 6 − 5",
+  "= 1",
+  "(b) Log₂ √(xy) = ½(3 + 5) = 4"
+ ],
+ "methods12a2-expm-6": [
+  "(a) N(0) = 200",
+  "(b) N(4) = 200 × 3² = 1800",
+  "3^(t/2) = 27 = 3³",
+  "t/2 = 3, so t = 6 hours"
+ ],
+ "methods12a2-expm-7": [
+  "(a) V = 30 000 × 0.85³",
+  "V = $18 423.75",
+  "(b) Solve 0.85^t = 0.5",
+  "t = log 0.5 / log 0.85 ≈ 4.27 years (value is below half after about 4.27 years)"
+ ],
+ "methods12a2-expm-27": [
+  "Take logs: (x + 1) log 2 = x log 3",
+  "x(log 3 − log 2) = log 2, so x = log 2 / (log 3 − log 2)",
+  "x ≈ 1.71"
+ ],
+ "methods12a2-expm-28": [
+  "(a) C = 80 × 0.8³ = 80 × 0.512",
+  "= 40.96 mg/L",
+  "(b) Solve 0.8^t = 10/80 = 1/8",
+  "t = log(1/8) / log 0.8 ≈ 9.32 hours"
+ ],
+ "methods12a2-expm-29": [
+  "Let u = 5^x: u² − 6u + 5 = 0",
+  "(u − 1)(u − 5) = 0, so u = 1 or u = 5 (both positive)",
+  "5^x = 1 gives x = 0 and 5^x = 5 gives x = 1"
+ ],
+ "methods12a2-expm-30": [
+  "(a) Y-intercept gives a = 5",
+  "5b³ = 40, so b³ = 8 and b = 2",
+  "(b) y = 5 × 2⁵ = 160"
+ ],
+ "methods12a2-expm-31": [
+  "Solve 12 000 × 1.06^t = 20 000",
+  "1.06^t = 5/3",
+  "t = log(5/3) / log 1.06 ≈ 8.8 years"
+ ],
+ "methods12a2-expm-32": [
+  "(a) m = 240 × (1/2)^2.5",
+  "≈ 42.4 g",
+  "(b) 15/240 = 1/16 = (1/2)⁴",
+  "t/8 = 4, so t = 32 days"
+ ],
+ "methods12a2-expm-33": [
+  "e^(3x) = 5, so 3x = log_{e} 5 and x = (log_{e} 5)/3",
+  "x ≈ 0.536"
+ ],
+ "methods12a2-expm-34": [
+  "(a) 3000 × 1.06² = $3370.80",
+  "(b) 24 months: 3000 × 1.005²⁴",
+  "≈ $3381.48, which is about $10.68 more than annual compounding"
+ ],
+ "methods12a2-expm-35": [
+  "Let u = 3^x: 3u² − 28u + 9 = 0",
+  "(3u − 1)(u − 9) = 0",
+  "u = 1/3 or u = 9, both positive",
+  "So x = −1 or x = 2"
+ ],
+ "methods12a2-expm-36": [
+  "(a) e^(3k) = 2",
+  "So k = (log_{e} 2)/3 ≈ 0.231",
+  "(b) 9 hours is three doublings, so the factor is 2³ = 8"
+ ],
+ "methods12a2-expm-38": [
+  "At t = 0, T = 20 + 70 = 90 °C",
+  "70e^(−0.1t) = 20 so e^(−0.1t) = 2/7",
+  "t = 10 log_{e}(3.5) ≈ 12.5 minutes"
+ ],
+ "methods12a2-expm-39": [
+  "A = 80 × (1/2)^{t/6}",
+  "10 = 80 × (1/2)^{t/6} gives (1/2)^{t/6} = 1/8 = (1/2)³, so t = 18 hours"
+ ],
+ "methods12a2-uc-6": [
+  "sin = −1/2",
+  "cos = √3/2",
+  "tan = −1/√3 = −√3/3"
+ ],
+ "methods12a2-uc-7": [
+  "Sin²θ = 144/169",
+  "The negative sign in quadrant 3",
+  "tan θ = 12/5"
+ ],
+ "methods12a2-uc-8": [
+  "sin(6π/5) = sin(π + π/5) = −sin(π/5) = −a",
+  "sin(4π/5) = sin(π − π/5) = a",
+  "cos(3π/10) = cos(π/2 − π/5) = sin(π/5) = a"
+ ],
+ "methods12a2-uc-26": [
+  "210° × π/180 = 7π/6",
+  "5π/12 × 180/π = 75°"
+ ],
+ "methods12a2-uc-27": [
+  "cos is negative in quadrants 2 and 3, reference angle π/4",
+  "θ = 3π/4 and θ = 5π/4"
+ ],
+ "methods12a2-uc-28": [
+  "Quadrant 2: sin > 0, cos < 0; the hypotenuse is √(25 + 144) = 13, so sin θ = 5/13",
+  "cos θ = −12/13"
+ ],
+ "methods12a2-uc-29": [
+  "Arc length = rθ = 8 × 3π/4 = 6π cm",
+  "Area = ½r²θ = ½ × 64 × 3π/4 = 24π cm²"
+ ],
+ "methods12a2-uc-31": [
+  "sin θ = √3/2",
+  "θ = π/3 and θ = 2π/3"
+ ],
+ "methods12a2-uc-32": [
+  "x² + y² = 1 so y² = 1 − 9/25 = 16/25",
+  "Quadrant 4 so y = −4/5 and sin θ = −4/5",
+  "tan θ = y/x = (−4/5)/(3/5) = −4/3"
+ ],
+ "methods12a2-uc-33": [
+  "θ = l/r = 6π/9 = 2π/3 radians",
+  "In degrees 2π/3 × 180/π = 120°",
+  "Area = ½r²θ = ½ × 81 × 2π/3 = 27π cm²"
+ ],
+ "methods12a2-uc-34": [
+  "cos(5π/3): quadrant 4, reference angle π/3, cos positive so 1/2",
+  "sin(5π/6): quadrant 2, reference angle π/6, so 1/2",
+  "tan(5π/4): quadrant 3, reference angle π/4, tan positive so 1",
+  "Total = 1/2 + 1/2 − 1 = 0"
+ ],
+ "methods12a2-uc-37": [
+  "−7π/6 is coterminal with 5π/6 (add 2π), which is in quadrant 2 with reference angle π/6",
+  "sin(−7π/6) = 1/2 and cos(−7π/6) = −√3/2"
+ ],
+ "methods12a2-uc-38": [
+  "Area = ½r²θ gives 54π = 72θ, so θ = 3π/4",
+  "Arc length = rθ = 12 × 3π/4 = 9π cm"
+ ],
+ "methods12a2-uc-40": [
+  "On a unit circle, the arc for an angle of x radians has length x, and sin x is the vertical height of the point",
+  "When x is small, the arc is almost a vertical straight line, so its length and the height are almost equal"
+ ],
+ "methods12a2-sc-6": [
+  "Write as 2 sin(3(x − π/3)) + 1",
+  "Amplitude 2; period 2π/3",
+  "Range [−1, 3], translated π/3 to the right",
+  "y-intercept: 2 sin(−π) + 1 = 1"
+ ],
+ "methods12a2-sc-7": [
+  "The five points: (0, −1), (π/4, 0), (π/2, 1), (3π/4, 0) and (π, −1)",
+  "One full period, of length π",
+  "It starts at a minimum, rises to a maximum at π/2, then returns"
+ ],
+ "methods12a2-sc-8": [
+  "b = 2π/12 = π/6",
+  "a = (6 − 2)/2 = 2",
+  "c = 4",
+  "h ≥ 5 for t in [0, 2] and [10, 12]"
+ ],
+ "methods12a2-sc-25": [
+  "Period = 2π ÷ (1/2) = 4π, so one full cycle is drawn",
+  "Amplitude 3 gives maximum 3 and minimum −3",
+  "Key points (0, 0), (π, 3), (2π, 0), (3π, −3), (4π, 0)"
+ ],
+ "methods12a2-sc-26": [
+  "Amplitude a = (7 − 1)/2 = 3",
+  "c = (7 + 1)/2 = 4",
+  "b = 2π/4π = 1/2, so y = 3cos(x/2) + 4"
+ ],
+ "methods12a2-sc-27": [
+  "Period = 2π ÷ (π/12) = 24 hours",
+  "Minimum 15 − 6 = 9 °C at t = 0 and t = 24 (midnight)",
+  "Maximum 15 + 6 = 21 °C at t = 12 (noon)",
+  "At t = 6, cos(π/2) = 0 so T = 15 °C"
+ ],
+ "methods12a2-sc-28": [
+  "Dilation of factor 2 from the x-axis",
+  "Reflection in the x-axis",
+  "Dilation of factor 3 from the y-axis",
+  "Period 6π and range [−2, 2]"
+ ],
+ "methods12a2-sc-29": [
+  "y = cos(2(x + π/6)) − 2, so h = −π/6, k = −2",
+  "Translated π/6 units to the left and 2 units down",
+  "Period 2π/2 = π",
+  "Range [−3, −1]"
+ ],
+ "methods12a2-sc-30": [
+  "a = 3",
+  "b = 2π ÷ (2π/3) = 3, so y = 3 sin(3x)",
+  "y = 3 sin(π/4) = 3√2/2"
+ ],
+ "methods12a2-sc-31": [
+  "Maximum when x − π/3 = 0: (π/3, 2)",
+  "Minimum when x − π/3 = π: (4π/3, −2)",
+  "Y-intercept: 2cos(−π/3) = 1, so (0, 1)"
+ ],
+ "methods12a2-sc-36": [
+  "Period = 2π ÷ (π/20) = 40 seconds",
+  "Maximum height = 12 + 10 = 22 m",
+  "Minimum height = 12 − 10 = 2 m",
+  "H(10) = 12 − 10cos(π/2) = 12 m"
+ ],
+ "methods12a2-sc-37": [
+  "Period π gives b = 2π/π = 2",
+  "Substituting, a sin(π/3) = 2, so a(√3/2) = 2",
+  "a = 4/√3 = 4√3/3"
+ ],
+ "methods12a2-tan-6": [
+  "Period π/2",
+  "Asymptotes where 2x − π/2 = π/2 + kπ",
+  "Asymptotes x = 0, π/2, π",
+  "x-intercepts at x = π/4 and 3π/4"
+ ],
+ "methods12a2-tan-7": [
+  "2x ∈ [0, 2π]",
+  "2x = π/4 or 5π/4",
+  "x = π/8 or 5π/8"
+ ],
+ "methods12a2-tan-8": [
+  "tan = sin/cos on the unit circle",
+  "cos = 0 at π/2",
+  "The behaviour either side"
+ ],
+ "methods12a2-tan-26": [
+  "Period = π/4",
+  "Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4",
+  "In the interval these are x = π/8 and x = 3π/8"
+ ],
+ "methods12a2-tan-27": [
+  "Reference angle is π/3, and tan is negative in quadrants 2 and 4",
+  "x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3"
+ ],
+ "methods12a2-tan-28": [
+  "Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6",
+  "tan u = 1 gives u = π/4 or u = 5π/4",
+  "x = u + π/6, so x = 5π/12 or x = 17π/12"
+ ],
+ "methods12a2-tan-29": [
+  "tan(−x) = sin(−x) / cos(−x)",
+  "= −sin x / cos x = −tan x, so tan is an odd function"
+ ],
+ "methods12a2-tan-30": [
+  "Period π",
+  "Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4",
+  "X-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4",
+  "Y-intercept f(0) = tan(π/4) = 1"
+ ],
+ "methods12a2-tan-31": [
+  "Period π/b = π/2, so b = 2",
+  "Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a",
+  "So a = 3 and b = 2"
+ ],
+ "methods12a2-tan-33": [
+  "tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x",
+  "Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign",
+  "The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift"
+ ],
+ "methods12a2-tan-34": [
+  "Let u = 3x, so 0 ≤ u ≤ 3π",
+  "tan u = −1 gives u = 3π/4, 7π/4, 11π/4",
+  "x = u/3, so x = π/4, 7π/12, 11π/12"
+ ],
+ "methods12a2-tan-35": [
+  "tan x = −1/√3",
+  "Reference angle π/6, with tan negative in quadrants 2 and 4",
+  "x = 5π/6 and x = −π/6"
+ ],
+ "methods12a2-tan-36": [
+  "Dilation by factor 2 from the x-axis",
+  "Dilation by factor 3 from the y-axis",
+  "Translation 1 unit down",
+  "Period = π ÷ (1/3) = 3π"
+ ],
+ "methods12a2-tan-38": [
+  "The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11",
+  "Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25"
+ ],
+ "methods12a2-sol-6": [
+  "Factorise: (2 sin x − 1)(sin x + 1) = 0",
+  "sin x = 1/2 gives x = π/6, 5π/6",
+  "sin x = −1 gives x = 3π/2",
+  "Solutions x = π/6, 5π/6, 3π/2"
+ ],
+ "methods12a2-sol-7": [
+  "cos(2x − π/3) = 1/√2 = √2/2",
+  "Let θ = 2x − π/3 ∈ [−π/3, 5π/3]",
+  "θ = −π/4 or π/4 (7π/4 is outside the interval)",
+  "x = (θ + π/3)/2, so x = π/24 or x = 7π/24"
+ ],
+ "methods12a2-sol-8": [
+  "cos(πt/12) = −1/2",
+  "πt/12 = 2π/3 or 4π/3",
+  "t = 8 or t = 16",
+  "T > 23 for 8 < t < 16, which is 8 hours"
+ ],
+ "methods12a2-sol-26": [
+  "cos x = −1/2",
+  "Cosine is negative in quadrants 2 and 3 with reference angle π/3, so x = 2π/3 and 4π/3"
+ ],
+ "methods12a2-sol-27": [
+  "sin(2x) = −√2/2 with 2x ∈ [0, 2π]",
+  "2x = 5π/4 or 7π/4",
+  "x = 5π/8 or 7π/8"
+ ],
+ "methods12a2-sol-28": [
+  "Factorise: (2cos x − 1)(cos x − 1) = 0",
+  "cos x = 1/2 gives x = π/3",
+  "x = 5π/3",
+  "cos x = 1 gives x = 0 and x = 2π"
+ ],
+ "methods12a2-sol-29": [
+  "Divide by cos x (cos x = 0 is not a solution since it would force sin x = 0, which is impossible) to give tan x = √3",
+  "x = π/3",
+  "x = π + π/3 = 4π/3"
+ ],
+ "methods12a2-sol-30": [
+  "Use cos²x = 1 − sin²x: 2 − 2sin²x + sin x = 1, so 2sin²x − sin x − 1 = 0",
+  "Factorise: (2sin x + 1)(sin x − 1) = 0",
+  "sin x = −1/2 gives x = 7π/6 and 11π/6",
+  "sin x = 1 gives x = π/2"
+ ],
+ "methods12a2-sol-31": [
+  "sin(x + π/4) = √3/2",
+  "Let θ = x + π/4 ∈ [−3π/4, 5π/4], so θ = π/3 or 2π/3",
+  "x = θ − π/4 = π/12 or 5π/12"
+ ],
+ "methods12a2-sol-32": [
+  "h = 2.75: 1.5 sin(πt/6) = 0.75, so sin(πt/6) = 1/2",
+  "πt/6 ∈ [0, 2π] so πt/6 = π/6 or 5π/6",
+  "t = 1 or t = 5",
+  "h > 2.75 when 1 < t < 5, which is 4 hours"
+ ],
+ "methods12a2-sol-33": [
+  "The equation is tan x = 5/3, and tan x has period π and takes each real value once per period",
+  "4π/π = 4 periods, so there are 4 solutions"
+ ],
+ "methods12a2-sol-34": [
+  "3x ∈ [0, 3π]",
+  "3x = 5π/6, 7π/6 or 17π/6",
+  "x = 5π/18, 7π/18 or 17π/18"
+ ],
+ "methods12a2-sol-37": [
+  "Use sin²x = 1 − cos²x to get 2cos²x + 3cos x − 2 = 0",
+  "Factorise: (2cos x − 1)(cos x + 2) = 0",
+  "cos x = −2 has no solution, so cos x = 1/2",
+  "x = π/3 or 5π/3"
+ ],
+ "methods12a2-sol-38": [
+  "sin(x/2) = −1/2 with 0 ≤ x/2 ≤ 2π",
+  "x/2 = 7π/6 or 11π/6",
+  "x = 7π/3 or 11π/3"
+ ],
+ "vce-methods12-st-c1": [
+  "x = π/12 and x = 5π/12",
+  "x = 13π/12 and x = 17π/12"
+ ],
+ "methods12a2-prob-6": [
+  "(a) Union = 22 + 18 − 8 = 32, so 8 own neither",
+  "(b) Cat only = 18 − 8 = 10, P = 10/40 = 1/4",
+  "(c) P(dog | cat) = 8/18 = 4/9",
+  "(d) P(dog) × P(cat) = 22/40 × 18/40 = 0.2475 but P(dog ∩ cat) = 8/40 = 0.2",
+  "Not equal, so not independent"
+ ],
+ "methods12a2-prob-7": [
+  "(a) P(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.10",
+  "(b) P(A) × P(B) = 0.4 × 0.25 = 0.10 = P(A ∩ B), so independent",
+  "(c) Independent events have independent complements, so P(A | B′) = P(A) = 0.4"
+ ],
+ "methods12a2-prob-8": [
+  "(a) P(late) = 0.3 × 0.6 + 0.7 × 0.1",
+  "P(late) = 0.18 + 0.07 = 0.25",
+  "P(rain given late) = P(rain ∩ late)/P(late)",
+  "= 0.18/0.25 = 0.72"
+ ],
+ "methods12a2-prob-28": [
+  "(a) P(A ∪ B) = 0.5 + 0.3 − 0.12 = 0.68",
+  "(b) P(A) × P(B) = 0.15 ≠ 0.12 = P(A ∩ B), so not independent",
+  "(c) P(A | B) = 0.12/0.3 = 0.4"
+ ],
+ "methods12a2-prob-29": [
+  "(a) P(A ∪ B) = 0.2 + 0.45 = 0.65",
+  "(b) P(A′ ∩ B′) = 1 − 0.65 = 0.35",
+  "(c) P(A | B) = P(A ∩ B)/P(B) = 0/0.45 = 0"
+ ],
+ "methods12a2-prob-30": [
+  "(a) Union = 70 + 50 − 30 = 90, so 120 − 90 = 30 play neither",
+  "(b) Netball only = 70 − 30 = 40 and tennis only = 50 − 30 = 20",
+  "(c) P(tennis | netball) = 30/70 = 3/7",
+  "(d) Not tennis = 120 − 50 = 70, of whom 40 play netball, so 40/70 = 4/7"
+ ],
+ "methods12a2-prob-31": [
+  "(a) P(A ∩ B) = 0.6 × 0.25 = 0.15",
+  "(b) P(A ∪ B) = 0.6 + 0.25 − 0.15 = 0.70",
+  "(c) A′ and B are independent, so P(A′ ∩ B) = 0.4 × 0.25 = 0.10"
+ ],
+ "methods12a2-prob-32": [
+  "(a) P(A ∩ B) = 0.5 × 0.4 = 0.20",
+  "(b) P(B) = 0.20 + 0.5 × 0.2 = 0.30",
+  "(c) P(A | B) = 0.20/0.30 = 2/3",
+  "(d) Not independent, since P(B | A) = 0.4 ≠ 0.3 = P(B)"
+ ],
+ "methods12a2-prob-33": [
+  "P(A ∩ B) = P(A) − P(A ∩ B′) = 0.8 − 0.32 = 0.48",
+  "P(A) × P(B) = 0.8 × 0.6 = 0.48 = P(A ∩ B), so A and B are independent"
+ ],
+ "methods12a2-prob-34": [
+  "(a) P(choir ∩ drama) = 0.4 × 0.75 = 0.30",
+  "(b) P(drama) = 0.30 + 0.6 × 0.25 = 0.45",
+  "(c) P(choir | drama) = 0.30/0.45 = 2/3"
+ ],
+ "methods12a2-prob-35": [
+  "P(A ∩ B) = 0.4 + 0.5 − 0.7 = 0.2",
+  "A′ ∪ B′ = (A ∩ B)′, so P(A′ ∪ B′) = 1 − 0.2 = 0.8"
+ ],
+ "methods12a2-prob-36": [
+  "(a) Union = 28 + 20 − 9 = 39, so 50 − 39 = 11 study neither",
+  "(b) French only = 19 and Japanese only = 11, so P = 30/50 = 3/5",
+  "(c) P(French | Japanese) = 9/20",
+  "(d) P(F) × P(J) = 0.56 × 0.4 = 0.224 but P(F ∩ J) = 9/50 = 0.18; not equal, so not independent"
+ ],
+ "methods12a2-prob-37": [
+  "Mutually exclusive events have P(A ∩ B) = 0",
+  "Independence requires P(A ∩ B) = P(A) × P(B), which is non-zero when both probabilities are non-zero, so the two conditions contradict"
+ ],
+ "methods12a2-prob-38": [
+  "(a) P(B) = P(A ∩ B)/P(A | B) = 0.2/0.5 = 0.4",
+  "(b) P(A) = P(A ∩ B)/P(B | A) = 0.2/0.4 = 0.5",
+  "(c) P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7"
+ ],
+ "methods12a3-cp-6": [
+  "(a) Pr(C | Y) = 36/60 = 0.6",
+  "(b) Pr(C) = 90/150 = 0.6",
+  "Pr(C | Y) = Pr(C), so C and Y are independent"
+ ],
+ "methods12a3-cp-7": [
+  "Let Pr(B) = p. Independence: Pr(A ∩ B) = 0.4p",
+  "Pr(A ∪ B) = 0.4 + p − 0.4p = 0.7",
+  "0.6p = 0.3 so Pr(B) = 0.5"
+ ],
+ "methods12a3-cp-8": [
+  "(a) Pr(D) = 0.6 × 0.03 + 0.4 × 0.05",
+  "Pr(D) = 0.018 + 0.020 = 0.038",
+  "Pr(X given D) = 0.018/0.038",
+  "= 9/19 ≈ 0.474"
+ ],
+ "methods12a3-cp-28": [
+  "(a) Pr(GG) = 6/10 × 5/9 = 1/3",
+  "(b) Pr(GY) = 6/10 × 4/9 = 4/15 and Pr(YG) = 4/10 × 6/9 = 4/15",
+  "Pr(different) = 8/15"
+ ],
+ "methods12a3-cp-30": [
+  "(a) Pr(positive) = 0.02 × 0.95 + 0.98 × 0.04",
+  "= 0.019 + 0.0392 = 0.0582",
+  "(b) Pr(condition | positive) = 0.019/0.0582",
+  "≈ 0.326"
+ ],
+ "methods12a3-cp-32": [
+  "Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B)",
+  "= Pr(B) − Pr(A)Pr(B) by independence",
+  "= Pr(B)(1 − Pr(A)) = Pr(A′)Pr(B), so A′ and B are independent"
+ ],
+ "methods12a3-cp-33": [
+  "(a) 30/70 = 3/7",
+  "(b) 30/45 = 2/3",
+  "(c) Pr(Physics) = 45/120 = 3/8",
+  "Pr(Physics | girl) = 3/7 ≠ 3/8, so the events are not independent"
+ ],
+ "methods12a3-cp-34": [
+  "(a) Pr(A ∩ B) = 0.6 + 0.5 − 0.9 = 0.2",
+  "(b) Pr(A | B) = 0.2/0.5 = 0.4",
+  "Pr(A | B) ≠ Pr(A) = 0.6 (or 0.6 × 0.5 = 0.3 ≠ 0.2), so A and B are not independent"
+ ],
+ "methods12a3-cp-35": [
+  "Pr(sum is 8) = 5/36, from (2,6), (3,5), (4,4), (5,3), (6,2)",
+  "Pr(sum is 8 and both even) = 3/36, from (2,6), (4,4), (6,2)",
+  "Pr(both even | sum 8) = 3/36 ÷ 5/36 = 3/5"
+ ],
+ "methods12a3-cp-37": [
+  "(a) 0.4 = 0.5 × Pr(B | A) + 0.5 × 0.2",
+  "So Pr(B | A) = 0.6",
+  "(b) Pr(A | B) = 0.5 × 0.6/0.4 = 0.75",
+  "(c) Pr(B | A) = 0.6 ≠ Pr(B) = 0.4, so A and B are not independent"
+ ],
+ "methods12a3-pc-6": [
+  "Treat Alice and Ben as one block: 4! × 2!",
+  "= 48",
+  "5! − 48 = 120 − 48 = 72"
+ ],
+ "methods12a3-pc-7": [
+  "Cases: 2 girls, 2 boys = ⁵C₂ × ⁶C₂ = 10 × 15 = 150",
+  "3 girls, 1 boy = ⁵C₃ × ⁶C₁ = 10 × 6 = 60",
+  "4 girls = ⁵C₄ = 5. Total = 150 + 60 + 5 = 215. Check: ¹¹C₄ = 330, minus 0 girls (15) and 1 girl (100) = 215"
+ ],
+ "methods12a3-pc-27": [
+  "⁷C₃ = 7!/(3! × 4!) = (7 × 6 × 5)/6 = 35",
+  "⁷P₃ = 7 × 6 × 5 = 210"
+ ],
+ "methods12a3-pc-30": [
+  "(a) ¹²C₅ = 792",
+  "⁵C₃ × ⁷C₂",
+  "= 10 × 21 = 210",
+  "(c) Subtract the all-women committees: 792 − ⁵C₅ = 792 − 1 = 791"
+ ],
+ "methods12a3-pc-31": [
+  "⁸C₃ = 56",
+  "⁸C₄ = 70, so the sum is 126",
+  "⁹C₄ = (9 × 8 × 7 × 6)/24 = 126, so the two are equal"
+ ],
+ "methods12a3-pc-33": [
+  "(a) 9 × 9 × 8 × 7 = 4536",
+  "(b) Ends in 0: 9 × 8 × 7 = 504",
+  "Ends in 5: first digit has 8 choices (not 0 or 5), then 8 × 7 for the middle digits, giving 8 × 8 × 7 = 448",
+  "Total 504 + 448 = 952"
+ ],
+ "methods12a3-pc-36": [
+  "Choose the 2 hearts from 13: ¹³C₂ = 78",
+  "Choose the other 3 cards from the 39 non-hearts: ³⁹C₃ = 9139",
+  "Total 78 × 9139 = 712 842"
+ ],
+ "methods12a3-rc-6": [
+  "(a) f(3) = 27 − 6 = 21 and f(1) = 1 − 2 = −1",
+  "Average rate = (21 − (−1))/(3 − 1) = 22/2 = 11",
+  "(b) It is the gradient of the secant (chord) joining (1, −1) and (3, 21)"
+ ],
+ "methods12a3-rc-7": [
+  "(a) P(3) = 860, P(0) = 500, so (860 − 500)/3 = 120 bacteria per hour",
+  "(b) P(4) = 1140, so (1140 − 860)/1 = 280 bacteria per hour",
+  "(c) The growth rate is increasing over time, as expected for a quadratic with positive coefficient"
+ ],
+ "methods12a3-rc-8": [
+  "0 to 5 min: (60 − 90)/5 = −6 °C per minute",
+  "5 to 10 min: (45 − 60)/5 = −3 °C per minute",
+  "The tea is cooling in both intervals (negative rates) but the rate of cooling slows down as it approaches room temperature"
+ ],
+ "methods12a3-rc-26": [
+  "(a) s(2 + h) − s(2) = (4 + 4h + h²) − 4 = 4h + h²",
+  "Gradient = (4h + h²)/h = 4 + h",
+  "(b) As h → 0, 4 + h → 4, so the instantaneous velocity is 4 m s⁻¹"
+ ],
+ "methods12a3-rc-27": [
+  "(a) 50/2 = 25 km h⁻¹ and (b) (140 − 50)/3 = 30 km h⁻¹",
+  "(c) 140/5 = 28 km h⁻¹",
+  "The mean of 25 and 30 is 27.5, which differs because the two intervals have different lengths (2 h and 3 h), so the average must be weighted by time"
+ ],
+ "methods12a3-rc-28": [
+  "(a) f(3) = −3 and f(1) = −3, so the average rate is 0/2 = 0",
+  "(b) f(3 + h) − f(3) = (9 + 6h + h² − 12 − 4h) − (−3) = 2h + h²",
+  "Dividing by h gives 2 + h, which approaches 2 as h → 0, so the instantaneous rate is 2",
+  "(c) f′(x) = 2x − 4 = 0 gives x = 2"
+ ],
+ "methods12a3-rc-29": [
+  "Change in population = 15 600 − 12 000 = 3600 over 10 years",
+  "Average rate = 3600/10 = 360 people per year"
+ ],
+ "methods12a3-rc-30": [
+  "(a) s(3) = 51 and s(1) = 1",
+  "Average velocity = (51 − 1)/(3 − 1) = 25 m s⁻¹",
+  "(b) s′(t) = 6t² − 1, so s′(2) = 23 m s⁻¹",
+  "(c) The velocity is not constant, so the average over an interval need not equal the instantaneous value at its midpoint"
+ ],
+ "methods12a3-rc-31": [
+  "The average rate is the change in position divided by the change in time over an interval, shown as the gradient of a secant (chord)",
+  "The instantaneous rate is the rate at a single moment, like a speedometer reading, found as the limit as the interval shrinks to zero and shown as the gradient of the tangent"
+ ],
+ "methods12a3-rc-32": [
+  "(a) C(20) = 2100 and C(10) = 900",
+  "Average rate = 1200/10 = $120 per item",
+  "(b) C′(10) = 8 × 10 = $80 per item"
+ ],
+ "methods12a3-rc-34": [
+  "f(4) = 16 − 24 + 1 = −7 and f(0) = 1",
+  "Average rate = (−7 − 1)/4 = −2",
+  "f′(x) = 2x − 6",
+  "Setting 2x − 6 = −2 gives x = 2"
+ ],
+ "methods12a3-rc-36": [
+  "f(1) = 1 and f(1 + h) = 3(1 + h)² − 2(1 + h) = 1 + 4h + 3h²",
+  "Secant gradient = (4h + 3h²)/h = 4 + 3h",
+  "As h → 0, the instantaneous rate of change at x = 1 is 4"
+ ],
+ "methods12a3-rc-37": [
+  "(a) h(0) = 0 and h(2) = 60, so the average velocity is 60/2 = 30 m/s",
+  "(b) h(4) = 80, so the average velocity is (80 − 60)/2 = 10 m/s",
+  "(c) The average velocity is smaller later, so the rocket is slowing down"
+ ],
+ "methods12a3-fp-6": [
+  "[f(x + h) − f(x)]/h = [(x + h)² + 3(x + h) − x² − 3x]/h",
+  "= (2xh + h² + 3h)/h = 2x + 3 + h",
+  "As h → 0, f′(x) = 2x + 3"
+ ],
+ "methods12a3-fp-7": [
+  "f(3) = 18 − 3 = 15",
+  "f(3 + h) = 2(9 + 6h + h²) − 3 − h = 15 + 11h + 2h²",
+  "[f(3 + h) − f(3)]/h = 11 + 2h → 11 as h → 0, so f′(3) = 11"
+ ],
+ "methods12a3-fp-8": [
+  "f(x + h) − f(x) = (x + h)³ − (x + h) − x³ + x = 3x²h + 3xh² + h³ − h",
+  "Dividing by h: 3x² + 3xh + h² − 1",
+  "As h → 0 this tends to 3x² − 1"
+ ],
+ "methods12a3-fp-23": [
+  "[f(x + h) − f(x)]/h = [4(x + h)² + 5 − 4x² − 5]/h",
+  "= (8xh + 4h²)/h = 8x + 4h",
+  "As h → 0, f′(x) = 8x"
+ ],
+ "methods12a3-fp-24": [
+  "[f(x + h) − f(x)]/h = [1/(x + h) − 1/x]/h",
+  "Combine over a common denominator: [x − (x + h)]/[x(x + h)] = −h/[x(x + h)]",
+  "Dividing by h gives −1/[x(x + h)]",
+  "As h → 0, f′(x) = −1/x²"
+ ],
+ "methods12a3-fp-25": [
+  "f(−2) = 4 + 10 = 14 and f(−2 + h) = 4 − 4h + h² + 10 − 5h = 14 − 9h + h²",
+  "[f(−2 + h) − f(−2)]/h = (−9h + h²)/h = −9 + h",
+  "As h → 0, f′(−2) = −9"
+ ],
+ "methods12a3-fp-26": [
+  "[2(x + h)³ − 2x³]/h = 2(3x²h + 3xh² + h³)/h",
+  "= 6x² + 6xh + 2h²",
+  "As h → 0, f′(x) = 6x²"
+ ],
+ "methods12a3-fp-27": [
+  "The quotient at x = 0 is [f(h) − f(0)]/h = |h|/h",
+  "h > 0 this equals 1, so the limit from the right is 1",
+  "h < 0 it equals −1, so the limit from the left is −1; the two limits differ, so f′(0) does not exist"
+ ],
+ "methods12a3-fp-28": [
+  "f(2) = 2 and f(2 + h) = 4 + 4h + h² − 2 − h = 2 + 3h + h²",
+  "[f(2 + h) − f(2)]/h = 3 + h",
+  "As h → 0 the gradient is 3",
+  "Tangent: y − 2 = 3(x − 2), so y = 3x − 4"
+ ],
+ "methods12a3-fp-29": [
+  "[(x + h)² − x²]/h = 2x + h",
+  "As h → 0, f′(x) = 2x",
+  "2x = 6 gives x = 3, so the point is (3, 9)"
+ ],
+ "methods12a3-fp-30": [
+  "2x + h is the gradient of the secant for a particular value of h; the derivative requires taking the limit as h → 0",
+  "This gives the correct derivative f′(x) = 2x"
+ ],
+ "methods12a3-fp-35": [
+  "f(x + h) − f(x) = 3(2xh + h²) − 2h = 6xh + 3h² − 2h",
+  "[f(x + h) − f(x)]/h = 6x + 3h − 2",
+  "As h → 0, f′(x) = 6x − 2"
+ ],
+ "methods12a3-fp-36": [
+  "(x + h)⁴ = x⁴ + 4x³h + 6x²h² + 4xh³ + h⁴",
+  "f(x + h) − f(x) = 4x³h + 6x²h² + 4xh³ + h⁴",
+  "Dividing by h gives 4x³ + 6x²h + 4xh² + h³",
+  "As h → 0, f′(x) = 4x³"
+ ],
+ "methods12a3-fp-37": [
+  "f(−1 + h) = (−1 + h)² + 2(−1 + h) = −1 + h², and f(−1) = −1, so the quotient is h²/h = h",
+  "As h → 0 the gradient is 0",
+  "The tangent passes through (−1, −1), so its equation is y = −1"
+ ],
+ "vce-methods12-dp-c1": [
+  "[(x + h)² + 3(x + h) − x² − 3x] ÷ h = 2x + h + 3",
+  "As h → 0, f′(x) = 2x + 3"
+ ],
+ "methods12a3-dp-6": [
+  "f′(x) = 6x² − 18x + 12",
+  "= 6(x − 1)(x − 2)",
+  "So f′(x) = 0 when x = 1 or x = 2"
+ ],
+ "methods12a3-dp-7": [
+  "dy/dx = 2x + b",
+  "At x = 1: 2 + b = 2, so b = 0",
+  "y(0) = c = 3"
+ ],
+ "methods12a3-dp-8": [
+  "(a) h′(t) = 20 − 10t",
+  "(b) 20 − 10t = 0 gives t = 2 s",
+  "h(2) = 40 − 20 = 20 m, the maximum height"
+ ],
+ "methods12a3-dp-9": [
+  "dy/dx = 3x² − 8x + 1",
+  "At x = 3: 27 − 24 + 1 = 4"
+ ],
+ "methods12a3-dp-11": [
+  "dy/dx = 3x² − 12",
+  "3x² − 12 = 0 gives x = 2 or x = −2",
+  "The points are (2, −16) and (−2, 16)"
+ ],
+ "methods12a3-dp-12": [
+  "f(x + h) = 3(x² + 2xh + h²) − x − h",
+  "f(x + h) − f(x) = 6xh + 3h² − h",
+  "Dividing by h gives 6x + 3h − 1",
+  "As h → 0, f′(x) = 6x − 1"
+ ],
+ "methods12a3-dp-13": [
+  "Average rate = (f(3) − f(1))/2 = (21 − (−1))/2 = 11",
+  "f′(x) = 3x² − 2, so f′(2) = 10"
+ ],
+ "methods12a3-dp-14": [
+  "dy/dx = 2x + b",
+  "Stationary at x = 2: 4 + b = 0, so b = −4",
+  "y(2) = 4 − 8 + c = −1, so c = 3"
+ ],
+ "methods12a3-dp-15": [
+  "The required gradient is 9",
+  "dy/dx = 3x² − 6x",
+  "3x² − 6x = 9 gives (x − 3)(x + 1) = 0, so x = 3 or x = −1",
+  "The points are (3, 2) and (−1, −2)"
+ ],
+ "methods12a3-dp-16": [
+  "v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4)",
+  "v = 0 when t = 2 s and t = 4 s",
+  "s(2) = 20 m and s(4) = 16 m"
+ ],
+ "methods12a3-dp-17": [
+  "f′(x) = 2x − 6",
+  "f is decreasing when f′(x) < 0, that is x < 3"
+ ],
+ "methods12a3-dp-18": [
+  "From the point: a + b = 5",
+  "dy/dx = 3ax² + b, so 3a + b = 7",
+  "Subtracting gives 2a = 2, so a = 1 and b = 4"
+ ],
+ "methods12a3-dp-31": [
+  "f′(x) = 4x³ − 8x",
+  "= 4x(x² − 2)",
+  "So f′(x) = 0 when x = 0, x = √2 or x = −√2"
+ ],
+ "methods12a3-dp-33": [
+  "f(x) = x³ − x² − 6x",
+  "f′(x) = 3x² − 2x − 6",
+  "f′(1) = 3 − 2 − 6 = −5"
+ ],
+ "methods12a3-dp-34": [
+  "V′(t) = 12 − 2t",
+  "The volume stops increasing when V′(t) = 0",
+  "12 − 2t = 0, so t = 6 minutes"
+ ],
+ "methods12a3-dp-35": [
+  "f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1)",
+  "f is increasing when f′(x) > 0",
+  "So x < −1 or x > 3"
+ ],
+ "methods12a3-dp-36": [
+  "y = x³ − 3x², so x-intercepts are x = 0 and x = 3",
+  "dy/dx = 3x² − 6x",
+  "Gradient is 0 at x = 0 and 27 − 18 = 9 at x = 3"
+ ],
+ "methods12a3-dp-37": [
+  "Average rate = (f(4) − f(1))/3 = (0 − (−3))/3 = 1",
+  "f′(x) = 2x − 4",
+  "2c − 4 = 1 gives c = 2.5"
+ ],
+ "methods12a3-ts-6": [
+  "y(2) = 8 − 4 + 1 = 5",
+  "dy/dx = 3x² − 2 = 10 at x = 2",
+  "Tangent: y − 5 = 10(x − 2), so y = 10x − 15",
+  "Normal gradient −1/10: y − 5 = −(1/10)(x − 2), so x + 10y = 52"
+ ],
+ "methods12a3-ts-7": [
+  "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 gives x = 1 or x = 3",
+  "f(1) = 4 and f(3) = 0, so points (1, 4) and (3, 0)",
+  "Sign of f′: positive for x < 1, negative for 1 < x < 3, positive for x > 3",
+  "So (1, 4) is a local maximum and (3, 0) is a local minimum"
+ ],
+ "methods12a3-ts-8": [
+  "dy/dx = 2x + a; at x = 1 this equals the line's gradient 4, so 2 + a = 4 and a = 2",
+  "y(1) = 1 + 2 = 3, so the point is (1, 3)",
+  "Tangent: y − 3 = 4(x − 1), so y = 4x − 1"
+ ],
+ "methods12a3-ts-28": [
+  "dy/dx = 2x − 8 = 0 gives x = 4",
+  "y(4) = 16 − 32 + 5 = −11, so the point is (4, −11)",
+  "The gradient changes from negative to positive (or the parabola opens upwards), so it is a local minimum"
+ ],
+ "methods12a3-ts-29": [
+  "f′(x) = 3x² + 6x − 9 = 3(x + 3)(x − 1) = 0 gives x = −3 or x = 1",
+  "f(−3) = −27 + 27 + 27 = 27 and f(1) = 1 + 3 − 9 = −5",
+  "f′ is positive for x < −3, negative for −3 < x < 1 and positive for x > 1",
+  "So (−3, 27) is a local maximum and (1, −5) is a local minimum"
+ ],
+ "methods12a3-ts-30": [
+  "dy/dx = 2x − 4 = 2 gives x = 3",
+  "y(3) = 9 − 12 + 3 = 0, so the point is (3, 0)",
+  "Tangent: y − 0 = 2(x − 3), so y = 2x − 6"
+ ],
+ "methods12a3-ts-31": [
+  "y(2) = 3 and dy/dx = 2x − 2 = 2 at x = 2",
+  "Tangent: y − 3 = 2(x − 2), so y = 2x − 1",
+  "It meets the y-axis at A(0, −1) and the x-axis at B(1/2, 0)"
+ ],
+ "methods12a3-ts-32": [
+  "dy/dx = 3x² + 1",
+  "Since 3x² ≥ 0, dy/dx ≥ 1 > 0 for all x, so dy/dx is never zero and there are no stationary points"
+ ],
+ "methods12a3-ts-33": [
+  "y(−1) = 1 + 1 = 2",
+  "dy/dx = 2x − 1 = −3 at x = −1",
+  "Normal gradient = 1/3",
+  "y − 2 = (1/3)(x + 1), so x − 3y + 7 = 0"
+ ],
+ "methods12a3-ts-35": [
+  "Point (1, 3): a + b = 3",
+  "dy/dx = 2ax + b",
+  "Gradient 5 at x = 1: 2a + b = 5",
+  "Subtracting gives a = 2 and b = 1"
+ ],
+ "methods12a3-ts-36": [
+  "dy/dx = 3x² − 3 = 0",
+  "x = 1 or x = −1, giving y(1) = −2 and y(−1) = 2 so the points are (1, −2) and (−1, 2)",
+  "The tangents are y = −2 and y = 2"
+ ],
+ "methods12a3-ts-37": [
+  "dy/dx = 3x² = 0 at x = 0, so (0, 0) is stationary",
+  "dy/dx > 0 for x < 0 and dy/dx > 0 for x > 0",
+  "The gradient does not change sign, so it is a stationary point of inflection, not a local maximum or minimum"
+ ],
+ "vce-methods12-ts-c1": [
+  "Tangent y = 9x − 16",
+  "Stationary points at (−1, 2) and (1, −2)",
+  "(−1, 2) is a local maximum and (1, −2) is a local minimum"
+ ],
+ "methods12a3-ad-6": [
+  "Let the two sides perpendicular to the wall be x m, so the side parallel to the wall is 100 − 2x",
+  "A = x(100 − 2x) = 100x − 2x²",
+  "A′ = 100 − 4x = 0 gives x = 25",
+  "Dimensions 25 m by 50 m, maximum area 1250 m²"
+ ],
+ "methods12a3-ad-7": [
+  "P′(q) = −4q + 80",
+  "P′(q) = 0 gives q = 20, a maximum since the parabola opens downward",
+  "P(20) = −800 + 1600 − 200 = $600"
+ ],
+ "methods12a3-ad-8": [
+  "(a) v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4)",
+  "(b) At rest at t = 2 s and t = 4 s",
+  "x(2) = 8 − 36 + 48 = 20 cm and x(4) = 64 − 144 + 96 = 16 cm",
+  "(c) v > 0 for 0 < t < 2 (moving in the positive direction), v < 0 for 2 < t < 4 (moving in the negative direction), v > 0 for t > 4 (positive direction again)"
+ ],
+ "methods12a3-ad-27": [
+  "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3)",
+  "Stationary at x = 1 and x = 3, with f(1) = 4 and f(3) = 0",
+  "f′ > 0 for x < 1, f′ < 0 for 1 < x < 3 and f′ > 0 for x > 3",
+  "So (1, 4) is a local maximum and (3, 0) is a local minimum"
+ ],
+ "methods12a3-ad-28": [
+  "f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1), so x = −1 and x = 2 are stationary points in the interval",
+  "f(−1) = 7 and f(2) = −20",
+  "Endpoints: f(−2) = −4 and f(3) = −9",
+  "Greatest value is 7 (at x = −1) and least value is −20 (at x = 2)"
+ ],
+ "methods12a3-ad-29": [
+  "Height h = 32/x², so S = x² + 4xh = x² + 128/x",
+  "S′ = 2x − 128/x² = 0 gives x³ = 64, so x = 4",
+  "S′ is negative for x < 4 and positive for x > 4, so this is a minimum",
+  "S(4) = 16 + 32 = 48 cm²"
+ ],
+ "methods12a3-ad-31": [
+  "(a) v(t) = 6t² − 18t + 12",
+  "a(t) = 12t − 18",
+  "(b) v = 6(t − 1)(t − 2) = 0, so at rest when t = 1 s and t = 2 s",
+  "a(1) = −6 m s⁻² and a(2) = 6 m s⁻²"
+ ],
+ "methods12a3-ad-32": [
+  "Revenue R = q(50 − 2q), so profit P = 50q − 2q² − 10q − 100 = 40q − 2q² − 100",
+  "P′ = 40 − 4q = 0 gives q = 10, a maximum as the parabola opens downward",
+  "P(10) = 400 − 200 − 100 = $100"
+ ],
+ "methods12a3-ad-33": [
+  "f′(x) = 3x² + 3 ≥ 3 > 0 for all x, so f′(x) = 0 has no solution",
+  "Hence the function is strictly increasing for all x"
+ ],
+ "methods12a3-ad-34": [
+  "f′(x) = 3x² − 6x + 3 = 3(x − 1)², which is zero only at x = 1",
+  "f′(x) ≥ 0 on both sides of x = 1, so the gradient does not change sign and the point is a stationary point of inflection, not a maximum or minimum",
+  "f(1) = 1 − 3 + 3 = 1, so the point is (1, 1)"
+ ],
+ "methods12a3-ad-37": [
+  "P = 2(x + 36/x) = 2x + 72/x",
+  "P′ = 2 − 72/x² = 0 gives x² = 36, so x = 6 m",
+  "Minimum perimeter P = 12 + 12 = 24 m"
+ ],
+ "methods12a3-ad-38": [
+  "T′(t) = −2t + 8 = 0 gives t = 4",
+  "T(4) = −16 + 32 + 5 = 21",
+  "Endpoints T(0) = T(8) = 5, so the maximum is 21 °C at 10 am"
+ ],
+ "methods12a3-an-7": [
+  "x(t) = 3t² − 12t + c",
+  "x(0) = 5 gives c = 5, so x(t) = 3t² − 12t + 5",
+  "x(3) = 27 − 36 + 5 = −4 m"
+ ],
+ "methods12a3-an-8": [
+  "Stationary at x = 2: 4 + a = 0, so a = −4",
+  "dy/dx = 2x − 4, so y = x² − 4x + c",
+  "At (2, −1): 4 − 8 + c = −1, so c = 3",
+  "y = x² − 4x + 3"
+ ],
+ "methods12a3-an-25": [
+  "f(x) = x³/3 − 3x² + 5x + c",
+  "f(0) = 2 gives c = 2, so f(x) = x³/3 − 3x² + 5x + 2",
+  "f(3) = 9 − 27 + 15 + 2 = −1"
+ ],
+ "methods12a3-an-26": [
+  "y = x³ − 12x + c",
+  "At (2, −10): 8 − 24 + c = −10, so c = 6 and y = x³ − 12x + 6",
+  "The y-intercept is 6"
+ ],
+ "methods12a3-an-27": [
+  "h(t) = 10t − 5t² + c",
+  "h(0) = 2 gives h(t) = 10t − 5t² + 2",
+  "Greatest height when v = 0, so t = 1 s",
+  "h(1) = 10 − 5 + 2 = 7 m"
+ ],
+ "methods12a3-an-28": [
+  "For example 2x² and 2x² + 5",
+  "The derivative of a constant is zero, so any constant can be added to an antiderivative without changing its derivative"
+ ],
+ "methods12a3-an-31": [
+  "y = kx²/2 + c",
+  "The point (0, 1) gives c = 1",
+  "The point (2, 9) gives 2k + 1 = 9, so k = 4",
+  "y = 2x² + 1"
+ ],
+ "methods12a3-an-33": [
+  "Differentiate F: F′(x) = 2x³ − 6x + 7",
+  "Since F′(x) = f(x), F is an antiderivative of f"
+ ],
+ "methods12a3-an-38": [
+  "V(t) = 3t² − 0.1t³ + c",
+  "V(0) = 50 gives c = 50, so V(t) = 3t² − 0.1t³ + 50",
+  "V(10) = 300 − 100 + 50 = 250 litres"
+ ],
+ "vce-methods12-challenge-2": [
+  "With u = 2^x, u = 1 or u = 4",
+  "x = 0 or x = 2"
+ ],
+ "vce-methods12-challenge-7": [
+  "dy/dx = 2x − 4 = 2, so x = 3",
+  "P(3, 2)"
+ ],
+ "vce-methods12-challenge-8": [
+  "P(1) = 1 + a + b − 2 = 0",
+  "P(−1) = −1 + a − b − 2 = 0",
+  "a = 2, b = −1"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-9": [
+  "y = a(x − 2)² − 5",
+  "At (4, 7): 7 = 4a − 5, so a = 3 and y = 3(x − 2)² − 5"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-10": [
+  "x² = kx − 4, so x² − kx + 4 = 0",
+  "One solution needs k² − 16 = 0",
+  "So k = 4 or k = −4"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-11": [
+  "The gradient is large at first, as the sphere is narrow at the bottom",
+  "It decreases until the sphere is half full, where the gradient is smallest because the sphere is widest",
+  "It then increases again until the sphere is full"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-12": [
+  "C = 6 for 0 < x ≤ 2, and C = 6 + 2.5(x − 2) for x > 2",
+  "For C = 21: 15 = 2.5(x − 2), so x − 2 = 6 and x = 8",
+  "The trip is 8 km long"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-13": [
+  "The lines are parallel or the same when 4 − k² = 0, so k = 2 or k = −2",
+  "(a) There is a unique solution for all real k except 2 and −2",
+  "(b) k = −2 gives x − 2y = 2 and −2x + 4y = 4, or x − 2y = −2: no solution",
+  "(c) k = 2 gives x + 2y = 2 and 2x + 4y = 4, the same line: infinitely many solutions"
+ ],
+ "vce-methods12-families-of-functions-and-real-world-graphs-c1": [
+  "y = (x + b)² + 9 − b², so the turning point is (−b, 9 − b²)",
+  "If x = −b, then x² = b²",
+  "So y = 9 − b² = 9 − x², which is the given curve"
+ ],
+ "vce-methods12-tree-diagrams-and-total-probability-7": [
+  "Pr(faulty) = 0.6 × 0.02 + 0.4 × 0.05",
+  "Pr(faulty) = 0.032",
+  "Pr(B given faulty) = 0.020/0.032 = 0.625"
+ ],
+ "vce-methods12-tree-diagrams-and-total-probability-9": [
+  "If a red pen is moved (probability 2/5), Box 2 has 5 red pens out of 6",
+  "If a blue pen is moved (probability 3/5), it has 4 red pens out of 6",
+  "Pr(red) = 2/5 × 5/6 + 3/5 × 4/6 = 10/30 + 12/30 = 22/30 = 11/15"
+ ],
+ "vce-methods12-random-variables-and-simulation-9": [
+  "Pr(D = 0) = 3/9 = 1/3",
+  "Pr(D = 1) = 4/9",
+  "Pr(D = 2) = 2/9"
+ ],
+ "vce-methods12-random-variables-and-simulation-10": [
+  "Let the digits 0 to 6 mean a score and 7 to 9 mean a miss",
+  "Generate 5 digits for each trial, and count the scores",
+  "Repeat many times, and divide the number of trials with 4 or 5 scores by the total number of trials"
+ ],
+ "vce-methods12-random-variables-and-simulation-11": [
+  "Only 12 of the 200 samples (6%) were outside 0.25 to 0.55, so 0.7 would be very unusual if the true proportion were 0.4",
+  "This suggests that 0.4 isn’t a good model for the school, unless the real sample was biased"
+ ],
+ "vce-methods12-random-variables-and-simulation-12": [
+  "A count starts at 0 and the loop repeats 1000 times",
+  "Two separate random integers from 1 to 6 are generated in each pass",
+  "The count goes up by 1 when the sum is 7, and count/1000 is printed at the end"
+ ],
+ "vce-methods12-random-variables-and-simulation-c1": [
+  "(4/n) × (3/(n − 1)) = 1/6",
+  "n(n − 1) = 72, so (n − 9)(n + 8) = 0",
+  "As n is positive, n = 9"
+ ],
+ "vce-methods12-numerical-methods-and-algorithms-11": [
+  "f(1) = −1 and f(2) = 7. The signs differ and f is continuous, so there is a root in [1, 2]",
+  "f(1.5) = 1.875 > 0, so the root is in [1, 1.5]",
+  "f(1.25) = 0.203… > 0, so the root is in [1, 1.25]"
+ ],
+ "vce-methods12-numerical-methods-and-algorithms-12": [
+  "f′(x) = 3x² − 1",
+  "x₁ = 2 − 1/11 = 21/11 ≈ 1.9091",
+  "x₂ = 1.9091 − f(1.9091)/f′(1.9091) ≈ 1.9091 − 0.0488/9.9339 ≈ 1.904"
+ ],
+ "vce-methods12-numerical-methods-and-algorithms-13": [
+  "A is b ← m",
+  "B is a ← m",
+  "Each pass halves the length b − a, so it must eventually become no more than 0.001"
+ ],
+ "vce-methods12-numerical-methods-and-algorithms-14": [
+  "f(x + h) − f(x − h) = a[(x + h)² − (x − h)²] + b[(x + h) − (x − h)] = 4axh + 2bh",
+  "Dividing by 2h gives 2ax + b",
+  "This is f′(x), and it doesn’t depend on h"
+ ],
+ "vce-methods12-numerical-methods-and-algorithms-c1": [
+  "xₙ₊₁ = xₙ − (xₙ² − c)/(2xₙ) = (2xₙ² − xₙ² + c)/(2xₙ) = ½(xₙ + c/xₙ)",
+  "With c = 10 and x₀ = 3: x₁ = ½(3 + 10/3) = 19/6",
+  "So √10 ≈ 19/6 (about 3.167)"
+ ]
+}

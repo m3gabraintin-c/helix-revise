@@ -1,0 +1,861 @@
+{
+ "bio34a1-nas-6": [
+  "The two strands run in opposite directions",
+  "One strand runs 5′ to 3′ while its complementary strand runs 3′ to 5′ (the 5′ phosphate end of one strand lies opposite the 3′ hydroxyl end of the other)"
+ ],
+ "bio34a1-nas-7": [
+  "Complementary strand: 3′-TACGGCAA-5′ (equivalently written 5′-AACGGCAT-3′)",
+  "The strands are held together by hydrogen bonds between complementary bases"
+ ],
+ "bio34a1-nas-8": [
+  "A shared feature such as being single-stranded RNA with ribose and uracil",
+  "mRNA's role carrying codons",
+  "TRNA's cloverleaf shape, anticodon and amino acid"
+ ],
+ "bio34a1-nas-14": [
+  "The order (sequence) of bases along the strand stores information in the form of genes, much like letters forming a code",
+  "Complementary base pairing (A with T, C with G) means that each strand can act as a template for building a new strand during replication, so the sequence is copied accurately",
+  "The weak hydrogen bonds can be broken to open the helix, while the strong covalent sugar-phosphate backbone protects the information"
+ ],
+ "bio34a1-nas-15": [
+  "DNA contains deoxyribose while RNA contains ribose",
+  "DNA has the bases A, T, C and G while RNA has A, U, C and G (uracil replaces thymine)",
+  "DNA is usually double-stranded (two antiparallel strands forming a helix) while RNA is usually single-stranded and shorter"
+ ],
+ "bio34a1-trp-6": [
+  "A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment",
+  "A poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export",
+  "Introns are removed and exons are joined together by spliceosomes (splicing)"
+ ],
+ "bio34a1-trp-7": [
+  "During splicing, different combinations of exons from the same pre-mRNA can be retained or removed",
+  "This produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes"
+ ],
+ "bio34a1-trp-8": [
+  "Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm)",
+  "As a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export"
+ ],
+ "bio34a1-trp-15": [
+  "The promoter as the RNA polymerase binding site",
+  "RNA polymerase making complementary mRNA"
+ ],
+ "bio34a1-tgc-6": [
+  "Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end",
+  "It carries this amino acid to the ribosome",
+  "Its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA"
+ ],
+ "bio34a1-tgc-7": [
+  "Met–Ala–Trp–Lys",
+  "UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide"
+ ],
+ "bio34a1-tgc-8": [
+  "The genetic code is universal",
+  "The same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence"
+ ],
+ "bio34a1-tgc-14": [
+  "The correct antiparallel codon 5′-GCA-3′",
+  "Peptide bond formation to the growing chain"
+ ],
+ "bio34a1-tgc-15": [
+  "Matching codons with tRNAs",
+  "Catalysing peptide bond formation between amino acids"
+ ],
+ "bio34a1-tgc-16": [
+  "Linking the degenerate code to the unchanged amino acid",
+  "A second valid reason such as a non-coding or intron location"
+ ],
+ "bio34a1-gro-6": [
+  "When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator",
+  "RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan"
+ ],
+ "bio34a1-gro-7": [
+  "Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides)",
+  "By switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction"
+ ],
+ "bio34a1-gro-8": [
+  "Coupled transcription and translation",
+  "The ribosome moving quickly past trp codons when tryptophan is plentiful",
+  "Regions 3 and 4 forming a terminator hairpin"
+ ],
+ "bio34a1-gro-12": [
+  "Tryptophan activating the repressor",
+  "The repressor blocking transcription at the operator"
+ ],
+ "bio34a1-psp-6": [
+  "A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next",
+  "A molecule of water is released and a covalent peptide bond (C–N) forms between them"
+ ],
+ "bio34a1-psp-7": [
+  "The change in primary structure",
+  "Altered R group interactions changing tertiary folding",
+  "The active site losing its complementary shape"
+ ],
+ "bio34a1-psp-8": [
+  "Different genes are switched on (expressed) or off in different cell types due to gene regulation",
+  "In addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins"
+ ],
+ "bio34a1-psp-13": [
+  "DNA that is the same in every cell",
+  "Expressed proteins that vary with cell type or time"
+ ],
+ "bio34a1-psp-14": [
+  "The amino acid sequence as primary structure",
+  "Interactions between R groups producing folding",
+  "Shape determining function"
+ ],
+ "bio34a1-sec-6": [
+  "Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen",
+  "Within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus"
+ ],
+ "bio34a1-sec-7": [
+  "Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion",
+  "Many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis"
+ ],
+ "bio34a1-sec-8": [
+  "Transcription and mRNA export",
+  "Translation on rough ER and transport to the Golgi",
+  "Packaging, vesicle fusion and exocytosis"
+ ],
+ "bio34a1-sec-13": [
+  "Vesicles transporting proteins between organelles",
+  "Fusion with the plasma membrane to release them"
+ ],
+ "bio34a1-sec-14": [
+  "The protein being made on free ribosomes",
+  "It not entering the secretory pathway or being secreted"
+ ],
+ "bio34a1-edm-6": [
+  "DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer",
+  "DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template"
+ ],
+ "bio34a1-edm-7": [
+  "Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites",
+  "The bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them"
+ ],
+ "bio34a1-edm-8": [
+  "(1/4)⁶ = 1/4096",
+  "(1/4)⁴ = 1/256",
+  "Explaining that the shorter site occurs more often, giving more, smaller fragments"
+ ],
+ "bio34a1-edm-11": [
+  "CDNA containing no introns",
+  "Bacteria being unable to splice introns or express the eukaryotic gene otherwise"
+ ],
+ "bio34a1-edm-12": [
+  "It comes from a heat-tolerant bacterium that lives in hot springs",
+  "It is heat-stable, so it isn’t denatured at the high temperature used to separate the DNA strands"
+ ],
+ "bio34a1-cas-6": [
+  "Cas1 and Cas2 cutting out a segment of phage DNA",
+  "It being inserted as a spacer in the CRISPR array",
+  "Later transcription into crRNA guiding Cas9"
+ ],
+ "bio34a1-cas-7": [
+  "After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break",
+  "The cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence"
+ ],
+ "bio34a1-cas-8": [
+  "Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene",
+  "Concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent"
+ ],
+ "bio34a1-cas-11": [
+  "The guide RNA targeting the site",
+  "Cas9 cutting the DNA",
+  "The error-prone repair disrupting the gene"
+ ],
+ "bio34a1-cas-12": [
+  "The guide RNA finds its target through complementary base pairing with the DNA, so it can only direct Cas9 to a sequence that matches its bases",
+  "Changing the guide RNA sequence makes it complementary to a different DNA sequence, so Cas9 is directed to cut a different gene"
+ ],
+ "bio34a1-cas-13": [
+  "A plausible benefit, such as treating a genetic condition like sickle cell disease by editing the person's own cells",
+  "A plausible risk, such as Cas9 cutting at off-target sites and causing unintended mutations"
+ ],
+ "bio34a1-pcr-6": [
+  "Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides",
+  "Two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified"
+ ],
+ "bio34a1-pcr-7": [
+  "PCR amplifying STR loci",
+  "Differing repeat numbers giving different fragment lengths",
+  "Comparing band patterns on a gel"
+ ],
+ "bio34a1-pcr-8": [
+  "Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions)",
+  "A negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA"
+ ],
+ "bio34a1-pcr-10": [
+  "The mixture is heated to about 95 °C so that hydrogen bonds break and the two strands separate (denaturation)",
+  "It is cooled to about 55 °C so that primers anneal to complementary sequences at the ends of the target region",
+  "At about 72 °C, Taq polymerase adds nucleotides to extend the primers and build new complementary strands. Repeating this cycle many times doubles the number of copies each time, so the target DNA is amplified exponentially"
+ ],
+ "bio34a1-pcr-11": [
+  "Separating fragments by size through the gel",
+  "Comparing the band positions with a ladder of known sizes"
+ ],
+ "bio34a1-pcr-12": [
+  "Doubling every cycle because both strands are copied",
+  "32"
+ ],
+ "bio34a1-rpt-6": [
+  "The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends",
+  "The gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding",
+  "DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid"
+ ],
+ "bio34a1-rpt-7": [
+  "Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation",
+  "A selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic"
+ ],
+ "bio34a1-rpt-8": [
+  "One valid reason, such as: the gene was inserted in the reverse orientation relative to the promoter",
+  "A second, separate reason, such as: no bacterial promoter, introns that bacteria can't remove, or missing post-translational modification"
+ ],
+ "bio34a1-rpt-11": [
+  "Selecting transformed bacteria with the antibiotic",
+  "Growing them so that they express the gene",
+  "Extracting and purifying the protein"
+ ],
+ "bio34a1-rpt-12": [
+  "Selection of transformed bacteria using the marker",
+  "The promoter allowing transcription of the inserted gene"
+ ],
+ "bio34a1-rpt-13": [
+  "The bacterial cell surface and the plasmid DNA both carry negative charges, so they repel each other, and the cell wall and membrane are barriers",
+  "Scientists treat the bacteria with calcium ions and a short heat shock (or an electric pulse, called electroporation), which lets plasmids pass through the membrane"
+ ],
+ "bio34a1-gmo-6": [
+  "Inserting the gene into the Ti plasmid's T-DNA",
+  "Agrobacterium transferring it into plant cells",
+  "Selection and tissue culture into whole plants"
+ ],
+ "bio34a1-gmo-7": [
+  "Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield",
+  "Risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination"
+ ],
+ "bio34a1-gmo-8": [
+  "A social or economic argument for, such as higher yields or better nutrition to help feed growing populations",
+  "A social or economic argument against, such as patented seed that raises farmers' costs and dependence on a few companies"
+ ],
+ "bio34a1-gmo-11": [
+  "Selective breeding uses only genes already in the breeding population, while genetic modification can add a gene from another species",
+  "Selective breeding takes many generations, while genetic modification is much faster",
+  "An advantage or concern of each method, such as inbreeding in selective breeding and gene flow from GM crops"
+ ],
+ "bio34a2-enz-6": [
+  "Primary structure determining folding",
+  "The active site's specific shape and chemistry",
+  "Only a complementary substrate binding"
+ ],
+ "bio34a2-enz-7": [
+  "Energy from catabolic reactions forming ATP from ADP and Pi",
+  "ATP hydrolysis releasing energy to drive cell processes",
+  "ADP and Pi being recycled"
+ ],
+ "bio34a2-enz-8": [
+  "Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH)",
+  "Loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP"
+ ],
+ "bio34a2-enz-11": [
+  "Substrate binding and conversion at the active site",
+  "The enzyme being unchanged and reusable"
+ ],
+ "bio34a2-inh-6": [
+  "Irreversible inhibitors forming strong, permanent bonds",
+  "Reversible inhibitors binding weakly and detaching",
+  "Permanent inactivation killing the insect"
+ ],
+ "bio34a2-inh-7": [
+  "Low kinetic energy and fewer collisions at 10 °C",
+  "The enzyme not being denatured at 10 °C",
+  "Denaturation at 60 °C changing the active site"
+ ],
+ "bio34a2-inh-8": [
+  "The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high",
+  "This prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall"
+ ],
+ "bio34a2-inh-9": [
+  "Each enzyme has an optimum pH at which its active site is the right shape",
+  "At pH 8, far from this enzyme's optimum of about pH 2, the much lower H⁺ concentration changes the charges on the amino acid R groups, which disrupts ionic and hydrogen bonds. The active site changes shape (the enzyme is denatured), so the substrate can no longer bind"
+ ],
+ "bio34a2-inh-11": [
+  "The inhibitor binding to the active site",
+  "More substrate out-competing the inhibitor at higher substrate concentration"
+ ],
+ "bio34a2-inh-12": [
+  "The binding site: a competitive inhibitor binds to the active site, a non-competitive inhibitor binds at a different (allosteric) site",
+  "Increasing the substrate concentration reduces the effect of a competitive inhibitor but not of a non-competitive one",
+  "The maximum rate can still be reached with a competitive inhibitor but is lower with a non-competitive one"
+ ],
+ "bio34a2-inh-13": [
+  "Changing the temperature and timing the iodine endpoint",
+  "Controlling variables and repeating",
+  "Calculating the rate or graphing it to find the optimum"
+ ],
+ "bio34a2-ps-6": [
+  "Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle",
+  "Like other enzymes it has an optimum temperature",
+  "Below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation"
+ ],
+ "bio34a2-ps-7": [
+  "A balanced equation",
+  "Water being split in the thylakoid membranes",
+  "CO₂ being fixed in the stroma"
+ ],
+ "bio34a2-ps-8": [
+  "The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage",
+  "The light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other"
+ ],
+ "bio34a2-ps-11": [
+  "Light absorption by chlorophyll",
+  "Photolysis of water releasing oxygen",
+  "Production of ATP and NADPH"
+ ],
+ "bio34a2-ps-12": [
+  "ATP providing energy",
+  "NADPH providing hydrogen/electrons for reducing carbon compounds"
+ ],
+ "bio34a2-ps-13": [
+  "Naming another limiting factor",
+  "Explaining that the extra light cannot be used once that factor limits the rate"
+ ],
+ "bio34a2-c4-6": [
+  "Stomata closing to save water",
+  "The O₂ to CO₂ ratio rising around rubisco",
+  "Rubisco binding O₂ more often and reducing glucose output"
+ ],
+ "bio34a2-c4-7": [
+  "Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle",
+  "Difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell"
+ ],
+ "bio34a2-c4-8": [
+  "Recommending the C4 crop",
+  "C3 suffering high photorespiration in heat and drought",
+  "C4 concentrating CO₂ around rubisco with better water use"
+ ],
+ "bio34a2-c4-11": [
+  "Initial fixation by PEP carboxylase in mesophyll cells",
+  "The release of CO₂ in bundle sheath cells",
+  "The resulting high CO₂ around rubisco reducing photorespiration"
+ ],
+ "bio34a2-c4-12": [
+  "Night-time CO₂ uptake and storage as organic acids",
+  "Day-time stomatal closure and release of CO₂",
+  "The Calvin cycle using the light-reaction products"
+ ],
+ "bio34a2-c4-13": [
+  "The difference in the first fixed product or enzyme",
+  "The link between C4 anatomy/CO₂ concentration and hot environments"
+ ],
+ "bio34a2-cr-6": [
+  "Location: the mitochondrial matrix",
+  "Inputs: acetyl CoA, NAD⁺, FAD, ADP and Pi",
+  "Outputs: CO₂, 2 ATP, NADH and FADH₂"
+ ],
+ "bio34a2-cr-7": [
+  "More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases",
+  "More ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up"
+ ],
+ "bio34a2-cr-8": [
+  "The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane",
+  "Folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion"
+ ],
+ "bio34a2-cr-10": [
+  "Oxygen is the final electron acceptor, so with less oxygen the electron transport chain slows",
+  "NADH and FADH₂ are not oxidised as quickly, so less NAD⁺ and FAD is available for the Krebs cycle",
+  "The rate of ATP production by aerobic respiration falls (and cells may rely more on anaerobic fermentation)"
+ ],
+ "bio34a2-cr-11": [
+  "From 15 °C to 25 °C, the rate doubles because molecules have more kinetic energy",
+  "So there are more frequent successful collisions between enzymes and substrates",
+  "At 55 °C the rate is very low because many respiratory enzymes have denatured and their active sites no longer bind substrate"
+ ],
+ "bio34a2-cr-13": [
+  "Glycolysis occurs in the cytoplasm: glucose is split into two pyruvate molecules, giving a net gain of 2 ATP and 2 NADH",
+  "The Krebs cycle occurs in the mitochondrial matrix: pyruvate is converted to acetyl-CoA, which enters the cycle, releasing CO₂ and producing NADH, FADH₂ and a small amount of ATP",
+  "The electron transport chain on the inner mitochondrial membrane (cristae) uses electrons from NADH and FADH₂ to pump H⁺ ions, and as they flow back through ATP synthase most of the ATP is made, with oxygen forming water at the end"
+ ],
+ "bio34a2-cr-14": [
+  "The correct word equation",
+  "The products storing less chemical energy than the reactants"
+ ],
+ "bio34a2-cr-15": [
+  "NAD⁺ being needed as an electron acceptor in the Krebs cycle",
+  "The electron transport chain running out of electrons from NADH",
+  "The loss of the hydrogen ion gradient that drives ATP synthesis"
+ ],
+ "bio34a2-an-6": [
+  "Glycolysis breaks glucose into pyruvate, producing ATP and NADH",
+  "Pyruvate becomes ethanol and CO₂, which regenerates NAD⁺",
+  "An advantage of the fuel, such as being renewable"
+ ],
+ "bio34a2-an-7": [
+  "Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose",
+  "Lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover"
+ ],
+ "bio34a2-an-8": [
+  "Dough rises due to CO₂ released by yeast respiration (including fermentation)",
+  "At 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C"
+ ],
+ "bio34a2-an-9": [
+  "A shared feature, such as regenerating NAD⁺ or yielding 2 ATP per glucose",
+  "The different products"
+ ],
+ "vce-bio34-an-c1": [
+  "Converting pyruvate to lactate regenerates NAD⁺ from NADH",
+  "Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose"
+ ],
+ "bio34a2-bt-6": [
+  "Designing a guide RNA and delivering it with Cas9",
+  "The double-stranded cut and error-prone repair disabling the gene",
+  "A plausible yield benefit"
+ ],
+ "bio34a2-bt-7": [
+  "Naming photorespiration or rubisco inefficiency",
+  "A specific biotechnological approach",
+  "How it increases carbon fixation and yield"
+ ],
+ "bio34a2-bt-8": [
+  "Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels",
+  "Disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit"
+ ],
+ "bio34a2-pb-6": [
+  "A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis",
+  "An antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus"
+ ],
+ "bio34a2-pb-7": [
+  "Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate",
+  "Chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls"
+ ],
+ "bio34a2-pb-8": [
+  "Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5",
+  "This low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines"
+ ],
+ "bio34a2-pb-10": [
+  "A gall is a swelling of plant tissue that encloses the pathogen and limits its spread",
+  "Dropping an infected leaf removes the pathogen from the rest of the plant"
+ ],
+ "bio34a2-pb-12": [
+  "Loss of the skin's physical or chemical barrier",
+  "Pathogens then having direct access to the tissue underneath"
+ ],
+ "bio34a2-pb-13": [
+  "Physical barriers block pathogens or move them out of the body, such as intact skin, or mucus and cilia in the airways",
+  "Chemical barriers are secretions that destroy pathogens or stop them growing, such as stomach acid or lysozyme in tears",
+  "Microbiota barriers are the normal bacteria of the body, such as those on the skin or in the gut, which compete with pathogens for space and nutrients"
+ ],
+ "bio34a2-pb-14": [
+  "Rejecting the statement with an example of helpful or harmless bacteria",
+  "Explaining that only pathogenic bacteria cause disease"
+ ],
+ "bio34a2-inn-6": [
+  "Chemotaxis and recognition",
+  "Engulfing to form a phagosome",
+  "Fusion with a lysosome and enzymatic digestion"
+ ],
+ "bio34a2-inn-7": [
+  "Histamine causing vasodilation (redness, heat)",
+  "Increased permeability causing swelling and pain",
+  "Phagocytes and complement entering to clear pathogens"
+ ],
+ "bio34a2-inn-8": [
+  "One valid role, such as forming membrane attack complexes that make pores in the bacterial membrane and cause lysis",
+  "A second valid role, such as coating bacteria (opsonisation) so phagocytes recognise them, or attracting phagocytes to the site"
+ ],
+ "bio34a2-inn-11": [
+  "Interferons are proteins released by infected cells that make neighbouring cells more resistant to viral replication",
+  "Natural killer cells find infected cells, for example by their reduced MHC I markers, and trigger their death"
+ ],
+ "bio34a2-inn-14": [
+  "The first line is made up of physical, chemical and microbiota barriers, such as skin and stomach acid, which stop pathogens entering the body",
+  "The second line is the innate immune response, such as phagocytosis and inflammation, which acts quickly on pathogens inside the body but is non-specific and forms no memory",
+  "The third line is the adaptive immune response of B and T lymphocytes, which is slower at first but specific to an antigen and forms memory cells"
+ ],
+ "bio34a2-ap-6": [
+  "This cells carry each class",
+  "MHC I presenting internal antigens to cytotoxic T cells",
+  "MHC II presenting engulfed antigens to helper T cells"
+ ],
+ "bio34a2-ap-7": [
+  "Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient",
+  "The recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue"
+ ],
+ "bio34a2-ap-8": [
+  "Dendritic cells or bacteria travelling in lymph",
+  "Antigen presentation to helper T cells and B cells in a lymph node",
+  "Clonal expansion and effectors leaving"
+ ],
+ "bio34a2-ap-10": [
+  "On first exposure, B cells specific to the pollen antigen produce IgE antibodies, which bind to mast cells (sensitisation)",
+  "On later exposure, the pollen binds to and cross-links the IgE on the mast cells",
+  "The mast cells release histamine, which increases vessel permeability and mucus production"
+ ],
+ "bio34a2-hum-6": [
+  "A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II",
+  "A T helper cell that has been activated against the same antigen binds the B cell and releases cytokines",
+  "The B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells",
+  "These differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response"
+ ],
+ "bio34a2-hum-7": [
+  "Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes",
+  "Opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis"
+ ],
+ "bio34a2-hum-8": [
+  "Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope)",
+  "Antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist"
+ ],
+ "bio34a3-cmi-6": [
+  "Antigen presentation to complementary helper and cytotoxic T cells",
+  "Cytokine release",
+  "Clonal selection and expansion",
+  "Cytotoxic T cells binding MHC I and inducing apoptosis"
+ ],
+ "bio34a3-cmi-7": [
+  "Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells",
+  "Cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication"
+ ],
+ "bio34a3-cmi-8": [
+  "Donor MHC being non-self",
+  "T cells attacking the organ",
+  "A risk such as infection or cancer"
+ ],
+ "bio34a3-cmi-9": [
+  "Cytotoxic T cells acting only on infected or abnormal body cells",
+  "Antibodies or phagocytes acting on pathogens outside cells"
+ ],
+ "bio34a3-cmi-10": [
+  "Healthy cells displaying only self-antigens",
+  "Self-reactive T cells being removed or inactivated (self-tolerance)"
+ ],
+ "vce-bio34-cm-c1": [
+  "The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis",
+  "Antibodies act only outside cells, and viruses replicating inside cells are hidden from them"
+ ],
+ "bio34a3-tiv-6": [
+  "Active immunity involving the person's own response with memory cells",
+  "Its long duration",
+  "Passive immunity's immediate but short-lived protection with no memory cells"
+ ],
+ "bio34a3-tiv-7": [
+  "The primary response's lag and small peak",
+  "Memory cells forming during it",
+  "Memory cells producing a faster, larger secondary response"
+ ],
+ "bio34a3-tiv-8": [
+  "If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case",
+  "The pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak"
+ ],
+ "bio34a3-tiv-10": [
+  "The pathogen being unable to cause disease while keeping its antigens",
+  "Memory cells giving a faster response later"
+ ],
+ "bio34a3-edi-6": [
+  "One factor, such as international travel",
+  "How it increased transmission: infected people moved between countries before they were detected, seeding new outbreaks",
+  "A second factor, such as high population density or no prior immunity",
+  "How it increased transmission: for example, crowding raises contact rates, or almost everyone was susceptible to a novel virus"
+ ],
+ "bio34a3-edi-7": [
+  "The antibody binding only cancer cells because it's complementary to their antigen",
+  "Blocking growth signals",
+  "Tagging the cell for destruction or delivering a drug"
+ ],
+ "bio34a3-edi-8": [
+  "A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming",
+  "Mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly"
+ ],
+ "bio34a3-edi-10": [
+  "Benefit: it binds one specific target, so it reduces the attack on self-tissue with fewer effects on other cells than a general drug",
+  "Risk: the blocked part of the immune system also defends against pathogens, so the patient is more likely to get infections"
+ ],
+ "bio34a3-mgd-6": [
+  "Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles",
+  "Bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles",
+  "Similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance"
+ ],
+ "bio34a3-mgd-7": [
+  "Genetic drift (a bottleneck effect)",
+  "Because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection"
+ ],
+ "bio34a3-mgd-8": [
+  "A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool",
+  "A germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act"
+ ],
+ "bio34a3-mgd-9": [
+  "Chance events changing a large proportion of a small gene pool",
+  "Their small effect in a large population"
+ ],
+ "bio34a3-nss-6": [
+  "The chain: variation in shell thickness from different alleles",
+  "Crab predation as the selection pressure",
+  "Thick-shelled snails surviving and reproducing more",
+  "Inheritance raising the allele's frequency"
+ ],
+ "bio34a3-nss-7": [
+  "Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation",
+  "In natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly"
+ ],
+ "bio34a3-nss-8": [
+  "Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases)",
+  "Consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity"
+ ],
+ "bio34a3-nss-12": [
+  "Individuals with certain inherited traits surviving and reproducing more",
+  "Their alleles becoming more frequent"
+ ],
+ "bio34a3-nss-13": [
+  "Similarity: in both, individuals with certain heritable traits leave more offspring, so the alleles for those traits become more common",
+  "Difference 1: in natural selection, the environment determines which individuals reproduce, whereas in selective breeding humans choose",
+  "Difference 2: natural selection favours traits that help survival and reproduction, whereas selective breeding favours traits useful to humans, even if they harm the organism"
+ ],
+ "bio34a3-aar-6": [
+  "Variation from mutation or plasmid transfer",
+  "Methicillin as the selection pressure",
+  "Resistant survivors reproducing and passing on the gene",
+  "The resistant proportion rising over generations"
+ ],
+ "bio34a3-aar-7": [
+  "For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely",
+  "So combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance"
+ ],
+ "bio34a3-aar-8": [
+  "Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly",
+  "Humans have long generation times and fewer offspring, so changes in allele frequency take much longer"
+ ],
+ "bio34a3-aar-11": [
+  "Mutations change the shape of the virus’s surface antigens (antigenic drift)",
+  "Memory cells and antibodies from earlier vaccines are specific to the old antigens and may not bind the new ones",
+  "So a vaccine with antigens from the strains now circulating is needed to produce matching memory cells"
+ ],
+ "bio34a3-aar-15": [
+  "Antibiotics selecting for resistant bacteria in the animals",
+  "A way that these bacteria or their resistance genes reach people"
+ ],
+ "bio34a3-aar-16": [
+  "Prescribing antibiotics only for bacterial infections means fewer bacteria are exposed to them, which lowers the selection pressure for resistance",
+  "Washing hands, sterilising equipment and isolating infected patients stop resistant bacteria from being passed to other people"
+ ],
+ "vce-bio34-ar-c1": [
+  "Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection)",
+  "Stopping early leaves the more resistant survivors to multiply"
+ ],
+ "bio34a3-spe-6": [
+  "Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped",
+  "The island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles",
+  "Random mutations and genetic drift (small island population) further changed allele frequencies",
+  "Over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation)"
+ ],
+ "bio34a3-spe-7": [
+  "Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow",
+  "Sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation)"
+ ],
+ "bio34a3-spe-8": [
+  "Observe (or allow) the two populations to interbreed under natural conditions",
+  "If they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred"
+ ],
+ "bio34a3-spe-11": [
+  "The ancestral population grew on an island with different soil types (volcanic and calcareous) but no geographical barrier",
+  "Palms on the two soils flowered at different times, so there was little gene flow between the groups",
+  "Different selection pressures on each soil favoured different alleles",
+  "Genetic differences built up until the two groups could no longer interbreed to produce viable, fertile offspring in nature"
+ ],
+ "bio34a3-spe-12": [
+  "Beak size varies within each population and is heritable",
+  "On the island with hard seeds, birds with larger, stronger beaks get more food, survive and reproduce more (and smaller beaks may be favoured on the other island)",
+  "Alleles for the favoured beak size become more common on each island over generations, with little gene flow to mix them"
+ ],
+ "bio34a3-spe-14": [
+  "Gene flow keeping the two gene pools similar",
+  "Linking this to the populations still being able to interbreed"
+ ],
+ "bio34a3-frd-6": [
+  "One reason, such as: fossilisation needs rare conditions, so most organisms decompose or are scavenged",
+  "A second, separate reason, such as: soft bodies rarely fossilise, or many fossils are destroyed or not yet found"
+ ],
+ "bio34a3-frd-7": [
+  "The ash was dated radiometrically, such as by potassium-argon dating with a known half-life",
+  "By superposition, the fossil is younger than the ash below it and older than the ash above it",
+  "The fossil is between 3.2 and 3.6 million years old"
+ ],
+ "bio34a3-frd-8": [
+  "An index fossil is from a species that was widespread geographically but existed for a relatively short period of time",
+  "If the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation)"
+ ],
+ "bio34a3-erp-6": [
+  "Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors",
+  "A valid example, such as the human coccyx (tailbone) or pelvic bones in whales and pythons",
+  "They show common ancestry with organisms in which the structure still works"
+ ],
+ "bio34a3-erp-7": [
+  "P and Q as the closest pair",
+  "R and S forming a second group",
+  "The two groups sharing an older common ancestor"
+ ],
+ "bio34a3-erp-8": [
+  "Counting differences between species",
+  "Dividing by a fossil-calibrated mutation rate to estimate time",
+  "A limitation such as rates varying"
+ ],
+ "bio34a3-erp-11": [
+  "Comparing the same gene or region in each species",
+  "Fewer differences meaning a more recent common ancestor",
+  "Using this to place the nodes or branches"
+ ],
+ "bio34a3-erp-12": [
+  "Feathers and wings are features of birds, while teeth and a long bony tail are features of dinosaurs",
+  "This mix of features is expected in a transitional form, so it supports the idea that birds evolved from dinosaur ancestors"
+ ],
+ "bio34a3-hev-6": [
+  "One skeletal feature, such as the valgus angle (femurs angled in towards the knees)",
+  "How it helps: for example, it places the feet under the body's centre of gravity for balance",
+  "A second skeletal feature, such as a short, broad, bowl-shaped pelvis, an S-shaped spine or an arched foot",
+  "How it helps: for example, the pelvis supports the organs and anchors muscles that steady the body on one leg"
+ ],
+ "bio34a3-hev-7": [
+  "mtDNA's maternal, non-recombining inheritance",
+  "African populations showing the greatest diversity",
+  "Non-African lineages being a subset tracing to Africa"
+ ],
+ "bio34a3-hev-8": [
+  "Scientific models are based on available evidence, and the fossil record is incomplete",
+  "A new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised"
+ ],
+ "bio34a3-hev-10": [
+  "The fossil record is incomplete, and a proposed species may be known from only a few bones or teeth",
+  "There is natural variation within a species (such as age and sex), so it is hard to decide how much difference makes a new species",
+  "DNA is often too degraded to test how closely related the fossils are to known species"
+ ],
+ "bio34a3-hev-11": [
+  "Some DNA sequences in many living people match sequences in Neanderthal genomes taken from fossils and are most simply explained by interbreeding",
+  "Neanderthals lived in Europe and Asia",
+  "So the interbreeding happened mainly after groups of Homo sapiens had left Africa, and populations that stayed did not inherit much of this DNA"
+ ],
+ "vce-bio34-challenge-2": [
+  "STR regions are amplified by PCR and separated by size on a gel",
+  "A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father",
+  "One mismatch at several loci excludes him"
+ ],
+ "vce-bio34-challenge-9": [
+  "No effect: a silent mutation, because the genetic code is degenerate",
+  "Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site",
+  "Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site"
+ ],
+ "vce-bio34-challenge-10": [
+  "Independent variable: temperature, with a range of values such as 10, 20, 30, 40 and 50 °C",
+  "DV: rate of O₂ production (volume of gas or foam height per minute)",
+  "Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-10": [
+  "Droplet transmission is by larger droplets from coughs and sneezes that fall quickly, usually within a couple of metres",
+  "Airborne transmission is by very small particles that stay suspended and travel further",
+  "Ventilation removes or dilutes suspended particles, but large droplets settle before the air is replaced"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-11": [
+  "Sample water from the town’s cooling towers and samples from patients",
+  "Compare the DNA of the bacteria, as a match between a tower and the patients identifies the source",
+  "Control by shutting down and disinfecting the tower (or treating its water regularly)"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-12": [
+  "Europeans carried pathogens, such as those causing smallpox, measles, influenza and tuberculosis, that had not been present in Australia",
+  "Aboriginal and Torres Strait Islander peoples had no previous exposure, so there were no memory cells and little herd immunity",
+  "The diseases spread quickly with high mortality, which also disrupted families, food gathering and the passing on of knowledge"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-13": [
+  "Strength of closing schools: it works immediately by reducing contact between susceptible people",
+  "Limitation of closing schools: it disrupts learning and work, and doesn't create immunity, so cases can rise again",
+  "Strength of vaccination: it gives long-lasting active immunity and can build herd immunity",
+  "Limitation of vaccination: it takes time to develop, deliver and take effect, and depends on enough people accepting it"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-14": [
+  "Vaccination rates fell in some communities, so the proportion of immune people dropped below the herd immunity threshold",
+  "When a traveller brings the virus in, it can now spread between susceptible people"
+ ],
+ "vce-bio34-spread-and-control-of-pathogens-15": [
+  "Percentage change = (150 − 250) ÷ 250 × 100 = −40%, a 40% decrease",
+  "Other things could have caused the fall, such as people avoiding contact, school holidays or growing immunity",
+  "There was no comparable town without the mask rule to act as a control"
+ ],
+ "vce-bio34-designing-investigations-10": [
+  "Independent: concentration of the inhibitor",
+  "Dependent: initial rate of reaction (for example, product formed per minute)",
+  "Controlled: substrate concentration (or temperature, pH, enzyme concentration)",
+  "A change in substrate concentration would also change the rate, as substrate competes with the inhibitor for the active site, so the effect of the inhibitor could not be isolated"
+ ],
+ "vce-bio34-designing-investigations-11": [
+  "If light intensity increases, then the rate of oxygen production will increase until it reaches a plateau",
+  "Because light energy drives the light-dependent reactions, until another factor becomes limiting"
+ ],
+ "vce-bio34-designing-investigations-12": [
+  "Tape the plates closed and don’t open them after incubation, to avoid exposure to pathogens that may have grown",
+  "Incubate below body temperature (about 25 °C), to discourage the growth of human pathogens"
+ ],
+ "vce-bio34-designing-investigations-13": [
+  "A controlled variable is a factor kept the same in every group, such as the volume of water given",
+  "A control group is not exposed to the independent variable, such as plants grown without fertiliser, and is used for comparison"
+ ],
+ "vce-bio34-designing-investigations-14": [
+  "Classification and identification (a literature review of DNA databases is also acceptable)",
+  "Collect data on shared features, such as homologous structures or a DNA sequence, for all three species",
+  "The species with fewer differences from the new beetle is more likely to be the closer relative"
+ ],
+ "vce-bio34-designing-investigations-15": [
+  "Advantage: many generations and many populations can be run quickly, without harming or waiting for real organisms",
+  "Limitation: the simulation is only as good as its assumptions, such as random mating, which may not match a real population"
+ ],
+ "vce-bio34-data-errors-and-conclusions-10": [
+  "Random errors are unpredictable variations that scatter readings and reduce precision",
+  "Reduce their effect with more readings and a mean",
+  "Systematic errors shift all readings in one direction by a consistent amount or proportion and reduce accuracy",
+  "Reduce them by calibrating the instrument (or using a different instrument or method)"
+ ],
+ "vce-bio34-data-errors-and-conclusions-11": [
+  "Two means correct",
+  "All three means correct: 5 mL at 20 °C, 19 mL at 40 °C and 1 mL at 60 °C",
+  "At 60 °C most of the enzymes used in fermentation are denatured",
+  "The active sites change shape and no longer bind substrate, so little carbon dioxide is produced"
+ ],
+ "vce-bio34-data-errors-and-conclusions-12": [
+  "Only three temperatures, 20 °C apart, were tested",
+  "So the true optimum could lie anywhere between 20 °C and 60 °C",
+  "Test more temperatures at smaller intervals around 40 °C, such as every 2 °C from 30 °C to 50 °C"
+ ],
+ "vce-bio34-data-errors-and-conclusions-13": [
+  "An investigation is valid if it measures what it set out to, with other variables controlled so that the results are due to the independent variable",
+  "Results are repeatable if the same person gets closely agreeing results under the same conditions"
+ ],
+ "vce-bio34-data-errors-and-conclusions-14": [
+  "It is part of scientific integrity, as leaving results out would mislead others about the strength of the evidence",
+  "It lets the hypothesis or model be changed or rejected and helps others avoid drawing false conclusions"
+ ],
+ "vce-bio34-data-errors-and-conclusions-15": [
+  "It assumes that the active site has a fixed shape, but evidence shows that it changes slightly when substrate binds",
+  "The induced-fit model describes the active site adjusting its shape around the substrate"
+ ],
+ "vce-bio34-bioethics-and-science-communication-10": [
+  "Benefits: fewer mosquitoes means fewer cases of disease and fewer deaths, and less insecticide may be used",
+  "Harms: animals that feed on the mosquito could lose food, and the gene drive may spread beyond the region and be hard to reverse",
+  "The approach weighs the benefits and harms against each other",
+  "Conclusion that follows, for example that release is acceptable only if modelling and trials show that the lives saved outweigh the ecological risk"
+ ],
+ "vce-bio34-bioethics-and-science-communication-11": [
+  "Beneficence is maximising benefit, such as designing the trial so that patients and future patients gain the most from the drug",
+  "Non-maleficence is avoiding harm, or making sure any harm isn’t out of proportion to the benefit, such as stopping if side effects are severe"
+ ],
+ "vce-bio34-bioethics-and-science-communication-12": [
+  "A single-sentence key finding in the centre gives the main message first",
+  "Labelled graphs or tables with units show the trend without long passages of text"
+ ],
+ "vce-bio34-bioethics-and-science-communication-13": [
+  "It gives credit to the people whose ideas or data were used, and so avoids plagiarism",
+  "It lets readers find the original source and check its quality"
+ ],
+ "vce-bio34-bioethics-and-science-communication-14": [
+  "The company benefits from a positive result, so there may be bias",
+  "15 participants is a small sample, so chance variation has a large effect",
+  "Without a control group, any improvement can’t be linked to the drink, as it could have happened anyway"
+ ],
+ "vce-bio34-bioethics-and-science-communication-15": [
+  "Social: whether consumers accept food from genetically modified plants",
+  "Economic: the cost of seed compared with the extra yield or lower pesticide costs",
+  "Legal: whether the crop has been approved by the gene technology regulator, or must be labelled"
+ ]
+}

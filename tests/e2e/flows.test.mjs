@@ -17,9 +17,11 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 const { chromium } = createRequire(import.meta.url)("playwright"); // require() so a global install found via NODE_PATH works too
 
-const SID = "vce-spec12", SLUG = "vce-spec12-mathematical-induction"; // 20 questions, one mark each, no multi-part questions
+const SID = "vce-spec12", SLUG = "vce-spec12-mathematical-induction"; // single questions only, each one mark of the subtopic's progress
 const DATA = JSON.parse(readFileSync(join(ROOT, `data/${SID}.json`), "utf8"));
 const BANK = new Map(DATA.Q[SLUG].map(q => [q[0], q]));
+const POINTS = JSON.parse(readFileSync(join(ROOT, `content/points/${SID}.json`), "utf8")); // written questions marked point by point
+const worth = id => POINTS[id] ? POINTS[id].length : 1;
 const [COUNT, MARKS] = JSON.parse(readFileSync(join(ROOT, "data/index.json"), "utf8")).N[SLUG];
 
 const TYPES = { ".html": "text/html", ".json": "application/json", ".js": "text/javascript", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml" };
@@ -76,13 +78,14 @@ test("pick a subject, answer five, keep progress across a reload, redo the misse
     const ok = n < 3;
     (ok ? right : wrong).push(id);
     if (q[1] === 0) await page.locator(`.qcard .opts .opt[data-k="${ok ? q[4] : (q[4] + 1) % q[3].length}"]`).click();
-    else { await page.keyboard.press("r"); await page.keyboard.press(ok ? "g" : "m"); } // written: reveal, then Got it / Missed it
+    else { await page.keyboard.press("r"); if (POINTS[id]) await page.waitForSelector("#savept"); await page.keyboard.press(ok ? "g" : "m"); } // written: reveal, then every point (or Got it), or none (Missed it)
     await page.keyboard.press("Enter");
   }
   await page.waitForSelector(".result");
-  assert.match(await page.locator(".result").innerText(), /\b3\b[^\n]*\b5\b/, "results card should show 3 out of 5");
+  const sum = l => l.reduce((a, id) => a + worth(id), 0);
+  assert.match(await page.locator(".result").innerText(), new RegExp(`\\b${sum(right)}\\b[^\\n]*\\b${sum(right) + sum(wrong)}\\b`), "results card should show the marks of the three right out of all five");
 
-  // Progress: best 3 of the subtopic's marks, shown as a percentage and a mastery level on the subject page.
+  // Progress: best 3 (one for each question) of the subtopic's marks, shown as a percentage and a mastery level on the subject page.
   const pct = `${Math.round(3 / MARKS * 100)}%`;
   assert.equal((await store(page, "helix-progress-v2"))?.[SLUG]?.best, 3);
   await page.evaluate(sid => { location.hash = "s-" + sid; }, SID);
@@ -106,12 +109,12 @@ test("pick a subject, answer five, keep progress across a reload, redo the misse
     seen.push(id);
     const q = BANK.get(id);
     if (q[1] === 0) await page.locator(`.qcard .opts .opt[data-k="${q[4]}"]`).click();
-    else { await page.keyboard.press("r"); await page.keyboard.press("g"); }
+    else { await page.keyboard.press("r"); if (POINTS[id]) await page.waitForSelector("#savept"); await page.keyboard.press("g"); }
     await page.keyboard.press("Enter");
   }
   assert.deepEqual(seen.sort(), [...wrong].sort(), "the error-log set is the two missed questions");
   await page.waitForSelector(".result");
-  assert.match(await page.locator(".result").innerText(), /\b2\b[^\n]*\b2\b/, "redo results should show 2 out of 2");
+  assert.match(await page.locator(".result").innerText(), new RegExp(`\\b${sum(wrong)}\\b[^\\n]*\\b${sum(wrong)}\\b`), "redo results should show full marks");
 
   assert.deepEqual(errors, [], "uncaught errors");
   await ctx.close();

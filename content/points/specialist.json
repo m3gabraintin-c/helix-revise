@@ -1,0 +1,911 @@
+{
+ "specialist-1-1-4": [
+  "Converse: 'If a triangle is isosceles, then it is equilateral', which is false (e.g. sides 5, 5, 8)",
+  "Contrapositive: 'If a triangle is not isosceles, then it is not equilateral', which is true"
+ ],
+ "specialist-1-1-8": [
+  "Choosing values for a and b, both non-zero, such as a = 3 and b = 4",
+  "Working out both sides to show they differ: √(9 + 16) = 5, but a + b = 7"
+ ],
+ "specialist-1-1-12": [
+  "Choosing a value that works as a counterexample, such as n = 3 (n = 2 or 4 also work)",
+  "Working out both sides: 2³ = 8 and 3² = 9",
+  "Concluding that the statement is false, as 8 < 9"
+ ],
+ "specialist-1-1-16": [
+  "Negation: '∀x ∈ R, x² + 1 ≠ 0'",
+  "The negation is true, because x² ≥ 0 gives x² + 1 ≥ 1 > 0 for every real x"
+ ],
+ "specialist-1-1-24": [
+  "The first is true: for any x, take y = x + 1",
+  "The second is false: it says some y is greater than every real number, but taking x = y gives x < y false"
+ ],
+ "specialist-1-1-25": [
+  "Choosing two irrational numbers, such as √2 and −√2",
+  "Showing that their sum is rational"
+ ],
+ "specialist-1-2-4": [
+  "Let the integers be 2a and 2b, where a, b ∈ Z",
+  "Then 2a + 2b = 2(a + b)",
+  "a + b is an integer, so the sum is even"
+ ],
+ "specialist-1-2-8": [
+  "n² + n = n(n + 1)",
+  "One of the consecutive integers n and n + 1 is even",
+  "The product is therefore even"
+ ],
+ "specialist-1-2-12": [
+  "b = ak and c = am for some integers k and m",
+  "b + c = a(k + m)",
+  "k + m is an integer, so a divides b + c"
+ ],
+ "specialist-1-2-16": [
+  "Let n = 2k + 1",
+  "Then n² − 1 = 4k² + 4k = 4k(k + 1). k(k + 1) is a product of consecutive integers, so it is even: k(k + 1) = 2m",
+  "Hence n² − 1 = 8m"
+ ],
+ "specialist-1-2-20": [
+  "Let the integers be 2a + 1 and 2b + 1",
+  "Their product is 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, which has the form 2m + 1 with m an integer",
+  "2ab + a + b is an integer, so the product has the form 2m + 1 and is odd"
+ ],
+ "specialist-1-2-24": [
+  "Complete the square: x² − 6x + 10 = (x − 3)² + 1",
+  "(x − 3)² ≥ 0, so the expression is at least 1",
+  "So it is greater than 0 for all real x"
+ ],
+ "specialist-1-2-25": [
+  "n³ − n = (n − 1)n(n + 1), a product of three consecutive integers",
+  "One of them is a multiple of 2 and one is a multiple of 3",
+  "Since 2 and 3 are coprime, 6 divides the product"
+ ],
+ "specialist-1-2-c1": [
+  "\\(n^3 - n = (n - 1)n(n + 1)\\)",
+  "A product of three consecutive integers, so it contains a multiple of 2",
+  "It also contains a multiple of 3, and 2 and 3 are coprime, so the product is divisible by 6"
+ ],
+ "specialist-1-3-4": [
+  "The lowest-terms assumption",
+  "The deduction that 3 | p",
+  "The deduction that 3 | q",
+  "A clearly stated contradiction"
+ ],
+ "specialist-1-3-8": [
+  "Contrapositive: if n is even, then n² is even",
+  "Let n = 2k. Then n² = 4k² = 2(2k²)",
+  "n² is even, so the contrapositive and the original statement are both true"
+ ],
+ "specialist-1-3-12": [
+  "Assume r is the smallest positive rational",
+  "Then r/2 is rational (a ratio of integers), positive, and r/2 < r",
+  "This contradicts r being the smallest, so no smallest positive rational exists"
+ ],
+ "specialist-1-3-16": [
+  "Assuming 1/x = p/q is rational, with p, q integers and q ≠ 0",
+  "p ≠ 0, so x = q/p is rational",
+  "This contradicts x being irrational, so 1/x is irrational"
+ ],
+ "specialist-1-3-20": [
+  "Assuming log₂(5) = p/q with p, q positive integers",
+  "2^(p/q) = 5, so 2ᵖ = 5^q",
+  "The left side is even and the right side is odd, a contradiction"
+ ],
+ "specialist-1-3-24": [
+  "Contrapositive: if a and b are both odd, then ab is odd",
+  "Let a = 2m + 1 and b = 2n + 1",
+  "Then ab = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1, which is odd. Hence the original statement holds"
+ ],
+ "specialist-1-3-25": [
+  "Assuming such x and y exist, so (x − y)(x + y) = 1",
+  "Since x + y ≥ 2 is a positive integer",
+  "The product of the integers x − y and x + y cannot be 1 (it would need x + y = 1). This is a contradiction"
+ ],
+ "specialist-1-3-c1": [
+  "Suppose \\(\\log_2 3 = \\frac{p}{q}\\) with \\(p, q\\) positive integers",
+  "Then \\(2^{p/q} = 3\\), so \\(2^p = 3^q\\)",
+  "The left side is even and the right side is odd, a contradiction, so \\(\\log_2 3\\) is irrational"
+ ],
+ "specialist-1-4-4": [
+  "Base: n = 1, LHS = 1 = 1(2)/2",
+  "Assuming the formula for n = k and adding k + 1 to both sides",
+  "Simplifying to (k + 1)(k + 2)/2, the formula for n = k + 1, and concluding"
+ ],
+ "specialist-1-4-8": [
+  "Base: 5¹ − 1 = 4",
+  "Assuming 5ᵏ − 1 = 4m and using it in 5^(k+1) − 1 = 5(4m + 1) − 1",
+  "Reaching 4(5m + 1), which is divisible by 4, and concluding"
+ ],
+ "specialist-1-4-12": [
+  "Base: n = 1 gives 1 = 1",
+  "Assuming the formula for n = k and adding (k + 1)³",
+  "Simplifying to ((k + 1)(k + 2)/2)² and concluding"
+ ],
+ "specialist-1-4-16": [
+  "Base: n = 2 gives 9 > 5",
+  "Assuming 3ᵏ > 2k + 1 and using it: 3^(k+1) > 3(2k + 1)",
+  "Showing 6k + 3 > 2(k + 1) + 1 because 4k > 0, and concluding"
+ ],
+ "specialist-1-4-20": [
+  "Base: 6 + 4 = 10 = 5 × 2",
+  "Assuming 6ᵏ + 4 = 5m and using it: 6^(k+1) + 4 = 6(6ᵏ + 4) − 20",
+  "Reaching 5(6m − 4), which is divisible by 5, and concluding"
+ ],
+ "specialist-1-4-24": [
+  "Base: 2·3⁰ − 1 = 1 = a₁",
+  "Assuming the formula for n = k and using it: a_{k+1} = 3(2·3^(k−1) − 1) + 2",
+  "Simplifying to 2·3ᵏ − 1, the formula for n = k + 1, and concluding"
+ ],
+ "specialist-1-4-25": [
+  "Base: 1 + 2 = 3",
+  "Assuming k³ + 2k = 3m and expanding (k + 1)³ + 2(k + 1)",
+  "Reaching 3(m + k² + k + 1), which is divisible by 3, and concluding"
+ ],
+ "specialist-1-4-c1": [
+  "Base: \\(5^1 - 1 = 4\\)",
+  "Step: if \\(5^k - 1 = 4m\\), then \\(5^{k+1} - 1 = 5 \\cdot 5^k - 1 = 5(4m + 1) - 1 = 20m + 4 = 4(5m + 1)\\)",
+  "So the statement holds for all \\(n \\in \\mathbb{N}\\)"
+ ],
+ "specialist-2-1-4": [
+  "The modulus is 3√2",
+  "The argument is 3π/4, as the point is in the second quadrant"
+ ],
+ "specialist-2-1-8": [
+  "a + bi = (5 + 5i)/(2 − i), or expanding and equating real and imaginary parts",
+  "a = 1, b = 3"
+ ],
+ "specialist-2-1-12": [
+  "Multiplying the top and bottom by 1 + 2i",
+  "z/z̄ = −3/5 + (4/5)i"
+ ],
+ "specialist-2-1-16": [
+  "Let (a + bi)² = 5 − 12i, so a² − b² = 5 and 2ab = −12",
+  "±(3 − 2i)"
+ ],
+ "specialist-2-1-24": [
+  "z² = 4cis(π/3)",
+  "z²w = 4cis(7π/12)"
+ ],
+ "specialist-2-1-25": [
+  "(1 + i)⁴ = (2i)² = −4 and (1 − i)² = −2i, so z = −4/(−2i)",
+  "z = −2i"
+ ],
+ "specialist-2-2-4": [
+  "−8 = 8cis(π), so z = 2cis(π/3 + 2kπ/3)",
+  "All three solutions: z = −2, 1 + √3 i, 1 − √3 i"
+ ],
+ "specialist-2-2-8": [
+  "−8 − 8√3 i = 16cis(−2π/3), so z = 2cis(−π/6 + kπ/2)",
+  "All four solutions: z = √3 − i, 1 + √3 i, −√3 + i, −1 − √3 i"
+ ],
+ "specialist-2-2-12": [
+  "1 − √3 i = 2cis(−π/3), so the power is 1024cis(−10π/3)",
+  "−512 + 512√3 i"
+ ],
+ "specialist-2-2-16": [
+  "Re(cos θ + i sin θ)⁴ = cos⁴θ − 6cos²θ sin²θ + sin⁴θ",
+  "Substitute sin²θ = 1 − cos²θ and simplify"
+ ],
+ "specialist-2-2-20": [
+  "−2 + 2√3 i = 4cis(2π/3)",
+  "z = 1 + √3 i or z = −1 − √3 i"
+ ],
+ "specialist-2-2-25": [
+  "1 − i = √2 cis(−π/4), so nπ/4 must be a multiple of 2π",
+  "n = 8, giving 16"
+ ],
+ "specialist-2-2-c1": [
+  "\\(-16 = 16\\,\\text{cis}(\\pi)\\)",
+  "So \\(z = 2\\,\\text{cis}\\left(\\frac{\\pi}{4} + \\frac{k\\pi}{2}\\right)\\)",
+  "\\(z = \\pm\\sqrt{2} \\pm \\sqrt{2}\\,i\\) (all four sign combinations)"
+ ],
+ "specialist-2-3-4": [
+  "Using the quadratic formula or completing the square: (z + 1)² = −4",
+  "z = −1 ± 2i"
+ ],
+ "specialist-2-3-8": [
+  "The conjugate 1 + 2i is a root",
+  "The real factor is z² − 2z + 5, so the third root is z = −1"
+ ],
+ "specialist-2-3-12": [
+  "Discriminant = (−4i)² + 20 = 4, so z = (4i ± 2)/2",
+  "z = 1 + 2i or z = −1 + 2i"
+ ],
+ "specialist-2-3-16": [
+  "z⁴ − 16 = (z² − 4)(z² + 4)",
+  "(z − 2)(z + 2)(z − 2i)(z + 2i)"
+ ],
+ "specialist-2-3-20": [
+  "The conjugate 1 − 2i is a root, giving the factor z² − 2z + 5",
+  "a = 0, b = 1, third root z = −2"
+ ],
+ "specialist-2-3-24": [
+  "Discriminant = (2i)² − 12 = −16, whose square roots are ±4i",
+  "z = i or z = −3i"
+ ],
+ "specialist-2-3-25": [
+  "P(2) = 8 − 8 + 18 − 18 = 0",
+  "Factorising to (z − 2)(z² + 9) to get z = 2, 3i, −3i"
+ ],
+ "specialist-2-3-c1": [
+  "Real coefficients mean \\(1 - i\\) is also a root",
+  "The \\(z^2\\) coefficient is 0, so the roots sum to 0: the third root is \\(-2\\)",
+  "\\(a = -2\\), \\(b = 4\\)"
+ ],
+ "specialist-2-4-4": [
+  "Using x and y, or seeing the perpendicular bisector of 1 + i and −1 − i",
+  "y = −x"
+ ],
+ "specialist-2-4-8": [
+  "(x − 2)² + y² = 4[(x + 1)² + y²] simplifies to 3x² + 12x + 3y² = 0, that is, x² + 4x + y² = 0",
+  "The locus is a circle with centre −2 and radius 2: (x + 2)² + y² = 4"
+ ],
+ "specialist-2-4-12": [
+  "It is a ring (annulus) centred at the origin",
+  "Its inner radius is 1 and its outer radius is 3, with both boundaries included",
+  "The area is 9π − π = 8π"
+ ],
+ "specialist-2-4-16": [
+  "The point is 2cis(2π/3)",
+  "z = −1 + √3 i"
+ ],
+ "specialist-2-4-25": [
+  "Substituting y = x: (x − 2)² + x² = 4 gives 2x² − 4x = 0",
+  "z = 0 and z = 2 + 2i"
+ ],
+ "specialist-3-1-2": [
+  "x² − 4x + 7 = (x − 2)² + 3, so y = x − 2 + 3/(x − 2)",
+  "Vertical asymptote x = 2",
+  "Oblique asymptote y = x − 2"
+ ],
+ "specialist-3-1-4": [
+  "dy/dx = (1 − x²)/(x² + 1)² = 0 at x = ±1",
+  "Local maximum (1, 1/2)",
+  "The local minimum is (−1, −1/2)"
+ ],
+ "specialist-3-1-8": [
+  "y = 3 + 2/(x + 1)",
+  "Asymptotes: x = −1 and y = 3"
+ ],
+ "specialist-3-1-16": [
+  "x + 1/x = 5/2 gives 2x² − 5x + 2 = 0, i.e. (2x − 1)(x − 2) = 0",
+  "x = 2 or x = 1/2"
+ ],
+ "specialist-3-1-20": [
+  "y = 1 + 2/(x² − 1)",
+  "Vertical asymptotes x = 1 and x = −1; horizontal asymptote y = 1; y-intercept (0, −1)"
+ ],
+ "specialist-3-1-24": [
+  "dy/dx = 2x + 8/x² = 0, so x = −∛4",
+  "The stationary point is (−∛4, 3∛16)",
+  "X-intercept: x³ = 8, so (2, 0)"
+ ],
+ "specialist-3-2-2": [
+  "LHS = 1/cos²x + 1/sin²x",
+  "= (sin²x + cos²x)/(sin²x cos²x)",
+  "= 1/(sin²x cos²x) = sec²x cosec²x = RHS"
+ ],
+ "specialist-3-2-4": [
+  "sin x = −1/2",
+  "x = 7π/6 or x = 11π/6"
+ ],
+ "specialist-3-2-8": [
+  "sec x = −√5/2",
+  "cosec x = √5"
+ ],
+ "specialist-3-2-12": [
+  "Replace tan²x with sec²x − 1: sec²x − 3 sec x + 2 = 0",
+  "x = 0, π/3, 5π/3, 2π"
+ ],
+ "specialist-3-2-16": [
+  "Local minimum (0, 1), local maximum (π, −1)",
+  "Asymptote x = π/2"
+ ],
+ "specialist-3-2-20": [
+  "(1/cos x − cos x)/sin x = (1 − cos²x)/(cos x sin x)",
+  "Simplifying to sin x/cos x = tan x"
+ ],
+ "specialist-3-2-24": [
+  "Period 2π/b = π gives b = 2",
+  "At x = 0, sec 0 = 1 so y = a = 3"
+ ],
+ "specialist-3-2-c1": [
+  "Use \\(\\sec^2 x = 1 + \\tan^2 x\\): \\(\\tan^2 x - \\tan x = 0\\)",
+  "\\(x = 0\\) or \\(x = \\frac{\\pi}{4}\\)"
+ ],
+ "specialist-3-3-4": [
+  "Domain [0, 2]",
+  "Range [0, 2π]"
+ ],
+ "specialist-3-3-8": [
+  "2x = tan(π/6) = 1/√3",
+  "x = √3/6 (= 1/(2√3))"
+ ],
+ "specialist-3-3-12": [
+  "Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²)",
+  "Then sin θ = tan θ cos θ = x/√(1 + x²)"
+ ],
+ "specialist-3-3-16": [
+  "tan(sum) = (2 + 3)/(1 − 2×3) = −1",
+  "Both angles lie in (π/4, π/2), so the sum lies in (π/2, π)",
+  "The exact value is 3π/4"
+ ],
+ "specialist-3-3-20": [
+  "π/3",
+  "sin⁻¹ returns only values in [−π/2, π/2]",
+  "2π/3 is outside this range"
+ ],
+ "specialist-3-3-24": [
+  "Domain [−√2, √2]",
+  "Range [−π/2, π/2]"
+ ],
+ "specialist-3-4-2": [
+  "LHS = (sin A cos B + cos A sin B) + (sin A cos B − cos A sin B)",
+  "The cos A sin B terms cancel, leaving 2 sin A cos B"
+ ],
+ "specialist-3-4-4": [
+  "2cos²x − cos x − 1 = 0 gives (2cos x + 1)(cos x − 1)",
+  "x = 0, 2π/3, 4π/3, 2π"
+ ],
+ "specialist-3-4-8": [
+  "2 sin x cos x − sin x = 0 gives sin x(2cos x − 1)",
+  "x = 0, π/3, π, 5π/3, 2π"
+ ],
+ "specialist-3-4-12": [
+  "cos²(π/8) = (1 + cos(π/4))/2 = (2 + √2)/4",
+  "Taking the positive root: cos(π/8) = √(2 + √2)/2"
+ ],
+ "specialist-3-4-20": [
+  "LHS = 2 sin x cos x/(1 + 2cos²x − 1)",
+  "= 2 sin x cos x/(2cos²x) = sin x/cos x = tan x = RHS"
+ ],
+ "specialist-3-4-24": [
+  "cos(2x + x) = cos 2x cos x − sin 2x sin x",
+  "= (2cos²x − 1)cos x − 2 sin²x cos x",
+  "= 2cos³x − cos x − 2(1 − cos²x)cos x = 4cos³x − 3cos x"
+ ],
+ "specialist-4-1-8": [
+  "With u = x² + 1 (terminals 1 to 2)",
+  "The integral is ½∫₁² du/u = ½log_{e}(2)"
+ ],
+ "specialist-4-1-20": [
+  "With u = cos(x), du = −sin(x) dx",
+  "−cos(x) + ⅓cos³(x) + c"
+ ],
+ "specialist-4-1-24": [
+  "Use cos²(x) = ½(1 + cos(2x))",
+  "x/2 + ¼sin(2x) + c"
+ ],
+ "specialist-4-1-c1": [
+  "\\(x = u + 1\\) and \\(dx = du\\)",
+  "\\(\\int (u + 1)u^{1/2}\\,du = \\int (u^{3/2} + u^{1/2})\\,du\\)",
+  "\\(\\dfrac{2}{5}(x - 1)^{5/2} + \\dfrac{2}{3}(x - 1)^{3/2} + c\\)"
+ ],
+ "specialist-4-2-4": [
+  "Setting up x + 5 = A(x² + 4) + (Bx + C)(x + 1)",
+  "A = 4/5",
+  "B = −4/5 and C = 9/5"
+ ],
+ "specialist-4-2-8": [
+  "(4/5)log_{e}|x + 1|",
+  "−(2/5)log_{e}(x² + 4)",
+  "(9/10)tan⁻¹(x/2), with the constant c"
+ ],
+ "specialist-4-2-12": [
+  "(x + 1)/(x(x − 1)) = −1/x + 2/(x − 1)",
+  "Integrating and substituting to get log_{e}(9/2)"
+ ],
+ "specialist-4-2-16": [
+  "Divide first: x²/(x² − 1) = 1 + 1/(x² − 1) = 1 + ½(1/(x − 1) − 1/(x + 1))",
+  "x + ½log_{e}|(x − 1)/(x + 1)| + c"
+ ],
+ "specialist-4-2-20": [
+  "4/((x + 1)(x + 3)) = 2/(x + 1) − 2/(x + 3)",
+  "2log_{e}(3/2) (equivalently log_{e}(9/4))"
+ ],
+ "specialist-4-2-24": [
+  "(3x − 1)/(x − 1)² = 3/(x − 1) + 2/(x − 1)²",
+  "3log_{e}|x − 1| − 2/(x − 1) + c"
+ ],
+ "specialist-4-2-25": [
+  "Combining the fractions: ((1 − N) + N)/(N(1 − N)) = 1/(N(1 − N))",
+  "Integrating 1/N to get log_{e}(N)",
+  "Integrating 1/(1 − N) to get −log_{e}(1 − N), so the answer is log_{e}(N/(1 − N)) + c"
+ ],
+ "specialist-4-3-24": [
+  "The derivative is sin⁻¹(x) + x/√(1 − x²) − x/√(1 − x²) = sin⁻¹(x)",
+  "Evaluating: (π/2 + 0) − = π/2 − 1"
+ ],
+ "specialist-5-1-19": [
+  "Separating the variables: ∫ y^(−2) dy = ∫ x dx",
+  "−1/y = x²/2 + c, with c = −1",
+  "y = 2/(2 − x²)"
+ ],
+ "specialist-5-1-20": [
+  "dy/dx = 6e^(2x)",
+  "Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x)",
+  "Since both sides are equal, y = 3e^(2x) − 1 is a solution"
+ ],
+ "specialist-5-1-22": [
+  "N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2)",
+  "For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours"
+ ],
+ "specialist-5-1-23": [
+  "∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c",
+  "y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)²"
+ ],
+ "specialist-5-1-c1": [
+  "Separate: \\(\\int \\frac{dy}{y} = \\int x\\,dx\\), so \\(\\log_e|y| = \\frac{x^2}{2} + c\\)",
+  "\\(y = 2e^{x^2/2}\\)"
+ ],
+ "specialist-5-2-19": [
+  "Separating and using partial fractions: (1/P + 1/(1000 − P)) dP = 0.5 dt",
+  "log_{e}(P/(1000 − P)) = 0.5t + c, with P/(1000 − P) = 1/9 at t = 0",
+  "P = 1000/(1 + 9e^(−0.5t))"
+ ],
+ "specialist-5-2-20": [
+  "1 + 9e^(−0.5t) = 10/9",
+  "e^(−0.5t) = 1/81",
+  "Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79"
+ ],
+ "specialist-5-2-21": [
+  "Treating the rate as a function of P: f(P) = rP − rP²/K",
+  "f′(P) = r − 2rP/K = 0 gives P = K/2",
+  "f″(P) = −2r/K < 0, so this is a maximum"
+ ],
+ "specialist-5-2-22": [
+  "r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t))",
+  "N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days"
+ ],
+ "specialist-5-2-23": [
+  "2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200",
+  "A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t))"
+ ],
+ "specialist-5-2-24": [
+  "r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited",
+  "K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance"
+ ],
+ "specialist-5-2-25": [
+  "A = 800/200 = 4",
+  "400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327"
+ ],
+ "specialist-5-3-20": [
+  "Underestimate",
+  "The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up",
+  "The tangent-line steps lie below the curve"
+ ],
+ "specialist-5-3-21": [
+  "Segments are horizontal along y = 0 and y = 3 (equilibrium solutions)",
+  "Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0",
+  "Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable"
+ ],
+ "specialist-5-3-22": [
+  "y₁ = 0 + 0.5(1) = 0.5",
+  "y₂ = 0.5 + 0.5(1/1.25) = 0.9",
+  "Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115"
+ ],
+ "specialist-5-3-23": [
+  "At (3, 2): 3/2 = 1.5",
+  "At (−3, 2): −3/2 = −1.5",
+  "Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis"
+ ],
+ "specialist-5-3-24": [
+  "Each step multiplies by 1.5",
+  "y(1) ≈ 1.5⁴ = 5.0625",
+  "Comparing with e² ≈ 7.389 to get an error of about 31.5%"
+ ],
+ "specialist-5-4-19": [
+  "dQ/dt = 2 − 8Q/400 = 2 − Q/50",
+  "Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg"
+ ],
+ "specialist-5-4-20": [
+  "V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t)",
+  "Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2)"
+ ],
+ "specialist-5-4-21": [
+  "1 − e^(−t/50) = 0.75 gives e^(−t/50)",
+  "t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes"
+ ],
+ "specialist-5-4-23": [
+  "The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V",
+  "The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank"
+ ],
+ "specialist-5-4-24": [
+  "80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693",
+  "For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes"
+ ],
+ "specialist-5-4-25": [
+  "Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t)",
+  "A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years"
+ ],
+ "specialist-6-1-20": [
+  "½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4",
+  "At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s"
+ ],
+ "specialist-6-1-21": [
+  "44.1 = ½(9.8)t² gives t² = 9, so t = 3 s",
+  "Then v = 9.8 × 3 = 29.4 m/s"
+ ],
+ "specialist-6-1-25": [
+  "v = 3t² − 6t",
+  "a = 6t − 6, which is zero at t = 1 s",
+  "v = 3 − 6 = −3 m/s"
+ ],
+ "specialist-6-2-19": [
+  "Terminal velocity: 40v = 800, so v = 20 m/s",
+  "At v = 10: a = (800 − 400)/400 = 1 m/s²"
+ ],
+ "specialist-6-2-22": [
+  "2 dv/dt = 4 − 2v, so dv/dt = 2 − v",
+  "Solving gives v = 2(1 − e^(−t)), and v → 2 m/s"
+ ],
+ "specialist-6-2-25": [
+  "For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0",
+  "With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged"
+ ],
+ "specialist-6-3-19": [
+  "Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s²",
+  "s = 64/(2 × 7.022) ≈ 4.56 m"
+ ],
+ "specialist-6-3-21": [
+  "Resolving both ways at the limit: R = mg cos θ and mg sin θ = μR",
+  "Dividing by mg cos θ gives tan θ = μ"
+ ],
+ "specialist-6-3-24": [
+  "a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s²",
+  "T = 3(9.8 − 4.9) = 14.7 N"
+ ],
+ "specialist-6-3-25": [
+  "The resultant of the two forces is 10 N, on a bearing of about 036.9°T",
+  "The third force has magnitude 10 N",
+  "It acts in the opposite direction, on a bearing of about 216.9°T"
+ ],
+ "specialist-6-4-24": [
+  "The speeds are about 9.90 m/s at impact and 5.94 m/s on rebound",
+  "I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward"
+ ],
+ "specialist-7-1-19": [
+  "BA = i + j and BC = i − j + 2k",
+  "BA·BC = 1 − 1 + 0 = 0",
+  "BA ⊥ BC, so the angle at B is 90°"
+ ],
+ "specialist-7-1-20": [
+  "a·b = 5 and |b|² = 9",
+  "The vector resolute is (5/9)(i + 2j + 2k)"
+ ],
+ "specialist-7-1-21": [
+  "m² + 4 + 4 = 18",
+  "m = ±√10"
+ ],
+ "specialist-7-1-22": [
+  "a·b = 3 and |a| = |b| = √6",
+  "cos θ = 1/2, so θ = 60° (π/3)"
+ ],
+ "specialist-7-1-23": [
+  "Let two adjacent sides be a and b with |a| = |b|",
+  "The diagonals are a + b and b − a",
+  "(a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular"
+ ],
+ "specialist-7-1-24": [
+  "Try c = xa + yb",
+  "The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2",
+  "Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent"
+ ],
+ "specialist-7-1-25": [
+  "Using the ratio correctly: OP = (2a + 3b)/5",
+  "P is (4, 1, 1)"
+ ],
+ "specialist-7-2-19": [
+  "Setting up the cross product correctly",
+  "−3i + 5j + 7k",
+  "Both dot products with the answer are 0: −9 − 5 + 14 and −3 + 10 − 7"
+ ],
+ "specialist-7-2-21": [
+  "a × b = −6i + 6j − 3k, with magnitude 9",
+  "The unit vectors are ±(1/3)(−2i + 2j − k)"
+ ],
+ "specialist-7-2-25": [
+  "a × b = a × c gives a × (b − c) = 0, so b − c only has to be parallel to a (or zero)",
+  "For example, i × j = k and i × (i + j) = k, but j ≠ i + j"
+ ],
+ "specialist-7-2-c1": [
+  "\\(\\overrightarrow{AB} = (-1, 2, 0)\\), \\(\\overrightarrow{AC} = (-1, 0, 3)\\), and \\(\\overrightarrow{AB} \\times \\overrightarrow{AC} = (6, 3, 2)\\)",
+  "Area \\(= \\frac{1}{2} \\times 7 = 3.5\\)"
+ ],
+ "specialist-7-3-19": [
+  "The direction AB = −2i + 5j − 2k (or a multiple of it)",
+  "A correct equation, such as r = 3i − j + 2k + t(−2i + 5j − 2k), t ∈ R"
+ ],
+ "specialist-7-3-20": [
+  "PQ = i − j + 2k and PR = −i + j + k",
+  "PQ × PR = −3i − 3j, so (1, 1, 0) is a normal",
+  "Substituting P gives x + y = 2"
+ ],
+ "specialist-7-3-21": [
+  "2(2 + t) + (−1 + 2t) + (3 − t) = 6 + 3t = 12, so t = 2",
+  "The point is (4, 3, 1)"
+ ],
+ "specialist-7-3-22": [
+  "The directions i + j and i + k are not parallel",
+  "Equating components to get s = 1 and t = −2",
+  "The other equation fails (1 + 1 ≠ −2), so the lines don't meet and are skew"
+ ],
+ "specialist-7-3-25": [
+  "The normals must be perpendicular, so their dot product is 0",
+  "a − 2 − 3 = 0, so a = 5"
+ ],
+ "specialist-7-3-c1": [
+  "\\(2x - y + z = 3\\)",
+  "The distance is \\(\\frac{|3|}{\\sqrt{4 + 1 + 1}}\\)",
+  "This simplifies to \\(\\frac{\\sqrt{6}}{2}\\)"
+ ],
+ "specialist-7-4-19": [
+  "v(t) = 2i + 2t j, so v(3) = 2i + 6j",
+  "The speed is √(4 + 36) = 2√10"
+ ],
+ "specialist-7-4-20": [
+  "ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant",
+  "Distance = 5 × 2π = 10π units"
+ ],
+ "specialist-7-4-22": [
+  "v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0)",
+  "r(t) = cos(2t) i + sin(2t) j (the constant is 0)",
+  "The path is the unit circle x² + y² = 1"
+ ],
+ "specialist-7-4-23": [
+  "y = (x + 2)² − 4(x + 2) = x² − 4",
+  "The domain is x ≥ −2"
+ ],
+ "specialist-7-4-25": [
+  "The i-components are equal when t = 3, but the j-components are equal when t = 1",
+  "There is no common time, so the ships do not collide",
+  "At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km"
+ ],
+ "specialist-8-1-19": [
+  "E(Y) = 5 − 2(12) = −19",
+  "sd(Y) = |−2| × 3 = 6"
+ ],
+ "specialist-8-1-20": [
+  "X + Y ~ N(70, 25)",
+  "Pr(Z < 1) ≈ 0.8413"
+ ],
+ "specialist-8-1-21": [
+  "Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y)",
+  "Subtracting a random quantity still adds its variability, so the spread increases"
+ ],
+ "specialist-8-1-22": [
+  "Mean = 8 × 45 + 30 = 390 g",
+  "Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g"
+ ],
+ "specialist-8-1-23": [
+  "Let D = A − 2B",
+  "E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²)",
+  "Pr(D > 0) = Pr(Z > −1) ≈ 0.8413"
+ ],
+ "specialist-8-1-25": [
+  "Total T ~ N(240, 4 × 1.5²) = N(240, 3²)",
+  "Pr(T < 237) = Pr(Z < −1) ≈ 0.1587"
+ ],
+ "specialist-8-2-19": [
+  "It is the distribution of the values of X̄",
+  "The values come from all possible random samples of the population",
+  "The samples all have the same size n"
+ ],
+ "specialist-8-2-20": [
+  "sd(X̄) = 9/9 = 1",
+  "Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186"
+ ],
+ "specialist-8-2-21": [
+  "The CLT applies when the sample size is sufficiently large",
+  "The distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape"
+ ],
+ "specialist-8-2-23": [
+  "The standard deviation of X̄ is 6/6 = 1",
+  "Pr(Z < −1) ≈ 0.1587"
+ ],
+ "specialist-8-2-24": [
+  "σ is the population standard deviation",
+  "σ/√n is the standard deviation of the sample mean X̄",
+  "s is the standard deviation calculated from one sample, used to estimate σ"
+ ],
+ "specialist-8-3-19": [
+  "Standard error = 1.1/√50 ≈ 0.1556",
+  "The interval is about (6.90, 7.50) hours"
+ ],
+ "specialist-8-3-20": [
+  "If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean",
+  "(12.4, 15.6) is one such interval, giving a plausible range for μ"
+ ],
+ "specialist-8-3-21": [
+  "n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7",
+  "Rounding up to n = 425"
+ ],
+ "specialist-8-3-22": [
+  "μ is a fixed (unknown) constant",
+  "The interval is now fixed, so μ either is or is not in it",
+  "The 95% describes the proportion of intervals that would capture μ in repeated sampling"
+ ],
+ "specialist-8-3-23": [
+  "X̄ = (12.4 + 15.6)/2 = 14",
+  "Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16"
+ ],
+ "specialist-8-3-24": [
+  "500 g is outside the interval",
+  "So it is not a plausible value for μ at the 99% level",
+  "There is evidence that the mean mass is less than 500 g, so the claim is not supported"
+ ],
+ "specialist-8-3-25": [
+  "The confidence level (z-value)",
+  "The population standard deviation σ and the sample size n",
+  "Increasing n from 100 to 400 multiplies √n by 2, so the width halves"
+ ],
+ "specialist-8-3-27": [
+  "The same width and different centres",
+  "About 95 containing the mean",
+  "Wider intervals with more containing it"
+ ],
+ "specialist-8-4-19": [
+  "H₀: μ = 65, H₁: μ < 65",
+  "z = −2, so p ≈ 0.0228",
+  "Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C"
+ ],
+ "specialist-8-4-20": [
+  "z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455",
+  "Reject H₀ at the 5% level (0.0455 < 0.05)",
+  "Not at the 1% level (0.0455 > 0.01)"
+ ],
+ "specialist-8-4-22": [
+  "Type I: concluding the mean life is less than 30 hours when it actually is 30 hours",
+  "Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours"
+ ],
+ "specialist-8-4-23": [
+  "Standard error = 8/8 = 1",
+  "Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36)"
+ ],
+ "specialist-8-4-24": [
+  "If μ₀ is outside the 95% confidence interval, H₀: μ = μ₀ is rejected at the 5% level",
+  "If μ₀ is inside the interval, H₀ is not rejected"
+ ],
+ "specialist-8-4-25": [
+  "Critical value: x̄ > 50 + 1.645 × 2 = 53.29",
+  "Pr(Type II) = Pr(X̄ < 53.29 | μ = 55)",
+  "= Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20"
+ ],
+ "specialist-challenge-1": [
+  "With \\(z = x + iy\\): \\(x = x^2 - y^2\\) and \\(-y = 2xy\\)",
+  "\\(y = 0\\) gives \\(z = 0\\) or \\(z = 1\\)",
+  "\\(x = -\\frac{1}{2}\\) gives \\(z = -\\frac{1}{2} \\pm \\frac{\\sqrt{3}}{2}i\\)"
+ ],
+ "specialist-challenge-4": [
+  "The directions are not parallel",
+  "The components can't all match (\\(s = 1\\), \\(t = 0\\) gives \\(5 \\ne 0\\)), so the lines are skew"
+ ],
+ "specialist-challenge-6": [
+  "\\(\\int y^{-2}\\,dy = \\int dx\\) gives \\(-\\frac{1}{y} = x + c\\)",
+  "\\(c = -1\\), so \\(y = \\dfrac{1}{1 - x}\\)",
+  "Defined for \\(x < 1\\)"
+ ],
+ "specialist-challenge-9": [
+  "Stating the contrapositive: if \\(n\\) is even then \\(n^2 + 2n\\) is even",
+  "\\(n = 2k\\), then \\(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\\)",
+  "This is even. So if \\(n^2 + 2n\\) is odd, \\(n\\) must be odd"
+ ],
+ "specialist-4-5-11": [
+  "\\(u = x\\), \\(v = -\\frac{1}{3}\\cos(3x)\\) in the correct formula",
+  "The answer: \\(-\\frac{x}{3}\\cos(3x) + \\frac{1}{3}\\int\\cos(3x)\\,dx\\)"
+ ],
+ "specialist-4-5-12": [
+  "First use of integration by parts: \\(-x^2e^{-x} + \\int 2xe^{-x}\\,dx\\)",
+  "Second use: \\(\\int 2xe^{-x}\\,dx = -2xe^{-x} - 2e^{-x}\\)",
+  "\\(-e^{-x}(x^2 + 2x + 2) + c\\)"
+ ],
+ "specialist-4-5-c1": [
+  "\\(I = e^x\\sin(x) - \\int e^x\\sin(x)\\,dx\\)",
+  "\\(I = e^x\\sin(x) + e^x\\cos(x) - I\\)",
+  "Solving \\(2I = e^x(\\sin(x) + \\cos(x))\\)"
+ ],
+ "specialist-9-1-11": [
+  "Using the chain rule",
+  "\\(\\frac{1}{\\sqrt{1 - 4/x^2}} \\times \\frac{-2}{x^2}\\)",
+  "Simplifying to \\(\\frac{-2}{x\\sqrt{x^2 - 4}}\\), as \\(x > 0\\)"
+ ],
+ "specialist-9-1-12": [
+  "The gradient is \\(-1\\)",
+  "Using the point \\(\\left(0, \\frac{\\pi}{2}\\right)\\) to get \\(y = \\frac{\\pi}{2} - x\\)"
+ ],
+ "specialist-9-1-13": [
+  "\\(\\frac{1}{1 + 1/x^2} \\times \\frac{-1}{x^2} = \\frac{-1}{x^2 + 1}\\)",
+  "The sum being 0",
+  "Substituting a value such as \\(x = 1\\) to get \\(\\frac{\\pi}{4} + \\frac{\\pi}{4}\\)"
+ ],
+ "specialist-9-1-14": [
+  "\\(\\frac{1}{1 + x^2} - \\frac{1}{2} = 0\\)",
+  "\\(1 + x^2 = 2\\) and both solutions"
+ ],
+ "specialist-9-1-15": [
+  "\\(\\frac{dx}{dy} = \\cos(y)\\)",
+  "Taking the reciprocal",
+  "Replacing \\(\\cos(y)\\) and saying why the positive root is used: \\(\\cos(y) > 0\\) for \\(-\\frac{\\pi}{2} < y < \\frac{\\pi}{2}\\)"
+ ],
+ "specialist-9-1-c1": [
+  "\\(\\frac{d\\theta}{dx} = \\frac{-4}{x^2 + 16} + \\frac{1}{x^2 + 1}\\)",
+  "Setting it to zero",
+  "\\(4(x^2 + 1) = x^2 + 16\\) giving \\(x^2 = 4\\)",
+  "\\(x = 2\\) with a check that the sign changes from positive to negative"
+ ],
+ "specialist-9-2-13": [
+  "\\(\\frac{d^2y}{dx^2} = 12x^2 - 12\\)",
+  "\\(x = \\pm 1\\), with a sign change",
+  "Both points, \\((-1, -5)\\) and \\((1, -5)\\)"
+ ],
+ "specialist-9-2-14": [
+  "\\(\\frac{dy}{dx} = (1 - x)e^{-x}\\)",
+  "\\(\\frac{d^2y}{dx^2} = (x - 2)e^{-x}\\)",
+  "The inequality. \\(e^{-x}\\) is always positive, so only the sign of \\(x - 2\\) matters"
+ ],
+ "specialist-9-2-15": [
+  "\\(3x^2 - 6x - 9 = 0\\) giving \\(x = -1, 3\\)",
+  "\\(\\frac{d^2y}{dx^2} = 6x - 6\\), which is \\(-12\\) and \\(12\\)",
+  "Both natures and points"
+ ],
+ "specialist-9-2-16": [
+  "\\(6x + 2a = 0\\) at \\(x = 1\\)",
+  "\\(a = -3\\)",
+  "Using the point: \\(1 - 3 + b = 4\\)"
+ ],
+ "specialist-9-2-17": [
+  "The second derivative can be zero without changing sign, as for \\(f(x) = x^4\\) at \\(x = 0\\)",
+  "You must also check that \\(f''(x)\\) changes sign at \\(x = a\\)"
+ ],
+ "specialist-9-3-11": [
+  "\\(3x^2 + 3y^2\\frac{dy}{dx}\\)",
+  "\\(6y + 6x\\frac{dy}{dx}\\) by the product rule",
+  "Collecting the \\(\\frac{dy}{dx}\\) terms and solving"
+ ],
+ "specialist-9-3-12": [
+  "\\(2x + 6y\\frac{dy}{dx} = 0\\)",
+  "The gradient \\(-\\frac{1}{6}\\)",
+  "The line through \\((1, 2)\\)"
+ ],
+ "specialist-9-3-14": [
+  "\\(r = \\frac{h}{2}\\) by similar triangles",
+  "\\(V = \\frac{\\pi h^3}{12}\\)",
+  "\\(\\frac{dV}{dh} = \\frac{\\pi h^2}{4} = 9\\pi\\)",
+  "\\(\\frac{dh}{dt} = \\frac{9}{9\\pi}\\)"
+ ],
+ "specialist-9-3-c1": [
+  "\\(\\frac{dy}{dx} = \\frac{y - 2x}{2y - x}\\)",
+  "Using \\(y = 2x\\) for horizontal tangents and \\(x = 2y\\) for vertical ones",
+  "Horizontal at \\((2, 4)\\) and \\((-2, -4)\\)",
+  "Vertical at \\((4, 2)\\) and \\((-4, -2)\\)"
+ ],
+ "specialist-7-5-11": [
+  "\\(p + 2q = 1\\) and \\(-p + q = 5\\)",
+  "\\(p = -3\\), \\(q = 2\\)",
+  "Checking the \\(\\mathbf{k}\\) component: \\(2(-3) + 2 = -4\\)"
+ ],
+ "specialist-7-5-12": [
+  "Equating coefficients: \\(2m - 1 = 5\\) and \\(n + 1 = 3\\)",
+  "\\(m = 3\\), \\(n = 2\\)"
+ ],
+ "specialist-7-5-13": [
+  "Setting up the vectors with \\(\\overrightarrow{OA} = \\mathbf{a}\\), \\(\\overrightarrow{OB} = -\\mathbf{a}\\) and \\(\\overrightarrow{OP} = \\mathbf{p}\\)",
+  "\\((\\mathbf{p} - \\mathbf{a})\\cdot(\\mathbf{p} + \\mathbf{a}) = |\\mathbf{p}|^2 - |\\mathbf{a}|^2\\)",
+  "This is 0 because both are radii, so \\(AP\\) is perpendicular to \\(BP\\)"
+ ],
+ "specialist-7-5-14": [
+  "Writing the midpoints in terms of the vertices, such as \\(\\frac{1}{2}(\\mathbf{a} + \\mathbf{b})\\)",
+  "\\(\\overrightarrow{PQ} = \\frac{1}{2}(\\mathbf{c} - \\mathbf{a})\\) and \\(\\overrightarrow{SR} = \\frac{1}{2}(\\mathbf{c} - \\mathbf{a})\\)",
+  "One pair of opposite sides is equal and parallel, so \\(PQRS\\) is a parallelogram"
+ ],
+ "specialist-7-5-15": [
+  "Setting up a determinant or a system of equations",
+  "\\(1 + p^3 = 0\\)",
+  "\\(p = -1\\)"
+ ],
+ "specialist-7-5-c1": [
+  "\\(\\overrightarrow{OX} = (1 - s)\\mathbf{a} + \\frac{2s}{3}\\mathbf{b}\\) along \\(AN\\)",
+  "\\(\\overrightarrow{OX} = \\frac{t}{2}\\mathbf{a} + (1 - t)\\mathbf{b}\\) along \\(BM\\)",
+  "Equating coefficients because \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are linearly independent",
+  "\\(s = \\frac{3}{4}\\), \\(t = \\frac{1}{2}\\)"
+ ]
+}

@@ -5,11 +5,13 @@ import { restoring, progress, setProgress, elog } from "./progress.js";
 // Short sprints rarely cover a whole subtopic, so the subtopic bar would never move. After any subtopic quiz, raise best to the marks
 // of the distinct questions (or parts) in the subtopic that have ever been answered fully right, out of the subtopic's full marks.
 // The history (act.a rows: time, question id, part, slug, got, of) already holds this session's answers. It only ever rises.
+/* <cover-marks> */
+// A subtopic's full marks (DATA.N) count a whole question as 1, however many marking points it was marked on, and a part as its marks.
+const coverMarks = rows => { const ok = new Map(); for (const r of rows) if (r[4] >= r[5]) ok.set(r[1] + "#" + r[2], r[2] < 0 ? 1 : r[5]);
+  return [...ok.values()].reduce((a, v) => a + v, 0); };
+/* </cover-marks> */
 function raiseCover(slug) {
-  const tot = slugMarks(slug), ok = new Map();
-  for (const r of act.a) if (slugOfQ[r[1]] === slug && r[4] >= r[5]) ok.set(r[1] + "#" + r[2], r[5]);
-  let got = 0; ok.forEach(v => { got += v; });
-  got = Math.min(got, tot);
+  const tot = slugMarks(slug), got = Math.min(coverMarks(act.a.filter(r => slugOfQ[r[1]] === slug)), tot);
   const prev = progress[slug];
   if (!tot || !got || (prev && got * prev.total <= prev.best * tot)) return;
   setProgress(slug, { best: got, total: tot, attempts: (prev && prev.attempts) || 1 });

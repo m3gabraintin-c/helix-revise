@@ -19,6 +19,7 @@ const recordSids = () => {
 //     pick (the option chosen in a multiple-choice question, or null), cats (category keys, any number; empty = not classified),
 //     note (what confused them), why (why they chose that option), stuck ("" not said, "start" could not start,
 //     "none" did not get stuck, or the index of the step or answer point where they got stuck),
+//     miss (the marking points a written answer left out, as text; absent when it was not marked by points),
 //     draft (their answer or working; kept on the newest records only), src (quiz | exam | log | history), ed (last edit) }
 // The site never deletes records (except the oldest, past the storage limit), so the history is kept.
 const MCATS = [["concept", "Conceptual misunderstanding", "I misunderstood the idea behind it"],
@@ -85,6 +86,7 @@ function addMistake(row, q, p, extra) {
   const r = { k: row[0].toString(36) + "-" + (misN++).toString(36) + Math.random().toString(36).slice(2, 6), t: row[0], id: q.id, part: p ? p.n : -1,
     slug: row[3], got: row[4], of: row[5], pick: Number.isInteger(x.pick) ? x.pick : null, cats: (x.cats || []).filter(c => MCAT[c]),
     note: clip(x.note), why: clip(x.why), stuck: x.stuck == null ? "" : String(x.stuck), src: x.src || "quiz", ed: nowS() };
+  if (x.miss && x.miss.length) r.miss = x.miss.map(s => clip(s)); // the marking points the answer left out
   if (x.draft) r.draft = clip(x.draft, DRAFT_MAX);
   mis.m.push(r); misIdx.set(r.k, r); saveMis(r.k);
   return r;

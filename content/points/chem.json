@@ -1,0 +1,1146 @@
+{
+ "chem-1-1-4": [
+  "Identifying at least one fossil-fuel energy input in the production chain",
+  "Linking it to net CO₂ emissions"
+ ],
+ "chem-1-1-8": [
+  "Fatty acid methyl esters (biodiesel) and glycerol",
+  "The methyl esters are the biodiesel fuel"
+ ],
+ "chem-1-1-12": [
+  "Biodiesel contains ester functional groups whose oxygen atoms can accept hydrogen bonds from water molecules, so it attracts and absorbs water",
+  "Petrodiesel consists of non-polar hydrocarbons that cannot hydrogen bond with water"
+ ],
+ "chem-1-1-20": [
+  "A renewable fuel can be replaced by natural processes within a relatively short (human) timescale",
+  "A non-renewable fuel is used faster than it can be replaced, taking millions of years to form",
+  "An Australian example of each, such as Gippsland dairy farm biogas (renewable) and Latrobe Valley brown coal (non-renewable)"
+ ],
+ "chem-1-1-24": [
+  "The gas is biogas, mainly methane, produced by anaerobic bacteria digesting manure",
+  "The manure is continuously replaced by the cows' feed, which is regrown each season, so the fuel source is replenished within a short timescale"
+ ],
+ "chem-1-1-25": [
+  "Ethanol has a polar O–H group that forms hydrogen bonds with water molecules",
+  "Octane is non-polar and has only dispersion forces",
+  "They cannot compete with the hydrogen bonding between water molecules, so it doesn’t dissolve"
+ ],
+ "chem34a1-ffb-6": [
+  "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)",
+  "The reaction is catalysed by enzymes in yeast (anaerobic conditions)"
+ ],
+ "chem34a1-ffb-7": [
+  "The CO₂ released when a biofuel burns was absorbed from the atmosphere by the plants during photosynthesis, so in theory there is no net increase in atmospheric CO₂",
+  "However, fossil fuels are used in farming, fertiliser production, harvesting, transport and processing (e.g. distillation), so there is a net release of CO₂",
+  "Land clearing for crops can also release CO₂"
+ ],
+ "chem34a1-ffb-8": [
+  "They formed from the remains of ancient plants and marine organisms buried and subjected to heat and pressure over millions of years",
+  "They are used far faster than they are formed, so supplies cannot be replenished on a human timescale"
+ ],
+ "chem-1-2-8": [
+  "2H₂(g) + O₂(g) → 2H₂O(l), balanced with states",
+  "ΔH = −572 kJ mol⁻¹, doubled to match 2 mol of H₂"
+ ],
+ "chem-1-2-12": [
+  "ΔH = H(products) − H(reactants)",
+  "In an exothermic reaction energy is released to the surroundings, so the products have less enthalpy than the reactants and ΔH is negative"
+ ],
+ "chem-1-2-20": [
+  "With limited oxygen, incomplete combustion occurs. Products include carbon monoxide, carbon (soot) and water, along with less carbon dioxide",
+  "Less energy is released per mole of fuel"
+ ],
+ "chem34a1-cte-6": [
+  "Correct formulas, balancing and states, with water as a liquid",
+  "ΔH sign and value that match the coefficients, such as −5748 kJ mol⁻¹ for 2 mol of butane"
+ ],
+ "chem34a1-cte-7": [
+  "n(CH₃OH) = 80.0 ÷ 32.0 = 2.50 mol",
+  "Energy = 2.50 × 726 = 1815 kJ ≈ 1.82 × 10³ kJ released"
+ ],
+ "chem34a1-cte-8": [
+  "At SLC (25 °C, 100 kPa) water is a liquid, so the standard value refers to liquid water",
+  "If water were formed as a gas, less energy would be released because energy is absorbed when water vaporises, so |ΔH| would be smaller (less negative)"
+ ],
+ "chem-1-3-16": [
+  "n = 9000 / 44.0 = 205 mol",
+  "Energy = 205 × 2220 = 4.5 × 10⁵ kJ",
+  "The answer in MJ: about 4.5 × 10² MJ"
+ ],
+ "chem-1-3-25": [
+  "Vehicles carry fuel by mass (and volume), so the energy per gram tells how much energy is available for a given mass of fuel carried",
+  "Molar values ignore that molecules of different fuels have very different masses"
+ ],
+ "chem34a1-eep-6": [
+  "The axes and the reactant and product levels 890 kJ apart",
+  "Labelled Ea and ΔH arrows",
+  "Ea(reverse) = 250 + 890 = 1140 kJ mol⁻¹"
+ ],
+ "chem34a1-eep-7": [
+  "The reaction has a high activation energy, so at room temperature very few collisions between CH₄ and O₂ have enough energy to break the reactant bonds",
+  "A spark or flame provides enough energy to overcome Ea, after which the energy released sustains the reaction"
+ ],
+ "chem34a1-eep-8": [
+  "Energy absorbed breaking bonds = 2(436) + 498 = 1370 kJ",
+  "Energy released forming bonds = 4 × 463 = 1852 kJ",
+  "ΔH = 1370 − 1852 = −482 kJ mol⁻¹ (exothermic)"
+ ],
+ "chem34a1-gse-6": [
+  "n(C₃H₈) = 450 ÷ 44.0 = 10.2 mol",
+  "Energy 2.27 × 10⁴ kJ",
+  "V(CO₂) = 3 × 10.2 × 24.8 = 761 L"
+ ],
+ "chem34a1-gse-8": [
+  "H₂: (1 ÷ 24.8) × 286 = 11.5 kJ L⁻¹",
+  "CH₄: (1 ÷ 24.8) × 890 = 35.9 kJ L⁻¹",
+  "Hydrogen releases about one-third the energy per litre, so it must be compressed to high pressure or liquefied at very low temperature to store useful amounts, which costs energy and needs strong tanks"
+ ],
+ "chem-1-4-12": [
+  "q = mcΔT accounts only for energy absorbed by the water",
+  "The calibration factor includes the energy absorbed by the container, stirrer, thermometer and any other parts of the calorimeter",
+  "As well as typical heat losses under the same conditions"
+ ],
+ "chem-1-4-16": [
+  "One valid source of error with its effect, such as heat lost to the surroundings making the value too low",
+  "A second valid error with its effect, such as incomplete combustion making the value too low"
+ ],
+ "chem-1-4-20": [
+  "q = 100 × 4.18 × 6.70 = 2.80 × 10³ J = 2.80 kJ",
+  "n(H₂O) = 0.0500 mol",
+  "ΔH = −2.80 / 0.0500 = −56.0 kJ mol⁻¹"
+ ],
+ "chem-1-4-25": [
+  "The lid reduces heat loss (or gain) to the surroundings by convection and evaporation",
+  "The stirrer ensures the solution has a uniform temperature so the thermometer reads the true temperature change"
+ ],
+ "chem34a1-cal-6": [
+  "Energy = 420 × 13.6 = 5.71 kJ",
+  "n(H₂O) = 0.100 mol",
+  "ΔH = −57.1 kJ mol⁻¹ with the negative sign"
+ ],
+ "chem34a1-cal-7": [
+  "The calibration factor is the energy needed to raise the temperature of the calorimeter and its contents by 1 °C",
+  "Changing the volume of water changes the total heat capacity, so the old calibration factor no longer applies"
+ ],
+ "chem34a1-cal-8": [
+  "Extrapolate the cooling section of the graph back to the time the reaction (or heating) began and take ΔT as the difference between this extrapolated temperature and the initial temperature",
+  "This corrects for heat lost to the surroundings while the temperature was rising"
+ ],
+ "chem-1-4-26": [
+  "ΔT = 28.0 − 20.0 = 8.0 °C",
+  "Extrapolating to the time of mixing allows for the heat lost to the surroundings before the highest reading was reached"
+ ],
+ "chem-1-4-c1": [
+  "q = 4.18 × 100.0 × 25.0 = 10 450 J = 10.45 kJ",
+  "n = 0.500 ÷ 46.0 = 0.01087 mol. ΔH = −10.45 ÷ 0.01087 = −961 kJ/mol",
+  "Heat is lost to the surroundings and the container, and combustion may be incomplete"
+ ],
+ "chem34a1-ecs-6": [
+  "Observations (blue fading, brown solid forming)",
+  "Both half-equations",
+  "The overall equation"
+ ],
+ "chem34a1-ecs-7": [
+  "Y < X < Z",
+  "X reduces Y²⁺ so X is a stronger reducing agent than Y; Z reduces X²⁺ so Z is stronger than X"
+ ],
+ "chem34a1-ecs-8": [
+  "Br₂ is above I⁻ in the series (+1.09 V > +0.54 V), so Br₂ is a stronger oxidising agent than I₂ and reacts: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)",
+  "Br₂ is below Cl₂ (+1.09 V < +1.36 V), so it is not strong enough to oxidise Cl⁻"
+ ],
+ "chem34a1-ecs-11": [
+  "Correct species with Mn and O balanced, including 4OH⁻ on the right and 2H₂O on the left",
+  "3e⁻ on the left so the charge balances, with correct states"
+ ],
+ "chem34a1-gc-6": [
+  "Anode: magnesium, negative electrode",
+  "Anode: Mg(s) → Mg²⁺(aq) + 2e⁻",
+  "Cathode (carbon, positive): Fe³⁺(aq) + e⁻ → Fe²⁺(aq)",
+  "E°cell = 0.77 − (−2.37) = 3.14 V"
+ ],
+ "chem34a1-gc-7": [
+  "If mixed, electrons would transfer directly between the reactants and the chemical energy would be released as heat",
+  "Separating them forces electrons to travel through an external circuit, so chemical energy is converted into electrical energy"
+ ],
+ "chem34a1-gc-8": [
+  "The zinc anode loses mass because Zn is oxidised to Zn²⁺ which goes into solution",
+  "The copper cathode gains mass because Cu²⁺ is reduced and deposited as Cu",
+  "The blue colour of the Cu²⁺ solution fades as Cu²⁺ concentration decreases"
+ ],
+ "chem34a1-fc-6": [
+  "One advantage, such as higher energy efficiency because chemical energy converts directly to electrical energy",
+  "A second advantage, such as no CO₂ at the point of use because water is the only product",
+  "One disadvantage, such as hydrogen being expensive and difficult to store or transport"
+ ],
+ "chem34a1-fc-7": [
+  "Anode: CH₄(g) + 2H₂O(l) → CO₂(g) + 8H⁺(aq) + 8e⁻",
+  "Cathode: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l) (×2)",
+  "Overall: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)"
+ ],
+ "chem34a1-fc-8": [
+  "H⁺ ions are produced at the anode (H₂ → 2H⁺ + 2e⁻) and consumed at the cathode (O₂ + 4H⁺ + 4e⁻ → 2H₂O), so they migrate through the electrolyte from anode to cathode",
+  "This completes the circuit and maintains charge balance as electrons flow externally"
+ ],
+ "chem34a1-fc-9": [
+  "Ethanol from plant waste is a renewable feedstock, as it is replaced within a short time and doesn’t use land that grows food",
+  "Fuel cells convert chemical energy directly into electrical energy, so they waste less energy as heat than burning the fuel in an engine does",
+  "Energy is needed to ferment, distil and transport the ethanol, and CO₂ is still released, so the overall benefit depends on the whole process"
+ ],
+ "chem34a1-ghs-6": [
+  "Electrolysis of water using renewable electricity",
+  "The balanced equation",
+  "Explaining sustainability through renewable inputs and no CO₂"
+ ],
+ "chem34a1-ghs-7": [
+  "An energy source occurs naturally and can be harvested directly, e.g. solar energy from the Sun",
+  "An energy carrier stores and transports energy produced from a source, e.g. hydrogen must be manufactured (by electrolysis using solar power) and releases that energy later in a fuel cell"
+ ],
+ "chem34a1-ghs-8": [
+  "Blue hydrogen lowers CO₂ emissions compared with grey hydrogen because much of the CO₂ is captured and stored underground",
+  "A remaining problem: it relies on a finite fossil fuel, capture is incomplete or methane leaks",
+  "Therefore it is less sustainable than green hydrogen, though it may be a transitional option while renewable capacity grows"
+ ],
+ "chem-3-1-4": [
+  "The 2 M acid has more H⁺ ions per unit volume",
+  "So collisions between H⁺ and the CaCO₃ surface occur more frequently",
+  "With more collisions per second, there are more successful collisions per second (the proportion of successful collisions is unchanged), so the rate is greater"
+ ],
+ "chem-3-1-8": [
+  "At higher temperature particles have greater average kinetic energy, so collisions are slightly more frequent",
+  "More importantly, a much larger proportion of collisions now have energy equal to or greater than the activation energy",
+  "So the number of successful collisions per second increases greatly"
+ ],
+ "chem-3-1-20": [
+  "One valid method, such as collecting the hydrogen in a gas syringe",
+  "Recording that measurement at regular time intervals",
+  "A second valid method, such as following pH or timing how long the magnesium takes to disappear"
+ ],
+ "chem-3-1-24": [
+  "Initially reactant concentrations are highest, so collision frequency and rate are greatest (steep slope)",
+  "As magnesium and acid are used up, collisions become less frequent and the rate falls (flatter slope)",
+  "The line becomes horizontal when the limiting reactant is fully consumed and no more gas is produced"
+ ],
+ "chem-3-1-25": [
+  "Heating does not change the activation energy",
+  "It increases the average kinetic energy of particles, so collisions are more frequent and a greater proportion of collisions have energy equal to or greater than the (unchanged) activation energy"
+ ],
+ "chem34a1-ctr-6": [
+  "Coal dust has a much larger surface area exposed to oxygen than a lump of the same mass",
+  "This greatly increases the frequency of collisions between carbon and O₂ molecules, so the reaction rate is so high that energy is released almost instantly, producing an explosion"
+ ],
+ "chem34a1-ctr-7": [
+  "The steeper initial gradient from more frequent collisions",
+  "Levelling off sooner",
+  "The same final volume because Mg is limiting"
+ ],
+ "chem34a1-ctr-8": [
+  "Spoilage involves chemical (enzyme-catalysed and microbial) reactions",
+  "At lower temperature particles have less kinetic energy, so fewer collisions have energy ≥ activation energy and collisions are less frequent, so the rate of spoilage reactions decreases"
+ ],
+ "chem-3-1-27": [
+  "CO₂ gas is produced and escapes from the open flask, so the mass of the flask and its contents falls",
+  "In a closed system no matter can leave, so the total mass stays the same"
+ ],
+ "chem-3-2-4": [
+  "The peak shifts to a higher kinetic energy and is lower, with a broader curve and the same total area",
+  "A greater area now lies beyond the activation energy, so more particles have energy ≥ Ea",
+  "More collisions are successful per second and the rate increases"
+ ],
+ "chem-3-2-8": [
+  "The catalyst provides an alternative pathway with a lower activation energy",
+  "The distribution curve itself is unchanged, but the Ea line moves to lower energy",
+  "So a larger proportion of particles have energy ≥ Ea and the frequency of successful collisions increases"
+ ],
+ "chem-3-2-12": [
+  "A homogeneous catalyst is in the same phase as the reactants",
+  "A heterogeneous catalyst is in a different phase from the reactants",
+  "A correct example of each, such as concentrated H₂SO₄ in esterification and solid iron in the Haber process"
+ ],
+ "chem-3-2-16": [
+  "A catalyst lowers the activation energy of both the forward and reverse reactions by the same amount",
+  "So both rates increase equally",
+  "The equilibrium position and the value of K are unchanged, so the yield is the same"
+ ],
+ "chem-3-2-20": [
+  "The poison binds strongly to the active sites on the metal catalyst surface and is not released",
+  "This blocks reactant molecules from adsorbing, so the catalyst's effectiveness decreases permanently"
+ ],
+ "chem-3-2-25": [
+  "Very few particles have zero (or near-zero) kinetic energy, so the curve begins at the origin",
+  "A small number of particles have very high energies, and there is no fixed maximum energy",
+  "So the curve tails off towards the axis without reaching it"
+ ],
+ "chem34a1-mbc-6": [
+  "Correct axes and curve shape",
+  "The T₂ curve being lower, broader and shifted right with equal area",
+  "The larger area beyond Ea at T₂"
+ ],
+ "chem34a1-mbc-7": [
+  "A catalyst lowers the activation energy, so the Ea line moves to the left and the area under the curve beyond Ea increases, meaning more particles can react",
+  "The curve depends only on temperature (the energy distribution of the particles), which a catalyst does not change"
+ ],
+ "chem34a1-mbc-8": [
+  "MnO₂ is a catalyst that provides an alternative pathway with lower activation energy",
+  "Its mass is unchanged because it is regenerated",
+  "It is a heterogeneous catalyst"
+ ],
+ "chem-3-3-8": [
+  "Initial [H₂] = [I₂] = 0.100 M",
+  "(2x)² ÷ (0.100 − x)² = 64.0, so 2x ÷ (0.100 − x) = 8.00, giving 10x = 0.800 and x = 0.0800",
+  "[HI] = 2x = 0.160 M"
+ ],
+ "chem-3-3-12": [
+  "Q = (0.50)² ÷ ((0.10)² × 0.050) = 0.25 ÷ 0.00050 = 500 M⁻¹",
+  "Q > Kc, so the mixture is not at equilibrium",
+  "The net reaction proceeds in the reverse direction (forming more SO₂ and O₂)"
+ ],
+ "chem-3-3-16": [
+  "Adding reactant makes Q smaller than K, so the forward reaction is temporarily favoured. Concentrations then adjust until the ratio of products to reactants again equals K",
+  "K depends only on temperature, which has not changed"
+ ],
+ "chem-3-3-20": [
+  "Reversing gives 1/2.0 = 0.50 M",
+  "Doubling the coefficients squares this: (0.50)² = 0.25 M²"
+ ],
+ "chem-3-3-24": [
+  "In a closed system, the forward and reverse reactions continue to occur at equal rates",
+  "So there is no net change in the concentrations of reactants and products, even though particles are still reacting"
+ ],
+ "chem34a2-eq-6": [
+  "0.390 mol of each reactant used and 0.110 mol left",
+  "Concentrations from dividing by 2.00 L",
+  "K = 0.390² ÷ (0.0550)² = 50.3"
+ ],
+ "chem34a2-eq-7": [
+  "Q = [N₂O₄]/[NO₂]² = 0.50/(0.20)² = 12.5 M⁻¹",
+  "Q > K (12.5 > 6.0), so the system is not at equilibrium",
+  "Net reverse reaction occurs, so [NO₂] increases (and [N₂O₄] decreases) until Q = K"
+ ],
+ "chem34a2-eq-8": [
+  "In a closed system the forward and reverse reactions continue to occur at equal rates, so the concentrations of reactants and products stay constant (no net change), even though particles are still reacting",
+  "Only a change in temperature changes the value of K"
+ ],
+ "chem-3-3-27": [
+  "A large K_{c} describes the extent of the reaction, showing that products are favoured at equilibrium",
+  "It says nothing about the rate, which depends on factors such as activation energy, so the reaction could still be very slow"
+ ],
+ "chem-3-4-4": [
+  "Increasing pressure (by decreasing volume) increases the concentration of all gases",
+  "The system partially opposes this by shifting to the side with fewer gas particles",
+  "There are 4 mol of gas on the left and 2 mol on the right, so the equilibrium shifts right, increasing the yield of ammonia"
+ ],
+ "chem-3-4-8": [
+  "Because the reaction is exothermic, lower temperatures give a higher equilibrium yield",
+  "However, at low temperatures the rate is too slow to be economical",
+  "About 450 °C (with an iron catalyst) is a compromise that gives an acceptable yield at a fast enough rate"
+ ],
+ "chem-3-4-12": [
+  "The colour immediately becomes darker because [NO₂] increases when the volume decreases",
+  "The system then shifts right, towards fewer gas particles, converting some NO₂ to N₂O₄, so the colour lightens",
+  "The final colour is still darker than the original because [NO₂] is only partially restored"
+ ],
+ "chem-3-4-16": [
+  "Kc increases and the yield of hydrogen increases",
+  "The forward reaction is endothermic, so increasing temperature favours the forward direction to partially absorb the added heat, increasing the product concentrations relative to reactants"
+ ],
+ "chem-3-4-20": [
+  "A catalyst speeds up the forward and reverse reactions equally, so the equilibrium position and yield are unchanged",
+  "However, equilibrium is reached much faster",
+  "A reasonable rate can be achieved at a lower temperature, where the equilibrium yield is higher"
+ ],
+ "chem-3-4-24": [
+  "One method, such as using an excess of ethanol or ethanoic acid",
+  "A second method, such as removing the ester or water as it forms",
+  "Explaining that raising a reactant's concentration or lowering a product's shifts the equilibrium right"
+ ],
+ "chem-3-4-25": [
+  "[O₂] is higher than originally, [SO₂] is lower and [SO₃] is higher",
+  "Kc is unchanged because the temperature is constant"
+ ],
+ "chem34a2-lc-6": [
+  "Raised concentrations of all gases",
+  "The shift to fewer gas particles (3 → 1)",
+  "K staying constant at fixed temperature"
+ ],
+ "chem34a2-lc-7": [
+  "Showing Q doubles on dilution so Q > K",
+  "The net reverse reaction",
+  "The paler colour from both dilution and the shift"
+ ],
+ "chem34a2-lc-8": [
+  "No sudden jump in any concentration at the moment of change",
+  "[NH₃] falls while [N₂] and [H₂] rise, in the ratio 2 : 1 : 3, until they level off",
+  "K decreases"
+ ],
+ "chem34a2-ind-6": [
+  "Lower temperature would favour a higher equilibrium yield (exothermic forward reaction) but the rate would be too slow, so a moderate temperature with a catalyst gives an acceptable rate",
+  "High pressure increases both rate (more frequent collisions) and yield (shift to fewer gas particles, 3 mol → 1 mol)",
+  "Pressure is not raised further because of the energy cost of compression and the cost and safety risk of stronger equipment"
+ ],
+ "chem34a2-ind-8": [
+  "A catalyst lowers the activation energy, so an acceptable rate can be reached at a lower temperature",
+  "This means less energy (often from fossil fuels) is needed for heating, reducing costs and CO₂ emissions"
+ ],
+ "chem-3-4-26": [
+  "[H₂] jumps up at once and then falls gradually, ending above its original value",
+  "[N₂] falls gradually from its original value to a lower one",
+  "[NH₃] rises gradually to a higher value"
+ ],
+ "chem-4-1-8": [
+  "Water is a stronger oxidant than Na⁺ (E° −0.83 V compared with −2.71 V)",
+  "So water is reduced at the cathode to H₂ and OH⁻ instead of Na⁺ being reduced to Na"
+ ],
+ "chem-4-1-24": [
+  "The reaction in an electrolytic cell is non-spontaneous (the strongest oxidant present lies below the strongest reductant in the electrochemical series)",
+  "So electrical energy must be supplied to force electrons from the anode to the cathode"
+ ],
+ "chem-4-1-25": [
+  "They are inert: they conduct electricity",
+  "Do not react themselves, so the products depend only on the species in the electrolyte"
+ ],
+ "chem34a2-ely-6": [
+  "Cathode: 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) (water, −0.83 V, is a stronger oxidant than K⁺, −2.93 V)",
+  "Anode: 2I⁻(aq) → I₂(aq) + 2e⁻ (I⁻ is a stronger reductant than H₂O, since I₂/I⁻ at +0.54 V is below O₂/H₂O at +1.23 V)",
+  "Overall: 2I⁻(aq) + 2H₂O(l) → I₂(aq) + H₂(g) + 2OH⁻(aq)",
+  "Observations: bubbles of colourless gas at the cathode (pH rises there), brown/yellow colour forming around the anode"
+ ],
+ "chem34a2-ely-7": [
+  "In aqueous solution water is a much stronger oxidant than Na⁺ (E° −0.83 V vs −2.71 V), so water would be reduced to H₂ at the cathode instead of Na⁺",
+  "In molten NaCl there is no water, so Na⁺ is the only species that can be reduced"
+ ],
+ "chem34a2-ely-8": [
+  "The spoon as the negative cathode",
+  "The silver anode and Ag⁺ electrolyte",
+  "Both half-equations"
+ ],
+ "chem-4-2-16": [
+  "Q = 150 000 × 86 400 = 1.296 × 10¹⁰ C; n(e⁻) = 1.343 × 10⁵ mol",
+  "n(Al) = 4.48 × 10⁴ mol",
+  "m = 4.48 × 10⁴ × 27.0 = 1.21 × 10⁶ g = 1.21 t"
+ ],
+ "chem-4-2-24": [
+  "n(e⁻) = 1930/96 500 = 0.0200 mol; n(Sn) = 1.187/118.7 = 0.0100 mol",
+  "Ratio 2:1, so the ion is Sn²⁺"
+ ],
+ "chem34a2-far-7": [
+  "Q = 965 C and n(e⁻) = 0.0100 mol",
+  "n(Ni) = 0.00511 mol",
+  "The ratio of about 2, giving Ni²⁺"
+ ],
+ "chem-4-3-8": [
+  "PbSO₄ is insoluble and stays attached to the electrodes",
+  "So when current is reversed it can be oxidised back to PbO₂ at one electrode and reduced back to Pb at the other"
+ ],
+ "chem-4-3-16": [
+  "The recharge reaction is non-spontaneous",
+  "So the applied voltage must exceed the cell's EMF to push electrons in the reverse direction and also overcome internal resistance"
+ ],
+ "chem-4-3-20": [
+  "The polarity of each electrode stays the same (negative stays negative)",
+  "The negative electrode changes from anode (discharge) to cathode (recharge)",
+  "The positive electrode changes from cathode (discharge) to anode (recharge)"
+ ],
+ "chem-4-3-24": [
+  "Six cells of about 2 V each",
+  "The cells are connected in series, so their voltages add"
+ ],
+ "chem34a2-bat-6": [
+  "(a) C₆(s) + Li⁺ + e⁻ → LiC₆(s)",
+  "(b) The negative terminal of the charger",
+  "During recharge reduction occurs at the graphite electrode, so it must be supplied with electrons"
+ ],
+ "chem34a2-bat-7": [
+  "2PbSO₄(s) + 2H₂O(l) → Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq)",
+  "PbSO₄ at the positive electrode is oxidised (Pb from +2 to +4 in PbO₂)",
+  "PbSO₄ at the negative electrode is reduced (Pb from +2 to 0)"
+ ],
+ "chem34a2-bat-8": [
+  "Lithium is a very strong reductant (Li⁺/Li E° = −3.04 V) and would react with water to produce H₂ gas, and water would be reduced/oxidised in preference at the high cell voltage",
+  "Safety concern: the organic electrolyte is flammable, so overcharging, damage or overheating can lead to thermal runaway and fire"
+ ],
+ "chem-4-4-4": [
+  "The spoon as the cathode and nickel as the anode, in a Ni²⁺ solution such as NiSO₄(aq)",
+  "Both half-equations: Ni²⁺ + 2e⁻ → Ni at the cathode and Ni → Ni²⁺ + 2e⁻ at the anode"
+ ],
+ "chem-4-4-8": [
+  "Q = 0.200 × 900 = 180 C; n(e⁻) = 180/96 500 = 1.865 × 10⁻³ mol = n(Au)",
+  "m = 1.865 × 10⁻³ × 197.0 = 0.367 g"
+ ],
+ "chem-4-4-16": [
+  "Only Cu²⁺, the strongest oxidant present, is reduced at the cathode",
+  "More reactive impurities such as Zn and Fe remain in solution as ions, and less reactive Ag and Au fall as sludge"
+ ],
+ "chem-4-4-20": [
+  "Water rather than copper would be oxidised at the anode, producing O₂ and H⁺, so Cu²⁺ would not be replenished",
+  "Its concentration would fall and the solution would become acidic, slowing and changing plating"
+ ],
+ "chem-4-4-25": [
+  "Galvanic cathode is positive; electrolytic cathode is negative",
+  "In a galvanic cell electrons are consumed spontaneously at the cathode leaving it relatively positive; in an electrolytic cell the power supply pushes electrons onto the cathode, making it negative"
+ ],
+ "chem-5-1-20": [
+  "A main chain of five carbons",
+  "A methyl branch on the third carbon",
+  "The correct formula: CH₃CH₂CH(CH₃)CH₂CH₃"
+ ],
+ "chem-5-1-21": [
+  "The chain should be numbered from the end nearer the branch to give the lowest locant",
+  "The correct name is 2-methylbutane"
+ ],
+ "chem-5-1-23": [
+  "Hydroxyl (–OH) and carboxyl (–COOH) groups",
+  "IUPAC name 2-hydroxypropanoic acid"
+ ],
+ "chem-5-1-25": [
+  "Ethanol molecules form hydrogen bonds between their –OH groups as well as dispersion forces, whereas propane has only weak dispersion forces",
+  "More energy is needed to separate ethanol molecules"
+ ],
+ "chem34a2-nom-6": [
+  "(a) CH₃CH₂CH(CH₃)CH₂COOH (carbon 1 is the carboxyl carbon, methyl on carbon 3)",
+  "(b) CH₂ClCHClCH₃"
+ ],
+ "chem34a2-nom-7": [
+  "The name does not use the longest carbon chain: an ethyl group on carbon 2 of butane extends the main chain to 5 carbons",
+  "Drawing it as CH₃CH(CH₂CH₃)CH₂CH₃ shows the longest chain is 5 carbons with a methyl on carbon 3, so the correct name is 3-methylpentane"
+ ],
+ "chem34a2-nom-8": [
+  "Propyl butanoate",
+  "CH₃CH₂CH₂COOCH₂CH₂CH₃"
+ ],
+ "chem-5-1-29": [
+  "Carbon has four valence electrons, so each atom can form four covalent bonds, including double and triple bonds",
+  "Carbon–carbon bonds are strong, so stable long chains, branches and rings can form (and the atoms can be arranged as different isomers)"
+ ],
+ "chem-5-2-19": [
+  "Pentane",
+  "2-methylbutane",
+  "2,2-dimethylpropane"
+ ],
+ "chem-5-2-20": [
+  "Methyl ethanoate (CH₃COOCH₃)",
+  "Ethyl methanoate (HCOOCH₂CH₃)"
+ ],
+ "chem-5-2-21": [
+  "Pentane is an unbranched chain, so its molecules have a larger surface area of contact and stronger dispersion forces",
+  "The compact, branched 2,2-dimethylpropane has weaker dispersion forces"
+ ],
+ "chem-5-2-22": [
+  "CH₃CH₂CH₂OH, propan-1-ol",
+  "CH₃CH(OH)CH₃, propan-2-ol"
+ ],
+ "chem34a2-iso-6": [
+  "No rotation about C=C",
+  "But-2-ene having two different groups on each double-bond carbon",
+  "Propene's carbon with two identical H atoms"
+ ],
+ "chem34a2-iso-7": [
+  "Two or three of the four isomers named correctly",
+  "All four: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol",
+  "Butan-2-ol is chiral because carbon 2 is bonded to four different groups (H, OH, CH₃, C₂H₅)"
+ ],
+ "chem34a2-iso-8": [
+  "Biological receptors and enzymes are themselves chiral, so only one enantiomer may fit the active site and produce the desired effect",
+  "The other enantiomer may be inactive (wasting material) or cause harmful side effects, as in the case of thalidomide"
+ ],
+ "chem-5-3-20": [
+  "Correct reactants: CH₃CH₂CH₂Br and NaOH (or OH⁻)",
+  "Correct products: CH₃CH₂CH₂OH and NaBr (or Br⁻)"
+ ],
+ "chem-5-3-21": [
+  "Alkenes are unsaturated, containing a C=C double bond that can open to bond to added atoms",
+  "Alkanes are saturated with only single bonds, so they can only undergo substitution"
+ ],
+ "chem-5-3-22": [
+  "Distilling the ethanal off as it forms (limited oxidant) stops further oxidation, giving ethanal",
+  "Heating under reflux with excess oxidant oxidises it fully to ethanoic acid"
+ ],
+ "chem-5-3-23": [
+  "The atom economy is 100%",
+  "It is an addition reaction, so all the reactant atoms end up in the single product"
+ ],
+ "chem-5-3-25": [
+  "Add bromine water: hexene rapidly decolourises it (orange/brown to colourless) by addition across the C=C",
+  "Hexane does not decolourise it quickly"
+ ],
+ "chem34a2-rxn-6": [
+  "The balanced equation with semi-structural formulas",
+  "Naming methyl ethanoate",
+  "Concentrated H₂SO₄ and heating under reflux"
+ ],
+ "chem34a2-rxn-7": [
+  "The balanced equation: CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl",
+  "The product is ethanamine",
+  "It is a substitution reaction"
+ ],
+ "chem34a2-rxn-8": [
+  "Propene decolourising bromine water",
+  "The addition equation forming 1,2-dibromopropane",
+  "Propane showing no change because it's saturated"
+ ],
+ "chem-5-4-19": [
+  "Making ethanol from ethene and steam with H₃PO₄, and oxidising some of it to ethanoic acid with acidified K₂Cr₂O₇ or KMnO₄",
+  "React ethanol with ethanoic acid using concentrated H₂SO₄ catalyst → ethyl ethanoate + water"
+ ],
+ "chem-5-4-23": [
+  "Heat with NaOH(aq) (substitution) → ethanol",
+  "Heat under reflux with acidified K₂Cr₂O₇ or KMnO₄ (oxidation) → ethanoic acid"
+ ],
+ "chem34a2-syn-7": [
+  "Step 1: ethene + steam with H₃PO₄ catalyst (about 300 °C) → ethanol",
+  "Step 2: oxidise part of the ethanol with acidified K₂Cr₂O₇ (or KMnO₄), heated, → ethanoic acid",
+  "Step 3: react ethanoic acid with the remaining ethanol, heated under reflux with concentrated H₂SO₄ as a catalyst → ethyl ethanoate + water"
+ ],
+ "chem34a2-syn-8": [
+  "Molar masses: CH₃COOH 60.0, C₂H₅OH 46.0, ester 88.0 g mol⁻¹",
+  "Atom economy = 88.0/(60.0 + 46.0) × 100 = 83.0%",
+  "Yield could be increased by using an excess of one reactant (e.g. ethanol) or by removing the ester or water as it forms, shifting the equilibrium to the right"
+ ],
+ "chem34a2-phys-6": [
+  "Similar molar masses giving similar dispersion forces",
+  "Ethanol's hydrogen bonding through O–H",
+  "Propane having only dispersion forces"
+ ],
+ "chem34a2-phys-7": [
+  "Propanoic acid forming hydrogen bonds through O–H",
+  "Methyl ethanoate having no H on O and only weaker forces"
+ ],
+ "chem34a2-phys-8": [
+  "Both forming hydrogen bonds while butane has only dispersion forces",
+  "N being less electronegative than O",
+  "Weaker hydrogen bonds in the amine"
+ ],
+ "chem-6-1-19": [
+  "The molecular ion is unstable and fragments readily before it reaches the detector",
+  "So very few intact molecular ions are detected"
+ ],
+ "chem-6-1-20": [
+  "Adding the masses: 3(12) + 7(1)",
+  "m/z = 43",
+  "It would be expected in the spectrum of butane (or propan-1-ol, 1-chloropropane, etc.)"
+ ],
+ "chem-6-1-22": [
+  "m/z 64 and 66 in about a 3 : 1 ratio",
+  "Because chlorine occurs naturally as ³⁵Cl (about 75%) and ³⁷Cl (about 25%)"
+ ],
+ "chem-6-1-25": [
+  "The sample is vaporised and ionised (an electron is knocked off to form positive ions, some of which fragment)",
+  "The ions are accelerated, then deflected by a magnetic field according to their mass-to-charge ratio",
+  "Detected; the detector records relative abundance against m/z"
+ ],
+ "chem34a3-ms-6": [
+  "The molecular ion is the whole molecule with one electron removed (charge 1+), so its m/z equals its mass, which is the relative molecular mass (the lost electron has negligible mass)",
+  "The molecular ion may be unstable and fragment almost completely before reaching the detector, so the M⁺ peak is small or missing"
+ ],
+ "chem34a3-ms-7": [
+  "Molecular ion peaks at m/z = 108 and m/z = 110",
+  "Approximately equal heights (1 : 1) because the two isotopes are about equally abundant",
+  "(b) m/z = 29 is CH₃CH₂⁺ (C₂H₅⁺), formed by loss of a Br atom from the molecular ion"
+ ],
+ "chem34a3-ms-8": [
+  "Identifying propanone",
+  "Explaining 43 as CH₃CO⁺ from loss of CH₃",
+  "Using the absence of 29 to rule out propanal"
+ ],
+ "chem-6-2-19": [
+  "Carboxylic acid molecules form strong hydrogen bonds with each other (often as dimers)",
+  "This gives a range of O–H bond strengths, so the O–H absorbs over a wide range of wavenumbers (about 2500–3000 cm⁻¹)"
+ ],
+ "chem-6-2-20": [
+  "Butan-1-ol shows a broad O–H absorption at about 3200–3600 cm⁻¹ and no C=O peak",
+  "Butanal shows a strong, sharp C=O absorption at about 1700 cm⁻¹ and no broad O–H band"
+ ],
+ "chem-6-2-21": [
+  "Although the molecule has no overall dipole",
+  "Its asymmetric stretching and bending vibrations create a temporary change in dipole moment, so those vibrations absorb IR radiation"
+ ],
+ "chem-6-2-22": [
+  "The region below about 1500 cm⁻¹ contains complex absorptions from bending and skeletal vibrations that are unique to each compound",
+  "Matching a sample's fingerprint region to a reference spectrum confirms its identity"
+ ],
+ "chem-6-2-23": [
+  "Propanone forms",
+  "A strong C=O absorption appears at about 1700 cm⁻¹ and the broad alcohol O–H absorption at 3200–3600 cm⁻¹ disappears"
+ ],
+ "chem-6-2-25": [
+  "Vibrational energy levels are quantised",
+  "A bond absorbs only photons whose energy exactly matches the gap between its vibrational levels, and that gap depends on bond strength and the masses of the atoms"
+ ],
+ "chem34a3-ir-6": [
+  "Propan-1-ol: broad O–H (alcohol) absorption around 3200–3600 cm⁻¹ and no C=O absorption",
+  "Propanal: strong C=O absorption around 1700–1740 cm⁻¹ and no broad O–H band",
+  "Propanoic acid: both a C=O absorption near 1700 cm⁻¹ and a very broad O–H (acid) absorption from about 2500–3300 cm⁻¹ overlapping the C–H region"
+ ],
+ "chem34a3-ir-7": [
+  "Alcohol molecules are hydrogen bonded to each other in the liquid",
+  "The strength of these hydrogen bonds varies between molecules, so O–H bonds vibrate over a range of frequencies (wavenumbers), producing a broad absorption band"
+ ],
+ "chem34a3-ir-8": [
+  "The student is correct: the ester has no O–H group, so a pure sample shows no broad O–H absorption (a band there would indicate unreacted ethanol, ethanoic acid or water)",
+  "A strong C=O absorption around 1735–1750 cm⁻¹ should be present (C–O and C–H absorptions are also acceptable)"
+ ],
+ "chem-6-3-19": [
+  "Two signals: the CH₃ as a triplet and the CH₂ as a quartet",
+  "Relative areas of 3 (CH₃) and 2 (CH₂)"
+ ],
+ "chem-6-3-20": [
+  "One valid reason, such as giving one strong signal because all 12 H atoms are equivalent",
+  "A second valid reason, such as its signal sitting away from most organic signals, or being inert or volatile",
+  "Explaining why at least one of these helps, such as volatility making it easy to remove from the sample"
+ ],
+ "chem-6-3-21": [
+  "Four peaks",
+  "Each of the four carbon atoms is in a different chemical environment",
+  "Because the molecule has no symmetry that makes any two carbons equivalent"
+ ],
+ "chem-6-3-22": [
+  "An ethyl group (–CH₂CH₃)",
+  "The CH₃ is split into a triplet by the 2 neighbouring CH₂ hydrogens, and the CH₂ is split into a quartet by the 3 neighbouring CH₃ hydrogens"
+ ],
+ "chem-6-3-23": [
+  "Propanone, CH₃COCH₃",
+  "All six hydrogens are equivalent (two identical CH₃ groups on either side of the C=O) and have no non-equivalent neighbouring hydrogens, so they give one singlet"
+ ],
+ "chem-6-3-24": [
+  "The compound is propan-2-ol, CH₃CH(OH)CH₃",
+  "¹H NMR: a doublet (6H) for the two equivalent CH₃ groups, a septet (1H) for the CH, and a singlet (1H) for the OH"
+ ],
+ "chem-6-3-25": [
+  "The area under each signal is proportional to the number of hydrogen atoms in that environment",
+  "The area ratio therefore shows how many H are in each environment, for example 3 : 2 suggests CH₃ and CH₂ groups"
+ ],
+ "chem34a3-nmr-6": [
+  "Three signals",
+  "The CH₃ triplet (area 3) and CH₂ quartet (area 2)",
+  "The OH singlet (area 1)"
+ ],
+ "chem34a3-nmr-7": [
+  "Ethyl ethanoate has a CH₃ singlet near 2.0 ppm (CH₃ next to C=O), whereas methyl propanoate has a CH₃ singlet near 3.7 ppm (CH₃ bonded to O)",
+  "In ethyl ethanoate the CH₂ quartet is near 4.1 ppm (CH₂ bonded to O), whereas in methyl propanoate the CH₂ quartet is near 2.3 ppm (CH₂ next to C=O). Both show a triplet/quartet/singlet pattern with areas 3 : 2 : 3, so chemical shift is the key difference"
+ ],
+ "chem34a3-nmr-8": [
+  "Propan-2-ol",
+  "Two ¹³C peaks showing two carbon environments",
+  "The area-6 doublet from six equivalent CH₃ hydrogens next to one CH"
+ ],
+ "chem-6-4-21": [
+  "Solid NaOH is hygroscopic (it absorbs water from the air) and reacts with atmospheric CO₂",
+  "Its mass therefore does not reflect the true amount of NaOH, so a solution of accurately known concentration cannot be made by weighing it"
+ ],
+ "chem-6-4-22": [
+  "Each compound has a different balance of attraction to the stationary phase",
+  "Solubility in the mobile phase (for example, due to differences in polarity)",
+  "The compound more strongly adsorbed to the stationary phase moves more slowly and has a longer retention time"
+ ],
+ "chem-6-4-23": [
+  "The water left in the pipette dilutes the aliquot, so it contains fewer moles of analyte",
+  "The titre is smaller, and the calculated concentration is lower than the true value"
+ ],
+ "chem-6-4-25": [
+  "Small particles give the stationary phase a very large surface area, which improves separation and resolution",
+  "They also pack tightly and resist flow, so high pressure is needed to push the mobile phase through the column at a useful rate"
+ ],
+ "chem34a3-chr-6": [
+  "Retention time identifying a component against a standard under identical conditions",
+  "Peak area being proportional to amount",
+  "Using a calibration curve"
+ ],
+ "chem34a3-chr-7": [
+  "Different compounds can have the same (or very similar) retention time under a given set of conditions, so a match is not proof of identity",
+  "A way to confirm it, such as spiking the sample with the standard, changing the column or mobile phase, or using a mass spectrometer"
+ ],
+ "chem34a3-vol-7": [
+  "Concordant titres are titres that agree closely with each other, typically within 0.10 mL",
+  "Averaging only concordant titres excludes the rough/trial titre and any outliers, which reduces the effect of random errors and improves the precision (and reliability) of the result"
+ ],
+ "chem34a3-vol-8": [
+  "n(NaOH) = 0.115 × 0.02465 = 2.835 × 10⁻³ mol = n(acid) (1 : 1 for a monoprotic acid)",
+  "M = 0.250 ÷ 2.835 × 10⁻³ = 88.2 g mol⁻¹",
+  "This matches butanoic acid, CH₃CH₂CH₂COOH (88.0 g mol⁻¹)"
+ ],
+ "chem-7-1-20": [
+  "The extra kinetic energy disrupts the hydrogen bonds, ionic interactions and dispersion forces that maintain the secondary and tertiary structure",
+  "So the protein unfolds (denatures)",
+  "Its specific 3D shape (e.g. active site) is lost, so it can no longer function"
+ ],
+ "chem-7-1-21": [
+  "Secondary structure is the local folding of the backbone into α-helices or β-pleated sheets, held by hydrogen bonds between backbone C=O and N–H groups",
+  "Tertiary structure is the overall 3D folding of the whole chain",
+  "Held by interactions between side chains (hydrogen bonds, ionic interactions, dispersion forces and covalent disulfide bridges)"
+ ],
+ "chem-7-1-23": [
+  "Many individual plant proteins are low in one or more essential amino acids (e.g. grains are low in lysine, legumes in methionine)",
+  "The body cannot synthesise essential amino acids",
+  "Combining complementary proteins ensures all essential amino acids, which the body cannot synthesise, are obtained in sufficient amounts"
+ ],
+ "chem-7-1-24": [
+  "Change in charge on side chains",
+  "Disruption of tertiary structure"
+ ],
+ "chem34a3-prot-6": [
+  "pH changing the charges on acidic and basic R groups",
+  "Disrupted ionic and hydrogen bonds changing the active site's shape",
+  "Reduced substrate binding"
+ ],
+ "chem34a3-prot-7": [
+  "A coenzyme is a non-protein organic molecule that binds to an enzyme (often at or near the active site) and is required for the enzyme to catalyse its reaction, frequently by carrying electrons, atoms or groups",
+  "Without enough of the vitamin, the coenzyme cannot be made, so the enzymes that depend on it are less active and those reactions proceed more slowly"
+ ],
+ "chem34a3-prot-8": [
+  "The dipeptide with glycine's carbonyl joined to alanine's nitrogen",
+  "Condensation releasing water",
+  "The peptide (amide) bond"
+ ],
+ "chem-7-2-19": [
+  "Glucose is a small molecule with five –OH groups that form many hydrogen bonds with water",
+  "A triglyceride is a large molecule dominated by long non-polar hydrocarbon chains that can only form dispersion forces",
+  "So it cannot form enough attractions with water to dissolve"
+ ],
+ "chem-7-2-21": [
+  "The cis C=C double bonds in unsaturated chains create kinks, so the molecules cannot pack closely",
+  "This weakens the dispersion forces between molecules, so less energy is needed to separate them and the melting point is lower"
+ ],
+ "chem-7-2-23": [
+  "Antioxidants are preferentially oxidised (they react with oxygen or free radicals more readily than the C=C bonds in the unsaturated fats)",
+  "So the oils in the nuts are protected from oxidation and rancid-smelling breakdown products form more slowly"
+ ],
+ "chem-7-2-24": [
+  "Both are polymers of α-glucose",
+  "Amylose is unbranched (α-1,4 links only), while amylopectin is branched (α-1,4 and α-1,6 links)",
+  "Foods high in amylose have a lower GI because the unbranched chains coil tightly and are hydrolysed more slowly"
+ ],
+ "chem34a3-carb-6": [
+  "Glycogen is more highly branched than starch (amylopectin), with α(1→6) branch points occurring more frequently",
+  "The many branch ends provide many sites where enzymes can hydrolyse glucose units at the same time, allowing rapid release of glucose when needed"
+ ],
+ "chem34a3-carb-7": [
+  "Because aspartame is about 200 times sweeter, only a tiny mass is needed to achieve the same sweetness",
+  "It releases a similar amount of energy per gram to sucrose (it is a dipeptide derivative, around 17 kJ g⁻¹), the very small mass contributes negligible energy to the drink"
+ ],
+ "chem34a3-carb-8": [
+  "Amylose's unbranched helix offering fewer sites for amylase",
+  "Slower glucose release giving a lower GI",
+  "A health benefit"
+ ],
+ "chem34a3-fat-6": [
+  "An omega-3 fatty acid is an unsaturated fatty acid whose first carbon–carbon double bond is located at the third carbon counting from the methyl (omega) end of the chain",
+  "It is essential because the human body cannot synthesise it (cannot insert a double bond at that position), so it must be obtained from food (e.g. fish, flaxseed)"
+ ],
+ "chem34a3-fat-7": [
+  "Oxygen attacking C=C bonds to form smelly breakdown products",
+  "More C=C bonds meaning faster oxidation",
+  "A prevention method such as antioxidants"
+ ],
+ "chem34a3-fat-8": [
+  "Vitamin C's –OH groups hydrogen bonding with water",
+  "Vitamin A being largely non-polar and fat-soluble",
+  "A dietary consequence such as regular intake or toxicity risk"
+ ],
+ "chem-7-3-19": [
+  "Amylase's active site has a shape and chemical environment complementary to the α-glycosidic links in starch",
+  "Cellulose has β-glycosidic links, giving a different 3D shape that does not fit the active site, so amylase cannot bind and hydrolyse it"
+ ],
+ "chem-7-3-20": [
+  "From 20 °C to 37 °C, particles have more kinetic energy, so enzyme–substrate collisions are more frequent and energetic, increasing rate",
+  "Above about 45 °C the hydrogen bonds and other interactions holding the tertiary structure break, so the enzyme denatures",
+  "The active site changes shape and activity falls"
+ ],
+ "chem-7-3-21": [
+  "A cofactor is a non-protein component needed for enzyme activity",
+  "Inorganic cofactors are metal ions such as Mg²⁺ or Zn²⁺. A coenzyme is an organic cofactor, often derived from a vitamin, such as NAD⁺ (from niacin, vitamin B3)"
+ ],
+ "chem-7-3-22": [
+  "Vitamin C is water-soluble, so excess dissolves in blood and is excreted in urine",
+  "Vitamins A and D are fat-soluble, so excess is stored in the liver and fatty tissue and can accumulate to toxic levels"
+ ],
+ "chem-7-3-23": [
+  "The statement is incorrect; Breaking the protein into amino acids would require hydrolysis",
+  "Denaturation disrupts the secondary and tertiary (and quaternary) structure by breaking weak interactions, but the covalent peptide bonds of the primary structure are not broken"
+ ],
+ "chem-7-3-24": [
+  "Vitamin D is mostly non-polar",
+  "So it forms dispersion forces with the non-polar hydrocarbon chains of triglycerides in fat tissue",
+  "It cannot form enough hydrogen bonds with water to dissolve in blood plasma, so it dissolves in and is stored in fat"
+ ],
+ "chem-7-3-25": [
+  "Bromelain in fresh pineapple catalyses hydrolysis of peptide bonds in gelatine, breaking it into smaller peptides that cannot form a gel",
+  "Heating during canning denatures bromelain, so its active site is lost and it can no longer hydrolyse the gelatine"
+ ],
+ "chem-7-4-19": [
+  "q = 250 × 4.18 × 18.0 = 18 810 J = 18.8 kJ",
+  "18.81 ÷ 2.00 = 9.41 kJ g⁻¹"
+ ],
+ "chem-7-4-20": [
+  "E = 5.00 × 3.00 × 180 = 2700 J; CF = 2700 ÷ 2.25 = 1200 J °C⁻¹",
+  "q = 1200 × 3.60 = 4320 J = 4.32 kJ; 4.32 ÷ 1.20 = 3.60 kJ g⁻¹"
+ ],
+ "chem-7-4-21": [
+  "Heat is lost to the surroundings (air, the can and the clamp)",
+  "The food may burn incompletely, leaving soot or unburnt residue, so the water absorbs less energy than the food contains",
+  "Improvements include using a bomb calorimeter or insulating/shielding the apparatus and calibrating it electrically"
+ ],
+ "chem-7-4-22": [
+  "In the small intestine, bile emulsifies the fat and the enzyme lipase (from the pancreas) catalyses hydrolysis of the three ester bonds",
+  "The products are glycerol and fatty acids (often absorbed as monoglycerides and fatty acids)"
+ ],
+ "chem-7-4-23": [
+  "Fat releases about 37 kJ g⁻¹ compared with about 16 kJ g⁻¹ for carbohydrate",
+  "Because it is less oxidised",
+  "Fat is also stored without water (it is non-polar), whereas glycogen is stored hydrated, so fat stores far more energy per unit mass"
+ ],
+ "chem-7-4-25": [
+  "Humans lack the enzyme cellulase needed to hydrolyse the β-glycosidic links in cellulose, so it cannot be broken down into glucose and absorbed",
+  "It passes through the digestive tract largely unchanged, though it aids digestive health"
+ ],
+ "chem34a3-en-7": [
+  "q = 200 × 4.18 × 15.0 = 12.54 kJ",
+  "n = 0.01848 mol and ΔH = −679 kJ mol⁻¹",
+  "Heat loss to the surroundings as the reason"
+ ],
+ "chem34a3-en-8": [
+  "Fats consist mostly of long hydrocarbon chains with many C–H bonds and very little oxygen, so they are in a much less oxidised (more reduced) state than carbohydrates, which already contain many C–O/O–H groups",
+  "Oxidising fats to CO₂ and H₂O therefore forms many more strong C=O and O–H bonds per gram, releasing more energy (about 37 kJ g⁻¹ versus 16 kJ g⁻¹)"
+ ],
+ "chem-8-1-4": [
+  "Preventing waste avoids the need for extra treatment processes, which themselves use energy, materials and money and can still produce hazardous residues",
+  "It also removes the risk of waste escaping into the environment"
+ ],
+ "chem-8-1-8": [
+  "Naming two relevant principles, such as catalysis and design for energy efficiency",
+  "Catalysis: the enzyme speeds up the reaction without being consumed, reducing waste",
+  "The reaction proceeds at low temperature and atmospheric pressure, so less energy is needed"
+ ],
+ "chem-8-1-16": [
+  "A renewable feedstock can be replaced by natural processes within a human timescale, e.g. sugar cane or vegetable oils",
+  "A non-renewable feedstock is used faster than it forms, e.g. crude oil or natural gas"
+ ],
+ "chem-8-1-20": [
+  "Continuous monitoring during a reaction detects changes such as rising temperature or formation of unwanted by-products as they occur, so operators can adjust conditions immediately",
+  "This prevents large amounts of hazardous waste forming or being released"
+ ],
+ "chem-8-1-24": [
+  "Replacing the solvent with a safer one, such as water or supercritical CO₂",
+  "Reducing the quantity stored by generating or ordering it as needed"
+ ],
+ "chem-8-1-25": [
+  "Steam reforming uses a non-renewable fossil fuel, while electrolysis uses water",
+  "Steam reforming needs high temperatures, often from burning fossil fuels, while the electrolysis uses renewable solar energy",
+  "Steam reforming produces CO or CO₂, while electrolysis produces only oxygen as a by-product"
+ ],
+ "chem-8-2-8": [
+  "With anhydride: 180.0 ÷ 240.0 × 100 = 75.0%",
+  "With ethanoic acid: 180.0 ÷ 198.0 × 100 = 90.9%",
+  "The ethanoic acid route has the higher atom economy"
+ ],
+ "chem-8-2-12": [
+  "Atom economy is calculated only from the balanced equation and molar masses, assuming complete reaction",
+  "So it shows the maximum fraction of reactant atoms that can end up in the product",
+  "Percentage yield compares the mass of product actually obtained with the theoretical maximum, so it requires experimental data"
+ ],
+ "chem-8-2-16": [
+  "If CO₂ is also a useful product, its mass is included in the numerator",
+  "So the effective atom economy rises from 51.1% (ethanol only) to 100%, because all the mass of the reactant ends up in useful products"
+ ],
+ "chem-8-2-24": [
+  "In addition polymerisation all monomer atoms are incorporated into the polymer, giving 100% atom economy",
+  "In condensation polymerisation a small molecule such as water is eliminated each time a link forms",
+  "So some reactant mass is lost as by-product and atom economy is less than 100%"
+ ],
+ "chem-8-2-c1": [
+  "51.1% for fermentation",
+  "100% for hydration"
+ ],
+ "chem-8-3-4": [
+  "Overall yield = 0.85 × 0.60 × 100 = 51%",
+  "Fewer steps means less product lost overall, fewer reagents and solvents used and less waste and energy consumed"
+ ],
+ "chem-8-3-8": [
+  "One valid reason, such as the reaction reaching equilibrium",
+  "A second valid reason, such as side reactions, or product lost during separation and purification"
+ ],
+ "chem-8-3-12": [
+  "High atom economy means the reaction itself produces little by-product, while high yield means most of the possible product is actually obtained",
+  "Improving both minimises wasted raw materials and waste disposal, lowering cost and environmental impact"
+ ],
+ "chem-8-3-20": [
+  "Only about 15% conversion occurs in a single pass because the reaction reaches equilibrium",
+  "Recycling the unreacted gases back to the reactor means they eventually react, giving an overall yield of about 98% and reducing waste of feedstock"
+ ],
+ "chem-8-3-25": [
+  "Mass cannot be created, so the mass of pure product cannot exceed the theoretical maximum from the limiting reactant",
+  "A yield over 100% means the product contains extra mass, e.g. residual water/solvent from incomplete drying or impurities"
+ ],
+ "chem-8-4-4": [
+  "A linear economy follows a take–make–use–dispose model in which resources are extracted, made into products and discarded as waste",
+  "A circular economy designs out waste",
+  "Keeps materials in use for as long as possible through reuse, repair and recycling, with materials recovered at the end of a product's life"
+ ],
+ "chem-8-4-12": [
+  "Thermosetting polymers have strong covalent cross-links between chains, so they do not soften or melt when heated and cannot be remoulded",
+  "They decompose instead. Thermoplastics have only weak intermolecular forces between chains and can be melted and reshaped"
+ ],
+ "chem-8-4-16": [
+  "The by-products, which would otherwise be waste, become inputs for other industries",
+  "This keeps materials in use, reduces waste going to landfill or the atmosphere, and reduces the need for new raw materials (industrial symbiosis)"
+ ],
+ "chem-8-4-20": [
+  "An LCA assesses environmental impacts, such as energy use, raw materials, emissions and waste",
+  "It covers every stage of the product's life, from raw material extraction to disposal or recycling",
+  "It allows products or processes to be compared and identifies the stages where impacts can be reduced"
+ ],
+ "chem-8-4-24": [
+  "Currently hydrogen is mostly produced from natural gas by steam reforming, a non-renewable feedstock that releases CO₂",
+  "Electrolysis of water using solar or wind electricity uses renewable energy and water, producing only O₂",
+  "As a by-product, so greenhouse gas emissions and fossil-fuel use are greatly reduced"
+ ],
+ "chem-8-4-25": [
+  "Reducing avoids using materials and creating waste in the first place",
+  "Reusing keeps a product in use without reprocessing",
+  "Recycling still requires energy, collection and processing, and often loses some material quality, so it has a greater environmental impact than reducing or reusing"
+ ],
+ "chem-challenge-1": [
+  "Calibration factor 800 J/°C",
+  "Energy released 2240 J (2.24 kJ)"
+ ],
+ "chem-challenge-8": [
+  "Atom economy is theoretical: all reactant atoms could end up in the product",
+  "The 40% yield means most reactant is not converted in practice, so material and energy are wasted unless it is recycled"
+ ],
+ "chem-challenge-10": [
+  "The enzyme is denatured: heat disrupts the hydrogen bonds, ionic interactions and dispersion forces of its tertiary structure",
+  "Changing the active site so the substrate no longer fits",
+  "Peptide bonds (primary structure) are not broken, but the original shape is not restored"
+ ],
+ "chem-4-5-10": [
+  "Cathode: 2H⁺(aq) + 2e⁻ → H₂(g)",
+  "Anode: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻",
+  "Overall: 2H₂O(l) → 2H₂(g) + O₂(g)"
+ ],
+ "chem-4-5-13": [
+  "Similarity: both use sunlight to split water into hydrogen and oxygen without releasing CO₂",
+  "Difference 1: solar panels first convert light into electricity, which then drives the electrolyser, while artificial photosynthesis uses absorbed light directly in one system",
+  "Difference 2: PEM electrolysers are already used commercially, while artificial photosynthesis is still mostly at the research stage because of low efficiency and catalysts that break down"
+ ],
+ "chem-4-5-14": [
+  "The feedstock is water, and the energy comes from wind, which is continually replaced",
+  "The reaction runs at a low temperature and pressure, and catalysts lower the energy needed",
+  "However, some energy is lost as heat in the electrolyser and in compressing or liquefying hydrogen, so the overall efficiency is limited"
+ ],
+ "chem-4-5-15": [
+  "It keeps the hydrogen and oxygen gases apart",
+  "If they mixed, they could react explosively and re-form water, which would be dangerous and lower the yield"
+ ],
+ "chem-9-1-10": [
+  "Add bromine water (without UV light) to each",
+  "Only hex-1-ene decolourises it quickly",
+  "Add sodium hydrogen carbonate (or sodium carbonate) solution to each of the others",
+  "Hexanoic acid produces bubbles of CO₂, and hexane shows no reaction in either test"
+ ],
+ "chem-9-1-11": [
+  "Warm the liquid with a carboxylic acid, such as ethanoic acid, and a few drops of concentrated sulfuric acid as a catalyst",
+  "An alcohol forms an ester, which has a sweet, fruity smell",
+  "Limitation: it relies on smell, which is subjective, and doesn’t show which alcohol is present"
+ ],
+ "chem-9-1-12": [
+  "n(acid) = 2.00 ÷ 278 = 7.19 × 10⁻³ mol",
+  "n(I₂) = 5.48 ÷ 253.8 = 0.0216 mol",
+  "Ratio = 0.0216 ÷ 7.19 × 10⁻³ = 3.0, so each molecule has 3 C=C bonds"
+ ],
+ "chem-9-1-13": [
+  "0.0100 mol of ethanol would need 0.0100 × 2/3 = 6.67 × 10⁻³ mol of Cr₂O₇²⁻",
+  "Only 0.00500 mol is present, so Cr₂O₇²⁻ is limiting",
+  "n(CH₃COOH) = 3/2 × 0.00500 = 7.50 × 10⁻³ mol"
+ ],
+ "chem-9-1-14": [
+  "A pure substance has a sharp value that matches the accepted one",
+  "Impurities change it or make it a range",
+  "In HPLC, a pure sample gives a single main peak at the ester’s retention time, and extra peaks show other compounds"
+ ],
+ "chem-9-1-15": [
+  "The mixture is heated, and the vapour is richer in the liquid with the lower boiling point",
+  "The vapour condenses and evaporates repeatedly in the column, which has a temperature gradient, so the more volatile liquid moves up while the other falls back",
+  "Ethyl ethanoate is collected first, at about 77 °C"
+ ],
+ "chem-9-2-10": [
+  "The CH carbon next to the –COOH group is the chiral centre",
+  "It is bonded to –H, –CH₃, –COOH and the benzene ring with its side chain",
+  "The functional group is carboxyl"
+ ],
+ "chem-9-2-11": [
+  "The inhibitor has a shape that is complementary to the active site, so it binds there",
+  "This stops the substrate from binding, so fewer enzyme–substrate complexes form and the rate falls",
+  "With a much higher substrate concentration, substrate molecules are more likely than inhibitor molecules to reach an active site, so the rate rises again"
+ ],
+ "chem-9-2-12": [
+  "Crush the leaves to increase their surface area",
+  "Stir them with a solvent in which the compound is soluble, chosen by polarity",
+  "Filter to remove the solid plant material",
+  "Distil the filtrate, so that the solvent and the compound separate because of their different boiling points"
+ ],
+ "chem-9-2-13": [
+  "A change in pH changes the charges on the side chains (R groups) of amino acids, as –NH₂ groups gain H⁺ or –COOH groups lose H⁺",
+  "This disrupts the ionic bonds and hydrogen bonds that hold the tertiary structure together",
+  "The active site changes shape, so the substrate no longer fits and the enzyme is denatured"
+ ],
+ "chem-9-2-14": [
+  "The other isomer may cause harmful side effects",
+  "Half the dose has no benefit, so patients could take a smaller amount of the active isomer alone"
+ ],
+ "chem-9-2-15": [
+  "Acidic: H₃N⁺CH(CH₃)COOH",
+  "Basic: H₂NCH(CH₃)COO⁻"
+ ],
+ "chem-10-1-10": [
+  "Independent: concentration of the electrolyte in one half-cell",
+  "Dependent: cell voltage",
+  "One controlled variable, such as temperature",
+  "A second controlled variable, such as the electrode materials or the concentration in the other half-cell"
+ ],
+ "chem-10-1-11": [
+  "Use the same mass and particle size of CaCO₃ and the same volume of acid at 0.5 M, 1.0 M and 2.0 M, at the same temperature",
+  "Collect the CO₂ in a gas syringe and record its volume at regular times",
+  "Compare the initial rates from the gradients of the volume–time graphs",
+  "Repeat each concentration at least three times and calculate the mean"
+ ],
+ "chem-10-1-12": [
+  "Work in a fume cupboard or a well-ventilated space, so that the vapour is not breathed in",
+  "Keep the stock bottle closed and well away from the flame, so that it cannot catch fire"
+ ],
+ "chem-10-1-13": [
+  "One brand may not be representative of all biodiesels, which are made from different oils",
+  "Test several brands or sources of both fuels, with repeats, before making a general claim (or limit the conclusion to that brand)"
+ ],
+ "chem-10-1-14": [
+  "Repeating means that the same person uses the same method and equipment, which shows how closely the results agree (repeatability)",
+  "Reproducing means that others do it with their own equipment and solutions, which shows that the result doesn’t depend on one laboratory (reproducibility)"
+ ],
+ "chem-10-1-15": [
+  "The prize is a conflict of interest that could bias how the students collect or report data",
+  "They should report all results honestly, whether or not they are positive, and declare the offer in their report (or refuse it)"
+ ],
+ "chem-10-2-10": [
+  "(a) The final temperature is 1.5 °C too high, so it is inaccurate",
+  "(b) The change isn’t affected, because the initial and final readings are both 1.5 °C too high and the error cancels in the subtraction"
+ ],
+ "chem-10-2-11": [
+  "Heat is lost to the surroundings while the reaction takes place, so the highest reading is lower than the temperature would have been without heat loss",
+  "Extrapolating the cooling line back to the time of mixing estimates the temperature that would have been reached if all the heat had been released at once"
+ ],
+ "chem-10-2-12": [
+  "Group A’s mean is −55.3 kJ mol⁻¹ and Group B’s is −57 kJ mol⁻¹",
+  "Group B’s mean is more accurate, as it equals the accepted value",
+  "Group A’s results are more precise, as they are spread over only 1 kJ mol⁻¹, compared with 14 kJ mol⁻¹ for Group B"
+ ],
+ "chem-10-2-13": [
+  "The word “prove” is too strong for one investigation",
+  "“better” was not tested, because only the energy per gram of two fuels was measured and not emissions, cost or renewability",
+  "A suitable claim is “In this experiment, bioethanol released less energy per gram than petrol did.”"
+ ],
+ "chem-10-2-14": [
+  "A calculated value can’t be more precise than the measurements it came from",
+  "Extra digits would suggest a level of certainty that the equipment did not give"
+ ],
+ "chem-10-2-15": [
+  "Explain key terms such as “electrolyte” in plain words when they first appear",
+  "Use a labelled diagram or a clear graph of the main trend in place of long passages of text"
+ ]
+}

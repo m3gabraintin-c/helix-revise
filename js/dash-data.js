@@ -41,7 +41,8 @@ function dashData() {
   // Mastery of a subtopic: the share of its marks you have shown you can get, from your best full-quiz score or your
   // latest answers to its questions, whichever is higher. (Subject pages count full quizzes only.)
   const right = {};
-  for (const r of d.latest.values()) { const home = slugOfQ[r[1]]; if (home) right[home] = (right[home] || 0) + r[4]; }
+  for (const r of d.latest.values()) { const home = slugOfQ[r[1]]; if (home) right[home] = (right[home] || 0) + (r[2] < 0 ? r[4] / r[5] : r[4]); // a whole question is 1 of the subtopic's marks, whatever it was marked out of
+    }
   d.mastery = slug => { const m = slugMarks(slug); return m ? Math.max(ratio(slug), Math.min(1, (right[slug] || 0) / m)) : 0; };
   for (const s of Object.values(d.subs)) {
     s.pct = s.got / s.of;

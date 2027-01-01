@@ -1,0 +1,1606 @@
+{
+ "psych12a1-appr-6": [
+  "Similarity: both are non-invasive (do not require surgery) and can be used with healthy participants to study brain activity during tasks",
+  "Difference: fMRI has high spatial resolution because it detects blood oxygen changes in specific regions, whereas EEG has poor spatial resolution",
+  "EEG has high temporal resolution (milliseconds) whereas fMRI has lower temporal resolution because blood flow changes are slower"
+ ],
+ "psych12a1-appr-7": [
+  "(a) The participant would say they saw 'key'",
+  "(b) The right visual field is processed by the left hemisphere, which controls speech, so the word 'key' can be named",
+  "The left visual field is processed by the right hemisphere, which lacks language production, and the corpus callosum cannot transfer the information so 'ring' cannot be verbalised"
+ ],
+ "psych12a1-appr-8": [
+  "Technique: fMRI (or PET)",
+  "A strength, such as showing which regions are active during the task with good spatial resolution",
+  "A limitation, such as its cost or poor temporal resolution, so it can’t show rapid changes"
+ ],
+ "psych12a1-appr-25": [
+  "Case study: an in-depth investigation of one person or a small group with naturally occurring brain damage or a condition, in which the researcher does not manipulate variables",
+  "Experiment: the researcher manipulates an independent variable under controlled conditions, usually with a control group, to establish cause and effect"
+ ],
+ "psych12a1-appr-26": [
+  "Informed consent: participants, or a legally recognised substitute if their capacity is impaired, must understand and agree to take part",
+  "This is important because people with brain injuries may have reduced ability to make decisions, so their rights must be protected"
+ ],
+ "psych12a1-appr-27": [
+  "(a) fMRI, or another functional technique",
+  "It shows which regions are active during the task",
+  "(b) MRI or CT, or another structural technique",
+  "It shows the brain’s structure in detail, so abnormalities can be identified"
+ ],
+ "psych12a1-appr-29": [
+  "Stimulating a specific area and recording the movement or sensation the patient reported links that area to a function",
+  "Limitation: it is only possible in the small number of patients undergoing surgery, so the sample is limited and may not be representative"
+ ],
+ "psych12a1-appr-30": [
+  "The finding is correlational: it shows an association between activity and the task, not cause and effect",
+  "The activity could be incidental or a consequence of the task, so evidence such as lesions or stimulation is needed to show necessity"
+ ],
+ "psych12a1-appr-32": [
+  "After removal of the hippocampus, H.M. could not form new long-term (declarative) memories, suggesting the hippocampus is needed for memory formation",
+  "Limitation: this is a single case, and the surgical damage extended beyond the hippocampus, so the conclusion may not generalise"
+ ],
+ "psych12a1-appr-33": [
+  "Structural techniques show the anatomy of the brain, such as CT or MRI",
+  "Functional techniques show activity or processes in the brain, such as fMRI or PET",
+  "Functional techniques are used to link regions to tasks, whereas structural techniques are used to identify damage or abnormalities"
+ ],
+ "psych12a1-appr-34": [
+  "Strength: case studies provide detailed, in-depth information about the effects of specific injuries, which may be rare and cannot be deliberately produced in humans",
+  "They can suggest hypotheses about the role of particular regions",
+  "Limitation: each injury differs in location, extent and the person's prior functioning, so findings may not generalise",
+  "The researcher cannot control the damage, so cause and effect cannot be firmly established"
+ ],
+ "psych12a1-appr-38": [
+  "CT has good spatial resolution and shows the brain's structure in detail",
+  "CT produces a static image and has poor temporal resolution, so it cannot track changes over time",
+  "EEG has good temporal resolution, recording changes within milliseconds, but poor spatial resolution"
+ ],
+ "psych12a1-appr-39": [
+  "The control group receives no lesion (or a sham operation) and shows normal performance, providing a baseline for comparison",
+  "Any difference between the groups can then be attributed to the lesion rather than to other factors"
+ ],
+ "psych12a1-stru-6": [
+  "One structure, such as the temporal lobe",
+  "Its function, such as recognising faces",
+  "A second structure, such as the amygdala",
+  "Its function, such as processing fear, so damage would reduce fear"
+ ],
+ "psych12a1-stru-7": [
+  "Frontal lobe: involved in voluntary movement (motor cortex)",
+  "Higher-order functions, such as planning, decision-making, reasoning or personality",
+  "Example: damage to the prefrontal cortex may lead to impulsive behaviour, poor judgement or changes in personality/emotional regulation"
+ ],
+ "psych12a1-stru-8": [
+  "Hippocampus: forms new explicit/declarative memories and is involved in spatial memory",
+  "Amygdala: processes emotions, especially fear and aggression, and adds emotional significance to memories"
+ ],
+ "psych12a1-stru-29": [
+  "Motor pathways cross over in the lower brainstem, so each hemisphere controls the opposite side of the body",
+  "The right motor cortex therefore controls the left side of the body, so the left side is weakened"
+ ],
+ "psych12a1-stru-30": [
+  "The cerebellum fine-tunes movement, coordinating timing and balance as the skill is practised",
+  "With repetition, movements become smoother and more automatic"
+ ],
+ "psych12a1-stru-31": [
+  "The hypothalamus contains a group of cells (the suprachiasmatic nucleus) that acts as the body's internal clock",
+  "It uses light signals from the eyes to regulate daily rhythms of sleepiness and alertness"
+ ],
+ "psych12a1-stru-32": [
+  "Auditory pathways are bilateral, so each ear sends signals to both auditory cortices",
+  "The right temporal lobe, which is undamaged, still receives input from both ears"
+ ],
+ "psych12a1-stru-33": [
+  "The left visual field is processed by the right hemisphere",
+  "The right hemisphere controls the left hand, so the patient can point to or pick up a key with the left hand",
+  "The patient cannot say 'key' aloud because the information cannot cross the severed corpus callosum to the left hemisphere's language areas"
+ ],
+ "psych12a1-stru-34": [
+  "The hippocampus is involved in spatial memory and navigation",
+  "The larger hippocampus suggests that learning and storing detailed spatial maps is associated with changes in its structure",
+  "The study is correlational, so it cannot prove that the training caused the enlargement"
+ ],
+ "psych12a1-stru-35": [
+  "Myelin is a fatty insulating sheath that wraps around axons",
+  "It allows the electrical impulse to jump between gaps in the sheath, which is faster than travelling along the whole axon",
+  "So messages travel more quickly between brain regions"
+ ],
+ "psych12a1-stru-36": [
+  "Medulla oblongata: controls automatic functions such as breathing and heart rate",
+  "Cerebellum: coordinates balance and smooth voluntary movement",
+  "Damage to the medulla can disrupt breathing and heart rate, which are essential for survival",
+  "Cerebellum damage affects coordination but does not directly control vital functions, so it is less immediately life-threatening"
+ ],
+ "psych12a1-stru-37": [
+  "The amygdala detects the threat and triggers a rapid fear response",
+  "It sends signals that produce physiological arousal and an immediate reaction",
+  "The prefrontal cortex evaluates the situation and sends regulatory signals that can dampen the amygdala's response",
+  "This allows the person to respond to the threat in a controlled rather than impulsive way"
+ ],
+ "psych12a1-stru-38": [
+  "Frontal lobe: voluntary movement, planning and decision-making",
+  "Parietal lobe: processing touch, pain and temperature",
+  "Temporal lobe: auditory processing and object recognition",
+  "Occipital lobe: visual processing"
+ ],
+ "psych12a1-neur-6": [
+  "Defining neuroplasticity",
+  "Repeated practice strengthening synapses (LTP)",
+  "Sprouting or pruning making the network more efficient"
+ ],
+ "psych12a1-neur-7": [
+  "Two changes, such as synaptic pruning, myelination, or the limbic system maturing before the prefrontal cortex",
+  "Link: the prefrontal cortex, responsible for judgement and impulse control, is still developing",
+  "The limbic system (reward and emotion) is highly active, so adolescents may be more prone to risk-taking"
+ ],
+ "psych12a1-neur-8": [
+  "LTP: long-lasting strengthening of synapses after frequent/repeated stimulation, making transmission more efficient",
+  "LTD: long-lasting weakening of synaptic connections after infrequent or low stimulation, which can lead to the connection being pruned"
+ ],
+ "psych12a1-neur-27": [
+  "The neural pathways for the skill are used less, so their synaptic connections are weakened and some are pruned",
+  "Without repeated activation the network becomes less efficient, so movements are slower and less accurate"
+ ],
+ "psych12a1-neur-28": [
+  "Myelin insulates axons, which speeds the transmission of nerve impulses",
+  "Faster and more reliable signals between the brain and muscles improve the timing and coordination of the movement"
+ ],
+ "psych12a1-neur-29": [
+  "The study is correlational, so it shows an association rather than proving that navigation experience caused the difference",
+  "People with stronger spatial abilities may have been more likely to choose taxi driving, so pre-existing differences may explain the result"
+ ],
+ "psych12a1-neur-30": [
+  "Adaptive plasticity is change that improves function or helps the brain adjust to experience",
+  "Example reorganisation that restores a lost ability after injury",
+  "Maladaptive plasticity is change associated with harmful or unhelpful outcomes",
+  "Example cortical reorganisation linked to persistent phantom limb pain"
+ ],
+ "psych12a1-neur-31": [
+  "Early childhood is a critical (sensitive) period when the brain is especially responsive to language input",
+  "Children's greater plasticity allows language networks to form readily and efficiently",
+  "Adults have reduced plasticity and build new connections more slowly, so fluency develops more slowly"
+ ],
+ "psych12a1-neur-32": [
+  "Connections that are not stimulated are less likely to be maintained, so they are pruned",
+  "The networks that remain are those that were activated, which may limit the range of skills developed",
+  "Later enriched experiences can partly reorganise these networks, so the effects are not always permanent"
+ ],
+ "psych12a1-neur-33": [
+  "Evidence: the prefrontal cortex, which supports planning and impulse control, continues developing into the mid-20s",
+  "The limbic system, involved in reward and emotion, is highly responsive during adolescence, which can increase risk-taking",
+  "Evaluation: the claim is overstated, as adolescents can make good decisions and outcomes depend on context, emotional state and peer presence",
+  "Neuroplasticity means experience and training can improve decision-making skills, so development is not fixed"
+ ],
+ "psych12a1-neur-34": [
+  "Most neurons are generated before birth, and neurogenesis in the adult brain is limited and restricted to a few regions",
+  "Neurons lost to injury are generally not replaced in large numbers",
+  "Recovery therefore depends on changes in existing networks, such as sprouting, rerouting and strengthening of surviving synapses",
+  "Rehabilitation that repeatedly uses the affected function encourages these changes"
+ ],
+ "psych12a1-neur-35": [
+  "Neuroplasticity continues across the lifespan, so new synaptic connections can form and existing ones can be strengthened with practice",
+  "Learning is typically slower than in childhood because plasticity is generally greater earlier in life"
+ ],
+ "psych12a1-neur-38": [
+  "Lasting changes depend on repeated stimulation that strengthens synapses over time, through long-term potentiation",
+  "Spacing allows the changes to consolidate between sessions, whereas a single intense session produces only short-lived changes"
+ ],
+ "psych12a1-neur-39": [
+  "The study measures an association between practice and brain structure without manipulating practice",
+  "The groups may already differ, for example in motor ability or motivation, which could explain the difference",
+  "Randomly assigning adolescents to a juggling training group or a control group, and scanning both groups before and after training, would test cause and effect"
+ ],
+ "psych12a1-acqu-6": [
+  "One change typical of frontal damage, such as difficulty planning or impulsivity",
+  "A second change, such as in personality, emotional regulation or problem solving"
+ ],
+ "psych12a1-acqu-7": [
+  "Neuroplasticity allowing reorganisation",
+  "The mechanism (rerouting or sprouting)",
+  "A named rehabilitation approach that drives it"
+ ],
+ "psych12a1-acqu-8": [
+  "Traumatic: caused by external physical force to the head",
+  "Non-traumatic: caused by internal factors, such as a blockage, bleed, infection or lack of oxygen",
+  "An example of each, such as a fall (traumatic) and a stroke (non-traumatic)"
+ ],
+ "psych12a1-acqu-26": [
+  "One feature, such as being an inherited, autosomal dominant disorder",
+  "A second feature, such as involuntary, jerky movements (chorea) or progressive cognitive decline"
+ ],
+ "psych12a1-acqu-27": [
+  "Amyloid-β plaques build up between neurons, interfering with synaptic signalling and triggering inflammation",
+  "Tau tangles form inside neurons and disrupt the internal transport of nutrients along axons",
+  "The resulting neuronal death causes brain atrophy and memory loss"
+ ],
+ "psych12a1-acqu-29": [
+  "The left hemisphere is usually dominant for language, so a left-sided stroke may cause aphasia, such as difficulty speaking or understanding",
+  "The right hemisphere is more involved in spatial awareness and attention, so right-sided damage may cause neglect of the left side of space",
+  "Each hemisphere controls the opposite side of the body, so a left stroke causes right-sided weakness and a right stroke causes left-sided weakness",
+  "The size and location of the damage determine the severity and the specific deficits"
+ ],
+ "psych12a1-acqu-30": [
+  "Their damaged memory system cannot accurately store or retrieve past events",
+  "The brain fills the gaps with plausible but false information, which the person may believe is true"
+ ],
+ "psych12a1-acqu-31": [
+  "Each concussion can disrupt neuronal function and cause further damage before the brain has recovered from the previous one",
+  "Repeated injury can lead to longer-lasting cognitive, emotional or behavioural problems"
+ ],
+ "psych12a1-acqu-32": [
+  "Levodopa crosses the blood-brain barrier and is converted into dopamine in the brain, which relieves movement symptoms",
+  "It replaces some of the lost dopamine rather than stopping the degeneration of dopamine neurons",
+  "The neurons continue to die, so the disease progresses and treatment does not cure it"
+ ],
+ "psych12a1-acqu-33": [
+  "A group of neurons produces sudden, excessive and abnormal electrical discharges",
+  "The abnormal activity spreads or synchronises across brain regions, disrupting normal function and causing altered consciousness, movement or sensation"
+ ],
+ "psych12a1-acqu-34": [
+  "Neurons need a continuous oxygen supply and begin to die within minutes without it",
+  "Reduced oxygen affects the whole brain rather than a single localised area, so damage is diffuse",
+  "The hippocampus and cortex are particularly vulnerable, which can cause memory and attention deficits"
+ ],
+ "psych12a1-acqu-35": [
+  "One cause, such as a brain tumour",
+  "A second cause, such as infection (encephalitis or meningitis) or toxic exposure"
+ ],
+ "psych12a1-acqu-36": [
+  "Myelin is the fatty insulating sheath around axons that allows impulses to travel quickly by jumping between nodes",
+  "In MS the immune system attacks and destroys myelin, a process called demyelination",
+  "Without myelin, signals are slowed or blocked, causing symptoms such as weakness, numbness, fatigue or vision problems"
+ ],
+ "psych12a1-acqu-37": [
+  "Repeated structured practice of word-finding or naming tasks",
+  "Melodic intonation therapy, which uses singing and rhythm to engage intact right-hemisphere areas",
+  "Neuroplasticity allows repeated practice to strengthen existing or newly formed connections",
+  "Reorganisation can shift some language function to undamaged regions, including the right hemisphere"
+ ],
+ "psych12a1-acqu-39": [
+  "A stroke is caused by a sudden blockage or bleed that deprives brain cells of oxygen, so neurons die within minutes or hours",
+  "Alzheimer's disease involves progressive degeneration of neurons and connections over years, so symptoms emerge slowly"
+ ],
+ "psych12a1-acqu-41": [
+  "At present, CTE can only be confirmed by examining brain tissue after death",
+  "Many of the brains studied were donated by families of athletes who had symptoms, so the samples may not be representative",
+  "So it isn’t yet known how common CTE is, or how much head impact leads to it"
+ ],
+ "psych12a1-natu-6": [
+  "Defining nature with a language example",
+  "Nurture with a language example",
+  "Explaining that the two interact"
+ ],
+ "psych12a1-natu-7": [
+  "Biological: genetic predisposition, imbalance of neurotransmitters, or hormonal changes",
+  "Psychological: negative thought patterns, low self-esteem or poor coping skills",
+  "Social: bullying, family conflict, social isolation or lack of support"
+ ],
+ "psych12a1-natu-8": [
+  "The problem, such as identical twins raised together sharing both genes and environment",
+  "Why it limits conclusions, such as making the two influences hard to separate"
+ ],
+ "psych12a1-natu-27": [
+  "Socialisation is the process by which people learn the behaviours, values and norms of their culture or community through interaction with others",
+  "E.g. a child learning to take turns during a game with friends"
+ ],
+ "psych12a1-natu-29": [
+  "Socioeconomic status is a social factor reflecting family income, parental education and neighbourhood resources",
+  "Lower income can increase family stress and reduce access to enriching activities",
+  "Parental stress may reduce responsive parenting, affecting the child's emotional development"
+ ],
+ "psych12a1-natu-30": [
+  "Biological: disrupted sleep or raised stress hormones such as cortisol",
+  "Psychological: catastrophic thinking about failing, or a fear-of-failure belief",
+  "Social: high pressure from parents or school, or limited support from friends",
+  "Interaction: poor sleep reduces concentration and recall, which increases self-critical thinking, which intensifies anxiety"
+ ],
+ "psych12a1-natu-31": [
+  "Depression usually results from several interacting biological, psychological and social influences",
+  "A single-cause explanation ignores these factors and may lead to incomplete understanding or to treatment that addresses only one of them"
+ ],
+ "psych12a1-natu-33": [
+  "A heritable trait is one whose variation is influenced by genes passed from parents to offspring",
+  "A trait present at birth may instead be caused by the prenatal environment, such as infection during pregnancy, so being present at birth does not mean a trait is heritable"
+ ],
+ "psych12a1-natu-34": [
+  "Effective coping strategies, such as problem-solving or seeking support, reduce the impact of the stressor on mood and wellbeing",
+  "Poor coping may increase distress and make the person more vulnerable to a mental health problem"
+ ],
+ "psych12a1-natu-35": [
+  "The biopsychosocial approach considers biological, psychological and social factors together, whereas a purely biological model considers only physical causes",
+  "Biological: airway inflammation or an inherited tendency to asthma",
+  "Psychological: stress from exam pressure",
+  "Social: exposure to smoke in the household"
+ ],
+ "psych12a1-natu-36": [
+  "Children's genes cannot be randomly assigned or manipulated",
+  "Deliberately creating harmful or deprived environments would be unethical",
+  "Researchers therefore rely on naturally occurring groups such as twins and adoptees, which contain confounding variables"
+ ],
+ "psych12a1-natu-37": [
+  "Adoption agencies often place children in homes similar in socioeconomic status, which reduces the range of environments studied",
+  "The early environment with the biological mother, including prenatal conditions, is not controlled, so genetic and environmental effects cannot be fully separated"
+ ],
+ "psych12a1-natu-38": [
+  "Nurture: reading to a child is an environmental influence",
+  "Correlation does not establish cause, because children who are read to may differ in other ways, such as family income",
+  "Another factor the study should consider is the child's inherited verbal ability"
+ ],
+ "psych12a1-emot-6": [
+  "Infant and caregiver are placed in an unfamiliar room with toys",
+  "With a series of episodes in which the caregiver and a stranger enter and leave, separating and reuniting the infant and caregiver",
+  "Observers record the infant's exploration, reaction to separation, reaction to the stranger and behaviour on reunion to classify attachment type"
+ ],
+ "psych12a1-emot-7": [
+  "Insecure-avoidant: little distress when the caregiver leaves, avoids or ignores the caregiver on return",
+  "Insecure-resistant: highly distressed on separation, seeks contact on return but also resists or is angry and is not easily comforted"
+ ],
+ "psych12a1-emot-8": [
+  "Secure attachment",
+  "Linking each behaviour to it (distress, quick comfort, secure-base exploration)",
+  "A valid limitation such as relying on one context"
+ ],
+ "psych12a1-emot-25": [
+  "Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to protective caregivers and so improve survival",
+  "Learning theory proposes that attachment is learned through association with feeding and reinforcement"
+ ],
+ "psych12a1-emot-26": [
+  "Infants progress from indiscriminate attachment from about 6 weeks to a specific attachment, usually to a primary caregiver, by around 7 months",
+  "Many then form multiple attachments",
+  "Attachment strength was linked to the caregiver's responsiveness rather than to feeding, which challenges the view that attachment is based on feeding"
+ ],
+ "psych12a1-emot-27": [
+  "An internal working model is a mental representation of self and others, built from early caregiving experiences, that sets expectations about how relationships will work",
+  "These expectations guide how a person interprets and behaves in later relationships, such as friendships and romantic partnerships",
+  "One method is the Adult Attachment Interview, which asks adults about their childhood experiences",
+  "Main, Kaplan and Cassidy (1985) found that parents' Adult Attachment Interview classifications predicted the attachment type of their infants in the Strange Situation"
+ ],
+ "psych12a1-emot-28": [
+  "Stranger anxiety shows the infant can distinguish familiar from unfamiliar people",
+  "Distress towards strangers, especially when the familiar caregiver is not present, shows that a specific attachment to that caregiver has formed"
+ ],
+ "psych12a1-emot-29": [
+  "Primary emotions, such as happiness, sadness, fear and anger, appear in infancy",
+  "Self-conscious emotions, such as embarrassment, pride and guilt, emerge later, around 18 to 24 months, and depend on a sense of self"
+ ],
+ "psych12a1-emot-30": [
+  "The caregiver helps calm the infant's distress, so the infant's emotional arousal is managed through co-regulation",
+  "Repeated experiences teach the infant that distress is followed by comfort, building expectations that needs will be met",
+  "Over time the infant gradually develops self-regulation and manages emotions independently"
+ ],
+ "psych12a1-emot-31": [
+  "Strength: the standardised, repeatable procedure allows researchers to compare attachment classifications across countries",
+  "A large meta-analysis of studies from many countries (van IJzendoorn and Kroonenberg, 1988) was possible because the same procedure was used",
+  "Limitation: the procedure takes place in an unfamiliar laboratory setting, which may not reflect how infants behave at home",
+  "Behaviours labelled insecure in one culture may be normal in another, so classifications may reflect cultural expectations rather than the quality of attachment"
+ ],
+ "psych12a1-emot-32": [
+  "A sensitive period is a time in early childhood when an infant is most ready to form an attachment",
+  "If attachment has not formed by the end of this period, forming one later may be more difficult"
+ ],
+ "psych12a1-emot-33": [
+  "The caregiver acts as a secure base, a safe point from which the toddler can explore the environment",
+  "The toddler ventures away but returns for comfort or reassurance when frightened",
+  "Knowing the caregiver is available allows the toddler to explore with confidence, for example playing on a playground and returning to the parent for reassurance after a fall"
+ ],
+ "psych12a1-emot-34": [
+  "The social smile is directed at people and typically appears around 6 to 8 weeks, unlike the reflexive smiles of newborns",
+  "It encourages caregivers to respond and interact, strengthening the bond between infant and caregiver"
+ ],
+ "psych12a1-emot-35": [
+  "Early secure attachment builds an internal working model with positive expectations about relationships",
+  "Learning to regulate emotions helps children cope with friendships and social situations",
+  "Limitation: later experiences, such as changes in family circumstances, may explain outcomes",
+  "This makes it hard to show that early emotional development caused later relationships, because the link cannot be separated from other influences"
+ ],
+ "psych12a1-emot-38": [
+  "A strategy such as turning away from the frustrating task, seeking comfort from a caregiver or using a toy to distract themselves",
+  "Adults can help by naming the feeling, modelling calm responses and offering support so the child gradually manages emotions independently"
+ ],
+ "psych12a1-emot-39": [
+  "Naming emotions helps children label what they feel, so the emotion is understood rather than overwhelming them",
+  "Recognising emotions in others allows the child to predict others' responses and adjust their own behaviour",
+  "This emotional understanding supports the use of regulation strategies, such as calming down or asking for help"
+ ],
+ "psych12a1-cogn-6": [
+  "Egocentrism is the inability to see a situation from another person's perspective",
+  "Example: a child holding a picture up so only they can see it while describing it to a parent, or assuming others see the same view they do"
+ ],
+ "psych12a1-cogn-7": [
+  "Assimilation: fitting new information into an existing schema",
+  "Accommodation: modifying an existing schema or creating a new one when new information doesn't fit",
+  "Example: a child with a 'bird' schema sees a bat, first calls it a bird (assimilation), then adjusts the schema or forms a new one for bat (accommodation)"
+ ],
+ "psych12a1-cogn-8": [
+  "Piaget may have underestimated children's abilities",
+  "The evidence or reason, such as younger children succeeding on simplified tasks"
+ ],
+ "psych12a1-cogn-26": [
+  "A primary circular reaction repeats an action on the infant's own body, e.g. repeatedly sucking the thumb",
+  "A secondary circular reaction repeats an action on an object to produce an effect in the environment, e.g. repeatedly shaking a rattle to hear the sound"
+ ],
+ "psych12a1-cogn-27": [
+  "New information that conflicts with existing schemas creates cognitive disequilibrium",
+  "The child uses assimilation and accommodation to resolve the conflict",
+  "This produces a new, more stable state of understanding (equilibrium) that moves development to a higher level"
+ ],
+ "psych12a1-cogn-28": [
+  "Children form and test their own theories about the world, much like scientists",
+  "They actively explore and revise their schemas when evidence does not fit their current understanding"
+ ],
+ "psych12a1-cogn-29": [
+  "Concrete operational thinking applies logic to concrete, observable objects and events",
+  "E.g. ordering objects by weight to work out which is heaviest",
+  "Formal operational thinking applies logic to abstract and hypothetical ideas and possibilities",
+  "E.g. reasoning about how a society would change if a rule were removed, or testing a hypothesis in a science experiment"
+ ],
+ "psych12a1-cogn-30": [
+  "Use hands-on, concrete materials so children can manipulate objects and test ideas",
+  "Include activities involving reversibility and conservation, such as pouring liquids or rearranging counters",
+  "Introduce abstract concepts only after concrete examples, rather than expecting hypothetical reasoning"
+ ],
+ "psych12a1-cogn-31": [
+  "Deductive reasoning",
+  "It is valid because the conclusion must follow logically from the premises: if every student who passes has studied and Mia did not study, then Mia cannot have passed"
+ ],
+ "psych12a1-cogn-32": [
+  "Each stage involves a different kind of reasoning, not simply more information",
+  "Each stage builds on and reorganises the structures of the previous stage rather than adding to them"
+ ],
+ "psych12a1-cogn-33": [
+  "The child sees a quantity transformed in appearance, and is then asked whether the amount is still the same",
+  "A child who says it is the same and gives a reason such as 'nothing was added or taken away' or 'it can be changed back' shows conservation"
+ ],
+ "psych12a1-cogn-34": [
+  "The theory emphasises that children are active learners and that teaching should match their stage of thinking",
+  "This helps teachers design hands-on activities suited to the child's level rather than expecting abstract reasoning too early"
+ ],
+ "psych12a1-cogn-36": [
+  "Seriation, the systematic ordering of items along a dimension such as length, is not yet developed in preoperational children",
+  "The child cannot yet mentally compare and organise all the sticks, so the arrangement is random"
+ ],
+ "psych12a1-cogn-39": [
+  "A 12-year-old is in the formal operational stage, so can reason abstractly and systematically test combinations of variables",
+  "A 7-year-old is in the concrete operational stage, so reasoning is tied to concrete, observable objects and does not yet extend to systematic testing of many variables"
+ ],
+ "psych12a1-psyc-6": [
+  "Defining the crisis as a conflict between personal needs and social demands",
+  "Successful resolution producing a strength",
+  "Unsuccessful resolution's effect on later stages"
+ ],
+ "psych12a1-psyc-7": [
+  "The stage is identity versus role confusion",
+  "Exploring roles, values and groups helps form a sense of self",
+  "If this goes well a stable identity develops, otherwise role confusion may follow"
+ ],
+ "psych12a1-psyc-8": [
+  "Piaget focuses on cognitive development (how thinking and reasoning develop through stages)",
+  "Erikson focuses on psychosocial development, the development of identity and social relationships through crises across the lifespan"
+ ],
+ "psych12a1-psyc-25": [
+  "Intimacy versus isolation is the young adult crisis of forming close, committed relationships with others",
+  "An unsuccessful resolution leads to loneliness, social withdrawal and difficulty trusting others in close relationships"
+ ],
+ "psych12a1-psyc-26": [
+  "Fidelity, the ability to commit to shared values, beliefs and relationships",
+  "This helps adults stay loyal to partners, friends and roles such as work and family"
+ ],
+ "psych12a1-psyc-27": [
+  "Eight stages",
+  "The first crisis is trust versus mistrust and the last is integrity versus despair"
+ ],
+ "psych12a1-psyc-28": [
+  "Initiative versus guilt occurs in the preschool years, about 3 to 5 years, and concerns planning and starting activities such as games",
+  "Industry versus inferiority occurs in middle childhood, about 6 to 12 years, and concerns mastering skills, especially at school",
+  "Successful initiative gives a sense of purpose, while successful industry gives a sense of competence"
+ ],
+ "psych12a1-psyc-29": [
+  "The theory was developed mainly from observations of individuals in Western societies",
+  "Its emphasis on independence and an identity separate from family may not fit collectivist cultures, where identity is closely tied to family and community"
+ ],
+ "psych12a1-psyc-30": [
+  "Integrity versus despair is the final crisis, in late adulthood, when people review their lives",
+  "A sense of integrity results when people accept their life as meaningful and worthwhile",
+  "Despair results when people regret missed opportunities and feel that life cannot be lived again"
+ ],
+ "psych12a1-psyc-31": [
+  "Autonomy versus shame and doubt occurs in toddlerhood, when children learn to do things for themselves and make choices",
+  "Successful resolution produces will, the determination to exercise free choice"
+ ],
+ "psych12a1-psyc-32": [
+  "Identity development continues across the lifespan, so the adult can re-examine their values, beliefs and roles",
+  "Changes such as a new job, a relationship or parenthood can prompt exploration and commitment to a clearer sense of self",
+  "A secure identity formed in adulthood can then strengthen commitments in relationships and career"
+ ],
+ "psych12a1-psyc-33": [
+  "Competence and skills gained through successful industry build confidence and self-esteem",
+  "This confidence allows adolescents to explore different roles and commit to a sense of who they are"
+ ],
+ "psych12a1-psyc-34": [
+  "Identity versus role confusion occurs in adolescence and intimacy versus isolation in young adulthood",
+  "Identity asks 'Who am I?' while intimacy asks 'Can I form close, committed relationships?'",
+  "Successful identity produces fidelity, while successful intimacy produces love",
+  "A secure identity provides the foundation for successful intimacy"
+ ],
+ "psych12a1-psyc-38": [
+  "A child who develops trust has learned that caregivers are reliable, so feels secure enough to explore and take risks",
+  "A child who has developed mistrust may be wary of new situations and less willing to try new experiences"
+ ],
+ "psych12a1-psyc-39": [
+  "The crisis is industry versus inferiority",
+  "Because her successes depend on help, she may not develop a sense of competence and may feel inferior to her peers",
+  "A likely outcome is reduced confidence and reluctance to attempt tasks independently"
+ ],
+ "psych12a1-typi-6": [
+  "Defining atypical as uncommon",
+  "Explaining that it may not harm or impair functioning",
+  "A fitting example"
+ ],
+ "psych12a1-typi-7": [
+  "Judging typicality against cultural norms",
+  "The same behaviour being typical in one culture and atypical in another",
+  "Assessing behaviour in context"
+ ],
+ "psych12a1-typi-8": [
+  "One criterion described, such as behaviour that is atypical for the person’s age, culture and context",
+  "A second criterion described, such as distress, interference with daily functioning, or how long it lasts"
+ ],
+ "psych12a1-typi-25": [
+  "15 ÷ 500 × 100 = 3%",
+  "The behaviour is statistically uncommon (infrequent) in this group"
+ ],
+ "psych12a1-typi-26": [
+  "A brief response to a stressful event is usually expected, whereas a behaviour that continues for a long time is more likely to indicate an ongoing problem",
+  "Persistence suggests the behaviour may be affecting functioning beyond the situation that triggered it"
+ ],
+ "psych12a1-typi-27": [
+  "Typical behaviour is judged against age-based developmental expectations, so the same ability is expected at different ages",
+  "A sixteen-year-old is expected to read fluently, so the difficulty is unusual for their age"
+ ],
+ "psych12a1-typi-28": [
+  "A single atypical behaviour does not show distress, impaired functioning or persistence, so the label may not be accurate",
+  "Labels can lead to stigma and discrimination from others",
+  "A label may change how the person sees themselves and affect their relationships, self-esteem or opportunities"
+ ],
+ "psych12a1-typi-29": [
+  "The continuum shows a range of states rather than a simple healthy or unhealthy split",
+  "A person can move along it over time, for example from flourishing to a mental health problem after a stressful event",
+  "With support they can move back towards wellbeing"
+ ],
+ "psych12a1-typi-30": [
+  "Whether a behaviour is adaptive depends on the person's circumstances, goals and context",
+  "E.g., working long hours may be adaptive for a person whose job requires it and who has time for rest, but maladaptive for a person who is exhausted and neglecting their health",
+  "Judgements should focus on the effect on the person's functioning and wellbeing"
+ ],
+ "psych12a1-typi-31": [
+  "Distress can be a typical response to events such as loss, illness or exam stress",
+  "A behaviour is a concern when distress is combined with other criteria such as impaired functioning, persistence or severity",
+  "Whether it is atypical also depends on the person's age, culture and context"
+ ],
+ "psych12a1-typi-32": [
+  "Her behaviour is a marked change from her usual pattern and atypical for her age",
+  "She reports distress, feeling sad and tired most days",
+  "It interferes with her functioning at school and in sport",
+  "It has persisted for three months, so it is a cause for concern and warrants support from a professional"
+ ],
+ "psych12a1-typi-36": [
+  "A criterion such as harm, dysfunction or distress",
+  "It considers the impact on the person and others, rather than only how rare the behaviour is, so harmless rare behaviours are not labelled as problems"
+ ],
+ "psych12a1-typi-37": [
+  "The clinician should consider whether the behaviour is typical within the client's cultural group rather than judging it by the clinician's own norms",
+  "The behaviour may be adaptive and expected within her family norms, so it should not be labelled atypical without further context",
+  "The clinician should still assess whether it causes distress or impairment in her daily life"
+ ],
+ "psych12a1-typi-38": [
+  "Duration: the behaviour has lasted five weeks, which is longer than a temporary reaction",
+  "Dysfunction: it prevents the child from attending school and taking part in family life"
+ ],
+ "psych12a2-mw-6": [
+  "Describing the categorical approach as present-or-absent against criteria",
+  "The dimensional approach rating severity on a continuum",
+  "A difference in use"
+ ],
+ "psych12a2-mw-7": [
+  "Placing Mia as flourishing with evidence",
+  "Placing Jo as languishing with evidence",
+  "Noting mental health isn't just absence of disorder"
+ ],
+ "psych12a2-mw-8": [
+  "Mental health is a continuum and wellbeing varies over time and across emotional, social and cognitive domains",
+  "With effective treatment, supports and coping strategies, a person with a disorder can function well and report positive wellbeing, so disorder and wellbeing are not opposites"
+ ],
+ "psych12a2-mw-29": [
+  "A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria",
+  "Example, symptoms are present but their duration cannot yet be established"
+ ],
+ "psych12a2-mw-30": [
+  "Self-acceptance, e.g. holding a positive view of oneself and one's past",
+  "Purpose in life, e.g. having goals that give one's life direction and meaning"
+ ],
+ "psych12a2-mw-31": [
+  "Reliability means different clinicians reach the same diagnosis for the same person",
+  "Validity means the classification accurately describes the disorder it names",
+  "Without both, people may receive inconsistent or inaccurate diagnoses and inappropriate treatment"
+ ],
+ "psych12a2-mw-32": [
+  "Advantage: clear criteria give a diagnosis that supports consistent communication between clinicians",
+  "Advantage: a clear diagnosis can guide treatment decisions and eligibility for services",
+  "Limitation: people just below the threshold may be excluded, so their severity is ignored",
+  "Limitation: labels can oversimplify a complex experience and may create stigma"
+ ],
+ "psych12a2-mw-33": [
+  "The degree or severity of symptoms along a continuum",
+  "Changes over time, such as improvement or worsening, including people below a diagnostic cut-off who still have significant difficulties"
+ ],
+ "psych12a2-mw-34": [
+  "A categorical approach would not diagnose major depressive disorder, because Jade has four symptoms and five are required",
+  "A dimensional approach would rate the severity of her symptoms, for example as mild to moderate",
+  "This captures her real difficulties and allows her progress to be tracked over time"
+ ],
+ "psych12a2-mw-35": [
+  "Symptoms and distress may be expressed differently across cultures",
+  "Some beliefs or idioms of distress are culturally normal, so a clinician may mistake them for a disorder or miss a disorder"
+ ],
+ "psych12a2-mw-37": [
+  "Social wellbeing is most affected",
+  "He lacks social integration, as he does not feel he belongs to any community",
+  "His social contribution is low, as he believes he has nothing useful to offer others"
+ ],
+ "psych12a2-mw-38": [
+  "A categorical diagnosis gives a clear classification for communication, service access and treatment guidelines",
+  "A dimensional rating captures the severity of symptoms and how they change over time",
+  "Used together, the clinician can diagnose and also track severity for the same client",
+  "Benefit: a fuller picture guides treatment choices and allows progress to be monitored"
+ ],
+ "psych12a2-pp-6": [
+  "Dispositional attribution: behaviour explained by internal characteristics such as personality, ability or attitudes",
+  "Situational attribution: behaviour explained by external factors such as circumstances, other people or the environment",
+  "Two appropriate examples, e.g. 'he is rude' (dispositional) vs 'he was stressed by a deadline' (situational)"
+ ],
+ "psych12a2-pp-7": [
+  "Naming actor-observer bias",
+  "The dispositional explanation of the stranger",
+  "The situational explanation of herself"
+ ],
+ "psych12a2-pp-8": [
+  "An interviewer's unfavourable first impression of one trait (e.g. appearance, nervousness or accent) can generalise to unrelated traits",
+  "The applicant may be rated as less competent or reliable than their actual skills warrant, so they are unfairly judged"
+ ],
+ "psych12a2-pp-27": [
+  "Vivid, widely reported accidents come to mind easily, so the driver overestimates how common such accidents are among the brand's drivers",
+  "The judgement ignores base rates, so it is biased and inaccurate"
+ ],
+ "psych12a2-pp-28": [
+  "The teacher's expectation shapes how they treat the student, reducing opportunities and feedback",
+  "The student responds to these cues with lower confidence and effort, so their results decline",
+  "The decline appears to confirm the original expectation, creating a self-reinforcing cycle",
+  "The cycle could be broken by the teacher giving the student challenging tasks and feedback, or by the student being shown evidence that contradicts the expectation"
+ ],
+ "psych12a2-pp-29": [
+  "The strong opening is early information, which is given more weight in forming the overall impression",
+  "The marker interprets the later, weaker paragraphs in light of that favourable first impression, so their weaknesses are underweighted",
+  "The mark therefore does not accurately reflect the whole essay"
+ ],
+ "psych12a2-pp-30": [
+  "The student worries that poor performance will confirm the stereotype, which creates anxiety and pressure",
+  "This anxiety uses up attention and working memory, lowering performance on the test"
+ ],
+ "psych12a2-pp-31": [
+  "The observer believes people get what they deserve, so the victim must have done something to bring the robbery on",
+  "Blaming the victim protects the observer's belief that the world is fair and that similar misfortune can be avoided"
+ ],
+ "psych12a2-pp-32": [
+  "A non-verbal cue such as eye contact or tone of voice",
+  "Steady eye contact may lead the interviewer to judge the applicant as confident and honest, making the impression more favourable"
+ ],
+ "psych12a2-pp-33": [
+  "The coach notices and remembers the player's mistakes because they fit the belief",
+  "The coach overlooks or discounts good plays that contradict it",
+  "The belief is therefore maintained despite balanced evidence, so the evaluation is biased"
+ ],
+ "psych12a2-pp-34": [
+  "Outgroup homogeneity: members of the outgroup are seen as all alike, so one negative example is generalised to the whole group",
+  "Ultimate attribution error: negative behaviour by outgroup members is attributed to their dispositions, while the same behaviour by ingroup members is excused as situational",
+  "Negative outgroup behaviour is therefore seen as typical and inherent, while ingroup failings are explained away",
+  "Individual counter-examples are dismissed as exceptions, so the prejudice resists contrary evidence"
+ ],
+ "psych12a2-pp-35": [
+  "A positive mood can lead the person to interpret the stranger's ambiguous behaviour more favourably",
+  "A negative mood can lead to more unfavourable judgements, so the impression reflects the perceiver's state as well as the stranger's behaviour"
+ ],
+ "psych12a2-pp-37": [
+  "The tendency to attribute successes to internal, dispositional factors and failures to external, situational factors, which protects self-esteem",
+  "Example, a student who does well credits her ability, but blames an unfair test when she does poorly"
+ ],
+ "psych12a2-pp-38": [
+  "The representativeness heuristic, in which a person is judged by how closely they match a stereotype or prototype of a group",
+  "The owner ignores the applicant's qualifications and work history, which are better evidence of ability",
+  "This could lead to rejecting a capable applicant for irrelevant reasons"
+ ],
+ "psych12a2-ad-6": [
+  "Cognitive: beliefs or thoughts about the object (e.g. recycling reduces landfill)",
+  "Affective: feelings about it (e.g. feeling proud or good about recycling)",
+  "Behavioural: how the person acts or intends to act (e.g. sorting rubbish into the recycling bin)"
+ ],
+ "psych12a2-ad-7": [
+  "Identifying the conflict between behaviour and attitude",
+  "The resulting discomfort",
+  "A reduction strategy linked to Leila"
+ ],
+ "psych12a2-ad-8": [
+  "One reason, such as social pressure, cost or convenience shaping the behaviour",
+  "A second reason, such as the attitude being weak or its components conflicting"
+ ],
+ "psych12a2-ad-27": [
+  "A message that only presents facts engages only the cognitive component, which may be insufficient because attitudes are also driven by emotion",
+  "An appeal to feelings such as guilt or fear engages the affective component and can motivate action",
+  "A stronger affective response makes it more likely that the behavioural component (intention to act) will change"
+ ],
+ "psych12a2-ad-28": [
+  "Her behaviour (helping) conflicts with her belief that hunting is cruel, creating cognitive dissonance",
+  "The family request provides external justification, which may ease the tension somewhat",
+  "She could change her attitude, e.g. by deciding that hunting is a tradition that is not truly cruel",
+  "She could change her behaviour or add a new cognition, e.g. by telling herself she helped only to support her family and declining future events"
+ ],
+ "psych12a2-ad-30": [
+  "She feels tension because the new information conflicts with her decision to buy the phone",
+  "She could reduce it by focusing on the strengths of her phone and devaluing the competitor's model"
+ ],
+ "psych12a2-ad-31": [
+  "The person may hold beliefs that public transport is cheap and efficient (cognitive)",
+  "Also feeling anxious or annoyed about crowded trains (affective), so the two components do not match"
+ ],
+ "psych12a2-ad-32": [
+  "Acting in a way that conflicts with a belief creates dissonance, so the person may change the belief to match the action",
+  "E.g. someone who spends heavily on a brand comes to believe its products are superior to those of other brands"
+ ],
+ "psych12a2-ad-33": [
+  "The child watches and imitates models, such as parents or teachers, who read enthusiastically",
+  "The child sees reading valued or enjoyed and so adopts the attitude (e.g. wanting to read because a parent visibly enjoys books)"
+ ],
+ "psych12a2-sp-6": [
+  "Prejudice: an unjustified, usually negative, attitude or feeling towards people because of their group membership",
+  "Discrimination: unfair behaviour or treatment of people because of their group membership",
+  "A workplace example of each, such as disliking colleagues who wear a hijab (prejudice) and not promoting them because of it (discrimination)"
+ ],
+ "psych12a2-sp-7": [
+  "Linking stereotypes to discriminatory selection despite identical qualifications",
+  "Explaining that beliefs, not merit, drove the choice",
+  "A workable strategy such as blind screening"
+ ],
+ "psych12a2-sp-8": [
+  "People notice and remember information that supports the stereotype (confirmation of belief) while ignoring exceptions",
+  "This reinforces the belief and may shape behaviour towards the group in ways that elicit stereotype-consistent responses"
+ ],
+ "psych12a2-sp-28": [
+  "People overestimate the link between rare, distinctive behaviours and a minority group, because such pairings stand out in memory",
+  "This leads people to believe the group is associated with that behaviour, which becomes a stereotype"
+ ],
+ "psych12a2-sp-29": [
+  "Members of an out-group are seen as more alike than members of the in-group, so individual differences are overlooked",
+  "This makes it easier to apply one negative belief to all out-group members, supporting prejudice"
+ ],
+ "psych12a2-sp-30": [
+  "Direct discrimination: a person or organisation deliberately treats someone less favourably because of their group membership, e.g. refusing to hire someone because of their religion",
+  "Institutional discrimination: a policy or practice that appears neutral disadvantages a group regardless of intent, e.g. a roster that excludes people with caring responsibilities",
+  "Both produce unfair outcomes based on group membership; the key difference is intent"
+ ],
+ "psych12a2-sp-31": [
+  "Individuating information gives specific personal details that the stereotype does not describe",
+  "Because a stereotype is a generalisation, this makes it less likely to be applied to the person",
+  "Judgements then rely on the person's own characteristics rather than their group membership"
+ ],
+ "psych12a2-sp-32": [
+  "Recategorisation places members of both groups within a shared, superordinate category, so they are seen as one in-group",
+  "Former out-group members are then evaluated more favourably as part of the shared group",
+  "This weakens the us-versus-them boundary, reducing prejudice and in-group bias"
+ ],
+ "psych12a2-sp-33": [
+  "Categorisation: people sort themselves and others into groups, creating in-groups and out-groups",
+  "Identification: people adopt their group's identity, which becomes part of their self-concept",
+  "Comparison: people compare their in-group with out-groups and evaluate their own group more positively to protect self-esteem, leading to favouritism"
+ ],
+ "psych12a2-sp-34": [
+  "Laws target the behavioural component by making discriminatory actions illegal",
+  "Prejudice also has affective (feelings) and cognitive (stereotype) components, which laws do not directly change",
+  "A person may stop discriminating while still holding negative feelings and stereotypes, so prejudice can persist",
+  "Interventions that change beliefs and feelings, such as education and positive contact, are needed to address these components"
+ ],
+ "psych12a2-sp-35": [
+  "Competition for scarce resources creates real conflicts of interest between the groups",
+  "Groups come to see each other as rivals, increasing hostility and negative stereotypes of the out-group",
+  "Realistic group conflict theory predicts that prejudice increases as competition intensifies",
+  "A strategy such as introducing superordinate goals that require both groups to cooperate can reduce the conflict"
+ ],
+ "psych12a2-sp-36": [
+  "Believing that people get what they deserve leads people to see members of a disadvantaged group as responsible for their own misfortune",
+  "This justifies unfair treatment or indifference towards the group, supporting prejudice and discrimination"
+ ],
+ "psych12a2-sp-38": [
+  "Repeated discrimination is a source of ongoing stress, which raises the risk of anxiety and depression",
+  "It can also limit access to work, housing or health care, which affects wellbeing further",
+  "Prejudice can be reduced by contact between groups of equal status who work towards a shared goal",
+  "This lets people form accurate impressions of individuals, so stereotypes weaken"
+ ],
+ "psych12a2-hc-6": [
+  "Cognitive bias: a systematic error in thinking or judgement that can affect decisions",
+  "Heuristic: a mental shortcut or rule of thumb used to make quick decisions",
+  "Heuristics are the strategies and biases are the systematic errors that can result"
+ ],
+ "psych12a2-hc-7": [
+  "Naming the availability heuristic",
+  "Vivid coverage making crashes easy to recall",
+  "Noting that driving is statistically riskier"
+ ],
+ "psych12a2-hc-8": [
+  "An advantage such as speed and saved effort",
+  "A disadvantage such as systematic errors"
+ ],
+ "psych12a2-hc-26": [
+  "The first salary figure offered acts as an anchor or reference point",
+  "Later offers and the final agreement are adjusted insufficiently away from that figure, so the outcome is pulled towards it"
+ ],
+ "psych12a2-hc-28": [
+  "Representativeness heuristic: the diagnosis is judged by how closely the symptoms resemble the doctor's prototype of the virus",
+  "Base rate (prevalence) information is ignored, so the likelihood of this rare virus is overestimated",
+  "The judgement relies on resemblance rather than the statistical probability of the illness"
+ ],
+ "psych12a2-hc-29": [
+  "Sunk cost fallacy",
+  "Her decision is driven by past, unrecoverable costs rather than the expected future costs and benefits",
+  "Past investment should be irrelevant to whether further investment is worthwhile",
+  "A strategy such as evaluating only future prospects or seeking an independent, objective review"
+ ],
+ "psych12a2-hc-30": [
+  "When only one option is recognised, that option is chosen",
+  "This can be accurate because recognition often correlates with the quantity being judged, such as a city's population",
+  "It fails when recognition reflects factors unrelated to the judged criterion, such as a small town being well known because of a famous sporting team"
+ ],
+ "psych12a2-hc-32": [
+  "The tendency to overestimate how many other people share one's own beliefs, attitudes or behaviours",
+  "The person treats their own views as typical of the majority",
+  "This can lead to misperceiving social norms, such as believing most people support a policy simply because the person does",
+  "It can also lead to inaccurate predictions of others' behaviour and a reduced understanding of differing views"
+ ],
+ "psych12a2-hc-33": [
+  "The belief that one can influence outcomes that are actually determined by chance",
+  "E.g. a player who believes that choosing 'lucky' numbers improves their chance of winning a lottery"
+ ],
+ "psych12a2-hc-34": [
+  "Availability heuristic: likelihood is judged by how easily examples come to mind",
+  "E.g. a resident who recalls several recent local burglaries overestimates the crime rate in their suburb",
+  "Representativeness heuristic: likelihood is judged by how closely something matches a prototype or category",
+  "E.g. judging an unfamiliar man who is neatly dressed and punctual to be an accountant because he matches that stereotype"
+ ],
+ "psych12a2-ob-6": [
+  "One factor described, such as the authority figure being in the room",
+  "A second factor described, such as a prestigious setting, distance from the learner, or shocks that rose gradually"
+ ],
+ "psych12a2-ob-7": [
+  "One reason, such as the doctor’s perceived legitimacy and expertise",
+  "A second reason, such as diffusion of responsibility or the pressure of hierarchy",
+  "Both reasons are linked to the nurse’s situation"
+ ],
+ "psych12a2-ob-8": [
+  "Naming the guideline",
+  "Explaining how Milgram breached it",
+  "A realistic modern safeguard"
+ ],
+ "psych12a2-ob-23": [
+  "Teachers experienced conflict between their own values (not harming another person) and the experimenter's instructions",
+  "Continuing despite this shows that the authority's demands can override personal conscience, a key finding of the study"
+ ],
+ "psych12a2-ob-24": [
+  "Obedience is following a direct order or command from an authority figure",
+  "Conformity is changing behaviour to match a group or majority without a direct order",
+  "Valid examples of each, e.g. a soldier following a commander's order (obedience) and a teenager adopting the clothing style of friends (conformity)"
+ ],
+ "psych12a2-ob-25": [
+  "Strength: the standardised procedure (set shock levels, scripted prods and a confederate learner) allowed the study to be replicated",
+  "Strength: later replications have supported the general finding that ordinary people obey strongly, adding reliability",
+  "Limitation: the original sample was small and all male, limiting generalisability",
+  "Limitation: deception and psychological distress raise serious ethical concerns"
+ ],
+ "psych12a2-ob-26": [
+  "The prods were scripted instructions to continue (e.g. 'The experiment requires that you continue')",
+  "They standardised the pressure so every participant received the same instructions, allowing fair comparison"
+ ],
+ "psych12a2-ob-27": [
+  "The study was stopped for ethical reasons, to reduce the risk of psychological harm to participants",
+  "150 volts is where the learner first protests and asks to be released, so the most distressing shocks were avoided",
+  "Obedience up to that point was similar to Milgram's original results, supporting the replicability of the findings"
+ ],
+ "psych12a2-ob-29": [
+  "Each step was only slightly higher than the last, so refusing at any point felt inconsistent with having already complied",
+  "Once teachers had continued through earlier levels they were committed to going on, a foot-in-the-door effect"
+ ],
+ "psych12a2-ob-30": [
+  "Advantage: variables such as shock levels and prods can be controlled, so cause-and-effect conclusions and replication are possible",
+  "Limitation: the artificial setting may reduce ecological validity, so results may not generalise to everyday situations"
+ ],
+ "psych12a2-ob-31": [
+  "Participants were ordinary people from varied occupations, and most obeyed to the maximum, suggesting obedience is common rather than limited to unusual personalities",
+  "Obedience changed substantially when situational features changed, such as the authority figure's presence or the learner's proximity, which fixed traits cannot explain",
+  "So the situation is a key determinant of obedience"
+ ],
+ "psych12a2-cg-6": [
+  "One factor and its effect, such as conformity rising with group size up to 3 or 4 members",
+  "A second factor and its effect, such as one dissenter reducing conformity"
+ ],
+ "psych12a2-cg-7": [
+  "Social loafing",
+  "Make individual contributions identifiable or assess them individually",
+  "Use smaller groups or give each member a defined role"
+ ],
+ "psych12a2-cg-8": [
+  "Normative influence: conforming to be accepted or avoid rejection by the group (e.g. wearing a brand because friends do)",
+  "Informational influence: conforming because the group is seen as having correct information in an ambiguous situation (e.g. copying others' choice of exit in an unfamiliar building)",
+  "Clear difference in motivation (belonging vs accuracy)"
+ ],
+ "psych12a2-cg-26": [
+  "A naive participant was seated among confederates who had been instructed in advance to give answers",
+  "The group judged which of three comparison lines matched a standard line over 18 trials",
+  "On the 12 critical trials the confederates unanimously gave the same incorrect answer, and the participant usually answered last"
+ ],
+ "psych12a2-cg-27": [
+  "Compliance: changing behaviour to gain a reward or avoid punishment, without private acceptance",
+  "Identification: adopting behaviour to maintain a satisfying relationship with a respected person or group, with private beliefs possibly unchanged",
+  "Internalisation: genuinely accepting the belief or behaviour, so it is maintained even when no one is watching",
+  "The key difference is motivation and permanence, as compliance and identification depend on the social context while internalisation depends on the person's own values"
+ ],
+ "psych12a2-cg-28": [
+  "Diffusion of responsibility: each bystander feels less personally responsible for acting, so responsibility is shared among those present",
+  "Informational influence: bystanders look to one another, see no one acting, and conclude that help is not needed"
+ ],
+ "psych12a2-cg-29": [
+  "Anonymity in a crowd reduces a person's sense of individual identity and accountability",
+  "Lower self-awareness weakens normal self-restraint and personal moral standards",
+  "The crowd's emotional arousal and norms can then encourage behaviour, such as vandalism, that the person would not normally perform"
+ ],
+ "psych12a2-cg-30": [
+  "Self-censorship: the directors with doubts keep quiet",
+  "Pressure on dissenters: the chair labels critics as disloyal",
+  "Illusion of unanimity: the board treats silence as agreement"
+ ],
+ "psych12a2-cg-31": [
+  "Conformity: changing behaviour or beliefs to match a group or social norm, without a direct order",
+  "Obedience: following a direct order from an authority figure",
+  "Example of conformity: a student wears the same style of clothing as her friends to fit in",
+  "Example of obedience: a nurse gives a patient a medication dose because a doctor instructs it"
+ ],
+ "psych12a2-cg-32": [
+  "An estimate formed through group interaction continued to be used by participants when they were later tested alone",
+  "This showed the norm had been accepted privately, not just displayed for others",
+  "Participants relied on the group's estimate as a guide to accuracy because the task was ambiguous"
+ ],
+ "psych12a2-cg-34": [
+  "Average output = 28 ÷ 4 = 7 units per student",
+  "This is less than the 10 units each student produced alone",
+  "The reduction in individual effort in a group is consistent with social loafing"
+ ],
+ "psych12a2-cg-35": [
+  "Limitation: the task was artificial and low-stakes, so it has low ecological validity",
+  "Limitation: the sample was an all-male group of American college students, so the findings may not generalise to women or other cultures",
+  "Strength: the controlled procedure and clear measure of incorrect answers allowed reliable comparison across conditions",
+  "Limitation: participants were deceived by confederates and may have experienced stress, raising ethical concerns"
+ ],
+ "psych12a2-cg-36": [
+  "Appointing a devil's advocate to challenge the proposal",
+  "This encourages critical discussion and reduces the pressure to agree",
+  "Asking members to form and record independent views before the group discusses the issue",
+  "Doubts are voiced rather than suppressed"
+ ],
+ "psych12a2-sv-6": [
+  "Light enters through the cornea and passes through the pupil and lens (focused by accommodation)",
+  "Falls on the retina where rods and cones detect it (transduction into neural signals)",
+  "Signals travel via bipolar and ganglion cells through the optic nerve",
+  "To the thalamus and then the visual cortex in the occipital lobe"
+ ],
+ "psych12a2-sv-7": [
+  "The fovea's concentration of cones giving detail",
+  "Peripheral rods being intact",
+  "Rods detecting motion"
+ ],
+ "psych12a2-sv-8": [
+  "Sensation as detecting light and converting it into neural signals",
+  "Perception as interpreting those signals"
+ ],
+ "psych12a2-sv-28": [
+  "The iris contracts or relaxes its muscles to change the size of the pupil",
+  "The pupil constricts in bright light to limit the light entering, and dilates in dim light to admit more"
+ ],
+ "psych12a2-sv-29": [
+  "The cornea bends incoming light and provides most of the eye's focusing power",
+  "The lens makes fine adjustments to the focus",
+  "The ciliary muscles change the shape of the lens so that light from objects at different distances is focused on the retina"
+ ],
+ "psych12a2-sv-30": [
+  "The blind spot in each eye falls in a different part of the visual field, so the other eye detects that region",
+  "The brain also fills in the gap using information from the surrounding visual field"
+ ],
+ "psych12a2-sv-31": [
+  "Faint light is detected mainly by rods",
+  "Rods are concentrated in the periphery of the retina and are largely absent from the fovea",
+  "Looking to the side places the image of the star on the rod-rich periphery, increasing sensitivity"
+ ],
+ "psych12a2-sv-32": [
+  "The right visual cortex receives information from the left visual field of both eyes",
+  "At the optic chiasm, fibres from the nasal half of each retina cross to the opposite hemisphere, sending left visual field signals to the right hemisphere",
+  "Damage therefore causes loss of vision in the left visual field of both eyes"
+ ],
+ "psych12a2-sv-33": [
+  "Transduction is the conversion of light energy into neural signals by photoreceptors in the retina",
+  "Accommodation is the change in lens shape that allows light from objects at different distances to be focused on the retina"
+ ],
+ "psych12a2-sv-35": [
+  "Loss of colour vision, because cones are required to detect colour",
+  "Reduced visual acuity and detail, because cones are concentrated in the fovea and are needed for sharp vision"
+ ],
+ "psych12a2-sv-36": [
+  "The claim is incorrect",
+  "Rods do not detect colour, as colour vision requires cones",
+  "In low light cones are much less active, so colours appear faded and the scene is seen mainly in shades of grey"
+ ],
+ "psych12a2-sv-37": [
+  "The iris muscles dilate the pupil within seconds, letting more light reach the retina",
+  "This is a fast reflex that changes the amount of light entering the eye",
+  "Rods and cones increase their sensitivity through regeneration of photopigment, which takes minutes to around 30 minutes",
+  "So overall sensitivity adjusts much more slowly than the pupil does"
+ ],
+ "psych12a2-td-6": [
+  "Bottom-up: perception built from the sensory features of the stimulus upward to recognition",
+  "Example, e.g. noticing the shapes, edges and colours of an unfamiliar object",
+  "Top-down: perception guided by prior knowledge, context and expectation",
+  "Example, e.g. reading messy handwriting by using context"
+ ],
+ "psych12a2-td-7": [
+  "Their perception is influenced by expectations, prior experience or context (e.g. recent priming or interests) rather than only the stimulus",
+  "This leads to different interpretations of the same sensory input"
+ ],
+ "psych12a2-td-8": [
+  "Bottom-up registering features",
+  "Top-down using knowledge and context",
+  "The combination giving fast, accurate recognition when input is incomplete"
+ ],
+ "psych12a2-td-26": [
+  "Stored knowledge of the brand and its logo fills in the hidden part of the image",
+  "The shopper's expectation of finding that product guides how the visible features are interpreted"
+ ],
+ "psych12a2-td-27": [
+  "The sensory input is ambiguous, so the bottom-up features alone do not form a recognised face",
+  "Being told there is a face creates an expectation that is used to organise the blotches",
+  "The same input is now interpreted differently, so the perception changes"
+ ],
+ "psych12a2-td-28": [
+  "An unfamiliar stimulus with no relevant prior knowledge, such as encountering a new object or species",
+  "Perception must then be built from the sensory features themselves",
+  "Relying on expectations could lead to a misperception because the wrong expectations would be applied"
+ ],
+ "psych12a2-td-29": [
+  "Early reading relies mainly on bottom-up processing, decoding each letter and sound from its sensory features",
+  "As skill develops, stored knowledge of words and spelling patterns allows top-down processing",
+  "The skilled reader uses context and expectation to recognise words quickly",
+  "Bottom-up features are still used for unfamiliar or misspelt words"
+ ],
+ "psych12a2-td-30": [
+  "Top-down processing, because the tourist's expectation shapes the interpretation of the sign",
+  "The expectation overrides the sensory detail, so the misreading occurs",
+  "The error could be reduced by attending more closely to the sensory features of the sign, such as reading each word carefully"
+ ],
+ "psych12a2-td-31": [
+  "Perception also depends on expectations, prior experience and context, which can influence the interpretation of clear input",
+  "So the brain may interpret the input in a way that does not match what is actually present, for example by seeing what is expected"
+ ],
+ "psych12a2-td-32": [
+  "Context provides extra information about the likely meaning of an ambiguous stimulus",
+  "It narrows the range of possible interpretations, so the most likely one is perceived",
+  "E.g. reading the word 'bank' as a river bank when it appears beside a picture of water"
+ ],
+ "psych12a2-td-33": [
+  "Bottom-up: the faint lights and edges are registered from the sensory input",
+  "Top-down: the pilot's expectation of a landing strip guides the interpretation of those features",
+  "Both combine to form the perception",
+  "An error could arise if the expectation leads the pilot to perceive a runway where the lights do not show one"
+ ],
+ "psych12a3-dcg-6": [
+  "Monocular cues require input from only one eye",
+  "Binocular cues require input from both eyes and depend on their different positions",
+  "A correct example of each, such as linear perspective (monocular) and retinal disparity (binocular)"
+ ],
+ "psych12a3-dcg-7": [
+  "Defining figure-ground",
+  "Describing the figure as having form against a background",
+  "A logo application"
+ ],
+ "psych12a3-dcg-8": [
+  "Interposition (overlap)",
+  "The object that partially blocks the view of another is perceived as closer, and the partly hidden object as further away"
+ ],
+ "psych12a3-dcg-23": [
+  "Convergence is the inward turning of the two eyes to focus on a near object, with the muscle effort used as a distance signal",
+  "It is a binocular cue because it requires both eyes"
+ ],
+ "psych12a3-dcg-25": [
+  "The eyes are set apart horizontally, so each eye views the object from a slightly different position",
+  "The difference is larger for nearby objects, which the brain uses as a depth cue"
+ ],
+ "psych12a3-dcg-26": [
+  "Texture gradient is the change in the size and density of surface detail as distance increases",
+  "Near blades of grass are large and widely spaced, while distant ones are small and tightly packed",
+  "The smooth change in detail signals a surface that extends away from the viewer, so the far end is judged to be further away"
+ ],
+ "psych12a3-dcg-27": [
+  "Partly valid: relative size suggests the smaller bird is further away if both birds are assumed to be the same size",
+  "However, the birds may differ in actual size, so relative size alone is unreliable",
+  "A second cue, such as interposition if one bird partly blocks the other, or aerial perspective, would support or refute the judgement",
+  "The claim is therefore reasonable only when other cues confirm it"
+ ],
+ "psych12a3-dcg-28": [
+  "Similarity groups elements that share a visual feature such as colour",
+  "All red lines are perceived as one type of service and all blue lines as another",
+  "The commuter can therefore identify the train network quickly without reading every label"
+ ],
+ "psych12a3-dcg-29": [
+  "The friend's outline or clothing is organised as the figure that stands out against the crowd as background",
+  "Because the figure is perceived as a distinct object, the person can locate it quickly"
+ ],
+ "psych12a3-gp-6": [
+  "Chemicals dissolving and reaching taste receptor cells in taste buds",
+  "Transduction to neural impulses",
+  "Arrival in the gustatory cortex"
+ ],
+ "psych12a3-gp-7": [
+  "Flavour is the combined perception of taste and smell",
+  "Odour molecules from food travel to the olfactory receptors at the back of the nasal cavity while chewing/swallowing, and the brain integrates this with gustatory input"
+ ],
+ "psych12a3-gp-8": [
+  "Supertasters have more taste buds/papillae",
+  "So they would rate the drink as much more intensely bitter (or find it unpleasant) than non-tasters, who would rate it as mild"
+ ],
+ "psych12a3-gp-28": [
+  "Receiving taste signals from the brainstem",
+  "Relaying them to the gustatory cortex"
+ ],
+ "psych12a3-gp-29": [
+  "Both senses respond to chemical molecules from food or the environment",
+  "Their receptors are activated when molecules bind to them, producing neural signals"
+ ],
+ "psych12a3-gp-30": [
+  "Sourness signals acidity, which can indicate unripe or spoiled food",
+  "Avoiding such food reduces the risk of ingesting harmful bacteria or toxins"
+ ],
+ "psych12a3-gp-31": [
+  "Taste receptors are in taste buds on the tongue, soft palate, pharynx and epiglottis",
+  "Olfactory receptors are in the olfactory epithelium at the roof of the nasal cavity"
+ ],
+ "psych12a3-gp-32": [
+  "Less sodium stimulating salt receptors",
+  "Fewer impulses giving a weaker signal",
+  "Another factor such as aroma or texture"
+ ],
+ "psych12a3-gp-33": [
+  "A chemical from food binds to or enters a receptor on the taste receptor cell",
+  "This changes the cell's electrical activity, producing a receptor potential",
+  "The cell releases a neurotransmitter onto a sensory neuron, which generates neural impulses sent to the brain"
+ ],
+ "psych12a3-gp-35": [
+  "Biological: they may differ genetically in the number of taste buds or sensitivity of receptors",
+  "Psychological: past experience, such as having been ill after a similar meal, creates different expectations",
+  "Social: one may have grown up in a culture where spicy food is eaten every day"
+ ],
+ "psych12a3-dpi-6": [
+  "The retinal image being the same size",
+  "Horizon cues making the moon seem further away",
+  "The brain therefore scaling it up"
+ ],
+ "psych12a3-dpi-7": [
+  "Equal lines appearing unequal",
+  "Identifying which looks shorter",
+  "An explanation such as fins read as depth cues"
+ ],
+ "psych12a3-dpi-8": [
+  "A perception in which the observer’s experience differs from the physical properties of the stimulus",
+  "Example: Ponzo illusion, Ames room, moon illusion, Rubin’s vase"
+ ],
+ "psych12a3-dpi-22": [
+  "After prolonged viewing of downward motion, a stationary scene such as the rocks beside a waterfall appears to move upward",
+  "Motion-detecting neurons tuned to downward movement become fatigued, so neurons responding to upward movement dominate when the still scene is viewed"
+ ],
+ "psych12a3-dpi-23": [
+  "A hollow mask viewed from the inside is perceived as a normal convex face",
+  "The viewer’s stored knowledge that faces are convex is applied to the sensory input",
+  "This prior expectation (top-down processing) overrides depth cues such as shading and perspective that indicate a concave surface",
+  "The percept is therefore constructed from sensory data and experience, not a direct copy of the stimulus"
+ ],
+ "psych12a3-dpi-24": [
+  "Three black circles with wedges removed are arranged so that a triangle with clear edges appears to lie over them, although no triangle outline is drawn",
+  "The brain completes the missing contours from the arrangement of the shapes, which is a form of perceptual organisation (closure)"
+ ],
+ "psych12a3-dpi-25": [
+  "Two tabletops that are identical in shape and size are drawn in perspective and appear to differ",
+  "The brain interprets the drawing as a three-dimensional scene and applies perspective and size-distance scaling to the tabletops",
+  "The apparent depth makes one tabletop look longer and narrower than the other"
+ ],
+ "psych12a3-dpi-26": [
+  "People from environments without many right-angled, rectangular buildings (non-carpentered environments) were less susceptible to the Müller-Lyer illusion than people from carpentered urban environments",
+  "This suggests that experience with the surroundings shapes the depth cues and assumptions used to perceive illusions"
+ ],
+ "psych12a3-dpi-28": [
+  "Two identical central circles look different in size when one is surrounded by larger circles and the other by smaller circles",
+  "The central circle surrounded by larger circles looks smaller, and the one surrounded by smaller circles looks larger",
+  "This is size contrast, in which perceived size is judged relative to the size of nearby objects"
+ ],
+ "psych12a3-dpi-29": [
+  "Perceptual set is a readiness to perceive a stimulus in a particular way, based on expectations, experience or context",
+  "The same ambiguous image is interpreted according to what each viewer expects, so each may see a different object",
+  "Example, a viewer told the image shows an animal may see an animal, while a viewer told it shows a plant may see a plant",
+  "The resulting perception is shaped by top-down processing rather than determined by the stimulus alone"
+ ],
+ "psych12a3-smv-6": [
+  "IV: whether participants listen to classical music while studying",
+  "DV: the number of words recalled correctly",
+  "A relevant extraneous variable, such as time of day or noise in the room"
+ ],
+ "psych12a3-smv-7": [
+  "Describing a case study as in-depth study of one case",
+  "Its qualitative data without manipulation",
+  "The experiment's manipulation and cause-and-effect capacity"
+ ],
+ "psych12a3-smv-8": [
+  "The aim as the purpose with an example",
+  "The hypothesis as a testable prediction linking IV and DV with an example"
+ ],
+ "psych12a3-smv-27": [
+  "Social desirability bias: students may answer in ways that make them look favourable rather than honestly",
+  "This means the questionnaire measures self-presentation rather than true anxiety, reducing validity",
+  "It could be reduced by ensuring anonymity, reassuring students that responses are confidential, or supporting results with another measure such as a physiological indicator"
+ ],
+ "psych12a3-smv-28": [
+  "Observation of a problem, such as students' low maths scores, leading to a question about whether the app helps",
+  "A testable hypothesis, e.g. students who use the app will score higher than students who do not",
+  "A controlled experiment with app use as the IV and test score as the DV, using a control group and collecting data",
+  "Analysis of the results to decide whether the hypothesis is supported, followed by a conclusion that can be reported and replicated"
+ ],
+ "psych12a3-smv-29": [
+  "The sample is not representative of the target population, because university students differ from adolescents in general in age, independence and lifestyle",
+  "So the findings may not apply to adolescents more broadly"
+ ],
+ "psych12a3-smv-30": [
+  "Keep the noise level constant across all participants and sessions, e.g. by testing everyone in a sound-proofed room",
+  "This stops noise varying systematically with the IV, so differences in recall can be attributed to the IV"
+ ],
+ "psych12a3-smv-31": [
+  "Advantage: fewer participants are needed, and individual differences are controlled because each person serves as their own control",
+  "Disadvantage: order effects, such as practice or fatigue, may influence performance in the second condition",
+  "Reduce by counterbalancing the order in which participants complete the conditions"
+ ],
+ "psych12a3-smv-32": [
+  "Teacher differences: volunteer teachers may be more motivated or skilled, so gains could reflect the teacher rather than the program",
+  "School differences: the schools may differ in resources or student background, so outcome differences could reflect the school",
+  "Because these variables are not controlled, the effect of the program cannot be isolated",
+  "Reduce by randomly allocating students or classes from the same school to the program and control groups, which balances these variables across groups"
+ ],
+ "psych12a3-smv-33": [
+  "To test the procedures, materials and measures so that problems can be identified and fixed before the main study",
+  "To check whether the manipulation of the IV works and the study is feasible, saving time and resources"
+ ],
+ "psych12a3-smv-34": [
+  "Method: case study",
+  "Strength: provides rich, detailed in-depth data about an individual, including rare cases",
+  "Limitation: findings cannot be generalised to other people, and cause and effect cannot be established because no variables are manipulated"
+ ],
+ "psych12a3-sed-6": [
+  "Convenience sampling",
+  "The sample may not be representative of the population, limiting generalisability, or may be biased"
+ ],
+ "psych12a3-sed-7": [
+  "Random sampling as selection from the population",
+  "Random allocation as assignment to groups",
+  "Their different purposes"
+ ],
+ "psych12a3-sed-8": [
+  "Two separate groups are formed, one taught with the new method and one with the usual method, and their test scores are compared (1, with random allocation as an acceptable addition)",
+  "Each participant experiences only one condition",
+  "Strength: no order effects/practice effects, since participants do not repeat the task"
+ ],
+ "psych12a3-sed-21": [
+  "In a within-subjects design the same participants experience every condition of the independent variable",
+  "In a between-subjects design different participants are allocated to each condition"
+ ],
+ "psych12a3-sed-22": [
+  "To control order effects such as practice or fatigue",
+  "By varying the order of conditions across participants so that order effects are spread evenly between conditions"
+ ],
+ "psych12a3-sed-23": [
+  "Between-subjects: participants are randomly allocated to a walking group or a sitting group, and each person completes the concentration task in one condition only",
+  "Within-subjects: the same participants complete the task after walking and after sitting",
+  "Advantage of within-subjects: fewer participants are needed because each person contributes data to both conditions",
+  "Disadvantage of between-subjects: individual differences may affect the groups unevenly, since each person completes only one condition"
+ ],
+ "psych12a3-dac-6": [
+  "Mean = (210 + 220 + 230 + 240 + 250 + 250 + 260) ÷ 7 = 1660 ÷ 7 ≈ 237.1 ms",
+  "Mode = 250 ms"
+ ],
+ "psych12a3-dac-7": [
+  "Qualitative data are descriptive, non-numerical information about qualities or experiences",
+  "Quantitative data are numerical measurements that can be statistically analysed",
+  "An example of each, such as interview responses (qualitative) and questionnaire scores (quantitative)"
+ ],
+ "psych12a3-dac-8": [
+  "Judging the conclusion not fully justified",
+  "Naming participant variables as possible confounds",
+  "Explaining that causation can't be confidently claimed"
+ ],
+ "psych12a3-dac-27": [
+  "45 ÷ 60 × 100 = 75%",
+  "The number of participants who improved is numerical, so it is quantitative data"
+ ],
+ "psych12a3-dac-28": [
+  "Median = 9, the middle value of the ordered scores",
+  "Range = 12 − 4 = 8"
+ ],
+ "psych12a3-dac-29": [
+  "Limitations, such as a small or non-random sample or reliance on self-report, affect how confidently the results can be interpreted",
+  "Stating them shows the extent to which the findings can be generalised",
+  "This avoids overstating the findings or implying causation that the design cannot support"
+ ],
+ "psych12a3-dac-30": [
+  "The sample is small and specific (15 first-year university students), so the finding cannot be generalised to all adults",
+  "With no control group, practice effects or other factors could explain the improvement, so caffeine cannot be confirmed as the cause",
+  "A better conclusion would state that reaction times improved after caffeine in this sample of 15 students, and that further research is needed"
+ ],
+ "psych12a3-dac-31": [
+  "Difference = 18.4 − 15.1 = 3.3",
+  "The experimental group had the higher mean score",
+  "Suggested conclusion: the intervention was associated with higher scores in this sample of 40 students",
+  "The result may not generalise beyond this one school, a limitation that should be acknowledged"
+ ],
+ "psych12a3-dac-32": [
+  "‘Support’ means the data are consistent with the hypothesis",
+  "‘prove’ overstates certainty, as a single study with a limited sample cannot establish a claim beyond doubt"
+ ],
+ "psych12a3-dac-33": [
+  "Mean = 1860 ÷ 6 = 310 ms",
+  "Median = (305 + 310) ÷ 2 = 307.5 ms",
+  "Range = 330 − 295 = 35 ms"
+ ],
+ "psych12a3-dac-34": [
+  "Excluding participants because of their results, rather than a pre-stated criterion, biases the data and reduces validity",
+  "The conclusion ignores the three excluded participants, so the findings do not reflect the whole group tested",
+  "The claim that the intervention ‘works for everyone’ overgeneralises beyond the sample studied",
+  "A justified conclusion would report the exclusions and limit its claims to the participants tested"
+ ],
+ "psych12a3-eth-6": [
+  "Informed consent from the students and their parents or guardians, as they are under 18",
+  "A second consideration, such as confidentiality of responses",
+  "How each is addressed, such as storing de-identified data securely"
+ ],
+ "psych12a3-eth-7": [
+  "Timing and the aim of leaving participants unharmed",
+  "Explaining the true aim and any deception",
+  "Checking wellbeing and offering withdrawal of data"
+ ],
+ "psych12a3-eth-8": [
+  "Deception may be necessary because knowing the true aim could alter participants’ behaviour and invalidate the results",
+  "It is acceptable only if the potential benefits outweigh the risks, there is no suitable alternative, it causes no more than minimal harm, and participants are fully debriefed"
+ ],
+ "psych12a3-eth-24": [
+  "Anonymity means that no one, including the researcher, can link a participant to their data",
+  "Confidentiality means the researcher knows who the participant is but does not disclose or publish identifying information"
+ ],
+ "psych12a3-eth-25": [
+  "Informed consent requires participants to understand what the study involves, so the statement must be clear",
+  "Jargon may cause misunderstanding, meaning participants could agree without fully understanding the risks and procedures"
+ ],
+ "psych12a3-eth-26": [
+  "Tell participants that they can skip any question and withdraw at any time without penalty",
+  "Provide a debriefing at the end of the study that checks participants’ wellbeing",
+  "Give participants a list of support services, such as a counselling line"
+ ],
+ "psych12a3-eth-27": [
+  "Concern: the children cannot give informed consent and were not told they were being observed",
+  "Concern: their privacy is invaded because their behaviour is recorded without permission",
+  "Address the first by seeking ethics approval and consent from parents or guardians and the school, with the children’s assent where possible",
+  "Address the second by recording behaviour without identifying individuals and storing data securely"
+ ],
+ "psych12a3-eth-28": [
+  "A large payment may pressure people, particularly those experiencing financial hardship, to take part even though they would otherwise decline",
+  "Their participation is then not free, and they may accept risks they would normally avoid"
+ ],
+ "psych12a3-eth-29": [
+  "Replacement: use cell cultures or computer models where possible instead of live mice",
+  "Reduction: collect multiple measurements from each mouse where scientifically appropriate, so fewer mice are needed",
+  "Refinement: use humane anaesthetic and appropriate housing to reduce pain and distress"
+ ],
+ "psych12a3-eth-30": [
+  "Reviewing research proposals to assess their risks, benefits and ethical acceptability",
+  "Approving a study, or requiring changes, before data collection begins",
+  "Monitoring approved research, including adverse events and any changes to procedures"
+ ],
+ "psych12a3-eth-31": [
+  "Informed consent: participants must understand the study and their right to withdraw, and agree without pressure",
+  "Minimising harm: questions about mood may cause distress, so the researcher should monitor wellbeing and stop if needed",
+  "Confidentiality: sensitive health information must be stored securely and not identifiable in reports",
+  "Duty of care: participants at risk should be given information about support services and referral procedures"
+ ],
+ "psych12a3-eth-32": [
+  "Other researchers, practitioners and the public rely on accurate reports to build knowledge and make decisions",
+  "Withholding unsupported results would distort the evidence base and waste participants’ contributions"
+ ],
+ "psych12a3-vre-6": [
+  "Internal validity is the extent to which the results are due to the manipulation of the IV and not other factors such as confounding variables",
+  "External validity is the extent to which the results can be generalised to other people, settings and times"
+ ],
+ "psych12a3-vre-7": [
+  "Random errors are unpredictable variations in measurement that vary in size and direction and affect precision",
+  "Systematic errors are consistent biases in the same direction that affect accuracy",
+  "Random errors reduced by taking repeated measurements and averaging, or using a larger sample",
+  "Systematic errors reduced by calibrating equipment, standardising procedures, or using a control group/blinding"
+ ],
+ "psych12a3-vre-8": [
+  "Naming a threat such as demand characteristics",
+  "Describing a double-blind procedure",
+  "Explaining how it reduces expectation effects"
+ ],
+ "psych12a3-vre-27": [
+  "Reliability is the extent to which a test gives consistent results",
+  "A reliable test produces similar scores when the same participants are tested again under the same conditions"
+ ],
+ "psych12a3-vre-30": [
+  "A pilot study tests the procedures, instructions and equipment with a small group before the main study",
+  "Problems such as unclear instructions or inconsistent timing are identified and corrected",
+  "This leads to standardised procedures that produce more consistent results across all participants"
+ ],
+ "psych12a3-vre-31": [
+  "Standardised procedures mean all participants experience the same conditions, reducing variation caused by differences in instructions or handling",
+  "This produces more consistent results that can be repeated"
+ ],
+ "psych12a3-vre-32": [
+  "Mean reading = 150.6 ÷ 4 = 37.65 °C",
+  "Mean error = 37.65 − 37.0 = +0.65 °C, so the thermometer reads too high",
+  "This consistent offset in one direction is systematic error, which affects accuracy",
+  "The small spread of readings (37.5–37.8 °C) shows low random error, so the thermometer is precise"
+ ],
+ "psych12a3-vre-33": [
+  "Confusing wording means participants may interpret questions differently, producing inconsistent answers",
+  "This lowers the reliability of the questionnaire",
+  "Responses may reflect confusion about the wording rather than stress, which lowers validity"
+ ],
+ "psych12a3-vre-34": [
+  "Accuracy is how close a measurement is to the true value",
+  "Precision is how close repeated measurements are to each other, showing consistency"
+ ],
+ "vce-psych12-challenge-1": [
+  "Pre-operational (about 2–7): thinking is egocentric and focused on appearance",
+  "An example, such as a child thinking a tall thin glass holds more juice",
+  "Concrete operational (about 7–11): children can conserve, understanding that quantity stays the same, and can think logically about concrete situations"
+ ],
+ "vce-psych12-challenge-4": [
+  "The conflict between the belief and the behaviour causes discomfort",
+  "Because the behaviour cannot be undone, the student may change the belief (for example, 'everyone cheats; it isn't a big deal') to reduce the dissonance"
+ ],
+ "vce-psych12-challenge-8": [
+  "A specific biological factor, such as a prefrontal cortex that is still developing while reward systems are highly active",
+  "A psychological and a social factor, such as optimism bias and peer pressure"
+ ],
+ "vce-psych12-neurodiversity-and-mental-health-support-7": [
+  "For example, provide a quiet place to work",
+  "Allow noise-reducing headphones or give notice of changes in routine",
+  "This fits neurodiversity because the environment is adjusted to suit normal variation, instead of the student being treated as the problem"
+ ],
+ "vce-psych12-neurodiversity-and-mental-health-support-8": [
+  "A psychologist is trained in psychology and provides assessment and psychological therapy",
+  "A psychiatrist is a medical doctor who can diagnose and prescribe medication",
+  "The psychiatrist could manage medication that eases symptoms",
+  "The psychologist could provide therapy, such as CBT, and the two could share information with the person’s consent"
+ ],
+ "vce-psych12-neurodiversity-and-mental-health-support-9": [
+  "Behaviour is judged against social norms, which differ between cultures",
+  "Avoiding eye contact is respectful in this family’s culture, so it may be typical and adaptive",
+  "Without this knowledge, the psychologist could wrongly label the behaviour as atypical"
+ ],
+ "vce-psych12-neurodiversity-and-mental-health-support-10": [
+  "Advantage: it can explain difficulties and give access to support, such as extra time or assistive technology",
+  "Disadvantage: a label may lead to stigma or to lower expectations from others"
+ ],
+ "vce-psych12-neurodiversity-and-mental-health-support-11": [
+  "Strength: it is objective, as it uses data to show how common a behaviour is",
+  "Limitation: rare behaviour isn’t always harmful, for example an exceptional memory",
+  "Variation in brain development is normal within a population, so being uncommon doesn’t mean that something is wrong",
+  "So it is more useful with other criteria, such as personal distress and maladaptive behaviour"
+ ],
+ "vce-psych12-media-influences-and-independence-8": [
+  "Positive: quick access to information helps people make informed decisions, such as preparing for a storm",
+  "Negative: repeated exposure to distressing or false stories can increase anxiety or lead to poor choices"
+ ],
+ "vce-psych12-media-influences-and-independence-9": [
+  "Users see little information that challenges their view",
+  "Hearing the same opinion often makes it seem more common and more certain (confirmation bias)",
+  "So discussion among like-minded people can make the group’s attitudes more extreme (group polarisation)"
+ ],
+ "vce-psych12-media-influences-and-independence-10": [
+  "They could write down their own reasons before the discussion",
+  "This makes it easier to notice whether later changes are due to evidence or to pressure",
+  "They could ask others to explain the evidence for each point",
+  "This shifts attention from how many people agree to how strong the reasons are"
+ ],
+ "vce-psych12-media-influences-and-independence-11": [
+  "Independence is deciding by your own judgement, whether or not the result matches the group",
+  "Anti-conformity is deliberately doing the opposite of the group",
+  "An anti-conformist’s behaviour still depends on what the group does, so the group is influencing it"
+ ],
+ "vce-psych12-media-influences-and-independence-c1": [
+  "Randomly allocate volunteers to a two-week break or to normal use, and measure mood before and after with the same questionnaire",
+  "Obtain informed consent (with a parent or guardian’s consent for minors) and keep data confidential",
+  "Allow participants to withdraw, and give details of support services",
+  "Limitation: participants know which group they are in, so expectations may change their mood ratings"
+ ],
+ "vce-psych12-attention-8": [
+  "Sustained attention is keeping focus on a task over time, and selective attention is focusing on one stimulus while ignoring others",
+  "A student uses sustained attention to keep working for the whole exam",
+  "They use selective attention to focus on a question while ignoring a noise outside"
+ ],
+ "vce-psych12-attention-9": [
+  "Increase = 0.63 − 0.45 = 0.18 s",
+  "0.18 ÷ 0.45 × 100 = 40%",
+  "The conversation required attention to be divided",
+  "So less was available for detecting the light, and responses were slower"
+ ],
+ "vce-psych12-attention-10": [
+  "People can attend to only some of the sensory information available, and selected information is processed further",
+  "So a person looking for a café may notice shop signs, while a cyclist notices car doors and bike lanes"
+ ],
+ "vce-psych12-attention-11": [
+  "Randomly allocate participants to read a passage in silence or with lyrical music playing",
+  "Independent variable: whether or not lyrical music is played",
+  "Dependent variable: score on a comprehension test",
+  "Controlled variable: the same passage (or reading time, or volume)"
+ ],
+ "vce-psych12-synaesthesia-neglect-and-agnosia-8": [
+  "The eyes and visual pathways can still detect information on the neglected side",
+  "The person doesn’t attend to that side, and may notice an object there if their attention is drawn to it"
+ ],
+ "vce-psych12-synaesthesia-neglect-and-agnosia-9": [
+  "Similarity: both affect visual perception although the eyes work normally",
+  "Difference 1: in agnosia the person attends to an object but can’t recognise it, while in neglect they don’t attend to one side of space",
+  "Difference 2: agnosia is linked to damage in the occipital or temporal lobes, while neglect is usually linked to the right parietal lobe"
+ ],
+ "vce-psych12-synaesthesia-neglect-and-agnosia-10": [
+  "Spatial neglect (of the left side)",
+  "Example, turn the plate halfway through the meal, or prompt the person to look to the left with a bright marker at the plate’s edge"
+ ],
+ "vce-psych12-synaesthesia-neglect-and-agnosia-11": [
+  "A case study gives detailed information about a rare experience and can suggest ideas for further research",
+  "One person isn’t representative, so the findings can’t be generalised to everyone",
+  "More participants, including a control group, are needed to test the idea"
+ ],
+ "vce-psych12-evaluating-psychological-research-6": [
+  "The company may be biased, as it profits from the app",
+  "There was no control group, so practice or expectation could explain the improvement",
+  "Better scores in the games don’t show that everyday memory improved"
+ ],
+ "vce-psych12-evaluating-psychological-research-7": [
+  "Communities can make sure that the questions and methods respect their knowledge, values and priorities",
+  "Methods and tests from another culture may produce biased or invalid data",
+  "Shared control over data and results reduces harm and means that the community can benefit"
+ ],
+ "vce-psych12-evaluating-psychological-research-8": [
+  "Whether the author has relevant qualifications or the article cites peer-reviewed research",
+  "Whether the conclusions match the data, such as the size and type of sample"
+ ],
+ "vce-psych12-evaluating-psychological-research-9": [
+  "Accuracy: the information must match the evidence, for example by not saying “causes” when the study was correlational",
+  "Suitability for the audience: technical terms should be explained in simple language, with clear graphs"
+ ],
+ "vce-psych12-evaluating-psychological-research-10": [
+  "Percentage increase = 1.5 ÷ 6.0 × 100 = 25%",
+  "Add a control group that spends the same time resting indoors",
+  "This would show whether the walk, and not the passing of time or expectation, changed mood"
+ ],
+ "vce-psych12-evaluating-psychological-research-11": [
+  "It shows that the work is the student’s own and how their ideas developed",
+  "It records the details of each source, so that references are complete and claims can be checked"
+ ]
+}

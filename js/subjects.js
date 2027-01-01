@@ -34,7 +34,7 @@ function subjectsView() {
 
 const openTopics = {};
 const faqsFor = sj => [
-  ["How do the quizzes work?", "Multiple-choice questions are marked instantly. For written questions you see a model answer and mark yourself, just like checking against a marking guide. Multi-part questions show a worked solution for each part, with the marks each step earns, and you give yourself the marks you earned."],
+  ["How do the quizzes work?", "Multiple-choice questions are marked instantly. For written questions you see a model answer and tick each marking point yours made, just like checking against a marking guide. Multi-part questions show a worked solution for each part, with the marks each step earns, and you give yourself the marks you earned."],
   ["Is it free?", "Yes. Every quiz is free and there is no account to create."],
   ["Where is my progress saved?", "In your browser's local storage on this device. Clearing site data resets it."],
   ["Do these match the VCE exam?", "Questions follow the VCAA study design areas of study for each unit. They are original practice questions, not past exam questions, so use them alongside VCAA past papers."],
