@@ -1,0 +1,785 @@
+{
+ "legal34-obs-6": [
+  "A summary offence is a minor offence generally heard in the Magistrates' Court",
+  "An indictable offence is a serious offence generally heard in the County Court or Supreme Court before a judge and jury, for example murder",
+  "A correct example of each, such as careless driving (summary) and murder (indictable)"
+ ],
+ "legal34-obs-7": [
+  "In a criminal case the accused may lose their liberty and carries the stigma of a conviction, and the case is brought by the state, which has far more resources than the accused",
+  "A high standard (beyond reasonable doubt) reduces the risk of convicting an innocent person",
+  "In a civil dispute the consequences are usually financial and the parties are more evenly matched, so the lower balance of probabilities is used"
+ ],
+ "legal34-obs-11": [
+  "Theft is a serious enough offence to be heard before a judge and jury",
+  "Because it can be heard and determined summarily, Kai’s case could be finalised in the Magistrates’ Court instead, which is quicker and has lower maximum penalties",
+  "The court must consider it appropriate for the case to be heard this way, and Kai must agree"
+ ],
+ "legal34-obs-12": [
+  "The prosecution carries the burden of proof",
+  "So the accused doesn’t have to show that they are innocent",
+  "The charge must also be proved beyond reasonable doubt",
+  "An accused can’t be found guilty on suspicion alone"
+ ],
+ "legal34-obs-13": [
+  "The prosecution has the burden of proving that the accused committed the murder",
+  "If it doesn’t prove this beyond reasonable doubt, the accused must be found not guilty"
+ ],
+ "vce-legal34-obs-c1": [
+  "Advantage: the case is resolved more quickly and cheaply, because there is no committal and no jury trial",
+  "The Magistrates’ Court has a limited maximum sentence, so the sanction may be lower",
+  "Disadvantage: the accused gives up the right to a trial by jury, so a magistrate decides alone",
+  "Which some accused may see as less likely to reflect community views"
+ ],
+ "legal34-rav-6": [
+  "A jury of 12 ordinary members of the community decides guilt independently and impartially, rather than a single state official",
+  "Jurors are randomly selected and must decide on the evidence presented",
+  "This gives the accused an unbiased decision-maker and reflects community values, so the process is fair"
+ ],
+ "legal34-rav-7": [
+  "Victims have the right to give evidence using alternative arrangements, such as CCTV, screens or a support person",
+  "This reduces the trauma of giving evidence",
+  "They have the right to be informed about the proceedings",
+  "For example the charges laid, the progress of the case and its outcome"
+ ],
+ "legal34-rav-11": [
+  "The victim doesn’t have to be in the same room as the accused, so they are less likely to feel frightened or to be retraumatised",
+  "This helps them to give clearer evidence",
+  "The accused is still treated fairly, because the victim appears on a screen in the courtroom and can be cross-examined",
+  "The judge also tells the jury not to think less of the accused because of the arrangement"
+ ],
+ "legal34-rav-12": [
+  "The victim can plan for their safety",
+  "For example by changing their routine or asking for an intervention order",
+  "They can also prepare emotionally",
+  "This avoids the shock of meeting the offender in public without warning"
+ ],
+ "legal34-rav-13": [
+  "The jury must first try to reach a unanimous verdict",
+  "For many offences, the judge can later accept a majority verdict of 11 out of 12, but murder requires a unanimous verdict",
+  "This protects the accused because nearly everyone, or everyone, on the jury must be satisfied beyond reasonable doubt before there is a conviction"
+ ],
+ "vce-legal34-rav-c1": [
+  "The right to silence upholds fairness because the accused cannot be forced to incriminate themselves",
+  "This protects them against the power of the state and supports the presumption of innocence",
+  "It promotes equality because every accused has the same protection, regardless of how confident or articulate they are",
+  "However, it can make it harder for the prosecution to prove guilt, which some victims may see as unfair, and juries may still privately draw conclusions from silence even though they are told not to",
+  "Overall it largely upholds fairness for the accused, because the burden rightly lies on the prosecution"
+ ],
+ "legal34-pjc-6": [
+  "An accused or witness from a different cultural background may not understand court processes or legal language, or may behave in ways (such as avoiding eye contact) that a jury misreads",
+  "They may also distrust the system",
+  "This can stop them participating fully and lead to an unfair process or outcome, unless supports such as interpreters or the Koori Court are available"
+ ],
+ "legal34-pjc-7": [
+  "Legal representation is expensive, and legal aid is limited by means and merit tests",
+  "An accused who cannot afford a lawyer may represent themselves against an experienced prosecutor, so they are not on an equal footing, while a wealthy accused can afford skilled lawyers",
+  "Equal treatment before the law is therefore not achieved"
+ ],
+ "legal34-pjc-11": [
+  "The public and the media can usually watch a hearing and report on it",
+  "This means that judges, lawyers and police can be held to account if they don’t follow proper processes"
+ ],
+ "legal34-pjc-12": [
+  "Fairness: if a trial is delayed for years",
+  "Witnesses may forget details, so the evidence is less reliable for both sides",
+  "Access: a victim who faces a long wait may withdraw from the case",
+  "Because of stress, so they are less able to engage with the justice system"
+ ],
+ "legal34-pjc-13": [
+  "Amira may avoid eye contact or agree with whatever police say because she is frightened. A jury could wrongly see this as dishonesty, which would affect fairness",
+  "She may also not understand her rights or the language used in court, so she can’t engage with the system in the same way as others, which affects access and equality",
+  "An interpreter would help her to follow the hearing and give evidence in her own language",
+  "It wouldn’t fully solve the problem, because an interpreter translates words but doesn’t explain cultural behaviour to the jury",
+  "Training for judges and lawyers would also be needed"
+ ],
+ "vce-legal34-pjc-c1": [
+  "One strength, such as free information and advice from Victoria Legal Aid and community legal centres",
+  "A second strength, such as duty lawyers or interpreters",
+  "A third strength, such as specialist courts like the Koori Court making the system more approachable",
+  "Weaknesses: legal aid is limited by strict means and merit tests and is generally not available for many summary matters, so some people are unrepresented",
+  "Legal information can still be hard to understand; and people in regional areas may find it harder to reach services",
+  "On balance the system provides reasonable access for those facing serious charges, but access is uneven for others"
+ ],
+ "legal34-lap-6": [
+  "Legal aid is limited, so applicants must pass a means test, which looks at their income and assets, and a merits test, which considers whether the case has reasonable prospects",
+  "An applicant whose income is too high, or whose case does not meet the guidelines, may be refused"
+ ],
+ "legal34-lap-7": [
+  "Plea negotiations save time and money for the courts, the prosecution and the accused",
+  "Because a trial (which can take weeks) is avoided",
+  "They also provide certainty",
+  "The prosecution secures a conviction and the accused knows what they are pleading to, and victims are spared the trauma of giving evidence at a trial"
+ ],
+ "legal34-lap-11": [
+  "A community legal centre could give free legal information and advice about how to apply for an intervention order",
+  "It may also represent the victim at the hearing or refer them to other services, such as housing support",
+  "This helps the victim to use the legal system even if they can’t afford a private lawyer"
+ ],
+ "legal34-lap-12": [
+  "It is appropriate in some ways",
+  "Theo would be convicted of an offence that the evidence supports, and the neighbour wouldn’t have to go through a trial",
+  "It also saves time and avoids the risk of a not guilty verdict",
+  "However, if Theo did use a weapon, his sentence may not reflect how serious the offending was, and the neighbour may feel that this hasn’t been recognised",
+  "Because the evidence for the weapon charge is weak, the negotiation is probably appropriate, as long as the prosecutor asks for the neighbour’s views and explains the decision"
+ ],
+ "legal34-lap-13": [
+  "Basic information and some advice are available to many people",
+  "A grant for representation costs much more, so the person must meet an income and assets test, and their case must fall within Victoria Legal Aid’s guidelines"
+ ],
+ "vce-legal34-lap-c1": [
+  "Plea negotiations are appropriate because they save significant time and cost, reduce court backlogs",
+  "Give certainty of outcome, spare victims and witnesses from a trial, and the accused receives a sentencing discount for an early guilty plea",
+  "However, they take place in private without a judge, so they lack transparency",
+  "The victim may feel the charges do not reflect the harm; and an accused may feel pressured to plead guilty to something they did not do",
+  "They are appropriate in many cases, provided the prosecution follows its guidelines and consults victims"
+ ],
+ "legal34-ccp-6": [
+  "Criminal law and procedure are complex, and an accused usually lacks knowledge of the rules of evidence and how to present a case",
+  "A legal practitioner can give expert advice, prepare the defence, cross-examine witnesses and present arguments objectively",
+  "This helps the accused get a fair hearing"
+ ],
+ "legal34-ccp-7": [
+  "The court hierarchy allows a person to appeal to a higher court if they believe an error was made",
+  "For example a judge wrongly admitted evidence or the sentence was manifestly excessive",
+  "A higher court, with more experienced judges, can correct the mistake, so the accused gets an impartial and correct outcome"
+ ],
+ "legal34-ccp-11": [
+  "The judge must make sure that the trial is fair, so they can explain court procedures and the accused’s rights, such as the right to question witnesses",
+  "The judge can’t act as the accused’s lawyer, because they have to stay impartial",
+  "They can’t suggest a strategy or argue the accused’s case"
+ ],
+ "legal34-ccp-12": [
+  "Specialisation: murder trials are heard in the Supreme Court",
+  "Whose judges have experience with the most serious offences and the complex law they involve",
+  "Appeals: if the trial judge made an error, such as giving the jury a wrong direction about the law, the convicted person could ask a higher court to review it",
+  "The Court of Appeal can correct the error, which would not be possible if there were only one level of court"
+ ],
+ "legal34-ccp-13": [
+  "Both must be impartial and decide whether the charge has been proved beyond reasonable doubt, based on the evidence",
+  "A jury decides only the verdict, and the judge deals with questions of law and the sentence",
+  "A magistrate has no jury, so they decide the law, the verdict and the sanction"
+ ],
+ "vce-legal34-ccp-c1": [
+  "Role: a jury of 12 randomly selected citizens listens to the evidence and decides whether the accused is guilty beyond reasonable doubt",
+  "It must be unanimous or, for most offences after at least six hours, reach a majority of 11 to 1",
+  "Strengths: jurors are independent of the state and the parties, and random selection and the right to challenge jurors support impartiality",
+  "Juries reflect community values",
+  "Weaknesses: jurors have no legal training and may misunderstand complex evidence or directions, may be influenced by media or prejudice, and do not give reasons, so errors are hard to identify",
+  "Overall juries largely support fairness, especially through independence, though their lack of expertise limits it"
+ ],
+ "legal34-san-6": [
+  "Punishment means penalising the offender so that they suffer a consequence that is just in all the circumstances, reflecting the seriousness of the crime and the harm caused",
+  "It shows the victim and community that the offender has been held to account"
+ ],
+ "legal34-san-7": [
+  "Naming one purpose and the condition that serves it, such as punishment through unpaid community work",
+  "Explaining how, such as by restricting the offender’s free time",
+  "Naming a second purpose and the condition that serves it, such as rehabilitation through drug or alcohol treatment",
+  "Explaining how, such as by addressing the causes of offending"
+ ],
+ "legal34-san-11": [
+  "A community correction order would be better",
+  "It can include drug treatment, which addresses a cause of Riley’s offending and so supports rehabilitation",
+  "It can also require unpaid work, such as removing graffiti, which punishes Riley and makes the consequences clear",
+  "A fine would punish Riley, but it does nothing about the drug problem, and Riley may not be able to pay it"
+ ],
+ "legal34-san-12": [
+  "While an offender is in prison, they can’t commit offences in the community",
+  "Most prisoners are eventually released, however",
+  "If prison has cut them off from work and family or exposed them to other offenders, and they haven’t had treatment, they may be more likely to offend again"
+ ],
+ "legal34-san-13": [
+  "Denunciation shows that the court and the community disapprove of the offender’s conduct",
+  "General deterrence aims to discourage other people from committing similar offences in the future"
+ ],
+ "vce-legal34-san-c1": [
+  "Imprisonment protects the community by removing the offender",
+  "It strongly denounces the conduct, and punishes the offender by taking away their liberty",
+  "It may deter others",
+  "However, Victoria's high rate of reoffending shows imprisonment often fails as a specific deterrent",
+  "Prisons can expose people to other offenders and harm employment and family ties, which works against rehabilitation, although programs in prison and parole try to address this",
+  "It is effective for protection, punishment and denunciation, but weaker for rehabilitation and specific deterrence"
+ ],
+ "legal34-sen-6": [
+  "A victim impact statement gives the victim a voice in the process, so they can explain the harm suffered",
+  "The court can then consider the full impact of the offence when sentencing, which helps produce a sanction that fairly reflects the harm",
+  "The judge still weighs it impartially against other factors"
+ ],
+ "legal34-sen-7": [
+  "Aggravating: the victim was elderly and vulnerable (and the value of the property was high)",
+  "This makes the offence more serious and may increase the sentence",
+  "Mitigating: Jamie pleaded guilty early, is young and has no prior convictions",
+  "This may reduce the sentence, for example by a discount for the guilty plea and a greater focus on rehabilitation"
+ ],
+ "legal34-sen-11": [
+  "Mitigating: Morgan has no prior convictions, which suggests that the offending is out of character and could reduce the sentence",
+  "Mitigating: Morgan confessed and has repaid some of the money, which shows remorse",
+  "Aggravating: Morgan abused the employer’s trust over two years, which makes the offending more serious and could increase the sentence"
+ ],
+ "legal34-sen-12": [
+  "Benefit: the court learns about the full effect of the offence, such as ongoing fear or lost income",
+  "So the sentence can better reflect the harm caused",
+  "Difficulty: making a statement can be distressing, particularly if the victim reads it aloud in court",
+  "Some victims may choose not to make one, so the court may not always have the same information about harm"
+ ],
+ "legal34-sen-13": [
+  "A sentence should fit the circumstances of the offence and the offender",
+  "One person may have planned the offence and used violence, while the other acted on impulse, pleaded guilty early and is unlikely to offend again. Treating them in the same way would ignore these differences",
+  "The process is fair if the court applies the same principles to both and gives reasons"
+ ],
+ "vce-legal34-sen-c1": [
+  "For a young first-time offender, rehabilitation is a high priority, because the offender has good prospects of reform",
+  "A harsh sanction like imprisonment could expose them to hardened criminals and damage their future",
+  "However, the community may expect punishment and denunciation, and general deterrence may call for a firm sanction to discourage others",
+  "A community correction order with treatment conditions supports rehabilitation but may be seen as too lenient to deter or denounce, while imprisonment would serve punishment and deterrence at the cost of rehabilitation",
+  "The judge must weigh these purposes against the seriousness of the offence and the mitigating factors"
+ ],
+ "legal34-scc-6": [
+  "If the defendant raises a defence, such as contributory negligence or that the plaintiff voluntarily assumed the risk, the defendant must prove that defence on the balance of probabilities",
+  "The burden then shifts to them for that issue"
+ ],
+ "legal34-scc-7": [
+  "Costs: legal fees, court fees and the risk of paying the other party's costs if they lose may outweigh the benefit",
+  "So they should consider whether a claim is worth pursuing",
+  "Limitation of actions: the claim must be started within the time limit (for example six years for breach of contract)",
+  "If it is started too late, it may be barred"
+ ],
+ "legal34-scc-11": [
+  "Nadia could negotiate directly with the shop or its insurer, which would cost little and might settle the claim quickly",
+  "She could also suggest mediation, where a neutral third party helps both sides to reach an agreement",
+  "Either could avoid spending more on legal fees than she is likely to receive",
+  "She still needs to watch the limitation period in case these options fail"
+ ],
+ "legal34-scc-12": [
+  "The burden of proof is the responsibility to prove the case, and it usually rests with the plaintiff",
+  "The standard of proof is how strongly the case must be proved, which is on the balance of probabilities"
+ ],
+ "legal34-scc-13": [
+  "The court may order the defendant to pay some of the plaintiff’s legal costs, but usually not all of them. The plaintiff must cover the rest",
+  "If the defendant can’t or won’t pay the damages, the plaintiff may have to spend more on enforcing the order",
+  "These costs could be higher than the amount that is finally received"
+ ],
+ "vce-legal34-scc-c1": [
+  "Limitation of actions: a contract claim must generally be brought within six years",
+  "Sam is still within time but must act quickly",
+  "Enforcement: the company is in liquidation, so even if Sam wins she may recover little or nothing, as she would be one of many creditors",
+  "Costs: legal and court fees and the risk of paying the builder's costs could exceed what she recovers",
+  "Given the liquidation, a court claim is unlikely to be worthwhile; she may do better lodging a claim with the liquidator or, if available, under domestic building insurance"
+ ],
+ "legal34-mca-6": [
+  "In mediation a neutral mediator helps the parties discuss the dispute and reach their own agreement; the mediator does not decide the outcome",
+  "In arbitration an independent arbitrator hears both sides and makes a decision, an arbitral award, that is binding on the parties",
+  "Arbitration is more formal and adversarial than mediation"
+ ],
+ "legal34-mca-7": [
+  "Conciliation aims to help the parties reach a mutually acceptable resolution with the help of an expert who can suggest options",
+  "It avoids the cost and formality of a court hearing"
+ ],
+ "legal34-mca-11": [
+  "A conciliator with knowledge of tenancy law could explain each party’s rights and suggest a solution, such as sharing the cost of a repair",
+  "This is cheaper and less formal than a court hearing",
+  "The tenant and the landlord may need to keep dealing with each other, and an agreement they both accept is less likely to damage their relationship than an imposed decision"
+ ],
+ "legal34-mca-12": [
+  "Advantage: an arbitrator makes a binding decision",
+  "So the dispute will be resolved even if the parties can’t agree",
+  "One disadvantage: the parties give up control of the outcome, or arbitration can be more formal and expensive",
+  "Explaining its effect, such as one or both parties being unhappy with the decision"
+ ],
+ "legal34-mca-13": [
+  "Mediation could support access, because a settlement would save both parties the cost and stress of a trial",
+  "It could also be fair, because each party has a chance to be heard with the help of an impartial mediator",
+  "However, if one party has far more money or better advice, they may pressure the other to accept a low offer, which weakens equality",
+  "If mediation fails, it adds to the time and cost",
+  "Overall it is likely to help, because the parties don’t have to settle and still have the right to a trial"
+ ],
+ "vce-legal34-mca-c1": [
+  "Mediation is cheaper, faster, private and informal, and lets the parties control the outcome",
+  "However, there is no ongoing relationship to preserve and each blames the other, so they may not be willing to compromise and mediation may fail",
+  "Arbitration produces a binding decision by an expert arbitrator",
+  "Is private, and is usually faster than court, but is more formal and costly than mediation and the parties lose control of the outcome",
+  "Recommending one method, such as arbitration",
+  "Given the hostility and the need for a final answer, arbitration is the more appropriate method, although mediation could be tried first because it is cheap"
+ ],
+ "legal34-cpc-6": [
+  "Civil procedure is complex: pleadings, discovery and the rules of evidence must be followed",
+  "A lawyer can advise the party on the strength of the case, prepare documents, negotiate a settlement and present the case in court objectively",
+  "The party is then more likely to achieve a fair result"
+ ],
+ "legal34-cpc-7": [
+  "Class actions improve access",
+  "Because people who could not afford to sue individually can join a group claim, often funded by a litigation funder or a group costs order",
+  "They are also efficient",
+  "One proceeding resolves many similar claims, saving court time and preventing inconsistent decisions"
+ ],
+ "legal34-cpc-11": [
+  "It would cost each person far more than $300 to run a case alone, so most would not claim at all",
+  "In a class action, one lead plaintiff brings the case for the whole group and the costs can be shared or paid by a litigation funder",
+  "The court also hears the common issues once instead of 800 times, which saves time and gives consistent results"
+ ],
+ "legal34-cpc-12": [
+  "Exchanging documents early means that each side knows the evidence against it",
+  "This helps both to prepare and may lead them to settle",
+  "Limiting the number of experts shortens the trial and reduces costs",
+  "It stops a wealthier party from gaining an advantage by calling many more experts"
+ ],
+ "legal34-cpc-13": [
+  "One advantage, such as bringing the views of ordinary people to the decision",
+  "For example about whether a comment would harm someone’s reputation",
+  "One disadvantage, such as jurors finding complex evidence hard to follow",
+  "Explaining it, such as with financial records, or the extra time and jury fees"
+ ],
+ "vce-legal34-cpc-c1": [
+  "Case management promotes fairness by narrowing the issues and ensuring both parties follow timelines and disclose relevant documents",
+  "It improves access by reducing delay",
+  "It can settle a case early, for example by ordering mediation",
+  "However, active management can add pre-trial steps and costs, and a judge's push for settlement may pressure a weaker party to settle",
+  "Overall it largely supports justice by making the process quicker and fairer"
+ ],
+ "legal34-cav-6": [
+  "Strength: its services are free",
+  "Consumers can seek help without legal costs",
+  "Weakness: it cannot make a binding decision",
+  "So if a trader refuses to cooperate, the consumer must go to VCAT or a court, adding time and cost"
+ ],
+ "legal34-cav-7": [
+  "VCAT aims to be low cost and informal",
+  "Self-representation keeps costs down for both parties and stops the party who can afford a lawyer from gaining an advantage, which supports equality"
+ ],
+ "legal34-cav-11": [
+  "VCAT is the best option",
+  "It can make a binding order, which CAV can’t do",
+  "Its fees are lower than those of the County Court, and hearings are less formal. People are often expected to present their own case, so Elena could manage without a lawyer",
+  "The County Court can also make a binding order, but its formal rules of evidence and procedure would make it much harder and more expensive for someone without legal help"
+ ],
+ "legal34-cav-12": [
+  "It is a benefit because most decisions are final, so disputes end quickly and cost less",
+  "It is a drawback because a party who thinks that the member got the facts wrong generally can’t have the case reviewed",
+  "An appeal on a question of law goes to the Supreme Court, which is expensive"
+ ],
+ "legal34-cav-13": [
+  "Both can end in a binding decision after an independent person hears the evidence from each side",
+  "VCAT is less formal, because it isn’t bound by the strict rules of evidence",
+  "It also usually costs less, because fees are lower and many parties represent themselves",
+  "A trial follows strict rules of evidence and procedure, so most parties need lawyers, which adds to the cost"
+ ],
+ "vce-legal34-cav-c1": [
+  "CAV is free and could contact the dealer and try to reach an agreement",
+  "But it cannot force the dealer to act",
+  "VCAT's civil claims list is low cost and informal, Lena can represent herself, and it can make a binding order; a claim this size would generally be resolved quickly",
+  "The Magistrates' Court can also make a binding order, but it is more formal, slower and more expensive, and the dealer may use a lawyer",
+  "Lena should try CAV first because it is free and may resolve the dispute, then apply to VCAT if the dealer refuses",
+  "This balances cost, speed and a binding outcome"
+ ],
+ "legal34-jcd-6": [
+  "Legal fees, court fees and expert costs, plus the risk of paying the other side's costs, mean many people cannot afford to pursue a valid claim",
+  "They may abandon it or settle for less",
+  "So they cannot access the system to protect their rights"
+ ],
+ "legal34-jcd-7": [
+  "Delays mean witnesses' memories fade and evidence may be lost",
+  "So the court may not have the full facts, or a party may feel pressured to settle for less",
+  "The outcome may therefore not be fair"
+ ],
+ "legal34-jcd-11": [
+  "Equality: the second person has less legal knowledge than the council’s lawyers, so they may present their case poorly",
+  "The court may need to explain procedures so that they aren’t disadvantaged",
+  "Access: travelling 400 km adds cost and time, which could make them give up the claim",
+  "Attending by video link would help them to engage with the process"
+ ],
+ "legal34-jcd-12": [
+  "It can help by discouraging people from bringing weak claims",
+  "This leaves more court time for other cases. It also encourages parties to settle",
+  "It can harm access, because a person with a strong claim may be too afraid of losing to take action",
+  "The risk is greatest against a large company with high legal costs"
+ ],
+ "legal34-jcd-13": [
+  "Judges can use case management powers to set dates for each step and narrow the issues before trial",
+  "This stops parties from wasting time and brings the case to a hearing sooner",
+  "It promotes fairness, because witnesses still remember events clearly and neither side is left waiting without good reason"
+ ],
+ "vce-legal34-jcd-c1": [
+  "Strengths: VCAT generally requires self-representation, which reduces the advantage of wealthy parties",
+  "Judges' case management ensures both sides follow the same rules; class actions let individuals combine against powerful defendants",
+  "Another strength, such as interpreters being available",
+  "Weaknesses: legal aid for civil matters is very limited, so many people face well-resourced opponents unrepresented",
+  "Costs and delays favour parties who can afford to wait; complex procedures disadvantage self-represented litigants",
+  "Overall, the system provides formal equality but significant resource gaps remain, so equality is only partly achieved"
+ ],
+ "legal34-rem-6": [
+  "Special damages compensate for losses that can be calculated precisely, such as medical expenses and lost wages up to trial",
+  "General damages compensate for losses that cannot be precisely calculated, such as pain and suffering and future loss of earnings"
+ ],
+ "legal34-rem-7": [
+  "Damages may not truly restore the plaintiff",
+  "Because money cannot replace some losses such as a permanent injury or a lost family member",
+  "Also, the defendant may not be able to pay, so the plaintiff may never receive the amount awarded"
+ ],
+ "legal34-rem-11": [
+  "The festival could seek a prohibitory injunction to stop the singer from performing for the rival",
+  "The purpose of an injunction is to prevent harm or restore the position the plaintiff would have been in",
+  "Here it would protect the festival’s ticket sales before a loss occurs, which is better than trying to calculate damages later"
+ ],
+ "legal34-rem-12": [
+  "Aggravated damages compensate the plaintiff for extra harm, such as humiliation or insult, caused by the way the defendant behaved",
+  "They would be suitable if, for example, the defendant mocked the plaintiff after injuring them"
+ ],
+ "legal34-rem-13": [
+  "Special damages can cover medical bills and lost wages that can be calculated",
+  "General damages can recognise pain and the loss of a career, and may help Harper to retrain or adapt their home",
+  "However, money can’t restore the use of the hand or the enjoyment of playing",
+  "Future income is also hard to estimate, because no one knows how successful Harper would have been. If the defendant can’t pay, Harper may receive little",
+  "Damages can therefore go some way to meeting their purpose but can’t fully achieve it"
+ ],
+ "vce-legal34-rem-c1": [
+  "The neighbour should seek a prohibitory injunction to stop construction that blocks the window",
+  "Its purpose is to stop the harmful conduct; it is effective because it prevents future harm, and an interim injunction can stop building quickly",
+  "The neighbour may have to give an undertaking to pay damages if they later lose",
+  "They should also seek compensatory (special) damages for the garden, which can be measured precisely and restore their position",
+  "Recovery depends on the developer being able to pay",
+  "Together, the remedies prevent further harm and compensate for past loss"
+ ],
+ "legal34-plm-6": [
+  "Concurrent powers can be exercised by both the Commonwealth and state parliaments, for example taxation",
+  "An example of a concurrent power, such as taxation or marriage",
+  "Exclusive powers can only be exercised by the Commonwealth, either because the Constitution says so or because the states are prohibited from using them",
+  "An example of an exclusive power, such as customs and excise duties or the defence forces"
+ ],
+ "legal34-plm-7": [
+  "Section 109 resolves conflicts between Commonwealth and state laws in concurrent areas: the Commonwealth law prevails and the state law is invalid to the extent of the inconsistency",
+  "This means the Commonwealth can effectively override the states in concurrent areas, which has increased its law-making power",
+  "It gives certainty about which law applies"
+ ],
+ "legal34-plm-11": [
+  "Under section 109 of the Constitution, the Commonwealth law prevails if there is an inconsistency on a matter where both have power",
+  "The state law is invalid to the extent of the inconsistency, so the part that conflicts has no effect",
+  "This doesn’t happen automatically in practice: someone affected must challenge the law, and a court decides whether the laws are inconsistent"
+ ],
+ "legal34-plm-12": [
+  "Both houses can introduce bills and must pass a bill in the same form before it can receive royal assent",
+  "Government is formed in the House of Representatives, so most bills begin there and it largely reflects the will of the majority of voters",
+  "The Senate gives each state equal representation and reviews bills from the lower house",
+  "Money bills can’t begin in the Senate, although it can ask for changes or refuse to pass them"
+ ],
+ "legal34-plm-13": [
+  "The Court gave a wide meaning to the words of section 51(v). Most of the judges saw broadcasting as a form of telephonic service, even though radio broadcasts did not exist when the Constitution was written",
+  "This allowed the Commonwealth to make laws about radio broadcasting, so its law-making power expanded",
+  "The states could still make laws in the area because the power is concurrent, but under section 109 a Commonwealth law would prevail over an inconsistent state law"
+ ],
+ "vce-legal34-plm-c1": [
+  "Accurate facts of a case, such as: Tasmania planned to dam the Franklin River, a World Heritage area, and the Commonwealth passed a law to stop it",
+  "The constitutional issue, such as whether the external affairs power (s 51(xxix)) supported the law",
+  "The outcome, such as the High Court holding the law valid",
+  "The effect on the Commonwealth’s power, such as a wider external affairs power whenever it implements an international treaty",
+  "The effect on the states’ power, such as the state law giving way under s 109"
+ ],
+ "legal34-fpl-6": [
+  "Because bills must pass both houses, the upper house can act as a house of review, amending or rejecting bills",
+  "If the government controls the upper house, bills may pass quickly with little scrutiny",
+  "If it does not, it must negotiate with minor parties and independents, which can delay laws or block them"
+ ],
+ "legal34-fpl-7": [
+  "International bodies, treaties and other countries can pressure Australia to change laws",
+  "An example, such as greenhouse gas targets under the Paris Agreement",
+  "Parliament may then pass laws it would not otherwise have made, or may resist because of domestic opposition and costs, which shows that international pressure can both prompt and complicate law-making"
+ ],
+ "legal34-fpl-11": [
+  "21 − 15 = 6 crossbench votes",
+  "Positive: the government must negotiate, so the bill is closely examined and may reflect a wider range of views",
+  "Negative: a small number of members can demand changes",
+  "They can block the bill, so laws that most voters supported may be weakened or delayed"
+ ],
+ "legal34-fpl-12": [
+  "The executive government signs treaties, but only parliament can make them part of Australian law by passing legislation",
+  "This means that parliament decides whether, and how far, to follow an international agreement"
+ ],
+ "legal34-fpl-13": [
+  "International pressures can be strong. Treaties such as those on climate and human rights create expectations, and trading partners or the United Nations may criticise Australia",
+  "This can lead parliament to pass laws it might otherwise have delayed",
+  "However, a treaty doesn’t become part of Australian law until parliament passes an Act",
+  "Governments may also resist international criticism when voters support an existing policy",
+  "International pressures therefore influence parliament but don’t control it, because domestic opinion usually has more effect on whether members are re-elected"
+ ],
+ "vce-legal34-fpl-c1": [
+  "Because members are elected and must face re-election, they have an incentive to listen to constituents and to change laws when community values shift",
+  "An example, such as voluntary assisted dying laws",
+  "However, MPs often vote along party lines, may favour the views of powerful interest groups or of voters in marginal seats, and may avoid controversial reform",
+  "Some groups are under-represented",
+  "Parliament therefore usually reflects broad community views over time, but not always quickly or for every group"
+ ],
+ "legal34-ccl-6": [
+  "Express rights are written into the Constitution and can only be changed by referendum",
+  "Parliament cannot pass laws that breach them; if it does, a person with standing can challenge the law in the High Court, which can declare it invalid",
+  "An example, such as: a law establishing a national religion would breach s 116"
+ ],
+ "legal34-ccl-7": [
+  "The Constitution requires that both houses of the Commonwealth Parliament be directly chosen by the people (ss 7 and 24)",
+  "The High Court interprets these sections and can strike down laws that undermine them; for example, in Roach v Electoral Commissioner it held that a ban on all prisoners voting was invalid",
+  "This keeps parliament accountable to the people"
+ ],
+ "legal34-ccl-11": [
+  "The Constitution requires members of parliament to be ‘directly chosen by the people’",
+  "The Court found that a complete ban on voting by prisoners was not consistent with this system of representative government",
+  "The law was invalid, so parliament could not enforce it"
+ ],
+ "legal34-ccl-12": [
+  "The Court can’t start a case itself",
+  "An invalid law stays in force until someone with standing brings a challenge, and this can be very expensive",
+  "The Court can also only decide whether a law is within the Constitution",
+  "It can’t strike down a law because it is unfair or unwise"
+ ],
+ "legal34-ccl-13": [
+  "Express rights are written into the Constitution, so they can be changed only through a referendum that meets the double majority requirement",
+  "An ordinary Act can be changed or repealed by a vote in parliament",
+  "This means that a government with a majority in both houses could remove a right in an Act but not one in the Constitution"
+ ],
+ "vce-legal34-ccl-c1": [
+  "Strengths: the separation of powers means an independent High Court can declare laws invalid",
+  "Express rights such as s 116 and s 80 restrict parliament",
+  "Implied protection of representative government and the implied freedom of political communication limit laws that undermine democracy; and bicameralism adds review",
+  "Weaknesses: there are only a few express rights and no bill of rights, so many rights, such as freedom of speech, are not protected",
+  "The separation between the legislature and executive is weak because ministers sit in parliament; and the High Court can only act if someone with standing brings a case",
+  "Overall the Constitution provides important but limited checks"
+ ],
+ "legal34-sip-6": [
+  "Words in an Act may be ambiguous or have more than one meaning",
+  "So the court must decide which meaning parliament intended",
+  "Parliament may not have foreseen a situation, such as new technology",
+  "So the court must decide whether the Act applies"
+ ],
+ "legal34-sip-7": [
+  "A binding precedent is the ratio decidendi of a higher court in the same hierarchy, which a lower court must follow in a case with similar material facts",
+  "A persuasive precedent is one a court may consider but does not have to follow",
+  "An example of persuasive precedent, such as obiter dicta, decisions of lower courts or courts in other hierarchies"
+ ],
+ "legal34-sip-11": [
+  "Reason: the meaning of ‘weapon’ was unclear, because the law could have been read to include everyday items that could hurt someone",
+  "The court had to decide what the words covered",
+  "Effect: the interpretation narrowed the law, so it did not cover items with a common everyday use",
+  "The man’s conviction was overturned, and the decision could guide lower courts in similar cases"
+ ],
+ "legal34-sip-12": [
+  "Reversing happens when a higher court changes the decision of a lower court in the same case on appeal",
+  "Overruling happens when a higher court, in a different and later case, decides not to follow a precedent set by a lower court"
+ ],
+ "legal34-sip-13": [
+  "The magistrate could follow it, because the Court of Appeal is higher in the same hierarchy and an e-scooter is also motorised",
+  "If the material facts are similar, the precedent is binding",
+  "The magistrate could instead distinguish it by finding that an e-scooter is different in important ways, such as its weight and speed",
+  "The precedent would then not have to be followed in this case"
+ ],
+ "vce-legal34-sip-c1": [
+  "When a court interprets a statute, the interpretation becomes a precedent that gives the words a specific meaning",
+  "This can broaden or narrow the Act's application and is binding on lower courts",
+  "This changes the effect of the law without parliament acting",
+  "If parliament disagrees with the interpretation, it can amend the Act to override it, or it may accept the interpretation and codify it",
+  "So statutory interpretation creates a dialogue in which courts give meaning to statutes and parliament responds"
+ ],
+ "legal34-fcl-6": [
+  "Litigation, especially an appeal to a superior court such as the High Court, is very expensive and can take years",
+  "Many people with a valid issue cannot afford it or give up, so the case never reaches a court that could create or change a precedent",
+  "Courts are therefore limited to the cases that are actually brought"
+ ],
+ "legal34-fcl-7": [
+  "Judicial conservatism is the tendency of judges to stick to existing precedent and interpret statutes narrowly, leaving major legal change to parliament",
+  "Judicial activism is the tendency of judges to interpret law more broadly and depart from or develop precedent to reflect changing community values",
+  "The contrast: conservative judges leave major change to parliament, while activist judges are more willing to change the law"
+ ],
+ "legal34-fcl-11": [
+  "For: judges can update outdated law or protect a minority when parliament has failed to act",
+  "The reason this matters, such as the issue being unpopular with voters",
+  "Against: judges are not elected, so they aren’t accountable to the community for major changes to the law",
+  "They also see only the arguments put in one case and can’t consult the public as parliament can"
+ ],
+ "legal34-fcl-12": [
+  "It shows judicial conservatism",
+  "The Court considered that a change to a long-standing rule should be left to parliament, which can investigate the issue and consult the community",
+  "As a result, the common law stayed the same even though it was out of date"
+ ],
+ "legal34-fcl-13": [
+  "The charity may decide not to go ahead, because it can’t risk so much money or wait so long for a result",
+  "If no one else brings a case, the courts have no opportunity to interpret the law or create a precedent",
+  "A law that may be invalid or unclear could therefore stay as it is"
+ ],
+ "vce-legal34-fcl-c1": [
+  "Standing requires a person to have a sufficient, direct interest in the matter",
+  "This prevents courts hearing hypothetical cases or cases brought by people with no real stake",
+  "So many important issues, such as environmental concerns, may never come before a court, limiting law-making",
+  "However, courts have sometimes broadened standing for groups with a special interest, class actions allow many affected people to sue, and parliament can create statutory standing for particular groups",
+  "So standing is a real but not absolute limit"
+ ],
+ "legal34-cap-6": [
+  "Codification is parliament passing an Act that confirms a common law principle and puts it into statute",
+  "Abrogation is parliament passing an Act that overrides or cancels a common law principle"
+ ],
+ "legal34-cap-7": [
+  "Because parliament is supreme, it can change or override any common law made by the courts by passing legislation",
+  "Courts must then apply the statute",
+  "This means courts make law only until parliament acts, and parliament has the final say, although courts still interpret the legislation parliament passes"
+ ],
+ "legal34-cap-11": [
+  "The courts can develop the law when a case comes before them: the High Court rejected the idea that the land had belonged to no one and recognised native title in common law",
+  "Parliament can then respond with legislation",
+  "The Native Title Act codified the recognition of native title and set up a system for making claims, which a court could not do in a single case",
+  "The two bodies can therefore work together to reform the law"
+ ],
+ "legal34-cap-12": [
+  "The Act abrogated the common law rule, because it cancelled the protection that landowners had under that rule",
+  "Parliament could do this because of its supremacy: within its constitutional limits, it can pass an Act that overrides law made by judges",
+  "The five-year gap also shows that parliament doesn’t always respond quickly"
+ ],
+ "legal34-cap-13": [
+  "Parliament can act at any time and can make law for a whole area",
+  "Courts must wait for a case and decide only the issues in it",
+  "Parliament can also consult experts and the public, and its members are elected",
+  "This means that it can be held accountable if the community disagrees with the change"
+ ],
+ "vce-legal34-cap-c1": [
+  "Courts and parliament complement each other: courts develop the law case by case and fill gaps, and parliament can respond by codifying, abrogating or amending",
+  "For example, after the High Court's Mabo decision (1992) recognised native title, the Commonwealth Parliament passed the Native Title Act 1993",
+  "This codified and regulated native title",
+  "Strengths: courts can respond to individual cases parliament did not foresee, and parliament can make broad changes and correct court decisions",
+  "Weaknesses: parliament may be slow to respond, so outdated precedents can remain, and courts cannot act unless a case is brought",
+  "Overall the relationship works reasonably well, with parliament as the supreme partner"
+ ],
+ "legal34-rlr-6": [
+  "Naming a reason, such as changes in technology or community values",
+  "Explaining why it requires reform, such as existing laws not covering new situations"
+ ],
+ "legal34-rlr-7": [
+  "The media, including social media, can bring issues to public attention through investigative reporting",
+  "This shapes public opinion",
+  "Politicians respond to public opinion, so sustained media coverage can pressure parliament to act, for example by setting up an inquiry or changing the law"
+ ],
+ "legal34-rlr-11": [
+  "A petition to the state parliament would suit the group",
+  "A feature of the method that suits the group, such as an e-petition being cheap and quick to share online",
+  "A local member could present it to parliament and raise the issue. The request is clear and unlikely to be strongly opposed, so many signatures could persuade the government to act"
+ ],
+ "legal34-rlr-12": [
+  "Both can attract media attention and show that a law needs to change",
+  "A demonstration can involve thousands of people at little cost, and it puts political pressure on parliament, but it can’t change the law directly",
+  "A court case can create a precedent that changes the law at once",
+  "However, it needs a person with standing, and it can be slow and expensive"
+ ],
+ "legal34-rlr-13": [
+  "Traditional media can investigate problems that would otherwise stay hidden and explain them to a large audience",
+  "A strong story can push a government to hold an inquiry or change the law",
+  "Journalists also usually check facts before publishing",
+  "However, audiences for newspapers and television have fallen, particularly among young people. Some outlets present a biased view, and public interest may fade when the news moves on",
+  "Traditional media is therefore good at putting an issue on the agenda but usually needs ongoing campaigns by others to turn attention into reform"
+ ],
+ "vce-legal34-rlr-c1": [
+  "Petitions are cheap and easy to organise, especially e-petitions",
+  "They show parliament the level of public support for a change, and large petitions can attract media attention",
+  "However, parliament is not required to act on a petition, many petitions are tabled with little effect",
+  "Online petitions can attract signatures from people without a real interest",
+  "Petitions are most effective when combined with other methods, such as media campaigns and lobbying. On their own their influence is usually limited"
+ ],
+ "legal34-lrb-6": [
+  "The VLRC is an independent body that investigates areas of law referred by the Attorney-General, or smaller areas on its own initiative",
+  "It researches the law, consults the community and experts through submissions and meetings, and publishes reports with recommendations",
+  "It recommends changes to parliament"
+ ],
+ "legal34-lrb-7": [
+  "Naming a recent inquiry, such as the Royal Commission into Victoria’s Mental Health System (final report 2021)",
+  "What it investigated, such as failures in the mental health system",
+  "One recommendation, such as a new Mental Health and Wellbeing Act",
+  "Whether it was implemented, such as by the Mental Health and Wellbeing Act 2022"
+ ],
+ "legal34-lrb-11": [
+  "Influence: the VLRC studied the problem, consulted people affected and recommended a stronger model of consent",
+  "Parliament then passed laws in line with this, so the inquiry contributed directly to reform",
+  "Limits: the VLRC could only recommend change",
+  "Parliament chose whether, when and how to act, and it could have ignored the report"
+ ],
+ "legal34-lrb-12": [
+  "Its recommendations aren’t binding",
+  "So a government may ignore those that are expensive or unpopular",
+  "The inquiry can also take years",
+  "By the time it reports there may be a new government with different priorities or less public interest in the issue"
+ ],
+ "legal34-lrb-13": [
+  "A Royal Commission is independent of the government",
+  "This mattered because the inquiry examined the actions of ministers and public servants",
+  "It can also compel people to give evidence and produce documents, so it could find out what officials knew about whether the scheme was lawful",
+  "Public hearings also let people who were affected tell their stories"
+ ],
+ "vce-legal34-lrb-c1": [
+  "Strengths: the VLRC is independent and expert, consults widely",
+  "Its well-researched reports give parliament a strong basis for change",
+  "For example, its inquiry 'Improving the Justice System Response to Sexual Offences' (2021) led to the Justice Legislation Amendment (Sexual Offences and Other Matters) Act 2022, which introduced an affirmative consent model",
+  "It can only investigate major matters referred by the Attorney-General",
+  "It has no power to make parliament act, so some recommendations are ignored or delayed; and inquiries take time",
+  "Overall the VLRC is influential when the government is willing to act"
+ ],
+ "legal34-crr-6": [
+  "A bill proposing the change must pass both houses of the Commonwealth Parliament by an absolute majority (or one house twice, three months apart)",
+  "It is then put to voters at a referendum between two and six months later",
+  "It must achieve a double majority: a majority of voters nationally and a majority of voters in a majority of states (four of six)",
+  "If successful, it receives royal assent and the Constitution is changed"
+ ],
+ "legal34-crr-7": [
+  "To reflect changing community values",
+  "An example, such as recognising First Nations peoples",
+  "To update the division of powers or remove outdated sections",
+  "So the Constitution reflects the modern world, for example to give the Commonwealth power over new areas"
+ ],
+ "legal34-crr-11": [
+  "The national majority has been reached, because 53% of voters said yes",
+  "Only three states have a majority: Victoria, New South Wales and South Australia",
+  "At least four of the six states are needed, so the double majority hasn’t been met and the Constitution will not be changed"
+ ],
+ "legal34-crr-12": [
+  "If a referendum is held during a time of economic stress, voters may think that the government should focus on other issues",
+  "They may then be less willing to support change",
+  "The information they receive also matters. A clear explanation can build support",
+  "False or complicated claims can create doubt, and voters who don’t understand a proposal tend to vote no"
+ ],
+ "legal34-crr-13": [
+  "In 1967 all major parties supported the change, no official ‘no’ case was sent to voters, and the vote was overwhelming in every state",
+  "In 2023 the Opposition campaigned against the proposal, and it failed nationally and in every state",
+  "Proposals that a major party opposed have generally failed",
+  "Other factors also mattered, though. In 2023 voters were concerned about a lack of detail and heard conflicting information, while the 1967 proposal followed a long campaign and was easier to explain",
+  "Bipartisan support appears to be necessary, but it isn’t enough alone, because some proposals with support from both major parties have also failed, such as the other question asked in 1967, about the size of the House of Representatives"
+ ],
+ "vce-legal34-crr-c1": [
+  "Both proposed changes about First Nations peoples",
+  "In 1967 the proposal (to let the Commonwealth make laws for Aboriginal people and count them in the population) had bipartisan support, no organised No case, and was widely understood",
+  "So it passed with about 91% Yes and every state",
+  "In 2023 the proposal to establish a Voice to Parliament lacked bipartisan support because the Opposition campaigned against it; many voters felt they did not have enough detail; and the 'If you don't know, vote no' message was effective",
+  "So it failed with about 60% No and no state majority",
+  "The comparison shows bipartisan support and voter understanding are key to success"
+ ],
+ "vce-legal34-challenge-1": [
+  "Fairness: an interpreter should be provided and the judge must ensure Hung understands the process, and the jury is independent",
+  "The 18-month delay may have affected evidence and Hung's lack of representation means he may not be able to test evidence or present his case properly",
+  "Equality: Hung faces a professional prosecutor without a lawyer and with a language barrier, so he is not on an equal footing",
+  "Interpreters and judicial assistance reduce this inequality",
+  "Access: VLA refused aid, and he may not understand his rights, so access is limited",
+  "Overall the principles are only partly upheld"
+ ],
+ "vce-legal34-challenge-4": [
+  "Access: group members who could not afford to sue alone can join",
+  "Often at no upfront cost because a litigation funder or group costs order covers costs, and one case resolves many claims",
+  "Fairness: funders or lawyers may take a large share of any settlement",
+  "The lead plaintiff and lawyers control the case, so some members may receive less than they would individually"
+ ],
+ "vce-legal34-challenge-7": [
+  "Express rights, such as s 116, limit what laws parliament can make",
+  "The separation of judicial power gives an independent High Court the power to decide whether a law breaches those limits",
+  "The Court can declare the law invalid, without interference from parliament or the executive",
+  "Without independent courts, express rights could not be enforced, so the two mechanisms work together"
+ ],
+ "vce-legal34-challenge-9": [
+  "Both investigate issues, consult the community and make recommendations that parliament does not have to implement",
+  "The VLRC is a permanent, independent body that receives references from the Attorney-General on legal issues",
+  "A Royal Commission is set up by the executive for a specific matter of public concern, often not purely legal",
+  "It has coercive powers to compel witnesses and documents, which the VLRC lacks"
+ ],
+ "vce-legal34-challenge-10": [
+  "A proposal needs a national majority and a majority in at least four of six states",
+  "A proposal can win the national vote but still fail if it loses in three states, as happened in 1977 for simultaneous elections",
+  "Combined with voter caution and the need for parliamentary support, this makes change difficult: only 8 of 45 proposals have succeeded"
+ ]
+}
