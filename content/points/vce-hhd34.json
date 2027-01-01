@@ -1,0 +1,638 @@
+{
+ "hhd34-chw-6": [
+  "Mental health and wellbeing relates to the state of a person's mind and their ability to think and process information, such as having low stress and positive self-esteem",
+  "Emotional health and wellbeing relates to the ability to recognise, understand and effectively manage and express emotions, and to display resilience"
+ ],
+ "hhd34-chw-7": [
+  "When populations are healthy, people can work, learn and contribute to their communities, increasing productivity and economic development worldwide",
+  "Healthy populations also reduce the spread of disease across borders and the need for international aid",
+  "This promotes peace, security and sustainability"
+ ],
+ "hhd34-chw-11": [
+  "A disease is a condition with recognised signs or symptoms that a health professional can diagnose, such as type 2 diabetes",
+  "Illness is a person’s own experience of feeling unwell",
+  "Someone with undiagnosed type 2 diabetes may have the disease without feeling ill"
+ ],
+ "hhd34-chw-12": [
+  "Dynamic means that health and wellbeing changes over time",
+  "Jordan’s physical health and wellbeing drops at once, because movement is limited and the leg is painful",
+  "Emotional health and wellbeing may also fall because Jordan is disappointed about the final"
+ ],
+ "hhd34-chw-13": [
+  "Individual: a person with optimal health and wellbeing has the energy and concentration to study, work and earn an income",
+  "This lets them afford resources such as nutritious food and safe housing",
+  "Nation: when more people are healthy, more can work and pay tax, and fewer days are lost to illness",
+  "The government also spends less on treating disease, so it has more to spend on services such as education"
+ ],
+ "vce-hhd34-chw-c1": [
+  "If a person improves their physical health by joining a local sports team",
+  "They also build friendships and a sense of belonging, improving social health and wellbeing",
+  "Regular exercise releases endorphins and reduces stress, improving mental health and wellbeing",
+  "The dimensions are interrelated, so a change in one affects others"
+ ],
+ "hhd34-mhs-6": [
+  "Incidence is the number or rate of new cases of a disease or condition in a population during a given period",
+  "Prevalence is the total number or proportion of cases of a condition in a population at a given time, including new and existing cases"
+ ],
+ "hhd34-mhs-7": [
+  "The DALY measures the burden of disease: one DALY is one year of healthy life lost",
+  "It is the sum of YLL, years of life lost due to premature death, and YLD, years of healthy life lost through living with illness or disability",
+  "So DALY = YLL + YLD"
+ ],
+ "hhd34-mhs-12": [
+  "Group A: 83.0 − 71.5 = 11.5 years",
+  "Group B: 80.5 − 71.0 = 9.5 years",
+  "Group A lives longer, but it spends 2 more years in less than full health, so most of its longer life expectancy is not lived in full health"
+ ],
+ "hhd34-mhs-13": [
+  "Strength: it captures how people feel about their own health, including mental and social wellbeing, which a mortality rate can’t show",
+  "It can also be collected quickly through a survey",
+  "Limitation: it is subjective",
+  "Two people with the same condition may rate their health differently, so results may not match their actual level of disease and are harder to compare between groups"
+ ],
+ "hhd34-mhs-14": [
+  "For condition X, 8000 of 10 000 DALYs (80%) are due to premature death",
+  "So earlier detection suits it best because it could prevent deaths and reduce YLL",
+  "For condition Y, 9500 of 11 000 DALYs (about 86%) are due to living with the condition",
+  "So long-term support suits it best because it could reduce YLD"
+ ],
+ "vce-hhd34-mhs-c1": [
+  "Anxiety rarely causes death directly, so it contributes few YLL and has a low mortality rate",
+  "However, it is common and can last many years, causing a large amount of YLD",
+  "Its total DALYs (burden of disease) are therefore high",
+  "This shows that mortality alone understates the impact of non-fatal conditions",
+  "So indicators such as burden of disease, morbidity and HALE are needed to give a full picture of health status"
+ ],
+ "hhd34-fhv-6": [
+  "Socioeconomic status: people in low SES groups have less income and education than those in high SES groups",
+  "So they are less able to afford nutritious food, gym memberships or private health care, and are more likely to smoke",
+  "This contributes to higher rates of conditions such as cardiovascular disease and type 2 diabetes, so low SES groups have lower life expectancy and higher burden of disease"
+ ],
+ "hhd34-fhv-7": [
+  "Naming a biological factor, such as higher rates of low birth weight",
+  "This increases the risk of infant mortality and chronic disease later in life",
+  "Naming an environmental factor, such as remote areas with less access to health services, or overcrowded housing",
+  "This increases infectious disease and delays treatment, contributing to lower life expectancy and higher burden of disease"
+ ],
+ "hhd34-fhv-11": [
+  "One factor, such as poor lighting, uneven surfaces and high speed limits on country roads",
+  "So crashes are more likely to be severe",
+  "A second factor, such as hospitals being further away",
+  "So an injured person may wait longer for emergency treatment, which makes death more likely"
+ ],
+ "hhd34-fhv-12": [
+  "Social isolation means having little regular contact with other people",
+  "An older person who is isolated has less emotional support, which increases the risk of depression and anxiety",
+  "They may also have nobody to notice early symptoms or take them to appointments, so conditions are treated later and are more likely to cause death or disability"
+ ],
+ "hhd34-fhv-13": [
+  "Group Q is likely to have the lower life expectancy",
+  "Its rate of high blood pressure is 11 percentage points higher, which raises the risk of heart attack and stroke",
+  "Its smoking rate is three times as high, which raises the risk of lung cancer and cardiovascular disease",
+  "It is also 140 km from a hospital on average, so emergency treatment takes longer to reach and deaths are more likely"
+ ],
+ "vce-hhd34-fhv-c1": [
+  "Sociocultural: lower income limits access to nutritious food and increases reliance on cheap energy-dense foods",
+  "Another sociocultural factor, such as lower health literacy reducing awareness of risks",
+  "Environmental: low SES areas may have more fast food outlets and fewer safe spaces for exercise",
+  "Biological: these factors lead to higher rates of overweight and obesity and high blood glucose, which directly increase the risk of type 2 diabetes",
+  "The factors combine, so low SES groups have higher prevalence of diabetes"
+ ],
+ "hhd34-sva-6": [
+  "Smoking damages blood vessels and lungs and exposes the body to carcinogens",
+  "This causes cardiovascular disease, lung and other cancers and chronic respiratory disease",
+  "These lead to premature death (YLL) and long periods of illness (YLD), so smoking is a leading contributor to DALYs in Australia"
+ ],
+ "hhd34-sva-7": [
+  "Males are more likely to drink at risky levels than females",
+  "This increases their rates of injuries, violence, liver disease and alcohol-related cancers",
+  "This contributes to males' higher burden of disease and lower life expectancy compared with females"
+ ],
+ "hhd34-sva-11": [
+  "Nicotine is highly addictive, so young people who vape can become dependent on it",
+  "Adolescent brains are still developing, and nicotine can affect attention, learning and mood",
+  "Dependence can also cause anxiety and irritability when the person can’t vape, and it may increase the chance that they take up smoking"
+ ],
+ "hhd34-sva-12": [
+  "Alcohol crosses the placenta and can damage the developing brain and organs, causing fetal alcohol spectrum disorder",
+  "The child may have lifelong learning and behavioural difficulties, which increases morbidity and YLD"
+ ],
+ "hhd34-sva-13": [
+  "Lung cancer usually develops many years after a person starts smoking, so early deaths reflected high smoking rates in the past",
+  "As the group who smoked less grew older, fewer developed the disease and deaths fell",
+  "Less smoking also reduces conditions such as COPD and heart disease, which people can live with for years",
+  "This means that people spend more years in full health, so HALE rises"
+ ],
+ "vce-hhd34-sva-c1": [
+  "Smoking remains one of the largest contributors to Australia's burden of disease, causing cancers, CVD and COPD, though smoking rates have declined",
+  "Vaping is a newer issue: long-term health effects are not yet fully known",
+  "Vapes contain nicotine, which is addictive, and other harmful chemicals, and can cause lung irritation and poisoning",
+  "Rising use among young people is a concern because it may lead to smoking and nicotine dependence",
+  "Currently smoking contributes far more to burden of disease, but vaping's contribution may grow"
+ ],
+ "hhd34-oon-6": [
+  "Sugar is energy dense, so high intake can lead to overweight and obesity, increasing the risk of type 2 diabetes and cardiovascular disease",
+  "Sugar also feeds bacteria in the mouth, causing dental caries",
+  "These increase morbidity and burden of disease"
+ ],
+ "hhd34-oon-7": [
+  "Overweight and obesity increase the risk of conditions such as type 2 diabetes, cardiovascular disease, some cancers and musculoskeletal problems",
+  "These cause premature death (YLL)",
+  "They also cause long periods of illness and disability (YLD), so overweight and obesity are a leading risk factor for DALYs"
+ ],
+ "hhd34-oon-11": [
+  "Dairy foods are a major source of calcium",
+  "A low intake can reduce bone density and lead to osteoporosis, and the resulting fractures and loss of movement increase YLD",
+  "A high salt intake draws water into the blood and raises blood pressure",
+  "This increases the risk of stroke and heart attack, which add to both YLL and YLD"
+ ],
+ "hhd34-oon-12": [
+  "BMI = 95 ÷ 1.75² = 95 ÷ 3.0625 = 31.0",
+  "This is 30 or more, so it falls in the obese category for adults",
+  "A limitation is that BMI doesn’t separate fat from muscle, so a very muscular person can have a high BMI without excess body fat"
+ ],
+ "hhd34-oon-13": [
+  "Obesity: fibre adds bulk to food without adding much energy and slows digestion",
+  "People feel full for longer and are less likely to eat too much, so they are less likely to gain weight",
+  "Colorectal cancer: fibre adds bulk to faeces and speeds their passage through the bowel",
+  "This reduces the time that harmful substances are in contact with the bowel wall, which lowers the risk of cancer"
+ ],
+ "vce-hhd34-oon-c1": [
+  "Fruit and vegetables provide fibre, which reduces the risk of colorectal cancer",
+  "They provide antioxidants and nutrients that protect against cardiovascular disease",
+  "They are low in energy, helping prevent overweight, obesity and type 2 diabetes",
+  "Low intake therefore increases the incidence of these conditions",
+  "This raises morbidity, mortality and burden of disease, and lowers life expectancy and HALE"
+ ],
+ "hhd34-i19-6": [
+  "Old public health introduced sewerage systems and clean drinking water",
+  "These reduced the spread of infectious diseases such as cholera and typhoid, which had been major causes of death",
+  "Especially among infants, so infant mortality fell and life expectancy rose"
+ ],
+ "hhd34-i19-7": [
+  "Advantage: it can effectively treat and cure many conditions using medical technology",
+  "This extends life expectancy, for example through surgery and medications",
+  "Disadvantage: it is expensive and focuses on treatment rather than prevention",
+  "So it does not address the causes of ill health such as smoking or poor nutrition"
+ ],
+ "hhd34-i19-11": [
+  "First, old public health measures such as clean water, sewerage and better housing reduced the spread of infections",
+  "Vaccines and antibiotics then prevented or cured many of them",
+  "Second, fewer people died young",
+  "So more lived to the ages at which chronic diseases such as cancer, dementia and cardiovascular disease are common"
+ ],
+ "hhd34-i19-12": [
+  "Fall = 150 − 30 = 120, and 120 ÷ 150 × 100 = 80%",
+  "Old public health is the more likely cause, because the fall happened while sewers were being built",
+  "Antibiotics can’t explain it because they weren’t widely available until about 20 years later"
+ ],
+ "hhd34-i19-13": [
+  "Prevention can’t stop every illness: some conditions are genetic, and accidents still happen",
+  "The biomedical approach diagnoses and treats these people, extending life and reducing pain",
+  "It also drives research into new treatments, such as medicines that turned HIV from a fatal disease into one that can be managed"
+ ],
+ "vce-hhd34-i19-c1": [
+  "Vaccines have reduced the incidence of diseases such as polio, measles and diphtheria",
+  "This lowered infant and child mortality",
+  "Technology for cardiovascular disease has improved, such as stents, bypass surgery and medications that lower blood pressure and cholesterol",
+  "These improvements greatly reduced deaths from heart disease",
+  "Together these have raised life expectancy and reduced mortality rates"
+ ],
+ "hhd34-smo-6": [
+  "Reorienting health services means shifting the focus of the health system from treatment towards prevention and health promotion, involving individuals, communities and health professionals",
+  "For example GPs offering preventive health checks"
+ ],
+ "hhd34-smo-7": [
+  "Health promotion enables people to increase control over their health through education, supportive environments and policy",
+  "By addressing the causes of ill health, such as smoking or poor nutrition, before disease develops",
+  "It reduces the incidence of preventable conditions across the population, improving health status"
+ ],
+ "hhd34-smo-11": [
+  "Develop personal skills: run free classes that teach balance and strength exercises",
+  "Create supportive environments: repair cracked footpaths and add handrails and lighting in public places",
+  "Reorient health services: have GPs and nurses check older patients’ risk of falling at routine visits instead of only treating injuries"
+ ],
+ "hhd34-smo-12": [
+  "The biomedical approach focuses on the individual who is already ill, for example by using surgery or chemotherapy to treat a smoker’s lung cancer",
+  "The social model focuses on the reasons why people smoke and tries to prevent illness across the population, for example through plain packaging, higher taxes and support to quit",
+  "Biomedical care relies on doctors, hospitals and technology, and the social model involves many sectors",
+  "Both are needed, because prevention reduces new cases but some people will still need treatment"
+ ],
+ "hhd34-smo-13": [
+  "A strength is that television can reach many people at once and raise awareness of the benefits of activity, which helps to develop personal skills",
+  "A limitation is that it does nothing about barriers such as cost, unsafe streets or a lack of parks, so people with low incomes may be least able to act on it",
+  "It also misses people who don’t watch television, such as many young people",
+  "Overall it is unlikely to change behaviour much on its own and would work better alongside action such as new paths and low-cost sport"
+ ],
+ "vce-hhd34-smo-c1": [
+  "An accurate program and one action area it reflects, such as ‘strengthen community action’ in Tackling Indigenous Smoking",
+  "Because local Aboriginal community-controlled organisations design and deliver tailored anti-smoking activities",
+  "A second action area, such as ‘develop personal skills’",
+  "Because it provides education and quit support so people gain the knowledge and skills to quit"
+ ],
+ "hhd34-atsi-6": [
+  "A program such as Tackling Indigenous Smoking directs resources to a population with higher smoking rates and poorer health, addressing inequity",
+  "It is designed and delivered by local Aboriginal organisations, respecting cultural diversity",
+  "It creates supportive environments, so Aboriginal and Torres Strait Islander people have fairer opportunities to achieve good health"
+ ],
+ "hhd34-atsi-7": [
+  "Naming a real program, such as Tackling Indigenous Smoking",
+  "Its purpose is to reduce smoking rates among Aboriginal and Torres Strait Islander people",
+  "Regional teams work with communities to run culturally appropriate anti-smoking campaigns and quit support, such as community events and social media messages created by local people"
+ ],
+ "hhd34-atsi-11": [
+  "Training local health workers builds skills that stay in the community",
+  "So checks can continue when visiting staff leave and families are more likely to trust the person doing them",
+  "Involving Elders makes the information culturally appropriate",
+  "So families are more likely to use the service. Ear infections can then be found and treated earlier, which prevents hearing loss"
+ ],
+ "hhd34-atsi-12": [
+  "Equality means giving everyone the same resources",
+  "Equity means giving people what they need to have a fair chance of good health",
+  "For example, giving every town the same amount of health funding would be equal, but providing extra funding for a remote Aboriginal community with higher rates of kidney disease and fewer services is equitable"
+ ],
+ "hhd34-atsi-13": [
+  "Early antenatal visits rose by 24 percentage points, so the program appears to have improved access to care",
+  "Low birth weight fell by 4 percentage points, which matters because low birth weight raises the risk of infant death and later chronic disease",
+  "The program seems effective, but the data doesn’t prove that it caused the change",
+  "It would help to know what happened over the same years in similar communities without the program"
+ ],
+ "vce-hhd34-atsi-c1": [
+  "Strengths include community control and culturally tailored messages, which increase engagement",
+  "It addresses a major risk factor contributing to the health gap",
+  "Evidence shows smoking rates have declined among Aboriginal and Torres Strait Islander people",
+  "Limitations: smoking is linked to broader factors such as stress, low SES and social exclusion that the program cannot fully address",
+  "Funding depends on government decisions; and reach in very remote areas can be limited",
+  "Overall it is effective at reducing smoking but must be combined with action on the social determinants of health"
+ ],
+ "hhd34-hei-6": [
+  "The guide shows the proportion of each of the five food groups to eat each day in a simple plate picture",
+  "So people can easily see which foods to eat more of and that discretionary foods should be limited, helping them plan balanced meals"
+ ],
+ "hhd34-hei-7": [
+  "Naming one challenge, such as food companies heavily marketing discretionary foods",
+  "Explaining its effect, such as influencing children’s preferences towards unhealthy foods",
+  "Naming a second challenge, such as limited access to fresh, affordable food in remote areas",
+  "Explaining its effect, such as healthy options being less available"
+ ],
+ "hhd34-hei-11": [
+  "Sam’s long working hours leave little time to shop and cook, which is a sociocultural factor that makes takeaway more convenient",
+  "The fast-food outlets nearby are an environmental factor, because unhealthy food is easier to reach than fresh food",
+  "Sam could cook a large batch of meals on a day off",
+  "A healthy meal is then ready at the end of a shift"
+ ],
+ "hhd34-hei-12": [
+  "It shows foods that are familiar to many Aboriginal and Torres Strait Islander peoples, including bush foods such as kangaroo",
+  "So its messages are more relevant and more likely to be used",
+  "Limitation: it gives advice but doesn’t change the price or supply of food",
+  "A family in a remote area may understand it but still be unable to buy the foods shown"
+ ],
+ "hhd34-hei-13": [
+  "Fall = 80 − 68 = 12 million litres, and 12 ÷ 80 × 100 = 15%",
+  "Drinks are only one source of sugar",
+  "People may have replaced them with juice, lollies or other sugary foods, and drinks may also contain less sugar than before, so total sugar intake could have changed by a different amount"
+ ],
+ "vce-hhd34-hei-c1": [
+  "Strengths: they are evidence-based, free and widely available",
+  "They underpin school, health professional and government programs, so they give consistent advice",
+  "Weaknesses: they are information only, so they cannot overcome barriers such as cost, access, time and marketing",
+  "Many Australians are unaware of them or do not follow them, as shown by low vegetable consumption; and they may be hard to understand for people with low literacy",
+  "They are a sound foundation but need supporting policies and environments to change behaviour"
+ ],
+ "hhd34-ahs-6": [
+  "Medicare is universal, so all Australians can access free public hospital treatment and subsidised medical services regardless of income",
+  "It is funded through progressive taxation and the Medicare levy, so those who earn more contribute more",
+  "Bulk billing means many can see a GP at no cost, helping people with low incomes access care"
+ ],
+ "hhd34-ahs-7": [
+  "Access: the PBS subsidises medicines, so patients pay only a co-payment",
+  "A safety net reduces costs further for frequent users and concession card holders, making essential medicines affordable",
+  "Sustainability: medicines are listed only after assessment of cost-effectiveness",
+  "The government negotiates prices, helping keep costs manageable over time"
+ ],
+ "hhd34-ahs-11": [
+  "A cost difference: a public patient pays nothing, while a private patient pays premiums and may owe an excess and out-of-pocket fees",
+  "A waiting time difference: a public patient could wait months, while a private patient would probably be treated sooner",
+  "A choice difference: a public patient can’t choose the surgeon, while a private patient can",
+  "Applying this to Alex, whose operation isn’t urgent"
+ ],
+ "hhd34-ahs-12": [
+  "Levy = 0.02 × $70 000 = $1400",
+  "People who earn more pay more, and people with very low incomes pay less or nothing",
+  "Everyone can still use the same Medicare services, so care depends on need and not on ability to pay"
+ ],
+ "hhd34-ahs-13": [
+  "Older people tend to have more chronic conditions, so they use more GP visits, tests and hospital care",
+  "This increases Medicare’s costs",
+  "A larger share of the population will also be retired, so there will be fewer workers paying income tax and the levy for each person who uses the system",
+  "Rising costs with slower growth in funding make it harder to keep services at the same level"
+ ],
+ "vce-hhd34-ahs-c1": [
+  "Funding: members pay premiums, which funds private treatment and reduces pressure on public spending",
+  "Sustainability: shifting some patients to private hospitals eases demand on the public system, helping its sustainability",
+  "Government rebates are costly, which weakens its sustainability",
+  "Access: members can choose their doctor and often have shorter waiting times for elective surgery and access to extras such as dental and physiotherapy",
+  "Equity: premiums are unaffordable for many low-income people, so access to these benefits favours higher-income earners, which reduces equity, although rebates are means tested",
+  "It supports the system but raises equity concerns"
+ ],
+ "hhd34-hdi-6": [
+  "Human development is about creating an environment in which people can develop to their full potential and lead productive, creative lives according to their needs and interests",
+  "It focuses on expanding people's choices and freedoms, not just income"
+ ],
+ "hhd34-hdi-7": [
+  "Advantage: it combines health, education and income into a single measure",
+  "So it gives a broader picture of development than GNI alone and allows comparison between countries",
+  "Limitation: it uses national averages",
+  "So it does not show inequality between groups, such as between men and women or urban and rural populations"
+ ],
+ "hhd34-hdi-11": [
+  "The HDI combines health, education and income, so income is only one part of the result",
+  "Life expectancy is almost the same in the two countries",
+  "Adults in Country S have 5 more years of schooling on average, and this advantage in the knowledge dimension could outweigh its lower GNI per capita"
+ ],
+ "hhd34-hdi-12": [
+  "Education builds the knowledge and skills that girls need to get better-paid work, which gives them a decent standard of living",
+  "It also gives them greater capacity to make decisions about their own lives, such as when to marry and have children",
+  "Educated women are better able to take part in their community, so their choices expand and they can reach their potential"
+ ],
+ "hhd34-hdi-13": [
+  "A higher HDI does suggest progress, because at least one of life expectancy, education or income must have improved",
+  "The HDI uses national averages, though, so it can hide inequality: gains could have gone mostly to people in cities or on high incomes",
+  "It also leaves out factors such as safety, human rights and environmental quality",
+  "The claim goes too far, because the HDI shows average progress and not whether everyone is better off"
+ ],
+ "vce-hhd34-hdi-c1": [
+  "The HDI also measures life expectancy and education",
+  "A country with the same income but a higher HDI may spend more on public health and education, so people live longer and stay in school longer",
+  "The other may have high inequality, poor access to health care or education, or income concentrated in a few people",
+  "This shows that income alone does not guarantee human development",
+  "How resources are distributed and used matters"
+ ],
+ "hhd34-dbc-6": [
+  "People in poverty may not afford nutritious food, health care, safe housing, or clean water and sanitation",
+  "This increases undernutrition and infectious diseases, and conditions go untreated",
+  "So low-income countries have higher under-five and maternal mortality and lower life expectancy than high-income countries"
+ ],
+ "hhd34-dbc-7": [
+  "Without adequate sanitation, people are exposed to disease, so children miss school and adults miss work",
+  "Girls may stay home from school when there are no private toilets",
+  "This reduces education, productivity and income, limiting people's ability to reach their potential, so human development is lower"
+ ],
+ "hhd34-dbc-11": [
+  "68 ÷ 4 = 17 times higher",
+  "Only 52% of people in Country L have safe water, so many children drink contaminated water and can die from diarrhoeal disease",
+  "Only 45% of births in Country L are attended by skilled staff",
+  "So problems such as birth complications and infections are less likely to be treated and more newborns die"
+ ],
+ "hhd34-dbc-12": [
+  "Companies have increased their marketing in low- and middle-income countries, where advertising and packaging laws are often weaker",
+  "More people take up smoking or eat foods high in salt, sugar and fat, so rates of cancer and cardiovascular disease rise",
+  "These countries have fewer health services to treat the diseases, so people are more likely to die early than in high-income countries"
+ ],
+ "hhd34-dbc-13": [
+  "Health: people who face discrimination may be refused care, or may avoid clinics because they expect to be treated badly",
+  "Conditions are then treated late, which increases morbidity and mortality",
+  "Human development: they may also be excluded from schools and jobs, so they have fewer skills, lower incomes and less say in decisions about their community",
+  "This limits their choices and their ability to reach their potential"
+ ],
+ "vce-hhd34-dbc-c1": [
+  "Australia has a life expectancy of over 80 years, very low under-five and maternal mortality, and a very high HDI",
+  "Many low-income countries have life expectancy in the low 60s, much higher under-five and maternal mortality, and a low HDI",
+  "Similarity: both face non-communicable diseases",
+  "Factors: access to safe water and sanitation is almost universal in Australia but limited in many low-income countries",
+  "One effect of this factor, such as more infectious disease",
+  "Poverty limits access to nutritious food, health care and education in low-income countries. Discrimination also restricts opportunities for women and minorities"
+ ],
+ "hhd34-sus-6": [
+  "Sustainability is meeting the needs of the present without compromising the ability of future generations to meet their own needs",
+  "It involves balancing environmental, social and economic considerations"
+ ],
+ "hhd34-sus-7": [
+  "Social sustainability promotes equity, education, gender equality and peace",
+  "When everyone can access education and health care, people can work, earn income and make choices, improving human development",
+  "Peaceful, inclusive societies also reduce violence and stress, improving health status"
+ ],
+ "hhd34-sus-11": [
+  "Environmental: fish are caught faster than they can breed, so numbers fall and the marine food web is disrupted",
+  "Social: families that rely on fish for protein have less food, and conflict over the remaining fish may increase",
+  "Economic: people who fish for a living lose their income, and the community has less money to spend on schools and health care"
+ ],
+ "hhd34-sus-12": [
+  "One consideration is having a range of industries instead of depending on a single export",
+  "If the price of one product falls, other industries still provide jobs and tax revenue",
+  "People keep a steady income and can afford food, housing and education, which gives them a decent standard of living and more choices"
+ ],
+ "hhd34-sus-13": [
+  "Diesel generators could be installed quickly in more villages for the same money, so more clinics would have lights and vaccine fridges soon, which promotes health now",
+  "However, diesel fuel must be bought for the life of the generator, and burning it pollutes the air and adds to climate change",
+  "Solar panels cost more to set up but have low running costs and use a renewable resource, so villages can keep using them without ongoing fuel costs",
+  "Solar is better for environmental sustainability and probably for long-term economic sustainability",
+  "The best choice is solar where it can be maintained, with generators used as a short-term backup so that clinics aren’t left without power"
+ ],
+ "vce-hhd34-sus-c1": [
+  "Example: a project to install solar-powered water pumps in a village",
+  "Environmental: renewable energy and protected water sources preserve resources",
+  "Social: women and girls spend less time collecting water, so girls can attend school, promoting gender equality",
+  "Economic: reliable water supports crops and small businesses, increasing income",
+  "Each dimension supports the others, improving health (less waterborne disease, better nutrition) and human development (education, income, choices)"
+ ],
+ "hhd34-gt-6": [
+  "Changing rainfall and more frequent droughts reduce crop yields",
+  "This causes food insecurity and undernutrition, especially in low-income countries, so children are more vulnerable to disease",
+  "Undernourished children do less well at school, and families lose income, reducing health status and human development"
+ ],
+ "hhd34-gt-7": [
+  "Positive: tourism creates jobs and income in local communities",
+  "This funds infrastructure, improving living standards and access to services",
+  "Negative: travel can spread infectious diseases between countries",
+  "Tourism can exploit local workers or damage environments, harming health"
+ ],
+ "hhd34-gt-11": [
+  "Salt in the soil reduces crop yields, so families have less to eat and undernutrition may rise",
+  "Salt in wells leaves people with less safe drinking water, which increases the risk of dehydration and disease",
+  "Families who farm also lose income, and some may have to leave the island",
+  "They could lose their community and culture, which reduces their choices and sense of belonging"
+ ],
+ "hhd34-gt-12": [
+  "Negative: hospitals, schools, housing and water supplies may be stretched if numbers rise quickly",
+  "So waiting times grow and disease can spread in crowded camps",
+  "Positive: refugees bring skills and can fill job shortages",
+  "They pay tax and start businesses, which adds to the economy and to funding for services in the longer term"
+ ],
+ "hhd34-gt-13": [
+  "Coverage rose by 14 percentage points among families with smartphones, so the app seems to help parents to keep up with vaccinations",
+  "Among families without smartphones it rose by only 1 percentage point",
+  "The gap between the groups grew from 2 to 15 percentage points, so the technology improved health overall but made access less equal",
+  "Offering text messages, phone calls or visits from health workers would help to include families who don’t have a smartphone"
+ ],
+ "vce-hhd34-gt-c1": [
+  "Positive: telehealth and mobile health services improve access to care in remote areas",
+  "Digital education expands learning; mobile banking and online markets increase income opportunities, increasing choices",
+  "Negative: unequal access (the digital divide) can widen inequality between and within countries",
+  "Misinformation can spread quickly, for example about vaccines; increased screen time may affect physical activity and mental health",
+  "Overall digital technologies have great potential, but benefits depend on access and regulation"
+ ],
+ "hhd34-sdg-6": [
+  "The SDGs set shared global targets that address the causes of poor health and limited development, such as poverty, hunger, education, gender equality and the environment",
+  "They guide where governments and organisations focus resources and allow progress to be measured",
+  "They promote health and expand people’s choices worldwide"
+ ],
+ "hhd34-sdg-7": [
+  "SDG 2 aims to end hunger and malnutrition",
+  "Adequate nutrition strengthens immunity, reduces stunting and lowers child mortality, so achieving SDG 2 directly helps achieve SDG 3 targets such as reducing under-five deaths",
+  "Good health also allows people to work and grow food, supporting SDG 2"
+ ],
+ "hhd34-sdg-11": [
+  "When fewer people catch malaria or tuberculosis, adults miss fewer days of work and earn a steadier income",
+  "Families also spend less on medicines and travel to clinics",
+  "They can use the money for food, school or a small business, which helps them to move out of poverty"
+ ],
+ "hhd34-sdg-12": [
+  "SDG 6 (clean water and sanitation) is addressed directly, because students gain safe water and toilets",
+  "SDG 3 improves because fewer children catch diarrhoeal diseases from dirty water",
+  "SDG 4 (quality education) improves because children are sick less often and girls are more likely to stay at school during menstruation when they have private toilets",
+  "More years of education then lead to better health knowledge, which further supports SDG 3"
+ ],
+ "hhd34-sdg-13": [
+  "Fall = 320 − 200 = 120 over 12 years, which is 10 per year",
+  "The country needs a further fall of 200 − 70 = 130, so it would take 130 ÷ 10 = 13 more years",
+  "Training more midwives for rural clinics could speed this up",
+  "Because complications such as severe bleeding would be treated sooner"
+ ],
+ "vce-hhd34-sdg-c1": [
+  "SDG 5: gender equality gives women more education, decision-making power and access to health services, such as family planning and skilled birth attendants",
+  "This reduces maternal and child mortality",
+  "SDG 1: reducing poverty allows families to afford nutritious food, clean water, health care and safe housing, reducing infectious disease",
+  "This reduces infectious disease and malnutrition",
+  "Both address underlying causes of poor health, so progress on them supports SDG 3 targets"
+ ],
+ "hhd34-who-6": [
+  "Goal: the attainment by all peoples of the highest possible level of health",
+  "One priority is achieving universal health coverage, so that all people can access the health services they need without financial hardship"
+ ],
+ "hhd34-who-7": [
+  "One action, such as monitoring disease outbreaks around the world",
+  "A second action, such as coordinating responses between countries or supplying vaccines and guidance",
+  "This helps contain outbreaks quickly, reducing deaths and the spread of disease"
+ ],
+ "hhd34-who-11": [
+  "The WHO collects evidence on how climate change affects health, such as heat illness and the spread of malaria",
+  "It gives the country advice and training on early warning systems and on making clinics able to withstand floods and power cuts",
+  "Health services can then keep running and respond faster, so fewer people become ill or die"
+ ],
+ "hhd34-who-12": [
+  "The WHO coordinates the response between countries by sharing data, giving advice and helping countries that lack resources",
+  "A national health department makes and carries out decisions within its own country, such as running testing sites and vaccination clinics"
+ ],
+ "hhd34-who-13": [
+  "90% − 55% = 35 percentage points",
+  "0.35 × 200 000 = 70 000 more children each year",
+  "One benefit explained, such as fewer children catching the disease, so under-five mortality falls",
+  "A second benefit explained, such as hospitals having more beds, or parents missing less work"
+ ],
+ "vce-hhd34-who-c1": [
+  "The WHO sets health standards and guidelines, supports countries to strengthen health systems and work towards universal health coverage",
+  "Runs vaccination and disease control programs (for example for malaria and tuberculosis)",
+  "Coordinating responses to emergencies",
+  "These directly address SDG 3 targets such as ending epidemics, reducing child and maternal mortality and achieving universal health coverage"
+ ],
+ "hhd34-aid-6": [
+  "Bilateral aid is given by one government directly to another, such as Australia funding a health program in Papua New Guinea",
+  "Multilateral aid is given by governments through international organisations, such as contributions to the WHO or UNICEF, which then distribute it"
+ ],
+ "hhd34-aid-7": [
+  "Community involvement: when local people help design and run a program, it meets their real needs",
+  "Local people are then more likely to support it",
+  "Sustainability: effective programs build local skills and infrastructure so benefits continue after funding ends",
+  "It doesn’t create dependence"
+ ],
+ "hhd34-aid-12": [
+  "Working pumps: 40 − 28 = 12, and 12 ÷ 40 × 100 = 30%",
+  "The NGO could have trained local people to maintain and repair the pumps, so that they lasted",
+  "It could also have asked the village which type of pump suited its needs and which parts could be bought nearby",
+  "People would then feel ownership of the pumps and could keep them running"
+ ],
+ "hhd34-aid-13": [
+  "NGOs often work directly with communities, so they understand local needs and can run small projects that suit them",
+  "They can also work in places where a government is weak or not trusted",
+  "Bilateral aid usually involves much larger sums, so it can pay for major projects such as hospitals, roads and teacher training across a whole country",
+  "It can also strengthen the systems of the partner government, which NGOs are usually too small to do"
+ ],
+ "hhd34-aid-14": [
+  "Naming one SDG, such as SDG 3 (good health and wellbeing), and what the nurses can do for it",
+  "This reduces under-five and maternal mortality",
+  "Naming a second SDG, such as SDG 4 (quality education), and how the program meets it",
+  "Nurses can pass on health knowledge to families. Children who are healthier also miss less school"
+ ],
+ "vce-hhd34-aid-c1": [
+  "Australia's aid program, managed by DFAT, focuses on the Indo-Pacific region",
+  "It funds programs in health, education, gender equality, water and sanitation and climate resilience",
+  "These programs directly support SDGs 3, 4, 5, 6 and 13",
+  "It works in partnership with partner-country governments (bilateral), multilateral organisations such as the WHO and the Global Fund, NGOs such as the Fred Hollows Foundation, and the private sector",
+  "Partnerships share expertise and resources and help programs reach communities, making progress on the SDGs more effective"
+ ],
+ "hhd34-isa-6": [
+  "An individual can donate to a reputable NGO, such as one providing clean water projects",
+  "The funds help communities access safe water, reducing disease and allowing children to attend school"
+ ],
+ "hhd34-isa-7": [
+  "By volunteering or fundraising for an organisation such as the Red Cross, an individual adds to its resources and reach",
+  "The organisation can then deliver programs such as disaster relief or health education that improve health status",
+  "This also expands people’s opportunities, which promotes human development"
+ ],
+ "hhd34-isa-11": [
+  "Money can be sent quickly, and an aid organisation can use it for what people need most, such as food, water or medicine",
+  "It can often buy goods nearby, which supports local sellers",
+  "Clothes cost money to sort and ship, arrive slowly and don’t meet the main need in a famine, so donating money is more effective"
+ ],
+ "hhd34-isa-12": [
+  "$1800 ÷ $4.50 = 400 nets",
+  "400 × 2 = 800 people protected",
+  "Fewer of these people will be bitten by mosquitoes that carry malaria, so morbidity and mortality from malaria fall",
+  "Children miss less school and adults miss less work, so they can gain knowledge and earn an income, which expands their choices"
+ ],
+ "hhd34-isa-13": [
+  "Some people believe that one person can’t make a difference to such a large problem",
+  "Others don’t have the money or time to help",
+  "An organisation could respond to the first by showing exactly what a small donation achieves, such as the cost of vaccinating one child",
+  "This helps people to see a clear result from their action"
+ ],
+ "vce-hhd34-isa-c1": [
+  "Individual actions such as donating and ethical purchasing provide resources and support fairer trade",
+  "Collective social action such as campaigns can pressure governments to increase aid or change policy",
+  "However, individual contributions are small relative to the scale of global problems, and their effect depends on organisations using funds well",
+  "Action is most effective when many people act together and support well-run programs"
+ ],
+ "vce-hhd34-challenge-2": [
+  "Naming a sociocultural factor, such as lower average income and education in remote areas",
+  "Explaining its effect, such as less access to healthy food and lower health literacy",
+  "Naming an environmental factor, such as fresh food being dearer and harder to find",
+  "Another effect of remoteness, such as limited access to GPs and diabetes educators, so conditions are diagnosed later"
+ ],
+ "vce-hhd34-challenge-3": [
+  "Fewer smokers would reduce the incidence of lung cancer and cardiovascular disease over time",
+  "Life expectancy increases, because there are fewer premature deaths",
+  "It also reduces years lived with chronic disease",
+  "DALYs (burden of disease) fall as a result"
+ ],
+ "vce-hhd34-challenge-5": [
+  "The NDIS provides funding based on each person's individual needs",
+  "So people with permanent and significant disability receive the support they need regardless of income",
+  "This reduces disadvantage and gives them more equal opportunities to participate in work, education and community life"
+ ],
+ "vce-hhd34-challenge-7": [
+  "In many low-income countries women have limited access to skilled birth attendants, emergency obstetric care and family planning, often",
+  "Because of poverty, distance and gender discrimination",
+  "Complications such as haemorrhage and infection are therefore not treated in time"
+ ],
+ "vce-hhd34-challenge-8": [
+  "SDG 12 aims to reduce waste, pollution and chemical exposure and use resources sustainably",
+  "Less pollution of air, water and soil reduces respiratory disease, poisoning and other illness",
+  "This helps achieve SDG 3 targets, such as reducing deaths from hazardous chemicals and pollution"
+ ],
+ "vce-hhd34-challenge-10": [
+  "Conflict causes deaths and injuries, destroys hospitals and supply chains, and displaces people into crowded camps where infectious disease spreads",
+  "Vaccination programs and maternal care are disrupted",
+  "So child and maternal mortality rise, moving away from SDG 3 targets"
+ ]
+}
