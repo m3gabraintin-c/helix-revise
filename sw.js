@@ -60,8 +60,11 @@ self.addEventListener("fetch", e => {
   if (!s) return;
   if (s === "network-first") {
     // Key every navigation to the one cached page, whatever the hash or query.
-    const key = new Request("index.html");
-    e.respondWith(fetch(req).then(r => (r.ok && caches.open(CACHE).then(c => c.put(key, r.clone())), r)).catch(() => caches.match(key).then(r => r || caches.match("./"))));
+    // Another file opened in a tab (a README, say) is also a navigation, so only the site's own page is stored. The copy is made before
+    // the page starts reading the response, as a response can't be copied after that.
+    const key = new Request("index.html"), own = [new URL("./", self.location.href).pathname, new URL("index.html", self.location.href).pathname].includes(new URL(req.url).pathname);
+    const keep = r => { if (r.ok && own) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(key, copy)); } return r; };
+    e.respondWith(fetch(req).then(keep).catch(() => caches.match(key).then(r => r || caches.match("./"))));
   } else if (s === "module") {
     e.respondWith(fetch(req, { cache: "no-cache" }).then(r => put(req, r)).catch(() => caches.match(req).then(r => r || Response.error())));
   } else if (s === "swr") {

@@ -20,11 +20,21 @@ try {
     if (Object.keys(progress).length) localStorage.setItem(KEY, JSON.stringify(progress));
   }
 } catch { progress = {}; }
+// Another tab may have saved since this one loaded, so each write starts from what is stored and changes only its own key.
+const readJSON = k => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } };
+// Best scores only rise, so for a key held in both places the better one is right.
+const syncProgress = () => {
+  const out = { ...progress };
+  for (const [k, v] of Object.entries(cleanProgress(readJSON(KEY)))) { const p = out[k]; if (!p || v.best * p.total >= p.best * v.total) out[k] = v; }
+  progress = out;
+};
 function setProgress(key, v) {
+  syncProgress();
   progress = { ...progress, [key]: v };
   try { if (!restoring) localStorage.setItem(KEY, JSON.stringify(progress)); } catch {}
 }
 function saveScore(key, got, of) {
+  syncProgress();
   const prev = progress[key];
   const better = !prev || got * prev.total > prev.best * of; // compare got/of with best/total without dividing
   setProgress(key, { best: better ? got : prev.best, total: better ? of : prev.total, attempts: (prev && prev.attempts || 0) + 1 });
@@ -35,11 +45,21 @@ function saveScore(key, got, of) {
 // entry: { id, part (part index or null), slug (subtopic tested), got, of, times, first, last, right, pick, draft, reason, note, done }
 const EKEY = "helix-errors-v1";
 let elog = { auto: true, items: {} };
-try {
-  const s = JSON.parse(localStorage.getItem(EKEY) || "null");
-  if (s && s.items && typeof s.items === "object") elog = { auto: s.auto !== false, items: s.items };
-} catch {}
-const saveLog = () => { try { if (!restoring) localStorage.setItem(EKEY, JSON.stringify(elog)); } catch {} };
+const readLog = () => { const s = readJSON(EKEY); return s && s.items && typeof s.items === "object" ? { auto: s.auto !== false, items: s.items } : null; };
+elog = readLog() || elog;
+// Saves the entry under k (or its removal), or the auto setting when k is left out, on top of what is stored now.
+let logFull = false; // the last save failed (storage full or blocked), so this tab's copy is ahead of the stored one
+const saveLog = k => {
+  const s = logFull ? null : readLog();
+  if (s && k === undefined) elog = { auto: elog.auto, items: s.items };
+  else if (s) { const e = elog.items[k]; if (e) s.items[k] = e; else delete s.items[k]; elog = s; }
+  try { if (!restoring) localStorage.setItem(EKEY, JSON.stringify(elog)); logFull = false; } catch { logFull = true; }
+};
+// Another tab saved or cleared one of these: take its copy.
+window.addEventListener("storage", e => {
+  if (e.key === KEY || e.key === null) progress = cleanProgress(readJSON(KEY));
+  if (e.key === EKEY || e.key === null) elog = readLog() || { auto: true, items: {} };
+});
 const ymdLocal = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const today = () => ymdLocal(new Date());
 const ekey = (q, p) => p ? `${q.id}#${p.label}` : q.id;
@@ -74,7 +94,7 @@ function logResult(q, p, got, of, extra, force) {
     { slug: p ? p.topic : slugOfQ[q.id], got, of }, got, of, today(), elog.auto, force);
   if (!n) return;
   elog.items[k] = got >= of && !force ? n : Object.assign(n, extra || {});
-  saveLog();
+  saveLog(k);
 }
 // What the error log page shows. A subject page sets it before linking there.
 const elFilter = { subject: "", slug: "", show: "open" };

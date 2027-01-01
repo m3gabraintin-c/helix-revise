@@ -78,6 +78,8 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 
 `tests/e2e/flashcards.test.mjs` does a flashcard round with the keyboard, reloads, and does another offline.
 
+`tests/e2e/regressions.test.mjs` holds one test per bug that only showed in the real page, such as two open tabs overwriting each other or a dead link back to the page you're on. Add a test there when you fix another.
+
 `tests/e2e/a11y.test.mjs` runs axe-core on the home, subject, practice, answered-question, results, exam-style test, record and settings pages in light and dark mode, and on the admin page (it starts `admin/server.py` on a free port). Any serious or critical violation fails it; moderate and minor ones are printed only.
 
 `tests/e2e/phone.test.mjs` opens the main pages in WebKit at iPhone size and in Chromium at 360 px wide: a quiz, a multi-part question, search, the print view, settings and every subject page. It fails on an uncaught error, sideways scrolling, or a tap target under 24 px (links inside a sentence are exempt). CI runs it in its own `phone` job. The cloud container has no WebKit, so that half is skipped there.

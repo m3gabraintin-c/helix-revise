@@ -9524,7 +9524,7 @@ Explanation: At the minimum force the block is about to slide down, so friction 
 
 Explanation: You need both resolutions and the limiting condition F = μR.
 
-**A1704.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.
+**A1704.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.16 N.
 <!-- id: specialist-6-3-22 -->
 
 Explanation: By symmetry the tensions are equal. Resolve vertically, measuring the angles from the vertical.

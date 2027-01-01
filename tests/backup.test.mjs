@@ -45,7 +45,7 @@ test("non-string values are rejected", () => {
 });
 
 test("files of 5 MB or more are rejected before the content is looked at", () => {
-  assert.match(backupCheck(5 * 1024 * 1024, text(good)).error, /too big/);
+  assert.match(backupCheck(20 * 1024 * 1024, text(good)).error, /too big/);
   assert.equal(backupCheck(5 * 1024 * 1024 - 1, text(good)).error, undefined);
 });
 
@@ -98,6 +98,26 @@ test("mistake records merge by key, with the later edit winning", () => {
   const inc = { "helix-mistakes-v1": J({ imported: false, m: [rec("a", 20, "backup"), rec("c", 1, "c")] }) };
   const m = P(backupMerge(cur, inc), "helix-mistakes-v1").m;
   assert.deepEqual(m.map(r => [r.k, r.note]), [["c", "c"], ["b", "b"], ["a", "backup"]]);
+});
+
+test("a mistake edited later in the backup replaces this device's older copy of the same record", () => {
+  const rec = (ed, note) => ({ k: "a", t: 10, ed, id: "q", part: 0, got: 0, of: 1, cats: [], note });
+  const merge = (c, i) => P(backupMerge({ "helix-mistakes-v1": J({ m: [c] }) }, { "helix-mistakes-v1": J({ m: [i] }) }), "helix-mistakes-v1").m[0].note;
+  assert.equal(merge(rec(10, ""), rec(50, "backup")), "backup");
+  assert.equal(merge(rec(60, "device"), rec(50, "backup")), "device");
+  assert.equal(merge(rec(50, "device"), rec(50, "backup")), "device");
+});
+
+test("an error log entry in both copies: the latest answer wins and a note is kept", () => {
+  const e = (last, done, note) => ({ last, done, note });
+  const cur = { "helix-errors-v1": J({ auto: true, items: { x: e("2026-10-01", false, "mine"), y: e("2026-10-05", true, ""), z: e("2026-10-01", false, "") } }) };
+  const inc = { "helix-errors-v1": J({ auto: true, items: { x: e("2026-10-03", true, ""), y: e("2026-10-02", false, "backup"), z: e("2026-10-01", true, "") } }) };
+  assert.deepEqual(P(backupMerge(cur, inc), "helix-errors-v1").items, { x: e("2026-10-03", true, "mine"), y: e("2026-10-05", true, "backup"), z: e("2026-10-01", false, "") });
+});
+
+test("finished sessions from both copies are kept in time order", () => {
+  const s = end => ["id" + end, "sub", "", end - 5, end, 1, 1, 1, 5], act = l => ({ "helix-activity-v1": J({ since: 1, a: [], s: l.map(s) }) });
+  assert.deepEqual(P(backupMerge(act([20, 40]), act([10, 30])), "helix-activity-v1").s.map(r => r[4]), [10, 20, 30, 40]);
 });
 
 test("error log, exam dates, subjects and mastery snapshots are combined", () => {

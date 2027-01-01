@@ -128,7 +128,7 @@ function examRun(qs, sj, mins) {
   }
   function confirmFinish() {
     save(); const blank = ans.filter(x => x === null).length;
-    if (blank && left() > 0) {
+    if (blank && (!limit || left() > 0)) {
       const msg = app.querySelector("#xmconf") || app.querySelector(".view").appendChild(Object.assign(document.createElement("div"), { id: "xmconf", className: "card pad stack" }));
       msg.innerHTML = `<p>${blank} ${blank === 1 ? "question is" : "questions are"} unanswered. Finish anyway?</p><div class="row" style="gap:8px"><button class="btn btn-primary" id="xyes">Finish and mark</button><button class="btn btn-ghost" id="xno">Keep going</button></div>`;
       msg.querySelector("#xyes").onclick = finish; msg.querySelector("#xno").onclick = () => { msg.remove(); app.querySelector(".qprompt").focus(); };

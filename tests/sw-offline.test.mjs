@@ -34,7 +34,7 @@ function makeWorker({ cdnUp = true } = {}) {
     return new Response(`body of ${url}`, { status: 200 });
   }
   const handlers = {};
-  const self = { location: { origin: ORIGIN }, addEventListener: (t, f) => { handlers[t] = f; }, skipWaiting: async () => {}, clients: { claim: async () => {} } };
+  const self = { location: { origin: ORIGIN, href: BASE + "sw.js" }, addEventListener: (t, f) => { handlers[t] = f; }, skipWaiting: async () => {}, clients: { claim: async () => {} } };
   // Relative URLs in the worker resolve against its own location, as in a browser.
   class Req extends Request { constructor(u, o) { super(new URL(u, BASE), o); } }
   new Function("self", "caches", "fetch", "Request", "addEventListener", SRC)(self, caches, fetch, Req, self.addEventListener);

@@ -95,7 +95,7 @@ function subjectView(id) {
   const toXs = app.querySelector("#toXs");
   if (toXs) toXs.onclick = () => { const h = app.querySelector("#xs-h"); h.tabIndex = -1; h.focus(); h.scrollIntoView({ block: "start" }); };
   const toLog = app.querySelector("#toLog");
-  if (toLog) toLog.onclick = () => { elFilter.subject = id; elFilter.show = "open"; };
+  if (toLog) toLog.onclick = () => { elFilter.subject = id; elFilter.slug = ""; elFilter.show = "open"; };
 }
 
 function quizView(slug) {

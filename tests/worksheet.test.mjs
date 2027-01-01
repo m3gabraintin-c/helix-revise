@@ -8,11 +8,11 @@ const start = source.indexOf("/* <worksheet> */"), end = source.indexOf("/* </wo
 assert.ok(start > 0 && end > start, "worksheet markers not found in js/print.js");
 const { worksheetHtml } = new Function(source.slice(start, end) + "\nreturn { worksheetHtml };")();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const deps = { txt: esc, esc, marksOf: q => q.marks || 2 };
+const deps = { txt: esc, esc, marksOf: q => q.marks || 2, info: p => esc(p.text) + (p.table ? "[table]" : "") };
 
 const mcq = { id: "a1", type: "mcq", prompt: "Pick one", options: ["red", "green", "blue"], answer: 2, explanation: "Because blue." };
 const short = { id: "a2", type: "short", prompt: "Explain <why>", answer: "Model answer", marks: 3 };
-const multi = { id: "a3", type: "multi", title: "A kettle", marks: 3, pieces: [{ kind: "info", text: "A 2000 W kettle." },
+const multi = { id: "a3", type: "multi", title: "A kettle", marks: 3, pieces: [{ kind: "info", text: "A 2000 W kettle.", table: { rows: [["V", "230"]] } },
   { kind: "part", label: "a", question: "Find I.", marks: 1, answer: "8.7 A", n: 0 }, { kind: "part", label: "b", question: "Find R.", marks: 2, answer: "26 Ω", n: 1 }] };
 multi.parts = multi.pieces.filter(p => p.kind === "part");
 const out = worksheetHtml([mcq, short, multi], deps);
@@ -22,6 +22,7 @@ test("questions are numbered in order, with options lettered", () => {
   assert.equal((qs.match(/<li>/g) || []).length >= 3, true);
   assert.ok(qs.indexOf("Pick one") < qs.indexOf("Explain") && qs.indexOf("Explain") < qs.indexOf("A kettle"));
   assert.match(qs, /<b>A\.<\/b> red.*<b>B\.<\/b> green.*<b>C\.<\/b> blue/);
+  assert.match(qs, /A 2000 W kettle\.\[table\]/, "a table is part of the question");
   assert.ok(qs.startsWith('<ol class="wsq">'), "questions are an ordered list, so the browser numbers them");
 });
 
