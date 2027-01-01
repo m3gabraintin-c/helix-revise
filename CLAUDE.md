@@ -12,7 +12,7 @@ Helix Revise is a free VCE revision site: one static page, `index.html`, that fe
 | `js/` | The app, as plain ES modules loaded directly by the browser. `main.js` starts it. See "Code layout" in `README.md`. |
 | `data/index.json` | Catalogue fetched at startup: `S` subjects/topics/subtopics, `E`, `C` challenge ids, `M` subtopic weights and prerequisites, and the derived `N`, `X`, `P`, `D`. |
 | `data/<subjectId>.json` | One subject's `Q` (questions by subtopic slug), `X` (exam-style), `T` (type, marks, minutes), `DIFF` (difficulty). Fetched on demand. |
-| `content/` | Optional AI-written refreshers (`notes/`), hints (`hints/`), glossary, and `answers.json` (auto-marked numeric answers). |
+| `content/` | Optional AI-written refreshers (`notes/`), hints (`hints/`), marking points for written questions (`points/`), glossary, and `answers.json` (auto-marked numeric answers). |
 | `questions/` | Markdown copy of every question. Generated from `data/`; never edit by hand. |
 | `db/` | SQLite question database. `data.sql` is tracked; `helix.sqlite` is built locally. See `db/README.md`. |
 | `admin/` | Local admin page (`python3 admin/server.py`) for editing question metadata. |
@@ -61,6 +61,7 @@ The pure logic in `js/` sits in marked blocks such as `/* <mastery-engine> */ �
 | `automark` (numeric answers, expressions, exact values) | `automark.test.mjs`, `automark-expr.test.mjs`, `automark-exact.test.mjs` |
 | `exam-plan`, `ics` | `plan.test.mjs`, `ics.test.mjs` |
 | `share-codec` | `share.test.mjs` |
+| `cover-marks` (marks that count towards a subtopic's progress) | `points.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
 | `backup-note` | `backup-note.test.mjs` |
 | `flashcards` | `flashcards.test.mjs` |
@@ -75,6 +76,8 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
 
 `tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses. A second test covers the home page's backup reminder: shown, hidden during a quiz, dismissed, and gone after a download.
+
+`tests/e2e/points.test.mjs` marks a written answer point by point, by mouse and keyboard, and checks the fallback when the points can't load.
 
 `tests/e2e/flashcards.test.mjs` does a flashcard round with the keyboard, reloads, and does another offline.
 
@@ -92,6 +95,7 @@ A smoke failure with "uncaught errors" usually means a view threw while renderin
 2. After editing `data/` directly, run `python3 scripts/db.py sync` and commit `db/data.sql` with the data. Skipping this is how the database drifted before.
 3. Regenerate and check: `python3 scripts/build_questions.py && python3 scripts/verify.py && python3 scripts/validate_data.py`.
 4. If a written answer is a single number, exact value or expression, `python3 scripts/extract_answers.py` refreshes `content/answers.json`.
+5. A self-marked written question worth 2 or more marks needs marking points in `content/points/<subjectId>.json`: one short string for each mark. If you change a question's marks, change its points too. `validate_data.py` checks the count and prints how many questions still have none.
 
 Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
 
@@ -105,7 +109,7 @@ Rules for the data, enforced by `verify.py` and `validate_data.py` where they ca
 - Literature uses public-domain passages only. English quotations must be exact; in-copyright texts get short, few quotes or none.
 - Questions that come in as drafts go to `pending/` until reviewed. `pending/README.md` has the steps; refresh its tables with `python3 scripts/pending_report.py --write`.
 
-Optional content (`content/notes`, `content/hints`, glossary) isn't in the database, so it needs no `db.py sync`.
+Optional content (`content/notes`, `content/hints`, `content/points`, glossary) isn't in the database, so it needs no `db.py sync`.
 
 ## Code conventions
 

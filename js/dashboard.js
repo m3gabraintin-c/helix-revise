@@ -175,8 +175,9 @@ const SHORTCUTS = [
   ["Written questions", [
     [["R"], "Show the model answer"],
     [["Ctrl", "Enter"], "Show the model answer while typing in the answer box (⌘ Enter on a Mac)"],
-    [["G"], "Mark it as got it"],
-    [["M"], "Mark it as missed it"]]],
+    [["1–9"], "Tick a marking point (Enter saves your mark)"],
+    [["G"], "Mark it as got it, or every point as made"],
+    [["M"], "Mark it as missed it, or no points as made"]]],
   ["Multi-part questions", [
     [["N"], "Show the next step of a worked solution"],
     [["R"], "Show the full worked solution"]]],

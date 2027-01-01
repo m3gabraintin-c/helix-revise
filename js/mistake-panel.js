@@ -15,6 +15,7 @@ const stuckHtml = (name, steps, cur, label) => {
   return `<fieldset class="mfs"><legend>Where did you get stuck? <span class="muted">(optional)</span></legend><div class="mstuck">
       ${opt("", "Not saying")}${opt("start", "I could not get started")}${steps.map((s, i) => opt(String(i), `<b>${label} ${i + 1}:</b> ${txt(s)}`)).join("")}${opt("none", "I did not get stuck: it was a slip, or I left something out")}</div></fieldset>`;
 };
+const missHtml = l => `<div><b class="small">Points you missed</b><ul class="small ptm">${l.map(x => `<li>${txt(x)}</li>`).join("")}</ul></div>`;
 const compareHtml = (q, r) => { const pts = answerPoints(q.answer), mk = QT[q.id] && QT[q.id][1];
   return `<details class="mcmp"><summary>Compare your answer with the model answer</summary><div class="mcmpg">
       <div><b class="small">Your answer</b>${r.draft ? `<p class="small eldraft">${txt(r.draft)}</p>` : `<p class="small muted">You did not write an answer.</p>`}</div>
@@ -31,7 +32,7 @@ function mpanelHtml(r, opts) {
       <fieldset class="mfs"><legend>${lead} <span class="muted">Pick any that apply, or skip this.</span></legend>${catChips(misSubj(r), r.cats)}</fieldset>
       <details class="mmore"${o.open ? " open" : ""}><summary>${has ? "More detail" : "Add more detail"}</summary><div class="stack" style="gap:14px">
         ${q.type === "mcq" && Number.isInteger(r.pick) ? `<label class="mfield"><span>Why did you choose ${L(r.pick)}? <span class="muted">(optional)</span></span><textarea class="ans" data-mf="why" maxlength="${TXT_MAX}">${esc(r.why || "")}</textarea></label>` : ""}
-        ${steps.length ? stuckHtml(`ms-${r.id}-${r.part}-${r.k}`, steps, r.stuck || "", p ? (p.sample ? "Marking point" : "Step") : "Point") : ""}
+        ${steps.length && !(r.miss && !r.stuck) ? stuckHtml(`ms-${r.id}-${r.part}-${r.k}`, steps, r.stuck || "", p ? (p.sample ? "Marking point" : "Step") : "Point") : ""}
         ${q.type === "short" && o.compare !== false ? compareHtml(q, r) : ""}
         <label class="mfield"><span>What confused you? <span class="muted">(optional)</span></span><textarea class="ans" data-mf="note" maxlength="${TXT_MAX}">${esc(r.note || "")}</textarea></label>
       </div></details>
@@ -53,4 +54,4 @@ app.addEventListener("input", e => { if (e.target.matches && e.target.matches("t
 
 const ltabs = cur => `<nav class="ltabs" aria-label="Mistakes"><a href="#errors"${cur === "errors" ? ' aria-current="page"' : ""}>Error log</a><a href="#mistakes"${cur === "mistakes" ? ' aria-current="page"' : ""}>Mistake analysis</a></nav>`;
 
-export { misSub, misSubj, L, mpanelHtml, mpartHtml, ltabs };
+export { misSub, misSubj, L, missHtml, mpanelHtml, mpartHtml, ltabs };

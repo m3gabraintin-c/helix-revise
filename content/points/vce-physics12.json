@@ -1,0 +1,1800 @@
+{
+ "physics12a1-tkp-6": [
+  "(a) 77 − 273 = −196 °C",
+  "(b) 20 + 273 = 293 K",
+  "293 − 77 = 216 K"
+ ],
+ "physics12a1-tkp-7": [
+  "Temperature as average particle kinetic energy",
+  "Internal energy as the total kinetic and potential energy of all particles",
+  "A two-body example"
+ ],
+ "physics12a1-tkp-8": [
+  "Heating increases the average kinetic energy (and speed) of the air particles",
+  "Particles collide with the can walls more frequently",
+  "Each collision exerts a greater force (greater change in momentum), at constant volume"
+ ],
+ "physics12a1-tkp-26": [
+  "(a) 25 + 273 = 298 K",
+  "(b) 350 − 273 = 77 °C"
+ ],
+ "physics12a1-tkp-27": [
+  "Air molecules are in constant random motion",
+  "They collide with the smoke particles from all directions",
+  "At any instant the collisions on different sides do not balance, so there is a net force and the smoke particle moves in a random, jerky way"
+ ],
+ "physics12a1-tkp-28": [
+  "At the same temperature the average translational kinetic energies are equal",
+  "Since ½mv² is equal, v is proportional to 1/√m",
+  "Ratio of speeds = √(16/4) = 2, so helium particles are on average twice as fast"
+ ],
+ "physics12a1-tkp-29": [
+  "When the objects are in contact, particles at the interface collide and transfer kinetic energy from the particles with greater average kinetic energy to those with less",
+  "There is a net transfer from the hotter to the colder object until the average random kinetic energy per particle is the same in both",
+  "At this point the temperatures are equal and there is no net energy transfer"
+ ],
+ "physics12a1-tkp-30": [
+  "Solid: particles are closely packed in fixed positions and vibrate about them",
+  "Liquid: particles are close together but not in fixed positions, and they move past one another",
+  "Gas: particles are far apart and move rapidly and randomly, with negligible forces between them except in collisions"
+ ],
+ "physics12a1-tkp-31": [
+  "(a) 120 + 273 = 393 K",
+  "−153 + 273 = 120 K",
+  "(b) Change = 393 − 120 = 273 K (a decrease of 273 K)"
+ ],
+ "physics12a1-tkp-32": [
+  "The particles in the liquid have a range of kinetic energies, and the fastest, most energetic particles near the surface escape as vapour",
+  "The particles that escape take away more than the average kinetic energy",
+  "The average kinetic energy of the remaining particles therefore falls, so the temperature decreases"
+ ],
+ "physics12a1-tkp-33": [
+  "Average kinetic energy is proportional to the temperature in kelvin, not degrees Celsius",
+  "10 °C = 283 K and 20 °C = 293 K",
+  "The ratio is 293/283 ≈ 1.04, so the kinetic energy increases by only about 4% and the claim is incorrect"
+ ],
+ "physics12a1-tkp-38": [
+  "(a) 250 K and 500 K",
+  "(b) Average kinetic energy is proportional to absolute temperature, so the ratio is 500/250 = 2",
+  "(c) Speed is proportional to √T, so the ratio is √2 ≈ 1.4"
+ ],
+ "physics12a1-tkp-39": [
+  "The temperature of the air falls, so the average kinetic energy and speed of the particles decrease",
+  "The particles hit the balloon wall less often and with less force, so the internal pressure falls below the outside pressure",
+  "The greater external pressure compresses the balloon until the pressures are equal again, so the volume decreases"
+ ],
+ "physics12a1-shc-7": [
+  "(a) Q = mcΔT = 1.50 × 4180 × 82.0 = 5.14 × 10⁵ J",
+  "(b) t = Q/P = 514 140/2000 = 257 s",
+  "(c) Energy input = 514 140/0.85 = 6.05 × 10⁵ J",
+  "t = 604 871/2000 = 302 s"
+ ],
+ "physics12a1-shc-8": [
+  "c = 15 000/(1.0 × 17) = 882 J kg⁻¹ K⁻¹ (≈ 880)",
+  "(b) Some energy is lost to the surroundings so the block gains less energy than Pt, yet the student used the full Pt, giving too large a value",
+  "Improvement: insulate the block (e.g. lag it with foam)"
+ ],
+ "physics12a1-shc-26": [
+  "Specific heat capacity is the energy required to raise the temperature of 1 kg of a substance by 1 K",
+  "Its SI unit is J kg⁻¹ K⁻¹"
+ ],
+ "physics12a1-shc-27": [
+  "Q = Pt = 2400 × 240 = 5.76 × 10⁵ J",
+  "ΔT = Q/(mc) = 576 000/(5.0 × 4180) = 27.6 K",
+  "Final temperature = 15 + 27.6 = 42.6 °C"
+ ],
+ "physics12a1-shc-28": [
+  "Measure the mass of the block with a balance",
+  "Heat it with an electric heater of known power (or measured voltage and current) for a measured time, recording the initial and final temperatures with a thermometer, with the block insulated to reduce losses",
+  "Calculate the energy supplied using Q = Pt (or VIt) and the temperature rise ΔT",
+  "Calculate c = Q/(mΔT)"
+ ],
+ "physics12a1-shc-38": [
+  "(a) E = Pt = 100 × 600 = 6.0 × 10⁴ J",
+  "(b) c = Q/(mΔT) = 6.0 × 10⁴/(0.50 × 24.0) = 5.0 × 10³ J kg⁻¹ K⁻¹",
+  "(c) Some energy was lost to the surroundings, so the water absorbed less than Pt and the measured ΔT was smaller",
+  "Improve by insulating or lidding the container (and stirring the water) to reduce the energy loss"
+ ],
+ "physics12a1-lat-7": [
+  "The melting energy (16 700 J)",
+  "The melted ice warming term",
+  "The warm water cooling term",
+  "Solving for T = 10.0 °C"
+ ],
+ "physics12a1-lat-8": [
+  "Temperature depending on average kinetic energy",
+  "Energy breaking bonds and raising potential energy",
+  "Kinetic energy staying constant until melting finishes"
+ ],
+ "physics12a1-lat-25": [
+  "Specific latent heat of vaporisation is the energy required to change 1 kg of a liquid to a gas at its boiling point without a change in temperature",
+  "Unit J kg⁻¹"
+ ],
+ "physics12a1-lat-27": [
+  "Temperature rises steadily as ice warms to 0 °C",
+  "A horizontal section at 0 °C while the ice melts",
+  "A rise to 100 °C that is less steep than the ice section, as water has a higher specific heat capacity",
+  "A longer horizontal section at 100 °C during boiling because L vaporisation is much greater than L fusion, then a steady rise as steam is heated"
+ ],
+ "physics12a1-lat-29": [
+  "Energy to cool water = 0.400 × 4180 × 20.0 = 33 440 J; energy to freeze = 0.400 × 3.34 × 10⁵ = 133 600 J; total = 167 040 J",
+  "t = E/P",
+  "t = 167 040 ÷ 150 = 1.11 × 10³ s (about 18.6 minutes)"
+ ],
+ "physics12a1-ccr-6": [
+  "The tile being a better conductor",
+  "Energy leaving the foot faster",
+  "Skin temperature dropping faster"
+ ],
+ "physics12a1-ccr-7": [
+  "Conduction through the pot base",
+  "Heated water becoming less dense and rising",
+  "Convection currents circulating energy to the top"
+ ],
+ "physics12a1-ccr-8": [
+  "Evacuated space between the walls reduces conduction and convection (no particles to transfer energy)",
+  "Silvered surfaces reduce radiation (low emissivity, reflecting infrared)",
+  "Insulating stopper reduces conduction and convection at the opening (poor conductor and traps air)"
+ ],
+ "physics12a1-ccr-28": [
+  "Air next to the radiator is heated, expands and becomes less dense, so it rises",
+  "Cooler, denser air moves in to replace it, producing a convection current that circulates warm air around the room"
+ ],
+ "physics12a1-ccr-29": [
+  "Substitute into P = kAΔT/L",
+  "P = 0.040 × 12 × 15 ÷ 0.10",
+  "P = 72 W"
+ ],
+ "physics12a1-ccr-30": [
+  "The matt black surface is a good absorber of radiation, so it absorbs most of the radiation from the Sun",
+  "The white surface reflects much of the incident radiation, so less energy is absorbed and the white car warms less"
+ ],
+ "physics12a1-ccr-31": [
+  "The feathers trap many small pockets of air",
+  "Air is a poor conductor, so conduction of energy away from the body is reduced",
+  "The pockets are too small for convection currents to form, so the trapped air stays still and convection loss is also reduced"
+ ],
+ "physics12a1-ccr-32": [
+  "Conduction transfers energy through a material by collisions or vibrations between neighbouring particles, with no overall movement of the material",
+  "Convection transfers energy by the bulk movement of a fluid, with heated, less dense fluid rising and cooler fluid sinking"
+ ],
+ "physics12a1-ccr-34": [
+  "Convection currents carry heated air upwards, away from a person standing to the side, and air is a poor conductor",
+  "The fire emits infrared radiation in all directions, which travels through the air and is absorbed by the person's skin"
+ ],
+ "physics12a1-ccr-35": [
+  "A large surface area increases the area in contact with the air, so more energy is transferred by conduction to the air and convection",
+  "Matt black surfaces are good emitters of radiation, so more energy is radiated away",
+  "Warmed air near the fins rises and is replaced by cooler air, which maintains a convection current"
+ ],
+ "physics12a1-ccr-36": [
+  "Metal is a good thermal conductor, so energy is rapidly conducted along the spoon (by free electrons and vibrations) to the handle",
+  "Wood is a poor conductor, so energy travels along it very slowly and the handle stays cool"
+ ],
+ "physics12a1-ccr-39": [
+  "Conduction: energy is passed through the glass from the warmer inner surface to the cooler outer surface by particle collisions",
+  "Convection: air next to the glass is cooled (or warmed) and circulates, carrying energy to (or away from) the glass surfaces",
+  "Radiation: the warm room surfaces and the glass emit infrared radiation, and the glass radiates to the cooler outside"
+ ],
+ "physics12a1-wien-6": [
+  "(a) T = 2.898 × 10⁻³ / 1.45 × 10⁻⁶ = 2.00 × 10³ K",
+  "(b) Peak lies in the infrared",
+  "Most energy emitted is infrared, not visible, so the lamp is inefficient as a light source"
+ ],
+ "physics12a1-wien-7": [
+  "λmax = 2.898 × 10⁻³ / 288",
+  "λmax ≈ 1.01 × 10⁻⁵ m (about 10 µm)",
+  "This is in the infrared region"
+ ],
+ "physics12a1-wien-8": [
+  "A single-peaked curve",
+  "The peak moving to shorter wavelength at higher temperature",
+  "Greater intensity at all wavelengths"
+ ],
+ "physics12a1-wien-28": [
+  "The peak wavelength halves because it is inversely proportional to the absolute temperature",
+  "The peak moves towards the visible region so a greater proportion of the emitted radiation is visible and the sphere glows brighter"
+ ],
+ "physics12a1-wien-29": [
+  "Furnace: λmax = 2.898 × 10⁻³ / 1500 = 1.93 × 10⁻⁶ m",
+  "Bench: λmax = 2.898 × 10⁻³ / 300 = 9.66 × 10⁻⁶ m",
+  "The hotter furnace has a peak wavelength five times shorter than the bench"
+ ],
+ "physics12a1-wien-30": [
+  "Conduction and convection require a medium (particles) to carry the energy, and space between the Sun and Earth is almost a vacuum",
+  "Radiation is electromagnetic waves, which can travel through a vacuum without a medium"
+ ],
+ "physics12a1-wien-31": [
+  "A dark surface is a good absorber so it absorbs more of the Sun's incident radiation than the white surface",
+  "Good absorbers are also good emitters, so the dark surface has a higher emissivity",
+  "Therefore at night the dark car radiates more energy per second and cools faster"
+ ],
+ "physics12a1-wien-32": [
+  "The vacuum between the walls prevents conduction and convection across the gap",
+  "The silvered surfaces are poor emitters of thermal radiation",
+  "They also reflect radiation back towards the hot contents, so little energy is lost by radiation"
+ ],
+ "physics12a1-wien-33": [
+  "Betelgeuse: λmax = 2.898 × 10⁻³ / 3500 = 8.28 × 10⁻⁷ m",
+  "Rigel: λmax = 2.898 × 10⁻³ / 12 000 = 2.42 × 10⁻⁷ m",
+  "Betelgeuse's peak is in the infrared with its visible output strongest at the red end, so it appears red",
+  "Rigel's peak is in the ultraviolet with strong output at the blue end of the visible, so it appears blue-white"
+ ],
+ "physics12a1-wien-34": [
+  "(a) T = 2.898 × 10⁻³ / 1.2 × 10⁻⁶ = 2.42 × 10³ K",
+  "(b) New temperature = 3.42 × 10³ K",
+  "λmax = 2.898 × 10⁻³ / 3415 = 8.5 × 10⁻⁷ m"
+ ],
+ "physics12a1-wien-35": [
+  "T = 100 + 273 = 373 K",
+  "λmax = 2.898 × 10⁻³ / 373 = 7.77 × 10⁻⁶ m",
+  "This is in the infrared region"
+ ],
+ "physics12a1-wien-36": [
+  "A blackbody is an ideal object that absorbs all radiation incident on it and emits the maximum possible thermal radiation at its temperature",
+  "Radiation entering the small hole is reflected many times inside the cavity and is almost completely absorbed, so almost none escapes",
+  "The radiation leaving the hole has a spectrum that depends only on the cavity temperature"
+ ],
+ "physics12a1-wien-37": [
+  "T = 80 + 273 = 353 K",
+  "λmax = 2.898 × 10⁻³ / 353 = 8.21 × 10⁻⁶ m, in the infrared",
+  "The hotter tea emits more infrared radiation per second than its surroundings",
+  "The camera detects this greater intensity so the cup appears brighter"
+ ],
+ "physics12a1-wien-39": [
+  "(a) λmax = 2.898 × 10⁻³/1800 = 1.6 × 10⁻⁶ m",
+  "(b) Infrared",
+  "(c) The emission spectrum is broad, and the short-wavelength side extends into the visible region, so enough red and orange light is emitted to be seen"
+ ],
+ "physics12a1-gh-6": [
+  "The natural effect from naturally occurring gases",
+  "The enhanced effect from human-added gases",
+  "The natural effect keeping Earth near 288 K rather than 255 K"
+ ],
+ "physics12a1-gh-7": [
+  "Thermal expansion: as the oceans warm",
+  "The water expands, increasing its volume",
+  "Melting of land-based ice (glaciers and ice sheets, e.g. Greenland and Antarctica) adds water to the oceans"
+ ],
+ "physics12a1-gh-8": [
+  "Sunlight being mostly visible and passing through the atmosphere",
+  "Earth emitting longer-wavelength infrared because it's cooler",
+  "Greenhouse gases absorbing and re-emitting that infrared"
+ ],
+ "physics12a1-gh-28": [
+  "Burning fossil fuels releases carbon dioxide (a greenhouse gas) into the atmosphere, increasing its concentration",
+  "The extra greenhouse gas absorbs and re-emits more of the infrared radiation emitted by the Earth, returning more energy to the surface and raising the average temperature"
+ ],
+ "physics12a1-gh-29": [
+  "λ_max = 2.898 × 10⁻³ ÷ 330 = 8.8 × 10⁻⁶ m (8.8 µm)",
+  "This is in the infrared region"
+ ],
+ "physics12a1-gh-30": [
+  "Snow compacts into ice and traps small bubbles of air from the time it fell",
+  "Analysing the gas in the bubbles at different depths gives past CO₂ concentrations, with deeper ice being older",
+  "The ratios of isotopes (e.g. oxygen or hydrogen) in the ice depend on the temperature at the time, giving past temperatures"
+ ],
+ "physics12a1-gh-31": [
+  "A positive feedback is a process in which an initial change causes a further change in the same direction, amplifying the original effect",
+  "Warming thaws permafrost, releasing trapped methane and CO₂",
+  "These greenhouse gases enhance warming, causing more thawing"
+ ],
+ "physics12a1-gh-32": [
+  "At equilibrium, the rate at which the Earth absorbs solar energy equals the rate at which it radiates energy to space",
+  "Extra CO₂ absorbs more of the infrared emitted by the surface and re-emits some back downward, so less energy escapes to space",
+  "Absorbed energy now exceeds energy radiated, so the Earth gains energy and its temperature rises",
+  "As it warms, it emits more radiation until emitted and absorbed rates are equal again at a higher temperature"
+ ],
+ "physics12a1-gh-35": [
+  "CO₂ dissolves in seawater to form carbonic acid, lowering the pH of the oceans (ocean acidification)",
+  "This makes it harder for organisms such as corals and shellfish to build calcium carbonate shells and skeletons, threatening marine ecosystems"
+ ],
+ "physics12a1-gh-36": [
+  "A large eruption injects sulfate aerosols into the upper atmosphere that reflect incoming sunlight, increasing albedo and cooling the Earth",
+  "This effect is short lived (a year or two) as the aerosols settle out",
+  "Increased CO₂ absorbs infrared emitted by the Earth, trapping more energy and causing long-lasting warming"
+ ],
+ "physics12a1-gh-37": [
+  "A cold week is a short-term weather event, the state of the atmosphere over a short time",
+  "Climate is the average of weather over long periods (decades), so global warming is assessed from long-term trends in average temperature",
+  "A single cold week is consistent with warming because short-term variation occurs about a rising average, so the claim is not valid"
+ ],
+ "physics12a1-gh-39": [
+  "Trees remove CO₂ from the air by photosynthesis, so fewer trees means less CO₂ is absorbed",
+  "Burning or decay of the cleared vegetation releases stored carbon as CO₂",
+  "Cleared land is usually lighter in colour, so its albedo increases and more sunlight is reflected (any valid effect)"
+ ],
+ "physics12a1-wave-6": [
+  "f = c/λ = 4.62 × 10¹⁴ Hz",
+  "v = c/n = 2.00 × 10⁸ m s⁻¹",
+  "λ = v/f = 4.33 × 10⁻⁷ m (433 nm)"
+ ],
+ "physics12a1-wave-7": [
+  "Maximum intensity when parallel falling to almost zero at 90°",
+  "Only the oscillation component along the transmission axis passing",
+  "Sound being longitudinal"
+ ],
+ "physics12a1-wave-8": [
+  "Diffraction being significant when the opening is comparable to the wavelength",
+  "Light's wavelength (about 5 × 10⁻⁷ m) being far smaller than a doorway",
+  "Sound's metre-scale wavelengths"
+ ],
+ "physics12a1-wave-28": [
+  "Coherent sources emit waves of the same frequency with a constant phase difference",
+  "Both slits are illuminated by the same wavefront from one source, so they keep a fixed phase relationship and produce a stable interference pattern"
+ ],
+ "physics12a1-wave-30": [
+  "Light diffracts at each slit so that waves spread out and overlap",
+  "Where the path difference is a whole number of wavelengths the waves arrive in phase and interfere constructively, giving a bright fringe",
+  "Where the path difference is an odd number of half wavelengths they arrive out of phase and interfere destructively, giving a dark fringe"
+ ],
+ "physics12a1-wave-31": [
+  "Path difference in wavelengths = 2.4 × 10⁻⁶ / 6.00 × 10⁻⁷ = 4.0",
+  "A whole number of wavelengths means constructive interference, so P is a bright fringe"
+ ],
+ "physics12a1-wave-32": [
+  "λ = c/f = 3.00 × 10⁸ / 1.00 × 10⁸ = 3.0 m",
+  "Diffraction is significant when the obstacle or opening is comparable in size to the wavelength",
+  "Radio wavelengths (metres) are comparable to buildings, whereas visible light (about 5 × 10⁻⁷ m) is far smaller, so it shows negligible diffraction"
+ ],
+ "physics12a1-wave-33": [
+  "The fringe spacing decreases",
+  "The frequency stays the same but the speed of light is lower in water, so the wavelength decreases",
+  "Since Δx = λL/d, a smaller λ gives a smaller fringe spacing"
+ ],
+ "physics12a1-wave-34": [
+  "Rearrange Δx = λL/d to λ = Δx d / L",
+  "λ = (3.6 × 10⁻³ × 3.0 × 10⁻⁴) / 1.8",
+  "λ = 6.0 × 10⁻⁷ m (600 nm)"
+ ],
+ "physics12a1-wave-38": [
+  "Δy = λL/d, so λ = Δy d/L",
+  "λ = (7.5 × 10⁻³ × 2.00 × 10⁻⁴)/2.50",
+  "λ = 6.0 × 10⁻⁷ m (600 nm)"
+ ],
+ "physics12a1-wave-39": [
+  "Light is a transverse wave, so its oscillations are perpendicular to the direction of travel and can be restricted to a single plane by a polarising filter",
+  "Sound in air is a longitudinal wave, oscillating along the direction of travel, so there is no perpendicular plane to select"
+ ],
+ "physics12a1-em-6": [
+  "All seven regions are listed: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+  "They’re in order of increasing frequency",
+  "(b) c = fλ, so frequency is inversely proportional to wavelength (constant speed in a vacuum)"
+ ],
+ "physics12a1-em-7": [
+  "f = c/λ = 3.00 × 10¹⁸ Hz",
+  "t = d/c = 1.50 × 10¹¹ / 3.00 × 10⁸",
+  "t = 500 s (about 8.3 minutes)"
+ ],
+ "physics12a1-em-8": [
+  "UV's higher frequency giving more energy per photon",
+  "That energy damaging DNA and cells",
+  "A protection method such as the ozone layer or sunscreen"
+ ],
+ "physics12a1-em-25": [
+  "They all travel at the same speed, c = 3.00 × 10⁸ m s⁻¹",
+  "They are all transverse waves of oscillating electric and magnetic fields (and can travel through a vacuum)",
+  "Frequency (or wavelength, or photon energy) differs between regions"
+ ],
+ "physics12a1-em-26": [
+  "All objects above absolute zero emit infrared radiation, with warmer objects emitting more, due to the thermal motion of their particles",
+  "Application, e.g. thermal imaging cameras, remote controls or infrared heaters"
+ ],
+ "physics12a1-em-27": [
+  "Ionising radiation has photons with enough energy to remove electrons from atoms or molecules",
+  "Non-ionising radiation does not have enough energy to do so",
+  "Examples: ionising: ultraviolet (high end), X-rays or gamma rays; non-ionising: radio, microwave, infrared or visible"
+ ],
+ "physics12a1-em-28": [
+  "X-rays are directed through the arm onto a detector or film",
+  "Bone absorbs more X-rays than soft tissue, so fewer X-rays reach the detector behind the bone",
+  "This produces contrast, with the bone appearing as a different brightness from the surrounding tissue, so the fracture is visible"
+ ],
+ "physics12a1-em-29": [
+  "Total distance travelled = ct = 3.00 × 10⁸ × 4.0 × 10⁻⁴ = 1.2 × 10⁵ m",
+  "This is a round trip, so divide by 2",
+  "Distance = 6.0 × 10⁴ m (60 km)"
+ ],
+ "physics12a1-em-30": [
+  "Gamma rays have a much higher frequency than radio waves",
+  "Gamma rays have a much shorter wavelength than radio waves",
+  "Gamma-ray photons carry much more energy than radio-wave photons"
+ ],
+ "physics12a1-em-31": [
+  "Sterilising water or equipment, because ultraviolet photons have enough energy to damage the DNA of microbes",
+  "Detecting forged banknotes (or fluorescence), because certain materials absorb ultraviolet and re-emit visible light"
+ ],
+ "physics12a1-em-32": [
+  "f = c/λ",
+  "Violet: 3.00 × 10⁸ / 4.00 × 10⁻⁷ = 7.50 × 10¹⁴ Hz",
+  "Red: 3.00 × 10⁸ / 7.00 × 10⁻⁷ = 4.29 × 10¹⁴ Hz",
+  "Violet has the higher frequency (shorter wavelength)"
+ ],
+ "physics12a1-em-33": [
+  "The claim is incorrect: all electromagnetic waves, including radio and visible light, travel at the same speed c = 3.00 × 10⁸ m s⁻¹ in a vacuum",
+  "Radio waves are used for communication because of their long wavelengths and how they interact with the atmosphere, not because they are faster"
+ ],
+ "physics12a1-em-34": [
+  "λ = c/f",
+  "5G: 3.00 × 10⁸ / 2.80 × 10¹⁰ = 1.07 × 10⁻² m",
+  "Older: 3.00 × 10⁸ / 7.00 × 10⁸ = 0.429 m"
+ ],
+ "physics12a1-em-38": [
+  "(a) λ = c/f = 3.00 × 10⁸ ÷ 91.5 × 10⁶",
+  "= 3.28 m",
+  "(b) t = d/c = 1.50 × 10⁵ ÷ 3.00 × 10⁸ = 5.0 × 10⁻⁴ s"
+ ],
+ "physics12a1-em-39": [
+  "d = ct = 3.00 × 10⁸ × 1.28 = 3.84 × 10⁸ m",
+  "Both are electromagnetic waves, which all travel at c in a vacuum"
+ ],
+ "physics12a1-ref-6": [
+  "(a) sin θ₂ = sin 30.0° / 1.33",
+  "θ₂ = 22.1°",
+  "v = c/n = 2.26 × 10⁸ m s⁻¹",
+  "(c) Towards the normal, as light slows in the higher-index medium"
+ ],
+ "physics12a1-ref-7": [
+  "sin θc = 1/2.42",
+  "θc = 24.4°",
+  "Explaining that the small critical angle causes repeated total internal reflection"
+ ],
+ "physics12a1-ref-8": [
+  "Rays bending away from the normal as they leave water",
+  "The eye tracing them back in straight lines",
+  "The image appearing higher"
+ ],
+ "physics12a1-ref-27": [
+  "(a) v = c/n = 3.00 × 10⁸ / 1.52 = 1.97 × 10⁸ m s⁻¹",
+  "(b) Frequency is unchanged, so λ = λ₀/n = 589/1.52",
+  "= 388 nm"
+ ],
+ "physics12a1-ref-28": [
+  "Light travels more slowly in glass than in air (higher refractive index)",
+  "The part of the wavefront that enters the glass first slows down first, so the wavefront swings and the ray bends towards the normal"
+ ],
+ "physics12a1-ref-29": [
+  "(a) sin θc = 1.00/1.60 = 0.625",
+  "θc = 38.7°",
+  "(b) Light must travel from the higher-index glass towards air, and the angle of incidence must exceed the critical angle"
+ ],
+ "physics12a1-ref-31": [
+  "Shine a narrow ray from the ray box into the block at several different angles of incidence, tracing the incident and emergent rays and the block outline on paper",
+  "Draw the normal and join the entry and exit points to find the refracted ray inside the block",
+  "Measure the angles of incidence and refraction with a protractor for each trial",
+  "Plot sin θ₁ against sin θ₂ (or calculate sin θ₁/sin θ₂ for each trial) and the gradient (average) gives the refractive index of the glass"
+ ],
+ "physics12a1-ref-32": [
+  "The fibre has a core of higher refractive index surrounded by cladding of lower refractive index",
+  "Light enters the core and strikes the core–cladding boundary at an angle of incidence greater than the critical angle",
+  "It is totally internally reflected repeatedly, so none escapes and it travels along the fibre"
+ ],
+ "physics12a1-ref-33": [
+  "Light from the submerged part of the straw bends away from the normal as it passes from water into air",
+  "The eye traces these rays back in straight lines, so the submerged part appears at a different (shallower) position from the part in air, making the straw look bent"
+ ],
+ "physics12a1-ref-34": [
+  "(a) sin θ₂ = 1.50 × sin 55.0° / 1.33 = 1.50 × 0.8192/1.33 = 0.9238",
+  "θ₂ = 67.5°",
+  "(b) No, because the angle of incidence (55.0°) is less than the critical angle sin⁻¹(1.33/1.50) = 62.5°"
+ ],
+ "physics12a1-ref-35": [
+  "Trial 1: n = sin 20.0°/sin 13.0° = 0.3420/0.2250 = 1.52",
+  "Trial 2: n = sin 40.0°/sin 25.0° = 0.6428/0.4226 = 1.52",
+  "Average refractive index = 1.52"
+ ],
+ "physics12a1-ref-36": [
+  "(a) λ = c/f = 3.00 × 10⁸ / 5.00 × 10¹⁴ = 6.00 × 10⁻⁷ m",
+  "(b) v = c/n = 3.00 × 10⁸ / 1.33 = 2.26 × 10⁸ m s⁻¹",
+  "(c) λ = v/f = 2.26 × 10⁸ / 5.00 × 10¹⁴ = 4.51 × 10⁻⁷ m",
+  "(d) Frequency is unchanged, 5.00 × 10¹⁴ Hz"
+ ],
+ "physics12a1-ref-37": [
+  "The refractive index of glass is slightly different for different wavelengths, being larger for violet/blue light than for red light",
+  "So on entering the prism each colour is refracted through a different angle (violet bends most, red least)",
+  "The separation increases at the second face, producing a spectrum"
+ ],
+ "physics12a1-ref-39": [
+  "(a) sin θ₁ = 1.47 × sin 25.0° = 0.621",
+  "So θ₁ = 38.4°",
+  "(b) v = c/n = 3.00 × 10⁸ ÷ 1.47 = 2.04 × 10⁸ m s⁻¹"
+ ],
+ "vce-physics12-rs-c1": [
+  "sin θ₂ = (1.00 × sin 40°)/1.50 = 0.429",
+  "θ₂ ≈ 25°"
+ ],
+ "physics12a2-tir-6": [
+  "(a) sin θc = 1/2.42 = 0.413, so θc ≈ 24.4°",
+  "(b) The critical angle is small, so most rays inside the diamond strike internal faces at angles greater than θc",
+  "They undergo total internal reflection several times before leaving through the top, giving bright sparkle (and dispersion adds colour)"
+ ],
+ "physics12a2-tir-7": [
+  "(a) sin θc = 1.33/1.52 = 0.875, so θc ≈ 61°",
+  "(b) At 55° (< θc) the ray is partly refracted into the water, bending away from the normal, with a weak partial reflection",
+  "At 65° (> θc) there is total internal reflection, so no light enters the water"
+ ],
+ "physics12a2-tir-8": [
+  "The refractive index of the glass or water depends on wavelength",
+  "So each colour refracts by a different amount and separates (violet bends most, red least)",
+  "In a raindrop the red light is deviated least, so it reaches the observer from the higher, outer part of the bow"
+ ],
+ "physics12a2-tir-25": [
+  "(a) sin θc = 1/1.55 = 0.645",
+  "So θc = 40.2°",
+  "(b) 45° is greater than the critical angle and the light moves from higher to lower refractive index, so the ray is totally internally reflected"
+ ],
+ "physics12a2-tir-26": [
+  "The ray enters the face along the normal, so it is not deviated",
+  "It strikes the long face at 45°, which is greater than the critical angle of about 42°",
+  "Total internal reflection occurs, turning the ray through 90° towards the exit face"
+ ],
+ "physics12a2-tir-27": [
+  "The cladding has a lower refractive index than the core",
+  "This allows total internal reflection at the core–cladding boundary when the angle of incidence exceeds the critical angle",
+  "Without cladding, light could cross into neighbouring fibres or be lost where the core is scratched or touched, causing signal loss"
+ ],
+ "physics12a2-tir-28": [
+  "Red: sin θ = sin 50.0° ÷ 1.51 = 0.507",
+  "So θ = 30.5°",
+  "Violet: sin θ = sin 50.0° ÷ 1.53 = 0.501",
+  "So θ = 30.0°. Angle between the rays = 30.5° − 30.0° = 0.5°"
+ ],
+ "physics12a2-tir-29": [
+  "(a) sin θc = 1.52/1.62 = 0.938",
+  "So θc = 69.8°",
+  "(b) The angle of incidence must be greater than the critical angle (69.8°)"
+ ],
+ "physics12a2-tir-30": [
+  "(a) sin θc = 1/1.33 = 0.752",
+  "So θc = 48.8°",
+  "(b) At 40° (below θc) the ray refracts into the air, while at 60° (above θc) it is totally internally reflected back into the water"
+ ],
+ "physics12a2-tir-31": [
+  "Air near the hot road is hotter and less dense, so it has a lower refractive index than the cooler air above",
+  "Light from the sky travelling downwards is refracted away from the normal at each layer, so the angle of incidence increases",
+  "Eventually it exceeds the critical angle and is totally internally reflected upwards into the observer's eye, appearing to come from the road"
+ ],
+ "physics12a2-tir-32": [
+  "Red: v = c/n = 3.00 × 10⁸ ÷ 1.51 = 1.99 × 10⁸ m s⁻¹",
+  "Violet: v = 3.00 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹",
+  "Violet travels slower because it has the higher refractive index"
+ ],
+ "physics12a2-tir-33": [
+  "Direct a ray at the curved face towards the centre of the flat face, so it enters along the normal without bending",
+  "Rotate the block (or the ray) to increase the angle of incidence at the flat face and measure it with a protractor",
+  "At the critical angle the refracted ray emerges along the flat surface, at 90° to the normal",
+  "Calculate n = 1/sin θc"
+ ],
+ "physics12a2-tir-34": [
+  "Light enters the prism face along the normal and strikes an inner face at 45°",
+  "The critical angle of the plastic is less than 45°, so total internal reflection occurs",
+  "Two successive reflections turn the light through 180°, sending it back parallel to its incoming path towards the car"
+ ],
+ "physics12a2-tir-35": [
+  "(a) sin θc = 1/1.49 = 0.671",
+  "So θc = 42.2°",
+  "(b) sin θ₂ = 1.49 × sin 35.0° = 0.855, so θ₂ = 58.7°",
+  "(c) 50.0° exceeds the critical angle, so the ray is totally internally reflected"
+ ],
+ "physics12a2-tir-39": [
+  "sin θc = n₂/n₁",
+  "Water has a higher refractive index than air, so n₂/n₁ is closer to 1 for glass–water (0.887) than for glass–air (0.667)",
+  "A larger sin θc means a larger critical angle, because the smaller difference in refractive index means less bending away from the normal"
+ ],
+ "physics12a2-nsi-6": [
+  "(a) E = 0.0304 × 931.5 ≈ 28.3 MeV",
+  "Divide by 4 nucleons",
+  "About 7.08 MeV per nucleon (≈ 7.1 MeV)"
+ ],
+ "physics12a2-nsi-7": [
+  "6 protons each, with 6, 7 and 8 neutrons",
+  "(b) ¹⁴C has too many neutrons for its number of protons (N/Z above the stable band), so the nucleus is unstable",
+  "It changes by decay (beta-minus) to reach a more stable ratio"
+ ],
+ "physics12a2-nsi-8": [
+  "The strong force being short-range",
+  "Proton repulsion being long-range and growing with size",
+  "Extra neutrons adding attraction without repulsion"
+ ],
+ "physics12a2-nsi-28": [
+  "Isotopes are nuclei of the same element (same number of protons) with different numbers of neutrons",
+  "Both uranium isotopes have 92 protons, and uranium-235 has 143 neutrons",
+  "Uranium-238 has 146 neutrons"
+ ],
+ "physics12a2-nsi-29": [
+  "Total mass of separate nucleons = 1.007276 + 1.008665 = 2.015941 u, so the mass defect is 2.015941 − 2.013553 = 0.002388 u",
+  "Binding energy = 0.002388 × 931.5 ≈ 2.22 MeV",
+  "Divide by 2 nucleons to give ≈ 1.11 MeV per nucleon"
+ ],
+ "physics12a2-nsi-30": [
+  "The strong nuclear force is attractive between all nucleons but has a very short range of about 10⁻¹⁵ m",
+  "The electrostatic force repels protons from each other and acts over a longer range",
+  "In a stable nucleus the attractive strong force must exceed the electrostatic repulsion, otherwise the nucleus would fly apart"
+ ],
+ "physics12a2-nsi-31": [
+  "The curve rises steeply for light nuclei",
+  "To a broad maximum near mass number 56 (iron-56) and then falls slowly for heavier nuclei",
+  "Iron-56 has the highest binding energy per nucleon, so its nucleons are the most tightly bound and it is among the most stable nuclei"
+ ],
+ "physics12a2-nsi-33": [
+  "F = kq₁q₂/r² with q = 1.60 × 10⁻¹⁹ C for each proton",
+  "F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)² ÷ (1.5 × 10⁻¹⁵)² ≈ 1.0 × 10² N",
+  "The force is repulsive because the charges are alike"
+ ],
+ "physics12a2-nsi-34": [
+  "Isotopes have the same number of protons and so the same number and arrangement of electrons, which determines chemical behaviour",
+  "They differ in neutron number, which changes the balance between the strong force and electrostatic repulsion, and so the stability of the nucleus"
+ ],
+ "physics12a2-nsi-35": [
+  "Calcium-40 has 20 neutrons, so N/Z = 1.0",
+  "Lead-208 has 126 neutrons, so N/Z ≈ 1.5",
+  "In large nuclei the long-range electrostatic repulsion between many protons requires extra neutrons to add strong-force attraction without adding repulsion"
+ ],
+ "physics12a2-nsi-36": [
+  "Hydrogen-2 has 1 neutron",
+  "Hydrogen-3 has 2 neutrons",
+  "Tritium has too many neutrons for its single proton (N/Z = 2, above the stable band), so it is unstable and decays"
+ ],
+ "physics12a2-nsi-37": [
+  "Electrostatic repulsion acts between every pair of protons across the nucleus, so it grows rapidly with the number of protons",
+  "The strong force acts only between near neighbours so its total does not keep pace",
+  "Adding neutrons cannot restore stability beyond lead, so all heavier nuclei are radioactive"
+ ],
+ "physics12a2-nsi-38": [
+  "Binding energy = 0.1370 × 931.5",
+  "≈ 127.6 MeV",
+  "Per nucleon = 127.6 ÷ 16 ≈ 7.98 MeV"
+ ],
+ "physics12a2-nsi-39": [
+  "Protons = 27 − 14 = 13",
+  "Z = 13 is aluminium, so the nucleus is ²⁷₁₃Al"
+ ],
+ "physics12a2-abg-6": [
+  "(a) ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He",
+  "(b) ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + antineutrino (ν̄)",
+  "The emitted particle is shown in each equation, and the mass and atomic numbers balance"
+ ],
+ "physics12a2-abg-7": [
+  "Alpha: greatest ionising ability (large mass and +2 charge), least penetrating (stopped by paper or a few cm of air)",
+  "Beta: moderate ionising ability, moderate penetration (stopped by a few mm of aluminium)",
+  "Gamma: weakest ionising ability (no charge), most penetrating (needs thick lead or concrete)"
+ ],
+ "physics12a2-abg-8": [
+  "Alpha ionising air to produce a current",
+  "Smoke reducing the current to trigger the alarm",
+  "Alpha being stopped by the casing and air"
+ ],
+ "physics12a2-abg-27": [
+  "Measure the count rate with no absorber and subtract background radiation",
+  "Place each absorber in turn between source and detector; a drop with paper indicates alpha, a drop with aluminium indicates beta",
+  "A count that remains until thick lead is added indicates gamma"
+ ],
+ "physics12a2-abg-28": [
+  "Alpha particles are massive, slow and carry a +2 charge, so they interact strongly with atoms and strip electrons from them",
+  "This means they lose their energy in a very short distance and are stopped by paper or a few cm of air",
+  "Gamma photons are uncharged and interact rarely with matter, so they ionise little per unit distance but travel far through dense materials"
+ ],
+ "physics12a2-abg-30": [
+  "Alpha particles are positively charged and are deflected in one direction along a curved path",
+  "Beta-minus particles are negatively charged and are deflected in the opposite direction, with a tighter curve because of their much smaller mass",
+  "Gamma rays have no charge so they are not deflected"
+ ],
+ "physics12a2-abg-31": [
+  "²¹⁴₈₃Bi → ²¹⁴₈₄Po + ⁰₋₁e + antineutrino (ν̄)",
+  "Polonium-214 with Z = 84 identified as the daughter",
+  "²¹⁴₈₄Po → ²¹⁰₈₂Pb + ⁴₂He",
+  "Lead-210 with Z = 82 identified, with A and Z balanced in both equations"
+ ],
+ "physics12a2-abg-37": [
+  "²²₁₁Na → ²²₁₀Ne + ⁰₊₁e + neutrino (ν)",
+  "Mass numbers (22 = 22 + 0) and atomic numbers (11 = 10 + 1) balance"
+ ],
+ "physics12a2-abg-38": [
+  "Gamma radiation is highly penetrating, so it passes through packaging and reaches all parts of the equipment",
+  "It ionises and damages microorganisms, killing them",
+  "The same penetration means it can harm workers, so thick lead or concrete is needed to reduce the intensity to a safe level"
+ ],
+ "physics12a2-abg-39": [
+  "Alpha particles are stopped by a few centimetres of air, paper or the outer dead layer of skin, so an external source does little damage",
+  "Inside the body they are absorbed by living tissue",
+  "Alpha particles are strongly ionising and deposit all their energy in a tiny volume, causing severe cell damage"
+ ],
+ "physics12a2-hla-6": [
+  "A factor of 32 = 2⁵",
+  "So five half-lives",
+  "40 days"
+ ],
+ "physics12a2-hla-7": [
+  "25% meaning two half-lives",
+  "An age of about 11 460 years",
+  "A valid assumption such as a constant atmospheric carbon-14 level"
+ ],
+ "physics12a2-hla-8": [
+  "(a) 24 h is 4 half-lives, (1/2)⁴ = 1/16 ≈ 6.25%",
+  "(b) Long enough for the imaging to be carried out after preparation and delivery",
+  "Short enough that the activity (and the patient's dose) falls quickly so it does not stay in the body for long"
+ ],
+ "physics12a2-hla-28": [
+  "(a) 90 years is 3 half-lives",
+  "80 → 40 → 20 → 10 kBq, so the activity is 10 kBq",
+  "(b) 80 / 2.5 = 32 = 2⁵, so 5 half-lives, 5 × 30 = 150 years"
+ ],
+ "physics12a2-hla-29": [
+  "Decay is a random process, so each nucleus has the same probability of decaying in a given time, and the moment of any one decay cannot be predicted",
+  "In a large sample the fraction that decays in a given time is very predictable, so half of the nuclei decay in each half-life"
+ ],
+ "physics12a2-hla-30": [
+  "1280 → 320 is a factor of 4 = 2², so 2 half-lives have passed in 30 min",
+  "Half-life = 15 min",
+  "45 min is 3 half-lives, so activity = 1280 / 8 = 160 Bq"
+ ],
+ "physics12a2-hla-31": [
+  "Corrected source activity = 340 − 20 = 320 counts per second",
+  "36 h is 3 half-lives, so the source activity is 320 / 8 = 40 counts per second",
+  "The background remains 20 counts per second, so the measured count rate is 40 + 20 = 60 counts per second"
+ ],
+ "physics12a2-hla-32": [
+  "The short half-life waste decays rapidly, so its activity falls to a very low level in hours or days and it can be stored briefly",
+  "The long half-life waste stays at a nearly constant activity for thousands of years",
+  "So it must be securely isolated and stored for a very long time"
+ ],
+ "physics12a2-hla-33": [
+  "The graph is a decreasing exponential curve, which falls steeply at first and then levels off, approaching but never reaching zero",
+  "To find the half-life, read the time taken for the number to fall from any value to half of that value"
+ ],
+ "physics12a2-hla-34": [
+  "(a) 12.5% = 1/8 = (1/2)³, so 3 half-lives; age = 3 × 5730 = 17 190 years",
+  "(b) 400 000 years is about 70 half-lives",
+  "So the carbon-14 activity would be far too small to measure above background radiation"
+ ],
+ "physics12a2-hla-35": [
+  "8.0 h is 4 half-lives",
+  "120 → 60 → 30 → 15 → 7.5 MBq"
+ ],
+ "physics12a2-hla-36": [
+  "X: 8.0 h is 4 half-lives, so 400 / 16 = 25 Bq",
+  "Y: 8.0 h is 1 half-life, so 400 / 2 = 200 Bq",
+  "Y has the greater activity after 8.0 hours"
+ ],
+ "physics12a2-hla-37": [
+  "Radioactive decay is a nuclear process, determined by the forces and structure inside the nucleus",
+  "Heating and chemical reactions involve only the outer electrons and so cannot alter the nucleus or the probability of its decay"
+ ],
+ "physics12a2-hla-38": [
+  "15 days is 3 half-lives, so the number remaining is reduced by a factor of 8",
+  "2.4 × 10¹⁰ / 8 = 3.0 × 10⁹ nuclei remain",
+  "Number decayed = 2.4 × 10¹⁰ − 3.0 × 10⁹ = 2.1 × 10¹⁰ nuclei"
+ ],
+ "physics12a2-nff-6": [
+  "E = 0.20 × 931.5 = 186 MeV",
+  "Convert using 186.3 × 10⁶ × 1.60 × 10⁻¹⁹",
+  "About 3.0 × 10⁻¹¹ J"
+ ],
+ "physics12a2-nff-7": [
+  "Fission: heavy nuclei (e.g. U-235) split, started by neutron absorption, at moderate temperatures, producing radioactive fission products that need long-term storage",
+  "Fusion: light nuclei (e.g. H-2 and H-3) join, requiring extremely high temperature and pressure, producing helium and neutrons with much less long-lived waste",
+  "Both release energy because binding energy per nucleon increases"
+ ],
+ "physics12a2-nff-8": [
+  "The nucleus splits and releases two or three more neutrons, which can cause further fissions (a chain reaction)",
+  "A moderator slows the neutrons so they are more likely to be absorbed",
+  "Control rods absorb excess neutrons so that, on average, one neutron per fission causes another fission and the power stays steady"
+ ],
+ "physics12a2-nff-28": [
+  "Energy per fission = 200 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹¹ J",
+  "(a) Fissions per second = 2.0 × 10⁹ ÷ 3.2 × 10⁻¹¹ = 6.25 × 10¹⁹ s⁻¹",
+  "(b) Fissions in a day = 6.25 × 10¹⁹ × 86 400 = 5.4 × 10²⁴",
+  "Moles = 5.4 × 10²⁴ ÷ 6.02 × 10²³ ≈ 9.0 mol, so mass ≈ 9.0 × 235 ≈ 2.1 kg"
+ ],
+ "physics12a2-nff-29": [
+  "Spent fuel contains fission products and other nuclei that are radioactive",
+  "Some have long half-lives (thousands of years or more), so they remain hazardous and give off thermal energy for a long time",
+  "Method, for example cooling in water pools then sealing in shielded casks or vitrifying in glass and burying in a deep geological repository"
+ ],
+ "physics12a2-nff-30": [
+  "Mass in u = 200 ÷ 931.5",
+  "= 0.215 u",
+  "Mass in kg = 0.215 × 1.66 × 10⁻²⁷ ≈ 3.6 × 10⁻²⁸ kg"
+ ],
+ "physics12a2-nff-31": [
+  "Moderator: slows fast neutrons so they are more likely to cause fission in U-235",
+  "Control rods: absorb neutrons to regulate the rate of the chain reaction or shut it down",
+  "Coolant: carries thermal energy away from the core to the steam generator and prevents overheating"
+ ],
+ "physics12a2-nff-32": [
+  "Nuclei are positively charged and repel, so they must have very high kinetic energy, requiring temperatures of about 10⁸ K",
+  "At these temperatures the fuel is a plasma that cannot touch the reactor walls, so it must be confined, for example by magnetic fields in a tokamak",
+  "The plasma must also be kept dense and confined long enough that the energy released exceeds the energy supplied"
+ ],
+ "physics12a2-nff-33": [
+  "Each fission causes more than one further fission, so the reactor is supercritical",
+  "Number = 5.0 × 10⁸ × 1.02⁵⁰",
+  "= 5.0 × 10⁸ × 2.69 ≈ 1.3 × 10⁹ fissions (1.35 × 10⁹)"
+ ],
+ "physics12a2-nff-34": [
+  "Fission in the core heats the coolant",
+  "The hot coolant passes through a steam generator and produces high-pressure steam",
+  "The steam turns a turbine connected to a generator, which produces electrical energy by electromagnetic induction"
+ ],
+ "physics12a2-nff-35": [
+  "Advantage: no carbon dioxide produced during operation, or very large energy released per kilogram of fuel",
+  "Disadvantage: produces long-lived radioactive waste that needs secure storage, or risk of accidents releasing radioactive material"
+ ],
+ "physics12a2-nff-36": [
+  "Nucleon number 6 + 1 = 7, so X has 4; charge 3 + 0 = 1 + 2, so X has 2 protons",
+  "X is helium-4, an alpha particle (⁴₂He)",
+  "Neutrons come from the D–T fusion reaction itself, which releases a neutron that is absorbed in a lithium blanket around the plasma"
+ ],
+ "physics12a2-nff-37": [
+  "The fragments are medium-sized nuclei with a higher binding energy per nucleon than uranium-235",
+  "So the total mass of the products is less than that of the reactants, and the mass difference is released as energy according to E = mc²"
+ ],
+ "physics12a2-nff-38": [
+  "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + x ¹₀n",
+  "Nucleon number: 235 + 1 = 144 + 89 + x",
+  "x = 3 neutrons (charge 56 + 36 = 92 balances)"
+ ],
+ "physics12a2-nff-40": [
+  "For: it can supply steady power with very low CO₂ emissions during operation",
+  "For: Australia has large reserves of uranium",
+  "Against: power stations take many years and a lot of money to build, while wind and solar farms are quicker",
+  "Against: radioactive waste must be stored safely for thousands of years"
+ ],
+ "physics12a2-rdb-6": [
+  "D = E/m = 5.0 × 10⁻⁵ Gy",
+  "H = 20 × D",
+  "H = 1.0 × 10⁻³ Sv (1.0 mSv)"
+ ],
+ "physics12a2-rdb-7": [
+  "(a) Reduce the time of exposure, increase the distance, use shielding (e.g. lead)",
+  "At 2.0 m the dose rate is 80 / 2² = 20 µSv h⁻¹",
+  "Dose = 20 × 3.0 = 60 µSv"
+ ],
+ "physics12a2-rdb-8": [
+  "Ionisation producing ions and free radicals that damage DNA",
+  "Cell death or mutation",
+  "Tumour cells dividing quickly and being targeted from several directions"
+ ],
+ "physics12a2-rdb-28": [
+  "Absorbed dose is the energy absorbed per unit mass of tissue, measured in gray (Gy = J kg⁻¹)",
+  "Equivalent dose is the absorbed dose multiplied by the radiation weighting factor to account for biological effect, measured in sievert (Sv)"
+ ],
+ "physics12a2-rdb-29": [
+  "D = E/m = 6.0 × 10⁻³ / 0.80",
+  "= 7.5 × 10⁻³ Gy (7.5 mGy)",
+  "H = wR × D = 1 × 7.5 mGy = 7.5 mSv"
+ ],
+ "physics12a2-rdb-30": [
+  "(a) Distance is 4 times greater so the dose rate falls by 4² = 16",
+  "160 / 16 = 10 µSv h⁻¹",
+  "(b) t = 25 / 10 = 2.5 h"
+ ],
+ "physics12a2-rdb-31": [
+  "Acute effects appear within hours to weeks of a high dose received over a short time",
+  "Example: radiation burns, nausea or vomiting",
+  "Chronic effects appear years after exposure and their likelihood depends on the total dose received",
+  "Example: cancer, or genetic damage"
+ ],
+ "physics12a2-rdb-32": [
+  "Alpha particles have a very short range in matter and are stopped by air or the dead outer layer of skin, so outside the body they do not reach living cells",
+  "Inside the body the source is in direct contact with living tissue and all the alpha energy is absorbed in a very small volume",
+  "Alpha particles are strongly ionising (high weighting factor), so this causes concentrated damage to DNA and a large equivalent dose"
+ ],
+ "physics12a2-rdb-33": [
+  "The dense lead absorbs most of the scattered X-rays so that fewer reach the radiographer",
+  "The intensity of radiation from a source falls with the square of the distance, so greater distance reduces the dose rate"
+ ],
+ "physics12a2-rdb-34": [
+  "Gamma: H = 1 × 0.20 = 0.20 mSv",
+  "Alpha: H = 20 × 0.050 = 1.0 mSv",
+  "Total = 1.2 mSv",
+  "Alpha contributes more because its high ionisation density in tissue gives it a much larger weighting factor, so the same absorbed dose is more biologically damaging"
+ ],
+ "physics12a2-rdb-35": [
+  "E = D × m = 4.0 × 0.15",
+  "= 0.60 J",
+  "The beams overlap only at the tumour, giving it a high dose while the dose to any one region of healthy tissue is much lower"
+ ],
+ "physics12a2-rdb-36": [
+  "The model assumes that the risk of harm (such as cancer) is proportional to the dose and that there is no dose below which the risk is zero",
+  "Therefore any reduction in dose is assumed to reduce risk, so exposure should be minimised even when it is small"
+ ],
+ "physics12a2-rdb-37": [
+  "(a) Hours = 7.5 × 220 = 1650 h; dose = 6.0 × 1650 = 9900 µSv",
+  "= 9.9 mSv",
+  "(b) Dose rate ∝ 1/r², so halving it requires the distance to increase by a factor of √2 ≈ 1.4"
+ ],
+ "physics12a2-rdb-38": [
+  "Children's cells divide more rapidly and rapidly dividing cells are more sensitive to DNA damage",
+  "Children have a longer remaining lifetime in which damaged cells can develop into cancer"
+ ],
+ "physics12a2-cpd-6": [
+  "(a) Q = I t = 0.25 × 120 = 30 C",
+  "(b) n = 30 / 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²⁰ electrons",
+  "(c) W = qV = 30 × 6.0 = 180 J"
+ ],
+ "physics12a2-cpd-7": [
+  "Current as the rate of charge flow measured in series",
+  "Potential difference as energy per unit charge measured in parallel",
+  "The through-versus-across distinction"
+ ],
+ "physics12a2-cpd-8": [
+  "I = Q/t = 90/300 = 0.30 A",
+  "V = W/q = 540/90 = 6.0 V",
+  "P = VI = 1.8 W"
+ ],
+ "physics12a2-cpd-28": [
+  "(a) Q = I t = 4.0 × 25 = 100 C",
+  "(b) n = Q / e = 100 / 1.60 × 10⁻¹⁹ ≈ 6.3 × 10²⁰ electrons"
+ ],
+ "physics12a2-cpd-29": [
+  "An ammeter is in series, so low resistance means it adds almost no resistance and does not reduce the current it is measuring",
+  "A voltmeter is in parallel, so high resistance means it draws almost no current and does not change the potential difference across the component"
+ ],
+ "physics12a2-cpd-30": [
+  "(a) V = W / q = 1800 / 150 = 12 V",
+  "(b) I = q / t = 150 / 30 = 5.0 A",
+  "(c) P = V I = 12 × 5.0 = 60 W (also 1800 / 30 = 60 W)"
+ ],
+ "physics12a2-cpd-31": [
+  "Conventional current is defined as the flow of positive charge from the positive terminal of the cell through the external circuit to the negative terminal",
+  "The electrons, which are the actual moving charge carriers in the metal, drift the opposite way, from the negative terminal to the positive terminal"
+ ],
+ "physics12a2-cpd-32": [
+  "Charge is conserved and cannot be used up, so the same amount of charge per second leaves the lamp as enters it",
+  "The lamp transfers energy (the charge carriers lose electrical potential energy as heat and light), which shows up as a potential difference across the lamp, not as a reduction in current"
+ ],
+ "physics12a2-cpd-33": [
+  "(a) First stage: Q = 2.0 × 10 = 20 C",
+  "Second stage: Q = 0.50 × 20 = 10 C",
+  "(b) Average current = total charge / total time = 30 / 30 = 1.0 A"
+ ],
+ "physics12a2-cpd-34": [
+  "Potential difference is the energy transferred per unit charge between two points (V = W / q)",
+  "4.5 V means 4.5 J of energy is transferred for each coulomb of charge passing through the lamp",
+  "W = q V = 8.0 × 4.5 = 36 J"
+ ],
+ "physics12a2-cpd-35": [
+  "(a) Q = n e = 3.0 × 10¹² × 1.60 × 10⁻¹⁹ = 4.8 × 10⁻⁷ C",
+  "The charge is negative because the excess charge carriers are electrons",
+  "(b) I = Q / t = 4.8 × 10⁻⁷ / 2.0 × 10⁻⁶ = 0.24 A"
+ ],
+ "physics12a2-cpd-36": [
+  "The voltmeter has a very high resistance, so it allows only a tiny current in the series circuit and the lamp does not carry enough current to glow",
+  "Almost all of the cell's potential difference is across the highest resistance, which is the voltmeter, so it reads close to the cell's potential difference"
+ ],
+ "physics12a2-cpd-37": [
+  "(a) Q = I t = 2.0 × 1800 = 3600 C",
+  "(b) W = q V = 3600 × 5.0 = 18 000 J",
+  "(c) P = V I = 5.0 × 2.0 = 10 W (also 18 000 / 1800 = 10 W)"
+ ],
+ "physics12a2-cpd-38": [
+  "(a) Q = I t = 150 × 2.0 = 300 C",
+  "(b) n = 300 / 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²¹ electrons",
+  "(c) W = q V = 300 × 12 = 3600 J",
+  "(d) P = W / t = 3600 / 2.0 = 1800 W (also V I = 12 × 150 = 1800 W)"
+ ],
+ "physics12a2-cpd-40": [
+  "It helps because the trucks return empty, which shows that charge isn’t used up although energy is delivered",
+  "It fails because real charges are already spread all around the circuit and all start to move almost at once, and they don’t travel out from the battery one by one"
+ ],
+ "vce-physics12-cp-c1": [
+  "Q = It = 360 C",
+  "About 2.3 × 10²¹ electrons"
+ ],
+ "physics12a2-rol-6": [
+  "Tripling length tripling resistance",
+  "Halving diameter quartering the area so resistance quadruples",
+  "R = 72 Ω with both relationships stated"
+ ],
+ "physics12a2-rol-7": [
+  "R = 10 Ω, 11 Ω (11.1) and 12.5 Ω",
+  "The component is non-ohmic",
+  "Its resistance isn’t constant (I isn’t proportional to V)"
+ ],
+ "physics12a2-rol-8": [
+  "(a) R = V/I = 230 / 8.0 ≈ 29 Ω (28.75)",
+  "P = VI = 1840 W",
+  "(c) E = Pt = 1840 × 1800 ≈ 3.3 × 10⁶ J"
+ ],
+ "physics12a2-rol-28": [
+  "(a) R is proportional to length, so R = 9.0 × 5.0/3.0",
+  "= 15 Ω",
+  "(b) Doubling the diameter gives four times the area, so R = 15 / 4 = 3.75 Ω (3.8 Ω)"
+ ],
+ "physics12a2-rol-29": [
+  "The filament heats up, so the lattice ions vibrate with greater amplitude",
+  "Charge carriers collide more frequently with the ions, reducing the current for a given potential difference and so increasing the resistance"
+ ],
+ "physics12a2-rol-30": [
+  "(a) R = V/I = 12 / 0.60 = 20 Ω",
+  "(b) P = VI = 12 × 0.60 = 7.2 W",
+  "(c) P = V²/R = 6.0² / 20 = 1.8 W"
+ ],
+ "physics12a2-rol-31": [
+  "Connect the resistor in series with an ammeter and a variable power supply (or rheostat), with a voltmeter in parallel across the resistor",
+  "Vary the potential difference, record V and I at several values, allowing the resistor to stay at constant temperature, then plot I against V",
+  "If the graph is a straight line through the origin (V/I constant), the resistor is ohmic"
+ ],
+ "physics12a2-rol-32": [
+  "(a) I = P/V = 2400 / 240 = 10 A",
+  "(b) R = V/I = 240 / 10 = 24 Ω"
+ ],
+ "physics12a2-rol-33": [
+  "(a) Gradient = ΔI/ΔV = 0.40 / 8.0 = 0.050 A V⁻¹",
+  "(b) R = 1/gradient = 20 Ω",
+  "(c) It is ohmic because I is proportional to V (V/I is constant at 20 Ω), giving a straight line through the origin"
+ ],
+ "physics12a2-rol-34": [
+  "In a longer wire, charge carriers must travel through more of the lattice, so they undergo more collisions with the vibrating ions",
+  "This makes it harder for the charge carriers to move, so a smaller current flows for the same potential difference and resistance is greater"
+ ],
+ "physics12a2-rol-35": [
+  "(a) At 25 °C, I = 5.0 / 2000 = 2.5 mA",
+  "At 60 °C, I = 5.0 / 500 = 10 mA",
+  "(b) Heating frees more charge carriers in the semiconductor, so conduction improves and resistance falls"
+ ],
+ "physics12a2-rol-36": [
+  "6.0 Ω resistor: I = 9.0 / 6.0 = 1.5 A",
+  "18 Ω resistor: I = 9.0 / 18 = 0.50 A"
+ ],
+ "physics12a2-rol-37": [
+  "(a) Volume constant, so the area becomes one-third",
+  "R increases ×3 for length and ×3 for area, so R = 8.0 × 9 = 72 Ω",
+  "(b) Before, P = 12² / 8.0 = 18 W",
+  "After, P = 12² / 72 = 2.0 W"
+ ],
+ "physics12a2-rol-38": [
+  "(a) R = V²/P = 12² / 6.0 = 24 Ω",
+  "(b) The cold filament has a lower resistance than 24 Ω",
+  "So the initial current is greater than the operating current of 0.50 A for the same 12 V"
+ ],
+ "physics12a2-spc-6": [
+  "The parallel part is 2.0 Ω, so the total is 6.0 Ω",
+  "(b) I = 12 / 6.0 = 2.0 A",
+  "(c) V = 2.0 × 4.0 = 8.0 V",
+  "I = 4.0/6.0 ≈ 0.67 A"
+ ],
+ "physics12a2-spc-7": [
+  "Total R = 300 Ω; I = 9.0 / 300 = 0.030 A (30 mA)",
+  "V₁ = 0.030 × 100 = 3.0 V",
+  "V₂ = 0.030 × 200 = 6.0 V"
+ ],
+ "physics12a2-spc-8": [
+  "In parallel each appliance is connected across the full supply voltage so it operates at its rated voltage",
+  "Each appliance can be switched on or off independently without affecting the others",
+  "If one appliance fails (open circuit) the others continue to work, whereas in series the voltage would be shared and one failure would stop all of them"
+ ],
+ "physics12a2-spc-28": [
+  "Branch resistance 10 + 20 = 30 Ω in parallel with 60 Ω gives R = (30 × 60)/(30 + 60) = 20 Ω",
+  "Total current I = 18 / 20 = 0.90 A",
+  "The 10 Ω resistor is in the 30 Ω branch, so I = 18 / 30 = 0.60 A"
+ ],
+ "physics12a2-spc-29": [
+  "Appliances are connected in parallel across the same supply voltage, so each branch draws its own current independent of the others",
+  "The total current is the sum of the branch currents, so adding branches lowers the total resistance and raises the current"
+ ],
+ "physics12a2-spc-31": [
+  "In series there is a single path, so a broken filament creates an open circuit and the current falls to zero everywhere",
+  "In parallel each bulb has its own path across the supply, so the other bulbs would stay lit"
+ ],
+ "physics12a2-spc-32": [
+  "The ammeter is connected in series with the resistor",
+  "Should have very low resistance so it does not change the current",
+  "The voltmeter is connected in parallel across the resistor",
+  "Should have very high resistance so it draws negligible current; then R = V/I"
+ ],
+ "physics12a2-spc-33": [
+  "15 Ω resistor: I = 30/15 = 2.0 A",
+  "10 Ω resistor: I = 30/10 = 3.0 A",
+  "Total current = 5.0 A, so R = 30/5.0 = 6.0 Ω"
+ ],
+ "physics12a2-spc-34": [
+  "In series each lamp has potential difference V/2",
+  "In parallel each lamp has potential difference V",
+  "Since P = V²/R, each lamp in parallel has four times the power, so it is brighter",
+  "The total power in parallel (2V²/R) is four times that in series (V²/2R)"
+ ],
+ "physics12a2-spc-36": [
+  "At 6.0 kΩ: V = 6.0 × 6.0/18 = 2.0 V",
+  "At 3.0 kΩ: V = 6.0 × 3.0/15 = 1.2 V",
+  "The potential difference across the thermistor decreases, as the lower resistance takes a smaller share of the supply voltage"
+ ],
+ "physics12a2-spc-37": [
+  "I = V/R gives 12/2.0 = 6.0 A",
+  "12/3.0 = 4.0 A",
+  "12/6.0 = 2.0 A",
+  "Total current = 12 A, so R = 12/12 = 1.0 Ω"
+ ],
+ "physics12a2-spc-38": [
+  "The wire has negligible resistance, so the total resistance of the circuit drops to nearly zero",
+  "By I = V/R, the current becomes very large",
+  "This exceeds the fuse rating, melting the fuse and opening the circuit"
+ ],
+ "vce-physics12-sp-c1": [
+  "The parallel part is (6 × 3) ÷ (6 + 3) = 2.0 Ω",
+  "Total 6.0 Ω, so I = 12 ÷ 6.0 = 2.0 A",
+  "I(3 Ω) = 4.0 ÷ 3.0 ≈ 1.3 A"
+ ],
+ "physics12a3-epe-6": [
+  "I = V/R = 12/12 = 1.0 A",
+  "V = IR = 1.0 × 8.0 = 8.0 V",
+  "P = VI = 8.0 W"
+ ],
+ "physics12a3-epe-7": [
+  "I₁ = 240/60 = 4.0 A",
+  "I₂ = 240/120 = 2.0 A",
+  "Total current = 6.0 A",
+  "P = VI = 240 × 6.0 = 1440 W"
+ ],
+ "physics12a3-epe-8": [
+  "(a) Efficiency = useful output / input = 350/500 = 0.70 = 70%",
+  "(b) Waste power = 500 − 350 = 150 W",
+  "Energy = Pt = 150 × (10 × 60) = 150 × 600 = 9.0 × 10⁴ J"
+ ],
+ "physics12a3-epe-27": [
+  "(a) I = P/V = 1100/230 = 4.8 A",
+  "(b) R = V/I = 230/4.78 = 48 Ω (or V²/P = 230²/1100 = 48 Ω)"
+ ],
+ "physics12a3-epe-28": [
+  "For a given power delivered, P = VI, so a higher voltage means a smaller current",
+  "Power lost as heat in the cables is I²R, so a smaller current greatly reduces the energy loss",
+  "The loss falls with the square of the current, so a tenfold drop in current cuts the loss by a factor of 100"
+ ],
+ "physics12a3-epe-29": [
+  "(a) R total = 40 Ω, I = 20/40 = 0.50 A",
+  "(b) V = IR = 0.50 × 15 = 7.5 V",
+  "(c) P = I²R = 0.50² × 25 = 6.3 W (6.25 W)",
+  "(d) P = VI = 20 × 0.50 = 10 W"
+ ],
+ "physics12a3-epe-30": [
+  "(a) E = 2.4 kW × 1.5 h = 3.6 kWh",
+  "(b) Cost = 3.6 × 32 = 115 cents ≈ $1.15",
+  "(c) E = 3.6 × 3.6 × 10⁶ = 1.3 × 10⁷ J"
+ ],
+ "physics12a3-epe-31": [
+  "I = P/V = 1800/230 = 7.8 A",
+  "The 10 A fuse is most suitable because it is the smallest rating above the operating current (5 A would blow in normal use and 15 A would not protect the circuit well)"
+ ],
+ "physics12a3-epe-32": [
+  "(a) Light output = 0.050 × 60 = 3.0 W",
+  "(b) Efficiency = 3.0/9.0 = 0.33 = 33%",
+  "(c) Power saved = 51 W, so energy = 0.051 kW × 1000 h = 51 kWh"
+ ],
+ "physics12a3-epe-33": [
+  "(a) I = V/R: 12/8.0 = 1.5 A and 12/24 = 0.50 A",
+  "(b) Total current = 2.0 A",
+  "(c) P = VI = 12 × 2.0 = 24 W"
+ ],
+ "physics12a3-epe-35": [
+  "Electrons accelerated by the electric field collide with the lattice of metal ions",
+  "The electrons transfer kinetic energy to the ions, increasing their vibration and hence the thermal energy of the wire"
+ ],
+ "physics12a3-epe-36": [
+  "(a) I = P/V = 55/12 = 4.6 A",
+  "(b) R = V²/P = 144/55 = 2.6 Ω",
+  "(c) E = Pt = 55 × 1200 = 6.6 × 10⁴ J"
+ ],
+ "physics12a3-epe-37": [
+  "Series: R total = 2R so P = V²/(2R); parallel: R total = R/2 so P = V²/(R/2) = 2V²/R",
+  "Ratio = (2V²/R) ÷ (V²/2R) = 4"
+ ],
+ "physics12a3-es-6": [
+  "The fuse wire melting when current exceeds its rating",
+  "Preventing overheating or fire",
+  "Placing it in the live wire so the appliance is isolated from high potential"
+ ],
+ "physics12a3-es-7": [
+  "(a) Earthed: a large current flows through the low-resistance earth wire, which blows the fuse or trips the circuit breaker/RCD, disconnecting the supply so the casing is no longer live",
+  "(b) Not earthed: the casing becomes live at about 230 V but no large current flows, so the fuse does not blow",
+  "A person touching the casing then provides a path to earth and receives a (possibly lethal) shock"
+ ],
+ "physics12a3-es-8": [
+  "I = V/R = 230/1500 ≈ 0.15 A",
+  "(b) This leakage current (about 150 mA) is well above 30 mA, so the RCD detects the live-neutral imbalance and cuts the supply within milliseconds",
+  "The 15 A breaker only trips on current above 15 A, and 0.15 A is far below this, so it would not trip even though 0.15 A is dangerous to a person"
+ ],
+ "physics12a3-es-28": [
+  "Wet skin has a much lower electrical resistance than dry skin",
+  "So, for the same voltage, a larger current flows through the body (I = V/R), which is more likely to cause harm"
+ ],
+ "physics12a3-es-29": [
+  "(a) I = P/V = 2760/230",
+  "= 12 A",
+  "(b) 15 A, because it is above the normal 12 A so it will not blow in normal use, but low enough to protect the wiring if a fault occurs"
+ ],
+ "physics12a3-es-30": [
+  "Total power = 1200 + 1800 + 900 + 500 = 4400 W",
+  "I = P/V = 4400/230 = 19 A",
+  "This exceeds the 10 A rating, so the board is overloaded and the wiring could overheat"
+ ],
+ "physics12a3-es-31": [
+  "Wet conditions lower body resistance and give a good path to earth, so a small fault can send a dangerous current through a person",
+  "An RCD detects a small leakage current within milliseconds and disconnects the supply before serious harm occurs"
+ ],
+ "physics12a3-es-32": [
+  "The active wire carries current from the supply to the appliance at a high potential (230 V)",
+  "The neutral wire provides the return path for the normal operating current",
+  "The earth wire is a safety connection from the casing to earth that carries current only during a fault"
+ ],
+ "physics12a3-es-33": [
+  "The earthed appliance has a metal casing connected to the earth wire, so a live-to-casing fault causes a large current that blows the fuse or trips the breaker",
+  "The double-insulated appliance has a non-conducting casing and a second layer of insulation, so exposed parts cannot become live even after a fault",
+  "Therefore it needs no earth wire (a two-pin plug), while the earthed one relies on the earth connection being intact"
+ ],
+ "physics12a3-es-34": [
+  "Maximum power = VI = 230 × 20 = 4600 W",
+  "Number = 4600/1380 = 3.3",
+  "So 3 appliances can operate (a fourth would draw more than 20 A and trip the breaker)"
+ ],
+ "physics12a3-es-35": [
+  "A fuse works by a wire melting, so it is single-use and must be replaced, while a circuit breaker works by a switch mechanism and can be reset",
+  "A fuse relies on heating (I²R) to melt, while a circuit breaker may use an electromagnet or heated bimetallic strip to open the switch"
+ ],
+ "physics12a3-es-36": [
+  "(a) P = I²R = 8.0² × 2.5",
+  "= 160 W",
+  "(b) This heat could overheat the lead and its insulation, causing a fire, so a thicker lead with a lower resistance should be used"
+ ],
+ "physics12a3-es-37": [
+  "Use an appliance protected by an RCD or one that is double-insulated",
+  "Keep the appliance and cord away from water and keep hands dry (or do not use it near a bath or basin)"
+ ],
+ "physics12a3-es-38": [
+  "A current through the chest passes through the heart",
+  "It can disrupt the heart's rhythm (ventricular fibrillation) and cause cardiac arrest, whereas a current through the arm affects muscle and nerves"
+ ],
+ "physics12a3-es-39": [
+  "Don’t touch the person, and switch off the power at the switchboard or power point if it is safe to do so",
+  "Call 000 for an ambulance",
+  "When the power is off, check for breathing and start CPR if they aren’t breathing normally (use a defibrillator if there is one)"
+ ],
+ "physics12a3-mg-6": [
+  "Accelerations of +3.0, 0 and −3.0 m s⁻²",
+  "Displacement = area under the graph",
+  "= 24 + 72 + 24 = 120 m",
+  "Average velocity = 120/14 = 8.6 m s⁻¹"
+ ],
+ "physics12a3-mg-7": [
+  "The three velocities (+5.0, 0, −5.0 m s⁻¹)",
+  "Displacement 0 m",
+  "Distance 80 m"
+ ],
+ "physics12a3-mg-8": [
+  "A straight line with gradient −9.8 m s⁻²",
+  "The time-axis intercept at the top of the flight",
+  "Equal areas above and below the axis giving zero displacement"
+ ],
+ "physics12a3-mg-28": [
+  "(a) a = Δv/Δt = 10/2.5 = 4.0 m s⁻²",
+  "(b) Distance in first stage = area of triangle = ½ × 2.5 × 10 = 12.5 m",
+  "Distance in second stage = 10 × 7.5 = 75 m, so total = 87.5 m"
+ ],
+ "physics12a3-mg-29": [
+  "Draw a tangent to the curve at t = 3.0 s",
+  "The gradient of the tangent (rise over run) is the instantaneous velocity at that time"
+ ],
+ "physics12a3-mg-30": [
+  "(a) a = (0 − 30)/12 = −2.5 m s⁻²",
+  "(b) Distance = area of triangle = ½ × 12 × 30 = 180 m",
+  "(c) Average velocity = 180/12 = 15 m s⁻¹"
+ ],
+ "physics12a3-mg-31": [
+  "(a) vA = 50/10 = 5.0 m s⁻¹",
+  "vB = (30 − 20)/10 = 1.0 m s⁻¹",
+  "(b) Set 5.0t = 20 + 1.0t, so t = 5.0 s and x = 25 m (where the lines cross)"
+ ],
+ "physics12a3-mg-32": [
+  "Displacement = 12 − 5.0 = +7.0 m",
+  "Distance = 12 + 5.0 = 17 m"
+ ],
+ "physics12a3-mg-33": [
+  "At 4.0 s: Δv = 3.0 × 4.0 = +12, so v = 12 m s⁻¹",
+  "From 4.0 s to 10 s the acceleration is zero, so v stays 12 m s⁻¹",
+  "From 10 s to 13 s: Δv = −2.0 × 3.0 = −6.0 m s⁻¹",
+  "So v at 13 s = 12 − 6.0 = 6.0 m s⁻¹"
+ ],
+ "physics12a3-mg-34": [
+  "(a) Average velocities are 2.0, 6.0 and 10 m s⁻¹ for successive intervals",
+  "The velocity increases by the same amount (4.0 m s⁻¹) each interval, so the acceleration is constant at 2.0 m s⁻²",
+  "(b) (36 − 4.0)/(6.0 − 2.0) = 8.0 m s⁻¹"
+ ],
+ "physics12a3-mg-35": [
+  "First section: v = 0 on the axis, the object is at rest",
+  "Second section: a horizontal line at a constant positive value, constant velocity",
+  "Third section: v = 0 again, the object is at rest"
+ ],
+ "physics12a3-mg-36": [
+  "(a) v = 1.5 × 8.0 = 12 m s⁻¹",
+  "(b) t = 12/3.0 = 4.0 s",
+  "(c) Distance = ½ × 8.0 × 12 + 12 × 5.0 + ½ × 4.0 × 12 = 48 + 60 + 24 = 132 m",
+  "(d) Average speed = 132/17 = 7.8 m s⁻¹"
+ ],
+ "physics12a3-mg-37": [
+  "A vertical section would mean the position changes by a finite amount in zero time, which requires infinite velocity",
+  "It would also mean the object is at two different positions at the same instant, which is impossible"
+ ],
+ "physics12a3-mg-38": [
+  "(a) a = (−4.0 − 8.0)/6.0 = −2.0 m s⁻²",
+  "(b) 0 = 8.0 − 2.0t, so t = 4.0 s",
+  "(c) Displacement = ½ × 4.0 × 8.0 − ½ × 2.0 × 4.0 = 16 − 4.0 = 12 m",
+  "(d) Distance = 16 + 4.0 = 20 m"
+ ],
+ "physics12a3-eca-6": [
+  "s = ut + ½at², so 400 = 12 × 20 + ½ × a × 20²",
+  "a = 0.80 m s⁻²",
+  "v = u + at = 28 m s⁻¹"
+ ],
+ "physics12a3-eca-7": [
+  "Reaction distance = 20 × 0.60 = 12 m",
+  "v² = u² + 2as, so 0 = 400 − 2(8.0)s",
+  "Braking distance = 400/16 = 25 m",
+  "Total stopping distance = 37 m"
+ ],
+ "physics12a3-eca-8": [
+  "(a) s = ½gt² = ½ × 9.8 × 3.0²",
+  "s = 44.1 m ≈ 44 m",
+  "v = gt = 29.4 m s⁻¹ ≈ 29 m s⁻¹"
+ ],
+ "physics12a3-eca-28": [
+  "(a) v = u + at = 0 + 2.4 × 5.0 = 12 m s⁻¹",
+  "(b) s = ½at² = ½ × 2.4 × 5.0² = 30 m"
+ ],
+ "physics12a3-eca-29": [
+  "(a) v² = u² + 2as: 25 = 225 + 2a × 40, so a = −200/80",
+  "= −2.5 m s⁻² (negative as it slows)",
+  "(b) t = (v − u)/a = (5.0 − 15)/(−2.5) = 4.0 s"
+ ],
+ "physics12a3-eca-30": [
+  "(a) At the top v = 0, so t = u/g = 24.5/9.8 = 2.5 s",
+  "(b) v² = u² − 2gs gives 0 = 24.5² − 2 × 9.8 × s, so s = 600.25/19.6",
+  "≈ 31 m",
+  "(c) The flight is symmetrical, so total time = 2 × 2.5 = 5.0 s"
+ ],
+ "physics12a3-eca-31": [
+  "Starting from rest u = 0, so s = ½at² and s is proportional to t²",
+  "Doubling t gives s = ½a(2t)² = 4 × ½at², so the displacement is four times as large"
+ ],
+ "physics12a3-eca-33": [
+  "(a) v² = u² + 2gs = 6.0² + 2 × 9.8 × 40 = 36 + 784 = 820",
+  "So v ≈ 29 m s⁻¹",
+  "(b) t = (v − u)/g = (28.6 − 6.0)/9.8",
+  "≈ 2.3 s"
+ ],
+ "physics12a3-eca-34": [
+  "(a) s = ½at², so 2.0 = ½ × a × 1.0²",
+  "a = 4.0 m s⁻²",
+  "(b) s = ½ × 4.0 × 3.0² = 18 m"
+ ],
+ "physics12a3-eca-35": [
+  "v = u + at = 12 + (−9.8)(2.0) = −7.6 m s⁻¹",
+  "The negative sign means the ball is moving downwards, as it has already passed its highest point"
+ ],
+ "physics12a3-eca-36": [
+  "Equal displacements: 20t = ½ × 4.0 × t²",
+  "So t = 10 s",
+  "(b) s = 20 × 10 = 200 m",
+  "(c) v = at = 4.0 × 10 = 40 m s⁻¹"
+ ],
+ "physics12a3-eca-37": [
+  "(a) v² = u² + 2as: 36 = 2 × a × 12",
+  "So a = 1.5 m s⁻²",
+  "(b) t = v/a = 6.0/1.5 = 4.0 s"
+ ],
+ "physics12a3-eca-38": [
+  "The student is not correct",
+  "The acceleration is constant at 9.8 m s⁻² downwards for the entire flight, including the moment at the top and the downward motion, so the equations apply to the whole flight with a = −9.8 m s⁻²"
+ ],
+ "physics12a3-nlm-6": [
+  "Treat both blocks as one system: a = 10/(2.0 + 3.0)",
+  "a = 2.0 m s⁻²",
+  "(b) The net force on the 3.0 kg block is the contact force: F = ma = 3.0 × 2.0 = 6.0 N"
+ ],
+ "physics12a3-nlm-7": [
+  "The net force of 2000 N",
+  "a ≈ 1.67 m s⁻²",
+  "v ≈ 16.7 m s⁻¹",
+  "s ≈ 83 m"
+ ],
+ "physics12a3-nlm-8": [
+  "Newton's first law keeping the passenger moving as the car slows",
+  "The seatbelt supplying a backward force so the passenger decelerates with the car",
+  "Spreading the force over a larger area or time"
+ ],
+ "physics12a3-nlm-28": [
+  "As her speed increases, air resistance increases, so the net downward force (weight − air resistance) decreases and by a = F_net/m her acceleration decreases",
+  "When air resistance equals her weight the net force is zero",
+  "By Newton's first law (or a = 0) she then continues at constant velocity, the terminal velocity"
+ ],
+ "physics12a3-nlm-29": [
+  "(a) Net force on the system = 6000 − 1000 − 500 = 4500 N",
+  "a = 4500/(2000 + 500) = 1.8 m s⁻²",
+  "(b) For the trailer alone, T − 500 = 500 × 1.8",
+  "T = 1400 N"
+ ],
+ "physics12a3-nlm-30": [
+  "(a) N − mg = ma, so N = m(g + a) = 55 × (9.8 + 1.2)",
+  "= 605 N",
+  "(b) Acceleration is downwards, so N = m(g − a) = 55 × (9.8 − 1.5) = 55 × 8.3 = 457 N"
+ ],
+ "physics12a3-nlm-31": [
+  "The rocket exerts a force on the exhaust gases, pushing them backwards",
+  "By Newton's third law, the gases exert an equal and opposite force on the rocket, pushing it forwards",
+  "This is the net force on the rocket, so by Newton's second law it accelerates forwards (a = F/m)"
+ ],
+ "physics12a3-nlm-32": [
+  "(a) 50 cos 30° = 43.3 N",
+  "(b) F_net = 43.3 − 15 = 28.3 N",
+  "a = 28.3/12 = 2.4 m s⁻²",
+  "(c) N + 50 sin 30° = mg, so N = 12 × 9.8 − 25 = 92.6 N"
+ ],
+ "physics12a3-nlm-33": [
+  "(a) Mg sin 25° = 8.0 × 9.8 × 0.4226 = 33.1 N",
+  "(b) F_net = 33.1 − 15 = 18.1 N",
+  "a = 18.1/8.0 = 2.3 m s⁻²"
+ ],
+ "physics12a3-nlm-34": [
+  "The only force is weight, F = mg, so a = F/m = mg/m",
+  "The mass cancels, so every object has the same acceleration g regardless of its mass"
+ ],
+ "physics12a3-nlm-35": [
+  "(a) The net force on the system is the weight of the hanging mass, 2.0 × 9.8 = 19.6 N",
+  "The total mass is 7.0 kg",
+  "So a = 19.6/7.0 = 2.8 m s⁻²",
+  "(b) T = ma for the table block = 5.0 × 2.8 = 14 N"
+ ],
+ "physics12a3-nlm-36": [
+  "By Newton's third law, the force of the truck on the car equals the force of the car on the truck in magnitude",
+  "By Newton's second law, a = F/m, so the car's much smaller mass gives it a much greater acceleration (change in velocity) and so a greater risk of injury"
+ ],
+ "physics12a3-nlm-37": [
+  "By Newton's third law, skater B pushes skater A with an equal and opposite force of 80 N",
+  "A_B = 80/40 = 2.0 m s⁻²",
+  "A_A = 80/70 = 1.1 m s⁻² in the opposite direction"
+ ],
+ "physics12a3-nlm-38": [
+  "(a) a = (2.0 − 0.80)/3.0 = 0.40 m s⁻²",
+  "F = ma = 1.5 × 0.40 = 0.60 N",
+  "(b) s = ½(u + v)t = ½ × 2.8 × 3.0 = 4.2 m"
+ ],
+ "physics12a3-nlm-40": [
+  "Parallel: mg sin 30° = 4.0 × 9.8 × 0.50 = 19.6 N",
+  "Perpendicular: mg cos 30° = 4.0 × 9.8 × 0.866 = 33.9 N, which is balanced by the normal force",
+  "a = F_{net}/m = 19.6 ÷ 4.0 = 4.9 m s⁻²"
+ ],
+ "physics12a3-mi-6": [
+  "Δp = 0.16 × (40 − (−30)), with the sign change",
+  "Δp = 11.2 N s",
+  "F = Δp/Δt = 2.2 × 10³ N"
+ ],
+ "physics12a3-mi-7": [
+  "(a) 1000 × 15 = 3000 v, so v = 5.0 m s⁻¹",
+  "(b) KE before = ½ × 1000 × 15² = 1.125 × 10⁵ J",
+  "KE after = ½ × 3000 × 5.0² = 3.75 × 10⁴ J",
+  "Loss = 7.5 × 10⁴ J"
+ ],
+ "physics12a3-mi-8": [
+  "v = −2.0 m s⁻¹, or 2.0 m s⁻¹ in the opposite direction",
+  "Total KE = 180 + 120 = 300 J",
+  "The energy came from chemical energy in the skaters’ muscles"
+ ],
+ "physics12a3-mi-28": [
+  "(a) Δp = 0.045 × 60 = 2.7 N s",
+  "(b) F = Δp/Δt = 2.7/(1.0 × 10⁻³) = 2.7 × 10³ N"
+ ],
+ "physics12a3-mi-29": [
+  "Your momentum changes from its landing value to zero, so the impulse (change in momentum) is the same however you land",
+  "Impulse = FΔt, so bending the knees increases the stopping time Δt",
+  "A longer time means a smaller average force on the legs and joints"
+ ],
+ "physics12a3-mi-30": [
+  "(a) Taking up as positive: Δp = 0.60 × (3.0 − (−5.0)) = 4.8 N s upwards",
+  "(b) F_net = Δp/Δt = 4.8/0.020 = 240 N upwards",
+  "(c) The net force is the floor force minus the weight, so F_floor = 240 + 0.60 × 9.8",
+  "= 246 N (2.5 × 10² N) upwards"
+ ],
+ "physics12a3-mi-31": [
+  "(a) Taking east as positive: 1.2 × 3.0 − 0.80 × 1.0 = 2.0v",
+  "So v = 1.4 m s⁻¹ east",
+  "(b) KE before = ½ × 1.2 × 3.0² + ½ × 0.80 × 1.0² = 5.8 J; KE after = ½ × 2.0 × 1.4² = 1.96 J; loss = 3.8 J"
+ ],
+ "physics12a3-mi-32": [
+  "(a) Initial momentum is zero, so 3.0 v = 0.015 × 400",
+  "v = 2.0 m s⁻¹ in the direction opposite to the bullet",
+  "(b) Impulse = Δp = 3.0 × 2.0 = 6.0 N s",
+  "F = 6.0/0.050 = 120 N"
+ ],
+ "physics12a3-mi-33": [
+  "In an elastic collision, total kinetic energy is conserved",
+  "In an inelastic collision, kinetic energy is not conserved; some is transformed to thermal energy, sound or deformation",
+  "Total momentum is conserved in both types of collision"
+ ],
+ "physics12a3-mi-34": [
+  "(a) Impulse = area under the graph = ½ × 0.030 × 800",
+  "= 12 N s",
+  "(b) v = Δp/m = 12/0.40 = 30 m s⁻¹"
+ ],
+ "physics12a3-mi-35": [
+  "Momentum before = 1.0 × 6.0 = 6.0 kg m s⁻¹; after = 1.0 × (−2.0) + 2.0 × 4.0 = 6.0 kg m s⁻¹, so momentum is conserved",
+  "KE before = ½ × 1.0 × 6.0² = 18 J; KE after = ½ × 1.0 × 2.0² + ½ × 2.0 × 4.0² = 2 + 16 = 18 J",
+  "Kinetic energy is also conserved, so the collision is elastic"
+ ],
+ "physics12a3-mi-36": [
+  "(a) F = Δp/Δt = (1200 × 18)/0.15",
+  "F = 1.4 × 10⁵ N (144 000 N)",
+  "F = (70 × 18)/0.15 = 8.4 × 10³ N",
+  "(c) The average force would halve, since the impulse is unchanged"
+ ],
+ "physics12a3-mi-37": [
+  "During contact, A and B exert forces on each other that are equal in magnitude and opposite in direction (Newton's third law)",
+  "The contact time Δt is the same for both, so the impulses FΔt are equal and opposite",
+  "Hence Δp_A = −Δp_B, so the total change in momentum is zero and total momentum is conserved"
+ ],
+ "physics12a3-mi-38": [
+  "Initial momentum = 1.5 N s east; final momentum = 2.0 N s north. Δp is the vector difference, with components 1.5 west and 2.0 north",
+  "Magnitude = √(1.5² + 2.0²) = 2.5 N s",
+  "Direction: tan θ = 2.0/1.5, so θ = 53° north of west"
+ ],
+ "vce-physics12-mi-c1": [
+  "Δp = 0.15 × (30 − (−20)), with the sign change",
+  "Impulse = 7.5 N s",
+  "F = Δp/Δt = 750 N"
+ ],
+ "physics12a3-wep-6": [
+  "E = ½kx² = 1.0 J",
+  "½mv² = 1.0 (all the elastic energy becomes kinetic)",
+  "v ≈ 6.3 m s⁻¹"
+ ],
+ "physics12a3-wep-7": [
+  "(a) Loss of gravitational PE = mgh = 2.0 × 9.8 × 3.0 = 58.8 J",
+  "KE at bottom = ½ × 2.0 × 6.0² = 36 J",
+  "Energy lost = 58.8 − 36 = 22.8 J ≈ 23 J",
+  "(b) Work done by friction = Fs, so F = 22.8/5.0 = 4.6 N"
+ ],
+ "physics12a3-wep-8": [
+  "(a) ΔE = mgh = 70 × 9.8 × 12 = 8232 J ≈ 8.2 × 10³ J",
+  "(b) P = E/t = 8232/30 = 274 W ≈ 2.7 × 10² W",
+  "Chemical energy = useful energy/efficiency = 8232/0.25",
+  "≈ 3.3 × 10⁴ J"
+ ],
+ "physics12a3-wep-28": [
+  "(a) W = Fs cos θ = 80 × 12 × cos 35°",
+  "= 7.9 × 10² J (786 J)",
+  "(b) The speed is constant so the kinetic energy does not change, hence all 786 J of work is transformed to thermal energy by friction"
+ ],
+ "physics12a3-wep-29": [
+  "(a) KE = ½mv² = ½ × 0.40 × 18² = 65 J (64.8 J)",
+  "(b) At maximum height all KE has become gravitational PE: mgh = 64.8, so h = 64.8/(0.40 × 9.8)",
+  "= 16.5 m ≈ 17 m",
+  "(c) KE = 64.8 − mgh = 64.8 − 0.40 × 9.8 × 5.0 = 64.8 − 19.6 = 45 J"
+ ],
+ "physics12a3-wep-30": [
+  "(a) Work equals the area under the force–extension graph",
+  "= ½ × 30 × 0.15 = 2.3 J (2.25 J)",
+  "(b) k = F/x = 30/0.15 = 2.0 × 10² N m⁻¹"
+ ],
+ "physics12a3-wep-31": [
+  "(a) KE = ½ × 1200 × 20² = 2.4 × 10⁵ J",
+  "(b) Fs = ΔKE, so F = 2.4 × 10⁵/40 = 6.0 × 10³ N",
+  "(c) KE at 30 m s⁻¹ = ½ × 1200 × 30² = 5.4 × 10⁵ J",
+  "s = 5.4 × 10⁵/6000 = 90 m"
+ ],
+ "physics12a3-wep-32": [
+  "(a) W = mgh = 800 × 9.8 × 15 = 1.2 × 10⁵ J (117 600 J)",
+  "(b) P = W/t = 117 600/20 = 5.9 × 10³ W",
+  "(c) Efficiency = useful power/input power",
+  "So input = 5880/0.60 = 9.8 × 10³ W"
+ ],
+ "physics12a3-wep-33": [
+  "(a) Height drop = 1.2 m; mgh = ½mv², so v = √(2 × 9.8 × 1.2)",
+  "= 4.8 m s⁻¹",
+  "(b) The mass m appears on both sides of mgh = ½mv² and cancels, so the speed depends only on g and h"
+ ],
+ "physics12a3-wep-34": [
+  "(a) P = mgh/t = 2000 × 9.8 × 50",
+  "= 9.8 × 10⁵ W",
+  "(b) 0.85 × 9.8 × 10⁵ = 8.3 × 10⁵ W",
+  "(c) E = Pt = 8.33 × 10⁵ × 3600 = 3.0 × 10⁹ J"
+ ],
+ "physics12a3-wep-35": [
+  "(a) The displacement of the barbell is zero, so W = Fs = 0 J",
+  "(b) The muscles continually contract and use chemical energy, which is transformed to thermal energy inside the body even though no work is done on the barbell"
+ ],
+ "physics12a3-wep-36": [
+  "The work done by the braking force equals the kinetic energy lost: Fs = ½mv²",
+  "F and m are constant, so s is proportional to v²",
+  "Doubling v therefore multiplies s by 2² = 4"
+ ],
+ "physics12a3-wep-37": [
+  "(a) Vertical speed = 15 × (1/20) = 0.75 m s⁻¹",
+  "Rate of PE gain = mgv = 1000 × 9.8 × 0.75 = 7.4 × 10³ W",
+  "(b) Power against resistance = 400 × 15 = 6000 W, so total = 7350 + 6000 = 1.3 × 10⁴ W"
+ ],
+ "physics12a3-wep-38": [
+  "(a) P = Fv = 36 × 10 = 3.6 × 10² W",
+  "(b) W = Pt = 360 × 300 = 1.1 × 10⁵ J (108 000 J)",
+  "(c) Chemical power = 360/0.24 = 1.5 × 10³ W"
+ ],
+ "physics12a3-te-6": [
+  "Torques about A: B × 4.0 = (30 × 9.8) × 1.0 + (20 × 9.8) × 2.0",
+  "B = 171.5 N ≈ 1.7 × 10² N",
+  "Vertical forces balance: A + B = 490 N",
+  "A = 318.5 N ≈ 3.2 × 10² N"
+ ],
+ "physics12a3-te-7": [
+  "Torques about the hinge: T × 2.0 = (10 × 9.8) × 1.0 + (4.0 × 9.8) × 2.0",
+  "T = 88.2 N ≈ 88 N",
+  "Vertical forces: hinge force + T = 14 × 9.8 = 137.2 N",
+  "Hinge force = 49 N upward"
+ ],
+ "physics12a3-te-8": [
+  "The weight at the centre of mass giving a torque about the pivot edge",
+  "Toppling when the line of action passes beyond the edge",
+  "A high centre of mass and narrow base reaching this sooner"
+ ],
+ "physics12a3-te-28": [
+  "Torques about A: B × 4.0 = (25 × 9.8) × 2.5 = 612.5 N m",
+  "B = 153 N ≈ 1.5 × 10² N",
+  "Vertical forces balance: A = 245 − 153 = 92 N"
+ ],
+ "physics12a3-te-30": [
+  "(a) The ruler's weight acts at 0.50 m, which is 0.30 m from the pivot, so balance requires m × 0.15 = 0.15 × 0.30",
+  "m = 0.30 kg",
+  "(b) The pivot force equals the total weight for zero net force",
+  "N = (0.30 + 0.15) × 9.8 = 4.4 N upward"
+ ],
+ "physics12a3-te-31": [
+  "(a) Taking torques about the hinge: (T sin 30°) × 3.0 = (12 × 9.8) × 1.5 = 176.4 N m",
+  "Only the vertical component of tension has a lever arm",
+  "T = 118 N ≈ 1.2 × 10² N",
+  "(b) Vertical forces: hinge force = 117.6 − T sin 30° = 117.6 − 58.8 = 59 N upward"
+ ],
+ "physics12a3-te-32": [
+  "The bucket's weight produces a torque about the person's feet (or the line through their base) that tends to tip them towards that side",
+  "The outstretched arm shifts the centre of mass back so the opposing torque cancels it and the net torque is zero (the vertical line through the centre of mass stays within the base)"
+ ],
+ "physics12a3-te-33": [
+  "The two forces are equal and opposite, so the net force is zero",
+  "Net torque = F × d = 15 × 0.38 = 5.7 N m",
+  "The net torque is not zero, so the wheel is not in equilibrium and rotates (undergoes angular acceleration)"
+ ],
+ "physics12a3-te-34": [
+  "(i) Balanced on its tip is unstable: after a small displacement, the weight produces a torque that rotates it further from the original position",
+  "(ii) lying on a flat face is stable: displacing it slightly produces a restoring torque from the weight that returns it",
+  "(iii) a ball on a flat table is neutral: after displacement there is no net torque and it stays in the new position"
+ ],
+ "physics12a3-te-35": [
+  "(a) Torques balance about the fulcrum: F × 0.060 = 150 × 0.90",
+  "F = 2.25 × 10³ N",
+  "(b) Mechanical advantage = 2250 ÷ 150 = 15"
+ ],
+ "physics12a3-te-36": [
+  "Taking torques about A: B × 3.0 = (18 × 9.8) × 1.5 + (40 × 9.8) × 3.5 = 264.6 + 1372 = 1636.6 N m",
+  "B = 5.5 × 10² N (545.5 N)",
+  "Vertical forces balance: A + B = 58 × 9.8 = 568.4 N",
+  "A = 568.4 − 545.5 = 23 N upward"
+ ],
+ "physics12a3-te-37": [
+  "(a) F = τ ÷ r = 6.0 ÷ 0.90 = 6.7 N",
+  "(b) F = 6.0 ÷ 0.10 = 60 N, nine times larger because the lever arm is smaller"
+ ],
+ "physics12a3-te-38": [
+  "The downward 6.0 N force gives 6.0 × 0.40 = 2.4 N m clockwise",
+  "The upward 10 N force gives 10 × 0.80 = 8.0 N m anticlockwise",
+  "Net torque = 8.0 − 2.4 = 5.6 N m anticlockwise"
+ ],
+ "vce-physics12-challenge-7": [
+  "v = u + at = 15 m/s",
+  "s = ut + ½at² = 37.5 m"
+ ],
+ "vce-physics12-decay-series-and-nuclear-medicine-9": [
+  "α first: A = 208, Z = 81 (thallium-208)",
+  "β⁻ first: A = 212, Z = 84 (polonium-212)",
+  "Both paths include one α and one β⁻ decay, so the total change (A − 4, Z − 1) is the same"
+ ],
+ "vce-physics12-decay-series-and-nuclear-medicine-10": [
+  "24 hours is 24 ÷ 6.0 = 4 half-lives",
+  "Activity = 800 ÷ 2⁴ = 50 MBq",
+  "It is useful because the patient’s exposure falls quickly after the scan",
+  "It is a problem because it can’t be stored for long, so it must be made or delivered close to the time of use"
+ ],
+ "vce-physics12-decay-series-and-nuclear-medicine-11": [
+  "Ionising radiation damages the DNA of any cell that it passes through",
+  "Rapidly dividing cells, such as those in hair follicles and the gut, are also easily harmed",
+  "Damage is limited by aiming several weak beams from different directions, so that only the tumour gets the full dose (or by giving the dose in small parts, so that healthy cells can repair)"
+ ],
+ "vce-physics12-electronic-components-and-voltage-dividers-10": [
+  "Bright: V = 6.0 × 2.0 ÷ (2.0 + 10) = 1.0 V",
+  "Dark: V = 6.0 × 50 ÷ (50 + 10) = 5.0 V"
+ ],
+ "vce-physics12-electronic-components-and-voltage-dividers-11": [
+  "In the dark, the resistance of the LDR is high",
+  "So it has a larger share of the supply voltage",
+  "Connect the control circuit across the LDR, so that its input rises above 3.0 V when it gets dark and the lamp turns on"
+ ],
+ "vce-physics12-electronic-components-and-voltage-dividers-12": [
+  "Voltage across the resistor = 5.1 − 0.70 = 4.4 V",
+  "I = 4.4 ÷ 220 = 0.020 A = 20 mA",
+  "If the diode is reversed, the current is (almost) zero"
+ ],
+ "vce-physics12-electronic-components-and-voltage-dividers-13": [
+  "Connect the diode in series with a protective resistor and a variable supply",
+  "Put an ammeter (or multimeter set to mA) in series with the diode",
+  "Put a voltmeter in parallel with the diode",
+  "Change the supply in small steps and record I and V, then reverse the diode and repeat"
+ ],
+ "vce-physics12-electronic-components-and-voltage-dividers-14": [
+  "Output with no load = 0.30 × 12 = 3.6 V",
+  "The lamp is in parallel with the lower 150 Ω section",
+  "So the resistance of that part of the circuit falls (to 60 Ω)",
+  "So its share of the voltage drops below 3.6 V"
+ ],
+ "vce-physics12-springs-and-hookes-law-9": [
+  "Extension is proportional to force from 0 to 6.0 N (0 to 7.5 cm)",
+  "At 8.0 N, the extension is greater than the 10.0 cm expected, so the spring no longer obeys the law",
+  "k = 6.0 ÷ 0.075 = 80 N m⁻¹"
+ ],
+ "vce-physics12-springs-and-hookes-law-10": [
+  "At first, gravitational potential energy is transformed into kinetic energy",
+  "When the cord starts to stretch, kinetic energy and more gravitational potential energy are transformed into elastic potential energy",
+  "At the lowest point, the kinetic energy is zero and the elastic potential energy is greatest (some energy has become heat)"
+ ],
+ "vce-physics12-springs-and-hookes-law-11": [
+  "Hang known masses on the spring and measure the extension from its unloaded length each time",
+  "Calculate each force from F = mg",
+  "Plot force against extension and find the gradient of the line of best fit, which is k",
+  "Reduce uncertainty by reading the scale at eye level, or by repeating the readings while unloading"
+ ],
+ "vce-physics12-physics-of-contemporary-issues-7": [
+  "P_{in} = 230 × 0.10 = 23 W and P_{out} = 5.0 × 3.0 = 15 W",
+  "Efficiency = 15 ÷ 23 × 100 = 65%",
+  "The other 8 W is transformed into heat in the components"
+ ],
+ "vce-physics12-physics-of-contemporary-issues-8": [
+  "White surfaces have a higher albedo, so they reflect more of the Sun’s radiation",
+  "Less energy is absorbed, so roofs and the air near them heat up less",
+  "Less energy is then needed for air conditioning, which lowers emissions",
+  "Limitation: in winter, less heat is absorbed, so heating needs may rise (or the effect on global warming is small)"
+ ],
+ "vce-physics12-physics-of-contemporary-issues-9": [
+  "Source 1 use: it gives data and methods that can be checked",
+  "Source 1 limitation: costs may be out of date or based on assumptions that don’t fit Australia",
+  "Source 2 use: it shows the concerns or values of people in the community",
+  "Source 2 limitation: it may choose only the facts that support the candidate’s position"
+ ],
+ "vce-physics12-physics-of-contemporary-issues-10": [
+  "For example: “In a crash, the front of the car folds up, so you take a little longer to stop. Stopping more slowly means that you are pushed with a smaller force.”",
+  "This is accurate, as the change in momentum is the same but takes longer",
+  "The term “impulse” was avoided, as a Year 8 student may not know it, and “push” and “time” give the same idea"
+ ],
+ "vce-physics12-designing-a-physics-investigation-8": [
+  "Hypothesis: if the mass of the cone increases, its terminal speed will increase, because a larger drag force is needed to balance its weight",
+  "Independent variable: mass of the cone",
+  "Dependent variable: terminal speed",
+  "Controlled variable: shape (or area) of the cone"
+ ],
+ "vce-physics12-designing-a-physics-investigation-9": [
+  "Hazard: hot water or a hot heater can burn skin",
+  "Control: use tongs or let it cool before touching it",
+  "Hazard: electricity near water can cause a shock",
+  "Control: use a low-voltage heater and keep the connections dry"
+ ],
+ "vce-physics12-designing-a-physics-investigation-10": [
+  "g = 2h/t² = 4.00 ÷ 0.64² = 9.8 m s⁻² (9.77)",
+  "The uncertainty in t allows values between 4.00 ÷ 0.66² = 9.2 and 4.00 ÷ 0.62² = 10.4 m s⁻²",
+  "The accepted value lies in this range, so the result agrees with it"
+ ],
+ "vce-physics12-designing-a-physics-investigation-11": [
+  "Dates show when each step was done, so that the work can be authenticated",
+  "A readable mistake shows what really happened and may later turn out to be useful or correct"
+ ],
+ "vce-physics12-designing-a-physics-investigation-12": [
+  "The value has no unit",
+  "“proves” and “always” go beyond the evidence, as only one spring and a limited range were tested",
+  "Example: “The extension was 5.0 cm. For forces up to 6.0 N, the results support Hooke’s law for this spring.”"
+ ],
+ "vce-physics12-designing-a-physics-investigation-13": [
+  "The time between frames is 1/30 s, so the ball moves 30 ÷ 30 = 1.0 m between frames",
+  "So its position at impact can’t be found accurately, and the ball looks blurred"
+ ]
+}

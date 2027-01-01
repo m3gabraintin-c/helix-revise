@@ -1,0 +1,899 @@
+{
+ "physics-1-1-8": [
+  "The forces are equal in size, but a = F/m",
+  "Earth's mass is about 10²⁴ times larger than the ball's, so Earth's acceleration is far too small to notice, while the ball accelerates at about 9.8 m s⁻²"
+ ],
+ "physics-1-1-12": [
+  "F = GMm/r², with the values substituted correctly",
+  "F ≈ 6.4 × 10²² N"
+ ],
+ "physics-1-1-16": [
+  "G is very small (6.67 × 10⁻¹¹), so the gravitational force between everyday objects is tiny",
+  "We feel a large force from Earth only because its mass is enormous (about 6 × 10²⁴ kg)"
+ ],
+ "physics-1-1-20": [
+  "The claim is incorrect",
+  "The forces are a Newton's third law pair, and F = GMm/r² uses both masses symmetrically, so the forces are equal in size and opposite in direction",
+  "Earth's larger mass means it accelerates less, not that it pulls harder"
+ ],
+ "physics-1-1-24": [
+  "The radius increases by a factor of 6",
+  "The force decreases by a factor of 6² = 36"
+ ],
+ "physics-1-2-8": [
+  "Mass is the amount of matter in an object (kg) and stays the same everywhere",
+  "Weight is the gravitational force on it, W = mg (N), so it depends on g",
+  "A 90 kg astronaut has a mass of 90 kg on both Earth and the Moon, but weighs about 882 N on Earth and about 146 N on the Moon (g ≈ 1.62 N kg⁻¹)"
+ ],
+ "physics-1-2-12": [
+  "g ∝ M/R², so the factor is 4/2² = 1",
+  "g_{X} = 9.8 N kg⁻¹, the same as Earth"
+ ],
+ "physics-1-2-16": [
+  "The force on a test mass m at distance r is F = GMm/r²",
+  "Field strength is force per unit mass, g = F/m = (GMm/r²)/m = GM/r²"
+ ],
+ "physics-1-2-24": [
+  "Earth is slightly flattened (an oblate spheroid), so the poles are closer to Earth's centre than the equator",
+  "Because g ∝ 1/r², g is larger at the poles"
+ ],
+ "physics-1-2-25": [
+  "G_{Earth} = GM_{E}/r² = 3.98×10¹⁴ / (3.0×10⁸)² ≈ 4.42×10⁻³ N kg⁻¹ towards Earth",
+  "G_{Moon} = GM_{M}/r² = 4.90×10¹² / (8.4×10⁷)² ≈ 6.95×10⁻⁴ N kg⁻¹ towards the Moon",
+  "Net ≈ 3.7×10⁻³ N kg⁻¹ towards Earth"
+ ],
+ "physics-1-3-4": [
+  "GMm/r² = mv²/r and v = 2πr/T",
+  "Substituting: GM/r² = 4π²r/T², which rearranges to T² = 4π²r³/(GM)"
+ ],
+ "physics-1-3-12": [
+  "A geostationary satellite stays above the same point on the equator because its 24-hour period matches Earth's rotation",
+  "Ground dishes can stay pointed at one fixed spot without tracking, giving continuous coverage of a large region"
+ ],
+ "physics-1-3-25": [
+  "Drag removes mechanical energy, so the satellite drops to a smaller orbital radius",
+  "Because v = √(GM/r), its speed actually increases as it spirals inwards: gravity does positive work as it falls, adding more kinetic energy than drag removes"
+ ],
+ "physics-1-3-c1": [
+  "v ≈ 7.5 × 10³ m/s",
+  "T ≈ 97 minutes"
+ ],
+ "physics-1-4-4": [
+  "Find the area under the F–r graph between the two radii",
+  "For example by counting squares or using trapezia, and multiply by the scale of one square",
+  "This area is the work done against gravity, which equals the increase in the satellite's gravitational potential energy"
+ ],
+ "physics-1-4-12": [
+  "Too high",
+  "g decreases with altitude (to about 8.7 N kg⁻¹ at 400 km), so the true average g over the climb is less than 9.8 N kg⁻¹",
+  "Using 9.8 N kg⁻¹ throughout overestimates the area under the g–r graph"
+ ],
+ "physics-1-4-25": [
+  "Gravity pulls the satellite towards Earth",
+  "So moving it outwards means work must be done against the gravitational force (the force and the displacement are opposite)",
+  "This work is stored as an increase in gravitational potential energy, equal to the area under the F–r graph"
+ ],
+ "physics-2-1-19": [
+  "F = k e²/r² = 8.99 × 10⁹ × (1.6 × 10⁻¹⁹)²/(5.3 × 10⁻¹¹)² ≈ 8.2 × 10⁻⁸ N",
+  "The force is attractive"
+ ],
+ "physics-2-1-20": [
+  "Field lines radiate outwards from each charge and curve away from the region between them, so no lines connect the two charges",
+  "At the midpoint there is a neutral point where the field is zero",
+  "Lines never cross and are densest close to each charge"
+ ],
+ "physics-2-1-21": [
+  "The uniform field exerts a constant vertical force (qE), so the electron has constant vertical acceleration",
+  "Its horizontal velocity is unchanged because there is no horizontal force",
+  "Constant velocity in one direction combined with constant acceleration in the perpendicular direction produces a parabola"
+ ],
+ "physics-2-1-24": [
+  "Setting up the ratio as ke²/(Gm²), as the distance cancels",
+  "The ratio is about 1.2 × 10³⁶",
+  "The electric force is vastly larger, so gravity is negligible between subatomic particles"
+ ],
+ "physics-2-1-25": [
+  "E = kq/r² = 8.99 × 10⁹ × 3.0 × 10⁻⁹/0.010 ≈ 2.7 × 10³ N C⁻¹",
+  "Both fields point towards the negative charge, so they add",
+  "The total is about 5.4 × 10³ N C⁻¹, towards the −3.0 nC charge"
+ ],
+ "physics-2-1-27": [
+  "The mass is attracted, so work must be done on it to move it away, and the gravitational potential energy increases",
+  "The electrons repel, so the field does work as they separate, and the electric potential energy decreases"
+ ],
+ "physics-2-2-19": [
+  "Circular shape",
+  "Perpendicular planes",
+  "Correct use of the right-hand grip rule"
+ ],
+ "physics-2-2-20": [
+  "Inside, the fields from every loop point in the same direction along the axis",
+  "They add together, giving a strong, nearly uniform field",
+  "Outside, the field lines spread out over a much larger region (and contributions from opposite sides of loops partly cancel), so the field is much weaker"
+ ],
+ "physics-2-2-21": [
+  "One valid difference, such as: magnetic field lines form closed loops but electric field lines start on positive and end on negative charges",
+  "A second valid difference, such as: the magnetic force on a moving charge is perpendicular to the field but the electric force is along the field"
+ ],
+ "physics-2-2-22": [
+  "The field forms circles around the wire that run clockwise as seen by the viewer",
+  "With the right thumb pointing into the page, the fingers curl clockwise"
+ ],
+ "physics-2-2-23": [
+  "The fields from the two wires have the same magnitude at the midpoint",
+  "Because the currents are opposite, the right-hand grip rule shows both fields point in the same direction",
+  "They add, so the field is twice that of one wire, directed perpendicular to the plane containing the wires"
+ ],
+ "physics-2-2-25": [
+  "Reversing the direction of the current reverses the field, swapping the north and south poles",
+  "A soft iron core is easily magnetised, which greatly strengthens and concentrates the field",
+  "Soft iron loses its magnetism quickly when the current is switched off"
+ ],
+ "physics-2-2-28": [
+  "(a) Non-uniform, as the field lines spread out, and static, as it doesn’t change with time",
+  "(b) Uniform in space at any instant, as the field lines are parallel and evenly spaced, but changing, as the current varies with time"
+ ],
+ "physics-2-3-19": [
+  "The magnetic force qvB is always perpendicular to the velocity, so it provides the centripetal force: qvB = mv²/r",
+  "Rearranging gives r = mv/(qB)"
+ ],
+ "physics-2-3-21": [
+  "The magnetic force is always perpendicular to the particle's velocity",
+  "So it has no component along the direction of motion and does no work",
+  "With no work done the kinetic energy, and therefore the speed, is constant; only the direction changes"
+ ],
+ "physics-2-3-23": [
+  "The brushes make a sliding electrical contact between the external DC supply and the rotating coil",
+  "The split-ring commutator reverses the direction of current in the coil every half rotation (when the coil plane is perpendicular to the field)",
+  "So the forces on each side always produce torque in the same rotational direction and the motor keeps turning"
+ ],
+ "physics-2-3-25": [
+  "Using F = qvB with the right-hand slap rule (or F = qv × B), with velocity east and field up",
+  "The ion is deflected south"
+ ],
+ "physics-2-4-19": [
+  "Electron gun: produces electrons and gives them their first acceleration, and linac: accelerates them to near light speed in a straight line",
+  "Booster ring: further increases their energy as bending magnets' field increases to keep them on the circular path",
+  "Storage ring: bending magnets keep the electrons circulating for hours, producing synchrotron light, while RF cavities replace lost energy",
+  "Beamlines: channel the synchrotron light to experimental stations"
+ ],
+ "physics-2-4-20": [
+  "In the bending magnets the electrons change direction, so they are accelerating",
+  "Accelerating charges emit electromagnetic radiation",
+  "This radiation carries energy away, so RF cavities must keep supplying energy, otherwise the electrons would lose energy and their orbit would not be maintained"
+ ],
+ "physics-2-4-23": [
+  "r = mv/(qB) with q, v and B equal, so r ∝ m",
+  "Ratio = 14/12 ≈ 1.17"
+ ],
+ "physics-2-4-24": [
+  "Any gas molecules in the tube would collide with the electrons",
+  "Collisions scatter electrons out of the beam and make them lose energy",
+  "A high vacuum lets the beam travel long distances (for hours in a storage ring) without these collisions"
+ ],
+ "physics-2-4-25": [
+  "E = V/d = 200/0.040 = 5.0 × 10³ V m⁻¹",
+  "F = qE = 8.0 × 10⁻¹⁶ N",
+  "a = F/m = 8.0 × 10⁻¹⁶/9.1 × 10⁻³¹ ≈ 8.8 × 10¹⁴ m s⁻², towards the positive plate"
+ ],
+ "physics-2-4-c1": [
+  "KE = qV = 1.6 × 10⁻¹⁹ × 5000 = 8.0 × 10⁻¹⁶ J",
+  "Using v = √(2KE/m)",
+  "4.2 × 10⁷ m/s"
+ ],
+ "physics-3-1-20": [
+  "The third-law pair forces act on different objects, so they do not cancel",
+  "The cart accelerates because the horse's forward pull on it is larger than the friction on the cart",
+  "The horse accelerates because the ground's forward friction on its hooves is larger than the cart's backward pull"
+ ],
+ "physics-3-1-22": [
+  "Down-slope weight component = 4.0 × 9.8 × sin 35° ≈ 22.5 N",
+  "Net force = 22.5 − 10 = 12.5 N",
+  "a = 12.5/4.0 ≈ 3.1 m/s² down the slope"
+ ],
+ "physics-3-1-23": [
+  "The net force is (5.0 − 3.0) × 9.8 on a total mass of 8.0 kg",
+  "a = 2.45 m/s²",
+  "T = 3.0 × (9.8 + 2.45) ≈ 36.8 N"
+ ],
+ "physics-3-1-24": [
+  "The claim is wrong. After release, the only force on the ball is gravity, acting downwards",
+  "The ball keeps rising because of its inertia (its initial upward velocity), and the downward net force slows it at 9.8 m/s²"
+ ],
+ "physics-3-2-19": [
+  "Using the range formula, or finding the components 23.0 m/s and 19.3 m/s",
+  "Substituting correctly, or finding a flight time of about 3.94 s",
+  "The range is about 90 m"
+ ],
+ "physics-3-2-21": [
+  "t = √(2 × 45/9.8) ≈ 3.0 s",
+  "Horizontal distance = 12 × 3.03 ≈ 36 m"
+ ],
+ "physics-3-2-22": [
+  "Ignoring air resistance, the only force is gravity, which acts vertically",
+  "So there is no horizontal acceleration (constant horizontal velocity), while the vertical motion has constant acceleration g",
+  "Perpendicular vectors do not affect each other, and the two components are linked only by time"
+ ],
+ "physics-3-2-23": [
+  "vx = 18 cos 35° ≈ 14.7 m/s, so t = 20/14.7 ≈ 1.36 s",
+  "y = (18 sin 35°)(1.36) − 4.9(1.36)² ≈ 14.0 − 9.0 ≈ 5.0 m",
+  "Since 5.0 m > 2.4 m, it passes over the crossbar"
+ ],
+ "physics-3-2-25": [
+  "t = √(2 × 500/9.8) ≈ 10.1 s",
+  "The horizontal distance is 60 × 10.1 ≈ 606 m (about 610 m)",
+  "The plane is directly above the package when it lands, because both have the same horizontal velocity"
+ ],
+ "physics-3-2-c1": [
+  "The time is about 2.0 s",
+  "The distance is about 30 m"
+ ],
+ "physics-3-3-19": [
+  "N cos θ = mg and N sin θ = mv²/r",
+  "Dividing to eliminate N gives tan θ = v²/(rg)"
+ ],
+ "physics-3-3-21": [
+  "v = √(gr) = √(9.8 × 0.90) ≈ 3.0 m/s",
+  "At this speed gravity alone provides exactly the centripetal force needed",
+  "So the water needs no push from the bucket base; any slower and gravity would pull it out of the circular path"
+ ],
+ "physics-3-3-24": [
+  "The passengers' inertia tends to keep them moving in a straight line (Newton's first law)",
+  "The car turns inwards beneath them until the door or seat pushes them inwards, providing the centripetal force",
+  "No outward force acts; the sensation comes from the inward push of the car"
+ ],
+ "physics-3-4-19": [
+  "30 000 = 3000v + 1000 × 12, so v = 6.0 m/s forward",
+  "KE before = ½ × 3000 × 10² = 150 000 J; KE after = ½ × 3000 × 6² + ½ × 1000 × 12² = 54 000 + 72 000 = 126 000 J",
+  "KE is not conserved, so the collision is inelastic"
+ ],
+ "physics-3-4-20": [
+  "Crumple zones deform progressively, increasing the time over which the car (and its occupants) come to rest",
+  "The change in momentum is the same, so by F = Δp/Δt a longer stopping time means a smaller average force",
+  "They also absorb kinetic energy through deformation"
+ ],
+ "physics-3-4-23": [
+  "Impulse = Δp = 0.45 × 25 = 11.25 ≈ 11 N s",
+  "Average force = 11.25/0.010 ≈ 1.1 × 10³ N"
+ ],
+ "physics-3-4-24": [
+  "Impact speed = √(2 × 9.8 × 1.25) ≈ 4.95 m/s downwards",
+  "Rebound speed = √(2 × 9.8 × 0.80) ≈ 3.96 m/s upwards",
+  "Impulse = 2.0 × (3.96 + 4.95) ≈ 17.8 N s upwards"
+ ],
+ "physics-3-4-27": [
+  "Using the area of the triangle: ½ × 150 × 0.60",
+  "45 J",
+  "½mv² = 45, so v = 21 m/s"
+ ],
+ "physics-4-1-19": [
+  "The laws of physics are the same in all inertial frames of reference",
+  "The speed of light in a vacuum is the same (c) for all observers, regardless of the motion of the source or observer"
+ ],
+ "physics-4-1-20": [
+  "The ship moving at constant velocity is an inertial frame",
+  "Since the laws of physics are the same in all inertial frames",
+  "Any experiment below deck gives exactly the same result as on land, so there is no way to detect the ship's uniform motion"
+ ],
+ "physics-4-1-21": [
+  "The experiment detected no change in the speed of light with Earth's motion",
+  "There was no evidence for an aether",
+  "This supported the idea that light travels at the same speed c in all directions and for all observers, which became Einstein's second postulate"
+ ],
+ "physics-4-1-22": [
+  "Light from each event travels at c in every frame",
+  "An observer moving towards one event meets its light sooner, and because they must also measure both light signals at speed c over equal distances in their own frame, they conclude that the events occurred at different times",
+  "So simultaneity depends on the frame"
+ ],
+ "physics-4-1-23": [
+  "An inertial frame is not accelerating (at rest or moving at constant velocity)",
+  "A non-inertial frame is accelerating",
+  "A correct example of each, such as a tram at constant speed on a straight track and a car braking"
+ ],
+ "physics-4-1-24": [
+  "c (3.0 × 10⁸ m/s)",
+  "By Einstein's second postulate, the speed of light in a vacuum is the same for all observers, regardless of the motion of the source"
+ ],
+ "physics-4-1-25": [
+  "Time intervals are not absolute in special relativity",
+  "They depend on the observer's frame of reference. Each observer's measurement is correct in their own inertial frame, and no frame is preferred, so both measurements are valid"
+ ],
+ "physics-4-1-26": [
+  "Classical physics predicts that velocities simply add, or that a constant force can accelerate an object past c",
+  "Experiments show that no object with mass reaches c, as its speed gets closer to c while its energy keeps increasing (or that light has the same speed for all observers)"
+ ],
+ "physics-4-2-20": [
+  "γ = 1/√(1 − 0.49) = 1/√0.51 = 1.40",
+  "Δt₀ = Δt/γ = 20.0/1.40 = 14.3 years"
+ ],
+ "physics-4-2-21": [
+  "γ = 9.0/1.8 = 5.0",
+  "1 − v²/c² = 1/25 = 0.04",
+  "v = 0.98c (about 2.94 × 10⁸ m/s)"
+ ],
+ "physics-4-2-22": [
+  "To an outside observer the light in the moving clock follows a longer, diagonal path between the mirrors",
+  "The speed of light is the same (c) for all observers",
+  "The longer path takes more time, so each tick of the moving clock takes longer: it runs slow"
+ ],
+ "physics-4-2-23": [
+  "γ = 2, so 1 − v²/c² = 0.25",
+  "So v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s"
+ ],
+ "physics-4-2-24": [
+  "For v = 30 m/s, v/c = 1 × 10⁻⁷, so v²/c² = 1 × 10⁻¹⁴ and γ ≈ 1 + 5 × 10⁻¹⁵. The difference from 1 is far too small to notice",
+  "Time dilation only becomes significant at speeds close to c"
+ ],
+ "physics-4-2-26": [
+  "The satellite moves at high speed relative to the ground, so its clock is observed to run slow (time dilation)",
+  "Position is found from the travel time of radio signals at speed c",
+  "Error = cΔt = 3.0 × 10⁸ × 7 × 10⁻⁶ = 2.1 × 10³ m, about 2 km"
+ ],
+ "physics-4-3-20": [
+  "No, because she is at rest relative to her spacecraft",
+  "She measures its proper length; contraction is only observed for objects moving relative to the observer"
+ ],
+ "physics-4-3-23": [
+  "In Earth's frame, the muons' lifetimes are time dilated, so they live long enough to travel through the atmosphere",
+  "In the muons' frame, their lifetime is normal but the atmosphere is length contracted, so the distance is short enough to cover",
+  "Both frames predict the same observed result: many muons reach the ground"
+ ],
+ "physics-4-3-24": [
+  "L/L₀ = 4.8/8.0 = 0.60 = 1/γ",
+  "So 1 − v²/c² = 0.36 and v = 0.80c (2.4 × 10⁸ m/s)"
+ ],
+ "physics-4-3-25": [
+  "The astronaut on the spacecraft measures the spacecraft's proper length",
+  "An observer on Earth measures the proper Earth–Moon distance",
+  "Proper length is measured in the frame where the object is at rest: the ship in her frame, Earth and the Moon in Earth's frame"
+ ],
+ "physics-4-4-19": [
+  "E = Pt = 2.2 × 10⁹ × 86 400 = 1.9 × 10¹⁴ J",
+  "Using m = E/c²",
+  "2.1 × 10⁻³ kg (about 2.1 g)"
+ ],
+ "physics-4-4-20": [
+  "Total energy E = γmc² = 1.67 × 8.19 × 10⁻¹⁴ = 1.37 × 10⁻¹³ J",
+  "Ek = E − mc² = 5.5 × 10⁻¹⁴ J"
+ ],
+ "physics-4-4-21": [
+  "Ek = (γ − 1)mc², and γ = 1/√(1 − v²/c²) approaches infinity as v approaches c",
+  "So an infinite amount of energy would be needed to reach c, which is impossible"
+ ],
+ "physics-4-4-22": [
+  "When v is much less than c, γ ≈ 1 + ½v²/c²",
+  "Then (γ − 1)mc² ≈ ½(v²/c²)mc² = ½mv². So the two formulas agree at low speeds"
+ ],
+ "physics-4-4-23": [
+  "Ek = (γ − 1)mc² = mc², so γ = 2",
+  "1 − v²/c² = 0.25, so v = √0.75 c = 0.866c (2.6 × 10⁸ m/s)"
+ ],
+ "physics-4-4-24": [
+  "The total mass of the helium nucleus (and other products) is less than the total mass of the hydrogen nuclei that fused",
+  "The mass difference Δm is converted into energy, E = Δmc²",
+  "The energy is released mainly as kinetic energy of particles and as radiation"
+ ],
+ "physics-4-4-25": [
+  "γ = 3, so 1 − v²/c² = 1/9",
+  "v = √(8/9) c = 0.943c = 2.83 × 10⁸ m/s"
+ ],
+ "physics-5-1-4": [
+  "Magnetic flux is a measure of the total magnetic field passing through an area",
+  "Φ = B⊥A",
+  "B⊥ is the component of the magnetic field perpendicular to the area A"
+ ],
+ "physics-5-1-16": [
+  "The flux through the loop is BA and both B and A stay constant while the loop is fully inside the field, so the flux does not change",
+  "With ΔΦ/Δt = 0, Faraday's law gives zero emf and therefore no current"
+ ],
+ "physics-5-1-20": [
+  "One valid way, such as moving the magnet faster",
+  "A second valid way, such as using a stronger magnet",
+  "A third valid way, such as more turns on the coil or a larger coil area"
+ ],
+ "physics-5-1-25": [
+  "Magnetic flux density B is the strength of the magnetic field at a point, measured in tesla",
+  "Magnetic flux Φ is the amount of field passing through a given area, Φ = B⊥A, measured in webers"
+ ],
+ "physics-5-2-8": [
+  "If the induced current attracted the magnet, the magnet would speed up",
+  "More current would be produced with no work input, creating energy from nothing",
+  "Because the induced current opposes the motion, work must be done to push the magnet in, and this work is converted into electrical energy"
+ ],
+ "physics-5-2-12": [
+  "As the magnet falls, the changing flux induces eddy currents in the pipe whose fields oppose its motion (Lenz's law), producing an upward force",
+  "This force increases with speed",
+  "So the magnet speeds up until the upward magnetic force equals its weight; the net force is then zero and it falls at constant (terminal) velocity"
+ ],
+ "physics-5-2-16": [
+  "Anticlockwise viewed from above. The upward flux decreases, so the induced current produces an upward field inside the loop to oppose the decrease",
+  "By the right-hand grip rule this needs an anticlockwise current viewed from above"
+ ],
+ "physics-5-2-20": [
+  "When the switch is closed the current, and therefore the flux through the ring, increases rapidly, inducing a current in the ring whose field opposes the solenoid's field",
+  "The induced current's field opposes the solenoid's field, so the ring is repelled",
+  "Once the current is steady the flux is constant, so no emf or current is induced and there is no repulsion"
+ ],
+ "physics-5-2-24": [
+  "When braking, the wheels turn the motor's coil in its magnetic field, inducing a current that charges the battery",
+  "By Lenz's law, the induced current produces a force (torque) that opposes the rotation",
+  "The car slows as kinetic energy is converted into electrical energy"
+ ],
+ "physics-5-2-25": [
+  "Anticlockwise as viewed from the magnet",
+  "The near end of the coil must become a north pole to oppose the approaching north pole, and a current that appears anticlockwise when viewed from an end makes that end a north pole"
+ ],
+ "physics-5-3-4": [
+  "The emf depends on the rate of change of flux, not the flux itself",
+  "When the plane is parallel to the field, the flux is passing through zero and changing at its fastest rate (the steepest part of the flux–time graph)",
+  "The emf is therefore a maximum, even though the flux is zero"
+ ],
+ "physics-5-3-8": [
+  "V_{peak} = √2 × 230 ≈ 325 V",
+  "Period T = 1/f = 1/50 = 0.020 s (20 ms)"
+ ],
+ "physics-5-3-12": [
+  "Both are halved",
+  "The flux changes half as quickly, so the peak emf halves, and the coil completes half as many rotations per second, so the frequency halves"
+ ],
+ "physics-5-3-16": [
+  "I_{RMS} = P/V_{RMS} = 2400/230 ≈ 10.4 A",
+  "R = V_{RMS}²/P = 230²/2400 ≈ 22.0 Ω"
+ ],
+ "physics-5-3-20": [
+  "Slip rings keep each end of the coil connected to the same external terminal",
+  "The output with slip rings is AC, reversing every half turn",
+  "A split-ring commutator swaps the connections every half turn, so the output always has the same polarity (varying DC)"
+ ],
+ "physics-5-3-25": [
+  "The RMS value gives the equivalent DC value that delivers the same average power to a resistor",
+  "So power can be calculated directly with P = V_{RMS} I_{RMS}",
+  "Peak values would overstate the average power, since the voltage is only at its peak for an instant"
+ ],
+ "physics-5-4-4": [
+  "An alternating current in the primary coil produces a changing magnetic flux in the iron core",
+  "The core carries this changing flux through the secondary coil, and by Faraday's law the changing flux induces an alternating emf in the secondary"
+ ],
+ "physics-5-4-12": [
+  "For a given power, P = VI, so a higher voltage means a smaller current",
+  "The power lost as heat in the lines is I²R",
+  "Reducing the current greatly reduces the loss, for example halving it cuts the loss by a factor of 4"
+ ],
+ "physics-5-4-16": [
+  "Finding the currents: about 241 A and about 9.09 A",
+  "At 415 V, the loss is about 2.9 × 10⁴ W (29 kW)",
+  "At 11 kV, the loss is about 41 W"
+ ],
+ "physics-5-4-20": [
+  "The changing flux induces eddy currents in the iron core, which waste energy as heat",
+  "Laminations (thin sheets insulated from each other) break up the paths for these currents, reducing eddy currents and so reducing energy loss"
+ ],
+ "physics-5-4-24": [
+  "Power = 24 × 4.0 = 96 W, so I_{p} = 96/240 = 0.40 A",
+  "The turns ratio N_{p} : N_{s} = 240 : 24 = 10 : 1"
+ ],
+ "physics-5-4-25": [
+  "I = 20 000/240 ≈ 83.3 A",
+  "Voltage drop = IR = 83.3 × 0.20 ≈ 16.7 V",
+  "Power loss = I²R = 83.3² × 0.20 ≈ 1.4 × 10³ W (1.4 kW)"
+ ],
+ "physics-6-1-19": [
+  "Oscillating E and B fields",
+  "Each change induces the other (Maxwell/Faraday)",
+  "No material medium required"
+ ],
+ "physics-6-1-22": [
+  "In a transverse wave the oscillation is perpendicular to the direction of energy transfer",
+  "In a longitudinal wave the oscillation is parallel to the direction of energy transfer",
+  "An example of each, such as light (transverse) and sound in air (longitudinal)"
+ ],
+ "physics-6-1-23": [
+  "Maxwell unified electricity and magnetism in a set of equations that predicted self-sustaining electromagnetic waves",
+  "The predicted speed, 1/√(μ₀ε₀) ≈ 3.0 × 10^8 m s⁻¹, matched the measured speed of light",
+  "He concluded that light is an electromagnetic wave"
+ ],
+ "physics-6-1-25": [
+  "Number = (1.0 × 10^-3)/(500 × 10^-9)",
+  "2000 wavelengths"
+ ],
+ "physics-6-2-19": [
+  "Light from the two coherent slits travels different distances to each point on the screen",
+  "Where the path difference is a whole number of wavelengths (nλ) the waves arrive in phase and interfere constructively, giving a bright fringe",
+  "Where the path difference is (n − ½)λ the waves arrive half a cycle out of phase and interfere destructively, giving a dark fringe"
+ ],
+ "physics-6-2-22": [
+  "The two-source interference fringes disappear",
+  "Only the single-slit diffraction pattern remains: a broad central bright band with much fainter side bands, and the overall intensity is lower"
+ ],
+ "physics-6-2-24": [
+  "The central fringe is white because all wavelengths have zero path difference there",
+  "Either side are coloured fringes, with violet/blue on the inner edge and red on the outer edge, because Δx = λL/d is larger for longer wavelengths",
+  "Further out the colours overlap and the pattern washes out"
+ ],
+ "physics-6-2-25": [
+  "Newton's particle model predicted just two bright bands behind the two slits",
+  "Young observed many alternating bright and dark fringes, including darkness where light from both slits overlapped",
+  "Adding light to light to produce darkness can only be explained by wave interference"
+ ],
+ "physics-6-2-c1": [
+  "Δx = λL/d = 600 × 10⁻⁹ × 2.0 ÷ 0.30 × 10⁻³ = 4.0 × 10⁻³ m",
+  "It decreases, because blue light has a shorter wavelength"
+ ],
+ "physics-6-3-20": [
+  "λ = c/f = (3.0 × 10^8)/(2.4 × 10^9) = 0.125 m",
+  "λ/w = 0.125/0.125 = 1.0",
+  "So the signal diffracts significantly and spreads widely beyond the gap"
+ ],
+ "physics-6-3-21": [
+  "Sound waves have wavelengths around 0.1–3 m, comparable to the doorway width",
+  "For sound, λ/w is close to 1, so it diffracts strongly around the edges",
+  "Light has wavelengths around 400–700 nm, so λ/w is tiny and it hardly diffracts, travelling almost in straight lines"
+ ],
+ "physics-6-3-22": [
+  "Describing the pattern",
+  "The widening with narrower slits"
+ ],
+ "physics-6-3-24": [
+  "UV light has a shorter wavelength than visible light",
+  "For tiny features of a given width, λ/w is smaller, so there is less diffraction and spreading of the light, allowing sharper, smaller features to be produced"
+ ],
+ "physics-6-3-25": [
+  "Newton's particle model predicts that light travels in straight lines and casts sharp-edged shadows",
+  "When light passes through a narrow gap it spreads into the geometric shadow and forms bright and dark bands",
+  "This is characteristic of waves, and is explained by Huygens’ wavelets interfering"
+ ],
+ "physics-6-3-27": [
+  "The ship is much larger than the wavelength, so waves reflect from it with little diffraction, which gives a clear echo",
+  "The bolt is similar in size to or smaller than the wavelength, so waves diffract around it and its details can’t be resolved"
+ ],
+ "physics-6-4-19": [
+  "Polarisation means restricting the oscillation to a single plane",
+  "This is only possible for transverse waves, where oscillations can occur in many directions perpendicular to the direction of travel",
+  "In a longitudinal wave the oscillation is always along the direction of travel, so there is nothing to filter. Because light can be polarised, it must be transverse"
+ ],
+ "physics-6-4-20": [
+  "Light reflecting off a horizontal surface such as a wet road is largely horizontally polarised",
+  "The lenses have vertical transmission axes",
+  "So they block most of this horizontally polarised reflected light while still transmitting about half of the unpolarised light from other objects"
+ ],
+ "physics-6-4-22": [
+  "Look at the light through a single polarising filter and rotate the filter through 180°",
+  "If the brightness stays constant, the light is unpolarised. If the brightness varies, dropping to (near) zero at one orientation, the light is plane-polarised"
+ ],
+ "physics-6-4-23": [
+  "In unpolarised light the electric field oscillates in all directions perpendicular to the direction of travel",
+  "In plane-polarised light the electric field oscillates in only one plane"
+ ],
+ "physics-6-4-24": [
+  "Sound in air is a longitudinal wave: the air particles oscillate parallel to the direction of travel",
+  "There is only one possible oscillation direction, so it cannot be restricted to a particular plane perpendicular to the motion"
+ ],
+ "physics-6-4-25": [
+  "Maxwell's theory describes light as oscillating electric and magnetic fields perpendicular to the direction of travel, which is a transverse wave",
+  "Polarisation filters can select one direction of the electric field oscillation",
+  "This is only possible for a transverse wave, so polarisation is consistent with Maxwell’s model"
+ ],
+ "physics-7-1-4": [
+  "Each red photon has energy hf less than the work function",
+  "Electrons absorb one photon at a time, so increasing intensity only increases the number of photons, not the energy of each, and no electron gains enough energy to escape"
+ ],
+ "physics-7-1-12": [
+  "Once the anode is positive enough, every photoelectron emitted from the cathode is collected",
+  "Further increasing the voltage cannot increase the current because the rate of emission is fixed by the number of photons arriving per second"
+ ],
+ "physics-7-1-16": [
+  "Finding h from the gradient Δ(eV₀)/Δf",
+  "h = 4.15 × 10^-15 eV s",
+  "W = hf − eV₀ = (4.15 × 10^-15)(6.0 × 10^14) − 0.50 ≈ 2.0 eV"
+ ],
+ "physics-7-1-20": [
+  "The wave model predicts that with dim light, energy would spread over the surface and an electron would need time to accumulate enough to escape",
+  "In fact electrons are emitted instantly",
+  "Consistent with each electron absorbing a whole photon's energy in one interaction"
+ ],
+ "physics-7-1-24": [
+  "A reverse voltage is applied so the anode is negative relative to the photoemissive cathode",
+  "The voltage is increased until the photocurrent just falls to zero; this voltage is the stopping voltage",
+  "Where eV₀ equals the maximum kinetic energy of the photoelectrons"
+ ],
+ "physics-7-1-25": [
+  "E photon = hc/λ",
+  "E photon = 3.75 × 10^-19 J",
+  "N = 1.0/3.75 × 10^-19 ≈ 2.7 × 10^18 photons per second"
+ ],
+ "physics-7-1-c1": [
+  "KE(max) = 3.1 − 2.3 = 0.80 eV",
+  "The stopping voltage is 0.80 V"
+ ],
+ "physics-7-2-8": [
+  "A diffraction pattern of bright and dark rings forms because electron waves scattered by regularly spaced atoms interfere constructively and destructively",
+  "Interference and diffraction are wave properties, and the ring spacing matches the de Broglie wavelength λ = h/p"
+ ],
+ "physics-7-2-16": [
+  "Electrons accelerated through thousands of volts have de Broglie wavelengths far shorter than visible light (around 400–700 nm)",
+  "Less diffraction occurs for a given aperture or feature size, so finer detail can be resolved"
+ ],
+ "physics-7-2-24": [
+  "A car's momentum is very large, so its de Broglie wavelength λ = h/(mv) is extremely small (around 10^-38 m), far smaller than any gap or obstacle",
+  "Diffraction is therefore negligible and no wave effects can be detected"
+ ],
+ "physics-7-2-25": [
+  "The de Broglie wavelength halves because λ = h/(mv)",
+  "Electrons diffract through smaller angles, so the rings become smaller and closer together (roughly half the radius for small angles)"
+ ],
+ "physics-7-2-27": [
+  "p = h/λ = 6.63 × 10⁻³⁴ ÷ 1.0 × 10⁻¹⁰ = 6.6 × 10⁻²⁴ kg m s⁻¹ for both",
+  "Electron: E_{k} = p²/2m = (6.63 × 10⁻²⁴)² ÷ (2 × 9.1 × 10⁻³¹) = 2.4 × 10⁻¹⁷ J",
+  "Photon: E = pc = 6.63 × 10⁻²⁴ × 3.0 × 10⁸ = 2.0 × 10⁻¹⁵ J",
+  "The photon has about 80 times as much energy"
+ ],
+ "physics-7-3-8": [
+  "Electrons in the atoms can only occupy specific, quantised energy levels",
+  "When an electron drops from a higher level to a lower level it emits a photon with energy equal to the difference",
+  "E = hf, so only specific frequencies and wavelengths appear"
+ ],
+ "physics-7-3-12": [
+  "Atoms in the gas absorb only photons whose energies exactly match differences between their energy levels",
+  "So those wavelengths are removed from the beam",
+  "The re-emitted light goes in all directions, so dark lines appear on the continuous spectrum at those wavelengths"
+ ],
+ "physics-7-3-20": [
+  "A photon must be absorbed completely, so its energy must exactly equal a transition energy",
+  "11.0 eV matches none of the transition energies",
+  "A colliding electron can transfer only part of its kinetic energy, so it can give 10.2 eV to raise the atom to n = 2 and keep 0.8 eV"
+ ],
+ "physics-7-3-24": [
+  "ΔE = 10.2 eV",
+  "λ = 1.24 × 10^-6/10.2 = 1.22 × 10^-7 m (about 122 nm), which is ultraviolet"
+ ],
+ "physics-7-3-25": [
+  "An electron in an orbit behaves",
+  "As a wave, and a stable orbit is one where a whole number of wavelengths fits around the circumference (nλ = 2πr), forming a standing wave",
+  "Other orbits would cause destructive interference, so only certain orbits and energies are allowed"
+ ],
+ "physics-7-3-27": [
+  "An electric current passes through the vapour, and moving electrons collide with sodium atoms and excite them to higher energy levels",
+  "The atoms’ electrons drop back to lower levels and emit photons with energy equal to the difference between the levels (E = hf)",
+  "In sodium, the strongest transitions have an energy that corresponds to yellow light (about 589 nm)"
+ ],
+ "physics-7-4-4": [
+  "Light shows both wave and particle behaviour, and which appears depends on the experiment",
+  "Young's double-slit interference pattern is evidence for the wave model",
+  "The photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model"
+ ],
+ "physics-7-4-8": [
+  "Each photon is detected at a single point on the screen, showing particle behaviour",
+  "As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference"
+ ],
+ "physics-7-4-12": [
+  "Δx = λL/d, with the values substituted in metres",
+  "3.2 × 10^-3 m (3.2 mm)"
+ ],
+ "physics-7-4-16": [
+  "Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap",
+  "Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce"
+ ],
+ "physics-7-4-20": [
+  "Each photon of a given frequency carries the same energy, E = hf",
+  "A more intense beam contains more photons arriving each second",
+  "So the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged"
+ ],
+ "physics-7-4-24": [
+  "Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths",
+  "The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band)"
+ ],
+ "physics-7-4-25": [
+  "The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons)",
+  "Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p",
+  "Together they show both light and matter have dual natures"
+ ],
+ "physics-8-1-19": [
+  "Independent: number of turns in the coil, and dependent: peak induced EMF",
+  "Two controlled variables, such as the strength of the magnet and the drop height"
+ ],
+ "physics-8-1-20": [
+  "If the angle of the incline increases, then the acceleration of the trolley will increase",
+  "Because the component of the gravitational force down the slope (mg sin θ) increases"
+ ],
+ "physics-8-1-21": [
+  "Repeated measurements allow the effect of random errors to be reduced by averaging, help identify outliers and indicate the precision/repeatability of the data",
+  "However, repeating does not reduce systematic errors"
+ ],
+ "physics-8-1-22": [
+  "Repeatability is the closeness of agreement of results when the same person repeats a measurement with the same method, equipment and conditions",
+  "Reproducibility is the closeness of agreement when the measurement is repeated by different people, with different equipment or in different locations",
+  "The key distinction: same conditions for repeatability, changed conditions for reproducibility"
+ ],
+ "physics-8-1-23": [
+  "One valid improvement, such as a longer distance to the wall, or timing many clap-and-echo intervals and dividing",
+  "A second valid improvement, such as using microphones and a data logger, or repeating and averaging",
+  "Explaining that the improvements reduce the percentage uncertainty in the time"
+ ],
+ "physics-8-1-24": [
+  "A wide range with enough values allows the trend or relationship to be identified reliably",
+  "Reveals any non-linearity",
+  "One more valid reason, such as reducing the influence of a single uncertain point or giving a meaningful gradient"
+ ],
+ "physics-8-1-25": [
+  "A controlled variable is a variable that could affect the dependent variable and so is kept constant throughout the experiment",
+  "If it is not controlled, changes in the dependent variable may be caused by it rather than the independent variable",
+  "The conclusion is not valid"
+ ],
+ "physics-8-2-19": [
+  "Accuracy is how close a measurement is to the true value",
+  "Precision is how closely repeated measurements agree with each other",
+  "For example, readings of g of 9.51, 9.52 and 9.53 m/s² are precise but not accurate, because they are clustered but well below 9.80 m/s²"
+ ],
+ "physics-8-2-20": [
+  "Mean = 22.0 ÷ 5 = 4.4 cm",
+  "The uncertainty is half the range: (4.6 − 4.2) ÷ 2 = 0.2 cm"
+ ],
+ "physics-8-2-21": [
+  "g = 4π² × 0.800 ÷ 1.80² = 9.75 m/s²",
+  "Percentage uncertainty = 0.625% + 2 × 1.11% ≈ 2.8%",
+  "The uncertainty is about ±0.3 m/s², so g = 9.7 ± 0.3 m/s²"
+ ],
+ "physics-8-2-22": [
+  "R = 6.0 ÷ 0.50 = 12 Ω",
+  "Adding the percentage uncertainties (5.7%), so R = 12.0 ± 0.7 Ω"
+ ],
+ "physics-8-2-23": [
+  "Volume = 2.00³ = 8.00 cm³ with 3 × 1% = 3% uncertainty",
+  "Mass uncertainty = 0.46%",
+  "Density = 21.6 ÷ 8.00 = 2.70 g/cm³ with about 3.5% uncertainty, so ρ = 2.70 ± 0.09 g/cm³"
+ ],
+ "physics-8-2-24": [
+  "Extra significant figures imply a higher precision than the measurements can support",
+  "The result should be given to the same number of significant figures as the least precise data used"
+ ],
+ "physics-8-2-25": [
+  "One oscillation: 0.2 ÷ 1.5 × 100 ≈ 13%",
+  "Twenty oscillations take 30 s: 0.2 ÷ 30 × 100 ≈ 0.67%"
+ ],
+ "physics-8-3-19": [
+  "Random errors cause unpredictable scatter of readings either side of the true value",
+  "Systematic errors shift every reading in the same direction by a consistent amount",
+  "A valid example of each, such as reaction time with a stopwatch (random) and a balance with a zero error (systematic)"
+ ],
+ "physics-8-3-20": [
+  "The accepted value lies outside the range 9.37 to 9.47 m/s²",
+  "So random error alone cannot explain the difference and a systematic error is likely",
+  "A plausible cause in the right direction, such as measuring the length only to the top of the bob"
+ ],
+ "physics-8-3-21": [
+  "A systematic error affects every reading in the same direction by the same amount, so the mean is shifted by the same amount",
+  "Averaging only reduces errors that vary randomly above and below the true value"
+ ],
+ "physics-8-3-23": [
+  "3.10 s is the outlier",
+  "Mean of the remaining values = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4",
+  "2.31 s"
+ ],
+ "physics-8-3-24": [
+  "It is too vague",
+  "Genuine mistakes (such as misreading a scale) should be avoided or the reading repeated, and are not part of the error analysis",
+  "The report should instead identify specific random or systematic errors and their effect on the results"
+ ],
+ "physics-8-3-25": [
+  "This is a systematic error",
+  "So the measured acceleration will be consistently less than g sin θ",
+  "A reasonable fix, such as friction-compensating the track or including friction in the model"
+ ],
+ "physics-8-4-19": [
+  "Squaring both sides to get T² = (4π²/k)m, then plotting T² against m",
+  "The gradient is 4π²/k",
+  "So k = 4π² ÷ gradient"
+ ],
+ "physics-8-4-20": [
+  "Using gradient = 4π²/k",
+  "k = 4π² ÷ 0.20 = 39.5 ÷ 0.20 ≈ 2.0 × 10² N/m"
+ ],
+ "physics-8-4-21": [
+  "Measure I at several distances, then plot I against 1/r². If the graph is a straight line through the origin, then I ∝ 1/r² is supported",
+  "The gradient gives the constant of proportionality"
+ ],
+ "physics-8-4-22": [
+  "Gradient = (5.2 + 4.6) ÷ 2 = 4.9, uncertainty = (5.2 − 4.6) ÷ 2 = 0.3",
+  "Gradient = 4.9 ± 0.3"
+ ],
+ "physics-8-4-24": [
+  "A straight line makes the relationship easy to recognise",
+  "It is easy to test the model, as deviations from a straight line are easy to see",
+  "The gradient and intercept can be used to find physical constants (such as g or k) using all the data"
+ ],
+ "physics-8-4-c1": [
+  "Squaring gives T² = (4π²/g)L",
+  "Plot T² against L",
+  "The gradient is 4π²/g",
+  "g = 4π² ÷ 4.03 ≈ 9.80 m/s²"
+ ],
+ "physics-challenge-3": [
+  "Friction provides the centripetal force: 0.60mg = mv²/r",
+  "v ≈ 15 m/s"
+ ],
+ "physics-challenge-7": [
+  "p = √(2mqV) = √(2 × 9.11 × 10⁻³¹ × 1.6 × 10⁻¹⁹ × 54) ≈ 3.97 × 10⁻²⁴ kg m/s",
+  "λ = h/p ≈ 1.7 × 10⁻¹⁰ m",
+  "The wavelength is similar to the atomic spacing, so diffraction is noticeable"
+ ],
+ "physics-challenge-9": [
+  "The falling magnet changes the flux through the copper, inducing eddy currents. By Lenz's law their fields oppose the motion, slowing the magnet",
+  "Gravitational potential energy becomes heat in the copper, not just kinetic energy"
+ ],
+ "physics-challenge-10": [
+  "Using ΔU = GMm(1/R − 1/2R) = GMm/(2R)",
+  "About 3.1 × 10¹⁰ J",
+  "g is not constant over this distance (it falls to g/4 at 2R)"
+ ],
+ "physics-5-5-6": [
+  "P_{AC} = 0.960 × 4.00 = 3.84 kW",
+  "E = Pt = 3.84 × 5.0",
+  "E = 19.2 kWh"
+ ],
+ "physics-5-5-7": [
+  "The panel’s output is a horizontal line, as it is a constant DC voltage of one polarity",
+  "The inverter’s output is a sine wave that is alternately positive and negative (with a frequency of 50 Hz for use in Australia)"
+ ],
+ "physics-5-5-8": [
+  "The panels produce DC, and a transformer works only with a changing magnetic flux, so the DC must first be converted to AC by an inverter",
+  "The step-up transformer then raises the voltage",
+  "The same power, a higher voltage means a smaller current in the lines (I = P/V)",
+  "So the power loss, I²R, is much smaller"
+ ],
+ "physics-6-5-10": [
+  "Two waves with the same frequency and amplitude travel in opposite directions and superpose",
+  "At the nodes, they are always out of phase and cancel (destructive interference)",
+  "At the antinodes, they are always in phase and add (constructive interference), giving the largest amplitude"
+ ],
+ "physics-6-5-11": [
+  "λ = 2L = 1.30 m",
+  "v = fλ = 196 × 1.30 = 255 m s⁻¹ (2.5 × 10² m s⁻¹)",
+  "f₃ = 3 × 196 = 588 Hz"
+ ],
+ "physics-6-5-12": [
+  "The new length L is shorter, so the fundamental wavelength, λ = 2L, is shorter",
+  "The wave speed on the string is unchanged, so the frequency f = v/λ is higher"
+ ],
+ "physics-6-5-13": [
+  "Neighbouring harmonics differ by the fundamental frequency",
+  "f₁ = 200 − 150 = 50 Hz",
+  "150 Hz is the third harmonic and 200 Hz is the fourth"
+ ],
+ "physics-6-5-14": [
+  "Microwaves reflect from the metal walls and superpose to form a standing wave",
+  "Most heating is at the antinodes, where the amplitude is largest",
+  "λ = c/f = 3.0 × 10⁸ ÷ 2.45 × 10⁹ = 0.122 m",
+  "Neighbouring antinodes are λ/2 = 0.061 m (6.1 cm) apart"
+ ],
+ "physics-6-5-15": [
+  "Both ends must be nodes, as they cannot move",
+  "So a whole number of half-wavelengths must fit the length of the string: L = nλ/2, which allows only λ = 2L/n"
+ ],
+ "physics-8-5-9": [
+  "One hazard, such as the ball hitting someone’s eye",
+  "A control that matches it, such as safety glasses",
+  "A second hazard, such as balls on the floor causing a fall",
+  "A control that matches it, such as catching the balls in a tray of sand"
+ ],
+ "physics-8-5-10": [
+  "Error is the difference between a measured value and the true value",
+  "Uncertainty is the range within which the true value is expected to lie, because of limits of the instrument and method"
+ ],
+ "physics-8-5-11": [
+  "It is an extrapolation beyond the range tested, so the data don’t support it",
+  "The relationship may not be linear, and the force is likely to become very small and not exactly zero, so readings at larger separations are needed"
+ ],
+ "physics-8-5-12": [
+  "Giving the units as symbols (0.50 A and 3.0 N)",
+  "Using precise, objective language, with no slang"
+ ],
+ "physics-8-5-13": [
+  "Finding: the force on the wire increased in direct proportion to the current, for the range tested",
+  "Implication: the force in a device such as a motor can be controlled by changing the current"
+ ],
+ "physics-8-5-14": [
+  "The 45° prediction assumes no air resistance and equal launch and landing heights",
+  "Air resistance has little effect on a dense steel ball, so Group A’s result fits the model",
+  "It has a large effect on a light ball, which lowers the best angle, so Group B’s result shows a limit of the model and not necessarily a mistake"
+ ]
+}

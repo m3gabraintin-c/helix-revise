@@ -1,0 +1,731 @@
+{
+ "general-1-1-19": [
+  "Categorical",
+  "Nominal",
+  "Although it is written with digits, a phone number is an identifying label; it has no order and arithmetic on it is meaningless"
+ ],
+ "general-1-1-20": [
+  "Discrete data are counts that take separate (usually whole-number) values, e.g. number of cars in a household",
+  "Continuous data are measurements that can take any value in a range, e.g. a person's height in cm"
+ ],
+ "general-1-1-23": [
+  "Height is a numerical continuous variable, so it is grouped into class intervals and displayed with adjoining columns in a histogram",
+  "Bar charts are used for categorical data"
+ ],
+ "general-1-1-24": [
+  "The values are 10² = 100 and 10⁴ = 10 000",
+  "A factor of 100"
+ ],
+ "general-1-1-25": [
+  "Positively skewed, with a tail to the right",
+  "Because large values pull the mean above the median"
+ ],
+ "general-1-2-19": [
+  "Minimum 6, median 15 and maximum 30",
+  "Q1 = 10 and Q3 = 23"
+ ],
+ "general-1-2-20": [
+  "IQR = 13; upper fence = 23 + 1.5 × 13 = 42.5",
+  "Since 30 < 42.5, it is not an outlier"
+ ],
+ "general-1-2-21": [
+  "IQR = 16; lower fence = 62 − 24 = 38; upper fence = 78 + 24 = 102",
+  "Any score below 38 (or above 102) would be an outlier"
+ ],
+ "general-1-2-22": [
+  "The median depends only on the middle value(s), so it is resistant to extreme values",
+  "The mean uses every value and is pulled towards outliers"
+ ],
+ "general-1-2-23": [
+  "IQR = 11 − 8 = 3",
+  "1.5 × IQR = 4.5. Lower fence = 3.5, upper fence = 15.5. Both 2 and 25 are outliers"
+ ],
+ "general-1-2-25": [
+  "Class A's median is 7 marks higher, so its scores are typically higher",
+  "Class A's IQR is 8 marks smaller, so its scores are less variable than Class B's",
+  "Quoting values for both the centre and the spread"
+ ],
+ "general-1-3-19": [
+  "Mean = 12",
+  "Standard deviation ≈ 3.81"
+ ],
+ "general-1-3-20": [
+  "It measures how spread out the values are",
+  "The spread is measured around the mean, as a typical distance from it"
+ ],
+ "general-1-3-22": [
+  "House prices are positively skewed with some very expensive properties",
+  "These inflate the mean, whereas the median is resistant and better represents a typical price"
+ ],
+ "general-1-3-23": [
+  "New mean = 34",
+  "New standard deviation = 6"
+ ],
+ "general-1-3-25": [
+  "Both classes have the same typical score",
+  "Class Q's scores are much more spread out (more variable) about 70 than Class P's"
+ ],
+ "general-1-4-20": [
+  "Chemistry. z(Chem) = (74 − 62) ÷ 8 = 1.5 and z(Physics) = (81 − 75) ÷ 6 = 1.0",
+  "His Chemistry score is further above the mean in standard deviations"
+ ],
+ "general-1-4-25": [
+  "The percentages in the rule rely on the data being symmetric and bell-shaped (normal)",
+  "In a skewed distribution the values are not spread evenly about the mean, so the stated percentages would be inaccurate"
+ ],
+ "general-2-1-20": [
+  "Correlation only measures how strongly two variables are linearly associated",
+  "The association may be due to a third (lurking) variable, a confounding variable or coincidence. For example, ice-cream sales and drownings are correlated because both increase in hot weather"
+ ],
+ "general-2-1-22": [
+  "Common response (both variables respond to a third variable)",
+  "Confounding (the effect of another variable cannot be separated from the explanatory variable)",
+  "Coincidence"
+ ],
+ "general-2-1-23": [
+  "Pearson's r only measures the strength of a linear association",
+  "For a curved pattern r may be close to zero even though there is a strong non-linear relationship, so it would be misleading"
+ ],
+ "general-2-1-24": [
+  "r = 1",
+  "The points lie exactly on a straight line with a positive slope"
+ ],
+ "general-2-1-25": [
+  "The claim is not justified. r ≈ 0 indicates no linear association",
+  "There could still be a strong non-linear relationship"
+ ],
+ "general-2-1-27": [
+  "In an observational study data are recorded without interfering, while in an experiment the researcher controls the explanatory variable",
+  "Only an experiment can establish cause and effect"
+ ],
+ "general-2-2-19": [
+  "b = 0.75 × 8 ÷ 2 = 3",
+  "a = 30 − 3 × 5 = 15, so y = 15 + 3x"
+ ],
+ "general-2-2-21": [
+  "The intercept predicts a weight of −2 kg for a dog of length 0 cm. This has no practical meaning because a dog cannot have zero length or negative weight",
+  "It is far outside the range of the data"
+ ],
+ "general-2-2-22": [
+  "Extrapolation predicts outside the range of the data, where there is no evidence that the linear relationship continues",
+  "The pattern may change, so predictions may be inaccurate"
+ ],
+ "general-2-2-23": [
+  "The line minimises the squared vertical residuals in weight (the response)",
+  "Predicting height requires a different line that minimises errors in height, i.e. a regression with weight as the explanatory variable"
+ ],
+ "general-2-2-24": [
+  "Score = 42 + 2.1 × 12 = 42 + 25.2 = 67.2",
+  "This is interpolation because 12 hours lies within the 2–20 hour range"
+ ],
+ "general-2-2-25": [
+  "It uses the squares of the residuals (vertical distances between each point and the line)",
+  "The line is chosen so that their sum is as small as possible"
+ ],
+ "general-2-2-c1": [
+  "Slope b = 0.8 × 10 ÷ 5 = 1.6",
+  "a = 50 − 1.6 × 20 = 18, so y = 18 + 1.6x"
+ ],
+ "general-2-3-19": [
+  "Predicted time = 4 + 1.5 × 10 = 19 min. Residual = 21 − 19 = +2 min",
+  "The delivery took 2 minutes longer than the model predicted (the model underestimated)"
+ ],
+ "general-2-3-21": [
+  "r = −0.75, taking the negative root because the slope is negative",
+  "A strong negative linear association"
+ ],
+ "general-2-3-22": [
+  "If a linear model is appropriate, the residuals are randomly scattered above and below zero with no clear pattern",
+  "A clear pattern, such as a curve (U shape or inverted U), suggests the relationship is non-linear"
+ ],
+ "general-2-3-23": [
+  "The actual sale price was $45 000 higher than the price predicted by the model",
+  "So the model underestimated the price of this house"
+ ],
+ "general-2-3-24": [
+  "r² = 0.36",
+  "100% − 36% = 64% is due to other factors"
+ ],
+ "general-2-3-25": [
+  "Data with a curved pattern can still give a high r²",
+  "The residual plot must also be checked: a clear pattern in the residuals shows a linear model is not appropriate even if r² is high"
+ ],
+ "general-2-4-21": [
+  "A least squares line assumes a linear relationship. Fitting it to curved data gives systematic errors (a patterned residual plot) and poor predictions",
+  "Transforming the data can make the relationship linear so the line fits well"
+ ],
+ "general-2-4-23": [
+  "Suitable transformations are log x, 1/x, log y and 1/y",
+  "Applying each and choosing the one whose residual plot shows the most random scatter",
+  "Checking which has the highest r²"
+ ],
+ "general-3-1-20": [
+  "Seasonality is a regular pattern that repeats over a fixed period of one year or less (e.g. every quarter or month of the year)",
+  "Cycles are fluctuations over periods longer than one year",
+  "Cycles are generally not of a fixed length"
+ ],
+ "general-3-1-21": [
+  "The series shows an increasing trend (sales rising over time)",
+  "Seasonality (a peak each January, in summer)"
+ ],
+ "general-3-1-22": [
+  "The value is an outlier caused by a one-off event",
+  "Least squares lines are sensitive to outliers, so it could distort the slope and intercept and give misleading forecasts"
+ ],
+ "general-3-1-23": [
+  "This is a structural change",
+  "A trend line used for forecasting should be fitted only to data after the change, because earlier data no longer reflects current conditions"
+ ],
+ "general-3-1-25": [
+  "Seasonal variation can mask or distort the underlying trend, so a line fitted to raw seasonal data may be misleading",
+  "The data should first be deseasonalised so the trend line reflects the true long-term pattern"
+ ],
+ "general-3-2-19": [
+  "t = 2: (4+7+10)/3 = 7",
+  "t = 3: (7+10+7)/3 = 8",
+  "t = 4: (10+7+13)/3 = 10. No values for t = 1 and t = 5"
+ ],
+ "general-3-2-22": [
+  "The median is resistant to extreme values, so an outlier has little influence on median-smoothed values",
+  "It would pull the moving means up or down"
+ ],
+ "general-3-2-23": [
+  "With an even number of points, each moving mean lies midway between two time periods",
+  "Averaging consecutive pairs of these means (centring) places the smoothed values at the original time periods"
+ ],
+ "general-3-2-24": [
+  "Each 12-point mean averages over one full year of months, so the high and low seasonal months cancel out, removing the seasonal pattern and revealing the trend",
+  "Centring aligns the means with actual months"
+ ],
+ "general-3-3-19": [
+  "Seasonal mean = (120+90+60+130)/4 = 400/4 = 100",
+  "SIs: summer 1.2, autumn 0.9, winter 0.6, spring 1.3"
+ ],
+ "general-3-3-23": [
+  "Deseasonalised sales = 56 000 ÷ 1.12 = $50 000",
+  "This is the level of sales that would be expected in Q4 if there were no seasonal effect"
+ ],
+ "general-3-3-24": [
+  "Dividing by 0.6 multiplies by 1/0.6 ≈ 1.6667",
+  "The increase is about 66.7%"
+ ],
+ "general-3-3-25": [
+  "If the seasonal index for that season is less than 1, dividing the actual value by it gives a larger number",
+  "This happens in seasons where values are typically below average"
+ ],
+ "general-3-4-20": [
+  "Q2 2027 is t = 18. Deseasonalised = 150 + 4 × 18 = 222",
+  "Actual = 222 × 1.08 = 239.76 (about 240)"
+ ],
+ "general-3-4-21": [
+  "Forecasting beyond the data is extrapolation and assumes the trend continues unchanged",
+  "Future structural changes, outliers or changing seasonal patterns may make forecasts inaccurate, and reliability falls the further ahead you forecast"
+ ],
+ "general-3-4-23": [
+  "The trend line predicts deseasonalised values, which have had seasonal effects removed",
+  "Multiplying by the seasonal index restores the seasonal effect to give a forecast of the actual value"
+ ],
+ "general-3-4-24": [
+  "12.6 + 0.85t ≥ 30 gives t ≥ 20.47",
+  "So t = 21, which is 2030"
+ ],
+ "general-4-1-19": [
+  "u₁ = 10 and u₂ = 28",
+  "u₃ = 82"
+ ],
+ "general-4-1-20": [
+  "Vₙ = 250 + 35n",
+  "V₂₀ = 250 + 35 × 20 = 950"
+ ],
+ "general-4-1-22": [
+  "The recurrence relation u₀ = 2, uₙ₊₁ = 3uₙ and the rule uₙ = 2 × 3ⁿ",
+  "u₈ = 2 × 6561 = 13 122"
+ ],
+ "general-4-1-23": [
+  "Linear growth adds a constant each step, e.g. Vₙ₊₁ = Vₙ + 50",
+  "Geometric growth multiplies by a constant greater than 1 each step, e.g. Vₙ₊₁ = 1.05Vₙ"
+ ],
+ "general-4-1-24": [
+  "u₁ = 60, u₂ = 50",
+  "The sequence approaches 40"
+ ],
+ "general-4-2-20": [
+  "The monthly multiplier R = 1.0035, from 4.2 ÷ 12 = 0.35%",
+  "V₀ = 25 000, Vₙ₊₁ = 1.0035Vₙ",
+  "V₃ = 25 000 × 1.0035³ ≈ $25 263.42"
+ ],
+ "general-4-2-21": [
+  "With monthly compounding, interest is added each month and then itself earns interest for the rest of the year",
+  "So the effective annual rate (about 6.17%) is higher than 6%"
+ ],
+ "general-4-3-19": [
+  "The annual depreciation: 8% of 95 000 = $7600",
+  "V₀ = 95 000, Vₙ₊₁ = Vₙ − 7600",
+  "95 000 − 4 × 7600",
+  "The value after 4 years is $64 600"
+ ],
+ "general-4-3-22": [
+  "Flat-rate depreciation reduces the value by a fixed amount each time period",
+  "Unit-cost depreciation reduces the value by a fixed amount per unit of use",
+  "Flat rate depends on time, while unit cost depends on how much the asset is used"
+ ],
+ "general-4-3-25": [
+  "Flat rate: 20 000 − 2 × 3000 = $14 000",
+  "Unit cost: 20 000 − 2 × 3300 = $13 400, which is the lower value"
+ ],
+ "general-4-4-19": [
+  "V₀ = 48 000, Vₙ₊₁ = 0.85Vₙ",
+  "V₂ = 48 000 × 0.85² = $34 680"
+ ],
+ "general-4-4-22": [
+  "Each year the asset loses a fixed percentage of its current (book) value",
+  "Since the value is smaller each year, the same percentage gives a smaller dollar amount"
+ ],
+ "general-4-4-23": [
+  "Year 1: 0.25 × 20 000 = $5000",
+  "Year 4: 0.25 × 8437.50 = $2109.38, where 8437.50 is the value after 3 years"
+ ],
+ "general-4-4-24": [
+  "Flat rate: $23 040 and reducing balance: $18 432",
+  "Reducing balance is lower by $4608"
+ ],
+ "general-5-1-23": [
+  "With daily compounding, interest is added to the balance more often, so interest is earned on previous interest sooner",
+  "This gives slightly more growth over a year and a higher effective rate"
+ ],
+ "general-5-1-24": [
+  "Setting up (1 + r/12)¹² = 1.06",
+  "Rearranging to r = 12(1.06^(1/12) − 1), or using a finance solver",
+  "r ≈ 5.841% p.a."
+ ],
+ "general-5-2-19": [
+  "There are 45 full repayments, leaving a balance of $435.82",
+  "The final repayment = $435.82 × 1.006 = $438.44"
+ ],
+ "general-5-2-22": [
+  "Interest is charged on the outstanding balance",
+  "Each repayment is more than the interest charged, so the balance falls, and the next interest charge is calculated on a smaller balance"
+ ],
+ "general-5-2-23": [
+  "278 repayments at $2000 and 184 repayments at $2500",
+  "278 − 184 = 94 fewer repayments"
+ ],
+ "general-5-2-24": [
+  "B₁ = 10 080 − 350 = 9730",
+  "B₂ = 9730 × 1.008 − 350 = $9457.84. Rate = 0.8% × 12 = 9.6% p.a. compounding monthly"
+ ],
+ "general-5-3-21": [
+  "Each payment equals the interest earned in that period, so the principal is never used",
+  "The balance stays constant and can produce the same interest, and so the same payment, forever"
+ ],
+ "general-5-3-22": [
+  "Correct solver values: N = 40, I% = 4.8, PV = −250 000, FV = 0 and P/Y = C/Y = 4",
+  "A payment of about $7906.26 per quarter"
+ ],
+ "general-5-4-21": [
+  "Correct solver values: N = 36, I% = 3.6, PV = −5000, FV = 30 000 and P/Y = C/Y = 12",
+  "A deposit of $643.66 per month"
+ ],
+ "general-5-4-25": [
+  "Both graphs increase, curving upwards",
+  "The graph with regular additions sits above the other and rises more steeply, because each period it gains a deposit as well as interest on a larger balance"
+ ],
+ "general-6-1-19": [
+  "2A = [[6, −2], [4, 8]]",
+  "The result [[5, −2], [−1, 10]]"
+ ],
+ "general-6-1-20": [
+  "AB is a 2 × 2 matrix",
+  "Row 1 is (2, 5)",
+  "Row 2 is (9, 3)"
+ ],
+ "general-6-1-21": [
+  "AB = [[2, 1], [1, 1]]",
+  "BA = [[1, 1], [1, 2]], so AB ≠ BA"
+ ],
+ "general-6-1-22": [
+  "Using a column matrix in which every element is 1",
+  "The matrix is 4 × 1, to match the 4 columns of S",
+  "S is post-multiplied by it (the matrix goes on the right)"
+ ],
+ "general-6-1-23": [
+  "x = 5, from x + 2 = 7",
+  "y = −4, from 2y = −8"
+ ],
+ "general-6-1-24": [
+  "AB is 2 × 3",
+  "ABC has order 2 × 1",
+  "CA is not defined, because C has 1 column but A has 2 rows"
+ ],
+ "general-6-1-25": [
+  "A² = [[1, 2], [0, 1]]",
+  "A³ = [[1, 3], [0, 1]]"
+ ],
+ "general-6-1-27": [
+  "Row 1 is 2, 1, 0",
+  "Row 2 is 5, 4, 3"
+ ],
+ "general-6-2-19": [
+  "Det(A) = 12 − 10 = 2",
+  "A⁻¹ = ½[[2, −2], [−5, 6]] = [[1, -1], [-2.5, 3]]"
+ ],
+ "general-6-2-20": [
+  "Setting up the product AB (or BA) with the elements worked out",
+  "The product is the identity matrix, [[1, 0], [0, 1]]",
+  "So B = A⁻¹"
+ ],
+ "general-6-2-21": [
+  "det = m² − 4m, set equal to 0",
+  "m = 0 or m = 4"
+ ],
+ "general-6-2-22": [
+  "Calculating the determinant: 3×2 − (−6)(−1)",
+  "The determinant is 0",
+  "The matrix is singular, so it has no inverse"
+ ],
+ "general-6-2-23": [
+  "Pre-multiplying by the inverse: X = A⁻¹B",
+  "A⁻¹ = [[1, −1], [−1, 2]]",
+  "So X = [[2, 1], [1, 1]]"
+ ],
+ "general-6-2-24": [
+  "Post-multiplying by the inverse: X = BA⁻¹",
+  "A⁻¹ = [[1, −2], [0, 1]]",
+  "So X = [[3, -2], [1, 3]]"
+ ],
+ "general-6-3-19": [
+  "[[3, 2], [1, -1]][[x], [y]] = [[12], [−1]]",
+  "x = 2, y = 3"
+ ],
+ "general-6-3-21": [
+  "The determinant is 3×(−2) − (−6)×1 = 0",
+  "There is no unique solution",
+  "The first equation is 3 times the second, so the lines coincide and there are infinitely many solutions"
+ ],
+ "general-6-3-22": [
+  "det = 12 − 4k = 0",
+  "k = 3",
+  "The lines are parallel, so there are no solutions"
+ ],
+ "general-6-3-23": [
+  "Reducing the system to two equations, such as 2y + z = 9 and y + 2z = 9",
+  "x = 4, y = 3, z = 3"
+ ],
+ "general-6-3-24": [
+  "A⁻¹ = [[3, −1], [−5, 2]]",
+  "Pre-multiplying B by A⁻¹: X = [[12 − 11], [−20 + 22]]",
+  "x = 1, y = 2"
+ ],
+ "general-6-4-19": [
+  "It is a square binary matrix (only 0s and 1s)",
+  "Each row and each column has exactly one 1",
+  "A correct example, such as [[0, 1, 0], [1, 0, 0], [0, 0, 1]]"
+ ],
+ "general-6-4-20": [
+  "PM = [[5, 2], [3, 8]]",
+  "Pre-multiplying by P swaps the two rows of M"
+ ],
+ "general-6-4-21": [
+  "There are 2 two-step links",
+  "They are B → C → A and B → D → A"
+ ],
+ "general-6-4-22": [
+  "One-step scores 2, 2, 1, 1 for P, Q, R and S",
+  "Adding the two-step scores 3, 2, 1, 2 to get P = 5, Q = 4, R = 2 and S = 3",
+  "The ranking P, Q, S, R"
+ ],
+ "general-6-4-23": [
+  "Using the position of the 1 in each column of P to choose the letters",
+  "The coded word is AHMT"
+ ],
+ "general-6-4-24": [
+  "A player cannot play (or beat) themselves, so dᵢᵢ = 0",
+  "Each pair plays exactly once with one winner, so exactly one of dᵢⱼ and dⱼᵢ is 1"
+ ],
+ "general-6-4-25": [
+  "At least two correct rows of the matrix",
+  "The full matrix [[0, 1, 0], [1, 0, 1], [1, 0, 0]]",
+  "There is 1 two-step link from Mo to Lee (Mo → Kim → Lee)"
+ ],
+ "general-7-1-19": [
+  "The Bean column is 0.75, 0.25",
+  "The Crema column is 0.4, 0.6"
+ ],
+ "general-7-1-20": [
+  "S0 = T⁻¹S1",
+  "Det(T) = 0.56 − 0.06 = 0.5, T⁻¹ = [1.4 −0.6; −0.4 1.6]",
+  "S0 = [800; 200]"
+ ],
+ "general-7-1-23": [
+  "T = [0.9 0.15; 0.1 0.85] (columns from X, Y)",
+  "X has 0.9×2000 + 0.15×1000 = 1950 books",
+  "Y has 0.1×2000 + 0.85×1000 = 1050 books"
+ ],
+ "general-7-1-24": [
+  "0.75×0.5 + 0.4×0.5 = 0.575",
+  "57.5%"
+ ],
+ "general-7-1-25": [
+  "Multiplying row 1 of G by S1: 0.7×185 + 0.2×175 + 0.1×140",
+  "178.5"
+ ],
+ "general-7-2-19": [
+  "Provider A: 0.25/0.35 = 5/7 ≈ 71.4%",
+  "Provider B: 2/7 ≈ 28.6%"
+ ],
+ "general-7-2-20": [
+  "TS = [0.8×600 + 0.3×400; 0.2×600 + 0.7×400]",
+  "= [600; 400] = S, so S is a steady state"
+ ],
+ "general-7-2-21": [
+  "The state approaches a steady state",
+  "Where the number moving into each state equals the number moving out, so TS(n) ≈ S(n) and successive state matrices are almost identical"
+ ],
+ "general-7-2-22": [
+  "0.3A = 0.2B with A + B = 2500",
+  "A = 1000 and B = 1500"
+ ],
+ "general-7-2-23": [
+  "Multiplying each proportion by 500",
+  "A ≈ 172.4, O ≈ 189.7, N ≈ 137.9"
+ ],
+ "general-7-2-24": [
+  "The long-term proportion at Bean is 0.4/0.65 ≈ 61.5%",
+  "The claim is not correct, as 61.5% is less than two-thirds"
+ ],
+ "general-7-3-21": [
+  "S1 = [250; 40]",
+  "S2 = [205; 100]"
+ ],
+ "general-7-3-25": [
+  "One valid assumption, such as birth and survival rates staying constant over time",
+  "A second valid assumption, such as no migration in or out"
+ ],
+ "general-7-4-20": [
+  "TS0 = [400; 600]",
+  "Adding B gives S1 = [370; 610]"
+ ],
+ "general-7-4-21": [
+  "TS = [630; 370]",
+  "Adding B gives [660; 340] = S, so it is a steady state"
+ ],
+ "general-7-4-22": [
+  "S1 − B = [700; 300]",
+  "Multiplying by T⁻¹ gives S0 = [800; 200]"
+ ],
+ "general-7-4-23": [
+  "30 fish are removed from pond 1 at each step",
+  "10 fish are added to pond 2 at each step"
+ ],
+ "general-7-4-24": [
+  "510 members",
+  "G keeps the total at 500 (its columns sum to 1) and B adds 10 new members"
+ ],
+ "general-8-1-19": [
+  "The sum of the degrees is 12",
+  "Halving it gives 6 edges"
+ ],
+ "general-8-1-20": [
+  "K4 has four vertices of odd degree",
+  "An Euler trail requires zero or exactly two odd-degree vertices, so none exists"
+ ],
+ "general-8-1-21": [
+  "A and C have odd degree, so the trail starts at one and ends at the other",
+  "The trail uses each of the 5 edges exactly once",
+  "A correct trail, such as A–B–C–D–A–C"
+ ],
+ "general-8-1-22": [
+  "Yes, K5 has an Euler circuit",
+  "Every vertex has degree 4, which is even, and the graph is connected"
+ ],
+ "general-8-1-24": [
+  "Each vertex is visited exactly once before returning to A",
+  "A correct cycle, such as A–B–C–D–E–A"
+ ],
+ "general-8-1-25": [
+  "An Euler circuit uses every edge exactly once and returns to the start",
+  "A Hamiltonian cycle visits every vertex exactly once and returns to the start"
+ ],
+ "general-8-1-28": [
+  "The degrees of P, Q, R and S are 3, 4, 3 and 2",
+  "An Eulerian trail but not a circuit, because exactly two vertices have odd degree"
+ ],
+ "general-8-2-21": [
+  "The path A–B–C–D–E",
+  "Length 2 + 1 + 1 + 3 = 7"
+ ],
+ "general-8-2-22": [
+  "An MST minimises the total weight needed to connect all vertices, not the distance between a specific pair",
+  "The shortest route between two vertices may use an edge that is not in the MST"
+ ],
+ "general-8-2-23": [
+  "14 edges",
+  "A tree with n vertices always has n − 1 edges"
+ ],
+ "general-8-3-20": [
+  "Flow along that edge travels back towards the source",
+  "So it cannot add to the flow crossing from the source side to the sink side"
+ ],
+ "general-8-3-23": [
+  "The allocation A–3, B–2, C–1",
+  "A total of 8 + 9 + 8 = 25 points"
+ ],
+ "general-8-3-24": [
+  "Every vertex in one group is paired with a vertex in the other group",
+  "Each pairing is with exactly one distinct vertex, so everyone gets exactly one task"
+ ],
+ "general-8-4-21": [
+  "A non-critical activity is not on the longest path",
+  "So the critical path length (which sets the completion time) is unchanged"
+ ],
+ "general-8-4-24": [
+  "It has zero duration",
+  "It shows a precedence relationship that can't otherwise be drawn correctly (or stops two activities sharing the same start and end vertices)"
+ ],
+ "general-8-4-27": [
+  "D starts at 6 days, the larger of 4 and 6",
+  "E starts at 9 days, as 4 + 5 = 9 and 6 + 3 = 9",
+  "Both critical paths: A–C–E and B–D–E, each 11 days long"
+ ],
+ "general-challenge-9": [
+  "r measures overall linear association",
+  "One point can still lie far from the line (an outlier) while the rest fit closely"
+ ],
+ "general-2-5-11": [
+  "Year 7: bus 30%, car 50%, walk or cycle 20%",
+  "Year 12: bus 20%, car 50%, walk or cycle 30%"
+ ],
+ "general-2-5-12": [
+  "Yes, with a comparison of the two age groups",
+  "Quoting 71% of people aged 40 and over against 48% of people under 40"
+ ],
+ "general-2-5-13": [
+  "Swimmers: 40%",
+  "Runners: 35%",
+  "The percentages are similar, so there is little evidence of an association"
+ ],
+ "general-2-5-15": [
+  "In a percentage chart every bar has the same height, 100%, so the segments show the share of each group",
+  "With frequencies, a segment may be taller only because its group is larger"
+ ],
+ "general-2-5-c1": [
+  "Morning: boys 90%, girls 80%",
+  "Afternoon: boys 50%, girls 40%",
+  "Overall: boys 58%, girls 72%",
+  "Most girls sat the morning session, where pass rates were high, and most boys sat the afternoon session, where they were low"
+ ],
+ "general-2-6-11": [
+  "The chess quartiles, 26 and 39.5",
+  "The running quartiles, 31 and 47",
+  "Interquartile ranges of 13.5 years (chess) and 16 years (running)"
+ ],
+ "general-2-6-12": [
+  "Machine B has the higher median, 34 items compared with 25",
+  "The spreads are similar, with interquartile ranges of 12 and 11"
+ ],
+ "general-2-6-13": [
+  "Upper fence = 31 + 1.5 × 11 = 47.5",
+  "Since 50 > 47.5, it is an outlier"
+ ],
+ "general-2-6-14": [
+  "The interquartile ranges differ: 4 °C and 13 °C",
+  "Yes, the distribution of temperature depends on the town, so this supports an association"
+ ],
+ "general-2-6-15": [
+  "Morning median: 10 minutes",
+  "Afternoon median: 19 minutes",
+  "Waiting times tend to be longer in the afternoon, so waiting time appears to be associated with session"
+ ],
+ "general-2-6-c1": [
+  "The medians rise with year level, from 14 to 19 to 24 hours",
+  "The interquartile ranges are 8, 10 and 12 hours",
+  "Screen time becomes more variable as year level increases",
+  "At least 75% of Year 11 students are above 14 hours, because the first quartile is 17"
+ ],
+ "general-5-5-11": [
+  "Interest of $94.99",
+  "Principal reduction of $505.01 and balance of $18,492.49",
+  "Total interest: 100.00 + 97.50 + 94.99 = $292.49"
+ ],
+ "general-5-5-12": [
+  "Starting value 50 000 and the multiplier 1.004, from 200 ÷ 50 000 = 0.004",
+  "Subtracting the 1200 payment: A_{n+1} = 1.004Aₙ − 1200"
+ ],
+ "general-5-5-13": [
+  "31.68 + 250 = $281.68",
+  "The balance is larger, so more interest is earned"
+ ],
+ "general-5-5-14": [
+  "The interest is 0.005 × 412.60 = $2.06",
+  "The final payment is 412.60 + 2.06 = $414.66"
+ ],
+ "general-5-5-15": [
+  "The interest, 0.006 × 30 000 = $180, and the payment 180 + 420",
+  "The balance $29,580 after one payment",
+  "29 580 × 1.006 − 600"
+ ],
+ "general-5-5-c1": [
+  "450 ÷ 90 000 = 0.005",
+  "447.75 ÷ 0.005 = 89 550",
+  "The payment 450 + (90 000 − 89 550) = 900",
+  "900 − 447.75"
+ ],
+ "general-7-5-11": [
+  "\\(T = \\begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \\end{bmatrix}\\)",
+  "\\(S_1 = \\begin{bmatrix} 125 \\\\ 125 \\end{bmatrix}\\)",
+  "After two weeks X has 137.5 (about 138) and Y has 112.5 (about 113)"
+ ],
+ "general-7-5-12": [
+  "The zeros are in the right places, including a first row of all zeros",
+  "The other proportions are in the right places, so each column adds to 1"
+ ],
+ "general-7-5-13": [
+  "600 juveniles after one week",
+  "0.2 × 600 = 120",
+  "0.5 × 600 = 300"
+ ],
+ "general-7-5-14": [
+  "B to B 0.90, B to T 0.10",
+  "T to B 0.25, T to T 0.75"
+ ],
+ "general-7-5-15": [
+  "0.05 × 600 + 0.2 × 100 = 50",
+  "Active 0.8 × 600 + 0.4 × 100",
+  "Paused 0.15 × 600 + 0.4 × 100"
+ ],
+ "general-7-5-c1": [
+  "E = 500",
+  "The equation J = 0.6 × 500 + 0.2J and J = 375",
+  "The equation A = 0.5 × 375 + 0.7A",
+  "A = 625"
+ ],
+ "general-8-5-11": [
+  "Q 3 and R 5 minutes",
+  "S 9 minutes",
+  "T 10 minutes"
+ ],
+ "general-8-5-12": [
+  "PQ, then QR",
+  "RS, then ST",
+  "Total weight 3 + 2 + 4 + 1 = 10"
+ ],
+ "general-8-5-13": [
+  "The path A–C–B–D–E–F",
+  "Length 2 + 1 + 5 + 2 + 3 = 13 km"
+ ],
+ "general-8-5-14": [
+  "Removing BD and testing the other routes",
+  "10"
+ ],
+ "general-8-5-15": [
+  "The minimum spanning tree is XY and YZ, with total weight 8",
+  "In the tree the path from X to Z has length 8, but the edge XZ has length 5",
+  "The tree makes the total weight small, not each separate path"
+ ],
+ "general-8-5-c1": [
+  "Finding that A–C–B–D–E has length 14 and A–C–E has length 15",
+  "3 + x + 5 = 13",
+  "x = 5",
+  "The tree BC 2, AC 3, BD 4, DE 5"
+ ]
+}

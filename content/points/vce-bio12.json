@@ -1,0 +1,1534 @@
+{
+ "bio12a1-ct-6": [
+  "Linking exchange across the membrane to SA:V",
+  "Explaining why a large cell would fail (too little membrane per volume or long diffusion distance)"
+ ],
+ "bio12a1-ct-7": [
+  "X: SA = 6 × 16 = 96 µm², V = 64 µm³, SA:V = 1.5:1",
+  "Y: SA = 6 × 64 = 384 µm², V = 512 µm³, SA:V = 0.75:1",
+  "Cell X is more efficient because it has the higher SA:V ratio (twice that of Y)"
+ ],
+ "bio12a1-ct-8": [
+  "Microscopes making cells visible (a named scientist helps)",
+  "Linking repeated observations to a principle of cell theory"
+ ],
+ "bio12a1-ct-24": [
+  "Surface area = 2(2 × 3 + 3 × 5 + 2 × 5) = 2(6 + 15 + 10) = 62 µm²",
+  "Volume = 2 × 3 × 5 = 30 µm³",
+  "SA:V = 62 ÷ 30 ≈ 2.1:1"
+ ],
+ "bio12a1-ct-25": [
+  "The claim is incorrect",
+  "The large cell has more total membrane but a lower SA:V, so less membrane is available per unit of cytoplasm to exchange materials"
+ ],
+ "bio12a1-ct-26": [
+  "Magnification is how many times larger the image appears than the specimen",
+  "Resolution is the smallest distance between two points that can still be seen as separate points"
+ ],
+ "bio12a1-ct-27": [
+  "Actual length = 60 mm ÷ 1500 = 0.04 mm",
+  "0.04 mm × 1000 = 40 µm"
+ ],
+ "bio12a1-ct-28": [
+  "Stated that all cells arise only from pre-existing cells, by cell division",
+  "This completed cell theory by explaining how new cells, and therefore growth and repair, are produced"
+ ],
+ "bio12a1-ct-29": [
+  "As side length increases, the SA:V ratio decreases, so the two are inversely proportional",
+  "A cube, SA:V = 6 ÷ side length",
+  "Surface area increases with the square of the side length while volume increases with the cube, so volume increases faster"
+ ],
+ "bio12a1-pe-6": [
+  "One valid difference that compares both cell types, such as: eukaryotes have a membrane-bound nucleus while prokaryotes have a nucleoid region",
+  "A second, separate difference, such as: eukaryotic DNA is linear while prokaryotic DNA is circular"
+ ],
+ "bio12a1-pe-7": [
+  "Identifying a plant cell",
+  "Justifying it with chloroplasts and cell wall (plus nucleus or mitochondria showing it is eukaryotic)"
+ ],
+ "bio12a1-pe-8": [
+  "Separating reactions or concentrating enzymes in compartments",
+  "Linking this to efficiency or larger, more complex cells"
+ ],
+ "bio12a1-pe-25": [
+  "The vacuole takes up water, creating turgor (internal) pressure",
+  "This pushes the plasma membrane against the cellulose cell wall, which resists expansion and keeps the cell firm"
+ ],
+ "bio12a1-pe-26": [
+  "Image size = 10 mm = 10 000 µm",
+  "Magnification = image size ÷ actual size = 10 000 ÷ 2 = ×5000"
+ ],
+ "bio12a1-pe-27": [
+  "Controls the movement of substances into and out of the cell (selectively permeable)",
+  "Separates the cell's contents from its external environment"
+ ],
+ "bio12a1-pe-28": [
+  "Surface area = 6 × 3² = 54 µm² and volume = 3³ = 27 µm³",
+  "Ratio = 54 ÷ 27 = 2:1",
+  "A larger ratio gives more membrane per unit volume, so exchange of substances with the environment is more efficient"
+ ],
+ "bio12a1-pe-29": [
+  "Total magnification = 10 × 40 = ×400",
+  "Image size = 8 mm = 8000 µm",
+  "Actual size = 8000 ÷ 400 = 20 µm"
+ ],
+ "bio12a1-pe-30": [
+  "DNA: bacterium in a nucleoid (not membrane-bound), liver cell in a membrane-bound nucleus",
+  "Ribosomes: bacterium 70S, liver cell 80S",
+  "Membrane-bound organelles: absent in the bacterium, present in the liver cell (e.g. mitochondria, endoplasmic reticulum, Golgi apparatus)",
+  "Size: bacterium typically 0.1–5 µm, liver cell typically 10–100 µm"
+ ],
+ "bio12a1-pe-31": [
+  "Binary fission replicates the single circular chromosome and the cell divides, so each daughter receives identical DNA",
+  "Variation arises from mutations and from the transfer of plasmids between bacteria"
+ ],
+ "bio12a1-pe-32": [
+  "Plasmids carry genes for antibiotic resistance",
+  "Plasmids can be transferred from resistant to non-resistant bacteria",
+  "Bacteria that have received the plasmid survive treatment, reproduce and increase the proportion of resistant bacteria in the population"
+ ],
+ "bio12a1-or-6": [
+  "The double membrane",
+  "Thylakoids/grana with chlorophyll and stroma",
+  "Photosynthesis turning light energy into chemical energy"
+ ],
+ "bio12a1-or-7": [
+  "The high energy (ATP) demand of flight muscle",
+  "Mitochondria being the site of aerobic respiration that makes ATP"
+ ],
+ "bio12a1-or-8": [
+  "The nucleus holding DNA with the genetic instructions",
+  "Linking this to controlling which proteins are made (via mRNA)"
+ ],
+ "bio12a1-or-23": [
+  "Lack of a nucleus leaves more space for haemoglobin, so more oxygen can be carried per cell",
+  "Without mitochondria the cell does not use oxygen for its own respiration, so more oxygen is delivered to the tissues"
+ ],
+ "bio12a1-or-24": [
+  "The cell wall is rigid and strong, made of cellulose",
+  "It resists the outward pressure (turgor pressure) generated by the vacuole and cytoplasm, so the cell does not burst"
+ ],
+ "bio12a1-or-25": [
+  "Membrane-bound sacs (vesicles) containing hydrolytic (digestive) enzymes",
+  "The enzymes break down materials taken into the cell, such as food particles",
+  "They also digest worn-out organelles so their components can be recycled"
+ ],
+ "bio12a1-or-26": [
+  "Double membrane: a smooth outer membrane and an inner membrane",
+  "The inner membrane is folded into cristae",
+  "A fluid matrix containing enzymes, mitochondrial DNA and ribosomes"
+ ],
+ "bio12a1-or-27": [
+  "mRNA is made in the nucleus by transcription of DNA",
+  "mRNA cannot pass through the nuclear pores into the cytoplasm",
+  "Ribosomes in the cytoplasm cannot receive the mRNA template for translation",
+  "So fewer proteins (including enzymes) are made, disrupting cell activities"
+ ],
+ "bio12a1-or-28": [
+  "Both have a double outer membrane",
+  "The chloroplast has thylakoids stacked in grana containing chlorophyll and a stroma, while the mitochondrion has cristae and a matrix",
+  "The chloroplast carries out photosynthesis, converting light energy into chemical energy in glucose",
+  "The mitochondrion carries out aerobic respiration, releasing energy from glucose to make ATP"
+ ],
+ "bio12a1-or-29": [
+  "The claim is incorrect",
+  "Prokaryotic cells such as bacteria have no nucleus, and their DNA lies in a nucleoid region in the cytoplasm"
+ ],
+ "bio12a1-pm-6": [
+  "The phospholipid bilayer with heads out and tails in",
+  "Proteins scattered through it (the mosaic)",
+  "Lateral movement (fluid)"
+ ],
+ "bio12a1-pm-7": [
+  "O₂ being small and non-polar so it passes through the hydrophobic core",
+  "Na⁺ being charged and needing a protein channel or carrier"
+ ],
+ "bio12a1-pm-8": [
+  "One function, such as transporting substances across the membrane",
+  "A second function, such as acting as a receptor for hormones, an enzyme, or in cell recognition"
+ ],
+ "bio12a1-pm-23": [
+  "Peptide hormones are polar and charged, so they cannot pass through the hydrophobic core of the bilayer",
+  "They bind to a specific receptor protein on the outer surface of the membrane",
+  "The binding causes a change in the receptor that triggers a response inside the cell, such as a second messenger"
+ ],
+ "bio12a1-pm-24": [
+  "The product of one enzyme is passed directly to the next enzyme in the sequence",
+  "This reduces the time for intermediates to diffuse away, so the pathway runs faster"
+ ],
+ "bio12a1-pm-25": [
+  "Hydrophobic tails exposed at the edges of the tear are unfavourable in water",
+  "The phospholipids rearrange so the tails are shielded and the heads face the water, closing the gap"
+ ],
+ "bio12a1-pm-26": [
+  "3 200 : 12 800 = 1 : 4",
+  "Both values are divided by 3 200 (12 800 ÷ 3 200 = 4)"
+ ],
+ "bio12a1-pm-27": [
+  "20 × 0.15 nm = 3.0 nm",
+  "This equals the thickness of the hydrophobic core, so the helix can just span the bilayer"
+ ],
+ "bio12a1-pm-28": [
+  "The high temperature damages the membranes, disrupting their structure and denaturing their proteins",
+  "The membranes lose their selective permeability",
+  "The red betalain pigment stored in the cells diffuses out into the water"
+ ],
+ "bio12a1-pt-6": [
+  "Net movement of water across a selectively permeable membrane",
+  "Direction (low solute to high solute concentration)"
+ ],
+ "bio12a1-pt-7": [
+  "Chloride failing to leave through CFTR",
+  "Less water following by osmosis",
+  "The mucus becoming dehydrated and sticky"
+ ],
+ "bio12a1-pt-8": [
+  "Glucose being large and polar so it cannot pass through the hydrophobic core",
+  "Needing carrier proteins to move down its gradient"
+ ],
+ "bio12a1-pt-23": [
+  "The net movement of particles from a region of higher concentration to a region of lower concentration",
+  "Down a concentration gradient, without the input of energy (ATP)"
+ ],
+ "bio12a1-pt-24": [
+  "Heat denatures the membrane proteins and disrupts the phospholipid bilayer, making the membrane more permeable",
+  "So the pigment molecules can diffuse out of the cell down their concentration gradient"
+ ],
+ "bio12a1-pt-25": [
+  "Similarity: both are passive and require no ATP",
+  "Both move substances down a concentration gradient",
+  "Difference: simple diffusion needs no membrane protein, whereas facilitated diffusion requires channel or carrier proteins",
+  "Facilitated diffusion can become saturated when all carriers are occupied, whereas the rate of simple diffusion rises in proportion to the gradient"
+ ],
+ "bio12a1-pt-26": [
+  "Iodine molecules are small enough to pass through the pores of the dialysis tubing, moving down their concentration gradient into the bag",
+  "The iodine reacts with starch to form a blue-black colour",
+  "Starch molecules are too large to pass through the pores and remain in the bag"
+ ],
+ "bio12a1-pt-27": [
+  "Aquaporins are channel proteins embedded in the membrane",
+  "They allow water molecules to cross the membrane rapidly by facilitated diffusion, down the water concentration gradient"
+ ],
+ "bio12a1-pt-28": [
+  "Saline is isotonic to the cytoplasm of the red blood cells",
+  "So water moves in and out at equal rates, with no net water movement",
+  "Distilled water is hypotonic to the cytoplasm (lower solute concentration)",
+  "So water moves into the cells by osmosis, causing them to swell and lyse (burst)"
+ ],
+ "bio12a1-pt-29": [
+  "The concentration gradient becomes smaller as particles spread out",
+  "So there is a smaller difference between the rates of particles moving in each direction, reducing the net movement",
+  "At equilibrium particles move in both directions at equal rates, so the net rate is zero"
+ ],
+ "bio12a1-at-6": [
+  "A similarity (membrane proteins)",
+  "Direction (against versus down the gradient)",
+  "Energy (ATP versus none)"
+ ],
+ "bio12a1-at-7": [
+  "The membrane folding in around the material",
+  "Pinching off to form a vesicle"
+ ],
+ "bio12a1-at-8": [
+  "Active transport needing ATP",
+  "Mitochondria producing ATP by aerobic respiration"
+ ],
+ "bio12a1-at-21": [
+  "Endocytosis requires energy from ATP, whereas simple diffusion is passive",
+  "Endocytosis moves material in bulk inside a membrane-bound vesicle, whereas diffusion moves individual small molecules directly across the membrane"
+ ],
+ "bio12a1-at-22": [
+  "The membrane must extend outwards to surround the bacterium",
+  "The flexible phospholipid bilayer and cytoskeleton allow the membrane to deform and enclose the bacterium in a vesicle"
+ ],
+ "bio12a1-at-23": [
+  "Three Na⁺ bind to the pump protein on the inside of the cell",
+  "ATP is hydrolysed, the phosphate attaches to the pump and it changes shape, releasing the Na⁺ outside",
+  "Two K⁺ bind from outside, the phosphate is released and the pump returns to its original shape, releasing the K⁺ inside"
+ ],
+ "bio12a1-at-24": [
+  "The enzyme is synthesised on ribosomes attached to the rough endoplasmic reticulum",
+  "It is transported to the Golgi apparatus, where it is packaged into vesicles",
+  "The vesicles move to the plasma membrane, fuse with it and release the enzyme outside the cell by exocytosis"
+ ],
+ "bio12a1-at-25": [
+  "In endocytosis the membrane folds inwards around material outside the cell and pinches off a vesicle that carries it into the cytoplasm",
+  "In exocytosis a vesicle fuses with the plasma membrane and releases its contents outside",
+  "Both processes require energy from ATP",
+  "The fluid phospholipid bilayer allows the membrane to deform and fuse with vesicle membranes"
+ ],
+ "bio12a1-bf-6": [
+  "Replicating the circular chromosome",
+  "The copies moving apart as the cell elongates",
+  "The membrane and new wall dividing the cell"
+ ],
+ "bio12a1-bf-7": [
+  "4 hours = 8 generations",
+  "10 × 2⁸ = 2560 cells",
+  "A limiting factor, such as nutrients running out, wastes building up or limited space"
+ ],
+ "bio12a1-bf-8": [
+  "Short generation times",
+  "Numbers doubling each generation so growth is exponential"
+ ],
+ "bio12a1-bf-22": [
+  "The chromosome is replicated before division, so the parent has two copies of its DNA",
+  "Each daughter receives one complete copy, the same amount of DNA as the original parent cell"
+ ],
+ "bio12a1-bf-23": [
+  "8000 ÷ 250 = 32 = 2⁵, so 5 generations occurred",
+  "3 hours = 180 minutes",
+  "Generation time = 180 ÷ 5 = 36 minutes"
+ ],
+ "bio12a1-bf-24": [
+  "Some bacteria carry plasmids with genes for antibiotic resistance",
+  "The plasmid can be transferred to other bacteria, spreading the resistance genes",
+  "The surviving resistant cells divide by binary fission, so the resistant population grows rapidly"
+ ],
+ "bio12a1-bf-25": [
+  "Similarity: the DNA is replicated before the cell divides",
+  "Similarity: both produce two genetically identical daughter cells",
+  "Difference: binary fission does not use a spindle of microtubules, whereas mitosis does",
+  "Difference: a prokaryote has one circular chromosome not enclosed in a nucleus, whereas a eukaryote has multiple linear chromosomes enclosed in a nucleus"
+ ],
+ "bio12a1-bf-26": [
+  "Each daughter cell must receive one complete copy of the chromosome",
+  "Separating before replication is complete would leave a cell with incomplete genetic information"
+ ],
+ "bio12a1-cc-6": [
+  "Prophase: chromosomes condense and become visible as two sister chromatids joined at a centromere",
+  "The nuclear envelope breaks down and spindle fibres begin to form from the centrosomes",
+  "Metaphase: chromosomes line up along the equator (metaphase plate) with spindle fibres attached to each centromere"
+ ],
+ "bio12a1-cc-7": [
+  "The general idea that checkpoints stop the cycle if conditions are not right",
+  "What G1 and G2 specifically check"
+ ],
+ "bio12a1-cc-8": [
+  "Identical daughter cells (same chromosome number)",
+  "A use such as growth, repair or asexual reproduction"
+ ],
+ "bio12a1-cc-24": [
+  "A chromosome consists of two sister chromatids joined at the centromere after S phase",
+  "A chromatid is one of the two identical copies of DNA that make up a replicated chromosome"
+ ],
+ "bio12a1-cc-25": [
+  "Telophase: the chromosomes reach the poles and decondense",
+  "A nuclear envelope reforms around each set of chromosomes",
+  "Cytokinesis: a cleavage furrow forms and pinches the cytoplasm into two separate daughter cells"
+ ],
+ "bio12a1-cc-26": [
+  "G1: the cell grows and makes proteins and organelles",
+  "S: DNA is replicated so that each chromosome has two sister chromatids",
+  "G2: the cell continues to grow, checks the replicated DNA and makes proteins needed for division, such as tubulin for spindle fibres"
+ ],
+ "bio12a1-cc-27": [
+  "Mitosis produces two daughter cells, not four",
+  "Each daughter cell has the same (diploid) chromosome number as the parent, not half"
+ ],
+ "bio12a1-cc-28": [
+  "Embryonic cells divide rapidly to produce the cells needed for growth",
+  "So a greater proportion of cells are in mitosis at any one time",
+  "Cells in mature liver tissue divide only rarely, so few are in mitosis",
+  "The mitotic index is the proportion of cells in mitosis, so it is higher in the embryo"
+ ],
+ "bio12a1-cc-29": [
+  "Time in mitosis = 18 − (8 + 7 + 2) = 1 hour",
+  "Time in interphase = 8 + 7 + 2 = 17 hours",
+  "17 ÷ 18 × 100 = 94.4% (about 94%) of the cycle"
+ ],
+ "bio12a1-ap-6": [
+  "The intrinsic pathway (internal signal, mitochondria release cytochrome c)",
+  "The extrinsic pathway (external signal binding death receptors)"
+ ],
+ "bio12a1-ap-7": [
+  "Proto-oncogenes promoting normal division",
+  "The mutation making an always-on oncogene",
+  "Uncontrolled division forming a tumour"
+ ],
+ "bio12a1-ap-8": [
+  "Mitosis replaces cells while apoptosis removes old, damaged or unneeded cells",
+  "An effect of imbalance, such as cells building up (cancer) if apoptosis is too low, or tissue being lost if it is too high"
+ ],
+ "bio12a1-ap-22": [
+  "A benign tumour stays in one place and does not invade surrounding tissue",
+  "A malignant tumour invades nearby tissue and can spread to other parts of the body, disrupting organ function"
+ ],
+ "bio12a1-ap-23": [
+  "The drugs damage DNA or block mitosis, killing cells that divide rapidly",
+  "Hair follicle cells and the cells lining the digestive tract also divide rapidly",
+  "So these healthy cells are damaged too, causing side effects"
+ ],
+ "bio12a1-ap-24": [
+  "12 000 − 9 500 = 2 500 cells gained per day",
+  "The tissue is growing, as its cell number is increasing"
+ ],
+ "bio12a1-ap-26": [
+  "UV radiation is absorbed by DNA, forming thymine dimers that distort the DNA",
+  "If these are not repaired correctly, the DNA base sequence is changed (a mutation)",
+  "Mutations in genes controlling the cell cycle or apoptosis can cause cells to divide uncontrollably and form a tumour"
+ ],
+ "bio12a1-ap-27": [
+  "Cells in a tumour continue to acquire mutations as they divide",
+  "Cells with mutations that increase division or help them escape apoptosis have a growth advantage and out-compete other cells",
+  "This produces a more aggressive population that may spread to other tissues"
+ ],
+ "bio12a1-ap-28": [
+  "Normal cells receive a signal from neighbouring cells that halts division",
+  "Cancer cells do not respond to this signal, so they keep dividing and form a mass"
+ ],
+ "bio12a1-ap-29": [
+  "Without a working enzyme, DNA errors and damage are not corrected",
+  "Mutations then accumulate in genes controlling cell division, increasing the likelihood of cancer"
+ ],
+ "bio12a1-ap-30": [
+  "Cancer cells detach from the primary tumour and invade the surrounding tissue",
+  "They enter the blood or lymphatic system",
+  "They travel to a distant site, where they settle and divide to form a secondary tumour"
+ ],
+ "bio12a1-sc-6": [
+  "An advantage linked to pluripotency",
+  "An ethical concern about destroying an embryo"
+ ],
+ "bio12a1-sc-7": [
+  "No nucleus leaving room for haemoglobin",
+  "The biconcave shape giving a high SA:V or flexibility"
+ ],
+ "bio12a1-sc-8": [
+  "Specialised cells of a similar type form tissues (e.g. cardiac muscle cells form cardiac muscle tissue)",
+  "Different tissues work together to form an organ (e.g. the heart contains muscle, nervous and connective tissue)",
+  "Organs work together in an organ system (e.g. heart and blood vessels form the circulatory system)"
+ ],
+ "bio12a1-sc-23": [
+  "Division of labour means each cell type can be structurally and functionally adapted to carry out one role efficiently",
+  "Cells can be grouped into tissues and organs that perform complex tasks no single cell could carry out"
+ ],
+ "bio12a1-sc-24": [
+  "Embryonic stem cells come from the early embryo, before cells have committed to a lineage, so they can form all body cell types (pluripotent)",
+  "Adult stem cells are found in mature tissues and have become restricted to forming the cell types of that tissue (multipotent)",
+  "As development proceeds, the genes for other cell types are progressively switched off"
+ ],
+ "bio12a1-sc-25": [
+  "Stem cells at the base of intestinal crypts divide by mitosis to produce new daughter cells",
+  "Some daughter cells differentiate into specialised cells, such as absorptive cells, by switching on particular genes",
+  "Older cells move up to the tip of the villus, where they are shed, so the lining is replaced about every few days"
+ ],
+ "bio12a1-sc-26": [
+  "Cells in the tissue are undifferentiated, stem-like cells that can still divide and form new tissues",
+  "Hormones in the growth medium stimulate them to divide, forming an undifferentiated mass called a callus",
+  "Cells in the callus then differentiate into roots and shoots, producing genetically identical plants (clones)"
+ ],
+ "bio12a1-pl-6": [
+  "Osmosis into root hairs with the reason (higher solute concentration inside)",
+  "Movement across the cortex",
+  "The Casparian strip at the endodermis"
+ ],
+ "bio12a1-pl-7": [
+  "Stomata closing when water loss exceeds uptake",
+  "Less water vapour diffusing out"
+ ],
+ "bio12a1-pl-8": [
+  "Cell structure: xylem is dead, hollow, lignified vessels, while phloem is living sieve tube elements and companion cells",
+  "What is carried: xylem carries water and minerals, while phloem carries sugars",
+  "Direction: xylem flows upward only, while phloem can flow both ways"
+ ],
+ "bio12a1-pl-22": [
+  "Transpiration is the loss of water vapour from the aerial parts of a plant",
+  "Most of it occurs through the stomata in the leaves"
+ ],
+ "bio12a1-pl-23": [
+  "Xylem vessels lose their cytoplasm and nucleus at maturity, leaving hollow, lignified tubes",
+  "With no living contents to obstruct flow, water moves continuously through the vessels as a column"
+ ],
+ "bio12a1-pl-24": [
+  "Dry soil reduces the water available for uptake by the roots, so less water reaches the leaves",
+  "Stomata close to conserve water, reducing the entry of CO₂ into the leaf",
+  "The lower CO₂ concentration in the leaf reduces the rate of photosynthesis"
+ ],
+ "bio12a1-pl-25": [
+  "The waxy cuticle is waterproof, so it reduces evaporation from the leaf epidermis",
+  "Most water loss therefore occurs through the stomata",
+  "If the cuticle is damaged, water loss through the epidermis increases and the rate of transpiration rises"
+ ],
+ "bio12a1-pl-27": [
+  "Mineral ions are often at a lower concentration in the soil than in root cells, so they must be moved against a concentration gradient",
+  "This requires ATP from cellular respiration, as the process is active transport",
+  "Water moves down its water potential gradient by osmosis, which requires no energy input"
+ ],
+ "bio12a1-pl-28": [
+  "Advantage: the transpiration pull moves water and dissolved minerals up the xylem",
+  "Advantage: evaporation of water from the leaf cools the leaf",
+  "Disadvantage: water loss can cause wilting if uptake cannot keep pace",
+  "Disadvantage: stomata must be open for CO₂ uptake, so water is lost at the same time"
+ ],
+ "bio12a1-pl-29": [
+  "Small or needle-shaped leaves reduce the surface area available for transpiration",
+  "Sunken stomata in pits trap humid air around the pores, reducing water loss"
+ ],
+ "bio12a1-pl-30": [
+  "The cut shoot takes up water, so the movement of an air bubble along the capillary tube measures water uptake",
+  "The distance moved by the bubble per unit time gives the rate",
+  "Assumption: water taken up equals water lost by transpiration, so water used in photosynthesis or growth is negligible"
+ ],
+ "bio12a2-dig-6": [
+  "Mechanical digestion physically breaks food into smaller pieces without changing its chemical make-up, e.g. chewing by teeth or churning in the stomach",
+  "Chemical digestion uses enzymes to break the bonds in large molecules to form smaller molecules, e.g. amylase hydrolysing starch to maltose or pepsin breaking proteins into polypeptides"
+ ],
+ "bio12a2-dig-7": [
+  "It is very long and folded, with villi and microvilli, giving a very large surface area for absorption",
+  "The epithelium of each villus is only one cell thick, so the diffusion distance into the blood is short",
+  "Each villus has a dense capillary network (and a lacteal for lipids) that carries absorbed nutrients away, keeping a steep concentration gradient"
+ ],
+ "bio12a2-dig-8": [
+  "Reduced surface area",
+  "Slower absorption of nutrients",
+  "A named symptom such as weight loss or anaemia"
+ ],
+ "bio12a2-dig-24": [
+  "Pancreatic lipase, trypsin and other pancreatic enzymes cannot reach the duodenum, so lipids and proteins are not hydrolysed into smaller molecules that can be absorbed",
+  "Undigested fats and proteins pass into the large intestine, causing malabsorption and possibly fatty faeces"
+ ],
+ "bio12a2-dig-25": [
+  "Contraction of the stomach's smooth muscle in several directions churns the food and mixes it with gastric juice",
+  "This breaks the food into smaller pieces, increasing the surface area available for enzymes such as pepsin to act on"
+ ],
+ "bio12a2-dig-26": [
+  "Early samples turn blue-black, showing that starch is still present",
+  "Later samples stay brown-orange, the colour of iodine alone, showing that no starch remains",
+  "Amylase has hydrolysed the starch into smaller sugars such as maltose, which do not give a blue-black colour with iodine"
+ ],
+ "bio12a2-dig-27": [
+  "The tongue pushes the bolus back into the pharynx and the swallowing reflex begins",
+  "The epiglottis closes over the trachea so the bolus enters the oesophagus",
+  "Peristalsis moves the bolus down the oesophagus and the lower oesophageal sphincter relaxes to let it into the stomach"
+ ],
+ "bio12a2-dig-28": [
+  "Stomach: hydrochloric acid activates pepsinogen to pepsin",
+  "Pepsin hydrolyses proteins into polypeptides",
+  "Small intestine: trypsin from the pancreas hydrolyses polypeptides into smaller peptides",
+  "Peptidases on the microvilli hydrolyse these into amino acids, which are absorbed"
+ ],
+ "bio12a2-dig-29": [
+  "Rate = 6.0 g ÷ 4.0 min = 1.5 g min⁻¹",
+  "Increase the concentration of amylase in the mixture"
+ ],
+ "bio12a2-dig-30": [
+  "Active trypsin would digest the pancreas's own tissue, causing self-digestion",
+  "Trypsinogen is converted to active trypsin only in the duodenum, by the enzyme enterokinase, so proteins are digested in the correct place"
+ ],
+ "bio12a2-endex-6": [
+  "Filtration: blood pressure forces water and small solutes (glucose, salts, urea) out of the glomerulus into the Bowman's capsule",
+  "Reabsorption: useful substances such as glucose, amino acids, many ions and much of the water move from the tubule back into the blood",
+  "Secretion: extra wastes or ions such as H⁺, K⁺ and some drugs are actively moved from the blood into the tubule"
+ ],
+ "bio12a2-endex-7": [
+  "Target cells having complementary receptors",
+  "Other cells lacking the receptor so they do not respond"
+ ],
+ "bio12a2-endex-8": [
+  "The anterior pituitary secretes tropic hormones such as TSH, ACTH, FSH and LH",
+  "These stimulate other endocrine glands (thyroid, adrenal cortex, gonads) to release their own hormones, so it controls many glands",
+  "However, the pituitary is itself controlled by releasing hormones from the hypothalamus (e.g. TRH), which links the nervous system to the endocrine system"
+ ],
+ "bio12a2-endex-23": [
+  "The posterior pituitary stores and releases ADH and oxytocin, which are made in the hypothalamus",
+  "The anterior pituitary makes and secretes its own tropic hormones, whose release is controlled by releasing hormones from the hypothalamus"
+ ],
+ "bio12a2-endex-24": [
+  "Falling thyroxine removes inhibition of the hypothalamus, which releases TRH",
+  "TRH stimulates the anterior pituitary to secrete TSH",
+  "TSH stimulates the thyroid to secrete more thyroxine, which returns to normal and then inhibits TRH and TSH release"
+ ],
+ "bio12a2-endex-25": [
+  "Insulin is a protein, so it would be digested by enzymes in the stomach and small intestine and lose its function",
+  "Injection delivers intact insulin directly into the blood"
+ ],
+ "bio12a2-endex-26": [
+  "Lungs remove carbon dioxide (and water vapour)",
+  "Skin removes water, salts and urea in sweat"
+ ],
+ "bio12a2-endex-27": [
+  "Urea is normally filtered at the glomerulus and removed from the body in urine",
+  "When kidney function fails, urea is not filtered out or excreted, so it builds up in the blood"
+ ],
+ "bio12a2-endex-29": [
+  "Drinking a large volume lowers the solute concentration of the blood",
+  "Less ADH is released from the posterior pituitary",
+  "The collecting ducts become less permeable to water, so less water is reabsorbed and dilute urine is produced"
+ ],
+ "bio12a2-endex-30": [
+  "Alpha cells of the islets of Langerhans respond to the fall by secreting glucagon into the blood",
+  "Glucagon binds to receptors on liver cells and stimulates the breakdown of glycogen (glycogenolysis)",
+  "Glucose is released into the blood, raising blood glucose towards normal",
+  "The rising glucose reduces glucagon secretion, which is negative feedback"
+ ],
+ "bio12a2-endex-31": [
+  "Microvilli on the cell surface increase surface area for reabsorption of glucose, amino acids and ions",
+  "Many mitochondria supply the ATP needed for active transport"
+ ],
+ "bio12a2-srm-6": [
+  "Negative feedback reversing the change",
+  "Positive feedback amplifying it"
+ ],
+ "bio12a2-srm-7": [
+  "At least two parts correct: for example stimulus (heat of the pan) and receptor (thermoreceptors or pain receptors in the skin)",
+  "At least four parts correct, including the effector (arm muscles) and response (pulling the hand away)",
+  "All five correct, with the spinal cord as the modulator"
+ ],
+ "bio12a2-srm-8": [
+  "Enzymes having an optimum temperature and pH",
+  "Large changes denaturing enzymes or slowing reactions so metabolism fails"
+ ],
+ "bio12a2-srm-25": [
+  "The stimulus is a rise in body temperature, which is detected and triggers sweating",
+  "Evaporation of sweat cools the body, reversing the original rise and returning temperature towards the set point"
+ ],
+ "bio12a2-srm-26": [
+  "Stimulus: a rise in blood carbon dioxide concentration (fall in pH), detected by chemoreceptors",
+  "Response: increased rate and depth of breathing, produced by the diaphragm and intercostal muscles, expels carbon dioxide and returns blood pH towards its set point"
+ ],
+ "bio12a2-srm-27": [
+  "The modulator determines whether the variable has deviated from the set point",
+  "This allows an appropriately sized and directed response to be sent to the effector to reverse the change"
+ ],
+ "bio12a2-srm-28": [
+  "The response must reverse the stimulus quickly and strongly enough to counteract it",
+  "If it is too slow or too weak, the variable keeps changing and can move outside the tolerance range, which may damage cells or disrupt function"
+ ],
+ "bio12a2-srm-29": [
+  "Receptor: osmoreceptors that detect the increased solute concentration of the blood",
+  "Modulator: the hypothalamus, which signals the posterior pituitary to release ADH into the blood",
+  "Effector: the kidney collecting ducts, which reabsorb more water, diluting the blood and reversing the change"
+ ],
+ "bio12a2-thermo-6": [
+  "The TRH and TSH chain",
+  "Thyroxine raising metabolic rate and releasing heat"
+ ],
+ "bio12a2-thermo-7": [
+  "Raised temperature triggering vasodilation of skin arterioles",
+  "More blood near the surface (red and losing heat)"
+ ],
+ "bio12a2-thermo-8": [
+  "Stimulus and receptors",
+  "The hypothalamus as modulator",
+  "Two effector responses that reduce heat loss or increase heat production"
+ ],
+ "bio12a2-thermo-21": [
+  "As the lizard's body temperature falls, enzyme-controlled reactions, including cellular respiration, slow down",
+  "Less energy is released and nerve impulses and muscle contraction slow, so the lizard moves sluggishly"
+ ],
+ "bio12a2-thermo-22": [
+  "High temperature denatures enzymes and other proteins, so their shape and function are lost",
+  "Metabolic reactions, including cellular respiration, cannot proceed normally, damaging cells and organs"
+ ],
+ "bio12a2-thermo-23": [
+  "Fat has a low thermal conductivity, so heat conducts slowly from the warm core through the fat towards the surrounding water",
+  "Fat tissue has relatively few blood vessels, so less blood flows to the outer layer and less heat is carried to the skin surface"
+ ],
+ "bio12a2-thermo-24": [
+  "Surface area = 6 × 2² = 24 cm²",
+  "Volume = 2³ = 8 cm³, so the ratio is 24 : 8 = 3 : 1 (3 cm⁻¹)"
+ ],
+ "bio12a2-thermo-25": [
+  "Water evaporates from the moist surfaces of the tongue and respiratory tract",
+  "The evaporation removes heat energy from the blood and body, cooling the dog"
+ ],
+ "bio12a2-thermo-26": [
+  "Light-coloured fur or skin reflects solar radiation",
+  "Nocturnal activity avoids the hottest part of the day",
+  "Burrowing into cooler soil or shade reduces heat gained from the environment"
+ ],
+ "bio12a2-bgr-6": [
+  "Detection by islet cells",
+  "More glucagon (and less insulin)",
+  "Glycogenolysis in the liver raising blood glucose back to normal"
+ ],
+ "bio12a2-bgr-7": [
+  "Storing excess glucose as glycogen under insulin",
+  "Releasing glucose from glycogen under glucagon"
+ ],
+ "bio12a2-bgr-8": [
+  "Adrenaline triggering glycogen breakdown",
+  "Extra glucose fuelling respiration in muscles and brain for fight or flight"
+ ],
+ "bio12a2-bgr-22": [
+  "Glycogenesis is the conversion of glucose into glycogen for storage",
+  "Glycogenolysis is the breakdown of glycogen into glucose"
+ ],
+ "bio12a2-bgr-23": [
+  "Contracting muscle cells take up glucose from the blood, lowering blood glucose",
+  "This improves the response of body cells to insulin and reduces the amount of insulin needed"
+ ],
+ "bio12a2-bgr-24": [
+  "Increase = 0.40 × 5.5 = 2.2 mmol L⁻¹",
+  "New concentration = 5.5 + 2.2 = 7.7 mmol L⁻¹"
+ ],
+ "bio12a2-bgr-25": [
+  "Without insulin, body cells cannot take up glucose, so they break down stored fats and proteins for energy",
+  "Blood glucose rises above the renal threshold, so glucose is excreted in the urine",
+  "The glucose draws water into the urine by osmosis, increasing urine output"
+ ],
+ "bio12a2-bgr-26": [
+  "Insulin is secreted by beta cells when blood glucose is high",
+  "Glucagon is secreted by alpha cells when blood glucose is low",
+  "Insulin promotes glucose uptake by cells and the conversion of glucose into glycogen",
+  "Glucagon promotes the breakdown of liver glycogen into glucose, which is released into the blood"
+ ],
+ "bio12a2-bgr-27": [
+  "The islets of Langerhans secrete hormones directly into the blood, which is an endocrine function",
+  "Acinar cells secrete digestive enzymes into ducts that carry them to the small intestine, which is an exocrine function"
+ ],
+ "bio12a2-bgr-29": [
+  "Blood glucose can fall well below the set point",
+  "The brain depends on glucose for cellular respiration, so it is deprived of fuel, causing confusion and, in severe cases, unconsciousness",
+  "The body's glucagon and adrenaline responses may not restore blood glucose quickly enough to prevent this"
+ ],
+ "bio12a2-bgr-30": [
+  "Glycogen is a large, insoluble molecule, so storing glucose as glycogen does not raise the solute concentration of the cytoplasm and does not draw water into the cell by osmosis",
+  "Glycogen can be quickly broken down into glucose when the cell needs it"
+ ],
+ "bio12a2-wb-6": [
+  "Osmoreceptors in the hypothalamus detect the rise in solute concentration",
+  "More ADH is released from the posterior pituitary",
+  "More water is reabsorbed in the collecting ducts"
+ ],
+ "bio12a2-wb-7": [
+  "A valid kidney feature",
+  "Explaining how it leads to more water reabsorption"
+ ],
+ "bio12a2-wb-8": [
+  "More ADH and more water reabsorbed",
+  "The same wastes in less water making darker urine"
+ ],
+ "bio12a2-wb-22": [
+  "Blood pressure forces water and small solutes (such as glucose, urea and ions) out of the glomerular capillaries and into Bowman's capsule",
+  "Blood cells and large molecules are too big to pass through the filtration membrane, so they remain in the blood"
+ ],
+ "bio12a2-wb-23": [
+  "The descending limb is permeable to water",
+  "Water moves out of the filtrate by osmosis into the more concentrated medulla, so the filtrate becomes more concentrated as it descends"
+ ],
+ "bio12a2-wb-24": [
+  "Blood flows past a semi-permeable (dialysis) membrane",
+  "Urea diffuses across the membrane from the blood, where its concentration is higher, into the dialysis fluid, where it is lower",
+  "Small waste molecules pass through the membrane while blood cells and large proteins are retained in the blood"
+ ],
+ "bio12a2-wb-25": [
+  "Sweat from the skin",
+  "Water vapour in exhaled air"
+ ],
+ "bio12a2-wb-27": [
+  "Osmoreceptors in the hypothalamus detect the rise in blood osmolarity and stimulate the sensation of thirst",
+  "The person drinks water, which dilutes the blood back towards normal"
+ ],
+ "bio12a2-mal-6": [
+  "Type 1 is an autoimmune disease in which beta cells are destroyed, so little or no insulin is made",
+  "Type 2 involves insulin resistance (cells respond poorly to insulin), sometimes with reduced insulin output later, and is linked to genetics, obesity and inactivity",
+  "Type 1 is managed with insulin injections or a pump, while type 2 is often first managed with diet, exercise and weight loss, then oral medication and sometimes insulin"
+ ],
+ "bio12a2-mal-7": [
+  "Collecting ducts staying impermeable to water without ADH",
+  "A large volume of dilute urine",
+  "A linked symptom such as dehydration and thirst"
+ ],
+ "bio12a2-mal-8": [
+  "Thyroxine normally inhibiting TRH and TSH",
+  "Low thyroxine leaving TSH high",
+  "Constant TSH making the gland grow"
+ ],
+ "bio12a2-mal-19": [
+  "The pump delivers a small, continuous (basal) dose of insulin over 24 hours, similar to the steady insulin release of a healthy pancreas between meals",
+  "It can also deliver extra bolus doses at mealtimes, so insulin is available as glucose enters the blood after eating",
+  "The dose can be adjusted for activity and food, so blood glucose stays closer to the normal range and hyperglycaemia or hypoglycaemia is less likely"
+ ],
+ "bio12a2-mal-20": [
+  "Beta cells in the islets of Langerhans detect the rise and secrete insulin into the blood",
+  "Insulin causes liver and muscle cells to take up glucose and store it as glycogen, so blood glucose falls back towards normal",
+  "In type 1 diabetes the beta cells have been destroyed by the immune system, so no insulin is released and glucose stays high in the blood"
+ ],
+ "bio12a2-mal-21": [
+  "The failed kidneys cannot excrete urea and other nitrogenous wastes, so these build up in the blood",
+  "Excess water and ions such as potassium also accumulate, which can cause swelling, high blood pressure and heart problems",
+  "In haemodialysis, blood flows past a semi-permeable membrane and wastes diffuse into the dialysis fluid down their concentration gradient",
+  "The dialysis fluid has suitable ion concentrations so useful ions are not lost, and excess water can be removed by applying pressure to the blood side"
+ ],
+ "bio12a2-mal-22": [
+  "Desmopressin binds to receptors on the cells of the distal tubule and collecting duct, increasing their permeability to water",
+  "More water is reabsorbed by osmosis, so less urine is produced and it is more concentrated"
+ ],
+ "bio12a2-mal-23": [
+  "Sweating and the evaporation of sweat are the main cooling responses, so with sweating stopped much less heat is lost from the body",
+  "Heat is still produced by metabolism and gained from the environment, so body temperature keeps rising",
+  "At this temperature enzymes and proteins begin to denature, disrupting metabolic reactions and damaging cells, especially in the brain",
+  "The negative feedback responses have failed to return the body to its set point, so the condition becomes life-threatening without rapid cooling"
+ ],
+ "bio12a2-mal-24": [
+  "At 37 °C with a set point of 39 °C, the body detects its temperature as too low, so it shivers and constricts skin blood vessels to produce and conserve heat",
+  "With the set point back at 37 °C and body temperature at 38.5 °C, the temperature is detected as too high, so the body sweats and dilates skin arterioles to lose heat",
+  "In both cases the responses oppose the change and stop once body temperature returns to the set point"
+ ],
+ "bio12a2-mal-25": [
+  "Target cells respond poorly to insulin, so blood glucose stays high and the beta cells are stimulated to secrete more insulin",
+  "Over years the beta cells are overworked and can be damaged, so their insulin output falls",
+  "With less insulin and continuing resistance, glucose uptake and storage decline, so blood glucose rises further and is harder to control"
+ ],
+ "bio12a2-mal-26": [
+  "The brain relies almost entirely on glucose as its energy source for cellular respiration",
+  "Low blood glucose reduces the glucose supplied to brain cells, so less ATP is produced and neurons cannot function normally, causing confusion",
+  "The body responds by releasing adrenaline and glucagon, and the adrenaline causes shakiness"
+ ],
+ "bio12a2-mal-28": [
+  "TSH will be lower than normal",
+  "The thyroid hormone level is high, and this is detected by the hypothalamus and pituitary gland",
+  "Negative feedback then reduces the release of TSH, although the thyroid keeps making hormone"
+ ],
+ "bio12a2-mal-29": [
+  "Injected insulin keeps moving glucose from the blood into cells, whatever the blood glucose level",
+  "No lunch means that little glucose is being absorbed",
+  "Exercising muscles use extra glucose, so blood glucose falls below the normal range",
+  "Treat it with a fast-acting source of glucose, such as juice or glucose tablets"
+ ],
+ "bio12a2-gen-6": [
+  "Genome: the complete set of DNA (genetic material) of an organism",
+  "Gene: a section of DNA at a particular locus that carries the code for a functional product such as a protein",
+  "Allele: one of the different forms (variants) of a gene, with a slightly different base sequence, found at the same locus"
+ ],
+ "bio12a2-gen-7": [
+  "Prokaryotes usually have a single circular chromosome found free in the cytosol (nucleoid region), while eukaryotes have several linear chromosomes inside a nucleus",
+  "Prokaryotes often also carry small circular plasmids, whereas eukaryotes have DNA in mitochondria (and chloroplasts) and much more non-coding DNA wound around histone proteins"
+ ],
+ "bio12a2-gen-8": [
+  "Different base sequences giving different amino acid sequences",
+  "The changed protein giving a different characteristic"
+ ],
+ "bio12a2-gen-22": [
+  "A variation in the DNA sequence in which a single base (nucleotide) differs at a specific position",
+  "The variant is common enough to be found in a substantial proportion of a population"
+ ],
+ "bio12a2-gen-23": [
+  "Diploid genome = 2 × haploid genome",
+  "2 × 3 × 10⁹ = 6 × 10⁹ base pairs"
+ ],
+ "bio12a2-gen-24": [
+  "Comparing sequences can identify genes or alleles linked to a trait or disease",
+  "This can support diagnostic tests, treatments or the study of evolutionary relationships"
+ ],
+ "bio12a2-gen-25": [
+  "Dominance describes how an allele's effect shows in a heterozygote, not how often the allele occurs",
+  "Allele frequency depends on factors such as mutation, selection and chance in a population"
+ ],
+ "bio12a2-gen-26": [
+  "Copies of allele A = 4 × 2 + 3 × 1 = 11",
+  "Total alleles = 10 × 2 = 20",
+  "Frequency of A = 11 ÷ 20 = 0.55 (55%)"
+ ],
+ "bio12a2-gen-28": [
+  "Both cells developed by mitosis from the same fertilised egg, so each carries an identical copy of the DNA",
+  "The cells express different sets of genes, producing different proteins that give each cell its structure and function"
+ ],
+ "bio12a2-chr-6": [
+  "Chromosomes being fully condensed and easy to see",
+  "Being able to compare size, centromere position and banding to pair them"
+ ],
+ "bio12a2-chr-7": [
+  "The diploid number is 2n = 78",
+  "The haploid number is n = 39",
+  "A sperm cell has 38 autosomes, because one of its 39 chromosomes is a sex chromosome (X or Y)"
+ ],
+ "bio12a2-chr-8": [
+  "Nondisjunction occurred during meiosis in one parent",
+  "This produced a gamete with no sex chromosome",
+  "Fertilisation by a normal gamete carrying one X gives 45,X"
+ ],
+ "bio12a2-chr-22": [
+  "A karyotype is an image of the chromosomes from one cell, showing their number and structure",
+  "A pedigree is a family diagram that traces the inheritance of a trait across generations"
+ ],
+ "bio12a2-chr-23": [
+  "The X and Y differ in size and carry different genes, so most of their length does not pair",
+  "They share only a small pairing region at their tips, where they can pair and cross over in meiosis I"
+ ],
+ "bio12a2-chr-24": [
+  "Crossing over: non-sister chromatids of a homologous pair exchange segments in prophase I",
+  "So the chromatids carry new combinations of alleles",
+  "Independent assortment: during metaphase I each homologous pair lines up and orients at random",
+  "So each gamete receives a random mix of maternal and paternal chromosomes"
+ ],
+ "bio12a2-chr-25": [
+  "Diploid number 2n = 24",
+  "A triploid cell has 3n = 36 chromosomes",
+  "Triploidy adds a complete extra haploid set so every chromosome appears three times, whereas trisomy involves an extra copy of only one chromosome"
+ ],
+ "bio12a2-chr-26": [
+  "Klinefelter (male): 47 chromosomes",
+  "Sex chromosomes XXY",
+  "Turner (female): 45 chromosomes",
+  "A single X chromosome with no second sex chromosome (45,X)"
+ ],
+ "bio12a2-chr-27": [
+  "Monosomy removes one copy of every gene on the chromosome, halving the expression of those genes and usually disrupting development so the embryo does not survive",
+  "Trisomy 21 adds one copy of one of the smallest autosomes, which has relatively few genes, so the extra dose is tolerated and the embryo can develop to birth",
+  "The extra dose still causes Down syndrome features, such as intellectual disability"
+ ],
+ "bio12a2-chr-29": [
+  "Female (XX)",
+  "46 chromosomes, so there is no change in the total number",
+  "A translocation in which segments are exchanged between chromosomes 9 and 22"
+ ],
+ "bio12a2-mei-6": [
+  "Mitosis involves one division and produces two daughter cells, while meiosis involves two divisions and produces four",
+  "Mitosis keeps the chromosome number the same (diploid to diploid), while meiosis halves it (diploid to haploid)",
+  "Mitosis produces genetically identical cells for growth and repair, while meiosis produces genetically different gametes because of crossing over and independent assortment (homologues pair up only in meiosis)"
+ ],
+ "bio12a2-mei-7": [
+  "Non-sister chromatids of homologues swapping segments in prophase I",
+  "New allele combinations in gametes"
+ ],
+ "bio12a2-mei-8": [
+  "Crossing over in prophase I swaps segments between non-sister chromatids, making new allele combinations on each chromosome",
+  "Independent assortment of homologous pairs at metaphase I produces many different combinations of maternal and paternal chromosomes in each gamete",
+  "Random fertilisation means any one of the father's genetically different sperm can fuse with any one of the mother's genetically different eggs"
+ ],
+ "bio12a2-mei-21": [
+  "Homologous chromosomes are separated and move into different daughter cells",
+  "Each daughter cell therefore has half the chromosome number of the parent cell, so it is haploid"
+ ],
+ "bio12a2-mei-22": [
+  "Crossing over occurs in prophase I and exchanges segments between non-sister chromatids, creating chromosomes with mixed alleles",
+  "Independent assortment occurs at metaphase I when each homologous pair is oriented at random, so each gamete receives a random mix of whole maternal and paternal chromosomes",
+  "Both occur in the same meiosis, so together they make each gamete genetically different from the others"
+ ],
+ "bio12a2-mei-23": [
+  "Sister chromatids are two copies of the same chromosome, made by DNA replication during S phase",
+  "Homologous chromosomes come from different parents, so they may carry different alleles of the same genes"
+ ],
+ "bio12a2-mei-24": [
+  "46 chromosomes in the replicated cell",
+  "92 chromatids, since each chromosome has two chromatids",
+  "23 chromosomes in each gamete, because gametes are haploid"
+ ],
+ "bio12a2-mei-25": [
+  "A mutation is a change in the base sequence of DNA, so it creates new alleles",
+  "Crossing over only rearranges existing alleles into new combinations on chromosomes",
+  "Mutations are rare and random, whereas crossing over occurs regularly during prophase I of meiosis"
+ ],
+ "bio12a2-mei-26": [
+  "The centromere of each chromosome divides, so the two sister chromatids become separate chromosomes",
+  "Spindle fibres attached to the centromeres pull each chromosome to opposite poles of the cell"
+ ],
+ "bio12a2-mei-27": [
+  "In prophase I, homologous chromosomes pair up (synapsis) to form bivalents, and crossing over may occur",
+  "At metaphase I, bivalents line up at the equator with the two homologues of each pair facing opposite poles",
+  "At anaphase I, homologous chromosomes are pulled to opposite poles while sister chromatids remain joined at their centromeres"
+ ],
+ "bio12a2-mei-28": [
+  "Crossing over and independent assortment occur only in meiosis, not in mitosis",
+  "In mitosis homologous chromosomes do not pair and the daughter cells are genetically identical, so no new variation is produced"
+ ],
+ "bio12a2-mei-29": [
+  "n = 6, so independent assortment gives 2⁶ = 64 different gametes",
+  "64 different sperm types can each combine with 64 different egg types",
+  "64 × 64 = 4096 possible zygotes"
+ ],
+ "bio12a2-gpe-6": [
+  "Continuous variation shows a range of values with no distinct categories, usually because the trait is polygenic and affected by environment, e.g. height or skin colour",
+  "Discontinuous variation falls into a few distinct categories, usually controlled by one or a few genes, e.g. ABO blood group or attached versus free earlobes"
+ ],
+ "bio12a2-gpe-7": [
+  "The genotype staying the same",
+  "The diet preventing phenylalanine build-up",
+  "The phenotype depending on both genotype and environment"
+ ],
+ "bio12a2-gpe-8": [
+  "Methylation switching genes off without changing the sequence",
+  "Different environments causing different methylation over time"
+ ],
+ "bio12a2-gpe-22": [
+  "The plants have the same genotype, so genes do not explain the difference",
+  "Sunlight (the environment) acts on this genotype to produce a different phenotype"
+ ],
+ "bio12a2-gpe-23": [
+  "Other genes and environmental factors, such as diet, lifestyle or medical care, interact with the genotype",
+  "So the same genotype can produce different phenotypes"
+ ],
+ "bio12a2-gpe-25": [
+  "Environmental factors such as diet, temperature or light act on the genotype during development",
+  "The genotype sets a range of possible phenotypes and the environment determines where in that range the organism falls"
+ ],
+ "bio12a2-gpe-26": [
+  "The claim is not valid",
+  "Environmental differences, such as diet, illness or lifestyle, can produce different phenotypes from the same genotype",
+  "Epigenetic changes or mutations that arise after the twins develop can also change gene expression"
+ ],
+ "bio12a2-gpe-27": [
+  "Partly incorrect: environmental factors change the phenotype without altering the DNA sequence in most cases",
+  "Environmental mutagens such as UV radiation or chemicals can cause mutations that do change the genotype"
+ ],
+ "bio12a2-gpe-29": [
+  "Diet is an environmental factor",
+  "It changes epigenetic tags, such as methyl groups on DNA",
+  "So different genes are expressed in the two groups of larvae, although their DNA sequences are the same"
+ ],
+ "bio12a3-mono-6": [
+  "Parent genotypes and their gametes",
+  "The 1 Bb : 1 bb genotype ratio",
+  "The 1 black : 1 brown phenotype ratio"
+ ],
+ "bio12a3-mono-7": [
+  "Chance in random fertilisation making real counts vary",
+  "A larger sample or repeats improving reliability"
+ ],
+ "bio12a3-mono-8": [
+  "Genotype is the combination of alleles, and phenotype is the observable characteristic",
+  "Homozygous means having two identical alleles for a gene",
+  "An example, such as TT and Tt both being tall"
+ ],
+ "bio12a3-mono-23": [
+  "The homozygous recessive partner contributes only recessive alleles, so each offspring's phenotype directly reflects the allele passed on by the unknown parent",
+  "Crossing with another dominant-phenotype individual can hide a recessive allele, because heterozygotes and homozygous dominant individuals look the same"
+ ],
+ "bio12a3-mono-25": [
+  "Probability that one child is aa = 1/4",
+  "Both children aa = 1/4 × 1/4 = 1/16 (6.25%)"
+ ],
+ "bio12a3-mono-26": [
+  "(a) Rr; produces only r gametes",
+  "(b) RR gives all rough offspring (Rr)",
+  "Rr gives about 1 rough : 1 smooth offspring",
+  "(c) Each smooth offspring must have received r from the unknown parent, since the smooth parent contributes only r"
+ ],
+ "bio12a3-mono-27": [
+  "It has one copy of the recessive allele, which it can pass on to its offspring",
+  "It shows the dominant phenotype because the dominant allele masks the recessive one"
+ ],
+ "bio12a3-mono-28": [
+  "(a) 1/2 (two of four squares are Pp)",
+  "(b) 3/4 (PP or Pp are unaffected)",
+  "(c) Each conception is an independent event, so earlier children do not change the chance for later ones"
+ ],
+ "bio12a3-mono-29": [
+  "(a) Rr",
+  "(b) 3 red : 1 white",
+  "(c) Homozygous for the trait, so it breeds true and produces offspring with the same phenotype for that trait when self-pollinated",
+  "(d) The R allele is dominant, so the heterozygous Rr plants express red"
+ ],
+ "bio12a3-mono-30": [
+  "Bb",
+  "The white offspring (bb) must have received a b allele from the black parent, so that parent carries b, and as it shows black it must be heterozygous"
+ ],
+ "bio12a3-dihy-6": [
+  "The four gamete types from BbRr and the single type from bbrr",
+  "The four phenotypes",
+  "The 1 : 1 : 1 : 1 ratio"
+ ],
+ "bio12a3-dihy-7": [
+  "Independent assortment of genes on different chromosomes",
+  "Equal gamete combinations",
+  "Linked genes staying together except when crossing over separates them"
+ ],
+ "bio12a3-dihy-8": [
+  "The ratio supporting independent assortment",
+  "Noting that distant genes on one chromosome can give the same result"
+ ],
+ "bio12a3-dihy-23": [
+  "(a) Recombination frequency = 150 ÷ 1000 × 100 = 15%",
+  "(b) The genes are linked because recombinant phenotypes make up only 15% (less than 50%), so the parental phenotypes are far more common"
+ ],
+ "bio12a3-dihy-24": [
+  "Crossing over occurs in prophase I",
+  "Homologous chromosomes pair and non-sister chromatids exchange equal segments at chiasmata",
+  "The chromatids then carry new combinations of alleles, so the gametes formed from them are recombinant"
+ ],
+ "bio12a3-dihy-26": [
+  "(a) TtRr produces TR, Tr, tR and tr in equal proportions",
+  "TtRr produces tR and tr in equal proportions",
+  "(b) Tall red : tall white : dwarf red : dwarf white = 3 : 1 : 3 : 1",
+  "(c) 1/2 × 1/4 = 1/8, so 1/8 × 320 = 40 tall white offspring"
+ ],
+ "bio12a3-dihy-27": [
+  "Independent assortment: random orientation of homologous pairs at metaphase I produces different combinations of maternal and paternal chromosomes in gametes",
+  "Crossing over: exchange of segments between non-sister chromatids in prophase I produces new combinations of alleles on the same chromosome"
+ ],
+ "bio12a3-dihy-28": [
+  "(a) 35% of gametes are AB (70% parental, split equally)",
+  "(b) 30% × 500 = 150 recombinant offspring",
+  "(c) Ab gametes are 35%, so 35% × 500 = 175 ab/ab offspring"
+ ],
+ "bio12a3-dihy-29": [
+  "Probability of aa from Aa × Aa = 1/4",
+  "Probability of B_ from Bb × Bb = 3/4, so aaB_ = 1/4 × 3/4 = 3/16"
+ ],
+ "bio12a3-ped-6": [
+  "(a) Both parents are Ff",
+  "(b) Ff × Ff gives 1 FF : 2 Ff : 1 ff, so the probability of a carrier (Ff) child is 1/2",
+  "(c) The daughter is unaffected so she cannot be ff",
+  "Of the remaining unaffected outcomes (1 FF : 2 Ff) two out of three are carriers, so her probability is 2/3"
+ ],
+ "bio12a3-ped-7": [
+  "Autosomal dominant traits usually appear in every generation and every affected person has at least one affected parent, whereas recessive traits can skip generations",
+  "Two affected parents can have an unaffected child with a dominant trait, but two affected parents with a recessive trait (both homozygous recessive) will only have affected children"
+ ],
+ "bio12a3-ped-8": [
+  "Males needing only one recessive allele",
+  "Females needing two",
+  "Fathers passing Y to sons"
+ ],
+ "bio12a3-ped-23": [
+  "The affected grandfather (XᵃY) passes Xᵃ to his daughter, who is an unaffected carrier (XᴬXᵃ)",
+  "The dominant Xᴬ masks the recessive allele, so she does not show the trait and the generation is skipped",
+  "Her son receives Xᵃ with probability 1/2 and is affected, so the trait reappears in the next generation"
+ ],
+ "bio12a3-ped-24": [
+  "Sons: probability 0, because sons receive Y from their father and Xᵈ from their unaffected mother",
+  "Daughters: probability 1, because every daughter receives Xᴰ from her affected father",
+  "Daughters are affected even though they are heterozygous (XᴰXᵈ), because the allele is dominant"
+ ],
+ "bio12a3-ped-25": [
+  "(a) I-2 is Aa, because she must have given the recessive allele to the affected daughter II-2",
+  "II-1 is Aa, because he received a from his affected father and is unaffected",
+  "(b) The probability is 1/4 (25%)",
+  "Because Aa × Aa gives 1 AA : 2 Aa : 1 aa and only aa children are affected"
+ ],
+ "bio12a3-ped-26": [
+  "She needs two copies of the recessive allele, so she must receive Xᵃ from her father as well as from her mother",
+  "A father has only one X chromosome, so he must carry Xᵃ and be affected (XᵃY)"
+ ],
+ "bio12a3-ped-27": [
+  "Related parents are more likely to carry the same recessive allele, inherited from a common ancestor",
+  "So the child is more likely to inherit two copies of that allele and show the condition"
+ ],
+ "bio12a3-ped-28": [
+  "Yes, it rules out X-linked dominant inheritance",
+  "An affected father with X-linked dominant inheritance passes the dominant allele to all his daughters, who would all be affected"
+ ],
+ "bio12a3-asex-6": [
+  "Chromosome replication",
+  "Elongation and division of the cell",
+  "Identical DNA in each daughter (barring mutation)"
+ ],
+ "bio12a3-asex-7": [
+  "One advantage with a reason, such as: no mate is needed, so isolated individuals can reproduce",
+  "A second advantage with a reason, such as: it is fast and energy-efficient, allowing rapid population growth",
+  "One disadvantage with a reason, such as: little genetic variation, so the population may not survive a change in the environment or a new disease",
+  "A second, separate disadvantage, such as: harmful mutations can build up, or offspring compete closely with the parent for resources"
+ ],
+ "bio12a3-asex-8": [
+  "Asexual reproduction allowing rapid growth while conditions are good",
+  "Sexual reproduction giving variation to cope with harsher, changing conditions"
+ ],
+ "bio12a3-asex-22": [
+  "A small piece of plant tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones",
+  "Its cells divide by mitosis to form a mass of undifferentiated cells, which is then induced to form shoots and roots, producing plantlets",
+  "The cells are produced by mitosis with no meiosis or fertilisation, so each plantlet has the same genotype as the parent plant"
+ ],
+ "bio12a3-asex-24": [
+  "Each eye contains a bud from which shoots grow, and the cells of the shoots are produced by mitosis from the parent's own cells",
+  "No meiosis or fertilisation is involved, so no new combination of alleles is formed",
+  "The new plants have the same genotype as the parent tuber, so they keep its desirable traits"
+ ],
+ "bio12a3-asex-25": [
+  "Asexual reproduction involves no meiosis or fertilisation, so no new combinations of existing alleles are produced",
+  "New alleles can arise only from mutations, which occur during DNA replication",
+  "A beneficial mutation in one cell is passed to all of its clone offspring by mitosis",
+  "If it improves survival or reproduction, natural selection causes the clone lineage carrying it to increase in frequency in the population"
+ ],
+ "bio12a3-asex-26": [
+  "Buds form at the leaf margin, and their cells divide by mitosis to produce a small plant with roots and shoots",
+  "The plantlet develops from the parent's own body cells, with no meiosis or fertilisation",
+  "So it has the same genotype as the parent and is a clone"
+ ],
+ "bio12a3-asex-27": [
+  "Gemmae are formed by mitosis in the parent plant, so no meiosis or fertilisation is involved",
+  "Each gemma grows into a new plant that is genetically identical to the single parent"
+ ],
+ "bio12a3-asex-28": [
+  "Advantage: many genetically identical plants can be produced quickly from a small amount of tissue, keeping the desirable traits of the variety",
+  "Disadvantage: the plants have little genetic variation, so the whole group is at risk from a new disease or environmental change"
+ ],
+ "bio12a3-asex-30": [
+  "Cells in the fragment divide by mitosis and reorganise to form the body structures of a complete sponge",
+  "The new sponge is genetically identical to the parent because no meiosis or fertilisation occurred"
+ ],
+ "bio12a3-sex-6": [
+  "Crossing over: during prophase I homologous chromosomes pair and non-sister chromatids exchange segments at chiasmata",
+  "This produces recombinant chromatids with new combinations of alleles on the same chromosome",
+  "Independent assortment: during metaphase I each homologous pair lines up at the equator in a random orientation independent of other pairs",
+  "So maternal and paternal chromosomes are distributed to gametes in many different combinations (2ⁿ)"
+ ],
+ "bio12a3-sex-7": [
+  "Diversity meaning some individuals can survive a new pressure",
+  "Survivors reproducing so the population persists",
+  "An Australian example linked to the idea"
+ ],
+ "bio12a3-sex-8": [
+  "Meiosis I separating homologues to give haploid cells",
+  "Meiosis II separating sister chromatids",
+  "Ploidy not changing in meiosis II"
+ ],
+ "bio12a3-sex-22": [
+  "A haploid sperm nucleus fuses with a haploid ovum nucleus to form a diploid zygote",
+  "This restores the diploid chromosome number that meiosis halved, so each generation keeps the same number"
+ ],
+ "bio12a3-sex-23": [
+  "Meiosis II non-disjunction: sister chromatids of one chromosome fail to separate in anaphase II, so two of the four gametes are normal and two are abnormal, one with an extra chromosome and one missing a chromosome",
+  "Meiosis I non-disjunction: a homologous pair fails to separate in anaphase I, so all four gametes are abnormal, two with an extra chromosome and two missing one",
+  "So meiosis II non-disjunction produces a mix of normal and abnormal gametes, whereas meiosis I non-disjunction makes every gamete abnormal"
+ ],
+ "bio12a3-sex-24": [
+  "Gametes are the cells that fuse to form a zygote, so a mutation in a gamete's DNA can be passed on to the offspring",
+  "Mutations in body (somatic) cells are not inherited by offspring, so their effects are limited to that individual"
+ ],
+ "bio12a3-sex-25": [
+  "Mitosis has one division whereas meiosis has two divisions",
+  "Mitosis produces two daughter cells and meiosis produces four daughter cells",
+  "Mitosis daughter cells are diploid and meiosis daughter cells are haploid",
+  "Mitosis daughter cells are genetically identical to the parent cell, whereas meiosis daughter cells are genetically different from each other and from the parent"
+ ],
+ "bio12a3-sex-26": [
+  "Any gamete from one parent can fuse with any gamete from the other, so each zygote combines a random gamete from each parent",
+  "Each gamete carries a random mix of maternal and paternal chromosomes from independent assortment, so each parent produces 2ⁿ different gametes",
+  "The number of possible zygotes is therefore (2ⁿ) × (2ⁿ), a very large number of different combinations"
+ ],
+ "bio12a3-sex-28": [
+  "Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY)",
+  "Each ovum carries an X chromosome, and the sex of the offspring depends on whether the sperm that fertilises it carries an X (female) or a Y (male)"
+ ],
+ "bio12a3-sex-29": [
+  "With few different alleles, there may be no individuals with an allele that helps them survive a new disease or a change in climate",
+  "So the whole population could be lost to one event",
+  "Closely related individuals are more likely to mate",
+  "So offspring are more likely to inherit two copies of a harmful recessive allele"
+ ],
+ "bio12a3-clone-6": [
+  "Taking the somatic nucleus",
+  "Enucleating a donor egg",
+  "Fusing and stimulating division",
+  "Implanting into a surrogate"
+ ],
+ "bio12a3-clone-7": [
+  "Gene expression is affected by the environment and by random events in development (e.g. X-chromosome inactivation in female cats determines coat patches), so the same genotype can give a different phenotype",
+  "The clone also has mitochondrial DNA from the egg donor and develops in a different uterine environment from the donor"
+ ],
+ "bio12a3-clone-8": [
+  "A benefit such as copying desirable traits quickly",
+  "A risk such as low genetic diversity or poor animal health"
+ ],
+ "bio12a3-clone-21": [
+  "Early embryo cells are undifferentiated and totipotent, so each can develop into any cell type",
+  "Each separated group of cells can therefore develop into a complete embryo"
+ ],
+ "bio12a3-clone-22": [
+  "Sterile conditions prevent contamination by bacteria or fungi",
+  "Contaminants would compete with the explant for nutrients or kill the plant tissue"
+ ],
+ "bio12a3-clone-23": [
+  "Collect DNA samples (e.g. from tissue or blood) from the clone and the donor",
+  "Compare DNA profiles or markers, such as microsatellites or sequence data, at several loci",
+  "Matching results at all loci indicate identical nuclear DNA"
+ ],
+ "bio12a3-clone-24": [
+  "Only the cells of an early, undifferentiated embryo can each form a whole organism, and the embryo has a limited number of cells",
+  "Splitting it into too many pieces leaves each piece with too few cells to develop successfully"
+ ],
+ "bio12a3-clone-25": [
+  "Micropropagation uses small pieces of plant tissue (explants, often meristem), whereas SCNT uses a body cell nucleus placed in an enucleated egg",
+  "Micropropagation grows explants on sterile nutrient media with hormones, whereas SCNT embryos are stimulated to divide and then implanted into a surrogate uterus",
+  "Both produce offspring genetically identical to the source of the nuclear DNA",
+  "Micropropagation involves no egg or sperm, whereas SCNT uses an egg but no sperm"
+ ],
+ "bio12a3-clone-26": [
+  "Many cloned embryos fail or die before or soon after birth, so many animals suffer",
+  "Surviving clones may have health problems such as abnormal organ development or shortened lifespan"
+ ],
+ "bio12a3-clone-27": [
+  "Working: 12 ÷ 250 × 100",
+  "Answer: 4.8% of transferred embryos produced a live calf"
+ ],
+ "bio12a3-clone-28": [
+  "Clones are genetically identical in nuclear DNA, so the same mutation is copied into every clone",
+  "If the mutation is harmful, all of the clones are affected, so the problem is repeated across the population"
+ ],
+ "bio12a3-adapt-6": [
+  "Structural adaptations are physical features of the body, e.g. the large ears of the bilby, which lose heat",
+  "Physiological adaptations are internal functions or processes, e.g. the spinifex hopping mouse producing highly concentrated urine to conserve water",
+  "Behavioural adaptations are actions an organism carries out, e.g. kangaroos licking their forearms so evaporation cools the blood in surface vessels"
+ ],
+ "bio12a3-adapt-7": [
+  "One structural feature, such as a thick waxy cuticle on the leaves",
+  "How it reduces water loss: the cuticle is waterproof, so less water evaporates through the leaf surface",
+  "A second structural feature, such as sunken stomata or stomata in hair-lined pits",
+  "How it reduces water loss: it traps humid air, which lowers the water vapour concentration gradient and slows transpiration"
+ ],
+ "bio12a3-adapt-8": [
+  "Long ears giving more surface area and blood flow for heat loss",
+  "Selection favouring long ears in hot regions"
+ ],
+ "bio12a3-adapt-23": [
+  "An action or behaviour carried out by an organism",
+  "That improves its chance of survival or reproduction, e.g. an echidna curling into a ball with its spines facing outwards when threatened"
+ ],
+ "bio12a3-adapt-25": [
+  "Pale colours reflect a greater proportion of incoming solar radiation",
+  "Less radiant energy is absorbed by the skin",
+  "So less heat is gained from the environment, and less evaporative cooling and water loss is needed"
+ ],
+ "bio12a3-adapt-26": [
+  "Vasoconstriction: blood vessels in the skin narrow",
+  "Reducing blood flow to the surface so less heat is lost to the air",
+  "Shivering: rapid, involuntary muscle contractions",
+  "Release heat from the metabolism of the muscles"
+ ],
+ "bio12a3-adapt-27": [
+  "Water evaporates from the skin surface",
+  "The energy needed to change it from liquid to vapour (latent heat) is taken from the skin and blood, cooling the body"
+ ],
+ "bio12a3-adapt-28": [
+  "Huddling with other individuals",
+  "This reduces the surface area exposed to cold air per animal and so reduces heat loss",
+  "Sheltering in a nest or burrow lined with insulating material",
+  "This traps warm air and reduces exposure to wind and cold"
+ ],
+ "bio12a3-adapt-29": [
+  "Larger leaves provide more surface area for light capture in low light",
+  "Thin leaves shorten the diffusion path for CO₂ to reach the chloroplasts",
+  "Exposed, dry habitats favour smaller, thicker leaves, which reduce the surface area for water loss"
+ ],
+ "bio12a3-aus-6": [
+  "Structural: a dense network of blood vessels close to the skin of the forearms, which loses heat when licked",
+  "Physiological: produces concentrated urine and can slow or pause embryo development (embryonic diapause) when conditions are poor",
+  "Behavioural: rests in shade during the hottest part of the day and is mostly active at dawn, dusk and night, and licks forearms so evaporation cools the blood"
+ ],
+ "bio12a3-aus-7": [
+  "Elastic tendons storing and releasing energy so hopping costs little extra at speed",
+  "Linking this to travelling far between scattered food"
+ ],
+ "bio12a3-aus-8": [
+  "Vertical leaves absorbing less midday heat and light",
+  "The waxy cuticle reducing evaporation"
+ ],
+ "bio12a3-aus-21": [
+  "Structural: a very long caecum (around 2 m) that houses microbes which ferment cellulose and help break down toxic compounds",
+  "Behavioural: sleeps for around 18 hours or more each day, which reduces energy use on a low-energy diet"
+ ],
+ "bio12a3-aus-22": [
+  "(i) behavioural: an action the emu performs to find food and water",
+  "(ii) structural: a physical feature of the body covering"
+ ],
+ "bio12a3-aus-23": [
+  "Gliding lets it cross between widely spaced trees with much less energy than travelling along the ground",
+  "This allows it to reach scattered feeding sites, such as flowering eucalypts and trees with sap or insects, more quickly",
+  "It avoids ground predators during travel, so more time and energy go into finding food"
+ ],
+ "bio12a3-aus-24": [
+  "The mother can bask and move between sunny and shaded sites to keep herself and her developing embryos warmer than the cold surroundings",
+  "The young develop inside the mother, so they are protected from frost and cold, and are born early enough in the season to feed and grow before winter"
+ ],
+ "bio12a3-aus-26": [
+  "Structural: tough, armoured skin of bony plates (scutes) that reduces water loss and protects against injury",
+  "Behavioural: basks on riverbanks in the morning to warm up before hunting",
+  "Behavioural: builds mound nests from vegetation whose decomposition generates heat for the eggs"
+ ],
+ "bio12a3-aus-27": [
+  "Fleshy leaves store water and have a thick cuticle that reduces water loss",
+  "A low, trailing growth habit reduces exposure to wind and heat",
+  "Stems root at the nodes, so the plant anchors itself in shifting sand",
+  "It spreads vegetatively along the ground, allowing it to colonise and hold dune sand after disturbance"
+ ],
+ "bio12a3-aus-28": [
+  "The frog sheds layers of skin that harden into a cocoon around its body while it sits in mud",
+  "The cocoon reduces evaporative water loss from the skin, so the water stored in its body lasts longer"
+ ],
+ "bio12a3-aus-31": [
+  "Torpor lowers the animal's body temperature and metabolic rate, so it uses much less energy",
+  "This allows it to survive on stored body fat and limited food through the cold winter months when food is scarce"
+ ],
+ "bio12a3-inter-6": [
+  "Intraspecific competition is competition for limited resources between individuals of the same species",
+  "Interspecific competition is competition between individuals of different species for the same resource",
+  "A correct Australian example of each, such as male red kangaroos competing for mates (intraspecific) and honeybees competing with native bees for nectar (interspecific)"
+ ],
+ "bio12a3-inter-7": [
+  "They pollinate the flowers of many native trees",
+  "They disperse seeds over long distances",
+  "Their loss would have a disproportionate effect on the forest"
+ ],
+ "bio12a3-inter-8": [
+  "Predicting a decrease",
+  "Explaining that skinks lose their food source"
+ ],
+ "bio12a3-inter-23": [
+  "At each trophic level about 90% of the energy is lost, mainly as heat from respiration, and so is not passed on to the next level",
+  "By the top level too little energy remains to support a viable population of consumers"
+ ],
+ "bio12a3-inter-24": [
+  "The fungal hyphae extend the tree's root system, increasing the absorption of water and mineral nutrients such as phosphorus for the tree",
+  "In return the tree supplies the fungus with sugars produced by photosynthesis"
+ ],
+ "bio12a3-inter-25": [
+  "A keystone species has a disproportionately large effect on community structure relative to its abundance, so a common species is only a keystone if its removal causes major changes to the community",
+  "Many abundant species can be replaced by other species, so their loss would have only small effects on other organisms"
+ ],
+ "bio12a3-inter-26": [
+  "In predation, the predator kills and eats its prey, so the prey is harmed immediately",
+  "In parasitism, the parasite lives on or in the host and gains nutrients from it while usually not killing it quickly"
+ ],
+ "bio12a3-inter-27": [
+  "Quolls that eat cane toads are poisoned and die, so the quoll population declines",
+  "With fewer quolls, predation pressure on the quoll's prey, such as insects and small vertebrates, is reduced, so prey numbers are likely to increase",
+  "Changes in the prey population may then affect other species that depend on the prey or compete with it"
+ ],
+ "bio12a3-inter-28": [
+  "Termites physically change the environment by moving soil and building mounds and tunnels, which alters soil structure, drainage and the distribution of nutrients",
+  "These structures create shelter and habitat for other invertebrates and small animals",
+  "If termites were removed, these species would lose their shelter and could decline"
+ ],
+ "bio12a3-inter-29": [
+  "Water fleas receive 10% of 60 000 kJ = 6000 kJ",
+  "Small fish receive 10% of 6000 kJ = 600 kJ",
+  "Kingfisher receives 10% of 600 kJ = 60 kJ"
+ ],
+ "bio12a3-inter-30": [
+  "Dugongs and green turtles lose their main food source, so their survival and reproduction decline",
+  "Juvenile fish and prawns lose their shelter and nursery habitat, so their numbers fall",
+  "Larger predators of these fish and prawns lose prey and may also decline",
+  "Reduced seagrass means less sediment is trapped and stabilised, increasing turbidity and harming other organisms such as filter feeders and corals"
+ ],
+ "bio12a3-inter-32": [
+  "Elk density halved (12 to 6 per km²)",
+  "Mean willow height tripled (0.8 m to 2.4 m)",
+  "Wolves killed elk and changed where elk fed, so fewer young willows were eaten",
+  "So the effect of the predator passed down the food chain to the plants (a trophic cascade)"
+ ],
+ "bio12a3-ik-6": [
+  "Cool burns reducing fuel",
+  "Patchy burns making a mosaic of refuges and breaks",
+  "Regrowth supporting diverse species"
+ ],
+ "bio12a3-ik-7": [
+  "A valid example linking one species to another or to the environment",
+  "Both responding to the same seasonal cues"
+ ],
+ "bio12a3-ik-8": [
+  "Knowledge of breeding seasons, feeding grounds and population changes guides when and where hunting occurs, avoiding times when animals are breeding",
+  "Community-based management plans and cultural rules limit how many animals are taken and which individuals (e.g. avoiding pregnant females or young), helping keep populations stable"
+ ],
+ "bio12a3-ik-24": [
+  "It is based on long-term, direct observation of changes in species, seasons and water that short-term records would miss",
+  "It captures local species interactions and environmental cues, so management can be tailored to that specific area"
+ ],
+ "bio12a3-ik-25": [
+  "Consult the Traditional Owners and use their knowledge of timing, weather and seasonal indicators to choose when to burn",
+  "Assess fuel loads, wind and humidity, prepare firebreaks, then burn cool and in small patches",
+  "Monitor the results and plan a mosaic of burns of different ages over time to maintain habitat diversity"
+ ],
+ "bio12a3-ik-26": [
+  "Sea Country includes the reefs, waters and animals that are part of people's culture and identity, so people hold detailed local knowledge of changes",
+  "Involving them gives management a basis in their rights, responsibilities and long-term care, which supports compliance and continuity"
+ ],
+ "bio12a3-ik-27": [
+  "Early dry season burns are cooler and patchy, so they reduce the fuel available for later fires",
+  "This reduces the area burnt by late-season wildfires, which are hotter and more extensive and release more greenhouse gases in total",
+  "Savanna burning projects led by Traditional Owners can earn Australian Carbon Credit Units under the Emissions Reduction Fund for emissions avoided",
+  "Patchy burning also protects large trees and other vegetation that store carbon, so less carbon is lost"
+ ],
+ "bio12a3-ik-29": [
+  "A fire moving into the wind spreads slowly with a low flame height, so it burns at lower intensity and is easier to control",
+  "The cooler fire consumes less of the canopy and understorey, leaving unburnt patches and reducing the risk of large, hot wildfires later"
+ ],
+ "bio12a3-ik-30": [
+  "The stone rows (weirs) funnelled fish into pools and enclosures as water levels fell, so fish could be caught when they were concentrated",
+  "Openings in the traps let smaller fish and many others pass upstream, which supports continued breeding and a sustainable catch"
+ ],
+ "vce-bio12-challenge-1": [
+  "Both ratios: 600 ÷ 1000 = 0.6 µm⁻¹ and 2400 ÷ 8000 = 0.3 µm⁻¹",
+  "The larger cell has half the surface per unit of volume, so it exchanges materials (O₂, nutrients, wastes) relatively more slowly"
+ ],
+ "vce-bio12-challenge-3": [
+  "The number of divisions: one in mitosis, two in meiosis",
+  "The number and ploidy of the cells: two diploid cells from mitosis, four haploid cells from meiosis",
+  "A third difference, such as: mitosis gives identical cells for growth and repair, while meiosis gives genetically different gametes"
+ ],
+ "vce-bio12-challenge-6": [
+  "Nervous: electrical impulses along neurons and neurotransmitters at synapses; very fast, short-lived and precisely targeted",
+  "Endocrine: hormones carried in the blood to cells with receptors; slower, longer-lasting and often widespread"
+ ],
+ "vce-bio12-challenge-10": [
+  "Negative feedback reverses a change to restore a set point (for example, insulin lowering high blood glucose)",
+  "Positive feedback amplifies a change (for example, oxytocin increasing contractions in childbirth)"
+ ],
+ "vce-bio12-planning-a-biological-investigation-9": [
+  "For example: to determine how light intensity affects the increase in height of bean seedlings over 14 days",
+  "The dependent variable is the increase in height (in mm)"
+ ],
+ "vce-bio12-planning-a-biological-investigation-10": [
+  "Control the size of the agar cubes",
+  "Control the concentration of the dye",
+  "If these also changed, any difference in the rate could not be put down to temperature alone (the results would not be valid)"
+ ],
+ "vce-bio12-planning-a-biological-investigation-11": [
+  "Taking part must be voluntary, with informed consent (and that of a parent or guardian for a minor)",
+  "Health data are private, so they must be kept confidential",
+  "The testing must not cause harm, so blood must be handled safely and no one’s treatment or meals should be changed for the study"
+ ],
+ "vce-bio12-planning-a-biological-investigation-12": [
+  "Repeatability is how close the results are when the same person measures the shoot’s water loss again with the same method and equipment in a short time",
+  "Reproducibility is how close the results are when the conditions change, such as when another group measures it with their own equipment"
+ ],
+ "vce-bio12-planning-a-biological-investigation-13": [
+  "Group A is more precise, as its readings are close together (range 0.1 °C compared with 1.7 °C)",
+  "Group B’s mean (0.03 °C) is closer to the true value, so it is more accurate",
+  "Group A’s readings are all about 2 °C too high, which suggests a systematic error",
+  "A likely cause is a thermometer that wasn’t calibrated"
+ ],
+ "vce-bio12-evidence-analysis-and-reporting-9": [
+  "Change = 5.28 − 4.80 = 0.48 g",
+  "Percentage change = 0.48 ÷ 4.80 × 100 = +10.0%",
+  "The cylinders start with different masses, so a percentage allows a fair comparison"
+ ],
+ "vce-bio12-evidence-analysis-and-reporting-10": [
+  "Limitation: a balloon is a single air space, so it doesn’t show the branching airways or the large surface area of the alveoli",
+  "Usefulness: it shows how a change in volume moves air in and out"
+ ],
+ "vce-bio12-evidence-analysis-and-reporting-11": [
+  "(a) Random error",
+  "Improve it by using a colorimeter, or by averaging repeated trials",
+  "(b) Systematic error",
+  "Improve it by setting the balance to zero (or subtracting 0.3 g from every reading)"
+ ],
+ "vce-bio12-evidence-analysis-and-reporting-c1": [
+  "Mean at rest = 210 ÷ 3 = 70",
+  "Mean after exercise = 384 ÷ 3 = 128",
+  "Increase = (128 − 70) ÷ 70 × 100 = 83%",
+  "The data can’t show how other people respond or what causes the rise, as only three readings were taken for each condition (or: they don’t show how long recovery takes)"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-9": [
+  "Social: a result could change family relationships or how the person sees themselves",
+  "Economic: who pays for the test and the follow-up care, and whether all families could afford it",
+  "Legal: whether a minor can consent, or whether an insurer or employer may use the result"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-10": [
+  "One source may contain errors or be biased, and agreement between independent sources makes a claim more trustworthy",
+  "Different sources also show the perspectives of different groups affected by the issue"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-11": [
+  "Respect: knowledge holders have the right to decide how their knowledge is used",
+  "Using it without free, prior and informed consent ignores this right and the knowledge’s cultural value",
+  "Justice: the benefits and burdens should be shared fairly",
+  "Here a company gains the profit while the community that developed the knowledge receives little or nothing"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-12": [
+  "Article 1 may be biased, as the company gains if the release goes ahead",
+  "Article 2 has more authority, as the writers are relevant experts who show data that can be checked",
+  "Article 1 may still contain useful facts, so its claims should be checked against independent evidence"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-13": [
+  "To acknowledge the work of others and avoid plagiarism",
+  "To let readers find and check the original sources"
+ ],
+ "vce-bio12-bioethical-issues-and-secondary-sources-14": [
+  "For example, protect the forest",
+  "Biological reason: this keeps whole populations and their interdependencies, and natural selection can continue",
+  "Ethical concept: justice, as people and other species that depend on the forest also benefit (or respect, for the living things and the people connected to that Country)",
+  "Argument for the other option: a seed bank can protect the genetic diversity of many more species if habitats are lost to fire or a changing climate"
+ ]
+}

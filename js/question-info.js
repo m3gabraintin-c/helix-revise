@@ -2,6 +2,7 @@
 import { DATA } from "./catalogue.js";
 import { subjById, slugOfQ, QT, challenge, subBySlug, OFF_COURSE, OFF_LABEL } from "./data.js";
 import { esc, txt, app, marksTxt } from "./helpers.js";
+import { autoOf } from "./marking.js";
 
 // ---- question info: topic, marks, time, exam relevance, prerequisites and type ----
 // DATA.M: { slug: [weight 1-3, [prerequisite slugs], priorKnowledge, formatNote?] }: each subtopic's exam relevance and prerequisites.
@@ -45,7 +46,7 @@ function qinfo(q) {
   return {
     topic,
     chips: [marksShort, `about ${t[2]} min`, off ? OFF_LABEL : `${REL[w - 1]} relevance`, types.length ? QTYPES[types[0]][0] : ""].filter(Boolean),
-    marks: kind === "short" ? (t[1] ? `About ${marksTxt(t[1])} in an exam. Here you mark it as 1 mark: got it or missed it.` : "Marked as part of the whole conversation, not question by question.")
+    marks: kind === "short" ? (t[1] ? `About ${marksTxt(t[1])} in an exam. ${t[1] > 1 && !autoOf(q.id) ? "Here you tick off one marking point for each mark." : "Here it counts as 1 mark."}` : "Marked as part of the whole conversation, not question by question.")
       : kind === "mcq" ? "1 mark" : marksTxt(t[1]),
     time: `About ${t[2]} minute${t[2] === 1 ? "" : "s"}`,
     rel: off ? `<b>${OFF_LABEL}</b>: the VCAA study design doesn't include this content.` : `<b>${REL[w - 1]}</b>: ${esc(lowFirst(e.w[w - 1]))}.${fmt ? ` ${esc(fmt)}.` : ""}${challenge.has(q.id) ? " Harder than most exam questions." : ""}`,

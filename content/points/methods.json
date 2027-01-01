@@ -1,0 +1,882 @@
+{
+ "methods-1-1-4": [
+  "Factorising to x(x − 3)(x + 2)",
+  "All the intercepts: (−2, 0), (0, 0) and (3, 0), with y-intercept (0, 0)"
+ ],
+ "methods-1-1-8": [
+  "dy/dx = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 gives x = 1, 3",
+  "Both points: (1, 5) and (3, 1)",
+  "(1, 5) is a local maximum and (3, 1) is a local minimum"
+ ],
+ "methods-1-1-12": [
+  "Let y = a(x + 1)(x − 2)(x − 4)",
+  "a = 2, so y = 2(x + 1)(x − 2)(x − 4)"
+ ],
+ "methods-1-1-16": [
+  "Factorising as a quadratic in x²: (x² − 4)(x² − 9) = 0",
+  "All four solutions: x = −3, −2, 2, 3"
+ ],
+ "methods-1-1-20": [
+  "Finding the stationary points at x = −1 and x = 1",
+  "The local maximum of x³ − 3x is 2 and the local minimum is −2",
+  "−2 < k < 2"
+ ],
+ "methods-1-1-24": [
+  "At x = 1 the graph crosses the axis with a stationary point of inflection",
+  "At x = −2 it touches the x-axis and turns (even multiplicity 2)",
+  "Linking each behaviour to the multiplicity of its factor (3 and 2)"
+ ],
+ "methods-1-2-4": [
+  "P(2) = 8 − 12 − 12 + 16 = 0, so x − 2 is a factor",
+  "P(x) = (x − 2)(x² − x − 8)",
+  "With roots x = 2 and x = (1 ± √33)/2"
+ ],
+ "methods-1-2-8": [
+  "Finding one factor, such as P(3) = 0 so (x − 3) is a factor",
+  "Factorising 2x² + 5x + 2 to get x = −2, −1/2, 3"
+ ],
+ "methods-1-2-12": [
+  "Both equations: a + b = −7 and 2a + b = −1",
+  "a = 6, b = −13"
+ ],
+ "methods-1-2-20": [
+  "Quotient x² + 5x + 2",
+  "Remainder 3"
+ ],
+ "methods-1-2-24": [
+  "Using both x = 1 and x = −1 as roots",
+  "3 + m + n = 0 and 1 + m − n = 0",
+  "m = −2, n = −1"
+ ],
+ "methods-1-2-25": [
+  "The only possible rational roots are ±1 (rational root theorem)",
+  "P(1) = 3 and P(−1) = −1, neither is zero, so there are no rational roots"
+ ],
+ "methods-1-2-c1": [
+  "The remainder has degree at most 1: write \\(P(x) = (x - 1)(x + 2)Q(x) + ax + b\\)",
+  "\\(a + b = 3\\) and \\(-2a + b = -3\\)",
+  "The remainder is \\(2x + 1\\)"
+ ],
+ "methods-1-3-4": [
+  "Reflection in the y-axis",
+  "A translation 2 units right",
+  "A dilation by a factor of 3 from the x-axis"
+ ],
+ "methods-1-3-16": [
+  "(−1, 4) maps to (−4, 7)",
+  "(0, 3) maps to (−3, 5)"
+ ],
+ "methods-1-3-20": [
+  "Writing (2x)² = 4x²",
+  "A dilation by factor ½ from the y-axis",
+  "A dilation by factor 4 from the x-axis"
+ ],
+ "methods-1-3-24": [
+  "Dilation by a factor of 3 from the x-axis",
+  "A translation 2 units right and 1 unit up",
+  "Asymptotes: x = 2 and y = 1"
+ ],
+ "methods-1-3-25": [
+  "After the dilation, y = log_{e}(x/3)",
+  "After the reflection, y = −log_{e}(x/3)",
+  "The domain is (0, ∞)"
+ ],
+ "methods-1-4-8": [
+  "A reflection in the x-axis",
+  "A translation 3 left and 1 up",
+  "T(x, y) = (x − 3, −y + 1)"
+ ],
+ "methods-1-4-12": [
+  "The forward mapping is (x, y) → (x − 1, 2y − 3)",
+  "The image x-coordinate is x + 1",
+  "The image y-coordinate is (y + 3)/2"
+ ],
+ "methods-1-4-16": [
+  "T(x, y) = (2x − 3, −y)",
+  "Matrix form [x'; y'] = [[2, 0], [0, −1]][x; y] + [−3; 0]"
+ ],
+ "methods-1-4-20": [
+  "y = e^(x/2) + 1",
+  "The horizontal asymptote is y = 1"
+ ],
+ "methods-1-4-24": [
+  "T₁ gives y = f((x − 2)/2)",
+  "T₂ gives y = f((x − 4)/2). T₁ is a dilation by factor 2 from the y-axis then a translation 2 right",
+  "T₂ is a translation 2 right then the dilation (total shift 4 right), so the images differ by 2 units horizontally"
+ ],
+ "methods-1-4-25": [
+  "Writing y = x³ with x and y in terms of x' and y'",
+  "Comparing with y' = 1 − (2x' − 4)³, which equals 1 − 8(x' − 2)³",
+  "Values that work, such as a = ½, b = 2, c = −1, d = 1"
+ ],
+ "methods-2-1-7": [
+  "Asymptote y = 2 and range (−∞, 2)",
+  "Intercepts (0, 1) and (log_{e}(2), 0)"
+ ],
+ "methods-2-1-11": [
+  "X-intercept x = 1 + e^(−1)",
+  "Vertical asymptote x = 1",
+  "There is no y-intercept because x = 0 is not in the domain"
+ ],
+ "methods-2-1-18": [
+  "A dilation by a factor of 2 from the x-axis",
+  "A translation of 1 unit in the positive x-direction",
+  "3 units in the positive y-direction"
+ ],
+ "methods-2-1-21": [
+  "b = 4, as log_{e}(1) = 0",
+  "a + 4 = 10, so a = 6"
+ ],
+ "methods-2-1-25": [
+  "h is decreasing, with h(e²) = −1",
+  "The range is [−1, ∞)"
+ ],
+ "methods-2-1-26": [
+  "Forming a quadratic in u = e^x: 2u² − 6u + 4 = 0",
+  "u = 1 or u = 2, so x = 0 or x = log_{e}(2)",
+  "(0, 2) and (log_{e}(2), 4)"
+ ],
+ "methods-2-1-c1": [
+  "Asymptote \\(x = 2\\)",
+  "Solve \\(\\log_e(2x - 4) = -1\\): \\(2x - 4 = e^{-1}\\), so \\(x = 2 + \\frac{1}{2e}\\)",
+  "\\(x\\)-intercept \\(x = 2 + \\dfrac{1}{2e}\\)"
+ ],
+ "methods-2-2-18": [
+  "2x log_{e}(5) = (x + 1)log_{e}(3)",
+  "An exact answer, such as x = log_{e}(3)/(2log_{e}(5) − log_{e}(3))",
+  "x ≈ 0.518"
+ ],
+ "methods-2-2-21": [
+  "Combining the logs: log_{e}((x + 1)/x) = log_{e}(3)",
+  "x + 1 = 3x, so x = ½"
+ ],
+ "methods-2-3-4": [
+  "Amplitude 2 and period 2π/3",
+  "Range [−1, 3]"
+ ],
+ "methods-2-3-7": [
+  "a = 4 and c = 6",
+  "2π/n = 4, so n = π/2"
+ ],
+ "methods-2-3-11": [
+  "sin(2x) = −½, so 2x = 7π/6 or 11π/6",
+  "x = 7π/12 and x = 11π/12"
+ ],
+ "methods-2-3-14": [
+  "The asymptotes are where x/2 = π/2 + kπ, so x = π + 2kπ",
+  "Only x = −π and x = π are in the interval"
+ ],
+ "methods-2-3-18": [
+  "A dilation by factor 3 from the x-axis",
+  "A dilation by factor ½ from the y-axis",
+  "A translation of π/4 units in the negative x-direction and 1 unit in the negative y-direction"
+ ],
+ "methods-2-4-4": [
+  "2x = π/6, 5π/6, 13π/6 and 17π/6",
+  "x = π/12, 5π/12, 13π/12 and 17π/12"
+ ],
+ "methods-2-4-11": [
+  "sin(x) = ±√3/2",
+  "All four solutions: x = π/3, 2π/3, 4π/3, 5π/3"
+ ],
+ "methods-2-4-18": [
+  "2x = 3π/4 or 7π/4",
+  "x = 3π/8, 7π/8"
+ ],
+ "methods-2-4-21": [
+  "sin(θ) = −12/13",
+  "tan(θ) = 12/5"
+ ],
+ "methods-2-4-25": [
+  "Dividing to get tan(x) = 1/√3",
+  "x = π/6 + kπ, k ∈ Z"
+ ],
+ "methods-2-4-c1": [
+  "\\(\\cos(2x) = \\frac{\\sqrt{3}}{2}\\), with reference angle \\(\\frac{\\pi}{6}\\)",
+  "\\(2x = 2k\\pi \\pm \\frac{\\pi}{6}\\)",
+  "\\(x = k\\pi \\pm \\frac{\\pi}{12}\\), with \\(k \\in \\mathbb{Z}\\)"
+ ],
+ "methods-3-1-4": [
+  "Domain [−3, 3]",
+  "Range [0, 3]"
+ ],
+ "methods-3-1-8": [
+  "f(g(x)) = x² − 1",
+  "g(f(x)) = (x − 1)² = x² − 2x + 1",
+  "They are not equal, for example at x = 2 they give 3 and 1"
+ ],
+ "methods-3-1-12": [
+  "Ran f = [0, ∞) ⊆ R = dom g, so g∘f is defined",
+  "g(f(x)) = √x + 2, domain [0, ∞), range [2, ∞)"
+ ],
+ "methods-3-1-16": [
+  "Both conditions: x < 5 and x ≥ −2",
+  "Their intersection: [−2, 5)"
+ ],
+ "methods-3-1-20": [
+  "A valid inner function, such as g(x) = 2x + 1",
+  "The matching outer function, such as f(x) = x³"
+ ],
+ "methods-3-1-24": [
+  "f(g(x)) = x²",
+  "The domain is (0, ∞)",
+  "The range is (0, ∞)"
+ ],
+ "methods-3-1-25": [
+  "The maximum is 5, at the vertex x = −1",
+  "The endpoints give −3, so the range is [−3, 5]"
+ ],
+ "methods-3-2-4": [
+  "f⁻¹(x) = 2 − √x, taking the negative root",
+  "The domain is [0, ∞)"
+ ],
+ "methods-3-2-8": [
+  "F⁻¹(x) = 2log_{e}((x + 1)/3)",
+  "The domain is (−1, ∞)"
+ ],
+ "methods-3-2-12": [
+  "f is not one-to-one, e.g. f(0) = f(−4) = 0",
+  "The turning point is at x = −2, so the largest such domain is [−2, ∞)"
+ ],
+ "methods-3-2-16": [
+  "Solving x³ = x (or x³ = ∛x)",
+  "All three points: (−1, −1), (0, 0) and (1, 1)"
+ ],
+ "methods-3-2-20": [
+  "f⁻¹(x) = e^(x + 1) − 3",
+  "The range is (−3, ∞)"
+ ],
+ "methods-3-2-24": [
+  "f⁻¹(x) = 2/x − 1",
+  "The domain is (0, ∞)"
+ ],
+ "methods-3-2-c1": [
+  "\\(a = 2\\)",
+  "\\(f^{-1}(x) = 2 + \\sqrt{x - 1}\\)",
+  "The domain is \\([1, \\infty)\\)"
+ ],
+ "methods-3-3-4": [
+  "(f + g)(x) = √(x + 1) + √(3 − x)",
+  "The domain is [−1, 3]"
+ ],
+ "methods-3-3-8": [
+  "Writing f(x/y) = log_{e}(x/y)",
+  "Using the quotient law to get log_{e}(x) − log_{e}(y)",
+  "Concluding that this is f(x) − f(y)"
+ ],
+ "methods-3-3-12": [
+  "f(x + 1) = e^k × e^(kx), so e^k = 2",
+  "k = log_{e}(2)"
+ ],
+ "methods-3-3-20": [
+  "Factorising x² − 1 = (x − 1)(x + 1)",
+  "(fg)(x) = (x − 1)(x + 1)²",
+  "The x-intercepts are x = 1 and x = −1"
+ ],
+ "methods-3-3-24": [
+  "Substituting x = y = 0",
+  "f(0) = 2f(0), so f(0) = 0"
+ ],
+ "methods-3-3-25": [
+  "Expanding a[(x + y)² + (x − y)²] to get 2ax² + 2ay²",
+  "Yes, this equals 2f(x) + 2f(y) for every value of a"
+ ],
+ "methods-3-4-4": [
+  "36 − k² = 0, so k = ±6",
+  "k = 6, as then the second equation is twice the first"
+ ],
+ "methods-3-4-8": [
+  "x = (2 − m)/(1 − 2m) and y = 3/(2m − 1)",
+  "The restriction m ≠ 1/2"
+ ],
+ "methods-3-4-12": [
+  "Setting the discriminant k² − 4 to 0",
+  "k = −2 or k = 2"
+ ],
+ "methods-3-4-16": [
+  "Eliminating one variable, such as 3x + y = 5 and 2x + 3y = 8",
+  "x = 1, y = 2, z = 3"
+ ],
+ "methods-3-4-20": [
+  "c = 3, with a + b = 1 and 4a + 2b = 6",
+  "a = 2 and b = −1"
+ ],
+ "methods-3-4-24": [
+  "The lines are parallel and have no point in common",
+  "They have the same gradient, so the determinant of the coefficient matrix is 0",
+  "The equations are not multiples of each other"
+ ],
+ "methods-3-4-25": [
+  "Setting the determinant a(a + 1) − 6 to 0",
+  "No solution when a = 2 or a = −3",
+  "A unique solution for all other a"
+ ],
+ "methods-4-1-19": [
+  "Expanding correctly",
+  "Cancelling h before taking the limit",
+  "Writing lim(h→0) notation"
+ ],
+ "methods-4-1-20": [
+  "(x + h)³ − x³ = 3x²h + 3xh² + h³",
+  "Dividing by h gives 3x² + 3xh + h², and as h → 0 this tends to 3x²"
+ ],
+ "methods-4-1-21": [
+  "x = −2 and x = 2",
+  "x² − 4 changes sign at these points",
+  "The graph has a sharp corner there",
+  "The left and right gradients differ, for example −4 and 4 at x = 2"
+ ],
+ "methods-4-1-23": [
+  "Gradients match: 2a(2) = 8, so a = 2",
+  "Continuity: a(2)² = 16 − b, so 8 = 16 − b and b = 8"
+ ],
+ "methods-4-1-24": [
+  "dy/dx = 3x² − 12x + 9",
+  "x = 1 or x = 3",
+  "The points (1, 5) and (3, 1)"
+ ],
+ "methods-4-1-25": [
+  "Average rate = (3 − 2)/(9 − 4) = 1/5",
+  "f′(x) = 1/(2√x), so f′(4) = 1/4"
+ ],
+ "methods-4-2-20": [
+  "dy/dx = [3x²(x − 2) − x³]/(x − 2)²",
+  "= 2x²(x − 3)/(x − 2)²"
+ ],
+ "methods-4-2-21": [
+  "dy/dx = [(x² + 1) − 2x²]/(x² + 1)² = (1 − x²)/(x² + 1)²",
+  "This is zero when x = ±1"
+ ],
+ "methods-4-2-22": [
+  "f′(x) = 2x√(4 − x) − x²/(2√(4 − x))",
+  "= x(16 − 5x)/(2√(4 − x))",
+  "f′(x) = 0 when x = 0 or x = 16/5"
+ ],
+ "methods-4-2-24": [
+  "Write 1/g(x) = [g(x)]^(−1)",
+  "By the chain rule, the derivative is −1 × [g(x)]^(−2) × g′(x) = −g′(x)/[g(x)]²"
+ ],
+ "methods-4-2-25": [
+  "dy/dx = 6(2x + 3)²(x − 1)² + 2(2x + 3)³(x − 1)",
+  "= 2(2x + 3)²(x − 1)[3(x − 1) + (2x + 3)]",
+  "= 10x(2x + 3)²(x − 1)"
+ ],
+ "methods-4-2-c1": [
+  "The chain rule gives \\(\\frac{d}{dx}e^{-x^2} = -2xe^{-x^2}\\)",
+  "Using the product rule: \\(e^{-x^2} - 2x^2e^{-x^2}\\)",
+  "\\(\\dfrac{dy}{dx} = e^{-x^2}\\left(1 - 2x^2\\right)\\)"
+ ],
+ "methods-4-3-19": [
+  "dy/dx = 2xe^(−2x) − 2x²e^(−2x) = 2x(1 − x)e^(−2x)",
+  "Since e^(−2x) > 0, dy/dx = 0 when x = 0 or x = 1"
+ ],
+ "methods-4-3-20": [
+  "The numerator 2x − 4",
+  "Dividing by x² − 4x + 5",
+  "The gradient is zero when x = 2"
+ ],
+ "methods-4-3-21": [
+  "f′(x) = sin(x) + x cos(x)",
+  "f′(π) = −π"
+ ],
+ "methods-4-3-22": [
+  "dy/dx = ke^(kx) and d²y/dx² = k²e^(kx)",
+  "Substituting: e^(kx)(k² − 5k + 6) = 0, so (k − 2)(k − 3)",
+  "k = 2 or k = 3"
+ ],
+ "methods-4-3-24": [
+  "f′(x) = 1/(2x + 1)",
+  "f′(4) = 1/9"
+ ],
+ "methods-4-3-25": [
+  "dy/dx = cos(x)e^(sin x)",
+  "At x = 0, dy/dx = 1 × e⁰ = 1"
+ ],
+ "methods-4-4-19": [
+  "Tangent: y = x − 2",
+  "Normal: y = −x"
+ ],
+ "methods-4-4-22": [
+  "Average velocity = (x(3) − x(0))/3 = (3 − 0)/3 = 1 m/s",
+  "v(t) = 4 − 2t, so v(3) = −2 m/s"
+ ],
+ "methods-4-4-23": [
+  "The required tangent gradient is 5 (negative reciprocal of −1/5)",
+  "2x + 3 = 5 gives x = 1, and y = 1 + 3 − 4 = 0, so the point is (1, 0)"
+ ],
+ "methods-4-4-24": [
+  "Tangent: y = x/e² + 1",
+  "Setting y = 0 gives x = −e²"
+ ],
+ "methods-4-4-25": [
+  "V = π(2)²h = 4πh, so dV/dt = 4π dh/dt",
+  "Hence dh/dt = 0.5/(4π) = 1/(8π) ≈ 0.040 m/min"
+ ],
+ "methods-4-4-c1": [
+  "The tangent at \\((a, a^2)\\) is \\(y = 2ax - a^2\\), which passes through \\((1, -3)\\)",
+  "\\(a = 3\\) or \\(a = -1\\), giving \\((3, 9)\\) and \\((-1, 1)\\)"
+ ],
+ "methods-5-1-19": [
+  "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3)",
+  "Local maximum at (1, 6)",
+  "Local minimum at (3, 2)"
+ ],
+ "methods-5-1-20": [
+  "dy/dx = 3x² + 2ax is 0 at x = 2, so a = −3",
+  "8 − 12 + b = −3, so b = 1"
+ ],
+ "methods-5-1-21": [
+  "f′(x) = 3x² + 3",
+  "f′(x) ≥ 3 for all x, so f′(x) = 0 has no solutions"
+ ],
+ "methods-5-1-22": [
+  "A function with f′(a) = f″(a) = 0, such as f(x) = x⁴ at x = 0",
+  "Saying that the point is a local minimum or maximum, not an inflection"
+ ],
+ "methods-5-1-23": [
+  "f′(x) = −2 sin(2x) = 0, so x = π/2",
+  "Local minimum at (π/2, −1)"
+ ],
+ "methods-5-1-24": [
+  "dy/dx = 1/x − 1 = 0 gives x = 1, y = 0 − 1 = −1",
+  "A local maximum, as d²y/dx² = −1/x² < 0"
+ ],
+ "methods-5-1-25": [
+  "f′(2) = 12 − 3p = 0 gives p = 4",
+  "The local minimum value is −16"
+ ],
+ "methods-5-2-21": [
+  "f′(x) = 6(x − 1)(x − 2) = 0, so x = 1 or 2",
+  "Comparing f(0) = 0, f(1) = 5, f(2) = 4 and f(3) = 9",
+  "Absolute maximum 9 and absolute minimum 0"
+ ],
+ "methods-5-2-25": [
+  "The absolute maximum may be at an endpoint of the interval",
+  "A stationary point may be a minimum or an inflection point, so values must be compared"
+ ],
+ "methods-5-2-c1": [
+  "\\(A = 2x(12 - x^2) = 24x - 2x^3\\)",
+  "\\(A'(x) = 24 - 6x^2 = 0\\) gives \\(x = 2\\)",
+  "The maximum area is 32 square units"
+ ],
+ "methods-5-3-19": [
+  "f′(x) = 6x² − 6x − 12",
+  "Factorising to find the roots x = −1 and x = 2",
+  "f′(x) > 0 outside the roots",
+  "(−∞, −1] and [2, ∞)"
+ ],
+ "methods-5-3-20": [
+  "It is an upright parabola, y = 3x² − 3",
+  "Its x-intercepts are ±1, where f has its turning points",
+  "Its y-intercept and vertex are at (0, −3)"
+ ],
+ "methods-5-3-21": [
+  "f′(x) = e^x − 1",
+  "For x > 0, e^x > 1 so f′(x) > 0",
+  "f′(x) = 0 only at the single point x = 0, so f is strictly increasing on [0, ∞)"
+ ],
+ "methods-5-3-22": [
+  "Local minimum at x = 1",
+  "Stationary point of inflection at x = 5"
+ ],
+ "methods-5-3-23": [
+  "f′(x) < 0 where f is decreasing, between its local maximum and local minimum",
+  "−2 < x < 3"
+ ],
+ "methods-5-3-24": [
+  "f′(x) = 1 − 2 sin(x), which is negative when sin(x) > 1/2",
+  "[π/6, 5π/6]"
+ ],
+ "methods-5-3-25": [
+  "f′(x) = 3x² + 2kx + 3 ≥ 0 for all x needs discriminant 4k² − 36 ≤ 0",
+  "−3 ≤ k ≤ 3"
+ ],
+ "methods-5-4-19": [
+  "f′(x) = 3x² − 3",
+  "f(2) = 1 and f′(2) = 9",
+  "x₁ = 2 − 1/9 = 17/9",
+  "x₂ ≈ 1.8795"
+ ],
+ "methods-5-4-20": [
+  "f′(x) = 3x² − 3, so f′(1) = 0",
+  "The tangent at x = 1 is horizontal and never meets the x-axis, so x₁ = 1 − f(1)/0 is undefined"
+ ],
+ "methods-5-4-21": [
+  "Let f(x) = e^x + x − 3, f′(x) = e^x + 1",
+  "x₁ = 1 − (e − 2)/(e + 1) = 3/(e + 1)"
+ ],
+ "methods-5-4-22": [
+  "Using f(x) = x² − 10 to get x₁ = 19/6",
+  "x₂ ≈ 3.16228"
+ ],
+ "methods-5-4-23": [
+  "Comparing successive approximations",
+  "Using a tolerance tied to the accuracy needed",
+  "When |x_{n+1} − x_{n}| < 0.0005"
+ ],
+ "methods-5-4-24": [
+  "x = 1.75",
+  "This is x₁ from Newton's method for x³ − 5 = 0 with x₀ = 2"
+ ],
+ "methods-5-4-25": [
+  "x₁ = 1",
+  "x₂ = 0",
+  "The iterates cycle between 0 and 1, so the method fails to converge from this starting value"
+ ],
+ "methods-6-1-22": [
+  "d/dx(x sin x) = sin x + x cos x",
+  "Integrating both sides: x sin(x) = ∫sin(x) dx + ∫x cos(x) dx",
+  "∫x cos(x) dx = x sin(x) + cos(x) + c"
+ ],
+ "methods-6-1-25": [
+  "Using the chain rule to get d/dx log_{e}(x² + 1) = 2x/(x² + 1)",
+  "The second integrand is half of this derivative",
+  "∫x/(x² + 1) dx = (1/2)log_{e}(x² + 1) + c"
+ ],
+ "methods-6-2-22": [
+  "log_{e}(k) − log_{e}(1) = 2, so log_{e}(k) = 2",
+  "k = e²"
+ ],
+ "methods-6-2-23": [
+  "(a) 12 − 8 = 4",
+  "(b) −2 × 8 = −16"
+ ],
+ "methods-6-2-25": [
+  "The derivative is √(x³ + 1)",
+  "At x = 2 the value is √9 = 3"
+ ],
+ "methods-6-3-19": [
+  "The intercepts are x = ±1, so the area uses ∫₋₁¹ (x² − 1) dx",
+  "4/3 square units"
+ ],
+ "methods-6-3-20": [
+  "They intersect at x = ±2; ∫₋₂² (8 − 2x²) dx = [8x − 2x³/3] from −2 to 2",
+  "64/3 square units"
+ ],
+ "methods-6-3-22": [
+  "Splitting the area at x = π/2, where the graph crosses the axis",
+  "2 square units"
+ ],
+ "methods-6-3-23": [
+  "∫₋₁⁰ gives 5/12 (above the axis); ∫₀² gives −8/3 (below)",
+  "Total area = 5/12 + 32/12 = 37/12 square units"
+ ],
+ "methods-6-3-25": [
+  "The integral equals 0 because the region above the axis (0 to π) and the region below (π to 2π) give integrals of +2 and −2 that cancel",
+  "The area is 4 square units"
+ ],
+ "methods-6-4-19": [
+  "(1/2)[0 + 2(1 + 4 + 9) + 16] = 22",
+  "It is an overestimate, as the curve is concave up"
+ ],
+ "methods-6-4-21": [
+  "The average value is (1/2)∫₀² x³ dx = 2",
+  "c³ = 2, so c = ∛2"
+ ],
+ "methods-6-4-22": [
+  "The trapezium rule gives (0.25)[1 + 2(2/3) + 1/2] = 17/24 ≈ 0.708",
+  "The exact value is log_{e}(2) ≈ 0.693",
+  "It is an overestimate"
+ ],
+ "methods-6-4-24": [
+  "0.5[f(0.5) + f(1) + f(1.5) + f(2)]",
+  "4.25",
+  "It is an underestimate, as the function is decreasing"
+ ],
+ "methods-7-1-20": [
+  "0 ≤ p(x) ≤ 1 for every value x",
+  "The sum of p(x) over all possible values equals 1"
+ ],
+ "methods-7-1-24": [
+  "2a = 0.3 gives a = 0.15",
+  "2b = 0.7, so b = 0.35"
+ ],
+ "methods-7-1-25": [
+  "Mode = 0",
+  "Median = 1"
+ ],
+ "methods-7-1-c1": [
+  "\\(k = \\frac{1}{10}\\)",
+  "\\(\\Pr(X \\ge 3) = \\frac{7}{10}\\) and \\(\\Pr(X \\ge 2) = \\frac{9}{10}\\)",
+  "\\(\\Pr(X \\ge 3 \\mid X \\ge 2) = \\frac{7}{9}\\)"
+ ],
+ "methods-7-2-19": [
+  "E(X) = 0.7",
+  "E(X²) = 4.6, so Var(X) = 4.6 − 0.49 = 4.11"
+ ],
+ "methods-7-2-20": [
+  "Adding b shifts every value (and the mean) by the same amount, so deviations from the mean are unchanged",
+  "Multiplying by a scales each deviation by a, and squaring gives a²"
+ ],
+ "methods-7-2-22": [
+  "E(X) = 2",
+  "sd(X) = √0.5 ≈ 0.707"
+ ],
+ "methods-7-2-23": [
+  "E(X²) = 13",
+  "E((X − 1)²) = 8"
+ ],
+ "methods-7-2-24": [
+  "k = 1/6",
+  "E(X) = 7/3"
+ ],
+ "methods-7-2-25": [
+  "b + 0.6 = 1, so b = 0.4",
+  "a = 1 − 0.4 − 0.3 = 0.3"
+ ],
+ "methods-7-3-22": [
+  "1 − p = 4/8, so p = 0.5",
+  "n = 16"
+ ],
+ "methods-7-4-19": [
+  "Pr(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.1, and Pr(A)Pr(B) = 0.4 × 0.25",
+  "Pr(A)Pr(B) = 0.4 × 0.25 = 0.1",
+  "The two values are equal, so A and B are independent"
+ ],
+ "methods-7-4-20": [
+  "Mutually exclusive events cannot occur together, so Pr(A ∩ B) = 0",
+  "Independent events do not affect each other's probabilities, so Pr(A ∩ B) = Pr(A)Pr(B)"
+ ],
+ "methods-7-4-22": [
+  "Pr(A ∩ B) = 0.24",
+  "Pr(B | A) = 0.48"
+ ],
+ "methods-7-4-23": [
+  "Pr(Chem | Methods) = 0.25/0.6 = 5/12 ≈ 0.417",
+  "Not independent, since 0.6 × 0.4 = 0.24 ≠ 0.25"
+ ],
+ "methods-7-4-c1": [
+  "\\(\\Pr(A \\cap B) = 0.4 + 0.5 - 0.7 = 0.2\\)",
+  "\\(\\Pr(A)\\Pr(B) = 0.4 \\times 0.5 = 0.2\\)",
+  "The values are equal, so yes, \\(A\\) and \\(B\\) are independent"
+ ],
+ "methods-8-1-20": [
+  "P(X > 1) = (1/4)[x²/2 + x]₁²",
+  "P(X > 1) = 5/8 = 0.625"
+ ],
+ "methods-8-1-22": [
+  "Solve 1 − e^(−m/2) = 1/2",
+  "m = 2 log_{e}(2) ≈ 1.39 years"
+ ],
+ "methods-8-1-23": [
+  "f(x) ≥ 0 for all x",
+  "The total area under the graph is 1"
+ ],
+ "methods-8-2-19": [
+  "The z-values are −1 and 2",
+  "P(−1 < Z < 2) ≈ 0.9772 − 0.1587 = 0.8186"
+ ],
+ "methods-8-2-20": [
+  "X is continuous, so P(X = a) = 0",
+  "Including or excluding the endpoint therefore does not change the probability"
+ ],
+ "methods-8-2-c1": [
+  "\\(60 = \\mu + 1.2816\\sigma\\) and \\(40 = \\mu - 0.8416\\sigma\\)",
+  "\\(\\mu \\approx 47.93\\), \\(\\sigma \\approx 9.42\\)"
+ ],
+ "methods-8-3-21": [
+  "P̂ = 0.4 means X = 2 with X ~ Bi(5, 0.4)",
+  "C(5,2)(0.4)²(0.6)³ = 10 × 0.16 × 0.216 = 0.3456"
+ ],
+ "methods-8-3-22": [
+  "np = 1, so the expected number of successes is very small",
+  "The distribution of P̂ is strongly right-skewed and discrete, not approximately normal"
+ ],
+ "methods-8-3-23": [
+  "sd = √(0.35 × 0.65/400) ≈ 0.02385",
+  "z ≈ 1.258, so P ≈ 0.104"
+ ],
+ "methods-8-3-24": [
+  "n = 400",
+  "The sd is proportional to 1/√n, so halving it requires n to be multiplied by 2² = 4"
+ ],
+ "methods-8-3-27": [
+  "The rule that gives a success with probability 0.35",
+  "30 trials and dividing by 30"
+ ],
+ "methods-8-4-19": [
+  "P̂ = 0.65 and M = 1.96√(0.65 × 0.35/600) ≈ 0.038",
+  "The interval is (0.612, 0.688)"
+ ],
+ "methods-8-4-20": [
+  "If many random samples of the same size were taken and an interval constructed from each, about 95% of these intervals would contain the true proportion p",
+  "This interval gives plausible values of p from 0.47 to 0.55"
+ ],
+ "methods-8-4-21": [
+  "M = 1.645√(0.4 × 0.6/250)",
+  "M ≈ 0.051"
+ ],
+ "methods-8-4-22": [
+  "n ≥ 0.2 × 0.8 × (1.96/0.04)² ≈ 384.2",
+  "Rounding up to n = 385"
+ ],
+ "methods-8-4-23": [
+  "P̂ = 0.56 and M = 0.04",
+  "Then 0.04 = 1.96√(0.56 × 0.44/n), so n ≈ 0.2464 × (1.96/0.04)² ≈ 592"
+ ],
+ "methods-8-4-24": [
+  "0.70 is outside the interval",
+  "So the survey gives evidence that the true proportion is less than 70% and does not support the claim"
+ ],
+ "methods-8-4-25": [
+  "It uses the normal approximation to the distribution of P̂",
+  "It also uses p̂ in place of the unknown p when calculating the standard deviation"
+ ],
+ "methods-8-4-27": [
+  "The intervals are built from \\(\\hat{p}\\), which varies from sample to sample, so the centres and widths differ",
+  "Neither student must have made a mistake"
+ ],
+ "methods-challenge-1": [
+  "At the contact point \\(x = a\\): the gradients match (\\(e^a = k\\)) and the line passes through the point (\\(e^a = ka\\))",
+  "\\(a = 1\\), so \\(k = e\\) and the point is \\((1, e)\\)"
+ ],
+ "methods-challenge-3": [
+  "Let \\(u = e^x\\): \\(u^2 - 3u + 2 = (u - 1)(u - 2) = 0\\)",
+  "\\(x = 0\\) or \\(x = \\log_e 2\\)"
+ ],
+ "methods-challenge-6": [
+  "\\(k = 1\\)",
+  "\\(\\text{E}(X) = e - 1\\)"
+ ],
+ "methods-challenge-7": [
+  "Average rate \\(= \\frac{a^3 - 0}{a} = a^2\\)",
+  "\\(3c^2 = a^2\\), so \\(c = \\dfrac{a}{\\sqrt{3}}\\)"
+ ],
+ "methods-1-5-11": [
+  "Domain \\([3, \\infty)\\)",
+  "Range \\((-\\infty, 5]\\)"
+ ],
+ "methods-1-5-12": [
+  "\\((x - 1)^2 = 4\\)",
+  "\\(x = -1\\) and \\(x = 3\\)",
+  "The \\(y\\)-intercept \\(8 - 2 = 6\\)"
+ ],
+ "methods-1-5-13": [
+  "\\(x^{\\frac{1}{3}} = \\pm 3\\)",
+  "Both solutions, \\(x = 27\\) and \\(x = -27\\)"
+ ],
+ "methods-1-5-14": [
+  "\\(a + b = 7\\) and \\(\\frac{a}{4} + b = 1\\)",
+  "\\(a = 8\\), \\(b = -1\\)",
+  "Asymptotes \\(x = 0\\) and \\(y = -1\\)"
+ ],
+ "methods-1-5-15": [
+  "\\(y = x^{-2}\\) lies in quadrants 1 and 2; \\(y = x^{-1}\\) lies in quadrants 1 and 3",
+  "\\(x^2\\) is positive for all \\(x \\ne 0\\), but \\(x\\) and \\(\\frac{1}{x}\\) always have the same sign"
+ ],
+ "methods-1-5-c1": [
+  "\\(\\sqrt{x} = \\frac{x}{k}\\), giving \\(x = k^2\\)",
+  "\\(P(k^2, k)\\)",
+  "The area is \\(\\int_0^{k^2}\\left(\\sqrt{x} - \\frac{x}{k}\\right)dx = \\frac{k^3}{6}\\)",
+  "\\(k^3 = 216\\), so \\(k = 6\\)"
+ ],
+ "methods-2-5-11": [
+  "The gradient condition \\(2a = 6\\)",
+  "The continuity condition \\(a + b = 5\\)",
+  "\\(a = 3\\) and \\(b = 2\\)"
+ ],
+ "methods-2-5-12": [
+  "\\(f\\) is not continuous at \\(x = 1\\): \\(f(1) = 1\\), but \\(f(x)\\) approaches 2 as \\(x\\) approaches 1 from the right",
+  "A function must be continuous at a point to be differentiable there"
+ ],
+ "methods-2-5-13": [
+  "\\(T(x) = 0\\) for \\(0 \\le x \\le 20\\,000\\)",
+  "\\(T(x) = 0.25(x - 20\\,000)\\) for \\(x > 20\\,000\\)",
+  "\\(0.25(x - 20\\,000) = 9000\\), so the income is $56 000"
+ ],
+ "methods-2-5-14": [
+  "The constant branch \\(h(6) = 3\\)",
+  "\\(\\sin\\left(\\frac{\\pi t}{6}\\right) = \\frac{1}{2}\\)",
+  "\\(1 < t < 5\\)"
+ ],
+ "methods-2-5-15": [
+  "\\(\\int_{-1}^0 e^x\\,dx = 1 - \\frac{1}{e}\\)",
+  "The triangle, or \\(\\int_0^1 (1 - x)\\,dx = \\frac{1}{2}\\)",
+  "The total area \\(\\frac{3}{2} - \\frac{1}{e}\\)"
+ ],
+ "methods-2-5-c1": [
+  "\\(m = -2\\), from the gradient \\(-2x\\) at \\(x = 1\\)",
+  "\\(c = 5\\), from \\(h(1) = 3\\)",
+  "\\(p = \\frac{5}{2}\\)",
+  "The area is \\(\\frac{11}{3} + \\frac{9}{4} = \\frac{71}{12}\\) square metres"
+ ],
+ "methods-3-5-11": [
+  "\\(\\frac{1}{x} = \\frac{a - b}{ab}\\)",
+  "Taking the reciprocal to get \\(x = \\frac{ab}{a - b}\\)"
+ ],
+ "methods-3-5-12": [
+  "\\(e^{-kt} = \\frac{d - c}{m}\\)",
+  "Taking logarithms and dividing by \\(-k\\)"
+ ],
+ "methods-3-5-13": [
+  "\\(\\Delta = 16 - 4k^2 > 0\\)",
+  "\\(-2 < k < 2\\)",
+  "Excluding \\(k = 0\\)"
+ ],
+ "methods-3-5-15": [
+  "\\(3x^2 - 3a^2 = 0\\), giving \\(x = \\pm a\\)",
+  "The points \\((-a, 2a^3)\\) and \\((a, -2a^3)\\)",
+  "A local maximum at \\(x = -a\\) and a local minimum at \\(x = a\\)"
+ ],
+ "methods-3-5-c1": [
+  "\\(f'(x) = e^x - k = 0\\) giving \\(x = \\log_e(k)\\) when \\(k > 0\\)",
+  "The minimum value \\(k - k\\log_e(k)\\)",
+  "Requiring it to be negative",
+  "\\(\\log_e(k) > 1\\), so \\(k > e\\)"
+ ],
+ "methods-6-5-11": [
+  "\\(x^3 - 12x + c\\)",
+  "\\(c = 11\\)",
+  "The point. \\(f'\\) changes from positive to negative at \\(x = -2\\)"
+ ],
+ "methods-6-5-12": [
+  "Local minimum at \\(x = -2\\)",
+  "Local maximum at \\(x = 0\\)",
+  "Local minimum at \\(x = 3\\)"
+ ],
+ "methods-6-5-13": [
+  "Finding that \\(f\\) changes from positive to negative at \\(x = 3\\)",
+  "The area \\(4 + 1 = 5\\) from 0 to 3",
+  "Adding \\(F(0) = 1\\)"
+ ],
+ "methods-6-5-14": [
+  "The graph of \\(f\\) gives only the gradient of the antiderivative, so every vertical translation of the graph fits",
+  "One point on the graph, such as the value of \\(F(0)\\), fixes it"
+ ],
+ "methods-6-5-15": [
+  "\\(F(x) = \\sin(x) + 2\\)",
+  "Maximum at \\(x = \\dfrac{\\pi}{2}\\)",
+  "Minimum at \\(x = \\dfrac{3\\pi}{2}\\)"
+ ],
+ "methods-6-5-c1": [
+  "\\(F'(x) = x^2 - 4x + 3 = (x - 1)(x - 3)\\)",
+  "\\([1, 3]\\)",
+  "\\(F(x) = \\frac{x^3}{3} - 2x^2 + 3x\\) and \\(F(3) = 9 - 18 + 9 = 0\\)",
+  "Comparing with the end point \\(F(0) = 0\\)"
+ ],
+ "methods-8-5-11": [
+  "\\(p = 0.1\\): positively skewed",
+  "\\(p = 0.5\\): symmetrical about 4",
+  "\\(p = 0.9\\): negatively skewed"
+ ],
+ "methods-8-5-13": [
+  "For \\(p = 0.25\\), \\(\\sqrt{12 \\times 0.75} = 3\\)",
+  "For \\(p = 0.75\\), \\(\\sqrt{12 \\times 0.25} = \\sqrt{3} \\approx 1.73\\)",
+  "The graph with \\(p = 0.25\\) is more spread out"
+ ],
+ "methods-8-5-14": [
+  "\\(\\text{E}(X) = \\dfrac{b}{2}\\)",
+  "Doubling \\(b\\) makes the graph twice as wide and half as high",
+  "Doubling \\(b\\) doubles the mean"
+ ],
+ "methods-8-5-15": [
+  "Increase \\(\\mu\\), which moves the graph to the right",
+  "If \\(\\mu > 500\\), reduce the standard deviation, which gathers the area closer to \\(\\mu\\)"
+ ],
+ "methods-8-5-c1": [
+  "For the median \\(m\\), \\(m^{n + 1} = \\frac{1}{2}\\)",
+  "Median \\(\\left(\\dfrac{1}{2}\\right)^{\\frac{1}{n + 1}}\\)",
+  "Mean \\(\\dfrac{n + 1}{n + 2}\\)",
+  "Both approach 1"
+ ]
+}

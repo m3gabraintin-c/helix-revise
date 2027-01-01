@@ -62,6 +62,7 @@ function settingsView() {
     await fetch("content/answers.json").then(r => r.arrayBuffer()).catch(() => {}); // so typed answers are still marked offline
     for (const sj of subjects) {
       try { const r = await fetch(`data/${sj.id}.json`); if (!r.ok) throw 0; await r.arrayBuffer();
+        await fetch(`content/points/${sj.id}.json`).then(x => x.arrayBuffer()).catch(() => {}); // for marking written answers
         if (GLOSSARY_SIDS.has(sj.id)) await fetch(`content/glossary/${sj.id}.json`).then(x => x.arrayBuffer()); // for the flashcards
         saved++; } catch { failed++; }
       if (!msg.isConnected) return;

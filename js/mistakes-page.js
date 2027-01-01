@@ -9,7 +9,7 @@ import { runQuiz } from "./quiz.js";
 import { DAY, dayStart, dateNum, subjShort, whenTxt, qHref } from "./format.js";
 import { REPO } from "./content.js";
 import { tile, dsec } from "./dash-data.js";
-import { misSub, L, mpanelHtml, ltabs, misSubj } from "./mistake-panel.js";
+import { misSub, L, missHtml, mpanelHtml, ltabs, misSubj } from "./mistake-panel.js";
 import { importMistakes } from "./mistakes-import.js";
 
 // ---- mistake analysis (#mistakes) ----
@@ -122,7 +122,7 @@ function misPageHtml() {
   const hItem = r => { const q = qById[r.id], s = misSub(r);
     return `<li class="card pad mh"><div class="stack" style="gap:2px;min-width:0">${qLink(r, qLabel(q, r.part))}
         <span class="xs muted">${esc(subjShort(misSubj(r)))}${s ? ` · Topic ${s.topic} · ${esc(s.name)}` : ""} · ${whenTxt(r.t)} · ${r.got}/${r.of}${r.src === "log" || r.src === "history" ? " · recorded before mistake analysis" : ""}</span>
-        ${q.type === "mcq" && Number.isInteger(r.pick) ? `<span class="small">You chose ${L(r.pick)}: ${txt(q.options[r.pick] || "")}</span>` : ""}</div>${mpanelHtml(r, { status: false })}</li>`; };
+        ${q.type === "mcq" && Number.isInteger(r.pick) ? `<span class="small">You chose ${L(r.pick)}: ${txt(q.options[r.pick] || "")}</span>` : ""}${r.miss ? missHtml(r.miss) : ""}</div>${mpanelHtml(r, { status: false })}</li>`; };
   const s6 = dsec("m-hist", "Mistake history", "Every mistake is kept. Add or change categories and notes at any time.", `
       <label class="row small" style="gap:8px"><input type="checkbox" id="monly" ${mfil.only ? "checked" : ""}>Only show mistakes without a category</label>
       ${shown.length ? `<ul class="mhist">${shown.map(hItem).join("")}</ul>` : `<p class="small muted dempty">Every mistake here has a category.</p>`}

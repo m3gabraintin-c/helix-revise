@@ -14,6 +14,8 @@ Checks, in order:
   5. C, T and DIFF only name real questions, and each question has a T entry. MCQ answer index is in range.
   6. Derived catalogue fields (N, X, P, D) agree with the subject files.
   7. Every key in content/answers.json points at a real written question, or at a real part of a multi-part question.
+  9. Every key in content/points/<subjectId>.json is one of that subject's written questions, with one marking point for each of
+     its marks (T), all different. Prints how many questions marked by students still have none.
 
 Needs the jsonschema package (pip install jsonschema). Exits 1 on any error.
 """
@@ -29,6 +31,7 @@ SCHEMA = os.path.join(ROOT, "schema")
 MAX_PER_FILE = 20  # schema errors shown per file
 
 errs = []
+unpointed = []  # self-marked written questions worth 2 or more marks without marking points
 err = errs.append
 
 
@@ -289,6 +292,31 @@ def main(base=ROOT):
             elif alt.strip().lower() == str(q.get("title", "")).strip().lower():
                 err(f"{where}: alt text only repeats the question title; describe the picture")
 
+    # ---- 9. marking points: one for each mark of a written question ----
+    pdir = os.path.join(base, "content", "points")
+    have = set()
+    for name in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
+        where, sid = f"content/points/{name}", name[:-5]
+        if sid not in files:
+            err(f"{where}: not a subject in data/index.json S")
+            continue
+        pts = load(os.path.join(pdir, name))
+        for i, l in pts.items():
+            have.add(i)
+            if i not in qs or qs[i][0] != sid:
+                err(f"{where}[{i!r}]: {sid} has no question with this id")
+            elif isinstance(qs[i][2], dict) or qs[i][2][1] != 1:
+                err(f"{where}[{i!r}]: not a written question")
+            elif not isinstance(l, list) or not all(isinstance(x, str) and x.strip() for x in l):
+                err(f"{where}[{i!r}]: must be a list of non-empty strings")
+            elif len(l) != files[sid]["T"][i][1] or len(l) < 2:
+                err(f"{where}[{i!r}]: {len(l)} marking points for {files[sid]['T'][i][1]} marks; write one a mark (2 or more)")
+            elif len({x.strip().lower() for x in l}) < len(l):
+                err(f"{where}[{i!r}]: the same marking point twice")
+    global unpointed
+    unpointed = [i for i, (sid, _, q) in qs.items() if not isinstance(q, dict) and q[1] == 1 and i not in have
+                 and i not in (answers or {}) and (files[sid]["T"].get(i) or [0, 0])[1] > 1]
+
 
 def selftest():
     """Break a copy of the data in known ways and check each break is reported."""
@@ -316,7 +344,20 @@ def selftest():
         ("svg read twice", lambda c, f, a: f["methods"]["X"][0]["pieces"][0]["diagram"].__setitem__("svg", f["methods"]["X"][0]["pieces"][0]["diagram"]["svg"].replace(' aria-hidden="true"', "")), "needs aria-hidden"),
         ("svg in an MCQ prompt", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].__setitem__(2, f["chem"]["Q"]["chem-1-1"][0][2] + ' <svg viewBox="0 0 1 1"></svg>'), "image markup in question text"),
         ("markdown image in an answer", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].__setitem__(5, "See ![graph](g.png)."), "image markup in question text"),
+        ("points for missing id", lambda c, f, a: None, "chem has no question with this id"),
+        ("points for MCQ", lambda c, f, a: None, "not a written question"),
+        ("too few points", lambda c, f, a: None, "write one a mark"),
+        ("repeated point", lambda c, f, a: None, "the same marking point twice"),
+        ("blank point", lambda c, f, a: None, "must be a list of non-empty strings"),
     ]
+    first = lambda p: p[next(iter(p))]
+    POINT_CASES = {
+        "points for missing id": lambda p: p.__setitem__("methods-1-1-2", ["a", "b"]),
+        "points for MCQ": lambda p: p.__setitem__("chem-1-1-1", ["a", "b"]),
+        "too few points": lambda p: first(p).pop(),
+        "repeated point": lambda p: first(p).__setitem__(1, first(p)[0]),
+        "blank point": lambda p: first(p).__setitem__(1, " "),
+    }
     failed = 0
     for name, mutate, expect in cases:
         with tempfile.TemporaryDirectory() as tmp:
@@ -325,7 +366,13 @@ def selftest():
             cat = load(os.path.join(tmp, "data", "index.json"))
             subj = {s[0]: load(os.path.join(tmp, "data", s[0] + ".json")) for s in cat["S"]}
             ans = load(os.path.join(ROOT, "content", "answers.json"))
+            os.makedirs(os.path.join(tmp, "content", "points"))
+            good = load(os.path.join(ROOT, "content", "points", "chem.json"))
             mutate(cat, subj, ans)
+            if name in POINT_CASES:
+                POINT_CASES[name](good)
+            with open(os.path.join(tmp, "content", "points", "chem.json"), "w", encoding="utf-8") as fh:
+                json.dump(good, fh, ensure_ascii=False)
             for path, obj in [("data/index.json", cat), ("content/answers.json", ans)] + [(f"data/{k}.json", v) for k, v in subj.items()]:
                 with open(os.path.join(tmp, path), "w", encoding="utf-8") as fh:
                     json.dump(obj, fh, ensure_ascii=False)
@@ -348,4 +395,6 @@ if __name__ == "__main__":
         print(f"{len(errs)} error(s):")
         print("\n".join("  " + e for e in errs))
         sys.exit(1)
-    print("data ok: schema, ids, subtopic references and auto-marked answers")
+    print("data ok: schema, ids, subtopic references, auto-marked answers and marking points")
+    if unpointed:
+        print(f"note: {len(unpointed)} self-marked written questions worth 2 or more marks have no marking points, e.g. {', '.join(unpointed[:5])}")

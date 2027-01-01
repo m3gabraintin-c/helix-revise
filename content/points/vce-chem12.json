@@ -1,0 +1,1469 @@
+{
+ "chem12a1-ast-6": [
+  "The definition (same protons, different neutrons)",
+  "Linking identical reactions to identical electron arrangements"
+ ],
+ "chem12a1-ast-8": [
+  "Identifying sulfur from 16 protons",
+  "Mass number 34 in the symbol",
+  "The 2− charge with the reason (two extra electrons)"
+ ],
+ "chem12a1-ast-24": [
+  "Thomson's model had positive charge spread evenly through the whole atom with electrons embedded in it",
+  "Rutherford's model placed all the positive charge and almost all the mass in a tiny, dense nucleus at the centre",
+  "The electrons are outside the nucleus, so the atom is mostly empty space"
+ ],
+ "chem12a1-ast-26": [
+  "Al atom: 2,8,3",
+  "Al³⁺ ion: 2,8",
+  "The atom loses its three outer-shell electrons to form the 3+ ion, so the third shell is no longer occupied"
+ ],
+ "chem12a1-ast-27": [
+  "Protons = 30",
+  "Neutrons = 65 − 30 = 35",
+  "Electrons = 30 − 2 = 28 because the 2+ charge means two electrons have been lost"
+ ],
+ "chem12a1-ast-28": [
+  "Let the fraction of ⁷Li be x: 7.0x + 6.0(1 − x) = 6.94",
+  "x = 0.94, so ⁷Li is 94%",
+  "⁶Li is therefore 6%"
+ ],
+ "chem12a1-ast-29": [
+  "The horizontal axis shows mass-to-charge ratio (mass of each isotope for singly charged ions) and each peak represents one isotope",
+  "The height of each peak gives the relative abundance of that isotope",
+  "The relative atomic mass is the weighted average of the isotopic masses using these abundances"
+ ],
+ "chem12a1-ast-30": [
+  "Electrons are in fixed shells (energy levels) at set distances from the nucleus, each with a specific energy",
+  "Electrons can move between energy levels only by absorbing or emitting specific amounts of energy"
+ ],
+ "chem12a1-ast-31": [
+  "X and Y are isotopes because they have the same number of protons (12) but different numbers of neutrons",
+  "The element is magnesium, so X is ²⁴Mg",
+  "Y is ²⁶Mg"
+ ],
+ "chem12a1-ast-32": [
+  "The ion has 20 − 2 = 18 electrons",
+  "Configuration 2,8,8",
+  "The same configuration as argon"
+ ],
+ "chem12a1-ec-6": [
+  "S: 1s² 2s² 2p⁶ 3s² 3p⁴",
+  "S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶ (two electrons added to 3p, same configuration as argon)"
+ ],
+ "chem12a1-ec-7": [
+  "4s being lower in energy than 3d so it fills first",
+  "Two electrons of opposite spin per orbital"
+ ],
+ "chem12a1-ec-8": [
+  "Heat exciting electrons",
+  "Electrons emitting photons of specific energy as they drop",
+  "Unique energy levels giving a unique pattern"
+ ],
+ "chem12a1-ec-25": [
+  "Al: 1s² 2s² 2p⁶ 3s² 3p¹",
+  "Al³⁺: 1s² 2s² 2p⁶",
+  "Al³⁺ has the same configuration as neon"
+ ],
+ "chem12a1-ec-26": [
+  "A subshell is a group of orbitals of the same type (s, p, d, f) within a shell, with the same energy",
+  "An orbital is a region of space where an electron is likely to be found, holding a maximum of two electrons",
+  "A d subshell contains 5 orbitals"
+ ],
+ "chem12a1-ec-27": [
+  "V: [Ar] 3d³ 4s²",
+  "V³⁺: [Ar] 3d² (the 4s electrons are removed first, then one 3d electron)"
+ ],
+ "chem12a1-ec-28": [
+  "Calcium (1s² … 4s²) has its last electron enter the 4s subshell, so it is an s-block element",
+  "Scandium ([Ar] 3d¹ 4s²) has its last electron enter the 3d subshell, so it is a d-block element"
+ ],
+ "chem12a1-ec-29": [
+  "Co²⁺: [Ar] 3d⁷",
+  "There are 3 unpaired electrons (3d⁷ gives two paired and three unpaired in five orbitals)",
+  "Cobalt is [Ar] 3d⁷ 4s²; the two 4s electrons are removed first when the ion forms"
+ ],
+ "chem12a1-ec-32": [
+  "Br: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵",
+  "Br⁻: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
+  "Br⁻ has the same configuration as krypton"
+ ],
+ "chem12a1-pt-6": [
+  "Both ions being isoelectronic",
+  "Na⁺ having more protons pulling the electrons closer"
+ ],
+ "chem12a1-pt-7": [
+  "The trend (decreases)",
+  "Constant core charge but more shells",
+  "Weaker attraction making removal easier"
+ ],
+ "chem12a1-pt-8": [
+  "The trend (increases across)",
+  "Higher core charge and smaller radius attracting bonding electrons more strongly"
+ ],
+ "chem12a1-pt-24": [
+  "Core charge is the net positive charge experienced by valence electrons: number of protons minus number of inner-shell (non-valence) electrons",
+  "Aluminium has 13 protons and 10 inner-shell electrons, so core charge = +3"
+ ],
+ "chem12a1-pt-25": [
+  "Both atoms have a core charge of +2 and two valence electrons",
+  "Calcium has four occupied shells compared with three for magnesium, so its valence electrons are further from the nucleus",
+  "They are less strongly attracted, so they are lost more easily, making calcium more reactive"
+ ],
+ "chem12a1-pt-26": [
+  "Atomic radius decreases from sodium to silicon across the period",
+  "The number of occupied shells stays the same (three) while core charge increases from +1 to +4",
+  "The increasing attraction pulls the valence electrons closer to the nucleus"
+ ],
+ "chem12a1-pt-30": [
+  "The very large increase between the third and fourth ionisation energies shows that the fourth electron is removed from an inner shell",
+  "So the atom has three valence electrons and is in group 13",
+  "In period 3 this is aluminium"
+ ],
+ "chem12a1-pt-31": [
+  "Chlorine has the higher first ionisation energy",
+  "Both have three occupied shells but chlorine's core charge is +7 compared with +1, so its valence electrons are held much more strongly"
+ ],
+ "chem12a1-mb-6": [
+  "Magnesium contributing two delocalised electrons per atom and forming 2+ ions",
+  "The stronger attraction needing more energy"
+ ],
+ "chem12a1-mb-7": [
+  "Carbon atoms filling gaps between iron ions and distorting the lattice",
+  "Layers no longer sliding easily"
+ ],
+ "chem12a1-mb-8": [
+  "Quenching producing small crystals (hard, brittle)",
+  "Tempering being reheating and cooling",
+  "Tempered steel being tougher and less brittle"
+ ],
+ "chem12a1-mb-25": [
+  "n(Al) = 2.70 / 27.0 = 0.100 mol",
+  "Each Al atom contributes 3 delocalised electrons, so n(e⁻) = 0.300 mol",
+  "Number = 0.300 × 6.02 × 10²³ = 1.81 × 10²³ electrons"
+ ],
+ "chem12a1-mb-30": [
+  "A metal is a lattice of positive ions (cations) surrounded by a sea of delocalised valence electrons",
+  "The bonding is the electrostatic attraction between the cations and the delocalised electrons"
+ ],
+ "chem12a1-mb-31": [
+  "The copper and silver atoms differ in size from gold atoms and disrupt the regular arrangement of the lattice",
+  "This makes it harder for layers of atoms to slide over each other, so the alloy is harder"
+ ],
+ "chem12a1-ib-6": [
+  "Ca₃N₂",
+  "The ion charges (Ca²⁺, N³⁻)",
+  "Six electrons transferred so charges balance"
+ ],
+ "chem12a1-ib-7": [
+  "(a) Iron(III) oxide",
+  "(b) Ammonium nitrate",
+  "(c) Potassium dichromate"
+ ],
+ "chem12a1-ib-8": [
+  "Ionic bonding",
+  "One observation explained, such as the high melting point: strong attraction between oppositely charged ions needs a lot of energy to overcome",
+  "A second observation explained, such as conductivity: ions are fixed in the solid but free to move in solution"
+ ],
+ "chem12a1-ib-21": [
+  "(a) Na₂S",
+  "(b) Mg(NO₃)₂",
+  "(c) Fe(OH)₃",
+  "(d) (NH₄)₂CO₃"
+ ],
+ "chem12a1-ib-22": [
+  "Water is a polar molecule with partial positive and partial negative ends",
+  "The partial negative oxygen ends are attracted to Na⁺ and the partial positive hydrogen ends are attracted to Cl⁻",
+  "The energy released by these ion–water attractions is enough to overcome the ionic bonds in the lattice, so the ions separate and become surrounded by water molecules"
+ ],
+ "chem12a1-ib-23": [
+  "Al atom: 2,8,3",
+  "Al³⁺ ion: 2,8",
+  "Al loses its three valence electrons to achieve a stable noble gas configuration (same as neon), leaving 13 protons and 10 electrons, so the charge is 3+"
+ ],
+ "chem12a1-ib-24": [
+  "A continuous three-dimensional array of alternating positive and negative ions",
+  "Held in fixed positions by strong electrostatic attraction between oppositely charged ions (no discrete molecules)"
+ ],
+ "chem12a1-ib-25": [
+  "Mg (2,8,2) loses two electrons to form Mg²⁺ (2,8)",
+  "Each Cl atom (2,8,7) gains one electron to form Cl⁻ (2,8,8), so two Cl atoms are needed",
+  "The oppositely charged ions attract by electrostatic forces to form a lattice with formula MgCl₂"
+ ],
+ "chem12a1-ib-31": [
+  "MgO contains Mg²⁺ and O²⁻ ions, whereas NaCl contains Na⁺ and Cl⁻ ions",
+  "The ions in MgO have greater charges and are smaller, so the electrostatic attraction in the lattice is stronger",
+  "More energy is therefore needed to break the lattice"
+ ],
+ "chem12a1-ib-33": [
+  "CaS",
+  "Ca²⁺ and S²⁻ both have the configuration 1s² 2s² 2p⁶ 3s² 3p⁶",
+  "They are isoelectronic with each other and with the noble gas argon"
+ ],
+ "chem12a1-nr-6": [
+  "(a) Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g)",
+  "(b) 2Mg(s) + O₂(g) → 2MgO(s)"
+ ],
+ "chem12a1-nr-7": [
+  "The order A > B > C",
+  "Linking bubble rate to reactivity",
+  "Matching magnesium, iron and copper"
+ ],
+ "chem12a1-nr-8": [
+  "The much larger surface area to volume ratio",
+  "More silver is exposed at the surface, so more ions are released",
+  "A valid concern, such as harm to useful bacteria or aquatic life"
+ ],
+ "chem12a1-nr-23": [
+  "Ratio for a cube = 6 ÷ side length, so for 10 nm: 6 ÷ 10 = 0.60 nm⁻¹",
+  "1.0 cm = 1.0 × 10⁷ nm, so ratio = 6 ÷ (1.0 × 10⁷) = 6.0 × 10⁻⁷ nm⁻¹",
+  "The 10 nm cube's ratio is 10⁶ (one million) times larger"
+ ],
+ "chem12a1-nr-29": [
+  "A reddish-brown deposit (copper) forms on the nail",
+  "The blue colour of the solution fades (towards pale green)",
+  "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)"
+ ],
+ "chem12a1-nr-30": [
+  "Benefit: the nanoparticles are antibacterial, which reduces odour (or the growth of bacteria) in the fabric",
+  "Risk: nanoparticles washed out of the clothing may enter waterways and harm aquatic organisms (or may be absorbed through skin with unknown effects)"
+ ],
+ "chem12a1-lc-6": [
+  "Carbon as the central atom",
+  "The C=O double bond and two C–H single bonds",
+  "Two lone pairs on O and none elsewhere"
+ ],
+ "chem12a1-lc-7": [
+  "26 valence electrons",
+  "3 bonding pairs",
+  "10 lone pairs"
+ ],
+ "chem12a1-lc-8": [
+  "Melting overcoming only weak intermolecular forces, not covalent bonds",
+  "No free charged particles so no conduction"
+ ],
+ "chem12a1-lc-25": [
+  "A bonding pair is a pair of electrons shared between two atoms, forming a covalent bond",
+  "A lone pair is a pair of valence electrons that belongs to one atom only and is not involved in bonding"
+ ],
+ "chem12a1-lc-26": [
+  "N₂ contains a triple bond (three shared pairs) whereas O₂ contains a double bond (two shared pairs)",
+  "More shared pairs mean a greater electrostatic attraction between the shared electrons and the two nuclei",
+  "This makes the N≡N bond shorter and stronger, so more energy is needed to break it"
+ ],
+ "chem12a1-lc-27": [
+  "Total valence electrons = 4 + 2 × 6 = 16",
+  "Carbon is the central atom and forms a double bond to each sulfur atom (S=C=S)",
+  "Each S atom has two lone pairs and C has none, so all atoms have an octet"
+ ],
+ "chem12a1-lc-28": [
+  "Oxygen (6 valence electrons) shares one electron with each of two hydrogen atoms, forming two single bonds, and has two lone pairs, giving it 8 electrons (an octet)",
+  "Each hydrogen shares one pair, giving it 2 electrons in its valence shell, the same as helium"
+ ],
+ "chem12a1-lc-29": [
+  "Non-metal atoms have high and similar attractions for electrons, so neither atom can remove electrons completely from the other",
+  "Instead they share electrons, so that each atom attains a stable noble-gas electron configuration"
+ ],
+ "chem12a1-lc-30": [
+  "In CH₄, the central C has 4 bonding pairs and 0 lone pairs",
+  "In NH₃, the central N has 3 bonding pairs and 1 lone pair",
+  "In H₂O, the central O has 2 bonding pairs and 2 lone pairs, so the central atom has an octet (4 pairs in total) in each molecule"
+ ],
+ "chem12a1-lc-31": [
+  "Total valence electrons = 2 × 4 + 6 × 1 + 6 = 20",
+  "All bonds are single bonds: C–C, C–O, O–H and five C–H bonds",
+  "This gives 8 bonding pairs (16 electrons)",
+  "The remaining 4 electrons form 2 lone pairs, both on the oxygen atom, and no other atom has lone pairs"
+ ],
+ "chem12a1-vs-6": [
+  "Four electron pairs around O arranged tetrahedrally to minimise repulsion",
+  "The shape being named from the atoms only, so it is V-shaped"
+ ],
+ "chem12a1-vs-7": [
+  "(a) HCN: linear, 180° (two regions of electron density around C, no lone pairs)",
+  "(b) SiCl₄: tetrahedral, 109.5° (four bonding pairs, no lone pairs on Si)"
+ ],
+ "chem12a1-vs-8": [
+  "Both having four pairs arranged tetrahedrally",
+  "Nitrogen's lone pair repelling more strongly and closing the angle"
+ ],
+ "chem12a1-vs-24": [
+  "In CO₂ the carbon atom has two regions of electron density and no lone pairs",
+  "These are furthest apart at 180°, so the molecule is linear",
+  "In SO₂ the sulfur atom has three regions including one lone pair, so the two bonded atoms are not opposite each other and the shape is V-shaped"
+ ],
+ "chem12a1-vs-25": [
+  "Both central atoms have four electron pairs arranged tetrahedrally",
+  "Water has two lone pairs but ammonia has only one",
+  "The extra lone pair repels the bonding pairs more strongly, squeezing the angle further below 109.5° in water"
+ ],
+ "chem12a1-vs-26": [
+  "The arrangement of electron pairs includes both bonding and lone pairs; in NH₃ the four pairs are arranged tetrahedrally",
+  "The shape describes only the positions of the atoms, so with one lone pair the NH₃ molecule is trigonal pyramidal"
+ ],
+ "chem12a1-vs-31": [
+  "BF₃ is trigonal planar, with three bonding pairs and no lone pairs around B",
+  "NF₃ is trigonal pyramidal, as N has three bonding pairs and one lone pair, so four electron pairs are arranged tetrahedrally",
+  "The lone pair repels the bonding pairs more strongly, pushing the F atoms closer together so the F–N–F angle is less than 109.5°"
+ ],
+ "chem12a1-ep-6": [
+  "Cl is more electronegative than C, so each C–Cl bond is polar (Cδ+–Clδ−)",
+  "The molecule is tetrahedral and symmetrical, so the four equal bond dipoles cancel and there is no overall dipole"
+ ],
+ "chem12a1-ep-7": [
+  "Oxygen being more electronegative so the bonds are polar",
+  "The correct partial charges",
+  "The V shape meaning dipoles do not cancel"
+ ],
+ "chem12a1-ep-8": [
+  "The order H–Br < H–Cl < H–F",
+  "Electronegativity falling down group 17 because of extra shells"
+ ],
+ "chem12a1-ep-23": [
+  "N is more electronegative than H, so each N–H bond is polar with Nδ− and Hδ+",
+  "The molecule is trigonal pyramidal because of the lone pair on N, so it is asymmetrical",
+  "The bond dipoles therefore do not cancel and the molecule has a net dipole"
+ ],
+ "chem12a1-ep-24": [
+  "The three C–Cl bonds are strongly polar, whereas the C–H bond is almost non-polar",
+  "The four bonds are not identical, so the molecule is not symmetrical in its charge distribution",
+  "The bond dipoles do not cancel, so there is a net dipole"
+ ],
+ "chem12a1-ep-25": [
+  "Na–Cl: 3.2 − 0.9 = 2.3, ionic",
+  "H–Cl: 3.2 − 2.2 = 1.0, polar covalent",
+  "Cl–Cl: 0, non-polar covalent"
+ ],
+ "chem12a1-ep-26": [
+  "S is slightly more electronegative than H, so each S–H bond is slightly polar with Sδ− and Hδ+",
+  "H₂S is bent because of the two lone pairs on S, so it is asymmetrical",
+  "The bond dipoles do not cancel, so H₂S is weakly polar"
+ ],
+ "chem12a1-ep-27": [
+  "Polarity depends on the shape as well as the bonds, and in a symmetrical molecule such as CO₂ the equal bond dipoles cancel",
+  "A diatomic molecule has only one bond, so there is nothing to cancel its dipole",
+  "Hence a diatomic molecule such as HCl with a polar bond has a net dipole and is polar"
+ ],
+ "chem12a1-ep-31": [
+  "(a) The differences are C–H 0.4, C–O 0.8 and O–H 1.2, so the order of increasing polarity is C–H < C–O < O–H",
+  "(b) Oxygen is more electronegative, so it carries the partial negative charge and carbon the partial positive charge, Cδ+–Oδ−"
+ ],
+ "chem12a1-ep-32": [
+  "Both molecules contain polar S–O bonds, with S the less electronegative atom",
+  "SO₃ is trigonal planar and symmetrical, so the bond dipoles cancel and there is no net dipole",
+  "SO₂ is V-shaped because S has a lone pair, so the bond dipoles do not cancel and the molecule has a net dipole"
+ ],
+ "chem12a1-im-6": [
+  "Hydrogen bonds holding molecules in an open hexagonal lattice",
+  "Molecules being further apart in ice",
+  "Melting letting them pack closer"
+ ],
+ "chem12a1-im-7": [
+  "HF hydrogen bonding",
+  "HCl to HI having no hydrogen bonding",
+  "Dispersion forces increasing with electron number"
+ ],
+ "chem12a1-im-8": [
+  "(a) CH₄: dispersion forces only (non-polar)",
+  "(b) HCl: dispersion and dipole–dipole forces",
+  "(c) NH₃: dispersion, dipole–dipole and hydrogen bonding"
+ ],
+ "chem12a1-im-23": [
+  "A hydrogen bond is an attractive intermolecular force between a hydrogen atom covalently bonded to a highly electronegative atom (N, O or F) in one molecule and a lone pair on a N, O or F atom of a neighbouring molecule",
+  "The molecule must therefore contain H bonded directly to N, O or F and the other atom must have a lone pair"
+ ],
+ "chem12a1-im-24": [
+  "These are non-polar molecules, so only dispersion forces act between them",
+  "The number of electrons and the molecular size increase from methane to butane",
+  "Stronger dispersion forces mean more energy is needed to separate the molecules, so the boiling point rises"
+ ],
+ "chem12a1-im-25": [
+  "Both have similar numbers of electrons, so their dispersion forces are of similar strength",
+  "Ethanol has an H atom bonded directly to O, so its molecules form hydrogen bonds",
+  "Hydrogen bonds are stronger than the dispersion forces alone in propane, so more energy is needed to boil ethanol"
+ ],
+ "chem12a1-im-26": [
+  "Intramolecular forces (covalent bonds) act within a molecule, whereas intermolecular forces act between separate molecules",
+  "When water boils only intermolecular forces (hydrogen bonds and dispersion forces) are overcome, and the O–H covalent bonds stay intact"
+ ],
+ "chem12a1-im-27": [
+  "Each water molecule has two H atoms and two lone pairs, so it can form up to four hydrogen bonds",
+  "HF has only one H atom per molecule and NH₃ has only one lone pair, so each can form fewer hydrogen bonds per molecule",
+  "More extensive hydrogen bonding in water requires more energy to overcome, giving the highest boiling point"
+ ],
+ "chem12a1-im-28": [
+  "Both are non-polar, so only dispersion forces act between molecules",
+  "I₂ has many more electrons and is larger than F₂, so its dispersion forces are much stronger, which holds the molecules in a solid at room temperature"
+ ],
+ "chem12a1-im-31": [
+  "(a) Subliming CO₂ overcomes only the weak dispersion forces between molecules",
+  "(b) Evaporating ethanol overcomes hydrogen bonds (as well as dipole–dipole and dispersion forces) between molecules",
+  "No covalent bonds within the molecules are broken in either process"
+ ],
+ "chem12a1-im-32": [
+  "The two molecules have similar molar masses, so their dispersion forces are of similar strength, but propan-1-ol has an O–H group and forms hydrogen bonds between its molecules whereas propanone has only dipole–dipole and dispersion forces",
+  "The hydrogen bonds are stronger, so more energy is needed to separate the molecules of propan-1-ol, giving it the higher boiling point"
+ ],
+ "chem12a1-cl-6": [
+  "Diamond's rigid 3D network of four bonds per carbon (hard, no free electrons)",
+  "Graphite's layers held by weak forces (soft)",
+  "Delocalised electrons in graphite (conducts)"
+ ],
+ "chem12a1-cl-7": [
+  "SiO₂ being a covalent network needing many strong bonds broken",
+  "CO₂ being discrete molecules with weak dispersion forces"
+ ],
+ "chem12a1-cl-8": [
+  "A valid use, such as reinforcing lightweight sports equipment",
+  "Linking a property to its structural cause (strong covalent network or delocalised electrons)"
+ ],
+ "chem12a1-cl-23": [
+  "Both are covalent network lattices, with atoms joined by strong covalent bonds in a continuous three-dimensional arrangement",
+  "In diamond each C bonds to four C atoms, while in SiO₂ each Si bonds to four O and each O to two Si",
+  "Shared properties include very high melting point and hardness, and being non-conductors of electricity"
+ ],
+ "chem12a1-cl-24": [
+  "C₆₀ is a discrete spherical molecule of 60 carbon atoms arranged in hexagons and pentagons, with each carbon bonded to three others",
+  "In the solid, separate C₆₀ molecules are held together only by weak dispersion forces",
+  "These are easily overcome, whereas diamond is a rigid network of strong covalent bonds throughout"
+ ],
+ "chem12a1-cl-25": [
+  "Each carbon atom in graphene forms three covalent bonds with neighbouring carbons, leaving one valence electron that is not used in bonding",
+  "This electron is delocalised across the sheet and is free to move when a voltage is applied, carrying charge"
+ ],
+ "chem12a1-cl-26": [
+  "Drill bits use hardness of diamond",
+  "Because each C is covalently bonded to four others in a rigid three-dimensional tetrahedral lattice",
+  "Electrodes use the electrical conductivity of graphite",
+  "Because each C bonds to only three others, leaving one delocalised electron per atom that can move through the layers"
+ ],
+ "chem12a1-cl-27": [
+  "The error is that diamond is not held together by dispersion forces between molecules, as it contains no discrete molecules",
+  "It is a covalent network lattice and melting requires breaking many strong covalent bonds between carbon atoms"
+ ],
+ "chem12a1-cl-31": [
+  "Each carbon atom has one delocalised electron that is free to move across the sheet, so graphene conducts electricity",
+  "The strong covalent bonds in the one-atom-thick hexagonal sheet make it strong yet flexible"
+ ],
+ "chem12a1-cl-32": [
+  "In graphite each carbon atom has one delocalised electron that is free to move along the layers and carry charge",
+  "In silicon dioxide all valence electrons are held in localised covalent bonds, so there are no mobile charge carriers"
+ ],
+ "chem12a2-rm-7": [
+  "Relative isotopic mass of one isotope against ¹²C",
+  "Relative atomic mass as the weighted mean of all isotopes",
+  "Why it is not a whole number"
+ ],
+ "chem12a2-rm-8": [
+  "Ar = (63 × 69.2 + 65 × 30.8) ÷ 100",
+  "Ar = 63.6",
+  "X is copper"
+ ],
+ "chem12a2-rm-24": [
+  "The sample is vaporised",
+  "Atoms are ionised (by electron bombardment) to form positive ions",
+  "The ions are accelerated and deflected by a magnetic (or electric) field, with lighter ions deflected more than heavier ones of the same charge",
+  "A detector records the ions at each m/z value, with peak height giving relative abundance"
+ ],
+ "chem12a2-rm-25": [
+  "Let x be the fraction of ⁴¹K: 39(1 − x) + 41x = 39.10",
+  "39 + 2x = 39.10, so x = 0.05",
+  "⁴¹K = 5% and ³⁹K = 95%"
+ ],
+ "chem12a2-rm-26": [
+  "The horizontal axis shows the mass-to-charge ratio (m/z) of the ions",
+  "A ⁶³Cu⁺ ion, m/z = 63"
+ ],
+ "chem12a2-rm-28": [
+  "Both are isotopes of chlorine with 17 protons and 17 electrons",
+  "They differ in neutron number (18 and 20), so their masses differ",
+  "Chemical properties depend on the electron configuration, which is the same for both"
+ ],
+ "chem12a2-rm-31": [
+  "Let the abundance of ¹⁸⁴Q be x%: 185.2 = (184x + 186(100 − x)) ÷ 100",
+  "18 520 = 18 600 − 2x, so x = 40.0, giving ¹⁸⁴Q 40.0% and ¹⁸⁶Q 60.0%"
+ ],
+ "chem12a2-rm-32": [
+  "Only charged particles can be accelerated, deflected by the magnetic field and detected, so the atoms must be ionised",
+  "A vacuum prevents the ions colliding with air particles, which would deflect them or neutralise them before they reach the detector"
+ ],
+ "chem12a2-mol-6": [
+  "Molar mass 180.0",
+  "0.0500 mol",
+  "3.01 × 10²² molecules"
+ ],
+ "chem12a2-mol-8": [
+  "The definition (6.02 × 10²³ particles)",
+  "Magnesium atoms being about twice as heavy as carbon atoms"
+ ],
+ "chem12a2-mol-25": [
+  "Relative molecular mass is the mass of a molecule relative to 1/12 of a carbon-12 atom, so it is a ratio with no units",
+  "Molar mass is the mass of one mole of the substance, in g mol⁻¹, and is numerically equal to the relative molecular mass"
+ ],
+ "chem12a2-mol-26": [
+  "Each formula unit contains 6 O atoms, so n(Cu(NO₃)₂) = 0.600 ÷ 6 = 0.100 mol",
+  "M = 63.5 + 2(14.0) + 6(16.0) = 187.5 g mol⁻¹",
+  "m = 0.100 × 187.5 = 18.8 g"
+ ],
+ "chem12a2-mol-27": [
+  "n(H₂O) = 10.0 ÷ 18.0 = 0.556 mol",
+  "N(H₂O) = 0.556 × 6.02 × 10²³ = 3.34 × 10²³",
+  "n(CO₂) = 10.0 ÷ 44.0 = 0.227 mol, so N(CO₂) = 0.227 × 6.02 × 10²³ = 1.37 × 10²³",
+  "The water sample contains more molecules because its molar mass is smaller"
+ ],
+ "chem12a2-mol-28": [
+  "n = 3.01 × 10²² ÷ 6.02 × 10²³ = 0.0500 mol",
+  "M = m ÷ n = 3.20 ÷ 0.0500 = 64.0 g mol⁻¹",
+  "This matches SO₂ (64.1 g mol⁻¹), not O₂ (32.0) or N₂ (28.0)"
+ ],
+ "chem12a2-mol-31": [
+  "M(Na₂CO₃·10H₂O) = 106.0 + 10(18.0) = 286.0 g mol⁻¹, so n = 2.86 ÷ 286.0 = 0.0100 mol",
+  "n(H₂O) = 10 × 0.0100 = 0.100 mol",
+  "m(H₂O) = 0.100 × 18.0 = 1.80 g",
+  "n(H) = 2 × 0.100 = 0.200 mol, so N = 0.200 × 6.02 × 10²³ = 1.20 × 10²³ atoms"
+ ],
+ "chem12a2-emp-6": [
+  "The mole ratio from 100 g is 7.13 : 14.4, or 1 : 2",
+  "The empirical formula is CH₂",
+  "56.0 ÷ 14.0 = 4, so the molecular formula is C₄H₈"
+ ],
+ "chem12a2-emp-7": [
+  "n(H₂O) = 0.90 ÷ 18.0 = 0.050 mol",
+  "n(CuSO₄) = 1.60 ÷ 159.6 = 0.0100 mol",
+  "The ratio is 5 : 1, so x = 5"
+ ],
+ "chem12a2-emp-8": [
+  "Molar mass of Fe₂O₃",
+  "69.9% Fe",
+  "280 kg"
+ ],
+ "chem12a2-emp-24": [
+  "n(Pb) = 2.07 ÷ 207 = 0.0100 mol",
+  "n(O) = 0.320 ÷ 16.0 = 0.0200 mol",
+  "Ratio Pb : O = 1 : 2, so the empirical formula is PbO₂"
+ ],
+ "chem12a2-emp-25": [
+  "n(C) = n(CO₂) = 2.20 ÷ 44.0 = 0.0500 mol, so m(C) = 0.600 g",
+  "n(H) = 2 × 1.35 ÷ 18.0 = 0.150 mol, so m(H) = 0.150 g",
+  "m(O) = 1.15 − 0.600 − 0.150 = 0.400 g, so n(O) = 0.400 ÷ 16.0 = 0.0250 mol",
+  "Ratio C : H : O = 0.0500 : 0.150 : 0.0250 = 2 : 6 : 1, so the empirical formula is C₂H₆O"
+ ],
+ "chem12a2-emp-27": [
+  "M(C₃H₄O₃) = 3(12.0) + 4(1.0) + 3(16.0) = 88.0 g mol⁻¹",
+  "176 ÷ 88.0 = 2, so the molecular formula is C₆H₈O₆"
+ ],
+ "chem12a2-emp-28": [
+  "(a) Cleaning removes the layer of magnesium oxide already on the ribbon, so the initial mass is that of magnesium only and the mass of oxygen gained is not underestimated",
+  "(b) Constant mass shows that the reaction is complete and no more oxygen is being gained, so the mass of oxygen combined is accurate"
+ ],
+ "chem12a2-emp-29": [
+  "%Fe = 1.40 ÷ 2.20 × 100 = 63.6%",
+  "m(S) = 2.20 − 1.40 = 0.80 g, so n(Fe) = 1.40 ÷ 55.8 = 0.0251 mol and n(S) = 0.80 ÷ 32.1 = 0.0249 mol",
+  "Ratio Fe : S = 1 : 1, so the empirical formula is FeS"
+ ],
+ "chem12a2-emp-30": [
+  "In 100 g: n(C) = 49.0 ÷ 12.0 = 4.08 mol, n(H) = 2.7 ÷ 1.0 = 2.7 mol, n(Cl) = 48.3 ÷ 35.5 = 1.36 mol",
+  "Dividing by 1.36 gives C : H : Cl = 3 : 2 : 1, so the empirical formula is C₃H₂Cl",
+  "M(C₃H₂Cl) = 36.0 + 2.0 + 35.5 = 73.5 g mol⁻¹",
+  "147 ÷ 73.5 = 2, so the molecular formula is C₆H₄Cl₂"
+ ],
+ "chem12a2-emp-31": [
+  "Mass of chlorine = 6.67 − 1.35 = 5.32 g",
+  "n(Al) = 1.35 ÷ 27.0 = 0.0500 mol and n(Cl) = 5.32 ÷ 35.5 = 0.150 mol",
+  "Ratio Al : Cl = 1 : 3, so the empirical formula is AlCl₃"
+ ],
+ "vce-chem12-pc-c1": [
+  "Moles in 100 g: C 3.33, H 6.7 and O 3.33",
+  "The simplest ratio is 1 : 2 : 1, so the empirical formula is CH₂O",
+  "180 ÷ 30 = 6, so the molecular formula is C₆H₁₂O₆"
+ ],
+ "chem12a2-hc-6": [
+  "(a) Pentane",
+  "(b) But-1-yne",
+  "(c) 2-methylpropane (methylpropane is also accepted)"
+ ],
+ "chem12a2-hc-7": [
+  "Both having only dispersion forces and the same electrons",
+  "Pentane's straight chain giving more contact",
+  "Stronger forces raising boiling point"
+ ],
+ "chem12a2-hc-8": [
+  "The balanced combustion equation with states",
+  "The numbering error",
+  "2-methylbutane"
+ ],
+ "chem12a2-hc-22": [
+  "Saturated hydrocarbons contain only single C–C bonds, e.g. propane",
+  "Unsaturated hydrocarbons contain at least one C=C or C≡C bond, e.g. ethene"
+ ],
+ "chem12a2-hc-23": [
+  "Alkanes CₙH₂ₙ₊₂",
+  "Alkenes CₙH₂ₙ",
+  "Alkynes CₙH₂ₙ₋₂"
+ ],
+ "chem12a2-hc-24": [
+  "(a) But-1-ene",
+  "(b) 2-methylpentane",
+  "(c) But-2-yne"
+ ],
+ "chem12a2-hc-25": [
+  "(a) CH₃C(CH₃)=CHCH₃",
+  "(b) HC≡CCH(CH₃)CH₂CH₃"
+ ],
+ "chem12a2-hc-26": [
+  "Hexane is non-polar and has only weak dispersion forces between its molecules",
+  "Water molecules are held by strong hydrogen bonds",
+  "The forces that hexane could form with water are much weaker than the hydrogen bonds that would be broken, so hexane does not dissolve"
+ ],
+ "chem12a2-hc-28": [
+  "Add bromine water (a few drops, shaking) to a sample of each",
+  "But-1-ene decolourises the orange-brown bromine water quickly because it is unsaturated",
+  "Butane causes no colour change in the dark because it is saturated"
+ ],
+ "chem12a2-fg-6": [
+  "Ethanol's –OH forming hydrogen bonds with water",
+  "These compensating for broken water hydrogen bonds",
+  "Ethane having only dispersion forces"
+ ],
+ "chem12a2-fg-7": [
+  "C₅H₁₁OH",
+  "88.0 g mol⁻¹"
+ ],
+ "chem12a2-fg-8": [
+  "(a) Carboxyl group, propanoic acid",
+  "(b) Bromo (halo) group, 2-bromopropane",
+  "(c) Carbon–carbon double bond, propene (prop-1-ene)"
+ ],
+ "chem12a2-fg-20": [
+  "CH₃CH₂CH₂Cl is 1-chloropropane",
+  "CH₃CHClCH₃ is 2-chloropropane"
+ ],
+ "chem12a2-fg-21": [
+  "General formula CₙH₂ₙ₊₂, so 2n + 2 = 22 and n = 10, giving C₁₀H₂₂",
+  "The name is decane"
+ ],
+ "chem12a2-fg-22": [
+  "Alkanes contain only C–C single bonds whereas alkenes contain a C=C double bond",
+  "Hex-1-ene decolourises the orange/brown bromine water",
+  "Hexane does not react so the bromine water stays orange/brown"
+ ],
+ "chem12a2-fg-23": [
+  "Both are non-polar, so the only intermolecular forces are dispersion forces",
+  "Butane has more electrons (larger molecules), so stronger dispersion forces that require more energy to overcome"
+ ],
+ "chem12a2-fg-24": [
+  "Hydroxyl group, –OH",
+  "Carboxyl group, –COOH"
+ ],
+ "chem12a2-fg-25": [
+  "Molecular formula is C₄H₉Cl",
+  "M = 4(12.0) + 9(1.0) + 35.5 = 92.5 g mol⁻¹",
+  "%Cl = 35.5 ÷ 92.5 × 100 = 38.4%"
+ ],
+ "chem12a2-fg-26": [
+  "Ester group, –COO–",
+  "Carboxylic acid is propanoic acid",
+  "Alkanol is methanol"
+ ],
+ "chem12a2-fg-27": [
+  "The –OH group forms hydrogen bonds with water, so methanol, with a small non-polar part, mixes with water",
+  "Decan-1-ol has a long non-polar hydrocarbon chain that forms only dispersion forces with water",
+  "The energy released by hydrogen bonding is not enough to disrupt the hydrogen bonds between water molecules, so decan-1-ol is insoluble"
+ ],
+ "chem12a2-fg-30": [
+  "(a) 2-chlorobutane, a haloalkane (chloro group, –Cl)",
+  "(b) Pentan-3-ol, an alkanol (hydroxyl group, –OH)"
+ ],
+ "chem12a2-fg-31": [
+  "Methylamine has an N–H group, so its molecules form hydrogen bonds with each other, whereas ethane molecules are held together only by weak dispersion forces",
+  "More energy is needed to overcome the hydrogen bonds, so methylamine has the higher boiling point"
+ ],
+ "chem12a2-ap-6": [
+  "CF₂=CF₂",
+  "The –CF₂–CF₂– repeating unit",
+  "The double bond opening with no other product"
+ ],
+ "chem12a2-ap-7": [
+  "Longer chains giving stronger total dispersion forces",
+  "More energy needed for chains to slide"
+ ],
+ "chem12a2-ap-8": [
+  "The equation with n",
+  "The repeating unit with the phenyl group on every second carbon",
+  "A property linked to structure"
+ ],
+ "chem12a2-ap-22": [
+  "A monomer is a small molecule that can join with many others to form a polymer",
+  "A polymer is a very large molecule made of many repeating units joined together",
+  "Addition polymerisation requires a carbon–carbon double bond (C=C) in the monomer"
+ ],
+ "chem12a2-ap-23": [
+  "n CH₂=CH(CH₃) → –[CH₂–CH(CH₃)]ₙ–",
+  "With the double bond opened and a methyl group on every second carbon of the chain, with no other product formed"
+ ],
+ "chem12a2-ap-25": [
+  "(a) No atoms are lost in addition polymerisation, so mass of polyethene = 5.60 kg",
+  "(b) n(C₂H₄) = 5600 ÷ 28.0 = 200 mol",
+  "Each chain uses 4.00 × 10³ monomer units, so n(chains) = 200 ÷ 4.00 × 10³",
+  "= 0.0500 mol"
+ ],
+ "chem12a2-ap-30": [
+  "The section is –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl– (three –CH₂–CHCl– units joined end to end)",
+  "During polymerisation one bond of the C=C in each monomer breaks",
+  "The freed electrons form new single bonds to neighbouring monomers, so the backbone contains only C–C single bonds"
+ ],
+ "chem12a2-ap-31": [
+  "Number of repeating units = 1.25 × 10⁵ ÷ 62.5 = 2.00 × 10³",
+  "Each unit contributes two backbone carbon atoms, so 2 × 2.00 × 10³ = 4.00 × 10³ carbon atoms"
+ ],
+ "chem12a2-tt-6": [
+  "The linear model (extract, use once, dispose)",
+  "The circular model (collect and recycle into new bottles)",
+  "A benefit of the circular approach"
+ ],
+ "chem12a2-tt-7": [
+  "Covalent cross-links forming a rigid network",
+  "These stopping chains sliding when heated",
+  "Strong heating causing decomposition rather than melting"
+ ],
+ "chem12a2-tt-8": [
+  "Bio-based means the carbon comes from a renewable source",
+  "Bio-PE is chemically identical to ordinary PE, so microbes can’t readily break it down",
+  "A valid advantage, such as relying less on fossil resources"
+ ],
+ "chem12a2-tt-23": [
+  "Polyethene is a thermoplastic whose chains are held together only by weak dispersion forces",
+  "Heating overcomes these forces so the chains can slide and the material can be melted and remoulded",
+  "Vulcanised rubber has covalent sulfur cross-links between chains, which hold the chains in place, so it cannot melt and decomposes when heated strongly"
+ ],
+ "chem12a2-tt-24": [
+  "Mechanical recycling involves sorting, cleaning, shredding and melting the PET so that it can be reshaped into new products without changing the polymer chemically",
+  "Chemical recycling breaks the polymer into monomers or small molecules (e.g. by hydrolysis) which are purified and repolymerised",
+  "Chemical recycling can give material equal in quality to new PET, whereas mechanical recycling often gives a lower-quality product because chains shorten and contaminants build up"
+ ],
+ "chem12a2-tt-25": [
+  "Order: reducing consumption, then recycling, then landfill",
+  "Reducing consumption is best because less material and energy is used and no waste is created",
+  "Recycling keeps materials in use and saves raw materials, whereas landfill loses the material permanently and uses land"
+ ],
+ "chem12a2-tt-26": [
+  "Mass of PET in waste = 0.65 × 12.0",
+  "= 7.80 t",
+  "Mass recovered = 0.70 × 7.80 = 5.46 t"
+ ],
+ "chem12a2-tt-27": [
+  "Make the tubs from a thermoplastic such as polypropene or PET instead",
+  "A thermoplastic can be melted and remoulded because it has no covalent cross-links, so it can be mechanically recycled"
+ ],
+ "chem12a2-tt-28": [
+  "Landfill is cool and has little oxygen and moisture, so conditions are unsuitable for the microorganisms that degrade PLA, which needs the high temperatures and moisture of industrial composting",
+  "Composting allows PLA to break down into carbon dioxide, water and biomass, which can be returned to soil rather than being buried"
+ ],
+ "chem12a2-tt-29": [
+  "Downcycling is recycling a material into a product of lower quality or value than the original",
+  "During melting and reprocessing, polymer chains can shorten and impurities or mixed polymers contaminate the plastic",
+  "This reduces strength and clarity, so the material is used for less demanding products such as park benches rather than new food-grade bottles"
+ ],
+ "chem12a2-tt-30": [
+  "Benefit: the refund encourages people to return bottles, increasing collection rates and reducing litter and landfill",
+  "Benefit: returned bottles form a clean, single-type stream that is easier to recycle into food-grade material, reducing demand for new fossil-fuel-based PET",
+  "Limitation: it covers only certain containers and relies on consumer participation, and collection and transport cost energy and money",
+  "Overall it keeps materials in use for longer but should be combined with reduction and reuse strategies"
+ ],
+ "chem12a2-wat-6": [
+  "Water's high specific heat capacity",
+  "Hydrogen bonding as its cause",
+  "Linking this to smaller temperature swings near the coast"
+ ],
+ "chem12a2-wat-7": [
+  "The definition of a hydrogen bond",
+  "The strong δ+ H and δ− O",
+  "Two H atoms and two lone pairs giving four bonds"
+ ],
+ "chem12a2-wat-23": [
+  "Water molecules at the surface are attracted inwards and sideways by hydrogen bonds to neighbouring molecules, producing high surface tension",
+  "This forms a skin that can support the small mass of the insect without the surface breaking"
+ ],
+ "chem12a2-wat-24": [
+  "Nitrogen is small and highly electronegative, so the N–H bonds are very polar and NH₃ molecules form hydrogen bonds between them",
+  "Phosphorus is larger and less electronegative, so PH₃ cannot form hydrogen bonds and is held only by weaker dispersion forces and weak dipole–dipole attractions",
+  "Hydrogen bonds are stronger, so more energy is needed to separate NH₃ molecules, giving ammonia the higher boiling point despite its smaller molar mass"
+ ],
+ "chem12a2-wat-25": [
+  "Heating: q = mcΔT = 500 × 4.18 × 85.0 = 1.78 × 10⁵ J",
+  "= 178 kJ",
+  "n(H₂O) = 500 ÷ 18.0 = 27.8 mol, vaporisation energy = 27.8 × 40.7 = 1.13 × 10³ kJ",
+  "Total = 178 + 1130 = 1.31 × 10³ kJ"
+ ],
+ "chem12a2-wat-27": [
+  "In ice, hydrogen bonds hold the molecules in a rigid, open lattice with more space between molecules than in liquid water",
+  "So ice has a lower density than liquid water and floats at the surface",
+  "The floating layer of ice insulates the water below, so it remains liquid and aquatic life can survive"
+ ],
+ "chem12a2-wat-28": [
+  "Oxygen is much more electronegative than hydrogen, so each O–H bond is polar with O partially negative (δ−) and H partially positive (δ+)",
+  "The molecule is bent (about 104.5°) because of the two lone pairs on oxygen",
+  "Because of the bent shape, the bond dipoles do not cancel, so the molecule has a net dipole"
+ ],
+ "chem12a2-wat-29": [
+  "Covalent O–H bonds are strong bonds within a molecule formed by sharing of electrons, whereas hydrogen bonds are much weaker intermolecular attractions between δ+ H and a lone pair on O of a neighbouring molecule",
+  "When water evaporates only the hydrogen bonds between molecules are broken, and the covalent bonds remain intact"
+ ],
+ "chem12a2-wat-31": [
+  "Methanol has a polar O–H group that can form hydrogen bonds with water molecules",
+  "The new methanol–water hydrogen bonds are comparable in strength to those broken in water and in methanol, so the two mix",
+  "Pentane is non-polar and can form only weak dispersion forces with water, which cannot compensate for the hydrogen bonds that would be broken between water molecules, so it does not mix"
+ ],
+ "chem12a2-sol-6": [
+  "Water's polarity and correct orientation to each ion",
+  "Ion–dipole attractions overcoming the lattice",
+  "Hydrated ions spreading through the solution"
+ ],
+ "chem12a2-sol-7": [
+  "The ionic equation with states",
+  "The pale blue precipitate",
+  "Na⁺ and SO₄²⁻ as spectators"
+ ],
+ "chem12a2-sol-8": [
+  "The ion is Ba²⁺",
+  "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+  "With Ag⁺, chloride would have formed a precipitate of AgCl, but none formed"
+ ],
+ "chem12a2-sol-22": [
+  "Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s)",
+  "A white precipitate forms",
+  "The spectator ions are Na⁺ and Cl⁻"
+ ],
+ "chem12a2-sol-24": [
+  "Add barium nitrate solution to a sample of each solution",
+  "The one that forms a white precipitate is sodium sulfate, because Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+  "Add silver nitrate solution to samples of the other two solutions",
+  "The one that forms a white precipitate (AgCl) is sodium chloride and the one with no precipitate is sodium nitrate"
+ ],
+ "chem12a2-sol-25": [
+  "For an ionic compound to dissolve, the energy released by ion–dipole attractions between the ions and water molecules must be enough to overcome the attractions between ions in the lattice",
+  "In AgCl the attractions between the Ag⁺ and Cl⁻ ions in the lattice are stronger than the ion–dipole attractions with water, so it stays solid, whereas for NaCl the ion–dipole attractions are sufficient so it dissolves"
+ ],
+ "chem12a2-sol-27": [
+  "Add sodium carbonate solution so that carbonate ions react with lead(II) ions: Pb²⁺(aq) + CO₃²⁻(aq) → PbCO₃(s)",
+  "Lead(II) carbonate is insoluble so the lead is removed from solution as a precipitate, while the Na⁺ ions remain in solution as spectator ions",
+  "The precipitate is separated from the water by filtration"
+ ],
+ "chem12a2-sol-28": [
+  "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+  "Ba²⁺ and SO₄²⁻ are each 0.00500 mol, so they react completely with none in excess",
+  "n(Na⁺) = 2 × 0.00500 = 0.0100 mol and n(Cl⁻) = 2 × 0.00500 = 0.0100 mol, in a total volume of 0.100 L",
+  "[Na⁺] = [Cl⁻] = 0.0100 ÷ 0.100 = 0.100 mol L⁻¹"
+ ],
+ "chem12a2-sol-29": [
+  "Al(NO₃)₃(aq) + 3KOH(aq) → Al(OH)₃(s) + 3KNO₃(aq)",
+  "Ionic form: Al³⁺(aq) + 3NO₃⁻(aq) + 3K⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s) + 3K⁺(aq) + 3NO₃⁻(aq)",
+  "Cancelling spectator ions K⁺ and NO₃⁻ gives Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s)"
+ ],
+ "chem12a2-bl-6": [
+  "(a) HCO₃⁻(aq) + OH⁻(aq) → CO₃²⁻(aq) + H₂O(l)",
+  "(b) HCO₃⁻(aq) + H₃O⁺(aq) → H₂CO₃(aq) + H₂O(l) (or → CO₂(g) + 2H₂O(l))",
+  "An amphiprotic species can act as either a proton donor (acid) or a proton acceptor (base) depending on what it reacts with"
+ ],
+ "chem12a2-bl-7": [
+  "CH₃COOH / CH₃COO⁻ (acid / conjugate base)",
+  "H₃O⁺ / H₂O (conjugate acid / base)"
+ ],
+ "chem12a2-bl-8": [
+  "(a) MgCO₃(s) + 2HCl(aq) → MgCl₂(aq) + H₂O(l) + CO₂(g)",
+  "(b) Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)",
+  "An observation common to both, such as bubbles of gas (effervescence) or the solid dissolving"
+ ],
+ "chem12a2-bl-23": [
+  "A Brønsted–Lowry base is a proton (H⁺) acceptor",
+  "CO₃²⁻(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + OH⁻(aq)",
+  "The conjugate acid formed is HCO₃⁻"
+ ],
+ "chem12a2-bl-24": [
+  "HNO₃(aq) + H₂O(l) → H₃O⁺(aq) + NO₃⁻(aq)",
+  "It is a strong acid because it ionises (donates protons to water) essentially completely, so the equation has a single arrow"
+ ],
+ "chem12a2-bl-25": [
+  "CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq)",
+  "Only a small fraction of molecules ionise, so the reaction does not go to completion and an equilibrium with mostly unionised CH₃COOH is established"
+ ],
+ "chem12a2-bl-26": [
+  "(a) H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)",
+  "(b) H₂SO₄(aq) + CuO(s) → CuSO₄(aq) + H₂O(l)",
+  "The black solid dissolves and the solution turns blue"
+ ],
+ "chem12a2-bl-27": [
+  "2CH₃COOH(aq) + CO₃²⁻(aq) → 2CH₃COO⁻(aq) + H₂O(l) + CO₂(g)",
+  "CH₃COOH is the proton donor (acid) and CO₃²⁻ is the proton acceptor (base)"
+ ],
+ "chem12a2-bl-28": [
+  "H₂SO₄(aq) + H₂O(l) → HSO₄⁻(aq) + H₃O⁺(aq)",
+  "HSO₄⁻(aq) + H₂O(l) ⇌ SO₄²⁻(aq) + H₃O⁺(aq)"
+ ],
+ "chem12a2-bl-29": [
+  "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+  "n(NaOH) = 0.100 × 0.0185 = 1.85 × 10⁻³ mol",
+  "n(HCl) = 1.85 × 10⁻³ mol (1:1 ratio)",
+  "c(HCl) = 1.85 × 10⁻³ ÷ 0.0250 = 0.0740 M"
+ ],
+ "chem12a2-bl-30": [
+  "2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq)",
+  "One water molecule donates a proton (acts as an acid) while the other accepts it (acts as a base)"
+ ],
+ "chem12a2-bl-31": [
+  "HCl is a strong acid and ionises completely, giving a high concentration of ions",
+  "Ethanoic acid is weak and only partly ionises, so fewer mobile ions are present to carry charge"
+ ],
+ "chem12a2-ph-6": [
+  "Strength meaning extent of ionisation",
+  "Concentration meaning amount per litre",
+  "An example showing they are independent"
+ ],
+ "chem12a2-ph-23": [
+  "A strong acid is one that ionises (donates protons to water) completely in aqueous solution",
+  "HNO₃ + H₂O → H₃O⁺ + NO₃⁻ (single forward arrow)"
+ ],
+ "chem12a2-ph-26": [
+  "CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺",
+  "The reversible arrow shows ionisation is incomplete, with the equilibrium lying well to the left",
+  "So most ethanoic acid remains as molecules and [H₃O⁺] is much lower than the acid concentration"
+ ],
+ "chem12a2-ph-28": [
+  "[H₃O⁺] = 10⁻²·⁷⁸ = 1.66 × 10⁻³ mol L⁻¹",
+  "Fraction ionised = 1.66 × 10⁻³ ÷ 0.15 = 0.0111",
+  "So about 1.1% ionised, confirming it is a weak acid"
+ ],
+ "chem12a3-rr-6": [
+  "Oxidation: Al(s) → Al³⁺(aq) + 3e⁻",
+  "Reduction: Cu²⁺(aq) + 2e⁻ → Cu(s)",
+  "Overall (electrons balanced at 6): 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s)"
+ ],
+ "chem12a3-rr-7": [
+  "Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l)",
+  "Oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻",
+  "Multiply the oxidation by 5 so electrons cancel",
+  "Overall: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l)"
+ ],
+ "chem12a3-rr-8": [
+  "Cl going from 0 to −1 (reduced)",
+  "0 to +1 (oxidised)",
+  "Naming this disproportionation"
+ ],
+ "chem12a3-rr-24": [
+  "H₂S: S = −2 as each H is +1",
+  "S₈: S = 0 as it is an uncombined element",
+  "SO₂: S = +4 as each O is −2",
+  "SO₄²⁻: S = +6 since S + 4(−2) = −2"
+ ],
+ "chem12a3-rr-25": [
+  "Oxidation: SO₂(g) + 2H₂O(l) → SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻",
+  "Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l)",
+  "Multiply oxidation by 5 and reduction by 2 so 10 electrons cancel",
+  "Overall: 5SO₂(g) + 2MnO₄⁻(aq) + 2H₂O(l) → 5SO₄²⁻(aq) + 2Mn²⁺(aq) + 4H⁺(aq)"
+ ],
+ "chem12a3-rr-26": [
+  "Oxidation: Mg(s) → Mg²⁺(aq) + 2e⁻",
+  "Reduction: 2H⁺(aq) + 2e⁻ → H₂(g)",
+  "Overall: Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g)",
+  "Mg is the species oxidised (0 to +2)"
+ ],
+ "chem12a3-rr-27": [
+  "Fe changes from +3 to 0, so it is reduced",
+  "Al changes from 0 to +3, so it is oxidised",
+  "Oxidising agent is Fe₂O₃",
+  "Reducing agent is Al"
+ ],
+ "chem12a3-rr-28": [
+  "In the zinc reaction Zn changes from 0 to +2 and H changes from +1 to 0, so oxidation numbers change and it is redox",
+  "In the NaOH and HCl reaction every element keeps its oxidation number (Na +1, O −2, H +1, Cl −1), so it is not redox"
+ ],
+ "chem12a3-rr-29": [
+  "n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol",
+  "The mole ratio Mg : Cu is 1 : 1, so n(Cu) = 0.0200 mol",
+  "m(Cu) = 0.0200 × 63.5 = 1.27 g"
+ ],
+ "chem12a3-rr-30": [
+  "Electrons lost in oxidation cannot exist freely in solution, so they must be gained by another species in reduction",
+  "The number of electrons lost by the reducing agent equals the number gained by the oxidising agent"
+ ],
+ "chem12a3-rr-31": [
+  "Reduction: H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l)",
+  "Oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻",
+  "Overall (oxidation half-equation × 2): H₂O₂(aq) + 2Fe²⁺(aq) + 2H⁺(aq) → 2Fe³⁺(aq) + 2H₂O(l)"
+ ],
+ "chem12a3-rs-6": [
+  "Predicting a reaction",
+  "The electrochemical series reasoning (Pb²⁺ is a stronger oxidant than Zn²⁺)",
+  "The ionic equation"
+ ],
+ "chem12a3-rs-7": [
+  "Iron is a stronger reducing agent than copper (Fe²⁺/Fe is below Cu²⁺/Cu in the electrochemical series), so iron is oxidised and the container corrodes",
+  "Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s)"
+ ],
+ "chem12a3-rs-8": [
+  "(a) A > C > B > D, since each metal displaces only those below it",
+  "(b) D²⁺ is the strongest oxidising agent",
+  "Because D is the weakest reductant, its ion most readily gains electrons (every other metal can reduce D²⁺)"
+ ],
+ "chem12a3-rs-20": [
+  "A reddish-brown solid (copper) deposits on the magnesium",
+  "The blue colour of the solution fades",
+  "Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s)"
+ ],
+ "chem12a3-rs-21": [
+  "Place a strip of each metal into a solution of each of the other metals' nitrates (or a systematic set of pairs) and observe for deposits of metal",
+  "A reaction (metal deposit on the strip) shows the strip is more reactive than the metal in solution",
+  "Zinc displaces all three others, silver displaces none",
+  "Order from most to least reactive: Zn > Pb > Cu > Ag"
+ ],
+ "chem12a3-rs-22": [
+  "Oxidation: Al(s) → Al³⁺(aq) + 3e⁻",
+  "Reduction: Cu²⁺(aq) + 2e⁻ → Cu(s)",
+  "Overall: 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s)"
+ ],
+ "chem12a3-rs-23": [
+  "n(Zn) = 3.27 ÷ 65.4 = 0.0500 mol",
+  "Zn + Cu²⁺ → Zn²⁺ + Cu, so n(Cu) = n(Zn) = 0.0500 mol",
+  "m(Cu) = 0.0500 × 63.5 = 3.18 g"
+ ],
+ "chem12a3-rs-24": [
+  "Zinc lies below hydrogen in the reactivity series, so Zn is a stronger reducing agent than H₂ and can reduce H⁺ to H₂",
+  "Copper lies above hydrogen, so it is a weaker reducing agent than H₂ and cannot reduce H⁺"
+ ],
+ "chem12a3-rs-25": [
+  "Iron is a weaker reducing agent than magnesium (Fe²⁺/Fe lies above Mg²⁺/Mg in the electrochemical series)",
+  "So Fe(s) cannot transfer electrons to Mg²⁺ and no displacement occurs"
+ ],
+ "chem12a3-rs-26": [
+  "A reaction in which a more reactive metal transfers electrons to the ion of a less reactive metal, so the more reactive metal is oxidised and the ion is reduced to the metal",
+  "E.g. Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s)"
+ ],
+ "chem12a3-cd-6": [
+  "V₁ = 50.0 mL from c₁V₁ = c₂V₂",
+  "The method using a volumetric flask made up to the mark"
+ ],
+ "chem12a3-cd-7": [
+  "2.4 ppm",
+  "The molar mass of nitrate",
+  "3.9 × 10⁻⁵ mol L⁻¹"
+ ],
+ "chem12a3-cd-8": [
+  "First dilution: 0.500 × 10.0 ÷ 100.0 = 0.0500 mol L⁻¹",
+  "Second dilution: 0.0500 × 5.00 ÷ 50.0 = 0.00500 mol L⁻¹ (5.00 × 10⁻³ mol L⁻¹)",
+  "n(Cu²⁺) = 0.00500 × 0.0500 L = 2.50 × 10⁻⁴ mol (equal to the moles in the 5.00 mL aliquot)"
+ ],
+ "chem12a3-cd-26": [
+  "Na₃PO₄(s) → 3Na⁺(aq) + PO₄³⁻(aq)",
+  "[Na⁺] = 3 × 0.250 = 0.750 mol L⁻¹",
+  "[PO₄³⁻] = 0.250 mol L⁻¹"
+ ],
+ "chem12a3-cd-28": [
+  "A volumetric flask is calibrated to hold one precise volume when filled to its mark, whereas a beaker's graduations are only approximate",
+  "The solute is first dissolved in less water and then made up to the mark so that the total final volume of solution (not the volume of water added) is accurately known, giving an accurate concentration"
+ ],
+ "chem12a3-cd-29": [
+  "Use c₁V₁ = c₂V₂ (concentration in ppm is directly proportional to the amount of solute per volume)",
+  "V₁ = 25.0 × 100.0 ÷ 1000 = 2.50 mL",
+  "Pipette 2.50 mL of stock into a 100.0 mL volumetric flask, then add deionised water to the mark and mix by inverting"
+ ],
+ "chem12a3-cd-30": [
+  "c(MgCl₂) = 0.400 × 50.0 ÷ 200.0 = 0.100 mol L⁻¹",
+  "[Mg²⁺] = 0.100 mol L⁻¹",
+  "[Cl⁻] = 2 × 0.100 = 0.200 mol L⁻¹"
+ ],
+ "vce-chem12-cd-c1": [
+  "2.00 × 25.0 ÷ 500.0 = 0.100 M",
+  "5.0 mg ÷ 0.250 L = 20 ppm"
+ ],
+ "chem12a3-sl-6": [
+  "Both amounts: n(Ag⁺) = 0.0100 mol and n(Cl⁻) = 0.00450 mol",
+  "The ratio is 1:1, so Cl⁻ (NaCl) is limiting",
+  "m(AgCl) = 0.00450 × 143.4 = 0.645 g",
+  "Excess Ag⁺ = 0.0100 − 0.00450 = 0.00550 mol"
+ ],
+ "chem12a3-sl-7": [
+  "Both amounts: n(CaCO₃) = 0.0250 mol and n(HCl) = 0.0400 mol",
+  "0.0250 mol CaCO₃ would need 0.0500 mol HCl, so HCl is limiting",
+  "n(CO₂) = ½ × 0.0400 = 0.0200 mol",
+  "m = 0.0200 × 44.0 = 0.880 g"
+ ],
+ "chem12a3-sl-8": [
+  "One valid reason, such as: the reaction may not go to completion, or side reactions form other products",
+  "A second, separate reason, such as: product is lost during transfer, filtration or washing"
+ ],
+ "chem12a3-sl-22": [
+  "The limiting reactant is the reactant that is completely consumed first",
+  "Once it is used up the reaction stops, so no more product can form regardless of how much of the other reactants (in excess) remains"
+ ],
+ "chem12a3-sl-24": [
+  "n(Al) = 0.540 ÷ 27.0 = 0.0200 mol",
+  "n(HCl) = 1.00 × 0.0500 = 0.0500 mol",
+  "0.0200 mol Al needs 0.0600 mol HCl, so HCl is limiting",
+  "n(H₂) = 3/6 × 0.0500 = 0.0250 mol, V = 0.0250 × 24.8 = 0.620 L"
+ ],
+ "chem12a3-sl-26": [
+  "The limiting reactant depends on the amounts in mol available compared with the mole ratio in the balanced equation, not on mass",
+  "Substances have different molar masses and coefficients, so each mass must be converted to moles and compared with the stoichiometric ratio"
+ ],
+ "chem12a3-sl-28": [
+  "n(Pb²⁺) = 0.400 × 0.0250 = 0.0100 mol; n(I⁻) = 0.600 × 0.0250 = 0.0150 mol; 0.0100 mol Pb²⁺ needs 0.0200 mol I⁻, so I⁻ (KI) is limiting",
+  "n(PbI₂) = ½ × 0.0150 = 0.00750 mol",
+  "m = 0.00750 × 461.0 = 3.46 g",
+  "Pb²⁺ remaining = 0.0100 − 0.00750 = 0.00250 mol in 0.0500 L, so c = 0.0500 mol L⁻¹"
+ ],
+ "chem12a3-sl-30": [
+  "n(Na) = 4.60 ÷ 23.0 = 0.200 mol, which needs only 0.100 mol Cl₂",
+  "Cl₂ (0.150 mol) is in excess, so Na is the limiting reactant",
+  "n(NaCl) = 0.200 mol, m = 0.200 × 58.5 = 11.7 g"
+ ],
+ "chem12a3-sl-31": [
+  "CaCO₃(s) → CaO(s) + CO₂(g)",
+  "n(CaCO₃) = 5.00 ÷ 100.1 = 0.04995 mol, so theoretical m(CaO) = 0.04995 × 56.1 = 2.80 g",
+  "Percentage yield = 2.05 ÷ 2.80 × 100 = 73.2%"
+ ],
+ "chem12a3-gl-7": [
+  "T = 298 K",
+  "n(N₂) = PV ÷ RT = (120 × 60.0) ÷ (8.31 × 298) = 2.91 mol",
+  "n(NaN₃) = 2/3 × 2.91 = 1.94 mol",
+  "M(NaN₃) = 23.0 + 3 × 14.0 = 65.0 g mol⁻¹, so m = 1.94 × 65.0 = 126 g"
+ ],
+ "chem12a3-gl-8": [
+  "Heating makes the particles move faster",
+  "They hit the walls more often and with greater force",
+  "The volume is fixed, so the pressure rises"
+ ],
+ "chem12a3-gl-25": [
+  "Convert to kelvin: T₁ = 300 K, T₂ = 400 K",
+  "Combined gas law: P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂",
+  "V₂ = 2.50 × (200 ÷ 100) × (400 ÷ 300) = 6.67 L"
+ ],
+ "chem12a3-gl-28": [
+  "With a smaller volume, the gas particles strike the container walls more frequently, as they have less distance to travel between collisions",
+  "The average kinetic energy is unchanged (constant temperature), so the greater collision rate per unit area increases the pressure"
+ ],
+ "chem12a3-gl-29": [
+  "Gas particles are very far apart, so the volume of the gas is mostly empty space and the size of individual particles is negligible",
+  "The volume of a gas therefore depends only on the number of particles (at fixed T and P), not on their identity (Avogadro's hypothesis)"
+ ],
+ "chem12a3-gl-30": [
+  "At the same T and P, gas volumes are in the same ratio as the coefficients, so C₃H₈ : O₂ : CO₂ = 1 : 5 : 3",
+  "V(O₂) = 5 × 4.0 = 20 L",
+  "V(CO₂) = 3 × 4.0 = 12 L"
+ ],
+ "chem12a3-vt-6": [
+  "n(NaOH) = 0.1050 × 0.01685 = 1.769 × 10⁻³ mol = n(CH₃COOH) in the aliquot (1:1)",
+  "c(diluted) = 1.769 × 10⁻³ ÷ 0.02000 = 0.08846 mol L⁻¹",
+  "c(original) = 0.08846 × 10 (dilution factor 250.0/25.00) = 0.885 mol L⁻¹",
+  "0.885 × 60.0 = 53.1 g L⁻¹ = 5.31 % (m/v)"
+ ],
+ "chem12a3-vt-7": [
+  "Choosing phenolphthalein",
+  "Ethanoate making the equivalence point basic",
+  "The indicator needing to change in the steep region"
+ ],
+ "chem12a3-vt-8": [
+  "Two valid properties, such as high purity and a known, stable chemical formula",
+  "A third valid property, such as: does not absorb water or react with air, a high molar mass, or readily soluble",
+  "NaOH is unsuitable because it absorbs water from the air and reacts with atmospheric CO₂ (forming Na₂CO₃), so its mass does not reliably match the amount of NaOH"
+ ],
+ "chem12a3-vt-23": [
+  "Burette is rinsed with a small amount of the titrant (standard solution)",
+  "Pipette is rinsed with a small amount of the analyte solution it will measure",
+  "Conical flask is rinsed with deionised water only, because the water does not change the moles of analyte in the aliquot, whereas rinsing with analyte would add extra moles and make the titre too large"
+ ],
+ "chem12a3-vt-24": [
+  "The rough titre gives an approximate end point so that later titrations can add titrant dropwise near the end point for accuracy",
+  "Concordant titres (within 0.10 mL) show that the results are reproducible and that random errors are small, so the mean is reliable"
+ ],
+ "chem12a3-vt-25": [
+  "Accuracy is how close the result is to the true value",
+  "Precision is how close repeated measurements (titres) are to each other",
+  "A systematic error, such as a burette not rinsed with titrant or a consistently misread meniscus, shifts all titres the same way so they are concordant (precise) but the result is wrong (inaccurate)"
+ ],
+ "chem12a3-vt-26": [
+  "n(HCl) = 0.0950 × 0.02130 = 2.0235 × 10⁻³ mol = n(NH₃) in the aliquot (1:1)",
+  "c(diluted) = 2.0235 × 10⁻³ ÷ 0.02500 = 0.0809 mol L⁻¹",
+  "c(original) = 0.08094 × 50 (dilution factor 500.0/10.00) = 4.05 mol L⁻¹",
+  "4.047 × 17.0 = 68.8 g L⁻¹"
+ ],
+ "chem12a3-vt-27": [
+  "The equivalence point of a strong acid with a strong base is at pH 7, which lies within the range of bromothymol blue",
+  "The pH changes very steeply (from about 3 to 11) near equivalence, so a drop of titrant moves the pH through the whole range of the indicator",
+  "Therefore several indicators (such as phenolphthalein or methyl orange) give a nearly identical titre, whereas a weak acid has a smaller, higher-pH steep region so only some indicators are suitable"
+ ],
+ "chem12a3-vt-28": [
+  "n(H₂C₂O₄·2H₂O) = 0.6300 ÷ 126.0 = 5.000 × 10⁻³ mol, so c = 5.000 × 10⁻³ ÷ 0.1000 = 0.0500 mol L⁻¹",
+  "n(H₂C₂O₄) in aliquot = 0.0500 × 0.02000 = 1.000 × 10⁻³ mol",
+  "n(NaOH) = 2 × 1.000 × 10⁻³ = 2.000 × 10⁻³ mol",
+  "c(NaOH) = 2.000 × 10⁻³ ÷ 0.01940 = 0.103 mol L⁻¹"
+ ],
+ "chem12a3-vt-29": [
+  "Accurately weigh the required mass of the primary standard (for example by difference)",
+  "Dissolve it in a beaker with deionised water, then transfer the solution to the volumetric flask, rinsing the beaker and funnel into the flask",
+  "Add deionised water until the bottom of the meniscus sits on the calibration mark at eye level",
+  "Stopper and invert the flask several times to mix thoroughly"
+ ],
+ "chem12a3-ga-6": [
+  "m(H₂O) = 2.50 − 1.60 = 0.90 g, n(H₂O) = 0.90 ÷ 18.0 = 0.050 mol",
+  "n(CuSO₄) = 1.60 ÷ 159.6 = 0.0100 mol",
+  "Ratio H₂O : CuSO₄ = 0.050 ÷ 0.0100 ≈ 5, so x = 5 (CuSO₄·5H₂O)"
+ ],
+ "chem12a3-ga-8": [
+  "One error with its effect, such as: the precipitate is not dried to constant mass, so the result is overestimated",
+  "A second error with its effect, such as: fine precipitate passes through the filter paper, so the result is underestimated",
+  "Linking each error to the mass of precipitate measured"
+ ],
+ "chem12a3-ga-22": [
+  "Washing removes soluble impurities (such as excess precipitating reagent or spectator ions) that are stuck to the surface of the precipitate",
+  "If left, these would dry onto the precipitate, adding mass and making the calculated amount of analyte too high"
+ ],
+ "chem12a3-ga-23": [
+  "Accurately weigh the sample and dissolve it in distilled water",
+  "Add excess silver nitrate solution so that all chloride ions precipitate as AgCl",
+  "Filter the mixture and wash the precipitate with distilled water",
+  "Dry the precipitate to constant mass, weigh it and use the mole ratio n(Cl⁻) = n(AgCl) to calculate the percentage of chloride"
+ ],
+ "chem12a3-ga-27": [
+  "Not all of the analyte ions are precipitated, because the precipitating agent is the limiting reactant",
+  "The mass of precipitate is lower than it should be, so the calculated mass of analyte is too low"
+ ],
+ "chem12a3-ga-28": [
+  "The mass is still decreasing, so the precipitate has not reached constant mass and still contains water",
+  "The student should reheat the precipitate and cool it in a desiccator to prevent water being reabsorbed",
+  "Reweigh, repeating until two successive masses agree"
+ ],
+ "chem12a3-ga-29": [
+  "It must be very insoluble, so that almost none is lost in the filtrate or during washing",
+  "It must have a known formula (composition), so that the amount of analyte can be calculated from its mass"
+ ],
+ "chem12a3-cu-7": [
+  "Greatest sensitivity (largest absorbance change per concentration)",
+  "The flat peak reducing the effect of small wavelength shifts"
+ ],
+ "chem12a3-cu-8": [
+  "Absorbance depending on the instrument and conditions",
+  "The curve converting absorbance to concentration",
+  "Linearity only being known within the standards"
+ ],
+ "chem12a3-cu-22": [
+  "Use c₁V₁ = c₂V₂: V₁ = 20 × 100.0 ÷ 100 = 20 mL of stock required",
+  "Measure 20.0 mL of the stock accurately using a pipette (or burette) and transfer it to a 100.0 mL volumetric flask",
+  "Add deionised water up to the mark, stopper and invert several times to mix thoroughly"
+ ],
+ "chem12a3-cu-23": [
+  "The calibration is linear through the origin with a slope of 0.24 per mmol L⁻¹ (0.12 ÷ 0.50)",
+  "c = 0.30 ÷ 0.24 = 1.25 mmol L⁻¹",
+  "n = 1.25 × 10⁻³ mol L⁻¹ × 0.0250 L = 3.1 × 10⁻⁵ mol"
+ ],
+ "chem12a3-cu-24": [
+  "The reagent reacts with the analyte to form a coloured species that absorbs in the visible region, so absorbance can be measured",
+  "The reagent is added in excess/fixed amounts so that all the analyte reacts and the colour intensity (absorbance) is proportional to the analyte concentration"
+ ],
+ "chem12a3-cu-25": [
+  "The absorbance is no longer proportional to concentration at high concentrations, so the calibration is unreliable beyond the linear range and concentrations cannot be read accurately",
+  "The sample should be diluted by a known factor so that its absorbance falls within the linear range, then the dilution factor is applied to the result"
+ ],
+ "chem12a3-cu-26": [
+  "Concentration of diluted solution = 0.48 ÷ 0.040 = 12 mg L⁻¹",
+  "Dilution factor = 100.0 ÷ 1.00 = 100, so the 250.0 mL solution is 1200 mg L⁻¹",
+  "Mass of Cu = 1200 mg L⁻¹ × 0.2500 L = 300 mg",
+  "% Cu = 300 ÷ 500 × 100 = 60%"
+ ],
+ "chem12a3-cu-27": [
+  "Rinse the cuvette with a small amount of the solution to be measured, and avoid air bubbles in the light path",
+  "Wipe the clear faces clean and handle only by the frosted sides; place the cuvette in the same orientation each time"
+ ],
+ "chem12a3-cu-28": [
+  "White light contains all visible wavelengths, and the solution absorbs light of some wavelengths (mainly green, around 530 nm) as electrons are promoted to higher energy levels",
+  "The remaining wavelengths (red and blue/violet) are transmitted",
+  "The transmitted light combines to give the complementary colour, so the solution appears purple"
+ ],
+ "chem12a3-cu-29": [
+  "Absorbance is directly proportional to the concentration of the absorbing species",
+  "Absorbance is also directly proportional to the path length of the cuvette"
+ ],
+ "chem12a3-cu-30": [
+  "Prepare standard solutions of known Cu²⁺ concentration and measure their absorbance at the wavelength of maximum absorbance",
+  "Plot absorbance against concentration to give a straight-line calibration curve",
+  "Measure the absorbance of the sample (diluting if it is out of range) and read its concentration from the curve, allowing for any dilution"
+ ],
+ "chem12a3-go-6": [
+  "CO₂(g) ⇌ CO₂(aq)",
+  "CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq)",
+  "H₂CO₃(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + H₃O⁺(aq), which lowers the pH"
+ ],
+ "chem12a3-go-7": [
+  "The shell-forming equation needing carbonate",
+  "H₃O⁺ converting carbonate to hydrogencarbonate",
+  "Existing shells dissolving"
+ ],
+ "chem12a3-go-8": [
+  "The natural effect",
+  "The enhanced effect being human-caused",
+  "Methane absorbing infrared radiation much more strongly per molecule"
+ ],
+ "chem12a3-go-22": [
+  "[H₃O⁺] = 10⁻ᵖᴴ, so initial [H₃O⁺] = 10⁻⁸·² = 6.3 × 10⁻⁹ M",
+  "Final [H₃O⁺] = 10⁻⁷·⁹ = 1.3 × 10⁻⁸ M",
+  "The ratio is 10⁰·³ ≈ 2.0, so [H₃O⁺] doubles"
+ ],
+ "chem12a3-go-23": [
+  "CO₂: burning fossil fuels (or land clearing)",
+  "CH₄: livestock digestion, landfill or rice paddies (or gas leaks)",
+  "N₂O: use of nitrogen-based fertilisers (or some industrial processes)"
+ ],
+ "chem12a3-go-28": [
+  "The dissolving of CO₂ is exothermic: CO₂(g) ⇌ CO₂(aq), ΔH < 0",
+  "A rise in temperature favours the endothermic (reverse) reaction, so the equilibrium shifts left and less CO₂ stays dissolved",
+  "Less CO₂ is absorbed by the oceans, so more remains in the atmosphere, strengthening the enhanced greenhouse effect"
+ ],
+ "chem12a3-go-29": [
+  "CO₂-e from methane = 150 × 28 = 4200 t",
+  "CO₂-e from nitrous oxide = 4.0 × 265 = 1060 t",
+  "Total = 4200 + 1060 = 5260 t (5.3 × 10³ t) CO₂-equivalent"
+ ],
+ "chem12a3-go-30": [
+  "C(s) + O₂(g) → CO₂(g)",
+  "n(C) = 1.00 × 10⁶ ÷ 12.0 = 8.33 × 10⁴ mol = n(CO₂)",
+  "m(CO₂) = 8.33 × 10⁴ × 44.0 = 3.67 × 10⁶ g (3.67 × 10³ kg)",
+  "V(CO₂) = 8.33 × 10⁴ × 24.8 = 2.07 × 10⁶ L"
+ ],
+ "vce-chem12-challenge-2": [
+  "n(Mg) = 0.099 mol and n(O) = 0.10 mol",
+  "The ratio is 1 : 1, so the formula is MgO"
+ ],
+ "vce-chem12-challenge-10": [
+  "Both have similar dispersion forces because their molar masses are similar",
+  "Butan-1-ol also forms hydrogen bonds between its O–H groups, which need more energy to overcome"
+ ],
+ "vce-chem12-chromatography-9": [
+  "The R_{f} value depends on how strongly a component is attracted to the stationary and mobile phases",
+  "Changing the solvent, the stationary phase or the temperature changes these attractions, and so changes the R_{f} value"
+ ],
+ "vce-chem12-chromatography-10": [
+  "Distance of first = 0.45 × 12.0 = 5.4 cm",
+  "Distance of second = 0.70 × 12.0 = 8.4 cm",
+  "Separation = 8.4 − 5.4 = 3.0 cm"
+ ],
+ "vce-chem12-chromatography-11": [
+  "Put small spots of both inks on a pencil line near the bottom of the same piece of paper",
+  "Stand the paper in a suitable solvent with the line above the solvent’s surface",
+  "Remove the paper when the solvent is near the top and mark the solvent front",
+  "Compare the R_{f} values and colours of the yellow spots: a match suggests that the dyes are the same"
+ ],
+ "vce-chem12-critical-elements-biomass-and-bioplastics-10": [
+  "In addition polymerisation, monomers with a carbon–carbon double bond join as the double bond opens, and the polymer is the only product",
+  "In condensation polymerisation, functional groups on the monomers react with each other",
+  "A small molecule such as water is also formed"
+ ],
+ "vce-chem12-critical-elements-biomass-and-bioplastics-11": [
+  "Hydrolysis uses water to break the bonds between the monomer units",
+  "This gives back the monomers (or other small molecules)",
+  "These can be purified and polymerised again, so less new raw material is needed and less waste is produced"
+ ],
+ "vce-chem12-critical-elements-biomass-and-bioplastics-13": [
+  "HDPE",
+  "It has long non-polar chains with strong C–C bonds, so it isn’t broken down by water",
+  "PLA has ester links that can be hydrolysed, so it could weaken over many years"
+ ],
+ "vce-chem12-critical-elements-biomass-and-bioplastics-14": [
+  "Corn is renewable, and it takes in CO₂ as it grows",
+  "However, growing it needs land, water and fertiliser, which could be used for food",
+  "The plastic may still last for a long time or need special composting conditions",
+  "So the claim isn’t always true, and the whole life cycle should be compared"
+ ],
+ "vce-chem12-acids-and-redox-in-society-10": [
+  "(a) CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+  "(b) Mg(OH)₂(s) + 2HCl(aq) → MgCl₂(aq) + 2H₂O(l)",
+  "Reaction (a) produces carbon dioxide gas in the stomach"
+ ],
+ "vce-chem12-acids-and-redox-in-society-12": [
+  "[H₃O⁺] at pH 4.0 = 10⁻⁴·⁰ mol L⁻¹, and at pH 5.6 = 10⁻⁵·⁶ mol L⁻¹",
+  "The ratio is 10¹·⁶, so it is about 40 times higher near the power station",
+  "Acid reacts with the calcium carbonate in marble, so the surface of the statue is worn away"
+ ],
+ "vce-chem12-acids-and-redox-in-society-13": [
+  "Oxidation: Mg(s) → Mg²⁺(aq) + 2e⁻",
+  "Reduction: Ag⁺(aq) + e⁻ → Ag(s)",
+  "Overall: Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s)",
+  "The oxidising agent is Ag⁺(aq)"
+ ],
+ "vce-chem12-acids-and-redox-in-society-14": [
+  "The nail in salt water rusts fastest",
+  "Dissolved ions make the water a better conductor, which speeds up the transfer of electrons",
+  "The nail in boiled water under oil rusts slowest",
+  "Boiling removes dissolved oxygen, and the oil stops more from dissolving"
+ ],
+ "vce-chem12-acids-and-redox-in-society-15": [
+  "If the reactants touch, electrons pass directly from one to the other, and the energy is released as heat",
+  "If they are separated, the electrons have to travel through the wire, where they can do useful work, such as lighting an LED"
+ ],
+ "vce-chem12-solubility-curves-salinity-and-water-quality-9": [
+  "Mass dissolved at 40 °C = 64 × 2.5 = 160 g",
+  "Mass that stays dissolved at 20 °C = 32 × 2.5 = 80 g",
+  "Mass of crystals = 160 − 80 = 80 g"
+ ],
+ "vce-chem12-solubility-curves-salinity-and-water-quality-10": [
+  "Heat 100 g of water to 60 °C and keep the temperature constant",
+  "Add 60 g of the solid and stir until no more dissolves",
+  "If it all dissolves, the solid is X, and if some is left, the solid is Y"
+ ],
+ "vce-chem12-solubility-curves-salinity-and-water-quality-11": [
+  "Fe³⁺ ions react with phosphate ions to form an insoluble solid",
+  "Fe³⁺(aq) + PO₄³⁻(aq) → FePO₄(s)",
+  "The precipitate settles and can be filtered out"
+ ],
+ "vce-chem12-solubility-curves-salinity-and-water-quality-12": [
+  "Percentage = 0.36 ÷ 20.0 × 100 = 1.8%",
+  "Assumption: all of the soluble salt dissolved and passed through the filter (or: the solid left was completely dry)"
+ ],
+ "vce-chem12-solubility-curves-salinity-and-water-quality-13": [
+  "A high total amount can make water unpleasant or harmful to drink even if each ion is common",
+  "Some ions, such as lead(II) or arsenic species, are toxic at very low concentrations that hardly change the conductivity"
+ ],
+ "vce-chem12-green-chemistry-and-research-9": [
+  "In a linear economy, sand is mined, the jar is made, used once and thrown away",
+  "In a circular economy, the jar is refilled, or it is melted to make new glass",
+  "So materials stay in use for longer, and less raw material and energy are needed and less waste is made"
+ ],
+ "vce-chem12-green-chemistry-and-research-10": [
+  "With carbon (or carbon monoxide), the by-product is CO₂",
+  "With hydrogen, the by-product is water: Fe₂O₃ + 3H₂ → 2Fe + 3H₂O",
+  "The hydrogen must itself be made with low emissions, for example by electrolysis with renewable electricity"
+ ],
+ "vce-chem12-green-chemistry-and-research-11": [
+  "The toxin (cycasin) is a polar substance that dissolves in water",
+  "Crushing increases the surface area in contact with water, so the toxin dissolves faster",
+  "Running water carries the dissolved toxin away and keeps the concentration outside the seeds low, so more can leave"
+ ],
+ "vce-chem12-green-chemistry-and-research-12": [
+  "Energy used or CO₂ released in making and recycling each container",
+  "The percentage of each that is recycled (or the mass per container, which affects transport)",
+  "Check whether the authors are independent experts and whether other sources report similar values"
+ ],
+ "vce-chem12-designing-a-chemistry-investigation-7": [
+  "The outlier is 19.60 mL",
+  "Mean = (18.45 + 18.50 + 18.40) ÷ 3 = 18.45 mL",
+  "The other three titres agree within 0.10 mL, and 19.60 mL is likely to be due to a mistake, such as overshooting the end point"
+ ],
+ "vce-chem12-designing-a-chemistry-investigation-8": [
+  "Percentage error = (27.0 − 24.8) ÷ 24.8 × 100 = 8.9%",
+  "The gas contained water vapour (or was warmer than 25 °C), so its volume was too large"
+ ],
+ "vce-chem12-designing-a-chemistry-investigation-9": [
+  "Hazard: 2 mol L⁻¹ hydrochloric acid is an irritant",
+  "Risk: it could splash into the eyes or onto skin",
+  "Control 1: wear safety glasses and gloves",
+  "Control 2: use small volumes, and rinse any splash with plenty of water"
+ ],
+ "vce-chem12-designing-a-chemistry-investigation-10": [
+  "A law describes a pattern in observations, such as pressure and volume being inversely proportional at constant temperature",
+  "A theory explains why the pattern occurs, such as particles hitting the walls more often in a smaller volume"
+ ],
+ "vce-chem12-designing-a-chemistry-investigation-11": [
+  "For example: how does the type of juice (orange, apple or pineapple) affect the concentration of vitamin C?",
+  "Control the volume of juice tested",
+  "Control the concentration of the solution that it is titrated with",
+  "Repeat each titration until there are concordant titres"
+ ]
+}

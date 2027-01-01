@@ -1,0 +1,900 @@
+{
+ "psych34a1-div-6": [
+  "CNS consists of the brain and spinal cord and processes information and coordinates responses",
+  "PNS consists of all the nerves outside the brain and spinal cord (e.g. spinal nerves, cranial nerves) and carries messages between the CNS and the rest of the body",
+  "Any correct component of each (e.g. brain / somatic nervous system)"
+ ],
+ "psych34a1-div-7": [
+  "The autonomic system controlling involuntary organs",
+  "The sympathetic system raising heart rate",
+  "The parasympathetic system returning it to normal"
+ ],
+ "psych34a1-div-8": [
+  "(a) Somatic nervous system",
+  "Motor neurons carried a command to the skeletal muscles in his arm",
+  "Autonomic nervous system, specifically the sympathetic nervous system",
+  "The involuntary increase in heart rate is an arousal response to a perceived threat"
+ ],
+ "psych34a1-div-14": [
+  "The somatic nervous system carries sensory information to the CNS and motor commands to skeletal muscles for voluntary movement",
+  "The autonomic nervous system controls involuntary functions of internal organs and glands, such as heart rate, digestion and pupil size, through the sympathetic and parasympathetic branches"
+ ],
+ "psych34a1-div-15": [
+  "The central nervous system is damaged, because the spinal cord is part of it",
+  "One lost function explained, such as voluntary movement of the legs, or sensation from the lower body"
+ ],
+ "psych34a1-con-6": [
+  "Defining the reflex as automatic and involuntary",
+  "The sensory–interneuron–motor pathway through the spinal cord",
+  "The brain not being needed"
+ ],
+ "psych34a1-con-7": [
+  "Conscious responses involve awareness and voluntary control with the brain processing information",
+  "Unconscious responses occur automatically without awareness or brain-based decision making",
+  "Conscious responses are slower and unconscious responses are usually faster",
+  "An example of each, such as deciding to catch a ball and a spinal reflex"
+ ],
+ "psych34a1-con-8": [
+  "Identifying a spinal reflex",
+  "The sensory–interneuron–motor pathway",
+  "Processing at the spinal cord",
+  "Its speed beating conscious control"
+ ],
+ "psych34a1-con-10": [
+  "The interneuron relaying the signal from the sensory to the motor neuron inside the spinal cord",
+  "Linking this to the rapid reflex response or the later message to the brain"
+ ],
+ "psych34a1-ntm-6": [
+  "Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate",
+  "Inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA",
+  "Both bind to receptor sites on the postsynaptic neuron"
+ ],
+ "psych34a1-ntm-7": [
+  "An action potential arrives at the axon terminal of the presynaptic neuron",
+  "Vesicles release neurotransmitter into the synaptic gap",
+  "Neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron",
+  "This has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire"
+ ],
+ "psych34a1-ntm-8": [
+  "Glutamate acting directly at one synapse",
+  "A neuromodulator regulating other neurotransmitters' effects",
+  "It acting across many neurons"
+ ],
+ "psych34a1-ntm-11": [
+  "The neurotransmitter may be broken down by enzymes in the synaptic gap (for example, acetylcholine broken down by acetylcholinesterase)",
+  "It may be taken back into the presynaptic neuron (reuptake), or diffuse away",
+  "Removal is needed so that the postsynaptic neuron is not continuously stimulated, which keeps signalling precise and allows the neuron to respond to new signals"
+ ],
+ "psych34a1-ntm-12": [
+  "The drug binding to receptor sites because of its complementary shape",
+  "Explaining the resulting effect (mimicking or blocking the neurotransmitter and changing the postsynaptic response)"
+ ],
+ "psych34a1-ltp-6": [
+  "LTP as a lasting strengthening of synapses after repeated stimulation",
+  "Easier signalling between those neurons",
+  "Its role in learning and memory"
+ ],
+ "psych34a1-ltp-7": [
+  "Glutamate release and binding",
+  "Repeated stimulation increasing receptor activity",
+  "The strengthened synapse"
+ ],
+ "psych34a1-ltp-8": [
+  "LTP strengthens synaptic connections after high-frequency/repeated activity",
+  "LTD weakens synaptic connections after low-frequency/infrequent activity",
+  "LTP supports the formation and consolidation of memories",
+  "LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning"
+ ],
+ "psych34a1-ltp-11": [
+  "Pruning removes synapses that are weak or rarely used",
+  "This frees up resources and makes the remaining, frequently used pathways more efficient"
+ ],
+ "psych34a1-ltp-13": [
+  "Repeated activation strengthening the pathway through LTP",
+  "A single session not providing sufficient or continued strengthening"
+ ],
+ "psych34a1-gas-6": [
+  "The alarm reaction as the first response",
+  "The shock phase's temporary drop in resistance",
+  "Counter-shock with sympathetic activation and hormone release"
+ ],
+ "psych34a1-gas-7": [
+  "Adrenaline's fast, immediate effects from the adrenal medulla",
+  "Cortisol's slower, longer action via the HPA axis",
+  "Prolonged cortisol's health effects"
+ ],
+ "psych34a1-gas-8": [
+  "Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal",
+  "Over time her bodily resources were depleted so she has entered the exhaustion stage",
+  "In exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds",
+  "Feeling drained reflects depleted energy resources from sustained cortisol and arousal"
+ ],
+ "psych34a1-gas-12": [
+  "Heart rate and blood flow to skeletal muscles increase so that more oxygen and glucose reach the muscles, preparing the body for action. Breathing rate increases to take in more oxygen, and blood flow is redirected away from the digestive system and skin towards the muscles and brain",
+  "The pupils may dilate to let in more light and improve vision"
+ ],
+ "psych34a1-gas-13": [
+  "The body continuing to use resources or cortisol staying high during resistance",
+  "A harmful effect of sustained stress hormones (e.g. suppressed immunity)",
+  "Entering exhaustion and becoming more vulnerable to illness"
+ ],
+ "psych34a1-tmc-6": [
+  "Primary appraisal judging the event's relevance and stressfulness",
+  "Secondary appraisal judging coping resources",
+  "Inadequate resources increasing stress"
+ ],
+ "psych34a1-tmc-7": [
+  "Primary appraisal as a stressful challenge",
+  "Secondary appraisal identifying her experience and practice time",
+  "Viewing it as a challenge with lower stress",
+  "Linking to coping choices"
+ ],
+ "psych34a1-tmc-8": [
+  "Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices)",
+  "Limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity",
+  "Appraisal is difficult to measure objectively and relies on self-report"
+ ],
+ "psych34a1-tmc-12": [
+  "Stress involving interaction between person and environment",
+  "Explaining that appraisal and coping by the person shape the stress experience rather than the event alone"
+ ],
+ "psych34a1-gba-6": [
+  "Signals travel from the brain to the gut (e.g. stress altering digestion)",
+  "Signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response)"
+ ],
+ "psych34a1-gba-7": [
+  "Defining gut microbiota",
+  "Their influence on neurotransmitters such as serotonin",
+  "Pathways to the brain such as the vagus nerve"
+ ],
+ "psych34a1-gba-8": [
+  "Probiotics may alter the composition of gut microbiota",
+  "This changes production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety",
+  "A limitation, such as self-reported stress and anxiety, or other lifestyle variables not being controlled",
+  "A link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly"
+ ],
+ "psych34a1-gba-11": [
+  "One route is the vagus nerve, which carries signals directly from the enteric nervous system and gut to the brainstem",
+  "Another route is through the bloodstream: gut microbes and gut cells produce chemicals such as serotonin, short-chain fatty acids and immune signalling molecules that can influence the brain indirectly (for example via the immune system and HPA axis)"
+ ],
+ "psych34a1-gba-12": [
+  "A valid effect on the gut",
+  "Linking it to brain-to-gut signalling via the stress response"
+ ],
+ "psych34a1-cop-6": [
+  "Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support",
+  "Avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating",
+  "Correct example of each"
+ ],
+ "psych34a1-cop-7": [
+  "Effectiveness depending on the situation",
+  "One strategy being adaptive in one context and not another",
+  "An example contrasting two contexts"
+ ],
+ "psych34a1-cop-8": [
+  "Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working",
+  "It is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not",
+  "This leads to more effective stress management and better psychological wellbeing"
+ ],
+ "psych34a1-cop-10": [
+  "The short-term benefit (temporary relief)",
+  "The long-term harm (the problem remains or worsens)"
+ ],
+ "psych34a1-cop-11": [
+  "A stressor the person cannot control at that time, with a matching avoidance strategy",
+  "Explaining why approaching it would not help"
+ ],
+ "psych34a1-cc-6": [
+  "NS (before conditioning): the school bell",
+  "UCS: the free lunch/food",
+  "UCR: salivation in response to the food",
+  "CS (after conditioning): the school bell",
+  "CR: salivation in response to the bell alone"
+ ],
+ "psych34a1-cc-7": [
+  "Acquisition as forming the association",
+  "Repeated NS–UCS pairing",
+  "The NS coming just before the UCS"
+ ],
+ "psych34a1-cc-8": [
+  "Naming spontaneous recovery",
+  "Describing the reappearance after rest",
+  "Concluding extinction suppresses rather than erases learning"
+ ],
+ "psych34a1-cc-10": [
+  "Acquisition: the neutral stimulus (a dog) is followed by an unconditioned stimulus (a painful bite) that naturally causes fear, so the dog becomes a conditioned stimulus that causes fear on its own",
+  "Extinction: if the person meets dogs many times without being bitten, the fear response gradually weakens and disappears",
+  "Spontaneous recovery: after a rest period the fear reappears, usually in a weaker form, without any further bites, which shows that the association was not completely lost"
+ ],
+ "psych34a1-cc-11": [
+  "The food being paired with a cause of illness (the unconditioned stimulus)",
+  "The food alone then producing nausea as a conditioned response"
+ ],
+ "psych34a1-cc-12": [
+  "Defining the unconditioned stimulus as naturally producing the response",
+  "Defining the conditioned stimulus as initially neutral and producing the learned response after pairing"
+ ],
+ "psych34a1-cc-13": [
+  "Unconditioned stimulus: the mild shock",
+  "Unconditioned response: freezing in response to the shock",
+  "Conditioned stimulus: the tone, after the pairings",
+  "Conditioned response: freezing in response to the tone alone"
+ ],
+ "psych34a1-oc-6": [
+  "Antecedent: play time finishes (or being asked to tidy up)",
+  "Behaviour: she puts her toys away",
+  "Consequence: she receives a sticker (positive reinforcement)",
+  "Effect: the behaviour is more likely to be repeated in the future"
+ ],
+ "psych34a1-oc-7": [
+  "Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour",
+  "An example, such as a dog receiving a treat for sitting",
+  "Negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour",
+  "An example, such as taking painkillers to remove a headache"
+ ],
+ "psych34a1-oc-8": [
+  "One reason, such as punishment not being delivered consistently or immediately",
+  "A second reason, such as detention not being aversive, or giving the student attention",
+  "An alternative, such as positive reinforcement: praise or a reward for arriving on time"
+ ],
+ "psych34a1-oc-10": [
+  "Positive punishment with an example",
+  "Negative punishment with an example",
+  "Stating that both make the behaviour less likely"
+ ],
+ "psych34a1-oc-11": [
+  "Naming the antecedent and behaviour",
+  "Food as positive reinforcement that strengthened sitting",
+  "Linking the loss of that consequence to the drop in behaviour"
+ ],
+ "psych34a1-obs-6": [
+  "Attention: the observer pays attention to the model's behaviour",
+  "Retention: the observer stores the behaviour in memory",
+  "Reproduction: the observer is physically able to replicate the behaviour",
+  "Motivation: the observer has a reason or desire to perform the behaviour",
+  "Reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated"
+ ],
+ "psych34a1-obs-7": [
+  "Children watching an aggressive model",
+  "Them later imitating specific aggressive acts",
+  "Concluding learning occurred without direct reinforcement"
+ ],
+ "psych34a1-obs-8": [
+  "Attention: Lena watched and focused on the baker's technique",
+  "Reproduction: Lena tries to physically replicate the behaviour from memory",
+  "Reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete",
+  "With more practice and feedback her reproduction can improve"
+ ],
+ "psych34a1-obs-10": [
+  "In operant conditioning a person learns through the consequences of their own behaviour, whereas in observational learning they learn by watching a model",
+  "In operant conditioning the learner must perform the behaviour in order to learn, whereas in observational learning a behaviour can be learned and stored without being performed at the time"
+ ],
+ "psych34a1-obs-11": [
+  "The behaviour being learned and retained without being performed",
+  "Later performance depending on motivation and opportunity"
+ ],
+ "psych34a1-obs-12": [
+  "Attention to a suitable model",
+  "Supporting retention or reproduction",
+  "Motivation or reinforcement"
+ ],
+ "psych34a1-obs-13": [
+  "Children may imitate aggressive or dangerous behaviour that they are shown, so taking part could cause them or others harm",
+  "Researchers should show only behaviour that carries little risk, stop if a child becomes distressed, and debrief the child and their parent or guardian afterwards so that any effects are dealt with"
+ ],
+ "psych34a2-atsi-6": [
+  "A feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines)",
+  "Explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context)"
+ ],
+ "psych34a2-atsi-7": [
+  "One culturally appropriate strategy, such as inviting a local Elder to share stories",
+  "How it aids learning, such as by holding knowledge in relevant oral stories",
+  "A second strategy, such as taking learning outdoors onto Country",
+  "How it aids learning, such as by linking knowledge to place, with landmarks as retrieval cues"
+ ],
+ "psych34a2-atsi-8": [
+  "Encoding in song and story",
+  "Linking knowledge to landmarks on Country",
+  "Repetition and community checking across generations"
+ ],
+ "psych34a2-atsi-12": [
+  "A clear difference, such as learning being patterned on Country rather than separated from the place being studied",
+  "Detail about both approaches, such as observing, taking part and listening to stories, compared with written material and tests"
+ ],
+ "psych34a2-asm-6": [
+  "Iconic memory is the sensory memory for visual information",
+  "Echoic memory is the sensory memory for auditory information",
+  "Iconic memory lasts under half a second, and echoic memory lasts about 3 to 4 seconds"
+ ],
+ "psych34a2-asm-7": [
+  "She must attend to the number so it moves from sensory memory to short-term memory",
+  "She needs to rehearse it (e.g. maintenance or elaborative rehearsal)",
+  "Rehearsal transfers it to long-term memory",
+  "If interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM"
+ ],
+ "psych34a2-asm-8": [
+  "Describing primacy and recency",
+  "Primacy reflecting rehearsal into LTM",
+  "Recency reflecting items still in STM"
+ ],
+ "psych34a2-asm-12": [
+  "Sensory memory holds incoming sensory information very briefly (iconic memory for less than a second, echoic memory for about 3 to 4 seconds) and has a very large capacity",
+  "Short-term memory holds about 7 ± 2 items for about 12 to 30 seconds without rehearsal",
+  "Long-term memory has a potentially unlimited capacity and can hold information for a lifetime"
+ ],
+ "psych34a2-asm-13": [
+  "Defining maintenance rehearsal",
+  "Defining elaborative rehearsal",
+  "Concluding that elaborative rehearsal is more effective and why"
+ ],
+ "psych34a2-asm-14": [
+  "The limited capacity of STM (about 7 items)",
+  "Chunking reducing the number of items"
+ ],
+ "psych34a2-asm-15": [
+  "One strength, such as separate stores with different capacities and durations, supported by evidence from patients with hippocampal damage",
+  "One limitation, such as treating long-term memory as one store"
+ ],
+ "psych34a2-eim-6": [
+  "Episodic memory",
+  "An example, such as remembering your 10th birthday party",
+  "Semantic memory",
+  "An example, such as knowing that Canberra is the capital of Australia"
+ ],
+ "psych34a2-eim-7": [
+  "Procedural (implicit) memory",
+  "He can perform the skill without conscious recall of how",
+  "Episodic (explicit) memory failure/absence",
+  "He can’t consciously recall the time and place of the learning"
+ ],
+ "psych34a2-eim-8": [
+  "Explicit and implicit memory using separate systems",
+  "Hippocampal damage blocking new explicit memories",
+  "The intact cerebellum supporting skill learning"
+ ],
+ "psych34a2-eim-12": [
+  "Explicit memory involves conscious recall, while implicit memory influences behaviour without conscious awareness",
+  "An example of each, such as recalling what you did on the weekend (explicit) and riding a bike (implicit)"
+ ],
+ "psych34a2-brm-6": [
+  "Hippocampus: involved in encoding new explicit memories",
+  "It consolidates them, and they’re then stored in the neocortex",
+  "Cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses"
+ ],
+ "psych34a2-brm-7": [
+  "Childhood memories were already consolidated and are stored in the neocortex, so remain accessible",
+  "Damaged hippocampus prevents consolidation of new explicit (episodic) memories",
+  "So recent conversations are not recalled",
+  "Learning a sport is implicit procedural memory, involving the cerebellum, which is intact"
+ ],
+ "psych34a2-brm-8": [
+  "The hippocampus encoding the factual details",
+  "The amygdala processing fear and strengthening consolidation",
+  "The combined, more vivid memory"
+ ],
+ "psych34a2-brm-10": [
+  "The amygdala's role in emotional/fear memory",
+  "The resulting effect such as intact factual memory but reduced emotional response or fear learning"
+ ],
+ "psych34a2-brm-11": [
+  "Long-term storage of explicit memories in the neocortex",
+  "The hippocampus consolidating them first"
+ ],
+ "psych34a2-ama-6": [
+  "Autobiographical memory is memory of events and information about one's own life",
+  "It draws on episodic memory (personal events and experiences)",
+  "It also draws on semantic memory (personal facts, such as where you went to school)"
+ ],
+ "psych34a2-ama-7": [
+  "Imagery adding sensory vividness",
+  "Facts being retrieved without imagery",
+  "Concluding imagery isn't necessary but shapes the quality of recall"
+ ],
+ "psych34a2-ama-8": [
+  "Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased",
+  "A way to address it, such as adding objective tasks that need imagery, or using a validated scale",
+  "How that deals with the limitation, such as by not relying on a personal rating"
+ ],
+ "psych34a2-ama-10": [
+  "Imagining the future draws on details from episodic memory, which depends on the hippocampus",
+  "So if those details can’t be formed or retrieved, there is less to build a future scene from, and imagined futures are vague"
+ ],
+ "psych34a2-ama-12": [
+  "Autobiographical memory as personal life events/knowledge about oneself with an example",
+  "Semantic memory as general world knowledge with an example"
+ ],
+ "psych34a2-ama-13": [
+  "The role of emotion or the amygdala in strengthening memory",
+  "Rehearsal/retelling or personal relevance increasing recall (accept both ideas)"
+ ],
+ "psych34a2-ama-14": [
+  "Imagery as an additional memory cue for people who can form images",
+  "People with aphantasia relying on non-visual strategies such as verbal ones"
+ ],
+ "psych34a2-alz-6": [
+  "One change, such as amyloid plaques between neurons",
+  "A second change, such as tau tangles within neurons, loss of neurons, or shrinkage of the hippocampus"
+ ],
+ "psych34a2-alz-7": [
+  "Damage to the hippocampus affects consolidation of new explicit memories",
+  "So recent events and repeated questions are forgotten",
+  "Making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later",
+  "Her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected"
+ ],
+ "psych34a2-alz-8": [
+  "As neurons are lost, memory, language and reasoning decline",
+  "This leads to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care",
+  "Family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes"
+ ],
+ "psych34a2-alz-10": [
+  "Brain imaging can show shrinkage (atrophy), such as in the hippocampus, and track changes over time in a living person",
+  "A post-mortem allows brain tissue to be examined under a microscope, which shows amyloid plaques and neurofibrillary tangles directly"
+ ],
+ "psych34a2-alz-11": [
+  "Difficulty forming new explicit memories, with an example",
+  "Another early change in thinking or language"
+ ],
+ "psych34a2-mne-6": [
+  "A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar",
+  "Example: acronym, acrostic, method of loci or chunking, with a suitable example"
+ ],
+ "psych34a2-mne-7": [
+  "Choose a familiar route or place, e.g. walking through a house",
+  "Create a vivid image of each item and place it in a distinct location along the route in order",
+  "At recall, mentally walk the route and retrieve each item from its location",
+  "Helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration"
+ ],
+ "psych34a2-mne-8": [
+  "STM has a limited capacity of about 7 ± 2 items",
+  "Chunking groups individual items into larger meaningful units",
+  "Each chunk counts as one item, so more information can be held in STM and later transferred to LTM"
+ ],
+ "psych34a2-mne-9": [
+  "A sentence whose words start with A, R, R, M and R in that order",
+  "Explaining that the first letters act as retrieval cues"
+ ],
+ "psych34a2-mne-10": [
+  "A mnemonic helps a person recall items, such as the names of stages, but it doesn't help them understand or apply those ideas",
+  "It also only works if the mnemonic itself is remembered and each cue leads back to the right item, so two items with the same first letter can be confused"
+ ],
+ "psych34a2-cms-6": [
+  "NWC as alert awareness of thoughts and surroundings",
+  "An ASC differing in awareness, perception or control",
+  "A valid example"
+ ],
+ "psych34a2-cms-7": [
+  "EEG records electrical activity of the brain, and REM shows fast, low-amplitude waves",
+  "EOG records eye movement, and REM shows rapid eye movements",
+  "EMG records muscle activity, and REM shows very low muscle tone",
+  "At least two measures are used together to identify REM"
+ ],
+ "psych34a2-cms-8": [
+  "Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically",
+  "A limitation, such as people forgetting or distorting what they experienced",
+  "The effect of that limitation, such as unreliable or inaccurate data"
+ ],
+ "psych34a2-cms-10": [
+  "The diary is subjective, and shows usual habits and feelings at home over many nights, but relies on memory and honesty",
+  "Video monitoring gives an objective record of behaviour, such as movement or sleepwalking, that the patient is unaware of",
+  "Each makes up for a weakness of the other, as one night in a clinic may not be typical"
+ ],
+ "psych34a2-cms-13": [
+  "Accepting that awareness is lower during sleep",
+  "Evidence that the brain is still active, such as EEG activity in REM sleep"
+ ],
+ "psych34a2-nrs-6": [
+  "Light sleep, transition between wakefulness and sleep",
+  "Two features, such as alpha waves slowing to theta, slower heart rate and breathing, or hypnic jerks"
+ ],
+ "psych34a2-nrs-7": [
+  "Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves",
+  "Muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone",
+  "Ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from",
+  "Comparative language, with both stages covered for each criterion"
+ ],
+ "psych34a2-nrs-8": [
+  "The order NREM 1, 2, 3, back to 2, then REM",
+  "The 90-minute cycle repeating 4–5 times",
+  "Proportions shifting across the night"
+ ],
+ "psych34a2-nrs-9": [
+  "In NREM stage 2 an EEG shows sleep spindles and K-complexes, whereas in REM sleep it shows fast, low-amplitude waves similar to wakefulness",
+  "In NREM stage 2 an EOG shows little or no eye movement, whereas in REM sleep it shows rapid eye movements"
+ ],
+ "psych34a2-cur-6": [
+  "Circadian rhythm: a cycle of about 24 hours",
+  "Example: the sleep-wake cycle",
+  "Ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day",
+  "Example: the approximately 90-minute cycle of sleep stages (NREM and REM)"
+ ],
+ "psych34a2-cur-7": [
+  "The retina signalling reduced light to the SCN",
+  "The SCN prompting the pineal gland to release more melatonin",
+  "Melatonin promoting sleepiness"
+ ],
+ "psych34a2-cur-8": [
+  "Her rhythm still being set to Melbourne time",
+  "London's light cues and melatonin timing being out of sync",
+  "The SCN taking days to adjust"
+ ],
+ "psych34a2-sal-6": [
+  "One difference, comparing both, such as about 14 to 17 hours of sleep versus 7 to 9 hours",
+  "A second difference, comparing both, such as about 50% REM versus 20 to 25%, or polyphasic sleep"
+ ],
+ "psych34a2-sal-7": [
+  "Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm",
+  "This results in sleep onset later at night and difficulty waking early",
+  "Adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep",
+  "A later start would allow sleep to better match their biological rhythm and improve alertness and learning"
+ ],
+ "psych34a2-sal-8": [
+  "One change, such as less time in deep NREM stage 3 sleep",
+  "A second change, such as more frequent awakenings or earlier sleep and wake times",
+  "An effect, such as daytime sleepiness, napping or reduced concentration"
+ ],
+ "psych34a2-sal-11": [
+  "Newborns sleep for about 14 to 17 hours a day in short periods spread over the day and night, and about half of this is REM sleep",
+  "By the school years, children sleep for about 9 to 11 hours, mostly in one block at night, with a smaller share of REM sleep",
+  "Adolescents need about 8 to 10 hours, but melatonin is released later in the evening, so they tend to fall asleep and wake later"
+ ],
+ "psych34a3-sd-6": [
+  "Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift)",
+  "Partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams)",
+  "The difference is complete absence of sleep versus reduced/disrupted sleep"
+ ],
+ "psych34a3-sd-7": [
+  "A behavioural effect, such as slowed reaction time, reduced coordination or microsleeps",
+  "A cognitive effect, such as reduced attention or impaired judgement",
+  "Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%",
+  "Above the legal driving limit of 0.05%; so the driver is at greater risk of a crash"
+ ],
+ "psych34a3-sd-8": [
+  "Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty)",
+  "Affective effects such as irritability and mood changes also occur before any recovery sleep",
+  "The claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later"
+ ],
+ "psych34a3-sd-10": [
+  "Affective: more irritable or quicker to react emotionally",
+  "Behavioural: falling asleep in class or slower, clumsier movements",
+  "Cognitive: trouble concentrating or remembering what was taught"
+ ],
+ "psych34a3-crsd-6": [
+  "Describing DSPD as a delayed sleep-wake cycle",
+  "An effect on daily functioning",
+  "Linking it to the clash between body clock and schedule"
+ ],
+ "psych34a3-crsd-7": [
+  "Bright light therapy: exposure to bright light soon after waking suppresses melatonin",
+  "This shifts the circadian rhythm earlier, so the person feels sleepy earlier at night",
+  "Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal",
+  "This promotes sleepiness and advances the sleep-wake cycle"
+ ],
+ "psych34a3-crsd-8": [
+  "Light as the main zeitgeber",
+  "Daylight suppressing melatonin and signalling wakefulness",
+  "The resulting misalignment with night work"
+ ],
+ "psych34a3-crsd-10": [
+  "Advanced: sleep onset and waking are earlier than desired",
+  "Bright light in the evening is used to delay melatonin and shift the rhythm later",
+  "Delayed: sleep onset and waking are later than desired",
+  "Bright light in the morning is used to suppress melatonin and shift the rhythm earlier"
+ ],
+ "psych34a3-crsd-11": [
+  "Cause of each: fast travel across time zones for jet lag, and sleeping during daylight for shift work",
+  "Jet lag is temporary, while the effects of shift work can continue"
+ ],
+ "psych34a3-shz-6": [
+  "Sleep hygiene: habits and practices that promote good quality and sufficient sleep",
+  "One practice, such as avoiding screens and bright light for an hour before bed",
+  "A second practice, such as no caffeine in the afternoon, or consistent sleep and wake times"
+ ],
+ "psych34a3-shz-7": [
+  "The retina signalling the SCN",
+  "The SCN regulating melatonin from the pineal gland",
+  "Regular light keeping the rhythm aligned to 24 hours"
+ ],
+ "psych34a3-shz-8": [
+  "Late weekend light delaying his rhythm",
+  "The Monday mismatch with school",
+  "A practical fix such as consistent wake times",
+  "How the fix re-entrains the cycle"
+ ],
+ "psych34a3-shz-10": [
+  "Going to bed and getting up at the same times each day keeps the circadian rhythm steady",
+  "Turning off bright screens before bed avoids light that suppresses melatonin and delays sleep",
+  "Avoiding caffeine in the afternoon and evening helps, because it is a stimulant that makes it harder to fall asleep"
+ ],
+ "psych34a3-shz-11": [
+  "Recognising that the result supports the program",
+  "Explaining why a cause can't be concluded without a control group"
+ ],
+ "psych34a3-shz-12": [
+  "Identifying meal times as a zeitgeber",
+  "Explaining that regular timing helps to synchronise the circadian rhythm"
+ ],
+ "psych34a3-mw-6": [
+  "The range from wellbeing to severe illness",
+  "Internal and external factors shifting position",
+  "Movement in either direction"
+ ],
+ "psych34a3-mw-7": [
+  "Wellbeing with an example",
+  "Illness with an example",
+  "Wellbeing being more than the absence of illness"
+ ],
+ "psych34a3-mw-8": [
+  "Movement towards a mental health problem caused by job loss and isolation",
+  "Not assuming a disorder",
+  "What could help him move back"
+ ],
+ "psych34a3-mw-12": [
+  "Jo’s anxiety is a normal response to an upcoming event, it is mild and temporary, and it sits nearer the mentally healthy end",
+  "Sam’s fear is out of proportion and persistent",
+  "It interferes with Sam’s work and functioning, so it sits closer to the mental disorder end"
+ ],
+ "psych34a3-mw-13": [
+  "Difficult emotions being a normal part of life",
+  "The person still coping, functioning or recovering"
+ ],
+ "psych34a3-sew-6": [
+  "SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness",
+  "One domain, such as body, mind and emotions, or family and kinship",
+  "A second domain, such as community, culture, Country, or spirituality and ancestors"
+ ],
+ "psych34a3-sew-7": [
+  "Connection to Country and culture being part of identity",
+  "Loss reducing belonging and support",
+  "The interconnected effect on other domains"
+ ],
+ "psych34a3-sew-8": [
+  "One culturally appropriate strategy, such as programs led by Elders that include language, ceremony or art",
+  "The SEWB domain it supports, such as connection to culture or community",
+  "A second strategy, such as caring for Country or on-Country camps",
+  "The SEWB domain it supports, such as connection to Country, or to spirituality and ancestors"
+ ],
+ "psych34a3-sew-11": [
+  "Cultural continuity: passing on language, ceremony and knowledge of Country",
+  "This strengthens identity, belonging and connection, which protect wellbeing",
+  "Self-determination: communities control decisions about their own lives, such as running their own health services",
+  "This builds a sense of control and purpose, and services fit the community’s needs and values"
+ ],
+ "psych34a3-sew-12": [
+  "Elders teaching language on Country shows cultural continuity",
+  "Because knowledge is passed between generations",
+  "The elected community board shows self-determination",
+  "Because the community makes the decisions about its own program"
+ ],
+ "psych34a3-sp-6": [
+  "Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway",
+  "Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement)",
+  "Social: seeing a family member or media coverage showing fear of air travel (observational learning)",
+  "Overall these factors interact"
+ ],
+ "psych34a3-sp-7": [
+  "UCS: the frightening event (e.g. being trapped in a lift when it breaks down)",
+  "UCR: fear/panic",
+  "The lift is neutral before conditioning and becomes the CS after pairing",
+  "CR: fear response to the lift alone"
+ ],
+ "psych34a3-sp-8": [
+  "Avoidance reducing anxiety",
+  "This negatively reinforcing avoidance",
+  "The fear never being extinguished"
+ ],
+ "psych34a3-sp-11": [
+  "Stigma is a sense of shame or disapproval linked to having a mental health problem",
+  "A person may hide the phobia and not seek help, so they miss out on treatment and the fear continues"
+ ],
+ "psych34a3-sp-12": [
+  "Memory bias: the person remembers a bumpy flight as far more dangerous than it was, or recalls only the frightening moments, so flying continues to seem unsafe",
+  "Catastrophic thinking: the person expects the worst possible outcome, such as \"any turbulence means the plane will crash\", which raises their anxiety and makes them avoid flying"
+ ],
+ "psych34a3-spi-6": [
+  "Person learns a relaxation technique (e.g. deep breathing)",
+  "A fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one)",
+  "Person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled",
+  "By counterconditioning, relaxation replaces fear as the response"
+ ],
+ "psych34a3-spi-7": [
+  "The quick anxiety relief through enhanced GABA",
+  "Failing to address the learned cause",
+  "Risks such as dependence, concluding they're best combined with therapy"
+ ],
+ "psych34a3-spi-8": [
+  "Both are exposure-based and rely on the person learning that the stimulus is not dangerous",
+  "Systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure",
+  "Advantage of flooding: often faster results / fewer sessions",
+  "Disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring"
+ ],
+ "psych34a3-spi-11": [
+  "Stop encouraging avoidance, by helping Alex to approach bridges gradually",
+  "Challenge unrealistic or anxious thoughts, by calmly questioning the idea that bridges are dangerous instead of agreeing with it"
+ ],
+ "psych34a3-spi-14": [
+  "Family can encourage the person to practise each step of the fear hierarchy and keep going to sessions, which is hard when the steps cause anxiety",
+  "They can also stop helping the person to avoid dogs, so that avoidance is no longer reinforced"
+ ],
+ "psych34a3-pf-6": [
+  "Defining a risk factor with an example",
+  "A protective factor with an example",
+  "Their opposite effects"
+ ],
+ "psych34a3-pf-7": [
+  "Biological: e.g. regular sleep or exercise, supports brain function and stress regulation",
+  "Psychological: e.g. self-efficacy or effective coping, helps person manage challenges",
+  "Social: e.g. family support or social connectedness, provides emotional/practical help and belonging"
+ ],
+ "psych34a3-pf-8": [
+  "One protective factor applied to Max, such as adaptive coping that helps him look for work",
+  "A second protective factor applied to Max, such as support from family and friends",
+  "Protective factors buffer the effect of the stressor"
+ ],
+ "psych34a3-pf-11": [
+  "The brain needs nutrients and water to function, including to make neurotransmitters",
+  "A balanced diet and enough water support mood, concentration and energy, so the person is better able to cope with stressors"
+ ],
+ "psych34a3-pf-14": [
+  "Social: a peer mentoring program builds supportive relationships, so students have someone to turn to when they are stressed",
+  "Psychological: lessons in challenging unhelpful thoughts give students a strategy to manage worry before it grows"
+ ],
+ "psych34a3-ed-6": [
+  "IV: listening to music during study (music versus no music)",
+  "DV: exam scores",
+  "One controlled variable, such as time spent studying",
+  "A second controlled variable, such as the difficulty of the material or the same exam"
+ ],
+ "psych34a3-ed-7": [
+  "Random allocation assigning participants by chance",
+  "Evening out participant variables",
+  "A placebo controlling expectation effects"
+ ],
+ "psych34a3-ed-8": [
+  "The self-selected groups differing in other ways",
+  "The weakened internal validity",
+  "Random allocation as the fix"
+ ],
+ "psych34a3-ed-11": [
+  "The independent variable",
+  "The dependent variable with how it is measured",
+  "A relevant extraneous variable with a suitable control"
+ ],
+ "psych34a3-ed-13": [
+  "Independent variable: whether or not a phone is used in the hour before bed",
+  "Dependent variable: the average time taken to fall asleep over one week, recorded in a sleep diary",
+  "Design: between subjects, with participants randomly allocated to the no-phone group or the usual-phone-use group",
+  "Ethical guideline: informed consent, which must come from a parent or guardian for participants under 18"
+ ],
+ "psych34a3-ds-6": [
+  "Mean = 50 ÷ 6 = 8.3 (8.33)",
+  "Median = ÷ 2 = 7.5",
+  "The median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores"
+ ],
+ "psych34a3-ds-7": [
+  "Significance meaning results unlikely due to chance at a set p level",
+  "It not showing effect size",
+  "Large samples making tiny effects significant"
+ ],
+ "psych34a3-ds-8": [
+  "Higher levels of exercise were associated with lower anxiety scores in this sample",
+  "It doesn’t claim that exercise caused the lower anxiety",
+  "A limitation, such as a sample that isn’t representative"
+ ],
+ "psych34a3-ds-9": [
+  "A possible reversed direction",
+  "A plausible third variable linked to both sleep and stress"
+ ],
+ "psych34a3-ev-6": [
+  "One principle described, such as informed consent",
+  "A second principle described, such as confidentiality",
+  "A third principle described, such as the right to withdraw, debriefing or minimising harm"
+ ],
+ "psych34a3-ev-7": [
+  "Conditions such as necessity with no alternative and ethics approval",
+  "Full debriefing",
+  "The right to withdraw data"
+ ],
+ "psych34a3-ev-8": [
+  "Reliability as consistency",
+  "Validity as measuring what's intended",
+  "A fitting way to improve reliability"
+ ],
+ "vce-psych34-challenge-1": [
+  "Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR)",
+  "Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished"
+ ],
+ "vce-psych34-challenge-5": [
+  "Affective: more irritability, mood swings and stronger negative emotional reactions",
+  "Poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making"
+ ],
+ "vce-psych34-challenge-8": [
+  "A stressor is the event or situation",
+  "Stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-10": [
+  "Within subjects: participant differences are controlled because each person is compared with themselves (or fewer participants are needed)",
+  "Between-subjects: no order effects, because each participant completes only one condition"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-11": [
+  "Divide the population into strata (women and men)",
+  "Work out the proportion of each: 60% women and 40% men, so 24 women and 16 men",
+  "Randomly select that number from each stratum, for example with a random number generator"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-12": [
+  "Random sampling selects participants from the population so that everyone has an equal chance of being chosen",
+  "This makes the sample more representative and improves external validity",
+  "Random allocation places participants already in the sample into conditions by chance",
+  "This spreads participant differences evenly across groups and improves internal validity"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-13": [
+  "Randomly allocate participants to two groups",
+  "The experimental group does the breathing exercise before the test, and the control group sits quietly for the same time",
+  "Both groups take the same maths test under the same conditions while heart rate is measured",
+  "Compare the mean heart rate of the two groups"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-14": [
+  "Strength: it gives detailed evidence about damage that would be unethical to cause deliberately",
+  "Limitation: it is based on one person, who may be unusual or have other damage, so the finding may not generalise"
+ ],
+ "vce-psych34-investigation-methodologies-and-sampling-15": [
+  "Advantage: variables such as rehearsal can be changed quickly and exactly without needing participants or ethics approval",
+  "Limitation: the program follows the model’s assumptions, so it cannot show whether real memory works that way"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-10": [
+  "Accuracy is how close the tracker’s reading is to the true hours of sleep",
+  "Precision is how close repeated readings of the same sleep are to one another"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-11": [
+  "Mean = 60 ÷ 6 = 10",
+  "Median = ÷ 2 = 8",
+  "The median, because the outlier of 21 pulls the mean above most of the scores"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-12": [
+  "(6.0 − 7.5) ÷ 7.5 × 100 = −20%, a 20% decrease",
+  "There was no control group, so stress may have fallen for another reason, such as exams ending"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-13": [
+  "Random errors vary unpredictably, reducing precision",
+  "Taking more readings and using the mean reduces their effect",
+  "Systematic errors shift readings in one direction by a consistent amount or proportion, reducing accuracy",
+  "Calibrating or changing the instrument or procedure reduces them"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-14": [
+  "Class 2 had a slightly higher average (72% compared with 70%)",
+  "Class 1’s scores were much more consistent, or closer to the mean, while Class 2’s varied widely"
+ ],
+ "vce-psych34-measurement-error-and-describing-data-15": [
+  "Personal error: a mistake such as writing down the wrong time or forgetting to reset the stopwatch",
+  "Random error: small variations in the researcher’s own reaction time when pressing the button",
+  "A personal error is a mistake that makes the reading wrong, so the trial should be repeated, while random error is present in all such measurements and is reduced by averaging"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-10": [
+  "A conclusion states what the results show about the hypothesis or question",
+  "An implication is what the finding could mean beyond the study, such as for practice, policy or further research"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-11": [
+  "It gives credit to the original authors and avoids plagiarism",
+  "It lets readers find the sources and judge their quality"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-12": [
+  "One criticism, such as only 50 of 4000 users (1.25%) replying, so the sample is very small",
+  "A second criticism, such as people who benefited being more likely to reply",
+  "A third criticism, such as having no control group, or the company gaining from a positive result",
+  "Overall, the evidence does not support the claim well"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-13": [
+  "The questions may assume one culture’s view of wellbeing, such as focusing on the individual and leaving out family, community or Country",
+  "Scores for people from other cultures may then not reflect their wellbeing, which lowers validity",
+  "Develop or adapt the questionnaire with people from those cultures (or use one validated with them)"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-14": [
+  "Conclusion: in this sample, participants who studied with music recalled fewer words than those who did not, which supports the idea that music reduces recall",
+  "Limitation: the sample was small and made up of friends (convenience sampling)",
+  "Effect: the finding may not generalise to the wider population"
+ ],
+ "vce-psych34-evaluating-and-communicating-research-15": [
+  "One feature of the evidence, such as the size of each sample",
+  "A second feature, such as how participants were selected and allocated",
+  "A third feature, such as how the outcome was measured, or whether the finding has been reproduced"
+ ]
+}
